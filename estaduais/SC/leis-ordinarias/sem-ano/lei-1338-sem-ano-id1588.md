@@ -4,6 +4,7 @@ uf: "SC"
 tipo: "Lei Ordinária"
 numero: "1338"
 data: ""
+ementa: "LEI Nº 1.338, NÃO EXISTE - VETADA"
 revogada: true
 versao_texto: "texto anotado da ALESC"
 fonte: "https://leis.alesc.sc.gov.br/ato-normativo/1588"

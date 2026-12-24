@@ -121,6 +121,21 @@ class Data(unittest.TestCase):
         self.assertEqual(sc.data_do_ato("2008-01-11", "2007-01-11", ["2007-01-11"]), "2008-01-11")
 
 
+class Ementa(unittest.TestCase):
+    LEI = ("LEI Nº 3.077, de 13 de julho de 1962\n\nProcedência: Governamental\n\nFonte: ALESC/Div. Documentação\n\n**Autoriza a abertura de\ncrédito especial.**\n\n"
+           "O GOVERNADOR DO ESTADO DE SANTA CATARINA,\n\nFaço saber a todos.\n\n**Art. 1º** Fica o Poder Executivo autorizado a abrir o crédito especial de sete milhões.\n")
+
+    def test_a_ficha_repete_o_artigo_1(self):
+        artigo = "Art. 1º Fica o Poder Executivo autorizado a abrir o crédito especial de sete milhões."
+        self.assertEqual(sc.ementa_da_lei(artigo, self.LEI), "Autoriza a abertura de crédito especial.")
+        self.assertEqual(sc.ementa_da_lei(artigo[8:], self.LEI), "Autoriza a abertura de crédito especial.")
+        self.assertIsNone(sc.ementa_da_lei(artigo, self.LEI.replace("Fonte: ALESC", "Publicada")))  # sem a linha da fonte não se sabe onde ela começa
+
+    def test_a_ementa_da_ficha_fica(self):
+        for ementa in ("Autoriza a abertura de crédito especial.", "ABRE CREDITO ESPECIAL.", "Texto que só a ficha traz.", None):
+            self.assertEqual(sc.ementa_da_lei(ementa, self.LEI), ementa)
+
+
 class Ficha(unittest.TestCase):
     TEXTO = ("**ORIGEM** EXECUTIVO DEC-000778 12/04/1996 **STATUS** REVOGADO **FONTE PUB** DOE - 15.407 - 15/04/1996 "
              "**EMENTA** APROVA O REGULAMENTO. **OBSERVACOES** NADA")

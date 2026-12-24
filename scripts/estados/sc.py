@@ -300,6 +300,38 @@ def guardar_captura(id_, bruto):
         os.replace(temporario, captura)
 
 
+FONTE_ALESC = re.compile(r"(?im)^\W*Fonte\W{0,6}ALESC\b[^\n]*$")
+ARTIGO_1 = re.compile(r"(?im)^\W{0,8}art(?:igo)?\W{0,6}\s*(?:1(?!\d)|primeiro\b)")
+QUEM_ASSINA = re.compile(r"(?i)^\W*(?:(?:[oa]s?|eu|n[óo]s)\W+)?(?:governador|vice|president|deputad|assembl|mesa\b|interventor|desembargador|fa[çc]o\s+saber|faz\s+saber|povo)")
+
+
+JA_E_EMENTA = re.compile(r"(?i)\W*(?:disp[õo]e|altera|declara|autoriza|institui|cria|d[áa]|modifica|revoga|acrescenta|denomina|concede|estabelece|aprova|fixa|abre)\b")
+
+
+def palavras(texto_):
+    return re.findall(r"\w+", re.sub(r"<[^>]+>|[*~\\]", " ", texto_).lower())
+
+
+def ementa_da_lei(da_ficha, corpo):
+    """A ementa da ficha. Em 11 mil leis a ficha repete ali o artigo 1º: vale então a do documento, entre a linha "Fonte: ALESC" e o
+    "O GOVERNADOR DO ESTADO", ou None se ele não a traz."""
+    artigo = ARTIGO_1.search(corpo)
+    if not da_ficha or not artigo or JA_E_EMENTA.match(da_ficha):
+        return da_ficha
+    antes, inicio = corpo[:artigo.start()], f" {' '.join(palavras(da_ficha)[:14])} "
+    if inicio in f" {' '.join(palavras(antes))} " or not (ARTIGO_1.match(da_ficha) or inicio in f" {' '.join(palavras(corpo[artigo.start():][:4000]))} "):
+        return da_ficha
+    linhas = list(FONTE_ALESC.finditer(antes))
+    paragrafos = []
+    for p in re.split(r"\n\s*\n", antes[linhas[-1].end():].strip()) if linhas else ():
+        if QUEM_ASSINA.match(p):
+            return " ".join(re.sub(r"\\(?=\W)|\*+|~~|<[^>]+>", "", " ".join(paragrafos)).split()) or None
+        paragrafos.append(p)
+        if len(paragrafos) > 3:
+            break
+    return None
+
+
 def processar(id_):
     url = f"{BASE}/ato-normativo/{id_}"
     st, bruto, ctype = rede.get(url, timeout=180)
@@ -342,7 +374,7 @@ def processar(id_):
         ("tipo", nome),
         ("numero", dados["numero"]),
         ("data", dados["data"]),
-        ("ementa", campos.get("ementa") or painel.get("ementa")),
+        ("ementa", campos.get("ementa") or ementa_da_lei(painel.get("ementa"), corpo)),
         ("revogada", campos.get("revogada", norma_revogada(html, cabeca))),
         ("publicacao", campos.get("publicacao") or painel.get("publicacao")),
         ("data_publicacao", campos.get("data_publicacao") or painel.get("data_publicacao") or None),

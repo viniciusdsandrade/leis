@@ -4,6 +4,7 @@ uf: "SC"
 tipo: "Lei Ordinária"
 numero: "1294"
 data: ""
+ementa: "LEI Nº 1.294 NÃO EXISTE, VER LEI PROMULGADA Nº LP 223/55"
 revogada: true
 versao_texto: "texto anotado da ALESC"
 fonte: "https://leis.alesc.sc.gov.br/ato-normativo/1540"

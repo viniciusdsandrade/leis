@@ -4,6 +4,7 @@ uf: "SC"
 tipo: "Lei Ordinária"
 numero: "1395"
 data: ""
+ementa: "LEI Nº 1.395 - NÃO EXISTE, VER LP 244/55"
 revogada: true
 versao_texto: "texto anotado da ALESC"
 fonte: "https://leis.alesc.sc.gov.br/ato-normativo/1664"
