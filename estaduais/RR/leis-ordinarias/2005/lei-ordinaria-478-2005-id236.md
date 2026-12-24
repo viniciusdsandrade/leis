@@ -58,5 +58,3 @@ a) informar trimestralmente a posição do FUNDER às Secretarias de Estado do P
 Palácio Senador Hélio Campos/RR, 10 de Fevereiro de 2005.
 
 OTTOMAR DE S( SA PINTO Governador do de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

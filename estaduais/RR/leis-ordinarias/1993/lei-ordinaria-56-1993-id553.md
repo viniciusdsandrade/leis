@@ -27,7 +27,7 @@ I
 
 **Art. 1º** - a pessoa nomeada para exercer cargo de confian ça na administração pública estadual direta, indireta e fundacional, fará declaração pública de bens, no ato da nomeação e da exo neração. i
 
-**§ 12** - Aplica-se o disposto no Caput deste artigo aos seguintes servidores:
+**§ 1º** - Aplica-se o disposto no Caput deste artigo aos seguintes servidores:
 
 a) Secretários de Estado;
 
@@ -41,7 +41,7 @@ e) Membros do Tribunal de Justiça; j
 
 f) Presidente, de C.P.L. j
 
-**§ 22** - As declarações de bens de que trata esta Lei serão encaminhadas cópias, ao Poder Legislativo. !
+**§ 2º** - As declarações de bens de que trata esta Lei serão encaminhadas cópias, ao Poder Legislativo. !
 
 **Art. 2º** - Esta lei entrará em vigor na data de sua publi cação.
 

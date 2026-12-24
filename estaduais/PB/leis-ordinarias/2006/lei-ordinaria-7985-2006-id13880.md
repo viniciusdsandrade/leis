@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Csrtüico, para os devidos fins, que esta LG~ foi ~ublicíjda ;1º DOE, Nesta Data ..,LL,R).(,!2\ 1~~-·.O~~..!~-· .. ~ Q'\º ~r \_\_\_\_,ç:;a\_ \_ \_ \_\_ -G·~-1~;~1····: , .. ; . .. t . \ . . ·... , RPoictro de Atos e ··''· ·t··L·' · ,,,,.. '1"·' ~'. ' •Vt) V
-
-~gj,i?l~~,:;:j n~. .· ~~:-Ja Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEINº 7.985 , DE 18 DE ABRIL DE 2006
+LEI Nº 7.985, DE 18 DE ABRIL DE 2006.
 
 Dispõe sobre a publicação da frase: "Se beber, não dirija; se dirigir, não beba", a ser impressa nos cardápios e material publicitário dos bares, restaurantes e casas de shows do Estado da Paraíba.
 

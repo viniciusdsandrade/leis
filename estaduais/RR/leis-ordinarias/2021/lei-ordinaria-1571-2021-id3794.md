@@ -61,7 +61,3 @@ MAQUIAGEM DEFINITIVA • 12 (DOZE) MESES SE NÃO HOUVER CONDIÇÃO DE AVALIAÇÃ
 sell Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 30/11/2021, às eletrônica
 
 22:19, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov. br/autenticar informando o código verificador 3499249 e o código CRC E036169B.
-
-13101.0004362/2021.61 3522974v3

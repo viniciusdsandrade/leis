@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fim:, que es{,:.
+LEI Nº 9.063, DE 19 DE MARÇO DE 2010.
 
-LEI foi publicada no DOE, neste Data
-
-:1~:e~L\_ (-·i8rênçi;1 Ey.ecutiva da Registr.) de Atos e ! "'1'<;i':lÇ,k (Ia Casa Gil/li do Governado'
-
-LEI N°. 9.063 DE 19 DE MARÇO DE 2010 AUTORIA: DEPUTADO JOÃO HENRIQUE
+AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Inclni no Calendário de Eventos Turísticos do Estado da Paraíba a Cruzada Evangelística:"Monteiro para Cristo"do Município de Monteiro.
 

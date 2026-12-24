@@ -52,5 +52,3 @@ Palácio Antônio Martins, 19 de abril de 2024.
 Tal SOLDADO SAMPAIO
 
 Presidente da Assember Legislativa do Listado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 69 301-380 - Boa Vista - Roraima - Brasil - Site: https://at.rr.leg.br

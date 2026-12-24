@@ -81,8 +81,6 @@ Art 17.
 
 Ie-
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOVERNO DE RORAIMA
-
 Mcp - 28/9/2004 11:01:01 Cudando ro.ce
 
 #

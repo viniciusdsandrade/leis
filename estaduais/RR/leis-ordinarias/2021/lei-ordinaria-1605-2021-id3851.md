@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.605, DE 28 DE DEZEMBRO DE 2021 Altera a Lei Nº 1.451, de 18 de Janeiro de 2021, que estima a receita e fixa a despesa do Estado para o exercício Financeiro de 2021, para incluir ação específica para "Aumento de Capital em Empresas Estatais" na Unidade Orçamentária 22102 - Operações Especiais.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -31,4 +29,4 @@ ANEXO I 40. 02 !
 
 22 SECRETARIA DE ESTADO DA FAZENDA 22102 OPERAÇÕES ESPECIAIS FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE ANENO I CRÉDITO ESPECIAL PROGRAMA DE TRABALHO - (SUPLEMENTAÇÃO) CÓDIGO ESPECIFICAÇÃO FIE PROJETO TOTAL ATIVIDADE ENCARGOS ESPECLAIS - 21.500.000,00 21.500.000,00 OLTRAS TRANSFERÊNCIAS 21.500.000,00ł 21.500.000,00 GESTÃO DE PATRIMONTO 21.500.000.00 21.500.000.00 APERFEIÇOAR A MÁQUINA ADMINISTRATIVA, INCREMENTANDO OS MECANISMOS LEGAIS, OPERACIONAIS, ADMINISTRATIVOS E TECNOLÓGICOS NECESSARIOS A GESTÃO DE UM ESTADO MODERNO E EMPREENDEDOR 23.845.009.249$ AUMENTO DE CAPITAL EM EMPRESAS ESTATAIS DESPESAS CAPITAL 0,00 21.500.000,00
 
-21.500.000,00 1590.65 21.500.000,00 21.500.000,00 TOTAL - 21.500.000.00 21.500.000,00 Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 28/12/2021, às assinatura 14:38, conforme Art. 59, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei,rr.gov,br/autenticar informando o código verificador 3729990 e o código CRC 9922D61B. 00012.000408/2021.85 3740260v2 Tender ARARA/| DATIL:2 A 10/09
+21.500.000,00 1590.65 21.500.000,00 21.500.000,00 TOTAL - 21.500.000.00 21.500.000,00 Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 28/12/2021, às assinatura 14:38, conforme Art. 59, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica 00012.000408/2021.85 3740260v2 Tender ARARA/| DATIL:2 A 10/09

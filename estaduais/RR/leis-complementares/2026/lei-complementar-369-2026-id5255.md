@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 369, DE 14 DE JANEIRO DE 2026.
 
 Altera a Lei Complementar n. 259, de 24 de julho de 2017, que institui o Plano de Cargos, Carreira e Remuneração dos Agentes Penitenciários do Estado de Roraima e revoga dispositivo da Lei Complementar n. 314, de 01 de abril de 2022.
@@ -74,7 +70,5 @@ Governador do Estado de Roraima - em exercício
 Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de sei! 8 Roraima em Exercício, em 14/01/2026, às 20:46, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletrónica 27.971-E/2019.
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 20658675 e o código 2 CRC 34D76A31.
-
-13101.0003433/2025.32 20815113v3
 
 htter-lloni e mas Arlesi/mantralador an/aranannelmento imorimir webaacao ondem-arvore visualizar&id\_documento=22775075&infra\_sistem.. 2/2

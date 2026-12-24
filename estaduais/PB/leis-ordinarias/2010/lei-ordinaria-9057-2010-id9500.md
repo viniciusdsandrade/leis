@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certific(), para OS devIdos j·if";!• . , ..., ..• '.:-..
+LEI Nº 9.057, DE 19 DE MARÇO DE 2010.
 
-LEi fOi pUb\'.Gad13 n(, DOE. n\~st!; iJ,:l\~1
-
-~~d&&~Q) ~~". (:;er~flci;) Executiv::l de Regi~;~rü dt) ;'.11.'8 ( l erlls!aç.ão da Casa Civil de. GovemaQo'
-
-LEI N°. 9.057 DE 19 DE MARÇO DE 2010 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza o Poder Executivo a eXigir de contribuinte do ICMS a aposição de selo fiscal em vasilhame que contenha água mineral natural ou água adicionada de sais em circulação neste Estado, e dá outras providências.
 

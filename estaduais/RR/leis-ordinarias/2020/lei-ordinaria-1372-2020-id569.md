@@ -41,8 +41,6 @@ V - instrumentos de consulta e participação popular estadual.
 
 **Art. 4°** Para a execução das atividades-fim instituídas por esta Lei, o GTEC terão apoio da Casa Civil, que fornecerá os recursos humanos e materiais necessários. Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br
 
 **Art. 5°** Fica o GTEC responsável por elaborar, quando solicitado, relatórios
@@ -73,8 +71,6 @@ Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 E-mail.:gabinete@gabgov.rr.gov.br
 
 ## ANEXO 1
@@ -93,8 +89,6 @@ DENOMINAÇÃO DO
 |  | TOTAL | 6 |  | R$ 48.648,32 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinete @gabgov.rr.gov.br
 
@@ -128,7 +122,5 @@ Auxiliar, apoiar, colaborar, cooperar com o Coordenador-Geral do grupo;
 |  | grupo. |  |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinete@gabgov.rr.gov.br

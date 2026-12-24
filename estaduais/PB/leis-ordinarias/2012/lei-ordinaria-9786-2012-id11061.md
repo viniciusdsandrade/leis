@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOt, Nesta Data 09106 / 2012
-
-Gerência Executiva de Registro de 20s e Legislação da Casa Civil de Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.786 , DE 08 DE JUNHO DE 2012
+LEI Nº 9.786, DE 08 DE JUNHO DE 2012.
 
 AUTORIA: DEPUTADA OLENKA MARANHÃO
 

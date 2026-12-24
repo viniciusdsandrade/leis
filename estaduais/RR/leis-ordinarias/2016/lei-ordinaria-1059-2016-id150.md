@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 LEIN" 1059 DE 06 DE JUNHO DE 2016.
 
 ''Autoriza a criação do Programa de Treinamento de Segurança contra Incêndio e Controle de Pânico nas Escolas Públicas do estado de Roraima, e dá outras providências."
@@ -48,8 +46,6 @@ i-i
 **Art. 5o** As datas, horários, logística, controle e convocação dos servidores serão de g responsabilidade da Secretaria Estadual de Educação. '§, S
 
 E-mail.:gabinete ((igabgov.rr.gov.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 6o** O treinamento será ministrado dentro da própria unidade escolar.
 

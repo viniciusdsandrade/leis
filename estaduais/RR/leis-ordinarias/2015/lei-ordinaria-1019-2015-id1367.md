@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1.019 DE 16 DE NOVEMBRO DE 2015.
 
 "Estabelece os critérios de avaliação para as pessoas portadoras de dislexia nos concursos de provas ou de provas e títulos para investidura em cargo ou emprego público da Administração direta ou indireta".
@@ -60,5 +58,3 @@ VII - medicina olftalmológica.
 Palácio Senador Hélio Campos/RR, 16 de novembro de 2015. e
 
 U Y CA 'OS Governadora do Esta o de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

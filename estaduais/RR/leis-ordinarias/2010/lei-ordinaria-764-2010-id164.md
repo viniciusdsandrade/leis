@@ -75,8 +75,6 @@ b) classe II; e
 
 c) classe III. (AC)
 
-Praça do Centro Cívico s/n°• CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 V - de nível superior administrativo, compreendendo a:
 
 a) classe I;
@@ -160,8 +158,6 @@ TABELA I CARGOS DE NÍVEL FUNDAMENTAL - CLASSE - PADRÃO - REFERÊNCIA QUANTITAT
 (NR)
 
 TABELA II CARGOS DE NÍVEL MÉDIO ADMINISTRATIVO - CLASSE - PADRÃO - REFERÊNCIA QUANTITATIVOS
-
-Praça do Centro Cívico s/n°•CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0"(95) 2121-7926/2121-7930
 
 TABELA III CARGOS DE NÍVEL MÉDIO TÉCNICO - CLASSE - PADRÃO - REFERÊNCIA QUANTITATIVOS
 
@@ -415,15 +411,11 @@ REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CU
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Comunicação Social ou Jornalismo
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR - Brasil Fone/Fax: 0"(95) 2121-7926/2121-7930
-
 ESPECIFICO ATRIBUIÇÕES GENÉRICAS Executar atividades correspondentes à divulgação das ações institucionais relativas às políticas e diretrizes corporativas e às atividades das áreas acadêmica, artística, plástica, científica e literária, propiciando a integração do ITERAIMA com a sociedade, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Ciências Jurídicas ou Direito. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Prestar assistência técnico-jurídica às atividades administrativas, respeitada a formação e a legislação profissional e os regulamentos do serviço, propondo a elaboração de normas e regulamentos e emitindo pareceres em matériasjurídicas, além de desempenhar outras atividades correlatas, respeitadas a formação, a legislação e osregulamentos do serviço. CARGO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Serviço Social ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Realizar atividades de programação ou execução qualificada de trabalhos relacionados com o desenvolvimento e a avaliação da comunidade em seus aspectos sociais e assistênciasocial, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Biologia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS" Executar atividades técnicas e científicas que envolvam o planejamento, a supervisão, a coordenação e elaboração de trabalhos relacionados com estudos, pesquisas, projetos, consultorias, emissão de laudos, pareceres técnicos e assessoramento técnico-científico e complementares atinentes à conservação, preservação, erradicação, manejo e melhoramento de organismos e do meioambiente e à educação ambiental. CARGO m) SI PADRÃO/REF IA
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Ciências Contábeis. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Realizar atividades de execução qualificada relativas às finanças, à contabilidade pública, ao planejamento, patrimônio e controle interno, além de atividades de auditoria, compreendendo análise, registro e perícia contábil, elaboração de balancetes edemonstrações contábeis, respeitadaajbrmação, alegislaçãoprofissional eos regulamentos do serviço. CARGO 1 PADRAO/REF IA
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Ciências Econômicas ou Economia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Realizar trabalhos relacionados com a análise econômica estadual e nacional e das relações internacionais sobre comércio, indústria, finanças, estruturas patrimoniais e investimentos, além da elaboração, acompanhamento e análise de projetos, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO ggrofflMCTBsagi PADRAO/REF REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Educação Artística ESPECÍFICO
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR - Brasil
 
 ATRIBUIÇÕES GENÉRICAS Executar atividades correspondentes à organização de eventos e de educação artística, plástica, cultural e literária, propiciando melhoria à saúde e ao bem-estar profissional, além de proferir palestras, cursos e oficinas de disseminação da melhoria da qualidade de vida no trabalho e na integração social, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Psicologia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Realizar acompanhamento de atividades relativas ao comportamento humano e da dinâmica da personalidade, com vistas à orientação e ao ajustamento individual no ambiente do trabalho e nos processos de assentamento, propiciando melhoria à saúde e ao bem-estar profissional e da sociedade assistida, além de proferir palestras, cursos e oficinas de disseminação da melhoria da qualidade de vida no trabalho e na integração social, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO 1 PADRÂO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado CURSO Secretariado. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Assessorar direções, gerenciando informações e realizando atividades de redação e revisão de textos, o controle de agendas e arquivos, além de prestar serviços na tradução de idiomas e organização de reuniões e eventos, respeitada a formação, a legislação profissional e os regulamentos do serviço. (AC)
 
@@ -438,8 +430,6 @@ REQUISITOS PARA INGRESSO ESCOLARIDADE Tecnólogo, Educação Superior CURSO Tecn
 REQUISITOS PARA INGRESSO ESCOLARIDADE Tecnólogo, Educação Superior CURSO Tecnologia em Gestão Pública ESPECÍFICO
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ATRIBUIÇÕES GENÉRICAS Buscar a melhoria na qualidade dos serviços prestados à população, atendendo as demandas sociais, também atuando na liderançade equipes multidisciplinares, na elaboração de processos licitatórios, no controle e avaliação dos processos e rotinas que envolvem a administração pública, com atuação nas áreas de gestão, de assessoramento, de soluções de problemas ambientais, de elaboração de propostas orçamentárias e planejamento público,
 

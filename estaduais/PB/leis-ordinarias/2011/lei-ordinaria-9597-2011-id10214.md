@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.597, DE 16 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Nest" D,,,,. ;!ff.L.I2..L.fl<!(! \_.~.º,\_k:.c2\.-. Z-~,\_\_ .\_ GerénCI8 [,,~'çlJtiva de Rt1gi3(i'Ü d::: .lUo:> 8 legislação da Car.a Civil do Go .... ornador
-
-LEI N° 9.597 , DE 16 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre a proibição da exigência de caução ou depósito prévio nas internações de pacientes em hospitais e clínicas e dá outras providências.
 

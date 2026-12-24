@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertiHco, para os devidos fins, Que esta lf'l. ".r''''·' COj"'I""" L,\.I~~Ir' .. 1: ,. ~\l bl'ICfE::I .• h.r il";~ rol I no DOE ,
+LEI COMPLEMENTAR Nº 98, DE 26 DE ABRIL DE 2011.
 
-""; ";,>iLc(!LJ..JL. \_\_...... L(~.c :'; .r'- ..,. :"!:1Q.l....:4;.2l..0-\_---><.Ja...."",.\_ bül!. J ,::·i';; E:~0Guíi"a de Registro dli! Atos 13 .J.~i1'!Ji~,.!.~i~[I da Cs"a Civil do Govornador
-
-LEI COMPLEMENTAR N° 98 ,DE 26 DE ABRIL DE 2011 AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
+AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
 
 Altera dispositivos da Lei Complementar nO 97, de 23 de dezembro de 2010 (Lei Orgânica do Ministério Público).
 

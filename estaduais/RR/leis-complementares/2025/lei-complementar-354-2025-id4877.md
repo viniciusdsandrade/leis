@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 07/05/25, 15:00 SEI/GRR - 17385970 - Lei Complementar
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 354, DE 7 DE MAIO DE 2025.
 
 Dispõe sobre a Revisão Anual dos vencimentos e proventos dos vervidores públicos, ativos e inativos, do Poder Judiciário do Estado de Roraima e d outras providências.
@@ -59,7 +55,7 @@ CARGOS EFETIVOS
 
 Judiciário
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19085501&infra\_sistem... 1/3 . :
+1/3 . :
 
 | 07/05/25, 15:00 |  |  | SEI/GRR - 17385970 - Lei Complementar |  |  |  |
 |---|---|---|---|---|---|---|
@@ -123,7 +119,7 @@ FUNÇÕES DE CONFIANÇA
 | TJ/FC-5 | 41 | 4.886,23 | 200.335,43 |
 | TJ/FC-6 | 52 | 2.443,09 | 127.040,68 |
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19085501&infra\_sistem... 2/3 • .
+2/3 • .
 
 | 07/05/25, 15:00 |  | SEI/GRR - 17385970 - Lei Complementar |  |
 |---|---|---|---|
@@ -132,10 +128,4 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 |  |  |  | sei. ED Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de |
 | assinatura |  |  | Roraima, em 07/05/2025, às 14:26, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019. |
 
-eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 17367244 e o código CRC 3F41A65E.
-
-13101.0001322/2025.91 17385970v2
-
-htps./sei.m.gov.br/sevo/rolador.php/acao=documento imprimir\_ websacao\_origem-arvere\_visualizar&id\_cocumento=190855018infra sistem... 3/3
+eletrônica htps./sei.m.gov.br/sevo/rolador.php/acao=documento imprimir\_ websacao\_origem-arvere\_visualizar&id\_cocumento=190855018infra sistem... 3/3

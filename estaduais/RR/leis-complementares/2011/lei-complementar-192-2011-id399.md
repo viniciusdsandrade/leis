@@ -51,8 +51,6 @@ a) suporte, através da disponibilização de espaço, nas instalações da Acad
 
 b) disponibilização de recursos humanos para atuação nas coordenadorias peda gica administrativa e financeira.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: 0\*\*(95) 2121-7926 / 2121-7930
-
 **Art. 4°** O Colégio Militar Estadual de Ensino Fundamental e Médio -Cel PM Derly Luiz Vieira Borges" exigirá o material escolar individual dos alunos cm cada ano letivo, dadas as características próprias do estabelecimento c da dcstinação da formação.
 
 **Art. 5º** O número de vagas para ingresso no Colégio Militar Estadual dc Ensino Fundamental e Médio "Ccl PM Derly Luiz Vieira Borges", por concurso de admissão. será fixado, anualmente, pelo Comandante-Geral da Polícia Militar do Estado de Roraima.
@@ -81,8 +79,6 @@ IV - Coordenador Administrativo e Financeiro do Colégio Militar Estadual da Pol
 
 **Art. 8°** As coordenações pedagógica, administrativa e financeira do Colégio Militar Estadual dc Ensino Fundamental e Médio "Cel PM Derlv Luiz Vieira Borges" poderão ser exercidas por militar da Policia Militar ou do Corpo de Bombeiros, ou por civil, desde que devidamente habilitados, em consonância com a Lei de Diretrizes e Bases da Educação Nacional vigente no País, seguindo-se os critérios estabelecidos pela Secretaria Estadual de Educação. Cultura e Desportos.
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 Boa Vista-RR — Brasil Fone / Fax: 0\*\*(95) 2121-7926 / 2121-7930
-
 Art. 9" É permitido aos militares ministrar aulas específicas da educação básica para os alunos do Colégio Militar Estadual de Ensino Fundamental e Médio 'Cell PM Derly Luiz Vieira Borges". mediante Termo de Cooperação Técnica, para áreas específicas.
 
 **Parágrafo único.** A nomeação para as funções de instrutor ou monitor, para suprir carências não preenchidas pela Secretaria Estadual de Educação, Cultura e Desportos, será feita por ato do Chefe do Poder Executivo, sendo os nomes indicados pelo Comandante-Geral da Polícia Militar.
@@ -100,8 +96,6 @@ Art. 9" É permitido aos militares ministrar aulas específicas da educação b�
 Palácio Senador Hélio Campos/RR, 30 de dezembro de 2011
 
 JOSÉ D ANCHI A JUNIOR Governa r do Esta o de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil Fone / Fax: 0"\*(95) 2121-7926 12121-7930
 
 LEI COMPLEMENTAR N° 192 DE 30 DE DEZEMBRO DE 2011
 
@@ -121,8 +115,6 @@ VICE-DIRETOR DO COLÉGIO MILITAR
 
 Coordenação Pedagógica Coordenação Administrativa e Financeira
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: 0'195) 2121-7926 / 2121-7930
-
 LEI COMPLEMENTAR N°192 DE 30 DE DEZEMBRO DE 2011
 
 ## ANEXO II
@@ -130,5 +122,3 @@ LEI COMPLEMENTAR N°192 DE 30 DE DEZEMBRO DE 2011
 QUADRO DE CARGOS COMISSIONADOS DO COLÉGIO MILITAR ESTADUAL DA POLÍCIA MILITAR DE RORAIMA
 
 SUB- VALOR CÓDIGO/ CARGOS QTD TOTAL (RS) PADRÃO (RS) 1 3.210,00 3.210.00 CNES-111 Diretor do Colégio Militar Estadual 1 2.000,00 2.000.00 CDS-I Vice-Diretor do Colégio Militar Estadual Coordenador Pedagógico do Colégio Militar Estadual 1 1.070,00 1.070,00 CDI-I Coordenador Administrativo e Financeiro do Colégio Militar Estadual 1 1.070,00 1.070,00 CDI-I 4 7.359.90 TOTAL 1 ‘J
-
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: 0\*\*(95) 2121-7926 I 2121-7930

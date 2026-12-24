@@ -55,8 +55,6 @@ IV - possibilitar o desenvolvimento profissional do servidor, mediante processos
 
 V - criar funções gratificadas necessárias para remunerar o desempenho das atiyjdadt institucionais do DETRAN-RRpor servidores efetivos; e
 
-Praça do CentroCívicos/h° • CEP: 69.301-380• BoaVTsta-RR - Brasil PARX: 0^Í9S\ 3623-1410 - F«r 0\*\*ÍB5> 2121-7»2fi/2121-7930
-
 ';i) '!"
 
 i '.-i i;" r:;. \*- •'.'.«..; -.' .ít.s- ' 'i.-'.
@@ -111,11 +109,7 @@ b) tabela de remuneração dos cargos em comissão de direção, coordenação, 
 
 c) tabela de funções gratificadas, tabela de valores pecuniários que configura a retribuição pelo exercício de função gratificada, representada na Tabela III do Anexo IR, desta Lei.
 
-VIII - referência, posição distinta na faixa de vencimento básico para a jornada de trabalho de 40 horas semanais, dentro de cada padrão, identificada por 5 letras, de A até E, correspondentes ac
-
-Praça do Centro Cívico s/h° • CEP: 69.301-380 • Boa Vista-RR - Brasil PARX: 0\*\*ffiSl 3623-1410 - F«r 0\*\*í«S> 2121-782fi/2121-7930
-
-posicionamento horizontal de um ocupante de cargo, em conformidade com a Tabela I do Anexo III desta Lei;
+VIII - referência, posição distinta na faixa de vencimento básico para a jornada de trabalho de 40 horas semanais, dentro de cada padrão, identificada por 5 letras, de A até E, correspondentes ac posicionamento horizontal de um ocupante de cargo, em conformidade com a Tabela I do Anexo III desta Lei;
 
 IX - Sistema de Avaliação de Desempenho - SAD, sistema de gestão de pessoas utilizado para a:
 
@@ -146,8 +140,6 @@ d) CNF - Cargo de Nível Fundamental: para os cargos cuja posse do titular estej
 ##### SEÇÃO I Dos Quadros de Pessoal
 
 Art 4o Compõem os Quadros de Pessoal do DETRAN-RR:
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vtsta-RR - Brasil PARXr 0\*\*Í95> 3623-1410 • Fine 0\*\*ÍBS1 2121-7926/2121-7030
 
 I - o Quadro de Cargos de Provimento Efetivo - QCPE, na conformidade do Anexo I, Tabela I, desta Lei, com a descrição dos cargos multidisciplinares, das classes, amplitude dos vencimentos, disciplinas de atuação e quantitativo dos cargos e das respectivas classes;
 
@@ -182,8 +174,6 @@ Art 8o O serviço voluntário corresponde à retribuição pecuniária devida ao
 seção ra Da Investidura
 
 Art 9o A investidura nos cargos do Quadro de Cargos de Provimento Efetivo exige concurso público de provas ou de provas e títulos, conforme dispuser o correspondente edital, observadas as disposições desta Lei e da Lei Complementar n° 053, de 31 de dezembro de 2001, e dar-se-á na çjasse, padrão e referência iniciais.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil PARX- 0\*\*(QR\ 3623-1410 • Rnr 0\*\*í9ífl 2121-7926/2121-7930
 
 Art 10. O concurso público para o cargo de Técnico em Atividade de Trânsito será composto das seguintes fases, de acordo com a área de atuação:
 
@@ -263,8 +253,6 @@ III - caracterizado como salário utilidade ou prestação in-natura.
 
 Art 21. O servidor que acumule cargo ou emprego na forma da Constituição fará jus percepção de um único auxílio-alimentação.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PARX: 0\*\*f9f5t 3623-1410 • Fax: O\*\*\*!»\* 2121-7926/2121-7930
-
 **Parágrafo único.** Ao servidor cedido de outros órgãos é vedado a percepção em duplicidade do auxílio-alimentação ou outro benefício que tenha o mesmo fim, devendo declarar expressamente sua opção para o órgão pelo qual receberá o benefício.
 
 **Art. 22.** Os valores das Tabelas II e III do Anexo III desta Lei serão reajustados conforme políticagovernamental de reajuste.
@@ -294,8 +282,6 @@ Art 26. É instituído o Sistema de Avaliação de Desempenho - SAD, integrado p
 **Parágrafo único.** Quando nomeado para cargo de provimento em comissão, o ocupante de «v cargo do Quadro de Cargos de Provimento Efetivo será avaliado no desempenho das correspondentes y atribuições. \\ k\*\
 
 PABX: 0\*\*f9ffi 3623-1410 • Fax- 0\*\*Í95\* 2121 -792fi/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Art 27. São elementos de constituição do Sistema de Avaliação de Desempenho:
 
@@ -350,8 +336,6 @@ VI - a produtividade; e
 VII - a eficácia.
 
 **Parágrafo único.** A comissão de que trata este artigo será designada por ato do Presidente d( DETRAN-RR.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PARXr 0\*\*Í95,> 3623-1410 • Fa\*: 0\*\*ífim 2121-7926/2121-7A30
 
 Art 30. As avaliações dar-se-ão em etapas autônomas entre si, que ocorrerão a cada seis meses, até o fim do estágio probatório.
 
@@ -685,8 +669,6 @@ Auxiliar iii 1-A 3-E 35 Técnico Motorista i iii 1-A 3-E 10 Operacional güÃ^y^
 
 PARX: 0\*\*f9.«n 3623-1410 • Fax: 0\*\*í9St 2121-7926/2121-7930
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEIN°696 DE 31 DE DEZEMBRO DE 2008.
 
 ## ANEXO I
@@ -774,8 +756,6 @@ CARGO DE NÍVEL TÉCNICO ^ÉÉP^Í^P^ Curso Técnico ou Profissionalizante em Pr
 Executar, ou auxiliar a execução de tarefas e trabalhos relacionados com as atividade-meio e as atividades-fim do órgão de lotação, nas áreas de Informática e Computação, incluídas as atividades de desenvolvimento de programas, digitação, identificação de falhas nos sistemas, de verificação das condições de operação dos computadores, digitação de textos respeitados as normas técnicas e os regulamentos do serviço.
 
 PARX: O\*\*\*\*\*\* 3623-1410 - Fax: 0\*\*Í95\* 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 TÉCNICO EM ATIVIDADE ADMINISTRATIVA PAÜB^BREEEBÊ^^ 1-A TÉCNICO EM REDE DE COMPUTADOR
 

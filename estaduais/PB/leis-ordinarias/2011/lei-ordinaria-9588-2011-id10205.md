@@ -10,22 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10205"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10205/10205_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.588, de 15 de dezembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-:;ertifico, pata 05 aevlocs tms, que esl
+LEI Nº 9.588, DE 15 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no D(Y
-
-NO' '71!H-~;LdPl( =~~~çz,,,±\_ Q0;j 9. cs..:-Q\ Gerênç/a Executiva .:.Ie Hegistro de Aw:, f Legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-9.588
-
-LEI N° ,DE15 DE DEZEMBRO DE 2011 AlTTORIA: DEPUTADO JOÃO GONÇALVES
+AlTTORIA: DEPUTADO JOÃO GONÇALVES
 
 Institui a obrigatoriedade da instalação de um Crematório Estadual, prestando serviço gratuito.
 

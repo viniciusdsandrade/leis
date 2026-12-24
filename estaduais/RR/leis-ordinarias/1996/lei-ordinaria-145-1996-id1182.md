@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 ! ÜDO NA SESSÃO DIA jgâ-LfiS^t1
 
 LEI N° 145 de 26 de Julho de 1996.

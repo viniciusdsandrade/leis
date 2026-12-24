@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.685, DE 07 DE JUNHO DE 2022. Incorpora à legislação tributária estadual o Convênio ICMS 26/21, que reduz a base de cálculo do ICMS nas saídas dos insumos agropecuários que especifica e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -87,8 +85,6 @@ percentual de 3,40% (três inteiros e quarenta centésimos por cento);
 
 percentual de 3,70% (três inteiros e setenta centésimos por cento);
 
-percentual de 4,20% (quatro inteiros e vinte centésimos por cento). SEI 22101.008762/2021.91 / pg. 3
-
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 5207244
 
 interna e importação, a carga tributária será equivalente ao 2. percentual de 3% (três por cento).
@@ -113,12 +109,10 @@ II - inciso III da cláusula segunda;
 
 III - inciso | da cláusula quinta.
 
-**Art. 7°** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de: SEI 22101.008762/2021.91 / pg. 4
-
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 5207244I
 
 1 - 1° de abril de 2021 relativamente ao art. 5°;
 
-II - 1º de janeiro de 2022 relativamente aos demais dispositivos. Palácio Senador Hélio Campos/RR, 07 de junho de 2022. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, sei! Governador do Estado de Roraima, em 07/06/2022, às 11:12, assinatura conforme Art. 59, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5149136 e o código CRC 4E02E613. 5207244v2 22101.008762/2021.91 SEI 22101.008762/2021.91 / pg. 5
+II - 1º de janeiro de 2022 relativamente aos demais dispositivos. Palácio Senador Hélio Campos/RR, 07 de junho de 2022. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, sei! Governador do Estado de Roraima, em 07/06/2022, às 11:12, assinatura conforme Art. 59, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica 5207244v2 22101.008762/2021.91 SEI 22101.008762/2021.91 / pg. 5
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 5207244

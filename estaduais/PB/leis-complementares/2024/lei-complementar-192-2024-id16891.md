@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/16891"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2024/16891/16891_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 192, de 13 de maio de 2024
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que esta
+LEI COMPLEMENTAR Nº 192, DE 13 DE MAIO DE 2024.
 
-LEI COMPLEMENTAR foi publicada no DOE, Nesta Data T4 / 0 5 ISLOÂ/j ■■ L /£ ri< K . IU A O Q ESTADO DA PARAÍBA Gerência Executiva de Registro de Ates e Leaislacão da Casa Civil do Governado-
-
-LEI COMPLEMENTAR N° 1 9 & DE i 3 DE MAIO DE 2024. AUTORIA: TRIBUNAL DE CONTAS DO ESTADO
+AUTORIA: TRIBUNAL DE CONTAS DO ESTADO
 
 Institui a Lei Orgânica do Tribunal de Contas do Estado da Paraíba e dá outras providências.
 

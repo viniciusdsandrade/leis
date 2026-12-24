@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.846, DE 24 DE JULHO DE 2023.
 
 Dispõe sobre a criação do Programa Educacional Bombeiro Mirim - PROEBOM, no âmbito do Corpo de Bombeiros Militar de Roraima.
@@ -74,11 +70,3 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Antonio seil a
 
 Denarium, Governador do Estado de Roraima, em 24/07/2023, às 13:04, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9461548 SEI 13101.0002130/2023.31/ pg. 2
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código : verificador 9411775 e o código CRC 13421F32.
-
-13101.0002130/2023.31 9461548v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9461548 SEI 13101.0002130/2023.31/ pg. 3

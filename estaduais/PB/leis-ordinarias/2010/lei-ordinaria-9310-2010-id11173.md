@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-• 400 0046
-
-1g de pidlicada no DOE, nesta Data
-
-Gerência Executiva de Registro de Atoz 0 Legislação da Casa Civil do Governador
-
-LEI N° 9.310 , DE 29 DE DEZEMBRO DE 2010
+LEI Nº 9.310, DE 29 DE DEZEMBRO DE 2010.
 
 AUTORIA: DEPUTADA SOCORRO MARQUES
 

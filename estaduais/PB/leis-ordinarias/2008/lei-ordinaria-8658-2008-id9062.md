@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos lins, que esta 15 piada 09p.c, nesta cata 0910
-
-Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.658 , DE 11 DE SETEMBRO DE 2008
+LEI Nº 8.658, DE 11 DE SETEMBRO DE 2008.
 
 Dispõe sobre a instituição do selo "Empresa Inclusiva" em reconhecimento às iniciativas empresariais que favoreçam a integração das pessoas portadoras de necessidades especiais no âmbito do Estado da Paraíba, e dá outras providências.
 

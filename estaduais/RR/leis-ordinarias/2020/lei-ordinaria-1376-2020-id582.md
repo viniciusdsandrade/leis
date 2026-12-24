@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazõnia: Património dos Brasileiros
-
 LET N' \:3Nk DE ':=e> DE FEVEREIRO DE 2020
 
 Institui a Campanha Permanente de Esclarecimento e Incentivo à Doação de Orgãos no âmbito do Estado de Roraima.
@@ -46,5 +44,3 @@ Art. 4' Esta Lei entra em vigor na data de sua publicação
 Palácio Senador Hélio Campos, ':::=;b.......-.de--çe de 2020
 
 ANTONIO DENARIUM Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.30 1-380 -Boa Vista-RR Brasil E-mail. :gabinete@gabgov.rr.gov.br Fone/Fax:(95)21217930/21217932

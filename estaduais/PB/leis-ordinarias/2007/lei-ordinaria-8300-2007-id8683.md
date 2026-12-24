@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-co, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 21108 0z
-
-ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos Legislação da Casa Civil do Governador
-
-ASSEMBLÉIA LEGISLATIVA
-
-"Casa de Epitácio Pessoa"
-
-LEI N° 8.300, DE 16 DE AGOSTO DE 2007
+LEI Nº 8.300, DE 16 DE AGOSTO DE 2007.
 
 Altera o Art. 10 da Lei n° 7.779, de 07 de julho de 2005, que cria a Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA e dá outra providências.
 

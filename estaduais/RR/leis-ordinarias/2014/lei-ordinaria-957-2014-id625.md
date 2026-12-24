@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ,EGISIRTIUR / Rpã711p 23-0-2814 18:08 088119 1/2
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 957 DE 22 DE JANEIRO DE 2014.
 
 "Altera a Lei n° 837, de 17 de janeiro de 2012, que dispõe sobre o Plano Purianual — PPA, para o quadriênio 2012-2015 e dá outras providencias."
@@ -36,8 +34,6 @@ Palácio Senador Hélio Campos/RR, 22 de janeiro de 2014.
 Th JOSÉ DEtNCHIE'4A JUNIOR Governado do Estad de Roraima
 
 Fone/Fax: 01\*(95) 2121-7926/2121-7930 Leandro.Bastos — 16/1/2014 12:51:26 DATL/Casa Civil — datl.casacivilsr@bol.com.br
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 ## ANEXO I
 

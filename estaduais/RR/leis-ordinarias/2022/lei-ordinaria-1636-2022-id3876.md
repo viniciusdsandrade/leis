@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.636, DE 18 DE JANEIRO DE 2022 Institui o Serviço Público de Loteria no Estado de Roraima - LOTERR e da outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -73,4 +71,4 @@ X - 0,6% (seis décimos por cento) para o Fundo Estadual de Segurança Pública 
 
 **Art. 8º** A organização e o funcionamento da LOTERR serão regulamentadas por meio de Decreto do Poder Executivo, observada a legislação federal quando cabível.
 
-**Art. 9°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 18 de janeiro de 2022. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 18/01/2022, às assinatura 21:56, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3762471 e o código CRC CF153433. 13101.0005010/2021.23 3893677v2 CEI 121 TCI 4TI/1 2000077
+**Art. 9°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 18 de janeiro de 2022. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 18/01/2022, às assinatura 21:56, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. eletrônica 13101.0005010/2021.23 3893677v2 CEI 121 TCI 4TI/1 2000077

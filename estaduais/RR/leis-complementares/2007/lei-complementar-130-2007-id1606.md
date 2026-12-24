@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTARN° 130 DE 21 DE DEZEMBRO DE 2007. i ^Institui Regiões Metropolitanas no Estado e dá outras providências."
 
 OGOVERNADOR DO ESTADO DE RORAIMA: g Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei § Complementar: B r-o

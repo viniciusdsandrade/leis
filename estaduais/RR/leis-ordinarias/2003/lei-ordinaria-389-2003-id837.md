@@ -55,8 +55,6 @@ IX - as disposições finais
 
 **Art. 2o** As metas e as prioridades da Administração Pública Estadual para o exercício financeiro de 2004 guardarão estrita conformidade com o Plano Plurianual para o período 2004- ' 2007. "ft GABINETE DO GOVERNADOR Palácio Senador Hélio Campos • Praça do Centro Cívico • Cenlro - Boa Visto • Roraima • Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/623-1979/6231410 Fax: (095)623-2410 ooviewooiBORAiMA Wrv. 2. 25/07/03 10:05:49 <:,.../.„„/„,/,,.,.<
 
-AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 CAPITULO II DAS METAS E RESULTADOS FISCAIS
 
 Art. 3" As metas e resultados fiscais de que tratam os §§ Io e 2o do art.4° da Lei Complementar Federal n° 101/2000 são as constantes dos anexos I a VI desta Lei. t
@@ -82,8 +80,6 @@ IV - Operação Especial, as despesas que não contribuem para a manutenção da
 **Parágrafo único.** Excluem-se do disposto neste artigo as empresas que recebam recursos do Estado apenas sob a forma de: Ji-L
 
 GABINETE DO GOVERNADOR PalácioSenador Hélio Campos - Praça do Conlro Cívico - Cenlro- Boa Visto - Roraima - Brasil • CEP 69.301-3B0 Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fox: (095)623-2410 GOVERNOOE RORAIMA |drv • 2- 25/07/03 09:59:31 (.ni.l.%«./»» d\*' tv».\*
-
-AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 CAPITULO II DAS METAS E RESULTADOS FISCAIS
 
@@ -461,8 +457,6 @@ CAPÍTULO V DAS DISPOSIÇÕES RELATIVAS À DÍVIDA PÚBLICA ESTADUAL ^Art. 37. A
 
 **Art. 39.** Os Poderes Executivo, Legislativo e Judiciário e o Ministério Público do Estado terão como limites na elaboração de suas propostas orçamentárias, para pessoal e encargos sociais observado oart. 71 da Lei Complementar Federal n° 101, de 2000, eno art. 38 desta Lei, adespesa com afolha de pagamento, calculada de acordo com asituação vigente em abril de 2003, projetada para o exercício de 2004, considerando os eventuais acréscimos legais, inclusive revisão geral, a serem concedidos aos servidores públicos estaduais, alterações de planos de carreira e admissões para preenchimento de cargos, em conformidade com o disposto no art 40 desta Lei / GABINETE DO GOVERNADOR / \ 1°]™?^°^ w\o ComP°s •Pm<;a do Centr° Civico "Contro -Boo Vista -Roraima -Brasil -CEP 69.301 -380 OOVERN00IRORA.MA wmuNooEroraima ]f'- {W5)25/07/03 (drv . 2. 623-'663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 09:45:46
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 VI - o estímulo à pesquisa tecnológica, aplicada à agropecuária;
 
 VII - o apoio a empreendimentos culturais e turísticos;
@@ -550,8 +544,6 @@ VII - contrapartida de convênios.
 Palácio Senador Hélio Campos - RR, 24 de julho 2003.
 
 FRANCISCO FLAMARION PORTELA Governador» do EstaJdo de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro • Boa Visla - Roraima - Brasil - CEP69.301-380 \*"' Tels: (095) 623-1663/623-19 79/623-1410 Fax:(095)623-2410 GOVERNO DE RORAIMA ,d|v . 2. 25/07/03 10:04:11
 
 ## ANEXO I
 

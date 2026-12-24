@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Neata o.ta, o 6 t o S tJuo S r/ )\_, ~ ·- Cjr ...{ l,A Cj, 1..· jç' -<'.\_...'1 ll\ Gêfin-cie Executiva de Registro de Atos • legillac'ão da Casa Civil do Governador
-
-LEI Nº 7.727 , DE 06 DE MAIO DE 2005
+LEI Nº 7.727, DE 06 DE MAIO DE 2005.
 
 Institui o Programa Estadual de Incentivo ao Futebol Profissional, no Estado da Paraiba, denominado GOL DE PLACA, e dá outras providências.
 

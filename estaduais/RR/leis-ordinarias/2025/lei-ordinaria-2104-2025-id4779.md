@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.104, de 14 de janeiro de 2025
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.104, DE 14 DE JANEIRO DE 2025.
 
 Altera Lei nº 1.172, de 10 de abril de 2017, que dispõe sobre as normas gerais relativas a concursos públicos.
@@ -37,12 +35,4 @@ Palácio Senador Hélio Campos/RR, 14 de janeiro de 2025.
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 14/01/2025, às 21:58, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 15941406 SEI 13101.0003228/2024.96 / pg. 1
-
-endereço https://sei.rr.gov.br/autenticar informando o código verificador 15917014 e o código CRC 63E6C5FB.
-
-13101.0003228/2024.96 15941406v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 15941406 SEI 13101.0003228/2024.96 / pg. 2
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o

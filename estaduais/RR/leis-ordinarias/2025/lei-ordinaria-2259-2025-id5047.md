@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI Ne 2.259, DE 14 DE OUTUBRO DE 2025
 
 Institui cota de até cinquenta por cento na i'ede estadual de ensino superior para as populações que in(bica,e dá outras providências.
@@ -64,7 +62,5 @@ PalácioSenador HélioCampos/RR,14 de outubro de 2025
 Documento assinado eletronicamente por Antonio $e Denarium, Governador do Estado de Roraima, em 14/10/2025.às 16:42, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
 
 W A autenticidade do documento pode ser conferida no endereço informando o código verificador 19678982 e o código CRC53ADF5DA.
-
-13101.0002645/2025.01 19703873v2
 
 Lni Ord[nári(}Ã$Â CIVIL/D,qTL/LEGISLATIVO ] 97G$873 $El13101,0a02845/2025.0j / Pg.3

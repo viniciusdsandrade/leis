@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12532"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/12532/12532_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.292, de 16 de agosto de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CG n. . para os devidos fi!·,::,, l.i--·
-
-LEI (oi l)llblicada no DOE. nesta Da
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA ~::: S21 c;; 'li Õ- ~~ (A . ::~rénci~ Executiva de Re~is!ro de Ate "Casa de Epitácio Pessoa" L • ·rrs;.J\-fl;.~ d<=' Ca~a Civil do Gcvcmad
-
-LEI No s. 292 ,DE 16 DE AGOSTO DE 2007
+LEI Nº 8.292, DE 16 DE AGOSTO DE 2007.
 
 Dispõe sobre a aplicação, no âmbito do Estado da Paraíba, da Lei Complementar n° 123, de 14 de dezembro de 2006, que institui o Estatuto Nacional da Microempresa e da Emp resa de Pequeno Porte, e dá outras providências.
 

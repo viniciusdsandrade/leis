@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertIfico. para os devidos fins. que c'sta
-
-LEI foi publicada no DOE, nesta Dala V+ I 0+ I 0+ &16 Gerência CcUtiva de Registro de AI06 e Leg lslaç~o da Casa Civil do Governador
-
-ESTADO DA PARAiBA
-
-LEI N° 8 .283 ,DE 06 DE JULHO DE 2007
+LEI Nº 8.283, DE 06 DE JULHO DE 2007.
 
 Reconhece de Utilidade Pública Estadual o Centro de Atividades Especiais Helena Holanda - CAEHH, localizado na cidade de João Pessoa, neste Estado, e dá outras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
-
 LEI COMPLEMENTAR Ne 327, DE 24 DE NOVEMBRO 2022
 
 Acrescenta o inciso IX ao art. 23, o incisa XVI e o $ 7e ao

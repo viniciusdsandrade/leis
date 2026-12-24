@@ -53,11 +53,7 @@ Art 4o O FHIS será gerido por um Conselho-Gestor.
 
 **Art. 5o** O Conselho Gestor é Órgão deliberativo composto por membros representantes, da SETRABES, da SEFAZ, da SEINF, da SEGAD e 02 representantes de entidades sociais, nomeados ^or Ato do Poder Executivo. y\
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vlsta-RR - Brasil
-
 -28/12/2007 13:36:03
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 § Io A Presidência do Conselho-Gestor do FHIS será exercida pelo Titular da Secretaria de Estado do Trabalho e Bem-Estar Social - SETRABES.
 
@@ -93,11 +89,7 @@ VII- outros programas e intervenções na forma aprovada peloConselho-Gestor do 
 
 I - estabelecer diretrizes e fixar critérios para a priorização de linhas de ação, alocação de recursos do FHIS e atendimento dos beneficiários dos programas habitacionais, observado o disposto^ nesta Lei, a política e o plano (estadual ou municipal) de habitação;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 -28/12/200713:36:03
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 II - aprovar orçamentos e planos de aplicação e metas anuais e plurianuais dos recursos do FHIS;
 
@@ -128,8 +120,6 @@ Art 10. Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 2 8 de Dezembro de 2007.
 
 JOSÉ DE AÍíCHIEfrA^UNIOR Governador no Estaflo de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR J- Brasil
 
 - 28/12/200713:36:03
 

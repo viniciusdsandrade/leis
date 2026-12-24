@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN 265 de 24 de julho de 2000.
 
 " Altera o Plano de Assistência Integral à Saúde, constante da Lei n° 174 de 30 de junho de 1997 e dá outras providências."
@@ -44,8 +40,6 @@ III - acesso universal e igualitário da população às ações de serviços es
 xiii GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 DE RORAIMA els: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241
 
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 5°** Os recursos para financiamento das ações de saúde de que trata esta Lei, serão provenientes:
 
@@ -82,8 +76,6 @@ III - a prestação de contas, pela entidade cooperativa, dos recursos repassado
 Xiii GABINETE DO GOVERNADOR GOVERNO Pole: ioSa das Maio 239 9 8a. o Pa: 0 232 o Vita - Roraima - Brasil EP 69.301.380 E RORAIMA :
 
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 IV - a forma de permissão de uso dos Bens Públicos necessários a execução dos serviços contratados, sua manutenção e conservação; e
 

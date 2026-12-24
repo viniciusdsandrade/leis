@@ -15,12 +15,10 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.773, DE 16 DE JANEIRO DE 2023. Institui o Dia do Deputado Estadual no âmbito do estado de Roraima.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica instituído e incluído, no Calendário Oficial do Estado de Roraima, o Dia do Deputado Estadual, a ser comemorado anualmente, no dia 31 de dezembro.
 
-**Art. 2º** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio seil Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 5º, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7403338 e o código CRC 5E6F46CF. 13101.0000047/2023.27 7438297v5 SEI 13101 0000047/2023 27 / pg 1 Lel Ordinaria CASA CIVIL/DATL/LEGISLATIVO 7438297
+**Art. 2º** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio seil Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 5º, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica 13101.0000047/2023.27 7438297v5 SEI 13101 0000047/2023 27 / pg 1 Lel Ordinaria CASA CIVIL/DATL/LEGISLATIVO 7438297

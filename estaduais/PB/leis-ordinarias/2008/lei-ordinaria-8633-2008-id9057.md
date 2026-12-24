@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Dala
-
-~ ~~jJ] :% k""'- 60;, Gerl!nda Executiva de Registro de Atos e Le,,,,laçl!o do Cas3 Civil ó;> Governador
-
-LEI N° 8.633 ,DE 06 DE AGOSTO DE 2008
+LEI Nº 8.633, DE 06 DE AGOSTO DE 2008.
 
 Auto /'Íza O Chefe do Poder Executivo a contrair empréstimo junto ao Banco Interamericano de Desenvolvimento - BID e dá outras pl'Ovidências.
 

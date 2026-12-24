@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.705, DE 20 DE JULHO DE 2022. Institui o dia 12 de janeiro como Dia Estadual do Bombeiro Civil e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -25,4 +23,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 2°** O Poder Executivo incluirá em seu calendário de eventos a respectiva alusão à data como forma de reconhecimento aos bombeiros civis.
 
-**Art. 3º** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 20 de julho de 2022. PROTOCOLO LEGISLATIVO/ER (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 20/07/2022, às assinatura 10:09, conforme Art. 59, XIII, 'b, do Decreto Nº 27.971-E/2019. eletronica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5548332 e o código CRC 0A34EFE2. 13101.0002736/2022.95 5621123v4 PARA PII DATI A ECIRI ATRIO ER21122 1 ai Ordin 2E) 13101 0002726/2022 05 /n4 1
+**Art. 3º** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 20 de julho de 2022. PROTOCOLO LEGISLATIVO/ER (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 20/07/2022, às assinatura 10:09, conforme Art. 59, XIII, 'b, do Decreto Nº 27.971-E/2019. eletronica 13101.0002736/2022.95 5621123v4 PARA PII DATI A ECIRI ATRIO ER21122 1 ai Ordin 2E) 13101 0002726/2022 05 /n4 1

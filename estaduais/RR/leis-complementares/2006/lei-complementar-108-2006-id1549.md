@@ -50,5 +50,3 @@ Art. 4® Esta Lei Complementar entra em vig(ff na data de sua publicação.
 Art. 5® Revogam-se asdi^osições emcontráno. Palácio Senador Hélio Campos/RR, 26/) de julho de 2006.
 
 OTTOMAK DE SOUSA NTO Governador do Estado de oraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/rí\* •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax; O^^ÍSS) 623-2344/623-9946

@@ -65,8 +65,6 @@ XIX - Éder Ribeiro;
 
 XX - Liana Katherine de La Rosa
 
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
-
 ASSEMBLEIA LEGISIATIYA DO ESTADO DE RORAIA E Roraima Roraima
 
 **Art. 2°** A Mesa Diretora tomará as providências necessárias para a realização da Sessão de entrega das comendas constantes do presente instrumento normativo.
@@ -78,5 +76,3 @@ Palácio Antônio Augusto Martins, 18 de novembro de 2025.
 Deputado Estatal SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

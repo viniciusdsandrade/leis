@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10083"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10083/10083_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.466, de 11 de outubro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidOS IIns, que e.ta
+LEI Nº 9.466, DE 11 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.t. o t.. 1xl' O \_Jik'.i( N CÁ <, ,-- v. C.J\ ;S c-;.(
-
-Gertncla Executiva de Registro de Atos e Legielaçio da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-lEI N° 9.466 ,DE 11 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO ASSIS QUlNTANS
+AUTORIA: DEPUTADO ASSIS QUlNTANS
 
 Denomina de Heleno Alves da Silva a Ponte que dá acesso à cidade do Congo, localizada sobre o Rio do Espinho, neste Estado.
 

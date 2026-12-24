@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cert)f;co. paro os devidos fins. <;ue esla
-
-LEI foi publicada no DOE. nesla Dala \_ lol I d m;t Gerência Execullva de R8gistrode Atos e L"!l'sla~ da Casa eMI do Govem9dor
-
-ESTADO DA PARAíBA
-
-LEI N° 8 .374 ,DE 09 DE NOVEMBRO DE 2007
+LEI Nº 8.374, DE 09 DE NOVEMBRO DE 2007.
 
 Institui, no âmbito do Estado, o "Dia do Mestiço", reconhecendo como grup o étnico-racial, na forma que especifica, e dá ou tras providências.
 

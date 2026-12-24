@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para o. devidos lins, que esta
+LEI Nº 9.351, DE 12 DE ABRIL DE 2011.
 
-LEI foi p~blicadí1Jno DOE, Ne.ta Dat;w-'::. , ' º-\_\_ ~t;,'..".-- d\_~\_\_r ==,/.../.,j' Oi . \.Á (~ aL."". .9....\_\_ Ger~ncra Executiva de Regis!ro de Atos o Leglslaç,ão da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.351 ,DE 12 DE ABRIL DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza a transferência de dotações orçamentárias em favor do Escritório de Representação Institucional do Estado da Paraíba e dá outras providências.
 

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cortifico, p<lra os devidos rin:; , que esta L E I foi pu!:l icada no O O E,
+LEI Nº 9.952, DE 11 DE JANEIRO DE 2013.
 
-Ner.ltO~ {1l. fi:!:.L ;}~q --1L.3JLÇ6\_\_L\_ . .". ~.-:. y ~\_S'" G~rcn{'.i~ E::({~i..: ll tiv;; de RI!g lstr ; ~>! ;~: .•.• e L'z g i!i la çã~l t! ~ G:l'Sd Ci'J il do G(lV (!H! ;~ ~i l ; ;
-
-LEI N° 9.952 ,DE 11 DE JANEIRO DE 2013 AUTORIA: DEPUTADO DOMICIANO CABRAL
+AUTORIA: DEPUTADO DOMICIANO CABRAL
 
 Dispõe sobre o direito à continuidade no fornecimento de energia elétrica ao portador de doença ou patologia cujo tratamento ou procedimento médico requeira o uso continuado de aparelhos e dá outras providências.
 

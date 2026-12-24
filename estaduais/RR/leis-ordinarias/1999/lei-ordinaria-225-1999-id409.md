@@ -99,8 +99,6 @@ V - 02 (dois) membros indicados pela Assembléia Legislativa;
 
 § 8o Os membros da Comissão Estadual de Desestatização não farão Jus à remuneração por quaisquer atividades desenvolvidas como integrantes desse órgão.
 
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663/ 623 1979/ 623 1410- Fax: (095) 623 2440
-
 Art 6o Compete à Comissão Estadual de Desestatização:
 
 I - propor ao Governador do Estado a inclusão de empresas no Programa Estadual de Desestatização - PED, submetendo à sua aprovação o cronograma de execução do Programa;
@@ -139,8 +137,6 @@ XII - submeter ao Governador as contas relativas a cada processo de privatizaç�
 
 XIII - instituir os critérios de participação preferencial na compra direta de ações por parte dos empregados vinculados às empresas, incluídas no Programa Estadual de Desestatização - PED, podendo ter preços e condições diferenciados, respeitada a avaliação mínima;
 
-Praça do Centro Cívico - Centro- Boa Vista- Roraima- Brasil CEP: 69.301-970 Tels.: (095) 623 1663/ 623 1979/ 623 1410- Fax: (095) 623 2440
-
 XIV - apurar, mediante representação fundamentada, quaisquer denúncias de irregularidades nos processos de privatização, adotando as providências necessárias para assegurar absolutalegalidade e legitimidade aos procedimentos;
 
 XV - propor ao Governador do Estado formas operacionais, não previstas nesta Lei, para pagamento das alienações de participações societárias e ativos de que trata o Programa Estadual de Desestatização - PED;
@@ -163,11 +159,7 @@ Art 7o Fica criado o Fundo Estadual de Desestatização - FUNDES, de natureza co
 
 § 6o Será cobrada, pela SEFAZ, taxa pelo serviço de registro e transferência na escrituração e cessão dasquotas, na importância de até 2% (dois por cento) de seu valor.
 
-Art 8o A privatização de empresas que prestam serviços públicos, mediante uma das modalidades previstas no Art. 32, pressupõe a delegação, através de concessão ou permissão
-
-Praça do Centro Chico - Centro - Boa Vista- Roraima - Brasil CEP: 69.301-970
-
-do serviço objeto de exploração, caso seja de sua competência, sendo também autorizada a subconcessão ou subpermissão, quando o Estado for delegatário dos serviços.
+Art 8o A privatização de empresas que prestam serviços públicos, mediante uma das modalidades previstas no Art. 32, pressupõe a delegação, através de concessão ou permissão do serviço objeto de exploração, caso seja de sua competência, sendo também autorizada a subconcessão ou subpermissão, quando o Estado for delegatário dos serviços.
 
 **Parágrafo único.** Na hipótese prevista neste artigo, as condições e regulamentos específicos que forem baixados nos termos da legislação em vigor deverão ser observados pelo concessionário ou permissionário.
 
@@ -201,8 +193,6 @@ V - informações sobre a existência ou não de controle de preços sobre produ
 
 VI - sumário dos estudos de avaliação da empresa;
 
-Praça do Centro Cívico - Centro - Boa Vista- Roraima - Brasil CEP: 69.301-970
-
 I - alienar elementos de seu ativo permanente ou adquirir bens nele registrados, sem prévia autorização da Comissão Estadual de Desestatização, exceto os necessários à manutenção e operação da empresa;
 
 II - contrair obrigações financeiras sem prévia autorização da Comissão Estadual de Desestatização, exceto aquelas necessárias à manutenção e operação da empresa.
@@ -222,5 +212,3 @@ Art 20. Revogam-se as disposições enjxont
 Palácio Senador HéhtfOimpes^ RR, 30 de junho de 1999.
 
 Governador d
-
-Praça do Centro Cívico - Centro - Boa Vista- Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663/623 1979/623 1410 - Fax: (095) 623 2440

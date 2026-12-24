@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, neste Data
-
-Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-LEI N° 8.853 , DE 25 DE JUNHO DE 2009
+LEI Nº 8.853, DE 25 DE JUNHO DE 2009.
 
 AUTORIA: DEPUTADA FLORA DINIZ
 

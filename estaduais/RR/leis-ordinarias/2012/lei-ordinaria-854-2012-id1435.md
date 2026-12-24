@@ -42,5 +42,3 @@ c) a partir de Io de janeiro de 2020, nas demais hipóteses.
 Palácio Senador Hélio Campos/RR. 18 de julho de 2012.
 
 iJ\ JOSÉ DÍE ANCIjIIETA JÚNIOR Governador do E >tado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone • Fax: (95) 2121-7926 / 2121-7930 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

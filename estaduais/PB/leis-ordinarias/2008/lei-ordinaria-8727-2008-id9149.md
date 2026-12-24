@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devans lira. LEt foi publicada no DOE, nesta 24/12100
-
-ESTADO DA PARAÍBA
-
-LEI N" 8.727 , DE 23 DE DEZEMBRO DE 2008
+LEI Nº 8.727, DE 23 DE DEZEMBRO DE 2008.
 
 Institui o Dia Estadual do Agente de Segurança Penitenciária.
 

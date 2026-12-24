@@ -33,13 +33,9 @@ II - de impugnações, defesas e recursos eventualmente apresentados pelo sujeit
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 III - pelo advogado do sujeito passivo da cobrança de eventuais honorários de sucumbência do Estado de Roraima.
 
@@ -59,15 +55,9 @@ III - pelo advogado do sujeito passivo da cobrança de eventuais honorários de 
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
-prorrogados por outra Unidade Federada da Região Norte, na forma das cláusulas nona e décima do
+GOVERNO DE RORAIMA prorrogados por outra Unidade Federada da Região Norte, na forma das cláusulas nona e décima do
 
 Convênio ICMS 190, de 2017, enquanto vigentes
 
@@ -101,13 +91,9 @@ Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail. gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
 
 ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO I
 
@@ -150,13 +136,9 @@ Alterada pelas Leis 677, 682 e 694, de 15/07/2008, 24/09/2008 e
 |  |  | Alterada pelas |  |  | arts. 174 e 175 |
 | 25 | Lei | Leis 244 e 726, de | 29/12/1993 | 01/01/1994 | da Lei n° 059- |
 
-Praça do Centro Cívico Palácio shio Senador CEP: 6 301- Hélio 80- Campos Boa Vista-RR - Brasil ...
-
 E-mail.: gabinete@gabgov.rr.gov.b Fone/Fax: (95) 21217930 21217932|
 
 ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 29/12/1999 e 13/07/2009, respectivamente
 
@@ -194,7 +176,5 @@ pelo Decreto 4335, de 03/08/2001 30 Lei (RICMS-RR) 29/12/1999 29/12/1999 art. 7�
 | 41 | Lei | 727 | 14/07/2009 | 14/07/2009 |  |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 E-mail.: gabinete @gabgov.rr.gov.br

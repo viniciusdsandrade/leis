@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \--^J.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N°524 DE 22 DE FEVEREIRO DE 2006.
 
 "Altera os vencimentos de todos os níveis dos cargos efetivos do fisco estadual, acrescendo o percentual de 7% (sete por cento) para todas as categorias, níveis e classes." cs»
@@ -42,5 +40,3 @@ Art 5o Revogam-se as disposições em contrário
 Palácio Senador Hélio Campos/RR, 22 de fevereiro de 2006.
 
 OTTOMAR DE^SOUSA PINTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX- 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

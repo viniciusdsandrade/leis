@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesia Data. 08/ 07/2012 Lera dicia Sá Gerência Executiva de Registro de Alos e Legisiação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.857 . DE 06 DE JULHO DE 2012
+LEI Nº 9.857, DE 06 DE JULHO DE 2012.
 
 AUTORIA: DEPUTADO ASSIS QUINTANS
 

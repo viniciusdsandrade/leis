@@ -63,8 +63,6 @@ XIX - artigos para bebê;
 
 XX - perfumes e cosméticos;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 \* \
 
 XXI - produtos de higiene pessoal;
@@ -98,8 +96,6 @@ Art 3o Os artigos de conveniência comercializados em drogarias devem ser inócu
 Palácio Senador Hélio Campos/^Ç, 15 df \ janeiro de 2010.
 
 JOSÉ DE Il^CHIETAJlWK)R Governadcfr do Estaop deRoraima
-
-Praça do CentroCívico s/n° • CEP:69.301-380 • BoaVtfcta-RR - Brasil
 
 " itiiibní^ltV-\* '.»;i'jr»'.;'t ví.1 .-•-".vví,."h • .• / /.
 

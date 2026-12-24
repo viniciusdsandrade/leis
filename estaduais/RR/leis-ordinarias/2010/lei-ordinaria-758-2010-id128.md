@@ -37,8 +37,6 @@ Palácio Senador Hélio Campos/RR, 13 de janeiro de2010.
 
 JOSÉ DE ANCHIETÀ JÚNIOR Governador po EstadoIde Roraima Palácio Senador Hélio Campos f OEi Praça do CentroCívico s/n°• CEP: 69.301-380 • BoaVista-RR - Brasil Fone/Fax: 0\*\*(95)2121-7926/2121-7930
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO I, DA LEI N° 758 DE 13 DE JANEIRO DE 2010.
 
 21000 SECRETARIA DE ESTADO DE INFRA-ESTRUTURA 21001 SECRETARIA DE ESTADO DE INFRA-ESTRUTURA

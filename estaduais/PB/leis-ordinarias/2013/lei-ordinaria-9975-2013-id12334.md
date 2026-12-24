@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que esta LE) foi republicada no DO E, Nesta Data: 2.3 105/2013 /era lúcia Gerência Executiva de Registro de Alos
-
-ESTADO DA PARAÍBA e Legislação da Casa Civil de Goremador
-
-LEI N° 9.975 ,DE 30 DE ABRIL DE 2013
+LEI Nº 9.975, DE 30 DE ABRIL DE 2013.
 
 AUTORIA: PODER EXECUTIVO
 

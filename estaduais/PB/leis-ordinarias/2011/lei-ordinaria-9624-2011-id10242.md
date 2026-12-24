@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esla
+LEI Nº 9.624, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.ta Dala> /'; :;?- (, . ;qJ C\. 8i{51 f .1gll , ,/ \ 0\ "" ::. C\ ..... \_ Gerência Executiva de Registro de Ates Q Legislação da Casa Civil do Governador
-
-LEI N° 9.624 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Determina qne a forma de pagamento em dinheiro, cartão ou cheque não pode acarretar diferenciação nos valores dos combnstíveis nos postos no Estado da Paraíba.
 

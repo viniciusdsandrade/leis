@@ -43,8 +43,6 @@ Art. Io O §1°, do artigo 2o, da Lei n° 795, de 30 de dezembro de 2010, passa 
 
 Palácio Senador Hélio Campos \ Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil Fone/Fax: 0\*\*(95) 21217926/ 21217930
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 § 2o O contribuinte da taxa do Sistema Nacional de Identificação Automática de Veículos - SINIAV é a pessoa física ou jurídica proprietária de veículo automotor.
 
 § 3o A taxa que se refere o caput deste artigo será cobrada de acordo com a alíquota constante no anexo único desta Lei.
@@ -67,8 +65,6 @@ Palácio Senador Hélio Campos/RR, 28 de dezembro de 2012.
 
 JOSÉ DE/ANCHIÍETA JÚNIOR Governador do Estado de Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 r\\_—~JL
 
 ANEXO ÚNICO DA LEI N° 883 DE 28 DE DEZEMBRO DE 2012.
@@ -76,7 +72,5 @@ ANEXO ÚNICO DA LEI N° 883 DE 28 DE DEZEMBRO DE 2012.
 SERVIÇOS ACRESCENTADOS - ALÍQUOTA EXPRESSA EM REAIS (R$) TAXA DE SERVIÇOS DO DETRAN-RR VALOR Serviços Diversos Inclusão de gravame de financiamento de veículo 50,00 Taxa do SINIAV 90,61 Taxa de substituição do componente eletrônico do SINIAV 56,82 /\
 
 j\>p>
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 DATLACasa Civil - datI.casacivil.rr@boI.com.br

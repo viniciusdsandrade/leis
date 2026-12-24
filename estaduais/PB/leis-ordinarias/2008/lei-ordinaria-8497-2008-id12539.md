@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico . para os devidos fins. que esta
-
-LEI foi publicada nO ~OE. neste Data ~ Q~ ~i:;;? O Gerên cia Exocutiva ele RroiFtTO de Atos e I r ... ·r '..,,..· ", ':' .iVl\ '-I • '\" emado!'
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 . 4 97 , DE 19 DE MARQO DE 2008
+LEI Nº 8.497, DE 19 DE MARÇO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação Comunitária de Desenvolvimento Rural do Sítio Curral Grande, localizada no município de Itapororoca, e dá outras providências.
 

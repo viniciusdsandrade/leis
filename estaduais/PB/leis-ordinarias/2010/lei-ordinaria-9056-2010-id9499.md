@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~c'/a no DOE, nesta Data
+LEI Nº 9.056, DE 19 DE MARÇO DE 2010.
 
-r'''r" ~<~ . E ~', enCI8 CA '0\ S or --- xecutiva de R.egistro dI:;; Atos t' l PG~slaçào rl8 r.asél rivji -.... "- r.: '.-, d0 \_ JovernaC/{y '
-
-LEI N°. 9.056 DE 19 DE MARÇO DE 2010 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza a abertura de Crédito Especial a Companhia Docas da Paraíba, e dá outras providências.
 

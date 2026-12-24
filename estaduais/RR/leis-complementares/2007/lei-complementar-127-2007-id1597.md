@@ -39,8 +39,6 @@ Lei Complementar, que guardará diferença de 5% (cincopor cento) de umpara outr
 
 **§2°** Caso o servidor aufira no mês quantidades de pontos superiores aoiimit^ermitido para pagamento mensal da GEP, observado o disposto no caput deste artigoj 7spontos excedentes serão computados no cálculo dagratificação a quefizerjus nos meses/st b/eqüentes.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 2121-7930/2121-7920
-
 § 5® Os servidores em gozo deférias ou licenças terão direito à média aritmética simples dos pontos recebidos nos últimos 12 (doze) meses, (NR)
 
 § 8^ O pagamento da GEP aos servidores de que tratam os incisos II e III, do art. 34, bem como ao Presidente da Entidade Classista, será o correspondente à média aritmética simples mensal dos pontos recebidos pelos servidores do cargo respectivo, calculada com base no número dos demais servidores do cargo ao qualpertençam, (NR)
@@ -67,8 +65,6 @@ Palácio Senador Hélio Oá^de Dezembro de 2007.
 
 OTTOMAR DE SOUSA P Governador do Estado de Rorai
 
-Praça do Centro Cívico sirf • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 3623-1410 • Fax: 0\*\*(95) 2121-7930/2121-7920
-
 LEI COMPLEMENTAR N°127 DE 04 DE DEZEMBRO DE 2007.
 
 ANEXO ÚNICO
@@ -76,5 +72,3 @@ ANEXO ÚNICO
 Tabela de Salários Tabela de Salários Categoria - Fisco Estadual Categoria - Fisco Estadual Fiscais de Tributos Estaduais - FTE Técnicos de Tributos Estaduais - TTE
 
 Nfvel Cargos Padrão Vencimentos Nfvel Cargos Padrão Vencimentos 1 1.852,92 1 926,46 II 1.945,57 II 972,78 1 70 lli 2.042,84 1 60 III 1.021,42 IV 2.144,99 IV 1.072,49 V 2.252,24 V 1.126,12 1 2.364,85 1 1.182,42 II 2.483,09 II 1.241,55 2 40 III 2.607,24 2 60 III 1.303,62 IV 2.737,61 IV 1.368,80 V 2.874,49 V 1.437,24 VI 3.018,21 VI 1.509,11- 1 3.169,12 1 1.584,56 II 3.327,58 II 1.66^9- 3 40 III 3.493,96 3 60 III 1.74Í98 IV 3.668,65 IV 1/834.3^ V 3.852,09 V A.926M VI 4.044,69 VI 2.02/35 1 4.246,93 1 2.m46 ESPECIAL 40 II 4.459,27 ESPECIAL 60 11 2^9,64 III 4.682,24 III yX.341,12
-
-Praça do Centro Cívico s/n" • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0^\*{95) 2121-7930/2121-7920

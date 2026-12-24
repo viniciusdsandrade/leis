@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos lins, que os El foi publicada no DOE Nosta Data, 071.10\_12012 era aunará. Gerência Exoculiva de Registro do Alas Legislação da Cone Carl do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9,900 , DE 05 DE OUTUBRO DE 2012
+LEI Nº 9.900, DE 05 DE OUTUBRO DE 2012.
 
 AUTORIA: DEPUTADA GILMA GERMANO
 

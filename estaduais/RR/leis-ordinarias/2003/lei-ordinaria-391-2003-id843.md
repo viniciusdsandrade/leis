@@ -32,5 +32,3 @@ Art. Io O art. 41, da Lei n° 339 de 17 de julho de 2002, passa a viger com a se
 Palácio Senador Hélio Campos - RR, 25 de julho de 2003.
 
 FRANCISCO FLAMAARION PORTELA Governadorldo Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador HélioCampos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 m^hmmmm ^.2. 25/07/03 ,6:47.07 PliBUÇADO NO DIÁRIO OFICIAL

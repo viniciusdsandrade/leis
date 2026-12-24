@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros\*\*
-
 LEI N° 273 DE 17 DE OUTUBRO DE 2000
 
 "Dispõe sobre as ações de fiscalização e de controle da qualidade do sangue, hemocomponentes e hemoderivados e dá outras providências."
@@ -75,8 +73,6 @@ IV - 2 (dois) representantes dos usuários incluindo associações de doadores.
 
 **Art. 6o** Esta Lei entra em vigor na data de sua publicação.
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 623-1516 - Tetefax (95) 623-1420 CEP: 69.301-380 - Boa Vista - Roraima- Brasil
-
 AUU.Si.G% 3ÍS GÍÍAT83 0(5 AVf.TA.ÍglLOa.l lÁLiAUMSiiPJ: v^^^-..
 
 Oi!' V'/
@@ -84,8 +80,6 @@ Oi!' V'/
 cr^r-csa (aej jtnísiaT - erer-Ksanejxartq - soü.coívi? •-ínuDoüsa&vH - anüíf.i.', oíc.ü.ia üí.:s!í.í ti.-.wa - fimlBiofl - DÍaíVsoa - 03í:-í Jt.s? :<Bn ;--
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 7o** Revogam-se as disposições em contrário.
 

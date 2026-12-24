@@ -19,8 +19,6 @@ Dicio oticial n= 499 de 15
 
 Jardin los
 
-• GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTARN 116 DE16 DE JANEIRO DE 2007.
 
 "Extingue a Fundação de Educação Superior de Roraima - FESUR, e dá outras providências."
@@ -59,8 +57,6 @@ Palácio Senador Hélio Campo: Praça do Centro Cívico s/n° - CEP: 69.301-380 
 
 GOVERNO DE RORAIMA
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 5º** O tempo de serviço prestado na condição de empregado público, sob o regime jurídico celetista, será considerado a partir da mudança para o regime jurídico estatutário, para efeito de aposentadoria, de disponibilidade, de estágio probatório, de carreira e de adicional por tempo de serviço, na forma da legislação.
 
 **Art. 6º** Aprovada esta Lei, ocorrerá a mudança do regime jurídico de celetista para estatutário, com a extinção do contrato de trabalho.
@@ -72,5 +68,3 @@ GOVERNO DE RORAIMA
 **Art. 9°** Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos/RR, 16 de Janeiro de 2007.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° . CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0» (95) 623-1410 • Fax: 0#(95) 623-2344/623-9945

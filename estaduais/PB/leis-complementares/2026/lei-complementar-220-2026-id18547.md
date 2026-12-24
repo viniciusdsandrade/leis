@@ -10,14 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/18547"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/18547/lc_220.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 220, de 02 de março de 2026
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-uertinco, para os aeviaos rins que esta ,& LEI COMPLEMENTAR foi publicada no DOE, Nesi Date 03 / 0 5 / SLQ3Jo \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ ESTADO DA PARAÍBA Gerência Executiva de Renistro de Atos e Leaisiacão da Casa Civil de Governado-
+LEI COMPLEMENTAR Nº 220, DE 02 DE MARÇO DE 2026.
 
-LEI COMPLEMENTAR N° â& O DE C&, DE MARÇO DE 2026. AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera a Lei Complementar n° 86, de Io de dezembro de 2008, e dá outras providências.
 

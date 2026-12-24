@@ -36,5 +36,3 @@ Palácio Antânio Augusto Martins, 03 de maio de 2023
 Deputado Estadual EVERTON I' Secretário da Assembleia do Estado de Roraima
 
 Deputaçla-Estadual 2' Secretária dâ Assemblçja.Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 Centro -- Fine (95) 3623-1395 -- Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima -- Brasil ALE na Intemet: )31)õo!:a!:!!::!sg:br

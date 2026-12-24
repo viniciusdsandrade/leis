@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1733, DE 31 DE OUTUBRO DE 2022. Altera o Artigo 1° da Lei n° 1.491, de 23 de julho de 2021, que autoriza o Poder Executivo a desapropriar os imóveis que indica.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -27,10 +25,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa apro
 
 Decreto-Lei 3.365, de 21 de junho de 1941. (NR)
 
-**Art. 2°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 31 de outubro de 2022. PROTOCOLO LEGISLATIVO/RR (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 31/10/2022, às assinatura 13:17, conforme Art. 5º, XIII, b', do Decreto N° 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 6706172 e o código CRC 7B19E93E. 15101.005753/2021.83 6713613v2
+**Art. 2°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 31 de outubro de 2022. PROTOCOLO LEGISLATIVO/RR (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 31/10/2022, às assinatura 13:17, conforme Art. 5º, XIII, b', do Decreto N° 27.971-E/2019. eletrônica 15101.005753/2021.83 6713613v2
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 6713613 SEI 15101.005753/2021.83 / pg. 1
-
-verificador 6709073 e o código CRC AC1BBE69. 13101.0003767/2022.63 6713555v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 6713555 SEI 13101.0003767/2022.63 / pg. 2
+13101.0003767/2022.63 6713555v2

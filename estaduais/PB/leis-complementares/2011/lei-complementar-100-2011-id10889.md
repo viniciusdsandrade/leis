@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os doVidos fins, que esta lo! COMPLEMENTAR foi pUblic,d, no DOE, ....c ,)/ '\_. ;'
+LEI COMPLEMENTAR Nº 100, DE 25 DE MAIO DE 2011.
 
-(., .r r
-
-~~~~~~~~~.~g Gerência Executiva de Registro de ,A.tos e legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI COMPLEMENTAR N° 100 ,DE 25 DE MAIO DE 2011 AUTORIA, MINISTÉRIO PUBLICO DO ESTADO
+AUTORIA, MINISTÉRIO PUBLICO DO ESTADO
 
 Altera dispositivos da Lei Complementar nO 97, de 23 de dezembro de 2010 (Lei Orgânica do Ministério Público).
 

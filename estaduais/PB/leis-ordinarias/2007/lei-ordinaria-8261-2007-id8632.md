@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8632"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8632/8632_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.261, de 27 de junho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CetÚiiCú, para os devidos hns.t, . .- ns\a
-
-LEI foi publicada no DOE, nesta Data ,;)\_r , a6 L o ~ y. ks 'erência 2xecutiva de Registro de Atos ( .. - •- -"- "'" casa Civil do Governado.
-
-LEI No a. 261 , DE 27 DE JUNHO DE 2007
+LEI Nº 8.261, DE 27 DE JUNHO DE 2007.
 
 Dispõe sobre a Política Estadual de Incentivo à Cultura da Bucha Vegetal e dá outras providências.
 

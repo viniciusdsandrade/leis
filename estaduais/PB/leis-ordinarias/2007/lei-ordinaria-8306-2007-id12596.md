@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-;:.ara os devidos fins. C;~ ~ .. .. (oi publicada no DOE. nesta Data ~<t:51 ~ oi- :;;;da Executiva de Registro de Atos e leqlsl.. ç ~v de Casa Civil do Governador
-
-LEI N° 8.306 • ESTADO DA PARAÍBA ,DE 22 DE AGOSTO DE 2007
+LEI Nº 8.306, DE 22 DE AGOSTO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Central de Voluntariado da Paraiba - CVP, localizada na cidade de João Pessoa, neste Estado, e dá outras providências.
 

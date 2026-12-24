@@ -59,6 +59,4 @@ Documento assinadoeletronicamente por Antonio Denarium, Governador do Estado de 
 
 A autenticidade do documento pode ser conferida no endereço !!Ui2siZZse!:u:gax:jzda111c1111car informando o código verificador 4878612 e o código CRCD08EF3DO.
 
-13101.0001589/2022.36 4935980v2
-
 h ups ://sci .rr.gov.br/sei/con tro l ador.php?acao=docu men to.impri m iLweb&acao.origem=arvore.visual izar&iddocumento=552222 3 &infrasis tema= 100000 100 2/2

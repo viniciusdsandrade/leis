@@ -45,8 +45,6 @@ VI - nas propriedades rurais ou fontes produtoras e no trânsito dos produtos de
 
 VII - nas casas atacadistas e nos estabelecimentos varejistas. 1/
 
-"Amazônia: Patrimônio dos Brasileiros",,
-
 **§1°** A fiscalização de que tratam os incisos I a VI é de competência da ADERR, através do Serviço de Inspeção Estadual de Roraima - SIE/RR. no tocante aos estabelecimentos que pratiquem comércio intermunicipal, sendo exercida por profissional Médico Veterinário Oficial.
 
 **§2°** A fiscalização de que trata o inciso VII é de competência das secretarias estaduais e municipais de saúde pública, consoante legislação específica em vigor.
@@ -64,8 +62,6 @@ VII - nas casas atacadistas e nos estabelecimentos varejistas. 1/
 I - auxiliar a GPOA na elaboração das normas técnicas inerentes a esta;Lei;
 
 II - analisar e emitir parecer sobre os processos de construção. rejro/rnarTjrnplantação e/ou reaparelhamento dos estabelecimentos de que trata o art. 3o desta Lei; e
-
-"Amazônia: Patrimônio dos Brasileiros" „
 
 III - colaborar com a GPOA, quando solicitado, sobre assuntos pertinentes à prévia inspeção.
 
@@ -162,8 +158,6 @@ IX - análise de rótulos;
 X - registro de rótulos:
 
 XI - alteração cadastral: e
-
-"Amazônia: Patrimônio dos Brasileiros" „
 
 XII - emissão de outros documentos sanitários.
 
@@ -357,8 +351,6 @@ o) aos responsáveis pela confecção, impressão, litografia ou gravação de c
 
 p) aos que lançarem no comércio produtos de origem animal, sem /a passagem pelo estabelecimento respectivo, nos casos exigidos, para serem submetidos à Inspeção Estagiak-
 
-"Amazônia: Patrimônio dos Brasileiros,"
-
 q) às firmas responsáveis por estabelecimentos que preparem, com finalidade comercial, produtos novos e não padronizados de origem animal, cujas fórmulas não tenham sido previamente aprovadas pela ADERR;
 
 r) aos responsáveis por estabelecimentos registrados ou relacionados que fizerem qualquer alteração nos atos constitutivos daempresa e não comunicar a ADERR;
@@ -415,8 +407,6 @@ k) aos responsáveis por estabelecimentos que abaterem animais em desacordo com 
 
 § 2o Sem prejuízo das penalidades previstas nesta Lei. os infratores estar;rp^sujeuos aà participação em programas de educação sanitária, estabelecidos por ato normativo expedido pelo/Djrelpr- Presidente da ADERR.
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 CAPITULO V DO PROCEDIMENTO ADMINISTRATIVO
 
 **Art. 25.** Não poderá ser aplicada qualquer penalidade sem que, previamente, seja lavrado o auto de infração, detalhando a falta cometida, o artigo infringido, a natureza do estabelecimento com a respectiva localização e a firma responsável.
@@ -444,8 +434,6 @@ III - a terceira constituirá o próprio talão de infrações da Unidade de Def
 **§3°** As defesas e os recursos administrativos para qualquer das instâncias devem ser protocolados nos prazos legais, junto ao protocolo do órgão competente.
 
 **§4°** Da decisão final é dada ciência ao autuado, por via postal (AR), e poderá ser^íífjpcada a decisão no Diário Oficial do Estado.
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 29.** O valor da multa deve ser creditado à ADERR. em conta aberta em instituição financeira oficial, no prazo de até 30 (trinta) dias, contados a partir da notificação da autuação do infrator, ou até 30 (trinta) dias, após o trânsito em julgado da decisão.
 

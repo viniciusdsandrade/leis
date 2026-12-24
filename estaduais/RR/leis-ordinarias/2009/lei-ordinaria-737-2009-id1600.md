@@ -67,13 +67,9 @@ II - a isonomia de remuneração entre cargos e funções iguais ou assemelhados
 
 titulação; m~aVal0rÍZaÇâ° d0 Servidor' através de remuneração escalonada por desempenho e igualdade JÍZ? ^ 7 ^ d° Profissional ™respectiva carreira, com base no princípio da éS^tSS!^^ d° deSempenh° fUnCÍ°na1' d° conheci~ da qualificação passional e ».ri.«~ í V" a?T0&essfÍ0 h0"zontal eaprogressão vertical, através de mudanças de referências padrões, níveis eclasses, conforme cada carreira, considerando atitulação, otemm de se^icoTò resultado da avaliação de desempenho do servidor P Ç ° 'S>
 
-Praça do Centro Cívico s/n» •CEP: 69.301-380 •Boa Vista-RR - Brasil Fone/Fax: 0"(95) 2121-7926/2121-7930
-
 "TTíiirrnnnii Ni 11 in ="=-•"•"—-am-nii-rr- —
 
 /-•
-
-; GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 ##### SEÇÃO II Dos Conceitos
 
@@ -275,10 +271,6 @@ III - incentivar a qualificação profissional e o aprimoramento das técnicas e
 
 **Art. 21.** O desenvolvimento funcional dar-se-á por Progressão Horizontal e por Progressão Vertical.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
-
-/ GOVERNO DE RORAIMA / "Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 22.** As Progressões Horizontal e Vertical geram efeitos financeiros para o servidor, a partir do ato de sua publicação.
 
 **Art. 23.** Além de outros requisitos estabelecidos nesta Lei, todo procedimento que vise à Progressão Funcional levará em conta:
@@ -441,8 +433,6 @@ Palácio Senador Hélio Campos/RR, 18 de agosto de 2009.
 
 JOSÉ DE ANCHIETAJuíílOR Governador ao Estado de Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil
-
 ANEXO I DA LEI N° 737 DE 18 DE AGOSTO DE 2009
 
 QUADRO DE CARGOS DE PROVIMENTO EFETIVO
@@ -463,11 +453,7 @@ PADRÃO/REFERÊNCIA CARGO CLASSE INICIAL FINAL QUANT. I 7F 10E Administrador II 
 
 III 13E 15G I 7F 10E Analista em Comunicação Social II 10F 13D 02 III 13E 15G I 7F 10E Analista de Sistemas IJ 10F 13D 02 III 13E 15G I 7F 10E Analista Técnico Jurídico II 10F 13D 03 III 13E 15G I 9D 12C Arquiteto II 12D 15A 02 III 15B 17D I 7F 10E Assistente Social II 10F 13D 02 III 13E 15G I 7F 10E Biólogo II 10F 13D 02 III 13E I5G I 7F 10E Contador II 10F 13D 03 III 13E 15G I 7F I0E Economista. II 10F 13D 02 III 13E 15G I 9D 12C Engenheiro Agrimensor 11 I2D 15A 02 III 15B 17D I 9D 12C Engenheiro Agrônomo v 11 12D 15A 05 III 15B 17D I 9D 12C Engenheiro Civil II 12D 15A 02 III 15B 17D Engenheiro Florestal I 9D 12C II 12D 15A 02
 
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: 0\*\*(95) 2121-7926/2121^7930
-
 [À^-^l
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 III I5B 17D I 9D 12C Geógrafo II 12D 15A 02 III 15B 17D I 9D I2C Médico Veterinário II 12D 15A 02 III 15B I7D I 7F 10E Promotor Cultural II 10F 13D 02 III 13E 15G I 7F 10E Psicólogo II 10F 13D 02 III 13E 15G I 7F 10E Secretário-Executivo II 10F 13D 03 III 13E 15G I 7D 10C Tecnólogo em Agronegócios II 10D I3B 02 III 13C 15E I 7D 10C Tecnólogo em Gestão Pública II 10D 13B 02 III 13C 15E I 7D 10C Tecnólogo em Meio Ambiente 11 10D I3B 02 III I3C I5E I 9D 12C Zootecnista II I2D 15A 02 III 15B 17D TOTAL DE SERVIDORES EFETIVOS DE NÍVEL SUPERIOR 52
 
@@ -506,8 +492,6 @@ CARGO AUXILIAR DE SERVIÇOS GERAIS PADRAO/REF IA
 REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Fundamental completo. CURSO Atendimento ao Público e Relações Interpessoais ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Executar, sob supervisão, trabalhos de limpeza e conservação de prédios, bem como, remoção, arrumação, acondicionamento, distribuição e armazenamento de materiais, máquinas e cargas em geral, atuando nas tarefas de higienização de ambientes prediais e móveis, observadas as normas e instruções para a prevenção de acidentes e incêndios; Preparar e servir alimentação e congêneres para pessoal administrativo e de campo,quando necessário.
 
 CARGO AUXILIAR 5íf TOPOGRAFIA E PADRAO/REF IA AGRIMENSURA REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo. CURSO Operacionalização em informática ESPECÍFICO ATRIBUIÇÕES GENÉRICAS
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR - Brasil
 
 Auxiliar as atividades de agrimensura e topografia no levantamentode superfície e subsolo, analisar mapas e plantas, efetuar reconhecimento de área, fazer picadas, efetuar registros e cálculos, elaborar esboços, plantas e relatórios.
 
@@ -557,8 +541,6 @@ REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CU
 
 .,/.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 CARGO ARQUITETO PADRAO/REF 9D REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO ESPECIFICO Arquitetura ATRIBUIÇÕES GENÉRICAS Analisar e elaborar projetos arquitetônicos de loteamentos de áreas urbanas; verificar projetos de urbanização em terrenos e áreas; apreciar as solicitações de loteamentos; elaborar e analisar projetos paisagísticos em geral; acompanhar a execução de parques, praças jardins e outros; participar de programas de preservação, defesa e desenvolvimento do meio ambiente.
 
 CARGO ASSISTENTE SOCIAL PADRAO/REF 7F REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO ESPECIFICO Serviço Social ATRIBUIÇÕES GENÉRICAS Realizar atividades de programação ou execução qualificada de trabalhos relacionados com o desenvolvimento e a avaliação da comunidade em seus aspectos sociais e assistência social, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
@@ -594,8 +576,6 @@ J>
 ' I Ar
 
 i\-^J^ j
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 conservação de solo, proceder ao levantamento de recursos naturais, preparar projetos de demarcação de limites zonais, desenvolver atividades utilizando técnicas de cartografia e geoprocessamento, coletar, interpretar-e manipular dados georreferenciados. CARGO MEDICO VETERINÁRIO PADRAO/REF 9D REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO ESPECIFICO Medicina Veterinária ATRIBUIÇÕES GENÉRICAS Elaborar e supervisionar projetos de identificação de áreas para a criação e produção, assegurando a saúde dos animais e, consequentemente, também a de seus donos, controlando as zoonoses, com vistas ao melhoramento genético e à prevenção e tratamento de doenças, acompanhando a inspeção sanitária oficial, avaliando a sanidade dos bovinos, ovinos, peixes, aves, abelhas, porcos, dentre outros, utilizados na produção. PROMOTOR CULTURAL CARGO PROMOTOR CULTURAL PADRAO/REF 7F REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO ESPECÍFICO Educação Artística ATRIBUIÇÕES GENÉRICAS Executar atividades correspondentes à organização de eventos e de educação artística, plástica, cultural e literária, propiciando melhoria à saúde e ao bem-estar profissional, além de proferir palestras, cursos e oficinas de disseminação da melhoria da qualidade de vida no trabalho e na integração social, respeitadas a formação, a legislação profissional e osregulamentos doServiço.
 
@@ -674,5 +654,3 @@ RETRIBUIÇÕES DE CARGOS DE PROVIMENTO EM COMISSÃO, DIREÇÃO, CHEFIA OU ASSESS
 CÓDIGO CARGOS \_fíJD VALOR R$ TOTAL R$ Subsídio Diretor-Presidente 01 13.950,00 13.950,00 Subsídio Diretor 04 9.765,00 39.060,00 CNETS-I Procurador Chefe 01 5.305,00 5.305,00 CNES-I Consultor 07 5.023,42 35.163,94 CNES-I Gerente de Projeto I 05 4.586,57 22.932,85 CNES-II Gerente de Unidade 4.000,00 52.000,00 CNES-II Presidente da CPL 4.000,00 4.000,00 CNES-m Assessor Especializado 12 3.210,00 38.520,00 CNES-ID Membros da CPL 02 3.210,00 6.420,00 CNES-ÍII Chefe de Gabinete da Presidência 01 3.210,00 3.210,00 CNES-IV Chefe de Controle Interno 01 2.500,00 2.500,00 CDS-I Chefe de Divisão 09 2.000,00 18.000,00 CDS-II Secretário de Diretor-Presidente 01 1.605,00 1.605,00 CDS-II Secretário de Diretor 04 1.605,00 6.420,00 CFI-I Motorista 02 1.070,00 2.140,00 TOTAL 64 75.274,51 251.226,79
 
 M
-
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil

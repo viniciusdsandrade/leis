@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 669 DE 21 DE MAIO DE 2008.
 
 "Altera a Lei n° 180, de 25 de setembro de 1997".
@@ -42,5 +40,3 @@ JOSÉ DE ÂNCHÍETA JÚNIOR | Governador do Esftado de Roraima B «o
 CO
 
 feQ
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380• Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax:0\*\*(95) 623-2344/623-9945

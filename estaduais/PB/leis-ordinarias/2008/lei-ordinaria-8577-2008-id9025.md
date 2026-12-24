@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, qué est :. nesta Dato
-
-14p 120900 Vora dugia sá Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.577 , DE 16 DE JUNHO DE 2008
+LEI Nº 8.577, DE 16 DE JUNHO DE 2008.
 
 Concede Título de Cidadão Paraibano ao Senhor Miguel Srougi e dá outras providências.
 

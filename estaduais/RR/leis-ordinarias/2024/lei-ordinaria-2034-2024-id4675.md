@@ -46,5 +46,3 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima Assemblela Legislativa
 Palácio Antônio Martins, 07 de agosto de 2024.
 
 i SOLDADO SAMPAIO
-
-Palácio Antônio Martins - Praça do Centro Civico, 202 - CEP: 69.301-380 89.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

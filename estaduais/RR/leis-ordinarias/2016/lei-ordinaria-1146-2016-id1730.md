@@ -41,11 +41,7 @@ Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO I DA LEI N° 1146 DE 27 DE DEZEMBRO DE 2016
 
@@ -94,5 +90,3 @@ FONTE: 134 - TRANSFERÊNCIA DE RECURSOS DO FUNDO DE MANUTENÇÃO E DESENVOLVIMEN
 |  |  | Total 13.000.000,00 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil

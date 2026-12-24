@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico , para os devidos fini , Que eSl õ
+LEI Nº 8.893, DE 23 DE SETEMBRO DE 2009.
 
-LEI foi pu blicad a no DOE , nesta Data
-
-\_"U~=i;,~ ::-. f( . ". \_\_ ESTADO DA PARAÍBA ·-; ~ rê n da Exocutil/<: (11·; H("!~j~s t ro de I·x:·~'~ e Lpqlslncf!o da Cas;; Ci..,.,i (lo G.)vernad!Y. ASSEMBLEIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N" 8.893, DE 23 DE SETEMBRO DE 2009 AUTORIA: DO PODER EXECUTIVO
+AUTORIA: DO PODER EXECUTIVO
 
 Altera o art. 3" da Lei 0.° 6.275, de 09 de maio de 1996.
 

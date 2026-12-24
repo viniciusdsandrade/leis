@@ -33,8 +33,6 @@ Art. 2" Os §§ 2". 3°. 4°. 5' e 6° do art. 12. da Lei Complementar n" 051. d
 
 "Art. 12. [../ '. 1'7-i s+2° O Soldado ()PPM após completar 10 (de:) anos de serviço, estando. no mínimo. no comportamento "BOM°, observada a antiguidade e a disponibilidade de vagas. fará jus a ser matriculado no Curso Especial de Forma( io de Cabos, o qual, concluído com aproveitamento, habilitará o mesmo a ingressar no Quadro d. Especial de Praças Policial Militar ,(0EPPM)„sendo promovido à gradua .ão i(I )
 
-Praça do Centro Cívico s/n°- Centro CEP: 69.301-380 Boa Vista-RR — Brasil
-
 - 8/4/2011 11.09.59 AM DATL/Casa Civil
 
 GOVERNO DE RORAIMA
@@ -56,7 +54,5 @@ Art. 6" Esta Lei Complementar entra em vigor na data de sua publicação, retroa
 Palácio Senador llélio Campos/RR, 24 de agosto de 2011.
 
 JOSÉ DE ANCIIIETA JUNIOR Governador do EStado de Roraima
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
 
 - 8/4/2011 11'0959 AM DA-ft/Casa Civil

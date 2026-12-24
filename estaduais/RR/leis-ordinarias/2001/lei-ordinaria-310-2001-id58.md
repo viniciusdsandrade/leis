@@ -41,8 +41,6 @@ Governador do Estado de Roraima
 
 GABINETE DO GOVERNADOR alácio Senador Hélio Compos - Praça do Cantro Cívico - Centro - Boo Vista - Roraima - Brasil - CEP 69.301-31 alo.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 310 de 19 de DEZEMBRO de 2001.
 
 "Altera dispositivos da Lei n° 302 de 31 de outubro de 2001."

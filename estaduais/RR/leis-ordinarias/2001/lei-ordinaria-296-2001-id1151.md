@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA -AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN.° 296 DE 16 DE JULHO DE 2001.
 
 "Altera a redação do parágrafo único do Art 14 da Lei n°s 217/98, de 30 de dezembro de 1998 - Plano de Cargos e|! Salários do Tribunal de Contas do Estado de Roraima - cg dá outras providências." £3

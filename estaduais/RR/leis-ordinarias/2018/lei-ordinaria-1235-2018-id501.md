@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1235 DE 22 DE JANEIRO DE 2018
 
 Institui o Pagamento de Incentivo ao Desempenho e Produtividade em Vigilância e Fiscalização Sanitária, e dá outras providências.
@@ -38,8 +36,6 @@ IV - VETADO.
 **§2°** As atividades a serem desenvolvidas pelo Fiscal Sanitário e Agente Sanitário deverão estar em consonância com a Lei Complementar 141/2012, Portaria 204/2007 do Ministério da Saúde, sem prejuízo de outras previstas no Anexo Único desta Lei.
 
 **Art. 2°** Para o cumprimento do disposto nesta Lei poderá ser utilizado, para o pagamento do benefício disposto no artigo anterior, até 50% (cinquenta por cento) das transferências dos recursos advindos de repasses do Ministério da Saúde para as ações de
-
-Praça do Centro Cívico ti/n" - CPT: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete (cf gabgov.rr.gov.br
 
 " »lia: Patrimônio dos Brasileiros -
 
@@ -81,10 +77,6 @@ VI - fazer cumprir as penalidades aplicadas pelas autoridades sanitárias compet
 
 VII - outras atividades estabelecidas para esse fim.
 
-Praça do Centro Civico - CEP: 69.301-380 -Boa Visia-RR - Brasil 2 E-mail.:gabinete 'dgabgov rr.gov br
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 **Parágrafo único.** A execução da atividade de fiscalização sanitária é privativa do servidor legalmente investido na função de autoridade sanitária para o exercício das atividades de vigilância sanitária.
 
 **Art. 5°** O Pagamento Adicional de Incentivo ao Desempenho e Produtividade em Vigilância e Fiscalização Sanitária será pago mensalmente aos cargos de nível superior, médio técnico e médio, no montante de R$ 500,00 (quinhentos reais).
@@ -101,8 +93,6 @@ CL-7
 
 SUEL AMPOS Governadora do Estado de Roraima
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 E-mail.:gabinete Cegabgovrr.gov.br Fone/Fax; (95) 21217930 / 21217932
 
 InucAinia: Patrimônio s/04: BraNileiros"
@@ -110,8 +100,6 @@ InucAinia: Patrimônio s/04: BraNileiros"
 ANEXO ÚNICO ATRIBUIÇÕES DO FISCAL SANITÁRIO E AGENTE SANITÁRIO
 
 1.Síntese das atribuições: Atividades de supervisão, coordenação e execução de fiscalização sanitária sistemática. 2. Atribuições típicas: 2.1. Realizar fiscalização sanitária em estabelecimentos de serviços de saúde e de interesse à saúde, e em estabelecimentos relacionados a produtos (alimentos, medicamentos, produtos para saúde, cosméticos e saneantes), avaliando e/ou intervindo visando minimizar os riscos sanitários e de proteção à saúde do trabalhador. 2.2. Promover ações fiscalizadoras, normativas e educativas capaz de eliminar, diminuir ou prevenir riscos à saúde e de intervir nos problemas sanitários decorrentes do meio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde, abrangendo: 2.2.1. O controle de bens de consumo que, direta ou indiretamente, se relacionem com a saúde, compreendidas todas as etapas e processos, da produção ao consumo; e 2.2.2 . O controle da prestação de serviços que se relacionam direta ou indiretamente com a saúde. 2.3. Participação, no âmbito de competência do Sistema Único de Saúde (SUS), da normatização, fiscalização e controle das condições de produção. extração, armazenamento, transporte, distribuição e manuseio de substâncias, de produtos, de máquinas e de equipamentos que apresentam riscos à saúde do trabalhador; 2.4. Normatizar complementarmente as ações e serviços públicos de saúde no seu âmbito de atuação; 2.5. Desenvolver ações de orientação e prevenção na área de vigilância sanitária e emissão de pareceres técnicos e relatórios de inspeções, relativas a inspeções desenvolvidas; 2.6. Determinar a correção de irregularidades nas áreas de vigilância sanitária e adoção de providências saneadoras ou repressivas para o resguardo da saúde coletiva;
-
-Praça do Centro Cívico stif - CEP: 69.301-380 -Boa Vista-RR— Brasil 4 E-mail gabinete •lccrleabnov.rr.gov.br Fone/Fax: (95) 21217930 /1 21217932
 
 ' Partimánio dos BraNdeiros
 

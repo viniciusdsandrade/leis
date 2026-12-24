@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.138, DE 8 DE MARÇO DE 2025.
 
 Dispõe sobre a obrigatoriedade, no âmbito do estado de Roraima, de que seja disponibilizado espaço destinado exclusivamente à amamentação e fraldário de recem nascidos em instituições de ensino públicas e privadas d nível superior, e dá outras providências.
@@ -57,8 +53,4 @@ sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governa
 
 A autenticidade do documento pode ser conferida no
 
-¡ endereço https://sei.rr.gov.br/autenticar informando o código 7 verificador 16582688 e o código CRC 659D34CB.
-
-13101.0000429/2025.12 16598094v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16598094 SEI 13101.0000429/2025.121 pg. 2
+¡ endereço https://sei.rr.gov.br/autenticar informando o código 7

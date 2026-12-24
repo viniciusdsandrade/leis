@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certilicô, pàre os devidos fins, que esta
+LEI Nº 9.532, DE 30 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DO .aL.t...JJI..... tM( Neste Data, (,. JM ---~ /JS)JO\.:.\_~ ~...s.<\,\_,\_...." Gerência Execuilv,J de Hegi~l\;0 de Aio',;;) Legislação da Casa Civil do Govürnaóor
-
-ESTADO DA PARAiBA
-
-LEI N° 9.532 ,DE 30 DE NOVEMBRO DE 2011 AUTORIA: DEPTUADO ANDRÉ GADELHA
+AUTORIA: DEPTUADO ANDRÉ GADELHA
 
 Denomina de Rodovia Prefeito Salomão Gadelha, a estrada que liga os núcleos habitacionais e São Gonçalo à cidade de Sousa, neste Estado, conhecida como estrada de produção.
 

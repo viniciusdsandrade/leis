@@ -55,8 +55,6 @@ VIII - O ESTADO DE RORAIMA, pessoa jurídica de direito público interno, inscri
 
 **§ 2º** O Consórcio integrará a administração pública indireta de todos os entes federativos associados.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 4 - Cláusula 4ª - O Consórcio terá prazo de duração indeterminado. 5 - Cláusula 5ª - O Consórcio terá sede e foro no Distrito Federal, onde funcionará o escritório central, com núcleos administrativos nos estados membros.
 
 **§ 1º** O Estatuto definirá a estrutura de funcionamento do escritório central.
@@ -247,8 +245,6 @@ CAPÍTULO I - DA GESTÃO ECONÔMICA E FINANCEIRA 26 - Cláusula 26 - A execuçã
 
 **Parágrafo único.** O Consórcio poderá emitir documentos de cobrança e exercer atividades de arrecadação de tarifas e preços públicos pela prestação de serviços ou pelo uso de bens públicos.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 29 - Cláusula 29 - O consórcio somente mediante licitação contratará a prestação de serviços públicos por meio de concessão, permissão ou autorização.
 
 **§ 1º** O disposto nesta cláusula aplica-se a todos os ajustes de natureza contratual, independentemente de sua denominação.
@@ -316,8 +312,6 @@ II - o modo, forma e condições de prestação dos serviços;
 III - os critérios, indicadores, fórmulas e parâmetros definidores da qualidade dos serviços;
 
 IV - o atendimento à legislação de regulação dos serviços objeto da gestão associada, especialmente no que se refere à fixação, revisão e reajuste das tarifas ou de outros preços públicos e, se necessário, as normas complementares a essa regulação;
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 V - procedimentos que garantam transparência da gestão econômica e financeira de cada serviço em relação a cada um de seus titulares, especialmente de apuração de quanto foi arrecadado e investido nos territórios de cada um deles, em relação a cada serviço sob regime de gestão associada de serviço público;
 
@@ -459,13 +453,9 @@ III - o servidor exclusivamente comissionado receberá o valor integral previsto
 
 **§ 2º** Caso o mandato do primeiro presidente do Consórcio tenha início no curso do ano civil, o mandato somente se encerrará ao término do exercício seguinte, a fim de que os mandatos subsequentes coincidam com ano civil. 55 - Cláusula 55 - A solução de conflitos resultantes deste protocolo ou do Consórcio que dele resultará, bem como de outras relações jurídicas envolvendo o Consócio, salvo disposição contrária em legislação federal, deverá ocorrer por arbitragem no foro da sede do consórcio, nos termos da legislação vigente. 56 - Cláusula 56 - O aporte inicial de recursos financeiros e orçamentários com previsão na Lei Orçamentária Anual - LOA-2018, dos entes associados e nos seus respectivos Planos Plurianuais, para o funcionamento do consórcio em 2018, deve ser de R$ 500.000,00 (quinhentos mil reais) para cada um dos entes, em quatro parcelas iguais, sucessivas de R$ 125.000,00 (cento e vinte e cinco mil reais), vencendo em 1° de fevereiro de 2018, 1° de abril de 2018, 1° de junho de 2018 e 1° de agosto de 2018, totalizando R$ 4.500.000,00 (quatro milhões e quinhentos mil de reais). 57 - Cláusula 57 - O contrato de consórcio público será celebrado com a ratificação mediante lei deste protocolo de intenções 58 - Cláusula 58 - O provimento dos cargos comissionados obedecerá a proporcionalidade dos recursos definidos no contrato anual de rateio. 59 - Cláusula 59 - O protocolo de intenções deverá ser publicado na imprensa oficial. 60 - Cláusula 60 - Fica estabelecido o prazo de até sessenta dias para realização da primeira reunião do Consórcio Interestadual de Desenvolvimento Sustentável da Amazônia Legal, após a aprovação do Protocolo de Intenções.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 E, POR ESTAREM FIRMES E ACORDADOS, OS GOVERNADORES DOS ESTADOS ASSINAM O PRESENTE PROTOCOLO DE INTENÇÕES EM DEZ VIAS DE IGUAL TEOR E FORMA. Porto Velho-RO, 5 de maio de 2017. TIÃO VIANA GOVERNADOR DO ACRE ANTÔNIO WALDEZ GÓES DA SILVA GOVERNADOR DO AMAPÁ JOSÉ JORGE DO NASCIMENTO JÚNIOR SECRETÁRIO DE ESTADO DE PLANEJAMENTO REPRESENTANDO O GOVERNADOR DO AMAZONAS CARLOS ORLEANS BRANDÃO JUNIOR GOVERNADOR EM EXERCICIO DO MARANHÃO CARLOS HENRIQUE PAQUETA FÁVARO GOVERNADOR EM EXERCÍCIO DO MATO GROSSO SIMÃO ROBSON OLIVEIRA JATENE GOVERNADOR DO PARÁ CONFÚCIO AIRES MOURA GOVERNADOR DE RONDÔNIA MARIA SUELY SILVA CAMPOS GOVERNADORA DE RORAIMA MARCELO DE CARVALHO MIRANDA GOVERNADOR DE TOCANTINS
 
 ANEXO I PROTOCOLO DE INTENÇÕES DO CONSÓRCIO INTERESTADUAL DE DESENVOLVIMENTO SUSTENTÁVEL DA AMAZÔNIA LEGAL
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 QUADRO DE REMUNERAÇÃO DOS CARGOS COMISSIONADOS CARGOS COMISSIONADOS QUANTIDADE REMUNERAÇÃO Secretário Executivo R$ 18.000,00 Diretor R$ 15.000,00 Coordenador R$ 12.000,00
 

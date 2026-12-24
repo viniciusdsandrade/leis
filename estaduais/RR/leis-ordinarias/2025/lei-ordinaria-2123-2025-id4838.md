@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.123, DE 7 DE MARÇO DE 2025.
 
 Dispõe sobre a inclusão da informação sobre a condição de portador de diabetes nos documentos pessoais emitidos no estado de Roraima.
@@ -43,10 +39,6 @@ III - carteiras de identificação profissional.
 
 Palácio Senador Hélio Campos/RR, 7 de março de 2025.
 
-(assinatura eletrônica)
-
-Lei Ordinaria CASA CIVIL/DATL LEGISLATIVO 16583725 SEI 13101.0000362/2025.16/ pg. 1
-
 ANTONIO DENARIUM
 
 Governador do Estado de Roraima
@@ -54,9 +46,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 07/03/2025, às assinatura eletrónica 16:35, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código 2 verificador 16560605 e o código CRC E334D636.
-
-13101.0000362/2025.16 16583725v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583725 SEI 13101.0000362/2025.16 pg.2

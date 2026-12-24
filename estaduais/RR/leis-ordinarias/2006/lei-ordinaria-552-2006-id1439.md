@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 sl"C\rv0\_ 3 61 -oo. oç. 0<c
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 552 DE 30 DE JUNHO DE 2006.
 
 "Institui o Vale-Transporte aos Estagiários integrantes do Programa "Estágio sá Remunerado", instituído pela Lei n° 506, de 28 de outubro de 2005, altera o artigo 4o da citada

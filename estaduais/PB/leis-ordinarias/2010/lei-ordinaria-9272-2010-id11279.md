@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fra, Que astr 15) 1. PAL Dele 18 .20.10
-
-Goa:
-
-LEI N° 9.272 , DE 17 DEdezembro DE 2010
+LEI Nº 9.272, DE 17 DE DEZEMBRO DE 2010.
 
 AUTORIA:DEPUTADO FABIANO LUCENA
 

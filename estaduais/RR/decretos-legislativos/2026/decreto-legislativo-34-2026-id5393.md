@@ -51,8 +51,6 @@ d) José Monteiro Silva;
 
 e) Murilo Cidade Junior;
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraima Brasil. Fine (95) 41009-5500/5501 ALE-RR na internet: !111pg;#a!:í!:!Éa:l21Z.
-
 ASSEMBLEIA LEGiSLATivA DO ESTADO DE RORAiMA li:iÍI Tll?$ããgK EorajH.a
 
 f) Mariza Costa; 111- servidores ativos:

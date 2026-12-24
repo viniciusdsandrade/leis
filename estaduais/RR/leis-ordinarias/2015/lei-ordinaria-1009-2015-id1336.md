@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 •:;-?-:.:"• .".'5.'";$ / "^II^MrfwT-29:5 OT 082379 1/2
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1.009 DE 08 DE SETEMBRO DE 2015.
 
 Dispõe sobre a garantia às parturientes de DOULA durante o parto, e dá outras providências.
@@ -44,5 +42,3 @@ Art. T Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 08 de, setembro de 2015.
 
 OLlK+-k SUELY CAI Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete@gabgov.rr.gov.br ooPOVO Fone/Fax: (95) 21217930/21217932 \_R08AWA~ jose.lessa- 02/09/2015 11:16:31

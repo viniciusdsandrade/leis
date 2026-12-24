@@ -58,5 +58,3 @@ I-VETADO U-VETADO HI-VETADO
 **Art. 8o** Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos/RR, 22 de fevereiro de 2006.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69 80 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 62: 2344/623-9945

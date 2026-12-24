@@ -89,8 +89,6 @@ TOTAL 50.000 50.000
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO III DA LEI N° 720 DE DE JULHO DE 2009.
 
 QUADRO DE RECEITA

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os uviuua mai s-
-
-LEI foi publicada no DOE, nesta Data 05/0/1,08 Verca desce Com Gerência Executiva de Registro de Atos a Legislação da Casa Civil do Govemador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.448 , DE 04 DE JANEIRO DE 2008
+LEI Nº 8.448, DE 04 DE JANEIRO DE 2008.
 
 Concede Título de Cidadã Paraibana à Juíza de Direito, Doutora Rita de Cássia Martins Andrade, e dá outras providências.
 

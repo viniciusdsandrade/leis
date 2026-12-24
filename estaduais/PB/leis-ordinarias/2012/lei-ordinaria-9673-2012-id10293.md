@@ -15,17 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.par. os devidos fins, Que esta
+LEI Nº 9.673, DE 19 DE MARÇO DE 2012.
 
-LEI fOI publicada no De- co • :2:0 .J-.S::?.... i.. . ~. ),o(~ . Nesta D;ata,
-
-( .- "-<-lO) ,\ H\.1·'..>t ~!Í .
-
-GerêncIa Executi"a de Registro do Ãiôs7 Legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.673 ,D!, 19 DE MARÇO DE 2012 AUTORIA: DEPUTADO JOAO GONÇALVES
+AUTORIA: DEPUTADO JOAO GONÇALVES
 
 Reconhece de Utilidade Pública a Associação comunitária Beneficente, Amigos e Momdores da Redenção, localizada no Município de João Pessoa, neste Estado.
 

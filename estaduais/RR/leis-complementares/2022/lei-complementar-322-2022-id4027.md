@@ -49,8 +49,6 @@ h) não estar suspenso do exercício das funções públicas por decisão judici
 
 **§ 3º** O ato da promoção por tempo de convocação, designação ou nomeação do militar do quadro estadual e do militar do quadro do Ex-Território Federal de Roraima, que preencha os requisitos constantes no § 1º deste artigo, fica
 
-Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
 Roraima Assembleia Legislativa
 
 condicionado a que o beneficiário permaneça convocado, designado ou nomeado por, pelo menos, 6 (seis) meses, contados da publicação daquele ato administrativo, sob pena de não efetivação do referido ato e perda dos seus efeitos, exceto nos casos de:
@@ -82,5 +80,3 @@ Palácio Antônio Augusto Martins, 22 de julho de 2022.
 DADO SAMPAIO
 
 Presidente da Assembleia Pagislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380

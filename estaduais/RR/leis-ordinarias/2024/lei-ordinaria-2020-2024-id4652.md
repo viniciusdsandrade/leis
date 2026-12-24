@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.020, DE 24 DE JULHO DE 2024. Dispõe sobre a garantia de que filhos e/ou menores sob guarda de professores ou funcionários de Escolas da Rede Pública Estadual tenham direito a vagas na Unidade de Ensino em que seu responsável legal esteja lotado desde que frequentem a mesma etapa ou ciclo escolar, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -25,4 +23,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Parágrafo único** A garantia de que trata o caput do artigo será após o preenchimento de vagas por alunos das comunidades exercida geograficamente localizadas no entorno da Unidade de Ensino.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 24 de julho de 2024. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 24/07/2024, às assinatura 16:31, conforme Art. 5º, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13658132 e o código CRC 2C4B8A2E. 13101.0001711/2024.36 13768589vZîŚę AI 150050A
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 24 de julho de 2024. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 24/07/2024, às assinatura 16:31, conforme Art. 5º, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica 13101.0001711/2024.36 13768589vZîŚę AI 150050A

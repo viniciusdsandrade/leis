@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 WINONAIIU151931 11'31811355d San %Vali" e"
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 158 DE 14 DE ABRIL DE 2010.
 
 "Altera os artigos 1° e 2° da Lei Complementar n° 88, de 29 de setembro de 2005, e dá outras providências." E
@@ -46,5 +44,3 @@ Art. 4" Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campos, 14 de abril de 2010.
 
 JOSÉ D ANCH TA J NIOR Goveri• or do Es ado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 oa Vista-R — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 CLM 13/04/201018:01:01 EL

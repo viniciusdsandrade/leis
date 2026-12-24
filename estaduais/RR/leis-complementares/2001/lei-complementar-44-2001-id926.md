@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazonia: Patrimonio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 044 DE 18 DE OUTUBRO DE 2001
 
 "Altera dispositivos da Lei Complementar 002/93, de 22.09.93, que instituiu o Codigo de Organizacao Judiciaria do Estado de Roraima e da outras providencias."
@@ -36,5 +34,3 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuicOes legais, faz s
 tonio Martins, 18 de outubro de 2001.
 
 Dep. UES WA ERLEY Presidente em exercicio
-
-Palacio Antonio Martins - Praca do Centro Civico, 202 - PABX: (95) 623-1516 - Telefax: (95) 623-0033 CEP: 69301-380 Boa Vista Roraima Brasil

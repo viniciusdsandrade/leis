@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10251"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10251/10251_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.634, de 27 de dezembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-eertllico. palà OS devidol lins. Que esta
+LEI Nº 9.634, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE. No.t. D.t..';2'~~\_'ii / /)(, - r O - -" ........-c cA...J Gertnçla Executiva de Registro de Atos ~ - Leglalaçlo da Caaa Civil do Gov9rnador
-
-ESTADO DA PARAÍBA
-
-LEIN° 9. 634 ,DE 2 7 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre a obrigatoriedade de assentos nas agências bancárias públicas e privadas na realização de todas suas operações e serviços, no Estado da Paraíba.
 

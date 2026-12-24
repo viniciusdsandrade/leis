@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 P! = 1!
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI Nº697 DE 31 DEDEZEMBRO DE 2008.
 
 "Autoriza o Poder Executivo a doar, sem ônus, o imóvel que especifica."
@@ -42,5 +38,3 @@ Il - imóvel pertencente a domínio patrimonial do Estado, registrado no Cartór
 Palácio Senador Hélio Campos/RR, 31 topezembro 06 2008.
 
 JOSÉ DE ANCHIETA JUNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\* (95) 3623-1410 • Fax: 0\* (95) 2121-7926/2121-7930

@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico rara os devidos fins. que e~l~
+LEI Nº 8.877, DE 25 DE AGOSTO DE 2009.
 
-LEI foi publicad::\ no DOE. neste Dat~ 6 g ' oc; ~ J .Q. tj~ <; - r ~..sê-~~ ...... c \_... Gerênoa Execut.va de> Registro de Al ·~· -: 'L~n·slactío da Casa CtJll do Govern·j· r
-
-\* .
-
-•
-
-LEI No 8 . 877 , DE 25 DE AGOSTO DE 2009. AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Concede o Título de Cidadão Paraibano ao Senhor Sebastião Antônio do Nascimento.
 

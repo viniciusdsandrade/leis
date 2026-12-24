@@ -36,5 +36,3 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz
 Palácio Antônio Martins, 30 de dezembro de 2014.
 
 Deputado FRANCISCO 1: Hg- ATES-GtitRA NETO Presidente da Assembleia Legislativa do Estado de Roraima
-
-PALÁCIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Civico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69,301-380 - Boa Vista - Roraima - Brasil - Site: WWW.al.rr.9 ov.br

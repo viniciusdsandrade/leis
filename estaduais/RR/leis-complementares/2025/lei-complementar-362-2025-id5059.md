@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 362, DE 24 DE OUTUBRO DE 2025.
 
 Dispõe sobre alterações na Lei Complementar n° 351, de 06 de janeiro de 2025.
@@ -56,8 +54,6 @@ III - Classe Inicial, com seis cargos (Código PINI-03).
 **§ 3º** Os dias de licença compensatória não usufruídos no prazo e forma previstos no §2° serão convertidos automaticamente em pecúnia de natureza indenizatória no referido mês.
 
 **§ 4º** Para fins de conversão em pecúnia, considerar-se-á um dia de licença equivalente a um dia de trabalho sob o valor da remuneração do cargo do procurador, sendo um trinta avos da remuneração do respectivo cargo o valor
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21742407&infra\_sistem... 1/3
 
 **§ 5°** Considera-se função relevante singular, caracterizadora de acúmulo de acervo, para fins de aplicação da licença prevista neste artigo, além dos demais casos previstos em Lei, o exercício dos cargos e funções previstos nos arts. 55 e 56 desta Lei Complementar.
 
@@ -101,8 +97,6 @@ IV - supressão de direitos estabelecidos nas legislações aplicáveis.
 
 "Art. 85 [...] L.]
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21742407&infra\_sistem... 2/3
-
 **Parágrafo único.** Os distintivos e a carteira funcional, de que trata o inciso I deste artigo, são expedidos pelo procurador-geral, conforme regulamentação editada pelo Conselho de Procuradores, e poderão ser expedidos com base no processo de identificação datiloscópica pelo Instituto de Identificação do Estado de Roraima, mediante acordo de cooperação." (NR)
 
 **Art. 5º** Esta Lei Complementar entra em vigor na data de sua publicação.
@@ -114,9 +108,3 @@ Palácio Senador Hélio Campos/RR, 24 de outubro de 2025.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 24/10/2025, às 16:12, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletronica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19852965 e o código CRC 23A8A78A.
-
-13101.0002955/2025.17 19857867v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2174:2407&infra\_sistem... 3/3

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEIN° 132 Boa Vista-RR, 12 de junho de 1996.
 
 'Dispõe sobre a obrigatoriedade de geradores próprios de energia nos Hospitais, Unidades Mistas de Saúde, Hospitais de Referência Regional e Municipal, Privados, Públicos e conveniados com o SUS e Postos de Saúde e dá outras providências".

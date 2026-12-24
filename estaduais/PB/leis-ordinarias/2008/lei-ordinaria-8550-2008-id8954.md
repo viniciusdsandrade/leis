@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8954"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8954/8954_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.550, de 04 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que estél
-
-\* . LEI foi publica~OE, n:sta Data
-
-~~!;t;~e\· ;j~ • ESTADO DA PARAÍBA ... Gerêncié.1 E>-;ccut\v:s • ,., -~•-,.- · ;:~, n:~tro de Atos e C:o,s:.. ~-·'"• ..: . . ,Jc;vúrnador ASSEMBLÉIA LEGISLATIVA "Casa de Epitâcio Pessoa"
-
-LEI Nº s. 550 , DE 04 DE JUNHO DE 2008
+LEI Nº 8.550, DE 04 DE JUNHO DE 2008.
 
 Altera os Anexos III e IV da Lei nº 8.447, de 02 de janeiro de 2008.
 

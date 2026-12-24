@@ -33,8 +33,6 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o 
 
 XVIII — antes da nomeação, arguir os titulares da Defensoria Pública, das Fundações Públicas, das Autarquias, além de escolher 2/3(dois terços) dos membros do Tribunal de Contas do Estado, por voto secreto, após arguição pública, quanto a estes últimos, observado o disposto no art. 235, III da Constituição Federal;(NR)
 
-Praça do Centro Cívico n2 202 - Centro - Fone (95) 4009-5500 - CEP 69.309-380 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.mleg.br
-
 g
 
 ASSEMBLELA LEGISLATIVA DO ESTADO DE RORAIMA ".-kmazõttia: Patrimônio dos Brasileiros—
@@ -46,5 +44,3 @@ Art. 3" Esta Emenda Constitucional entra em vigor na data de sua publicação.
 Palácio Antônio Martins, 29 de fevereiro de 2016.
 
 Deputado NA ISA LOTERIA 1° Secretário
-
-Praça do Centro Cívico n2 202 — Centro — Fone (95) 4009-5500 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.rr.leg.br

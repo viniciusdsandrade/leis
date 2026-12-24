@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.397, de 02 de julho de 2026
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.397, DE 2 DE JULHO DE 2026.
 
 Institui a Política Estadual de Inclusão Produtiva de Mulheres Vítimas de Violência Doméstica e Familiar no âmbito das contratações públicas do Estado de Roraima, cria o Comitê Gestor Estadual de Inclusão e Proteção da Mulher, e dá outras providências.
@@ -48,8 +46,6 @@ V - incentivar a responsabilidade social das empresas contratadas pelo Poder Pú
 **§ 3º** A identificação e encaminhamento das beneficiárias ocorrerão por meio da rede estadual de proteção à mulher.
 
 **Art. 4º** Consideram-se mulheres vítimas de violência doméstica e familiar aquelas atendidas por:
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290532&infra\_sistem… 1/4
 
 I - Casa da Mulher Brasileira;
 
@@ -99,8 +95,6 @@ III - Secretaria de Estado da Justiça e Cidadania;
 
 IV - Casa da Mulher Brasileira;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290532&infra\_sistem… 2/4
-
 V - Secretaria de Estado da Fazenda;
 
 VI - Polícia Civil do Estado de Roraima;
@@ -143,8 +137,6 @@ VI- promover a integração entre os órgãos da rede de proteção.
 
 #### CAPÍTULO VII DAS DISPOSIÇÕES FINAIS
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290532&infra\_sistem… 3/4
-
 **Art. 15.** O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias.
 
 **Art. 16.** As despesas decorrentes desta Lei correrão à conta das dotações orçamentárias próprias do Poder Executivo.
@@ -156,9 +148,3 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 Palácio Senador Hélio Campos/RR, 2 de julho de 2026.
 
 (assinatura eletrônica) FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do Estado de Roraima, em 02/07/2026, às 20:20, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 23132593 e o código CRC E1D85CBC.
-
-13101.0001959/2026.69 23145943v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290532&infra\_sistem… 4/4

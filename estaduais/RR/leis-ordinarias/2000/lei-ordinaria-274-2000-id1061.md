@@ -41,8 +41,6 @@ II - verbas originárias de convênios e outros.
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 6o** Revogam-se as disposições em contrário.
 
 Palácio Antônio Martins, 17 de outubro de 2000.

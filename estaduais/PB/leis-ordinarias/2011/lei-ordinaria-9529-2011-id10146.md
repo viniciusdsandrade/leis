@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 9.529, DE 25 DE NOVEMBRO DE 2011.
 
-LEI foi publicad" no DOE, .. '::1(. l <', I Nesta~··.::::J2\_':r++\_\_ :-'···~" Ci~1 t- 9'1 Q, ~~~...f.'L Gerência Executiva de RegisHo de Atos ~ Legislação da Casa Civil do Governa0!".')
-
-LEI N° 9.529 , DE 25 DE NOVEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza o Poder Executivo a abrir ao orçamento vigente Crédito Especial no valor qne especifica e dá outras providências
 

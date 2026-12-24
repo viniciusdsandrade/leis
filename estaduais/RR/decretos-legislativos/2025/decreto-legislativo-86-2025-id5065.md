@@ -48,5 +48,3 @@ III - formato da medalha - produzido em formato circular, sendo as inscrições 
 Deputado estadual SOLDADO SAMPAIO
 
 Presidente da A Sembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

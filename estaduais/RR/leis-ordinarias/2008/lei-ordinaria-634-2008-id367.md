@@ -36,5 +36,3 @@ Art 4o Revogam-se as disposições em contrário,
 Palácio Senador Hélio Campos/RR, 11 de Janeiro de 2008.
 
 JOSÉ DE ANCHIÉTA JÚNIOR Governador do Estaco de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930

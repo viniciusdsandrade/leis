@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. pêra 05 devidos fins. que estl!1 L E I fO I Pu~lic2:r~ no D O E • Nesf O" •• 2 ..",::j2..1..U2..0 "1 Ge'---:-~CL.\_ ... O,!.0 ~q • . rCI1Cla :-"eclltlva tle Registro de-: A!:-oi " Leglslaçao dJ Casa Civil dn r.nvo'~2liol. • ESTADO DA PARAIBA
-
-LEI N° 8.443 ,DE 28 DE DEZEMBRO DE 2007
+LEI Nº 8.443, DE 28 DE DEZEMBRO DE 2007.
 
 Dispõe sobre o Corpo de Bombeit·os Militar da Paraíba, fixa o seu efetivo e dá outras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1180 DE 10 DE MAIO DE 2017
 
 "Institui o Dia Estadual do Professor Indígena."
@@ -32,5 +30,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apr
 Palácio Senador Hélio Campos, 10 de maio de 2017.
 
 Ir CAMPOS Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69301-380 -Boa Vista-RR — Brasil E-mail.:gabinete agabgov.mgov.br Fone/Fax: (95) 21217930 / 2121793

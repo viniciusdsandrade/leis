@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos lins, que esta
+LEI Nº 9.471, DE 13 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, i O LJo/l <RJ --9C..-\_ Gerência Executiva de Registro de Atos e legl8leçlo da Casa Civil do Governador
-
-LEI N° 9.471 ,DE 13 DE OUTUBRO DE 2011 AUTORIA: PODER JUDICIÁRIO
+AUTORIA: PODER JUDICIÁRIO
 
 Cria Cargos na Diretoria de Tecnologia da Informação e na Corregedoria-Geral de Justiça do Poder Judiciário.
 

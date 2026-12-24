@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para OS devidos fins, f" . -:!r:tt L
+LEI Nº 9.170, DE 29 DE JUNHO DE 2010.
 
--:....J.'-""-I.I""-=::.:.,"'~í P\ .s.: ç[ \_', Gerónci:~ Exect'tivd C;f;i fk'lli·;tm (1~; ,i.", "~o, f I. (''1'.<;I;)1;,!)':; d~l C<.iS8 CI';!' dD ;.:,")\J8r;',a'.Í')'
-
-LEI N° 9 .170 , DE 29 DE JUNHO DE 2010 AUTORIA: DEPUTADO CARLOS BATINGA
+AUTORIA: DEPUTADO CARLOS BATINGA
 
 Dispõe sobre o limite mínimo para ajuizamento de ações executivas e dá outras providências.
 

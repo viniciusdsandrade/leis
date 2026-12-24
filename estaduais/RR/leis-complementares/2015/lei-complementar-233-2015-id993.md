@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEI COMPLEMENTAR N° 233 DE 9 DE janeiro DE 2015
 
 "Acresce e revoga dispositivos da Lei Complementar n° 003, de 7 de janeiro de 1994, que dispõe sobre a Lei Orgânica do Ministério Público do Estado de Roraima."
@@ -38,5 +36,3 @@ Palácio Senador Hélio Campos/RR, 9 de janeiro de 2015.
 MARIA SUELY SILVA^CAMPOS Governadora do Estado de Roraima s
 
 iè'
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121 -7926 / 2121 -7930 Leandro.Bastos - 02/01/2015 17:39:56 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

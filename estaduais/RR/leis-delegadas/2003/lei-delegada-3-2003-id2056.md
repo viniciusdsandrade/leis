@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 LEI DELEGADA N.°03 DE 16 E JANEIRO DE 2003.
 
 Dispõe sobre a criação da Secretaria de Estado do Desenvolvimento Econômico, e dá outras providências.
@@ -40,10 +38,6 @@ II - nível de Gerência, representado pelo Secretário-Adjunto, com funções r
 III - nível de Assessoramento, relativo às funções de apoio direto ao secretário de Estado no cumprimento de suas atribuições e responsabilidades;
 
 • ~VINCO RORMIAA Agem Isti mia cskled, ema
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tela.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 IV - nível de Atuação Instrumental, com funções relativas às atividades setoriais de planejamento, compreendendo a elaboração de planos, programas, projetos e orçamento setorial, modernização administrativa, informática, estatística, bem como à representação dos demais serviços necessários ao funcionamento da Secretaria.
 
@@ -92,10 +86,6 @@ b) Divisão de Certificação;
 c) Divisão de Desenvolvimento Sustentável; e
 
 d) Divisão de apoio ao extrativismo.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boo Vista - Roraima - Brasil - CEP 69.301-380 001/1111110 DE INXIMINA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax (095) 623-2410 Mera ire k —nos asar ato tont
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 X - Departamento de Turismo
 
@@ -155,17 +145,11 @@ IV - Fundação Estadual do Meio Ambiente, Ciência e Tecnologia de Roraima - FE
 
 Palácio Senador Hélio Campos - RR, 16 de Janeiro de 2003.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 °WEIN°1111111101111MIA Tais.: (095) 623-1663/ 623-1979/ 623-1410 - Fax (095) 623-2410 Apsevo Ieda as Miar Ás \*AM
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO I
 
 QUADRO DE CARGOS COMISSIONADOS
 
 SECRETARIA DE ESTADO DO DESENVOLVIMENTO ECONÔMICO
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 111 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax (095) 623-2410 •OVEINO Cl MIGAM Cuaando
 
 Oco o 1\_ Z 0, ZWZ o- W2.:( 2<Z g sz
 

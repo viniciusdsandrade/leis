@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1273 DE 11 DE JULHO DE 2018.
 
 Denomina a Vicinal São Silvestre como Rodovia Estadual Raimundo Pinheiro, e dá outras providências.
@@ -40,5 +38,3 @@ Palácio Senador Hélio Campos, 11 de julho de 201
 rr !"
 
 SUELY CAMP Governadora do Estado e Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa ista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.b Fone/Fax: (95) 21217930 / 2121793

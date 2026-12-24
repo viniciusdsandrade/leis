@@ -67,8 +67,6 @@ IV — os crimes praticados por organizações criminosas, nos termos da Lei n°
 
 V — os crimes de "lavagem" ou ocultação de bens, direitos e valores; e
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 VI — os crimes contra a dignidade sexual. (NR)
 
 **Parágrafo único.** A competência de que trata este artigo, nos casos dos incisos IV e V, estende-se por todo o território do Estado de Roraima. (AC)
@@ -114,5 +112,3 @@ art. 41-A, todos da Lei Complementar Estadual n° 002/93.
 Palácio Senador Hélio Campos/RR, 30 de dezembro de 2009.
 
 JOSÉ DE~ANCHI A OR Governad o de Roraima
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-38 • Boa Vista-RR — Brasil

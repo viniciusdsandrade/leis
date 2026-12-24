@@ -30,5 +30,3 @@ Art. $ 2o Entalei.Comp.lemen . .entrará em vigor nà data de sua publicação.
 Palácio Senador Hélio Campos, ç=sN de 'Ç«qÇ q)n de 2020
 
 ANTONIO DENARIUM( Govemador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' T CEP: 69.30 1-380-Bõa Vista-RR Brasil l Pane/Fak:(95) 21217930/21217932

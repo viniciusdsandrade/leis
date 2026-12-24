@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 9.704, DE 14 DE MAIO DE 2012.
 
-LEI foi publ!cada :".D .,), v::-. NI)SIEtJ)3!r; .l. 9..7: g}~(:l G é . :0/.>1\_thiSO:.e\ ....§c{ .. er nela lX&ClHiva ,Ja Ré1gist!',) \_JE.' Atos IJ Legislação dél Casa Civil do Governador
-
-ESTADO DA PARAisA
-
-LEI N° 9.704 ,DE 14 DE MAIO DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza O Poder Executivo a efetivar Remanejamento de Dotação Orçamentária no valor que especifica e dá outras providências.
 

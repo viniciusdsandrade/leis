@@ -47,8 +47,6 @@ Palácio Senador Hélio Campos/RR, 3 de junho de 2013.
 
 JOSÉ DE/ANCHIOTA JÚNIOR Governador do Esta<jo de Roraima
 
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0"(95) 2121-7926/2121-7930
-
 ANEXO I DA DE LEI N° 907 DE 3 DE JUNHO DE 2013.
 
 PROGRAMA INCLUÍDO

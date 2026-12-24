@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
-
 REPUBLIQUE-SE, por erro material, a Lei Complementar ne 339, de 19 de outubro de 2023, tornando sem efeito a publicaçãoconstante no Diário Oficialdo Estado de Roraimang 4.544, do dia 19 de outubro de 2023.
 
 LEI COMPLEMENTAR NQ 339, DE 19 DE OUTUBRO DE 2023
@@ -87,6 +85,6 @@ CARGO QUANTnATMO Delegado de Polícia Classe Especial 50 Delegado de Polícia Cl
 
 @ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 19/10/2023 as 13:04, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
 
-W A autenticidadedo documento pode ser conferida no endereço 1lttDs:#seLNmov.br/autenticar informando o código verificador 10450192 e o código CRC DEB8BC9F
+W A autenticidadedo documento pode ser conferida no endereço 1lttDs:#seLNmov.br/autenticar informando o
 
 13101.000251 7/2023.97 10490191v5

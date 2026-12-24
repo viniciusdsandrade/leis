@@ -43,8 +43,6 @@ Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.r.gov.br
 
 POL
@@ -110,8 +108,6 @@ DESENVOLVER E FORTALECER O ENSINO COM CONDIÇÕES DI QUALIDADE NOS DIVERSOS NÍV
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail. gabinete @gabgov.rr.gov.br o povo
-
 Fone/Fax: (95) 21217930 / 21217932
 
 - RORAIMA -
@@ -146,8 +142,6 @@ FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FED
 |  |  | Total 4.542.482,40 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 

@@ -42,5 +42,3 @@ Documento assinadoeletronicamente por Antonio Denarium, Governado:r do Estado de
 A autenticidade do documento pode ser conferida no
 
 CRC C201F906. ' '
-
-13101.0003352/2025.32 20654906v2

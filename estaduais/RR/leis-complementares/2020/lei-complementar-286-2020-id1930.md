@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazõnia: Património dos Brasileiros"
-
 LEI COMPLEMENTAR N' a Kb DE aN DE JANEIRO DE 2020
 
 Inclui os parágrafos $ 1', incisos l a IV, $ 2', e $ 3' no art. 27 da LC 205/2013.
@@ -34,5 +32,3 @@ Palácio Senador Hélio Campos - RR, aX de.Janeiro-de"9
 g ANTONIO DENARIUM ã Govemador do Estado de Roraima g
 
 Ê
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil cone/Fax:(95)21217930/21217932

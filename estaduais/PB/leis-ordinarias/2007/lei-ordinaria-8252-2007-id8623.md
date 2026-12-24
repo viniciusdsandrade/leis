@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8623"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8623/8623_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.252, de 20 de junho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-l,ertlfico, pâl'a 09 devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data . r21 I 06 I o+ k p,. '";erência Efecutiva de Registro de At06 r .
-
-\* ESTADO DA PARAíBA r. r.:·. .-'--"'~ -''!I Casa Civil do Governado·
-
-LEI N° a.2s2 ,DE 20 DE JUNHO DE 2007
+LEI Nº 8.252, DE 20 DE JUNHO DE 2007.
 
 Inclui, no Calendário Turístico do Estado da Paraíba, o Carnaval Molhado das Águas Minerais na cidade de Santa Rita, neste Estado.
 

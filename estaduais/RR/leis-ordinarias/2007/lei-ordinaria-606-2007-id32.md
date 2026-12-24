@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 606 DE 12 DE JULHO DE 2007.
 
 "Institui a prestação de serviço docente em ff regime suplementar e dá outras g providências." « S5
@@ -44,5 +42,3 @@ Art 3oEsta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 12 de julho de 2007.
 
 OTTOMAKDE SOUSA PTOTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 iBoa Vista-RR - Brasil PABX: 0\*\*(95)3623-1410 • Fax. 0\*\*(95) 3623-2344/3623-9945 -2/77200710:59:59

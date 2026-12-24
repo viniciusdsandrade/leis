@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 1242 27417/2811 888S45 11USEIBLEI8 LEGISt
 
 LEI COMPLEMENTAR N° 183 DE 27 DE JULHO DE 2011.
@@ -36,5 +34,3 @@ Art. 2" As despesas decorrentes da execução desta Lei correrão à conta de re
 Palácio Senador Hélio Campos/RR, 27 de julho de 2011.
 
 JOSÉ DI ANCHIE A JUMIOR Governador do Estad de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone • Fax: (95) 2121-7926 / 2121-7930 - 06/07/2011 20:10:32 DATL/Casa Civil

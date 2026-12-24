@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1-089 DE 2 DE AGOSTO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Corpo de Bombeiros Militar do Estado de Roraima, Crédito Suplementar no valor global de RS 246.822,69 (duzentos e quarenta e seis mil, oitocentos e vinte e dois reais e sessenta e nove centavos), para reforço de dotações constantes da
@@ -68,7 +66,5 @@ TOTAL - 246.822,69 246.822,69
 -7 •
 
 s -::•
-
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Visia-RR - Brasil •£•
 
 E-mail.'.gabinete (crgabgov.rr.gov.br Fone/Fax: (95) 21217930 /21217932

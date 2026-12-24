@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para osdevidos fins, que sstí L E í foi publicada no DOS, Kesta D^áQ^Áp5 / &Oj£ Gerência Executiva cio Registro de Atos e Legislação cs Casa Civil doGovernador
+LEI Nº 9.978, DE 09 DE MAIO DE 2013.
 
-LEIN° 9.978 ,DE 09 DE maio DE 2013 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza, com vistas ao disposto no § 2o, do art. 9o, da Lei de Responsabilidade Fiscal, a abertura de créditos suplementares, mediante remanejamento e/ou anulação, parcial ou totalmente, de dotações orçamentárias, excesso de arrecadação de receitas superávit financeiro do exercício de 2012, para assegurar a execução de programas e de despesas continuadas e de outros programas, e dá outras providências.
 

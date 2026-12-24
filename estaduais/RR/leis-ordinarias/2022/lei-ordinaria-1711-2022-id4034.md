@@ -34,5 +34,3 @@ Art. 3' O Poder Executivo regulamentará esta lei no que couber
 Art. 4' Esta lei entra em vigor na data de sua publicação
 
 Palácio Antânio Marfins, 2 1 de julho de 2022
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista Roraima -- Brasil. Fone (95) 4009-5500/5501 ,4LE-RR na internet: htto$i//êl:K:lçg:brí.

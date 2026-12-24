@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 271 DE 17 DE OUTUBRO DE 2000
 
 "Institui o Conselho Estadual de Desenvolvimento
@@ -74,8 +70,6 @@ DA COMPETÊNCIA
 **Art. 4o** Ao Conselho Estadual de Desenvolvimento Rural - CEDR/RR compete:
 
 I - aprovar o seu Regimento Interno, após submetido à apreciação prévia do Secretário Estadual de Agricultura e Abastecimento - SEAAB;
-
-Palácio Antônio Martins - Praça do Centro Cívico. 202 - PABX (95) 623-1516 - Tetefax (95) 623-1420 CEP:69.301-380 - Boa Vista - Roraima- Brasil
 
 màÉÈÊÉBÈU ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
 
@@ -165,8 +159,6 @@ XIV - um representante da Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA
 
 **Art. 6o** O Conselho Estadual de Desenvolvimento Rural - CEDR/RR deliberará por maioria simples, presentes no mínimo, mais da metade de seus membros.
 
-Palácio Antônio Martins - Praça do Centro Cívico. 202 - PABX (95) 623-1516 - Tefefax (95) 623-1420 CEP: 69.301-380 Boa Vista - Roraima - Brasil
-
 |BWf assembléialegislativa do estado DE RORAIMA JpPPM^^ "Amazônia: Patrimônio dos Brasileiros\*\*
 
 Art. T Nas deliberações do Conselho, o seu Presidente terá, além do voto ordinário, o de qualidade.
@@ -190,8 +182,6 @@ CAPITULO IV DAS DISPOSIÇÕES GERAIS
 [€3131 PatóctoAntônlo Martins - Praça do Centro Cívico, 202 - PABX (95) 623-1616 - Telefax (95) 623-1420 CEP: 69.301-380 - Boa Vista - Roraima- Brasil
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros\*\*
 
 **Art. 15.** Revogam-se as disposições em contrário.
 

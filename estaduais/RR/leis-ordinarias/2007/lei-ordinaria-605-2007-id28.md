@@ -61,8 +61,6 @@ a) Titular, nível único, com título He pós-graduação "stricto-sensu" em n�
 
 -2/7/200711:0\*05
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 Art 7o
 
 III- um Quadro Temporário, integrado por professores substitutos, professores visitantes, professores horistas epesquisadores visitantes estrangeiros (AQ
@@ -179,8 +177,6 @@ ANEXO V TABELA ÚNICA TABELA FINANCEIRA COMPOSTA PELAS RETRIBUIÇÕES E QUANTITA
 
 COD. PADRÃO CARGOS QTD. VALOR (R$) TOTAL(R$) Subsídio Reitor 1 13.950.00 13.950.00 Subsidio Vice-Reitor 1 9.765.00 9.765.00 CNETSI Pró-Reitor 5 5.530.00 27.650.00 CNESH Procurador-Geral 1 4.000.00 4.000.00 CNESm Diretor de Campus 5 3.210.00 16.050.00 CNESHI Diretor de Departamento 12 3.210.00 38.520.00 CNESUI Chefe de Multiteca 1 3.210.00 3.210.00 CNESHI Presidente da CPC 1 3.210.00 3.210.00 CNESm Presidente da CPL 1 3.2IO.OO 3.210.00 CNESm Presidente da CPDE 1 3.210.00 /r\* 10.00 CNESm Coordenador de Área 4 3.210.00 /12.840.00 CNESIV Secretário dos Conselhos Superiores 1 2.500.00 2.Í00.00 CNESIV Coordenador de Curso 22 2.500.00 \ 55JD00.00 CNESIV Assessor Especial 5 2.500.00 \l2/500.00 CNESIV Chefe de Controle Interno 1 2.500.00 Ni.^00.00 CNESIV Chefe de Gabinete da Reitoria 1 2.500.00 &500.00
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PABX: 0\*\*(95)3623-1410 • Fax: 0\*\*(95)3623-2344/3623-9945 - 3/7/2007 1059:15
-
 CNESIV Coordenador Acadêmico de Campus 5 2.500,00 12.500,00 CDSI Chefe de Divisão 16 2.000.00 32.000.00 CDS II Membros da CPL 2 1.605.00 3.210.00 CDSIH Secretário do Reitor 1 1.592.00 1.592.00 CDsm Secretário do Vice-Reitor 1 1.592.00 1.592.00 CDII Chefe da Seção 13 1.070.00 13.910.00 CDin Chefe de Núcleo I 5 936.00 4.680.00 CDin Motorista 2 936.00 1.872.00 cdiui Secretário Acadêmico 5 615.69 3.078.45 CDim Chefe de Núcleo II 5 615.69 3.078.45 CDirv Secretário 444.85 1.334.55 TOTAL 121 289.651,45
 
 **Art. 7o** As despesas decorrentes da aplicaçãodesta Lei correrão à conta dos recursos consignados no orçamento da UERR.
@@ -192,5 +188,3 @@ Art. 8oEsta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR,10 de julho de 2007.
 
 OTTOMAR DE SOUSA PINTO Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CER 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(96) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -3/7/20071059:15

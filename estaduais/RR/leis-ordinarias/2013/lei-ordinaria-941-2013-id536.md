@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Ift LEGISLATIVA / (TORA 18-0EZ-2813 16:45 093575 2/2
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 941 DE 18 DE DEZEMBRO DE 2013.
 
 "Institui o Dia Estadual da Liberdade Religiosa a ser comemorado anualmente no dia 15 de novembro."
@@ -38,5 +36,3 @@ Art. Io Fica instituído, em âmbito estadual, o Dia Estadual da Liberdade Relig
 Palácio Senador Hélio Campos/RR, 18 de dezembro de 2013.
 
 JOSÉ DE AjNCHIE/TA JÚNIOR Governador/do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasi Fone / Fax: 0\*\*(95) 2121-7926/2121-7930 DATL/CASA CIVIL - datl.casacivil.rr@bol.com.br

@@ -35,8 +35,6 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 eletrónica
 
-¿ A autenticidade do documento pode ser conferida no endereço https://sci.r.gov.br/autenticar informando o código verificador 0160905 e o código CRC F4EB066F.
-
 AESEMELEIA LEGISLATIVA DE RORAIMA SUPERINTENDÊNCIA LEGISLATIVA PROTOCOLO LEGISLATIVO
 
 13101.002259/2020.51 Recebido em: 07105 12020- 0160905v6 às 48:00 hrs

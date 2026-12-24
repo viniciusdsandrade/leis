@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 980 DE 10 DE NOVEMBRO DE 2014.
 
 Altera dispositivo da Lei n° 153, de 01 de outubro de 1996, e suas alterações, que dispõe sobre os vencimentos dos servidores efetivos do Ministério Público do Estado de Roraima e dá outras providências.
@@ -37,8 +35,6 @@ o
 
 **§1°** O valor da gratificação será correspondente a 40%H[fluarenta por cento) da remuneração do servidor, sendo vedadóT^r recebimento da gratificação de produtividade. /\ / /
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 4o** As despesas resultantes da execução desta Lei correrão à conta dos recursos orçamentários do Ministério Público do Estado de Roraima, fixados anualmente, conforme Legislação pertinente.
 
 **Art. 5o** Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de 01 de agosto de 2014.
@@ -48,8 +44,6 @@ o
 Palácio Senador Hélio Campos,10 de novembro de 2014.
 
 FRANCISCCTDE ASSIS RÇDRIGUES Governador do Estado de/Roraima
-
-"Amazônia: Patrimônio dos Brasileiros''
 
 LEIN° 980 DE 10 DE NOVEMBRO DE 2014.
 

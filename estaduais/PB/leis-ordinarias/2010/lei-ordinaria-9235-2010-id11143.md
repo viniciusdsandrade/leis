@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que usta
-
-LEI foi publicada no DOE, nesta Data 22109 420
-
-Gerência Executiva de Registro de Atos e Legistação da Casa Civil de Governado'
-
-LEI N° 9.235 • DE 21 DE SETEMBRO DE 2010
+LEI Nº 9.235, DE 21 DE SETEMBRO DE 2010.
 
 AUTORIA:DEPUTADA IRAÊ LUCENA
 

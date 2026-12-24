@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 1102/2025, 18:28 SEI/GRR - 16507908 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.115, DE 27 DE FEVEREIRO DE 2025.
 
 Reconhece o estado de emergência climática no estado de Roraima, estabelece diretrizes e ações para enfrentamento da situação de emergência e dá outras providências.
@@ -91,8 +87,4 @@ Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 27/02/2025, às 11:06, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019. eletrónica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 16443065 e o código CRC 44567005.
-
-13101.0000313/2025.83 16507908v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id documantn=181271700:-s.
+documantn=181271700:-s.

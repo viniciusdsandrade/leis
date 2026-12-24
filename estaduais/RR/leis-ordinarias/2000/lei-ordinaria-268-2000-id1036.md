@@ -37,10 +37,6 @@ Palácio Antônio Martins, 03 de agosto de 2000.
 
 DepuladoJEDJOyiEmA LOPES Presidente
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (951623 1516 - Telefax: (95) 623 G033 CEP: 69.301 - 38D boa Vista Roraima Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 268 DE 03 DE AGOSTO DE 2000
 
 "Isenta pessoa idosa do pagamento de taxas estaduais para confecção de documentos e dá outras providências."
@@ -60,5 +56,3 @@ Art. Io Ficam isentas do pagamento de taxas estaduais para a confecção de docu
 Palácio Antônio Martins, 03 de agosto de 2000.
 
 autado EDIO VD2IRA LOPES Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 623 1516 - Telefax: (95) 623 0033 CEP: G9.3D1-3BO BOA VISTA RORAIMA BRASIL

@@ -63,8 +63,6 @@ XVII - Motorista/Agente de Segurança;
 
 XVIII - Vigilante.
 
-Palácio Antônio Martins Praça do Centro Cívico, 202 PABX: (95) 623-1516 Telefax 3-0033
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 2o** O Anexo V da Lei n° 153, de Io de outubro de 1996, passa a vigorar com a seguinte redação:
@@ -86,5 +84,3 @@ Art 6o Revogam-se as disjje&ifoõeAem contrário.
 pifo Antônio Martins, 25 de setembro de 2001.
 
 Deputado BANTIM
-
-Palácio Antônio Martins - Praça do Centro Civico, 202 PABX: (95) 623-1516 - Telefax: (95) 623-0033

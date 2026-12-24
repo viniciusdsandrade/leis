@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-;~;tifi~o, p~ra os devidos fms, \.J"'·· . :;; LE.I fo1 publicada no DOE. neste Data
+LEI Nº 8.868, DE 29 DE JULHO DE 2009.
 
-.:1!6·!ir-7- ~ ~~- ·~erêncJa Executiva elo Reqist.-o de At;\_::; e j~· .,l<".~ :tr:tlr·, ri;:t C.as;;:; Civtl r:.:..o Sü\."t.! •·n:1tlr~r
-
-LEI N° 8. 868 , DE 29 DE JULHO DE 2009 AlJTORIA: DEPlJTADO JOÃO HENRIQUE
+AlJTORIA: DEPlJTADO JOÃO HENRIQUE
 
 Dispõe sobre a inclusão da Paixão de Cristo do Município de Monteiro no Calendário de Eventos Turísticos do Estado da Paraiba.
 

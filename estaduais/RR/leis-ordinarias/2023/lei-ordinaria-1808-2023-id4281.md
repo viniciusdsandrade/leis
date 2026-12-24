@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: patrimânío dos brasileiros"
-
 LEI Ne 1.808, DE ll DEABRIL DE 2023
 
 Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos. ativos e inativos. do Ministério Público do Estado de Roraima.
@@ -134,7 +132,5 @@ Lel C>rdlnãrla CASA. CIVil/ÜATL/LEGl$L#;TiV0 8333(}34 $Et13101.0001084/2Q23.52
 A autenticidadedo documento pode ser conferida no
 
 © F P endereço https://sei.rr.gov.br/autenticar informando o código © verlficador 8325685 e o código CRC OID041CE.
-
-13101.0001084/2023.52 8333014v2
 
 Lü[ C>rd]nüríB ÇÃ$;q CIVIL/B/\'í]/LEGISLATIVO $3:33ü]4 $Ei]330].OOGlü84/2C23.$2/ Pg.$

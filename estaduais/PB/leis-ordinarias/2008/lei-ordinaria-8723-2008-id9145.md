@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos la
-
-LEI foi publicada no DOF neste Data 13/12/05
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.723 , DE 12 DE DEZEMBRO DE 2008
+LEI Nº 8.723, DE 12 DE DEZEMBRO DE 2008.
 
 Autoriza o Poder Executivo a instituir programa de incentivo à doação voluntária dos centavos de real da remuneração dos servidores públicos do Estado da Paraíba.
 

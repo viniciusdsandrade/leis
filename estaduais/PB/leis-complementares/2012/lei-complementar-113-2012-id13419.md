@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-eertffico. para os dev!r\r.s fins. que esta
+LEI COMPLEMENTAR Nº 113, DE 14 DE DEZEMBRO DE 2012.
 
-LEi COMPLEMENTAR foi ptlbUcaíla no OO€.
-
-~~st.t6/;:;~lt~;;?t Gerência Executiva clt': ReH\st~o de A~()~ , - da Cô\S3 C'IV!'I ('.' CLegls\açao -'r ~r,\'"rn'l' V',\_' " ... -,' ",I ..
-
-ESTADO DA PARAíBA
-
-LEI COMPLEMENTAR N" 113 , DE 14 DE DEZEMBRO DE 2012 AUTORIA: PODER JUDICIÁRIO
+AUTORIA: PODER JUDICIÁRIO
 
 Modifica dispositivo da Lei de Organização e Divisão Jndiciária do Estado e dá outras providências.
 

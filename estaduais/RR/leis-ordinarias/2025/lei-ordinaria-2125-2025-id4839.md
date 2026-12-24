@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.125, DE 7 DE MARÇO DE 2025.
 
 Institui a Política Estadual de Incentivo ao Esporte nas Escolas, com a realização de campeonatos esportivos intercolegiais de diversas categorias ao longo do ano letivo, e dá outras providências.
@@ -72,9 +68,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 07/03/2025, às assinatura eletronica
 
 16:48, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16430809 e o código CRC ADEC99AF.
-
-13101.0000366/2025.02 16583865v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583865 SEI 13101.0000366/2025.02 pg.2

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, Que esté
+LEI Nº 9.494, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DO,' Ne••e D~.a, jq'Vl::J. ilLI ( (..: / .)070 ,- DL /'-' '-3/' I../; Ge:r~1lC19 Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-LEI N° 9.494 ,DE 27 DE outubro DE 2011 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Institui no âmbito do Estado da Paraíba o Programa de inclusão no Mercado de Trabalho de Adolescentes em cumprimento de medida socíoeducativa.
 

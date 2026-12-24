@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 CONSIDERANDO o expediente Oficio n°. 034/2018/S.L/PRES., oriundo da Assembleia Legislativas do Estado de Roraima, que informa a derrubada do veto total aposto. Promulgo a seguinte lei.
 
 LEI N° 1.265 DE 10 DE ABRIL DE 2018.
@@ -34,5 +32,3 @@ tr
 Palácio Senador Hélio Campos, 10 de abril de 2018.
 
 SUELY C POS Governadora do Esta• o de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil Fone/Fax: (95) 21217930 / 21217932

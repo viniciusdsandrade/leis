@@ -33,8 +33,6 @@ II - Unidade Central de Execução que constitui a Coordenadoria Estadual do Sis
 
 III - Unidades Descentralizadas de Execução, denominadas de unidade-polo as quais serão formadas por 05 (cinco) escolas que funcionem em uma mesma área geográfica, com o objetivo de supervisionar o trabalho desenvolvido e promover a racionalização das atividades para possibilitar, às unidades prestadoras de serviço a execução do maior número de atividades voltadas para o atendimento do usuário;
 
-Praça do Centro Civico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br ^ .
-
 ASSEMBLÉIA LEGISLATIVA 1)0 ESTADO DL RORAIMA "Amazônia: Patrimônio dos Brasileiros ÍStMSlElA LtGI .
 
 A Força do Povo

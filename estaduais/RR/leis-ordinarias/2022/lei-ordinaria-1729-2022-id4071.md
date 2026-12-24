@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.729, DE 26 DE OUTUBRO DE 2022.
 
 Institui no Calendário de Eventos Oficiais do Estado a Semana Estadual de Incentivo ao Ciclismo e dá outras providências.
@@ -63,10 +59,6 @@ Governador do Estado de Roraima, em 26/10/2022, às 11:18, assinatura eletrônic
 
 conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 6667533 e o código CRC 5435284C.
-
-13101.0003725/2022.22 6678768v3
-
 Loi Arlinómo PACA PIDATIA CRICI ATIVO AR797R9 CEI 10101 0002395/2099 2 18a 3
 
 M-Il
@@ -94,5 +86,3 @@ Palácio Antônio Augusto Martins, 27 de dezembro de 2022.
 Deputado EstaduaL SO DADO SAMPAIO
 
 Presidente da Assembiela legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

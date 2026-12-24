@@ -33,8 +33,6 @@ II - viabilização da comercialização de energia elétrica, de qualquer fonte
 
 Palácio Senador Hélio Campos - Praça do Cerrtro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-3BO Tols.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 COVEBMODER08AIMA Ltj„\_2. 26/06/03 08:52:03 CitiJan.lti a\* !»\*••♦
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **§ 6°** Entende-se como empreendimentos sócio-educacionais as Faculdades e Universidades sediadas no Estado, as quais poderão ter energia com preço diferenciado, mediante contrapartida em forma de bolsas de estudo ou de serviços a serem prestados ao Estado. (AC) § T Os contratos de fornecimento de energia, efetuados nos termos da presente Lei, terão prazo mínimo de 5(cinco) anos, podendo ser renovados ao interesse da administração, como forma de incentivos. (AC)
 
 Art 2o Decreto do Poder Executivo indicará os serviços a serem oferecidos em contrapartida pelas empresas ou instituições, nas mesmas condições de preço e valor de fornecimento, bem como a forma pela qual serão disciplinadas as concessões de bolsas estudantis. (AC)

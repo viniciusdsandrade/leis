@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZoNIA: PATRIM8N10 DOS BRASILEIROS"
-
 LEI COMPLEMENTAR N° 064 de 24 de Fevereiro de 2003.
 
 Altera dispositivos da Lei Complementar Estadual n° 055, de 31 de dezembro de 2001, que DispOe sobre a Lei Organica da Policia Civil do Estado de Roraima, e da outras providencias.

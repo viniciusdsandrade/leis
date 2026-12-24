@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 LEI N° 312 de 19 de DEZEMBRO de 2001«
 
 "Dispõe sobre a alienação de lotes e glebas de terras para fins industriais, agroindustriais e de prestação de serviços e dá outras providências".
@@ -38,8 +36,6 @@ Art. Io Fica o Poder Executivo autorizado a proceder à alienação de lotes e o
 **Art. 3o** Os recursos advindos das alienações autorizadas por esta Lei integrarão o Orçamento do Fundo de Desenvolvimento Industrial do Estado de Roraima - FDI -, em rubrica própria, para serem aplicados em investimentos na ampliação da infra-estrutura do atual Distrito Industrial, localizado no município de Boa Vista, e nos futuros distritos industriais a serem criados nos demais municípios do Estado.
 
 ÀÁÀÀ GABINETE DO GOVERNADOR GOVERNO Pálido Senador Hélio Campos . Praça de Centro Cívico • Centro • Boa Vista • Roraimo • Brasil • CEP 69.301-380 DE RORAIMA Tels.: (093) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O AãttKir ê atftu fhds
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 4o** Ficam canceladas, a partir da publicação desta Lei, todas as autorizações de ocupação de lotes no Distrito Industrial de Boa Vista emitidas pelo Governo do Estado de Roraima.
 

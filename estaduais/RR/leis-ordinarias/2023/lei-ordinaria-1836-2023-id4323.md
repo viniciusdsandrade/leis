@@ -32,5 +32,3 @@ IV - os atos relativos à transferênciade domínio, a título gratuito, de imó
 Art. 2' Esta Lei entra em vigor na data de sua publicação
 
 Palácio Antânio Augusto Mastins, 07 de junho de 2023
-
-Praça do Centro Cívico, 202 -- Centro -- Fone (95) 3623-1395 Telefax (95) 3224-7777 CEP 69309-380 Boa Vista -- Roraima Brasil ALE na Internet: u)3:w:a!:a:!sg:jZ

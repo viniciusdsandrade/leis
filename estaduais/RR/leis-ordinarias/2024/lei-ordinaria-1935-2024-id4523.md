@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.935, DE 29 DE FEVEREIRO DE 2024. Dispõe sobre a garantia da dignidade humana para pessoas com obesidade severa, permitindo-lhe acesso à saúde, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -39,8 +37,4 @@ Lei 6.437/77.
 
 **Art. 6º** Esta Lei entra em vigor 180 dias contados da data de sua publicação.
 
-Lei Ordinária CASA CIVI EGISLATIVO 11893455 SEI 13101.0000280/2024.91 / pg. 1
-
-Palácio Senador Hélio Campos/RR, 29 de fevereiro de 2024. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 29/02/2024, às assinatura 20:24, conforme Art. 5°, XIII, ibi, do Decreto N° 27.971-E/2019. eletronica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11832981 e o código CRC E7580C50. 13101.0000280/2024.91 11893455v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11893455 SEI 13101.0000280/2024.91 / pg. 2
+Palácio Senador Hélio Campos/RR, 29 de fevereiro de 2024. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 29/02/2024, às assinatura 20:24, conforme Art. 5°, XIII, ibi, do Decreto N° 27.971-E/2019. eletronica 13101.0000280/2024.91 11893455v2

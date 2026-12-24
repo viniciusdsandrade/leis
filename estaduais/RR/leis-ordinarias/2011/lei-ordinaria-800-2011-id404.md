@@ -34,5 +34,3 @@ Art. Io A Academia de Polícia Integrada do Estado de Roraima passara a se§< de
 Palácio Senador Hélio Campos/RR, 10 de Janeiro de 2011 .
 
 t JOSÉ DE/ANCHlETA JÚNIOR Governador do Esftado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301 \*R - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930

@@ -45,10 +45,4 @@ sei. Documento assinado eletronicamente por Antonio assinatura Denarium, Governa
 
 \*\* A autenticidade do documento pode ser conferida no
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16595763 SEI 13101.0000410/2025.76/ pg. 1
-
-; endereço https://sei.rr.gov.br/autenticar informando o código verificador 16495442 e o código CRC 8964A8A9.
-
-13101.0000410/2025.76 16595753v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16595753 SEI 13101.0000410/2025.761 pg. 2
+; endereço https://sei.rr.gov.br/autenticar informando o

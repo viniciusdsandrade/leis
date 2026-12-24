@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11208"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11208/11208_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.281, de 17 de dezembro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos ins. cor tost LE fol pubicade no DOE. neste Dere 4832 200 270 mia -á Gerencia Executiva do Registro do Atos e Legislação da Caso Civil do Govemador
-
-LEI N° 9:281 ABTORGA: DEPUTADO ASSIS QUINTANS DE dezembro DE 2010
+LEI Nº 9.281, DE 17 DE DEZEMBRO DE 2010.
 
 AUTORIA: DEPUTADO ASSIS QUINTANS
 

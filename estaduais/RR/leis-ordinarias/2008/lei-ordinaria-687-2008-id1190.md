@@ -53,8 +53,6 @@ XI - no caso de impossibilidade de expressar sua vontade, o consentimento deve s
 
 XII - o paciente tem direito a consentir ou recusar procedimentos, diagnósticos ou terapêuticaf\ a serem nele lele realizados e deve consentir de forma livre, voluntária e esclarecida, com adequada!) informações;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
-
 k->:o->; ']••• .:•- !A~à:
 
 .\*!:•.\*»•'": ':!: :!(! ••.-.• .Kí ' :-'•- n
@@ -123,8 +121,6 @@ XXVI - o paciente tem direito de ser resguardado de seus segredos, através da m
 
 XXVII - os segredos do paciente correspondem a tudo aquilo que, mesmo desconhecido pelo próprio cliente, possa o profissional de saúde ter acesso e compreender através das informações o^idaj no histórico do paciente, exames físicos, exames laboratoriais e radiológicos;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
-
 XXVIII - o paciente tem direito a manter sua privacidade para satisfazer suas necessidades fisiológicas, inclusive alimentação adequada e higiênica, quando atendido no leito, no ambiente ondeestá internado ou mesmo onde aguarda atendimento;
 
 XXIX - o paciente tem direito a acompanhante, se desejar, tanto nas consultas, como nas internações;
@@ -156,8 +152,6 @@ XXXVIII - o paciente tem o direito de não ter nenhum órgão retirado de seu co
 Palácio Senador Hélio Campos/RR, ivl7 d/\outubro de 2008.
 
 JOSÉ DE JUNI OR Governadc r do Estaflo de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Viáta-RR- Bitasil PABX: 0\*\*(95) 3623-1410 •Fax: 0"(95) 2121-7926/212-1-7930
 
 t.uw-i '-io;; M\ .":/ü.
 

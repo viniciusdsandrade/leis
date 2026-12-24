@@ -34,7 +34,3 @@ Palácio Antônio Augusto Martins, 3 de outubro de 2023.
 ADO SAMPAIO
 
 Presidente puas estacial s ativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

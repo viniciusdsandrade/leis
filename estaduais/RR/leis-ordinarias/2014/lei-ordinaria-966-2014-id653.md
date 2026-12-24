@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros
-
 A Forço do Povo
 
 LEI N° 966, DE 17 DE ABRIL DE 2014.
@@ -120,5 +118,3 @@ após seu encontro em quaisquer circunstâncias, no caso de não estarem relacio
 Palácio Antônio Martins, 17 de abril de 2014.
 
 :41 Depu 2° Vice-Presidente da Asse stado de Roraima
-
-PALÁCIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Cívica, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.alsr.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1006 DE 24 DE AGOSTO DE 2015.
 
 "Altera as Leis Estaduais n° 924, de 13 de setembro de 2013, e 581, de 16 de janeiro de 2007, e dá outras providências".
@@ -52,7 +50,5 @@ REQUISITOS, ESCOLARIDADE E ATRIBUIÇÕES DOS CARGOS COMISSIONADOS
 CARGO REITOR CODIGO/PADRAO Subsídio REQUISITOS PARA Ser professor do quadro efetivo da UERR e íiozar de estabilidade. INGRESSO ESCOLARIDADE MÍNIMA ATRIBUIÇÕES GENÉRICAS Representar a UERR em juízo ou fora dele, além de todas as atribuições contidas no artigo 22, do Estatuto da Universidade, aprovado pelo Decreto n° 14.444-E de 15 de agosto de 2012.
 
 CARGO VICE-REITOR CODIGO/PADRAO Subsídio REQUISITOS PARA INGRESSO Ser professor do quadro efetivo da UERR e gozar de estabilidade. ESCOLARIDADE MÍNIMA ATRIBUIÇÕES GENÉRICAS Substituir o Reitor em suas faltas e impedimentos, além de todas as atribuições contidas no artigo 24, do Estatuto da Universidade, aprovado pelo Decreto n° 14.444-E de 15 de agosto de 2012.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n^ - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO
 
 do POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA — jose.lessa - 20/08/2015 17:00:24

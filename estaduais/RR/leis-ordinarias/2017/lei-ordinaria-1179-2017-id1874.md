@@ -32,5 +32,3 @@ Art. ]G9. [...] Parágrafo üttico. Não haverá recolhimelalo, retenção ou ap
 Art. 2" Esta Lei entra em vigor na data de sua publicação
 
 Palácio Antânio Augusto Marfins, 11 de maio de 2017
-
-Praça do Centro Cívico n' 202 - Centro -- Fone(95) 3623-1395 - Telefax(95) 3224-7777 CEP69.309-380 Boa Vista - Roraima Brasil - ALE na Internet: www:al.rr.leg:br

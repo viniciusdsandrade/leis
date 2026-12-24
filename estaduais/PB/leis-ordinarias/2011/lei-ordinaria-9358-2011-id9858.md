@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os (ie'!ldos f!f'!s, que esta
+LEI Nº 9.358, DE 04 DE MAIO DE 2011.
 
-LEi foi publica('k.~ no DOE, Nesl~ D:?, .!)f2Lc~2}iL\_ ~.\_\_\_ iL~].0.\_\_~~~.C~ \_\_ \_ Cl.::""i.·:,~:,,: ,"-, ',::: .. ,,'n-, fie K80ist,ú de .cltos o Ll2'v;túaçi1o (j~ Cp:;~ Cél;jl ,do GOYfJrnz:do(
-
-ESTADO DA PARAíBA
-
-LEI N° 9.358 ,DE 04 DE MAIO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza a concessão de direito real de uso de um imóvel rural do acervo patrimonial do Estado da Paraíba para a Diocese de Patos, neste Estado, e adota outras providências.
 

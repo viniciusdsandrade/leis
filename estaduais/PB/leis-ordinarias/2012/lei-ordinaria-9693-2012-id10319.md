@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertKico, para os devidos fins, que esta
+LEI Nº 9.693, DE 04 DE MAIO DE 2012.
 
-LEI foi publicada no DOE, Nesta Data. (25i' ' L\_ OC .1 :cc;,lq ...2 \_.. t.,;;e.:;..J;.7< ('/, J,~, /<'" ( /~10\ ~ (/\ 0,.\_y\_,~.?\ ,\_ Gerência E. ... oculiva (Ia rb,gh.tlo Ij:;;;·,'i \_\_ ; '" Legislação da Casa Civil do Go\,erné.ldor ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.693, DE 04 DE MAIO DE 2012 AUTORIA: DEPUTADO ANDRÉ GADELHA
+AUTORIA: DEPUTADO ANDRÉ GADELHA
 
 Dispõe sobre a instalação de câmeras de segurança nos ônibus coletivos intermunicipais do Estado da Paraíba.
 

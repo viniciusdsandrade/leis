@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 .4
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1126 DE 17 DE NOVEMBRO DE 2016.
 
 "Dispõe sobre a redução temporária dos subsídios mensais dos cargos existentes na Administração Direta e Indireta de estado de Roraima".
@@ -34,5 +32,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apr
 Palácio Senador Hélio Campos/RR, 17 de novembro de 2016.
 
 ELY CAMPO Governadora do Estado cie Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n"- CEP: 69.301-380 - Boa Vista-RR - Brasil E.mail.: gabinete (eisabgovm.gov.br Fone/Fax: (95) 21217930 / 21217932

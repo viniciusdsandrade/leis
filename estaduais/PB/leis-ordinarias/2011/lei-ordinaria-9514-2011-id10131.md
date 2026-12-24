@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~~:fico,.para os devidos fins, Que esta fOI publicada no DOE,
+LEI Nº 9.514, DE 14 DE NOVEMBRO DE 2011.
 
-Nos/o Da':> I.fLLtL \_( !fi'!.) { -<":r..~~v,(~ -o~ Gerência Execut'v - .!L L' . \_ M M M n , ••••• o legisleçio d I a aa <'.l2'gI5tro do /\tos ti a Casa Civil do GOlo'ernador ESTADO DA PARAiBA
-
-LEI N° 9.514 ,DE 14 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO JANDUHY CARNEmO
+AUTORIA: DEPUTADO JANDUHY CARNEmO
 
 Inclui no Calendário Oficial de Eventos do Estado da Paraíba a Festa do Rosário da Cidade de Pombal
 

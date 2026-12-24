@@ -57,8 +57,6 @@ Art. 4" São segurados obrigatórios do Regime de Previdência Social estabeleci
 
 I - os membros do Poder Judiciário;
 
-Praça do Centro Cívico - Cenno - Boa Vista - Roraima - Brasil CEP: 69301-970 Tels/ (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440
-
 II - os membros do Ministério Público, da Procuradoria Geral do Estado e da Defensória Pública; DI - os Conselheiros do Tribunal de Contas;
 
 IV - todos os servidores, civis e militares, ativos e inativos dos três poderes do Estado, do Tribunal de Contas, do Ministério Público, das autarquias e fundações Públicas;
@@ -148,8 +146,6 @@ CAPÍTULO 1 DOS BENEFÍCIOS
 **§ 1°.** Nenhum beneficio de caráter previdenciário poderá ser instituído, majorado ou modificado, sem prévio exame de sua viabilidade e a indispensável criação da correspondente fonte de custeio
 
 **§ 2°.** É vedada a prestação de serviços de assistência médica e financeira, pelo regime previdenciário de que trata esta Lei Complementar.
-
-Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 
 **§ 3°.** Não será admitida a instituição de qualquer tipo de beneficio discriminatório em favor de determinada pessoa, classe de segurados ou respectivos beneficiários.
 
@@ -473,8 +469,6 @@ II — as reservas de contingência ou de déficit técnico.
 
 **§ 3°.** Os recursos recebidos como definidos no "capul" deste artigo destinar-se-ão ao Fundo do Seguro Social do Servidor Público do Estado de Roraima.
 
-Praça do Centro Chie() - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 **Art. 60.** O Poder Executivo encaminhará, no prazo de 180 (cento e oitenta) dias, projeto de lei dispondo sobre a estrutura permanente do IPER.
 
 **Art. 61.** Na hipótese de alteração das disposições da Constituição da República e/ou da Legislação Federal referentes à seguridade social, que determinem a adaptação desta lei, o IPER, em prazo não superior a 60 (sessenta) dias contados do início da vigência da modificação constitucional ou da lei federal, proporá a Assembléia Legislativa a necessária compatibilização.
@@ -544,8 +538,6 @@ LEI COMPLEMENTAR N2 030/99
 Cargos Comissionados de Direção, Chefia e Assessoramento
 
 CÓDIGOS CARGOS QUANTIDADE VENCIMENTOS SUBTOTAL IPER 01 Presidente 01 5.103,00 5.103,00 IPER 02 Diretor 02 4.082,40 8.164,80 IPER 03 Assessor Especial 04 1.784,75 7.139,00 IPER 04 Chefe de Gabinete da Presidência 01 1.784,75 1.784,75 IPER 05 Chefe de Divisão 07 758,52 5.309,64 IPER 06 Chefe de Seção 10 644,74 6.447,74 IPER 07 Secretário 03 758,52 2.275,56 IPER 08 Digitador 03 758,52 1275,56 IPER 09 Atendente 09 336,56 3.029,04 IPER 10 Motorista 03 336,56 1.009,68 IPER 11 NS 02 1.784,75 3.569,50 IPER 12 NM 03 758,00 2.274,00 IPER 13 NB 04 336,56 1.346,24 TOTAIS 52 49.728,51
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301 -970
 
 LEI COMPLEMENTAR N2 030/99
 
@@ -662,8 +654,6 @@ I — bens móveis e imóveis de sua propriedade, os que venham a ser adquiridos
 IV — ações, apólices, títulos e outros valores.
 
 **§ 4°.** São nulos de pleno direito os atos que violarem os preceitos deste capítulo, sujeitando os seus autores às sanções administrativas, civis e penais, previstas na legislação específica.
-
-Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 
 ### TÍTULO IV DA ADMINISTRAÇÃO
 

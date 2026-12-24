@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.526, DE 24 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE, Nes a D~Ja, .J.2 .Li.J..-11..Q11 ,h ~~~~,,~~. g . 0~.~'~~~ ~ r Gerência Executilia de Registro de Atos a Legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.526 ,DE 24 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO GUILHERME ALMEIDA
+AUTORIA: DEPUTADO GUILHERME ALMEIDA
 
 Redefine os limites do Município de Umbuzeiro e dá outras providências.
 

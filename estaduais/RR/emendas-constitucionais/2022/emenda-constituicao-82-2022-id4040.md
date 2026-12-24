@@ -53,8 +53,6 @@ b) com os dispositivos de texto do projeto de lei.
 
 **§ 5°** É obrigatória a execução orçamentária e financeira das programações a que se refere o § 3° deste artigo, em montante correspondente a 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida realizada no exercício anterior, conforme os critérios para a execução equitativa da programação
 
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 — Telefax (95) 3224-7777 - CEP 69309-380
-
 - O poder da Povo
 
 definidos na lei complementar prevista no § 9° do art. 165 da Constituição Federal.
@@ -86,5 +84,3 @@ Deputado Estadual CHICO MOZART 1° Secretário da Assembleia Lezislati Estado de
 /
 
 Deputado Estadual MARCELO CABRAL 2° Secretário da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 — CEP 69309-380

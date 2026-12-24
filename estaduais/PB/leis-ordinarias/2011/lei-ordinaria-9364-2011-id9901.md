@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.364, DE 03 DE JUNHO DE 2011.
 
-LEI foi publicada no DOE, N••ta Dat., O;; I o (,' I :;1.0(( ( .- X}10 I . . , ;)...AJ.. 0 "'0 ':''0 Gerência Executiva de Regi:!tro do Atos e legislação da Cas'8 Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.364 , DE 03 DE JUNHO DE 2011 AUTORIA: DEPUTADO BRANCO MENDES
+AUTORIA: DEPUTADO BRANCO MENDES
 
 Denomina de Joaqnim Bento de Sonsa o Trecho da Rodovia PB-364, que interliga os Mnnicípios de Igaracy e Aguiar à BR 361.
 

@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17177"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2024/17177/lc_205.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 205, de 06 de novembro de 2024
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos rins que esta
+LEI COMPLEMENTAR Nº 205, DE 06 DE NOVEMBRO DE 2024.
 
-LEI COMPLEMENTAR foi publicada no DOE. Nesta Data 03- f i i S R # ! /b u c a L
-
-Gerência Executiva de Registro de Atos e Leaislacão da Casa Civil do Governarirr
-
-LEI COMPLEMENTAR N° & 0 5 DE 0 6 DE NOVEMBRO DE 2024. AUTORIA: DEFENSORIAPUBLICA DO ESTADO DA PARAÍBA
+AUTORIA: DEFENSORIAPUBLICA DO ESTADO DA PARAÍBA
 
 Dispõe sobre a Reorganização do Quadro de Pessoal, do Plano de Cargos, Carreira e da Remuneração dos Servidores da Defensoria Pública do Estado da Paraíba, estabelece o seu Regime Jurídico e dá outras providências.
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.264, DE 14 DE OUTUBRO DE 2025.
 
 Determina que as instituições de ensino informem ocorrência de episódios • de intimidação sistemática (bullying) praticados contra os alunos à autoridade policial e ao Conselho Tutelar.
@@ -64,9 +60,3 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 14/10/2025, às assinstura eletronica
 
 16:44, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19631122 e o código CRC 2248CA70.
-
-13101.0002638/2025.09 19703943v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19703943 SEI 13101.0002638/2025.09 / pg. 2

@@ -35,8 +35,6 @@ II - receber, analisar, avaliar e encaminhar consultas, denúncias e sugestões 
 
 III - orientar permanentemente os consumidores e fornecedores sobre os seus direitos, deveres e prerrogativas;
 
-Praça do Centro Cívico s/rn) - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete (ii,,gabgov.rr.govibr Fone/Fax: (95) 21217930 / 21217932
-
 IV - encaminhar aos órgãos competentes a notícia de fatos tipificados como crimes contra as relações de consumo e as de violação a direitos difusos, coletivos e individuais homogêneos;
 
 V - incentivar e apoiar a criação e organização de associações civis de defesa do consumidor e as já existentes, bem como outros programas especiais;
@@ -206,8 +204,6 @@ su CAMPOS Governadora do Estado de Roraima
 E-mail.:gabinete (O3gabgov.mgov.br Fone/Fax: (95) 21217930/ 21217932
 
 GOVERNODERORA IMA
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 ANEXO ÚNICO w o ww o E fl o DA JUSTIÇAECIDADANIA
 

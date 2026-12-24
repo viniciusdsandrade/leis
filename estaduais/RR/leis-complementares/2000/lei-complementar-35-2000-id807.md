@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 1 Lt' fl"." 1 kC on
 
-"AMAZÓNIA: PATRIMÓNIO DOS BRASILEIROS°
-
 ERRATA
 
 Na Lei Complementar n° 035 de 29 de março de 2000, publicada no Diário Oficial do Estado n° 060 de 27 de março de 2000, nos

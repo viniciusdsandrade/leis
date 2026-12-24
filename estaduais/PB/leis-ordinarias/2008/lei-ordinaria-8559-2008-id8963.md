@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pnra os devidos fins, que esta
-
-LEI foi pllhlicm!a ~DOE, nesta Data
-
-~~~~ : . ·~,:h -ISO Gerência Executivo de F<oç)istro de At~s e ESTADO DA PARAÍBA Lerl'sl 8 ç?.o-cla case:\ Civii do Governaoor ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa"
-
-LEI No 8.559, DE 04 DE JUNHO DE 2008
+LEI Nº 8.559, DE 04 DE JUNHO DE 2008.
 
 Altera dispositivos da Lei no 8.427, de 1O de dezembro de 2007, e revoga a Lei no 8.536, de 07 de maio de 2008.
 

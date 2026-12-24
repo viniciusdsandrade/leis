@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 9.379, DE 03 DE JUNHO DE 2011.
 
-LEI foi publicada no 00'-,
-
-N."(~,?y.Ql1' , (? 6~~( . , ~(
-
-Gerência Executiva de Registro de Atos-: Leglslaçlo da Casa eMI do Governador
-
-LEI N° 9.379 • DE 03 DE JUNHO DE 2011 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Autoriza o Governo do Estado da Paraíba a implantar o sistema de monitoramento eletrônico de presos em liberdade provisória e dá outras providências.
 

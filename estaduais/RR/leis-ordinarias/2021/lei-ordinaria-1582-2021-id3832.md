@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.582 , DE 13 DE DEZEMBRO DE 2021.
 
 Institui a Política Estadual de Incentivo à Prática de Esportes na Terceira Idade e dá outras providências.
@@ -59,12 +55,6 @@ sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 13/12/2021, às 23:40, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3628401 e o código CRC 1D39D07E.
-
-13101.0004585/2021.29 3628710v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3628710 SEI 13101.0004585/2021.29/ pg. 2
-
 Roraima Assembleia Legislativa
 
 = C. Poder do Font
@@ -90,5 +80,3 @@ Palácio Antônio Augusto Martins, 8 de março de 2022.
 Deputado Estadual S DADO SAMPAIO
 
 Presidente da Assembleia y legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

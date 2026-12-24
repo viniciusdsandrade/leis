@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.540, DE 30 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE,
-
-No.' D';'" 9-L./;---{;L.lJs:l{ ;;:::~/:f';<';:i0t:Q\_.~ill\_C6--i::...C.--C\_- Gerência EXIHGlJtiva de ;'':':'-Ji;-:tro de Atos e Legislação da Casa Civil ':0 Governador
-
-LEI N° 9.540 , DE 30 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO VITURIANO DE ABREU
+AUTORIA: DEPUTADO VITURIANO DE ABREU
 
 Torna obrigatória a reserva de 5% (cinco por cento) de mesas e cadeiras para idosos, portadores de necessidades especiais e mulheres gestantes nas praças de alimentação dos shoppings centers e restaurantes no âmbito do Estado da Panuba.
 

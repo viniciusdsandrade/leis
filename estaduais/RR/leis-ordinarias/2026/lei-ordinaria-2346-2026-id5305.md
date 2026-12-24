@@ -51,6 +51,4 @@ Governador do Estado de Roraima
 
 sei a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura
 
-Roraima, em 05/03/2026, às 16:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 21423082 e o código CRC 83D5DDCF.
-
-13101.0000370/2026.43 21426801v2
+Roraima, em 05/03/2026, às 16:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica

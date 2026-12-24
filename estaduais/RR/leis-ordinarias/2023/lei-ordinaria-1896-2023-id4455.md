@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.896, DE 15 DE DEZEMBRO DE 2023.
 
 Dispõe sobre a isenção para atletas de baixa renda do pagamento de taxas de inscrição em corridas, caminhadas e provas de ciclismo realizadas em vias públicas no âmbito do Estado de Roraima.
@@ -50,9 +46,5 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Antonio sei!
 
 Denarium, Governador do Estado de Roraima, em 15/12/2023, às assinatura eletrónica 19:50, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr,gov,br/autenticar informando o código verificador 11065537 e o código CRC B3F105A4.
-
-13101.0003556/2023.10 11133042V2
 
 po que s

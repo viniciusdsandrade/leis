@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.766, DE 29 DE DEZEMBRO DE 2022.
 
 Revoga dispositivo da Lei Estadual nº 317, de 31 de dezembro de 2001.
@@ -42,9 +38,3 @@ sei! Documento assinado eletronicamente por Antonio Denarium,
 Governador do Estado de Roraima, em 29/12/2022, às 11:39, assinatura eletrănica
 
 conforme Art. 5°, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço E https://sei.rr.gov.br/autenticar informando o código verificador 7294369 e o código CRC 879060DB.
-
-23101.004977/2022.87 7309793v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7309793 SEI 23101.004977/2022.87 / pg. 1

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \*
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 703 DE 15 DE JANEIRO DE 2009.
 
 "Altera dispositivos da lei n° 664, de 17 de abáj de 2008, que dispõe sobre o Sistema <g Transporte Coletivo Rodoviário IntermunicipQ de Passageiros do Estado de Roraima e d$ outras providências." ^ UJ —> CO
@@ -42,8 +40,6 @@ VI - capacidade de transporte para no mínimo 07 (sete) lugares".(NR)
 Palácio Senador Hélio Campos
 
 PABX: 0\*\*(96) 3623-1410 • Fax: 0\*\*(95) 2121-7926 / 2121 - 7930 -18/1/200911:58:35
-
-"Amazônia: Patrimônio dos Brasileiros0
 
 "ANEXO ÚNICO [,„]
 

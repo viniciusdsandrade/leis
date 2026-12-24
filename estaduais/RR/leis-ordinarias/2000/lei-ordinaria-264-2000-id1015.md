@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 264 de 12 de julho de 2000.
 
 "Altera a redação dos Arts. 3o, 5o e 8o da Lei n° § 055, de 09 de dezembro de 1993, que Constitui o S| Conselho Estadual de Cultura de Roraima, e dá § outras providências". §1
@@ -42,8 +40,6 @@ VII - área de Música; VIU - área de Comunicação e Audiovisual;
 IX - área de Artes Cênicas; e
 
 JlÃIÃ GABINETE DO GOVERNADOR GOVERNO Palácio Senodor Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP DE RORAIMA 69.301-380 O O\*\*, t a\*\* Teb . {095j 623.io63/623-1979/ 623-1410 - Fax: (095) 623-2410
-
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 X - 02 (dois) membros de livre indicação da Secretária de Educação, Cultura e Desportos, representantes da administração cultural.
 

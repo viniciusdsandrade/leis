@@ -107,8 +107,4 @@ sei! Documento assinado eletronicamente por Antonio
 
 6 | Denarium, Governador do Estado de Roraima, em 25/04/2022, às assinatista (eletrónica J 18:58, conforme Art. 5º , XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código 3 verificador 4675406 e o código CRC 5823CCCD.
-
-13101.0001246/2022.71 4750989V2
-
 CEI 12104 ANABARINO A ina A

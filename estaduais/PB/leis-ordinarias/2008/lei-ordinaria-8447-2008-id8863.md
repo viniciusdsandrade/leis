@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlfico, para os de~os ~ns, oue esta
-
-\*. ~!JfJ~~:es~oaro • =-~ . ' ;:'"d At-s7' Qnrêndll E'xecutlvc de ~efl'·~ ESTADO DA PARAÍBA L~'~çtoc~ac.saCMtdo
-
-LEIN° 8.447 ,DE 02 DE JANEIRO DE 2008
+LEI Nº 8.447, DE 02 DE JANEIRO DE 2008.
 
 Institui o Quadro de Pessoal da Companhia Estadual de Habitação Popular - CEHAP e o Plano de Cargos, Carreiras e Remuneração dos servidores efetivos e dá outras providências.
 

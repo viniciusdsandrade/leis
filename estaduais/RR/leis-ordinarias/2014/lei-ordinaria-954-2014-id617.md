@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 t) I9.RTIUA / NlRfltlp 23-111-21114 18+18 890116 1/2
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 954 DE 22 DE JANEIRO DE 2014.
 
 "Aprova a prorrogação do prazo de duração da Secretaria de Estado Extraordinária de Apoio à Gestão Integrada — SEAGI."
@@ -34,5 +32,3 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 Palácio Senador Hélio Campos/RR, 22 de janeiro de 2014.
 
 JOSÉ DE CIIIIÍTA JUNIOR Governad do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Leandro.Bastos — 16/1/2014 12:04:25 DATUCasa Civil — datIcasacivilsr@bolcom.br

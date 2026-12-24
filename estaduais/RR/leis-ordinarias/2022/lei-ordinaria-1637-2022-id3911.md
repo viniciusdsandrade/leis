@@ -45,8 +45,6 @@ $ 2' Para a implementação da determinação contida no inciso ll do $ 1', dent
 
 Art. 2' Os animais são seres sencientes,sujeitos de direitos e nascemiguais perante a vida, devendo ser alvos de políticas públicas governamentais garantidoras de suas existências dignas, a fim.de que o meio ambiente, bem de uso comum do povo e essencial à sadia qualidade de vida dos seres vivos, mantenha-se ecologicamente equilibrado para as presentes e futuras gerações. ,,,,,""'
 
-Praça do Centro Cívico, 202 Centro - CEP 6930]-380 -- Boa Vista -- Roraima -- Brasil. Fine(95) 4009-5500/5501 ALE-RR na internet: !!Bps;//a!:n:!ça,bd.
-
 Q
 
 Art. 3' E dever do Estado e de toda a j;ociedade garantir a vida digna, o bem-estar e o combate aos abusos e maus-tratos de animais.
@@ -123,8 +121,6 @@ Vlll -- zoonose: infecção, doença infecciosa e/ou parasitária transmissível
 
 IX -- esterilizaçãocirúrgica: é o ato de esterilizar, tornar estéril, prevenir a multiplicação pela reprodução sexual, utilizando-se de técnica médico-cirúrgica adequada à natureza de cada animal: X tutor: toda pessoafísica, jurídica, de direito público ou privado, bem como entidade sem fins lucrativos, responsável legal pela guarda temporária ou definitiva do animal;
 
-Praça do Centro Cívico, 202 Centro CEP69301-380 BoaVista-- Roraima Brasil.Fine (95)4009-5500/550
-
 ALE-RR na internet: bE12S:ZZêJ:r!.:leg.br/.
 
 Q PcidÉ.l da P(wtl
@@ -177,11 +173,7 @@ XXXIX -- eutanásia:é a indução da cessaçãoda vida animal, por meio de mét
 
 XL -- microchip: dispositivo eletrânico de transmissão de dados, constituído de um código exclusivo e inalterável, gravado a laser, encapsulado em vidro cirúrgico, microrresvestido em material biocompatível e antimigratório, com técnica de leitura para todo o estado de Roraima;
 
-XLI -- abusar de animais: qualquer ato intencional, comissivo ou omissivo, que implique no uso desapropriado, indevido, excessivo, demasiado, incorreto de animais, causando prejuízos de ordem física e/ou psicológica, incluindo os aros caracterizados como condutas culposas ou dolosas
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista-- Roraíma Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: !!!!i25:Z/al.rr.leg.br/.
-
-a Pode r da PINO
+XLI -- abusar de animais: qualquer ato intencional, comissivo ou omissivo, que implique no uso desapropriado, indevido, excessivo, demasiado, incorreto de animais, causando prejuízos de ordem física e/ou psicológica, incluindo os aros caracterizados como condutas culposas ou dolosas a Pode r da PINO
 
 infligidas por .humanosem face de animais,ocasionando-lhes dor, sofrimento,angústia,danos físicos e/ou psíquicos ou, ainda, tendentes a explora-los na lida desregrada;
 
@@ -214,8 +206,6 @@ Xll -- descer ladeiras com veículos de tração animal sem utilização das res
 Xlll -- deixar de revestir comraouro ou material com idêntica qualidade de proteção as correntes
 
 XIV -- conduzir veículo de tração animal dirigido por condutor sentado,sem que o mesmo tenha boleia fixa e arreios apropriados, como tesouras, pontas de guia e retranca;
-
-Praça do Centro Cívico, 202 Centro- CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na intemet: ]l!!pS;ZZêLg.lee.br/.
 
 O Pode.r do Pr.l?o
 
@@ -251,8 +241,6 @@ XXXll -- envenenar animal, ocasionando-lhe ou não a morte; XXXlll eliminar, sob
 
 XXXV -- praticar ates zoófllos, ocasionandoou não lesão física ou etológica, no âmbito sexual, a animais de quaisquer espécies;
 
-Praça do Centro Cívico, 202 - Centro - CEP 6930]-380 -- Boa Vista -- Roraima -- Brasil Fine(95) 4009-5500/550 1 ALE-RR na íntemet: !!!!es;//aL! L:!ea:br/.
-
 a PQdCI dQ POLVO
 
 XXXVI -- promover distúrbio psicológico e comportamentalem qualquer animal e sob qualquer j ustiü]cativa ; XXXVll -- expor, conduzir e/ou passear com animais em condições ambientais inadequadas, submetendo-os a intempéries variadas, ocasionando-lhes dor e/ou ferimentos ou até insolação;
@@ -274,8 +262,6 @@ Vll -- criação, manutençãoe atualização de registro de identificação das
 Vlll -- normatização e Hlscalizaçãoda exploração ou sacriHcio de animais, quando permitido, em todas as atividades e áreas, de forma a assegurara ausência de sofrimento e o respeito aos princípios e valores amparados nesta lei;
 
 IX -- controle, zoneamento e transparênciapública, em todas as atividades potencial ou efetivamente relacionadas à exploração ou ao sacrifício de animais; X incentivo ao estudo e à pesquisade tecnologias orientadaspara o beneficio da proteçãoe do bem-estar dos animais e para formas altemativas ao uso de animais em pesquisa; XI desenvolvimento de processos de informação, comunicação e educação ambiental para contribuir com a conscíentização sobre as normas garantidoras do bem-estar dos animais; Xll difusão de tecnologias alternativas à exploração e ao sacrifício de animais e divulgação de dados e informações relativas às experimentações realizadas no território estadual;
-
-Praça do Centro Cívico, 202 -- Centro - CEP 69301-380 Boa Vista Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: duos://al.rr.lea.br/.
 
 Roraíma
 
@@ -365,8 +351,6 @@ Q Pr:ü l do privo
 
 Da pesca
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista Roraima-- Brasil. Forte (95) 4009-5500/5501 ALE-RR na intemet: https://al.rr:!çg:br/.
-
 0 Post l do papo
 
 **Art. 20.** Para os efeitos deste Código, define-se por pesca todo ato tendente a capturar ou extrair elementos animais ou vegetais que tenham na água seu normal ou mais frequente meio de vida
@@ -423,8 +407,6 @@ $ 2' O Estado,junto com os Municípios, deverá realizar mutirões para a esteri
 
 rl -- portador de enfermidade de caráter zoonótico ou infectocontagioso incurável e que coloquem em risco a saúdee a segurançade pessoase/ou de outros animais, sendovedadaessa prática pela simples constatação de tumores, doençasvenéreas ou afecçõesoutras tratáveis e, também, pelo fato de se encontrar em condição caquética ou pelo fato de ser idoso ou de rua; 111 nos demais casos permitidos por lei federal específica. $ 1' A prática de eutanásianas hipótesesprevistas nos incisos acima fica condicionada à previa emissãode atestado,detalhandoa condiçãoclínica do animal,a imperiosidadeda execuçãodo procedimento e a respectiva razão motivadora, devendo ser elaborado por 2 (dois) médicos veterinários devidamente inscritos no conselho profissional pertinente. $ 2' Deverá ser explicitado, pormenorizadamente,nessemesmo ]audo médico, o método clínico a ser utilizado para eutanasiar o animal, quer esseprocedimento se evidencie em centros de zoonoses. quer em canis, abrigos de animais, clínicas veterinárias ou congêneres.
 
-Praça do Centro Cívico, 202 Centro - CEP 6930 1-380 -- Boa Vista -- Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: https://al.n: lçg:br/
-
 0 Po$oFdío p(.wo
 
 $ 3' A eutanásia autorizada pelo inciso l e ll será precedida, obrigatoriamente, de exame laboratorial/de imagem específico atestador da doença, devendo, ainda, ser ratificado por novo exame que utilize metodologia distinta da anteriormente empregada.
@@ -448,8 +430,6 @@ nK i !:;:; Nã#Ph$'1tH$$!
 Controle de zoonosese controle populacional de cães e gatos
 
 :,=r:=: =H;=:=.=.m==z===B.IL;:::=.:: $ 1' Essesprogramas permanentesde controle de zoonosese de controle populacional de cães e gatos serão objeto de convênio entre o Estado e cada um dos Municípios de Roraima.
-
-Praça do Centro Cívico, 202 -- Centro - CEP 69301 -380 - Boa Vista - Rara ma Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: !!!!pS;/h!:n::!çg:.bd.
 
 Roraíma
 
@@ -563,8 +543,6 @@ $ 5' Os animais disponibilizados para adoção, nesseseventos, deverão ser prev
 
 **Art. 61.** O respon.sávelpor cães e gatos deve registrá-los em cadastro municipal, em que conste as características de identiHIGaçãoe os dados de saúde dos animais.
 
-Praça do Centro Cívico, 202 -- Centro - CEP 6930 1-380 -- Boa Vista -- Roraima -- Brasil Fine (95) 4009-5500/5501 ALE-RR na internet: 1llj:Dg;#ê!:!:E:!99:br/.
-
 0 Ptüt'r doPapo
 
 $ 1' As informações para o tegistro do animal deverão ser fornecidas pelo seu responsável ou por quem o tutela quando se tratar de autoridades municipais.
@@ -598,8 +576,6 @@ l Cada Município tem até ] (um) ano, contado da data da publicação desta lei
 **Art. 67.** O descumprimentodo disposto no artigo 66 destalei sujeita as pessoasfísicas e jurídicas às sançõesprevistas no art. 32 da Lei n' 9.605, de 12 de fevereiro de 1998.
 
 ##### Seção XI Dos cães e gatos comunitários
-
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista -- Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: !!!!iZS;ZZa!:!3.:!$z.b!/.
 
 Q Pede l do P{.wo
 
@@ -730,8 +706,6 @@ CAPITULOIV DOABATEDEANIMAIS
 111-- o abate de nascituros(até a idade de três mesesde vida), excito em casosde doença,com o propósito de evitar o sofrimento do animal.
 
 **Parágrafo único.** A permanênciaou trânsito de animais de açougue, ou sda, com a finalidade de abate, deverá, compulsoriamente,obedecer à legislação federal pertinente RllSPOA (Regulamentode InspeçãoIndustrialde Produtosde OrigemAnimal, Ministério da Agricultura, criado pela Lei Federal n' 1.283, de 18.12.50, incrementado pela Lei Federal n' 7.889, de 23.1 1.89, tendo regulamentaçãodada pe]o Decreto n' 9.0] 3, de 29.03.17).
-
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista -- Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: httDs://al.rr.leg:br/.
 
 Q Padcr do Pfvv-
 
@@ -1045,8 +1019,6 @@ V -- cães:
 
 Hã$HilL El:Ell:i ll::"== :t.=':::,=i.: :llF=ã:E=1.U=H $:B poleiros rem diâ para aves que possuemo hábito de empoleirar, devem ter, no mínimo, 2 (dois)
 
-Praça do Centro Cívico, 202 Centro- CEP 69301-380 -- Boa Vista - Roraima Brasil.Fone(95)4009-5500/550
-
 ALE-RR na internet: !!aPg;Zla!:U:!çg:.l2d.
 
 Q Prllc'r do Pwo
@@ -1107,8 +1079,6 @@ $ 2' A declaraçãode escusade consciência poderá ser revogadaa qualquer tempo
 
 $ 3' A escusa de consciência pode ser declarada pelo interessado ao responsável pela estrutura, órgão, entidade ou estabelecimentojunto ao qual são desenvolvidas as atividades ou intervenções
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista--Roraima-- Brasil Fone (95) 4009-5500/5501 ALE-RR na internet: !!!!izs;Ü:l :rr.lea.br/.
-
 a
 
 R oraima
@@ -1164,8 +1134,6 @@ IV -- a situação económica do inÊator, no caso de incidência de multa, deve
 1 -- pessoalmente ou por meio de testemunhas na data da respectiva assinatura; 11 por edital, até 5 (cinco) dias após a data da publicação.
 
 **Art. 138.** Sem prduízo da obrigação de o infrator reparar o dano por ele causadoao animal e da aplicação das sanções civis e penais cabíveis, as infrações indicadas nesta lei serão punidas, isoladas ou cumulativamente, com as seguintes sanções administrativas, considerando-se, quando de sua aplicação, cada animal atingido individualmente: advertência por escrito; 11-- multa simples, que variará de R$ 1.500,00 (mil e quinhentos reais) a R$ 20.000,00 (vinte mil reais);
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Pane (95) 4009-5500/5501 ALE-RR na intemet: hüDs://a{.rr.leg.br/
 
 O Poder do P(wt>
 
@@ -1227,8 +1195,6 @@ Parágrafoúnico. Havendo a extinção do índice apontadono caput, será adorad
 
 **Art. 146.** A autoridade ambiental que tiver conhecimentode qualquer infração ambiental é obrigada a promover a sua apuração imediata, mediante instauraçãode processo administrativo próprio, bem como tomar as medidas legais adequadas, sob pena de se responsabilizar solidariamente, observada, ainda, a determinação contida no $ 3' do art. 70 da Leí n' 9.605/98.
 
-Praça do Centro Cívico, 202 Centro - CEP 6930 1-380 - Boa Vista -- Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: !!EEp$;Zül:rr.lçg.br/.
-
 0 PcH r do Ptwo
 
 CAPÍTULOll DAS PROVIDÊNCIASPARA EXEQUIBILIDADE DESTA LEr
@@ -1254,5 +1220,3 @@ O Poderda Pwo
 **Art. 154.** Esta lei entra em vigor em 120 (cento e vinte) dias contados da data de sua publicação.
 
 Palácio Antânio Marfins, 24 de janeiro de 2022
-
-Praça do Centro Cívico, 202 - Centro CEF) 6930 1-380 -- Boa Vista -- Roraima -- Brasil Fone (95) 4009-5500/5501 ALE-RR na internet: !!ttDs://al.n.lçg:br/.

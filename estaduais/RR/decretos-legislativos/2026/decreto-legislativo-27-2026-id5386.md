@@ -64,5 +64,3 @@ Art. 2' A Mesa Diretora adotará as providências necessárias à realização d
 A rt. 3' Este decreto legislativo entra em vigor na data de suapublicação.
 
 Palácio Antânio Augusto Martins, 09 de junho de 2026
-
-Praça do Centro Cívico, 202 Centro CEP69301-380 BoaVista Roraima Brasil. Fine (95) 40Ci9-5500/5501 ALE-RR na internet: httDs://al.rr.lea.br/.

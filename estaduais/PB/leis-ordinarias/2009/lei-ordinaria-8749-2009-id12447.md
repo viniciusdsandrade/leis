@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-( \*\*tigo, para os devidos fins, qua esta
-
-0304090E, nesta Date Cara disà 5á Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governado.
-
-ESTADO DA PARAIBA
-
-LEI N° 8.749 , DE 02 DE ABRIL DE 2009.
+LEI Nº 8.749, DE 02 DE ABRIL DE 2009.
 
 Institui o Programa Estadual de Incentivo à Reciclagem do Óleo de Uso Culinário.
 

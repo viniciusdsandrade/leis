@@ -57,8 +57,6 @@ b) com os dispositivos de texto do projeto de lei;
 
 **§ 5°** É obrigatória a execução orçamentária e financeira das programações oriundas de emendas individuais, em montante correspondente ao limite a que se refere o § 3° deste artigo, conforme os critérios para a execução equitativa da programação definidos na lei complementar prevista no § 9º do art. 165 da Constituição da República.
 
-Praça do Centro Cívico, 202 - Censo Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
 Boa Vista - Roraima = Brasil - ALE na Internet: www.al.rr.leg.br
 
 EGISLATIV ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1 Roraima Assembleia Legislativa
@@ -96,7 +94,5 @@ Depre Estadual JORGE EVERTON
 Deputada Estua AURENA MEDEIROS
 
 2ª Secretária da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
 
 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rt.lag.bt

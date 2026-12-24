@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
---------=-----~=--------- Gerência Executiva de Registro de Atos e LegislaÇÊ!O da Casa Civil do Governador
-
-LEI No 8.406 , DE 27 DE NOVEMBRO DE 2007
+LEI Nº 8.406, DE 27 DE NOVEMBRO DE 2007.
 
 Dispõe sobre a adaptação ou construção de banheiro masculino e feminino para pessoas portadoras de deficiências, nos estabelecimentos comerciais às margens das rodovias estaduais.
 

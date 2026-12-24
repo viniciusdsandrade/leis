@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-\* rtifico, para os devidos fins, que esta \*Toi publicada no DOE, nesta Data
-
-ESTADO DA PAlLiR3 120.20
-
-Casa de Epitácio Peis6l Executiva de Registro de Aten é Legislação da Casa Civil de Governado
-
-LEI N° 9,070, DE 30 DE MARÇO DE 2010.
+LEI Nº 9.070, DE 30 DE MARÇO DE 2010.
 
 AUTORIA: DEPUTADO BRANCO MENDES
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI N9 1.889, DE 6 DE DEZEMBRO DE 2023
 
 Altera a Lei nç 1.497, de 9 de agosto de 2021, que dispõe sobre a definição, ordenação e regularização da área do Distrito Industrial Governador Aquilino Mota Duarte, e dá outrasprovidências.
@@ -221,8 +219,6 @@ Parte 02
 
 Inicia-se a descrição deste objeto de área 51.849,6143 ha e Perímetro: 150.357,497 m, onde seu vértice POI, de coordenadasN 9.962.796,96me E 712.723,59m; Linha ideal; deste, segueconfrontando com Jusanteda Área Inalienável da União - SPU do Rio Jauaperíaté o vértice P02, de coordenadasN 9.930.546,17me E 675.883,86m; Linha ideal; deste,segue confrontando com Jusanteda Área Inalienável da União - SPU do Rio Mucucuaú. até o vértice P03, de coordenadasN 9.957.745,03me E 688.491,03m; Linha ideal; deste, segue confrontando com RDS - ltapará - Parte 03, até o vértice POI, ponto inicial da descrição deste perímetro. Todas as coordenadas aqui descritas estão georreferenciadas ao Sistema Geodésico Brasileiro, a partir da estação atava da RBMC de Boa Vista (BOAV), e encontram-se representadas no SistemaU T M, referenciadas ao Meridiano Central n' 63'00', fuso -20. tendo como datum o SIRGAS2000. Todos os azimutes e distâncias, área e perímetro foram calculados no plano de projeção U T M.
 
-Praça do Centro Cívico, 202 Centro- CEP 69301-380 -- Boa Vista -- Roraíma Brasil. Fone(95) 4009-5500/5501 ALE-RR na interllet: httosl/Zaj:E: lçe:blr.
-
 @ l$1ãhu ASSEMBLEIA LEGisLATivA DO ESTADO nr RORAimA lil:iil!==:!ma
 
 ANEXOV
@@ -230,8 +226,6 @@ ANEXOV
 Altera o ANEXO111 da Lei no 1.704 de 15 dejulho de 2022 DESCRIÇÃO DE PERÍMETRO DAÁREADESAFETADA
 
 Inicia-se a descrição deste objeto de área 83.262,6639 há e Perímetro: 171.820.016 m, onde seu vértice P01, de coordenadas N l0.019.368,79m e E 722.992.15m: Linha ideall deste, segue confrontando com Jusante da Área Inalienável da União - SPU do Rio Jauaperí, até o vértice P02, de coordenadas N l0.002.718.43m e E 721.457,33ml Linha ideall deste, segue confrontando com Área Titulada: SIGEF/CERTIFICADO Terra Branca, até o vértice P03, de coordenadasN l0.001.773,95m e E 715.565,69ml até o vérticeP04.de coordenadas N 9.997.793,07m e E 715.456,14ml até o vérticeP05,de coordenadas N 9.998.502,34me E 721.070,37ml Linha ideall deste, segue confrontandocom Jusante da Área Inalienável da União - SPU do Rio Jauaperí, até o vértice P06, de coordenadas N 9.994.153,06m e E 719.745,81ml Linha ideall deste, segue confrontando com RDS - ltapará - Parte 03, até o vértice P07. de coordenadas N 9.988.712,06me E 690.020,60ml Linha ideall deste, segue confrontandocom Jusante da Área Inalienável da União - SPU do Rio Mucucuaú, com os seguintes azimutese distâncias: até o vértice P08. de coordenadasN l0.019.054.55me E 698.416,21ml Linha ideall deste, segue confrontandocom RDS - Parque das Nascentes - Parte 02, até o vértice P01, ponto inicial da descrição deste perímetro. Todas as coordenadas aqui descritas estão georreferenciadas ao Sistema Geodésico Brasileiro, a partir da estação atavada RBMC de Boa Vista (BOAV), e encontram-se representadas no Sistema U T M, referenciadas ao Meridiano Central n' 63'00', fuso -20, tendo como datum o SIRGAS2000.Todos os azimutese distâncias, área e perímetro foram calculados no plano de projeção U T M.
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: httns://al.rr.leg.br/.
 
 ASSEMBLEIA LEGiSI,ATAVA no ESTADO nE RORAiMA lil=ii =::=:elrna
 

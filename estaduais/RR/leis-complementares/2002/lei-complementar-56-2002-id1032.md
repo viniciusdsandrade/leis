@@ -45,13 +45,9 @@ XIV - ( VETADO )
 
 **Art. 112.** OMISSIS
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-3 GOVERNO DE RORAIMA Is.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-24
-
 Idr - 22/7/2002 16:43:43
 
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **§1°** a 3° OMISSIS
 
@@ -80,5 +76,3 @@ Palácio Senador Hélio Campos - RR, 17 de Julho de 2002.
 FRANCISCO FLAMARION PORTELA
 
 Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Agora tese ravens cuidar da exé 22/7/2002 16:43:43

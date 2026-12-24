@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 520 DE 16 DE JANEIRO DE 2006.
 
 "Estima a receita e fixa a despesa do Estado para o exercido financeiro de 2006".
@@ -43,13 +41,9 @@ DOS ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL E INVESTIMENTO DAS EMPRESAS
 
 **Art. 2o** A receita total estimada nos orçamentos FiscaKda Seguridade Social e Investimentos é de R$ 1.048.485.776,00 (um bilhão, quarenta e oito\imlhões, quatrocentos e oitenta e cinco mil, setecentos e setenta e seis reais) discrimmaüAip Quadro I - Receita Orçamentária
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
-
 Lebb 17/1/200610:17:57
 
 A^^-^^-l
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 Seção n DA FIXAÇÃO DA DESPESA
 
@@ -87,8 +81,6 @@ Ministério Público do Estado de Roraima FundoEspecial do Ministério Público 
 
 4. DEFENSORIA PÚBLICA DO ESTADO DE RORAIMA Defensoria Pública do Estado de Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380• Boa Vista-RR - Brasil PABX 0\*\*(95)623-1410 • Fax: 0\*\*(95)623-2344/623-9945 Lcbb 17/1/200610:17:57
-
 "Amazônia: Patrimônio dos Brasileiros" QUADRO I - RECEITAORÇAMENTÁRIA R$ 1,00 VALOR ESPECIFICAÇÃO
 
 1.015.375.196 1. RECEITAS DO TESOURO
@@ -103,11 +95,7 @@ Receita Industrial 30.722 Receita de Serviços 1 780.895.619 Transferências Cor
 
 1.048 Total
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 Lebb 17/1/200610:17:57
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 5. PODER EXECUTIVO
 
@@ -119,13 +107,9 @@ Assessoria de Imprensa e Comunicação 1.600.000 Fundo Estadual para Criança e 
 
 Procuradoria Geral do Estado de Roraima 6.066.309 Fundo Especial da Procuradoria Geral do Estado de Roraima j 300.000 Comissão Permanente de Licitação | 1.500.000 Representação do Governo 450.000 Relações Pública e Cerimonial 210.000 ; Secretaria de Estado da Gestão Estratégica eAdministração j 13.915.501 Instituto de Previdência do Estado de Roraima 3.006.000 Secretaria deEstado doPlanejamento e Desenvolvimento 10.873.258 Fundo de Desenvolvimento Econômico e Social do Estado de Roraima - Funder 3.244.967 Fundo de Desenvolvimento Industrial do Estado de Roraima - FDI 2.000.000 FundoEstadual de Aval 1.500.000 Agencia de Fomento do Estado de Roraima - AFERR 1.500.000 Fundação Estadual do Meio Ambiente, Ciência eTecnologia - FEMACT/RR 7.775.049 Fundo Estadual do Meio Ambiente 500.000 Secretaria deEstado daEducação, Cultura e Desportos 114.345.449 FUNDEF 147.000.271 Fundação de Educação Superior de Roraima - FESUR 7.889.878 Secretaria de Estado daAgricultura, Pecuária e Abastecimento 64.548.879 1 Instituto de Terras eColonização de Roraima -ITERAIMA 5.310.738 Companhia de Desenvolvimento de Roraima -CODESALMA 8.061.402 Policia Civil doEstado deRoraima | 42.469.848 Corpo deBombeiros Militar do Estado de Roraima 7.526.187 Policia Militar do Estado de Roraima 25.815J45 Departamento Estadual de Trânsito de Roraima - Detran/RR ^275.9^6 | Fundo Estadual de Saúde /35.87^553 Companhia de Águas eEsgotos de Roraima -CAER 4^6.835 Secretaria de Estado da Infra-Estrutura \jí£554.227 Companhia Energética de Roraima -CER / Ã6.938.044
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380• Boa Vista-RR - Brasil
-
 L«bb 17/1/200610:17:57
 
 -\\_ ^As\
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ! Fundo Estadual da Infra-Estrutura de Transportes - FEIT 10.994.058
 
@@ -169,10 +153,6 @@ c) do superávit financeiro do Estado, apurado no balanço patrimonial^ exercíc
 
 d) do produto de operações de crédito e das respectivas vark >es monetária e cambial, até o limite autorizado por esta Lei.
 
-Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 Lebb 17/1/2006 10:17:57
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 n - transpor, remanejar ou transferir recursos de uma categoria de programação para outra ou de um órgão para outro.
 
 **Parágrafo único.** Não serão computadas, para efeito do limite previsto neste artigo, despesas relativas a:
@@ -203,13 +183,9 @@ DA AUTORIZAÇÃO PARA CONTRATAÇÃO DE OPERAÇÕES DE CRÉDITO
 
 Art 6o Em cumprimento ao disposto no art. 32/ § Io, I, da Lei de Responsabilidade Fiscal, fica autorizada a contratação das operações de crédito até o limite das despesas de capital, previstas nesta Lei.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 Lcbb 17/1/200610:17:57
 
 r-V^^^í
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 #### CAPÍTULO VI DAS DISPOSIÇÕES FINAIS
 
@@ -222,5 +198,3 @@ Art. 8oEsta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 16 de janeiro de 2006.
 
 OTTOMAR DE SOUSATINTO Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945 Lebb 17/1/200610:17:57

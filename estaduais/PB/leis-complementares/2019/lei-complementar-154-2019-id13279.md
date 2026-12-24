@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos uns, yer uns»
-
-LEI foi publicada no DOE, Nesta Data 05 2019 diaa 210A Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI COMPLEMENTAR N° 154 DE 07 DE MAIO DE 2019.
+LEI COMPLEMENTAR Nº 154, DE 07 DE MAIO DE 2019.
 
 AUTORIA: DEPUTADA CIDA RAMOS
 

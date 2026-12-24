@@ -51,8 +51,6 @@ V - estabelecimento de protocolos de atendimento para gestantes com risco de par
 
 /VI - estímulo à formação e à capacitação continuada de profissionais de saúde para a identificação e manejo de casos de parto prematuro;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima Assembleia Legislativa
 
 VII - instituição de um sistema de monitoramento e avaliação dos resultados das ações do Programa.
@@ -66,5 +64,3 @@ VII - instituição de um sistema de monitoramento e avaliação dos resultados 
 Palácio Antônio Augusto Martins, 30 de junho de 2025.
 
 Deputado Es Qual SOLDADO SAMPAIO Presidente da Asse mbleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

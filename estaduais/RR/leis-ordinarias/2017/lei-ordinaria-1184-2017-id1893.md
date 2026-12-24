@@ -85,8 +85,6 @@ II - realizar estudos para mapear e promover ações para eliminar barreiras arq
 
 E-mail.:gabinete @gabgov.mgov.br
 
-"Amazônia: Património dos Brasileiros"
-
 III - convênios firmados, por intermédio da SETRABES, com entidades públicas ou privadas para a execução de programas, projetos e serviços específicos na forma de contrapartida;
 
 IV - aquisição de material permanente e de consumo, bem como de outros insumos necessários ao desenvolvimento de suas atividades;
@@ -163,8 +161,6 @@ Grampeador de mesa para grampo 2616, estrutura em aço,para grampear até 2 25,0
 
 Pasta suspensa para arquivamento (frontal), plastificada com haste em metal e suporte em plástico medindo aproximadamente 240 mm(altura) e 370 mm 30 10,00 300,00 de (largura). Almofada p/ carimbo n° 03 - cor azul 2 5,00 10,00 Caixa para arquivo permanente, confeccionada em polionda, cor azul 10 3,00 30,00
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete ggabgovsr.gov.br
-
 r'4, 104 ; Ág;ti GOVERNO DE RORAIMA Gitlai-11.0401
 
 Envelope pardo pequeno, medindo 200x280 mm 100 0.30 30,00 Envelope pardo pequeno, medindo 310x410mm 100 0.40 40,00 Envelope pardo pequeno, medindo 260x360 mm 100 0.30 30,00 Fita dupla face medindo 0,25x50m 10 3,00 30,00 Fita durex, medindo 12mmx50m 2 3,00 6,00 Fita gomada, medindo 45mmx50m/larga 2 3,00 6,00
@@ -184,8 +180,6 @@ TOTAL GERAL 15.894,60
 Valor Passagens e Locomoção Qtd Valor total em Reais (R$) Unitário
 
 Acompanhantes para Conselheiros Pessoas com 10 2.600,00 26.000,00 Deficiência.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br
 
 :(;)-MNWI 41191áfir;
 
@@ -294,8 +288,6 @@ TOTAL GERAL 15.894,60
 Valor Passagens e Locomoção Qtd Valor total em Reais (R$) Unitário
 
 Delegados para participarem da IV conferência 16 2.600,00 41.600,00 Nacional de Direitos da Pessoa com Deficiência, durante 07 dias.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br
 
 sr. "Amazõnia: Patrimônio dos Brasileiros"
 

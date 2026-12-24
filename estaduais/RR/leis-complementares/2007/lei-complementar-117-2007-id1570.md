@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 oUc.^ ^,<^3
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 117 DE 16 DE JANEIRO DE 2007.
 
 Altera os artigos 8", 16, 59,1, e 60 da Lei Complementar n\*\* 037, de 19 de maio de 2000, que organiza a estrutura da Defensoria Pública do Estado de Roraima, cria a carreira de Defensor Público, estabelece o Regime Jurídico de seus membros e dá outras providências.
@@ -52,5 +50,3 @@ i " "Amazônia: Patrimônio dos Brasileiros'
 ANEXO ÚNICO DA LEI COMPLEMENTAR N°117 DE 16 DE JANEIRO DE 2007. QUADRO DE CARREIRA DE DEFENSOR PÚBLICO DO ESTADO DE RORAIMA.
 
 CATEGORIA QUANTIDADE DEFENSOR PÚBLICO CATEGORIA ESPECIAL 10 DEFENSOR PÚBLICO DE V CATEGORIA 15 DEFENSOR PÚBLICO DE 2« CATEGORL\ 20 TOTAL 45
-
-Praça do Centro Cívic» s/n® • CEP; 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410- Fax: 0\*\*(95) 623-2344/623-9946

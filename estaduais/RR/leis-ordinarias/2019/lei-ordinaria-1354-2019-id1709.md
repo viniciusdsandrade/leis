@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1.354 DE 19 DE NOVEMBRO DE 2019.
 
 Regula a comercialização de aparelhos ortodônticos e demais produtos de uso restrito da odontologia, por estabelecimentos comerciais autorizados, às pessoas que não sejam profissionais da área odontológica devidamente cadastrados no CRO.
@@ -47,8 +43,6 @@ Governador do Estado de Roraima
 
 Palácio Senador Hélio Campo
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Bras
-
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
@@ -74,5 +68,3 @@ Palácio Antônio Augusto Martins, 19 de dezembro de 2019.
 Deputado Estadual JALSER RENTER
 
 Presidente da Assembleia Legislativa o Esgada de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: património dos brasileiros
-
 LEI N9 1.704, DE 15 DE JULHO DE 2022
 
 O GOVERNADORDO ESTADO DERORAIMA: . . Faço saber que a AssembleiaLegislatix/ado Estado de Koraima aprovou e eu sanciono a seguinte Lei: ' ' ''-- -'
@@ -158,5 +156,3 @@ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 A autenticidadedo documento pode ser conferida no
 
 W endereço informando o código verificador 5541988 e o código CRC59B71C81.
-
-16201.007155/2021.83 5570142v2

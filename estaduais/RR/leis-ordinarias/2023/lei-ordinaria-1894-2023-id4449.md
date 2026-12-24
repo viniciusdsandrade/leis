@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.894, DE 12 DE DEZEMBRO DE 2023.
 
 Altera a Lei n° 59, de 28 de dezembro de 1993, que "dispõe sobre o Sistema Tributário Estadual e dá outras providências", para autorizar o parcelamento do Imposto sobre a Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos - ITCD, e dá outras providências.
@@ -33,7 +29,7 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 I..]
 
-**§ 19** O imposto poderá ser pago em até 24 (vinte e quatro) parcelas mensais e consecutivas, nos termos do regulamento.
+**§ 1º** O imposto poderá ser pago em até 24 (vinte e quatro) parcelas mensais e consecutivas, nos termos do regulamento.
 
 **§ 2º** Fica o Poder Executivo autorizado a conceder desconto
 
@@ -51,8 +47,6 @@ regulamento, desde que atendidas as disposições do art. 14 da Lei Complementar
 
 Palácio Senador Hélio Campos/RR, 12 de dezembro de 2023.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11081901 SEI 13101.0003501/2023.00/ pg. 1
-
 (assinatura eletrônica) ANTONIO DENARIUM
 
 Governador do Estado de Roraima
@@ -60,9 +54,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 12/12/2023, às eletronica
 
 19:31, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código pli verificador 10938227 e o código CRC 39DBFODF.
-
-13101.0003501/2023.00 11081901v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11081901 SEI 13101.0003501/2023.00/ pg. 2

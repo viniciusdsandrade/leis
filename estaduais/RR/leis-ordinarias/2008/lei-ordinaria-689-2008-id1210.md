@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Amazoma: Património dos Brasileros '
-
 LEIN° 689 DE 11 DE NOVEMBRO DE 2008.
 
 "Abre ao Orçamento Fiscal do Estado, em favor do Fundo Especial da Defensoria Pública do Estado de Roraima - FUNDPE/RR, crédito especial no valor global de RS 245.700 D0 (duzentos e quarenta e cinco mil e setecentos reais), para os fins que especifica."
@@ -44,8 +42,6 @@ Palácio Senador Hélio Campos/RR. 11 de novembrode 2008.
 Asti
 
 JOSE DE ANCHIETA JUNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° . CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\* (95) 3623-1410- Fax: 0(95) 2121-7926/2121-7930
 
 Amazona Patrimono dos Brasderes
 
@@ -81,10 +77,6 @@ CAPACIDADE GERENCAR OPERACIONAL DOS ORGAONDE GRANÇA
 | INVESTIMEVIOS | 050 | 1.12.000.00 | 142.0000.001 |
 |  | TOTAL 0.50 | 245.700.00 | 245.700,00 |
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-'Amazona: Patrimonio dos Brasileiros"
-
 ANEXO II DA LEI N° 689 DE11 DE NOVEMBRO DE 2008.
 
 32000 DEFENSORIA PÚBLICA DO ESTADO DE RORAIMA
@@ -102,5 +94,3 @@ QUADRO SINTESE POR RECEITA
 | 1990.99.01 | Repasse de Superávit Financeiro apurado no Balanço |  |
 |  | Patrimonial da DPE - Exercício 2007 | 225.700.00 |
 |  |  | TOTAL 245.700,00 |
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil

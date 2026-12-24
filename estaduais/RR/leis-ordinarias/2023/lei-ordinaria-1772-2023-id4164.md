@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.772, DE 16 DE JANEIRO DE 2023. Institui o Dia Estadual de Combate à Discriminação aos Trabalhadores Domésticos - Lei Miguel Otávio.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -25,4 +23,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 2º** Nesse dia, as entidades representativas da categoria profissional promoverão eventos que permitam a divulgação da importância dos trabalhadores domésticos na sociedade e os direitos trabalhistas.
 
-**Art. 3°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 5º, XIII, bỗ®, do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7403777 e o código CRC EFB14D6F. 13101.0000058/2023.15 7438281v4 SEI 13101.0000058/2023 15 / pg. 1 Lel Ordinaria CASA CIVIL/DATL/LEGISLATIVO 7438281
+**Art. 3°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 5º, XIII, bỗ®, do Decreto Nº 27.971-E/2019. eletrônica 13101.0000058/2023.15 7438281v4 SEI 13101.0000058/2023 15 / pg. 1 Lel Ordinaria CASA CIVIL/DATL/LEGISLATIVO 7438281

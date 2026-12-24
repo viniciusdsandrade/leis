@@ -53,8 +53,6 @@ V - não estar judicialmente impedido de possuir a CNH.
 
 **Art. 5°** A concessão dos benefícios, a que se refere esta Lei, para obtenção de la
 
-Praça do Centro Cívico, 202, Cenho -CEP: 69301-38018oa Vita Roraima !Telefone: (95) 4009-5500/5501
-
 `,`, . 'N I •"- ! I I RORAIMA
 
 (primeira) CM-1 ou de sua renovação para os condutores profissionais, não exime o beneficiário da realização de todos os exames necessários e indispensáveis para a habilitação na categoria pretendida, devendo ser observadas as disposições da Lei n° 9.503, de 23.09.1997 - Código de Trânsito Brasileiro — CTB. e Resoluções do Conselho Nacional de Trânsito - CONTRAN.
@@ -67,7 +65,7 @@ Praça do Centro Cívico, 202, Cenho -CEP: 69301-38018oa Vita Roraima !Telefone:
 
 **§ 4°** Expirada a validade do processo de obtenção de lA (primeira), ou inabilitado o candidato, este somente poderá ser incluído no Projeto, de que trata o art. 1° desta Lei, após decorrido 01 (um) ano a contar do final do processo, devendo comprovar, ainda, a validade dos exames médicos e psicológicos.
 
-**§ 50** Fica reservado às pessoas com deficiência o percentual de 5% (cinco por cento) das vagas destinadas anualmente ao projeto.
+**§ 5º** Fica reservado às pessoas com deficiência o percentual de 5% (cinco por cento) das vagas destinadas anualmente ao projeto.
 
 Art. 6" O Estado de Roraima, por intermédio da Secretaria de Estado da Saúde, será responsável pelo pagamento das despesas relativas ao curso teórico-técnico e ao curso de prática de direção veicular, ministrados pelos Centros de Formação de Condutores - CFCs, e ainda pelo pagamento de despesas relativas aos exames médicos e psicológicos realizados pelas clínicas credenciadas, tanto no processo de primeira CNH quanto na renovação da CNH dos condutores profissionais.
 

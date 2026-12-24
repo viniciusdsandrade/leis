@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 07/05/25, 15:00 SEI/GRR - 17386006 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.200, DE 7 DE MAIO DE 2025.
 
 Dispõe sobre a Revisão Geral Anual dos vencimentos e proventos dos servidores públicos da Defensoria Pública do Estado de Roraima, e dá outras providências.
@@ -44,9 +40,3 @@ Governador do Estado de Roraima
 sei. Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura
 
 Roraima, em 07/05/2025, às 14:26, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r. gov.br/autenticar informando o código verificador 17367382 e o código CRC E821BE32.
-
-13101.0001324/2025.81 17386006v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19085544&infra\_sistem... 1/1

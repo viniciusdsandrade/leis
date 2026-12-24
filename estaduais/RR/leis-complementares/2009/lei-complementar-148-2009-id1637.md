@@ -47,8 +47,6 @@ Palácio Senador Hélio Campos/RR, 15 de julho de 2009.
 
 JOSÉ DE NCHI A JUNIOR Governad r do Estado de Roraima
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
-
 ANEXO A DA LEI COMPLEMENTAR N° 148 DE 15 DE JULHO DE 2009
 
 TITULO DO CARGO: ASSESSOR ESTATÍSTICO — TJ/DAS-406 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Desenvolver atividades inerentes a cálculos estatísticos em geral, criação, análise e interpretação de índices, levantamentos, pesquisas,
@@ -60,8 +58,6 @@ estudos e análise de dados. DESCRIÇÃO DAS TAREFAS: 1. Auxiliar na realizaçã
 5. Executar outras atividades correlatas. Diploma, devidamente registrado, de conclusão de curso de graduação de nível REQUISITOS: superior em Estatística, emitido por instituição oficial de ensino reconhecida pelo MEC e
 
 registro no órgão de classe correspondente. LOTAÇÃO: Comissão Permanente de Estatística e Gestão Estratégica. VINCULAÇÃO ADMINISTRATIVA: Presidência.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0"(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
 
 ANEXO I DA LEI COMPLEMENTAR N° 148 DE 15 DE JULHO DE 2009 Cargos Efetivos de Nível Superior
 
@@ -94,8 +90,6 @@ Código Cargo Quantidade Venc. Inicial Sub Total 20 1.200,00 24.000,00 TJ/NF - 1
 Anexo IV Vencimentos Iniciais dos Cargos Efetivos
 
 Código Vencimento TJ/NS - 1 4.190,49 TJ/NM - 1 2.095,25 TJ/NF - 1 1.200,00
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR0— Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-793
 
 LO OU o LO
 
@@ -176,5 +170,3 @@ DIVISÃO DE SFFAD SROAD OF ESC: RI TLRAOÂO LL)LILTRROÂO ONTABUDADE
 • • 4. LEYRO LE SECÁD DE DIVISÃO DE PLANEJAMENTO E FINANÇAS ARR?: DADADRO PAGAIUMIA FINANÇAS ff- ff. DAD ADOM, CA:, DIVISÃO DE R-LU FY -CL.:AO PLANEJMIENTO 'LI4I2RO RçAVFATARIA
 
 :SEC AO SEc:AD DE 1) REWS T") III DOENSTRAÇ ÃO DE nr,;"1-17•,,C,S UN:LONRIS a I "ia PESSOAL RECURSOS DIVISÃO DE DEEENV TREMMENTO [14)5) DE L \_.„ ONTRO f: CDRTRDEE Cf- fA'RRfAi REOJR5DE, DUAL FR'. NCAL DES:s0Al, M-CURDROR MANOS ROARKEP::
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone/Fax: 0\*\*(951 2121-7926/2121-7930

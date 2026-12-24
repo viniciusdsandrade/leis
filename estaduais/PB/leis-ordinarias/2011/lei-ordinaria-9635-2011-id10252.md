@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos lins, que esta
+LEI Nº 9.635, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, ... I,;.. L'J.' ~6 No.ta Dala, 2? I !:ZZ ..1JlL ( ;<';J cA d;\c., (Ã::: (1 .. Gerência Executiva de Registro de AIos e Leglstaçlo da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.635 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ADRIANO GALDINO
+AUTORIA: DEPUTADO ADRIANO GALDINO
 
 Torna obrigatória a utilização de depósitos de lixo pelos vendedores ambulantes,
 

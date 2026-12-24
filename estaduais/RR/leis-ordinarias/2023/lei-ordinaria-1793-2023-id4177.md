@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.793, DE 19 DE JANEIRO DE 2023. Institui a Exposição-Feira Agropecuária do Estado de Roraima - EXPOFERR, a ser realizada anualmente, na primeira semana do mês de setembro.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -25,4 +23,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do E
 
 **Art. 2°** A Exposição Feira Agropecuária do Estado de Roraima - EXPOFERR passa a integrar o Calendário Oficial de Eventos do Estado de Roraima.
 
-**Art. 3°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 19 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 19/01/2023, às assinatura 12:48, conforme Art. 5°, XIII, b, do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7458608 e o código CRC 55E17642. 13101.0000192/2023.16 7473220v2 SEl 1310100001021302316/04 1
+**Art. 3°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 19 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 19/01/2023, às assinatura 12:48, conforme Art. 5°, XIII, b, do Decreto Nº 27.971-E/2019. eletrônica 13101.0000192/2023.16 7473220v2 SEl 1310100001021302316/04 1

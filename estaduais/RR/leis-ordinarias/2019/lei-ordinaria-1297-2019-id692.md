@@ -157,8 +157,6 @@ c) atividade de instrutoria exercida no âmbito do Tribunal de Contas, nos últi
 
 **§ 1°** A formação complementar referida no inciso IV deste artigo somente será aceita quando realizada nas áreas de conhecimento relacionadas direta e imediatamente com as at. v ida administrativas e jurisdicionais de atuação do Tribunal de Contas.
 
-"Amazônia: Património dos Brasileiros"
-
 **§ 2°** Para efeito da alínea "a", do inciso IV, serão aceitos os títulos anteriores à edição
 
 desta Lei.
@@ -675,8 +673,6 @@ CARGO CLASSE PADRÃO VENCIMENTO
 
 4 13.262,27
 
-"Amazônia: Patrimõnio dos Brasileiros"
-
 5 14.588,50
 
 ANEXO E FUNÇÕES GRATIFICADAS
@@ -923,8 +919,6 @@ III - assessorar a Administração;
 
 IV - comprovar a legalidade e avaliar os resultados quanto à economicidade, eficácia e eficiência, da gestão orçamentária, financeira, operacional e patrimonial das unidades que compõem a
 
-"Amazónia: Patrimônio dos Brasileiros"
-
 estrutura da unidade;
 
 V - coordenar e executar auditorias internas;
@@ -1042,8 +1036,6 @@ SITUAÇÃO ATUAL NOVA SITUAÇÃO CLASSE NÍVEL VENCIMENTO VENCIMENTO CLASSE PADR
 ANEXO J ENQUADRAMENTO DOS OCUPANTES DO CARGO ANALISTA ADMINISTRATIVO - TC/AAD
 
 SITUAÇÃO ATUAL NOVA SITUAÇÃO CLASSE NÍVEL VENCIMENTO VENCIMENTO CLASSE NÍVEL - 5.480,00 1 - 5.754,00 2 A (Inicial) 6.041,70 5% 3 6.343,79 4 - 6.660,97 5 1 6.988,81 6.994,02 6 B A 2 7.687,69 7.693,43 (Intermediária) 7 8.456,46 10% 3 8.462,77 8
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil
 
 4 9.302,11 9.309,04 9 5 10.232,32 10.239,95 10 6 11.255,55 11.263,94 11 7 12.381,10 12.390,34 12 C (Final) B 8 13.619,21 13.629,37 13 10% 9 14.981,13 14.992,31 14 10 16.479,25 16.491,54 15 11 18.127,17 18.140,69 1 12 19.939,89 19.954,76 Especial 2 C 13 21.933,88 21.950,24 10% 3 (Em extinção) 14 24.127,27 24.145,26 4 15 26.539,99 26.559,79 5
 

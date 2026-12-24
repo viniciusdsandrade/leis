@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros
-
 LEI N° 1.562, DE 23 DE NOVEMBRO DE 2021 Cria a Política Estadual de Incentivo ao Consumo Sustentável e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -97,4 +95,4 @@ VI - VETADO.
 
 **Art. 7º** Esta Lei entra em vigor 90 (noventa) dias após a sua publicaçao. Palácio Senador Hélio Campos, 23 de novembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 23/11/2021, às CEI 13101 0 T00 2452790
 
-eletrônica 21:13, conforme Art. 5º, XIII, 'b', do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3448959 e o código CRC 157EB7A9. 13101.0004279/2021.92 3453720v3 Tai Ordináro CARA RAI DATI 4 ECIRI ATBIO 9453720 CEJ 12101 0004970/2021 02 764 4
+eletrônica 21:13, conforme Art. 5º, XIII, 'b', do Decreto Nº 27.971-E/2019. 13101.0004279/2021.92 3453720v3 Tai Ordináro CARA RAI DATI 4 ECIRI ATBIO 9453720 CEJ 12101 0004970/2021 02 764 4

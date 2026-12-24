@@ -79,9 +79,9 @@ XII - MANTER INTERCÂMBIO COM OS CONSELHOS FEDERAL ESTADUAIS DE EDUCAÇÃO, ALÉ
 
 XIII - DIVULGAR EM BOLETIM PRÓPRIO ESTUDOS E ATOS SO BRE Educação e, no Diário Oficial do Estado/ o que for necessário.
 
-**§ 12** - Dependem de homologação do Secretár IO DE ES- tado de educação/ cultura e desporto as normas gerais a que se REFERE O inciso i deste artigo, a serem baixadas através de resoluções
+**§ 1º** - Dependem de homologação do Secretár IO DE ES- tado de educação/ cultura e desporto as normas gerais a que se REFERE O inciso i deste artigo, a serem baixadas através de resoluções
 
-**§ 22** - Poderá o Conselho Estadual de Eduoação, em consonância com o art. 71 da lei 5.692/71, delegar parte de suas compe tências aos conselhos de educação que se organizem nos municípios onde haja condições para tanto.
+**§ 2º** - Poderá o Conselho Estadual de Eduoação, em consonância com o art. 71 da lei 5.692/71, delegar parte de suas compe tências aos conselhos de educação que se organizem nos municípios onde haja condições para tanto.
 
 CAPITULO II
 
@@ -137,13 +137,13 @@ F) CONDENAÇÃO JUDICIAL QUE COMPFlOMETA A HO NORABILIDADE DO CARGO;
 
 G) EXERCÍCIO DE MANDATO POLÍTIÇO-PARTIDÁ" RIO COM INCOMPATIBILIDADE DE HORÁRIOS.
 
-**§ 12** - EM QUALQUER DOS CASOS A VAGA DECORRENTE SERÁ SUPRIDA PELA NOMEAÇÃO DE OUTRO CONSELHEIRO INDICADO PELA MESMA VIA PRE VISTA NO ART. 32 DESTA LEI, PARA COMPLETAR O PRAZO DO MANdAtO EXTINTO.
+**§ 1º** - EM QUALQUER DOS CASOS A VAGA DECORRENTE SERÁ SUPRIDA PELA NOMEAÇÃO DE OUTRO CONSELHEIRO INDICADO PELA MESMA VIA PRE VISTA NO ART. 32 DESTA LEI, PARA COMPLETAR O PRAZO DO MANdAtO EXTINTO.
 
-**§ 22** - A APRECIAÇÃO DAS JUSTIFICATIVAS DE AUSÊNCIA SERÁ DA COMPETÊNCIA DO PLENÁRIO, CABENDO RECURSO NO PRAZO MÁXIMO DE 15 DIAS DA DECISÃO TOMADA.
+**§ 2º** - A APRECIAÇÃO DAS JUSTIFICATIVAS DE AUSÊNCIA SERÁ DA COMPETÊNCIA DO PLENÁRIO, CABENDO RECURSO NO PRAZO MÁXIMO DE 15 DIAS DA DECISÃO TOMADA.
 
-**§ 32** - Somente em circustÁncias excepcionais a Pre sidência do Conselho concederá licença a conselheiro efetivo SEM APROVA ção do Plenário, a qual não poderá ultrapassar sessenta (60) DIAS NO MÁ ximo, sob pena de perda de mandato.
+**§ 3º** - Somente em circustÁncias excepcionais a Pre sidência do Conselho concederá licença a conselheiro efetivo SEM APROVA ção do Plenário, a qual não poderá ultrapassar sessenta (60) DIAS NO MÁ ximo, sob pena de perda de mandato.
 
-**§ 42** - Finda a licença de que trata o parágrafo an terior, BEM COMO CESSADOS OS IMPEDIMENTOS, PODERÁ O CONSELHEIRO REASSU MIR DE IMEDIATO E AUTOMATICAMENTE SUAS FUNÇÕES. '
+**§ 4º** - Finda a licença de que trata o parágrafo an terior, BEM COMO CESSADOS OS IMPEDIMENTOS, PODERÁ O CONSELHEIRO REASSU MIR DE IMEDIATO E AUTOMATICAMENTE SUAS FUNÇÕES. '
 
 CAPITULO III
 
@@ -151,9 +151,9 @@ DA ESTRUTURA E FUNCIONAMENTO
 
 **Art. 62** - Após a instalação do Conselho, pe .o titular da pasta da educação/ enquanto não aprovado o regimento do CEE/ assu mirá a Presidência do mesmo o Conselheiro mais idoso.
 
-**§ 12** - As eleições para Presidente e Vice-Presidente DO CEE SERÃO REALIZADAS CONFORME DISPUSER O REGIMENTO DO MESMO.
+**§ 1º** - As eleições para Presidente e Vice-Presidente DO CEE SERÃO REALIZADAS CONFORME DISPUSER O REGIMENTO DO MESMO.
 
-**§ 22** - Sempre que estiver presente às reuni Oes, o Governador ou o secretário estadual de educação, cultura e des PORTOS, AS
+**§ 2º** - Sempre que estiver presente às reuni Oes, o Governador ou o secretário estadual de educação, cultura e des PORTOS, AS
 
 sumirá a Presidência de honra.
 
@@ -179,13 +179,13 @@ c) Comissões
 
 inciso II do art. 82 poderão ser Permanentes ou Temporárias.
 
-**§ 12** - As Comissões de Encargos Educacionais e de Le-
+**§ 1º** - As Comissões de Encargos Educacionais e de Le-
 
 governo do estado de roraima
 
 gislação e Normas são permanentes e reger-se-ão por Normas Específicas.
 
-**§ 22** - são temporárias as comissões com denomina" i
+**§ 2º** - são temporárias as comissões com denomina" i
 
 ÇÃO/ OBJETIVO/ COMPOSIÇÃO E PRAZO DE DURAÇÃO FIXADOS NO ATO DE SUA CONSTITUIÇÃO.
 
@@ -195,11 +195,11 @@ DAS DISPOSIÇÕES GERAIS
 
 **Art. 10** - Para efeito de gratificação de presen ça (JETON) AOS RESPECTIVOS MEMBROS/ O CEE FICA CLASSIFICADO NA ALÍNEA "C" DO ART. 12 DO DECRETO FEDERAL N2 69.382 DE 19 DE OUTUBRO DE 1971 (ÓRGÃO DE 32 GRAU).
 
-**§ 12** - 0 CONSELHEIRO QUE RESIDIR FORA DA CIDADE SEDE DO CEE/ TERÁ DIREITO À DIÁRIA E PASSAGEM PARA SUA LOCOMOÇÃO/ QUAN DO CONVOCADO PARA REUNIÃO DO COLEGIADO.
+**§ 1º** - 0 CONSELHEIRO QUE RESIDIR FORA DA CIDADE SEDE DO CEE/ TERÁ DIREITO À DIÁRIA E PASSAGEM PARA SUA LOCOMOÇÃO/ QUAN DO CONVOCADO PARA REUNIÃO DO COLEGIADO.
 
-**§ 22** - A diária de Conselheiro será fixada com base no maior vencimento de cargo em comissão do quadro geral do poder Executivo e prevista do Decreto que a fixar.
+**§ 2º** - A diária de Conselheiro será fixada com base no maior vencimento de cargo em comissão do quadro geral do poder Executivo e prevista do Decreto que a fixar.
 
-**§ 32** - 0 Presidente terá direito a di ar IA EM VA"
+**§ 3º** - 0 Presidente terá direito a di ar IA EM VA"
 
 lor igual ao fixado para dirigente de órgãos autárquicos/ quando EM
 
@@ -213,9 +213,9 @@ A) - INSTALAÇÕES CONDIGNAS, EXCLUSIVAS E APROPRIADAS A SUA NATUREZA DE TRABALH
 
 B) - RECURSOS MATERIAIS, FINANCEIROS E HU MANOS.
 
-**§ 12** - 0 CEE É PARTE INTEGRANTE DA ESTRUTURA DE CARGOS DA SECRETARIA ESTADUAL DE EDUCAÇÃO, CULTURA E DESPORTOS.
+**§ 1º** - 0 CEE É PARTE INTEGRANTE DA ESTRUTURA DE CARGOS DA SECRETARIA ESTADUAL DE EDUCAÇÃO, CULTURA E DESPORTOS.
 
-**§ 22** - o cee constitui unidade orçamentária da se cretaria Estadual de Educação, Cultura e Desportos devendoj encami nhar À MESMA SUA PROGRAMAÇÃO ANUAL COM PREVISÃO ORÇAMENTÁRIA PARA INCLUSÃO NO ORÇAMENTO GLOBAL DAQUELA SECRETARIA. '
+**§ 2º** - o cee constitui unidade orçamentária da se cretaria Estadual de Educação, Cultura e Desportos devendoj encami nhar À MESMA SUA PROGRAMAÇÃO ANUAL COM PREVISÃO ORÇAMENTÁRIA PARA INCLUSÃO NO ORÇAMENTO GLOBAL DAQUELA SECRETARIA. '
 
 ART. 12-0 CEE DE ACORDO COM O DISPOSTO NA LEI DE DIRETRIZES E BASES DA EDUCAÇÃO NACIONAL E DEMAIS NORMAS PERTINEN TES EM VIGOR, TERÁ SUAS ATRIBUIÇÕES DEFINIDAS NO SEU REGIMENTO INTER NO. I
 

@@ -58,5 +58,3 @@ Art. 7' A empresacertificada poderá usar o selo em sua logomarca durante o per�
 Art. 8' Esta lei entra em vigor na data de sua publicação.
 
 Palácio Antânio Martins, 26 de julho de 2022.
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima-- Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.lea:b!/.

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 tmit»ítütnsi93i mmm MM \WIW M
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 813 DE 7 DE JULHO DE 2011.
 
 "Aprova prorrogação do prazo de duração da Secretaria de Estado Extraordinária da Promoção Humana e Desenvolvimento - SEPHD."
@@ -34,5 +32,3 @@ Art. Io Fica aprovada a prorrogação do prazo de duração da Secretaria de Est
 Palácio Senador Hélio Campos/RR, 7 de julho de 2011.
 
 JOSÉ DE ÍANCHIET& JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 DATL/Casa Civil

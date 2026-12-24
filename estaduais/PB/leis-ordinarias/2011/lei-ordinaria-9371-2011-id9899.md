@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9899"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/9899/9899_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.371, de 03 de junho de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-t9rtifico •. para Os devidos fins. que esta
+LEI Nº 9.371, DE 03 DE JUNHO DE 2011.
 
-LEI fOI publicada no DOE N ••t. Data~ r· Q" I c:> 6 \. \ (.$.:)10,. ~ v. 'CÃ :: 1!BP tf 0\ •
-
-Ger~nCl8 ExecutIva de Registro de Atos 6 Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.371 ,DE ')3 DE JUNHO DE 2011 Al'TORIA: DEPUTADO ARNALDO MONTEIRO
+Al'TORIA: DEPUTADO ARNALDO MONTEIRO
 
 Reconhece de Utilidade Pública a Loja Maçônica Dogival Costa, localizada no Município de Esperança, neste Estado.
 

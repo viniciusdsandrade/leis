@@ -38,5 +38,3 @@ Art. 4' Nas renovações de contratos já em vigor, será observado o disposto n
 Art. 5' Esta lei entra em Vigor na data de sua publicação.
 
 Palácio Antânio Martins, 27 de dezembro de 202 1
-
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fine(95) 4009-5500/5501 ALE-RR na intemet: !!112S;/Za!:!:::!Sg:!21Z.

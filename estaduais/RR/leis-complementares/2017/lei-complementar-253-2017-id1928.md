@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 253 DE 6 DE MARÇO DE 2017 "Dispõe sobre a criação da Gratificação de Atividade de Risco (GAR), e dá outras providênciasạẠạ
 
 A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:

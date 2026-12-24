@@ -51,13 +51,9 @@ pagamento de multa de acordo com parâmetros descritos no Parágrafo único do a
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **§ 1º** A pena de multa, graduada de acordo com a gravidade da infração, a vantagem auferida e a condição econômica do fornecedor, será aplicada mediante procedimento administrativo, revertendo para o Fundo de que trata a Lei n° 1.193 de 10 de julho de 2017, que institui o fundo Estadual de Defesa do Consumidor, (FEDC), com autonomia administrativa, financeira e contábil e de natureza Orçamentária, em atendimento ao disposto no artigo 57°, da Lei Federal n° 8.078 de 11 de setembro de 1990.
 
@@ -74,7 +70,5 @@ ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932

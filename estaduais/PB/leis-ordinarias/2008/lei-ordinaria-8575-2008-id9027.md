@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LE! foi publicada no DOE, nesta Data Tl,00 1200 Lara dúcia So Gerência Executiva de Registro de Atos e Legislacão da Casa Civil do Governador
-
-ESTADO DA PARAIBA
-
-LEIN 8.575 , DE 16 DE JUNHO DE 2008
+LEI Nº 8.575, DE 16 DE JUNHO DE 2008.
 
 Concede o Título de Cidadão Paraibano ao Senador Aldemir Santana, e dá outras providências.
 

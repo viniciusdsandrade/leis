@@ -61,8 +61,6 @@ E-mail.:gabinete ggabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 **Art. 8°** O planejamento e a supervisão do emprego do CVPBMI far-se-á de acordo com as diretrizes do Comando-Geral de cada Corporação, aplicável aos seus integrantes, conforme a Instituição de origem do militar inativo.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa. Vista-RR — Brasil E-mail.:gabinete ggabgov.rtgov.br Fone/Fax: (95)21217930 / 21217932
-
 **Art. 9°** A designação para atuação de cada força militar estadual, em cada Escola da Rede Estadual de Educação que adotar a doutrina militar, será da competência do (a) Chefe do Poder Executivo.
 
 **Parágrafo único.** Policiais e Bombeiros militares inativos poderão atuar conjuntamente nas Unidades Escolares, de acordo com o interesse, necessidade e conveniência da Administração Pública.

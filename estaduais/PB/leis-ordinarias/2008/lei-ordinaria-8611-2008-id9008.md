@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-·f.\*. . -. (..l n·'.C,v. para o::; deVldo5 it:/:, . \_ .:\c.
-
-OE, nesta Data
-
-a .. ..
-
-Gerência Executiva dI!! r~eglsiro de ".tos e Le9'stação da Casa Civil do Governar1o'
-
-LEI N° 8 . 611 ,DE 30 DE JUNHO DE 2008
+LEI Nº 8.611, DE 30 DE JUNHO DE 2008.
 
 Autoriza a doação de um imóvel do acervo patrimonial do Estado da Paraíba para a Prefeitura Municipal de Santa Luzia, neste Estado, e adota outras providências.
 

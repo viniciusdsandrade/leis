@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.475, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, - CC L./ ~ Nesta ata,\_. ,L D' :~ \_\_ L,I..::.r )2) c.. ,,",\_<2l. Gerênr:la Exaçutiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAiBA
-
-LEI N° 9.475 ,DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre a obrigatoriedade da rede de farmácias do Estado da Paraíba, que participam do Programa Farmácia Popular do Governo Federal, afIxar em lugar de boa visibilidade, nas suas dependências, a relação dos remédios contemplados pelo programa.
 

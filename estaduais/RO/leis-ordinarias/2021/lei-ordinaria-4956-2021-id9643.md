@@ -38,7 +38,3 @@ Fonte Código Especificação Despesa de Valor Recurso
 FUNDO ESTADUAL DE COMBATE E ERRADICAÇÃO DA 17.308.776,30 POBREZA DE RONDÔNIA - FECOEP/RO DESENVOLVER AÇÕES SOCIAIS REFERENTES À 23.011.08.244.2087.1451 CALAMIDADE PÚBLICA 339048 0317 16.780.200,00 CAUSADA PELO CORONAVÍRUS (COVID-19) 339039 0317 528.576,30 TOTAL R$ 17.308.776,30
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/02/2021, às 19:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-código verificador 0016307764 e o código CRC
-
-10DD1579.

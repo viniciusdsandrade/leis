@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cortifico, para os devidos fins , <I "': ~5("
+LEI Nº 9.197, DE 13 DE JULHO DE 2010.
 
-f; -':j 7 ",: ) ~ ..-
-
-LEI foi publicada no DOE , neste Data d li~ '~;'-~~~~ ' .,,:.0. . . ' !' :\' I ' k-:?Jl -, ,t oA
-
-CA J V\ Gerl:nr.in Exe cutiva de Regi stro de Atos e ~~'1t< L eÇl, slüç~O dí3 Casa Civil do Govemed0' ESTADO DA PAR.AIBA ASSEMBLÉA LEGISLATIVA Cosa J~ Epl/clclu Pc.uOO
-
-LEI N° 9.197 ,DE 13 DE JULHO DE 2010. AUTORIA: no PODER EXECUTIVO
+AUTORIA: no PODER EXECUTIVO
 
 Altera o art 3° da Lei nO. 8.810, de 26 maio de 2009, que dispõe sobre a Criação do Conselho de Desenvolvimento Econômico e Social do Estado da Paraíba - FDES/PB, e dá outras providências.
 

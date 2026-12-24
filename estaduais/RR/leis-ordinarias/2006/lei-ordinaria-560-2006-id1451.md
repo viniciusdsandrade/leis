@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 &
 
 LEI N° 560 DE 3 DE OUTUBRO DE 2006.
@@ -58,8 +56,6 @@ Art 4o Os membros que compõem o CONSEC/RR serão indicados pelos respectivos Se
 PABX" 0\*\*(95) 623-1410 • Fax 0\*\*(95) 623-2344/623-9945
 
 -\ ^—IÍa \ •\*•••«
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 Art 3o O inciso XIV, do § Io, do art 4o da Lei n°. 492, de 30 de março de 2005, passa a vigorar com a seguinte redação:
 

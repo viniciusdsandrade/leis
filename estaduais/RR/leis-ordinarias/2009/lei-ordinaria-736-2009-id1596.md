@@ -45,6 +45,4 @@ Palácio Senador Hélio Campos, 12 de agosto de 2009.
 
 JOSÉ DE ÀNCHIEtA JÚNIOR Governadoí do Estadp de Roraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930
-
 /

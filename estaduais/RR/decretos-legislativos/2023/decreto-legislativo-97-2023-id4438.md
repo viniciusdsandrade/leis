@@ -33,5 +33,3 @@ Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n' 50/1
 Art. 2' Este decreto legislativo entra em vigor na data de sua publicação
 
 Palácio Antõnio Augusto Martins, 22 de novembro de 2023
-
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 -- Boa Vista Roraima -- Brasil. cone (95) 4009-5500/5501 ALE-RR na intemet: httosl//al,rr.lea.br/.

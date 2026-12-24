@@ -53,10 +53,6 @@ Palácio Senador Hélio Campos/RR, 25 de agosto de 2022
 
 Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 25/08/2022, às 12:24, conforme Art. 5', Xlll, "b", do Decreto N' 27.971- E/2019
 
-A autenticidade do documento pode ser conferida no endereço ]11ili29;#$ç!:!r:ggX:bliZê!!!ç!!!!çê{ informando o código veriücador 5894634e o código CRC 427A8A6B.
-
-15101.006776/2022.96 6049665v5
-
 '\
 
 l of2 26/08/2022 10

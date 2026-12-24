@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 461 DE 9 DE SETEMBRO DE 2004.
 
 "Dispõe sobre a obrigatoriedade da afixacão em estabelecimentos comerciais de Placa, ou similar, contendo telefones e informações dos Órgãos de Defesa do Consumidor, para conhecimento do consumidor."

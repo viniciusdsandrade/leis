@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8952"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8952/8952_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.549, de 04 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C\_mi"ifü:o , psra os devido:-: fins, que esta
-
-LEI fel publk~adB no DOf.·, nest~ Data ~1rQQ\_or442=, - r -~~...-M..~.~=g;:~l===:""""""""\_.:nr ESTADO DA PARAISA Gerência Executh/8 de i~egistro de Atos r ASSEMBLÉIA LEGISLATIVA LPi- .-.!,· :'.""'~.~ i~cr:: ···:·": -i.--·G0vernadn: "Casa de Epitácio'Pessoa"
-
-~EI Nºa. 549 , DE 04 DE JUNHO DE 2008
+LEI Nº 8.549, DE 04 DE JUNHO DE 2008.
 
 Modifica dispositivos da Lei nº 4.273, de 21 de agosto de 1981, com a redação dada pela Lei nº 5.349, de 09 de janeiro de 1991.
 

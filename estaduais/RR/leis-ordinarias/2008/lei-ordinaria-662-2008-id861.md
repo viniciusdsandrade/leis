@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN°662 DE 17 DE ABRIL DE 2008.
 
 "Autoriza o Poder Executivo a contratar operação de crédito interna com a Caixa Econômica Federal, para financiamento do empreendimento Otimização e Ampliação do Sistema de Esgoto Sanitário de Boa Vista, no valor que especifica".
@@ -36,5 +34,3 @@ Art 4o Esta Lei entra em vigor na data de sua publicação
 Palácio Senador Hélio Campos/RR, 17 de abril de 2008.
 
 JOSÉ DE ÁNCfflÊTAJÜNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930

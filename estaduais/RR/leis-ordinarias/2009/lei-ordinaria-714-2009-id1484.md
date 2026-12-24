@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros\*
-
 LEIN° 714 DE 21 DE MAIO DE 2009.
 
 "Altera o art. 2°, da Lei n° 555, de 14 de julho de 2006."
@@ -30,8 +28,6 @@ Art 2° A Área de Proteção Ambiental Baixo Rio Branco - APA-BRB, tem uma áre
 Ponto Latitude Longitude 1 0° 57'23,21" N 61°7'19,57"WGr 2 0°56'32,36"N 61°6'5,34"WGr 3 0°51'54,21"N 61°5'23,84"WGr 4 0°49'36,44"N 60°58'2,70 5 0°48'8,99"N 60°57'58,58"WGr 6 0°41'5,31"N 61°5'6,41"WGr
 
 Fone/Fax: (95) 2121-7926 / 2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 7 0°39'16,06" N 61°0'35,46"WGr 8 0°39'8,45"N 60°58'48,17"WGr 9 0°37'59,29"N 60°57'54,23"WGr 10 0°11 '29,53" N 60°59'9,24"WGr 11 1°35'21,53" S 61°28'27,91"WGr 12 1°23'21,54"S 61°50'22,68"WGr 13 0°57'51,39"N 61°21'25,14"WGr
 

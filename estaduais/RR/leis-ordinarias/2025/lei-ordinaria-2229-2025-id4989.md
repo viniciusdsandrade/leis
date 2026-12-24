@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: património dos brasileiros'
-
 LEI NQ2.229, DE 2 DE JULHO DE 2025
 
 Dispõe sobre a proibição à diferenciação na definição do prazo de marcação de consultas, exames e outros procedimentos entre os pacientes cobertos por planos ou seguros privados de assistência à si3úde e os pacientes custeados porrecursos próprios.
@@ -42,5 +40,3 @@ ANTONIO DENARIUM Governador do Estado de Roraima
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 0:1/07/2025, às 17:49, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-EI/2019.
 
 A autenticidadedo documento pode ser conferida no endereço informando o código verificador 18090649 e o código CRC200F12BC.
-
-13101.0001702/2025.26 18194872v3

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA •AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 342 de 22 de AGOSTO de 2002.
 
 "Altera dispositivos da Lei n° 338, de 28 de junho de 2002 e dá outras providências".

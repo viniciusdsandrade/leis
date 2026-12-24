@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: património dos brasileiros
-
 LEI Ne 1.609, DE 03 DE JANEIRO DE 2022
 
 Altera dispositivosda Lei ne 153, de IP de outubro de 1996; dispõe sobre a reestruturação do Quadro de Pessoal, do Planode Carreirae de Cargosdos Servidoresdo Ministério Público do Estado de Roraíma e dá outras providências.
@@ -119,8 +117,6 @@ Documento assinado eletronicamenteporAntonio .. . -. Denarium, Governador do Est
 
 A autenticidadedo documento pode ser conferida no
 
-W endereço informando o código verificador 3772972 e o código CRC OC680CE9.
-
-13101.0000023/2022.97 3774164v2
+W endereço informando o
 
 e=/\ f"Ê\?'ÊÍ ./lí'''\g\:"T"} í$ [::!' $ Í.= ...-$ {= $,

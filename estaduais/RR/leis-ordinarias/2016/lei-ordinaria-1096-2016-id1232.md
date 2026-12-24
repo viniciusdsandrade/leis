@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 LEIN" 1.096 DE 15 DE AGOSTO DE 2016.
 
 "Cria o cargo de Secretário Adjunto do Tesouro Estadual, e dá outras providências."
@@ -40,8 +38,6 @@ SUELY CAMPOí Governadora do Estado da Roraima
 ...
 
 Praça do Ccnlro Cívico s/n° - CEP: 69.301 -380 -Boa Vista-RR - Brasil E-mail.:gabineie (ei izabgov.rr.gov.br !£ Fone/Fax: (95) 21217930 / 21217932 £
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO ÚNICO
 
@@ -84,5 +80,3 @@ XIII - coordenar e acompanhar o programa de reestruturação e ajuste fiscal jun
 XIV - auxiliar diretamente o Secretário de Fazenda em assuntos de competência do Tesouro Estadual;
 
 XV - executar outras atividades correlatas.
-
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete (ffgaligov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Cartifico, para os devidos fins " :.: 151 for publicada no DOE. neste Deta 14 103105
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Gerência Exacutiva de Registro de Aer Casa de lipiracio Pessoa i rosaçãoda Casa Civildo Governarian
-
-LEI N° 8.733, DE 10 DE MARÇO DE 2009
+LEI Nº 8.733, DE 10 DE MARÇO DE 2009.
 
 Altera os artigos 5° e 14 da Lei n° 8.320,d e 03 de setembro de 2007, que institui o "Sistema Estadual de Habitação de Interesse Social - SEHIS e o Conselho Estadual de Habitação de Interesse Social, cria o Fundo Estadual de Habitação e Regularização Fundiária - FEHREF e dá outras providências".
 

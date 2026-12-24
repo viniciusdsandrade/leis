@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12507"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/12507/12507_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.524, de 07 de maio de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Ce rtifico, pa ra os devidos fin::;, que esta LE foi pu blic.§da no DOE, nosta Data Ãl 0- . { r ::--7~~~QUi::~~-\_. - Gerênci a Executiva de Registro de Ato~ r: • L,'~:lslar,,~ 0 da Casa Civil do Governado' ESTADO DA PARAIBA' .
-
-8.5 24 , DE 07 DE MAIO DE 2008
+LEI Nº 8.524, DE 07 DE MAIO DE 2008.
 
 Concede o Título de Cidadão Paraibano ao Senhor Michel Tuma Ness, e dá outras providências.
 

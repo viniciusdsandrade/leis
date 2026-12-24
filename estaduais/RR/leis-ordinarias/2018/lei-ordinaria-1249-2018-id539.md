@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N" 1249 DE 07 DE FEVEREIRO DE 2018.
 
 Dispõe sobre a Lei de Incentivo à Formação Política e Participação da Juventude Roraimense no Processo Legislativo Estadual e nas políticas públicas Estaduais, conforme assevera o artigo 14 da Magna Carta Brasileira vigente.

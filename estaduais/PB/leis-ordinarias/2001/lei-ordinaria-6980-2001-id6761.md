@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi p;,\_1blicarl.'l ,-:··-, i~J :-, ...
-
-L/ . • 0° . Nestp D~ ....;,,:.,~.1l- ...üCo .'lcc~ . . ---- , , . ,• )0'-70, • . ~O\ • ·-··-·-- "'· Ç?\ . .. Gerência Executiva d~ Fl <-·~\_:r-:;\'·) ~0 ,:,to:, "' Legislação da Casa Civ!l do G0110rnador
-
-ESTADO DA PARAÍBA
-
-LEI N.º 6.980 , DE 21 DE JUNHO DE 2001
+LEI Nº 6.980, DE 21 DE JUNHO DE 2001.
 
 Dispõe sobre a proibição da inclusão de alimentos geneticamente modificados na composição da merenda escolar fornecida aos alunos dos estabelecimentos de ensino no Estado da Paraiba.
 

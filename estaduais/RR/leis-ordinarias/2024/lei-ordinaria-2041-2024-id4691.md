@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: património dos brasileiros"
-
 LEI Ne 2.041, DE 2 DE SETEMBRO DE 2024
 
 Dispõe sobre a prestação de auxílio, às pessoas com deficiência e/ou mobilidade reduzida nos supermercados, lojas de departamento e estabelecimentos congêneres do estado de Roraima.

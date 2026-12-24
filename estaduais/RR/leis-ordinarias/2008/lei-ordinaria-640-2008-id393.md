@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 640 DE 11 DE MARÇO DE 2008.
 
 "Cria cargos comissionados e funções dc& confiança na Estrutura da Casa Civil dos Governo do Estado, e dá outras providências", s
@@ -39,10 +37,6 @@ Palácio Senador Hélio Campos/RR, 11 de março de 2008.
 
 JOSÉ DE ANCfflflTA JÚNIOR Governador áo Estanode Roraima
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: (95) 4623-1410 • Fax: (95) 2121-7926 / 2121-7930
-
-'Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO ÚNICO DA LEI N° 640 DE 11 DE MARÇO DE 2008.
 
 QUADRO DE CARGOS COMISSIONADOS E FUNÇÕES DECONFIANÇA ACRESCIDAS NA CASA CIVDL DO GOVERNO DO ESTADO DE RORAIMA
@@ -62,5 +56,3 @@ CNESIU GERENTE DE PROJETO II 03 3.210.00 9.630.00
 CNES IV GERENTE DE PROJETO III 05 2.500.00 12.500.00
 
 TOTAL 18 - 69.377,30
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: (95)4623-1410 • Fax: (95)2121-7926 / 2121-7930

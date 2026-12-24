@@ -51,8 +51,6 @@ xii\* GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do 
 
 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O futuro 6 agul
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 VII - 2ª Vara Criminal - Tóxicos e Hábeas Corpus;
 
 VIII - 3ª Vara Criminal - Execuções Penais e Precatórias;
@@ -91,8 +89,6 @@ II - presidir o Tribunal do Júri; e
 | DE RORAIMA | Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 |
 
 fauto e aqui
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 III - funcionar como Auditor na Justiça Militar."
 
@@ -134,8 +130,6 @@ xiii GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do C
 
 GOVERNO DE RORAIMA
 
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 **§2°** O Juiz Substituto, que se deslocar da respectiva sede no desempenho de suas funções, terá direito à percepção de ajuda de custo, correspondente a 1/30 avos de seu vencimento básico, por deslocamento, observado o disposto no parágrafo primeiro, sendo vedada a concessão de diárias."
 
 "Art. 257. OMISSIS.
@@ -159,8 +153,6 @@ Governador do Estado de Roraima
 iii\* GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
 
 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE BORASA
-
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
 
 ERRATA
 

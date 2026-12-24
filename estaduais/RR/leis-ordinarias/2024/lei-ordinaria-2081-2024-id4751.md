@@ -45,11 +45,7 @@ lassinatura elelrõnica) ANTONIO DENARIUM Govemador do Estado de Rorainaa
 
 A autenticidade do documento pode ser conferida no
 
-CRC 89DEOEOB. gQ)í:!2r4alale!!!!dali informando o código veriflcador 15528331 e o código
-
-13101.0002991/2024.08 15660768v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento.ímprimiLweb&acao.origem=arvore.visualizar&iddocumento=1 7:Z14241 &infrasistem. .. 2/2
+CRC 89DEOEOB. gQ)í:!2r4alale!!!!dali informando o código veriflcador 15528331 e o código https://sei.rr.gov.br/sei/controlador.php?acao=documento.ímprimiLweb&acao.origem=arvore.visualizar&iddocumento=1 7:Z14241 &infrasistem. .. 2/2
 
 lglãhu ASSEMBI.nA LEGISI.ATAVA DO ESIAOO DU RORAiMA lil:il==!=:lm= CONSIDERANDO que o veto parcial aposto à Lei n. 2.081, de 16 de deze:abro de 2024, foi rdeitado na sessãoordinária de I' de abril de 2025, PUBLIQUEM-SE os dis;positivosvotados, conforme art. 43, $ 8', da Constituição Estadual de Roraima.
 
@@ -64,5 +60,3 @@ Art. I' O artigo6' daLei n 2.081, de 16 de dezembrode 2024, passa.a vigorar com 
 Art. 6' O Poder Executivo regulamentará a presente lei, no que couber
 
 Palácio Antânio Augusto Martins, 11[de abri] de 2025
-
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 -- Boa Vista Roraima -- Brasil. Fone (9.5) 4009-5500/5501 ALE-RR na íntemet: httosl//aj:g: içg:brí.

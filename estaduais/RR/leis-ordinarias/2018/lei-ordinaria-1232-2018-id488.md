@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1232 DE 17 DE JANEIRO DE 2018.
 
 Revoga dispositivo normativo da Lei n° 976, de 14 de julho de 2014, que dispõe sobre a Política Fundiária Rural do Estado de Roraima, e dá outras providências.
@@ -30,5 +28,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do 
 Palácio Senador Hélio Campos, 17 de janeiro de 2018.
 
 E CAMP Governadora do Estado e `Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail:gabinete g/gabgovir.gov.hr Fone/Fax: (95) 21217930 / 21217932

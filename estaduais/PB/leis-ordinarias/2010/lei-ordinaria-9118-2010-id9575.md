@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. que esta puI,li9lda \'',Wf'U'''. noslo Data
+LEI Nº 9.118, DE 13 DE MAIO DE 2010.
 
-. Exocutiva de Registro de AtOl; e l €flls!ação da Casa Civil do Governado' ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.118, DE 13 DE MAIO DE 2010. AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Dá nova redação aos artigos 8° e 9° da
 

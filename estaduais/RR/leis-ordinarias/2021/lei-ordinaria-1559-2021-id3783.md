@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.559, DE 23 DE NOVEMBRO DE 2021 Determina que as empresas prestadoras de serviços de internet apresentem ao consumidor, na fatura mensal, gráficos que informam a velocidade diária média de envio e recebimento de dados entregues no mês.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -31,4 +29,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do E
 
 **Art. 3°** Esta Lei entra em vigor depois de 60 (sessenta) dias da data de sua publicação oficial. Palácio Senador Hélio Campos, 23 de novembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio coil Fei Origério CARA CR DATI A ECICI ATRIO 3453712 CE) 12101 000
 
-Denarium, Governador do Estado de Roraima, em 23/11/2021, às assinatura eletrônica 21:13, conforme Art. 59, XIII, ibi. ạị do Decreto N° 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3431329 e o código CRC B535771C. 13101.0004234/2021.18 3453712v2 1 ai Ordinário PARA CR/I DATI ECIRI ATRO 452712 CE1 121041 0004094/2021 18 788 2
+Denarium, Governador do Estado de Roraima, em 23/11/2021, às assinatura eletrônica 21:13, conforme Art. 59, XIII, ibi. ạị do Decreto N° 27.971-E/2019. 13101.0004234/2021.18 3453712v2 1 ai Ordinário PARA CR/I DATI ECIRI ATRO 452712 CE1 121041 0004094/2021 18 788 2

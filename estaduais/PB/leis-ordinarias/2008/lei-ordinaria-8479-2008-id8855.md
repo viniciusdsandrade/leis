@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlflco, para os devidos fins, que esta
-
-LEI ~i publicada no DOE, nesta Data .. o ~i ~se-e> §:9>,- ··.1\nci::~ Executiva de Registro de Atos • ('<;:><":. Civil de ~ovems'.';1! ESTADO DA PARAÍBA
-
-LEI N° 8.479 ,DE 08 DE JANEIRO DE 2008
+LEI Nº 8.479, DE 08 DE JANEIRO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Província Toscana da Ordem dos Carmelitas Descalços - PTOCD, localizada no município de Lucena, neste Estado, e dá outras providências.
 

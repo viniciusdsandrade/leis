@@ -10,18 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9975"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9975/9975_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.970, de 30 de outubro de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-•.;eltjfjCO, pBr8 os C!flVldor.; :Ifi:::', leL' ~)SIt:·"
+LEI Nº 8.970, DE 30 DE OUTUBRO DE 2009.
 
-LEI f li pLlb~i 'ada no DOE: nf!sh:; 02.tâ
-
-O 'p...iil~.sl---.--\_.\_, Gerênda EXllcutiva da RegisíJo de Atos e l. pqlslaç.ão da Casa Civil do Governadc~
-
-LEI N" B. 970 , DE 30 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO RODRIGO SOARES
+AUTORIA: DEPUTADO RODRIGO SOARES
 
 Dispõe sobre a criação da semana pela Cultura de Paz no Estado da Paraíba, e dá outras providências.
 

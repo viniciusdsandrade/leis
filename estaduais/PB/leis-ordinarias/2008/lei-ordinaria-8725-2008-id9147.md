@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico para os dendir i
-
-LEI to publicada no DOE 13/12 108
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.725 , DE 12 DE DEZEMBRO DE 2008
+LEI Nº 8.725, DE 12 DE DEZEMBRO DE 2008.
 
 Obriga, no âmbito do Estado da Paraíba, a todo e qualquer estabelecimento de acesso ao público que tenha portas com detector de metais, dispositivos antifurtos quaisquer outros equipamentos, a exibir aviso sobre os riscos equipamento para os portadores de marca-passo.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 649 DE 8 DE ABRIL DE 2008.
 
 Introduz modificações na estrutura organizacional da Secretaria de Estado da Gestão Estratégica e Administração - SEGAD, e da Secretaria de Estado do Planejamento e Desenvolvimento - SEPLAN, e dá outras providências.
@@ -32,5 +30,3 @@ Art 3o Esta Lei entra em vigor na data de sua publicação, com efeitos financei
 Palácio Senador Hélio Campos/RR, 8 de abril de 2008.
 
 JOSÉ DE^AteHWTAJüNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930

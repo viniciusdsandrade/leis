@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORA]MA Amazõnia: Património dos Brasileiros
-
 .LEt 828 DE 24 DE NOVEMBRO DE 201}
 
 ''Dispõe sobre a reestrutura e reorganização do Plano de Carreira, Ca!'gos e Remuneração dos Servidores do Departamento Estadual de Trânsito do Estado de Rot'alma e dá outt'as pi'evidências.'
@@ -69,8 +67,6 @@ X - cargo de proünlento eâetivo, aquele para o qual o correspondente proviment
 
 Palácio Senador HélioCampos Boa Vista-RR Brasil Ê=:'E:1%;::gS820 n''b;930 -380 DA'r'L/Caso Civil
 
-Amazõnia: Património dos Brasileiros
-
 Xlí - quadro de pessoal, conjunto de cargos eGetivos,cegos em comissão e de funções gratiãlcadas
 
 Xlll - qualificação profissional, o aprimoramento do servidor, com vistas à atualizaçãa pel'manentee desenvolvimento na carreira
@@ -105,8 +101,6 @@ mento dar-se-á para a
 
 classe para outra, imediatamente 1: :#l «!à.::EI ':::,;=1:=11 «. .==:=T-$/=« somente será concedida se atendidos
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/R'ü Centro - CEP: 69 30'1-380. Boa \crista..RR. n. Fone.Fax:(95)2121-7926/2121-7930 ''' -- '' --'---u'ao" Lebb - 21/1 1/2Q11 11:43:10 DATUCasa Civil
-
 Amazõnia: Patdmõnio dos Brasileiros
 
 XXI - nível de escolaridade, formação escolar necessária para posse em cargo de provimento efêtivo, na conformidade da seguinte simbologia
@@ -127,13 +121,7 @@ SEÇAO U l)o Quadro de Pessoal
 
 AH. T O Quadro de Pessoal do DETRAN/RR é constituído por 1 - Quadro de Cargos de Provimento E6etivo QCPE, na conformidade do Anexo l desta Lei, com a descrição dos cargos multidisciplinares, das classes, amplitude dos vencimentos, disciplinas de atuação e quantitativo dos cargos e das respectivas classes: '''' '''''' ''' ' '''''''--''"'», '-'v'}.' .,..... ll - Quadrode Cargos de Provimento em Comissão.Direção,Coordenação c remuAssessoramento Su:enadadedo Anexo111nl os respwtivos padrões quantitativas e níveis de
 
-respectivasfunçõesuadrodas Funç:)es.Cratincadasantitaljjl$:,, ónfarmidadedo Anexo lv, com as
-
-Palácio Senador HélioCampos Praça do Centro Cívico gn'- Centro - CEP: 69.301-380 Boa Vista-RR B rasil Fode - Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATUCasa vivi
-
-Amazõnia: Património dos Brasileiros
-
-g I' Cargo de provimentocf'etivoé a (luc detémo atributoda ef'etividade para o seu provimento, mediante prévia aprovação em concurso público de provas ou de provas e títulos, de acordo caiu a natureza e a complexidade do cargo
+respectivasfunçõesuadrodas Funç:)es.Cratincadasantitaljjl$:,, ónfarmidadedo Anexo lv, com as g I' Cargo de provimentocf'etivoé a (luc detémo atributoda ef'etividade para o seu provimento, mediante prévia aprovação em concurso público de provas ou de provas e títulos, de acordo caiu a natureza e a complexidade do cargo
 
 $ 2' O Anexo l desta Lei estabelece as denominações e quantitativos de vagas existentes
 
@@ -213,8 +201,6 @@ c) periódica de desempenho, a cada doze meses; e d).comparativa, entre servidor
 
 AR. 15. São oUetivos do Sistema de Avaliação de De empenho, alcançados })or meio do Subsistema de Avaliação Especial de Desempenllo e do s&!)á lema de Avaliação Periódica de Desempenho
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-380 Boa Vista-RR Brasil Forte . Fax: {95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATUCasa Civi
-
 GOVERNO DE RORA].'MA Amazõn a; Património dos Brasileiros
 
 l agregar ganhos de eâciência e eâcácia à estrutura organizacional do DETRAN, no desempenho de suas competências e na prestação de serviços públicos identificar os fatoles que tenham ascendência sobre a qualidade do desenlpenllodas atribuições dos cargos In - vincula a progressão funcional ao resultado do trabalha: e
@@ -274,8 +260,6 @@ ill - Anexo Vll, Tabela das Funções Gratificados, expressa em gratificações.
 iniciais, na conformidade do Anexo V desta Lei=básico conespondente a sua classe, padrão e referência {l - em comissão percebera a remuneração de que trata o Anexo VI.
 
 **Art. 22.** Ao servidor e$etivodo DETRAN designada o exercício de cargo em comissão. bem corno, os cedidos de outros órgãos da Administração Dll4ü g!},4pdireta do Estado de Roraima Palácio Senador HélioCampos Êl=:':=FIEI'alba:'Bl-g'{.; CEP:6'."'-:" Boa Vista-RR Brasi DALI./Casa Civil
-
-Amazõaia: Patrim6aio dos Brasileiros
 
 designados pardo exercício de cargo em comissão na Entidade Autâquica de Trânsito, é assegurada a percepção de 90% (noventa por cento) do valor do vencimento ou subsídio do cargo erj] comissão
 
@@ -343,8 +327,6 @@ V - o estabelecimentoda possibilidade de progressão funciona! ,- -.. - $ 2' A o
 
 **Art. 36.** O servidor e6etivo do DETRAN poderá ansiar-se do exercício do cargo, com a respectiva remuneração, para participar de programa de pós-graduação(especialização. mestrado doutorado) em instituição deensino em outroEstadodaFederação ou no exterior. ' ' '
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/na. Centro - CEP: 69 301-380 . Boa vier-, oo n.-.« Forte.. Fax:(95) 2121-7926/ 2121-7930 ' -'a'a''-'\* - OldbU bH.;.:=.'gl:-, .,:'';:.'
-
 Àmazõnia: Património dos Btasiioiros
 
 $ 4' A liberação do servidor para a realização de cursos de pós-graduação cstá condicionada a um resultado favorável na avaliação de desempenho, bem como, à aprovação do Conselho de Administração do DETRAN
@@ -372,8 +354,6 @@ DETRAN/ltR: Divisão de Arrecadação, subordi'nadaà Diretoria de Administraç�
 Ad. 40. Ficam criados os cargos em comissão de 1 - Diretor Jurídico - DAS - 6: Palácio Senador HélioCampos Praça do Centro Cívico s/Ro- Centro - CEP: 69 301-380 . Boa \rip n oo n.-:. Forte. Fax(95)2121-7926 / 2121-7930 ' '' ' uvu -'a'a'-\*'''Dld ll
 
 Lebb - 21/11/2011 11:43:10 DATUCasa Civil
-
-Amazõnia: Património dos Brasileiros
 
 11- Consultor Jurídico - DAS - 5 11]- Chefe da Divisão de Multas - DAS - 3: e
 
@@ -404,8 +384,6 @@ artigo. 111- serão considerados nulos os votos rasurados ou que não obedeçam 
 Vll - os casos omissos serão resolvidos pela comissão Palácio Senador Hélio Campos
 
 F one . Fax (95o Ci2lco 926 /C2eltrl.7930 : 69.301-380 . Boa Vista-RR - Brasil Lebb - 21/11/2011 1't:43:10 DATL/Casa Civil
-
-GOVERNO DE RORA]MA Amazõnia: Património dos Brasileiros
 
 $ 9' E permitida a habilitação do servidor ocupante do cargo de Diretor Jurídico para concorrer novamente à lista tríplice
 
@@ -447,10 +425,6 @@ Palácio Senador Hélio Campos/RR, 24 de novembro de 201 1
 
 PRANcisco ÓérASSiSiÍ6nKiGUES Govemador do Estado de Roraima, em exercício
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/oo-Centro - CEP: 69.301-380 8oa Vista-RR Brasil Fine . Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 11:43:10 DATL/Casa vivi
-
-Amazõnia: Património dos Brasileiros
-
 ## ANEXO
 
 QUADRO DOSCARGOS DE PROVIMENTO EFET[VO, DESCRIÇÃO DOS CARGOS MU],T]D]SC]PLINARES DAS CLASSES, DOS CARGOS ISOLEI)OS, AMPLITUDE VENCIMENTAL, DISCIPLINAS DE ATtJAÇÃO E Q{JANTI'I'ATIVO.
@@ -483,10 +457,6 @@ Técnico cll] Atividadc Administclti\a i-A : [
 
 Au.biliar Téctticc !-A 3-E {ÍI 33
 
-Palácio Senador HélioCampos Praça do Centro CÍÜCO S/Ra. Centro 7930 : 69'301-380 . Boa Vista-RR -- Brasil DATL/Casa Civil
-
-Amazõnia: Património dos Brasileiros
-
 ## ANEXO lll
 
 0UlET!!tgoOS CARGOS DE p'ROViMENTO EM COMISSÃO UE DiREÇÃ0 E ASSESSORAM ENTE CARGO l âOUAN'r:: l i:lêg 11: nAS Diretor-Presidente 01 7 Dirctor r)4 Consultor Juddico Presidente CPL Corregedor-Gera Membro da CPL : (}2 Ouxqdor-Geral 01 Chefe dc Gabinete ()1 Coordenadorde RENAVAh4 c RENAMO Coordenador do RENACH Coordenador do RENAINF H ()1 Assessor Espccia] [)3 Gestor de Conta;tios ()1 Ct)cGc de Divisão Chcíc dc CTRETRAN g (]ielê da Asw:soda de Coinunicaçâo ()1 Chc6e de Controle Iniemo Assistente Técnico r)5 Secretária(o) dc ÓãÜiãéii TOT/\l
@@ -509,8 +479,6 @@ i,7ól 7741 S7 i,sol s97,ó41 924, L.OI 0,3il !.040.ói l l.útil ] 17i,221 i.20
 
 Palácio Senador Hélio Campos entro - CEp: 69.301-380 Boa Vista-RR Brasil 2121-7930 DATL/Cosa Civi
 
-Amazõnia: Património dos Brasileiros
-
 ANEXO VI REMUNERAÇÃO DO QDAS EXPRESSA EM VENCIMENTOS
 
 DAS VENCIMENTO 7 Subsi<lio Lci na 6+2. dc 04.04.2008 Subsídio Lc dc 04.0+.2ílt)8
@@ -522,8 +490,6 @@ S
 l
 
 ANEXO Vll Real UNEliAÇÃo DAS runçõES iRAi'iF'icADAS - PGS
-
-Palácio Senador HélioCampos Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-380 . Boa vista-Rn - Q,ani. Fode. Fax:(95)2121-7926 / 2121-7930 ''' '' --- '-'-'u -'-' '''.''ao" Lebb - 21/11/2011 11=43:10 DATUCasa Civil
 
 GOVERNO DE RORAIRIA Amazõnia: Patdmõnio dos Brasileiros
 
@@ -621,8 +587,6 @@ prol.issional.no órgão de classe. plrlinlaadorccon )ácido pelo MEC. Tniãcgo,
 
 $:H$:1:1='=1=w;nTHWm.W;.=::"ll.::':l= Palácio Senador HélioCampos os quc sc íizercnt necessários
 
-Praça do Centro CÍUCO S/Ra-Centro - CEp: 69.301-380 . Boa Vista-RR - Brasíl
-
 DATUCasa Civil
 
 Amazõnía: Pata'imõniodos Brasileiros
@@ -713,8 +677,6 @@ eÂ;DBAg.E.RELI.ERÊNCU nVICUIÉ: I-A CNICOEMÉEDEOE COMPtJ'I?ODOR io Completo P
 
 realizar atividades quc envolvam criação. execução c avaliação dc proveio dc redes dc compjltadores realizar atividadcs quc exijam conhecimcittos específicos c aprofundados de iiúormática cládÍras.de mesma natllrcza c o.";tt! dc complexidade quc venham a scr dctcmiinadas pela autori&ide superior; XI,/''"l ; " '''' ' '' - '' ' natal:irc monta as redes lógicas. dentm do órgão: realizar monitoratnento dc rede entre as nláqtiirtas / realizar íaree)s técnicas referentes ao funcionaincnto dc equipamcíltos; ixiliar o acessoà intemcte inhlrtct desempenhar outnls ativid:Ides correlatas. Palácio Senador Hélio Campos Praça do Centro CÍvIco s/Ro-Centro - CEP: 69.301-380 . Boa Vista-RR - Brasil Fine. Fax:(95)2121-7926/ 2121-7930 ''' ' ''- - -' Lebb /11/2011 11:43:10 DATUCasa Civil
 
-:.Amazõnia: Património dos Brasileiros
-
 Ílâ:Peão..E l;:isco EMCAmmmAiS: MWU;:rR.Avia.... TÉcwicQ BW CQNlmn.DN)$ o Completo PRE-REQUISITO ESPECÍ.FICO: Ctuso Técnico cm Cantai)ilidadc e rcgisüo profissional. OESCRICAQ P:4SATRIBUIÇÕES: ]tividades dc nível médio, de mlativa cotnptcxidade,cnx.olvcndo:t cxectição dc tnlbalhos relativos aos registros inerentes Inca de contabilidade da instituição; ' elaborar empenhos dc despesas e ordem bancíha, observando a classificação e a existência de saldo das dotações: nstruir processos dc pnstações dc contas exercer klreCas, sob orientação. relativas â execução orçalnenlária tixijiar no dcunvolvimcnto dos trabalhos de tomadas dc contas auxiliar no levantamento dc dados pari a elílt)calção dc relatórios patrimoniais: clabonar cãculos cln prmcssos dc dcspcs:} clttilir guias dc rccollthncnto de tributos Fcdcmis, Estaduais c Municipais; executar outnls tarcflls conelatas
 
 ++ AGENTE »E PXSCAtXZAÇIÃO OI nt.Ânsno Completo PRE.REQUISITO ESPECIFICO: Aproxado no Curso de Formação de Agente dc Fiscalizaçãodc Túnsito c Carteira UICÕES
@@ -761,8 +723,6 @@ n protocolar documentos, mediaitte regislro cin li\ ms próprios, c encaminha lo
 
 cxccuiar c receber Ugaçõcs telefónicas. rcgistmndo os tclefoncinas iilcndidos c adorando rccad(lé/:lllàido ror o caso:
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 Boa Vista-RR Brasil Forte . Fax: (95} 2121-7926 / 2121-7930 Lebb - 21/11/2011 1 1:43:10 DATL/Casa Cívi
-
 Amazõnia: Pa&ímõniodas Brasileiros
 
 colclar dados diversos. coilstlltando documentos. arquivos c ficlt:trios. cfctuando citlcuJos, pam obter inGomtaçõcs lcccssáriits ao cumpritncnto da rotiíui adlninisuativa hzcr a enüega dc correspondência aos devidos selores ou scn idorcs: rccct)cr e emitir n)x,. quando solicitado: íllantcr em ordem as funções burocr:ttices do selar:
@@ -801,8 +761,6 @@ como]jr. pn\a ivanlenlc,as peçasjprocessua s de interessedo DETRAN/RR nas açõ
 
 an:alisar.oquandosolicitado. mhutils de contratos, convênios. ternos ou qlmlqw7lljZitro ato ou rlcgócio jurídico a ser exercer ouinls funções compatíveis com a naturcz:} c finalidade insiittlciona], bctn comi é:#cssamcflte delegadas.
 
-Palácio Senador HélioCampos Praça do Centro CÍviCOS/Ra-Centro CEP: 69.301-380 Boa Vista-RR Brasil Fome Fax: (95) 2121-7926 / 2121 '930 Lebb - 21/11/2011 1 1:43:10 OATL/Casa Civil
-
 GOVERNO DE RO RAIMA Amazõnia: Patdmõnio dos Brasileiros
 
 CAnGa-(PKEStnENtE DA CPil NÍVEL DE: ESCOLARXOAP$: Stipedor Cotnplcto, com ccrliHlcadorcconitccido pelo MEC. DESCRICÀO DAS ATRIBUICÕES: sscssorar a Diretoda enl assuntos dc competência de scu órgão representar z]CPLjunlo a pessoas ou instittliçõcs públicas ou privadas: cumprir c dizer cumprir a ]egis]açãoap]icáx:c],cs]c rcgtl] mentoe as noínuis com!)lcmentarcscmanaüis da CPL convocar c presidir as rct)niõcs dos membros da CPL co!! direito a voz c voto, inclusive o dc qualidade: coordenar c supcwisionar as atividades executivas da CPL, podendo dcicgar cotnpetênçias rct)iescntar a CPL intima, externa, atava e passix;alncntc, no ambito dc suas atribuições; executar o orçanlcnto aprovado c submeter :!os órgãos coma)cientes a prestação de contas anual: contunicar a Diretoria os fatos c as omrrências que escapilrcm à rotina da CPL: ;lutohzar prcx:iamen(c as publicações dc inícnssc da CPL: zelar pela miu utençâo da ordem c da disciplina na CPL, aplicando penalidades, no âinbilo dc sua competência; rcsponsabili;au-sc pelo cncaminh:lincnto c execução das dccisões da CPL organizar outros serviços que visem atender às necessidades gerais da CIPL.
@@ -812,8 +770,6 @@ eiÀÊéÓ+CÓKKXCEOOK GERAL vIVi:L l)E ESCOLARIDADE: Superior Completocin Direi
 Ç4RÇQ +IM:EMBRÓ DA CPI, Superior Conlplcio, com certificado reconhecido pelo MEC.
 
 },"7 cx«usar atiudades dc suportes necessáriosaos pioccssos de !imitação,contrataçâqde obras c serviços, aquisição de materiais. veículos. máquinase«luipamentosdo DETRAN: ' ' ''" ''''- -''-''''' processar c julgar a habilitação preliminar. :} inscrição cm ngistro cadastnil, a s$d.;lltcRção o» cancelamento. propostas, conüomle disposto na legislação; ' lc/ /' .Z elaborar minutíls dc editais e contitos estipular o preço dos editais de licitação e seus Anexos:
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380 Boa Vista-RR Brasil Pane Fax: {95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATUCasa Civil
 
 GOVERNO DE ROltAIMA Amazãnia: Património dos Brasileiros
 
@@ -853,11 +809,7 @@ mmnu==u=HF"; Palácio Senador Hélio Campos
 
 B;lbZHâFK-Õi!:;w 69.301480 Boa Vista-RR Brasil
 
-DATL/CasaCivil
-
-Amazõnia: Património dos Brasifeíros
-
-e abafar nlinut:ls de decretos. fitos normativos, resoluções, instruções nonllativas, portarias. pam oric11tarc coordenar os
+DATL/CasaCivil e abafar nlinut:ls de decretos. fitos normativos, resoluções, instruções nonllativas, portarias. pam oric11tarc coordenar os
 
 proc«]ilno abetosa sua arca dc at ração; observados, de ntodo a propiciar a uniüomtizaçãoc a agi izaçâo dos processos cal c\crccr outras atribuições previstas ein lci ou regulamento,bcm conto, :is dctcmlinadas pelo Procurador Jurídico. CARDO::+ijiiSSESSOK
 
@@ -959,8 +911,6 @@ PalácioSenador HélioCampos
 
 Hbgl$gFnBin; 69.301480 Boa Vista-RR eras DATUCasa Chia
 
-Amazõnia= Património dos Brasileiros
-
 C4RÇO+ÁSSISTÉN TÉCMCO io Completo. !!!;$gBIÇêâ28&d:!BiButCÕxs: prestêtrapoio técnico-administrativo, demão dí} sua área dc atuação elaborar, emitir. conkrír e arqúvar âomltlliírios, docunlcntos, ofícios, plaiiilluts c rclaíórios administrativos ou técnicos: operar equipamentos de fotocópias. hx c impressoras nanLero actor i)bastccido dc ínatcriais dc expediente ncccsszÍrios ao andanlcnlo das tarchs: itcnder c fazer as ]igições tclcRonicas do selar: receber e distribuir a Correspondência do actor: preparar c enviar a correspondência do sctor: nlantcr os arquivos do actor atualiaidos c organizados: prcpaía, conferir c caviar documentos diversos rulizar atividadcs cspccí.fic:is do selar cm (lue está atacado realizar outras atividadcs corrciatas à fimçâo, de acordo com as dctenninaçõcs dc scu superior. Ç$8ÇQ+ $EÇR$'TARJA (O) OE GABWETE o Completo
 
 receber ligações telcNonicasdestinadas a scu deparlantcnto, üiltnuldoos assuntos c cncaminhartdo a lioâaão conüormc a atspombilidadeda pessoaprocurada, dando a solução mais apropriada cm cada caso: ''"""'"' - "o"'wv, vv---v-'-v " Êmerligações extcmas e intcrli:ls, liansücrindoa ligação pam o solicitanleou llmmündo o recado, quando necessário: p-çliatai çuncsponacncias. taoclas, comunicados c outros documentos. bcm como, ptoxidenciar a reprodução e circulação
@@ -972,10 +922,6 @@ rcspectixos sctoics do DETRÂN: idcntiüicando os visitantes c os assuntos a ser
 abrir coricspondimciasintcnlas c eNiGmas. verificando os jglimtários c providenciando a entrega respectivos
 
 .organizar c in:entero a«ruivo do DcpaHaincnto, pam a guarda áebocunicntos c facilidade dc consulta: executar outnls atiüdadcs correlatas
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-380 Boa Vista-RR Brasil Forte . Fax: {95) 2121-7926 / 2121-7930 Lobo- 21/11/2011 11:43:10 DATL/Casa Civil
-
-Amazõnia: Património dos Brasileiros
 
 LEI 828 DE 24 DE NOVEMBRO DE 201 1
 
@@ -1007,10 +953,6 @@ Vll - remuneraçãodas fiinçõesgratiticadas FG's - ANEXO vll e6etivo-ANEXO VIU
 
 lx - descrição das atribuições dos cargos comissi(g%dy ANEXO IX
 
-Palácio Senador Hélio Campos Praça do Centro CÍVIco s/Ro-Centro - CEP: 69.301-380 Boa Vista-RR -- Brasii Fone. Fax:(95)2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 ''' ''' ' ''- '''' ''"'n DATL/Casa Civil
-
-'Amazõnia: Património dos Brasileiros
-
 SEÇAOI Dos objetivos do Plano de Carreira
 
 Art. 4' São objetivos do presentePlano de Carreira, Cargos e Remuneração, necessáriosà operacionalização dasatividades e serviçosprópriosdo DETRAN l qualificação profissiona] do servidor, por meio de programas de capacitação e aperfeiçoamento 11- valorização do servidor, cuja eficiência proHtssionalgaranta a qualidade dos serviços à população; 111- desenvolvimento do servidor na carreira, mediante progressão horizontal e vertical;
@@ -1036,10 +978,6 @@ IX - cargo público, conjunto de atribuições e responsabilidades cometidas a u
 X - cargo de provimentoeÉetivo,aquelepara o qual o correspondenteprovimentoexige aprovação em concurso público de provas ou de provas e títulos
 
 XI - fiinção gratificada, aquela cujo provimçnyo é exdusivo de servidores eÊetivosdo quadro de pessoal do DETRAN, designada por ato do Presidegl€7/'
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380. Boa Vista-RR Brasil Fine Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 11 :43:10 DATL/Casa Civil
-
-Amazânia: Património dos Brasileiros
 
 Xll - quadro de pessoal, conjunto de cargos e6etivos,cargos em comissão e de funções gratificadas;
 
@@ -1073,8 +1011,6 @@ a) progressão horizontal, passagem do servidor eÊetivopara referência de venc
 
 b) progressão vertical, mudança de uma classe para outra, imediatamente subsequente,no padrão e referências iniciais da nova class qual somente será concedida se atendidos os requisitos desta Lei. Palácio Senador Hélio Campos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 Boa Vista-RR: Bras41 Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/2011 1 1 :43:10 DATL/Casa Civil
 
-Amazõnia: Património dos Brasileiros
-
 XXI nível de escolaridade, formação escolar necessária para posse em cargo de provimento eÊetivo, na conformidade da seguinte simbologia
 
 a) CNS - Cargo de Nível Superior, para os cargos cuja posse do titular estqa condicionada à formação escolar de nível superior completo, em instituição reconhecida pelo MEC
@@ -1094,10 +1030,6 @@ l - (}íupo 1: nível fundamental completo, em instituição reconhecida pelo ME
 SEÇAO n Do Quadro de Pessoal
 
 Art. 7' O Quadro de Pessoal do DETRAN/liR é constituído por 1 - Quadro de Cargos de Provimento E6etivo QCPE, na con6omlidade do Anexo l desta Lei, com a descrição dos cargos multidisciplinares, das classes, amplitude dos vencimentos, disciplinas de atuação e quantitativo dos cargos e das respectivas classes 11 Quadro de Cargos de Provimento em Comissão, Direção, Coordenação e Assessoramento Superiores QDAS, com os respectivos padrões,quantitativos e níveisde remuneração, na conformidade do Anexo lll 111- Quadro das Funções Gratifiçadas QRG, na cónfbmiidadedo Anexo IV. com as respectivas fiinções gratifícadas, denominações e quantitativo
-
-Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 . Boa Vista-RR Brasi l Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1:43:10 DATL/Casa Civil
-
-Amazõnia: Património dos Brasileiros
 
 ! I' Cargo de provimento e6etivo é o que detém o atributo da efetividade para o seu provimento, mediante prévia aprovação em concurso público de provas ou de provas e títulos, de acordo com a naturezae a complexidadedo cargo
 
@@ -1151,10 +1083,6 @@ $ 2' Na concessão da progressão horizontal, a lei a ser aplicada é aquela vig
 
 V - não ter soÊido punição disciplinar nos 60(se$sç4a) últimos meses, imediatamente anterior à data da homologação do respectivo resultado da Avalia#$/Periódica de Desempenho;
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 . Boa Vista-RR B rasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/201 11:43:10 DATL/Casa Civil
-
-Amazânia: Património dos Brasileiros
-
 VI - não ter sido destituído ou exonerado de cargo de provimento em comissão ou de fiinção gratificada, por motivo disciplinar, nos 60(sessenta) últimos meses, imediatamenteanteriores à data da homologação do respectivo resultado da Avaliação Periódica de Desempenho,
 
 $ 1' A progressão vertical está limitada à existência de vaga na classe imediatamente subsequente, padrão e referência iniciais desta classe, observando-se os seguintes critérios de desempate 1- maior tempo de efetivo exercício; 11- maior média das últimas cinco Avaliações Periódicas de Desempenho -- APD; 111- maior idade;
@@ -1175,13 +1103,7 @@ b) especial de desempenho, a cada seis meses;
 
 c) periódica de desempenho, a cada doze meses; e d).comparativa, entre servidores de mesmo cargo ou de mesma disciplina de atuaçãa para os cargos multidisciplinares; 111- o reconhecimento das características específicas de cada tarefa desempenhada; e IV sa de nível de satisfaçãodo usuáriocom os serviços operacionalizadospelos servidores do DETjlAN. ' ' '
 
-**Art. 15.** São objetivosdo Sistemade Avaliação de.De empenho, alcançados por meio do Subsistema de Avaliação Especial de Desempenho e do s&})á lema de Avaliação Periódica de Desempenho
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380. Boa Vista-RR Brasil Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civil
-
-Amazõnia: Património dos Brasileiros
-
-l agregar ganhos de eílciência e eficácia à estrutura organizacional do DETRAN. no desempenho de suas competências e na prestação de serviços públicos
+**Art. 15.** São objetivosdo Sistemade Avaliação de.De empenho, alcançados por meio do Subsistema de Avaliação Especial de Desempenho e do s&})á lema de Avaliação Periódica de Desempenho l agregar ganhos de eílciência e eficácia à estrutura organizacional do DETRAN. no desempenho de suas competências e na prestação de serviços públicos
 
 identificar os Calores que tenham ascendência sobre a qualidade do desempenho das atribuições dos cargos; 111 vincular a progressão fiincional ao resultado do trabalho: e
 
@@ -1215,8 +1137,6 @@ g 2' O servidor que obtiver média inferior a 50%(cinquenta por cento) dos ponto
 
 $ 3' Reprovado, em conformidade com o parág ffo.anterior, o servidor será submetido a procedimento administrativo, do qual, após ser-lhe garant ampla defesa, sendo confirmada a reprovação, decorrerá a sua exoneração
 
-Palácio Senador HélioCampos Praça do Centro CÍviCOS/Ra.Centro - CEP: 69.301-380 Boa Vista-RR Brasa Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 11:43:10 DATL/Casa Civil
-
 Amazõnia: Patrimóniodos Brasileiros
 
 SEÇAO HI Do Subsistemade Avaliação Periódica de Desempenho SAPD
@@ -1236,8 +1156,6 @@ IV - plano de aperfeiçoamento do servidor, caracterizado pelas recomendações 
 **Art. 21.** Investido no cargo de provimento o servidor 1 - eÊetivo perceberá o vencimento básico correspondente a sua classe, padrão e referência iniciais, na conformidadedo Anexo V desta Lei 11- em comissão perceberá a remuneração de que trata o Anexo VI
 
 Art. 22: Ao servidor e6etivodo DETRAN designad(;\plíÍ%o exercício de cargo em comissão bem como, os cedidos de outros órgãos da Administração Di4t?r gll-Vdireta do Estado de Roraima
-
-Palácio Senador HélioCampos Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-380 . Boa Vista-RR -- Brasi Fone Fax: (95) 2121-7926/ 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATL/Casa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1285,8 +1203,6 @@ Parágrafo único: No cálculo do abono pecuniário, será considerado o valor d
 
 **Art. 33.** Fica instituídaa Gratiâlcaçãode Atividade de Trânsito, a ser paga mensalmente,aos servidores e6etivos integrantesdo Plano de Carreira do DETRAN, nível superior, médio e fiindamental nos percentuais indicados nos incisos deste artigo, calculados sobre o vencimento básico inicial do cargo do servidor na classe ''l", padrão "l" e referência ''A'' 1- 20%(vinte por cento), para os de nível superior; 11- 15%(quinze por cento), para os de nível médio; e llJ - 15% (quinze por cento), para os de nível flindamet
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 . Boa Vista-RR Brasi l Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/201111:43:10 DATL/Casa Civil
-
 Amazõnia: Patrimóniodos Brasileiros
 
 **Art. 34.** O servidor efetivo nível fiindamentalou médio que possuir certificação de conclusão em curso de graduação fmá jus a um acréscimo de 5% (cinco por cento), calculado sobre o vencimento básico inicial do cargo do servidor na classe ".r', padrão "l" e referência "A"
@@ -1333,8 +1249,6 @@ g 3' Os cargos a que se refere este artigo estão dispostos no Anexo 1, constand
 
 **Art. 40.** Ficam criados os cargos em comissão de: 1 - Diretor Jurídico - DAS 6 Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380. Boa Vista-RR -- Brasa Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43;10 DATL/Casa Civil
 
-Amazõnia: Património dos Brasileiros
-
 11- Consultor Jurídico -- DAS -- 5 111- Chefe da Divisão de Multas -- DAS -- 3: e
 
 IV - Chefe da Divisão de Arrecadação -- DAS -- 3
@@ -1365,8 +1279,6 @@ VI - a lista tríplice será entregueao Govemador do ]ãágdo de Roraima, no pra
 
 Vll - os casos omissos serão resolvidos pela comissão. \' / Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 Boa Vista-RR -- Brasil Fine ' Fax:(95) 2121-7926/ 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civil
 
-Amazõnia: Património dos Brasileiros
-
 » 9' E permitidaa habilitaçãodo servidorocupantedo cargode DiretorJurídicopara concorrer novamente à lista tríplice
 
 ! 10. Não ocorrendo candidaturas suficientes para ocorrer a eleição da composição da lista tríplice, ou seja, mais de 03 (três) candidaturas habilitadas, a lista com os nomes dos candidatos aptos a ocuparemo cargo de Diretor Jurídico será encaminhadaao Governador do Estado, para escolha e nomeação
@@ -1382,10 +1294,6 @@ $ 13. O cargo de Consultor Jurídico é privativo dos servidores efetivos do DET
 **Art. 42.** O Corregedor-Geraldo DETliAN é nomeadopelo Diretor Presidente,dentreos integrantes da lista tríplice, composta por servidores e6etivos integrantes do Plano de Carreira do DETRAN, graduados em direito ou ciências jurídicas, com certificação reconhecida pelo MEC elaboradacom base nos votos dos Membros do Conselho de Administração do DETRAN 1- o mandato do Corregedor-Geral é de 02(dois) anos, podendo ser renovado por igual período, o qual só poderá ser destituídodo cargo medianteprocesso administrativodisciplinar assegurado o contraditório e a ampla defesa, proposto pelo Diretor-Presidente e aprovado pelo voto de 2/3(dois terços) do Conselho de Administração do DETRAN, em virtude de prática de inflação que enseje punição disciplinar 11 - os demais integrantesda lista tríplice, com igual mandato, serão suplentesdo Corregedor-Geral, os quaiso substituirão, na ordemque os designaro Diretor-Presidente, nos impedimentos, nas ausências e nas férias 111- em caso de vacância, faltando mais da metade do mandato a ser cumprido, assumirá o l suplenteo exercíciodo cargo de Corregedor-Geral,até a nomeaçãode um novo titular, a ser escolhido e nomeado na forma do capuz deste artigo, no prazo de 30(trinta) dias; na impossibilidade de assunção do I' suplente, assumirá o 2' suplente
 
 IV - na hipótese do inciso anterior, faltando menos da metàãqdo mandato a ser cumprido, o Diretor-Presidente nomeará o I' suplente e, caso haja impossibilidade'abÉlpa%unir, será designado o 2 suplente para o restante do mandato
-
-Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380. Boa Vista-RR B rasil Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATL/Casa Civil
-
-Amazõnia: Património dos Brasileiros
 
 V - em qualquer das hipóteses anteriores, estando vagas as duas suplências, será procedida nova eleição para a escolha do Corregedor-Geral
 
@@ -1407,17 +1315,11 @@ Palácio Senador Hélio Campos/ltR, 24 de novembro de 20] ]
 
 FRANCISCO ÓéASSIS ]ÍÓDRIGUES Governador do Estado de Roraima, em exercício
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/no- Centro - CEP: 69.301-380 Boa Vista-RR Brasi l Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civil
-
-Amazõnia: Património dos Brasileiros
-
 ## ANEXO l
 
 QUADRO DOS CARGOS DE PROVIMENTO EFEIIVO, DESCRIÇÃO DOS CARGOS MIJLTIDISCIPLINARES DAS CLASSES) DOS CARGOS ISOLADOS, AMPLITUDE VENCIMENTAL DISCIPLINAS DE ATUAÇÃO E QUANTITATIVO. CLASSE AhWLITTIDE Padúo t Padrão e CAliGO Quant Área deAluaÇão hlicial Final relêíência retêrência Vaga Iniciais Finais Adininjstrador Advogado ()3 Contador ()4 Eçonomistit )3 Analista de Sistemas Analista Técnico 111 IA 3-E 26 EnXeNtciro dc TráÍêgo
 
 EstaUstico [)2 Médico [)2 Psicólogo ()2 Pedagogo ()2 Técnico em Rede de Computador ()2 récnjco en] Ativjclaclc Programador dc Computador ()2 Administram\a 111 l-A E: 77 I'étnico em Contabilidade 03 Técnico Administrativo 7f) I'étnico em Atividade de Vistoiiador de veículos 20 Trânsito [lÊ l-A 3E 7() àgçnte de l iscalização de Trânsito 5()
-
-Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380. Boa Vista-RR B rasil Fone Fax:(95) 2121-7926/ 2121-7930 Lebb- 21/11/201 11:43:10 DATUCasa Civi
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1433,8 +1335,6 @@ Técnico ejn Atividade Adininistnaü\a 11 65 l-A 3-E 111 56 7() Técnico em Aüv
 
 Auüliar Técnico 11 38 l-A 3-E 111 33
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 Boa Vista-RR Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
-
 Amazõnia: Patrimóniodos Brasileiros
 
 ANEXO TTT QUADRO DOS CARGOS DE PROVIMENTO EM COMISSÃO DE DIREÇÃO E ASSESSOIIAMENTO SUPERIORES. NOMENCLATURA, QUANTITATIVOS E NÍVEIS DE REMUNERAÇÃO - DAS ÇêRGO I QUAL. I bÁg Diretor-Presidente 0] 7 Diretor 6 Consultor Jurídico 5 Presidente CPL 01 Corregedor-Geral 01 Membro da CPL 02 Ouvidor-Geral 01 Chefe de Gabinete o1 Coordenador de RENAVAM e RENAMO 01 Coordenador do RENACH 01 Coordenador do RENAINF o] Assessor Especial 03 Gestor de Contratos o] Chefe de Divisão 14 Chefe de CIRETRAN 13 Chefe da Assessoria de Comunicação o] Chefe de Controle Intimo 01 Assistente Técnico Secretária (o) de Gabinete TOTAL
@@ -1442,10 +1342,6 @@ ANEXO TTT QUADRO DOS CARGOS DE PROVIMENTO EM COMISSÃO DE DIREÇÃO E ASSESSOIIA
 AlqEXO IV
 
 DENOAaNAÇÂO NÍVEL QUAmT Chefe de Seção FG-3 3() Examinador de Trânsito 2() FG-2 Chefe de Eqüpe de Agente de Fiscalização de Trânsito [)5 Vistoríador de Veículos 1() FG-] Agente de Fiscalização de Trânsito 36 roTÀt: loo
-
-Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380 Boa Vista-RR Brasil Fine Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1:43:10 DATL/Casa Civi
-
-Amazõnia: Património dos Brasileiros
 
 ANEXO V VENCIMENTO BÁSICO DO QCPE, EWRESSA EM CLASSES, PADRÕES E REFERÊNCIAS INICIAIS CARGO REFERÊNCIA A 2.326,95 l 2.396,?? l i.;i l 2.ó97,57l 2.77s,50l 2.861li61 i.!j47,71l 3.03ó,15 3.i27,23 l 3.22i,053.317168 13.4ijliÍT'3.iijji 3.õ25,32 l 3.734,07 l 3.846ljÓ l 3.9ói,48 l 4.0s0.33 Analista Técnico H 4.202,73 l 4.32s,82 1 4.4$ilêi l 4.592,45 l 4.730.22 4.872,12 l 5.018,28 l S.i6i:ã4 1'5.323,89 l 5.483.61 5.648,i3l 5.8i7,57l 5.992,09 161i?ili6[ãã'i?.Õã IH õ.547,73l Õ.?44li6 1 7.590,ó1 l 7.8i8,32 l 8.052,8s l 8 29414ã [ã.3ã]j.ãÍ i.074,93 l i.l07,i8l l.i4Õ14Õ l i.Ü:iBÍT13Õi:ii l i.24ó,i4l i.283,53 l i.322,04 l i.36i:?ÕI'i;itjã.3i i.444,62 l 1.48?l96 1 i.532,õo l 1.578,58 l l.õ25llji i.õ74,72 l i.724,95 l i.77õ,70 l 1.830lM l i.igã:bÕ' Técnico em Atividade Administrativa n i.94i,4ól i.999,õ9 l 2.059,69 l i.iiil4ã [ã'ÍÉ3.'iã 2.250,õ7l 2.3i8li9 l i.lji7,75 1 2.459,37l 2.533:iã 2.ó09,15l 2.687,42l 2.7óil04l i.ü i:õíT'ã.õ3êlãi HI 3.024,72l i.ii5146 1 3.1i08,931 3.305,i9 l 3.404.3i 50õ,48 l 3.õii,ó8 l 3.72ÕIÓI l lj.831,62 1 3.94õ.57 i.2i0,54 l 1.246,8õ l i.284,27 l 1.3221?$ 1 i.lj6jl;Ü' i.403,35 l i.445,45 l i.48s,8il i.53314s l i.jj$.ãã i.õ2õ,87 l i.675,67 l i.?ijl$5 1 1.777.72l 1.831.05 Técnico em Atividade de Trânsito i.885,98 l i.942,5? 1 2.oÕÕlã41 2.060,87l 2.i22.69 (Agente de Fiscalização de Trânsito H 2.i8õ,38 l 2.25il9õ l ã.3i9,53 1 2.389,ii l 2.460.7ã e Vistoriador de Veículosy Motorista Operacional 2.534,6i l 2.õio,õ5 1 2.õsil$j 1 2.769.64l 2.852.72 2.938,30 l 3.026,45 l 3. 1 1 clãs l lj.jíõ:?ãT'ã.'ãõ?:õi IH 3.406,30 l 3.5081;i9 l 3.ói3,74 l 3.722,i6 1 3.iljlj:ãã 3.948,84 l 4.067l3Õ1 4.iÉ9,32 l 4.314,99 l 4.444.:i:i 75i,7õl 774,3il 797lS41iii'3ã't l 871,50l 897,641 924,571 952,311 $sÓ.Éi 1.010,311 i.040,õi l i.07i,83 l i.i03,9sl i.i3?liÓ 1.171,22 l 1.206,36 l 1.242,55 l 1.279,82 l 1.318.jã Auxiliar Técluco H 1.357,771 i.39s,50 l i.440,45 l i.483.õ71 i.j28.ii i.574,02l i.õ2i,24 l i.õõ9,88l i.?i$197l i.77i.57 i.s24,72].879,46 l 1.935,84 l i.993.92 l i.Ójlj.?i In 2.iis,3s l 2.n8,8i l ):Vq4,is l 2.3ii,se i.ãÉo,s4 2.452,27l 2.525,84I''«601,ó; l 2.679,êj l ã.'jãÕ:ÕI
 
@@ -1469,17 +1365,11 @@ DAS VENCIMENTO 7 Subsídio Lei n' 642, de 04.04.2008 6 Subsídio Lei n' 642. de 
 
 ANEXO Vll REMUNERAÇÃO DAS FUNÇÕES GRATHICADAS FGS
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 . Boa Vista-RR - Brasa Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1:43:10 DATL/Casa Civil
-
 :Amazõnia: Patdmõnio dos Brasileiros
 
 ## ANEXO Vll
 
 DESCRIÇÃO E ATRIBUIÇÕES DOSCARGOS DE PROVIMENTO EFETIVO CARGO - ANAL]STA TÉCN]CO - ADMINISTRADOR PADRÃO E REFERÊNCIA INICIAllS: l-A ADE: Superior Completo, com certificado reconhecido pelo MEC EB;E:B.EQIJIS!.!.Q ESPECIFICO: Curso SuperiorCompletoem AdministraçãoPúblicaou de Empresase Registro Profissional no órgão de classe DESCRICAO DAS ATIVIDADES: fomlular planos, programas c proUetosadministmtivos em geral, pesquisando e analisando a realidade administrativa e operacional do Serviço Público no DETRAN, nos níveis macro e micioeconõmicos e propondo medidas pam correção de desvios; realizar estudos sobre organização, sistemas e métodos, obUetivandoa racionalização e simplinicaçâo do trabalho desenvolver e aprimorar estudos especínlcos nas áreas de recursos humanos, de material e património, Êmanceira c orçamentária e de administração geral, formulando estratégias de ação adequadas a cada área exercer fllnções gerenciais e de assessoramento nas áreas de atuação específica da proâssão e supervisionar e controlar a política de recursos humanos, avaliando planos, progmmas e nomlas, propondo políticas, estratégias e base teórica pam definição dc legislação referente a administmção de recursos humanos: coordenar os trabalhos de levantamento de cargo e remuneração da instituição, compamndo dados e avaliando resultados. para propor a elaboração de planos de classificação c reclassificação de cargos elaborar planos de classificação e reclassiâlcaçãode cargos, propondo políticas e dircüizes referentes a avaliação de desempenho dos servidores da instituição avaliar resultados de programas na área de recursos humanos, identificando os desvios registrados, para estabelecerou propor as correções necessárias estudar e propor diretrizes pam registro e controle de lotaçã), desenvolvimento, métodos e técnicas de criação, alteração, fusão e supressão de cargos e fiinções propor.políticas, estratégias e base teórica pam elaboração de normas e insüuções referentes à administração de material e património, a fim de assegurar a eficiência do serviço organizar e controlar as atividades de órgão de imateriale patiimânio, orientando os trabalhos específicos e supervisionando o desempenho do pessoal, pam assegumr o desenvolvimento normal do trabalho supervisionar os serviços relata'ç'osà compra, recebimento, cstocagem, disüibuição, registro e inventário de materiais: observando as normas pertinentes, para obter o rendimento e a eficácia necessária supervisionar c acompanha o trabaHiode rwebimento, disúbuição, movimentação e alienação de bens patrimoniais: coordenando o tombamento e registro de bens permanentes,a fím de manteratualizado o cadastro de patiimõnio; promover e coordenar estudos iehrentes aos sistemas 6nanceiro e orçamentário, formulando estnatégns de ação adequadas a cada sistema; colabolulrno planqamcnto dos serviços relacionados à previsão orçamentáiia, receita e despesa, baseando-se na situação financeira da instituição e nos objetivos, usando, pam definir prioridades, rotinas c sistemas relacionados a esses serviços analisaras camcterísticas da instituição, colhendo infomlações de pessoas e em documentos, para avaliar, estabelecer ou alterar práticas adininistmtivas fazer cumprir normas e ordens de serviço, organizando, distribuindo e orientando os tmbalhos a serem executados, pam assegurar a regularidade dos serviços estudar e propor ]nétodos c rotinas de simpliãcação e racionalização dos serxlços, utilizando organogramas. fluxognanxis e outros recursos, pam opemcionalizar e agiliar os referidos serviços analisar os resultados da implantação de no'ç'osmétodos, efetuando comparações entre as metas programadas e os resultados alcançados, pam corügir distorções, avaliar desempenhos e planeyaro serviço orientar, no desenvolvimento de atividades inerentes e openacionalizaçãode políticas, estmtégias e normas e a aplicação da legislação vigente estabelecer padrões de desempenJlopara o cumprimento de prazos e qualidade dos trabathlà(/desenvolvidos elaborar relatórios periódicos, fazendo as exposições necessárias, pam infonnar sobre o aÁ(lamento do serviço: executar outras tarefas correlatas. /
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380. Boa Vista-RR - Brasa Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATUCasa Civi
-
-Amazõnia: Património dos Brasileiros
 
 CARGO - ANALISTA TÉCNICO:- ADVOGADO PADRÃO E REFERÊNCIA INICIAIS: l-A NÍVEL DE ESCOLARIDADE: Superior Completo, com certificado reconhecido pelo MEC
 
@@ -1489,8 +1379,6 @@ CARGO - ANALISTA TÉCNICO - ANALISTA DE SISTEMAS PADRÃO ]l REFERÊNCIA INICIAIS
 
 e de6nir etapas de sistemas e programas, preparar diagmmas dos sistemas, descrever suas opemções c lógica dos programas planear? coletar, processar, analisar, amlazenar e disseminar infomuções de caráter global e setorial da realidade económica, social, política e administrativa do DETRAN planelar, acompanhar, controlar e executar atividades de programadores no exercício de suas fiações planear, acompanhar, controlar e executar atividades de criação dc rotinas e progímnas, agilizando os serviços do órgão planear, acompanhar, controlar e executar atividades de atualização da linguagem dos sistemas, à medida que os anterioKS se tomem obsoletos planear, acompanhar, controlar e executar atividades dc gerenciamento de estoques de máquinas, equipaJnentose insumos planear, acompanhar, controlar e executar atividades de implementação e gerenciamento de interface computador/usuário de modo a racionalizar custos, sistemas operacionais e utilização de insumos, de sistentilge processos de automação integrandomáquinas, equipamentose insumos com redes e médiasde comunicação, de sii<\Sinasde criação de páginas e sítios em redes entrae intemet
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380. Boa Vista-RR - Brasa Fine Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATL/Casa Civil
-
 Amazõnia: Patrimóniodos Brasileiros
 
 planear, acompanhar, consolar e executar atividades de administmção de sistemas de amlazenamento. intercâmbio de dados e backup gerar proUetosestratégicos e metodológicos específicos e instrumentos técnicos indispensáveis ao apeúciçoamento e expansão dos sistemas de informações e elaborar procedimentos de controle de qualidade dos sistemas desenvolvidos, observando eficiência. racionalidade e segurança. realizando testesc simulações, analisando e solucionando problemas técnicos elaborar, coordenar, orientar, implantar e acompanhar manuais de utilização e operação dos sistemas: executar outras atividades correlatas.
@@ -1498,8 +1386,6 @@ planear, acompanhar, consolar e executar atividades de administmção de sistema
 CARGO - ANALISTA TÉCNICO - CONTADOR PADRÃO E REFERÊNCIA INICIAIS: l-A NÍVEL DE ESCOLARIDADE: Superior Completo, com certificado reconhecido pelo MEC
 
 CltlSsc nKscKiCÃo DASATRIBulcõES e planear, or@nizar, supervisionar, orientar e dirigir a execução das atividades contábeis, de acordo com as exigências legais e administmüvas, pam apurar os elementos necessários à elaboração orçamentáría e ao controle da situação patrimonial e financeira do DETRAN planear o sistema de registro e opemções, atendendo às necessidades administmtivas e as exigências legais, pzua possibilitar o controle contábil c orçamentário: planear, acompanhar, controlar e executar atividades de supervisão nos trabalhos de contabilização dos documentos. auxiliando a chefia do setor planelar, acompanhar, controlar e executar atividades de cantatas com estabelecimentos bancários, em assuntos de sua competência, e demais setores/óqãos que envolvam orçamentos, finanças de convênios, contratos e/ou acordos supervisionar os trabalhos de compatibilização dos documentos, analisando-os e orientando seu processamento,para assegurar a observação do plano de contas adotado inspecionar regujannentea escrituração dos lidos contábeis, veriÊlcandose os registros e6etuadoscorrespondem aos documentos que lhes deram origem, para fazer cumpú as exigências legais e administrativas controlar e participar dos üabalhos de análise e conciliação de contas, conferindo os saldos apresentados, localizando e eliminando os possíveis erros, pam assegurar a correção das operações contábeis proceder e orientar a classificação e avaliação de despesas, examinando sua natureza, pam apropriar custos de bens c serviços e supervisionar os cálculos de reavaliação do ativo e de depreciação de veículos, máquinas, móveis, utensílios e instalações e participar.desses trabalhos, adotando os índices apontados em cada caso, para assegurar a aplicação corneta das disposições legais pertinentes organizar e assolar balancetes, balanços e demonstrativos de contas, aplicando as normas contábeis, pam apresentar resultados parciais e gemasda situação patrimonial económica e Hinanceimda Instituição e elaborar relatório sobre a situação patrimonial, económica e financeira da Instituição, apresentandodados estatísticos e pareceres técnicos, para fomecer os elementos contábeis necessários ao relatório da Diretoría: assessoiar a Dilação da instituição em problemas Êmanceiros, contábeis, administrativos e orçamentários, dando parecens à luz da ciência e das práticas contábeis, a fim de conüibuir para a cometaelaboração de políticas e instrumentos de açao examinar livros contábcis, veriâcando os termos de abertura e encenamento, número e data do registro, escrituração, lançamento em real e documentos referentes à receita c despesas e veriâcar os registros de classificação de materiais adquiridos, orientando quanto aos procedimentos pam baixa e alienação C ns examinar a documentação referente à execução do orçamento, veriHlcandoa contabilidz#igdos documentos de comprovação de despesas e se os gastos com investimentosou custeio se comportam dentro d(!p6líveis autorizados pela autoridade competente executar outras tarefas correlatas. l"""" l /
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-.380 Boa Vista-RR Brasil Fine Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATUCasa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1513,8 +1399,6 @@ Amazõnia: Patrimóniodos Brasileiros
 
 CARGO - ANALISTA TÉCNICO - ESTATÍSTICO EÂD!!ÃOE RXI'EitÊNCiAWiCimS: i-Â dor Completo, com certificado reconhecido pelo MEC : Curso superior completo em Estatística ou Matemática e registro profissional no órgão ÇIZISsc PESÇBIÇÃO DAS ATRBUICÕES e realizar pesquisas, levantamentose estudos estatísticos, planQjandoe orientando a roleta e tratamento dos dados. analisando e interpretandoos dados obtidos, para determinar correlações, quadros comparativos, tabelas e padrões constantes do comportamento de detemünados âenõmcnos planear, efetuar e/ou dirigir pesquisas, levantamento e outros estudos estatísticos, utilizando instrumentos e roleta ou orientando pesquisadores, pam obter os dados estatísticos pretendidos avalia os dados coletados, procedendo à crítica dos formulários e de outros instrumentos de coleta, paria constatar se são completos e exatos organizar e orientar o tratamentodos dados, cálculos de medidas, índices, distribuição, coeíiciência de correlação e outros elementos,orientando as tafetás de codificação e concentraçãoem quadros, gráficos e outras formas adequadas,para permitir sua análise e interpretação analisar c interpretaros dados, conclacionando os valores segundo a natureza, sequência ou grandeza, para estabelecer padrões mais ou menos constantes no comportamento de determinados fenómenos aprece:tar os resultados de suas pesquisas, servindo-se de quadros, gláíicos, diagramas, nlatórios e outms formas, paria possibilitar a utilização dos mesmos por usuários interessados elaborar instruções técnicas quanto ao uso de métodos estatísticos e a realização dos inquéritos e pesquisas especiais redigindo infonnações sobre metodologia, planeamento, execução e resultados, pariaorientar a execução de trabalhos e investigações estatísticas. redigir questionáriose insüuções de trabalho, consultandomanuais estatísticose bibliografias aHtns,quando necessário: para assegurar a obtenção carreta das informações desdadas participar da elabomção de piqetos de sistemas de processamentode dados e tratamento de informações, indicando a forma de emprego de vários métodos estatísticos, orientando quanto à roleta, análise q)$1tamento dos dados, para assegura l carreta aplicação e eãlcácia dos métodos empregados redigir e rewsar infomies estatísticos, introduzindo as coneções necessárias, pai:l to!!tá-los claros e inteligíveis aos executar outras tarefas correlatas.
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-.380 Boa Vista-RR Brasil Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
-
 Amazânia: Patrimóniodos Brasileiros
 
 CARGO - ANALISTA TÉCNICO - MÉDICO PADRÃO E REFERENCIA INICIAIS: l-A or Completo, com certiGlcadoreconhecidopelo MEC
@@ -1527,15 +1411,11 @@ CARGO - JLNALBTA TÉCNICO - PSICÓLO(;0 !ADRÃÓ E REFERÊNCIA mlCKIS: l À dor 
 
 CARGO - ANALISTA TÉCNICO - PEDAGOGO BABlüõic RjnzRÊNciA iniCiAiS:"i.Á PRE-REQUISITO ESPECIFICO: Curso cõrs: planear, organizar e executar atividades relacionadas com campanhas pam educação prestar assessoria e consultoria técnica em assuntos de natureza sócio-educacional na
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/no- Centro - CEP: 69.301-380 Boa Vista-RR B rasil Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATUCasa Civi
-
 Amazõnia: Patrimóniodos Brasileiros
 
 elaborar metodologia e técnicas específicas de procedimentos educacionais de interesse do Orgão e emitir laudos e pareceres sobre assuntos de sua área de competência planear, coordenar, orientar, supervisionar, controlar, executar e avaliar qualquer atividade que implique na aplicação dos conhecimentos da área pedagógica prestar assessoria e consultoria técnica em assuntos de natureza socioeducaçional elabora estudos e pareceres técnicos, para orientar a tomada de decisões, em processos de planejamento ou organização e participar, denü'o de sua especialidade, de equipes multipronlssionais, na elaboração, análise e implantação de programas e proüctos elaborar metodologias e técnicas específicas de procedimentos educacionais, para melhoria da qualidade dos trabalhos elaborar e/ou participar de pmUetosde pesquisa visando à implantação c ampliação de serüços especializados na arca pedagógica e fomecer dados estatísticos e apresentar relatórios de suas atividadesl executar outms atividades compatíveis com a função.
 
 CARGO - TÉCNICO EM ATIVIDADE ADMmlSTRATIVA - TÉCNICO ADMINISTRATIVO PADRÃOE REFERÊNCIA INICIAIS: l-A NÍVEL DE ESCOLARIDADE: Médio Completo. OESCKiCÃO DAS ATRIBUICÕES: colaborar na elaboração de planos, programas e proUetos, objetivando o desenvolvimento do DETRAN . colabora em ações que objetivem atingir os níveis de excelência de atendimentoa que se propõe a autarquia, visando à satisfação do usuário com os serviços prestados; colaborar em ações que tenham por ânalidade a ampliação da responsabilidade social da autarquia; participar das ações de modernização administmtiva, objetivando o desenvolvimento institucional do DETRAN: e participar das atividades que visem à va]orizaçâo profissional dos servidores do DETltAN: participar, de acordo com as normas estabelecidas, das atividades de avaliação de desempenho dos servidores: manter atualizados e organizados, de acordo com a orientação recebida, arquivos e bancos de dadosl executar ou supervisionar as atívidades refenntes ao registio, disüibuição, remessa c arquivamento do expediente ldininistrativo, de acordo com as nomlas estabelecidas colaborar nas atividades administmtivas de apoio e controle referentesà sua área de atuação; redigir correspondência oficial, atas de reuniões e outros documentos oficiais, submetendo-osà apreciação superior; operar microcomputador, digitando documentos, utilizando programas básicos e aplicativos manter registro das atividades desenvolvidas, colabomndo na prepamção e elaboração de relatórios parciais e anuais participar de estudos pam a mcionalização de rotinas técnicas ou administrativas, bem como, para a elaboração de manuais de serviço e de normas de procedimentos realizar, quando solicitado, estudos, pesquisas e levantamentode dados, apresentando-osem forma de mapas demonstrativos, gráficos e textos atender usuários dos serviços do DETRAN e seus servidores, prestando informações, anotando recados c indicando locais de atendimento zelar pela manutenção e conservação do material, dos equipamentos e do espaço físico onde exerce suas atividadcs: realizar outras atribuições de nível dc complexidade compatíveis com sua qualiõcação supervisionar os trabalhos administmüvos desenvolvidos por equipamentos orientar e proceder à tranitação de processos, orçamentos, contratos e demais assuntos administrativos. consultando documentos eln arquivos e ülchários, levantando dados, efetuando cálculos e prestando informações, quando necessário elaborar, redigir, revisor, encainidlar e digita canas, ofícios, circulares, tabelas, gíánicos, instruções, normas, memorandos e outros elaborar, analisar e atualizar quadros demonstrativos, tabelas, giáÊcos, efetuando cálculos, conversão de medidas. ajustamento, porcentagens e outros pam efeitos comparativos; participar de estudos e prqetos a serem elaborados e desenvolvidos por técnicos na área adipil)i$tmtival elaborar relatórios de atividades, com base em informações de arquivos, Hlcháhos c outros; )'r / aplicar sob supervisão e orientação, leis, regulamentos e as referentes a administmção gejl;à/(;,l!ei):cjljca, em assuntos de pequena complexidade; ' Z,'""7./ Palácio Senador HélioCampos Praça do Centro Cívico s/na. Centro - CEP: 69.301-380 . Boa Vista-RR Brasi l Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civil
-
-Amazõnia: Património dos Brasileiros
 
 . estudar processo de complexidade média relacionada com assuntos de caráter geral ou espccíüicos da repartição, preparando expedientes quc se fizerem necessários, sob orientação superior acompanhar a legislação geral ou específica e a jurisprudência administrativa ou judiciária que se relacionam com o desempenho das atividades efetuar serviços de controle de pessoal, tais como: prepao de documentaçãopam administmção e demissão, registro de empregados, registro de progressões, tran«erência, férias, acidentes de habalho. etc prepara os informes para a confecção da folha de pagamento, procedendo os cálculos de desconto: supervisionar, sctorialmente, uso e estado do material pennanentel e examinar e providenciar o atendimento dos pedidos dc material e respectiva documentação; determinar e aprovar a previsão do estoque de material permanentee de consumo e promover, quando autorizado, a cessão: l troca ou a venda de material em desuso, atendidas as exigências legais orientar e prestar informações sobre especinlcaçõese padronização de material: realizar quaisqueroutras atividades que Ihe sejam solicitadas e devidamenteautorizadaspelo chefe imediato, desde quc compatíveis com suas habilidades c conhecimentos B executar outras tarefas correlatas
 
@@ -1551,8 +1431,6 @@ CARGO- tÉcmlco qw ATll/.IDADEADMINISTRATIVA- TÉCNIco EM CONTABILIDADE PADRÃO 
 
 CARGO- TÉCNICO EM ATIVIDADE DE TRÂNSITO -AGENTE DE FISCALIZAÇÃO DE TRÂNSITO !j4:DKÃO E REFERÊNCIA INICIAIS: l-A NÍVEL DE ESCOLAR.IDADE: Médio Completo. PRE-REQUISITO ESPECH'lCO: Aprovação no Curso de Formação de Agente de Fiscalização de Trânsito e Carteira Nacional de Habilitação, no mínimo categoria "AB DESCRICÃO DAS ATRIBUICOES: executar a fiscalização de trânsito, quando e confonne convênio firmado, como agente do órgão ou entidade executiva de trânsito ou rodoviária(União, Estado ou Municípios), concomitantementecom os demais agentescredenciados executar a fiscalização de trânsito nas vias urbanas, laxnandoautos de infmção relativos às competênciasdos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal, e outros casos previstos na legislação de trânsito lpliçando as medidas adminisüativas cabíveis, no exercício mgular do poder de polícia de üânsito e fiscalizar veículos utilizados na aprendizagem e nos exames de prática de dueção cfetuar a fiscalização dos esUbelwimentos que vendam. comprem. desmentem e/ou recuperem veículosl reter, remover ou apreender veículos, na forma da legislação inteúerir sobre o uso regular da via, com medidasde segurança, tais como: controlar, desviar, limitar ou interrompero fluxo de veículos sempre quc, em função de acidente automobilístico, se dizer necessário, ou quando o interesse público assimo detenninar realizar a segurança de trânsito de autoridades, além dc sua escolta, quando solicitador e controlar o trânsito em eventos públicos que alterem o fluxo de trânsito de veículos e pedestres; realizar diligências a(hninistmüvas e judiciais fiscalizar e inspecionar as instalaçõesfísicas, a documentaçãoe os equipamentosutilizados na fabricação das placas e tarletas fiscalizar o desenvolvimento das atividades dos instrutores nâo vinculados: fiscalizar as aulas práticas e teóricas referentes à obtenção da carteim nacional de habilitação, além de outros cursos e/ou aulas previstos na ]egis]ação pertinente; tratar com respeito e urbanidade os usuários das vias públicas, procedendo a abordagem com os cuidados e técnica devidos: e cooperar e manter o espírito de salidaiiedade com os companheiros de trabalho proceder, pública e particularmente, de forma que digmHlquea filnção pública . luar ao conhecimento da autoridade superior procedimentos ou ordem que julgar irregulares na execução das atribuições o cargo participar de campanhas educativas de trânsitos 8 elaborar relatório, quando solicitado pelo seu chefe imediato, sobre dados de opemções e fiscahzad&a9de trânsito: apresentar-se ao serviço trajando uniforme especíÊlco: e executar prontamente as ordens legais emanadas pelo scu chefe imediato;
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380. Boa Vista-RR Brasi Fone Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
-
 Amazõnia: Patrimóniodos Brasileiros
 
 manipular materiais, equipamentos c outros dispositivos, tais como barKiras, cavaletes e cones, utilizados para o desempenhode suas atividades ' operar equipamentos dc comunicação, obedecendo rigorosamente às normas sobre o assunto: e orientar a comunidade na interpretaçãoda legislação de trânsitos participar da realização de ações conjuntas e/ou integradas, relativas a policiamento e fiscalização de trânsito utilizar-se de todos os meios legais, inclusive veículos especiais e ügilância velada, pariacoibir inítações previstas na legislaçãodetrânsito dirigir motocicletas e/ou ouros veículos automotoras utilizados no exercício de suas auibuições e desenvolver outras atividades afins, especialmente as contidas no Código de Trânsito Brasileiro pertinentes à fiscalização.
@@ -1561,15 +1439,11 @@ CARGO- TÉCNICO EM ATIVIDADE DI TRÂNSITO- VISTORIADOR DE VEÍCULOS PADRÃO E RE
 
 registmr a enüega de material em limos próprios, fazendo conta do registro, a natureza e a quantidade do material enuegue, bem como, a data c a assinatura dos responsáveis efetuar levantamentos periódicos pam atualização das Hlchasde controle do material em estoque, no almoxarifado: . classinlcar, organizar e prepamr expedientes, protocolando, distribuindo, fazendo anotações e contmle: e manter arquivos atualizados, dispondo documentos diversos em pastas próprias ' protocolar documentos, mediante registro em livros próprios, e encaminha.los aos setores competentes recepcionar pessoas em antessalas de gabinete, üomecendo-lhesinfomlações, orientando-as e\cítcaminlimdo-as aos setores competentes e/ou as pessoas indicadas: executar e receber ligações telefónicas, Kgist:rondo os telefonemas atendidos e anotando recad( q ndo for o caso:
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-.380 Boa Vista-RR Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATL/Casa Civil
-
 Amazõnia: Patrimóniodos Brasileiros
 
 coletar dados diversos, consultando documentos, arquivos e fichários. efctuando cálculos, pam obter informações necessárias ao cumprimento da rotina administrativa: fazer a entrega de correspondência aos devidos setores ou servidores: receber e emitir fax, quando solicitador manter em ordem as funções burocráticas do set:orl
 
 CARGO - MOTORISTA OPERACIONAL PADRÃO E REFERÊNCIA INICIAIS: l-A NJy:Elí.:DE:ESCOLARIDADE: Médio Completo PRE.REQUISITO ESPECÍFICO: Carteira Nacional dc Habilitação, no mínimo categoria "AE' DESCRI(AO DAS ATKiBUICÕKS: ' dirigir veículos leves e pesados(automóveis, õnibus, caminhões, carretas e outros correlatos), em serviços urbanos, viagens interestaduaise/ou intennunicipais, transportando pessoas e/ou materiais examinar, diariamente, as condições dc funcionamento do veículo, abastecendo-o regularmente e providenciando a sua manutenção, vistoriando pneumáticos, direção, freios, nível de água e óleo, bateria, radiador, combustível. sistema elétrico c outros itens de manutenção, pam certificar-se de suas condições de funcionamento recolher passageiros em lugres e horas predeterminados, conduzindo-os pelos itinerários estabelecidos. confonnc instruções específicas rea[lzar vagens para outras ]oca]idades, segundo ordens superiores e atendendo às necessidades dos serviços, de acordo com o cronograma estabelecido recolher o veículo à gamgem, quando concluído o serviço, comunicando, por escrito, qualquer defeito, observando e solicitando os reparos necessários, pariaassegura seu bom estado responsabilizar-se pela segurança de passageiros, mediante observância do limite de velocidade e cuidados ao abra e fecha as portas, nas p:fiadas do veículo zelar pela guarda, conservação e limpeza de veículo, para que seja mantido em condições regulares de funcionamento executar ou auxiliar a execuçãode tarefas relacionadas com as aüvidades meio e fím do órgão de lotação, bem como conduzir veículos automotoresoperacionais(viatura, guincho e micro-õnibus) e veículos apreendidosnas operações,'de trânsito de acordo com a legislação, as nonnas técnicas e os Kgulamentos do serviço participar de operação de trânsito, conforme disposto na legislação vigente; » operar equipamentos especiais de remoção, tais como munck, plataformas esoeçÓâíse outros: executar outras atividades cornlatas.
-
-Palácio Senador HélioCampos Praça do Centro Cívico s/no- Centro - CEP: 69.301-380 Boa Vista-RR Brasa Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1581,10 +1455,6 @@ CARGO - CONSULTOR XRIDICO or Completo em Dinito, com certificado reconhecido pel
 
 celebrado em nome do DETRAN/RR: de contmtos, convênios, termos ou qualque$@ ato ou negócio jurídico a ser exercer outras funções compatíveis com a natureza e finalidade institucional, bem come is #)!?fbssamente delegadas.
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/Ro- Centro - CEP: 69.301-380 . Boa Vista-RR -- Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/201 11:43:10 DATUCasa Civi
-
-Amazõnia: Património dos Brasileiros
-
 CARGO - PRESIDENTE DA (?L dor Completo, com certificado reconhecido pelo MEC. DESCRIÇÃO DAS ATRIBUIÇÕES: assessorar a Diretoria em assuntos de competência de seu órgão representar a CPLjunto a pessoas ou instituições públicas ou privadas e cumprir e fazer cumpra a legislação aphcá'ç'el,este regulamento e as normas complementares emanadas da CPL: convocar e presidir as reuniões dos membros da CPL, com direito a voz e voto, inclusive o dc qualidade coordenar e supervisionar as atividades executivas da CPL, podendo delegar competências; e representar a CPL intima, extema, atiça e passivamente, no âmbito de suas atribuições executar o orçamento aprovado e submeter aos órgãos competentes a prestação de contas anual: e comunicar a Diretoria os fatos e as ocorrências que escaparem à rotina da CPL autorizar previamente as publicações de interesse da CPL: zelar pela .manutençãoda ordem c da disciplina na CPL aplicando penalidades, no âmbito de sua competências responsabilizar-se pelo encaminhamento e execução das decisões da CPL organizar outros serviços que visem atender às necessidades gerais da CPL.
 
 C.ERGO-CORREGEDOR GERAL : Superior Completo em Dinito ou Ciências Jurídicas, com certificado reconhecidopelo DESCRICÃO pAS ATRIB[HCÕES e coordenar, orientar e supervisionar as atividades de disciplina, recebendo e apurando denúncias ou representações sobre lhosilícitos cometidos por servidores, despachantesou empregados de empresas terceirízadas, concessionárias clínicas centros de formação de condutores coordenar, orientar e supervisionar as alividades de correcção, corügindo ou prevenindo a ocorrência de irregularidade ou de procedimentos administrativos em desacordo com as nonnas vigentes no DETRAN: elaborar normas orientadoras das atividades de cognição e de disciplina e elaborar planos de correcções periódicas promover a condição nas unidades do DET.RAN e fiscalização de terceiros credenciados: propor à Presidência a instauração ou o arquivamento de processos administrativo-disciplulares;
@@ -1593,19 +1463,11 @@ de pcoorrocesso Administrativo Disciplinar e de Cotniçãq prazos e trabalhos ex
 
 materiais,veículdes de urnase equipamentosdo])ETRAN: de licitação, contnataçã?,de obras e serviços, aquisição de processar e julgar a habilitação preliminar, a inscrição em registro cadastíal, to o» cancelaincnto, c as propostas, conforme disposto na legislação . elaborar minutas dc editais c contratos: estipular o preço dos editais de licitação e seus Anexos;
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380 . Boa Vista-RR Brasil Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/1 1/201 1 1 1:43:10 DATL/Casa Civil
-
-Amazõnia: Património dos Brasileiros
-
 promox'er a divulgação dos atos convocatórias das licitaçõesl manter-w em pennanente articulação com as demais unidades do DETRAN, visando obter critérios de a\afiação de desempenho das pessoasfísicas ejurídicas contratadas pam estudos, projetos, obms e serviços de fomecimentos; + autorizar a restituição das gamntias prestadaspelos licitantes nâo classificados nas licitações promovidas pelo DETRANI publicar o resultado da licitação manter atualizado o cadastro de fomecedores e empresas de prestação de serviços; e realizar das pesquisas e acompanhamentodos preços cadastrados; fazer cotações dos preços relativos aos objetos a serem licitados, objetivando a definição da modalidade licitatória: realizar ações de controle, acompaiütamentoe arqui\amcnlo da docuncntação exigida pam elaboraçãodo Cadastro de Fomecedores e suas diversificações B receber pedidos de inscrição çadasüal; íhzer a análise preliminar, colegae prestação dc subsídios para efeito dc julgajncnto assessor na elaboração do registio cadastial; e controlar quanto ao aspecto fomlal, cometae prestação das informações, para julgamento e elaboração do Registro Cadastml e o respectivo console executar as atividades de pesquisa e a elaboração do rcgistro de preço e o respectivo aconlpanhamcnto; desempenharoutras tarefas inerentesà Lei de Licitações, bem como, outms correlatas
 
 CARGO - OUVIDOR GERAL ADE: Médio Completo. OESCKiCÃo DAS ATRIBUICOES: atuar na defesa dos direitos e intensses individuais e coletivos: tomar iniciativas pari correção de ates c omissões, ilegais ou myustos, cometidos no âmbito do DETRANi receber reclamações ou denúncias quc Ihe forem dirigidas e encaminjú-las para a solução aos órgãos competentes, pMa as providências cabíveis recomendar medidas para a correção de fitos conüários à lei ou às regras da boa administração, representando, quando necessário, aos órgãos e entidades competentes e garantir a todos quantos procurarem a Ou\4doria o retomo das providências adotadas, a partir de sua intervenção e dos resultados alcançados garantir a todos os dcmandantes um caráter de discrição e de fidelidade ao que Ihe for transmitido: sugerir medidas de aprimoiunento da prestação de serviços administmtivos, com base nas reclamações, denúncias e sugestões recebidas, visando garantir que os problemas detectados não se tomem objetos de repetições contínuas divulgar, pemianentemente,os serviços da Ouvidoria-Geral do DETRAN junto ao público, pam conhecimento,utilização continuada e ciência dos resultados alcançados e promover a realização de pesquisas, seminários e cursos sobre assuntos relativos ao exercício dos direitos c deveres do cidadão, perante a administração pública organizar e manter atualizado arquivo da documentação relativa às denúncias. queixas, reclamações e sugestões recebidas: desenvolver outras atividades conelatas
 
 CARGO- ClIEFE DE GABINETE NlyE!:c:11B ESCOLARIDADE: Médio Completo. DESCRICÃO DAS ATRIBUICÕES: apoiar e assistir a Direção no desenvolvimento de suas competênciasl analisar expedientes e preparar encaminhamentos receber,disüibuir e consolar todo o expedientec correspondênciadestinadaà Direção manter a agenda atualizada dos compromissos atender às pessoas que procuram a Direçãol e tmnsmiür ordens emitidas pela Dneçãol enviar para os setores interessadostoda informação pertinente; /&7 executar outras atividades que Ihe forem incumbidas, no interesse da Autarquia, peia'iãi
-
-Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380. Boa Vista-RR Brasil Fine Fax: (95) 2121-7926/ 2121-7930 Lebb - 21/1 1/201 1 1 1 :43:10 DATUCasa Civil
-
-Amazõnia: Património dos Brasileiros
 
 CARGO - COORDENADOR DO RENAVAM e RENAMO NÍVEL DE ESCOLARIDADE: Médio Completo. DESCRIÇÃO DAS ATRIBUICÕES: coordenar e centralizar todas as informações e solicitações emanadas dos diversos Estados da Federação, relativas ao sistema RENAV.A.M solicitar ao Departamento Nacional de Trânsito -- DENATRAN, os documentos de scgurançl e realizar o seu conüolel acompanhar e cadastmr no sistema a marca c o modelo dos novos veículos receber, cadastrar e controlar as informações relativas à Tabela de Código Financeiros nGormar às diversas unidades do DETRAN as orientações do DENATRAN manter intercâmbio com os Coordenadores do RENAVAM dos demais Estados: prestar informações, quando solicitadas, na sua área de competência executar outras atividades que lhes soam inerentes.
 
@@ -1614,10 +1476,6 @@ CARGO - COORDENADOR DO RENACH NÍVEL DE ESCOLARH)ADE:Médio Completo. DESCRIÇÃ
 CARGO - COORDENADOR DO RENAINF NÍVEL DE ESCOLARIDADE: Nível Médio. DESCRIÇÃO DAS ATRIBUICÕES: receber e consistir as informações relativas às inftações de trânsito autuadas: . fomecer aos órgãos autuadores os dados consistidos e atualizados de veículos e de proprietários, bcm como, dos condutores cadastmdos em sua base de dados registrar as innações, as multas delas deconentes e a respectiva pontuação cm sua base de dados: bloquear o licenciamento e a transferência dos veículos reglstrados em sua base de dados que tenham a eles vinculados débitos de multa de trânsito exigível no sistema RENAINF arrecadar as multas de trânsito vinculadas a veículos registrados em sua base de dados, por meio da rede bancária registrar e fomecer informações quanto ao pagamento de cada multa vinculada a veículo registnldo em sua base de dados efetuar, o repassa dos valores anecadados de multas, mediante o pagamento dos boletos e/ou GRU emitidos pelos órgãos autuadores, ou entidades por estes designadas, e manter o console dos valores devidos aos órgãos e entidades de trânsito ntcgrantesdo RENAINF: receber e transmitir os arquivos de solicitação de rateio dos órgãos autuadores,relativo às multas pagas nos órgãos e entidade executivos de trânsito, pam consistência dos valoresjunto ao sistema RENAINF registrar na sua base de dados todas as inflonnações recebidas e enviadas através do sistema RENAINF: executar outms atividades conelatas
 
 CARGO- COORDENADORDA EXECUÇÃO FISCAL / NÍVEL DE ESCOLARIDADE: Superior Completo em Direito ou Ciências Jurídicas, co] ícado reconhecidopelo MEC nESCKiCÃo DAS ATRiBuicoEs: articular com as áreas afins e organizar a cobrançajudicia] da dívida atava; proceder ao acompanhamento sistemático das certidões da dívida ativa: emitir informações ou pareceres sobre matéria fiscal e da dívida atava:
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380. Boa Vista-RR Brasa l Fone ' Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATUCasa Civi
-
-Amazõnia: Património dos Brasileiros
 
 elabora minutas de decretos, alas nom.altivos, resoluções, instruções nomlativas, portarias, pam orientar e coordenar os procedimentos administrativos a serem observados, de modo a propiciar a uniformização e a agilização dos processos em tramitação afctos a sua área de atuaçãol exercer outras auibuições previstas em lei ou regulamento, bem como, as determinadas pelo Procurador Jurídico. CARGO-ASSESSOR
 
@@ -1629,19 +1487,11 @@ disporETRAN;o material normativo intemo e, sempre que possível, âequentar os c
 
 medire atestara entregae a qualidade dosprodutos,obus e serviços,em conÊormldade comas especiÊcações do respectivo instrumento conuatual informar, mensalmente,por relatório, ao superior imediato o gmu de execução físico-financeira. informando também. de imediato, qualquer paralisação solicitar encerramento do Contrato e elaborar prestação de contas, quando aplicável acompanhar, fiscalizando e orientando o cumprimento dos contmtos e convênios, controlando os seus prazos de vigência e execução, requerendo fomtalmente ao actor competente, as prorrogações e aditivos necessários, devidamente justiÊlcados notificar, âomlalmente, a contratada ou o convenente, nos casos de descumprimentosdq. cláusulas conhatuais, para ]presentarjustiülcativa, sob pena de aplicação das penalidades legais; ' v;7 ' " '' diligenciar e zelar pela fiel execução do objeto contratado, com estas a salvaguardar os iáWrel$8esdo DETRAN. bem como, observar o estrito cumprimento da legislação que regulamenta a matéria executar outras aüvidades correlatas
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 . Boa Vista-RR Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civil
-
-Amazõnia: Património dos Brasileiros
-
 CARGO - CHEFE DE DIVISÃO NÍVEL DE ESCOLARIDADE: Médio Completo. jIESCKiCÃO DAS ATRIBUICÕES: supervisionar, coordenar, controla, avaliar e aprovar as atividades de recursos huJnanos, financeira, contábil, orçamentária e de receitas, de atendimentoao público, de tmnsportes, de serviços gerais, protocolo, limpeza, conservação, portaria vigilância, bem como, aquisição de bens e mateüais de consumo supervisionar, coordenar, controlar, avaliar e aprovar as atividades de controle patrimonial: supervisionar, coordenar, controlar, avaliar e aprovar as atividades de apoio às atividades meio das CIRETRANS: planeJar, controlar, coordenar, avaliar e fiscalizar as atividades de registro e licenciamento dc veículos, dc habilitação de condutores, dc apreensão de veículos e documentos, de inítações de trânsito, de registro de centros de fonnação de condutores e instrutores autónomos controlar a atuação dos despachantesl planear, controlar, coordenar, avaliar as atividades de prQletose eventos, visando à educaçãopara o trânsito c transporte escolar, de engenhariade trânsito, dc estatística,de obras e serviços de trânsito, de construção e refonnas prediais, bem como as atividades de processamento de dados executar outms atividadcs correlatas.
 
 CARGO- ClIEFE DE CIRETRAN NÍVEL DE ESCOLARIDADE: Médio Completo. DESCRIÇÃO DAS ATRIBUICÕES: organizar, controlar e avaliar a execução das atividades de registro e licenciamento de veículosl e organizar, controlar c avaliar a execução das atividades de registro de habilitação de condutoresl + realizou atividades adininistmtivas internas: supervisionar as atividades que füncionain sob sua jurisdição, sendo suas atividades desenvolvidasem conjunto com a Diretoria executar outras aüvidades correlatas.
 
 CARGO - CHEFE DAASSESSORIA DE COMUNICAÇÃO NÍVEL DE ESCOLARIDADE: Superior Completo em Comunicação Social, com certificado Kconhecido pelo MEC. ]lESCKiCÃO DAS ATRIBUICÕES: planear, promover, coordenar e executar as atividades de comunicação social, no âmbito do DETRAN, observada a política pertinenteadorada pelo Govemo do Estado acompanharo noticiário das principais publicações da imprensa e identi.ficar, selecionar e difundir as matérias de interesse do DETRAN apurar e selecionar matérias e noticiosos gerados no âmbito do DETRAN, com vistas a sua redação, edição e difusão definir e encaminhar à Gerência de Tecnologia da Inüonnação dados da Autarquia que serão inseridos na rede mundial de computadores e identiÊlcare analisar as tendências da opinião pública sobre a atuação da Autarquias realizar contatos da Autarquia com os veículos de comunicaçãol manter arquivo de matériajomalística de interesse da Autarquia; manter cadastro atualizado de autoridades de órgãos do Governo Estadual, de outras entidades públicas ou privadas e de órgãos ligados à imprensa; realizar, acompanhar e controlar a divulgação de inüorlnaçõese temas relativos à Autarquia interagir com a diretoria para definir a publicidade a ser utilizada na programação da Autarquia receber sugestões, questionamentos, críticas, elogios, denúncias de usuários, e providenciar as medidas e respostasl elaborar, ouvindo os diversos setores da Autarquia, e promover a divulgação dos boletins intemos opinar nos processos de conüatação e/ou despesas referentes a publicaçõesl dirigir, coordenar e supervisionar o exercício das atividades específicas e genéricas das uni(Wktesque lhes são diretamente subordinadas / executar outras atividades que Ihe forem incumbidas no intcmsse da Autarquia.
-
-Palácio Senador HélioCampos Praça do Centro Cívico s/Ro-Centro - CEP: 69.301-380- Boa Vista-RR -- Brasil Fone ' Fax:(95) 2121-7926/ 2121-7930 Lebb- 21/11/2011 11:43:10 DATL/Casa Civi
-
-Amazõnia: Património dos Brasileiros
 
 CARGO - Cl:nFE DO CONTROLE INTERNO NÍVEL DE ESCOLARIDADE: Superior Completo cm Ciências Económicas, Ciências Contábeis' Administração dc Empresas o! Direito,com certificado reconhecido pelo MEC DESCRICAO DAS ATRIBUICÓES: realizar a fiscalização orçamentária, Êinanceim. patrimonial e operacional do DE'lRAN quanto à legalidade, legitimidade cconomicidade, moralidade e publicidade, exercida em todos os níveis, inclusive pelo acompanhamento da execução de prqetos e atividades e da movimentação de recursos prestar informações solicitadas sobre fiscalização contábil, financeira, orçamentária, operacional e patrimonial resultante de auditorias e inspeções realizadas nos exercícios ülnancciros de sua gestão ou de gestões anteriores, com a finalidade de atender diligência do Tribunal de Contas do Estado de Romiina -- TCE/RR estabelecer prazo para quc o setor auditado ou inspecionado adore as providências necessárias ao excitocumprimento da lei: se vcriHlcada a ilegalidade, propondo a sustação da execução da despesa, se não atendido o relatado pelo Controle Intimo e avallm o cumprimento das metas previstas no Plano Plurianual, a execução dos programas dc trabalho e do orçamento do
 
@@ -1649,12 +1499,8 @@ comprovar a legalidade e avaliar os resultados, quanto à eülcácia e eÊlciên
 
 8 observar as normas de conduta estabelecidasno seu código de ética, conjunto de prindpios e preceitos mínimos que norteiam os serviços de conüoladoria examinar os aros de admissão de pessoal, a qualquer título, inclusive as nomeaçõespara cargo de provimento em comissão; examuiar as concessões de aposentadorias c pensões; avaliar a adequação e eficiência dos controles e dos meios utilizados pam a proteção dos ativos, comprovando, se necessário, a sua existência real avaliar os sistemas estabelecidos, nomias, procedimentos, estruturas organizacionais quanto a aspectos de eülciência efetividade, qualidade e segurança, pam assegurar a observância das políticas, metas, planos, leis e regulamentose sua efetiva utilização, inclusive, prevenindo ou revelando erros ou fraudes elaborar relatórios, estatísticase estudos referentes às atividades da Unidade desempenharousas atribuições típicas da Unidade, delegadas pela autoridade superior ou (blgíiiáíp em normas.
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/no-Centro - CEP: 69.301-380 Boa Vista-RR Brasil Fine ' Fax: (95) 2121-7926 / 2121-7930 Lebb - 21/11/2011 11:43:10 DATL/Casa Civil
-
 Amazõnia: Patrimóniodos Brasileiros
 
 CARGO -ASSISTENTE TÉCNICO NÍVEL OE ESCOLARIDADE: Médio Completo. DESCRICAO DAS ATRIBUICOES: prestar apoio técnico-administrativo, dentro da sua área de atuaçãol elabora, emitir, confere e arquivar formulários, documentos, ofícios, planilhas e relatórios administrativos ou técnicos operar equipamentos de fotocópias, fax e impressoras: mantero setor abastecido de mateiíais de expediente necessáüos ao andamento das tarefas atender e fazer as ligações teleRonicasdo setor; receber e distribuir a correspondência do setorl prepara e enviar a correspondência do setoc e manter os arquivos do setor atualizados e organizadosl preparar, conferir e enviar documentos diversos: realizar atividades específicas do setor em que está avocado; realizar outras atividades correlatas à função, de acordo com as determinações de seu superior.
 
 CARGO --SECRETÁRIA (O) DE GABINETE NÍVEL DE ESCOLARIDADE: Médio Completo DESCRICAO DAS ATRIBUICOES: receber ligações tclefânicas destinadas a seu departamento, filtmndo os assuntos e encaminhando a ligação, conforme a disponibilidade da pessoa procurada, dando a solução mais apropriada em cada casal fazer ligações externas e internas, transferindo a ligação pariao solicitante ou tmnsmitindo o recado, quando necessáúol prepara correspondências, tabelas, comunicados e outros documentos, bem como, providenciar a reprodução e circulação dos mesmos organizar e manter registros da agenda, dispondo horários de reuniões e avisando as pessoas participantes previamente sobre datas e horários atender ao público intimo e extemo, identificando os visitantes e os assuntos a serem tratados, pam o encaminhamento aos respectivos setores do DETRAN abrir correspondências intemas e extemas, verificando os deXlinatáriose providenciando a entrega aos respectivos destinatários, em tempo hábil organizar e manter o arquivo do Departamento, para a guarda documentos e facilidade de consulta executar outras atividades correlatas /
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n'- Centro - CEP: 69.301-380 ' Boa Vista-RR - Brasi Fone ' Fax: (95) 2121-7926/ 2121-7930 Lebb - 21/11/201 1 11:43:10 DATL/Casa Civil

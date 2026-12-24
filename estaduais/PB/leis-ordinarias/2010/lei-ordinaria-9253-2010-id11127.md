@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico para os devidos 2 Let foi pubricada no D06. nesto Data 13111 1 2210 Vine Júcio zel Gerência Executiva de Repovo de Alho g t costelado Cess Cade Connnate
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.253 12 DE NOVEMBRO DE 2010.
+LEI Nº 9.253, DE 12 DE NOVEMBRO DE 2010.
 
 AUTORIA: PODER EXECUTIVO
 

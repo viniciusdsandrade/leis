@@ -41,14 +41,10 @@ Documento assinado eletronicamente por Antonio sei.
 
 Denarium, Governador do Estado de Roraima, em 18/04/2022, às assinatura eletrônica 19:46, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 4703945 SEI 13101 0001141/2022.12/ pg. 1 be verificador 4637407 e o código CRC 4D7F3BD7.
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 4703945 SEI 13101 0001141/2022.12/ pg. 1 be
 
 4703945v2
 
 13101.0001141/2022.12
-
-SEI 13101.0001141/2022.12/ pg. 2
 
 Lei Ordinária CASA CIVIL/DA TL/LEGISLATIVO 4703945

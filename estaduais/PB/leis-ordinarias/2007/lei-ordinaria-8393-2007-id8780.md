@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-i.Hicc, para os devidos fins, que esta J foi publicada no DOE, nesta Data oi8J dito? ;erência Executiva de Registro de Atos e L.egisl9c" ··da Casa Civi! do Governador
-
-ESTADO DA PARAÍBA
-
-LEI No 8.393 , DE 27 DE NOVEMBRO DE 2007
+LEI Nº 8.393, DE 27 DE NOVEMBRO DE 2007.
 
 Denomina de Manoel Pereira Moreno a Escola Estadual de Ensino Fundamental do Distrito de Serrinha, Município de Bom Sucesso, neste Estado.
 

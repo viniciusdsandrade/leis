@@ -15,19 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-certifico, para os devidos fins, que esta DOE, nesta Dat
-
-23 05 21 dicia Já
-
-Gerência Executiva de Registro de Atos e t.entslacão da Casa Civi do Govemador
-
-ESTADO DA PARAÍBA
-
-ASSEMBLEIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 8.807, DE 21 DE MAIO DE 2009
+LEI Nº 8.807, DE 21 DE MAIO DE 2009.
 
 Dispõe sobre a inclusão do nome do parlamentar em publicação de leis e dá outras providências.
 

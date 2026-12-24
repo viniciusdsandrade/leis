@@ -19,8 +19,6 @@ baixado_em: 2026-10-13
 
 iVwiSV'-/
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 "Estima a Receita e fixa a Despesa do Estado para o Exercício Financeiro de 2011."
 
 O GOVERNADOR DO ESTADO DE RORAIMA:
@@ -42,8 +40,6 @@ II - o Orçamento da Seguridade Social, abrangendo todas as entidades e órgãos
 ##### SEÇÃO I • Da estimativa da receita total
 
 **Art. 2o** A receita total estimada nos Orçamentos Fiscal, da Seguridade Social e de Investimentos é de R$ 1.861.929.542,00 (um bilhão, oitocentos e sessenta e um milhões, novecentos e vinte e nove mil, quinhentos e quarenta e dois reais), observando que, em separado, está o valor referente às contribuições ao Instituto de Previdência do Estado e seus respectivos fundos, com o valor de R$ 173.511.420,00 (cento e setenta etrês milhões, quinhentos e onze mil, quatrocentos evinte reais)A) Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 conforme discriminada no Quadro I - Receita Orçamentária.
 
@@ -139,10 +135,6 @@ I - Orçamento Fiscal, em R$ 1.543.533.982,00 (um bilhão, quinhentos e quarenta
 
 III - Orçamento de Investimento das Empresas, em R$ 7.277.731,00 (sete milhões, duzentos e setenta e sete mil, setecentos e trinta e um reais).
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 QUADRO II DISTRIBUIÇÃO DA DESPESA POR PODER E ÓRGÃO RS 1,00
 
 ESPECIFICAÇÃO VALOR
@@ -211,11 +203,7 @@ Fundo Estadual do Meio Ambiente 793329
 
 Instituto de Desenvolvimento Florestal do Estado de Roraima- IDEFER 1.203.930
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil "5 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930
-
 „,^^
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 Fundo de Desenvolvimento Florestal do Estado de Roraima - FUNDEFER 55124
 
@@ -299,11 +287,7 @@ Fundo Financeiro do IPER 119.237.047
 
 Fundo Previdenciário do IPER 47.408.574
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930
-
 Af4—^-A
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 #### CAPÍTULO III DAAUTORIZAÇÃO PARAABERTURA DE CRÉDITOS SUPLEMENTARES
 
@@ -339,11 +323,7 @@ VI —Superávit Apurado em Balanço do Exercício de 2010.
 
 **Art. 5o** Em cumprimento ao disposto no art. 32, § Io, I, da Lei de Responsabilidade Fiscal e nesta Lei, fica autorizada a contratação de Operações de Crédito, até o limite das Despesas de Capital^ observados os arts. 30 e 31 daquela Lei.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930
-
 ^-"'^1
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 #### CAPÍTULO V DAS DISPOSIÇÕES FINAIS
 
@@ -358,8 +338,6 @@ GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 Palácio Senador Hélio Campos /RR, 12 de janeiro de 2011.
 
 JOSÉ DE ÁNCHÍETA JÚNIOR Governado! do Esiado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0"(95) 2121-7926/2121-7930
 
 PODER LEGISLATIVO
 
@@ -716,8 +694,6 @@ TOTAL 350.000 TOTAL 350.000
 \) META: Destinar recursos para implementara reforma do prédio-sede da Câmara Municipal de Pacaraima.
 
 1111111111111111111111111111111111111111111111111
-
-Amazônia Patrimônio dos Brasileiros
 
 LEI N°801 DE 12 DE JANEIRO DE 2011.
 

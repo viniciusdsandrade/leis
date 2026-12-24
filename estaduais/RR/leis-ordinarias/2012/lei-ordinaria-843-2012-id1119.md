@@ -36,5 +36,3 @@ Art. Io Fica aprovada a prorrogação do prazo de duração da Secretaria de Est
 Palácio Senador Hélio Campos/RR, 18 de janeiro de 2012.
 
 FRANCISCO DE ASSI&RODRIGUES Governador do Estado de Roraima, em exercício
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 DATL/Casa Civil

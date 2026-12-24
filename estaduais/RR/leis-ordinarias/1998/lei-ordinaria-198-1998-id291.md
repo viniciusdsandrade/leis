@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GABINETE DO GOVERNADOR
-
 LEI N° 198 de 29 de ABRIL de 1998.
 
 "Dá nova denominação ao Estádio 13 de Setembro - O Canarinho e dá outras providências."
@@ -34,8 +32,6 @@ Art. Io - Fica denominado de Estádio FLAMARION VASCONCELOS - O Canarinho, o atu
 Palácio Senador Hélio Campos- RR, 29 de ABRIL de 1998.
 
 adade Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440
 
 "•^
 

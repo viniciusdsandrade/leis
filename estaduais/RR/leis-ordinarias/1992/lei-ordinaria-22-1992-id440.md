@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI NO 22 DE 25 DE NOVEMBRO DE 1992
 
 DISPÕE SOBRE A REALIZAÇÃO DE EXAMES DE VISÃO E AUDIÇÃO PARA OS ALUNOS DA REDE DE ENSINO PÚBLICO.

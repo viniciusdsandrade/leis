@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8989"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8989/8989_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.601, de 30 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. p:::Hd os deVIdo<.: fms , qut.~ (;:SL<:o LEI&icada no DOE. nesta Dat2 .Q ..J:J.t;,..l ~ I , r- .. .-:: ;) 0\ ~cz, J.~~-~ c~erénc•c f:-:oculr.tél d1;! Re~Jistro ele Atos e Lr•q,c;laç.ao da Casa Civi 1 do Governador
-
-ESTADO DA PARAÍBA
-
-LEI No a .601 , DE 3o DE JUNHO DE 2008
+LEI Nº 8.601, DE 30 DE JUNHO DE 2008.
 
 Reconhece de Utilidade Pública Estadual o Núcleo Espírita Luiz Sérgio e dá outras providências.
 

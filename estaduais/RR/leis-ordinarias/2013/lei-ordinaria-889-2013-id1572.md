@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 lUfl / RORRIKfl 19-FPJ-2813 11:15 808288 1/3
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 889 DE 14 DE JANEIRO DE 2013.
 
 "Estima a receita e fixa a despesa do Estado para o exercício financeiro de 2013".
@@ -38,8 +36,6 @@ III - o Orçamento de Investimento das Empresas em que o Estado, direta ou indir
 ##### Seção I DA ESTIMATIVA DA RECEITA TOTAL
 
 **Art. 2o** A receita total estimada nos Orçamentos Fiscal, da Seguridade Social e de Investimentos é de R$ 2.252.358.841,00 (dois bilhões, duzentos e cinqüenta e dois milhões, trezentos e cinqüenta e oito mil, oitocentos e quarenta e um reais), observando que, em separado, está o valor referente às contribuições ao Instituto de Previdência do Estado e seus respectivos fundos, com o valor de R$ 209.895.150 (duzentos e nove milhões, oitocentos e noventa e^cinco mil, cento e cinqüenta reais), conforme discriminada no Quadro I - Receita Orçamentaria. \\
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 QUADRO I - RECEITA ORÇAMENTARIA
 
@@ -86,10 +82,6 @@ Total 2.252.358.841
 TOTAL GERAL DA RECEITA ORÇAMENTÁRIA 2.462.253.99;
 
 r\
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR -Brasil
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 RECEITA POR FONTE R$ 1,00
 
@@ -153,8 +145,6 @@ DATL\Casa Civil - datl.casacivil.rr@boI.com.br
 
 ~-\ '^^íLÍ<í
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ##### Seção II DA FIXAÇÃO DA DESPESA
 
 **Art. 3o** A Despesa Orçamentária, no mesmo valor da Receita Orçamentária, é fixada em R$ 2.252.358.841,00 (dois bilhões, duzentos e cinqüenta e dois milhões, trezentos e cinqüenta e oito mil, oitocentos e quarenta e um reais) e as contribuições ao Instituto de Previdência do Estado e seus respectivos fundos, com o valor de R$ 209.895.150 (duzentos e nove milhões, oitocentos e noventa e cinco mil, cento e cinqüenta reais) que totaliza em R$ 2.462.253.991,00 (dois bilhões, quatrocentos e sessenta e dois milhões, duzentos e cinqüenta e três mil, novecentos e noventa e um reais) distribuídas entre os órgãos orçamentários conforme Quadro II - Distribuição da Despesa por Poder e Órgão, desdobrada nos seguintes agregados:
@@ -182,8 +172,6 @@ Tribunal de Justiça do Estado de Roraima 124.477.079 Fundo Especial do Poder Ju
 3. MINISTÉRIO PUBLICO DO ESTADO DE RORAIMA 57.598.333 Ministério Público do Estado de Roraima 57.334.689
 
 Fone/Fax: 0\*\*(95) 21217926 / 21217930 Ieandro.bastos - 14/01/2013 12:54:24
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 Fundo Especial do Ministério Público do Estado de Roraima - FUEMP/RR 263.644
 
@@ -247,8 +235,6 @@ fl>
 
 DATLACasa Civil - datI.casacivil.rr@bol.coni.br
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 Instituto de Terras e Colonização do Estado de Roraima - ITERAIMA 20.278.488
 
 Agência de Defesa Agropecuária do Estado de Roraima - ADERR 7.644.890
@@ -311,11 +297,7 @@ TOTAL GERAL 1.847.712.621
 
 7. INSTITUTO DE PREVIDÊNCIA, FUNDO FINANCEIRO E FUNDO 209.895.150 PREVIDENCIÁRIO Instituto de Previdência do Estado de Roraima - IPER 8.305.493
 
-Praça do Centro Cívico s/n° • CEP: 69.3') I-380 • Boa Vista-RR - Brasil
-
 leandro.bastos -14/01/2013 12:54:24
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 Fundo Financeiro do IPER 144.239.946
 
@@ -362,8 +344,6 @@ Palácio Senador Hélio Campos f\ Praça do Centro Cívico s/n° • CEP: 69.301
 DATLACasa Civil - datl.casacivil.rr@bol.coin.br
 
 -
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 IX - Transpor, remanejar ou transferir recursos de uma categoria de programação para outra ou de um órgão para outro.
 

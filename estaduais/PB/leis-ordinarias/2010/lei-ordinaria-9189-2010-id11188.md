@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que ssta
+LEI Nº 9.189, DE 09 DE JULHO DE 2010.
 
-LEI foi publicada no DOF: , Nesla Dala.~.o (-º.1:.I:J.:i.t? L~0)IO\ -C ~ Gerênci8 EXOCUtiVll as RVOi~tru~tõ~-~- LSOlslaçoo da Caso Civil do Govornador
-
-LEI N° 9.189 ,DE 09 DE julho DE 2010 AUTORIA: DEPUTADO IVALDO MORAES
+AUTORIA: DEPUTADO IVALDO MORAES
 
 Institui a Semana Estadual de Esporte para a Pessoa Idosa c dá outras providências.
 

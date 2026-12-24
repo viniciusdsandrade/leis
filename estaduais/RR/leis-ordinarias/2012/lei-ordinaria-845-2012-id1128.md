@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros"
-
 LEIN°845DE 18 DE JANEIRO DE2012. § to UJ
 
 "Dispõe sobre a criação do Cargo temporário de s Liquidante e Inventariante do extinto Banco do |g Estado de Roraima S/A - BANER, e dá outras | providências." S:
@@ -44,5 +42,3 @@ Art. Io Fica criado o Cargo temporário de Liquidante e Inventariante do extinto
 Palácio Senador Hélio Campos/RR, A.% de ^ janeiro de 2012. \
 
 FRANCISCO DE^SSIS &ODRIGUES Governador do Estado de Roraima, em exercício
-
-Palácio Senador Hélio Campos Praça do Centro Cívico, s/n° CEP 69.301-380 - Centro - Boa Vista - RR - Brasil Fone/Fax (95) 2121-7930 - 2121-7026 DATL\CASA CIVIL

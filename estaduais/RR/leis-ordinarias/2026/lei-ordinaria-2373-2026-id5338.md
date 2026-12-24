@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazõni.a: património dos brasileiros
-
 LEI N9 2.373, DE IQ DE ABRIL DE 2026
 
 Di.spõesobre o Plano de Cargos, Carreiras e Remuneração -- PCCR dos Servidores Públicos do Quadrode Pessoal do Insti.tuto de Terras e Colonização do Estado de Roraima -- lterai.ma e revoga a Lei n' 1.257, de 06 de março de 2018, e suas alterações realizadas pela Lei. nQ1.875, de 19 de outubro de 2023.
@@ -647,12 +645,8 @@ d) GeograHla(Bacharelado) 1 3' O Adicional de FiscalizaçãoFundiária não ser�
 
 **Art. 37.** Ficam revogadas a Lei n' 1.257, de 06 de março de 201 8 e a Lei n' 1.875, de 19 de outubro de 2023.
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 -- Boa Vista-- Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: 1l!!pg;#a!:11::!çg::bd.
-
 @là ASSEMBLEIA LEGISLATIVA no ESTAOO nE RORAiMA llRi:$i PorajÇg.a
 
 **Art. 38.** O Plano de Cargos, Carreiras e Remuneração PCCR poderáser revisado,para sua adequação às n.ecessidades diversidadesinstitucionais.
 
 Palácio Antõnio Augusto Martins, 26 de .junho de 2026
-
-Praça do Centro Cívico 202 -- Centro -- CEP 69301 -380 -- Boa Vista-- Roraima -- Brasil. Fine(95) '+009-5500/5501 ALE-RR na internet: httDs://al.rr.leg:bd.

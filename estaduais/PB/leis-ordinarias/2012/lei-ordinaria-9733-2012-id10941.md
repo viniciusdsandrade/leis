@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10941"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10941/10941_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.733, de 04 de junho de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que esta
+LEI Nº 9.733, DE 04 DE JUNHO DE 2012.
 
-LEI foi publicada no DOE, Da/E:.G.L~,L~~1~ Nosta ~ :" -<;-rC2í..~::L,""-,,","\,,,\_ -1.. Ge,,,,nCf8 EX€lCljtiv~ dl~ Rf.lj:li,;!ro vú J\'\(I:;" logislaçt;iú da C':.Isa Civil do Governador
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° g. 733, DE 04 DE JUNHO DE 2012 AUTORIA: DEPUTADO JOÃO GONÇALVES
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Dispõe sobre a criação do Espaço Família nos locais que especifica, e dá outras providências.
 

@@ -46,5 +46,3 @@ Palácio Antônio Martins, 19 de julho de 2024.
 Deputado Estacil SOLDADO SAMPAIO
 
 Presidente da Assemble Legislativa do Estado de Roraima residente de real
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

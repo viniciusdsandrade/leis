@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fin~, qua}~,\a
+LEI Nº 9.404, DE 12 DE JULHO DE 2011.
 
-LEI foi pUblic'Jda no DuE" :.~ta. '~-,J\_lt- r ~ ~ . ! lV CA- v,' ~ ~,\_- Gerênçla ExeCU11yade R.ug!stro de Ata0; <l , LogislaçAo da C€lsa Civil do GO't'Grnador ESTADODAPARAmA
-
-LEI N° 9.404 , DE 12 DE julho DE 2011 AUTORIA: MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA
+AUTORIA: MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA
 
 Redefine os limites do Município de Mogeiro, e determina outras providências.
 

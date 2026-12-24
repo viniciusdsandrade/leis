@@ -65,8 +65,6 @@ II - ao da alteração na tarifa de transporte coletivo, endereço residencial, 
 
 À^&â- GABINETE DO GOVERNADOR ^ ^ ^ ^ Palácio Senador Hélio Campos - Praça doCentro Cívico - Centro - Boa Vista • Roraima - Brasil - CEP 6' GOVERNO Tds-: (095)623-1663/623-1979/623-1410 - Fax: (095)623-2410 DE RORAIMA ^ O /utâtur 6 aqui.
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Art. 7o** Os contratados por tempo determinado na forma da Lei Complementar n° 010 de 30 de dezembro de 1994, e suas alterações, fazem jus ao Auxilio-Transporte em pecúnia instituído por esta Lei, observado o disposto do artigo 2o.
 
 **Art. 8o** O Poder Executivo regulamentará a presente Lei no prazo de 30 (trinta) dias após a sua publicação.

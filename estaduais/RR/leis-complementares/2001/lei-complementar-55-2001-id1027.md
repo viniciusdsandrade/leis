@@ -39,10 +39,6 @@ IV - promover o recrutamento, a seleção, a formação, o aperfeiçoamento e o 
 
 GABINETE DO GOVERNADOR \*\*x\*
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels. : (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA Idrv O futuro é aqui
-
-"AMAZÔNIA: PATRIMONIO DOS BRASILEIROS"
-
 V - realizar exames periciais para comprovação da materialidade das infrações penais e de sua
 
 autoria;
@@ -80,8 +76,6 @@ VIII - a unidade de doutrina e uniformidade de procedimentos; e
 IX - o respeito aos direitos e à dignidade humana.
 
 GABINETE DO GOVERNADOR XAiA
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241 DE RORAIMA Idrv O Futura 6 aque
 
 **Art. 8°** São símbolos institucionais da Polícia Civil o Hino, a Bandeira, o Brasão e o Distintivo ou outro capaz de identificar o órgão, conforme modelos estabelecidos por ato do chefe do Poder Executivo.
 
@@ -122,8 +116,6 @@ XIV - Serviços Complementares.
 ##### SEÇÃO II Do Órgão de Direção Superior da Polícia Civil
 
 **Art. 10.** À Chefia da Polícia Civil, exercida pelo Delegado-Geral de Polícia Civil, compete: xiii GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 'els.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241 GOVERNO DE RORAIMA O futuro é aqui
 
 I - representar a Polícia Civil nos assuntos técnicos policiais;
 
@@ -253,8 +245,6 @@ III - desenvolver unidade de doutrina e uniformidade de procedimentos didáticos
 
 GABINETE DO GOVERNADOR \*\*Л\*
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 DE RORAIMA Idrv O fatiro 6 aque
-
 IV - manter intercâmbio com a Academia Nacional de Polícia, com instituições congêneres das demais unidades da Federação e com outras instituições de ensino e pesquisa, nacionais e estrangeiras, visando aprimoramento das atividades e dos métodos pedagógicos utilizados; e
 
 V - produzir e difundir conhecimentos de interesse do policial civil.
@@ -281,8 +271,6 @@ Dos Departamentos, das Delegacias de Polícia Civil e dos Distritos Policiais Ci
 
 GABINETE DO GOVERNADOR xiii
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels : (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 GOVERNO DE RORAIMA Idrv O futuro 6 aqui
-
 ##### SEÇÃO VII Dos Institutos de Criminalística, Médico-Legal e de Identificação
 
 **Art. 24.** Ao Instituto de Criminalistica compete a realização de exames periciais e o desenvolvimento de estudos e pesquisas no campo de Criminalística, bem como a direção, planejamento, supervisão, orientação, coordenação e controle no âmbito das atividades de sua área específica.
@@ -306,8 +294,6 @@ III - de supervisão, controle e fiscalização de serviços orgânicos privados
 IV - de investigação necessária ao esclarecimento de fatos definidos como infrações penais atribuídas a menores inimputáveis, conforme disposto na legislação vigente;
 
 GABINETE DO GOVERNADOR \*\*i\*
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA O futuro é aqui
 
 V - de Psicologia, Psiquiatria, Assistência Social, Jurídica e Religiosa, em órgãos da Polícia Civil, para atendimento aos integrantes da Carreira Policial Civil;
 
@@ -345,8 +331,6 @@ VIII - Agente Carcerário;
 
 iiii GABINETE DO GOVERNADOR 1-3801
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380- Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA O futuro é aqui
-
 IX - Auxiliar de Necropsia; e
 
 X - Auxiliar de Perito Criminal.
@@ -379,8 +363,6 @@ VIII - requisitar fundamentadamente, informações e documentos de entidades pú
 
 GABINETE DO GOVERNADOR xiii
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 els.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241 GOVERNO DE RORAIMA ldrv O fetiro E aqui
-
 IX - requisitar serviços e técnicos especializados de órgãos públicos e de concessionárias de serviços públicos.
 
 **Parágrafo único.** Considera-se autoridade policial civil o Delegado de Polícia Civil que, investido por lei, tem a seu cargo a direção e mando das atividades de polícia judiciária e administrativa.
@@ -406,8 +388,6 @@ VI - desempenhar missões de interesse do órgão, inclusive de estudos, atuando
 VII - executar outras tarefas correlatas.
 
 xiii GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241( DE RORAIMA Idrv O fiterro 6 aque
 
 ###### SUBSEÇÃO III Do Odonto-Legista
 
@@ -436,8 +416,6 @@ Il - realizar perícias de sistema de segurança veicular, de especificação e 
 III - realizar perícias criminais em locais de morte violenta, disparo de armas, acidente de tráfego com vítimas, arrombamento ou situações similares;
 
 GABINETE DO GOVERNADOR xiii
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA Idrv O fetivro é aqui
 
 IV - realizar perícias em locais de crimes contra o Patrimônio;
 
@@ -471,8 +449,6 @@ VI - executar outras tarefas correlatas.
 
 \*\*л\* GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA Idrv O futuro 6 aqui
-
 II - localizar vítimas e testemunhas, intimando-as e comunicando-as diretamente ou através de notificação, para permitir o esclarecimento de atos e fatos que devam ser averiguados;
 
 III - deter ou auxiliar na prisão de infratores da lei, por determinação superior ou judicial, ou em flagrante delito, recolhendo-os em viatura policial e encaminhando-os à delegacia, visando garantir a ordem pública e proteger a população;
@@ -504,8 +480,6 @@ VIII - proceder a identificação de vítimas de amnésia ou pessoas em coma nos
 IX - organizar e manter os arquivos decadactilares civil e criminal;
 
 GABINETE DO GOVERNADOR xiii
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
 Idrv DE RORAIMA O futuro é aqui
 
@@ -543,8 +517,6 @@ VII - registrar a entrada e saída dos cadáveres no Instituto Médico Legal, ap
 
 \*A^\* GABINETE DO GOVERNADOR 1-380
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
 ldrv DE RORAIMA O futuro é aqui
 
 VIII - proceder a identificação de cadáveres através de impressões digitais e outros meios que se fizerem necessários; e
@@ -579,8 +551,6 @@ VI - executar outras tarefas correlatas.
 
 0 0 GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38( GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 DE RORAIMA Idrv O festero e aque
-
 **Art. 45.** Verificada a existência de, pelo menos, dez por cento de cargos vagos entre os fixados em lei para a classe inicial de cada carreira, o Diretor da Escola de Polícia Civil encaminhará proposta ao Delegado-Geral de Polícia Civil visando à abertura de concurso público.
 
 **Art. 46.** São requisitos básicos para o ingresso na Carreira Policial Civil:
@@ -613,11 +583,7 @@ VII - satisfazer aos demais requisitos previstos em regulamentos ou em edital de
 
 **Parágrafo único.** Às pessoas portadoras de deficiência é assegurado o direito de se inscreverem em concursos públicos para provimento de cargos de Carreira Policial Civil, cujas atribuições sejam compatíveis com as deficiências de que são portadoras.
 
-GABINETE DO GOVERNADOR xxii
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-ldrv DE RORAIMA O futuro 6 aqui
+GABINETE DO GOVERNADOR xxii ldrv DE RORAIMA O futuro 6 aqui
 
 **Art. 47.** O concurso público será realizado em duas fases:
 
@@ -653,8 +619,6 @@ b) prova final versando sobre o conteúdo programático das disciplinas ministra
 
 xii\* GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 GOVERNO rels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241 DE RORAIMA O futuro 6 aque
-
 **Art. 49.** O candidato, ao ser matriculado no Curso de Formação Profissional, e até a sua conclusão, terá direito a uma bolsa mensal de estudos, correspondente a cem por cento da remuneração da classe inicial do cargo para o qual se habilita.
 
 **§ 1°** O Candidato, servidor público estadual, civil ou militar, matriculado no curso a que se refere este artigo, passará, automaticamente, à disposição da Polícia Civil, optando pela percepção da bolsa de estudos ou sua remuneração.
@@ -683,8 +647,6 @@ V - revelar comportamento incompatível com a função policial civil ou for rep
 
 **Art. 54.** Os concursos públicos para ingresso na Carreira Policial Civil terão validade de até dois anos, prorrogáveis, uma vez, por igual período.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA Idrv fisterro 6 aque
-
 **Art. 55.** O Poder Executivo instituirá por Decreto o regulamento dos Cursos de Formação da Carreira Policial Civil.
 
 ##### SEÇÃO V Da Nomeação, Posse e Exercício
@@ -708,8 +670,6 @@ GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico
 **Art. 59.** Não ocorrendo a posse ou o exercício na forma e prazo fixados nos artigos anteriores, torna-se sem efeito a nomeação do servidor policial civil ou administrativo, abrindo-se, em consequência, respectiva vaga.
 
 iiii GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241( DE RORAIMA
 
 ##### SEÇÃO VI Do Estágio Probatório
 
@@ -743,8 +703,6 @@ V - inobservância da pontualidade, assiduidade, eficiência, disciplina e hiera
 
 iiii GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 GOVERNO lels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241 DE RORAIMA Idrv O futuro 6 aque
-
 **Art. 63.** A promoção dar-se-á pelos critérios de merecimento e antigüidade, alternadamente.
 
 **§ 1°** São requisitos básicos para a promoção:
@@ -776,8 +734,6 @@ III - desempenho funcional.
 **Art. 64.** A qualificação profissional do servidor policial civil será objeto de programa permanente de formação, atualização, capacitação e reciclagem, com vistas ao aprimoramento dos serviços prestados e seu desenvolvimento na carreira.
 
 xiii GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/623-1410-Fax: (095) 623-2410 DE RORAIMA O futerro E aqui
 
 § 1°0 programa de que trata este artigo será executado pela Escola de Polícia Civil, observadas as diretrizes estabelecidas pelo Secretário de Estado da Segurança Pública.
 
@@ -838,8 +794,6 @@ I - ser preso somente por ordem escrita da autoridade judiciária competente ou 
 Il - ser ouvido como testemunha, em qualquer processo ou procedimento, em dia, hora e local previamente ajustados com a autoridade competente.
 
 GABINETE DO GOVERNADOR xiii
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 DE RORAIMA Idrv O futuro é aque
 
 **Art. 73.** Os Delegados de Polícia Civil gozam de autonomia e independência no exercício das funções de seu cargo.
 
@@ -1059,8 +1013,6 @@ Governador do Estado de Roraima
 
 GABINETE DO GOVERNADOR iiii
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/623-1979/623-1410 Fax: (095) 623-2410 DE RORAIMA Idrv O futuro 6 aqui
-
 ## ANEXO I
 
 QUANTITATIVO DE CARGOS DO GRUPO DA POLÍCIA CIVIL
@@ -1082,13 +1034,9 @@ DO ESTADO DE RORAIMA
 
 xiii GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO 10 090) 045-1003 025-1919/ 025-1410 - Fax: (095) 623-2410 DE RORAIMA Idrv
-
 •
 
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO II
 
@@ -1115,8 +1063,6 @@ D IlI 3.162,97 IV 3.321,12 V 3.487,18
 
 xii\* GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA
-
 ## ANEXO III
 
 TABELA DE SALÁRIOS - CATEGORIA: NÍVEL SUPERIOR - NSPC - 500
@@ -1140,8 +1086,6 @@ II 3.012,35
 D 3.162,97 IV 3.321,12 V 3.487,18
 
 xiii GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 DE RORAIMA O fisturo é aque
 
 ## ANEXO IV
 
@@ -1190,5 +1134,3 @@ II 873,16
 D Ill 916,82 IV 962,66 V 1.010,79
 
 iii\* GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38( GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241( DE RORAIMA O futuro é aqui

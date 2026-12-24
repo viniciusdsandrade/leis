@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros\*\*
-
 LEI N° 441 DE 07 DE JUNHO DE 2004
 
 Dispõe sobre a responsabilização aos proprietários e criadores de animais pelos danos causados aos veículos, em caso de acidentes com animais, às margens das rodovias do Território Estadual, e dá outras providências.

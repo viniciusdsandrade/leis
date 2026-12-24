@@ -65,8 +65,6 @@ a) de representação.
 
 DATLNCasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros''
-
 **Art. 7o** Apercepção do subsídio não exclui opagamento, na forma da Lei, das seguintes verbas:
 
 I - adicional de férias;

@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 29102/2024, 10:46 SEI/GRR - 11874919 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.929, DE 28 DE FEVEREIRO DE 2024.
 
 Dispõe sobre a validade do laudo médico que atesta o Diabetes Mellitus tipo 1 (DM1).
@@ -51,14 +47,10 @@ Palácio Senador Hélio Campos/RR, 28 de fevereiro de 2024.
 
 (assinatura eletrónica) ANTONIO DENARIUM
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13119228&infra\_sistem.. 1/2 29/02/2024, 10:46 SEI/GRR - 11874919 - Lei Ordinária
+1/2 29/02/2024, 10:46 SEI/GRR - 11874919 - Lei Ordinária
 
 Governador do Estado de Roraima
 
 sei. a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 28/02/2024, às 20:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11820925 e o código 2 CRC 9BFB4F32.
-
-13101.0000276/2024.22 11874919v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13119228&infra\_sistem.. 2/2

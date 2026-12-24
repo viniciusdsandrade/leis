@@ -81,8 +81,6 @@ a) não ser documento fiscal idôneo hábil para a operação;
 
 b) não indicar corretamente o CPF ou CNPJ do adquirente;
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete@gabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930 / 21217932 -R0RA,HA- jose.lessa- 10/09/2015 11:55:22
-
 c) tiver sido emitido mediante fraude, dolo ou simulação.
 
 V - se o fornecedor estiver com inscrição baixada ou cancelada perante o Cadastro de Contribuintes do ICMS do Estado de Roraima.
@@ -127,11 +125,7 @@ IV - Caberá a Secretaria de Estado da Fazendaa realização e coordenação da 
 
 **§2°** Os créditos que não forem utilizados no prazo de 2 (dois) anos, contado da data em que tiverem sido disponibilizados pela Secretaria de Estado da Fazenda, não serão mais passíveis de utilização pelos respectivos beneficiários.
 
-**§3°** A pessoa natural ou jurídica que estiver inadimplente com o Estado de Roraima, em relação às obrigações pecuniárias de natureza tributária ou não tributária, só poderá utihzar ou
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930/21217932 -"\*""- jose.lessa- 10/09/2015 11:55:22
-
-solicitar o depósito de seus créditos para abater as dívidas causadoras da citada inadimplência, enquanto permanecer nessa situação.
+**§3°** A pessoa natural ou jurídica que estiver inadimplente com o Estado de Roraima, em relação às obrigações pecuniárias de natureza tributária ou não tributária, só poderá utihzar ou solicitar o depósito de seus créditos para abater as dívidas causadoras da citada inadimplência, enquanto permanecer nessa situação.
 
 **§4°** Os créditos relativos às aquisições ocorridas nos meses de janeiro a junho poderão ser utilizados a partir de agosto do mesmo ano-calendário e os relativos às aquisições nos meses de julho a dezembro a partir de fevereiro do ano-calendário seguinte.
 
@@ -150,8 +144,6 @@ II - cancelar os benefícios mencionados nos incisos do art. 6o, se a ocorrênci
 III - na hipótese de, ao final do processo administrativo, não se confirmar a ocorrência de irregularidades, serão restabelecidos os benefícios, referidos nesta Lei, retroagindo o direito a esses benefícios à data de início do referido processo administrativo, salvo em relação à participação em sorteio, a qual ficará prejudicada se não mais houver o certame em razão do encerramento da promoção.
 
 IV - aplicar sanções contra o estabelecimento que se recusar em afixar em local visível ao adquirente de mercadorias, bens e serviços de transporte intermunicipal e interestadual, peça publicitária explicativa sobre o Programa "Nota Fiscal Roraimense", produzida pela SEFAZ.
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil .-..,.,.-,.~, E-mail.: gabinete ú?cabsiov.rr.gov.br GOVERNO doPOVO Fone/Fax: (95) 21217930/21217932 -\*\*»"\*- jose.lessa - 10/09/2015 11:55:22
 
 **Art.10.** O Poder Executivo promoverá campanhas de educação fiscal com o objetivo de informar, esclarecer e orientar a população sobre:
 
@@ -174,8 +166,6 @@ V - documentos fiscais e equipamentos a eles relativos.
 **Art. 12.** Fica o Poder Executivo autorizado a expedir os atos normativos necessários à execução desta Lei, no prazo de até 120 dias.
 
 **Art. 13.** A pessoa natural ou jurídica, nos termos do §1°, inciso II. que adquirir mercadorias, bens ou serviços de transporte interestadual e intermunicipal de estabelecimento fornecedor localizado no Estado de Roraima, que seja contribuinte do Imposto sobre^Operações
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR - Brasil QrtyBguo E-mail.: gabinete fgigabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930/21217932 -\*\*\*\*\*- jose.lessa -10/09/2015 11:55:22
 
 Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS), fará jus ao recebimento de créditos do tesouro do Estado, de que trata esta Lei.
 
@@ -224,5 +214,3 @@ V - se o fornecedor estiver com inscrição baixada ou cancelada perante o Cadas
 Palácio Senador Hélio Campos/RR, 10 de setembro de 2015.
 
 &uHy? JELY CAMPOS/ Governadora do Estado de Roraima
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Visla-RR - Brasil GOVERNO E-niail.: gabinete @gabgov.rr.gov.br do POVO Pdne/Fax: (95) 21217930 / 21217932 — RORAIMA — jose.lcssa- 10/09/2015 11:55:22

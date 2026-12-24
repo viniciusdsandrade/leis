@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1281 DE 13 DE AGOSTO DE 2018
 
 Dispõe sobre a obrigatoriedade de exame para verificar a trombofília em postos de saúde e hospitais.
@@ -32,5 +30,3 @@ Art. I" O exame para verificar a trombofília deverá integrar o rol de exames o
 Palácio Senador Hélio Campos/RR, 13 de agosto de 2018.
 
 ASFALEIA LEGIUTRA/N PROTO)10LEG13-439-2818 17:28 0'011181/2 SUELY CAMPO Governadora do Estado de ora ma
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR — Brasil 1 Fone/Fax: (95) 21217930 / 2121793

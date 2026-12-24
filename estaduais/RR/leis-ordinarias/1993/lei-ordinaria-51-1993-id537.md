@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 / SÀO DO | /
 
-GOVERNO DO ESTADO DE RORAIMA
-
 PI NS 051 DE 08 DE NOVEMBRO DE 1993. s AM
 
 tf: o»

@@ -34,5 +34,3 @@ Art. 3' Este decreto legislativo entra em vigor na data de sua publictLção.
 Palácio Antânio Augusto Martins, 15 de abril de 2025 FRANCISCO gan !m.;=n-"'": ND::C=BR.:OÜICP-Bmsil.OU=AC Instituto Fenacon
 
 DOS SANTOS :l:gH.:Bãl! 1111!;;n« SAMPA10:683 1WgH21:1:'--". 71 764200 '" Ê59%:Ê.::üwJ;. Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fode (1)5)4009-5500/5501 ALE-RR na internet:hltpsi// ]:[!: lça:b!/.

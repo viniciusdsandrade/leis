@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10943"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10943/10943_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.724, de 29 de maio de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins , que esla
+LEI Nº 9.724, DE 29 DE MAIO DE 2012.
 
-LEI foi publicada n o D OE, Nosta Data, ~:LfzÇ jjlC!.f:!. --L:.:&.. !.ç~\_,='?1.~\_ Gerl.·n r;ir, i.~. Á d·:: lI: l"" tl :jl! i-::ü Qi\.ttfQ ;.'::i:. GE" .\ IG$ 'J Legislaç~o d~ CO~ <! Civil ó'c Gr)'lomi:dor
-
-LEI N° 9.724 ,DE 2 9 DE MAIO DE 2012 AUTORIA: DEPUTADA OLENKA MA.HANHÃO
+AUTORIA: DEPUTADA OLENKA MA.HANHÃO
 
 Obriga as jnstituições financeiras a infOl'marem ao consumidor sobre o desconto na antecipação do pagamento de dívidas.
 

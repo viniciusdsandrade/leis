@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 08/07/2020 SEI/GRR - 0330981 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.420, DE 7 DE JULHO DE 2020
 
 Abre ao Orçamento Fiscal do Estado, em favor do Fundo Estadual de Segurança Pública do Estado de Roraima - FESP-RR, Crédito Especial no valor global de R$ 20.758.682,00 (vinte milhões, setecentos e cinquenta e oito mil, seiscentos e oitenta e dois reais), para os fins que especifica.
@@ -42,7 +38,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, assinatura em 07/07/2020, às 22:28, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019.
 
 eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0330981 e o código CRC 7D2BCBOC.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=387790&infra\_sistema=... 1/2

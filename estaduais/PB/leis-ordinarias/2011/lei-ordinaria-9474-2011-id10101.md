@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cerlillco, para os devidOS fins, Que esla
+LEI Nº 9.474, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, ,~L-L,;".ULLLL , r / \_\_\_ JU vº,-\_. GeréfllCi8 ElIiecutlva da Rogiatro de Atos I} Legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.474 ,DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO HERVÁZIO BEZERRA
+AUTORIA: DEPUTADO HERVÁZIO BEZERRA
 
 Determina prioridade na Emissão e na Renovação da Carteira Nacional de Habilitação aos Motoristas Profissionais.
 

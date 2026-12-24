@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 I :/
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 289 de 23 de maio 2001.
 
 "Dispõe sobre operações com mercadorias oriundas de outras unidades federadas, destinadas à comercialização em feiras especiais e eventos similares."
@@ -46,8 +44,6 @@ Lei procederão de acordo com o que dispuser a legislação de regência e com o
 § IoPara efeito do disposto no "caput" deste artigo, serão adotados os seguintes procedimentos:
 
 1- por ocasião da entrada da mercadoria na feira, depósito em consignação, com agregação de 30% (trinta por cento) sobre o valor total das mercadorias, constante das notas fiscais correspondentes; | f\ knkh GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos- Praça do CentroCívico - Centro - BoaViste • Roraima • Brasil • CEP 69.301-380 DERORAIMA Tel».: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 II - afixação no síand de vendas das tabelas de preços, visadas antecipadamente pela SEFAZ, as quais servirão debase à tributação final quando do encerramento do evento;
 

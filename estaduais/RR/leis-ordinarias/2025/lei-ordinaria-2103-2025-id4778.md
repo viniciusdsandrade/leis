@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.103, de 14 de janeiro de 2025
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.103, DE 14 DE JANEIRO DE 2025.
 
 Institui a Política Estadual de Prevenção da Síndrome da Depressão e do Suicídio dos Profissionais da Segurança Pública e dá outras providências.
@@ -42,8 +40,6 @@ VII - ações de sensibilização dos agentes;
 VIII - realização de ações diversificadas ou cumprimento de disciplinas curriculares específicas durante os cursos de formação;
 
 IX - desenvolvimento de ações integradas de assistência social e promoção da saúde mental de forma preventiva e inclusiva para a família;
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 15941306 SEI 13101.0003227/2024.41 / pg. 1
 
 X - incentivo ao estabelecimento de carga horária de trabalho humanizada;
 
@@ -73,8 +69,6 @@ I - criação de programas de atenção para o uso e abuso de álcool e outras d
 
 II - organização de rede de cuidado como fluxo assistencial que permita o diagnóstico precoce dos profissionais de segurança pública em situação de risco, com o envolvimento de todo o corpo da instituição, de modo a sinalizar a mudança de comportamento ou a preocupação com o colega de trabalho;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 15941306 SEI 13101.0003227/2024.41 / pg. 2
-
 III - incorporação da notificação dos casos de ideação e de tentativa de suicídio no Sistema Nacional de Vigilância Epidemiológica, resguardada a identidade do profissional;
 
 IV - acompanhamento psicológico regular;
@@ -100,8 +94,6 @@ I - a realização de avaliação em saúde multidisciplinar periódica, conside
 II - o acesso ao atendimento em saúde mental, de forma a viabilizar o enfrentamento da depressão, do estresse e de outras alterações psíquicas;
 
 III - o desenvolvimento de programas de acompanhamento e de tratamento dos profissionais envolvidos em ações com resultado letal ou com alto nível de estresse;
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 15941306 SEI 13101.0003227/2024.41 / pg. 3
 
 IV - a implementação de políticas de prevenção, de apoio e de tratamento do alcoolismo, do tabagismo ou de outras formas de drogadição e de dependência química;
 
@@ -130,11 +122,3 @@ Palácio Senador Hélio Campos/RR, 14 de janeiro de 2025.
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 14/01/2025, às 21:58, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 15941306 SEI 13101.0003227/2024.41 / pg. 4
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15859463 e o código CRC BFD65CDD.
-
-13101.0003227/2024.41 15941306v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 15941306 SEI 13101.0003227/2024.41 / pg. 5

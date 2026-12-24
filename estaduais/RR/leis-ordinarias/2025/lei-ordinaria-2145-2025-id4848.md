@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.145, DE 13 DE MARÇO DE 2025.
 
 Institui o Período Cinza para fins de conscientização, controle, prevenção e combate aos incêndios e queimadas no âmbito do estado de Roraima e dá outras providências.
@@ -59,10 +55,6 @@ Denarium, Governador do Estado de Roraima, em 13/03/2025, às assinatura eletró
 
 20:19, conforme Art. 5º, XIII, "b", ", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16624853 e o código CRC 146768CC.
-
-13101.0000457/2025.30 16670974V2
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA |-] Roraima
 
 CONSIDERANDO que o veto parcial aposto à Lei n. 2.145, de 13 de março de 2025, foi rejeitado na sessão ordinária de 23 de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
@@ -89,8 +81,6 @@ L.]
 
 **Art. 6°** Durante o período estabelecido nesta Lei, a Defesa Civil e a Fundação Estadual do Meio Ambiente e Recursos Hídricos (FEMARH) deverão em conjunto com as coordenadorias municipais de Proteção e Defesa Civil, promover campanhas de conscientização nos municípios.
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 LERLATIVA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA al Roraima
 
 **Art. 7°** O Poder Executivo deverá manter durante o Período Cinza os contratos dos brigadistas a fim de atender as demandas da população.
@@ -98,5 +88,3 @@ LERLATIVA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA al Roraima
 Palácio Antônio Augusto Martins, 06 de maio de 2025. FRANCISCO DOS SANTOS
 
 764200 ata: 2025.05.16 09:32:53-04'00 Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

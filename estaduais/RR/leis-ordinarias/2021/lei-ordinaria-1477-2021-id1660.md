@@ -41,7 +41,7 @@ d) (REVOGADO).
 
 II - além do critério obrigatório elencado no inciso anterior, o beneficiário deverá atender, cumulativamente, outros critérios que poderão ser definidos em decreto do Chefe do Poder Executivo Estadual.
 
-**Parágrafo único.** O critério obrigatório de que trata o inciso I ocorrerá na seguinte ordem consecutiva: primeiro, os que se encontrem na linha de extrema pobreza; segundo, os que se encontrem na linha de pobreza; e terceiro, os que se encontrem na linha de baixa renda, conforme disposto pelo Governo Federal. (NR) https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2325031&infra\_sistema=100…. 1/:
+**Parágrafo único.** O critério obrigatório de que trata o inciso I ocorrerá na seguinte ordem consecutiva: primeiro, os que se encontrem na linha de extrema pobreza; segundo, os que se encontrem na linha de pobreza; e terceiro, os que se encontrem na linha de baixa renda, conforme disposto pelo Governo Federal. (NR) 1/:
 
 **Art. 3º** O artigo 5°, da Lei n. 1.386, de 23 de abril de 2020, passa a vigorar com as seguintes
 
@@ -67,4 +67,4 @@ IX - (REVOGADO). [--]
 
 **Art. 5°** Revogam-se as disposições em contrário.
 
-**Art. 6°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 24 de maio de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 24/05/2021, às 21:04, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. assinatura eletronica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 2047668 e o código CRC 4208C022. 2047668v5 13101.004133/2020.11 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2325031&infra\_sistema=100.…. 2/:
+**Art. 6°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 24 de maio de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 24/05/2021, às 21:04, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. assinatura eletronica 2047668v5 13101.004133/2020.11 2/:

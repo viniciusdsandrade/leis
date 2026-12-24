@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.531, DE 30 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DO r , Ne••• Da.a/llL.\_/:i\_j)lofl G [/~.;J.s:~~Sd0\_ .. \_~&::. erênç!a Executíva de Heghtiú da Ato:; li LegtstaçAo da Casa Civil do Governador
-
-ESTADO DA PARAlsA
-
-LEI N° 9.531 , DE 30 DE NOVEMBRO DE 2011 AUTORIA:PODER EXECUTIVO
+AUTORIA:PODER EXECUTIVO
 
 Autoriza o Poder Executivo a doar um imóvel do acervo patrimonial do Estado da Paraíba para a Assembléia Legislativa da Paraíba e adota outras providências.
 

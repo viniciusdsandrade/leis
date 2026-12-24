@@ -31,8 +31,6 @@ Palácio Senador Hélio Campos/RR, 22 de janeiro de 2014.
 
 JOSÉ DE CHIE A JÚNIOR Governad do Estad de Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Leandro.Bastos — 23/1/2014 12:54:58 DATL/Casa Civil — datIcasacivilrr@bolcom.br
-
 118 Operações de Crédito Externa 2.795.285
 
 133 Cota-Parte da Contribuição de Intervenção no Domínio Econômico - CIDE 41.444
@@ -72,5 +70,3 @@ I - Orçamento Fiscal, em R$ 2.155.024.113,00 (dois bilhões, cento e cincoenta 
 II - Orçamento da Seguridade Social, em R$ 767.947.179,00 (setecentos e sessenta e sete milhões, novecentos c quarenta e sete mil, cento e setenta e nove reais); e
 
 III - Orçamento de Investimento das Empresas, em R$ 9.613.973,00 (nove milhões, t.. seiscentos e treze mil, novecentos e setenta e três reais).
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 DATL/Casa Civil — datl.casacivil.rr@bol.com.br

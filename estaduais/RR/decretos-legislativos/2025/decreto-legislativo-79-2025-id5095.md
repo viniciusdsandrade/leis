@@ -61,8 +61,6 @@ XVII - TEN BM Mauro Pacheco da Silva;
 
 XVIII - TEN BM Humberto Alves Nogueira;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
-
 ASEM DIA LEGISLATIVA DO ESTADO DE CONSINA O LI Roraima Roraima
 
 XIX - TEN BM Carlos Silva de Souza;
@@ -129,8 +127,6 @@ XLIX - MAJ PM Francisco Rodrigues;
 
 L - CAP PM Cristiane de Sousa Levino;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
-
 ASSEMBLEIA LECISLATIVA DO ESTADO DE RCIANA E Roraima Roraima
 
 LI - CAP PM Marcos Holanda Farias;
@@ -185,8 +181,6 @@ LXXV - AG. Trânsito Ney Tácio Duarte Brito;
 
 LXXVI - INSP. GCM Amarildo Gomes Santos.
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
-
 ASSEMBLEIA LECISLATIVA DO ESTADO DE RORAIMA /=] Roraima
 
 CAPS - Centro de Atenção Psicossocial
@@ -208,5 +202,3 @@ Palácio Antônio Augusto Martins, 16 de setembro de 2025.
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da / Ass blela Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

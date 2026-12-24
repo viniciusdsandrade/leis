@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os dovido. fins. que esta
+LEI Nº 9.709, DE 25 DE MAIO DE 2012.
 
-LEI foi publicada no DOE, U,.L . Q:f...)§U?foeJ. Nosta Data • ..
-
-\_\_\_G::&~ 0...... b.i0).:0 . .~~" . . . Geré,lclD E)(<;{:u~fv~i lÍH',:\_ :!J'~<.!'':: '~c' .'d':J;õ, ,) legislação da C,~a Ch.'; \:u GD';E I r.. ;;()or
-
-LEI N° 9.709 ,DE 25 DE MAIO DE 2012 AUTORIA: DEPUTADO JANDUHY CARNEIRO
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Institui o Dia Estadual do Trânsito Consciente no Estado da Paraiba, e dá outras providências.
 

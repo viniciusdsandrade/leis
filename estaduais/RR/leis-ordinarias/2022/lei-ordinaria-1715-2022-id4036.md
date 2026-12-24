@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Roraima Assembleia Legislativa
-
 - O poder do povo
 
 LEIN" 1.715, DE 22 DE JULHO DE 2022
@@ -36,5 +34,3 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 **Art. 5º** Esta lei entra em vigor na data de sua publicação.
 
 Palácio Antônio Martins, 22 de julho de 2022.
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

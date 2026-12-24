@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.155, DE 07 DE ABRIL DE 2025.
 
 Institui diretrizes para o acolhimento, a permanência e o progresso acadêmico de gestantes e mães em ambiente universitário, no âmbito do estado de Roraima, e dá outras providências.
@@ -87,10 +83,6 @@ Documento assinado eletronicamente por Antonio sei.
 
 Denarium, Governador do Estado de Roraima, em 07/04/2025, às assinațura eletrönica 17:20, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16988582 e o código CRC 2E9D1C84.
-
-13101.0000862/2025.58 17032980v4
-
 CLI"24A
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima Assembleia Legislativa • O Poderia
@@ -112,5 +104,3 @@ Palácio Antônio Augusto Martins, 06 de junho de 2025.
 Deputado Es adual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

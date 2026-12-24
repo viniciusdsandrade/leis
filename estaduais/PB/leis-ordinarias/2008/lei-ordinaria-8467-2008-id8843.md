@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8843"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8843/8843_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.467, de 08 de janeiro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-p7: Certifico, para os devidos fins, que esta L~ foi t'!t1~ ~ ~ DOE, nes; Data r0 l)cn Gerência Executiva de Registro de Atos e t f'g•slnc::l!!o da Casa Civil cki Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.467 ,DE os DE JANEIRO DE 2008
+LEI Nº 8.467, DE 08 DE JANEIRO DE 2008.
 
 Denomina de José Casimiro Lopes o Ginásio Poliesportivo, localizado na cidade de São Francisco, neste Estado, e dá outras providências.
 

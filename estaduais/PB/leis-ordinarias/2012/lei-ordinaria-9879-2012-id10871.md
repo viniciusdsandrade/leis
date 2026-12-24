@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~ertifico, par" O~ do'ti(!)~ fins. qu e es til
+LEI Nº 9.879, DE 13 DE SETEMBRO DE 2012.
 
-LEI foi public;'l rJ,', n o [)OE , No e l;. o";y:.J L.L.º.~ ... ..'..)..()(,) d, ~7sz..~ . . ..<~. . ' =.C:'I14 ESTADO DA PARAÍBA Ger. nela de F(c~ j ~llrú c;1 !(;:. ,. E xoGuliva C<.. . ••• • ..\_
-
-ASSEMBLÉIA LEGISLATrvA LOQ/ s lllÇào da Ca sa Civil do Govorn~<1o f Casa de EDítácio Pessoa
-
-LEI N° 9.879, DE 13 DE SETEMBRO DE 2012 A UTORIA: PODER EXECUTIVO
+A UTORIA: PODER EXECUTIVO
 
 Institui, no âmbito do Poder Executivo Estadual, os Prêmios Mestres da I<:ducação e Escola de Valor e dá outras providências.
 

@@ -37,8 +37,6 @@ OGOVERNADOR DO ESTADO DE RORAIMA: | Faço saber que a Assembléia Legislativa ap
 
 "Art. 31-B. Além do subsídio, os Procuradores do Estado fazem jus ao adicional, em razão de substituição decorrente de férias, licenças e afastamentos, cabendo ao substituto, sem prejuízo de suas atribuições, desempenhar todas as atividades do substituído, recebendo o equivalente a 1/6 (um sexto) do subsídio do substituíâfp, na proporção do período exercido. (A.Q)
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil
-
 **Parágrafo único.** Na hipótese de o substituído exercer função, o substituto poderá optar entre 1/6 (um sexto) do subsídio do substituído ou pelo valor correspondente à função do substituído, naproporção doperíodo exercido. " (AC)
 
 **Art. 4o** Fica acrescentado o art. 31-C à Lei Complementar n° 071/2003, com a seguinte redação:

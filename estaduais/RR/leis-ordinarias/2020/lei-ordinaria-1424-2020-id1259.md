@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 30/07/2020 SEI/GRR - 0414673 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN° 1•424 DE29 DE JULHO DE 2020
 
 "Dispõe sobre a alteração da Lei n° 1.370, de 15 de janeiro de 2020, sobre o Plano Plurianual - PPA, para o Quadriênio 2020-2023."
@@ -49,13 +45,7 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0414673 e o código CRC 9CB697CB.
-
-16101.000035/2020.01 0414673v4
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=483053&infra\_sistema=.. 1/1 30/07/2020 SEI/GRR - 0414683 - Anexo
-
-Governo do Estado de Roraima Casa Civil do Estado de Roraima "Amazônia: patrimônio dos brasileiros"
+1/1 30/07/2020 SEI/GRR - 0414683 - Anexo
 
 ANEXO I - INCLUSÃO DE UNIDADE ORÇAMENTÁRIA
 
@@ -91,8 +81,6 @@ PROGRAMA: 93 - PLANEJAMENTO E GESTÃO DAS POLÍTICAS DE ASSISTÊNCIA SOCIAL AÇ�
 | META FÍSICA | 2020 | 2021 | 2022 | 2023 |
 | QUANTIDDE |  | 1 | 1 |  |
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=483067&infra\_sistema=... 1/2
-
 | 30/07/2020 |  |  | SEI/GRR - 0414683 - Anexo |  |
 |---|---|---|---|---|
 | DADOS FINANCEIROS |  |  |  |  |
@@ -105,6 +93,4 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 
 N° 27.971-E/2019.
 
-A A autenticidade do documento pode ser conferida no endereço ups/sei x brautenticar informando o código verificador 0414683 c o código CRC D980BSD6. 16101.000035/2020.01 0414683v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=483067&infra\_sistema=... 2/2
+A 16101.000035/2020.01 0414683v3

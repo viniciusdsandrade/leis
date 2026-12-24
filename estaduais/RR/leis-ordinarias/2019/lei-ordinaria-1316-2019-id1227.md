@@ -53,13 +53,9 @@ II - a concessão de promoções e progressão funcional; e
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.r.gov.br
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 III - a realização de concursos públicos e admissão de servidores, civis e militares, e
 
@@ -82,7 +78,5 @@ ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinete@gabgov.rr.gov.br

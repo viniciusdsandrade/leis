@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, quir 05:
-
-Gerência Executiva de Registro de Alos e Legislação da Casa Civil do Govemato
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.246, DE 30 DE OUTUBRO DE 2010.
+LEI Nº 9.246, DE 30 DE OUTUBRO DE 2010.
 
 Cria o subsídio dos Militares Estaduais, e dá outras providências.
 

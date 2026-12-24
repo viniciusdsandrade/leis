@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ?:-::-,=in LEüIMB / RGRAIKfl 13-ííOU-2©í3 12:42 683211 i/2
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 934 DE 13 DE NOVEMBRO DE 2013.
 
 "Institui o Dia do Auditor Fiscal de Tributos Estaduais no Estado de Roraima".
@@ -40,5 +38,3 @@ de Setembro.
 Palácio Senador Hélio Campos/RR, 13 de novembro de 2013.
 
 JOSÉ DE ANCHflETA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 Leandro.Bastos - 12/11/2013 09:50:18 DATLACasa Civil - datl.casacivil.rr(«)bol.com.br

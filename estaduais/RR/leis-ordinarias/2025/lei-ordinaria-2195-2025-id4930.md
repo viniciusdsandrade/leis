@@ -49,8 +49,6 @@ VI - prestar serviços de diagnóstico, prevenção e acompanhamentode forma con
 
 Vll - encaminhamento para tratamento no (Núcleo ou centro de referência) ou para os demais
 
-Praça do Centro Cívico, 202 -- Centro - CEP 6930 1-380 -- Boa Vista -- Roraima -- Brasil. Fine (95) 4009-5500/550 1 ALE-RR na internet: httos://al.rr.lea.br/.
-
 @ 9K ASSEMBI.EiA LEGisi.ATAVA DO ESTADO DZ ROjnlm:A IÍlii'ilRoraima sistemase instituições de auxílio e tratamento existentes.
 
 Art. 3' O diagnóstico da depressãodeve ser realizado somente por um médico especialista em transtornos mentais, psiquiatra, e/ou por um psicólogo devidamente concursado e habilitado. g I' Durante a consulta serão feitos testes e questionários, que podem apontar para o distúrbio.

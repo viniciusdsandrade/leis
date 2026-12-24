@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Mall
 
-Roraima Assembleia Legislativa
-
 - O fracter do Ponti
 
 LEINº 1.680, DE 13 DE MAIO DE 2022

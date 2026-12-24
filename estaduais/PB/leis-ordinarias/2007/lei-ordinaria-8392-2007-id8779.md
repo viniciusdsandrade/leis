@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-L r: i fci publicada no DOE, nesta Data
-
-\* ' .,.()).8 I IL\_i({Jy \_
-
-• '
-
-Gerência Executiva de Registro de Atos e Leg1slação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEIN° 8.392 , DE 27 DE NOVEMBRO DE 2007
+LEI Nº 8.392, DE 27 DE NOVEMBRO DE 2007.
 
 Concede o Título de Cidadão Paraibano ao Padre Francisco de Assis Inácio.
 

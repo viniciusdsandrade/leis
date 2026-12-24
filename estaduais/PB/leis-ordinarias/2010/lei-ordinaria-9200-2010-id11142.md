@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DO 23: 07 2010 Nesta D:
-
-Gerência Executiva de Registro de riu. 1 Legislação da Casa Civil do Governador
-
-LEI N° 9.200 , DE 22 DE JULHO DE 2010
+LEI Nº 9.200, DE 22 DE JULHO DE 2010.
 
 AUTORIA: DEPUTADO RANIERY PAULINO
 

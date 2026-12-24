@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.821, DE 28 DE ABRIL DE 2023.
 
 Altera e acrescenta dispositivos da Lej nº 629, de 28 de dezembro de 2007, que cria o Fundo Estadual de Habitação de Interesse Social - FHIS e institui o seu Conselho-Gestor.
@@ -54,7 +50,3 @@ M: A autenticidade do documento pode ser conferida no endereço
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8478538 SEI 18501.002848/2022.10/ po. 1 - .
 
 https://sei.rr.gov.br/autenticar informando o código verificador 8478538 e 0 código CRC 82807D69.
-
-18501.002848/2022.10 8478538v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8478538 SEI 18501.002848/2022.10 / pg. 2

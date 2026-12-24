@@ -41,8 +41,6 @@ Palácio Senador Hélio Campos^-RJÍT^Qde junho de 1999
 
 S stado'de Roraima
 
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista- Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440
-
 ,;jjtf :(••••-\*•
 
 '•:': í.;\*i-t',;|

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia; Património dos Brasileiros"
-
 LEI N° 1252 DE 19 DE FEVEREIRO DE 2018.
 
 Regulamenta o art. 19, incisos I e V, da Lei Estadual n° 030, de 26 de dezembro de 1992, quanto à cobrança dos valores pelos serviços técnicos e o ressarcimento pelos custos agrários realizados pelo Instituto de Terras e Colonização do Estado de Roraima, com seus respectivos valores.
@@ -45,10 +43,6 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apr
 
 anexos I e II serão recolhidos, obrigatoriamente, anteriormente à realização do serviço pelo Instituto.
 
-Praça do Centro Cívico s/n° - (TB: 69.301-380 -Boa Vista-RR — Brasil Fone/Fax: (95121217930 /21217932
-
-"Amazónia: Patrimônio dos Brasileiros"
-
 **Art. 6°** Os demais serviços constantes do Anexo III deverão ser recolhidos no ato de sua solicitação junto ao ITERAIMA.
 
 **Art. 7°** Os valores arrecadados deverão ser utilizados no mínimo 60% (sessenta por cento) para investimento e capacitação de servidores e até 40% (quarenta por cento) para aparelhamento do ITERAIMA.
@@ -58,10 +52,6 @@ Praça do Centro Cívico s/n° - (TB: 69.301-380 -Boa Vista-RR — Brasil Fone/F
 Palácio Senador Hélio Campos, 19 ejeoiro de 2018. \>/
 
 Governadora do Estado de Roraima
-
-Praça do Centro Cívico - CEP: 69.301-380 -Boa Vista-RR -- Brasil Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO 1 TABELA DE PREÇOS DOS SERVIÇOS REFERENTES AO PROCESSO DE REGULARIZAÇ ÃO FUNDIÁRIA RURAL ITEM DISCRIMINAÇÃO Preço (R$) UFERR' Custas Regulares do Processo de Regularização 1 1Llf UFERR x Módulo- Fundiária Rural 1UFERR x [(53.0.98) + 2 Vistoria "in loco" para Regularização Fundiária Rural 0,003km + 0,003Ha] 1UFERR x [(S.0,98) + 3 Demarcação/Georreferenciamento 0,003km + 0.009Ha] Vistoria para levantamento das cláusulas resolutivas ILIFERR x [(S.0.98) +
 
@@ -78,5 +68,3 @@ UFERR — Unidade Fiscal do Estado de Roraima - no valor de R$ 337.48
 - Para fins de cálculo serão considerados 500 ha como 01 módulo fiscal
 
 A sigla "5" diz respeito à quantidade de servidores que irão realizar a ação.
-
-Praça do Centro Cívico sdf - CEP: 69.301-380 -Boa Vista-RR — Brasil Fone/Fax: (95) 21217930 21217932

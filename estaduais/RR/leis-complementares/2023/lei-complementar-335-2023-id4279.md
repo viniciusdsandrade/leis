@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 9| 9
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 335, DE 11 DE ABRIL DE 2023.
 
 Fixa o subsídio dos Membros do Ministério Público do Estado de Roraima, de acordo com a Constituição Federal dispositivos da Lei Complementar Estadual n° 003/94, que dispõe sobre a Lei Orgânica do Ministério Público do Estado de Roraima.
@@ -53,8 +49,6 @@ SEGUNDA INSTÂNCIA
 
 \_DENOMINAÇÃO QUANTIDADE VENCIMENTO BASICO
 
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 8333041 SEI 13101.0001079/2023.40/ pg. 1
-
 | Procurador de Justiça | 1 | 10 | 37.589,96 |
 |---|---|---|---|
 |  |  | PRIMEIRA INSTÂNCIA |  |
@@ -86,9 +80,5 @@ Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 8333041 SEI 13101.0001079/2023.40/ 
 | TOTAL |  | 55 |  |
 
 Documento assinado eletronicamente por Antonio seil a Denarium, Governador do Estado de Roraima, em 11/04/2023, às assinatura eletrônica 20:19, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8320166 e o código CRC B5E46B74.
-
-13101.0001079/2023.40 8333041v2
 
 Lei Complementar CASA CIVIL/DATI/LEGISLATIVO 8333041 SEI 13101 0001079/2023.40/ po. 2

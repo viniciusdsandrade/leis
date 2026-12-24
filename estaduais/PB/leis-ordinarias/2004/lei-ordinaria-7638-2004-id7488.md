@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qu . , ,., :.i;, 1f LEI foi publicoda n,:. -·- 'l 1 ! 1 1- Nes~a D~K:-··-· ' !QlQ:,,\_ 1 -;-')ºº 4 r 'A(?.,.,,,;:.Q;,.\_,, ' - • Gerência t::xocoti'"'ª de Regislro oo i-\ to,;· !>' , Legialaç.lo da Casa Clvll do Governadoc ESTADODAPARAIBA
-
-LEIN" 7.638 ,DE 09 DE JULHO DE2004
+LEI Nº 7.638, DE 09 DE JULHO DE 2004.
 
 Assegura matrícula em Instituições de Ensino Público do Estado para Missionários de Confissão Religiosa e dá outras providências.
 

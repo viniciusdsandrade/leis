@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 1.100 DE 13 DE SETEMBRO DE 2016.
 
 "Dispõe sobre a obrigatoriedade, por parte dos hospitais públicos e privados, do registro e da comunicação imediata de recém-nascidos com Síndrome de Down às instituições, entidades e associações especializadas que desenvolvem atividades com pessoas com deficiência no Estado de Roraima."
@@ -39,11 +37,7 @@ III - garantir atendimento por intermédio de aconselhamento genético para ajud
 
 Oi
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil K-maiLuabinete '</:aalmov.rr.uov.br Fone/Fax: (95)21217930 / 21217932
-
 Assembléia Legislativo do Estado de Roraima Protocolo em t& jçftjjg Às^\_\_hs.D£^min JüLm .ol
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 IV - impedir diagnóstico tardio, contribuindo para que o diagnóstico dos bebês com Síndrome de Down seja rapidamente identificado e comunicado:
 
@@ -66,8 +60,6 @@ II - pagamento de multa no valor de 25 (vinte e cinco) UFERR, cobrada em dobro e
 Palácio Senador Hélio Campos/RR. 13 de setembro de 2016.
 
 SUELY CAMPOS Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-maU.:gabinete @gabgov.rr.gov.br
 
 l-onc/I-ax: (95) 21217930 / 21217932
 

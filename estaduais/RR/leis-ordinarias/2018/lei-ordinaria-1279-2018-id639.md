@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1279 DE 30 DE JULHO DE 2018
 
 Revoga o artigo 50 e altera a redação do artigo 51 da Lei Estadual n° 1.198, de 24 de julho de 2017, que dispõe sobre as Diretrizes Orçamentárias para o exercício de 2018 e dá outras providências.
@@ -34,5 +32,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA, no uso de suas atribuições legais, faço s
 Palácio Senador Hélio Campos/RR, 30 de julho de 018.
 
 ELY CAMPO Governadora do Estado de oraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n"- CEP: 69.301-380 - Boa Vita-RR — Brasil 1 Fone/Fax: (95) 21217930 / 21217932

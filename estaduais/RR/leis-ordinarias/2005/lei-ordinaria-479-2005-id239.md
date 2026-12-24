@@ -47,8 +47,6 @@ TITULO II DAS DEFINIÇÕES DE TERMOS E DAS DISPOSIÇÕES £ERAIS
 
 **Art. 4°** Para efeitos desta Lei aplicam-se as seguinte:
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95)623-2344/623-9945 wtes-14/2/2005 15.-56:06
-
 I - ACESSO AOS RECURSOS GENÉTICOS: obtenção e utilização dos recursos genéticos, material genético e produtos derivados, em condições ex situ e in situ, existente no Estado deRoraima, dos conhecimentos das populações indígenas e comunidades locais, associadas aos recursos genéticos ou produtos derivados e dos cultivos agrícolas domesticados no Estado, com fins de pesquisa, bioprospecção, conservação, aplicação industrial ou aproveitamento comercial, entre outros;
 
 II - BIOTECNOLOGIA: qualquer aplicação tecnológica que utilize sistemas biológicos ou organismos vivos, parte deles ou seus derivados, para fabricar ou modificar produtos ou processos para utilização específica;
@@ -96,8 +94,6 @@ CAPÍTULO n DAS DISPOSIÇÕES GERAIS
 I - soberania sobre os recursos genéticos existentes e seus derivados na circunscrição do Estado; / J
 
 II - necessidade de consentimento prévio e fundamentado das comunidades locais e dos povos indígenas, para as atividades de acesso aos recursos genéticos situados nas áreas que ocupam, aos seus cultivos agrícolas domesticados e aos conhecimpnto^xradicionais que detém;
-
-Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 wtsa-14/2/2005 15:56:08
 
 III - integridade intelectual do conhecimento tradicional detido pela comunidade local ou população indígena, garantindo-se-lhe o reconhecimento, a proteção, a compreensão justa e eqüitativa pelo uso e a liberdade de intercâmbio entre membros e com outras comunidades ou populações análogas;
 
@@ -160,8 +156,6 @@ VIII - utilização dos recursos com fins contrários aos interesses Municipais,
 #### CAPÍTULO I DO ACESSO AOS RECURSOS EM CONDIÇÕES IN SITU
 
 ##### SEÇÃO I Das Disposições Preliminares
-
-Praça do Centro Cívico s/n°•CEP: 69.301-380 • BoaVista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 wtes-14/20005 15:56:06
 
 Art. 11.Pessoas físicas ou jurídicas, nacionais, estrangeiras ou internacionais poderão apenas solicitar autorização para acesso de espécies em condições in situ, devendo, obrigatoriamente, o contrato ser assinado e as atividades de acesso desempenhadas por instituição de pesquisa pública ou privada nacional, de livre escolha da entidade estrangeira ou internacional, porém autorizada pelo Poder Executivo, e que responderá solidariamente pelo contrato.
 
@@ -244,8 +238,6 @@ II - a instituição pública ou privada que sirva de apoio nacional para as ati
 **Art. 24.** Os contratos conexos incluirão uma cláusula suspensiva, condicionando o seu cumprimento à execução do contrato de acesso.
 
 **Art. 25.** Sem prejuízo do acordado no contrato conexo e independentemente deste, a instituição pública ou privada de apoio nacional estará obrigada acolaboraj/com aautoridade competente nas atividades de acesso e a apresentar relatórios s(bre as atividades de sua responsabilidade, na forma e periodicidade que a autoridade detenfr ne, que serão adequadas à natureza dos trabalhos contratados. Ls'
-
-Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945 wtes-14/2/2005 15:44:47
 
 **Art. 26.** A nulidade do contrato de acesso acarreta a nulidade do contrato conexo.
 
@@ -354,8 +346,6 @@ TITULO Vffl DAS DISPOSIÇÕES FINAIS
 Palácio Senador Hélio Campos/RR, 15 de Fevereiro de 2005.
 
 OTTOMAR DE SOUSA PINT Governador do Estado de Rorainía
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945 wfss-14/27005 15:44:47
 
 •V. >.•.•':• •..
 

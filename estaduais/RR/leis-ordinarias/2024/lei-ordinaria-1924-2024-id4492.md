@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.924, de 18 de janeiro de 2024
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.924, DE 18 DE JANEIRO DE 2024.
 
 Cria o selo estadual de qualidade denominado Selo Made in Roraima para as pessoas físicas, jurídicas, produtos e serviços que adotem boas práticas sustentáveis no estado de Roraima.
@@ -36,8 +34,6 @@ IV - aproximar o poder público estadual e a iniciativa privada na criação de 
 V - fomentar investimento à inovação, tecnologia e tendências relacionadas ao meio ambiente, governança e o social (ESG).
 
 **Art. 3º** O selo de qualidade denominado Selo Made in Roraima será emitido conforme regulamentação do Chefe do Poder Executivo.
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11445158 SEI 13101.0000073/2024.36 / pg. 1
 
 **§ 1º** A adesão ao Selo Made in Roraima é facultativa ao interessado, sem quaisquer obrigatoriedades.
 
@@ -63,16 +59,8 @@ Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11445158 SEI 13101.0000073/2024.36 / 
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11445158 SEI 13101.0000073/2024.36 / pg. 2
-
 Palácio Senador Hélio Campos/RR, 18 de janeiro de 2024.
 
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 18/01/2024, às 12:13, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11433668 e o código CRC 79C3D19D.
-
-13101.0000073/2024.36 11445158v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11445158 SEI 13101.0000073/2024.36 / pg. 3

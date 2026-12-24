@@ -40,8 +40,6 @@ Xlll -- Barcelona; XIV -- Sussuarana; XV -- Novo Paraíso; XVI Atlético Moderna
 
 XXI -- Mister Brasil (feminino); XXll Meninas de Ouro (feminino); XXlll -- Novo Elite (feminino); XXIV Náutico (feminino);
 
-Praça do Centro Cívico, 202Centro - CEP 69301-380 Boa Vista - Roraima Brasil. Fone (95) 4009-5500/550 1 ALE-RR na internet: httos://al:n :lee:b!/ @ 9K ASSEMBLEIA i,EGiSI.ATAVA DO ESTADO DE RORAiMA IB.:$i Eoraima
-
 XXV -- Real Esporte (feminino); XXVI Expedito Menezes da Silva; XXVll -- Daniel Chaves Salva.
 
 Art. 2' A Mesa Diretora adotará as providências necessárias à realização de sessão para entrega da comenda constante do presente instrumento normativo.
@@ -49,5 +47,3 @@ Art. 2' A Mesa Diretora adotará as providências necessárias à realização d
 Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação
 
 Palácio Antõnio Augusto Marfins, 20 de março de 2024
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) 4009-5500/550 1 ALE-RR na internet: httos://al:rr,lea:brí.

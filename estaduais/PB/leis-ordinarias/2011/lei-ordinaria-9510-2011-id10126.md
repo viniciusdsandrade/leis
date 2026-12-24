@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pata os devidos lins, que esta
+LEI Nº 9.510, DE 14 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE, .J!i..1....J.LLÊ!..(! Nesla Dal", C· \. -' 1<n c.s 0lJ..),\_~..::.\_S;~.:-:-:-\_ Gerência EXGCutiva da Heij!\,\i"O üe NU:> C legislação da Gasa ClvU do Governador
-
-ESTADO DA PARAIBA
-
-LEI N° 9.510 ,DE 14 DE NOVEMBRO DE 2011 AUTORIA: DEPTUADO CAIO ROBERTO
+AUTORIA: DEPTUADO CAIO ROBERTO
 
 Cria a Semana da Criança Desaparecida no Estado da Paraíba e dá outras providências.
 

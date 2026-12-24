@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.885, DE 6 DE DEZEMBRO DE 2023.
 
 Institui a Campanha de Conscientização e Preservação dos Igarapés Urbanos de Roraima e dá outras providências.
@@ -41,8 +37,6 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 **Art. 6º** Com no mínimo 1 (um) mês de antecedência da realização da campanha, será formada uma comissão coordenadora do evento, composta por membros da sociedade e instituições afins, para elaborar um regulamento especificando o local, data, parcerias e os eventos que serão realizados durante a campanha.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11018017 SEI 13101.0003466/2023.11/ pg. 1
-
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos/RR, 6 de dezembro de 2023.
@@ -57,8 +51,4 @@ E/2019.
 
 $: A autenticidade do documento pode ser conferida no
 
-endereço https://sei.rr.gov.br/autenticar informando o código verificador 10913334 e o código CRC 26C6911F.
-
-13101.0003466/2023.11 11018017v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11018017 SEI 13101.0003466/2023.11/pg.2
+endereço https://sei.rr.gov.br/autenticar informando o

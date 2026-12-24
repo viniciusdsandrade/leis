@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/18448"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2025/18448/lc_218.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 218, de 22 de dezembro de 2025
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Cortitico, para os devidos fins, que esta
-
-LEI COMPLEMENTAR foi pudicaud no DO E 23 / 12/2025 Nesta Data, Cera diça Gerência Executiva de Registro de Atos Legislação da Casa Civil do Governador
-
-DE 22 DE DEZEMBRO DE 2025.
+LEI COMPLEMENTAR Nº 218, DE 22 DE DEZEMBRO DE 2025.
 
 LEI COMPLEMENTAR N° AUTORIA: DEFENSORIA PÚBLICA DO ESTADO DA PARAÍBA Modifica a Lei Complementar n° 104, de 23 de maio de 2012 e a Lei Complementar n° 205, de 06 de novembro de 2024, e dá outras providências.
 

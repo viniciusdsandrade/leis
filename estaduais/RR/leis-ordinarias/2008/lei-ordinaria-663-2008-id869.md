@@ -33,8 +33,6 @@ Palácio Senador Hélio Campos/RR, 17 de abri 1 de 2008.
 
 josé de^ÍchietaWíior Governador no Estaxlo de Roraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
-
 •\Us
 
 ^ !

@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 VUI INGULO, 17.60 StI/GRR - 20651965 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN°2305, DE 31 DE DEZEMBRO DE 2025. Dispõe sobre a criação de cargos em comissão no âmbito da administração direta do Poder Executivo.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:

@@ -85,7 +85,7 @@ d) livros, jornais, periódicos e o papel destinado a sua impressão. 8 lfi - A 
 
 § 4Q - A Lei determinará medidas para que os consumidores sejam esclarecidos a cerca dos impostos que incidam sobre mercadorias e serviços.
 
-**§ 52** - Qualquer anistia ou remissão que envolva matéria tributária ou previdenciária só poderá ser concedida através de Lei específica, Federal, Estadual ou Municipal.
+**§ 5º** - Qualquer anistia ou remissão que envolva matéria tributária ou previdenciária só poderá ser concedida através de Lei específica, Federal, Estadual ou Municipal.
 
 - 02 -
 
@@ -267,13 +267,13 @@ II - o preço FOB estabelecimento industrial à vista, caso o remetente seja ind
 
 III - o preço FOB estabelecimento comercial à vista nas vendas a outros comerciantes ou industriais, caso o remetente seja comerciante.
 
-**§ 19** - Para aplicação dos incisos II e III, adotar-se-á o preço efetivamente cobrado pelo estabelecimento remetente na operação mais recente.
+**§ 1º** - Para aplicação dos incisos II e III, adotar-se-á o preço efetivamente cobrado pelo estabelecimento remetente na operação mais recente.
 
-**§ 29** - Na hipótese do inciso III, caso o estabelecimento remetente não efetue venda a outros comerciantes ou industriais, a base de cálculo deve ser equivalente a 75% (setenta e cinco por cento) do preço de venda no varejo, observado o disposto no parágrafo anterior.
+**§ 2º** - Na hipótese do inciso III, caso o estabelecimento remetente não efetue venda a outros comerciantes ou industriais, a base de cálculo deve ser equivalente a 75% (setenta e cinco por cento) do preço de venda no varejo, observado o disposto no parágrafo anterior.
 
-**§ 39** - Nas hipóteses deste artigo, caso o estabelecimento remetente não tenha efetuado operações de vendas da mercadoria objeto da operação, aplica-se a regra contida no artigo 14.
+**§ 3º** - Nas hipóteses deste artigo, caso o estabelecimento remetente não tenha efetuado operações de vendas da mercadoria objeto da operação, aplica-se a regra contida no artigo 14.
 
-**§ 49** - Nas saídas para estabelecimento situado neste Estado, pertencente ao mesmo titular, em substituição aos preços previstos nos incisos I a III, poderá o estabelecimento remetente atribuir à operação outro valor, desde que não inferior ao custo das mercadorias. Art« 17 ~ Nas prestações sem preço determinado, a base de cálculo do imposto é o preço corrente do serviço.
+**§ 4º** - Nas saídas para estabelecimento situado neste Estado, pertencente ao mesmo titular, em substituição aos preços previstos nos incisos I a III, poderá o estabelecimento remetente atribuir à operação outro valor, desde que não inferior ao custo das mercadorias. Art« 17 ~ Nas prestações sem preço determinado, a base de cálculo do imposto é o preço corrente do serviço.
 
 **Art. 18** - Nas operações ou prestações interestaduais entre estabelecimentos de contribuintes diferentes, quando houver reajuste do valor depois da remessa ou da prestação, a diferença ficará sujeita ao imposto no estabelecimento de origem.
 
@@ -283,9 +283,9 @@ I - o preço declarado pelo contribuinte for inferior ao de mercado; e
 
 II - ocorrer operações que envolvam produtos primários e outros indicados no Regulamento.
 
-**§ 19** - A pauta poderá ser modificada a qualquer tempo para inclusão ou exclusão de mercadoria ou serviço, e ter seu valor atualizado sempre que necessário.
+**§ 1º** - A pauta poderá ser modificada a qualquer tempo para inclusão ou exclusão de mercadoria ou serviço, e ter seu valor atualizado sempre que necessário.
 
-**§ 29** - Nas operações ou prestações interestaduais, a aplicação do disposto neste artigo dependerá da celebração de acordo entre as Unidades da Federação envolvidas, para estabelecer os critérios de fixação dos valores.
+**§ 2º** - Nas operações ou prestações interestaduais, a aplicação do disposto neste artigo dependerá da celebração de acordo entre as Unidades da Federação envolvidas, para estabelecer os critérios de fixação dos valores.
 
 Art. 20-0 valor da operação ou da prestação poderá ser arbitrado pela autoridade fiscal nas seguintes hipóteses, sem prejuízo da aplicação das penalidades cabíveis :
 
@@ -319,13 +319,13 @@ Parágrafo Único - No caso deste artigo, deverá o importador, quando tomar con
 
 **Art. 24** - Nas entradas de mercadorias trazidas por contribuintes de outras Unidades da Federação, sem destinatário certo neste Estado, o imposto deverá ser recolhido antecipadamente, tomando-se como base de cálculo o valor constante do documento fiscal de origem, inclusive as parcelas correspondentes" ao Imposto sobre Produtos Industrializados e às despesas acessórias, acrescido de 30% (trinta por cento), se inexistir percentual de agregação específico para as mercadorias respectivas.
 
-**§ 19** - Na hipótese deste artigo, deduzir-se-á, para efeito de cobrança do imposto, o montante cobrado pelo Estado de origem.
+**§ 1º** - Na hipótese deste artigo, deduzir-se-á, para efeito de cobrança do imposto, o montante cobrado pelo Estado de origem.
 
-**§ 29** - o disposto neste artigo aplica-se às mercadorias trazidas de outra Unidade da Federação por comerciantes ambulantes ou não estabelecidos.
+**§ 2º** - o disposto neste artigo aplica-se às mercadorias trazidas de outra Unidade da Federação por comerciantes ambulantes ou não estabelecidos.
 
-**§ 39** - Na hipótese deste artigo, se as mercadorias não estiverem acompanhadas de documentação fiscal, o valor da operação poderá ser arbitrado pela autoridade fiscal, caso em que o imposto será exigido pelo valor total, sem qualquer dedução, devendo a repartição fiscal emitir Nota Fiscal Avulsa para acobertar as mercadories.
+**§ 3º** - Na hipótese deste artigo, se as mercadorias não estiverem acompanhadas de documentação fiscal, o valor da operação poderá ser arbitrado pela autoridade fiscal, caso em que o imposto será exigido pelo valor total, sem qualquer dedução, devendo a repartição fiscal emitir Nota Fiscal Avulsa para acobertar as mercadories.
 
-**§ 49** - Presumem-se destinadas a este Estado as mercadorias provenientes de outra Unidade da Federação sem documentação que comprove seu destino. - 09 -
+**§ 4º** - Presumem-se destinadas a este Estado as mercadorias provenientes de outra Unidade da Federação sem documentação que comprove seu destino. - 09 -
 
 Ari. 25 - Para efeito do inciso I do artigo (>P, a base de cálculo é o valor das mercadorias que compõem o estoque final avaliadas pela última entrada, acrescido da margem de lucro bruto de 30% (trinta por cento).
 
@@ -457,7 +457,7 @@ II - cada um dos estabelecimentos do mesmo titular.
 
 § 4P - Todos os estabelecimentos do mesmo titular serão considerados em conjunto para efeito de responder por débito do imposto, correção monetária, multas c acréscimos de qualquer natureza.
 
-**§50** - As obrigações tributárias que a legislação atribuir a cada estabelecimento sao de responsabilidade do respectivo titular. S 6P - Considera-se comerciante ambulante a pessoa natural que exerça, pessoalmente, por sua própria conta e a seus riscos, atividade comei ciai, sem estabelecimento fixo, conforme dispuser o Regulamento.
+**§5º** - As obrigações tributárias que a legislação atribuir a cada estabelecimento sao de responsabilidade do respectivo titular. S 6P - Considera-se comerciante ambulante a pessoa natural que exerça, pessoalmente, por sua própria conta e a seus riscos, atividade comei ciai, sem estabelecimento fixo, conforme dispuser o Regulamento.
 
 #### CAPÍTULO Vlll
 
@@ -599,7 +599,7 @@ DA APREENSÃO DE MERCADORIAS E DOCUMENTOS FISCAIS
 
 **Art. 60** - Ficam sujeitos à apreensão os bens, mercadorias, livros, documentos, impressos, objetos, papéis, programas e arquivos magnéticos que constituam prova material de infração à legislação tributária.
 
-**§ 19** - A apreensão de mercadorias poderá ser feita, ainda, quando:
+**§ 1º** - A apreensão de mercadorias poderá ser feita, ainda, quando:
 
 I - transportadas ou encontradas sem documentos fiscais exigidos pela legislação;
 
@@ -611,13 +611,13 @@ IV - estejam em poder de contribuinte que não prove a regularidade de sua inscr
 
 V - exposta à venda ou armazenada para formação de estoque, ou ocultada ao fisco por qualquer artifício, sem documentação que comprove sua origem, o pagamento do imposto devido, sua aquisição ou a sua destinação.
 
-**§ 29** - Na hipótese do inciso I, o trânsito irregular da mercadqria não se corrige com a ulterior emissão da documentação fiscal. §> 3°; ~ Havendo prova ou fundada suspeita de que o bem ou mercadoria, que objetive a comprovação da infração, se encontre em residência particular ou em outro local a que a fiscalização não tenha livre acesso, será promovida judicialmente a busca e apreensão, se o morador ou detentor, pessoalmente intimado, recusar-se a fazer sua entrega, sem prejuízo das medidas necessárias para evitar sua remoção sem anuência do fisco.
+**§ 2º** - Na hipótese do inciso I, o trânsito irregular da mercadqria não se corrige com a ulterior emissão da documentação fiscal. §> 3°; ~ Havendo prova ou fundada suspeita de que o bem ou mercadoria, que objetive a comprovação da infração, se encontre em residência particular ou em outro local a que a fiscalização não tenha livre acesso, será promovida judicialmente a busca e apreensão, se o morador ou detentor, pessoalmente intimado, recusar-se a fazer sua entrega, sem prejuízo das medidas necessárias para evitar sua remoção sem anuência do fisco.
 
 **Art. 61** - Não estarão sujeitas à apreensão as mercadorias acompanhadas de documentação fiscal cuja irregularidade seja passível de reparação, entendendo-se como tal aquela que apresente erro resultante de omissão ou indicação indevida de elementos formais que, por sua natureza, não implique falta ou insuficiência de recolhimento de imposto.
 
-**§ 19** - Configurada a hipótese descrita neste artigo, o agente do fisco emitirá termo de retenção de mercadorias e documentos fiscais, na forma prevista em Regulamento, notificando o contribuinte ou responsável para que, em 72 (setenta e duas) horas, sane a irregularidade, sob pena de, não o fazendo, submeter-se à ação fiscal e aos efeitos dela decorrentes.
+**§ 1º** - Configurada a hipótese descrita neste artigo, o agente do fisco emitirá termo de retenção de mercadorias e documentos fiscais, na forma prevista em Regulamento, notificando o contribuinte ou responsável para que, em 72 (setenta e duas) horas, sane a irregularidade, sob pena de, não o fazendo, submeter-se à ação fiscal e aos efeitos dela decorrentes.
 
-**§ 29** - Esgotada a possibilidade de regularização, como prevista no caput deste artigo, ou quando ficar evidenciado o propósito de fraude ou sonegação por parte do condutor ou depositário da mercadoria, será lavrado o competente auto de infração e «fíràensão de mercadorias.
+**§ 2º** - Esgotada a possibilidade de regularização, como prevista no caput deste artigo, ou quando ficar evidenciado o propósito de fraude ou sonegação por parte do condutor ou depositário da mercadoria, será lavrado o competente auto de infração e «fíràensão de mercadorias.
 
 - 20 -
 
@@ -631,9 +631,9 @@ II - após a lavratura do Auto de Infração ou Notificação de Lançamento lav
 
 - 21 -
 
-**§ 19** - Findo o prazo previsto neste artigo, será iniciado o procedimento destinado à venda das mercadorias em leilão público para pagamento do imposto, da multa e demais acréscimos legais, aplicando-se ao saldo, se houver, a regra contida no artigo 66.
+**§ 1º** - Findo o prazo previsto neste artigo, será iniciado o procedimento destinado à venda das mercadorias em leilão público para pagamento do imposto, da multa e demais acréscimos legais, aplicando-se ao saldo, se houver, a regra contida no artigo 66.
 
-**§ 29** - o abandono de mercadoria, pelo seu proprietário ou detentor, no ato da competente apreensão, não acarretará qualquer responsabilidade ou obrigação de indenização por parte do fisco.
+**§ 2º** - o abandono de mercadoria, pelo seu proprietário ou detentor, no ato da competente apreensão, não acarretará qualquer responsabilidade ou obrigação de indenização por parte do fisco.
 
 § 39-0 Regulamento disporá sobre ás normas procedimentais relativas ao leilão público de mercadorias ou bens apreendidos.
 
@@ -799,7 +799,7 @@ a) o pagamento do imposto que deixou de ser recolhido em razão do aproveitament
 
 b) o estorno do crédito relativo à parcela não aproveitada.
 
-**§ 29** - As multas previstas neste artigo, quando relacionadas com. infrações pertinentes a operações ou prestações isentas ou não tributadas, serão:
+**§ 2º** - As multas previstas neste artigo, quando relacionadas com. infrações pertinentes a operações ou prestações isentas ou não tributadas, serão:
 
 I - aplicadas com redução de 50% (cinqüenta por cento), quando baseadas na UFERR; e
 
@@ -807,9 +807,9 @@ II - substuídas^or 5% (cinco por cento) do valor da operação ou prestação r
 
 - 26 -
 
-**§ 39** - As penalidades previstas neste artigo, quando aplicadas pela primeira vez ao contribuinte ou responsável, serão deduzida em 30?: (trinta por cento) cumulativamente com as reduções previstas no art. 174 desta Lei.
+**§ 3º** - As penalidades previstas neste artigo, quando aplicadas pela primeira vez ao contribuinte ou responsável, serão deduzida em 30?: (trinta por cento) cumulativamente com as reduções previstas no art. 174 desta Lei.
 
-**§ 49** - O disposto no § 39, não se aplica às penalidades previstas na alínea "c" do inciso 11 e alínea "f" do inciso III deste artigo. Ari. 70 - A aplicação das penalidades previstas neste Capítulo far-se-á com a observância das normas gerais contidas no Livro Segundo, Título II, Capítulo 11, desta Lei.
+**§ 4º** - O disposto no § 39, não se aplica às penalidades previstas na alínea "c" do inciso 11 e alínea "f" do inciso III deste artigo. Ari. 70 - A aplicação das penalidades previstas neste Capítulo far-se-á com a observância das normas gerais contidas no Livro Segundo, Título II, Capítulo 11, desta Lei.
 
 #### CAPÍTULO XIII
 
@@ -835,17 +835,17 @@ II - direitos reais sobre bens imóveis; e
 
 III - bens móveis, títulos, créditos e respectivos direitos.
 
-**§ 19** - Nas transmissões "causa mortis" e nas doações ocorrem tantos fatos geradores distintos quantos forem os herdeiros, legatários, donatários e cessionários.
+**§ 1º** - Nas transmissões "causa mortis" e nas doações ocorrem tantos fatos geradores distintos quantos forem os herdeiros, legatários, donatários e cessionários.
 
-**§ 29** - A transmissão "causa mortis" ocorre no momento do óbito ou da morte presumida do proprietário dos bens, nos termos da legislação civil.
+**§ 2º** - A transmissão "causa mortis" ocorre no momento do óbito ou da morte presumida do proprietário dos bens, nos termos da legislação civil.
 
-**§ 39** - Para efeito deste artigo, considera-se doação:
+**§ 3º** - Para efeito deste artigo, considera-se doação:
 
 I - qualquer ato ou fato, não oneroso, que importe ou se resolva em transmissão de bens ou direitos de um patrimônio para outro; e
 
 II - transmissão a título de antecipação de herança, de valores ou bens.
 
-**§ 49** - Para os efeitos desta Lei, o conceito de bem móvel ou imóvel, o de doação e cessão, é o mesmo definido nos termos da Lei Civil.
+**§ 4º** - Para os efeitos desta Lei, o conceito de bem móvel ou imóvel, o de doação e cessão, é o mesmo definido nos termos da Lei Civil.
 
 **Art. 74** - Configuram-se as hipóteses definidas no artigo anterior ao ocorrerem os seguintes atos e fatos:
 
@@ -911,13 +911,13 @@ DA BASE DE CALCULO
 
 Ari. 77 - A base de cálculo do imposto é o valor venal dos bens ou direitos ou o valor do título ou do crédito, transmitido ou doado, no momento da ocorrência do fato gerador, apurado mediante avaliação procedida pela autoridade competente.
 
-**§ 19** - Não concordando com o valor estimado pelo fisco, será facultado ao contribuinte, dentro do prazo de recolhimento, solicitar uma segunda avaliação.
+**§ 1º** - Não concordando com o valor estimado pelo fisco, será facultado ao contribuinte, dentro do prazo de recolhimento, solicitar uma segunda avaliação.
 
-**§ 29** - A Secretaria da Fazenda poderá solicitar o auxílio de técnicos estaduais habilitados, sempre que essa medida se torne imprescindível à referida avaliação.
+**§ 2º** - A Secretaria da Fazenda poderá solicitar o auxílio de técnicos estaduais habilitados, sempre que essa medida se torne imprescindível à referida avaliação.
 
-**§ 39** - o valor estimado pelo fisco prevalecerá pelo prazo de 60 (sessenta) dias, findo o qual, sem o pagamento do imposto, será feita nova avaliação.
+**§ 3º** - o valor estimado pelo fisco prevalecerá pelo prazo de 60 (sessenta) dias, findo o qual, sem o pagamento do imposto, será feita nova avaliação.
 
-**§ 49** - A base de cálculo do imposto terá seu valor revisto e atualizado, sempre que o fisco constatar alteração no valor venal dos bens ou direitos transmitidos ou vício na avaliação realizada anteriormente.
+**§ 4º** - A base de cálculo do imposto terá seu valor revisto e atualizado, sempre que o fisco constatar alteração no valor venal dos bens ou direitos transmitidos ou vício na avaliação realizada anteriormente.
 
 **Art. 78** - Para os casos abaixo indicados, a base de cálculo do imposto é:
 
@@ -1029,9 +1029,9 @@ III - no caso de sonegação de bens nos inventários e arrolamentos; e
 
 IV - os que não cumprirem as obrigações impostas pelo artigo 91.
 
-**§ 19** - As infrações a dispositivos desta Lei, para as quais não estejam determinadas penas específicas, serão punidas com multa de 50% (cinqüenta por cento) do valor do imposto devido.
+**§ 1º** - As infrações a dispositivos desta Lei, para as quais não estejam determinadas penas específicas, serão punidas com multa de 50% (cinqüenta por cento) do valor do imposto devido.
 
-**§ 29** - As demais infrações cometidas por contribuintes ou funcionários administrativos e judiciários, em função de seus cargos ou ofício, serão punidas com a multa de 05 (cinco) UFERR, nos casos em que o imposto não possa servir de base de cálculo para efeito de punição.
+**§ 2º** - As demais infrações cometidas por contribuintes ou funcionários administrativos e judiciários, em função de seus cargos ou ofício, serão punidas com a multa de 05 (cinco) UFERR, nos casos em que o imposto não possa servir de base de cálculo para efeito de punição.
 
 **Art. 86** - Não tendo o contribuinte pago o imposto lançado, nem impugnado o lançamentefTdentro do prazo previsto para recolhimento, a autoridade fiscal inscrev/írá/s crédito tributário na Dívida Ativa do Estado, com os acréscimos legais
 
@@ -1125,9 +1125,9 @@ V - os veículos pertencentes ao patrimônio de repartições consulares e dos o
 
 VI - taxis e ônibus urbanos; e \/l] - utilitários de propriedade das instituições filantrópicas.
 
-**§ 19** - Para efeito da isenção mencionada no inciso 1 e II, quando a ambulância pertencer a entidades não mantidas pelo poder público, o veículo deve ser registrado em nome da entidade particular a que pertença e em sua documentação deverá constar tal categoria.
+**§ 1º** - Para efeito da isenção mencionada no inciso 1 e II, quando a ambulância pertencer a entidades não mantidas pelo poder público, o veículo deve ser registrado em nome da entidade particular a que pertença e em sua documentação deverá constar tal categoria.
 
-**§ 29** - A isenção será requerida à Secretaria da Fazenda e, uma vez reconhecida, terá valor para os exercícios seguintes, desde que prevaleçam os motivos de sua concessão originária.
+**§ 2º** - A isenção será requerida à Secretaria da Fazenda e, uma vez reconhecida, terá valor para os exercícios seguintes, desde que prevaleçam os motivos de sua concessão originária.
 
 #### CAPÍTULO IV
 
@@ -1139,21 +1139,21 @@ DA BASE DE CALCULO
 
 **Art. 99** - A base de cálculo do imposto é o valor venal do veículo automotor.
 
-**§ 19** - Para a fixação do valor venal será levado em consideração o preço médio praticado no mercado de Roraima, os preços médios constantes das publicações especializadas, a potência do veículo, a capacidade máxima de tração, ano de fabricação, peso, as cilind radas, número de eixo, tipo de combustível, a dimensão, o modelo e a procedência do veículo.
+**§ 1º** - Para a fixação do valor venal será levado em consideração o preço médio praticado no mercado de Roraima, os preços médios constantes das publicações especializadas, a potência do veículo, a capacidade máxima de tração, ano de fabricação, peso, as cilind radas, número de eixo, tipo de combustível, a dimensão, o modelo e a procedência do veículo.
 
-**§ 29** - O veículo novo terá como valor venal o preço à vista constante da nota fiscal emitida pelo revendedor ou do documento de desembaraço aduaneiro, quando de procedência estrangeira.
+**§ 2º** - O veículo novo terá como valor venal o preço à vista constante da nota fiscal emitida pelo revendedor ou do documento de desembaraço aduaneiro, quando de procedência estrangeira.
 
-**§ 39** - Nos casos de veículo usado, a base de cálculo prevista neste artigo constará de tabela baixada pela Secretaria da Fazenda, que deverá 6er corrigida na forma que dispuser o Regulamento.
+**§ 3º** - Nos casos de veículo usado, a base de cálculo prevista neste artigo constará de tabela baixada pela Secretaria da Fazenda, que deverá 6er corrigida na forma que dispuser o Regulamento.
 
-**§ 49** - Para efeito do disposto no parágrafo 29, considera-se "novo" o veículo:
+**§ 4º** - Para efeito do disposto no parágrafo 29, considera-se "novo" o veículo:
 
 a) - de fabricação nacional, que tenha sido entregue para consumo pelo fabricante, concessionário ou revendedor, sem uso, dentro do exercício que ocorrer o primeiro fato gerador do imposto; e
 
 b) \*• estrangeiro, no exercício em que ocorrer o seu desembaraço aduaneiro, sendo irrelevante, neste caso, o ano de sua fabricação.
 
-**§ 59** - No caso de veículo novo adquirido ou desembaraçado a partir de 19 de fevereiro de cada ano, o IPVA corresponderá aos meses vincendos do ano, na proporção de duodécimos do valor constante da nota fiscal ou do documento de desembaraço aduaneiro.
+**§ 5º** - No caso de veículo novo adquirido ou desembaraçado a partir de 19 de fevereiro de cada ano, o IPVA corresponderá aos meses vincendos do ano, na proporção de duodécimos do valor constante da nota fiscal ou do documento de desembaraço aduaneiro.
 
-**§ 69** - O disposto no parágrafo anterior aplica-se aos veículos cujos proprietários anteriores estavam isentos ou não tributados, considerando-se, neste caso, o mês em que^occVrer a transmissão da propriedade.
+**§ 6º** - O disposto no parágrafo anterior aplica-se aos veículos cujos proprietários anteriores estavam isentos ou não tributados, considerando-se, neste caso, o mês em que^occVrer a transmissão da propriedade.
 
 - 34 -
 
@@ -1567,9 +1567,9 @@ DA DÍVIDA ATIVA
 
 - 44 -
 
-**§ 19** - A inscrição de débito na dívida ativa não poderá ser feita enquanto não forem decididos definitivamente a reclamação, recurso ou pedido de reconsideração, quando cabível.
+**§ 1º** - A inscrição de débito na dívida ativa não poderá ser feita enquanto não forem decididos definitivamente a reclamação, recurso ou pedido de reconsideração, quando cabível.
 
-**§ 29** - Independerá de julgamento os processos que versem sobre débitos fiscais parcelados, cujo atraso no pagamento implicará a imediata inscrição na dívida ativa.
+**§ 2º** - Independerá de julgamento os processos que versem sobre débitos fiscais parcelados, cujo atraso no pagamento implicará a imediata inscrição na dívida ativa.
 
 **Art. 151** - A dívida ativa regularmente inscrita goza de presunção de certeza c liquidez e tem o efeito de prova pré-constiluída.
 
@@ -1597,13 +1597,13 @@ DA CERTIDÃO NEGATIVA
 
 **Art. 155** - A prova de quitação de tributo será feita por certidão negativa, expedida pelo órgão administrativo competente, mediante requerimento do interessado, o qual conterá as informações necessárias à identificação de sua pessoa, domicílio fiscal e ramo de negócio ou atividade.
 
-**§ 19** - a certidão negativa de débitos para com a Fazenda Estadual será sempre expedida nos termos em que tenha sido requerida e será fornecida dentro de 10 (dez) dias, contados da data da entrada do requerimento na repartição competente.
+**§ 1º** - a certidão negativa de débitos para com a Fazenda Estadual será sempre expedida nos termos em que tenha sido requerida e será fornecida dentro de 10 (dez) dias, contados da data da entrada do requerimento na repartição competente.
 
-**§ 29** - A certidão de que trata este artigo terá o ,prazo de validade de 60 (sessenta) dias, improrrogável, e deverá ser fornecida em uma única via original, vedada sua reprodução.
+**§ 2º** - A certidão de que trata este artigo terá o ,prazo de validade de 60 (sessenta) dias, improrrogável, e deverá ser fornecida em uma única via original, vedada sua reprodução.
 
-**§ 39** - A expedição de certidão negativa não impede a cobrança de débito anterior, posteriormente apurado.
+**§ 3º** - A expedição de certidão negativa não impede a cobrança de débito anterior, posteriormente apurado.
 
-**§ 49** - A certidão negativa é a prova hábil para os fins do disposto no artigo 193 do Código Tributário Nacional.
+**§ 4º** - A certidão negativa é a prova hábil para os fins do disposto no artigo 193 do Código Tributário Nacional.
 
 **Art. 156** - A certidão negativa expedida com dolo ou fraude, que contenha erro contra a Fazenda Pública Estadual, responsabiliza pessoalmente o funcionário que a expedir, pelo crédito tributário e juros de mora acrescidos.
 
@@ -1689,15 +1689,15 @@ DAS INFRAÇÕES
 
 **Art. 168** - Respondem pela infração, conjunta ou isoladamente, todos os que, de qualquer forma, concorram para sua prática ou dela se beneficiem.
 
-**§ 12** - A responsabilidade pela infração, salvo disposição da legislação em contrário, independe da intenção do agente ou do responsável e da efetividade, natureza e extensão dos efeitos do ato.
+**§ 1º** - A responsabilidade pela infração, salvo disposição da legislação em contrário, independe da intenção do agente ou do responsável e da efetividade, natureza e extensão dos efeitos do ato.
 
-**§ 29** - A responsabilidade é excluída pela denúncia espontânea da infração, desde que:
+**§ 2º** - A responsabilidade é excluída pela denúncia espontânea da infração, desde que:
 
 I - acompanhada do pagamento do tributo devido e dos acréscimos moratórios, em se tratando de falta relacionada com a obrigação principal; e
 
 II - a irregularidade seja sanada no prazo de 10 (dez) dias, contado da data da denúncia espontânea, quando relacionada com o descumprimento de obrigação acessória.
 
-**§ 39** - Não se considera espontânea a denúncia apresentada após o início de qualquer procedimento administrativo ou medida de fiscalização, relacionados com a infração.
+**§ 3º** - Não se considera espontânea a denúncia apresentada após o início de qualquer procedimento administrativo ou medida de fiscalização, relacionados com a infração.
 
 - 47 -
 

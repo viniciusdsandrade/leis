@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 27/02/2025, 18:30 SEI/GRR - 16509611 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.119, DE 27 DE FEVEREIRO DE 2025.
 
 Estabelece objetivos e diretrizes para a Rede de Atenção à Saúde Materna e Infantil no estado de Roraima, e dá outras providências.
@@ -69,10 +65,6 @@ Governador do Estado de Roraima
 
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assnaru a Roraima, em 27/02/2025, às 11:06, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16368196 e o código CRC 1E5FDB43.
-
-13101.0000318/2025.14 16509611v2
-
 2/2
 
 htne licei rr anv hr/sei/controlador.pho? acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18139046&infra\_sistem...
@@ -105,8 +97,6 @@ e) garantia de acesso a unidades de terapia intensiva neonatal em maternidades d
 |---|---|---|
 |  | informatizado de | acompanhamento |
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima Assembleia Legislativa
 
 individualizado de gestantes de alto risco, com dados integrados entre as unidades de saúde;
@@ -122,5 +112,3 @@ Palácio Antônio Augusto Martins, 28 de abril de 2025.
 Deputado FAT SOLDADO SAMPAIO
 
 Presidente da Assen ela Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

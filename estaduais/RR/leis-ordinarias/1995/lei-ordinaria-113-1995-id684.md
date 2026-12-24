@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI N° 113/95 Boa Vista-RR, 21 de dezembro de 1995
 
 "Aprova o Plano Plurianual do Governo do Estado de Roraima para o exercício de 1995 a 1999".

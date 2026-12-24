@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1227 DE 17 DE JANEIRO DE 2018.
 
 Institui o Dia Estadual do Cristão, a ser comemorado no dia 30 de novembro de cada ano.
@@ -32,5 +30,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do 
 Palácio Senador Hélio Campos, 17 de janeiro de 2018. cr
 
 -115%111E1RLEGISLPTIVWRR. PROTOCICLEG CAMP Governadora do Estad de Róraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete arlgabgovrr.govbr Fone/Fax: (95) 21217930 / 21217932

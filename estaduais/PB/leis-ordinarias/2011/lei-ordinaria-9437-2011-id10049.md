@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, f,tlU9 05 devIdos fins, QlW eSfá
+LEI Nº 9.437, DE 06 DE SETEMBRO DE 2011.
 
-LEI foi {.',;'Jbíicada no ÍJor Nas •• D.", (fl.L oq : %2.o jJp ! , \_\_ =,..."".1..\_. '-'1 C2L.cid':"';!),.. !o1.í2l....Qq GeréflCIEl EMài.~ut!va di! Ragistro da /\tos fi r L'6glslação;1Çl Casa Civlf do GO~'ornador ESTADO DA PARAIBA
-
-LEI N° 9.437 ,DE 06 DE SETEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza O Poder Executivo a fazer permuta de imóveis que especifica e dá outras providências.
 

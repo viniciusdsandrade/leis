@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.210, DE 13 DE MAIO DE 2025.
 
 Institui Diretrizes para a Política Estadual de Saúde Mental no âmbito do Sistema Único de Saúde, no estado de Roraima.
@@ -49,7 +45,7 @@ III - estimular a criação e o fortalecimento de Centros de Atenção Psicossoc
 
 IV - capacitar e atualizar continuamente os profissionais de saúde mental, garantindo que estejam aptos a lidar com as especificidades dos transtornos mentais e a oferecer um atendimento de qualidade e humanizado; e
 
-V - promover a reintegração social e a reabilitação psicossocial dos pacientes, incentivando a criação de programas de inclusão no mercado de trabalho, educação e outras áreas de convívio social https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182377&infra\_sistem... 1/2
+V - promover a reintegração social e a reabilitação psicossocial dos pacientes, incentivando a criação de programas de inclusão no mercado de trabalho, educação e outras áreas de convívio social
 
 **Art. 4°** VETADO.
 
@@ -69,9 +65,7 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17452294 e o código 2 CRC F945EF76.
 
-13101.0001171/2025.71 17475858v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182377&infra\_sistem... 212
+212
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA fell Roraima Assembieia Legislativa
 
@@ -102,5 +96,3 @@ Palácio Antônio Augusto Martins, 30 de junho de 2025.
 Deputado Est dual SOLDADO SAMPAIO
 
 Presidente da Asserobleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEF69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.117, DE 27 DE FEVEREIRO DE 2025.
 
 Institui o Mês da Juventude no estado de Roraima, a ser realizado anualmente no mês de agosto, em alusão ao Dia do Estudante (11 de agosto) e 2o Dia Internacional da Juventude (12 de agosto), e dá outras providências.
@@ -156,5 +152,3 @@ Palácio Antônio Augusto Martins, 28 de abril de 2025.
 Deputado Estadua SOLDADO SAMPAIO
 
 Presidente da Assemieia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

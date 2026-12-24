@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 9.550, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Nesta Data, ,I "'":-1 ..D.1;i j.J I ;;.ç,11 .;; /'-- I ..íCJ(;!"L '~\c., 0\ -:;, '4-- Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.550 ,DE 06 DE DEZEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera dispositivos da Lei n° 6.379, de 02 de dezembro de 1996, que dispõe sobre o ICMS, e dá outras providências.
 

@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-(; ertlfico. para os devidos MS. que ",::OI"
-
-LEI foi publicada no DOE. nesta Data .J{( I 06 I O~
-
-\* ~ . ~ erênciaCeCUt1va de Registro de Ato;; c
-
-• "'LE'r,'SI;}~"" ('la Casa Civil do Governador
-
-LEI N° 8 . 263 ,DE 27 DE JUNHO DE 2007
+LEI Nº 8.263, DE 27 DE JUNHO DE 2007.
 
 Institui, no Calendário Oficial do Estado da Paraíba, o "Dia do Poeta" e dá outras providências.
 

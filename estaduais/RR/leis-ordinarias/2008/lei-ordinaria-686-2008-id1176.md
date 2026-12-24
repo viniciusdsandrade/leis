@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 686 DE 17 DE OUTUBRO DE 2008.
 
 Dispõe sobre a obrigatoriedade de academias dg ginástica, clubes esportivos, centros esportivos g estabelecimentos similares exibirem placa de-' advertência sobre o uso inadequado de anabolizantes^ proíbe sua venda sem receita médica e dá outraff! providências. r,J'
@@ -38,8 +36,6 @@ Art 5oEsta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 17 de outubro de 2008.
 
 JOSÉDEANC TA JÚNIOR Governador do o de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax 0\*\*(95) 2121-7926/2121-7930
 
 '.'•.'H ':íi: '.:•' A
 

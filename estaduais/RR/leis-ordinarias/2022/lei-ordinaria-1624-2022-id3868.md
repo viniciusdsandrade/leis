@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: património dos brasileiros
-
 LEI NQ1.624, DE 14 DEJANEIRODE 2022
 
 Altera a Lei nç 1.496. de 9 de agosto de 2021. que dispõe sobre as diretrizes para a elaboração e execução da Le OrçamentáriaAnual para o ExercícioFinanceirode 2022, e dá outras providências

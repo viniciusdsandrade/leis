@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 304, DE 05 DE JANEIRO DE 2022
 
 Altera dispositivos da Lei Complementar nº 71, de 18 de dezembro de 2003, e cria cargos no âmbito Procuradoria-Geral do Estado de Roraima.
@@ -70,7 +66,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 05/01/2022, às assinatura eletrônica
 
 12:36, conforme Art. 59, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3773810 e o código CRC 41E32F6F.
-
-13107.003668/2021.03 3785853V2

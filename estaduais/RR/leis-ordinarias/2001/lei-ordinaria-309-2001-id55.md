@@ -35,8 +35,6 @@ Palácio Senador Hélio Campos-RR, 18 de Junho de 2002.
 
 FRANCISCO FLAMA UON PORTELA Governador do Estai o de Roraima
 
-Palácio Senador HélioCampos - Praça do Centro Cívico• Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 OOVBtHOPtaOBAIMA Tets.: (095) 623-1663/ 623-1979/ 623-1410 - Fax (095) 623-2410 V^'lrf.~—^t^Í'L« Idiv - 18/6/2002 09:01:01
-
 REPUBLICAÇÃO DA LEI N° 309, DE 19 DE DEZEMBRO DE 2001, PUBLICADA NO DIÁRIO OFICIAL DO ESTADO N° 237, DE 19 DE DEZEMBRO DE 2001, POR INCORREÇÕES.
 
 "Dispõe sobre o desligamento do Estado de Roraima, suas Autarquias e Fundações do Programa de Formação do Patrimônio do Servidor-PASEP."

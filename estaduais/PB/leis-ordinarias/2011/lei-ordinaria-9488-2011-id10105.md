@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cerllllco, para os devidos fins, que esta
+LEI Nº 9.488, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, ,ZC:1+-f1" Ne.'a oa\~ ........ . 1r':"..L~.,=- " [/)6J0, ,kMO\ ~ç!, Gerência Executiva de Registro de Alos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAlsA
-
-LEI N° 9.488 ,~E 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADA LEA TOSCANO
+AUTORIA: DEPUTADA LEA TOSCANO
 
 Dispõe sobre a inserção no calendário anual de eventos do Estado da Paraíba a MOSTRA DE INCLUSÃO SOCIAL DE PESSOAS COM DEFICIÊNCIA, a ser promovida com o apoio da FUNAD - Fundação Centro Integrado de Apoio a Pessoa com Deficiência.
 

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ""-^ífi .:S:SLfiTIUaiy«am^ 2S-JUL-2815 13:36 081898 2/2
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1003 DE 20 DE JULHO DE 2015.
 
 Permite, no âmbito do Estado de Roraima, a realização de eventos denominados rodeios e corridas de cavalos.

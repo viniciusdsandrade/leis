@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.687, DE 14 DE JUNHO DE 2022. Dispõe sobre o reconhecimento da situação de emergência nos municípios que especifica e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa seguinte Lei e eu sanciono a seguinte:
@@ -53,6 +51,6 @@ XII - Uiramutã: Decreto n° 016, de 6 de junho de 2022.
 
 **Art. 4º** Os municípios não contidos nesta lei que posteriormente venham requerer os benefícios por ela criados, após cumpridas as exigências legais, deverão ser atendidos.
 
-**Art. 5°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 14 de junho de 2022. (assinatura eletrônica) ANTÔNIO DENARIO Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 14/06/2022, às assinatura eletrônica 18:01, conforme Art. 5°, XIII, b, do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5266103 e o código CRC D9AB63DD. 13101.0002527/2022.41 5270743v2
+**Art. 5°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 14 de junho de 2022. (assinatura eletrônica) ANTÔNIO DENARIO Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 14/06/2022, às assinatura eletrônica 18:01, conforme Art. 5°, XIII, b, do Decreto Nº 27.971-E/2019. 13101.0002527/2022.41 5270743v2
 
 Lei Ordinária CASA CIVI SEI 13101.0002527/2022.41 / pg. 2 EGISLATIVO 5270743

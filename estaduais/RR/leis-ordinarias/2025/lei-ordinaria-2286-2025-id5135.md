@@ -41,5 +41,3 @@ Palácio Antônio Martins, 17 de novembro de 2025.
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.ir.leg.br

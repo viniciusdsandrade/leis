@@ -30,5 +30,3 @@ Art. 2' Ficam as empresas obrigadas a disponibilizar capacitação técnica sobr
 Art. 3' Para a perfeita aplicação desta Lei, entende-se por 1- Sistema de I'rodução Integrado Agroindustrial: a parceria entre agricultor e empresa que envolve produção e trabalho em que se estabelece relação de planejamentoda produção, orientação técnica e garantia de fomecimento de matéria-primapara comercialização e/ou industrialização, casos típicos de produção de frango, suínos, frutas, florestas, hortaliças, entre outros 11-Equipamento de Proteção Individual - EPl: todo dispositivo ou produto de uso individual do trabalhador destinado à proteção dos riscos suscetíveis de ameaça à segurança e à saúde no trabalho, de acordo com as normas técnicas dos órgãos competentes.
 
 Art. 4' Esta Lei entra em vigor na data de sua publicação
-
-Praça do Centro Cívico, 202 Centro -- Pane(95) 3623-1395-- Telefax:(95) 3623-3623 CEI': 69.300-000 - Boa Vista [ioraima -- Brasi] -- ALE-RR na internet: www,al:rrLaov.br

@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, rara os devidos fins. que esta
+LEI Nº 9.650, DE 29 DE DEZEMBRO DE 2011.
 
-LEI fo i p Ublic.a d a no D O r: . ' ".• ,'- ..... Ne ,' , ' .' 0 . ' - (' T'~ ü' ). "-~-~" j 'o.,( ) ~ 1!J ('
-
-= .,-,:-,,('•. \_me..Jl:!:!!.f:iº,,\_.-"\_0 Ger ên c ia E ), to)CIJ t l\l~1 ,1n '~&g l ~> l fO 02 A\o$ v l egislação da C ;; ~ CJ Ci ... il \lo Govern<jQQf
-
-ESTADO DA PARAisA
-
-LEI N" 9 . 650 , DE 29 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ANÍSIO MAIA
+AUTORIA: DEPUTADO ANÍSIO MAIA
 
 Dispõe sobre a destinação de 10% (dez por cento) da grade musical de cada programa das emissoras de rádio AM e FM no Estado da Paraíba à divulgação de trabalhos e obras de músicos e compositores paraibanos e dá outras providências,
 

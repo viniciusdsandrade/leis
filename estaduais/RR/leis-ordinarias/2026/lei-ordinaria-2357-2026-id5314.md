@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.357, de 09 de março de 2026
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 LEI Nº 2.357, DE 09 DE MARÇO DE 2026
 
 Acrescenta o art. 65-A à Lei Ordinária n. 1.172/2017, que dispõe sobre as normas gerais relativas a concursos públicos.

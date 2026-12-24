@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 140 DE 17 DE JULHO DE 2008.
 
 "Altera a Lei Complementar n° 129 de 14 de dezembro de 2007, que dispõe sobre a instituição da Fundação Rio Branco de Educação, Rádio e Televisão, vinculada à Assembléia Legislativa doa Estado de R raima, e dá outras providências." E
@@ -42,5 +40,3 @@ eZ
 Palácio Senador Hélio Campos/RR, 17 de j ulho de 2008.
 
 JOSÉ DEHLA1S/ 1 IOR Governador o Esta de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico sln° • CEP: 69.301-380 Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 Fax: 0\*\*(95) 2121-7926 / 2121-7930

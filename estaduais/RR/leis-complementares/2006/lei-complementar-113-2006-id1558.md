@@ -41,8 +41,6 @@ Art T. Ocaput dos artigos 7°, 38 e39 da Lei Cí^Dlémentar 006, de 24.06.1994, 
 
 Praça do Cenfro Cívico s/n® • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0^(95) 623-1410 • Fax: 0"(95) 623-2344/623-9946
 
-"AMAZÔNIA; PATRIMÔNIO DOS BRASILEIROS"
-
 'ArL 7". As Prestações de Contas das entidades e pessoas relacionadas na alínea "a" do inciso I do art. 1°desta Lei deverão estar disponíveis para análise do Tribunal até o dia 31 de março do exercício subseqüente. " (NR)
 
 ArL 38. Ao Tribunal de Contas do Estado compete, na forma estabelecida no Regimento Interno, apreciar as contas de resultado e gestão fiscal prestadas anualmente pelos Chefes do Poder Executivo Estadual e Municipais, mediante parecer prévio. (NR)
@@ -61,8 +59,6 @@ Art 7°-A Os processos de Prestação e Tomada de Contas Especial devem abrigar 
 
 Art. 4®. Fica criada a Subseção II - "Do Auto de Ini ío7, na Seção I - 'Tomada e Prestação de Contas", do Capítulo I - "Julgamento das Contí com o artigo 9°-A, com a seguinte redação:
 
-Praça do Centro Cívico s/n" • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 '\*SUBSEÇÃOII Do Auto de Infração
 
 Art. 9\*'-A, O Coordenador da Equipe de Campo lavrará Auto de Infração nas hipóteses das ocorrências descritas nos incisos V e VI do art. 63 desta Lei. (AQ §I Lavrado o Auto de Infração, o mesmo será submetido ao Conselheiro- Relator, que determinará a autuação em processo especifico, juncionando como Relator do processo acessório. (AQ
@@ -80,10 +76,6 @@ I-Em matéria de controle externo, sujeita á apreciação Plenária:
 a) Acórdãos, quando se tratar de decisão definitiva em processo de prestação de contas, tomada de contas especial e ainda de decisão da qual resulte imposição de multa em processo de fiscalização a cargo do Tribunal, e ainda incidentes de inconstitucionalidade, devendo conter: L a primeira parte do Acórdão, a decisão de mérito; 2. a segunda parte, as determinações de quitação ao responsável e a quem lhe haja sucedido, a adoção de medidas necessárias á correção de impropriedades ou faltas identificadas, de modo a prevenir ocorrências semelhantes, além de outras providências cabíveis:
 
 b) Decisões, quando se tratar de: 1. apreciação da legalidade, para fins de registro dos atos de admissão de pessoal, bem como, das concessões de aposentadorias, reformas e pensões a que se refere o artigo 42 desta Lei; 2. inabilitação parao exercício decargo^m comissão oujunção de confiança, inidoneidade de licitante^d^ão de medidas cautelares, previstas no art. 46 desta Lei; l 3. determinação de realização de inspeções e auditorias; e 4. enunciado de Súmula de Jurisprwlêncja do Tribunal
-
-Praça do Centro Cívico s/n® • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"AMAZÔNIA; PATRIMÔNIO DOS BRASILEIROS"
 
 c) Pareceres, quando se tratar de: 1. contas de resultado prestadas anualmente pelo Governador do Estado e Prefeitos Municipais, quando terá a denominação de Parecer Prévio; 2. outros casos em que, por lei, deva o Tribunal assim se manifestar:
 
@@ -108,8 +100,6 @@ Art. 6®. Fica criado o artigo 12-A, com a seguinte redação: "ArL 12-A A decis
 I - Preliminar, quando o Tribunal, ao inimar a aj ireciação do mérito das contas por meio do voto do Relator, rescllve sobiistar o julgamento para determinar diligências necessárias ao saneamentojdos autos; (AQ
 
 II- Definitiva, quando o Tribunaljulgar asCantas regulares, regulares com ressalvas ou irregulares; (AQ e
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"\*(95) 623-2344/623-9945
 
 III- Terminativa, quando o Tribunal decidir ordenar o trancamento das contas que forem consideradas iliquidáveis, nos termos dos arts. 21 e 22 desta Lei ou juridicamente impossível de serjulgada. " (AQ
 
@@ -145,10 +135,6 @@ IV - concluída a instrução, o processo será ^ncamihhado, se assim entender o
 
 V- após, oprocesso será remetido ao Plenário, parajf^amento definitivo.
 
-Praça do Centro Cívico s/n® • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0-(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"AMAZÔNIA; PATRIMÔNIO DOS BRASILEIROS"
-
 **Parágrafo único.** As prestações de contas somente serão consideradas entregues oficialmente ao Tribunal, e poderão ser registradas e autuadas, se contiverem todas as peças exigidas no Regimento Interno, devidamente formalizadas, podendo a DIPLE, no prazo de 05 (cinco) dias, descumprida essa condição, recusar o registro de protocolo e devolver o processo à origem, permanecendo o órgão ou entidade em situação de inadimplência, no dever de prestar contas."
 
 Art. 9®. A Seção IV - "Recursos", do Capítulo I - "Julgamento das Contas", do
@@ -180,8 +166,6 @@ IV - Recurso Rescisório.
 **§ 5°.** O Ministério Público de Contas disporá de pra^ em dobro para interposição de recurso.
 
 **§ 6°.** Havendo mais de um responsável pelak contai e todos com responsabilidade solidária ou co-responsabilidadà devidamente identificada, e ainda tendo os mesmos procuradores^iferèntes, ser-lhes-ão contados em dobro os prazos para apresentação de dej^ erecurso.
-
-Praça do Centro Cívico s/n" • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 **§7°.** Dos despachos de mero expediente não cabe recurso.
 
@@ -219,8 +203,6 @@ III - contra decisões do Presidente, em juízo de admissibilidade de recursos, 
 
 \ /
 
-"AMAZÔNIA; PATRIMÔNIO DOS BRASILEIROS"
-
 ###### SUBSEÇÃO III DOS EMBARGOS DE DECLARAÇÃO
 
 Art, 34, Cabem Embargos de Declaração, interpostos perante a Câmara ou 0 Pleno em matéria de suas competências originárias, quando a Deliberação impu^fiada: (AQ 1 - contiver obscuridade ou contradição;
@@ -238,8 +220,6 @@ Art, 36, Cabe recurso ordinário para anulação, reforma parcial ou total das D
 **§ 1°** O recurso ordinário deverá ser interjfpsto ntro do prazo de 15 (quinze) dias.
 
 **§ 2°** O recurso ordinário será recebido eht ambo r os efeitos, salvo se interposto contra deliberação em processo\rek vo à aposentadoria, reforma ou pensão sujeita a registro, hipótese em^f^será recebido apenas no efeito devolutivo.
-
-Praça do Centro Cívico s/n° • CEP; 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 ###### SUBSEÇÃO V DO RECURSO RESCISÓRIO
 
@@ -269,8 +249,6 @@ II - comparecer às sessões do Pleno e das Câmaras e dizer do direito, em mat�
 
 III - interpor os recursos previstos nei ei em desafio à matéria processual; (NR)
 
-Praça do Centro Cívico s/n® • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX; 0\*\*(95) 623-1410 • Fax: 623-2344/623-9945
-
 IV - encaminhar os títulos executivos emitidos pelo Tribunal de Contas, por meio de oficio, a fim de que os órgãos competentes adotem as providências cabíveis, inclusive inscrição em Divida Ativa e Cobranças Administrativa e Judicial; (NR)
 
 V- representar à Procuradoria-Geral de Justiça do Estado, a fim de que se promova as ações penais e cíveis em caso de desidia da autoridade competente, no que diz respeito ao dever previsto no inciso anterior; (NR)
@@ -297,8 +275,6 @@ b) 2 (duas) funções gratificadas de Direíor-Admnto deFiscalização das Conta
 
 II - ADiretoria de Fiscalização das Contas ^mlicas será composta das seguintes unidades: (AQ [A
 
-Praça do Centro Cívico s/n" • CEP; 69.301-380 • Boa Vista-RR - Brasil PABX: 0^(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 a) Controladoria de Contas Estaduais, com uma Junção gratificada de Controlador-Chefe das Contas Estaduais;
 
 b) Controladoria de Contas Municipais, com uma fi^nção gratificada de Controlador-Chefe das Contas Municipais;
@@ -318,5 +294,3 @@ Art 98-B, As Controladorias de Contas Estaduais e Municipais terão, dentro de s
 Palácio Senador Hélio Campos/RR, 15 de dezembro de 2006.
 
 OTTOMAR DE SOU^A PINTO Governador do Estado^e Roraima
-
-Praça do Centro Cívico s/n" • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX:0\*\*(95) 623-1410 • Fax: O^^ígS) 623-2344/623-9945

@@ -46,5 +46,3 @@ Art. 5" Esta Lei entra em vigor na cia Ia de sua publicação.
 Palácio Senador Hélio Campos/RR, 1° de junho de 2010.
 
 JOSÉ DI7ANCIIIKTA JÚNIOR Governaqor do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone • Fax: (95) 2121-7926 / 2121-7930 6/1/2010 11:34:31 AM

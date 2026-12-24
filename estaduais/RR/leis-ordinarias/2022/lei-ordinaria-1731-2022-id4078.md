@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1.731, DE 27 DE OUTUBRO DE 2022 Proíbe o exercício de cargo, emprego ou função pública por pessoa com condenação penal transitada em julgado pelo crime de maus-tratos contra animais. Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4º do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do § 8º do mesmo artigo, promulgo a seguinte lei:
 
 **Art. 1°** Fica vedado o exercício de cargo, emprego ou função pública na administração pública do Estado de Roraima, bem como a prestação de serviços ou participação em licitação estadual, de pessoa com condenação penal transitada em julgado pela prática de crime de maus-tratos contra animais.

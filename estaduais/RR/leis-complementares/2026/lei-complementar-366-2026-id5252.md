@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 14/01/2026,21:01 SEI/GRR - 20815106 - Lei Complementar
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 366, DE 14 DE JANEIRO DE 2026.
 
 Altera a Lei Complementar Estadual n° 006, de 24 de junho de 1994, que dispõe sobre a Lei Orgânica do Tribunal de Contas do Estado de Roraima
@@ -49,8 +45,4 @@ sei! Documento assinado eletronicamente por Edilson Damião Lima, Governador do 
 
 Roraima em Exercício, em 14/01/2026, às 20:46, conforme Art. 5°, XIII, "b'", do Decreto N° assinztura eletrónica 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 20653134 e o código CRC 59840DCA.
-
-13101.0003494/2025.08 20815106v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore visualizar&id documento=22775068&infra sistem 1/1
+visualizar&id documento=22775068&infra sistem 1/1

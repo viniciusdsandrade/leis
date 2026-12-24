@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qué esta
-
-LEI foi publicada no D05, Nas orar 15107 12041 - 3109 12041 Gerarica Execuliva de Rogisto te A0rE Legislação da Casa Civil do Govomador
-
-ADO DA PARAI MBLÉIA LKGISLAT Casa de Eptóclo Pessoa
-
-LEI N° 9.450, DE 13 DE SETEMBRO DE 2011
+LEI Nº 9.450, DE 13 DE SETEMBRO DE 2011.
 
 AUTORIA: PODER EXECUTIVO
 

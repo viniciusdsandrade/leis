@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 31-111-2813 ItP38 001863 1/2
 
-"Amazónia: Património dos Brasileiros"
-
 LEI N° 920 DE 30 DE JULHO DE 2013
 
 "Dispõe sobre as diretrizes orçamentárias para o exercício de 2014, e dá outras providências."
@@ -54,10 +52,6 @@ VIII - Anexos de Metas Fiscais e de Riscos Fiscais, conforme definidos na Lei Co
 **§1°** As Prioridades e Metas de que trata este artigo terão precedência na alocação de recursos nos orçamentos para o exercício de 2014, não constituindo limites à programação das despesas.
 
 **§2°** O Projeto de Lei Orçamentária Anual poderá incluir a programação constante de propostas de alteração do PPA 2012-2015 que tenham sido objeto de projetos de lei específicos ougli projeto de lei de revisão do plano.
-
-Palacio Senador Hélio Campos Praça do Centro Cívico sins- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos - 29/7/201310:32 DATUCasa Civil — clatleasacivIlsr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **§3°** A programação orçamentária da Universidade Estadual de Roraima — UERR deverá priorizar dotação para aquisição de acervo bibliográfico e implantação e melhoria de laboratórios para atender a comunidade acadêmica, mediante implementação de projetos na Ação Aparelhamento das Unidades Educacionais da Educação Superior.
 
@@ -95,10 +89,6 @@ VII - do quadro da dívida fundada e flutuante do Estado, conforme o disposto na
 
 **§2°** O anexo do orçamento de investimento a que se refere o inciso IV do caput deste artigo será composto de demonstrativos consolidados e por empresa, com a indicação das respectivas fontes de financiamento e aplicações dos recursos.
 
-Praça do Centro Cívico s/nk Centro - CEP: 69.301-380 Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leendro.Bastos - 29/7/201310:33 DATL/Casa Civil — datl.casacivil.rrelsolsom.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 **§3°** Os demonstrativos e as informações complementares referidas no inciso IV do caput deste artigo compreenderão os seguintes quadros:
 
 I - demonstrativo da evolução da receita e da despesa, na forma prevista no inciso III do
@@ -128,10 +118,6 @@ VI - descrição sucinta das principais finalidades dos órgãos e entidades da 
 I — Função, o maior nível de agregação das diversas áreas de despesas que competem ao setor público;
 
 II — Subfunção, partição da função que agrega determinado subconjunto de de sa do setor público;
-
-Praça do Centro Cívico s/nk Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos - 29/7/201310:99 DATL/Casa Civil — datIcasacIvIlsretbol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 III — Programa, instrumento de organização da ação governamental, visando à concretização dos objetivos pretendidos, sendo mensurado por indicadores estabelecidos no plano plurianual;
 
@@ -172,10 +158,6 @@ II - Transferências a Estados e Distrito Federal - 30;
 III - Transferências a Estados e ao Distrito Federal - Fundo a Fundo — 31;
 
 IV- Execução Orçamentária Delegada a Estados e ao Distrito Federal — 32;
-
-Praça do Centro Cívico sin°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil Fone / Fax (95) 2121-7926 / 2121-7930 Leandro.Bastos - 29/71201310:33 13A7L/Casa Civil — datleasaelvil.rn§bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 V - Transferências a Municípios - 40;
 
@@ -221,10 +203,6 @@ I - atingir as metas fiscais relativas às receitas, despesas, resultado primár
 
 II - evidenciar a responsabilidade da gestão fiscal, compreendendo uma ação planejada e transparente, mediante o acesso público às informações relativas ao orçamento anual, inclusive por me eletrônicos e através da realização de audiências ou consultas públicas;
 
-Praça do Centro Cívico sin°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos - 39)71201310:33 DATL/Case Clvil — dathcasacivil.rrebolsom.br
-
-"Amazônia; Patrimônio dos Brasileiros"
-
 III - aumentar a eficiência na utilização dos recursos públicos disponíveis e elevar a eficácia dos programas por eles financiados; e
 
 IV - garantir o atendimento de passivos contingentes e outros riscos fiscais capazes de afetar as contas públicas, constantes do Mexo III desta Lei.
@@ -258,8 +236,6 @@ I - não será consignada dotação para investimento com duração superior a u
 II - observado o inciso anterior, a inclusão de novos projetos somente será admitida depois de atendidos adequadamente os projetos em andamento e contempladas as despesas de conservação do patrimônio público, conforme disposto no art. 45 da Lei Complementar n° 101/00;
 
 III - os recursos alocados deverão ser suficientes para a conclusão de uma ou mais unidades de execução do projeto ou de uma de suas etapas; neste caso, se a sua duração exceder a mais e um exercício. Palacio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos 291712013 10:33 DATL/Casa Civil - dathcasackellsr@bolsom.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **§1°** Entende-se como projeto em andamento, para fins do previsto neste artigo, aquela ação, inclusive uma das suas unidades de execução ou etapas de investimento programado, cuja realização fisica prevista até o final do exercício de 2013, seja de, no mínimo, 25% (vinte e cinco por cento) do total programado, independentemente da execução financeira, excluindo-se dessa regra os projetos, inclusive, suas ações ou etapas, que sejam atendidos com recursos oriundos de operações de crédito ou convênios.
 
@@ -297,10 +273,6 @@ c) assistência médica e odontológica.
 
 III - gastos com propaganda, promoção e divulgação institucional, excetuando-se aqueles que, por razões de financiamento ou vinculação programática, sejam alocados em projetos ou ações finalisticas próprias; - sentenças judiciais transitadas em julgado, constantes de precatórios jud iários, conforme dispõe o art. 100 da Constituição Federal, e de outros débitos judiciais periódicopin os.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos - 2917/201310:33 DATL/Casa Civil - clati.casacivIlsrebol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 18.** No Projeto de Lei Orçamentária de 2014, somente poderão ser incluídas dotações relativas às operações de crédito contratarias ou cujo pedido de autorização para a sua realização tenha sido encaminhado, até 30 de agosto do mesmo exercício em que o referido projeto seja elaborado, ao Poder Legislativo, ressalvadas aquelas relacionadas com as operações a serem contratadas junto aos organismos multilaterais de crédito destinadas a apoiar programas de ajustes setoriais.
 
 **Art. 19.** Na elaboração, aprovação e execução da Lei Orçamentária de 2014, deverão ser consideradas as previsões das receitas e das despesas e a obtenção de superávit primário, discriminadas nos anexos de metas fiscais que integram esta Lei, com base nos parâmetros macroeconômicos projetados para 2014 e as demais metas ou compromissos acordados no Programa de Reestruturação e Ajuste Fiscal do Estado de Roraima.
@@ -320,10 +292,6 @@ d) demais receitas próprias, conforme índice Nacional de Preço ao Consumidor 
 **§2°** Na hipótese de ocorrência do disposto no §1° deste artigo, o Poder Executivo comunicará aos demais Poderes, ao Ministério Público e à Defensoria Pública, até o término do mês subsequente ao bimestre, o montante que caberá a cada um, na limitação de empenho e da movimentação financeira, especificando os parâmetros adotados e as estimativas de receita e de despesa, ficando facultada aos mesmos a distribuição da contenção entre os conjuntos de despesas citados no §1° e, consequentemente, entre os projetos/atividades/operações especiais contidos nas suas programações orçamentárias.
 
 **§3°** Os Poderes, o Ministério Público e a Defensoria Pública, com base na comunicação de que trata o § 2° deste artigo, publicarão ato próprio, até o foral do mês subsequente ao encerramento do respectivo bimestre, promovendo limitação de empenho e movimentação financeira, nos montantes necessários, e estabelecendo os montantes disponíveis para empenho e movimentação financeira e cada um dos conjuntos de despesas mencionados no § I.° deste artigo.
-
-Praça do Centro Cheio() s/n°- Centro - CEP: 89.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7928 / 2121-7930 Laandro.Bastos - 2917/2013 10:33 DATL/Casa CIO - clatheasacivilrraboLcom.br
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 **§4°** O Poder Executivo encaminhará à Assembleia Legislativa, no prazo estabelecido no caput do art. 9° da Lei Complementar Federal n° 101/00, relatório contendo a memória de cálculo das novas estimativas de receita e de despesa, revisão das projeções das variáveis de que trata os anexos das Metas Fiscais desta Lei e justificativa da necessidade de limitação de empenho e da movimentação financeira nos percentuais, montantes e critérios estabelecidos nesta Lei.
 
@@ -346,10 +314,6 @@ II - encaminhar, através do Sistema Integrado de Planejamento, Contabilidade e 
 **Art. 23.** A alocação dos créditos orçamentários na Lei Orçamentária Anual será feita diretamente à unidade orçamentária responsável pela execução das ações correspondentes, ficando proibida a consignação de recursos, a titulo de transferência, para unidades integrantes dos orçamentos fiscal e da seguridade social.
 
 **Art. 24.** O Órgão Central do Sistema Estadual de Planejamento, com base na estimativa da receita, efetuada em conjunto com a Secretaria da Fazenda, e tendo em vista o equilíbrio fiscal do Estado, estabelecerá o limite global máximo para a elaboração da Proposta Orçamentária de cada órgão da Administração direta do Poder Executivo, incluindo as entidades da Administração indireta e os os a eles vinculados.
-
-Praça do Centro Cívico sino- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Laandro.Bastos - 29/7/2013 10:33 DATL/Casa Civil - datheasacivilsr@bol.contbr
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 25.** A Lei Orçamentária conterá dotação global denominada "Reserva de Contingência", constituída, exclusivamente dos recursos do orçamento fiscal, em montante equivalente a até 3% (três por cento) da sua receita corrente líquida, para atendimento ao disposto no inciso RI do art. 5° da Lei Complementar n° 101/00.
 
@@ -395,10 +359,6 @@ V - celebração, renovação e prorrogação do contrato de locação e arrenda
 
 **Art. 29.** Nas programações da despesa não poderão ser:
 
-Praça do Centro Cívico sinc.- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos - 29/7/201310:33 DATL/Casa Civil — datteasaelvlIcebolcom.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 I - fixadas despesas sem que estejam definidas as respectivas fontes de recursos e legalmente constituídas as unidades executoras;
 
 II - incluídos projetos com a mesma finalidade em mais de uma unidade orçamentária; e
@@ -438,8 +398,6 @@ II - sejam vinculadas a organismos internacionais de natureza filantrópica, ins
 **§3°** É vedada, ainda, a inclusão de dotação global a título de subvenções sociais.
 
 **Art. 33.** Os recursos para compor a contrapartida estadual de empréstimos inte os e externos e para o pagamento de sinal, amortização, juros e outros encargos, observados os trono nas
-
-Praça do Centro Cívico shit Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Elastos - 29/7/201310:33 DATL/Casa CMI - dad.casacIvil.n.bolcom.br
 
 "Amazónia: Patrimônio dos Brasileiros" financeiros das respectivas operações, não poderão ter destinação diversa das referidas finalidades, exceto se por meio da abertura de créditos adicionais com autorização específica.
 
@@ -501,8 +459,6 @@ III - será incluída a parcela a ser paga em 2014, decorrente do valor parcelad
 
 IV - os juros legais, à taxa de 6% as. (seis por cento ao ano), serão acrescidos aos precatórios objeto de parcelamento, a partir da segunda parcela, tendo como termo inicial o ni de janeiro do ano em que é devida a segunda parcela. isp
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7928 / 2121-7930 Leandro.Bastos • 21171201310:33 DATL/Casa Civil - datleasacIvIi.rnaboLeom.br
-
 "Amazônia: PatilnaMlo dos Brasileiros"
 
 ###### SUBSEÇÃO IV Das Transferências Voluntárias
@@ -533,10 +489,6 @@ I - sejam de atendimento direto ao público, nas áreas de assistência social, 
 
 II - atendam ao disposto no art. 204 da Constituição Federal, no caso de prestaç de assistência social, e no art. 61 do seu Ato das Disposições Constitucionais Transitórias, no ca de entidades educacionais;
 
-Praça do Centro Cívico s//n°- Centro - CEP: 89.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7928 / 2121-7930 Leandro.Bastos - 20/712013 10:33 DATL/Calm Civil - dateasselvIlsr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 III - sejam signatárias de contrato de gestão com a Administração Pública Estadual; e
 
 IV - sejam qualificadas como organizações sociais.
@@ -563,8 +515,6 @@ III - integração de recursos financeiros a fundo de investimento gerido por ag
 
 **Art. 43.** O orçamento da seguridade social abrangerá os recursos e dotações destinadas aos órgãos e entidades da Administração direta e indireta do Estado, inclusive, seus fundos e fundações para atender às ações de saúde, previdência e assistência social, compreendendo inclusive aquelas relativas à concessão de benefícios previdenciários aos segurados dos Poderes do Estado, seus órgãos e entidades da Administração direta e indireta, que serão consignadas ao Fundo Previdenciário dos servidores admitidos a partir da publicação da Lei Complementar n° 079/04, e ao Fundo Financeiro, dos servidores admitidos até a data da publicação da referida lei, vinculados ao Instituto de Previdência dos Servidores Públicos do Estado de Roraima - IPER, integrante do Orçamento da Seguridade Social;
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax (95) 2121-7926 / 2121-7930 Leandro.Bassu - 29/71201310:33 DATL/Case Civil - clatl.casadvil.rrebolsom.br
-
 "Amazônia: NUMMI° dos Brasileiros"
 
 **Parágrafo único.** A proposta do orçamento da seguridade social contemplará também os recursos necessários à aplicação mínima em ações e serviços públicos de saúde, para cumprimento do disposto na Emenda Constitucional n° 29, de 13 de setembro de 2000.
@@ -590,10 +540,6 @@ Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Br
 **Art. 47.** Havendo a nernsidade da limitação do empenho das dotações orçamentárias e da movimentação financeira para atingir as metas fiscais, previstas no Anexo II desta Lei, adotar-se-ão os seguintes procedimentos:
 
 I - definição, em separado, do percentual de limitação para o conjunto de projetos, atividades finalísticas, atividades de manutenção e operações especiais, calculado de forma proporcional à participação dos Poderes, do Ministério Público e da Defensoria Pública, no total das dotações fixadas inicialmente na Lei Orçamentária de 2014, em cada categoria de programação indicada, excluídas as dotações destinadas à execução de obrigações constitucionais e legais e ao pagamento de servi da dívida;
-
-Praça do Centro Clvico Mi,- Centro - CEP: 09.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos 29/7/201310:33 DATUCase civil — clatlassaclvtirreiasol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 II - o Poder Executivo comunicará aos demais Poderes, ao Ministério Público e à Defensoria Pública, até o 20° (vigésimo) dia do mês subseqüente ao final do bimestre, o montante que caberá a cada um, na limitação de empenho e movimentação financeira, informando os parâmetros utilizados e a reestimativa de receitas e despesas;
 
@@ -626,10 +572,6 @@ c) outras despesas correntes.
 **§1°** Acompanharão os projetos de lei relativos a créditos adicionais exposições de motivos circunstanciadas que os justifiquem.
 
 **§2°** Cada projeto de lei deverá restringir-se a um único tipo de crédito adicional, definido no art. 41, incisos I e II, da Lei n° 4.320/64.
-
-Praça do Centro Cívico sint Centro- CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fent (95) 2121-7926 / 2121-7930 Leandro.Bastos 29171201310:33 DATL/Casa Clell - datcasacivarrelebolcom.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **§3°** Os créditos adicionais aprovados pela Assembleia Legislativa serão abertos por decreto do Governador.
 
@@ -675,10 +617,6 @@ IX - transpor, remanejar ou transferir recursos de uma categoria de programaçã
 
 **§1°** As propostas orçamentárias referentes ao grupo "Pessoal e Encargos Sociais" serão calculadas com base na despesa com a folha de pagamento vigente em junho de 2013, projetada para o exercício de 2014, considerando os eventuais acréscimos gerais, alterações de planos de carrgi admissões para preenchimento de cargos.
 
-Praça do Centro Cívico shit Centro - CEP: 09.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos - 29/7/2013 10:33 DATIJCasa Civil - datl.caseelvIl.rnabolcom.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 **§2°** Na estimativa das despesas de que trata o caput deste artigo, serão considerados ainda os valores referentes ao 13° (décimo terceiro) salário, férias, contribuições sociais, impactos do salário mínimo e outras variáveis que afetam as despesas de pessoal e encargos sociais.
 
 **§3°** VETADO.
@@ -702,10 +640,6 @@ I - sejam acessórias, instrumentais ou complementares aos assuntos que constitu
 II - não sejam inerentes às categorias funcionais abrangidas por plano de cargos do quadro de pessoal do órgão ou entidade, salvo expressa disposição legal em contrário, ou quando se tratar de cargo ou categoria em extinção.
 
 **§2°** Para os efeitos deste artigo, Mo serão considerados os contratos de terceirização de mão de obra para execução de serviços de limpeza, vigilância e segurança patrimonial e outros de atividades-meio, desde que as categorias funcionais específicas existentes no quadro de pessoal do órgão ou entidade sejam remanescentes de fusões institucionais ou de quadros anteriores, não compgrtan4 a existência de vagas para novas admissões ou contratações.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 6E301-380 • Boa Vista-RR — Brasil Fone / Fax: (95)2121-7926 / 2121-7930 Leandro.Bastos • 29/71201310:33 DATL/Cau Civil — claticasacIvIlsrebol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 CAPITULO V DA POLÍTICA DE APLICAÇÃO DE RECURSOS PELAS AGÊNCIAS FINANCEIRAS OFICIAIS DE FOMENTO
 
@@ -749,10 +683,6 @@ IV - saldos atuais.
 
 **Art. 59.** Em caso de necessidade, o Poder Executivo encaminhará à Assembleia Legislativa projeto de lei dispondo sobre alterações na legislação tributária estadual e increment da receita ou emitirá orientações e procedimentos específicos sobre:
 
-Praça do Centro Cívico s/n°- Centro - CEP: 59.301-380 • Boa Nata-RR — Brasil Fone / Fax: (95) 2121-7925 / 2121-7930 Leandro.Bastos - 29/7/201310:33 DATL/Casa Civil —datLeasacIverriboloom.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 I - adaptação e ajustamentos da legislação tributária às alterações da correspondente legislação federal e demais recomendações oriundas da União;
 
 II - revisões e simplificações da legislação tributária e das contribuições sociais da sua competência;
@@ -783,8 +713,6 @@ II - compromissadas, no caso de despesas relativas à prestação de serviços j
 
 JOSÉ DFÍ ANOTA JUNIOR Goveroadbr do Es o de Roraima
 
-Praça do Centro Cívico shit Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Butos 29/7/201310:33 DATL/Casa CNa - dateasadvIlsrfeboLcom.br
-
 "Amazônia: ParkoOrdo dos Brasileiros"
 
 ANEXO I DA LEI N° 920 DE 30 DE JULHO DE 2013
@@ -811,8 +739,6 @@ PROGRAMA: 2 - Execução do Controle Externo METAS FÍSICAS Ações Produto Unid
 
 =>Operacionalização do Fundo de Tribunal Modernizado Unidade AT 1 FMTCE/RR Modernização =>Realizsioo de Fiscalização Auditoria Realizada Unidade AT 150 TCE. Orçamentária, Financeira e Contábil
 
-Praça do Centro Cívico sink Centro - CEP: 69.301-380 - Boa Vista-RR — Brasil Fone /Fax. (95) 2121-7926 / 2121-7930 Leandro.Bastos 49/7/2013 10:30 DATUCasa CMI - datlasaaaclvarraboLcom.br
-
 "Amazônia: Pebirsdnio dos Brasileiros" PROGRAMA: 3 - Prestação Jurisdicional da Justiça Estadual METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora
 
 =>Apreciação e Processo Julgado Unidade AT 123.480 TJ/RR Julgamento de Feitos =>Operacionalizaçâo Fundo Unidade AT 1 FUNDEJURR do FUNDEJURR Operacionalizado =>Virtualização Processo Virtual Unidade AT 1.500 TJ/RR Judicial Aberto PROGRAMA: 4 - Defesa da Ordem Jurídica e dos Interesses Sociais e Individuais Indisponíveis METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora
@@ -822,8 +748,6 @@ Praça do Centro Cívico sink Centro - CEP: 69.301-380 - Boa Vista-RR — Brasil
 => Construção do Edificio Sede Unidade da JUCERR Unidade AT 1 JUCERR Construída =>Estruturação de Unidades da Unidade Unidade AT 1 JUCERR JUCERR no Interior do Estado Equipada -=>Serviços de Registros Registro Unidade AT 22.000 JUCERR Mercantis Efetivado
 
 - PROGRAMA: 64 Gestão da Logística de Transporte METAS FÍSICAS
-
-Praça do Centro Cívico s/n°- Centro - CEP: 89.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7928 / 2121-7930 Leandrce.Bautos 20/712013 10:38 DATI/Can CNP — clatl.casachilsrebol.combr
 
 "Amazônia: Paethônio dos Brasileiros"
 
@@ -842,8 +766,6 @@ PROGRAMA: 69 - Gestão de Patrimônio
 METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora
 
 --administração dos Bens Patrimônio Patrimoniais Unidade AT 1 SEGAD Gerenciado =>Ampliação de Edificações Unidade das Unidades da SEGAD Unidade AT SEGAD Ampliada =>Aparelhamento das Unidades Unidade da SEGAD Unidade AT 1 SEGAD Aparelhada =>Construção do Edifício Sede Unidade da SEGAD Percentual PR 25 SEGAD Construída =>Reforma de Edificações das Unidade Unidades da SEGAD Unidade AT 2 SEGAD Reformada PROGRAMA: 71 - Gestão de Compras e Suprimento METAS FÍSICAS
-
-Praça do Centro Cívico a/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandrolleatos - 291712013 10:38 Dalt/Casa Civil - datheasaciviisr@eol.com.br
 
 "Amazônia: Patrimônio dos Brasileiros" Ações Produto Unidade Tipo 2014 Unidade Medida Executora
 
@@ -865,8 +787,6 @@ PROGRAMA: 60 - Operacionalização da Representação Civil e Política do Gover
 
 - >Articulação Político- Articulação Institucional Unidade AT 700 SERBRAS Realizada =>Assessoramento em Projo et AT 800 CASA CIVI fi Assuntos Técnicos e Sócio- Unidade Elaborado c\_P
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95)2121-7926 / 2121.7930 Leandro.Bastos 2911/201310:38 DATUCase Civil - dateasacrillreol.com.br
-
 "Amazônia: Patilmánlo dos Brasileiros° =>Organização das Relações Evento Unidade AT 350 CASA CIVIL Políticas do Poder Executivo Realizado =>Organização do Cerimonial Evento CERIMONIAL Unidade AT 240 Público Realizado
 
 =>Promoção de Eventos Pessoa AT 1.400 CASA CIVIL Pessoa Sócio-Políticos Atendida PROGRAMA: 61 - Operações Especiais METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora =>Amortização de Encargos Dívida Externa de Financiamento da Dívida Unidade AT 1 OE Amortizada Externa =>Amortizaçâo de Encargos Dívida Interna OE de Financiamento da Dívida Unidade AT 1 Amortizada Interna =>Contribuição para a Patrimônio do OE Formação do Patrimônio do Unidade AT 1 Servidor Formado Servidor Público - PASEP =>Execução de Sentenças Precatório Pago Unidade AT 30 OE Judiciais =>Parcelamento de Débitos TJ/RR Parcela Paga Unidade PR 24 Previdenciarios =>Transferência de Recursos a Município OE Unidade AT 15 Municípios Atendido =>Transferência de Recursos ao Fundo Nacional de Recursos Unidade AT 12 DETRAN/RR Segurança e Educação de Transferidos Trânsito - FUNSET =>Operacionalização do Fundo de Aporte à Companhia Fundo FUNACERR Unidade AT 1 Energética de Roraima - Operacionalizado FUNACERR
@@ -874,8 +794,6 @@ Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Bras
 PROGRAMA: 66 - Extinção e Liquidação de Entidades Públicas Estaduais METAS FÍSICAS Ações Unidade Unidade Produto Tipo 2014 Medida Executora =>Departamento de Estradas Processo DER/RR em Unidade PR 100 de Rodagens em Extinção Liquidado Extinção
 
 PROGRAMA: 94 — Execução do Controle Interno METAS FÍSICAS Ações Unidade Unidade Produto ro Tipo 2014 Medida Executora =>Acompanhamento e Atividade de Unidade AT 6447 CGE eps
-
-Praça do Centro CiviC0 ski°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95)2121-7926 / 2121-7930 Leandro.Bastos • 29/72013 10:38 DAM:rasa Chll -dalteasaelvItrrebol.com.br
 
 "Amazônia: Património dos Brasileiros" Controle da Aplicação dos Controle Recursos Públicos Realizada
 
@@ -887,8 +805,6 @@ DIMENSÃO ESTRATÉGICA: 2 -Crescimento Sustentável
 
 PROGRAMA: 18 - Gestão do Planejamento Governamental METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora =>Operacionalização do Programa SEGAD Unidade PR 1 PNAGE Implementado =>Gestão de Convênios e Captação de Recursos Termo Celebrado Unidade AT 420 SEPI ,:(5 IJ Públicos
 
-Praça do Centro Cívico sin.- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Par (95)2121-7926 / 2121-7930 Leandro.Bastos - 29/7/201310:38 DATLICasat Civil - datleasselvarrebol.com.br
-
 "Amazônia: Patrimônio dos Brasileiros" =>Implementação do Documento Sistema de Planejamento e Unidade AT 20 SEPLAN Elaborado Orçamento =>Planejamento e Mapeamento Sistemático do Carta Topográfica Unidade AT 27 SEPLAN Território do Estado de Produzida Roraima
 
 PROGRAMA: 33 - Defesa Agropecuária METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora Inspeção/ =>Defesa Sanitária Animal Fiscalização Unidade AT 8.982 ADERR Realizada =>Inspeção e Fiscalização de Inspeção/ Produtos de Origem Animal Fiscalização Unidade AT 3.006 ADERR Realizada =>Serviços de Inspeção e Inspeção Unidade AT 23.816 ADERR Fiscalização Vegetal Realizada
@@ -899,8 +815,6 @@ Ações Produto Unidade Tipo 2014 Unidade Medida Executora =>Ampliação da Capa
 
 PROGRAMA: 35 - Regularização Fundiária METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora =>Assentamento e Família Unidade AT 645 ITERAIMA Reassentamento de Famílias Assentada -->Construção de Escritórios Prédio Construido Unidade AT 1 ITERAIMA Regionais =>Demarcação e Titulação Lote Titulado Lote AT 850 ITERAIMA de Lotes em Áreas Urbanas =>Elaboração e Politica Implementação da Politica Percentual AT 8 ITERAIMA Implementada Fundiária Estadual =>Titulação de Terras em ITERAIMA Lote Titulado Lote AT 570 Áreas Rurais =>Transferência e Registro Imóvel Unidade AT 300 ITERAI )\_.10
 
-Praça do Centro Cívico s/M- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax (95) 2121-7926 / 2121-7930 Leandro.Bastos - 29171201310:38 DATLJCasa Civil — claticasachlin(8001.conbr
-
 "Amazônia: Patrimônio dos Brasileiras" de Patrimônio Imobiliário do Registrado Estado
 
 PROGRAMA: 42 - Inovação Tecnológica nas Telecomunicações METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora =>Elaboração e Implantação do Sistema de Sistema SEINF Telecomunicações de Dados Percentual AT 5 Implantado Voz e Imagem Através de Fibra Ótica =>Fortalecimento de Redes Comunidade de Radiocomunicações do Unidade AT 15 SEINF Atendida Estado
@@ -908,8 +822,6 @@ PROGRAMA: 42 - Inovação Tecnológica nas Telecomunicações METAS FÍSICAS Aç
 PROGRAMA: 43 - Execução de Obras Públicas e Urbanismo METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora =>Ampliação de Prédios PR 2 SEINF Prédio Ampliado Unidade Públicos =>Construção de Prédios Prédio Construído Unidade AT 2 SEINF Públicos =>Elaboraçâo e Gestão de 4 SEINF Projeto Elaborado Unidade PR Projetos de Obras Públicas =>Obras de Infraestrutura Obra Realizada Unidade PR 4 SEINF Urbanística =>Reforma de Prédios Prédio Reformado Unidade AT 6 SEINF Públicos
 
 PROGRAMA: 47 - Geração de Energia Elétrica METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora =>Construção de Usinas CERR Usina Construída Unidade PR 6 Termoelétricas =>Elaboraçào, Execução e Gestão de Projetos de Infra- Hidrelétrica Percentual PR 80 SEINF Estrutura de Geração em Revitalizada Energia Elétrica Energia =>Geração de Energia Mega Watt- AT Hidroelétrica 42.592 CERR Hidroelétrica Hora Gerada Energia =>Geração de Energia Mega Watt- Termo elétrica AT 159.720 CERR Termoelétrica Hora Gerada =>Geração de Energia por Energia Elétrica Mega Watt- AT 2.000 Fontes Alternativas Gerada Hora
-
-Praça do Centro Clvio3 s/n°- Centro - CEP: 89.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7928 / 2121-7930 Leandro.Bastos - 29171201310:38 DATIJCasa Civil - datt.casaclvd.rrebol.combr
 
 "Amazônia: Patrimônio dos Brasileiros" =>Reforma de Usinas AT 8 CEAR Usina Reformada Unidade Termoelétricas
 
@@ -923,21 +835,15 @@ PROGRAMA: 49 - Infra-estrutura do Saneamento Básico METAS FÍSICAS Ações Prod
 
 PROGRAMA: 58 - Assistência Técnica e Extensão Rural METAS FÍSICAS
 
-Praça do Centro Cívico s/f- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95)2121-7926 / 2121-7930 Leendro.Bastos -28171201310:38 DATLICase CMI - datLcanelvIlsrebolcatbr
-
 "Amazônia: Património dos Brasileiros" Ações Produto Unidade Tipo 2014 Unidade Medida Executora =>Apoio a Produção e Comunidade Difusão de Tecnologias Unidade AT 120 SEAPA Beneficiada Agropecuárias =>Fortalecimento das Unidades de Assistência Unidade Atendida Unidade PR 10 SEAPA Técnica e Extensão Rural =>Implementação dos Serviços de Assistência Produtor Assistido Pessoa AT 24.000 SEAPA Técnica e Extensão Rural =>Operacionalizaçâo do Fundo Especial da Fundo FUNDATER Unidade AT 1 Assistência Técnica e Operacionalizado Extensão Rural
 
 PROGRAMA: 72 - Desenvolvimento dos Setores Produtivos METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora =Apoio Financeiro ao 188 FDI Projeto Apoiado Unidade AT Setor Produtivo - FDI =>Apoio Financeiro ao Setor Produtivo Projeto Avalizado Unidade AT 110 FUNAVAL FUNAVAL =>Apoio Financeiro ao Projeto Apoiado AT 1.650 FUNDER Unidade Setor Produtivo - FUNDER =>Fomento ao Desenvolvimento Empreendimento Unidade AT 900 AFERR Sustentável dos Setores Financiado Produtivos =>Fortalecimento dos APLs Assistidas Unidade AT 7 SEPLAN Arranjos Produtivos Locais =>Programa de Desenvolvimento do Programa Percentual AT 75 SEPLAN Turismo em Roraima - Implementado PRODETUR/RR =>Programa de Município AT 15 SEPLAN Unidade Regionalização do Turismo Beneficiado =>Promoção e Empresa SEPLAN Desenvolvimento Industrial Unidade AT 140 Beneficiada e Agro-Industrial =>Promoção e Empresa 15 SEPLAN Desenvolvimento Unidade AT Beneficiada Sustentável do Turismo =>Promoção e Desenvolvimento dos Empreendedor Pessoa AT 215 SEP Setores de Comércio e Beneficiado Serviços
 
 Praça do Cenho Cívico sint Centro - CEP: 89.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95)2121-7928 / 2121-7930 Leandro.Bastos - 2917/201310:38 DATIJCasa Civil - datLcasacIvIlsrnbolcom.br
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 PROGRAMA: 73 - Desenvolvimento do Agronegócio METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora -->Apoio ao Produtor Desenvolvimento da Pessoa AT 3.100 SEAPA Assistido Produção Animal =>Apoio ao Produtor AT 6.200 SEAPA Desenvolvimento da Pessoa Assistido Produção Vegetal =>Desenvolvimento de Projetos de Irrigação e Projeto Apoiado Unidade AT 260 SEAPA Drenagem =>Manutenção das Unidades de Produção e Unidade Mantida Unidade AT 4 CODESAIMA Industrialização =>Reforma do Prédio Sede Unidade SEAPA Unidade AT da SEAPA Reformada
 
 PROGRAMA: 75 - Infra-estrutura do Sistema Viário METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora Aeroporto AT 1 SEINF =>Construção de Aeroportos Unidade Construído =>Construção de Estradas Vicinal Quilômetro AT 240 SEINF Vicinais Construída =>Construção de Obras de Obra Realizada 5.912 SEINF Metro AT Artes Especiais =>Construçâo de Portos Porto Construído Unidade 1 SEINF AT Fluviais ->Desenvolvimento da Projeto Executad Infra-Estrutura de Unidade PR 6 FEIT o Transportes =>Elaboração e Gestão de SEINF Projeto Elaborado Unidade AT 10 Projetos de Infraestrutura =>Infra-Estrutura Rural Município Unidade AT 45 CODESAIMA Integrada Beneficiado =>Manutenção de Serviço Mantido Unidade AT 1 SEINF Aeroportos =>Manutenção de Estradas SEINF Vicinal Mantida Quilômetro AT 800 Vicinais =>Manutenção 500 SEINF de Obras de Obra Mantida Metro AT Artes Especiais =>Manutenção SEINF de Portos Porto Conservado Unidade AT 1 Fluviais =>Manutenção de Rodovias Rodovia Estadual Quilômetro AT 290 SEIN
-
-Praça do Centro Civico rilnic Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7928 / 2121-7930 Leandro.Bastos - 2e/7/201310:39 DATLasa CIO - dadeasacMl.rrápol.com.br
 
 "Amazônia: Pattandoio dos Brasileiros" Estaduais Mantida =>Manutenção de Rodovias Rodovia Federal SEINF Quilômetro AT 63 Federais Mantida =>Manutetwito de Terminais SEINF Terminal Mantido Unidade AT 1 Rodoviários =>Pavimentação de Rodovia Estadual Quilômetro AT 20 SEINF Rodovias Estaduais Pavimentada =>Pavimentação de Rodovia Federal 12 SEINF Quilômetro AT Rodovias Federais Pavimentada =>Reforma de Terminais Terminal Unidade AT I SEINF Rodoviários Reformado
 
@@ -959,8 +865,6 @@ PROGRAMA: 12 - Defesa Civil METAS FÍSICAS Ações Produto Unidade Tipo 2014 Uni
 
 PROGRAMA: 24 - Desenvolvimento da Educação Profissional METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executo
 
-Praça do Centro Civico s/nt Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos -29/7/2019 10:36 DATL/Casa CMI - datcasacharrelbol.combr
-
 "Amazónia: PatrimOnio dos Brasileiros" =>Adequação da Rede Física Aluno Pessoa AT 1.058 SEED da Educação Profissional Beneficiado =>Manutenção e Unidade Mantida Unidade AT 11 SEED Fortalecimento da Educação Profissional
 
 PROGRAMA: 29 - Qualificação de Profissionais para a Educação METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora
@@ -974,8 +878,6 @@ a Eventos Evento Realizado Unidade AT 60 SEED Desportivos e de Lazer Comunitári
 =>Construção de Unidades e Unidade Unidade AT 5 SEED Setores Desportivos Construída -0Fortalecimento do Evento Realizado Unidade AT 49 SEED Desporto Escolar =>Manutenção e Unidade Mantida Unidade AT 36 SEED Implementação das Unidades Desportivas =>Reforma de Unidades Unidade Mantida Unidade AT 5 SEED Desportivas
 
 PROGRAMA: 31 - Proteção, Produção e Difusão Cultural METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida F,xec =>Ampliação de Unidades e Unidade Áreas de Lazer Componentes Ampliada Unidade AT 5 liada do Patrimônio Cultural
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandroltestos - 29171201310:38 DATLICau CMI — clatcasecIvIlsrebol.com.br
 
 "Amazônia: Patrimônio dos Brasileiros" =>Apoio à Produção Projeto Executad Unidade AT 15 SEED Cultural o =>Constritçâo de Unidades e SEED Unidade AT Áreas de Lazer Componentes Unidade Construída do Patrimônio Cultural =>Fomento e Difusão Projeto Executad AT 15 SEED Unidade Cultural o ~rotação do Patrimônio Patrimônio Cultural Cultural Unidade AT 5 SEED Protegido =>Reforma de Unidades e Unidade Unidade AT 5 SEED Áreas de Lazer Componentes Reformada do Património Cultural
 
@@ -1009,8 +911,6 @@ METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora
 
 METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora
 
-Praça do Centro Clvico s/nt Centro - CEP 89 301-380 • Boa Vista-RR - Brasil Fone / Fax: (95)2121-7926 / 2121-7930 Leandro.Bastos • 2917/201310:39 DATIJCssa CMI - datcssacIvil.rrebol.com.br
-
 °Amazônia: Patrimônio dos Brasileiros° =>Aparelhamento das Unidades de Atendimento Unidade SETRABES Unidade AT 7 Para Geração de Trabalho, Aparelhada Emprego e Renda =>Fomento a Geração de Trabalho, Emprego e Pessoa Atendida Pessoa AT 400 SETRABES Renda =>hnplementação da Qualificação e Pessoa Qualificada Pessoa AT 1.650 SETRABES Requalificação Profissional --- >Implementação de Aluno Beneficiado Pessoa AT 4.000 SETRABES Estágios =>Intermediação de Mão-de-Obra e Seguro Pessoa Beneficiada Pessoa AT 12.593 SETRABES Desemprego =>Reforma das Unidades de Atendimento para Unidade Reformada Unidade AT 2 SETRABES Geração de Trabalho, Emprego e Renda PROGRAMA• 55 - Proteção Social Especial METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora
 
 =>Aparelhamento das Unidades de Atendimento Unidade Aparelhada Unidade AT 10 FEAS de Proteção Social Especial =>Cofinanciamento de Ações da Proteção Social Projeto Apoiado Unidade AT 8 FEAS Especial em Parceria com Outros Órgãos =>Construção das Unidades de Atendimento AT 2 FEAS Unidade Construída Unidade de Proteção Social Especial =>Proteção Social Pessoa Atendida Pessoa AT 1.176 FEAS Especial Comunitária =>Reforma das Unidades de Atendimento de Unidade Reformada Unidade AT 6 FEAS Proteção Social Especial PROGRAMA. 62 - Proteção e Segurança ao Consumidor METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade 4) Medida Execut.
@@ -1022,8 +922,6 @@ Praça do Certo Cívico sin°- Centro - CEP: 69.301-380 • Boa Vista-RR — Bra
 =>Ampliação de Unidades Educacionais Unidade Ampliada Unidade AT 2 UERR da Educação Superior =>Aparelhamento das Unidades Educacionais Unidade Aparelhada Unidade PR 5 UERR da Educação Superior =>Apoio a Pesquisa e Produção Científica Pesquisa Apoiada Unidade AT 20 UNIVIRR. Docente e Discente =>Atividade de Extensão Pessoas Atendidas Pessoa AT 2.500 UNIVIRR. e Pós-Graduação =>Atividade de Pesquisa Unidade AT 4 UNIVIRR. Pesquisa Produzida e Produção Científica => Construção de Unidades Educacionais Unidade Construída Unidade AT 1 UERR da Educação Superior =>Desenvolvimento do Pessoa AT 5.605 UERR Aluno Atendido Ensino Superior =>Fortalecimento e Manutenção dos Centros Percentual AT 25 UNIVIRR CM Fortalecido Multimidias para a Educação à Distância =>Gestão da Política de Pessoa AT 2.000 SEED Aluno Beneficiado Educação Superior =>Realização de Cursos Profissional de Extensão e Pós- Pessoa AT 300 UERR Capacitado Graduação Reforma das Unidades Educacionais da Unidade AT 1 UERR Unidade Reformada Educação Superior
 
 PROGRAMA: 70 - Segurança Alimentar e Nutricional METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executo
-
-Praça do Centro Cheta s/no- Centro - CEP: 69301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos 20/7/201310:30 OAB/Casa Civil - datcasaclvarrálMo‘com.br
 
 "Amazônia: Patrimônio dos Brasileiros" =>Crédito Social Pessoa Atendida Pessoa AT 55.000 SETRABES =>Implementações de Ações de Segurança Pessoa Atendida Pessoa AT 29.000 SETRABES Alimentar e Nutricional =>Restaurante Unidade AT 900.000 SETRABES Refeições Comunitário
 
@@ -1037,11 +935,7 @@ PROGRAMA: 80 - Desenvolvimento da Educação Básica METAS FÍSICAS Ações Prod
 
 =>Ampliação de Unidades Educacionais Unidade Ampliada Unidade AT 6 SEED e de Apoio Pedagógico =>Construção da Sedede Unidade Construída Percentual PR 1 SEE da Secretaria
 
-Praça do Centro Cívico shit Centro • CEP: 89.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95)2121-79213 / 2121-7930 leendro.Bados - 2971201310:38 DATIJCsaa CMI — datcasaelvIlsreboLcorn.br
-
 "Amazônia: Patrimônio dos Brasileiros" Educação, Cultura e Desportos =>Constnição de Unidades Educacionais Unidade Construída Unidade AT 15 FUNDEB do Ensino Fundamental =>Construção de Unidades Educacionais Unidade Construída Unidade AT 1 FUNDEB do Ensino Médio =>Construção de Unidades Educacionais Unidade Construída Unidade PR 4 SEED e de Apoio Pedagógico =>Fortalecimento da Educação Especial Para Muno Beneficiado Pessoa AT 567 FUNDEB EduPoçâo Básica =>Fortalecimento da Educação de Jovens e AT 12.080 FUNDEB Muno Beneficiado Pessoa Adultos para Educação Básica =>Fortalecimento do Pessoa AT 17.710 FUNDEB Muno Beneficiado Ensino Médio =>Crestão da Política AT 84.365 SEED Aluno Beneficiado Pessoa Educacional =>Manutenção e Fortalecimento da Educação Básica e Muno Atendido Pessoa AT 83.365 SEED Assistência ao Educando =>Manutençâo e Fortalecimento da Muno Beneficiado Pessoa AT 567 SEED Educação Especial =>Manutenção e Fortalecimento da AT 12.080 SEED Muno Beneficiado Pessoa Educação de Jovens e Adultos =>Manutençâo e Fortalecimento do Aluno Beneficiado Pessoa AT 40.633 FUNDES Ensino Fundamental =>Manutenção e Fortalecimento do Aluno Beneficiado Pessoa AT 17.710 FUNDEB Ensino Médio =>Reforma de Unidades Educacionais do Ensino Unidade Reformada Unidade AT 25 FUNDEB Fundamental ->Reforma de Unidades Educacionais do Ensino Unidade Reformada Unidade AT 6 FUNDEB Médio =>Refonna de Unidades Educacionais e de Apoio Unidade Reformada Unidade AT 6 SEEDÂ) Pedagógico
-
-Praça do Centro Chaco s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7928 / 2121-7930 Leandro.a981o8 • 291712013 10:38 DATL/Casa CNN - clatamachdlsrabol.com.br
 
 "Amazônia: Patemilnio dos Brasileiros" =>Remuneração do Pessoal Técnico Profissional Administrativo do Pessoa AT 940 FUNDES Remunerado Ensino Fundamental - 40% =>Remuneração do Pessoal Técnico Profissional Pessoa AT 262 FUNDEEI Administrativo do Remunerado Ensino Médio - 40% =>Remuneração dos Profissionais do Profissional Pessoa AT 4.695 FUNDES Magistério de Ensino Remunerado Fundamental - 60% Remuneração dos Profissionais do Profissional Pessoa AT 1.134 FUNDEB Magistério do Ensino Remunerado Médio - 60%
 
@@ -1053,8 +947,6 @@ PROGRAMA: 85 - Desenvolvimento Social METAS FÍSICAS Ações Produto Unidade Tip
 
 =>Aparelhamento de Unidades de Unidade Unidade AT 3 SETRABES Atendimento Aparelhada Comunitário =>Apoio ao Programa de Desenvolvimento Unidade Atendida Unidade AT 16 SETRABES Social =>Construção de Unidade Unidade AT 3 SETRA
 
-Praça do Centro Cívico shf- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bados - 29171201310:38 DA11/Casa Civil — daticasacIvILMabol.com.br
-
 "Amazônia: Patrimônio dos Brasileiros" Unidades de Construída Atendimento Comunitário
 
 =>Manutenção das Unidade Pessoa Assistida Pessoa AT 1.450 SETRABES Desconcentradas - Rede Viva =>Reforma de Unidades de Atendimento Reforma Efetuada Unidade AT 4 SETRABES Comunitário
@@ -1064,8 +956,6 @@ PROGRAMA: 87 - Gestão das Políticas de Etnodesenvolvimento METAS FÍSICAS Aç�
 =>Articulação de Programas Sociais e Comunidade AT 100 SEI Unidade Ambientais aos Povos Indígena Atendida Indígenas =>Construções Prediais da Secretaria de Estado Unidade Construída Unidade PR 1 SEI do Índio -,>Fomento as Atividades Produtivas Comunidade Unidade AT 500 SEI Auto Sustentáveis em Indígena Atendida Terras Indígenas =>Promoção da Identidade Étnica e Comunidade Unidade AT 100 SEI Patrimônio Sócio- Indígena Atendida Cultural dos Povos Indígena PROGRAMA: 95 - Proteção Integral a Criança e ao Adolescente METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora
 
 =>Apoio Técnico e Financeiro aos Municípios, ONGS para AT 36 FECA Projeto Apoiado Unidade Execução de Ações de Proteção a Criança e ao Adolescente >Apoio Técnico e Financeiro para Projetos Projeto Apoiado Complementares na Unidade AT 15 FEp 1,1)
-
-Praça do Centro Cívico s/n°- Centro - CEP: 89.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95)2121-7928 / 2121-7930 Leandro.~ -29/7/2013 10:38 DA11./Can Civil - datLeasacivila@boLcom.br
 
 "Amazônia: Patrimônio dos Brasileiros" Área de Saúde e Educação =>Implementaçâo de Medidas Sócio- Educativas para Pessoa Atendida Pessoa AT 40 FECA Adolescentes Autores de Atos Infracionais PROGRAMA: 96 - Prestação da Defesa Jurídica e da Cidadania METAS FÍSICAS Ações Produto Unidade Tipo 2014 Unidade Medida Executora
 
@@ -1081,8 +971,6 @@ Ações Produto Unidade Tipo 2014 Unidade Medida Executora
 
 =>Fortalecimento das Ações de Planejamento Evento Apoiado Unidade AT 103 SETRABES e Controles =>Gestão Solidária Evento Apoiado Unidade AT 57 SElitc$
 
-Praça do Centro Chaco skf- Centro - CEP: 69.301-380 • Boa Vista-Rli - Brasil Fone / Fax (95) 2121-7926 / 2121-7930 LeandroBastos -290/2013 10:38 DAWCasa Ove - dad.casacIvIlsrebol.com.br
-
 "Amazónia: Patdmardo dos Brasileiros° =>Implantação e Implementação do Unidade AT 15 FEAS Evento Apoiado Sistema Único da Assistência Social
 
 PROGRAMA: 1 - Atuação do Poder Legislativo
@@ -1093,11 +981,7 @@ Ações Produto Unidade Tipo 2014 Unidade Medida Executora
 
 =>Implementação das Proposição Atividades Legislativas Apreciada Unidade AT 1.000 ALE
 
-=>Operacionalizaçào do Fundo Especial do AT 20 Projeto Executado Unidade Poder Legislativo - FUNESPLE FiTh cPrik
-
-Praça do Centro Cívico s//n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95)2121-7926 / 2121-7930 Laandro.Bastos - 29/7/201310:38 DATIJCan CMI - datLcasacivilsrabol.com.br
-
-e e' 2016 PIB real (P1) 1 ums 1 e o. N Tv á. 1 O •44
+=>Operacionalizaçào do Fundo Especial do AT 20 Projeto Executado Unidade Poder Legislativo - FUNESPLE FiTh cPrik e e' 2016 PIB real (P1) 1 ums 1 e o. N Tv á. 1 O •44
 
 C i E< . za 28 o..n mg2,x -go(,) 5 22 O O' 44 O 0., Pet ri) N g,N 144 O E 5. 2013 constante corrente constante 8 constante corrente II Ê ;10 i2 e -:2, \E 9 a (A) (B) = A\*P1\* II (C) = B\* P2 ^ (E) = \* P3 (F) =D \*P3\*13
 
@@ -1121,15 +1005,11 @@ BALANÇO PROJEÇÃO PROJEÇÃO PROJEÇÃO PROJEÇÃO i 2011 2013' 2014 2e1.5 201
 
 -274.472.610 § R g -270.484.076 e. g fid I i I 984.579.660 M FÁ g W R 1.612.906.113 ,0 O 2 I1 1II 490.336.456 2 g g 569.982381 v. R - 1 rg
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ## ANEXO IV
 
 ANEXO DE METAS FISCAIS
 
 **Art. 4°.** § 2°, inciso IV, a, da Lei Complementar n° 101 de 2000. AVALIAÇÃO ATUARIAL DO INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA FUNDO PREVIDÊNCIÁRIO E FINANCEIRO
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Lsandro.Bastos - 291712013 11:18 DATL/Cana C1811 - dattcasachilsrepolsom.br
 
 FUNDO
 
@@ -1507,8 +1387,6 @@ C ist e c) ;Er a Tr s.+o 17 -.Y. > -c ! 438.950.633,96 (253.876.276,16) (18.520.
 
 g \*sim wo (241.823.292,31) (17.010.275.040,57) 5 I: co âai 419.255.331,14 qgg le (17.246.333.062,74) r- a r-: r„ co r. NANEM 182.658.518,86 413.089.190,89 (230.430.672,03) r-. •
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO V - A DA LEI N° 920 DE 30 DE JULHO DE 2013 ESTADO DE ROAIMA
 
 LEI DE DIRETRIZES ORÇAMENTÁRIAS
@@ -1527,8 +1405,6 @@ PATRIMÔNIO LIQUIDO 2012 34 2011 % 2010 %
 
 Patrimônio Reservas Lucros ou Prejuízos Acumulados TOTAL 0,00 0,00% 0,00 0,00% 0,00 0,00% FONTE: Sistema <Nemo>, Unidade Responsável eNotne>, latada CIIIISSAD eddhmmn/aaaa> e bora de enuarelo ehhh e minore
 
-Praça do Centro Cívico s/n°- Centro • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos • 291712013 10:43 DATL/Casa Civil — claticasacIvIlmtbol.com.br
-
 "Ainethnla: Parilmonlo dos Brasileiros"
 
 ANEXO V - B DA LEI N° 920 DE 30 DE JULHO DE 2013
@@ -1544,8 +1420,6 @@ RECEITAS DE CAPITAL- ALIENAÇÃO DE ATIVOS (1) 70.200,00 0,00 0,00 Alienaplo de 
 DESPESAS WIITADAS 2012 (d) 2011 (d) 2010 (d) APLICAÇÃO DOS RECURSOS DA ALIENAÇÃO DE ATIVOS 00 0,00 0,00 0,00 DESPESAS DE CAPITAL 0,00 0,00 0,00 Investimentos Inversas Financeiras Amordaça° da Divida DESPESAS CORRENTES DOS REGIMES DE PREVIDÊNCIA 0,00 0.00 0,00 Regime Gard de Pravidade Social Regime Próprio de Previdência dos Servidora
 
 SALDO FINANCEIRO 2012 2011 2010 (e) - (fia - Rd) + UM) (h) ,- ((lb - lie) + nu) (1)N" (F -111) VALOR (III) 70.200,00 0,00 9.00 FONTE: Sistema <Nome>, Unidade Responsava) <Nome>, Data da emisslo <41/nimmaaw e boa de omissa <hbh e mmm> I \ Nota:
-
-Praça do Centro Citrino sin.- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Ratos • 2W712013 10:43 DA11/Casa Civil - datcataelvllsrebol.com.br
 
 o uà MODALIDADE SETORES/ [(CINGIA COMPENSAÇÃO PROGRAMAS/ RECEITA " a. O g 9 a% TRIBUTO BENEFICIÁRIO(S) O 1—, u Redução dacargatributária, decorrente do Simples Nacional —Lei Todo Estado- Microe g: cs, 7"•-.1"ia .......2 Comp. 123/06e Lei Estadual 602/07. Pequenas Empresas iii e e. Todo Estado- Produtores 1.474 L. 1.765I D E e 'ig al Isenção hortifrutigrangeiros—convênio 44/75 Po ,ga rurais V rio bl f, ICMS Isenção, Redução de Base decálculo- Inumo Agropecuário- Convênio\_I Todo Estado— Produtruraise S" 7.558 Q PP I R 100/07. I Empresas doagro Negócios l Isenção— CODESAIMAconvênio 16/91 TodoEstado— empresas 8.676 P '''t`oaF3 p— Isenção—operaçõespara ZPM —Convênio 65/88 remetentepara UM loEstado—contr % .§. E E
 
@@ -1563,8 +1437,6 @@ SUBTOTAL • ..., ✓ a en I 1 "1 E Redução de Aliquota— Lei 291/01 Propriet
 
 d? 5. eu rc \*: veículos 01 1-1 9 11 (RI á , § ¡g Incentivo áproduçãoagropecuária do Estadoe P o o a1 ai O Incremento dageraçãodeempregoerenda. .. c,ew § "I 1 SUBTOTAL I TOTAL u N 69.753
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO VII DA LEI N° 920 DE 30 DE JULHO DE 2013 RISCOS FISCAIS
 
 LEI DE DIRETRIZES ORÇAMENTÁRIAS (Art. 4°, § 3°, da Lei Complementar n° 101, de 2000) A Lei de Responsabilidade Fiscal estabeleceu que a Lei de Diretrizes Orçamentárias deverá conter o Anexo de Riscos Fiscais, onde serão avaliados os riscos capazes de afetar as contas públicas, informando as providências a serem tomadas, caso se concretizem.
@@ -1572,8 +1444,6 @@ LEI DE DIRETRIZES ORÇAMENTÁRIAS (Art. 4°, § 3°, da Lei Complementar n° 101
 I — DA RECEITA E DESPESA Os Riscos Orçamentários se constituem dos desvios entre as projeções das receitas e despesas durante a elaboração do orçamento e os seus valores efetivamente realizados durante a execução orçamentária, assim como as variáveis e coeficientes que se relacionam diretamente aos valores estimamos. Os desvios podem ocorrer em razão de alterações no cenário econômico e índices observados de inflação, e ainda, em função de modificações constitucionais e legais que infroduzam novas obrigações para o Governo do Estado. A projeção de receita do Estado de Roraima para o período de 2014-2016 tem como base a
 
 Lei Orçamentária Anual de 2013 e adota como parâmetros para a projeção dos valores constantes e correntes o PIB e o IPCA. Essas variáveis macroeconômicas segundo o Governo Federal e Estadual devem Especificação 2014 2015 2016 PIB 4,5% 5,0% 4,5% IPCA 4,5% 4,5% 4,5% Assim sendo, as Receitas Fiscais do Estado para 2014, devem atingir R$ 2,703 bilhões, e as Despesas Fiscais R$ 2,551 bilhões, conforme anexo II. O Resultado Primário Estimado proveniente da diferença entre a Receita Fiscal menos a Despesa Fiscal atingiu o montante de R$ 152 milhões. No curso de sua trajetória fiscal, o Estado de Roraima assumiu diversos compromissos que exercem influência sobre o equilíbrio fiscal, os quais estão sendo constantemente avaliados e liquidados. Além disso, o Estado buscou o equilíbrio financeiro, adotando medidas como: I. Renegociação da dívida fundada e flutuante; II. Incremento de receitas próprias através da melhoria de qualidade da tributação, combate a sonegação e evasão fiscal; III. Contingenciamento de recursos e normalização da execução orçamentária; W. Implementação do comitê Gestor do Estado de Roraima; Paralelamente a essas ações, o Estado, em parceria com o Governo Federal via Secretaria do Tesouro Nacional do Ministério da Fazenda implantou o Programa de Reestruturação e Ajuste Fiscal, que se propõe a alcançar metas fiscais de modo a assegurar o equilíbrio das contas do Governo, e principalmente, que o possibilite manter um nível de investimento capaz de garantir um contínuo desenvolvimento do Estado.
-
-Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7925 / 2121-7930 Leandro.Bastos 2917/201310:43 DATUCen - datLeasachlIrrabotcombr
 
 "Amazônia: Patrimônio dos Radiados°
 
@@ -1588,8 +1458,6 @@ a) Melhorar a capacitação do aparelho fiscal, visando agregar maiorconheciment
 b) Desenvolver relatórios gerenciais que proporcionem com maior rapidez,eficiência e eficácia a identificação de indícios de irregularidades praticadas peloscontribuintes, visando o indicativo de fiscalização.
 
 c) Viabilizar os instrumentos necessários à utilização das infonnaçõesprovenientes dos cartões de crédito e dos Equipamentos Emissores de Cupom Fiscal— ECF, para subsidiar as atividadesti...? fiscalização.
-
-Praça do Centro Cívico stri°- Centro CEP: 89.301-380 • Boa vista-RR — Brasil Fone / Fax, (95)2121-7928 / 2121-7930 Leandro.Dastos • 29/7/201310:43 DATL/Casa CWa - clattcaseelvIlrreboleam.br
 
 "Amazônia: Pot/falda dos Brasileiros"
 
@@ -1633,8 +1501,6 @@ b) Meta 2;Resultado Primário A meta 2 consiste na obtenção de resultado prim�
 
 . O Estado cumpriu a meta estabelecida, alcançando um resultado primário de R$ -314 milh;,s , não gerando atrasos/deficiências e sim uma suficiência financeira de R$ 214 milhões.
 
-Praça do Centro Cívico shf- Centro - CEP: 69.301380 • Boa Vista-HR - Brasil Fone / Fax (95) 2121-7926 / 2121-7930 Leandro.flastos - 29/71201310:43 DATUCasa Civil -datheasaelvIll.naboLcontbr
-
 "Amazónia: Patrimônio dos Braslieltos" Resultado Primário em R$ milhões
 
 Fon e: Balanços Gerais
@@ -1655,8 +1521,6 @@ Nesta meta do Programa, o Estado se comprometeu alcançar o valor mínimo de R$ 
 
 e) Meta 5 — Reforma do Estado. Aiuste Patrimonial e Alienado de Ativos A meta 5 do Programa é alcançar os seguintes compromissos: a. limitar as outras despesas correntes ao percentualde 54,97% da RLR em 2012, conforme o Anexo I; Em 2012 as outras despesas correntes ficaram acima do previsto em 4,53 pontos percen ou seja, 59,50% da RLR.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vota-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos - 29/7/2013 10:43 DATL/C949 — datl.cautelv112419991.com.br
-
 "Amazônia: Pafrimanlo dos Brasileiros"
 
 Comparando-se ao exercício anterior, verifica-se que esta diferença de pontos percentuais decaiu de 7,70 para 4,63. Esse resultado demonstra que o Estado vem buscando limitar as outras despesas correntes em relação à Receita Liquida Real. Entretanto, apesar do limite ser sido ultrapassado, isso não prejudicou o atingimento da meta do resultado primário, uma vez que este foi bem mais positivo que o inicialmente previsto.
@@ -1672,8 +1536,6 @@ e. encaminhar à STN, até o dia 31 de maio de cada ano, Relatório sobre a exec
 L divulgar, inclusive em meios eletrônicos de acesso público, os dados e informações relativos ao Programa de Reestruturação e Ajuste Fiscal do Estado, consoante o que dispõe o § 1° do art. 1° da Lei Complementar a° 101, de 4 de maio de 2000; - Os dados foram Publicados no sita www.transparenciaatgov.br.
 
 g. manter no âmbito do Poder Executivo Estadual, sob a coordenação da Secretaria de Estado da Fazenda, Grupo de Trabalho denominado Grupo de Procedimentos Contábeis do Estado de Roraima GTCON/RR, com o fim de elaborar planejamento estratégico e implementar medulas que possibilitem:
-
-Praça do Centro Cívico a/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos • 29/712013 10:43 DATIJCasa Civil -- datisasachtlirr@bolcom.br
 
 "Amazónia: Património doa Brasileiros"
 
@@ -1691,8 +1553,6 @@ Conforme o quadro acima, os gastos com investimentos ficaram acima do percentual
 
 Palácio Senador Reno Campos Praça do Centro Cívico alnk Centro - CEP: 69.301-380 • Boa Msta-RR - Brasa Fone / Fax: (95)2121-7926 / 2121-7930 Leandroaaatoe - 29171201310:43 DATIJCana Civil — datcasaclvlisrebol.com.br
 
-"Amazónia: Patrimônio dos Brasileiros"
-
 ANEXO IX DA LEI N° 920 DE 30 DE JULHO DE 2013
 
 LEI DE DIRETRIZES ORÇAMENTARIAS
@@ -1700,5 +1560,3 @@ LEI DE DIRETRIZES ORÇAMENTARIAS
 ANEXO DE METAS FISCAIS MARGEM DE EXPANSÃO DAS DESPESAS OBRIGATÓRIAS DE CARÁTER CONTINUADO 2014
 
 AMF - Demonstrativo VIII RF, art. 4° 2°, inciso V R$ 1.000,00 EVENTOS Valor Previsto para 2014 Aumento Permanente da Receita 2.932.585 (-) Transferências Constitucionais 1.877.992 (-) Transferências ao FUNDEB 362.706 Saldo Final do Aumento Permanente de Receita (I) 691.887 Redução Permanente de Despesa (11) - Margem Bruta (III) = (1+11) 691187 Saldo Utilizado da Margem Bruta (IV) - Novas DOCC Novas DOCC geradas por PPP Margem Liquida de Expansão de DOCC (V) = (III-IV) 691.887 FONTE: FIPLAN, SEFAZ-RR, 14/05/2013
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vlsta-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 LeandemBastm 29/71201311:28 DATLICatea Civil - clattcasaelvilagebol.com.br

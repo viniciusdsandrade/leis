@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 855 DE 18 DE JULHO DE 2012.
 
 "Altera a Lei n° 684, de 1° de outubro de 2008, que autoriza o Poder Executivo a contratar operação de crédito junto ao Banco Interamericano de Desenvolvimento - BID, e dá outras providências."
@@ -40,5 +38,3 @@ Palácio Senador Hélio Campos/RR. 18 de julho de 2012.
 ^
 
 JOSÉ DE/ANCHIETA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95)2121-7926 / 2121-7930 Lebb -17/07/2012 17:42:36 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

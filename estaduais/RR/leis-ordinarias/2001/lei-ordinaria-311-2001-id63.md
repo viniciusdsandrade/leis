@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 311 de 19 de DEZEMBRO de 2001.
 
 "Revoga a Lei n° 229, de 18 de agosto de 1999 e dá outras providências."

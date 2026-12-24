@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.415, de 27 de julho de 2026
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.415, DE 27 DE JULHO DE 2026.
 
 Dispõe sobre as diretrizes para a elaboração e execução da Lei Orçamentária Anual para o exercício financeiro de 2027 e dá outras providências.
@@ -689,8 +687,6 @@ Palácio Senador Hélio Campos/RR, 27 de julho de 2026.
 
 Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do Estado de Roraima, em 27/07/2026, às 18:33, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 23383883 e o código CRC 30D92D49.
-
 ANEXO DE PRIORIDADES
 
 ANEXO I - PRIORIDADES DA ADMINISTRAÇÃO PÚBLICA ESTADUAL 2027
@@ -874,8 +870,6 @@ FUNDO EM CAPITALIZAÇÃO (PLANO PREVIDENCIÁRIO) Receitas Despesas Resultado Sal
 FUNDO EM REPARTIÇÃO (PLANO FINANCEIRO) Receitas Despesas Resultado Saldo Financeiro Previdenciárias Previdenciárias Previdenciário do Exercício EXERCÍCIO (d) = (d Exercício (a) (b) (c) = (a-b) Anterior) + (c) 2026 470.371.210 320.402.328 149.968.882 4.096.599.284 2027 478.834.563 355.063.256 123.771.307 4.220.370.591 2028 473.701.415 434.545.106 39.156.310 4.259.526.901 2029 462.640.253 518.810.390 -56.170.138 4.203.356.763
 
 SISTEMA DE PROTEÇÃO SOCIAL DOS MILITARES - Inativos e Pensionistas Despesas Resultado Receitas de Inativos e Associado aos Saldo Financeiro de Contribuições Pensionistas Inativos e Pensionistas do Exercício EXERCÍCIO dos Militares Militares Militares (d) = (d Exercício (a) (b) (c) = (a-b) Anterior) + (c) 2026 188.652.261 23.803.151 164.849.111 714.369.519 2027 199.816.725 24.543.828 175.272.897 889.642.416 2028 211.675.924 26.469.145 185.206.779 1.074.849.195 2029 224.040.541 27.882.197 196.158.344 1.271.007.539 FONTE: Sistema SEI. Ofício nº 267/2026/IPER/PRESI/GPRES, Unidade Responsável: IPERR. Emissão: 28/05/2026, às 9H22min. Assinado Digitalmente no dia 28/04/2026,às 13h13min. NOTA: 1. Como a Portaria MPS 746/2011 determina que os recursos provenientes desses aportes devem permanecer aplicados, no mínimo, por 5 (cinco) anos, essa receita não deverá compor o total das receitas previdenciárias do período de apuração. 2. O resultado previdenciário poderá ser apresentada por meio da diferença entre previsão da receita e a dotação da despesa e entre a receita realizada e a despesa liquidada (do 1º ao 5º bimestre) e a despesa empenhada (no 6º bimestre).
-
-16101.000667/2026.51 22484932v2
 
 RELATÓRIO DA AVALIAÇÃO ATUARIAL - CIVIS
 

@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/13877"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/13877/13877_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.713, de 05 de dezembro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-certifico , para os devidos fim:.,,.-, .1•:: ·:.~~i.~ - . d ()QE pa.c,la Data 1 >-l foi nubhca a no • ... ~ -~·· ~~frQ ~.\_.,.. ~ .~ ~---··--:-·-:-...overna"'º'>•- t' ;6 < ' ··- V\10\ <..) 0- ... .. , - ., ,.: "" E.·.;t"'cutiv:l rl..:: F;•?.91su o de At~. . •:.. :; •• ., , ••.• - . ' ,, . l r , ..., .... ·'é-r· LJ··· Ca::;o C\\111 uO <.;i ESTADO DA PARAIBA .. ·:.,•:: ..ct .,., ~ ,.
-
-LEI Nº s. 713 ,DE os DE DEZEMBRO DE 2008
+LEI Nº 8.713, DE 05 DE DEZEMBRO DE 2008.
 
 Denomina de Janete Costa a Casa do Artista Popular, instalada em João Pessoa, neste Estado.
 

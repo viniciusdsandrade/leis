@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10188"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10188/10188_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.571, de 07 de dezembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-V..-- Certifico"para os devidos fins, que esta
+LEI Nº 9.571, DE 07 DE DEZEMBRO DE 2011.
 
-LEI fOI publicada no DOE, Ne) •• [- '-, - ~-'3\_L\_j\_l.. r ...LQQ1,j ,- - cr~~~-::;-"""'- " . \_ \_ 54\_\_\_",::::-::- G er~ncla\_ ~)(8cutbd 00 núgisiro de Alo!> e Leglslaçao da Casa Civil do Governador
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.571, DEo7 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ANISIO MAIA
+AUTORIA: DEPUTADO ANISIO MAIA
 
 Destina aos pescadores 10% (dez por cento) das unidades habitacionais populares dos programas do Governo do Estado da Paraíba, e dá outras providências.
 

@@ -15,17 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fina, que esta
+LEI Nº 9.446, DE 07 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE,
-
-/ Ne.ta DOIa. OíI.L.iQ..\_j:flp.Jt I·,~,
-
-J. /.I(T1Q !i-y Cj 0'; .~ o, \_\_ \_ Gerê. Executiva de Registro de Alos e LegialaçAo da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.446 ,DE 07 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO WILSON BRAGA
+AUTORIA: DEPUTADO WILSON BRAGA
 
 Denomina de Prefeito Francisco Joaqnim de Sousa a Rodovia PB-372, que liga o Município de São José de Caiana ao Município de Itaporanga.
 

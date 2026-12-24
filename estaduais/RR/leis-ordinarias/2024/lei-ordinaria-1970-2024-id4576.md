@@ -30,5 +30,3 @@ Art. 4' O FESP/RR é gerido por Conselho Gestor, presidido pelo secretáriode Es
 Art. 2' Esta Lei entra e vigor na data se suapublicação
 
 Palácio Antânio Augusto Marfins, 15 de abril de 2024
-
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista -- Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.leg.br/.

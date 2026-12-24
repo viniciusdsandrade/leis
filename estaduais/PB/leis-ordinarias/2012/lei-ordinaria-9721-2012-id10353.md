@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devídos iins. que esta
+LEI Nº 9.721, DE 29 DE MAIO DE 2012.
 
-LEI foi publicada no DOE, Ne.t. Data, ~\_º.fL.Lgc:!.:< =",...,.~~'1 ~.b.;~.. ~0.: GerlH'W!1i bWGutl"'fj dt! fi:Qgio3trO Jo At\J~~ v legislação da Car.2 Civil do Governador
-
-ESTADO DA PARAlsA
-
-LEI N° 9.721 • DE 29 DE MAIO DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera e acrescenta dispositivos da Lei n° 7.517/2003 e dá outras providências.
 

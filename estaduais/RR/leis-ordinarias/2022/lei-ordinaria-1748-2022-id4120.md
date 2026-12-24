@@ -45,11 +45,7 @@ VII - obrigar pessoa com HIV ou pessoa com AIDS a informar sobre sua condição 
 
 **Art. 4°** O médico do trabalho da empresa médica contratada ou o membro da equipe de saúde do órgão ou entidade onde estiver lotado o servidor com HIV ou com AIDS promoverá, com base em critérios clínicos e epidemiológicos, ações destinadas a adequar as funções do servidor
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
-a suas eventuais condições de saúde, podendo determinar mudança de atividade, função ou setor, com vistas a evitar sua segregação.
+ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA a suas eventuais condições de saúde, podendo determinar mudança de atividade, função ou setor, com vistas a evitar sua segregação.
 
 **Art. 5º** É vedado ao poder público impedir o ingresso, a matrícula ou a inscrição de pessoa com vírus HIV ou de pessoa com AIDS em creche, escola, centro esportivo ou cultural, programa, curso, bem como em qualquer instituição ou atividade de acesso coletivo mantido direta ou indiretamente pelo Estado.
 

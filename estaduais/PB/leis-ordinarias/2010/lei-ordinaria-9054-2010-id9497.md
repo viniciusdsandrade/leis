@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlfi co . ~:;lr8 O~. devido~; 0\15. quo esta , " ' . ." j, . DOE . ni:~ ::;t6 De.ta
-
-'. . , ,,."'- Gerência (:;·;BC:Jti ; ~, :1;1 : \ '."çj i ~;l),J l'·{, ,<,los ~ ESTADO DA PARj\leU~ao d 8 C;1~;<:I ,~')I ,ií (~I..\ '~; :) ·l'; 'l ..." d o' ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.054, DE 16 DE MARÇO DE 2010.
+LEI Nº 9.054, DE 16 DE MARÇO DE 2010.
 
 Dispõe sobre a concessão de Regime Especial de Tributação às cooperativas de mineradores, e dá outras providências.
 

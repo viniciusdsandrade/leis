@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 9.484, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE,
-
-Gerência Executiva de Registro de Atos e LegislaçAo da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9,484 , DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO HERVÁZIO BEZERRA
+AUTORIA: DEPUTADO HERVÁZIO BEZERRA
 
 Dispõe sobre a obrigatoriedade da execução do Hino da Paraíba em solenidades oficiais, e sua difusão e publicação em veículos de comunicação da Rede Oficial do Estado.
 

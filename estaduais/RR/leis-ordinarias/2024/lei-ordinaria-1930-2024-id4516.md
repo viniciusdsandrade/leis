@@ -167,6 +167,4 @@ Documento assinado eletronicainente por Antonio Denarium, Governador do Estado d
 
 A autenticidade do documento pode ser conferida no endereço!!U12s:ZZsg!:u:gasC:bdalilÊ!!!jgar informando o código veriflcador ll 792795e o código CRC E7F8D36D.
 
-13101.0000294/2024.12 11875245v2
-
 https://sei.rr.gov.br/sei/controlador. php?acao:documento.imprimir: web&acao.origem=arvore. visualiza r&id.documento=1311 9589&infra.distem . 4/4

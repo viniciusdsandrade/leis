@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. quo osta
+LEI Nº 9.802, DE 14 DE JUNHO DE 2012.
 
-lei foi publicada no DOE,
-
-Sl2Jf'.&S,cíl!y"dr?R\*5\*Sfõ«i ••.,-;t Logislaçâo tia Casa Civil do Govnnvidor
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.802, DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADO FREIANASTÁCIO
+AUTORIA: DEPUTADO FREIANASTÁCIO
 
 Dispõe sobre o uso de veículos com placas reservadas no âmbito dos Poderes Executivo e Legislativo e dá outras providências.
 

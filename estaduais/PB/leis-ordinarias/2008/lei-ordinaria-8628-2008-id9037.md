@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 01/ 08/08 Vera duca U Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.628 , DE 31 DE JULHO DE 2008
+LEI Nº 8.628, DE 31 DE JULHO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação Mãos que se Ajudam dos Artesãos e Produtores Caseiros de Cocada na Kenga e Material de Limpeza, localizada na cidade de Lucena, neste Estado.
 

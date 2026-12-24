@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10864"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10864/10864_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.867, de 03 de agosto de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devIdos nns, Que esta
+LEI Nº 9.867, DE 03 DE AGOSTO DE 2012.
 
-LEI foI publicada no O,-,r-, C:r \_\_:.· -;;.:-f2 H.sI. Data. QL{ I (d 'rtA .1.))v: fÃ ~(,:\ .. .,..\_ ~rênd. EXctCutiva d. Regl,tro dQ At..::.. ~ LeglallIÇlIo da Casa Civil do GovomadOl
-
-ESTADO DA PARAíBA
-
-LEIN" !l.B67 ,DE 03 DE AGOSTO DE 2012 AUTORIA: DEPUTADO RANIERY PAULlNO
+AUTORIA: DEPUTADO RANIERY PAULlNO
 
 Reconhece de Utilidade Púhlica o Movimento de Adolescentes c Crianças - MAC, localizado no Município de Guarabira, neste Estado.
 

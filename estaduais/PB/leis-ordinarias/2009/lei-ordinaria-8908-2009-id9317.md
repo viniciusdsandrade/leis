@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. rara os devidos fins, qUfÕ esta
+LEI Nº 8.908, DE 30 DE SETEMBRO DE 2009.
 
-LEI f : p\ bn da.f.1 DOE, nesta Delta O .. ~~.~.~/..\_--\_. F C;im:: . "u'a Ex .(~ Itl\/ de !~e,J,f.tr,.". Cf ",y,,;.;; ESTADO DA PARAIBA Lcg<..'ilação n C a Civil do Go,ICíf\~(jQ: ASSEMBLillA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 8.908, DE 30 DE SETEMBRO DE 2009. AUTORIA: DO I'ODER JUDICIÁRIO
+AUTORIA: DO I'ODER JUDICIÁRIO
 
 Acrescenta a Seção V (os artigos 30-A, incisos I, 11, m, IV e V; 30-B; 30-C; 30-D; 30-E; 30-F'; 30-G; 30-H; 30-1 e parágrafo único; 30- J e
 

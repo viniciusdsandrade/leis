@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 ASSEMBLEIA LEGISLATIVA DORSTADO DE RORAIMA (fIl Roraima
 
 DECRETO LEGISLATIVO N. 085/2024
@@ -40,5 +38,3 @@ digital por FRANCISCO
 SAMPAIO:68371764 DOS SANTOS Deputado Estadual SOLADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fina, que esia
-
-LEi foi publicada no DOE, nesta Data 14106/09
-
-Gerência Executiva de Registro de Alos e Lepsiação de Casa Civil do Governador
-
-LEI N° 8.829 , DE 12 DE JUNHO DE 2009
+LEI Nº 8.829, DE 12 DE JUNHO DE 2009.
 
 AUTORIA: DEPUTADO BRANCO MENDES
 

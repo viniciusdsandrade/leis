@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 e
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 263 de 27 de junho de 2000. •se •w-4
 
 "Altera as redações do art. 6Ü dos § § 4o e 5o e insere os § § 6o, 7o, 8o e 9o ao mesmo artigo da
@@ -77,8 +75,6 @@ Knhn GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do C
 
 <;>(«
 
-GOVERNO DE RORAIMA "AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 § 4oEnquanto as operações de crédito não forem transferidas para a Agência de Fomento, o BANER - Administrador de Ativos S/A - em liquidação, adotará os procedimentos definidos nesta Lei.
 
 § 5o Para obter os benefícios desta Lei os devedores deverão renegociar os seus débitos no prazo de 120 (cento e vinte) dias a contar de sua publicação.
@@ -116,8 +112,6 @@ r •\*•\*
 .:.f-'Af.rj:-. ;:o
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 263 DE 27 DE JUNHO DE 2000
 
@@ -157,8 +151,6 @@ Palácio Antônio M. do Centro Cívico, 202 - PABX (9S) 623-1518 - Telefax (96) 
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA a© \*^>
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 § 9o As custas processuais das execuções mencionadas no parágrafo anterior serão de responsabilidade do executor."
 
 Art. 2a. Esta Lei entra em vigor na data de sua publicação.
@@ -180,8 +172,6 @@ Aí£»/-..cKb"5 'ãíl <:<iAT<:3 OZ ÀVnYJtíliXU -JfSkf vêí»-/«S»r' í\*V
 OS-íF-C!;t> (Sã; Xí.íftijT -- 3fcr-£:£0-JS) X3/VÍ - SOS.oalviOv/siiiaOobs-.ii.i1! - aiiirir»?,-: oinolfiA ciaèlü-' Ii;.;,i3 - anü-iiüíi - GlrlVsoa • 0r~í!)E.Ç>3 :S3iC
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 263 DE 27 DE JUNHO DE 2000
 
@@ -218,8 +208,6 @@ execuções judiciais movidas contra devedores para que os mesmos tenham direito
 w> Palácio Antônio Martlfe -\_EtaeatfõCentro Cívico. 202 - PABX <951623-1516 - Telefax (95) 623-1420 CEP: 69401-380 - Boa Vista - Roraima- Brasil
 
 ASSEMBLEU LEGISLATIVA DO ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 § 9o As custas processuais das execuções mencionadas no parágrafo anterior serão de responsabilidade do executor."
 

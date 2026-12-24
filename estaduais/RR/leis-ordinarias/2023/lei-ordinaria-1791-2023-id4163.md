@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.791, DE 17 DE JANEIRO DE 2023. Dispõe sobre a Defesa Sanitária Animal no Estado de Roraima e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima, aprovou e eu sanciono a seguinte Lei:
@@ -52,8 +50,6 @@ exóticas ou emergenciais, em consonância com as diretrizes e normas legais ins
 Seção 1 Das competências da Agência de Defesa Agropecuária de Roraima - ADERR
 
 **Art. 4°** Para o desempenho das atribuições concernentes à Defesa Sanitária Animal conferidas na presente lei, a Agência de Defesa Agropecuária de Roraima - ADERR poderá: 1 - autorizar, cadastrar, certificar, credenciar, habilitar, homologar, inscrever ou licenciar, conforme o caso, segundo o seu peculiar interesse:
-
-a) domicílio, estabelecimento, pessoa natural ou jurídica, inclusive SEI 18302.002093/2022.91 / pg. 2
 
 órgão ou entidade pública, entidade sem finalidade econômica ou organização não governamental;
 
@@ -135,8 +131,6 @@ XXXI - emitir ou, conforme o caso, autorizar a emissão de:
 
 a) documentos ou instrumentos essenciais ou de uso obrigatório;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7451538 SEI 18302.002093/2022.91 / pg. 5
-
 b) certificados de análises laboratoriais, inspeções sanitárias, diagnósticos de doenças ou de vacinações, assim como de laudos ou relatórios técnicos ou sanitários;
 
 c) outros documentos ou instrumentos de seu peculiar interesse, inclusive de autorizações para a compra de vacinas;
@@ -163,8 +157,6 @@ XXXIX - aplicar ou indicar outras medidas, ou praticar outros atos, necessários
 
 **Parágrafo único.** A Agência de Defesa Agropecuária de Roraima - ADERR interditará os estabelecimentos pelo tempo que julgar necessário, considerando a legislação vigente para cada patologia.
 
-SEI 18302.002093/2022.91 / pg. 6
-
 **Art. 6º** Os estabelecimentos oficiais de crédito no estado de Roraima, responsáveis pela concessão ou liberação de financiamentos destinados à compra de animais e/ou produtos destinados à reprodução animal, deverão obrigatoriamente exigir de seus mutuários, Atestado de Regularidade fornecido pela Agência de Defesa Agropecuária de Roraima - ADERR.
 
 **Parágrafo único.** Para animais e/ou produtos destinados à reprodução animal adquiridos em outros estados, o mutuário deverá apresentar Atestado de Regularidade fornecido pelo órgão oficial competente do local da aquisição.
@@ -185,11 +177,7 @@ SEI 18302.002093/2022.91 / pg. 6
 
 **§ 5º** É vedada a comercialização de vacinas ou insumos pecuários fora dos prazos de validade, adulterados ou fraudados.
 
-**§ 6º** É vedada a comercialização de vacinas ou insumos pecuários fora
-
-LeI Ordinária CASA CIVIL/DATL/LEGISLATIVO 7451538 SEI 18302.002093/2022.91 / pg. 7
-
-dos períodos estabelecidos por esta Agência.
+**§ 6º** É vedada a comercialização de vacinas ou insumos pecuários fora dos períodos estabelecidos por esta Agência.
 
 **Art. 9º** É vedada a comercialização ambulante de produtos para uso pecuário.
 
@@ -213,8 +201,6 @@ I - possuir cadastro e mantê-lo atualizado na ADERR;
 
 II - submeter os animais às medidas de combate a doenças, nas condições e nos prazos estipulados nos Programas de Defesa Sanitária Animal, comunicando a realização dessas à Agência de Defesa Agropecuária de Roraima - ADERR;
 
-SEl 18302.002093/2022.91 / pg. 8
-
 III - comunicar, em prazo máximo de 24 (vinte e quatro) horas, à Agência de Defesa Agropecuária de Roraima - ADERR a existência de suspeitas de doenças infectocontagiosas e as de notificação obrigatória;
 
 IV - permitir e colaborar com a realização das ações de: inspeções, fiscalizações, colheita de amostras para exames laboratoriais e demais atividades pertinentes à Defesa Sanitária Animal;
@@ -232,8 +218,6 @@ IX - quando os proprietários, possuidores, promotores de eventos, condutores ou
 **Art. 14.** Considera-se Médico Veterinário Oficial, para efeito desta lei, o profissional integrante dos quadros da Agência de Defesa Agropecuária de Roraima - ADERR, aprovado em concurso público ou contratado por tempo determinado, encarregado da Defesa Sanitária Animal no estado de Roraima.
 
 ##### Seção I Das medidas gerais de proteção à saúde animal
-
-**Art. 15.** Para efeito desta lei, são consideradas medidas gerais de proteção à saúde animal: SEI 18302.002093/2022.91 / pg. 9
 
 - educação sanitária;
 
@@ -268,8 +252,6 @@ VII - a interdição de áreas e propriedades;
 VIII - fiscalização em propriedades rurais e estabelecimentos;
 
 IX - vigilância ativa em propriedades rurais e estabelecimentos.
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7451538 SEI 18302.002093/2022.91 / pg. 10
 
 ##### Seção III Dos atos típicos de controle, fiscalização, inspeção ou vistoria
 
@@ -349,8 +331,6 @@ IX - um representante da Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA;
 
 X - um representante do Fundo de Desenvolvimento da Pecuária -
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7451538 SEI 18302.002093/2022.91 / pg. 13
-
 FUNDEPEC;
 
 XI - um representante da Universidade Federal de Roraima - UFRR.
@@ -393,11 +373,7 @@ II - salvaguardar as atividades produtivas que envolvam animais, mediante a pres
 
 III - integrar a sua atuação com a dos serviços de segurança pública ou da defesa civil, que atuam nos casos ou situações de emergência em geral;
 
-IV - buscar, ofertar, proporcionar ou viabilizar recursos institucionais, humanos, financeiros, materiais ou técnicos necessários para sua atuação,
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7451538 SEI 18302.002093/2022.91 / pg. 15
-
-observado o disposto nos arts. 32 e 33;
+IV - buscar, ofertar, proporcionar ou viabilizar recursos institucionais, humanos, financeiros, materiais ou técnicos necessários para sua atuação, observado o disposto nos arts. 32 e 33;
 
 V - disciplinar, observar e mandar observar o conteúdo de mecanismos ou sistemas de informações sobre matérias relacionadas com sua atuação institucional, mantendo atualizados os registros e arquivos de suas atividades;
 
@@ -453,8 +429,6 @@ X - destruição de animais e de seus produtos e subprodutos.
 
 **§ 1º** A multa será aplicada em dobro nos casos de reincidência.
 
-SEI 18302.002093/2022.91 / pg. 17
-
 **§ 2º** Na aplicação das penalidades decorrentes de infração aos preceitos desta lei, será desconsiderada a personalidade jurídica da empresa relativamente a seus sócios.
 
 **§ 3º** O pagamento da multa não exonera o infrator da sujeição a medidas tomadas pelo órgão fiscalizador em regulamento, recaindo-lhe o ônus decorrente da aplicação dessas medidas.
@@ -477,8 +451,6 @@ II - a menor ou maior gravidade da infração e as circunstâncias ou fatores ag
 
 **§ 2°** São circunstâncias ou fatores agravantes da infração, dentre outros, os atos ou fatos: 1 - praticados mediante fraude ou simulação;
 
-LeI Ordinária CASA CIVIL/DATL/LEGISLATIVO 7451538 SEI 18302.002093/2022.91 / pg. 18
-
 II - que, efetiva ou potencialmente, por ação ou omissão do agente, voluntária ou involuntária, causam ou podem causar:
 
 a) a contaminação de animal por agente patogênico ou patógeno, a disseminação de doença por qualquer meio ou a infestação de animal por agente parasitário;
@@ -489,7 +461,7 @@ III - caberá ao Poder Executivo, por meio da ADERR, expedir atos normativos com
 
 **Art. 41.** A indenização de pessoa, pelo sacrifício de animal ou pela destruição de bem, deve ser feita mediante prévia avaliação, a cargo de equipe técnica competente para a finalidade, nomeada por meio de portaria do presidente desta Agência.
 
-**§ 19** Os procedimentos de avaliação, para o encontro do valor econômico atribuível ao animal sacrificado ou ao bem destruído, devem levar em consideração: 1 - os preços correntes no mercado local ou regional, ou a média dos preços vigorantes na região, na data do sacrifício do animal ou da destruição do bem;
+**§ 1º** Os procedimentos de avaliação, para o encontro do valor econômico atribuível ao animal sacrificado ou ao bem destruído, devem levar em consideração: 1 - os preços correntes no mercado local ou regional, ou a média dos preços vigorantes na região, na data do sacrifício do animal ou da destruição do bem;
 
 Il - os descontos quanto:
 
@@ -524,8 +496,6 @@ VI - a ocorrência de outra causa determinante do sacrifício sanitário de anim
 II - local, data e hora da lavratura;
 
 III - dispositivo legal infringido;
-
-SEI 18302.002093/2022.91 / pg. 20
 
 IV - indicação do prazo de defesa;
 
@@ -639,8 +609,6 @@ Por infrator posse de 42, XII) animais e promotores de eventos. Proprietário de
 
 Por infrator trabalhos da ADERR. (art. 7g) ou industrial e promotores de eventos.
 
-SEI 18302.002093/2022.91 / pg. 25
-
 Produção e comercialização de Proprietário de Por produtos e insumos pecuários sem
 
 estabelecimento estabelecimento registro na ADERR. (art. 8°) comercial. Venda de vacinas tora dos prazos, Proprietário de sem autorização da ADERR. (art. 8º, §
@@ -683,11 +651,7 @@ Por infrator (por posse de adoção das práticas de profilaxia de animais e ani
 
 parágrafo único. suídeos, caprinos e ovinos (por animal); Outras espécies 4 ￾ 1 + 0,22 para bovídeos equídeos (por animal); Condutor do 1 + Trânsito de animais sem documentos veículo 0,04 zoossanitários de uso obrigatório. Por infração
 
-transportador Descumprir o disposto no art. 20. para dos animais. suídeos, caprinos e ovinos (por animal); Outras espécies
-
-2 + 10,22 SEI 18302.002093/2022.91 / pg. 27
-
-para bovídeos e equídeos (por animal); Trânsito de animais sem documentos 2 + Destinatário dos Por infração 0,04 zoossanitários de uso obrigatório.
+transportador Descumprir o disposto no art. 20. para dos animais. suídeos, caprinos e ovinos (por animal); Outras espécies para bovídeos e equídeos (por animal); Trânsito de animais sem documentos 2 + Destinatário dos Por infração 0,04 zoossanitários de uso obrigatório.
 
 animais. Descumprir o disposto no art. 20, §19. para suídeos, caprinos e ovinos (por animal); Outras espécies
 
@@ -711,8 +675,6 @@ cadastro em saúde animal, empresas promotoras de eventos, entre outras de inter
 
 de evento). cadastro Licença anual de funcionamento e renovação de cadastro 0,50 Anual de pessoas juridicas. Taxa de autorização para realização de eventos agropecuários.
 
-SEI 18302.002093/2022.91 / pg. 28
-
 Taxa de autorização para realização de eventos 4.1 agropecuários de grande importância sanitária com Por evento 1,00 susceptíveis para febre aftosa. Taxa de autorização para realização de eventos agropecuários de pequena importância sanitária sem 4.2 Por evento 0,20 susceptíveis para febre aftosa. Laudo de inspeção e contagem de rebanho a pedido do Por laudo 0,50
 
 produtor. Vacinação compulsória dos inadimplentes. 0,01 Por animal Por Certificação de propriedade cadastrada.
@@ -725,6 +687,4 @@ documento Emissão da Guia de Trânsito Animal - GTA
 
 Guia de Trânsito Animal - GTA para transporte de peixes animais + 10.1.11 lote + adultos, vivos. 0,012 taxa de emissão Taxa de Guia de Trânsito Animal - GTA para transporte de até 200 0,012 10.1.12 (duzentos) quilos de pescado. emissão 0,005 | Por volume SEI 18302.002093/2022.91 / pg. 29
 
-de até volume Guia de Trânsito Animal - GTA para transporte acima de uma 10.1.13 de até tonelada + 200 (duzentos) quilos de pescado. uma taxa de tonelada emissão + 0,012 Guia de Trânsito Animal - GTA para transporte Taxa de intramunicipal, entre propriedades de um mesmo 10.1.14 0,012 emissão proprietário. Por Guia de Trânsito Animal - GTA para transporte de 0,04 por documento 10.1.15 qualquer outra espécie animal, grupo e/ou categoria GTA + + taxa de animal, não prevista nas taxas anteriores. 0,012 emissão Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 17/01/2023, às assinatura eletrônica 21:47, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7364274 e o código CRC 61D25EF7. 18302.002093/2022.91 7451538v2
-
-SEI 18302.002093/2022.91 / pg. 30
+de até volume Guia de Trânsito Animal - GTA para transporte acima de uma 10.1.13 de até tonelada + 200 (duzentos) quilos de pescado. uma taxa de tonelada emissão + 0,012 Guia de Trânsito Animal - GTA para transporte Taxa de intramunicipal, entre propriedades de um mesmo 10.1.14 0,012 emissão proprietário. Por Guia de Trânsito Animal - GTA para transporte de 0,04 por documento 10.1.15 qualquer outra espécie animal, grupo e/ou categoria GTA + + taxa de animal, não prevista nas taxas anteriores. 0,012 emissão Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 17/01/2023, às assinatura eletrônica 21:47, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. 18302.002093/2022.91 7451538v2

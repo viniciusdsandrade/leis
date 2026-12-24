@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Mico, para os devióos tins, ;:;'Je E?'C' .EI foi publicada no DOE, nesta Dat~l 06 I Or 10f ..~~-.. .. ~44J> \_ " .• f);,' Gerência G;{ecutlva de Registro de AtO!" '~ \~~" .. ', ' ... ",. I ""l' s'"r}ln da Casa Civil do Got-ernadD,
-
-ESTADO DA PARAÍBA
-
-LEI N° 8. 266 , DE 05 DE JULHO DE 2007
+LEI Nº 8.266, DE 05 DE JULHO DE 2007.
 
 Dispõe sobre a inclusão da Romaria Mariana, do Município de Tavares, no Calendário de Eventos do Estado da Paraíba, e dá outras providências.
 

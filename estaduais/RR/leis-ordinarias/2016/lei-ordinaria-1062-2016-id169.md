@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 1062 DE 10 DE JUNHO DE 2016.
 
 "Reajusta os valores constantes dos Anexos I a VII, da Lei n° 153, de 01 de outubro de 1996, e suas alterações, que dispõe sobre os vencimentos dos servidores do Ministério Público do Estado de Roraima."
@@ -41,10 +39,6 @@ CS
 
 ül
 
-Praça do Centro Cívico s/n°- CliP: 69.301-380 -Boa Vista-RR - Brasü K-mail/eabinete íSfiábeov.rr.eov.br
-
-'Amazônia: Patrimônio dos Brasileiros"
-
 Anexo I CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO
 
 CÓDIGO CARGO QUANT. VENCIMENTO TOTAL INICIAL
@@ -54,10 +48,6 @@ MP/NS-1 ADMINISTRADOR 1 6.811.55 6.811.55 MP/NS-1 ANALISTA AMBIENTAL 2 6.811,55 
 MP/NS-1 ANALISTA DE REDES 2 6.811.55 13.623.10 MP/NS-1 ANALISTA DE SISTEMAS 2 6.811.55 13.623.10 MP/NS-1 ANALISTA EM SAÚDE 1 6.811.55 6.811.55 MP/NS-1 ANALISTA JURÍDICO 2 6.811,55 13.623.10 MP/NS-1 ARQUITETO 2 6.811,55 13.623.10 MP/NS-I ASSISTENTE SOCIAL 3 6.811.55 20.434.65 MP/NS-1 BIBLIOTECONOMISTA 1 6.811.55 6.811.55 MP/NS-1 CONTADOR 8 6.811.55 54.492.40 MP/NS-1 ENGENHEIRO CIVIL 3 6.811.55 20.434.65 MP/NS-1 ESTATÍSTICO 1 6.811.55 6.811,55 MP/NS-1 MEDICO 1 6.811,55 6.811.55 MP/NS-I PEDAGOGO 2 6.811.55 13.623.10
 
 MP/NS-1 PSICÓLOGO 2 6.811.55 13.623.10 TOTAL 35 238.404,25
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Visla-RR - Brasil R-mail.:eabinete (SteabcovjT.cov.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Anexo II CARGOS DE NÍVEL MÉDIO, TÉCNICO E ADMINISTRATIVO DE PROVIMENTO EFETIVO
 
@@ -69,21 +59,13 @@ MP/NM-1 OFICIAL DE DILIGENCIA 18 3.405.82 61.304.76
 
 MP/NM-1 OFICIAL DE PROMOTORIA DO 15 3.405.82 51.087.30 INTERIOR MP/NM-1 TÉCNICO EM INFORMÁTICA 12 3.405,82 40.869.84 MP/NM-1 ATENDENTE 20 3.405.82 68.116.40 (TELEFONISTA/RECEPCIONISTA) MP/NM-I OPERADOR DE SOM 2 3.405.82 6.811.64 TOTAL 142 483.626,44
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR - Brasil K-mail.:eabinete ííiteabeov.rr.sov.br
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 Anexo III CARGOS DE NÍVEL BÁSICO (AUXILIAR) DE PROVIMENTO EFETIVO
 
 CÓDIGO CARGO QUANT. VENCIMENTO TOTAL INICIAL MP/NB-1 AUXILIAR DE MANUTENÇÃO 15 1.950.57 29.258.55 MP/NB-I MOTORISTA 20 1.950.57 39.011.40 MP/NB-1 AUXILIAR DE LIMPEZA E COPA 40 1.950.57 78.022.80 TOTAL 75 146.292,75
 
 TOTAL CARGOS EFETIVOS 252
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil K-mail.:oabineteíSteab«ov.rrjBOV.br
-
 A-.—~J\*
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO IV
 
@@ -95,17 +77,9 @@ MP/NS-1 Administrador 6.811,55 7.492,71 8.241,98 9.066,18 9.972,80 10.970,08 12.
 
 ã2-—
 
-Praça do Centro Cívico s/n2 - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.-.gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
-
 Ip-V.-^.^^
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiras"
-
 MP/NM- Assistente 3.405,82 3.746,40 4.121,04 4.533,14 4.986,45 5.485,10 6.033,61 6.636,97 7.300,67 8.030,74 8.833,81 9.717,19 10.688,91 11.757.80 12.933,58 1 Administrativo, Oficial de Diligência, Oficial de Promotoria do Interior, Técnico em Informática. Atendente (Telefonista/ Recepcionista), Operador de Som. MP/NB-1 Auxiliar de 1.950,57 2.145,63 2.360,19 2.596,21 2.855,83 3.141.41 3.455.55 3.801,11 4.181,22 4.599,34 5.059,27 5.565,20 6.121,72 6.733,89 7.407,28 Manutenção, Motorista, Auxiliar de Limpeza e Copa
-
-Praça do Centro Cívico s/n2 - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mall.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 Anexo V CARGOS COMISSIONADOS DE DIREÇÃO,COORDENAÇÃO, CHEFIA E ASSESSORAMENTO
 
@@ -139,10 +113,6 @@ MP/CCA-5 CHEFE DE SEGURANÇA E TRANSPORTE DE 10 2.951.65 29.516.50 GABINETE
 
 TOTAL 176 1.306.948,68
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil F.-mail.gabinete i?ííeabsov.rr.í20v.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 Anexo VI TABELA DE VENCIMENTO INICIAL DOS CARGOS DE PROVIMENTO EFETIVO
 
 CÓDIGO VENCIMENTO INICIAL
@@ -168,5 +138,3 @@ MP.FC.IV 10 2.947,24 29.472.40
 MP.FC.V 20 1.964,84 39.296.80
 
 TOTAL 45 142.450,05
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR - Brasil F.-mail .reabmete (Steabeov.ir sov.br

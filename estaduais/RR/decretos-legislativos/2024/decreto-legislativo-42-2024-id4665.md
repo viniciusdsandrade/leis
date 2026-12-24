@@ -32,5 +32,3 @@ Art. 2' A Mesa Diretora adotará as providências necessárias para a realizaç�
 Art. 3' Este decreto legislativo entra em vigor na data de sua publicação
 
 Palácio Antõnio Augusto Marfins, 03 de julho de 2024
-
-Praça do Centro Cívico, 202 Centro CEP69301-380BoaVista Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: !!UDsl//al.rr. lea:br/.

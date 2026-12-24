@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 :\*:,.d, H
 
-GOVERNO DE RORAIMA 'Amazõnia: Património dos Brasileiros
-
 LEI N' 1.370 DE 15 DE JANEIRO DE 2020
 
 Dispõe sobre o Plano Plurianual PPA para o quadriênio 2020--2023.
@@ -42,8 +40,6 @@ a) Programa Finalístico: aquele em que, pela sua implementação,são ofertaãb
 b) Programa de Serviços ao Estado: que resulta em bens ou serviços ofertados diretamenteao Estado por instituições criadas para esse fim;
 
 c) Programa de Gestão de Políticas Públicas: abrangendo ações de gestão dos órgãos govemamentais,tais como planeamento, orçamento,controle intimo, sistemas de informação e diagnóstico de suporte à formulação, coordenação,supervisão, avaliação e divulgação de políticas públicas;
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR 13rasil E-mail. :gabincte@gabgov.rr.gov.br Pane/Fax:(95)2 1217930/ 2 1217932
 
 GOVERNO DE RORAI MA "Amazõnia: Património dos Brasileiros
 
@@ -69,11 +65,7 @@ $ 2' As prioridades e metas para o ano de 2020, conforme estabelecidono art. 2' 
 
 Lei n' 1.327, de 3 1 de julho de 2019, que dispõe sobre as Diretrizes especificadas nos anexos desta Lei.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail. :gabinete (a)gabgov.rr.gov.br Fonc/Fax:(95) 21217930/ 21217932
-
 © . :;X...«-.-6
-
-GOVERNO DE RORAIMA Amazênia: Património dos Brasileiros
 
 Art. 6' Os valores estabelecidos para as ações orçamentárias constantes deste Plano Plurianual são estimativos e não se constituem em limites à programação e à execução das despesas expressas nas leis orçamentárias e seus créditos adicionais.
 
@@ -101,8 +93,6 @@ IV - incluir, excluir ou alterar ações e respectivas metas, no caso de ações
 
 V - adequar a meta física de ação orçamentáriapara compatibilize-la com alterações no seu valor, produto, ou unidade de medida, efetivadas pelas leis orçamentáriase sg!!g.créditos adicionais.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil E-mail. :gabinete(a)gabgov.rr.gov.br Fome/Fax:(95)21217930/21217932
-
 GOVE RNO DE RORAIMA Amazõnia: Património dos Brasileiros"
 
 **Parágrafo único.** O Órgão Central do Sistema de Planejamento e Orçamento Estadua]dará publicidadeao Plano atualizado,pelo menos unia vez em cada um dos anos subsequentes à aprovação, em fiJnÇão de alterações promovidas com fundamento no capta/do artigo.
@@ -122,8 +112,6 @@ g I' O Poder Executivo enviará à Assembleia Legislativa, até o dia 15 de abri
 Palácio Senador Hélio Campos: 15 de janeiro de 2020
 
 ANTONIO DENARIUM Govemador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.30 1-380 -Boa Vista-RR - Brasil E-jnail.:gabinete(@gabgov.rr.gov.br cone/Fax:(95)21217930/ 21217932
 
 PLANO ..« ::.bb.. PLURIANUAL RORAI MA 2020
 

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.543, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, .<L '1,1 1 0 '-,11 Nestij Dat':J,.---..!;.;lJ-!.~~\_. ~-",~,~ ... 1/ (, /'" /.x...; C\ /" , C' I~ Ge ncia Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-LEI N° 9.543 ,DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO JANDUHY CARNEIRO
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Dispõe sobre proibiçlies à formalização de contratos e convênios pela Administração Pública Direta e Indireta do Estado da Paraíba e a concessão de serviço público às empresas que, direta ou indiretamente, utilizem trabalho escravo.
 

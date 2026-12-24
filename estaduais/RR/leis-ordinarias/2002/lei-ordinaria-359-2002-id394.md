@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 h-4-T!^VJtíf
 
-GOVERNO DE RORAIMA -AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N°. 359 DE 30 DE dezembro DE 2002. oi tf\*
 
 "Fixa o subsídio do cargo de Deputado gl Estadual para a 4" Legislatura e dá | outras providências". || Cl

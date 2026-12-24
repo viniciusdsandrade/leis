@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-@ GOVERNO DE RORAIMA Amazõnia: Património dos Brasileiros
-
 LEI N' 1.339 DE a5 DE SETEMBRO DE 2019
 
 Dispõesobre a RevisãoGeral Anual da remuneração dos servidores públicos ativos do Tribunal de Contas do Estado de Roraima e dá outras providências.
@@ -32,5 +30,3 @@ Art. 3' Esta Lei entra em vigor na data de sua publicação, com efeitos finance
 g Palácio Senador Hélio Campos, 2sS de Setembro de 2019. ã y
 
 ANTONIO DENARIUM Governador do Estado de Rorailna
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR - Bus E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax:(95) 21217930/ 21217932

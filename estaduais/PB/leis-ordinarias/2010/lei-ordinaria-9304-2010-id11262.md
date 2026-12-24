@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certilino, par os devidos fins, que esta Li fo patricada no D0E, tema Ocla 12 12010
-
-LEI N° 9.304 , DE 29 DE DEZEMBRO DE 2010
+LEI Nº 9.304, DE 29 DE DEZEMBRO DE 2010.
 
 AUTORIA: DEPUTADO RANIERY PAULINO
 

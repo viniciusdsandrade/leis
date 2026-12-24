@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.143, DE 13 DE MARÇO DE 2025.
 
 Dispõe sobre a Campanha Estadual de Prevenção e Combate à Automutilação, a ser realizada nas escolas públicas e privadas do estado de Roraima.
@@ -56,9 +52,5 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Antonio sei. 8
 
 Denarium, Governador do Estado de Roraima, em 13/03/2025, às assinatura eletronica 20:19, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código a verificador 16636335 e o código CRC 6F01D4B7.
-
-13101.0000454/2025.04 16670942V2
 
 posto armam n

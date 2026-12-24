@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.856, DE 21 DE AGOSTO DE 2023.
 
 Institui o dia Estadual da Alfabetização no Estado de Roraima e dá outras providências.
@@ -45,8 +41,4 @@ Denarium, Governador do Estado de Roraima, em 21/08/2023, às assinatura eletró
 
 : A autenticidade do documento pode ser conferida no
 
-endereço https://sei.rr.gov.br/autenticar informando o código verificador 9714247 e o código CRC 288A5106.
-
-13101.0002392/2023.03 9785775v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9785775 SEI 13101.0002392/2023.03/ pg. 1
+endereço https://sei.rr.gov.br/autenticar informando o

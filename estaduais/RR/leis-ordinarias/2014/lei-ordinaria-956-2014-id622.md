@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 A529131E1{1 i lWP lilël 134R1-21314 11003 002118 ia
 
-ESTADO DE RORAIMA "Amazónia: Património dos Brasileiros"
-
 LEI N° 956 DE 22 DE JANEIRO DE 2014.
 
 "Aprova a prorrogação do prazo de duração da Secretaria de Estado Extraordinária da Pesca e Aquicultura — SEPESCA."
@@ -34,5 +32,3 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 Palácio Senador Hélio Campos/RR, 22 de janeiro de 2014.
 
 JOSÉ DE ANCHIE A JUNIOR Govemad r do Estad de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Leandro.Bastos — 1611/2014 12:57:04 DATL/Casa Civil — datl.casacivil.rr@bol.com.br

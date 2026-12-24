@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C el l ';:,.. :.. !,,"r:1 o'> devidos fins, que esta t. EI . i::;i piJ ;::i; r; :J:\~ n(l DOE. tl0sta Data \_::~\_\_ / .QL , \_ . J(;i\_..v~s...:aI~Ç)U.~"'·~\_ \_ \_\_ Gc ré ~ d~ t::'.",ç'J livfl de Ragistr9 da Atos e I rr: i!'t!.~J.~;.i da C~sa Civil do Governador
-
-LEI N° 8.496 ,DE 13 DE MARÇO DE 2008
+LEI Nº 8.496, DE 13 DE MARÇO DE 2008.
 
 Concede Título de Cidadão Paraibano ao Ministro da Integração Nacional, Deputado Geddel Vieira Lima, e dá outr as p rovidências.
 

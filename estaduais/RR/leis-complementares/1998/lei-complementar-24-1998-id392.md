@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GABINETE DO GOVERNADOR
-
 LEI COMPLEMENTAR N° 24 de 22 de ABRIL de 1998.
 
 "Altera dispositivos da Lei Complementar n° 010 de 30.12.94, alterada pela Lei Complementar n° 016/96."

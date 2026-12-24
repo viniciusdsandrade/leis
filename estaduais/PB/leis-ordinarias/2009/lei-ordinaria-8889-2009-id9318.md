@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-•.!:· Certifico. para os devidos fins, que esta
+LEI Nº 8.889, DE 23 DE SETEMBRO DE 2009.
 
-LEI foi publicad;::, no DOE, nesta Data ...P-..!i.L.2.3.1.~- ESTADO DA PARAÍBA \_J.6i~~~Q.::i.~~ ~ . ASSEMBLÉIA LEGISLATIVA Gerénda Executiva de Registro de Atos e L0cps1::;c,'.çin da Casa Civi1do Govern;1ri0~ Casa de Epitácio Pessoa
-
-LEI Nº 8.889, DE 23 DE SETEMBRO DE 2009 AUTORIA: DO DEPUTADO LEONARDO GADELHA
+AUTORIA: DO DEPUTADO LEONARDO GADELHA
 
 Concede o Título de Cidadão Paraibano ao Senhor Francisco Alves do Prado Neto.
 

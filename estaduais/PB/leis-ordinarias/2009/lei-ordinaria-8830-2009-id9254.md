@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos lins, que esta
-
-LEI foi publicada no DOE, nesta Data 14106109 -no Luca 50 Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAIBA
-
-LEI N° 8.830 DE 12 DE JUNHO DE 2009.
+LEI Nº 8.830, DE 12 DE JUNHO DE 2009.
 
 AUTORIA: DEPUTADO BRANCO MENDES
 

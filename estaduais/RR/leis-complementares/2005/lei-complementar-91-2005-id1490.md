@@ -37,8 +37,6 @@ V — cooperar e fomentar parcerias e interc. u bios com as Universidades e outr
 
 **Parágrafo único.** No cumprimento d su s finalidades, a Universidade Estadual de Roraima — UERR, poderá prestar serviços t micos especializados à instituições públicas e privadas.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 Fax: 01195) 623-2344/623-9945
-
 **Art. 2°** A Universidade Estadual de Roraima — UERR, terá prazo de duração indeterminado, gozará de autonomia prevista na legislação vigente e reger-se-á por Estatuto e Regimento Geral.
 
 #### CAPÍTULO II DA ESTRUTURA
@@ -56,8 +54,6 @@ Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil PABX:
 **Art. 5°** A estrutura organizacional e o funcionamento da Universidade Estadual de Roraima — UERR, será definida em seu Estatuto, a ser aprovado por Decreto do Chefe do Poder Executivo Estadual.
 
 **Art. 6°** Os cursos de raduação e s-graduação ministrados pelo Instituto Superior de Educação — ISE, pelo In•tituto Supe or de Educação de Rorainópolis — ISER, e pelo Instituto Superior de Segurança Cidadania de Roraima ISSeC-RR, serão absorvidos pela Universidade Estadual de Roraima UERR
-
-Praça do Centro Cívico s/n° CEP: 69.301-380 Boa Vista-RR — Brasil PABX: Cr-\*(95) 623-1410 - Fax: 0"(95) 623-2344/623-9945
 
 O
 
@@ -95,8 +91,6 @@ VI — dotações de fundos especiais, na forma da lei.
 
 VII — outras receitas eventuais.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0~(95) 623-2344/623-9945
-
 **Art. 9°** Os recursos orçamentários da Fundação de Educação Superior de Roraima — FESUR, do Instituto Superior de Educação - ISE, e do Instituto Superior de Educação de Rorainópolis - ISER, previstos no Plano Plurianual — PPA, e no Orçamento do Estado de Roraima serão remanejados para a Universidade Estadual de Roraima — UERR.
 
 #### CAPÍTULO IV DO PESSOAL
@@ -124,8 +118,6 @@ I —Reitor(a) r i Tempore;
 II represen ■•: te da FESUR;
 
 -• '
-
-Praça do Centro Cívico sln° CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0'195) 623-1410 • Fax: 0'195) 623-2344/623-9945
 
 ----\------2:- , -
 
@@ -161,8 +153,6 @@ acio Senador Hélio R, 1 o e. {LEMBRO de 2005.
 
 OTTOMAR DE SOU PINTO Governador do Estado a e Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 01195) 623-2344/6239945 ROMA
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 SECRETARIA LEGISLATIVA Ámt le:WP r .........
@@ -190,5 +180,3 @@ III - pela estrutura física, material, instalações e edificações existentes
 Palácio Antônio Martins, 27 de dezembro de 2005.
 
 Deputado FRANCISCO DE SALES GUERRA NETO Vice-Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico. 202 - PABX (95) 3621-4000 - Telefax: (95) 3623-0033 / 3623-9409 CEP: 69.301-380 Boa Vista Roraima Brasil - ALE-RR na internet: www.al.rr.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.398, de 02 de julho de 2026
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.398, DE 2 DE JULHO DE 2026.
 
 Dispõe sobre o parcelamento e reparcelamento de débitos do Estado de Roraima com seu Regime Próprio de Previdência Social - RPPS, de que tratam os arts. 115 e 117 do Ato das Disposições Constitucionais Transitórias - ADCT, com a redação conferida pela Emenda Constitucional nº 136, de 9 de setembro de 2025.
@@ -35,7 +33,7 @@ II - às adequações do RPPS à Emenda Constitucional nº 103, de 12 de novembr
 
 **Parágrafo único.** Em caso de inclusão, nos parcelamentos de que trata esta Lei, de débitos já parcelados anteriormente, para apuração dos novos saldos devedores, aplicam-se os critérios previstos no caput aos valores dos montantes consolidados dos parcelamentos ou reparcelamentos anteriores deduzidos das respectivas prestações pagas, acumulados desde a data da consolidação dos parcelamentos ou reparcelamentos anteriores até a data da nova consolidação dos termos de reparcelamento.
 
-**Art. 3º** As prestações vincendas serão atualizadas mensalmente pelo Índice Nacional de Preços ao Consumidor Amplo - IPCA/IBGE, acrescido de juros simples de 0,48% (zero vírgula quarenta e oito por cento) ao mês, acumulados desde a data de consolidação dos montantes devidos nos termos de acordo de parcelamento ou reparcelamento até o mês do pagamento. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290504&infra\_sistem… 1/3
+**Art. 3º** As prestações vincendas serão atualizadas mensalmente pelo Índice Nacional de Preços ao Consumidor Amplo - IPCA/IBGE, acrescido de juros simples de 0,48% (zero vírgula quarenta e oito por cento) ao mês, acumulados desde a data de consolidação dos montantes devidos nos termos de acordo de parcelamento ou reparcelamento até o mês do pagamento.
 
 **Art. 4º** As prestações vencidas serão atualizadas mensalmente pelo Índice Nacional de Preços ao Consumidor Amplo - IPCA/IBGE, acrescido de juros simples de 0,48% (zero vírgula quarenta e oito por cento) ao mês e multa de 1% (um inteiro por cento), acumulados desde a data do seu vencimento, até o mês do efetivo pagamento.
 
@@ -67,14 +65,6 @@ IV - deixar de repassar as respectivas contribuições previdenciárias devidas 
 
 **Art. 10.** Esta Lei entrará em vigor na data de sua publicação.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290504&infra\_sistem… 2/3
-
 Palácio Senador Hélio Campos/RR, 2 de julho de 2026.
 
 (assinatura eletrônica) FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do Estado de Roraima, em 02/07/2026, às 20:20, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 23132312 e o código CRC BCCE187B.
-
-15301.001675/2026.04 23145915v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290504&infra\_sistem… 3/3

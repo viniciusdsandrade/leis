@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 29/03/2021 SEI/GRR - 1585571 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.457 DE 29 MARÇO DE 2021.
 
 cálculo do ICMS nas operações internas com querosene de aviação - QAV, nos termos do Revigora e altera a Lei n° 1.178, de 28 de abril de 2017, que dispõe sobre a redução de base de Convênio CONFAZ ICMS n° 73, de 8 de julho de 201
@@ -45,8 +41,4 @@ sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Es
 
 eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r gov. br/autenticar informando o código erificador 1585571 e o código CRC AAE64440.
-
-16101.001112/2020.31 1585571v10
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1808523&infra\_sistema=100... 1/
+1/

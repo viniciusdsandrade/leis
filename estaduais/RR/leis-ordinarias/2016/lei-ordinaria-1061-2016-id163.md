@@ -37,11 +37,7 @@ SUELY CAMPOS' Governadora do Estado de Roraima '••'•>
 
 "'. es s> ••-\* o- •-'• Ta
 
-Praça do Centro Cívico s/n" - CEP: 69.301 -380 -Boa Vista-RR - Brasil «^ E-mait.:gabinete @gabgov.rr.gQv.br
-
 \^jL
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO I
 
@@ -65,8 +61,6 @@ REALIZAR JUSTIÇA PARA A PROMOÇÃO DA PAZ SOCIAL POR MEIO DP UMA PRESTAÇÃO JU
 
 TOTAL 2.384.000,00 2.384.000,00
 
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinctc («'gabgov.rr.gov.br
-
 ## ANEXO II
 
 12 TRIBUNAL DE JUSTIÇA DO ESTADO DE RORAIMA 12601 FUNDO ESPECIAL DO PODER JUDICIÁRIO DO ESTADO DE RORAIMA
@@ -78,5 +72,3 @@ FONTE: 150 - RECURSO PRÓPRIO DA ENTIDADE CREDITO ESPECIAL
 CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00) 10.00.00.00 Receitas Correntes 2.384.000,00 11.00.00.00 Receitas Tributárias 2.384.000.00 11.20.00.00 Taxas 2.384.000,00 11.22.00.00 Taxa pela Prestação de Serviços 2.384.000,00
 
 Total 2.384.000,00
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-raail.:gabinete @gabgov.rr.gov.br

@@ -35,5 +35,3 @@ Palácio Antânio Augusto Martins, 21 de março de 2023
 Açcinado de forma digital por FRANCISCO DOS b'É;IIICISCO DOS SANTOS SANTOSSAUPAIO:õ8S717ó4200
 
 SAMPA10:68371 764200 i:iÕeS: 202s.os.31 09:s4:30 Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 -- Centro - CEP 6930 1 -380 B.oa Vista -- Roraima -- Brasil. Fine (95) 4009-5500/550 1 ALE-RR na intemet: !iÊtilSiZZa!:!!i;!ga ljH.

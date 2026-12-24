@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTARN° 365 , DE 31 DE DEZEMBRO DE 2025.
 
 Altera a Lei Complementar N° 309, de 25 de janeiro de 2022, que regulamenta a Indenização de Risco de Vida (IKV), prevista no inciso XIII do art. 7º da Lei Complementar n° 224, de 28 de janeiro de 2014, que dispõe sobre o Sistema Remuneratório dos Militares do Estado de Roraima, por meio de subsídio, e dá outras providências.

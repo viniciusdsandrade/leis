@@ -41,8 +41,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do E
 
 Palácio Senador Hélio Campos, 7 de maio de 2020.
 
-(assinatura eletrônica)
-
 ANTONIO DENARIUM
 
 Governador do Estado de Roraima
@@ -50,7 +48,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima,
 
 em 07/05/2020, às 18:19, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 0160699 e o código CRC 93B1F0EA.
-
-13101.002252/2020.39 0160699v6

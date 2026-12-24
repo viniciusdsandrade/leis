@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos lins, que esta LEl foi publicada no 00E. Nosta Data 081 07:2012 27a ouviasa Logislação da Casa Civil do Govarnado,
-
-ESTADO DA PARAIBA
-
-LEI N° 9.814 . DE 06 DE JULIO DE 2012
+LEI Nº 9.814, DE 06 DE JULHO DE 2012.
 
 AUTORIA: DEPUTADO ADRIANO GALDINO
 

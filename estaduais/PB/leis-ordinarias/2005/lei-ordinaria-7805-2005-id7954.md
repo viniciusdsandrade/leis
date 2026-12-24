@@ -10,14 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7954"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7954/7954_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.805, de 16 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-. .. . t 11 .v, '1 - · ~ 1. , .•.::ira os dev'.dos L:...• foi publicada no DOE, nesta· Data
-
-\* ~STADO DA PARAÍBA \_.lt.LO.l~~ ---~~ . r<lnc1a EX«C l ';a da Registro deAk .~ ( • ., Casa Civil do Govcrnadot . LEJN• 1 .aos , DE 16 DE SETEMBRO DE2005
+LEI Nº 7.805, DE 16 DE SETEMBRO DE 2005.
 
 Autoriza a transferência de um imóvel do dommio do Estado da Paraíba, por doação, ao Município de Bonito de Santa Fé e dá outras providências.
 

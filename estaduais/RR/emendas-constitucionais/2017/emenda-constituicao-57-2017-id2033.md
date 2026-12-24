@@ -49,8 +49,6 @@ remanescentes da CERR. (AC)
 
 **Art. 10-E.** Em caso de extinção da Companhia Energética de Roraima — CERR, ficam anistiadas as dívidas municipais contraídas através do fornecimento de energia elétrica até dezembro do ano de 2016. (AC)
 
-Praça do Centro Cívico n2 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224 -7777 — CEP 69.309-380 1 Boa Vista — Roraima — Brasil — ALE na Internet: www.alsr.leg.br
-
 ASSIHMHI F.IA LEGISI ATIVA UU Es 1AI X ) DE RORAIMA " \111:176111:1 l'atc tinómo do, 'fiamlentu, ASSEMBLEIA LEGISLATIVA DE RORAIMA
 
 **Art. 10-F.** A operadora que passará a operar o sistema pagará aluguel pela utilização das redes elétricas municipais ou estaduais, construídas com recurso público e definidas como patrimônio municipal ou estadual até que se construa rede própria. (AC)

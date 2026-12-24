@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. q:;p eSt8
+LEI Nº 8.937, DE 27 DE OUTUBRO DE 2009.
 
-LEI foi publicada no DOE, nesta Data 4U {Q L ,tL ~~~~~------- Gf!r-?n,-,;; ['«(:-.;WIIV,. dl' R,~(I,.3trD de AfO:; f l i'()' .-.;1;)"""1 (I rólS,1 Civil do Govern~I.J(I!
-
-LEI N" 8 .937 ,DE 27 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO DR. VERISSINHO
+AUTORIA: DEPUTADO DR. VERISSINHO
 
 Denomina de Professora Maria Leosilda Leite da Nóbrega o Centro Vocacional Tecnológico de Pombal, neste Estado.
 

@@ -45,8 +45,6 @@ I - promover a cooperação entre os órgãos estaduais e municipais de seguran�
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 II - buscar a eficiência e a economicidade na atuação das Polícias Civil e Militar por meio da identificação dos locais e períodos do ano com maior incidência criminalidade, nas zonas rurais localizadas no estado:
 
 III - promover a cooperação entre os órgãos estaduais e municipais de segurança pública;

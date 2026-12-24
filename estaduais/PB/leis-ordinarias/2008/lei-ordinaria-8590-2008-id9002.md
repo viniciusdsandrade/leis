@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--...~ooor:;...-:;.~~i..t::::.~. Ú \ C\ ~ r-,... Geréncta Executiva d~ Regí!ltro de Atos eu· r •"ntsl~c:8o d.:: Casa Civíl do Governarfof
-
-LEI N° 8.590 , DE 25 DE JUNHO DE 2008
+LEI Nº 8.590, DE 25 DE JUNHO DE 2008.
 
 Autoriza o Governador do Estado a realizar remanejamento de dotações orçamentárias até o valor de R$ 720.000,00, na forma que especifica.
 

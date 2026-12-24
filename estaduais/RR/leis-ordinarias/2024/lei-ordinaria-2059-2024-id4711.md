@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.059, DE 1º DE OUTUBRO DE 2024.
 
 Institui no âmbito das instituições militares do estado de Roraima, o projeto Qualidade de Vida dos Militares - PVMil, e dá outras providências.
@@ -383,8 +379,6 @@ Denarium, Governador do Estado de Roraima, em 01/10/2024, às assinatura eletrô
 
 10:50, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14590405 e o código CRC A4F21685.
-
 C0110163 0000274306 A010a 19
 
 14670699v2
@@ -425,8 +419,6 @@ b) manutenção e conservação dos serviços: de transporte, administrativos ge
 
 c) administração de recursos humanos: realização de processo seletivo interno para o curso de formação de sargentos e/ou curso de formação de cabos; a realização de
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 Roraima Assembleia Legislativa
 
 • O Roder do Pon cursos de aperfeiçoamento e/ou de habilitação.
@@ -442,5 +434,3 @@ Palácio Antônio Augusto Martins, 22 de novembro de 2024.
 Deputado Est cial SOLDADO SAMPAIO
 
 Presidente da Asser bleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

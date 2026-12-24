@@ -37,5 +37,3 @@ Art. 2' Este Decreto Legislativo entra em vigor na data de sua publicação
 Palácio Antânio Augusto Martins, 12 de dezembro de 2023
 
 SAMPAIO Estado de Roraima
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima-- Brasíl. Fine (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.leg:br/.

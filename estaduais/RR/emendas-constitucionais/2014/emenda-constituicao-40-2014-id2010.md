@@ -52,5 +52,3 @@ delk Dept~fie. 'IMOS P Vice-Presidente da Assembl 'a Legislativa de Roraima
 Depu a R ER e e rio
 
 Dep
-
-PALÁCIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Cívico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.mgov.br

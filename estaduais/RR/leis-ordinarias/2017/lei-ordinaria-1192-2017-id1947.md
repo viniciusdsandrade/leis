@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° /• 19 3 DE /t7 DE JULHO DE 2017.
 
 "Revoga dispositivo da Lei n° 1095, de 11 de agosto de 2016."
@@ -30,5 +28,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apr
 Palácio Senador Hélio Campos, O de julho de 2017.
 
 Governadora do Estado ,Ele Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete ggabgov.rtgov.br Fone/Fax: (95) 21217930 / 21217932

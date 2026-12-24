@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C}11 Iti CO. para os devidOs fIl1~. ljut! esta
+LEI Nº 9.052, DE 09 DE MARÇO DE 2010.
 
-LEI foi publicada no DOE, nesta Data
-
-1(1;if ': tf >iq 7 To. :sol t-I Gerência Executiva de Registro de Aios e l"i1!c;I;-,C~f"; da Casa Civil do Governac1("
-
-GOVERNO DA PARAíBA
-
-LEI N.' 9 . 052 ,DE 09 DE MARÇO DE 2010. AUTORIA: Poder Executivo
+AUTORIA: Poder Executivo
 
 Autoriza ao Poder Executivo Estadual a fazer doação dos imóveis que menciona, ao Instituto Nacional de Colonização e Reforma Agrária - INCRA e dá outras providências.
 

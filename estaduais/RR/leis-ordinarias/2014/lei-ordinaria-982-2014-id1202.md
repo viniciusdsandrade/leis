@@ -34,5 +34,3 @@ Art. 3oEsta lei entra em vigor na data de sua publicação, com seus efeitos fin
 Palácio Senador Hélio Campos, 20 de novembro de 2014.
 
 h FRANCISCO DEÁáSIS RODRIGUES Governador do Estado der Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930

@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-êertifico, para os devidos fins, que esta
+LEI Nº 9.369, DE 03 DE JUNHO DE 2011.
 
-LEI foi publicada no DOE,
-
-Ne.ta t;0!~ I O G ; ,-?,~y TI . 1M v' " :::,~\_... \_ Gerência Executiva de Registro Ci..' hk':; 8 Legislação da Casa Civil do Governado,
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.369 ,DE 03 DE JUNHO DE 2011 AUTORIA: DEPUTADO RANIERY PAULlNO
+AUTORIA: DEPUTADO RANIERY PAULlNO
 
 Reconhece de Utilidade Pública a Associação Comunitária Olívio Vicente Pereira, localizada no Município de Muluugu, neste Estado.
 

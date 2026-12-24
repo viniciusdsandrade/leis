@@ -39,8 +39,6 @@ $ 5' Para todos os fins, entende-seque a licença concedidaaos servidores, nos t
 
 patemidade será paga de follna integral, mantendo-se as gratificações percebidasno mês anterior à licença, nas seguintescondições: (AC) 1 - caso a remuneração sqa composta por gratiHlcaçõespelo efetivo exercício da função, estas gratificações deverão continuar fazendo
 
-Praça do Centro Cívico. CEP 69309-380 Boa Brasil -- ALE na Intemet: XWW:êl:H:!çg.br
-
 @9 ASSEMBI.EiA LEGisLATivA no ESTADO nE RORAiMA IÍl;il ===eelina
 
 11 - caso a remuneraçãodo servidor sda compostapor horas complementares, será calculada a média dos últimos 12 meses anteriores à licença para pagamento da remuneração. (AC)
@@ -50,5 +48,3 @@ $ 7' O período de licença de que trata o $ 1' deste artigo será
 computado para fins de progressão,tanto na horizontal quanto na vertical. (AC) Ar t 2' Esta Emenda à Constituição entra em vigor na data de sua publicação
 
 Palácio Antânio Augusto Mastins, 24 de outubro de 2023
-
-Praça do Centro Cívico, 202 -- Centro -- Fone (95) 3623-1395 -- Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima Brasil -- ALE na Intemet: )XWW:a!:!!.:lÊg::b

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 403 DE 22 DE OUTUBRO DE 2003
 
 Disciplina a transferência de recursos públicos estaduais pelo Governo do Estado a Associações, Sociedades Civis e Fundações de Direito Privado, declaradas de Utilidade Pública, e dá outras providências.
@@ -40,5 +38,3 @@ Art. 5oEsta Lei entra em vigor na data de sua publicação.
 Palácio Antônio Martins, 22 de outubro de 2003.
 
 Dep MECIAS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 621-4000 - Telefax: (95) 623-1420 CEP: 69301-380 Boa Vista Roraima Brasil ALE-RR na internet: ww\v.al.rr.«íov.br

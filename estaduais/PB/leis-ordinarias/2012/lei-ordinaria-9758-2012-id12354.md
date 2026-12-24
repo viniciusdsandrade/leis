@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que es ta
+LEI Nº 9.758, DE 08 DE JUNHO DE 2012.
 
-LEI foi publicada n o L'OE, Nesta~Ra ta. o Cf..L "Ç).Ç. ,,: •. fo::'icJ. , cJ..{; . /',.- :;:-,--"'-;' \_ !2L .L..... S~.\\_0.. ..,,;;\_<2....\_ Gerência é lu~:tlltv~) CIJ F~ , '!f)Hi T!\) f~':· ..\hlt; l ~ LegiulaçllO diJ CClza Chdl (!o OO\ltl iõl il lkr
-
-LEI N° 9.758 , DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO HERV ÁZIO MAIA
+AUTORIA: DEPUTADO HERV ÁZIO MAIA
 
 Torna dispensável a eXIgencia, pela administração pública estadual, direta, indireta e suas fundações, de autenticação de cópia, em cartório, de documentos pessoais e dá outras providências.
 

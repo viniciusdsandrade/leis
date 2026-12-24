@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Ce:1ific::.l , para ('15 deVidos fim;" ,.,~,,- ....... ii..
+LEI Nº 8.923, DE 13 DE OUTUBRO DE 2009.
 
-LEI tO! pubilcada no DOE, nesta Data 1!l22 . cJrr'-"'~12 -LB:
-
-LEI N° 8.9 23 , DE 13 DE OUTUBRO DE 2009 ·erénciô Executiva de Hcg i~l r o de .A.tos e l r.(W;laçao da Casa Civil do Governacm AUTORIA: PODER JUDICIÁRIO
+AUTORIA: PODER JUDICIÁRIO
 
 Dispõe sobre a regulamentação da Gratificação de Atividade Judiciária - GAJ - dos servidores efetivos e celetistas do Poder Judiciário do Estado da Paraíba e dá outras providências.
 

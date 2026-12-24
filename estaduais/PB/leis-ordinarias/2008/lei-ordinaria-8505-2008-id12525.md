@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-c.. ,dfico, para os devidos fins, que esta l ri foi publicada no DOE , nesta Data -5~~R'@ SO\' C' ,,'énci<l Executiva .~e .REl9istro de Atos e !. r -' ..••• ~ 'ia Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.505 , DE 24 DE MARÇO DE 2008
+LEI Nº 8.505, DE 24 DE MARÇO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação Comunitária Rural Jonas Mendes Araújo, localizada no Sítio Lagoa Grande - São José da Lagoa Tapada, neste Estado, e dá outras providências.
 

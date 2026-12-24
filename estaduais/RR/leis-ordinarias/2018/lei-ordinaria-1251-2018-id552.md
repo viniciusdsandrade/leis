@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Património dos Brasileiros"
-
 LEI N° 1251 DE 19 DE FEVEREIRO DE 2018.
 
 "Dispõe sobre o padrão de qualidade e define a composição da cesta básica no âmbito do Estado de Roraima"
@@ -56,10 +54,6 @@ V — café torrado e moído:
 VI — sal de cozinha:
 
 VII — gado. ave ou peixes, bem como os produtos comestíveis resultantes de sua matança, em estado natural, resfriado ou congelado, incluindo-se neste item ovos de galinha:
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete a-igabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 VIII — pão francês de até 200g;
 
@@ -102,5 +96,3 @@ XXIII — sabão em barra.
 Palácio Senador Hélio Campos. 19 de fevereiro de 2018.
 
 LI CAMP Governadora do Estado e Roraima
-
-Praça do Centro Cívico sin" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabineter(62abgov.n-.gov.br Fone/Fax: (95) 21217930 / 21217932

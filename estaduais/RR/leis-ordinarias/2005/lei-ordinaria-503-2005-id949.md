@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 LEI N° 503, DE 04 DE AGOSTO DE 2005.
 
 Partes vetadas pelo Governador do Estado, do Projeto de
@@ -62,8 +60,6 @@ Art 60. OMISSIS.
 Palácio1 Antônio Martins, 08 de setembro de 2005.
 
 Deputado MECIAS DE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 621-4000 -Telefax: (95) 623-0033 / 623-9409 CEP: 69301 -380 • Boa Vista • Roraima - Brasil - ALE-RR na Internet: www.al.rr.gov.br
 
 X^jI
 
@@ -186,8 +182,6 @@ VIII - aplicação direta - 90; ou
 IX - a ser definida - 99.
 
 **§ 5°** E vedada a execução orçamentária conpa modalidade de aplicação "a ser definida-99r
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil DfUMÜAAfi PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 r-ii "-^Ji^\
 
@@ -513,8 +507,6 @@ Art 40. As despesas com amortização, juros e demais encargos da dívida públi
 
 t\^~J-
 
-"Amazônia: Patrimônio dos Brasileiros''
-
 Art 41. VETADO
 
 **Art. 42.** No exercício de 2006, observado o disposto no artigo 169 da Constituição Federal e no artigo 39 desta Lei, somente poderão ser admitidos servidores, a qualquer título, se cumulativamente:
@@ -669,8 +661,6 @@ Palácio Senador Hélio Campos ••/ s Praça do Centro Cívico s/n° • CEP:
 
 h\\_~--^-^
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO I METAS E PRIORIDADES
 
 LEI DE DIRETRIZES ORÇAMENTÁRIA-2006
@@ -824,8 +814,6 @@ Unid.Medida Tipo 2006 Produto Ações
 =>6estão da Política de Ciência, Tecnologia, Política Implementada Pesquisa e Desenvolvimento Unidade
 
 =>Gestão doPrograma Ciência, Tecnologia, Unidade Relatório Elaborado Pesquisa e Desenvolvimento
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 =>lmptementação dasPlataformas Tecnológicas para o Desenvolvimento Sustentável Unidade AT APLs Apoiadas
 
@@ -1823,8 +1811,6 @@ RESULTADO NOMINAL (B - A) 4.228.575,00 6.522.955 26.169.253 28.037.531
 
 FONTE: Secretaria de Estado da Fazenda/Balanços Gerais do Estado. Ob».: I) para o caledai proj ref. ao anode 2005cciuidaou-K PIB-4% e IGP-DI-J94; 2006comiderou-M PIB-4.SH c IGP-DI- 4V,. paia 2007 PIB-4^6 e lOP-DI-4% e parao ano ik 2008 PIB-4,5\* e 1QP-DI-4H.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410- Fax: 0"(95) 623-2344/623-9945 (,u\*f«!«e ••»• n\*\*v
-
 r\\_^^.
 
 ANEXO rv EVOLUÇÃO DO PATRIMÔNIO LÍQUIDO DETALHAMENTO DO BALANÇO PATRIMONIAL DO ESTADO (Art. 4o ,§ 2o, Inciso III, da Ui Complementar n° 101, de 2000)
@@ -1862,8 +1848,6 @@ ANEXO DE METAS FISCAIS
 Art. 4o,§ 2o,Inciso IV, a, da Lei Complementar n° 101 de 2000. AVALIAÇÃO DA SITUAÇÃO FINANCEIRA E ATUARIAL DOINSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA
 
 ;""'"'•"'' Ano !írJ\Y''1fâàtã!''Y/: L...:.; üeswsas .....\_iJ ^•Píi! -^-JSâiflir;..:.•;• y.^yym\ 2004 20.671.684,93 47.736,39 20.623.948,54 2005 42.686.877,80 2.517.976,54 40.168.901,26 2006 63.576.982,77 3.012.406,19 60.564.576,58 2007 85.399.277,90 3.397.330,75 82.001.947,15 2008 108.302.679,53 3.899.096,21 104.403.583,32 2009 132.210.497,76 4.454.905,51 127.755.592,24 2010 157.110.534,51 5.231.609,67 151.878.924,85 2011 182.906.022,34 5.843.956,08 177.062.066,26 2012 209.141.677,05 9.758.358,81 199.383.318,24 2013 233.406.220,31 12.265.425,02 221.140.795,29 2014 256.679.301,01 14.086.005,72 242.593.295,28 2015 279.529.296,48 16.790.265,05 262.739.031,44 2016 301.009.408,71 19.151.574,01 281.857.834,70 2017 321.355.905,29 22.123.067,11 299.232.838,18 2018 339.861.681,86 25.706.657,88 314.155.023,98 2019 355.712.387,35 29.139.155,97 326.573.231,38 2020 368.936.406,66 32.703.444,87 336.232.961,79 2021 379.205.871,72 36.790.858,68 342.415.013,05 2022 385.715.590,99 41.551.766,26 344.163.824,73 2023 387.651.255,28 47.686.095,53 339.965.159,75 2024 383.155.681,34 53.051.661,96 330.104.019,38 2025 372.636.728,73 58.156.368,25 314.480.360,49 2026 356.088.833,52 62.401.402,33 293.687\*31,19 2027 334.078.014,92 66.974.515,96 26/103.498,96 2028 305.850.744,80 70.834.480,89 2 Í5.016.263,92 2029 271.725.169,94 76.322.448,67 195.402/721,26 2030 229.817.275,93 79.991.482,75 1 49.82^793,17 2031 181.504.340,09 84.037.944,96 ft7.46é.395,13 2032 125.942.536,85 87.637.409,15 3ÍL305.127,70 2033 63.277.432,35 90.884.170,29 -27^06.737,94
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil nAEBAIRAA PABX- 0\*\*Í95) 623-1410 • Far 0\*\*Í95I623-2344/623-9945
 
 t\^^Ã
 

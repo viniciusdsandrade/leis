@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.848, DE 24 DE JULHO DE 2023.
 
 Cria o Piano Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar Indigena no Estado de Roraima - PANDEFLORR e o Fundo Estadual de Desenvolvimento Florestal para Agricultura Familiar e Agricultura Familiar indigena no Estado de Roraima - FUNDEFLORR
@@ -59,8 +55,6 @@ XII - observar a Lei Federal nº 12.187, de 29 de dezembro de 2009, que institui
 
 XIII - observar a Lei n° 12.651, de 25 de maio de 2012, Código Florestal Brasileiro, que dispõe sobre a proteção da vegetação nativa; altera as Leis nº 6.938, de 31 de agosto de 1981, nº 9.393, de 19 de dezembro de 1996, e n° 11.428, de 22 de dezembro de 2006; revoga as Leis nº 4.771, de 15 de setembro de 1965, e nº 7.754, de 14 de abril de 1989, e a Medida Provisória n° 2.166-67, de 24 de agosto de 2001, e suas disposições legais;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18/ pg. 2
-
 XIV - observar a Lei n° 14.119, de 13 de janeiro de 2021, institui a Política Nacional de Pagamento por Serviços Ambientais; e altera as Leis n° 8.212, de 24 de julho de 1991, nº 8.629, de 25 de fevereiro de 1993, e nº 6.015, de 31 de dezembro de 1973, Art. 4º, I - orientar a atuação do poder público, das organizações da sociedade civil e dos agentes privados em relação ao pagamento por serviços ambientais, de forma a manter, recuperar ou melhorar os serviços ecossistêmicos em todo o território nacional;
 
 XV - cumprimento, pelos programas vinculados ao PANDEFLORR, das disposições estabelecidas na Lei Complementar n° 323, de 2 de agosto de 2022, que instituiu o Zoneamento Ecológico-Econômico do Estado de Roraima - ZEE/RR;
@@ -82,8 +76,6 @@ IV - assegurar a produção florestal, dispor de madeira, por meio de florestame
 V - promover o desenvolvimento econômico sustentável da atividade florestal, por meio do estímulo à utilização racional dos recursos naturais disponíveis, em especial da floresta plantada;
 
 VI - favorecer a inserção da atividade florestal na ação produtiva rural como alternativa de renda para as pequenas posses, propriedades de até quatro módulos fiscais, nas terras indígenas com interveniência dos órgão tutelares e organizações locais quando houver;
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18 / pg. 3
 
 VII - desenvolver os projetos para aplicar as políticas públicas para especialmente recuperar areas degradadas, areas de preservação permanente, reserva legal e retlorestar nas areas úteis todos com fins de gerar emprego e renda familiar.
 
@@ -241,8 +233,6 @@ IV - Secretaria de Agricultura, Desenvolvimento e Inovação - SEADI;
 
 V - Assembleia Legislativa do Estado de Roraima - ALE/RR;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18/ pg.8
-
 VI - Agência de Fomento do Estado de Roraima S/A - DESENVOLVE RORAIMA;
 
 VII - Secretaria de Estado do Índio - SEI;
@@ -275,8 +265,6 @@ XIV - Universidade Federal de Roraima - UFRR.
 
 II - estabelecer a agenda de reuniões e torná-la pública;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18/ pg. 9
-
 !!! - fomentar processo de certificação florestal para a garantia da origem da matéria-prima de florestas plantadas;
 
 V - estabelecer mecanismos para a comercialização de créditos, derivados de florestas incentivadas pelo PANDEFLORR;
@@ -304,9 +292,3 @@ sei. Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 24/07/2023, às assinatura eletronica
 
 13:04, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 9366625 e o código CRC D77D70F2.
-
-13101.0001532/2023.18 9463419V6
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9463419 SEI 13101.0001532/2023.18/ pg. 10

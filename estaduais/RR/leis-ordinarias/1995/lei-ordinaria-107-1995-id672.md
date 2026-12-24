@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI N° 107/95 de 12 de dezembro de 1995.
 
 'Dispõe sobre a denominação da Unidade de Medicina Legal Estadual, sediada em Boa Vista".

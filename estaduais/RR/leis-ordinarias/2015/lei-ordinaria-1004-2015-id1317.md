@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 :\*-• L-.iM \_Ib:S.nilUfl / ^fliffM--^-^ 13:36 091809 2/2
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1004 DE 20 DE JULHO DE 2015.
 
 Dispõe sobre a divulgação da Lei Federal n° 11.340, de 7 de agosto de 2006 - Lei Maria da Penha, em todos os Estabelecimentos Públicos de Ensino do Estado de Roraima.

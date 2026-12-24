@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \
 
-@ Estado de Roraima Amazânia: património dos brasileiros
-
 LEI Ne 1.660, DE l9 DE ABRIL DE 2022
 
 Dispõe sobre o Plano de Cargos, Carreiras e Remunerações do quadro de professores efetivos da Universidade Estadual de Roraima - UERR,e dá outras providências.

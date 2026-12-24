@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 À--~/
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 446 DE 14 DE JUNHO DE 2004
 
 "Estabelece novos parâmetros para negociações de dívidas resultantes de operações de créditos contratadas pelo extinto Banco do Estado de Roraima S.A. - BANER, cujas cobranças estão a cargo da Agência de Fomento do Estado de Roraima S.A. - AFERR, conforme disposto na Lei n° 180, de 25 de setembro de 1997, e dá outras providências".
@@ -44,8 +42,6 @@ III - sobre os encargos de que tratam o inciso I, alíneas "a", "b" e "c" deste 
 t % GABINETE DO GOVERNADOR ^ íflfír Palácio Senador Hélio Campos • Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 . \_ Mcp II - 14/6/2004 08:02:14
 
 \^^JV
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 2o** Os parâmetros para negociação de dívidas relativas a empréstimos e de financiamentos concedidos pelo extinto Banco do Estado de Roraima S.A. - BANER, com recursos próprios e de repasses do FNO, do FINAME/BNDES e FUNGETUR, para operações -#de crédito industrial, agro-industrial, comercial e de serviços, serão os seguintes:
 
@@ -73,8 +69,6 @@ II - Sobre os encargos de que tratam este artigo, serão concedidos bônus de ad
 
 (-. m GABINETE DO GOVERNADOR fefí:r Palócio Senador Hélio Campos • Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil - CEP 69.301-380 GOVO^O DE RORAIMA Te,s-: (095) 623-1663/623-1979/623-1410- Fax: (095)623-2410 eKuiwuAiA Contfictit ticMudar Mcp II - 14/6/2004 08:31:23
 
-"AMAZÔNIA) PATRIMÔNIO DOS BRASILEIROS"
-
 **Art. 4o** Os contratos de negociação de dívidas formalizadas sob a égide desta Lei conterão cláusula estabelecendo que os encargos financeiros serão revistos sempre que a Taxa de Juros de Longo Prazo - TJLP apresentar variação acumulada, superior a 30% (trinta por cento), para mais ou para menos.
 
 **Art. 5o** No caso de atrasos no pagamento de uma ou mais parcelas, superiores a 60 (sessenta) dias, o mutuário perderá, sem prejuízo das medidas judiciais cabiveis, inclusive de natureza executória, todo e qualquer benefício, concedido por esta Lei.
@@ -96,8 +90,6 @@ Parágrafo Único. Cumpridas as condicionantes previstas neste artigo, as formal
 ( -m GABINETE DO GOVERNADOR fèfif Palácio Senador Hélio Campos - Praçado Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 ocm^ROUUMA Mcp \t-^\?^ZrL%Vi9?9/
 
 II - 14/6/2004 08:34:01 Cora/jaude Mudar 623,41° -FQX: (095) 623'24,°
-
-"AMAZÔNIA! PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 12.** Os mutuários interessados na negociação, prorrogação, composição e assunção de dividas de que trata esta Lei deverão manifestar formalmente seu interesse junto à Agência de Fomento do Estado de Roraima S.A. - AFERR, no prazo máximo de 180 (cento e oitenta) dias a contar da publicação desta Lei.
 
@@ -124,8 +116,6 @@ II - volume de recebimentos no período com relação aos efetivos pagamentos.
 GABINETE DO GOVERNADOR yvj. r Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOV^aouuMA ^Lebb II<095) 62l^i623-1979/623-.410 -Fax: (095) 623-2410 - 11/6/2004 16:59:14 (.tmtgmi de Mndur
 
 , /
-
-"AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 20.** Os recursos oriundos do pagamento das dívidas desta Lei serão reaplicados pela AFERR para financiar novos projetos no setor produtivo, conforme Plano estadual.
 

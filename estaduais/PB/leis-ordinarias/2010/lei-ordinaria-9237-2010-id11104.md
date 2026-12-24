@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que este
-
-LEI foi publicada no DOE. Nosta Daa 22 1 02 / 2010 Vera Lúcia zá Gerência Executiva de Registro de Atos a Legislação da Casa Civi do Governador
-
-LEI N° 9.237 , DE 21 DE SETEMBRO DE 2010
+LEI Nº 9.237, DE 21 DE SETEMBRO DE 2010.
 
 AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA
 

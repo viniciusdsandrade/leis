@@ -49,8 +49,6 @@ X - que se encontram nas categorias 2, 3 e 4 dos Critérios de Elegibilidade da 
 
 XI - que apresentamdismenorreia não resolvida com outros métodos ou tratamentos;
 
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista -- Roraima -- Brasíl. Fone (95) 4009-5500/5501 ALE-RR na internet: !!!!p$;ZZêL:11L:jeg:br/.
-
 OPoderdoPa/o
 
 Xll - portadoras do vírus HIV;
@@ -66,5 +64,3 @@ Art. 4' As despesascom a execução da presente lei correrão por conta das dota
 Art. 5' Esta lei entra em vigor na data de sua publicação,revogadasas disposiçõesem contrario
 
 Palácio Antânio Marfins, 27 de dezembro de 202 1
-
-Praça do Centro Cívico, 202 -- Centro - CEP 69301-380 -- Boa Vista -- Roraíma -- Brasil cone (95) 4009-5500/5501 ALE-RR na intemet: 1l!!ps;Z/aLn.:!sa:bd.

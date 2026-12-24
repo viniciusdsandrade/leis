@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-·~;enntCU, VCIIG V"' ""'" • •- - "
-
-LEI foi publicada no DOE. nesta Data :J6 06 o Ger ia Executiva de Registro de Atos e ' -:>f\ic;l<>r~" rt~ Casa Civil do Gc.vernador
-
-ESTADO DA PARAÍBA
-
-LEI No 8.255 ,DE 25 DE JUNHO DE 2007
+LEI Nº 8.255, DE 25 DE JUNHO DE 2007.
 
 Denomina de Ernesto Heráclito do Rêgo a Rodovia Estadual que liga o Município de Alcantil à Rodovia Federal BR-101, neste Estado.
 

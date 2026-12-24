@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-\*Amazônia: Patrimônio dos brasileiros\*
-
 EMENDA À CONSTITUIÇÃO N° 061/19 Dispõe sobre as regras relativas à execução das emendas orçamentárias originárias do Poder impositivas Legislativo e dá outras providências.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e ela, nos termos do art. 39, § 3°, da Constituição Estadual, promulga a seguinte Emenda ao Texto Constitucional:
@@ -54,8 +52,6 @@ III - REVOGADO.
 **Art. 5º** Aditem-se os §§7° a 9º ao artigo 113 da Constituição do Estado de Roraima, que passa a vigorar com as seguintes redações:
 
 - Praça do Centro Cívico, 202 - DIRETO (95) 3623-1420 Tele fax (95) 3623 - 9409
-
-"Amazônia: Patrimônio dos brasileiros"
 
 **Art. 113** [...]
 

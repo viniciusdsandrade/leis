@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para es deslios fins, que esta - El fol publicada no D DE. 1n92Da Ba19112013
-
-corincia Exocativa de Regisiro de Atos u Legislação de Guse Civil do tavernador.
-
-ESTADO DA PARAÍBA
-
-Casa-la Epitáclo Pessoa
-
-LEI N° 9.958, DE 21 DE JANFIRO DE 2013.
+LEI Nº 9.958, DE 21 DE JANEIRO DE 2013.
 
 AUTORIA: DEPUTADO HERVAZIO BEZERRA
 

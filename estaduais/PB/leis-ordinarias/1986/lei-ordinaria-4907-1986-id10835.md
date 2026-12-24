@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-;a - Certifi,~, pari! os devidos fins, quo; ~:;h·
-
-LEi foi pUblicada no DOE, nestfl Data
-
-GOV~RNO D A PA RAIBA ~~í?~~ ri~~, S-c{\_\_,., j G::HénciCl Execu th'iJ de Regi~:tfO d~ r\ i:."S 3 \. ."'!t;ISlrlC,?:j dr.J Ca3B Civil G.J G OVf-~m ~ (jo '
-
-LEI N ,O 4.907 ,de 23 de dezembro de 19 86
+LEI Nº 4.907, DE 23 DE DEZEMBRO DE 1986.
 
 Dispõe sobre o Estatuto do Magistério Público do Estado da Paraíba.
 

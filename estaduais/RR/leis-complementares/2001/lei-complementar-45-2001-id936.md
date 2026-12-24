@@ -57,10 +57,6 @@ CARGOS COMISSIONADOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO
 
 лишу
 
-Palácio Antônio Martins - Praça do Centro Cívico, 262 PABX: (95) 623-151d)- Telefax: (95) 623-0033
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 ## ANEXO IX
 
 DESCRIÇÃO DOS CARGOS COMISSIONADOS
@@ -109,10 +105,6 @@ Juízes de 1° grau
 
 **Art. 2°** As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias do Poder Judiciário a partir do Exercício Financeiro de 2002.
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 623-1516 - Telefax: (95) 623-0033 CEP: 69301-380 Boa Vista Brasil
-
-«Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 3°** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 **Art. 4°** Revogam-se as disposições em contrário.
@@ -122,5 +114,3 @@ Patácio Antônio Martins, 18 de outubro de 2001.
 Dep. CELSO RODRIGUES W DERLEY
 
 Presidente em exercício
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 623-1516 - Telefax: (95) 623-0033

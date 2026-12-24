@@ -35,10 +35,6 @@ Palácio Senador
 
 raima
 
-Praça do Centro Cívico sfn’ CEP: 69.301-380 -Boa Vista-RR - Brasil E-maiI.:gabinete 6jigahgov.rr.gov.br Fone/Fax: (95)212t7930’2t217932
-
-“Amazônia: Património dos Brasileiros”
-
 ## ANEXO 1
 
 19 SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA 19102 CORPO DE BOMBEIROS MILITAR DO ESTADO DE RORAIMA FONTE: 100- RECURSOS ORDINÂRIOS RO -

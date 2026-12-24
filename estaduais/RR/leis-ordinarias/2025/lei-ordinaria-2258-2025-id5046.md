@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.258, DE 14 DE OUTUBRO DE 2025.
 
 Institui o Dia do Jovem Assembleiano no Calendário Oficial do Estado de Roraima, e dá outras providências.
@@ -56,9 +52,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 14/10/2025, às eletronica
 
 16:42, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19589212 e o código CRC 29CB8559.
-
-13101.0002653/2025.49 19703865v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19703865 SEI 13101.0002653/2025.49/ pg. 2

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos tins, que esta
+LEI Nº 8.984, DE 11 DE DEZEMBRO DE 2009.
 
-LEi foi publicada no DOE, nesta Data 13112/21
-
-seróncia Executiva de Registro de Atos e
-
-LEIN° 8.984 DE 11 DE DEZEMBRO DE 2009 tremein da Casa Civindo Goverador
+tremein da Casa Civindo Goverador
 
 AUTORIA: DEPUTADO AGUINALDO RIBEIRO
 

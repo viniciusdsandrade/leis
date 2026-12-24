@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.783, DE 16 DE JANEIRO DE 2023. Institui, no âmbito do estado de Roraima, a Política de Educação Digital nas Escolas - Cidadania Digital e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -67,4 +65,4 @@ Lei Ordinaria CASA CIVIL/DATL/LEGISLATIVO 7438753 SEI 13101 0000023/2023.78 / pg
 
 princípios, garantias, direitos e deveres para o uso da Internet no Brasil, na Lei n. 13.709, de 14 de agosto de 2018, Lei Geral de Proteção de Dados Pessoais (LGPD), bem como nas demais normas regulamentares da matéria, especialmente no Decreto Federal n. 9.204, de 23 de novembro de 2017, que institui o Programa de Inovação Educação Conectada, e no Decreto Federal n. 9.319, de 21 de março de 2018, que institui o Sistema Nacional para a Transformação Digital e estabelece a estrutura de governança para a implantação da Estratégia Brasileira para a Transformação Digital.
 
-**Art. 7°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura eletrônica 14:49, conforme Art. 59, XIII, "b", do Decreto N° 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov,br/autenticar informando o código verificador 7392439 e o código CRC 00DF1840. 13101.0000023/2023.78 7438753v3 Lel Ord naria CASA CIVIL/DATL/LEGISLATIVO 7438753 SEI 13101 0000023/2023.78 / pg 3
+**Art. 7°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura eletrônica 14:49, conforme Art. 59, XIII, "b", do Decreto N° 27.971-E/2019. 13101.0000023/2023.78 7438753v3 Lel Ord naria CASA CIVIL/DATL/LEGISLATIVO 7438753 SEI 13101 0000023/2023.78 / pg 3

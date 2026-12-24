@@ -37,8 +37,6 @@ III - cassação do alvará de funcionamento.
 
 **Art. 4o** - O Poder Executivo regulamentará a presente Lei no prazo de até 60 (sessenta) dias após sua publicação.
 
-Praça do Centro Cívico - Centro- Boa Vista - Roraima- Brasil - CEP: 69.301-970 Tels.: (095)623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440
-
 Art. 5o- Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 6o** - Revogam-se as disposições em contrário.
@@ -46,5 +44,3 @@ Art. 5o- Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos-RR, 30 de dezembro de 1997.
 
 AIRTOrTANTONIp^OLIGO Governador do Espado de Roraima em Exercício
-
-Praça do Centro Cívico - Centro - BoaVista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

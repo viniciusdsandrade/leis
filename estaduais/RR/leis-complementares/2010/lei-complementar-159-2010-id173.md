@@ -37,11 +37,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembléia Legislativa apro
 
 **Parágrafo único.** No cálculo do abono pecuniário será considerado o valor do adido de férias.
 
-**Art. 4°** As despesas decorrentes da execução desta Lei correrão à conta dos recursos
-
-Praça do Centro Cívico s/n"- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone .1 Fax: (95) 2121-7926 / 2121-7930
-
-orçamentários consignados ao Poder Judiciário, vedada abertura de crédito ou suplementação
+**Art. 4°** As despesas decorrentes da execução desta Lei correrão à conta dos recursos orçamentários consignados ao Poder Judiciário, vedada abertura de crédito ou suplementação
 
 orçamentária com essa finalidade.
 
@@ -52,8 +48,6 @@ orçamentária com essa finalidade.
 Palácio Senador Hélio Campos, 14 de abril de 2010.
 
 JOSÉ DFOAZNCHI TA-JUNIOR Governa r do Est do de Roraima
-
-Praça do Centro Cívico s/n"- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 ,' 2121-7930
 
 LEI COMPLEMENTAR N° 15 9 DE 14 DE ABRIL DE 2010.
 
@@ -83,8 +77,6 @@ TJ/NS-1 Psicólogo 05 4.819,06 24.095,30
 
 TOTAL 184 886.707
 
-Praça do Centro Cívico sal"- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930
-
 LEI COMPLEMENTAR N° 159 DE 14 DE ABRIL DE 2010.
 
 ANEXO II CARGOS EFETIVOS DE NÍVEL MÉDIO
@@ -107,8 +99,6 @@ TJ/NM-1 ! Telefonista 03 2.409,54 7.228,62
 
 TOTAL 490 1.180.674,60'
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR -- Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 CLM 13/0412010 17:45:21 EL
-
 LEI COMPLEMENTAR N° 15 9 DE 14 DE ABRIL DE 2010.
 
 ANEXO III CARGOS EFETIVOS DE NÍVEL FUNDAMENTAL
@@ -122,8 +112,6 @@ TOTAL I 40 55.200,00
 ANEXO IV VENCIMENTOS INICIAIS DOS CARGOS EFETIVOS
 
 CÓDIGO VENCIMENTO TJ/NS-1 4.819,06 TJ/NM-1 2.409,54 TJ/NF-1 1.380,00
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930
 
 LEI COMPLEMENTAR N°159 DE1 4 DE ABRILDE2010.
 
@@ -183,8 +171,6 @@ TJ/DCA-12 Chefe de Segurança e Transporte de Gabinete 13 , 2.088,25I 27.147,25
 
 TOTAL 250 I 1.183.860,04
 
-Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 2121-7930
-
 LEI COMPLEMENTAR N° 159 DE14 DE ABRIL DE 2010.
 
 ANEXO VII RESUMO DO QUADRO DE PESSOAL
@@ -192,5 +178,3 @@ ANEXO VII RESUMO DO QUADRO DE PESSOAL
 CARGOS QUANTIDADE SUBTOTAL Efetivos 714 2.122.581,60 Comissionados 250 1.183.860,04
 
 TOTAL 964 3.306.441,64
-
-Praça do Centro Cívico s/n'- Centro • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 CLM 13/04/2010 17:45.21 EL

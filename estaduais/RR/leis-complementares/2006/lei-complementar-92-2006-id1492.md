@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 ERRATA
 
 No Diário Oficial do Estado de Roraima n° 255, de 16 de janeiro de 2006,
@@ -92,8 +90,6 @@ V - os pedidos de habeas-corpus.
 **Art. 42-B.** Ao/Juiz de Direito da Vara Itinerante compete:
 
 L0 DE NON
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 I - conciliar e homologar acordos nas causas cíveis que envolvam as seguintes matérias:
 

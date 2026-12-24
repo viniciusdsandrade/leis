@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 >\^^A-
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" &
-
 CE
 
 cri
@@ -44,8 +42,6 @@ Art. Io Fica revogada a Lei n° 625, de 26 de dezembro de 2007, que dispõe sobr
 Palácio Senador Hélio Campos/RR, 3.7 de outubro de 2008.
 
 JOSÉ DE AWCHIETA JÚNIOR Governador qo Estado Jüe Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
 .'•'•\k. A:
 

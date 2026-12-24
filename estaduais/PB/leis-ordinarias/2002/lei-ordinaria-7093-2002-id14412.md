@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/14412"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2002/14412/14412_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.093, de 27 de junho de 2002
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os deVlt06 fins, que esta L E 1 foi publicada no O O E,
-
-~ -lesta Data '2 ~ I OG I 01..,....
-
-• ESTADO DA PARAÍBA -~~~q~~J ·:, f·6ncia Executiva de Regi9tro de At~ ~ Le1,1:s1ação da Casa Civil do Governado
-
-lEI N. 0 7.093 , DE 27 DE JUNHO DE 2002
+LEI Nº 7.093, DE 27 DE JUNHO DE 2002.
 
 Denomina de Deputado PEDRO PASCOAL DE OLIVEIRA, o Açude Mucutú, localizado no Município de luazei rinho, e dá outras providências.
 

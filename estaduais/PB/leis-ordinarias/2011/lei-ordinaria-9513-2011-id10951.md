@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.513, DE 14 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE,
-
-Ne.ta Data • .J5...);fL.If?~?i( ( &C1 (Ã , ilLca.\_.-"S.:'\...\_. Gerência Executiva de Regis~ru de Atos o LegislaçAo da Casa Civil do Govcmador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.513 ,DE 14 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO GUILHERME ALMEIDA
+AUTORIA: DEPUTADO GUILHERME ALMEIDA
 
 Considera a Festa do Bode Rei, do Município de Cabaceiras, Patrimônio Cultural e Imaterial do Estado da Paraíba.
 

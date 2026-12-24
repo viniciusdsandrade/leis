@@ -59,8 +59,6 @@ Deputado SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
 
-Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Ma Roraima Assembleia Legislativa - a saber dos a
 
 ANEXO ÚNICO
@@ -100,8 +98,6 @@ I - Auxiliar o presidente do Centro Inovação e Empreendedorismo junto à Mesa 
 II - Definir e acompanhar metas para o Centro de Inovação e Empreendedorismo em assuntos relacionados ao empreendedorismo local, à educação e à capacitação financeira da população e analisar os resultados das metas estabelecidas;
 
 III - Substituir a chefia nas suas ausências e impedimentos;
-
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
 CEP: 69.300-CG0 Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
 
@@ -153,8 +149,6 @@ III - Executar outras atividades compatíveis com o desempenho do cargo.
 
 ASSISTENTE OPERACIONAL CÓDIGO: CEPAM-VII ATRIBUIÇÕES:
 
-Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mall Roraima semblela Legisla - O sescter
 
 1- Auxiliar na elaboração de relatórios e outros documentos;
@@ -170,5 +164,3 @@ ASSISTENTE TÉCNICO CÓDIGO: CEPAM-VIII ATRIBUIÇÕES:
 !! - Atuar em auxílio a outros profissionais, oferecendo maior segurança e experiência nas atividades a serem executadas;
 
 III - Elaborar relatórios internos acerca dos Projetos executados de acordo com as necessidades.
-
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623

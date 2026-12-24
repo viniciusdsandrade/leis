@@ -42,7 +42,3 @@ Palácio Senador Hélio Campos/RR, 4 de agosto de 2021. DEMELLIA LEGISLATIVA DE 
 Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de sei. Roraima, em 04/08/2021, às 19:43, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. assinatura eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 2584890 e o código CRC A6043984.
-
-13101.0002920/2021.54 2585766v2

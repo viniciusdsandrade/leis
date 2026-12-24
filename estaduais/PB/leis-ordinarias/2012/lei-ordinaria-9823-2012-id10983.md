@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pa;;) os devirio~ í\ !~ :' . q '." ~ ~ ~t n LE~ foi publi c',Li :' ;. ., \::>::i ,:: ,
+LEI Nº 9.823, DE 06 DE JULHO DE 2012.
 
-Nos t" ";">-. ,.. Og ii . () :i-. '';;-dD/~ ;- \_\_\_lLPI0.. ... .. . .0 i?\ ..;,. ':li. .... '.' , G&10: .\: :.;.: •... .... . " .,:.. , • . ~ •~ " Lc ~l ; ~':- J; i~ .~. :) i j •.! (: .• ;' .; ':~., , \_ ..: ,\_ :.' ~ , :', : . ' .-: ';.i
-
-LEI N° 9.823 , DE 06 DE JULlIO DE 2012 AUTORIA: DEPUTADO JOÃO HE~RIQUE
+AUTORIA: DEPUTADO JOÃO HE~RIQUE
 
 .Dispõe sobre a publicação de Balanço Social, por entes do Poder Executivo do Estado da Paraíba e dá outras providências.
 

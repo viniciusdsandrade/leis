@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN0 328 de 17 de abril de 2002. g
 
 "Autoriza o Poder Executivo a doar, sem ônus, orò imóvel que especifica." ?

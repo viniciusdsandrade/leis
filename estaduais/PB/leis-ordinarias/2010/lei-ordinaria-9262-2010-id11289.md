@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que est
-
-LEI COMPLEMENTAR foi pyblicada pr DOS resta Dato 04 1122 2012
-
-Gerênca Execuliva de Registro de AtOS E Legislação da Casa Civil do Governano
-
-LEI N" 9.262 DE 03 DE DEZEMBRO DE 2010
+LEI Nº 9.262, DE 03 DE DEZEMBRO DE 2010.
 
 AUTORIA:PODER EXECUTIVO
 

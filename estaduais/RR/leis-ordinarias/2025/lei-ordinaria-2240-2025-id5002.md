@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.240, DE 23 DE JULHO DE 2025. Autoriza o Poder Executivo estadual a conceder anistia de correção monetária, juros de mora, multa e honorários advocatícios oriundos dos Convênios nº 091/2011 e 067/2012.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -25,4 +23,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Parágrafo único.** O débito consolidado, após o desconto dos valores de que trata o caput, poderá ser pago em até 48 (quarenta e oito) parcelas mensais, a contar da assinatura de termo de adesão ao parcelamento.
 
-**Art. 2°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 23 de julho de 2025. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 23/07/2025, às assinatura 17:15, conforme Art. 5°, XIII, "b", do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18483550 e o código CRC 116B675F. 13101.0001910/2025.25 18485160v3 PADA PBI DATI
+**Art. 2°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 23 de julho de 2025. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 23/07/2025, às assinatura 17:15, conforme Art. 5°, XIII, "b", do Decreto Nº 27.971-E/2019. eletrônica 13101.0001910/2025.25 18485160v3 PADA PBI DATI

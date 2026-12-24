@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazónia: Patrimõnio dos Brasileiros"
-
 LEI N" I 2 6 DE IR, DE JULHO DIFt 2017.
 
 Suprime o inciso VIII, do Artigo 2°, da Lei n° 584, de 28 de março de 2007, que dispõe sobre a criação do Conselho Estadual de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e da Valorização dos Profissionais da Educação - CONSELHO DO FUNDEB.

@@ -15,17 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os aevidos fins, que e~!a
+LEI Nº 9.689, DE 25 DE ABRIL DE 2012.
 
-tE
-
-LEI foi publicada no DO' ,
-
-Ne.'a g)h C;;;; =~:;:\_~,j:\_ G\ IJ I f}0f;L
-
-Gerência Executiva de Registro de AI·\_:" <J LegislaçAo da Casa Civil do Govornador
-
-LEI N° 9.689 , DE 25 DE ABRIL DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza O Poder Executivo a contratar financiamento com a Caixa Econômica Federal a oferecer garantias e dá outras providências correlatas,
 

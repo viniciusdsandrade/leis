@@ -36,5 +36,3 @@ Art. 4' O Poder Executivo regulamentará esta lei no que couber.
 Art. 5' Esta lei entra em vigor na data de sua publicação.
 
 Palácio Antânio Mastins, 14 de dezembro de 2022
-
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 -- Boa Vista -- Roraima Brasil. Pane (95) 4009-5500/550 1 ALE-RR na intemet: httos://al.rr.lea.br/.

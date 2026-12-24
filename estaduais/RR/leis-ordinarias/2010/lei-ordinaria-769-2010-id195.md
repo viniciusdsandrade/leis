@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 769 DE 5 DE ABRIL DE 2010. s é ac »
 
 "Fixa o índice de revisão geral anual, preceitiièda no art, 37, inciso X, da CF/88, exercício 2010, fâra as remunerações, subsídios, proventos e pendes dos servidores civis e militares, ativos e inativfa e pensionistas do Poder Executivo, das Autarquia^ e Fundações Públicas Estaduais, e dá oufras providências". i

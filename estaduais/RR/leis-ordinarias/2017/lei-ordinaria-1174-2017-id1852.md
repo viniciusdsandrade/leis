@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N.° 1.174 DE ii DE ABRIL DE 2017.
 
 Dispõe sobre a revisão geral anual da remuneração dos servidores públicos ativos e inativos do Tribunal de Contas do Estado de Rorahaa e dá outras providências.

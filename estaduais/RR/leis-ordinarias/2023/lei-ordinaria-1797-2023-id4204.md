@@ -39,8 +39,6 @@ Vlll - inibir ou proibir a admissão ou o acesso proHlssional em qualquer estabe
 
 IX - restringir o acessoou o uso de transportespúblicos, como ânibus, táxis e similares;
 
-Praça do Centro Cívico, 202 -- Centro Fone (95) 3623-1395 Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraíma -- Brasil ALE na Intemet: )ylyw:a!:ír:lsgbr
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ;Am azânia: Património dos Bmsileü'os"
 
 X - recusar, negar, impedir ou dificultar a inscrição ou ingresso de aluno em
@@ -57,8 +55,6 @@ Art. 7' As penalidades aplicáveis aos que praticarem atos de discriminação ou
 
 $ 2' As penas mencionadas neste artigo não se aplicam aos órgãos e empresas públicas, cujos servidores públicos, no exercício de suas funções, responsáveispelos atou serão punidos pessoalmentena fomla do artigo 114 da Lei Complementar n' 053 ou do Regime Jurídico a que se submete. g 3' Quando a inÊação à presente lei estiver associada a atos de violência, o poder público estadual, através do órgão competente, oferecerá imediata representaçãoao Ministério Público para serem adotadas asmedidas civis e penais cabíveis. g 4' As sanções previstas nesta lei não excluem a responsabilização civil ou criminal do inÊator.
 
-Praça do Centro Cívico, 202 -- Centro Fone (95) 3623-1395 -- Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima -- Brasil ALE na Intemet: M!)yW:a!:n.:!ea:b.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROR.ALMA ",Amazânia: Patrhiõnio dos Bmsileiros"
 
 Art. 8' Fica o Poder Executivo autorizado a criar o Fundo Estadual de EnÊ'entamento à Homofobia e Promoção.da Cidadania LGBTQl+, para o qual se reverterão as multas arrecadadas, que serão aplicadas em ações de enÊentamento à homofobia e promoção da cidadania LGBTQl+. ' ' '
@@ -68,5 +64,3 @@ Art. 9' O Poder Executivo regulamentará a presente lei no que couber.
 **Art. 10.** Esta lei entra em vigor na data de sua publicação
 
 Palácio Antõnio Augusto Marfins, 23 de janeiro de 2023
-
-Praça do Centro Cívico, 202 -- Centro cone (95) 3623-1395 Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima Brasil -- ALE na Intemet: )!SlW:a!:E:lÊg:!21

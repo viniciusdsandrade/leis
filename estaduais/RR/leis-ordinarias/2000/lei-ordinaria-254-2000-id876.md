@@ -107,8 +107,6 @@ II - Programas de repovoamento do e rios, lagos e lagoas, com alevinos de peixes
 
 £ 9 Qg GAÔINÉTE DO GOVERNADOR AAAA Palácio Senador Hélio Campos - Praça doCenlro Cívico -Centro - Boa Vota - Roraima - Brasil - CEP: 69501-970 GOVERNO Teto.: (095) 623-1663 / 623-1979 / 623-1410 - Fax: (095) 623-2440 D6 RORAIMA
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 **Parágrafo único.** Ao turista em atividade pesqueira, será concedida licença especial temporária, correspondente ao período em que estiver no Estado.
 
 **Art. 13** A utilização de iscas vivas em forma de alevinos, somente permitida quando oriundas da aquicultura, ficando a produção sujeita à autorização da Secretaria de Estado da Agricultura e Abastecimento/SEAAB.

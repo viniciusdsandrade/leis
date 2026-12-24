@@ -63,8 +63,6 @@ VIII - receitas decorrentes da cobrança de cópias reprográficas extraídas po
 
 IX - o produto da vendade cópiasde editaisde licitação;
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 621-4000 -Telefax: (95) 623-0033 / 623-9409 CEP: 69301-380 - Boa Vista - Roraima - Brasil - ALE-RR na Internet: www.al.rr.gov.br
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 X - cobrança de valores pelo fornecimento de impressose publicações;
@@ -98,5 +96,3 @@ Art 10. Revogam-se as disposições em contrário.
 Palácio Antônio Martins, 28 de março de 2005.
 
 Deputado MECIAS DE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 -PABX: (95) 621-4000 -Telefax: (95) 623-0033 / 623-9409 CEP: 69301-380 - Boa Vista - Roraima • Brasil - ALE-RR na Internet: www.al.rr.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-@ Estado de Roraima Amazõnia: património dos brasileiros
-
 LEI N9 1.547, DE 22 DE NOVEMBRO DE 2021
 
 Dispõe sobre o dever de inserção do símbolo mundial da conscientização sobre o transtorno do Espectro Autista TEA, nas placas de atendimento prioritário, no âmbito do Estado de Roraima .
@@ -43,8 +41,6 @@ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 ::A autenticidadedo documento pode ser conferida no
 
-W endereço informando o código verificador 3396601 e o código CRC F93E2EF2.
-
-13101.0004258/2021.77 3436262v2
+W endereço informando o
 
 :\ Q Ã r'~ }\ /! i /Í') Ã "l' 'í"i\

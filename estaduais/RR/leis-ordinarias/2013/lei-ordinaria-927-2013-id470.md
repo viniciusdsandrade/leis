@@ -34,5 +34,3 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 Palácio Senador Hélio Campos/RR, 17 de Setembro de 2013.
 
 JOSÉ DE ANCHIETA JUNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 Leandro.Bastos - 16/09/2013 11:19:32 DATLICasa Civil - datl.casacivil.rr@bol.com.br

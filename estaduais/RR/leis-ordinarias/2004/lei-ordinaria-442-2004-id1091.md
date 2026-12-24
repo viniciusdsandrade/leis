@@ -86,5 +86,3 @@ II - outras fontes.
 Palácio Antônio Martins, 02 de abril de 2004
 
 v/y V> CIASl>frJESÜS Presidente
-
-Palácio AntônioMartins - Praça do Centro Choco, 202 - PABX (95) 621-4000 - Tetefax (95) 623-1420 W3k CEP: 69.301-380 BoaVista Roraima- Brasil

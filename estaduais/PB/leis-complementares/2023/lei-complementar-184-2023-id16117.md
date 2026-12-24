@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/16117"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2023/16117/16117_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 184, de 03 de maio de 2023
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que esta
+LEI COMPLEMENTAR Nº 184, DE 03 DE MAIO DE 2023.
 
-LEI COMPLEMENTAR foi publicada no DOE. Nesta Data\_lB\_/~ /~
-
-, - , C/4°' Uqb çci: Ger~nci~ Executiva de Registro de Atos e ESTADO DA P ARAIBA Leors!acao da Casa Civi! do Governador
-
-LEI COMPLEMENTAR Nº DE 1\_8~ DE MAIO DE 2023. 03 AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+03 AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Acrescenta, altera e revoga dispositivos da Lei Complementar nº 96, de 03 de dezembro de 2010.
 

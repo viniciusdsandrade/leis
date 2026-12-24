@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Cortes: pera os devidos fins, que esta ida ford ficada no DOE, nesta Data 1=2010
-
-1 a 1220 55 eroncia exectava de Roge 0052000 Legislação da Casa Civil ou Goi sinaig
-
-LEI N° 9.296 , DE 29 DE DEZEMBRO DE 2010
+LEI Nº 9.296, DE 29 DE DEZEMBRO DE 2010.
 
 AUTORIA: DEPUTADO LEONARDO GADELHA
 

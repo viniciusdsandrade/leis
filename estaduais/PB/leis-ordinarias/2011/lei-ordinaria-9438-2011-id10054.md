@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certi~co, para os devidos fins, que esla
+LEI Nº 9.438, DE 14 DE SETEMBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.tat i C55;:l.J211. =~~~~~'-'''''~:-::7:'v;.s2t..-\_AO \_\_ Ge nela Executiva de Registro de Atos e Leglalaçlo da Casa CI .... II do GQvernadQf
-
-LEI N" 9.438 ,DE 14 DE SETEMBRO DE 2011 AUTORIA: DEPUTADO JANDHUY CARNEIRO
+AUTORIA: DEPUTADO JANDHUY CARNEIRO
 
 Dispõe sobre a obrigatoriedade da empresa de energia elétrica disponibilizar o endereço completo do usuário.
 

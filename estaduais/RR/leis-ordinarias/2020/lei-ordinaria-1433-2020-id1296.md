@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 24/09/2020 SEI/GRR - 0663269 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.433 DE 23 DE SETEMBRO DE 2020.
 
 Abre ao Orçamento Fiscal do Estado, em favor do Instituto de Pesos e Medidas do Estado de Roraima - IPEM, Crédito Especial por Superavit, no valor global de R$ 326.670,75 (trezentos e vinte e seis mil seiscentos e setenta reais e setenta e cinco centavos), para os fins que especifica.
@@ -48,12 +44,6 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em assinatura 23/09/2020, às 19:29, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
 eletronica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.n.gov.br/autenticar informando o código verificado: 0663269 e o código CRC 4BAB1060.
-
-16101.000004/2020.41 0663269v5
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=765567&infra\_sistema=... 1/1
 
 | CRÉDITO ESPECIAL | TOTAL | 326.670,75 326.670,75 326.670,75 | 326.670,75 326.670.75 | 326.670,75 |
 |---|---|---|---|---|

@@ -38,5 +38,3 @@ anualmente, no dia 09 de setembro. o qual passa a fazer parte do calendário com
 Palácio Antônio Martins. 25 de novembro de 2013.
 
 Deputado FRANCISCO DE SALES GUERRA NETO Presidente da Assembleia Legislativa do Estado de Roraima
-
-PALACIO ANTONIO AUGUSTO MARTINS Praça do Centro CiVIÇO. 202. Cedro • PABX (95) 4009.5500 CEP 69 301.380 - Boa Vista -Roraima Brasa - Sda way, al rr gov ar

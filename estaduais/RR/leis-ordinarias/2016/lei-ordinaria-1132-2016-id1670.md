@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-“Amazõnia: Patrimônio dos Brasileiros”
-
 LEI N° 1132 DE 6 DE DEZEMBRO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Justiça e Cidadania -

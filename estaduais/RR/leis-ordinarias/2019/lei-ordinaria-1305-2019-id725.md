@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-® GOVERNO DE RORAIMA :Amazõnia: Património dos Brasileiros
-
 i.Ei N' / 3tU;' DZ 3 DE ABRIL DE 2019
 
 Torna as operadoras de pl,anos de saúde obrigadas a fornecer por escrito as recusas dos ateKdimenÍoscaos seus conveniados.
@@ -28,5 +26,3 @@ Art. I' As operadoras de planos de saúde ficam obrigadas a fomecer documento h�
 Art. 2' Esta Lei entra em vigor na data de sua publicação. g g Palácio Senador Hélio Campos, 3 de abril de 2019
 
 ANTONIO DENARIUM Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:(95) 21217930/ 21217932 nazareno.lesse 0 1/04/2019 17: ll :25

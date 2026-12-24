@@ -37,8 +37,6 @@ Art. 1" Fica, no âmbito do estado de Roraima, regulamentada a profissão de Bom
 
 II - bombeiro civil líder, o formado como técnico em prevenção e combate a incêndio, em nível de ensino médio, comandante de guarnição em seu horário de trabalho;
 
-Praça do Centro Cívico sing- - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 III - bombeiro civil mestre, o formado em engenharia com especialização em prevenção e combate a incêndio, responsável por departamento de prevenção e combate a incêndio no âmbito da empresa para a qual foi contratado;
 
 **Parágrafo único.** As atividades de prevenção consistem em todas as atividades de manuseio e manutenção do sistema de prevenção a incêndio e pânico das edificações, realização de simulados no âmbito da empresa para a qual o bombeiro civil foi contratado, de acordo com o previsto no Código Estadual de Proteção Contra Incêndio e Emergência de Roraima e suas respectivas normas técnicas.
@@ -75,8 +73,6 @@ II — VETADO
 
 III — VETADO
 
-Praça do Centro Cívico sins' - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 IV - hipermercado: supermercado grande que, além dos produtos tradicionais, venda outros como eletrodomésticos e roupas;
 
 V - campus universitário: conjunto de faculdades e/ou escolas para especialização profissional e científica, instalado em imóvel com área superior a 3.000m2 (três mil metros quadrados).
@@ -109,11 +105,7 @@ VI - cancelamento da autorização para funcionamento.
 
 **§ 1°** - A reincidência agravará a pena a ser aplicada.
 
-Praça do Centro Cívico sins - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 Fone/Fax: (95) 21217930/ 21217932
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 **§ 2°** - As empresas e demais entidades que utilizam do serviço de bombeiro civil poderão firmar convênios com o Corpo de Bombeiros Militar de Roraima para assistência técnica e aperfeiçoamento dos seus profissionais.
 
@@ -124,5 +116,3 @@ Fone/Fax: (95) 21217930/ 21217932
 Palácio Senador Hélio Campos/RR, 19 de fevereiro de 2018.
 
 CAMP Governadora do Estado ale Roraima
-
-Praça do Centro Cívico s/n9 CEP: 69.301-380 -Boa Vista-RR — Brasil

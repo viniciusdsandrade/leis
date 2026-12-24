@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 (-] Roraima
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 DECRETO LEGISLATIVO N. 049/2025
 
 Declara de utilidade pública o Náutico Futebol Clube.
@@ -36,5 +34,3 @@ Palácio Antônio Augusto Martins, 25 de junho de 2025.
 Deputado Esta nal SOLDADO SAMPAIO
 
 Presidente da Assembl a Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

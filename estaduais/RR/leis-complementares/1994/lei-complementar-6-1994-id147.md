@@ -81,9 +81,9 @@ XXI - encaminhar à Assembléia Legislativa, Projeto de Lei sobre a criação, t
 
 XXII - elaborar sua proposta orçamentária, observada as normas estabelecidas na Lei de Diretrizes Orçamentárias.
 
-**§ 12** - No julgamento das contas e na fiscalização que lhe compete, o Tribunal decidirá sobre a legalidade, a legi timidade e economicidade dos atos de gestão e das despesas deles decorrentes, bem como sobre a aplicação de subvenções, auxílios e a renúncia de receitas.
+**§ 1º** - No julgamento das contas e na fiscalização que lhe compete, o Tribunal decidirá sobre a legalidade, a legi timidade e economicidade dos atos de gestão e das despesas deles decorrentes, bem como sobre a aplicação de subvenções, auxílios e a renúncia de receitas.
 
-**§ 22** - A respo ta a consulta, concernente à matéria de sua competôncia, a que e efere o inciso XIII, tem caráter normativo e constitui pré-j demento da tese, mas não do fato concreto.
+**§ 2º** - A respo ta a consulta, concernente à matéria de sua competôncia, a que e efere o inciso XIII, tem caráter normativo e constitui pré-j demento da tese, mas não do fato concreto.
 
 - 03 -
 
@@ -177,21 +177,21 @@ metidas a julgamento do Tribunal, sob forma de tomada ou presta ção de contas,
 
 **Art. 7º** - As Tomadas e Prestações de Contas, das en tidades e pessoas relacionadas na alínea "a", inciso I do art. 12 desta Lei, deverão estar disponíveis para julgamento no Tribunal até o dia 31 (trinta e um) de agosto de cada ano civil.
 
-**§ 12** - O descumprimento do prazo estabelecido neste artigo, sem justificativa aceita pelo Plenário, importará a aplicação de multa ao responsável pelo atraso, na forma do art. 63 desta Lei.
+**§ 1º** - O descumprimento do prazo estabelecido neste artigo, sem justificativa aceita pelo Plenário, importará a aplicação de multa ao responsável pelo atraso, na forma do art. 63 desta Lei.
 
-**§ 22** - O Tribunal poderá, a qualquer tempo, sem prejuízo do prazo consignado neste artigo, proceder a Tomada de Contas ou Tomada de Contas Especial das pessoas mencionadas na alínea "b", inciso I do art. 12 desta Lei, sempre que tomar conhecimento de irregularidades de que resulte dano ao Erário.
+**§ 2º** - O Tribunal poderá, a qualquer tempo, sem prejuízo do prazo consignado neste artigo, proceder a Tomada de Contas ou Tomada de Contas Especial das pessoas mencionadas na alínea "b", inciso I do art. 12 desta Lei, sempre que tomar conhecimento de irregularidades de que resulte dano ao Erário.
 
 **Art. 8º** - Diante da omissão no dever de prestar contas, da não comprovação da aplicação dos recursos repassados pe la União, pelo Estado ou Município, na forma prevista nos incisos II, III e V do art. 42 desta Lei, da ocorrencia de desfal- que ou desvio de dinheiro, bens públicos ou, ainda, da prática de qualquer ato ilegal, ilegítimo ou antieconOmico, de que resulte dano ao Erário, a autoridade administrativa competente, sob pena de responsabilidade solidária, deverá imediatamente adotar providencias objetivando a instauração de Tomada de Con tas Especial para apuração dos fatos, identificação dos reponsá veis e quantificação do dano.
 
-**§ 12** - Não ate dido o disposto no caput deste artigo, o Tribunal determinará a in tauração da Tomada de Contas Es pecial, fixando prazo para cump mento dessa decisão.
+**§ 1º** - Não ate dido o disposto no caput deste artigo, o Tribunal determinará a in tauração da Tomada de Contas Es pecial, fixando prazo para cump mento dessa decisão.
 
-**§ 22** - A Tomada Contas Especial, prevista no ca-
+**§ 2º** - A Tomada Contas Especial, prevista no ca-
 
 - 07 -
 
 put deste artigo e seu § 12, será, desde logo, encaminhada ao Tribunal para julgamento, se o dano causado ao Erário for de valor igual ou superior à quantia para esse efeito fixada pelo Tribunal em cada ano civil, na forma estabelecida no seu Regimento Interno.
 
-**§ 32** - Se o dano for de valor inferior à quantia re ferida no parágrafo anterior, a Tomada de Contas Especial será anexada ao processo da respectiva tomada ou prestação de contas anual do administrador ou ordenador de despesas, para julgamento em conjunto.
+**§ 3º** - Se o dano for de valor inferior à quantia re ferida no parágrafo anterior, a Tomada de Contas Especial será anexada ao processo da respectiva tomada ou prestação de contas anual do administrador ou ordenador de despesas, para julgamento em conjunto.
 
 **Art. 9º** - Integrarão a Tomada ou Prestação de Contas, inclusive a Tomada de Contas Especial, das pessoas relacionadas no art. 62, dentre outros elementos estabelecidos no Regimento Interno, os seguintes:
 
@@ -215,11 +215,11 @@ DECISÕES EM PROCESSOS DE TOMADA OU PRESTAÇÃO DE CONTAS
 
 **Art. 12** - A decisão em processo de Tomada ou Prestação de Contas, das pessoas e entidades relacionadas no artigo anterior, pode ser: preliminar, terminativa ou definitiva:
 
-**§ 12** - Preliminar é a decisão pela qual o Relator ou Tribunal, antes de pronunciar-se quanto ao mérito das contas, resolve sobrestar o julgamento, ordenar a citação ou a au diência dos responsáveis ou, ainda, determinar outras diligências necessárias ao saneamento do processo;
+**§ 1º** - Preliminar é a decisão pela qual o Relator ou Tribunal, antes de pronunciar-se quanto ao mérito das contas, resolve sobrestar o julgamento, ordenar a citação ou a au diência dos responsáveis ou, ainda, determinar outras diligências necessárias ao saneamento do processo;
 
-**§ 22** - Terminativa é a decisão pela qual o Tribunal ordena o trancamento das contas que forem consideradas iliqui- dáveis, nos termos dos Arts, 21 e 22 desta Lei;
+**§ 2º** - Terminativa é a decisão pela qual o Tribunal ordena o trancamento das contas que forem consideradas iliqui- dáveis, nos termos dos Arts, 21 e 22 desta Lei;
 
-**§ 39** - Definitiva é a decisão pela qual o Tribunal julga as contas regulares, regulares com ressalvas ou irregula res.
+**§ 3º** - Definitiva é a decisão pela qual o Tribunal julga as contas regulares, regulares com ressalvas ou irregula res.
 
 **Art. 13** - O Relator presidirá a instrução do processo, determinando, mediante despacho singular, de ofício ou por provocação do órgão de instrução, ou do Ministério Público jun to ao Tribunal, o sobrestamento do julgamento, a citação ou a audiência dos responsáveis ou outras providências consideradas necessárias ao saneamento dos autos, fixando prazo, na forma estabelecida no Regimento Interno, para o atendimento das dili gel-lojas, após o que submeterá o feito ao Plenário ou à Câmara respectiva para decisão de mérito.
 
@@ -233,13 +233,13 @@ III - se não houver débito, determinará a audi ência do responsável para, n
 
 IV - adotará o s medidas cabíveis.
 
-**§ 12** - O responsáv= ja defesa for rejeitada pelo Tribunal será cientificado par em novo e improrrogável prazo estabelecido no Regimento Inte q o, recolher a importância devi da.
+**§ 1º** - O responsáv= ja defesa for rejeitada pelo Tribunal será cientificado par em novo e improrrogável prazo estabelecido no Regimento Inte q o, recolher a importância devi da.
 
 - 09 -
 
-**§ 22** - Reconhecida pelo Tribunal a boa-fé, a liquidação tempestiva do débito atualizado monetariamente, sanará o processo, se não houver sido observada outra irregularidade nas contas.
+**§ 2º** - Reconhecida pelo Tribunal a boa-fé, a liquidação tempestiva do débito atualizado monetariamente, sanará o processo, se não houver sido observada outra irregularidade nas contas.
 
-**§ 32** - O responsável que não atender à citação ou à audiãncia será considerado revel pelo Tribunal, para todos os eleitos, dando-se prosseguimento ao processo.
+**§ 3º** - O responsável que não atender à citação ou à audiãncia será considerado revel pelo Tribunal, para todos os eleitos, dando-se prosseguimento ao processo.
 
 **Art. 15** - A decisão preliminar a que se refere o § 12 do art. 12 desta Lei poderá, a critério do Relator, ser publica da no Diário Oficial do Estado.
 
@@ -261,13 +261,13 @@ c) dano ao Erário, decorrente de ato de gestão i legal, ilegítimo ou antiecon
 
 d) desfalque, desvio de dinherio, bens ou valores públicos.
 
-**§ 12** - O Tribunal pode á ju gar irregulares as contas no caso de reincidência no des umpr mento de determinação de que o responsável tenha tido ci ia feita em processo de Tomada ou Prestação de Contas.
+**§ 1º** - O Tribunal pode á ju gar irregulares as contas no caso de reincidência no des umpr mento de determinação de que o responsável tenha tido ci ia feita em processo de Tomada ou Prestação de Contas.
 
 - 10 -
 
 GOVERNO DO ESTADO DE ROMENA
 
-**§ 22** - Nas hipóteses do inciso III alíneas "c" e
+**§ 2º** - Nas hipóteses do inciso III alíneas "c" e
 
 "d" deste artigo, o Tribunal, ao julgar irregulares as contas, fixará a responsabilidade solidária:
 
@@ -275,7 +275,7 @@ a) do agente público que praticou o ato irre gular; e
 
 b) do terceiro que, como contratante ou parte interessada na prática do mesmo ato, de qualquer modo haja concorrido para o cometimento do dano apurado.
 
-**§ 32** - Verificada a ocorrência prevista no parágra fo anterior deste artigo, o Tribunal providenciará a imediata remessa de cópia da documentação pertinente ao Ministério Público junto ao Tribunal para ajuizamento das Ações Civis e Pe nais Cabíveis.
+**§ 3º** - Verificada a ocorrência prevista no parágra fo anterior deste artigo, o Tribunal providenciará a imediata remessa de cópia da documentação pertinente ao Ministério Público junto ao Tribunal para ajuizamento das Ações Civis e Pe nais Cabíveis.
 
 ###### SUBSEÇÃO I
 
@@ -321,9 +321,9 @@ com aviso de recebimento; e
 
 III - por edital publicado no Diário Ofici al do Estado, quando o seu destinatário não for localizado.
 
-**§ 12** - A comunicação de rejeição dos fundamentos da defesa ou das razoes de justificativa será transmitida ao responsável ou interessado, na forma prevista neste artigo.
+**§ 1º** - A comunicação de rejeição dos fundamentos da defesa ou das razoes de justificativa será transmitida ao responsável ou interessado, na forma prevista neste artigo.
 
-**§ 22** - O comparecimento espontâneo do responsável ou interessado supre a falta da citação ou da notifica ção.
+**§ 2º** - O comparecimento espontâneo do responsável ou interessado supre a falta da citação ou da notifica ção.
 
 **Art. 24** - A decisão definitiva será formalizada nos termos estabelecidos no Regimento Interno, por acórdão, cuja publicação no Diário Oficial do Estado constituirá:
 
@@ -405,11 +405,11 @@ III - revisão.
 
 **Art. 35** - Cabem embargos de declaração para corri gir obscuridade, omissão ou contradição da decisão recorrida.
 
-**§ 12** - Os embargos de declaração podem ser apostos por escrito pelo responsável ou interessado, ou pelo Ministério Público junto ao Tribunal, dentro do prazo de 10 (dez) di-
+**§ 1º** - Os embargos de declaração podem ser apostos por escrito pelo responsável ou interessado, ou pelo Ministério Público junto ao Tribunal, dentro do prazo de 10 (dez) di-
 
 as, contados na forma prevista no 33 desta Lei.
 
-**§ 22** - Os embargos d aração suspendem os pra zos para cumprimento da decisão e ada e para interposição dos recursos previstos nos incisos III do art. 33 desta Lei.
+**§ 2º** - Os embargos d aração suspendem os pra zos para cumprimento da decisão e ada e para interposição dos recursos previstos nos incisos III do art. 33 desta Lei.
 
 - 15 -
 
@@ -505,23 +505,23 @@ IV - fiscalizar forma estabelecida no Regimento Interno, a aplicação de sos re
 
 - 19 -
 
-**§ 12** - As inspeções e auditorias de que trata esta
+**§ 1º** - As inspeções e auditorias de que trata esta
 
 Seção serão regulamentadas no Regimento Interno e realizadas por servidores do Tribunal.
 
-**§ 22** - O Tribunal comunicará às autoridades compe tentes dos Poderes do Estado e dos Municípios o resultado das inspeções e auditorias que realizar, para as medidas saneado ras das impropriedades e faltas identificadas.
+**§ 2º** - O Tribunal comunicará às autoridades compe tentes dos Poderes do Estado e dos Municípios o resultado das inspeções e auditorias que realizar, para as medidas saneado ras das impropriedades e faltas identificadas.
 
 **Art. 45** - Nenhum processo, documento ou informação poderá ser sonegado ao Tribunal em suas inspeções ou auditorias, sob qualquer pretexto.
 
-**§ 12** - No caso de sonegação, o Tribunal assinará prazo para apresentação dos documentos, informações e esclarecimentos julgados necessários, comunicando o fato à autoridade competente, para as medidas cabíveis.
+**§ 1º** - No caso de sonegação, o Tribunal assinará prazo para apresentação dos documentos, informações e esclarecimentos julgados necessários, comunicando o fato à autoridade competente, para as medidas cabíveis.
 
-**§ 22** - Vencido o prazo e não cumprida a exigência,o Tribunal aplicará as sanções previstas no art. 63, inciso VI desta Lei.
+**§ 2º** - Vencido o prazo e não cumprida a exigência,o Tribunal aplicará as sanções previstas no art. 63, inciso VI desta Lei.
 
 **Art. 46** - No inicio ou no curso de qualquer apuração, o Tribunal, de ofício ou a requerimento do Ministério Público , determinará cautelarmente o afastamento temporário do responsá vel, se existirem indícios suficientes de que, prosseguindo no exercício de suas funções, possa retardar ou dificultar a realização de auditoria ou inspeção, causar novos danos ao erário ou inviabilizar o seu ressarcimento.
 
-**§ 12** - Estará solidariamente responsável a autorida de superior competente que, no prazo determinado pelo Tribunal, deixar de atender a determinação prevista no caput deste artigo.
+**§ 1º** - Estará solidariamente responsável a autorida de superior competente que, no prazo determinado pelo Tribunal, deixar de atender a determinação prevista no caput deste artigo.
 
-**§ 22** - Nas mesmas circunstâncias do caput deste artigo e do parágrafo anterior, poderá o Tribunal, sem prejuízo das medidas previstas nos artigos 66 e 6 ecretar por prazo não superior a um ano, a indisponibilid de dos bens do responsável, tantos quantos considerados bastnt s para garantir o ressarcimento dos danos em apuração.
+**§ 2º** - Nas mesmas circunstâncias do caput deste artigo e do parágrafo anterior, poderá o Tribunal, sem prejuízo das medidas previstas nos artigos 66 e 6 ecretar por prazo não superior a um ano, a indisponibilid de dos bens do responsável, tantos quantos considerados bastnt s para garantir o ressarcimento dos danos em apuração.
 
 **Art. 47** - Ao proceder a fiscaliz o de que trata es
 
@@ -537,7 +537,7 @@ II - se verificar a ocorrência de irregularidade quanto à legitimidade ou econ
 
 **Art. 48** - Verificada a ilegitimidade de ato ou contrato, o Tribunal, na forma estabelecida no Regimento Interno, assinará prazo para que o responsável adote as providencias ne cessarias ao exato cumprimento da Lei, fazendo indicação expressa dos dispositivos a serem observados.
 
-**§ 12** - No caso de ato administrativo, o Tribunal,se não atendido;
+**§ 1º** - No caso de ato administrativo, o Tribunal,se não atendido;
 
 I - sustará a execução do ato impugnado;
 
@@ -545,9 +545,9 @@ II - comunicará a decisão à Assembléia Legisla tiva ou Câmara Municipal; e
 
 III - aplicará ao responsável a multa prevista no Art. 63, inciso II desta Lei.
 
-**§ 22** - No caso de contrato, o Tribunal, se não aten dido, comunicará o fato à Assembléia Legislativa ou Câmara Muni cipal respectiva, a quem compete adotar o ato de sustação e solicitar, de imediato, ao Poder Executivo as medidas cabíveis.
+**§ 2º** - No caso de contrato, o Tribunal, se não aten dido, comunicará o fato à Assembléia Legislativa ou Câmara Muni cipal respectiva, a quem compete adotar o ato de sustação e solicitar, de imediato, ao Poder Executivo as medidas cabíveis.
 
-**§ 32** - Se a Assembléia Legislativa, a Câmara Munici pal ou o Poder Executivo, no p -zo de 90 (noventa) dias, contados do recebimento da comun o do Tribunal, não efetivarem as medidas previstas no pará anterior, o Tribunal decidirá a respeito da sustação do co o.
+**§ 3º** - Se a Assembléia Legislativa, a Câmara Munici pal ou o Poder Executivo, no p -zo de 90 (noventa) dias, contados do recebimento da comun o do Tribunal, não efetivarem as medidas previstas no pará anterior, o Tribunal decidirá a respeito da sustação do co o.
 
 **Art. 49** - Verificad ocorrência de fraude comprova
 
@@ -591,7 +591,7 @@ II - alertar, formalmente, a autoridade administrativa competente para que insta
 
 **Art. 54** - Os responsáveis pelo controle interno,ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência de imediato ao Tribunal, sob pena de respon sabilidade solidária.
 
-**§ 12** - Na comunicação ao Tribunal, o dirigente do órgão competente indicará as providências adotadas para:
+**§ 1º** - Na comunicação ao Tribunal, o dirigente do órgão competente indicará as providências adotadas para:
 
 I - corrigir a irregularidade apurada;
 
@@ -599,7 +599,7 @@ II - ressarcir o eventual dano causado ao E- rário; e
 
 III - evitar ocorrências semelhantes.
 
-**§ 22** - Verificada na inspeção ou auditoria, ou no julgamento de contas, irregularidade ou ilegalidade que não te nha sido comunicada tempestivamente ao Tribunal, e provada a omissão, o dirigente do órgão de controle interno, na qualidade de responsável solidário, ficará sujeito às sanções previstas, para a espécie, nesta Lei.
+**§ 2º** - Verificada na inspeção ou auditoria, ou no julgamento de contas, irregularidade ou ilegalidade que não te nha sido comunicada tempestivamente ao Tribunal, e provada a omissão, o dirigente do órgão de controle interno, na qualidade de responsável solidário, ficará sujeito às sanções previstas, para a espécie, nesta Lei.
 
 **Art. 55** - Os Secretár e Estado e dos Municípios, ou SuperViSer da Área ou a a ade de nível hierárquico equivalente, emitirão, sobre as con as e o parecer de controle interno, expresso e indelega pronunciamento, no qual
 
@@ -615,11 +615,11 @@ CAPITULO IV DENÚNCIA
 
 **Art. 57** - Qualquer cidadão, partido político, associação ou sindicato é parte legítima para denunciar irregularidade ou ilegalidade perante o Tribunal;
 
-**§ 12** - A denúncia será apurada em caráter sigilo
+**§ 1º** - A denúncia será apurada em caráter sigilo
 
 so até que se comprove a sua procedência e somente poderá ser arquivada após efetuadas as diligencias pertinentes, mediante despacho fundamentado do responsável;
 
-**§ 22** - Reunidas as provas que indiquem a existên cia de irreguraridade ou ilegalidade, serão públicos os demais atos do processo, assegurando-se aos acusados a oportunida de de ampla defesa.
+**§ 2º** - Reunidas as provas que indiquem a existên cia de irreguraridade ou ilegalidade, serão públicos os demais atos do processo, assegurando-se aos acusados a oportunida de de ampla defesa.
 
 **Art. 58** - A denúncia sobre matéria de competência do Tribunal deverá referir-se a administrador ou responsável sujeito à sua jurisdição, ser redigida em linguagem clara e objetiva, conter nome legível do denunciante, sua qualificação e endereço, e estar acompanhada de prova ou indício concernente ao fato denunciado ou à existência de irregularidade
 
@@ -633,9 +633,9 @@ formuladas, até decisão definitiva sob e L matéria.
 
 - 24 -
 
-**§ 12** - Ao decidir, cabe ao Tribunal manter ou não sigilo quanto ao objeto e à autoria da denúncia.
+**§ 1º** - Ao decidir, cabe ao Tribunal manter ou não sigilo quanto ao objeto e à autoria da denúncia.
 
-**§ 22** - O denunciante não se sujeitará a qualquer sanção administrativa, cível ou penal, em decorre/leia da denúncia, salvo em caso de comprovada má-fé.
+**§ 2º** - O denunciante não se sujeitará a qualquer sanção administrativa, cível ou penal, em decorre/leia da denúncia, salvo em caso de comprovada má-fé.
 
 **Art. 60** - O denunciante poderá requerer ao Tribunal, certidão dos despachos e dos fatos apurados, a qual deverá ser fornecida no prazo máximo de 15 (quinze) dias, a contar do recebimento do pedido, desde que o respectivo processo de apuração tenha sido concluído ou arquivado.
 
@@ -695,9 +695,9 @@ pelo Tribunal nos termos dos arts. 62 e 63 desta Lei, quando pago após o vencim
 
 **Art. 69** - Os Conselheiros, em suas ausências e impedimentos por motivo de licença, férias ou outro afastamento legal, serão substituídos, mediante convocação do Presidente do Tribunal, pelos Auditores, observada a ordem de antiguidade no cargo, ou na maior idade, no caso de idêntica antigui dade.
 
-**§ 12** - Os Auditores serão também convocados pa ra substituir Conselheiros, para efeito d uorum, sempre que os titulares comunicarem ao Presidente d T ibunal ou da Câmara respectiva, a impossibilidade de compa e imento à Sessão.
+**§ 1º** - Os Auditores serão também convocados pa ra substituir Conselheiros, para efeito d uorum, sempre que os titulares comunicarem ao Presidente d T ibunal ou da Câmara respectiva, a impossibilidade de compa e imento à Sessão.
 
-**§ 22** - Em caso de vacância e cargo de Conse lheiro, o Presidente do Tribunal convocará ditor para exer- - 27 -
+**§ 2º** - Em caso de vacância e cargo de Conse lheiro, o Presidente do Tribunal convocará ditor para exer- - 27 -
 
 •
 
@@ -719,9 +719,9 @@ no Regimento Interno.
 
 **Art. 75** - O Tribunal poderá dividir-se em Câmaras, mediante deliberação da maioria absoluta de seus Conselheiros Titulares.
 
-**§ 12** - Não será objeto de de iberação das Câma- mas matéria de competência privativa enário, a ser definida no Regimento Interno.
+**§ 1º** - Não será objeto de de iberação das Câma- mas matéria de competência privativa enário, a ser definida no Regimento Interno.
 
-**§ 22** - A competência, o n o, a composição, a Presidência e o funcionamento das Cama serão reguladas no Regimento Interno.
+**§ 2º** - A competência, o n o, a composição, a Presidência e o funcionamento das Cama serão reguladas no Regimento Interno.
 
 - 28 -
 
@@ -731,19 +731,19 @@ CAPITULO III PRESIDENTE E VICE-PRESIDENTE
 
 **Art. 77** - Os Conselheiros elegerão o Presidente e Vice-Presidente do Tribunal para o mandato correspondente a um ano civil, permitida a reeleição apenas por 1 (um) período de igual duração.
 
-**§ 12** - A eleição realizar-se-á em escrutínio secreto em sessão ordinária no mês de dezembro ou, em caso de vaga eventual, na primeira sessão ordinária após a sua ocorrência, exigida a presença dos 03 (três) Conselheiros Titula res, enquanto permanecer este quorum.
+**§ 1º** - A eleição realizar-se-á em escrutínio secreto em sessão ordinária no mês de dezembro ou, em caso de vaga eventual, na primeira sessão ordinária após a sua ocorrência, exigida a presença dos 03 (três) Conselheiros Titula res, enquanto permanecer este quorum.
 
-**§ 22** - Decorridos os 10 (dez) primeiros anos e complementado o colegiado de 07 (sete), exirgir-se-á a presença de pelo menos 4 (quatro) titulares, inclusiveo que preside o ato.
+**§ 2º** - Decorridos os 10 (dez) primeiros anos e complementado o colegiado de 07 (sete), exirgir-se-á a presença de pelo menos 4 (quatro) titulares, inclusiveo que preside o ato.
 
-**§ 32** - O Vice-Presidente substituirá o Presidente em suas ausências ou impedimentos e exercerá as funções de Corregedor, cujas atribuições serão estabelecidas no Regimento Interno.
+**§ 3º** - O Vice-Presidente substituirá o Presidente em suas ausências ou impedimentos e exercerá as funções de Corregedor, cujas atribuições serão estabelecidas no Regimento Interno.
 
-**§ 42** - Na ausência ou impedimento do Vice-Presi- dente, o Presidente será substituído pelo Conselheiro mais antigo em exercício no cargo.
+**§ 4º** - Na ausência ou impedimento do Vice-Presi- dente, o Presidente será substituído pelo Conselheiro mais antigo em exercício no cargo.
 
-**§ 52** - O eleito para a vaga que ocorrer antes do término do mandato exercerá o cargo no período restante.
+**§ 5º** - O eleito para a vaga que ocorrer antes do término do mandato exercerá o cargo no período restante.
 
-**§ 62** - Não se procederá a nova eleição se a vaga ocorrer dentro dos 60 (sess t.) dias anteriores ao término do mandato.
+**§ 6º** - Não se procederá a nova eleição se a vaga ocorrer dentro dos 60 (sess t.) dias anteriores ao término do mandato.
 
-**§ 72** - A eleição do Pres dente precederá a do Vice-Presidente.
+**§ 7º** - A eleição do Pres dente precederá a do Vice-Presidente.
 
 § 8e - Considera á eleito o Conselheiro que
 
@@ -751,7 +751,7 @@ CAPITULO III PRESIDENTE E VICE-PRESIDENTE
 
 obtiver a maioria dos votos, não alcançando esta, proceder-se-á novo escrutínio entre os dois mais votados, decidindo-se afinal entre esses, pela antiguidade no cargo de Conse lheiro do Tribunal, caso nenhum consiga a maioria dos votos.
 
-**§ 92** - Somente os Conselheiros Titulares, ainda que em gozo de licença, férias ou ausências com causa jus tificada, poderão tomar parte das eleições, na forma estabe lecida no Regimento Interno.
+**§ 9º** - Somente os Conselheiros Titulares, ainda que em gozo de licença, férias ou ausências com causa jus tificada, poderão tomar parte das eleições, na forma estabe lecida no Regimento Interno.
 
 **§ 10** - O Presidente e o Vice-Presidente eleitos tomarão posse em sessão que se realizará na primeira semana do mês de janeiro do ano subsequente ao das eleições, exceto no caso de vaga eventual, quando a posse ocorrerá na própria sessão da eleição.
 
@@ -867,9 +867,9 @@ CAPITULO V AUDITORES
 
 **Art. 87** - Os auditores, em número de 7 (sete), serão nomeados pelo Governador do Estado mediante concurso público de provas e títulos, observada a ordem de classificação, dentre cidadãos que satisfaçam os requisitos exigidos para o cargo de Conselheiro do Tribunal de Contas e graduação em curso superior de Ciências Contábeis, Ciências Jurídicas, Ciências E conômicas ou de Administração.
 
-**§ 12** - O Auditor Geral de Contas será de livre esco lha do Presidente do Tribunal, dentre os auditores nomeados.
+**§ 1º** - O Auditor Geral de Contas será de livre esco lha do Presidente do Tribunal, dentre os auditores nomeados.
 
-**§ 22** - A comprovação de atividade profissional ou função pública, por mais de dez anos, que exija notários conhe cimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública, constitui título para efeito de concurso, a que se refere o caput deste artigo.
+**§ 2º** - A comprovação de atividade profissional ou função pública, por mais de dez anos, que exija notários conhe cimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública, constitui título para efeito de concurso, a que se refere o caput deste artigo.
 
 Art. 88- O Auditor, quando em substituição a Conselheiro, terá as mesmas, garantias e impedimentos, vencimentos e vantagens do titular e quando no exercício de suas atribuições funcionais, às de Juiz da mais alta entrãncia.
 
@@ -955,9 +955,9 @@ TITULO IV DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
 **Art. 103** - A fiscalização contábil, financeira, or çamentária, operacional e patrimonial do Tribunal de Contas do Estado, será exercida pela Assembléia Legislativa, na for ma da Constituição Estadual e do Regimento Interno.
 
-**§ 12** - O Tribunal enca hará à Assembléia Legislativa, trimestral e anualmente tório de suas atividades.
+**§ 1º** - O Tribunal enca hará à Assembléia Legislativa, trimestral e anualmente tório de suas atividades.
 
-**§ 22** - No relatório a1 o Tribunal apresentará análise da evolução dos custos de ntrole e sua eficiência, eficácia e economicidade.
+**§ 2º** - No relatório a1 o Tribunal apresentará análise da evolução dos custos de ntrole e sua eficiência, eficácia e economicidade.
 
 - 37 -
 
@@ -1017,11 +1017,11 @@ princípios da publicidade, da alternância e do sorteio.
 
 **Art. 123** - Os atos processuais, audiências e sessões serão públicos, ressalvadas as exceções previstas em Lei.
 
-**§ 12** - O Tribunal poderá realizar sessões extraor dinárias, de caráter reservado, para tratar de assuntos de natureza administrativa interna ou quando a preservação de direi tos individuais e o interesse público o exigirem.
+**§ 1º** - O Tribunal poderá realizar sessões extraor dinárias, de caráter reservado, para tratar de assuntos de natureza administrativa interna ou quando a preservação de direi tos individuais e o interesse público o exigirem.
 
-**§ 22** - Na hipótese do parágrafo anterior, os atos processuais terão o concurso das partes envolvidas, se assim desejarem seus advogados, podendo consultar os autos e pedir cópia de peças e certidões dos mesmos.
+**§ 2º** - Na hipótese do parágrafo anterior, os atos processuais terão o concurso das partes envolvidas, se assim desejarem seus advogados, podendo consultar os autos e pedir cópia de peças e certidões dos mesmos.
 
-**§ 32** - Nenhuma sessão extraordinária de caráter reservado poderá ser realizada sem a presença obrigatória do re presentante do Ministério Público.
+**§ 3º** - Nenhuma sessão extraordinária de caráter reservado poderá ser realizada sem a presença obrigatória do re presentante do Ministério Público.
 
 **Art. 124** - Os ordenadores de despesas dos órgãos da
 

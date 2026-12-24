@@ -35,8 +35,6 @@ IV - deficiência visual: visão monocular, cegueira, na qual a acuidade visual 
 
 N - deficiência mental: relacionado ao atual conceito de deficiência intelectual que foi incorporado pela Convenção sobre os Direitos das Pessoas com Deficiência, considerado o cancionamento intelectual significativamente inferior à média, com manifestação antes dos 18
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA |- Roraima → O poster do Pod
 
 (dezoito) anos e limitações associadas a duas ou mais áreas de habilidades adaptativas, tais como:
@@ -76,5 +74,3 @@ VI - deficiência múltipla: associação simultânea de duas ou mais deficiênc
 Palácio Antônio Martins, 07 de agosto de 2024.
 
 Deputado EstaduarSOLDADO SAMPAIO
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: ht:ps://al.rr.leg.br

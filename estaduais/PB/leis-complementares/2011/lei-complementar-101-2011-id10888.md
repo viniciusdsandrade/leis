@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. pare os devidos fins. que .Sl
+LEI COMPLEMENTAR Nº 101, DE 12 DE JULHO DE 2011.
 
-LEI foi publicada no ooe li",,!} P!l!~, • •1.21 Cf; i.J.l \_\_ ;::·::~~,.f!A(::;;~~I:'!1~(c,~;;S;:~fZ,;~~ '.:;\_,,1- , ...... ,.0 ,\_ ••••• ~ ,
-
-Lrflgi:s!:;lç-jj~ Jf.I G~1,"r: Civil dO Q'",v,";;,,;.;õ;-':;j)r
-
-LEI COMPLEMENTAR N° 10 1 ,DE 12 DE jihlho DE 2011 AUTORIA: DEPUTADA LÉA TOSCANO
+AUTORIA: DEPUTADA LÉA TOSCANO
 
 Institui a Região Metropolitana de Guarabira e dá outras providências.
 

@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 A Roraima
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 DECRETO LEGISLATIVO N. 136/2025
 
 Declara de utilidade pública a Colônia de Pescadores Z-2 de Caracaraí.
@@ -38,5 +36,3 @@ FRANCISCO DOS Assinado de forma digital por SANTOS FRANCISCO DOS SANTOS SAMPAIO 
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

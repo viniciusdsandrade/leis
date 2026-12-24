@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-((~·i.ifico, para os devidos fins, que t:.:...:. LSI foi publicada no DOE, nesta Data ~c.t8 I l i 1(2% ----,,~-\_\_..~ ..,........... " .... v
-
---G;;ênci;E'xecutiva de Registro de Atos e Leg,slação dé) Casa Civil do Governador
-
-LEI No 8.403 , DE 27 DE NOVEMBRO DE 2007
+LEI Nº 8.403, DE 27 DE NOVEMBRO DE 2007.
 
 Dispõe sobre Políticas Públicas de Assistência Especial, cujos filhos recém-nascidos sejam portadores de deficiência.
 

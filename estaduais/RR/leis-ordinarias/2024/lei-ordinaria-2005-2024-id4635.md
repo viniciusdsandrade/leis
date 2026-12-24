@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.005, DE 2 DE JULHO DE 2024.
 
 Institui a Política Estadual de Prevenção do Acidente Vascular Cerebral e de Apoio às Vítimas no Estado de Roraima e dá outras providências.
@@ -46,8 +42,6 @@ I - a promoção de campanhas educativas de esclarecimento e conscientização a
 II - a incorporação e implementação de ações de promoção da saúde;
 
 III - a contribuição para a elaboração e implementação de políticas públicas integradas que visem ao acesso universal a exames, tratamentos e medicamentos que estejam relacionados à
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875143&infra\_sistem.. 1/2
 
 prevenção do acidente vascular cerebral;
 
@@ -77,11 +71,7 @@ sei! ED Documento assinado eletronicamente por Antonio Denarium, Governador do E
 
 Roraima, em 02/07/2024, às 22:08, conforme Art. 5°, XIII, ''", do Decreto N° 27.971- ssinatur letrônic E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13475070 e o código CRC 93A37913.
-
 = 13101.0001495/2024.29 13496873Y2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875143&infra\_sistem... 2/2
 
 Roraima Assembleia Legislativa
 
@@ -114,5 +104,3 @@ Palácio Antônio Augusto Martins, 15 de outubro de 2024.
 Deputado EstaduaL SOLDADO SAMPAIO
 
 Presidente da Assemota Legislativa do Estado de Roraima
-
-Praça do Centro Civico, 202 - Centro - CEP 693C1-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

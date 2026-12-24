@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 318, DE 30 DE JUNHO DE 2022.
 
 Regulamenta o § 4º do art. 40 da Constituição Federal, no tocante à aposentadoria da pessoa deficiência segurada do Regime Próprio de Previdência Social - RPPS do Estado de Roraima e dá outras providências.
@@ -38,8 +34,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 !! - aos 27 (vinte e sete) anos de tempo de contribuição, se homem, e 24 (vinte e quatro) anos, se mulher, no caso de segurado com deficiência moderada;
 
 III - aos 31 (trinta e um) anos de tempo de contribuição, se homem, e 28 (vinte e oito) anos, se mulher, no caso de segurado com deficiência leve; ou
-
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 5393998 SEI 15301.001842/2020.40/ pg. 1
 
 IV - aos 60 (sessenta) anos de idade, se homem, e 55 (cinquenta e cinco) anos de idade, se mulher, independentemente do grau de deficiência, desde que cumprido tempo mínimo de contribuição de 15 (quinze) anos e comprovada a existência de deficiência durante igual período.
 
@@ -90,9 +84,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 30/06/2022, às assinatura eletrônica
 
 20:24, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5223546 e o código CRC B60C0220.
-
-15301.001942/2020.40 5393998V2
-
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 5393998 SEI 15301.001942/2020.40 / pg. 3

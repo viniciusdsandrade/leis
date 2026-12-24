@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 g
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 645 DE 8 DE ABRIL DE 2008.
 
 "Aprova a prorrogação do prazo de duração da Secretaria de Estado Extraordinária de Tecnologia da Informação - SETI."
@@ -34,5 +32,3 @@ Art 2o Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 8 de abril de 2008.
 
 JOSÉ DEÃJíCHlriTA JÚNIOR Governador Ao Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil PABX: 0\*\*(95) 3623-1410• Fax: 0\*\*(95) 2121-7926/2121-7930

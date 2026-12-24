@@ -37,8 +37,6 @@ III - tenha planejamento para plantio, anualmente, de pelo menos 50 (cinqüenta)
 
 Art. 3" Os recursos destinados a este Programa tem por objetivo a complementação de recursos para a aquisição, pelo beneficiário, de calcário agrícola para correção de solo, em área mínima de 50(cinqüenta) hectares e máxima de 3.000(três mil) hectares. § Io A contrapartida de recursos do Governo do Estado de que trata este artigo será concedida, na forma de subsídio, no valor de R$ 100,00 (cem reais) por tonelada a ser aplicada no.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasi
-
 solo, de acordo com as normas estabelecidas pelo Decreto n° 86.950, de 18 de fevereiro de 1982, do Ministério da Agricultura, Pecuária e Abastecimento e pacote tecnológico da Embrapa, até o limite máximo de 2 (duas) toneladas por hectare.
 
 § 2o O valor previsto no parágrafo anterior será repassado ao produtor rural até no máximo 60 (sessenta) dias após o plantio.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazónia: Patrimônio dos Brasileiros"
-
 LEI N° 1253 DE 19 DE FEVEREIRO DE 2018.
 
 "Autoriza o Poder Executivo a criar o Programa Bolsa-Atleta para jovens atletas no Estado de Roraima."
@@ -36,8 +34,6 @@ II - Categoria Atleta Nacional: destinada a atletas que tenham participado do ev
 **Art. 3°** Para pleitear a concessão da Bolsa-Atleta Estadual na Categoria Atleta Estudantil, o atleta deverá preencher, cumulativamente, os seguintes requisitos:
 
 I - ter idade mínima de 12 e máxima de 16 anos;
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete (ttigabgovrisgoii.br Fone/Fax: (95) 21217930 / 21217932
 
 II - estar regularmente matriculado em instituição de ensino público ou privado:
 
@@ -67,8 +63,6 @@ VII — ter, pelo menos, 80% (oitenta por cento) de frequência nos treinamentos
 
 VIII — não estar cumprindo qualquer tipo de punição imposta por Tribunais de Justiça Desportiva de Federação e/ ou Confederação da respectiva modalidade;
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete rigabgovir.gov.br Fone/Fax: (95) 21217930/ 21217932
-
 IX — contar com a anuência de seus pais ou representantes legais, no caso de estudantes menores de 18 (dezoito) anos.
 
 **Art. 5°** Os requisitos relacionados no artigo anterior deverão ser provados mediante a apresentação de documentos pessoais e de declarações das instituições onde o atleta esteja vinculado.
@@ -93,8 +87,6 @@ IV — deixar, por qualquer motivo, de cumprir as determinações desta Lei.
 
 **Art. 10.** Os atletas beneficiados prestarão contas dos recursos financeiros recebidos na forma e nos prazos fixados em regulamento.
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete /0:gabgov.rr.gov.br Fone/Fax:195) 21217930 / 21217932
-
 **Art. 11.** Os recursos financeiros da Bolsa-Atleta serão liberados mensalmente pela Secretaria Estadual de Educação e Desporto de Roraima mediante deposito em conta da entidade de ensino ou entidade esportiva a qual o atleta esteja vinculado.
 
 **Art. 12.** VETADO.
@@ -104,5 +96,3 @@ Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.
 Palácio Senador Hélio Campos, 19 de fevereiro de 2018.
 
 ELY CA Governadora do Esta de Roraima
-
-Praça do Centro Cívico sai" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete iiiigahgov.rr.gov,br Fone/fax: (95) 21217930 21217932

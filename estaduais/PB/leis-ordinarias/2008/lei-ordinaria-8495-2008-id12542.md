@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~crtlfico, para os devidos fins, que esta LEI; 'Oi p~~aÃtoDOE , nesta Data
-
-.-~ ttC?lM~ ú:~ t.?j Gerência Executiva de Registro de Atos o Legislaç/lo da Casa eM' do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8. 4 95 , DE 11 DE MARÇO DE 2008
+LEI Nº 8.495, DE 11 DE MARÇO DE 2008.
 
 Abre C réd ito Extraordinário, no valor de R$ 784.000,00, na form a como especifica, e dá outras providências.
 

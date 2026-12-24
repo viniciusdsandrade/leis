@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 30/12/2025, 19:27 SEI/GRR - 20652929 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN° 2311, DE 31 DE DEZEMBRO DE 2025.
 
 Altera a Lei n° 1.666, de 8 de abril de 2022, que dispõe sobre a extinção da Companhia Energética de Roraima - CERR.
@@ -39,8 +35,4 @@ Palácio Senador Hélio Campos/RR, 41 de 0EZ6M§Ro de 2025.
 
 (assinatura eletrónica) ANTONIO DENARIUM
 
-Governador do Estado de Roraima
-
-13101.0003235/2024.98 20652929v2
-
-https://sei.rr.gox.br/sei/controlador.php?acao=documento\_Imprimir\_web&acao\_origom=arvore\_visualizarSid\_documento=225938858infra\_sistem. 1/1
+Governador do Estado de Roraima https://sei.rr.gox.br/sei/controlador.php?acao=documento\_Imprimir\_web&acao\_origom=arvore\_visualizarSid\_documento=225938858infra\_sistem. 1/1

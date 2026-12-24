@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico , para os devidos fin s, t ,.. e C~ '!ir 0t!:i
-
-LEI foi pUblicada no DOE, nesta Data
-
-&ti ,,0+ I Ger6ncirtxecutiva de Registro de At~ , . Lê!J'slaçao da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 .273 ,DE 06 DE JULHO DE 2007
+LEI Nº 8.273, DE 06 DE JULHO DE 2007.
 
 Denomina de Prefeito Antônio Soares de Figueiredo (Antônio Tota) a PR-276 que liga São José do Bonfim a Mãe d' Água.
 

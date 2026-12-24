@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 742 DE 30 DE SETEMBRO DE 2009.
 
 "Dispõe sobre a doação de produtos apreendidos no Estado de Roraima, nos termos que especifica."
@@ -44,5 +42,3 @@ Art. T Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campos/RR, 30 de setembro de 2009.
 
 Â- JOSÉ DE ANCHIETÁ JÚNIOR Governador do Estado rae Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930

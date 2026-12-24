@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.524, DE 21 DE OUTUBRO DE 2021. Dispõe sobre a Instituição da Semana Estadual Maria da Penha nas Escolas, a ser realizada anualmente, no mês de março, nas Escolas Estaduais, em observância ao mês internacional da mulher, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -37,4 +35,4 @@ IV - explicar acerca da necessidade do registro nos órgãos competentes das den
 
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei!
 
-Denarium, Governador do Estado de Roraima, em 21/10/2021, às assinatura 21:29, conforme Art. 5º, XIII, 'b, do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3164792 e o código CRC A01F47BE. 13101.0003932/2021.04 3201952v3 1 лі ЛИвА РАСА СВЛ ПАТІ Д ЕСІСІ АТВО 220052 CE) 13101 0002022/2021 04 7 08 2
+Denarium, Governador do Estado de Roraima, em 21/10/2021, às assinatura 21:29, conforme Art. 5º, XIII, 'b, do Decreto Nº 27.971-E/2019. eletrônica 13101.0003932/2021.04 3201952v3 1 лі ЛИвА РАСА СВЛ ПАТІ Д ЕСІСІ АТВО 220052 CE) 13101 0002022/2021 04 7 08 2

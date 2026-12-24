@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.923, de 18 de janeiro de 2024
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.923, DE 18 DE JANEIRO DE 2024.
 
 Assegura às gestantes o direito à ultrassonografia morfológica, na forma que especifica, e dá outras providências.
@@ -41,19 +39,11 @@ II - no segundo trimestre, entre a 20ª e a 24ª semana de gestação, com a ava
 
 **Art. 7º** Esta Lei entra em vigor na data da de sua publicação.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11445059 SEI 13101.0003828/2023.73 / pg. 1
-
 Palácio Senador Hélio Campos/RR, 18 de janeiro de 2024.
 
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 18/01/2024, às 12:13, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11356821 e o código CRC 18941F2E.
-
-13101.0003828/2023.73 11445059v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11445059 SEI 13101.0003828/2023.73 / pg. 2
 
 Roraíma Assembleia Legislativa
 
@@ -74,7 +64,5 @@ Art. 4' ConHimlada a malformação ou a síndrome fetal, a gestante terá direit
 Art. 5' O descumprimentodos dispositivos desta lei pelas unidades públicas de saúde ensejará a responsabilização administrativa de seus dirigentes, em confomiidade com a legislação aplicável.
 
 Palácio Antõnio Augusto Mastins, 15 de abril de 2024
-
-Praça do Centro Cívico, 202 Centro CEP69301-380 BoaVista Roraima Brasil.Fone(95)4009-5500/550
 
 ALE-RR na intemet: httDs://al.rr.leg.br/.

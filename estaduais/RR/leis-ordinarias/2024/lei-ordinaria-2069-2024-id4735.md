@@ -45,8 +45,6 @@ define como bens destes entes e onde ocorra a presença constante de civis para 
 
 I - idade mínima de dezoito anos;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500:5501.
-
 - -
 
 Mall
@@ -72,5 +70,3 @@ Deputado SAl SOLDADO SAMPAIO
 Presidente da Assembleia Legislativa do Estado de Roraima
 
 4
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

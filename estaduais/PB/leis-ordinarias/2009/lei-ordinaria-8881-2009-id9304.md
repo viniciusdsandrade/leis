@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certinico, para os devidos fins, que esta LEl foi publicada no DOE, nesta Data 26/0810 Ladina 50 Gerência Executiva de Registro de Atos e Legislação da Casa Civli do Governador
-
-ESTADO DA PARAIBA
-
-LEI N° 8.881 DE 25 DE AGOSTO DE 2009.
+LEI Nº 8.881, DE 25 DE AGOSTO DE 2009.
 
 AUTORIA: DEPUTADO RANIERY PAULINO
 

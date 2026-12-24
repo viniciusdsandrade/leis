@@ -15,12 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--
-
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.721, DE 1º DE AGOSTO DE 2022.
 
 Estabelece prioridade de atendimento, nas Delegacias da Polícia Civil do Estado de Roraima, às mulheres vítimas de violência.
@@ -56,9 +50,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 01/08/2022, às assinatura eletrănica 19:52, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5739383 e o código CRC CF83936B.
-
-13101.0002945/2022.39 5752038v4
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 5752038 SEI 13101.0002945/2022.39 / pg. 2

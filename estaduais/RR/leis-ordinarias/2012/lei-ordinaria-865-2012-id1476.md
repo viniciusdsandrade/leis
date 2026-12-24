@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 863 DE 10 DE AGOSTO DE 2012.
 
 "Dispõe sobre as diretrizes orçamentárias para o exercício de 2013 e dá outras providências."
@@ -46,8 +44,6 @@ VIII - Anexos de Metas Fiscais e •de Riscos Fiscais, conforme definidos na Lei
 § 2o O Projeto de Lei Orçamentária Anual poderá incluir a programação constante de propostas de alteração do PPA 2012-2015 que tenham sido objeto de projetos de lei específico^
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 § 3o A programação orçamentária da Universidade Estadual de Roraima - UERR. deverá priorizar dotação para aquisição de acervo bibliográfico para atender a comunidade acadêmica, mediante implementação de projeto na ação Aparelhamento das Unidades Educacionais da Educação Superior.
 
@@ -91,8 +87,6 @@ Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
 
 (•A .-.-- ...A
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 § 3o Os demonstrativos e as informações complementares referidas no inciso IV do caput deste artigo compreenderão os seguintes quadros:
 
 I - demonstrativo da evolução da receita e da despesa, na forma prevista no inciso III do
@@ -124,8 +118,6 @@ I - Função, o maior nível de agregação das diversas áreas de despesas que 
 II - Subfunção, partição da função que agrega determinado subconjunto de despesa dd setor público: (\ Ji-
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 III - Programa, instrumento de organização da ação governamental, visando à concretização dos objetivos pretendidos, sendo mensurado por indicadores estabelecidos no plano plurianual;
 
@@ -166,8 +158,6 @@ II - Transferências a Estados e Distrito Federal - 30:
 III - Transferências a Estados e ao Distrito Federal - Fundo a Fundo - 31;
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 IV- Execução Orçamentária Delegada a Estados e ao Distrito Federal - 32;
 
@@ -213,8 +203,6 @@ Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
 
 A ^-^A-\,
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 II - evidenciar a responsabilidade da gestão fiscal, compreendendo uma ação planejada e transparente, mediante o acesso público às informações relativas ao orçamento anual, inclusive por meios eletrônicos e através da realização de audiências ou consultas públicas: . III - aumentar a eficiência na utilização dos recursos públicos disponíveis e elevar a eficácia dos programas por eles financiados; e
 
 IV - garantir o atendimento de passivos contingentes e outros riscos fiscais capazes de afetar as contas públicas, constantes do Anexo III desta Lei.
@@ -246,8 +234,6 @@ V - outras despesas administrativas, investimentos e inversões financeiras.
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
 
 A- A
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 II - observado o inciso anterior, a inclusão de novos projetos somente será admitida depois de atendidos adequadamente os projetos em andamento e contempladas as despesas de conservação do patrimônio público, conforme disposto no art. 45 da Lei Complementar n° 101/2000;
 
@@ -283,8 +269,6 @@ I - despesas com a admissão de pessoal sob regime especial de contratação, no
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 II - auxílios ou serviços concedidos ou prestados, de modo total ou parcial, a seus servidores ou empregados, inclusive a seus dependentes, tais como os referentes a:
 
 a) refeição, alimentação, transporte ou outros assemelhados;
@@ -315,8 +299,6 @@ Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
 
 UÃ
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 § 2o Na hipótese de ocorrência do disposto no § Io deste artigo, o Poder Executivo comunicará aos demais Poderes, ao Ministério Público e à Defensoria Pública, até o término do mês subseqüente ao bimestre, o montante que caberá a cada um. na limitação de empenho e da movimentação financeira, especificando os parâmetros adotados e as estimativas de receita e de despesa, ficando facultada aos mesmos a distribuição da contenção entre os conjuntos de despesas citados no § Io e. conseqüentemente, entre os projetos/atividades/operações especiais contidos nas suas programações orçamentárias.
 
 § 3o Os Poderes, o Ministério Público e a Defensoria Pública, com base na comunicação de que trata o § 2o deste artigo, publicarão ato próprio, até o final do mês subseqüente ao encerramento do respectivo bimestre, promovendo limitação de empenho e movimentação financeira, nos montantes necessários, e estabelecendo os montantes disponíveis para empenho e movimentação financeira em cada um dos conjuntos de despesas mencionados no § 1.° deste artigo.
@@ -332,10 +314,6 @@ UÃ
 § 3o OPoder Executivo apresentará, até o dia 31 de julho de 2012, aos demais Poderes. ao Ministério Público e à Defensoria Pública as informações das receitas orçamentárias estimadas para o exercício de 2013, inclusive da receita corrente líquida.
 
 **Art. 21.** No Projeto de Lei Orçamentária de 2013. as receitas e as despesas serão orçadas a preços correntes de 2013. com base nos parâmetros macroeconômicos projetados para 2013, conforme discriminado nos anexos de Metas Fiscais desta Lei. r\ k.
-
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 22.** Para fins de consolidação e encaminhamento da Proposta Orçamentária do Estado à Assembléia Legislativa, observadas as disposições desta Lei. os Poderes Executivo, Legislativo e Judiciário, o Ministério Público e a Defensoria Pública deverão:
 
@@ -372,10 +350,6 @@ III - sejam relacionados:
 a) com a correção de erros ou omissões: e
 
 b) com os dispositivos de texto do Projeto de L
-
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13 DATL/Casa Civil -•datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Parágrafo único.** As emendas parlamentares aprovadas pelo Poder Legislativo Estadual constarão de anexo especifico da Lei Orçamentária anual.
 
@@ -423,8 +397,6 @@ Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
 
 ,\-.J
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 III - não-afetação das metas fiscais, conforme estabelece o § 2o do art. 17 da Lei Complementam0 101/00.
 
 **Art. 32.** É vedada a destinação de recursos a título de subvenções sociais, ressalvadas aquelas destinadas a entidades privadas sem fins lucrativos, de atividades de natureza continuada, que preencham uma das seguintes condições:
@@ -448,8 +420,6 @@ II - sejam vinculadas a organismos internacionais de natureza filantrópica, ins
 § Io A contabilidade registrará os atos e fatos relativos à gestão orçamentária-financeira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância d( caput deste artigo.
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 § 2o E vedada a realização de atos de gestão orçamentária, financeira e patrimonial, no âmbito dos sistemas de orçamento, programação financeira e contabilidade, após o último dia útil do exercício, exceto para fins de apuração do resultado, os quais deverão ocorrer até o 30° (trigésimo) dia de seu encerramento.
 
@@ -483,8 +453,6 @@ II - certidão de que não tenham sido apostos embargos ou qualquer impugnação
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13 DATL/Casa Civil -'datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 § 3o Os precatórios judiciais não pagos durante a execução do orçamento em que houverem sido incluídos integram a dívida consolidada, para fins de aplicação dos limites.
 
 § 4o Para fins de acompanhamento e controle centralizados, os órgãos e entidades da Administração Pública Estadual, direta e indireta, submeterão os processos referentes a pagamento de precatórios à apreciação da Procuradoria Geral do Estado, observadas as orientações e os procedimentos por ela baixados.
@@ -511,11 +479,7 @@ II - atende ao disposto no art. 25 da Lei Complementar Federal n° 101/00: e
 
 III - existe previsão de contrapartida, que será estabelecida de modo compatível com a capacidade financeira da respectiva unidade beneficiada, tendo como limite mínimo 2% (dois por cento M do valor da transferência. P\ hy
 
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13 DATUCasa Civil - datl.casacivil.rr@bol.com.br
-
 JL
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 40.** As transferências voluntárias de recursos para os municípios, consignadas nos orçamentos do Estado e em seus créditos adicionais, a título de cooperação, auxílios, assistência financeira e outros assemelhados, serão realizadas mediante convênio, acordo ou outro ajuste, somente podendo ser concretizadas se, no ato da assinatura dos referidos instrumentos, a unidade beneficiada comprovar a Observância do disposto na Lei Complementar n° 101/00.
 
@@ -549,8 +513,6 @@ IV - sejam qualificadas como organizações sociais.
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ##### SEÇÃO II Das Diretrizes dos Orçamentos Fiscal e da Seguridade Social
 
 **Art. 42.** Os orçamentos fiscal e da seguridade social compreenderão as receitas e as despesas dos Poderes, do Ministério Público do Estado e da Defensoria Pública, seus órgãos, fundos, autarquias e fundações, instituídas e mantidas pelo Poder Público, bem como, das empresas públicas, das sociedades de economia mista e das demais entidades em que o Estado, direta ou indiretamente, detenha a maioria do capital social, com direito a voto. e que dele recebam recursos do Tesouro Estadual.
@@ -576,8 +538,6 @@ III - integração de recursos financeiros a fundo de investimento gerido por ag
 **Art. 44.** O orçamento de investimento compreenderá as empresas em que o Estado, direta ou indiretamente, detenha a maioria do capital social, com direito a voto, e que recebam recursos d( Tesouro Estadual pelas formas previstas no § 2odo art. 42 desta Lei.
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13 DATL/Casa Civil -'datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 § Io O orçamento de investimento detalhará, por empresa, as fontes de financiamento, de modo a evidenciar a origem dos recursos e a despesa, segundo a classificação funcional, as categorias programáticas até seu menor nível, a categoria econômica e o grupo de despesa, nos quais serão aplicados os recursos.
 
@@ -606,8 +566,6 @@ Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
 •;.; \_ y
 
 ,' ' \_rtf •"<>•
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 a) investimentos e inversões financeiras;
 
@@ -640,10 +598,6 @@ c) outras despesas correntes.
 decreto do Governador.
 
 **Art. 51.** A reabertura de créditos especiais e extraordinários, conforme disposto no art. 167, § 2o. da Constituição Federal, será efetivada mediante decreto do Governador.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasi Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 52.** A Lei Orçamentária Anual conterá autorização para abertura de créditos suplementares, conforme o disposto no art. 7o. inciso I. da Lei no 4.320/1964, com a finalidade de:
 
@@ -689,10 +643,6 @@ IV - VETADO
 
 **Art. 54.** Ficam autorizadas a revisão geral das remunerações, subsídios, provento^ e pensões dos servidores ativos, inativos e pensionistas dos Poderes Executivo. Legislativo e Ji Ministério Público e da Defensoria Pública, cujo percentual será definido em lei específica.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasi Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 13:13:10 DATL/Casa Civil- datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 55.** Para fins de atendimento ao disposto no art. 169, § Io, inciso II, da Constituição Federal, as concessões de quaisquer vantagens, criação de cargos, empregos e funções, alterações de estruturas de carreiras, aumentos de remuneração, bem como, admissões ou contratações de pessoal, a qualquer título, pelos órgãos e entidades da administração direta ou indireta, inclusive fundações instituídas e mantidas pelo Poder Público, observadas as demais normas aplicáveis e o disposto na Lei Complementar Federal n° 101/00, somente será efetivada se:
 
 I - estiver de conformidade com o disposto nesta Lei; e
@@ -718,8 +668,6 @@ II - não sejam inerentes às categorias funcionais abrangidas por plano de carg
 I - fortalecimento da agricultura familiar, através do financiamento das atividades agropecuárias e outras exploradas pelo emprego direto da força de trabalho do produtor rural e da fà|t família;
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 II - apoio à fruticultura roraimense, mediante financiamento de investimentos relacionados com a implantação ou melhoramento das espécies de frutas:
 
@@ -765,8 +713,6 @@ III - aperfeiçoamento dos instrumentos de proteção dos créditos tributários
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:36:13
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 IV - geração de receita própria pelas entidades da administração indireta, inclusive empresas públicas e sociedades de economia mista.
 
 **Parágrafo único.** Os recursos eventualmente decorrentes das alterações previstas neste artigo serão incorporados aos orçamentos do Estado, mediante a abertura de créditos adicionais, no decorrer do exercício, e daquelas propostas através de projeto de lei. somente após a devida aprovação legislativa.
@@ -794,8 +740,6 @@ Palácio Senador Hélio Campos/RR. 10 de agosto de 2012.
 - -PA JOSÉ DE ANCHIETA JÚNIOR Governador do Estado de Roraima
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb -10/8/2012 11:36:13
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO I METAS E PRIORIDADES
 
@@ -848,8 +792,6 @@ Unidade Unidade Ações Produto Medida Tipo 2013 Executora => Apoio a Eventos De
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
 \. -.Jl
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 PROGRAMA: 31 - Proteção, Produção e Difusão Cultural
 
@@ -1013,8 +955,6 @@ Ações Produto Medida Tipo 2013 Executora
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39 DATL/Casa Civil -datl.casacivil.rr@bol.com.br
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 PROGRAMA: 67 - Desenvolvimento da Educação Superior
 
 METAS FÍSICAS
@@ -1119,8 +1059,6 @@ Unidade Unidade Ações Produto Medida Tipo 2013 Executora
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 PROGRAMA: 83 • Proteção Social Básica
 
 METAS FÍSICAS
@@ -1173,8 +1111,6 @@ Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
 &l - -• -" 1
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 PROGRAMA: 96 - Prestação da Defesa Jurídica e da Cidadania
 
 METAS FÍSICAS
@@ -1224,8 +1160,6 @@ Ações Produto Medida Tipo 2013 Executora
 => Operacionalização do Fundo Especial do Poder Legislativo - FUNESPLE Projeto Executado Unidade AT 20 FUNESPLE
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 PROGRAMA: 13 - Divulgação e Difusão de Informações
 
@@ -1285,8 +1219,6 @@ Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39 DATL/Casa Civil -da
 
 \ jLà
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 -> Operacionalização do Fundo Especial do MPE Fundo Operacionalizado Unidade AT 1 FUEMP/RR
 
 :> Prestação de Serviços e Atendimento à Sociedade Pessoa Atendida Pessoa AT 7.644 MPE
@@ -1339,11 +1271,7 @@ Unidade Unidade Ações Produto Medida Tipo 2013 Executora
 
 => Reforma de Edificações das Unidades da SEGAD Unidade Reformada Unidade AT 1 SEGAD
 
-Praça do Centro Cívico s/n° • CEP- 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
-
 A- -A
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 PROGRAMA: 71 - Gestão de Compras e Suprimento
 
@@ -1401,8 +1329,6 @@ Fone/Fax: 0"\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
 \|À.,.:;:
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 => Assessoramento Jurídico Manifestação Produzida Unidade AT 2.800 PROGE
 
 => Modernização da PROGE Sistema Modernizado Percentual AT 25 PROGE
@@ -1446,8 +1372,6 @@ Articulação Realizada Unidade AT 700 SERBRAS => Articulação Politico-lnstitu
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
 A,:,
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 PROGRAMA: 61 - Operações Especiais
 
@@ -1503,8 +1427,6 @@ Inspeção/Fiscalização => Inspeção e Fiscalização de Produtos de Origem A
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 => Serviços de Inspeção e Fiscalização Vegetal Inspeção Realizada Unidade AT 23.816 ADERR
 
 PROGRAMA: 34 - Abastecimento Agroalimentar
@@ -1555,8 +1477,6 @@ Prédio Ampliado Unidade PR 3 SEINF => Ampliação de Prédios Públicos Prédio
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 PROGRAMA: 47 - Geração de Energia Elétrica
 
 METAS FÍSICAS
@@ -1599,8 +1519,6 @@ Volume de Água => Racionalização do Consumo de Água AT Economizado Percentua
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 PROGRAMA: 58 - Assistência Técnica e Extensão Rural
 
 METAS FÍSICAS
@@ -1642,8 +1560,6 @@ Unidade Unidade Produto Medida Tipo 2013 Executora Ações Pessoa AT 2.900 SEAPA
 => Reforma do Prédio Sede da SEAPA Unidade Reformada Unidade AT 1 SEAPA
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 PROGRAMA: 75 - Infra-estrutura do Sistema Viário
 
@@ -1709,8 +1625,6 @@ FEMARH- => Aparelhamento da FEMARH Unidade Aparelhada Unidade PR 1 RR FEMARH- =>
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 => Desenvolvimento Florestal Sustentável Projeto Implementado Unidade AT 6 IACTI-RR
 
 => Gestão de Florestas Públicas e Concessões Florestais Concessões Realizadas Unidade AT 4 IACTI-RR
@@ -1765,8 +1679,6 @@ Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39 DATL/Casa Civil -da
 
 •-.. \*z
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ## ANEXO II
 
 ANEXO DE METAS FISCAIS
@@ -1792,8 +1704,6 @@ FONTE: Secretaria de Estado da Fazenda/ Lei Orçamentária Anual 2012/PLDO Feder
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
 :.... ..ji ,
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO III
 
@@ -1822,8 +1732,6 @@ ANEXO DE METAS FISCAIS (Art. 4°, § 1o da Lei Complementar n° 101/2000) RESULT
 RESULTADO NOMINAL (B - A) 98.216.936 (274.472.611) 22.270.382 33.827.503 39.386.609 37.199.585 „ FONTE Secretaria de Estado da Fazenda/Balanço Geral do Estado
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO IV
 
@@ -1878,8 +1786,6 @@ Receita de Serviços 0.00 0.00 0.00
 Outras Receitas Correntes 413 766.66 784.449.80 869 384.98 RECEITAS DE CAPITAI. (-) DEDUÇÕES DA RECEITA TOTAL DAS RECEITAS PREVIDENCIÁRIAS (III) = (I + II) 308.204.097.36 215.783.130.78 167.293.505.00
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 DESPESAS 2012 2011 2010
 
@@ -2421,8 +2327,6 @@ Avaliação Atuarial 124
 
 •Ã,^ i '..Jl
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO V - A EVOLUÇÃO 1)0 PATRIMÔNIO LÍQUIDO (Art. 4". § 2o. Inciso III da LeiComplementarn° 101/2000)
 
 RS l.(
@@ -2479,8 +2383,6 @@ FONTE: Secretaria de Estado da Fazenda/Balanço Geral do Estado/IPER/ Sistema Si
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO VI ANEXO DE METAS FISCAIS - LEI DE DIRETRIZES ORÇAMENTÁRIAS - RENÚNCIA FISCAL (Art. 4o, § 2o, V, da Lei Complementar n° 101, de 2000) Em RS MIL ESPÉCIE 2013 2014 2015 NATUREZA/DISPOSITIVO LEGAL COMPENSAÇÃO ICMS 14.319 15.894 17.562 Redução de carga tributária, decorrente do Simples Nacional - Aumento do consumo e,
 
 Lei Complementar n° 123/06 e Lei Estadual n° 602/07. consequentemente da arrecadação de ICMS 1.350 1.492 1641 Isenção hortifrutigrangeiros - Convênio 44/75. ICMS, em função da elevação do ICMS 6.309 6.971 7.669 Isenção, Redução de Base de cálculo Insumo Agropecuário - emprego e renda. Convênio 100/07. ICMS 692 764 841 Isenção CODESAIMA - Convênio 16/91. ICMS 7.945 8.779 9.657 Isenção- operações para ZI'M - convênio 65/88 ICMS 11.162 12.334 13.567 Outras isenções, concedidas através de convênios. ICMS 533 590 649 Outras reduções de base de cálculo concedidas através de convênios. ICMS 9097 10.051 11.057 Isenção Grão Norte- Lei 215/98: Maq. e Impl. Agríc. - Conv. Incentivo á produção agropecuária do 62/03. Estado. ICMS 533 590 649 Crédito Programa Meu 1° Emprego - Lei 334/02. Incremento da geração de emprego e ICMS 10 11 12 Isenção Artesanato - Convênio 32/95. renda.
@@ -2494,8 +2396,6 @@ TOTAL(l+2) 53.093 58.740 64.693 Ps NOTA: 1 - Fonte: SEFA Z/DEPARTAM ENTO DA REC 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
 l\.---.J
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO VII
 
@@ -2527,8 +2427,6 @@ IV. Implementação do comitê Gestor do Estado de Roraima:
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 V. Implantação definitiva do Programa Nacional de Apoio à Modernização da Gestão e do Planejamento do Estado - PNAGE, coordenado pelo Ministério do Planejamento e financiado com recursos do Banco Interamericano - BID e contrapartida do Estado. A primeira parcela foi repassada em abril de 2007 no valor de R$ 209.084.00 (duzentos e nove mil e oitenta e quatro reais), e, a segunda parcela no valor de R$ 54.428,00 (cinqüenta e quatro mil. quatrocentos e vinte e oito reais) foi repassada em setembro de 2007. O valor total do Programa para o período 2006-2011 é de R$ 6.094.639,73 (seis milhões, noventa e quatro mil. seiscentos e trinta e nove reais e setenta e três centavos), sendo R$ 3.979.190.28 (três milhões, novecentos e setenta e nove mil, cento e noventa reais e vinte e oito centavos) financiados pelo BID e R$ 2.115.449.45 (dois milhões, cento e quinze mil. quatrocentos e quarenta e nove reais e quarenta e cinco centavos) financiados pelo Estado. Paralelamente a essas ações, o Estado, em parceria com o Governo Federal via Secretaria do Tesouro Nacional do Ministério da Fazenda implantou o Programa de Reestruturação e Ajuste Fiscal, que se propõe a alcançar metas fiscais de modo a assegurar o equilíbrio das contas do Governo, e principalmente, que o possibilite manter um nível de investimento capaz de garantir um contínuo desenvolvimento do Estado.
 
 Dessa forma. Roraima compatibiliza sua política econômica doméstica com a política econômica nacional.
@@ -2542,8 +2440,6 @@ II.II - RECEITA
 As receitas do Estado, projetadas com base no PIB e IPCA (anexo II) para os anos de 2013- 2015. podem sofrer impacto de mudanças no cenário econômico nacional e, assim, ocorrer frustrações ou excesso de arrecadação. No caso de frustrações as metas deverão ser reavaliadas, e o Estado adotará as medidas necessárias em termos de aumento de outras receitas e/ou diminuição de despesas, de forma a alcançar o superávit primário estabelecido, garantindo desta forma sua sustentação fiscal e financeire Estado em bases permanentes. y( \
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 A renúncia de receitas é outro fator que afeta as receitas do tesouro, visto que o Estado deixa de arrecadar devido à concessão de algum benefício fiscal a certos setores e empresas, todavia, espera-se que o benefício social em termos de geração de emprego e renda compense a parcela de receita não arrecada.
 
@@ -2577,8 +2473,6 @@ Em suma, as metas fiscais podem ser afetadas por vários fatores e no momento ev
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39 DATL/Casa Civil -,datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO VIII RELATÓRIO DE AVALIAÇÃO DAS METAS EXERCÍCIO 2011 (Art. 4o, § 2o, da Lei Complementar n° 101, de 2000)
 
 I - INTRODUÇÃO O presente relatório se constitui numa avaliação preliminar quanto ao cumprimento das metas previstas no Programa de Reestruturação e Ajuste Fiscal do Estado no exercício de 2011. O estabelecimento de metas, por meio do Programa de Ajuste Fiscal, tem sido nos últimos anos. um dos instrumentos norteadores da sustentação fiscal e financeira do Estado em bases permanentes. Assim, enquanto vigorar o Contrato, a intensidade do ajuste fiscal requerido terá como fundamento a estratégia escolhida pelo Governo Estadual e as ações específicas.que serão direcionadas para a obtenção de resultados primários suficientes para, em conjunto com as demais fontes de financiamento, possibilitar a coberturado serviço da dívida, sem acúmulo de atrasos/deficiências. As metas estabelecidas visam não só o equilíbrio das contas estaduais, mas também a possibilidade de manter um nível de investimento, principalmente em infra-estrutura econômica e social, capaz de proporcionar um contínuo desenvolvimento do Estado de Roraima.
@@ -2596,8 +2490,6 @@ A meta 2 consiste na obtenção de resultado primário positivo suficiente para,
 7 88 Fonte: Balanços Gerais
 
 Fone/Fax: 0""(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 c) Meta 3 - Despesas com Funcionalismo Público Consiste em limitar as despesas com pessoal em 60% da Receita Corrente Líquida (RCL). O Estado cumpriu a meta. alcançando um resultado de 43.80% do comprometimento da RCL. ficando abaixo do previsto em 16.2%.
 
@@ -2619,8 +2511,6 @@ A meta 5 do Programa é alcançar os seguintes compromissos: a. Limitar as outra
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 b. Constituir estrutura técnico-institucional de acompanhamento de empresas estatais dependentes; Foi constituída uma comissão para o acompanhamento das empresas estatais dependentes, através da SEFAZ/GAB/PORTARIA N° 786/2011 publicada no DOE n° 1760 de 18 de novembro de 2011.
 
 c. Constituir estrutura técnico-institucional de acompanhamento do Programa, com a participação de integrantes das Secretarias da Fazenda, de Planejamento, de Administração e Controladoria Geral; Foi constituída uma comissão de acompanhamento e avaliação do Programa de Ajuste Fiscal (PAF), através da PORTARIA CONJUNTA SEFAZ/SEGAD/SEPLAN/CGE N° 002/2011, publicada no DOE n° 1672 de 22 de novembro de 2011.
@@ -2636,8 +2526,6 @@ e) Meta 6 - Despesas de Investimentos
 Despesas de Investimentos/ Receita Líquida Real em % Prevista Realizada 20.92 17.58 onte: Balanços Gerais
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930 Lebb-10/8/2012 11:29:39
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 Esta meta consiste em limitar as despesas de investimentos aos percentuais da Receita Líquida Real em 20.92% para o ano de 2011. Conforme o quadro acima, os gastos com investimentos ficaram abaixo do percentual inicialmente previsto, tendo como principais fatores o investimento em infraestrutura e transportes, recuperação de estradas e vicinais, pavimentação e aquisição de máquinas e equipamentos.
 

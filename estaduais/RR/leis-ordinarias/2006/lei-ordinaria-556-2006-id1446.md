@@ -39,8 +39,6 @@ Art 3o O Plano de Cargos, Carreiras e Salários - PCCS, do ITERAIMA é o princip
 
 I - englobar, no mesmo cargo, todasas especialidades organizadas pela dimensão adotada para a respectiva natureza do trabalho, permitindo queLhaja^flexibilidade para seus ocupantes exercerem atribuições diversificadas, com níveis eqjfjivalçntes de complexidade e responsabilidade;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380\*Boa VTsta-RÇÍ- Brasil
-
 A\_^^Zm
 
 II - facilitar a mobilidade das pessoas, no âmbito das diversas unidades organizacionais do ITERAIMA, valorizando a polivalência e o enriquecimento do trabalho e, como conseqüência, otimizar o aproveitamento do potencial dos servidores, evitando a sua subutilização; e
@@ -70,10 +68,6 @@ V - possibilitar o desenvolvimento profissional do servidor, mediante processos 
 VI - criar funções gratificadas necessárias para remunerar o desempenho das atividades institucionais do ITERAIMA por servidores efetivos, regulamentadas neste PCCS; e
 
 VII - definir a forma de retribuição pecuniária dps ocupantes de cargos de provimento em comissão. \ a /
-
-Praça do Centro Cívico siri\* • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-8945
-
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
 
 ##### SEÇÃO III Dos Conceitos
 
@@ -106,8 +100,6 @@ IX - tabela financeira, tabela de vencimento básico que estabelece a correspond
 X - plano de carreira, conjunto de princípios, diretrizes e normas que regulam o desenvolvimento profissional dos servidores titulares de cargos que/integram determinada carreira; T .1 XI carreira, agrupamento de cargos composto\ po?/funções/atribuições que estabelecem desenvolvimento profissional dos servidores; \ / /
 
 XII - Sistema de Avaliação de Desempenho - SADJnstema de gestão de pessoas utilizado para a: //w
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
 
 a) aferição dos resultados alcançados pela atuação do servidor efetivo, no exercício de suas funções, segundo parâmetros de qualidade do exercício funcional, combinados com parâmetros comportamentais; e
 
@@ -173,8 +165,6 @@ b) ao implemento de ações, políticas e estj que visem ao constante aperfeiço
 
 c) à instituição de sistema de mérito no sei público.
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 ##### SEÇÃO II Do Subsistema de Avaliação Especial de Desempenho - SAED
 
 Art 13. O Subsistema de Avaliação Especial de Desempenho - SAED, será operacionalizado por comissão instituída para essa finalidade, e nele serão avaliados os aspectos funcionais de atuação do servidor e os elementos relativos ao seu comportamento no ambiente de trabalho, entre eles:
@@ -208,8 +198,6 @@ I - acompanhamento de desempenho, caracterizado pela troca de informações entr
 II - avaliação de desempenho individual, caracterizada peía atribuição dos pontos aos fatores preestabelecidos; e
 
 III - plano de aperfeiçoamento do servidor, caracterizado pelas recomendações relativas ao atendimento das necessidades de melhoria de desempenho e do desenvolvimento profissional do servidor.
-
-"AMAZÔNIA; PATRIMÔNIO DOS BRASILEIROS"
 
 CAPÍTULO m DO DESENVOLVIMENTO FUNCIONAL
 
@@ -287,8 +275,6 @@ V- não ter sofrido punição disciplinar nos sessenta ú/timos meses imediatame
 
 VI - não ter sido destituído ou exoneradode &argo de provimento em comissão ou de função gratificada por motivo disciplinar nos sesse\it£/últimos meses imediatamente anteriores à data da homologação do respectivo resultado da
 
-Praça do Centro Cívico s/rt° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 VII - ter o conhecimento e a experiência profissional necessários para o exercício do cargo, verificados em avaliação interna de conhecimentos; e
 
 VIII - obter conceito igual ou superior a 70% (setenta por cento) dos pontos possíveis na avaliação interna de conhecimentos de que trata o inciso anterior.
@@ -347,8 +333,6 @@ Art.32.VETADO
 
 **Parágrafo único.** O Diretor-Presidente do ITERAIsmX tomará as providencias legais necessárias à realização do concurso público, bem como, à^po/neação dos servidores para os cargos comissionados nela previstos.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vrsta-RR - Brasil
-
 **Art. 33.** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 34.** Ficam revogados os artigos 24, 25,26 e 27 da Lei n° 030, de 26 de dezembro de 1992, e demais disposições em contrário.
@@ -389,8 +373,6 @@ Palácio Senador Héfio Campos
 
 PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
 
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
-
 ANEXO II DA LEI N° 55 6 DE 25 DE JULHO DE 2006.
 
 ATRIBUIÇÕES GENÉRICAS DOS CARGOS DE CARREIRA TABELA I CARGOS DE NÍVEL SUPERIOR
@@ -404,8 +386,6 @@ TABELA II CARGOS DE NÍVEL MÉDIO
 Cargo: Técnico Administrativo Executar, acompanhar e controlar atividades relacionadas à gestão de recursos materiais, financeiros e humanos, bem como, as de divulgação e promoção do ITERAIMA, aplicando princípios e teorias relativas ao seu campo de atuação. INSTRUÇÃO: Curso de Nível Médio
 
 Cargo: Técnico em Desenvolvimento Agrário Executar, sob orientação, projetos relacionados ao desenvolvimento agrário das comunidades atendidas pelo ITERAIMA, pesquisando e aplicando princípios e teorias relativos ao seu campo de atuação; Colaborarnas análises, estudos e avaliações sobre programas e r)rójetos agrários, valendo-se de meios apropriados e mantendo contatos com os integrantes çrçs coniunidades, visando o seu desenvolvimento técnico, econômico, social e cultural. INSTRUÇÃO: Curso Específico Técnico
-
-Praça do Centro Cívico s/n°• CEP: 69.301-380- Boa Vtsta-RR-Brasil
 
 Cargo: Técnico em Desenvolvimento Fundiário Executar, sob orientação, projetos relacionados à regularização fundiária, pesquisando e aplicando princípios e teorias relativos ao seu campo de atuação. Colaborar nas análises, estudos e avaliações sobre assuntos fundiários, valendo-se de meios apropriados para localizar, demarcar, caracterizar e valorar os recursos fundiários, de forma a possibilitar sua utilização nos projetos do Instituto. INSTRUÇÃO: Curso Específico Técnico
 
@@ -484,5 +464,3 @@ Art. 3Z Oatual quadro de pessoal do ITERAIMA, após publicação desta Lei, ser�
 palácio Antônio Martins, 19de setembrode 2006.
 
 Deputado MECIAS DE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefax: (95) 3623-0033 / 3623-9409 CEP: 69.301-380 - Boa vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

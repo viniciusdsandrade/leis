@@ -15,17 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico , para os devidos fins, que eSH'
+LEI Nº 9.194, DE 09 DE JULHO DE 2010.
 
-LEI foi publicada no DOE, neslfl Data
-
-:J1~~~~~.\_s;:"~\_. ,\_.. Gerénciô Ex.:~cutivD. ·;:w f';;.ügisl:'.) I\_~ ~.: 1:..I(t:~;;: ~ .,
-
-• Leqlslacão da Casa Civil do G{.)'·/erniJ0Cl
-
-.. ..
-
-LEI N° 9.194, DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADO RODRIGO SOARES
+AUTORIA: DEPUTADO RODRIGO SOARES
 
 Inclui no Calendário Oficial de Eventos do Estado da Paraíba, a Festa da Pedra de Santo Antônio, realizada no dia 13 de junho, "no município de Fagundes, neste Estado.
 

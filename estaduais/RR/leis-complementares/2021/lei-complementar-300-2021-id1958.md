@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 300 , DE / 4 DE JULHO DE 2021
 
 Institui a Microrregião de Água e Esgoto no âmbito do Estado de Roraima e suas respectivas estruturas de Governança, e dá outras providências.
@@ -50,8 +46,6 @@ V - Cantá;
 VI - Caracarai;
 
 VII - Caraoebe;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 1/8
 
 VIII - Iracema;
 
@@ -89,8 +83,6 @@ III - tanto quanto possível, política de subsídios mediante a manutenção de
 
 ##### Seção III Das finalidades
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 2/8
-
 **Art. 4º** A Microrregião de Água e Esgoto tem por finalidade exercer as competências relativas à integração da organização, do planejamento e da execução de funções públicas previstas no artigo 3° em relação aos Municípios que as integram, dentre elas:
 
 I - aprovar objetivos, metas e prioridades de interesse regional, compatibilizando-os com os objetivos do Estado e dos Municípios, bem como fiscalizar e avaliar sua execução;
@@ -127,8 +119,6 @@ I - o funcionamento dos órgãos mencionados nos incisos I a IV do caput;
 
 II - a forma de escolha dos membros do Comitê Técnico e do Conselho Participativo, observando-se, quanto a este último, tanto quanto possível, o disposto no artigo 47 da Lei federal n° 11.445, de 5 de janeiro de 2007; e
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 3/8
-
 III - a criação e funcionamento das Câmaras Temáticas ou de outros órgãos, permanentes ou temporários.
 
 ##### Seção II Do Colegiado Microrregional
@@ -163,8 +153,6 @@ II - quando couber, atender a outros requisitos, previstos em sua Lei Orgânica 
 
 I - instituir diretrizes sobre o planejamento, a organização e a execução de funções públicas de interesse comum, a ser observadas pelas Administrações Direta e Indireta da própria autarquia microrregional ou de entes Federação integrantes da Microrregião ou com ela conveniados;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 4/8
-
 II - deliberar sobre assuntos de interesse regional, em matérias de maior relevância, nos termos do Regimento Interno;
 
 III - especificar os serviços públicos de interesse comum, bem como, quando for o caso, as correspondentes atividades ou fases e seus respectivos responsáveis, inclusive quanto à unificação de sua prestação;
@@ -194,8 +182,6 @@ III - cujo modelo contratual seja considerado prejudicial à modicidade tarifár
 **§ 2º** Resolução do Colegiado Microrregional definirá a forma da gestão administrativa da Microrregião, podendo, por prazo certo, delegar o exercício de atribuições ou a execução de determinadas tarefas para órgãos ou entidades que integram a estrutura administrativa do Estado de Roraima ou de Municípios que integram a Microrregião.
 
 ##### Seção III Do Comitê Técnico
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 5/8
 
 **Art. 8°** O Comitê Técnico tem por finalidade:
 
@@ -271,8 +257,6 @@ III - prestar contas de sua gestão e resultados.
 
 Palácio Senador Hélio Campos, / 4 de julho de 2021.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 7/8
-
 (assinatura eletrônica) ANTONIO DENARIUM
 
 Governador do Estado de Roraima
@@ -280,9 +264,3 @@ Governador do Estado de Roraima
 sei. Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, assinatura
 
 em 14/07/2021, às 20:55, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 2415708 e o código CRC 115384E0.
-
-21101.001006/2021.79 2415708v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2734817&infra\_sistema... 8/8

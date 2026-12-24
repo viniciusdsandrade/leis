@@ -45,15 +45,11 @@ Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Bo: Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br Fone Fax: (95) 21217930/ 21217932 Assembléia legislativo do Estado de Roraima / Protocolo em 28/12/16 4s 17hs. 20 mi Rain da
 
 8801
 
 ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO I
 
@@ -88,15 +84,11 @@ PMRRR
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br Fonc/Fax: (95) 21217930 / 21217932 Assembléia legislativo do Estado de Roraima 1 Protocolo em 28/12/16 As 17hs. 20mi
 
 88 02
 
 ESTADO DE RORAIMA
-
-"Amazônía: Patrimônio dos Brasileiros"
 
 ## ANEXO II
 
@@ -112,8 +104,6 @@ ESTADO DE RORAIMA
 |  | Total | 1.700.000,00 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 Assembléia Legislativo do Estado de Roraima Protocolo em: 24/12/ 16
 

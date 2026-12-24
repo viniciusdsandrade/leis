@@ -46,5 +46,3 @@ FRANCISCO DOS por de agrid Martins, 02 de julho de 2024. SANTOS SAMPAIO:683717 S
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.r.leg.br

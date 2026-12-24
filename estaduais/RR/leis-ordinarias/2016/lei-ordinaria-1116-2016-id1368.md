@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEIN0 1116 DE 27 DE OUTUBRO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Infraestrutura, Crédito Suplementar por Excesso de Arrecadação, no valor global de RS1.686.254,00 (um milhão, seiscentos e oitenta e seis mil, duzentos e cinqüenta e quatro reais), para os fins que especifica.
@@ -37,15 +35,11 @@ CAMPOi Governadora do Estado de Roraima
 
 .
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete 'í/igabgov.rr.gov.br Pone/Fax: (95) 21217930 / 21217932
-
 Assembléia Legislativo ao Este Roraima Protocolo CMJâly l» 1Ç> As -&Q hs £1 i
 
 9G.^
 
 \ /j I
-
-ESTADO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros "
 
 ## ANEXO I
 
@@ -83,8 +77,6 @@ Assembléia Legislativo do E de Roraima Protocolo c.i "ãULQ/l <o As JfiJiKâL m
 
 P6-- Oc£j o3
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 ## ANEXO II
 
 21 SECRETARIA DE ESTADO DA INFRAESTRUTURA
@@ -102,8 +94,6 @@ CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00)
 1110.00.00 Impostos 1.686.254.00
 
 Total 1.686.254,00
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-maiI.-.gabinete í/gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 Assembléia Legislativo do Estado de Roraima Protocolo em -^ / -Ufl I b As lOJs. SJ min
 

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que e;,ta
+LEI Nº 9.549, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOL Nesla Dala, ..Q1\_L\_.l.J\_\_L~11 ",' k ' <z.,1cÃ., ~W0 ::;~.\_ Gerêkla Executiva de Registro de Atos e Legistaçlo da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.549 , DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA DANIELLA RIBEIRO
+AUTORIA: DEPUTADA DANIELLA RIBEIRO
 
 Altera dispositivos da Lei Estadual n° 9.427, de 12 de julho de 2011.
 

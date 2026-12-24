@@ -39,8 +39,6 @@ CAPITULO l DAS PRIORIDADES E METAS DA ADMINISTjiAÇÃO PÚBLICA ESTADUAL
 
 Art. 2' A elaboração e aprovação do Prdeto de Lei Orçamentária para 2020 e a execução da respectiva Lei deverão considerar as metas e resultados :Rscais col3star!!é;ãi;s Anexos
 
-Praça do Centro Cívico s/no- CEP: 69.301-380-Boa Vista-RR -- Brasa
-
 Fone/Fax:(95) 21217930/ 21217932
 
 @
@@ -63,8 +61,6 @@ V - discriminação da legislação da receita e da despesa referente aos #çame
 
 VI - demonstrativos e informações complementares.
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 cone/Fax:(95) 21217930/21217932
 
 GOVE RNO DE RORAIMA Amazõnia: Património dos Brasileiros
@@ -81,11 +77,7 @@ Art. 7' Considera-se Unidade Orçamentária o Orgão, Entidade ou Fundo da Admin
 
 cuja gestão e controle centralizadosinteressamà Administração, com vistas à sua melhoWlqtão financeira e patrimonial, serão alocadas na Unidade Orçamentária 22 102 - Operações Especiais, bob gestão da Secretaria de Estado da Fazenda.
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 Fine/Fax:(95) 21217930/ 21217932
-
-Amazõnia: Património dos Brasileiros
 
 Art. 8' A despesa orçamentária, com relação à classificação flincional e estrutura programática será detalhada, segundo a discriminação dada pela Portaria n' 42, de 14 de abril de 1999, do Ministério de Estado do Orçamento e Gestão, observadas suas alterações posteriores 1lo Para fins de planeaamentoe orçamento, considera-se categoria de programação a denominação genérica que engloba programa, atividade, projeto e operação especial; e o termo ação, a que engloba as três últimas categorias.
 
@@ -103,8 +95,6 @@ VI - grupo 6 - Amortização da Dívida - 6. $3' A modalidade de aplicação con
 
 entidadesda Administração Pública Estadual ou mediantetransferênciapor órgãos e EntXlades dà outras esferas de govemo ou por instituições privadas, sendo identiÊlcadana Lei OrçameiÍtária e eny seus créditos adicionais, consoante o que especifica a Portaria 163, de 4 de maio de 20Pll. /
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.:gabinete l@gabgov.rr.gov.br cone/Fax:(95) 2 1217930/ 21217932
-
 Amazõnia: Património das Brasileiros
 
 $4' O elemento de despesa tem por finalidade identificar os objetos de gastos, mediante o desdobramento da despesa com pessoal, material, serviços, obras e outros meios utilizados pela Administração Pública para consecução dos seus fins. $5' Quando da elaboração da Proposta Orçamentária para o Exercício de 2020, os Poderes,o Ministério Público, a Defensoria Pública, o Ministério Público de Contas e a Universidade Estadual de Roraimadeverão detalhar a programação até o nível de elemento de despesa para fins de consolidação e alimentação do Plano Anual de Trabalho -- PAT, no Sistema Integrado de Planejamento, Contabilidade e Finanças FIPLAN $6' Para os fins de registro, avaliação e controle da execução orçamentária e financeira da despesa pública é facultado o desdobramento suplementar dos elementos de despesa pelos órgãos centrais de planeamento e de contabilidade do Estado.
@@ -116,8 +106,6 @@ SEÇÃOI Das Diretrizes Gerais
 **Art. 10.** 0 Prometode Lei Orçamentária Anual do Estado para o Exercício de 2020 será elaborado com observância das diretrizes estabelecidas nesta Lei, no artigo 112 da Constituição do Estado, na Lei Federal n' 4.320, de 17 de março de 1964 e na Lei Complementar Federal n' 101, de 4 de maio de 2000.
 
 Art. ll. Os recursos correspondentes às dotações orçamentárias custeadas por fontes do Tesouro Estadual, compreendidos os créditos suplementares e especiais, destinados aos ,órgãos contempladospelo art. 168 da Constituição Federal e art. 114 e 154 da ConstituiçãoEsta(hal,'\er- Ihes-ào entreguesaté o dia 20 de cada mês, em forma de duodécimos. ,l /
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil E-mail.:gabinete(@gabgov.rr.gov.br Fone/Fax:(95) 21217930/ 21217932
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -141,11 +129,7 @@ VI - outras despesas administrativas, investimentos e inversões ânanceiras.
 
 111- os recursosalocadosdeverãoser suficientespara a conclusãode uma od nbis unidadesde execuçãodo prqeto ou de umade suas etapas,casoa suaduraçãoexcedaufn e?qcícil). F/U 6
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 cone/Fax:(95) 2 1217930/21217932
-
-Amazõnia: Património dos Brasileiros
 
 $l' Entende-se como prometoem andamento, para Hinodo previsto neste artigo, aquela ação, inclusive uma das suas unidades de execução ou etapas de investimento programado, cuja realizaçãofísica prevista até o final do Exercício de 2019 seja de, no mínimo, 25%(vinte e cinco por cento) do total programado, independentementeda execução financeira, excluindo-se dessa regra os projetos, inclusive suas ações ou etapas, que soam atendidos com recursos oriundos de operações de crédito ou convênios. g2' Os investimentos em obras públicas serão discriminados por Região ou Município observada a regionalização estabelecida no Plano Plurianual
 
@@ -164,8 +148,6 @@ $l' O atendimento total de uma das despesas referidas neste artigo, com recursos
 **Art. 15.** É vedada a inclusão na Lei Orçamentária Anual e em seus créditos adicionais de dotações para atender despesas com pagamento, a qualquer Título, a Servidor da Administração Pública Estadual Direta ou Indireta por serviços de consultoria ou assistência técnica custeadoscom recursos provenientes de convênios ou outros instrumentos congêneres firmados pelos Orgão$-ou \ Entidades a que pertencer o servidor ou por aquele em que estiver eventualmente em exercício/ \
 
 **Parágrafo único.** Não se aplica o disposto neste artigo a pesquisadores de institbiçõeg de pesquisas e a instrutores de programas de treinamento de recursos humanos. IÜ \.,./
-
-Praça do Centro Cívico s/n' - CEP: 69.301 -380 -Boa Vista-RR -- Brasil
 
 Fone/Fax:(95) 21217930/ 21217932
 
@@ -197,8 +179,6 @@ Brasil Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR
 
 Pane/Fax:(95) 21217930/21217932
 
-Amazõnia: Património dos Brasileiros
-
 **Art. 19.** Os Poderes Legislativo e Judiciário, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas terão como limites, para âns de elaboraçãode suas propostasorçamentáriaspara o Exercício de 2020, o conjuntodas dotações inicialmente aprovadas na Lei Orçamentária de 2019, Lei n' 1.310, de 30 de abril de 2019. $l' O Poder Executivo apresentará, até o dia 16 de agosto de 2019, aos demais Poderes, ao Tribunal de Contas, ao Ministério Público, à Defensoria Pública, ao Ministério Público de Contas e à Universidade Estadual de Roraima,as informações das receitas orçamentárias estimadas para o Exercício de 2020, da receita corrente líquida, inclusive da receita prevista para o Fundo de Participação dos Estados -- FPE, que constará da Lei Orçamentária 2020. g2' Para fins de consolidação e encaminhamentoda Proposta Orçamentária do Estado à Assembleia Legislativa, observadas as disposições desta Lei, os Poderes Executivo, Legislativo e Judiciário, o Ministério Público, a Defensoria Pública, o Ministério Público de Contas e a Universidade Estadual de Roraima deverão 1 - adotaros procedimentos de elaboraçãodos orçamentosestabelecidos para à Administração Pública Estadual pelo Órgão Central de Planeamento Estadual; 11 - encaminhar, através do Sistema Integrado de Planejamento, Contabilidade e Finanças -- FIPLAN, até 10 de setembro de 2019, ao (1)rgãoCentral do Sistema de Planejamento o Plano Anual de Trabalho(PAT) da Unidade Orçamentária(UO).
 
 **Art. 20.** A Secretaria de Estado do Planeamento e Desenvolvimento -- SEPLAN, Orgão Central do Sistema Estadual de Planejamento,com base na estimativa da receita efetuada em conjuntocom a Secretaria de Estado da Fazenda -- SEFAZ, tendo em vista o equilíbrio fiscal do Estado, estabelecerá o limite global máximo para a elaboração da proposta orçamentária de cada Órgão ou Entidade da Administração Direta e Indireta do Poder Executivo e os fundos a eles vinculados.
@@ -207,13 +187,9 @@ Amazõnia: Património dos Brasileiros
 
 proibida a consignaçãode recursos, a título de transferência, para unidades integrantesdl# orçamentos fiscaledaseguridade social. l/\ ./\'-/ P 9
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 Fone/Fax: r' X (95) 21217930/2121 7932
 
 @
-
-Amazõnia: Património dos Brasileiros
 
 **Art. 22.** A Lei Orçamentária conterádotaçãoglobaldenominada Reservade Contingência, constituída, exclusivamente, dos recursos do orçamento Hlscal em montante
 
@@ -239,8 +215,6 @@ b) com os dispositivos de texto do Projeto de Lei.
 
 $l'As emendas parlamentaresindividuais serão aprovadas até o limite de 2% (dois/6or\ cento) da receita corrente líquida estimada no Prdeto de Lei Orçamentária de 2020, confomie estabelece o $3'doart.113daConstituição Estadual. l/\ //\''--
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasi
-
 Fine/Fax:(95) 2 1217930/ 21217932
 
 @
@@ -256,8 +230,6 @@ SUBSEÇAO ll Das Vedações
 111- clubes e associações de servidores ou quaisquer outras entidades congêneres, excetuadascreches e escolas para o atendimentopré-escolar, bem como as Entidades de Utilidade Pública Estadual com âlnalidade voltada ao amparo dos trabalhadores da defesa social; /
 
 lv - compra de títulos públicos por parte de orgãos da Administração Indireta E#taduhl, excito para atividades legalmenteatribuídas ao órgão; \. h J
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
 
 I'one/Fax: (95) 2 1217930/ 2 121l7932 r
 
@@ -279,11 +251,7 @@ b) à custa de anulação de dotações destinadas a projetos em andamento
 
 **Art. 29.** Os recursos para compor a contrapartida estadual de empréstimos internos e extemos e para o pagamento de sinal, amortização, juros e outros encargos, observados'-ç)s cronogramas financeiros das respectivas operações, não poderão ter destinação diversa das re#erid:$ finalidades, excito se por meio da abertura de créditos adicionais com autorização específica. / / 1"
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil
-
 Fone/Fax:(95) 21217930/21217932
-
-Amazõnia: Património dos Brasileiros
 
 **Art. 30.** São vedados quaisquer procedimentos pelos ordenadores de despesa que viabilizam a execução de despesas sem comprovada e suficiente disponibilidade de dotação orçamentária.
 
@@ -305,10 +273,6 @@ g 3'A programação de recursos para pagamento de precatórios judiciais, naquil
 
 g 4' As dotações orçamentárias destinadas ao pagamento de precatórios judici4{ios derivadosde Orgãos da Administração Direta do Poder Executivo serão alagadasna Unidade Orçamentária 221 02 -- Operações Especiais.
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.:gabinete@gabgav.rr.gov.br Fone/Fax:(95) 21217930/ 21217932
-
-Amazõnia: Património dos Brasileiros
-
 $ 5o As dotações orçamentárias destinadas ao pagamento de precatórios judiciários derivados de Orgàos da Administração Indireta serão alagadas nas Unidades Orçamentárias responsáveis pelo débito.
 
 **Art. 32.** A Lei Orçamentária de 2020 somente incluirá dotações para o pagamento de precatórios cujos processos contenham certidão de trânsito em julgado da decisão exequenda e pelo menos um dos seguintes documentos: 1 - certidão de trânsito em julgado dos embargos à execução; 11- certidão de que não tenham sido apostou embargos ou qualquer impugnação aos respectivos cálculos.
@@ -327,8 +291,6 @@ $2' A falta de comunicação a que se reíêre o $ 1' pressupõe a inexistência
 
 Praçado Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil E-mail.:gabinete(@gabgov.n.gov.br Fone/Fax:(95) 21217930/ 21217932 ri
 
-:Amazõnia: Património dos Brasileiros
-
 omissão, quando existir divergência, de responsabilidade solidária do órgão ou da entidade devedora e de seu titular ou dirigente. g3' Os precatóriosjudiciários que foram incluídos durante a execução do orçamento, porém não liquidados, integram a dívida consolidada para fins de aplicação dos limites.
 
 SUBSEÇAO IV Das Transferências Voluntárias
@@ -337,11 +299,7 @@ SUBSEÇAO IV Das Transferências Voluntárias
 
 g4' São vedadas as transferênciasvoluntárias de recursos dos orçamentosdo Estgáo,\ inclusive sob a forma de empréstimo, para os Municípios, a .6m de custear pagamento de servXiáoresl municipais, ativos e inativos e de pensionistas, conforme dispõe o inciso X, do $1t. IÓ\ dq, Constituição Federal. 1 11 \./
 
-Praça do Centro Cívico s/Ro- CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 Pane/Fax:(95) 21217930/21217932
-
-Amazõnia: Património dos Brasileiros
 
 ###### SUBSEÇÃO V Das Transferências para o Setor Privado
 
@@ -357,11 +315,7 @@ $2' Não será exigida contrapartida financeira como requisito para as transfer�
 
 ou companheiro, bem como parente em linha rota, colateral ou por afinidade, até o !egund(?/2iRU,
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil
-
 Fone/Fax:(95) 21217930/21217932
-
-;Amazõnia: Património dos Brasileiros
 
 sda integrante de seu quadrodirigente,ressalvados os casosem que a nomeação decorrade previsão legal.
 
@@ -372,8 +326,6 @@ SEÇAO ll Das Diretrizes dos Orçamentos, Fiscal e da Seguridade Social
 **Art. 37.** Os orçamentos fiscal e da seguridade social compreenderão as receitas e as despesas dos Poderes, do Tribunal de Contas, do Ministério Público do Estado, da Defensoria Pública, do Ministério Público de Contas e da Universidade Estadual de Roraima, seus Orgãos, Fundos, Autarquias e Fundações,instituídase mantidaspelo Poder Público, bem como das Empresas Públicas, das Sociedades de Economia Mista e das demais Entidades em que o Estado, direta ou indiretamente, detenha a maioria do capital social, com direito a voto e que dele recebam recursos do Tesouro Estadual
 
 $l' Para fins desta Lei e nos termos do art. 2', incisa 111,da Lei Complementar 101, de 4 de maio de 2000, serão consideradas empresas estatais dependentes as empresas controladas referidas no capta/deste artigo, cujos recursos recebidos do Tesouro Estadual sejam destinados ao pagamento de despesas com pessoal ou de custeio em geral ou de capital, devendo a respectiva execução orçamentária e ülnanceira do total das receitas e despesas ser registrada no Sistema Integrado de Planeamento, Contabilidade e Finanças- FIPLAN. ,. $2' Excluem-se do disposto nesteartigo as empresasque, integrantesdo orçamento\de investimento,recebam recursos do Estado por uma das seguintesformas 1 - participaçãoacionária; . /\ ...,/ 11- pagamento pelo fomecimento de bens e pela prestação de serviços; l
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR - Brasil
 
 cone/Fax:(95)21217930/2 1217932
 
@@ -419,8 +371,6 @@ recomposição das dotações limitadas de forma proporcional a reduções reali
 
 Brasil Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-Rli. E-mail.:gabinete(@gabgov.rr.gov.br Fone/Fax:(95) 21217930/21217932
 
-Amaz6nia: Patrimõnia dos Brasileiros
-
 ###### SUBSEÇÃO l Das Alterações da Lei Orçamentária
 
 **Art. 43.** Fica o PoderExecutivoautorizado,por meiode Portariado Secretáriode Estado do Planejamento e Desenvolvimento, a incluir ou modificar, justificadamente, na Lei Orçamentária, fontes de recursos orçamentários.
@@ -442,10 +392,6 @@ Decreto Governamental
 167, $ 2', da Constituição Federal, será efetivada mediante Decreto Govemamenta].
 
 **Art. 47.** A Lei Orçamentária Anual poderá conter autorização para abertura de cr(#ito# suplementares, até o limite de 20%(vinte por cento), conforme o disposto no art. 7', iRlso ?\i:)li n' 4.320, de 17 de março de 1964, com a finalidade de: l
-
-Praça do Centro Cívico s/n' - CEP: 69.301 -380 -Boa Vista-RR -- Brasil E-mail.:gabinete(@gabgov.rr.gov.br Pane/Fax:(95) 2 1217930/ 21217932
-
-Amazõnia: Património dos Brasileiros;
 
 1- atender à insuficiência de dotações orçamentárias; e
 
@@ -470,8 +416,6 @@ Federal, as concessões de quaisquer vantagens, progressões, promoções e enqu
 Brasa Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR
 
 Fone/Fax:(95)21217930/21217932
-
-Amazõnia: Património dos Brasileiros
 
 criação de cargos, empregos e fiinções; as alteraçõesde estruturas de carreiras que impliquem aumento de despesa; os aumentos de remuneração; bem como as admissões ou contratações de pessoal,a qualquer título, pelos Órgãos e Entidades da Administração Direta ou Indireta, inclusive fundações instituídas e mantidas pelo Poder Executivo, observadas as demais normas aplicáveis e o disposto na Lei Complementar Federal n' 101, de 4 de maio de 2000, somente serão efetivados se: 1 - estiverem em conformidade com o disposto nesta Lei;
 
@@ -502,8 +446,6 @@ g2' Para os efeitos deste artigo, não serão considerados os contratos de terce
 **Art. 53.** A concessão de crédito, mediante financiamento e prestação de garantias, franças e/ou avais, por Agência Financeira Oficial de Fomento do Estado, além da sua compatibilização com as diretrizes do Plano Plurianual relativo ao período 2020-2023, observará as seguintes linhas de aplicações: 1- fortalecimento da agricultura íàmiliar, através do financiamento das atividades agropecuárias e outras exploradas pelo emprego direto da força de trabalho do produtor rure#eja sua família;
 
 11 - apoio à ítuticultura roraimense, mediante financiamento de investlmentl/s relacionados com a implantação ou melhoramento das espécies de frutas;
-
-Praça do Centro Cívico s/n' 69.301 -380 -Boa Vista-RR Brasil E-mail.:gabinete@gabgov.n.gov.br Fone/Fax:(95) 21217930/ 21217932
 
 @
 
@@ -536,8 +478,6 @@ Xlll - fomento à economia solidária para inclusão socioprodutiva através de 
 CAPÍTULO N4 " DAS DISPOSIÇÕES SOBRE ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA DO ESTADO E MEDIDAS PARA INCREMENTO DA RECEITA
 
 Brasa Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR E-mail.:gabinete(@gabgov.rr.gov.br Fone/Fax:(95) 21217930/ 21217932
-
-;Amazõnia: Património dos Brasileiros
 
 **Art. 54.** Em caso de necessidade, o Poder Executivo encaminhará à Assembleia
 
@@ -581,11 +521,7 @@ Palácio Senador Hélio Campos, :SI de de 2019
 
 Ali:Í6NiO DENARIUM Governador do Estado de Roraima
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR Brasa
-
 Fome/Fax:(95)21217930/21217932
-
-:Amazõnia: Património dos Brasileiros
 
 ANEXOI 1- PRIORIDADES E METAS 2020
 
@@ -596,8 +532,6 @@ As prioridades e metas dos Poderes e Órgãos, exceto Poder Executivo, deverão 
 Aprimorar a infraestruturarodoviária, priorizando melhoriadas estudas vacinais. Modemizar processos no âmbito da estrutura do Poder Executivo Garantir a execução de programas e ações voltadas à promoção do desenvolvimento
 
 socioeconómico, consoante as priorizações estabelecidasna Lei do Plano Plurianual para o peij6di?\ de 2020-2023. l Garantir que a execução da Lei Orçamentada estqa compatível coma obtenção da mera de / dc@cfrprimário. L
-
-Praça do Centro Cívico s/n' - CEP: 69.30 1-380 -Boa Vista-RR Brasal E-mail.:gabinete(@gabgov.rr.gov.br Fone/Fax:(95) 21217930/ 21217932
 
 q » U
 
@@ -629,8 +563,6 @@ H IQ a = :': ü' n g b' H 3 H > >
 
 B 0 e ê > g H
 
-:Amazõnia: Património dos Brasileiros
-
 ANEXO DE METAS FISCAIS ll.a --DEMONSTRATIVO DE METAS ANUAIS 2020
 
 O Anexo de Metas Fiscais da Lei de Diretrizes Orçamentáriaspara o Exercício de 2020 do Estado de Roraima-LD0-2020 estabelecerá metas fiscais para 2020 e indicará as projeções
@@ -649,13 +581,7 @@ anexo de Metas Anuais riex kJ
 
 /
 
-Praça do Centro Cívico s/Do- CEP: 69.30 1-380 -Boa Vista-RR -- Brasil E-mail.:gabinete @lgabgov.rr.go\.br cone/Fax:(95) 21217930/ 21217932
-
-:Amazõnia: Património dos Brasileiros
-
 Detalhamento da Estimativa da Receita Discriminação das Receitas - em R$ 2019(\*) 202o 2021 2022 Receitas do Tesouro e Administração Indireta (1) 4.205.132.6594.466.377.539 4.749.903.268 5.046.584.933 Receitas Previdenciárias IPER (11) 274.389.982 293.070.452 311.815.824 331.436.303 Deduções da Receita (111) 849.886.347 936.675.3]5 995.295.315 1.056.600.354 Deduções para Formação do Fundeb 590.520.723 653.991.104 695.606.412 739.156.792 Deduções das Transe. Canse. aos Municípios 259.365.624 282.684.2] 1 299.688.903 3 17.4431 62~ Receita Total Estimada (IV) = (1 + ll 111) 3.629.636.294 3.822.772.676 4.066.423.777 4.321.42 882
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR Brasal
 
 Fine/Fax:(95) 2 1217930/ 21217932
 
@@ -713,19 +639,13 @@ B g 8 g 8 h 'E
 
 Õ 'g 'g Q Q. Q E < «
 
-Amazõnia: Património dos Brasileiros
-
 ANEXO DE METAS FISCAIS ll.b - METAS FISCAIS ATUAIS COMPARADAS COM AS FIXADAS NOS TRES EXERCÍCIOS ANTERIORES 2020
 
 As metas fiscais aprovadas na LD0-2019 expressam as limitações da receita estadual diante dos elevados custos de manutenção da máquina pública e das crescentes demandas por melhoria de serviços e investimentos produtivosque induzam o crescimento económico do Estado. Assim, é forçoso reconhecer que o Estado ainda não atingiu o requerido patamar para equilibrar o cenário da dívida pública, condição indispensável ao equilíbrio das finanças estaduais. A trajetóriade agravamentoda liquidez das finanças públicas teve sua trajetória acentuada em 2013/2014, marcada por endividamentos crescentes, que combinados com a crise fiscal da União, determinaram o momento atual de escassez de recursos .financeiros, que se traduz em iliquidez diante dos compromissos com duodécimos e pagamentos da folha de pessoal. E que as obrigações financeiras da Dívida são debitadas automaticamenteà conta do FPE. Assim sendo, há necessidadede fazermos esforços compartilhados por todos os Poderes e Órgãos do Estado diante dessa dura realidade. Não há mais espaço para ampliar gastos, mesmo que reconhecidamente justos. O correto tratamentoao trabalho de saneamentodas contas públicas, com ênfase permanentena redução de gastos correntes, aprofundamento do ajuste na estrutura administrativa e incrementoconstanteda arrecadaçãoprópria, o Governo do Estado será capaz de atender as demandas específicas vinculadas à expansão e melhoria dos serviços prestados por todos os entes que compõem a Administração Pública do Estado de Roraima Aílnal, torna-seimperativoà gestãopública adequar-sea essa realidadehostil, com o propósito de resgatar a qualidade da gestão, recuperar a condição de governança do Estado, equilibrar as contas públicas, honrar obrigações, gerar ambiência favorável ao empreendedorismo, promover o desenvolvimento do setor produtivo e assegurar prosperidade económica com inclusão social e responsabilidade ambiental. A situação das finanças públicas estaduais perdura na sua condição crítica, levando-se em conta a estrutura de receitas e despesas e o esgotamento da capacidade de financia:las, potencializada pela forte dependência das transferências federais. Na projeçãodas metas para 2020, 2021 e 2022 abram adotadosos mesmos parâmetrosde innação e crescimentodo PIB do país, utilizadospela União na pro)eçãc?4esuàf; metas constantesdo Prometode Lei de Diretrizes Orçamentárias para o Exercício de 2020/Também 1/ 32
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil IJ
-
 Fine/Fax:(95) 2 1217930/ 2121 7932
 
 ©
-
-Amazõnia: Património dos Brasileiros
 
 foram consideradoso comportamentoindividualizado das rubricas de receitas e variáveis como o PIB e a população de Roraima, salário mínimo, entre outras, que, de alguma forma, impactam a estimativa da receita estadual e a composição da despesa orçamentária.
 
@@ -749,15 +669,11 @@ As projeções das metas fiscais consideram as variáveis indicadas no quadro ac
 
 desequilíbrio estrutural entre as despesas e suas fontes de financiamento, resultado da incapagida(R de estabilizar a dívida pública, requer: medidas para redução do crescimento das despesas\ obrigatórias, revisão e aperfeiçoamento dos programas estaduais de benefícios tributários, bl#uçãoy \a 33
 
-Praça do Centro Cívico s/Ro- CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 Fone/Fax:(95)21217930/ 21217932
 
 Amazõnia: Patrimóniodos Brasileiras
 
 de gastos com a máquina pública, mediante revisão da estrutura organizacional, redução do cy6t$o, mediantemelhorias na eficiência e efetividade na prestação dos serviços públicos, alienação Ae ativos, renegociação de contratos, avaliação de oportunidades e mecanismos alternativos de financiamento das despesas públicas. /l A /t'-''
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil
 
 Fone/Fax:(95)21217930/21217932
 
@@ -814,8 +730,6 @@ a) Anexo de Metas Fiscais- Avaliação da situação Financeira e Atuarial do Re
 b) Relatório de Avaliação atuarial 2017-ano Base 2016- Situação Atual db Sisüma
 
 'w Previdenciário do Estado de Roraima.
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasíl
 
 Fone/Fax:(95) 2 1217930/21217932
 
@@ -1245,11 +1159,7 @@ O fundo previdenciário capitalizado deverá constituir recursos para se equilib
 
 Já o fundo financeiro é constituído das contribuiçõesprevidenciárias e, na insuHciência para arcar as despesas previdenciárias, a responsabilidade deverá ser do ente público. Não haverá vínculo de novos segurados a este fundo, consequentementeo grupo de segurados vinculados tenderáà extinção, permanecendo, a partir de então, tãosomenteo fundo previdenciário capitalizada e encerrando o processo de migração do regime de repartição simples para o regime plenamente capitalizada. X Destaca-se que o Regime de Previdência de Roraima é bastante novo, tendo sido inÁituíd( no ano de 1999. Assim, antes disso, os quadros de servidores eram daUnião, que pertenciaiÓao q /
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 Fone/Fax:(95)2 1217930/21217932
-
-Amazõnia: Património dos Brasileiros
 
 território de Roraima e, por força de Emenda Constitucional, ficaram à disposição do Estado. Houve concursos na década de 90, porém de pequena escala. A partir de 2004, teve concursos de grande escala, atuarialmente jovens.
 
@@ -1275,8 +1185,6 @@ Os valores da Responsabilidade Atuarial consideram as contribuições frituras d
 
 Custo Mensal (em% da Folha Remuneratória dos Servidores em Atividade)
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 Fone/Fax:(95)21217930/21217932
 
 Amazõnia: Patrimóniodos Brasileiros
@@ -1294,8 +1202,6 @@ Custo Mensal (em% da Folha Remuneratória dos Servidores em Atividade)
 Auxílio Doença $+ SalárioMaternidade+ 'p Auxílio Reclusão 'p 'p
 
 Salário Família I'+
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
 
 Fone/Fax:(95) 21217930/21217932
 
@@ -1317,15 +1223,9 @@ Sobre as projeções atuariaispara o período de 75 anos, considerandoas taxas d
 
 população atual e futura de servidores ativos, inaLivos e pensionistas. Também consta do re/úidh quadro o valor esperado para o resultado previdenciário em cada exercício futuro e para (Í salda financeiro. . /\../' /
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasa
-
 Fine/Fax:(95) 21217930/ 21217932
 
-Amazõnia: Património dos Brasileiros
-
 ''x
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR Brasal E-mail.:gabinete(@gabgov.rr.gov.br Fine/Fax:(95) 212]7930/ 21217932
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1375,8 +1275,6 @@ i6ã.42S
 
 ?1,( 16$.2ã2.
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR Brasal
-
 Fone/Fax:(95)2 1217930/21217932
 
 GOVE RNO DE RORAIMA Amaz6nia: Patrimóniodos Brasileiros
@@ -1421,11 +1319,7 @@ W.6 32.$$1 a .35a$Ê2 rQ7.&DI H.99s 7a7. -Sr.844 B24. 04 W r6 57i 59+H F.CQa.823
 
 G3.924.i t08.4Q6.&3r.771 $ ã36aw,.tsl 338.Ü3&4 IÊ2.3t}.34D.4 ,7772?7.761 2$7.64 2$4.421.2r0, 6S824.85i w.&24.ÜSI i?.! {!Q +?: 30+.1 i?Jg Ú.3Ü4 . 1 17 .7 349.7: S75.ê4 ? .62D. ).6a l } 2Ú.44G 473.i õs.6z'ç,osl 129.763.62+.8 }25.B57.7i8 78 6.50? HD.7
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR Brasal
-
 Fone/Fax:(95) 2121 7930/ 21217932
-
-Amazõnia: Património dos Brasileiros
 
 A análise dos quadros de projeções atuariais revela que, a partir de 2044, o montante anual das despesas previdenciárias do plano ultrapassará o total de receitas de contribuições arrecadadas no Exercício Adicionado do montante estimado de compensação previdenciária a receber. No entanto, considerando as reservas financeiras, só a partir de 2066 os recursos serão esgotados;porém, devido à projeção de novos entrantes,o património volta a crescer em 2077, sendo que a partir de 2086 passará a constituir novas reservas, chegando em 2091 na condição de superavitário.
 
@@ -1435,11 +1329,7 @@ Registramos que a criação do FundoPrevidenciárioMilitarfoi feita por meio da 
 
 realizará um estudo técnico para verificar o real valor correspondenteao património do l])ndR militar para que assim possam efetívamenteser segregadosos recursos, o que poderá ocí$ionar
 
-r novas proÜeções futuramente
-
-Praça do Centro Cívico s/n' - CEP: 69.30 1-380 -Boa Vista-RR -- Brasíl E-mail.:gabinete @igabgov.rr.gov.br Fine/Fax:(95) 2 1217930/ 21217932
-
-i < H H Q H E H Q g < m
+r novas proÜeções futuramente i < H H Q H E H Q g < m
 
 E g «
 
@@ -1473,8 +1363,6 @@ Aumento Permanente da Receita 193.136.382.00 (-) Transferências Constitucionais
 
 tl''
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 Fone/Fax:(95)21217930/ 21217932
 
 Amazõnia: Patrimóniodos Brasileiros
@@ -1496,8 +1384,6 @@ PSi! ;!t::!!gkg:iGllF, art. 4',.ã=.ógbçLD. R$ 1,00 Nletas Realizadas Variaç�
 i -l Resultado Nominal 399.196.5193,25 1% i 399.196.s19 3,25 í 11% Dívida Pública Consolidada 1.983.938.30116,13 55% i 1.983.938.301 16,13 i 55% --e.-------L--.f; 1.171.667.0329,53 9,53 1 33% o l \o
 
 rP'.. Dívida Consolidada Líquida 33% } 1.171.667.032 FONTE: CGCE / REFAZ Nota: ]- RCL 2018 - R$ 3.591.370.874,00
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR - Brasa E-mail.:gabinete(@gabgov.rr.gov.br Pane/Fax:(95)21217930/ 21217932
 
 Amazõnia: Patrimóniodos Brasileiros
 
@@ -1531,8 +1417,6 @@ lO,oo 2014 2016 2017
 
 \J L
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil
-
 Fine/Fax:(95) 2 1217930/ 2 1217932
 
 Amazõnia: Patrimóniodos Brasileiros
@@ -1559,11 +1443,7 @@ E m% 58
 
 2014 2015 2016 2017
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 Fine/Fax:(95) 21217930/21217932
-
-Amazõnia: Património dos Brasileiros
 
 7. No Gránco3,verifica-se que ocorreucrescimentoda relaçãoDP/RCL ao longo do período analisado. A despesa com pessoal teve como fatores explicativos as ações de estruturação de carreira em áreas diversas, como contrataçãode novos servidores através de concurso público para a Secretaria Estadual de Saúde, decorrentede Termo de Ajustamento de Conduta - TAC. Também houveconcurso público para a Polícia Militar e para o Corpo de Bombeiros, em virtude dos militares do quadro do extintoEx-Território Federal de Roraima estarem, na sua grande maioria, em tempo de requerer a reserva remunerada, tendo o Estado que repor o efetivo com despesas custeadas pelo tesouro estadual. Além disso, houve também aprovação do Plano de Cargos Carreiras e ''3 Remuneração PCCR para a Polícia Civil, bem como o pagamento de progressão horizontal e vertical do PCCR do Quadro Geral e dos Professores da Educação.
 
@@ -1585,13 +1465,9 @@ S 750
 
 Palácio Senador Hélio[1Campos
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 Fone/Fax:(95) 21217930/ 21217932
 
 @
-
-Amazõnia: Património dos Brasileiros
 
 reduzir timidamente a sua dependência das Transferências da União
 
@@ -1617,8 +1493,6 @@ l .ooo.ooo.ooo,oo 70,00
 
 lO,oo 2014 2015 2016 2017
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail. :gabínete@gabgov.rr.gov.br Pane/Fax:(95) 21217930/ 21217932
-
 Amazõnia: Patrimóniodos Brasileiros
 
 10. Deacordocom o Gráfico5, o Estado apresenta uma disponibilidade líquida positiva, apesar de uma diminuição acentuada a partir do Exercício de 2016 - atenuada em função dos recursos arrecadadoscom a Lei da Repatriação- a partir de então,fica demonstradoa situação cada vez mais difícil por que vem passando o Estado de Roraima, considerando ainda o elevado desequilíbrio fiscal do governo central, afetando diretamenteas contas dos entes federados, no período em questão.
@@ -1637,11 +1511,7 @@ META 1: RELACAO DIVIDA FINANCEIRA (IDC)/ RECEITALIOüiDÀRB;Ãí;ílií:R
 
 13. A meta l do Programaé não ultrapassarem 2018 a relaçãoDF/R:l,R acimaespecificada./' 14. A relação considerao estoquedas dívidas suportadaspelo Estado e os efeitos financeiros das operações de crédito em execução. Proleção aclara cclÇlliklg ainda o espaço fiscal previsto no TET. \ l \-
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil
-
 Fone/Fax:(95) 21217930/ 21217932
-
-GOVERNO DE RORA]MA Amazõnia: Património dos Brasileiros
 
 15. A consideraçãode operaçõesde crédito a contratarno espaço fiscal do Programa não significa anuênciaprévia da STN, já que as referidas operaçõesdeverão ser objeto de outras avaliações especí.ficas, especialmente no que diz respeito aos requisitos para contratação e concessão de garantiada União.
 
@@ -1661,11 +1531,7 @@ IN{ETA3: DESPESA CIOM PESSOAL / RECElITA CORRENTE LIOUIDA (RCL)
 
 Palácio n Senador Hélio Clampos
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 cone/Fax:(95) 21217930/ 21217932
-
-:Amazõnia: Património dos Brasileiros
 
 Federal de Roraima estarem, na sua grande maioria, em tempo de requerer a reserva remunerada,tendo o Estado que repor o efetivo com despesas custeadas pelo tesouro estadual. Além disso, houve também aprovação do Plano de Cargos Carreiras e Remuneração- PCCR para a Polícia Civil, e pagamento de progressão horizontal e vertical do PCCR do Quadro Geral e dos Professores da Educação.
 
@@ -1680,8 +1546,6 @@ META 4: RECEITAS DE ARRECA])ANÃO PROPRIA EM MILHÕES
 arrecadaçãoprópria, conforme indicado acima
 
 21. Com vistas à obtençãodos valores programadosde receitasde arrecadação própria para os próximos três anos, o Estado implementará relatórios gerenciais:relatóriosde "Malha Fina" em elaboração, Utilização das informações da NF-e, da NFC-e e do SPED fiscal para subsidiar as atividadesdas fiscalizaçõesna NF-e e SPED já utilizados no monitoramento. Obrigatória a utilização da Nota Fiscal do Consumidor Eletrânica desde de 01/07/2015,para empresa de regime normal, porém o uso do ECF ainda foi permitido até julho/2016, fiscalização de estabelecimentopelo do monitoramento;em execuçãopara atacado,em fase piloto para a varejo; cobrançasde débitos fiscais; executados conforme já descritos pela campanha já realiza:gas; atividades contínuas.Reestruturaçãode postos fiscais: em elaboraçãode prole#los 'Va reformado PostoFiscal de Jundiá; Modernização e melhoria dos atendimentosvja site SEFAZ; já disponível a manifestação de notas fiscais e solicitação de desefitbgqÍço pelo contribuinte. \ b./
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil E-mail. :gabinete@gabgov.rr.gov.br cone/Fax:(95)21217930/ 21217932
 
 @
 
@@ -1699,8 +1563,6 @@ META 6: DESPESASDE INVESTIMENTOS/RECEITA LIQIJIDA REAL
 
 23. A meta 6 do Programa é se limitar em 2018 à relação indicada acima. 24. Em caso de eventual frustração das fontes de financiamento, o Estado bus+ará os ajustes pertinentes em suas despesas, de forma a manter os resultados defjnidoq na meta 2. A\ ./
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil E-mail.:gabincte@gabgov.rr.gov.br cone/Fax:(95) 2 1217930/21217932
-
 Amazõnia: Patrimóniodos Brasileiros
 
 ANEXO DE METAS FISCAIS lll.b RELATÓRIO DE AVALIAÇÃO DAS METAS EXERCÍCIO 2018 2020
@@ -1708,8 +1570,6 @@ ANEXO DE METAS FISCAIS lll.b RELATÓRIO DE AVALIAÇÃO DAS METAS EXERCÍCIO 2018
 PROGRAMA DE REESTRUTURAÇÃO E DE AJUSTE FISCAL
 
 Anexo 1 - Demonstrativoda Dívida Financeira 2017: realizado; 2018 a 2020: projetado Saldo em 31/12 de cada exercício Roraima R$ 1 Zot8$i$@@gMl$W Íoo@?$$@@#W:i020 DÍVIP.ÁFINA$CEntA1::DI':(1)= (Pt b) l,402,78S.$Í9ll$$gt.31S.S38.04Vi:©1 1:.228.Q77.174 Dívida Mobiliário (a) ''3 Dívida Contratual (b) 1.402.788.819 1.315.538.947 1.228.077.174 Empréstimos 915.322.322 871.081.517 817.461.350 Intemos 915.322.322 871.081.5 17 817.461.350 Extemos Reestruturação da Dívida de Estados e Municípios 192.664.766 192.624.758 192.574.1 19 Financiamentos 0 0 0 Intemos Extemos Parcelamento e Renegociação de Dívidas 294.801.731 251.832.673 218.041.705 De Tributos 34.654.502 2 1.186.597 19.475.460 De Contribuições Previdenciárias 260. 147.229 230.646.075 198.566.246 De Demais Contribuições Sociais Do FGTS Com Instituição Não Financeira Demais Dívidas Contratuais Precatórios Posteriores a 05/05/2000Vencidos e Não Pagos ó4.0ii.3s3 g®@ 64.651.467 @@© 65.297.982 Outras Dívidas DEDUÇÕES (11) 955.912.734 956.199.507 956.486367 Disponibilidadede Caixa 955.912.734 956.199.507 956.486.367 DisponibilidadedeCaixa Bruta 1.364.084.996 1.364.494.222 1.364.903.570 (-) Restos a Pagar Processados 408. 172.263 408.294.714 408.41 7.203 Demais Haveres Financeiros DÍViOA fiNANCEiRA LíQuinA (nrl) (m) + (i + u) 446.876.086 s5p.s39440@ :;zví.s90éoà RECEITA LiQuiOA REAL- RLR 4.414.650.272 4.364.730.767i@& 4.610.940.641 % da DÇ. sobre.a .RLR .(l/RLR) 31,78 se,í4 ãggg$1©8@@ll6,Õ3 3 1/10/201 8 118:1 1 Fonte: Dívida fundada, anexo 16. lei 4320/64 Projeções da dívida - fundada tesouro Balancete de verificação balanço patrimonial
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil
 
 Fone/Fax:(95)21217930/21217932
 
@@ -1819,8 +1679,6 @@ g < o <;z
 
 @
 
-:Amazõnia: Património dos Brasileiros
-
 ANEXO DE METAS FISCAIS lll.b - RELATÓRIO DE AVALIAÇÃO DAS METAS EXERCÍCIO 2018 2020
 
 PROGRAMA DE REESTRUTURAÇÃO E AJ ÊSTE FISCAL
@@ -1841,8 +1699,6 @@ Transíêrêncías da LC 87/1996(Lei Kandir) l Transferências da LC 6]/1989 (IP
 
 Transferências do FUNDEB 363 381 400 Outras Transferências Correntes 173 175 176 Outras Receitas Correntes 26 27 28 DEDUÇÕES (V) 857 891 950 Transferências Constitucionais e Legais 240 246 268 Contrib. do Servidor para o Piano de Previdência 24 25 26 Compensação Financ. entre Regimes Previdência 23 23 Deduç$Q.de Receita para Formação do FUNDEB 571 597 RECEITA CORRENTE LíQuiDA(vm) n(l ' v) 3 163 3.313 RECEITAS DE ARRECADAÇÃO PRÓPRIA(IX) (1) - (H) + (HI) (lv) 975 1.003
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 Fine/Fax:(95) 21217930/21217932
 
 Amazõnia: Património dos Bnsileiros
@@ -1860,8 +1716,6 @@ Especificação 2019 l 2020 2021 2022 IPCA 3,8% 4,0% 3,7% 3.7% Fonte: CGEES / SE
 Desta fomla, atendendoàs projeçõesacima, as Receitas Primárias do Estado para o exercício de 2020 devem atingir o valor de R$ 3,706 bilhões e as Despesas Primárias R$ j<12õ bilhões. O Resultado Primário Estimado, proveniente da diferença entre a Receita menos a iXespesX será deâlcitário no montante de R$ 1,419 bilhões.
 
 Destaque-se que somada às Receitas do Tesouro e Administração Indireta de lltt@7 bilhões, prqeta-se uma Receita Previdenciária IPER de aproximadamente R$ 297 h1lp6es. Estão
-
-Praça do Centro Cívico s/Ro- CEP: 69.301-380 -Boa Vista-RR -- Brasa
 
 Pane/Fax:(95) 2 1217930/21217932
 
@@ -1901,11 +1755,7 @@ A Dívida Estadual tem influência fundamental na realização das despesas corr
 
 ESTOQUE DA DIVIDA INTERNA FUNDADA rEl\l\llJLJ 20102011 2012 2013120142015 2016 2017 2018 2018 Saldo ao Final do Exercício 883 985 1.578 1.801 1.855 1.833 1.844 2.037 1.911 (Juros) 119 IAmortização) PREVISÃO FINAL 2018 1:952 Fonte: SEFAZn'ESOURO \ \\.,/
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil
-
 Fone/Fax:(95) n 21217930/ 21217932
-
-Amazõnia: Património dos Brasileiros
 
 Todavia, no que tange o atingimento de metas, quanto à Dívida Consolidada Líquida em 2018, o comprometimento da Receita Corrente Líquida RCL permanece com o percentual abaixo do estabelecido na Resolução n' 40/2001 do Senado Federal.
 
@@ -1922,8 +1772,6 @@ Considerando as arrecadações das Receitas Próprias efetivadas no Exercício d
 Receitas de Arrecadação Própria R$ bilhões Prevista Realizada 1.1 17 1.022 Fonte: FIPLAN - FIP729 - SEFAZ RR
 
 Mesmo com o planeamento e controle do Departamento de Receita/SÉFAZ, especificamente nas Divisões de Fiscalização e Mercadoria em Trânsito, os esforços nãg...fo] suficientes para alcançar um resultado previsto. l lw.,/
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
 
 Fone/Fax: (95) 2 1217930/ 21217932
 
@@ -1943,8 +1791,6 @@ h.Em elaboração, prometode alteração de margem de valor agregado de produtor
 
 substituição tributária, com previsão de aumento de arrecadação para essa .mo(}Çlidaáe de tributação; \ \\..../
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil
-
 Fone/Fax:(95) 21217930/21217932
 
 Amazõnia: Patrimóniodos Brasileiros
@@ -1956,7 +1802,5 @@ partir de 2019, será de 100%. Haverá incremento direto na arrecadação do Est
 Estadual com a responsabilidade fiscal, contribuindo para a estabilidade e Lransparênci?/ãÊl;'àqntas Ü públicas, com o objetivo de assegurar um atendimento adequado das demandas díl população,
 
 r propiciando a criação das condições necessárias para o crescimento sustentadocom inclusão so9.al.
-
-Praça do Centro Cívico s/no- CEP: 69.301-380-Boa Vista-RR Brasil
 
 Fone/Fax:(95) 2]21 7930/ 21217932

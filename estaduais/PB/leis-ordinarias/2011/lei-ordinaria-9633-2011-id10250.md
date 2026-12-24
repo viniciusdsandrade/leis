@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nasta Data, 28 1.12 12011
-
-Gerência Exocutiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.633 , DE 27 DE DEZEMBRO DE 2011
+LEI Nº 9.633, DE 27 DE DEZEMBRO DE 2011.
 
 AUTORIA: DEPUTADO RANIERY PAULINO
 

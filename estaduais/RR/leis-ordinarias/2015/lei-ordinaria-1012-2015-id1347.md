@@ -37,8 +37,6 @@ Art. Io Fica extinta a Agência Reguladora de Serviços Públicos Delegados do E
 
 **Art. 7o** Os Servidores Públicos Efetivos do Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima que dão suporte técnico para o Órgão extinto serão remanejados pela Secretaria de Estado da Gestão Estratégica e Administração - SEGAD, conforme as necessidades dos Órgãos que compõem a estrutura organizacional básica do Poder Executivo.
 
-Praça do Centro Cívico s/n°-CEP: 69.301-380 - Boa Vista-RR-Brasil E-mail.: gabinete@gabgov.rr.gov.br GOVERNO STpoVÔ Fone/Fax: (95) 21217930 / 21217932 — ROftMKA — jose.lessa- 10/09/2015 11:55:13
-
 **Art. 8o** Fica revogada a Lei n° 944, de 30 de dezembro de 2013.
 
 **Art. 9o** Esta Lei entra em vigor na data de sua publicação.
@@ -46,5 +44,3 @@ Praça do Centro Cívico s/n°-CEP: 69.301-380 - Boa Vista-RR-Brasil E-mail.: ga
 Palácio Senador Hélio Campos/RR, 10 de setembro de 2015.
 
 :l\^campoí Governadora do Estado dei Roraima
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR- Brasil GOVERNO E-mail.: gabinete@gabgovjr.gov.br oo POVO Fone/Fax: (95)21217930/21217932 — RORAWA — jose.lessa-10/09/2015 11:55:13

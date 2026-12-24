@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devIdos fins, que esta
+LEI Nº 9.564, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE. Nes'a 9a.a. ..Ql.l\_U\_-Lm11 í>/J6JÇ\ d:Mc~~ Cc( \_ Ge~ncla Executiva de Rogistro de Aios e leg~açAo da Casa Cívll do Governador
-
-LEI N° 9 • 564 ,DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO VITURIANO DE ABREU
+AUTORIA: DEPUTADO VITURIANO DE ABREU
 
 Institui o Dia do Repentista Popular no Estado da Paraíba e dá outras providências.
 

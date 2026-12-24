@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1221 DE 01 DE DEZEMBRO DE 2017.
 
 "Institui o Dia Estadual da Mulher Cristã, no âmbito do Estado de Roraima."
@@ -32,5 +30,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do 
 Palácio Senador Hélio Campos, 01 de dezembro de 2017.
 
 SUELY CAMPO Governadora do Estado d; koraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico sio' - CFP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete (i0abgova-r.gov.br Fone/Fax: (95) 21217930 / 21217932

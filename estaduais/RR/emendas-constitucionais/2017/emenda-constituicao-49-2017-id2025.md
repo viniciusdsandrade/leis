@@ -29,7 +29,7 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o P
 
 Art. 166.
 
-**§ 10.** Para assegurar a efetividade desse direito, incube ao Poder Público:
+**§ 1º.** Para assegurar a efetividade desse direito, incube ao Poder Público:
 
 V - proteger a fauna e a flora, vedadas, na forma da lei, as práticas que coloquem em risco sua função ecológica, provoquem a extinção de espécies ou submetam os animais à crueldade. (NR)
 

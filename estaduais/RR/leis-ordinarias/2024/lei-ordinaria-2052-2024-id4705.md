@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 16/09/2024, 20:13 SEI/GRR - 14478607 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.052, DE 16 DE SETEMBRO DE 2024.
 
 Assegura o atendimento prioritário a crianças e adolescentes acompanhados de conselheiros tutelares em todos os estabelecimentos d saúde do estado de Roraim
@@ -49,7 +45,7 @@ III - Centros de referência de assistência social.
 
 Palácio Senador Hélio Campos/RR, 16 de setembro de 2024.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937934&infra\_sistem... 1/2 16/09/2024. 20:13 SEI/GRR - 14478607 - Lei Ordinária
+1/2 16/09/2024. 20:13 SEI/GRR - 14478607 - Lei Ordinária
 
 (assinatura eletrônica) ANTONIO DENARIUM
 
@@ -58,7 +54,3 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de sei! a Roraima, em 16/09/2024, às 19:56, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrônica E/2019.
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14441092 e o código 2 CRC 86E4D9B4.
-
-13101.0002212/2024.66 14478607v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937934&infra\_sistem. 2/2

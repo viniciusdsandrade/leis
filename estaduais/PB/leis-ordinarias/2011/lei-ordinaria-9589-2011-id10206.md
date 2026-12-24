@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10206"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10206/10206_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.589, de 15 de dezembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para o. devl(/oS lil1", que esta
+LEI Nº 9.589, DE 15 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, N• .,.~i6 tfêtLiJ~ ~q, fj '",,-\_...Ql.. Gerência Execuliva de RaglstfO de Aio.,; e Legislação da Casa Civil 00 Governador
-
-ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa 9.589
-
-LEI N° , DE15DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA GILMA GERMANO
+AUTORIA: DEPUTADA GILMA GERMANO
 
 Determina a obrigatoriedade de distribuição de protetor solar pela Secretaria de Estado da Saúde, para pessoas portadoras de albinismo e dá outras providências.
 

@@ -19,10 +19,6 @@ D.O 133
 
 19/07/04
 
-GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI COMPLEMENTAR N°76 DE 19 DE JULHO DE 2004.
 
 "Altera dispositivos da Lei Complementar n° 002, de 22 de setembro de 1993, que institui o Código de Organização Judiciária do Estado de Roraima e dá outras providências."
@@ -54,7 +50,5 @@ Palácio Senador Hélio Campos-RR, 19 de Julho de 2004.
 FRANCISCO FLAMARION PORTELA
 
 Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
 Mcp III - 16/07/2004 12:27:36 Coragem de mudar

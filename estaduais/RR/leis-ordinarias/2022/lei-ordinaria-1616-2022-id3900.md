@@ -45,8 +45,6 @@ V - ato ou fato delituoso sem emprego de violência ou ameaça.
 
 **Art. 4º** Secretaria de Estado responsável pela segurança pública, através da conta de acesso do usuário na Delegacia Virtual, confirmará o registro da ocorrência no prazo de 72 (setenta e duas) horas, salvo nas ocorrências cuja legislação vigente ou regulamento exija prazo menor, e, quando
 
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
-
 Roraima Assembleia Legislativa
 
 :O Poder do Pour
@@ -66,5 +64,3 @@ Palácio Antônio Martins, 14 de janeiro de 2022.
 Deputado Estadual MARCELO CABRAL
 
 1° Vice-Presidente da Assembleia Legislativa do'Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

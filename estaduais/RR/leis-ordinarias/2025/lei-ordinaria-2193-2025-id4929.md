@@ -56,5 +56,3 @@ Art. 8' Esta Lei entra em vigor na data de sua publicação.
 Palácing.üAnjlàüg.áàlllgl=toMartins, 0(; de maio de 2025 PRANCiSCODOS: 21 g l:'ll l l:: SANTOS llãl,/=im: L:guie;â'ÊE : E SAMPA10:6S371 764g=UEE:l igi l::""" '../ [ lt 1 8 :i:ãll$11$:11 0aU: 202S.05.t609:25:16.04'00'
 
 Deputado Estadual SOLDADO"SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraimít
-
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista -- Roraíma Brasíl. Fine(95) 4009-5500/5501 ALE-RR na internet: llttDs://al.rr.lea.br/.

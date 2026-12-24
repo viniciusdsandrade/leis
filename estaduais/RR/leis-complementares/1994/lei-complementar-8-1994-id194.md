@@ -259,7 +259,7 @@ III - de contribuição à organização e melhorias dos serviços, aprimorament
 
 **Art. 25** - A antiguidade, para efeito de promoção e/ou progressão será apurada pelo tempo de efetivo exercício no nível e/ou padrão, respectivamente.
 
-**§ 19** - O empate na classificação por antiguidade resolver-se--á favoravelmente ao candidato que, observada a seguinte ordem, tive
+**§ 1º** - O empate na classificação por antiguidade resolver-se--á favoravelmente ao candidato que, observada a seguinte ordem, tive
 
 a) maior tempo de serviço no cargo;
 
@@ -269,7 +269,7 @@ c) maiores encargos de família; e
 
 d) maior idade.
 
-**§ 29** - O Secretário de Estado da Fazenda, mediante portaria, fixará, até o dia 31 de julho de cada ano, o quantitativo máximo de promoção e de progressão por nível e/ou padrão, dos cargos integrantes do Grupo TAF, e vigorará no exercício seguinte.
+**§ 2º** - O Secretário de Estado da Fazenda, mediante portaria, fixará, até o dia 31 de julho de cada ano, o quantitativo máximo de promoção e de progressão por nível e/ou padrão, dos cargos integrantes do Grupo TAF, e vigorará no exercício seguinte.
 
 TOLO VII
 
@@ -315,7 +315,7 @@ IV- tomar ciência pessoal de atos e termos dos processos em que funcionar; ✓ 
 
 VI - ter porte de arma, em documento expedido pela Secretaria de Estado da Segurança Pública, condicionando-se a sua concessão ao prévio treinamento pelo órgão competente.
 
-**§ 19** - O Secretário de Estado da Fazenda baixará as normas relativas ao modelo, controle, uso e confecção da carteira a que se refere o inciso I deste artigo.
+**§ 1º** - O Secretário de Estado da Fazenda baixará as normas relativas ao modelo, controle, uso e confecção da carteira a que se refere o inciso I deste artigo.
 
 § 2g - Os Fiscais de Tributos Estaduais inativos possuirão carteira de identidade funcional, em modelo próprio a ser definido por ato normativo do Secretário de Estado da Fazenda e que será expedida pela Secretaria de Estado da Administração.
 
@@ -407,11 +407,11 @@ Parágrafo Único - A GEP será ainda devida na forma de, 13Q (decimo terceiro) 
 
 § SQ - A Gratificação devida ao ocupante do cargo de Técnico de Tributos Estaduais - correspondera ao valor de 50343 (cinquenta por cento) dos limites fixados para o Fiscal de Tributos Estaduais\_
 
-**§ 69** - Os servidores em gozo de férias, ou licenças terão direito à média proporcional dos pontos recebidos nos últimos 32 (doze) meses, observado o limite estabelecido no capu1 deste artigo-
+**§ 6º** - Os servidores em gozo de férias, ou licenças terão direito à média proporcional dos pontos recebidos nos últimos 32 (doze) meses, observado o limite estabelecido no capu1 deste artigo-
 
-**§ 72** - O valor da CEP devida ao servidor aposentado será calculado pela média de pontos recebidos nos últimos 36 (trinta e seis) meses ou proporcionalmente aos meses trabalhados quando o período for inferior ao estabelecido neste artigo, desprezando-se os pontos acuumiados, por acaso existente.
+**§ 7º** - O valor da CEP devida ao servidor aposentado será calculado pela média de pontos recebidos nos últimos 36 (trinta e seis) meses ou proporcionalmente aos meses trabalhados quando o período for inferior ao estabelecido neste artigo, desprezando-se os pontos acuumiados, por acaso existente.
 
-**§ 82** - O pagamento da GFP aos servidores de que trata o inciso III do artigo 34, bem como ao presidente da entidade classista, será o correspondente ao limite de pontos permitido para o recebimento mensal, garantida a participação no saldo credor, se houver, na proporção da média dos pontos acumulados. calculada com base no número de agentes fiscais responsáveis pelo acumulo.
+**§ 8º** - O pagamento da GFP aos servidores de que trata o inciso III do artigo 34, bem como ao presidente da entidade classista, será o correspondente ao limite de pontos permitido para o recebimento mensal, garantida a participação no saldo credor, se houver, na proporção da média dos pontos acumulados. calculada com base no número de agentes fiscais responsáveis pelo acumulo.
 
 SUBSEÇAO II
 
@@ -519,11 +519,11 @@ DA LICENÇA-PRÉMIO
 
 **Art. 47** - Após cada qüinqüênio ininterrupto de efetivo exercício no serviço publico estadual, o ocupante de cargo do Grupo Tributação, Arrecadação e Fiscalização - TAF terá direito ao gozo de licença-prêmio pelo prazo de 03 (três) meses, COM todos os direitos e vantagens de seu cargo efetivo.
 
-**§ 19** - A licença-prêmio poderá ser gozada parceladamente, em períodos não inferiores a 30 (trinta) dias, atendida a necessidade do serviço.
+**§ 1º** - A licença-prêmio poderá ser gozada parceladamente, em períodos não inferiores a 30 (trinta) dias, atendida a necessidade do serviço.
 
-**§ 29** - O direito à licença-prêmio terá prazo tixado para ser exercitado.
+**§ 2º** - O direito à licença-prêmio terá prazo tixado para ser exercitado.
 
-**§ 32** - Ao período de licença prémio não gozado, aplicar-se-á a regra do Parágrafo Único do art. 40 desta Lei.
+**§ 3º** - Ao período de licença prémio não gozado, aplicar-se-á a regra do Parágrafo Único do art. 40 desta Lei.
 
 ###### SUBSEÇÃO VI
 
@@ -555,9 +555,9 @@ c) aos 65 (sessenta e cinco) anos de idade, se homem, e aos 60 (sessenta), se mu
 
 III - por invalidez permanente, sendo os proventos integrais, quando decorrente de acidente em serviço, moléstia profissional ou doença grave, contagiosa ou incurável, especificada em Lei, e proporcionais nos demais casos.
 
-**§ 12** - A aposentadoria compulsória vigorará a partir do dia em que for atingida a idade limite.
+**§ 1º** - A aposentadoria compulsória vigorará a partir do dia em que for atingida a idade limite.
 
-**§ 22** - Quando proporcional ao tempo de serviço, o provento não será inferior a 1/3 (um terço) da remuneração da atividade.
+**§ 2º** - Quando proporcional ao tempo de serviço, o provento não será inferior a 1/3 (um terço) da remuneração da atividade.
 
 **Art. 50** - A aposentadoria por invalidez dependerá de verificação de moléstia que venha a determinar ou haja determinado o afastamento contínuo da função por mais de 02 (dois) anos.
 
@@ -571,13 +571,13 @@ DOS PROVENTOS DA INATIVIDADE
 
 **Art. 51** - Os proventos de aposentadoria serão calculados sobre a sorna dos vencimentos e demais vantagens.
 
-**§ 12** - O provento da inatividade será reajustado na mesma proporção e na mesma data dos aumente da remuneração que forem concedidos, a qualquer titulo, ao ,ante de cargo do Grupo Tributação. Arrecadação e Fiscalizaç.. TAF em atividade.
+**§ 1º** - O provento da inatividade será reajustado na mesma proporção e na mesma data dos aumente da remuneração que forem concedidos, a qualquer titulo, ao ,ante de cargo do Grupo Tributação. Arrecadação e Fiscalizaç.. TAF em atividade.
 
-**§ 22** - O provento/do ocupante . crgo do Grupo Tributação, Arrecadação e Fiscalização - TAF na . vidade não será inferior e não poderá exceder à correspondente leração do ocupante em atividade, salvo nos casos de direito p oal adquirido.
+**§ 2º** - O provento/do ocupante . crgo do Grupo Tributação, Arrecadação e Fiscalização - TAF na . vidade não será inferior e não poderá exceder à correspondente leração do ocupante em atividade, salvo nos casos de direito p oal adquirido.
 
-**§ 39** - Serão também estendidos aos inativos quaisquer vantagens ou beneficieis posteriormente concedidos ao ocupante de cargo do Grupo Tributação, Arrecadação e Fiscalização - TAF ativo, inclusive quando decorrentes de transformação ou reclassificação do que se deu a aposentadoria.
+**§ 3º** - Serão também estendidos aos inativos quaisquer vantagens ou beneficieis posteriormente concedidos ao ocupante de cargo do Grupo Tributação, Arrecadação e Fiscalização - TAF ativo, inclusive quando decorrentes de transformação ou reclassificação do que se deu a aposentadoria.
 
-**§ 49** - Aplica-se ao inativo o disposto no artigo 30 e. seus parágrafos e no artigo 31 e seu parágrafo único desta Lei\_
+**§ 4º** - Aplica-se ao inativo o disposto no artigo 30 e. seus parágrafos e no artigo 31 e seu parágrafo único desta Lei\_
 
 **Art. 52** - Os proventos serão:
 
@@ -741,9 +741,9 @@ IV - demissão; e
 
 V - cassação da aposentadoria.
 
-**§ 19** - A decisão que impuser sanção disciplinar será sempre motivada e levará em conta a natureza, as circunstâncias, a gravidade e as conseqüências da falta, bem como os antecedentes do faltoso.
+**§ 1º** - A decisão que impuser sanção disciplinar será sempre motivada e levará em conta a natureza, as circunstâncias, a gravidade e as conseqüências da falta, bem como os antecedentes do faltoso.
 
-**§ 22** - Nenhuma sanção será aplicada a ocupante de cargo do Grupo Tributação. Arrecadação e Fiscalização - TAF sem que lhe seja assegurada ampla defesa\_
+**§ 2º** - Nenhuma sanção será aplicada a ocupante de cargo do Grupo Tributação. Arrecadação e Fiscalização - TAF sem que lhe seja assegurada ampla defesa\_
 
 **Art. 66** - A advertência será aplicada nos casos de:
 
@@ -773,9 +773,9 @@ II - prática de ato incompatível com a dignidade ou o decoro do cargo; e
 
 III - reincidência em falta punida com as penas de repreensão ou advertência, pela terceira vez.
 
-**§ 12** - A suspensão não excederá a 90. (noventa) dias e acarretará a perda dos direitos e vantagens decorrentes do exercício do cargo, não podendo ter inicio durante o período de férias ou licença.
+**§ 1º** - A suspensão não excederá a 90. (noventa) dias e acarretará a perda dos direitos e vantagens decorrentes do exercício do cargo, não podendo ter inicio durante o período de férias ou licença.
 
-**§ 22** - Quando houver conveniência para o serviço, a penalidade de suspensão poderá ser convertida em multa, na base de 50% (cinquenta por cento) por dia de vencimento ou remuneração, ficando o servidor obrigado a permanecer em serviço.
+**§ 2º** - Quando houver conveniência para o serviço, a penalidade de suspensão poderá ser convertida em multa, na base de 50% (cinquenta por cento) por dia de vencimento ou remuneração, ficando o servidor obrigado a permanecer em serviço.
 
 **Art. 69** - Aplicar-se-á a pena de demissão nos casos de:
 
@@ -799,9 +799,9 @@ II - em 02 (dois) anos, quanto à suspensão; e
 
 III - em 05 (cinco) anos, nos demais casos.
 
-**§ 19** - A prescrição, em caso de falta também prevista como infração criminal, ocorrerá no prazo fixado na Lei Penal.
+**§ 1º** - A prescrição, em caso de falta também prevista como infração criminal, ocorrerá no prazo fixado na Lei Penal.
 
-**§ 29** - O curso da prescrição começa a fluir da data do fato, exceto na hipótese do parágrafo anterior, em que se observará o que dispuser a Lei Penal.
+**§ 2º** - O curso da prescrição começa a fluir da data do fato, exceto na hipótese do parágrafo anterior, em que se observará o que dispuser a Lei Penal.
 
 SEÇA0 III
 
@@ -825,9 +825,9 @@ Parágrafo Único - O sindicado será ouvido obrigatoriamente e suas declaraçõ
 
 Art\_ 76 - Instaurada a sindicância, ou no curso desta, a comissão sindicante poderá propor ao Secretário de Estado da Fazenda o afastamento provisório do sindicado de suas funções.
 
-**§ 19** - O afastamento será determinado pelo prazo de 60 (sessenta) dias, prorrogável, no máximo, por mais 60 (sessenta) dias, findo o qual cessarão os seus efeitos, ainda que não concluído o processo.
+**§ 1º** - O afastamento será determinado pelo prazo de 60 (sessenta) dias, prorrogável, no máximo, por mais 60 (sessenta) dias, findo o qual cessarão os seus efeitos, ainda que não concluído o processo.
 
-**§ 29** - O afastamento dar-se-á sem prejuízo dos direitos e vantagens do sindicado, constituindo simples medida acauteladora, sem caráter punitivo.
+**§ 2º** - O afastamento dar-se-á sem prejuízo dos direitos e vantagens do sindicado, constituindo simples medida acauteladora, sem caráter punitivo.
 
 Art\_ 77 - A sindicância devera r concluída no prazo de 30 (trinta) dias, prorrogável por período, de acordo com a legislação aplicável, salvo motivo d -ça maior.
 
@@ -861,9 +861,9 @@ III - julgamento.
 
 **Art. 85** - O prazo para a conclusão do processo disciplinar não excederá a 60 (sessenta) dias, contados da data da publicação do ato que constituir a comissão, admit a sua prorrogação por igual prazo, quando as circunstâncias o e igirem.
 
-**§ 12** - Sempre que necessário a omissão dedicará tempo integral/ aos seus trabalhos, ficand seu membros dispensados de suas atribuições, até a entrega do la. rio final.
+**§ 1º** - Sempre que necessário a omissão dedicará tempo integral/ aos seus trabalhos, ficand seu membros dispensados de suas atribuições, até a entrega do la. rio final.
 
-**§ 22** - As reuniões da comissão o registradas em atas que deverão detalhar as deliberações ado
+**§ 2º** - As reuniões da comissão o registradas em atas que deverão detalhar as deliberações ado
 
 CAPITULO XIV
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazónia: Património dos Brasileiros"
-
 LEI N° 1222 DE 11 DE DEZEMBRO DE 2017
 
 Acresce e altera dispositivos na Lei 11° 892, de 25 de janeiro de 2013, que dispõe sobre o Plano de Cargos, Carreiras e Remunerações dos Servidores da Educação Básica do Estado de Roraima (PCCREB) e dá outras providências.
@@ -44,8 +42,6 @@ III — para Classe "D": Formação de nível superior, Licenciatura PI acumulad
 **Art. 4°** O Art. 65 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a seguinte redação:
 
 **Art. 65.** A Carreira de Técnico Administrativo Educacional em Educação Básica está estruturada em cargos de provimento de nível médio (CNM),
-
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-maiRgabinetc(Cégangov.mgov.br Fone/Fax: (95) 21217930 / 21217932
 
 "Amazónia: Palrimónio dos Brasileiros -
 
@@ -83,10 +79,6 @@ Parágrafo único, com a seguinte redação:
 
 **Art. 9°** A Lei n° 892, de 25 de janeiro de 2013, passa a vigorar acrescida do Art. 81-A e incisos 1 e 11, com a seguinte redação:
 
-Praça do Centro Cívico - CEP: 69301-380 -Boa Vista-RR — Brasil 2 E-mail,:gabinete@gabgovsr.gov.br Fone/Fax: (95) 21217930/ 21217932
-
-"Amazónia: Património dos Brasileiros"
-
 **Art. 81-A.** O período de férias anuais dos titulares dos cargos de Orientador Educacional e Supervisor Escolar será de: (AC) 1 - 45 (quarenta e cinco) dias, no efetivo exercício da sua 'Unção nas unidades escolares da rede de ensino estadual, concedida sem 2 (dois) períodos de acordo com o calendário escolar da Educação Básica; (AC) 11— 30 (trinta) dias, quando em exercício fora das unidades escolares. (AC)
 
 **Art. 10.** As adequações que se fizerem necessárias para a execução da presente Lei serão estabelecidas mediante ato normativo regulamentar, expedido pelo Poder Executivo Estadual.
@@ -100,10 +92,6 @@ Praça do Centro Cívico - CEP: 69301-380 -Boa Vista-RR — Brasil 2 E-mail,:gab
 Palácio Senador Hélio Campos/RR, 1 I de dezembro de 2017.
 
 (L SUEL AMP S Governadora do E acto.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil 3 E-mail.:gabinete@gabgov.mgov.br Fone/Fax: (95) 21217930/ 21217932
-
-- Amazónia. Património dos Brasileiros"
 
 ## ANEXO I
 
@@ -123,10 +111,6 @@ DENOMINAÇÃO DO CARGO: Especialista em Educação - Função de Supervisor Esco
 
 HABILITAÇÃO PROFISSIONAL: Formação em curso superior de graduação em Pedagogia, com habilitação em Supervisor Escolar. CLASSE: A a D REFERÊNCIA: I até V JORNADA DE TRABALHO: 40 (Quarenta) horas semanais ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas à orientação educacional, ciência, à extensão, área da Educação, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil 4 E-mail.:gabinetei(eabgov.mgov.hr Fone/Fax: (95) 21217930 / 21217932
-
-- Amazónia: Património dos Brasileiros"
-
 ## ANEXO III
 
 QUADRO 1 TABELA DE VENCIMENTOS BÁSICOS DO CARGO DE PROVIMENTO EFETIVO EM EXTINÇÃO DE ORIENTADOR EDUCACIONAL
@@ -142,8 +126,6 @@ Classe "B": Formação de nível superior, Licenciatura Plena, acumulada com Pó
 Classe "C": Formação de nível superior, Licenciatura Plena, acumulada com Pós - graduação stricto sensu, Mestrado na área de educação e áreas afins;
 
 Classe "D": Formação de nível superior, Licenciatura Plena, acumulada com pós - graduação stricto sensu, Doutorado na área de educação e áreas afins.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil 5 E-mail.:gabinete@gabgov.mgmbr Fone/Fax: (95) 21217930/ 21217932
 
 "4marônia Patrimônio dos Brasileiros -
 
@@ -162,5 +144,3 @@ Classe "B": Formação de nível superior, Licenciatura Plena, acumulada com Pó
 Classe "C": Formação de nível superior, Licenciatura Plena, acumulada com Pós - graduação stricto sensu, Mestrado na área de educação e áreas afins;
 
 Classe "D": Formação de nível superior, Licenciatura Plena, acumulada com pós - graduação siriri() sensu, Doutorado na área de educação e áreas afins.
-
-Praça do Centro Civico sie - CEP: 69.301-380 -Boa Vista-RR — Brasil 6 E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

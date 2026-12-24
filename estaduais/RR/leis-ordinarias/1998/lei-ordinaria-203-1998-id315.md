@@ -37,8 +37,6 @@ Art. 3" - Aos Diretores, Vice-Diretores, Orientadores Educacionais e Supervisore
 
 II - 50% (cinqüenta por cento) aos Docentes com carga horária^semanal inferior a 25 (vinte e cinco) horas e igual ou superior a 15 (quinze) horas; e
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 -\* -. ^~ >\*
 
 --T
@@ -70,5 +68,3 @@ Art 9o - Esta Lei entra em vigor na data de sua publicação, retroagindo os efe
 Palácio Senador Hélio Campos- RR, 10 de Junho de 1998.
 
 IEQS íovernador do/Êstadotâe Roraima
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

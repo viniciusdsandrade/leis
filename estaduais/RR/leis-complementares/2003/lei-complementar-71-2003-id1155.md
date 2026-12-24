@@ -79,8 +79,6 @@ V - zelar pela manutenção do Estado de direito e pela obediência aos ditames 
 
 VI - promover, dentre outras:
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Ldr - 2- 17/12/03 12:05:14 Cuidando de rocê
 
 a) ações civis públicas para a proteção do patrimônio público e social, do meio ambiente, das finanças públicas, do consumidor e de outros interesses difusos e coletivos;
@@ -116,8 +114,6 @@ X - exercer outras funções compatíveis com a sua natureza e finalidade instit
 ##### SEÇÃO II Da Estrutura Organizacional
 
 **Art. 3°** A estrutura organizacional da Procuradoria-Geral do Estado de Roraima compreende:
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
 Ldrv - 2. 17/12/03 12:05:14 Cuidando de rocê
 
@@ -165,8 +161,6 @@ e) Corregedoria.
 
 **§ 3º** O cargo de Coordenador de Planejamento, Administração e Finanças será de livre nomeação e exoneração do Procurador-Geral do Estado, dentre detentores de curso superior completo, com comprovada experiência nas áreas de economia, direito, administração ou contabilidade, há pelo menos cinco anos.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Ldrv - 2- 17/12/03 12:05:14 Cuidando de rocê
 
 **§ 4º** Os demais cargos de Coordenador serão de livre nomeação e exoneração do Procurador-Geral do Estado, dentre os membros efetivos da Procuradoria-Geral.
@@ -200,8 +194,6 @@ V - subscrever as informações a serem prestadas pelo Governador, Secretários 
 VI - desistir, transigir, acordar e firmar compromisso nas ações de interesse do Estado, nos termos da legislação vigente, ou por determinação ou autorização específica do Governador;
 
 VII - assessorar o Governador, os Secretários de Estado e demais dirigentes máximos dos órgãos da administração direta em assuntos de natureza jurídica, elaborando pareceres e estudos ou propondo a edição ou alteração de normas, medidas e diretrizes;
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
 Ldr - 2- 17/12/03 12:05:14 Cuidando de cocê
 
@@ -247,8 +239,6 @@ II - homologar os concursos públicos de Procurador do Estado;
 
 III - decidir sobre a lotação, distribuição e remoção dos membros da Procuradoria-Geral do Estado;
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/623-1410-Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Ldr-2. 17/12/03 12:21:09 Cuidando de cocé
 
 IV - fixar a interpretação da Constituição Federal e Estadual, das leis, dos convênios e demais atos normativos, a ser uniformemente seguida pelos órgãos e entidades da Administração Estadual;
@@ -291,8 +281,6 @@ VII - organizar a composição de banca examinadora para o concurso de Procurado
 
 VIII - elaborar, aprovar e alterar o seu próprio Regimento Interno, por maioria absoluta de seus membros; e
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Ldrv - 2- 17/12/03 12:05:14 Cuidando de rocê
 
 IX - analisar e julgar os pedidos de revisão.
@@ -330,8 +318,6 @@ VII - instaurar, de ofício ou por delegação do Procurador-Geral do Estado, si
 VIII - supervisionar e promover correições aos órgãos vinculados à Procuradoria-Geral do Estado;
 
 IX - emitir parecer fundamentado, com sugestão de aplicação de penalidade, nos inquéritos e processos administrativos de sua competência;
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
 Ldrv - 2- 17/12/03 12:05:14 Cuidando de cocê
 
@@ -371,8 +357,6 @@ IIII - Procurador do Estado de categoria inicial.
 
 **§ 1°** O quantitativo dos cargos efetivos de Procurador do Estado encontra-se previsto no Anexo IV desta Lei Complementar e poderá ser alterado por meio de Lei Ordinária.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA Ldw - 2- 17/12/03 12:05:14 Cuidando de rocê
-
 **§ 2°** Haverá uma Representação da Procuradoria-Geral do Estado - REPROGE, com, pelo menos, um Procurador do Estado para cada Secretaria ou grupo de Secretarias de Estado, a juízo do Procurador-Geral do Estado, que deverá levar em conta a demanda de trabalho requerida.
 
 **§ 3°** Caberá à Secretaria de lotação atender às necessidades de pessoal auxiliar e material da REPROGE, para o perfeito desempenho da missão da Procuradoria-Geral do Estado.
@@ -411,8 +395,6 @@ III - identificação funcional específica, conforme ato do Procurador-Geral do
 
 IV - manifestação em processos judiciais, independentemente de procuração.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Ldr - 2- 17/12/03 12:05:14 Cuidando de rocê
 
 **§ 4°** É vedada a delegação, a atribuição ou a prática de qualquer ato por qualquer servidor da Administração Pública Direta, cuja competência esteja prevista nesta Lei Complementar aos membros efetivos da Procuradoria-Geral do Estado.
@@ -450,8 +432,6 @@ VI - Ordem dos Advogados do Brasil, Seção Roraima.
 **Art. 18.** O concurso será dividido em três fases, sendo a primeira constante de uma prova objetiva, a segunda de uma prova subjetiva e a terceira de uma prova de títulos.
 
 **§ 1°** O edital do concurso estabelecerá o peso conferido aos títulos dos candidatos, bem como, as demais condições e exigências relacionadas com os exames de seleção, tais como, a
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
 Ldw - 2- 17/12/03 12:05:14 Cuidando de você quantidade de questões das provas objetiva e subjetiva, o conteúdo programático, dentre outras previstas no regulamento do concurso.
 
@@ -495,8 +475,6 @@ c) duas fotos 3/4 (três por quatro) recentes e datadas.
 
 **Art. 22.** Decidida a pontuação dos títulos, o Presidente da banca examinadora fará publicar edital com a respectiva nota de cada candidato, obtida em todas as provas.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/623-1979/ 623-1410-Fax (095) 623-2410 GOVERNO DE RORAIMA
-
 Ldrv - 2- 17/12/03 13:06:08 Cuidando de rocê
 
 **Art. 23.** Os candidatos aprovados serão convocados para exame de sanidade fisica e mental, a ser executado pelo serviço médico oficial ou, na sua impossibilidade, por instituição particular escolhida pelo Procurador-Geral do Estado.
@@ -522,8 +500,6 @@ II - declaração de não-acumulação de cargo, emprego ou função pública ou
 **Art. 26.** Uma vez empossado, o Procurador do Estado deverá entrar em exercício no prazo improrrogável de quinze dias, sob pena de ser tornado sem efeito o ato de sua nomeação.
 
 **Art. 27.** A progressão e a promoção não interrompem o exercício.
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
 Ldnv - 2. 17/12/03 12:05:14
 
@@ -562,8 +538,6 @@ IV - assiduidade
 **§ 2°** A progressão ordinária dar-se-á após o interstício de um ano de efetivo exercício do Procurador do Estado no mesmo nível, vedada a sua ocorrência durante o estágio probatório.
 
 **§ 3º** A promoção ordinária dar-se-á após o prazo de um ano, no nível final da categoria precedente.
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
 Ldrv - 2- 17/12/03 12:05:14 Cuidando de coce
 
@@ -607,8 +581,6 @@ V - não ter sofrido qualquer punição na carreira ou no serviço público.
 
 **§ 1°** É devida a remuneração aos membros da Procuradoria-Geral do Estado pelo exercício de Função Comissionada (FDAS), cumulativamente ao do seu cargo efetivo ou, mediante opção, pela remuneração exclusiva do cargo em comissão, na forma dos Anexos II e III, parte integrante desta Lei Complementar.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/623-1410- Fax: (095) 623-2410 GOVERNO DE RORAIMA Ld - 2- 17/12/03 12:05:14 Cuidando de cocê
-
 **§ 2°** Em nenhuma hipótese poderá a remuneração dos membros da Procuradoria-Geral do Estado ultrapassar o limite previsto na Constituição Federal.
 
 #### CAPÍTULO IX DOS IMPEDIMENTOS E DA SUSPEIÇÃO
@@ -636,8 +608,6 @@ I - desincumbir-se de seus encargos funcionais, no foro ou repartição, pugnand
 II - desempenhar com zelo e presteza, dentro dos prazos, os serviços inerentes a seu cargo e os que lhe forem atribuídos pelos superiores hierárquicos;
 
 III - zelar pela regularidade dos feitos em que funcionar;
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
 Ldnv - 2- 17/12/03 12:05:14 Cuidando de rocé
 
@@ -680,8 +650,6 @@ VI - (VETADO)
 **Art. 38.** Os membros da Procuradoria-Geral do Estado serão administrativa, civil e penalmente responsabilizados quando, no exercício de suas funções, procederem irregularmente, com dolo ou culpa.
 
 **Art. 39.** A responsabilidade administrativa dos membros efetivos da Procuradoria-Geral do Estado, dar-se-á sempre por meio de processo administrativo disciplinar.
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
 Ld - 2- 17/12/03 12:05:14 Cuidando de cocê
 
@@ -731,8 +699,6 @@ V - valer-se da qualidade de Procurador do Estado para obter vantagem indevida, 
 
 VI - prática de fato definido como infração penal, que tenha pertinência com as funções do cargo.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Ldrv - 2- 17/12/03 12:05:14 Cuidando de você
 
 **Art. 45.** A cassação da aposentadoria ou da disponibilidade ocorrerá, se ficar comprovada a prática, quando ainda no exercício do cargo, de falta suscetível de determinar a demissão.
@@ -762,8 +728,6 @@ II - para apuração de falta funcional punível com as penas de advertência, c
 ##### SEÇÃO V Do Processo Administrativo Disciplinar
 
 **Art. 51.** Compete ao Corregedor, de ofício, por solicitação do Procurador-Geral do Estado ou por determinação do Conselho de Procuradores, determinar a instauração do processo administrativo para apuração de falta de membro da Procuradoria-Geral do Estado, passivel de aplicação de pena de suspensão, demissão ou cassação de aposentadoria.
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
 Ldrv - 2- 17/12/03 12:05:14 Cuidando de você
 
@@ -795,10 +759,6 @@ Ldrv - 2- 17/12/03 12:05:14 Cuidando de você
 
 **Art. 57.** Finda a instrução, o indiciado poderá oferecer razões finais de defesa, no prazo de dez dias.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA Ldr - 2- 17/12/03 12:05:14 Cuidando de você
-
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 **Art. 58.** A intimação do indiciado para os atos do processo, posteriores ao interrogatório, far-se-á pessoalmente ou, sendo revel, na pessoa de seu defensor.
 
 **Art. 59.** A comissão elaborará relatório conclusivo, aduzindo toda a matéria do fato e indicando as disposições legais que entender transgredidas, recomendando a pena aplicável, se for o caso, e remetendo o processo, em seguida, ao Corregedor.
@@ -829,13 +789,9 @@ GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico
 
 **§ 2°** O afastamento dar-se-á sem prejuízo dos direitos e vantagens do indiciado, constituindo medida acauteladora, sem caráter de sanção.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Ldr - 2- 17/12/03 12:05:14 Cuidando de você •
 
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ##### SEÇÃO VI Da Revisão do Processo Administrativo
 
@@ -863,8 +819,6 @@ GOVERNO DE RORAIMA
 
 **Art. 69.** Aplica-se supletivamente ao contido nesta Lei Complementar o Regime Jurídico dos servidores públicos estaduais.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Ldr - 2- 17/12/03 12:05:14 Cuidando de você
 
 **Art. 70.** O regime previdenciário dos membros da Procuradoria-Geral do Estado será o vigente para os demais servidores públicos estaduais.
@@ -887,8 +841,6 @@ Ldr - 2- 17/12/03 12:05:14 Cuidando de você
 
 **Parágrafo único.** Enquanto não ocorrer a instalação dos órgãos de que trata o presente artigo, as suas atribuições serão exercidas pelo Procurador-Geral do Estado.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Ldrv - 2- 17/12/03 12:05:14 Cuidando de cocê
 
 **Art. 78.** Para os cargos em comissão de que trata esta Lei Complementar não poderão ser nomeados parentes, consangüíneos ou afins, sejam estes derivados de casamento ou união estável, em linha reta ou colateral, até o 3° grau, inclusive, do Procurador-Geral do Estado, do Procurador-Geral Adjunto ou de qualquer dos membros da carreira.
@@ -905,11 +857,7 @@ FRANCISCO FLAMARION PORTELA
 
 Governador do Estado de Roraima
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA Ldnv - 2. 17/12/03 12:05:14 Cuidando de cocé •
-
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ANEXOI
 
@@ -938,8 +886,6 @@ CONTROLE NTERNO CENTRO DE ESTUDOS
 | ADMNISTRAÇÃO |  | TRABALHISTA |  |
 
 DIVISA ODE RE CURSO S HUM AN OS
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - EP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
 Ldw - 2- 17/12/03 12:05:14 Cuidando de cocê
 
@@ -980,11 +926,7 @@ VALOR DA
 | FDAS-IV | Chefe de Procuradoria | 05 | 600,00 | 3.000,00 |
 | TOTAL |  | 10 |  | 8.400,00 |
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA Ldnv - 2- 17/12/03 12:05:14 Cuidando de rocê ....
-
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO IV
 
@@ -1005,7 +947,5 @@ QUADRO DA CARREIRA DE PROCURADOR DO ESTADO
 |  |  | III | 5.400,00 |
 |  |  | IV | 5.000,00 |
 | TOTAL | 63 |  |  |
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
 Ldr - 2- 18/12/03 09:04:32 Cuidando de coce

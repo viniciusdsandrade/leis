@@ -59,8 +59,6 @@ VI - Turma Recursal dos Juizados Especiais;
 
 VII - Vara da Justiça Itinerante; e
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 Boa Vista-RR - Brasil PARY rrnonN qnymain • rnv- n\*,vocl 17t\_7con/919-1\_7oqn
-
 VIII - Justiça de Paz.
 
 ###### SUBSEÇÃO II Da Segunda Instância
@@ -121,8 +119,6 @@ IV - Ofícios de Justiça.
 
 ##### SEÇÃO I Dos cargos de carreira
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 Boa Vista-RR — Brasil PARY. n\*\*ranN RA91-141n n\*\*rocN 9191-7C9R/9191-7Q311
-
 **Art. 9°** Carreira é o agrupamento de cargos de provimento efetivo com a mesma complexidade e vencimentos, organizados em níveis, de acordo com a escolaridade.
 
 **Art. 10.** Cargo é o conjunto de atribuições e responsabilidades cometidas a um servidor e que tem como características essenciais a criação por lei, denominação própria, número certo e pagamento pelos cofres do Estado.
@@ -157,8 +153,6 @@ III — Nível Fundamental - NF.
 
 ###### SUBSEÇÃO I Do desenvolvimento na carreira
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 Boa Vista-RR — Brasil PARY fl"/Q514R91-1/11(1 • Fm,n.r•rocx 9171-7C9R/9191-74ifl
-
 **Art. 15.** O desenvolvimento do servidor na carreira processar-se-á por Progressão Funcional, nos termos desta Lei.
 
 **Art. 16.** Progressão é a passagem do servidor de um nível de vencimento para o subseqüente, observado o interstício de 02 (dois) anos, de acordo com os resultados da avaliação de desempenho, conforme previsto no anexo V.
@@ -187,11 +181,7 @@ Praça do Centro Cívico s/n° - CEP: 69.301-380 Boa Vista-RR — Brasil PARY fl
 
 **§3°** O servidor do quadro efetivo do Tribunal de Justiça ou cedido investido em cargo comissionado poderá optar pelo vencimento integral deste ou pela remuneração de seu cargo efetivo, acrescida de 50% (cinqüenta por cento) do vencimento do cargo em comissão.
 
-**§4°** No âmbito da jurisdição do Tribunal e de cada juízo é vedada a nomeação ou designação para os cargos em comissão e funções comissionadas, de cônjuge, companheiro, parente ou
-
-Praça do Centro Cívico s/n° CEP: 69.301-380 Boa Vista-RR — Brasil PARY• ~em 1R92141n çay- t•\*ICIRN 9191\_7C9R/9191\_70111
-
-linha reta ou colateral, até o terceiro grau, inclusive, dos respectivos membros, dos juízes vinculados e dos servidores ocupantes de cargos de direção, chefia e assessoramento, salvo a de ocupante de cargo de provimento efetivo das Carreiras dos Quadros de Pessoal do Poder Judiciário, caso em que a vedação é restrita à nomeação ou designação para servir perante o magistrado ou servidor determinante da incompatibilidade.
+**§4°** No âmbito da jurisdição do Tribunal e de cada juízo é vedada a nomeação ou designação para os cargos em comissão e funções comissionadas, de cônjuge, companheiro, parente ou linha reta ou colateral, até o terceiro grau, inclusive, dos respectivos membros, dos juízes vinculados e dos servidores ocupantes de cargos de direção, chefia e assessoramento, salvo a de ocupante de cargo de provimento efetivo das Carreiras dos Quadros de Pessoal do Poder Judiciário, caso em que a vedação é restrita à nomeação ou designação para servir perante o magistrado ou servidor determinante da incompatibilidade.
 
 #### CAPÍTULO IV DOS DIREITOS E VANTAGENS
 
@@ -223,10 +213,6 @@ IV - Rorainópolis e São Luiz do Anauá: 30% (trinta por cento).
 
 **Art. 26.** Conceder-se-á auxílio-alimentação aos servidores do Poder Judiciário, conforme critérios estabelecidos em Resolução do Tribunal Pleno, no limite de até 40% (quarenta por cento vencimento básico do cargo TJ/NM-1.
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil PAR Y- n\*\*rianN 1R21-141n • Far• fl\*\*Ki819191-7~/9191-7Q311
-
-"Amazônia: Património dos Brasileiros"
-
 **Art. 27.** Conceder-se-á, mediante Resolução do Tribunal Pleno, indenização de transporte ao ocupante do cargo efetivo de Oficial de Justiça, Código TJ/NM, no percentual de 60% (sessenta por cento) do vencimento básico do cargo TJ/NM-1.
 
 **Art. 28.** Além dos direitos previstos nesta Lei, os servidores do Poder Judiciário gozarão daqueles constantes na Lei Complementar Estadual n° 053, de 31.12.2001, instituidora do Regime Jurídico dos Servidores Públicos Civis do Estado de Roraima.
@@ -255,8 +241,6 @@ II - de 40 (quarenta) horas semanais, sendo 08 (oito) horas diárias, com interv
 
 **Art. 36.** Ficam criados os cargos efetivos de Médico, Estatístico, Arquiteto, Engenheiro \*1 ?..p e Engenheiro Elétrico, todos de código TJ/NS-1; e Agente de Acompanhamento, código TJ/NM-2.
 
-Praça do Centro Cívico sln° CEP: 69.301-380 Boa Vista-RR — Brasil PARY• 1R9‘.14111 • Fav- n\*\*tont 71 1-7COR/71,1-7(31.0
-
 **Art. 37.** Ficam criados os cargos em comissão de Presidente de Comissão, código TJ/DAS- 404, Chefe de Serviço Médico, código TJ/DAS-406, e Coordenador, código TJ/DAS-408, cujas atribuições serão fixadas em Lei.
 
 **§1°** O cargo em comissão de Diretor de Secretaria, código TJ/DAS-408, será exercido exclusivamente por servidor efetivo ocupante de cargo privativo de bacharel em direito.
@@ -284,5 +268,3 @@ Praça do Centro Cívico sln° CEP: 69.301-380 Boa Vista-RR — Brasil PARY• 1
 Palácio Senador Hélio Campos/RR, 2 9 de dezembro de 2008.
 
 JOSÉ DE TALJNIOR Governador do o de Roraima
-
-Praça do Centro Cívico siri° CEP: 89.301-380 Boa Vista-RR — Brasil P A MC. rv4tac1 •tn921et1n Far rt“,roçN 7191-7(19R/9191 -7QIn

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI DELEGADA N° 13 DE 16 JANEIRO DE 2003.
 
 Dispõe sobre o Regime de Emprego Público do Pessoal da Administração Estadual Direta, Autárquica e Fundacional, e dá outras providências.
@@ -43,10 +41,6 @@ MI. 2° A contratação de pessoal para emprego público deverá ser precedida d
 
 Mt. 3° O contrato de trabalho por prazo indeterminado somente será rescindido por ato unilateral da administração pública nas seguintes hipóteses:
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 • Telt: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVEL\*0 DE RORAIMA Csihm.10 A soa
-
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 I - prática de falta grave, dentre as Sentadas no art. 482 da CLT;
 
 H - acumulação ilegal de cargos, empregos ou funções públicas;
@@ -64,5 +58,3 @@ V - extinção do emprego, mediante lei especificamente destinada a essa finalid
 Palácio Senador Hélio Campos, 16 de janeiro de 2003.
 
 FRANCISCO PORTELA Governador o de Roraima
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico Centro - Boa Vista - Romima - Brasil - CEP 69.301.380 Teta.: (095) 623-1663/ 623-1979/ 623-1410 — Fax (095) 623.2410 00~110 M 1101tAISA Cuidando d. moo

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \ ASSEMBLÉIA LEGISLATIVA DO ES TADO DE RORAIMA "Ama/õma: 1'ainmõiiiu doi Brasileiros
 
-A Força do Povo
-
 LEI N° 884, DE 08 DE JANEIRO DE 2013.
 
 Proíbe a exigência de caução de qualquer natureza para internação de doentes em hospitais ou clínicas da rede privada no Estado de Roraima, nas hipóteses que especifica.
@@ -36,5 +34,3 @@ Ari. 1" Fica proibida a exigência de caução de qualquer natureza para interna
 Palácio Antônio Martins, 09 de janeiro de 2013.
 
 ^r 4 Deputado FRANCISCO DE SALES GVERRA NETO Presidente
-
-PALÁCIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Cívico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br

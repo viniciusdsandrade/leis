@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 LEI N° 152 DE 05 DE SETEMBRO DE 1996
 
 "Dispõe sobre a denominação do Hospital Estadual, localizado na sede do município de Alto Alegre".

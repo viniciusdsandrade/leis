@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"" ,'"o It'".... ra o:, Jt;;V iJOi 1Ins ,~ue ; i - .~ . J ., . ..
+LEI COMPLEMENTAR Nº 146, DE 02 DE JANEIRO DE 2018.
 
-LFI COMPLEMENTAR foi publrtoda n: ,
-
-D-OE(r~-1tfL ~ (;efência Exocutiva de RegIStro de Ate ,Leg~lnçó ,,. (I'Jl1 do G o " c r :1 :: ~ .~ ,
-
-LEI COMPLEMENTAR N° 146 DE 02 DE JANEIRO DE 2018. AUTORIA: MINIsTÉRIO PÚBLICO
+AUTORIA: MINIsTÉRIO PÚBLICO
 
 Dá nova redação a dispositivos da Lei Complementar n° 97/2010 (Lei Orgânica do Ministério Público).
 

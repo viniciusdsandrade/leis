@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 r\-\*^\*-A-
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 623 DE 21 DE DEZEMBRO DE2007.
 
 "Institui a Semana Estadual de Incentivo ro
@@ -42,7 +40,5 @@ Art 2o As despesas decorrentes da aplicação desta Lei correrão à conta das d
 Palácio Senador Hélio Campos/RR, 21 de dezembro de 2007.
 
 JOSÉ DE ÀNCBOÉTA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926 / 21217930
 
 í&

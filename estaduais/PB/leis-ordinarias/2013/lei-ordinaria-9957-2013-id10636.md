@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esia L.El loi publicada no DOE, Nesta Deu» 1311213
-
-Gerência Erecutiva de Registro di o Legiação de Caet Chil do Cocor
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.957 , DE 11 DE JANEIRO DE 2013.
+LEI Nº 9.957, DE 11 DE JANEIRO DE 2013.
 
 AUTORIA: DEPUTADA EVA GOUVEIA
 

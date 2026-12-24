@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-- •. -!"'~'L:-:. !J2ra os devidos fins, que esta ~;;:· foi pi.!· lic~OE, nesta Data
-
-\* .. GM~ncia E:xocutiva de Registro de Atos o Lco,slaçtlo da Ca::>i.l Civil do Govemadnr
-
-• ESTADO DA PARAÍBA
-
-LEI No 8.316 ,DE 03 DE SETEMBRO DE2007
+LEI Nº 8.316, DE 03 DE SETEMBRO DE 2007.
 
 Institui o Dia Estadual de Combate ao Trabalho Infantil no Estado da Parafba.
 

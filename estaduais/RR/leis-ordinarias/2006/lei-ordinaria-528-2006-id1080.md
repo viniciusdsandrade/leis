@@ -69,8 +69,6 @@ D 1.297.34 1.323,29 1.349,75 1.376,75 1.404,28 1.432,37 1.461,01 R 10 Ã 1.490,2
 
 5.188,78 5.292,56 5.398,41 5.506,38 5.616>Ço| 5.728,83 5.843,41
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RÊf - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 GOVERNO DE RORAIMA
 
 TABELA D REMUNERAÇÃO DO QDAS, EXPRESSA EM VENCIMENTOS E GRATIFICAÇÃO DE REPRESENTAÇÃO
@@ -92,5 +90,3 @@ NÍVEL VALOR NÍVEL VALOR NTVEL VALOR FG-3 364,01 FG-2 280,02 FG-1 215,39
 Palácio Senador Hélio Campos/RR, 22 de fevereiro de2006.
 
 OTTOMAR DE SOUSA PjfNTO Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95)623-2344/623-9945

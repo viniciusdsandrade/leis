@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GABINETE DO GOVERNADOR
-
 LEI COMPLEMENTAR N° 029/99 de 23 de abril de 1999.
 
 "Altera dispositivos constantes da Lei Complementar n° 001/92 de 11.04.92 e Lei Complementar n° 011/95 de 11.04.95 e dá outras providências."
@@ -40,5 +38,3 @@ II — o número de eleitores nunca inferior a 7% (sete por cento) da populaçã
 Palácio Senador Hélio Cam 23 de Abril de 1999.
 
 NEUD G-C;ernador d Estado de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

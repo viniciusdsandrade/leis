@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 620 DE 29 DE NOVEMBRO DE 2007.
 
 "Altera o Quadro de Provimento Efetivo e dê Cargos Comissionados constantes do Plano dfg Carreira, Cargos e Salários dos Servidores dês Ministério Público Estadual - Lei 153/96 ü conforme anexos I, O, III, IV, V, VI, VH e VHI ê dá outras providências.' CM
@@ -59,8 +57,6 @@ V - 2 (duas) vagas do cargo efetivo de Administrador, código MP/NS-1;
 
 VI - 1 (uma) vaga do cargo efetivo de Assistqrge^Social, código MP/NS-1;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95)3623-2344/3623-9946
-
 I g
 
 á 'S
@@ -72,8 +68,6 @@ I g
 >. i:\*!' .'.•,•'•:."'/O
 
 •: .:, 1k: <:•:-;;;..!.>••=
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 VII -1 (uma) vaga do cargo efetivo de Psicólogo, código MP/NS-1; e
 
@@ -103,11 +97,7 @@ Palácio Senador Hélio Campos/RR, 29 de novembro de 2007.
 
 OTTOMAR DE SOUSA PHOTO Governador do Estado de Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945
-
 V .. í.
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO I DALEIN°620 DE 29 DE NOVEMBRO DE 2007
 
@@ -139,10 +129,6 @@ MP/NM-1 OFICIAL DE DILIGÊNCIA 10 1.733,40 17.334,00 MP/NM-1 OFICIAL DE PROMOTOR
 
 MP/NM-2 ATENDENTE (Telefonista/Recepcionista) 14 1.502,28 L<M,92 TOTAL 81 12^07,08
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410• Fax: 0\*\*(95) 3623-2344/3623-9945
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO m DA LEI N° 6 2 0 DE 29 DE NOVEMBRO DE 2007
 
 CARGOS DE NÍVEL BÁSICO (AUXILIAR) DEPROVIMENTO EFETIVO
@@ -171,13 +157,9 @@ MP/NB-2 783.38 833.03 874.68 918,41 984.33 1.012.55 1.063.18 1.116.34 1.172,15 1
 
 MP/NB-3 893,36 728.03 764,43 602,65 842,78 884.02 029,17 975.63 1.024.41 1.075,63 1.129,41 1.165,86 1.245.17. 'liÉ07,43 1.372.80
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945
-
 ;S!"
 
 «
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXOVDALEIN0 620 DE 29 DE NOVEMBRO DE 2007
 
@@ -231,8 +213,6 @@ MP/NM-1 1.733,40
 
 MP/NM-2 1.502(28 j MP/NB-1 9C4,48 / MP/NB-2 T7 MP/NB-3 6m6
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-234473623-9945
-
 V ». \*>
 
 ;••>-. t;,i ».}i i>rV.:,'
@@ -245,8 +225,6 @@ i\*\* \* !-
 
 .t \*
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO VEDA LEI N° 620 DE 29 DE NOVEMBRO DE 2007
 
 QUADRO DE FUNÇÕES DE CONFIANÇA DO MPE/RR CÓDIGO QUANTITATIVO VALOR SUBTOTAL
@@ -256,8 +234,6 @@ MP.FC.I 02 3.000,00 6.000,00
 MP.FC.n 03 2.000,00 0,00
 
 MP.FCIII 10 1.000,00 (ío.ooo,oo/ TOTAL 15 - 2lflÔo/o
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95)3623-2344/3623-9945
 
 \*\*;\*, • V
 

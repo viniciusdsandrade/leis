@@ -47,8 +47,6 @@ Palácio-Antônio Martins, 18 de dezembro de 2024.
 
 Deputado EstAdual SOLDADO SAMPAIO cia Legislativa do Estado de Roraima
 
-Praça do Centro Cívico n° 202 - Centro -CEP 69.309-380
-
 | ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA | 2l Roraima |
 |---|---|
 |  | Assembleia Legislativa |
@@ -60,5 +58,3 @@ Praça do Centro Cívico n° 202 - Centro -CEP 69.309-380
 | SEGURANÇA ADMINISTRATIVA AAIL - III |  |
 | SEGURANÇA PATRIMONIAL AAIL - IV |  |
 | SEGURANÇA INSTITUCIONAL AAIL - V |  |
-
-Praça do Centro Cívico nº 202 - Centro - Fone (95) 4009-5602 - CEP 69.309-380

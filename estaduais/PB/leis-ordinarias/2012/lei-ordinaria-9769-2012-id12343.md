@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fj n ~, que (!Slô
+LEI Nº 9.769, DE 08 DE JUNHO DE 2012.
 
-LEI foi pub!i ca d :l f'~) C':) ~ : , D~",. r:;. .cr. L.\_º.6.., : :i c!'j Nasla
-
-~4("":.L&1\_(6\_ ..~~l9\.":::;:Q- Gerência E-X 0c u ti 'lG Clil t ;;~J';ll : ~lro c í ; ~ ;l"lo~ e LegislaÇêo da ,-':i:U;é1 Ci vl! do Go vernador
-
-LEI N° 9 . 769 , DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO RANIERV PAULINO
+AUTORIA: DEPUTADO RANIERV PAULINO
 
 Dispõe sobre a notificação mediante relatório aos órgãos de Segurança Pública do Estado da Paraíba, sobre o ingresso vitimas provenientes de armas e de quaisquer outras agressões físicas nas unidades de saúde da rede privada do Estado da Paraíba.
 

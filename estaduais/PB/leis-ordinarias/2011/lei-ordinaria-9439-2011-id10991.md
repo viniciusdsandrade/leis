@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certl/ico, para os dey;ooG fins, que estn
+LEI Nº 9.439, DE 14 DE SETEMBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.ta D~ U;- J QCf ~!Jl;P.1L [.1110. tlM"c7\ 5<1 \_\_ \_ Gerência EXEJCutiva de Registro de Atas fi Leglslaçlo da Cosa Civil do Governador
-
-LEI N° 9.439 ,DE 14 DE SETEMBRO DE 2011 AUTORIA: DEPUTADO ANÍSIO MAIA
+AUTORIA: DEPUTADO ANÍSIO MAIA
 
 Dispõe sobre o apoio a iniciativas de comercialização direta entre agricultores familiares e consumidores.
 

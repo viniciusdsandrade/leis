@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 135 DE 24 DE ABRIL DE 2008. ss
 
 '^Altera os arts. 13 eparágrafo único; 21, 23; §iS do art. 37; 39; acresce os parágrafos 2®, 3°, 4° e 5§ ao art. 13; parágrafo único ao art. 16; inciso IX g
@@ -52,8 +50,6 @@ Art 37
 Art. 39, O valor do subsídio mensal do Defensor Público Substituto, a partir de 1\*' de janeiro do ano de 2008 é de R$ 9,000,00 (nove mil reais), e será de R$ 11,000,00 (onze mil reais) a partir dejaneiro de 2009, obedecido o tetode que trata o art 37, inciso X^da CF/88,
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 212-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 2°** VETADO
 

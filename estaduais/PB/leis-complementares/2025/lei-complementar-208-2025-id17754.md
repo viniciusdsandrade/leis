@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17754"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2025/17754/lc_208.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 208, de 17 de junho de 2025
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os aeviaos uns que es,.-'
+LEI COMPLEMENTAR Nº 208, DE 17 DE JUNHO DE 2025.
 
-LEI COMPLEMENTAR foi publicada no DOE, Nesta Data J ESTADO DA PARAÍBA ÇyzrcK rlXÁOi^Ã Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Govern?ri<v
-
-LEI COMPLEMENTAR N° % 0 & DE ^ DE JUNHO DE 2025. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO
 
 Altera o art. 304 da Lei Complementar n° 96, de 3 de dezembro de 2010.
 

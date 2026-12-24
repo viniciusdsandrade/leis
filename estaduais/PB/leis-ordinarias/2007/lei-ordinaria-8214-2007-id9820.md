@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlfico, para os devidos fins, que.esl~
-
-LEI foi publicada no DOE, nesta Data
-
-'Hix 'ftw- ~ou - 'oorênctoi!·e.xe~Uva do Reglstro O& Atos e 1 i'::~)!5!ar,.ft" 1:e Casi! Cll/\1 do~
-
-ESTADO DA PARAÍBA
-
-LEI N" 8.214 ,DE 14 DE MAIO DE2007
+LEI Nº 8.214, DE 14 DE MAIO DE 2007.
 
 Reconhece de Utilidade Pública a Associação dos Trabalhadores Rurais de Retirada - ATRR, no Município de Caaporã, neste Estado, e dá outras providências.
 

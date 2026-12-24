@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.503, DE 22 DE SETEMBRO DE 2021 Dispõe sobre a carteira de identidade funcional dos servidores do Departamento Estadual de Trânsito de Roraima - DETRAN/RR.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -33,6 +31,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do E
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 22 de setembro de 2021. (assinatura eletrônica) MULEIA LEGISLATIVA DE RORAIMA ANTONIO DENARIUM UPERINTENDÊNCIA LEGISLATIVA Governador do Estado de Roraima PROTOCOLO LEGISLATIVO Recebido em: 22 10912021 y4 hrs às SEI 00012.000138/2021
 
-Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 22/09/2021, às assinatura eletrônica 18:11, conforme Art. 59, XIII, b®, do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 2908611 e o código CRC F5F05499. 00012.000138/2021.11 2978833v2
-
-SEI 00012.000138/2021.11 / pg. 2
+Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 22/09/2021, às assinatura eletrônica 18:11, conforme Art. 59, XIII, b®, do Decreto Nº 27.971-E/2019. 00012.000138/2021.11 2978833v2

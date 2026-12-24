@@ -31,5 +31,3 @@ Parágrafo único: A Associação a que se refere o caput deste artigo são asse
 Art. 2' Este decreto legislativo entra em vigor na data de sua publicação
 
 Palácio Antânio Augusto Martins, 04 de julho de 2023
-
-Praça do Centro Cívico, 202 Centro ALE-RR CEP 69301-380 na intemet: -- Boa !!Ups://al.rr.lea.br/.Vista Roraima -- Brasil. Fone (95) 4009-5500/5501

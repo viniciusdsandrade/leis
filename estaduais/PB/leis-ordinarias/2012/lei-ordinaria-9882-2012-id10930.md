@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. que, p',IJ
+LEI Nº 9.882, DE 19 DE SETEMBRO DE 2012.
 
-LEI foi publicada n,) r: ~( . .
-
-N.'~ :Jg, >(..1 ç" bca " /10(;1. 5·~·- ·':>···:"L:. '--I C1 •..:? Co::".\_\_ \_ Gerênc1.e E.x&Cutiva ti" Reg 1stro ce A.lOS a Leglsl8Çlk> da Co,"" Civil do Govornado'
-
-LEI N° 9.882 ,DE 19 DE SETEMBHO DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera dispositivos da Lei na 9.625 de 27 de dezembro de 2011, quc institui o Código Estadual de Proteção Contra Incêndio, Explosão e Controle de Pânico e dá outras providências.
 

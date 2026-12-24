@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 837 DE 17 DE JANEIRO DE 2012.
 
 "Dispõe sobre o Plano Plurianual - PPA, para o quadriênio 2012/2015.
@@ -130,5 +128,3 @@ Fone • Fax: 0\*\*(95) 2121 -7926/2121 -7930
 Palácio Senador Hélio Campos/RR. 17 dejaneiro de 2012.
 
 FRANCISCO ÉE ASálS RODRIGUES Governador do Estado de Roraima, em exercício
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil Fone • Fax: 0\*\*(95) 2121-7926/2121-7930

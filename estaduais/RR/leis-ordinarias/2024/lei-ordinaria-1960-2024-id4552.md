@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.960, DE 9 DE ABRIL DE 2024.
 
 Cria mecanismos de inserção prioritária de mulheres vítimas de violência sexual, doméstica e familiar no processo seletivo do Sistema Nacional de Emprego - SINE, no âmbito do Estado de Roraima, nos termos do inciso Ill do art. 1º, do inciso 1 do art. 3°, art. 5º caput, art. 6º caput, inciso XX do art. 7º, inciso l e parágrafo único do art. 204, $ 8º art. 226, e art. 227 da Constituição Federal; do inciso I do Art. 3º, art. 5º caput, incisos XIV, XX e XXI do art. 11, incisos 1 ao III do art. 43, e art. 171 da Constituição Estado de
@@ -39,8 +35,6 @@ Il - prioridade média: mulheres vítimas de violência sexual, doméstica e/ou 
 
 III - prioridade baixa: mulheres vítimas de violência sexual, doméstica e/ou familiar que não se enquadrem em nenhum dos incisos acima.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 12391502 SEI 13101.0000644/2024.32/pg. 1
-
 **Art. 3º** A prioridade tratada nesta Lei incide somente sobre o processo seletivo para o encaminhamento da candidata à vaga para entrevista de emprego.
 
 **Art. 4º** Todos os formulários de atendimento de mulheres vítimas de violência sexual, doméstica e/ou familiar, deverão conter o item de qualificação econômica - financeira, para que seja indicado se a mulher está em situação de vulnerabilidade econômica - financeira.
@@ -58,9 +52,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 09/04/2024, às assinatura eletronica
 
 21:47, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 12237603 e o código CRC 003D50EA.
-
-13101.0000644/2024.32 12391502v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 12391502 SEI 13101.0000644/2024.32 1 pg. 2

@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 27/12/24, 15:14 SEI/GRR - 15777590 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.092, DE 27 DE DEZEMBRO DE 2024.
 
 Concede crédito presumido para os combustíveis elencados nos incisos 1 a III da cláusula primeira do Convênio ICMS n° 199/22, nos termos do Convênio ICMS n° 76, de 5 de julho de 2024, celebrado no âmbito do Conselho Nacional de Política Fazendária - CONFAZ.
@@ -49,14 +45,8 @@ Palácio Senador Hélio Campos-RR, 27 de dezembro de 2024.
 
 Governador do Estado de Roraima
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17339705&infra\_sistem... 1/2 27/12124,15:14 SEI/GRR - 15777590 - Lei Ordinária
+1/2 27/12124,15:14 SEI/GRR - 15777590 - Lei Ordinária
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 Roraima, em 27/12/2024, às 10:44, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15734815 e o código CRC 2F835004.
-
-22101.008841/2024.45 15777590v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17339705&infra\_sistem... 2/2

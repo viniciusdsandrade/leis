@@ -1,4 +1,5 @@
 {"norma":"MA/decretos/2000/dec-17264-2000","altera":{"MA/decretos/1991/dec-11964-1991":["Art. 8, Inciso II"]}}
+{"norma":"MA/decretos/2014/dec-30434-2014","altera":{"MA/decretos/2003/dec-19833-2003":["Art. 4","Art. 24, Caput","Art. 50"]}}
 {"norma":"MA/emendas-constitucionais/1990/ec-2-1990","altera":{"MA/constituicao/1989/constituicao-ma-uema-ec81-2019":[]}}
 {"norma":"MA/emendas-constitucionais/1991/ec-4-1991","altera":{"MA/constituicao/1989/constituicao-ma-uema-ec81-2019":[]}}
 {"norma":"MA/emendas-constitucionais/1991/ec-6-1991","altera":{"MA/constituicao/1989/constituicao-ma-uema-ec81-2019":["Art. 19, § 9"]}}
@@ -58,7 +59,6 @@
 {"norma":"MA/leis-complementares/2016/lc-185-2016","altera":{"MA/leis-complementares/2009/lc-130-2009":["Art. 13"]}}
 {"norma":"MA/leis-complementares/2017/lc-189-2017","altera":{"MA/leis-complementares/2015/lc-174-2015":[]}}
 {"norma":"MA/leis-complementares/2017/lc-191-2017","altera":{"MA/leis-complementares/2014/lc-170-2014":[]}}
-{"norma":"MA/leis-complementares/2017/lc-197-2017","altera":{"MA/leis-ordinarias/2015/lei-10213-2015":[]}}
 {"norma":"MA/leis-complementares/2017/lc-205-2017","altera":{"MA/leis-complementares/2017/lc-197-2017":[]}}
 {"norma":"MA/leis-complementares/2019/lc-222-2019","altera":{"MA/leis-complementares/2014/lc-168-2014":[]},"acrescenta":{"MA/leis-complementares/2014/lc-168-2014":["Art. 2, Inciso IX"]}}
 {"norma":"MA/leis-complementares/2019/lc-223-2019","altera":{"MA/leis-complementares/2009/lc-125-2009":["Anexo Único"]}}
@@ -176,8 +176,8 @@
 {"norma":"MA/leis-ordinarias/1996/lei-6843-1996","altera":{"MA/leis-ordinarias/1996/lei-6688-1996":["Art. 1","Art. 5"]}}
 {"norma":"MA/leis-ordinarias/1996/lei-6858-1996","altera":{"MA/leis-ordinarias/1995/lei-6530-1995":["Art. 1, Parágrafo Único"]}}
 {"norma":"MA/leis-ordinarias/1996/lei-6891-1996","altera":{"MA/leis-ordinarias/1996/lei-6886-1996":["Art. 2, Inciso II"]}}
-{"norma":"MA/leis-ordinarias/1996/lei-6892-1996","altera":{"MA/leis-ordinarias/1995/lei-6272-1995":["Art. 66"]}}
-{"norma":"MA/leis-ordinarias/1997/lei-6900-1997","altera":{"MA/leis-ordinarias/1996/lei-6866-1996":["Art. 3","Art. 4, Inciso XII"]}}
+{"norma":"MA/leis-ordinarias/1996/lei-6892-1996","altera":{"MA/leis-ordinarias/1995/lei-6272-1995":["Art. 66"]},"revoga":{"MA/leis-ordinarias/1993/lei-5855-1993":[""]}}
+{"norma":"MA/leis-ordinarias/1997/lei-6900-1997","altera":{"MA/leis-ordinarias/1996/lei-6866-1996":["Art. 3","Art. 4, Inciso XII","Anexo Único"]}}
 {"norma":"MA/leis-ordinarias/1997/lei-6901-1997","altera":{"MA/leis-ordinarias/1996/lei-6867-1996":["Art. 4"]}}
 {"norma":"MA/leis-ordinarias/1997/lei-6904-1997","revoga":{"MA/leis-ordinarias/1995/lei-6337-1995":[""]}}
 {"norma":"MA/leis-ordinarias/1997/lei-6922-1997","altera":{"MA/leis-ordinarias/1997/lei-6906-1997":["Art. 1"]}}
@@ -205,7 +205,7 @@
 {"norma":"MA/leis-ordinarias/1998/lei-7182-1998","acrescenta":{"MA/leis-ordinarias/1996/lei-6866-1996":["Art. 40, Inciso X"]}}
 {"norma":"MA/leis-ordinarias/1998/lei-7233-1998","altera":{"MA/leis-ordinarias/1996/lei-6688-1996":["Art. 1","Art. 2","Art. 5"]}}
 {"norma":"MA/leis-ordinarias/1998/lei-7325-1998","revoga":{"MA/leis-ordinarias/1996/lei-6872-1996":[""],"MA/leis-ordinarias/1997/lei-6904-1997":[""]}}
-{"norma":"MA/leis-ordinarias/1998/lei-7356-1998","altera":{"MA/leis-ordinarias/1994/lei-6107-1994":["Art. 94"],"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 75"]}}
+{"norma":"MA/leis-ordinarias/1998/lei-7356-1998","altera":{"MA/leis-ordinarias/1994/lei-6107-1994":["Art. 94"],"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 75","Art. 93, § 3","Art. 151, Inciso II"]},"revoga":{"MA/leis-ordinarias/1994/lei-6107-1994":["Art. 172","Art. 192","Art. 289"],"MA/leis-ordinarias/1980/lei-4175-1980":["Art. 87, Parágrafo Único"],"MA/leis-ordinarias/1981/lei-4298-1981":[""],"MA/leis-ordinarias/1995/lei-6272-1995":[""],"MA/leis-ordinarias/1995/lei-6430-1995":[""]}}
 {"norma":"MA/leis-ordinarias/1998/lei-7357-1998","revoga":{"MA/leis-ordinarias/1995/lei-6531-1995":[""]}}
 {"norma":"MA/leis-ordinarias/1999/lei-7372-1999","altera":{"MA/leis-ordinarias/1998/lei-7356-1998":["Art. 77"]}}
 {"norma":"MA/leis-ordinarias/1999/lei-7375-1999","altera":{"MA/leis-ordinarias/1998/lei-7357-1998":[]}}
@@ -291,7 +291,7 @@
 {"norma":"MA/leis-ordinarias/2003/lei-8043-2003","altera":{"MA/leis-ordinarias/1993/lei-5658-1993":["Art. 2","Art. 2, Parágrafo Único"]}}
 {"norma":"MA/leis-ordinarias/2003/lei-8046-2003","altera":{"MA/leis-ordinarias/1998/lei-7357-1998":["Art. 17, § 2","Art. 18","Art. 22","Art. 30","Art. 31","Art. 34"],"MA/leis-ordinarias/1999/lei-7375-1999":[],"MA/leis-ordinarias/2001/lei-7605-2001":[]}}
 {"norma":"MA/leis-ordinarias/2004/lei-8077-2004","revoga":{"MA/leis-ordinarias/1994/lei-5982-1994":[""]}}
-{"norma":"MA/leis-ordinarias/2004/lei-8079-2004","altera":{"MA/leis-ordinarias/1999/lei-7374-1999":[]}}
+{"norma":"MA/leis-ordinarias/2004/lei-8079-2004","altera":{"MA/leis-ordinarias/1999/lei-7374-1999":[]},"revoga":{"MA/leis-ordinarias/1999/lei-7374-1999":["Art. 44"]}}
 {"norma":"MA/leis-ordinarias/2004/lei-8080-2004","altera":{"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 12","Art. 106","Art. 135"]},"revoga":{"MA/leis-ordinarias/1993/lei-5855-1993":["Art. 16, Inciso II"]}}
 {"norma":"MA/leis-ordinarias/2004/lei-8082-2004","revoga":{"MA/leis-ordinarias/1993/lei-5776-1993":[""]}}
 {"norma":"MA/leis-ordinarias/2004/lei-8084-2004","altera":{"MA/leis-ordinarias/1998/lei-7325-1998":[]}}
@@ -370,7 +370,7 @@
 {"norma":"MA/leis-ordinarias/2007/lei-8596-2007","altera":{"MA/leis-ordinarias/1996/lei-6835-1996":[]}}
 {"norma":"MA/leis-ordinarias/2007/lei-8598-2007","altera":{"MA/leis-ordinarias/2006/lei-8528-2006":["Art. 8","Art. 14","Art. 15","Art. 17","Art. 23","Art. 24","Art. 26","Art. 28","Art. 41","Art. 42","Art. 43","Art. 44","Art. 46","Art. 51","Art. 55","Art. 57","Art. 62","Art. 63","Anexo"]}}
 {"norma":"MA/leis-ordinarias/2007/lei-8600-2007","altera":{"MA/leis-ordinarias/2002/lei-7783-2002":["Art. 1"]}}
-{"norma":"MA/leis-ordinarias/2007/lei-8623-2007","altera":{"MA/leis-ordinarias/2006/lei-8559-2006":["Art. 7","Art. 16, Parágrafo Único","Art. 17, Caput"]}}
+{"norma":"MA/leis-ordinarias/2007/lei-8623-2007","altera":{"MA/leis-ordinarias/2006/lei-8559-2006":["Art. 7","Art. 16, Parágrafo Único","Art. 17, Caput","Art. 18"]}}
 {"norma":"MA/leis-ordinarias/2007/lei-8624-2007","altera":{"MA/leis-ordinarias/2001/lei-7604-2001":["Art. 1","Art. 2","Art. 3","Art. 5","Art. 6","Art. 8"]}}
 {"norma":"MA/leis-ordinarias/2007/lei-8631-2007","altera":{"MA/leis-ordinarias/2006/lei-8541-2006":["Art. 12"]}}
 {"norma":"MA/leis-ordinarias/2007/lei-8647-2007","altera":{"MA/leis-ordinarias/2006/lei-8451-2006":["Art. 1","Art. 3","Art. 5","Art. 6","Art. 8","Art. 9","Art. 7","Art. 8, § 1"]}}
@@ -443,7 +443,7 @@
 {"norma":"MA/leis-ordinarias/2009/lei-9071-2009","altera":{"MA/leis-ordinarias/2009/lei-8926-2009":["Art. 1"]},"revoga":{"MA/leis-ordinarias/2009/lei-8926-2009":["Art. 3"]}}
 {"norma":"MA/leis-ordinarias/2009/lei-9076-2009","altera":{"MA/leis-ordinarias/2005/lei-8331-2005":[]}}
 {"norma":"MA/leis-ordinarias/2009/lei-9078-2009","altera":{"MA/leis-ordinarias/1994/lei-6193-1994":["Art. 2"]}}
-{"norma":"MA/leis-ordinarias/2009/lei-9081-2009","altera":{"MA/leis-ordinarias/2009/lei-8957-2009":["Art. 19"]}}
+{"norma":"MA/leis-ordinarias/2009/lei-9081-2009","altera":{"MA/leis-ordinarias/2009/lei-8957-2009":["Art. 19"]},"revoga":{"MA/leis-ordinarias/2009/lei-9050-2009":["Art. 7"]}}
 {"norma":"MA/leis-ordinarias/2009/lei-9085-2009","altera":{"MA/leis-ordinarias/2004/lei-8205-2004":["Art. 14"]},"acrescenta":{"MA/leis-ordinarias/2004/lei-8205-2004":["Art. 14-A","Art. 14-H"]}}
 {"norma":"MA/leis-ordinarias/2009/lei-9095-2009","altera":{"MA/leis-ordinarias/2002/lei-7799-2002":["Art. 9-A, Caput"]}}
 {"norma":"MA/leis-ordinarias/2009/lei-9097-2009","altera":{"MA/leis-ordinarias/2009/lei-8992-2009":["Art. 1"]}}
@@ -464,11 +464,11 @@
 {"norma":"MA/leis-ordinarias/2011/lei-9330-2011","revoga":{"MA/leis-ordinarias/2006/lei-8532-2006":[""]}}
 {"norma":"MA/leis-ordinarias/2011/lei-9333-2011","altera":{"MA/leis-ordinarias/2004/lei-8205-2004":["Art. 1"]}}
 {"norma":"MA/leis-ordinarias/2011/lei-9336-2011","altera":{"MA/leis-ordinarias/2007/lei-8568-2007":["Art. 3","Art. 3, Caput"]}}
-{"norma":"MA/leis-ordinarias/2011/lei-9338-2011","altera":{"MA/leis-ordinarias/1997/lei-6915-1997":["Art. 2, Inciso VII","Art. 3","Art. 2","Art. 8"]}}
+{"norma":"MA/leis-ordinarias/2011/lei-9338-2011","altera":{"MA/leis-ordinarias/1997/lei-6915-1997":["Art. 2, Inciso VII","Art. 3","Art. 2","Art. 4","Art. 8"]}}
 {"norma":"MA/leis-ordinarias/2011/lei-9340-2011","revoga":{"MA/leis-ordinarias/2005/lei-8211-2005":[""],"MA/leis-ordinarias/2006/lei-8559-2006":[""],"MA/leis-ordinarias/2007/lei-8567-2007":[""],"MA/leis-ordinarias/2008/lei-8894-2008":[""],"MA/leis-ordinarias/2009/lei-8973-2009":[""],"MA/leis-ordinarias/2009/lei-8990-2009":[""],"MA/leis-ordinarias/2009/lei-9051-2009":[""]}}
 {"norma":"MA/leis-ordinarias/2011/lei-9369-2011","altera":{"MA/leis-ordinarias/2011/lei-9340-2011":["Art. 32","Art. 50, Inciso X"]}}
 {"norma":"MA/leis-ordinarias/2011/lei-9370-2011","acrescenta":{"MA/leis-ordinarias/1986/lei-4734-1986":["Art. 1, Inciso IV","Art. 1, § 1"]}}
-{"norma":"MA/leis-ordinarias/2011/lei-9379-2011","altera":{"MA/leis-ordinarias/2002/lei-7799-2002":[],"MA/leis-ordinarias/2009/lei-8948-2009":[],"MA/leis-ordinarias/2010/lei-9120-2010":[]}}
+{"norma":"MA/leis-ordinarias/2011/lei-9379-2011","altera":{"MA/leis-ordinarias/2002/lei-7799-2002":[],"MA/leis-ordinarias/2009/lei-8948-2009":[],"MA/leis-ordinarias/2010/lei-9120-2010":[]},"acrescenta":{"MA/leis-ordinarias/2009/lei-8948-2009":["Art. 6-A"]},"revoga":{"MA/leis-ordinarias/2010/lei-9120-2010":["Art. 5, Inciso II"]}}
 {"norma":"MA/leis-ordinarias/2011/lei-9380-2011","altera":{"MA/leis-ordinarias/2011/lei-9340-2011":["Art. 11, Inciso IV"]}}
 {"norma":"MA/leis-ordinarias/2011/lei-9391-2011","altera":{"MA/leis-ordinarias/2010/lei-9121-2010":["Art. 1"]}}
 {"norma":"MA/leis-ordinarias/2011/lei-9407-2011","revoga":{"MA/leis-ordinarias/2010/lei-9134-2010":[""]}}
@@ -487,7 +487,7 @@
 {"norma":"MA/leis-ordinarias/2011/lei-9505-2011","altera":{"MA/leis-ordinarias/2011/lei-9340-2011":[]},"acrescenta":{"MA/leis-ordinarias/2011/lei-9340-2011":["Art. 54, Inciso XXII"]}}
 {"norma":"MA/leis-ordinarias/2011/lei-9506-2011","altera":{"MA/leis-ordinarias/1994/lei-6110-1994":["Art. 60"]}}
 {"norma":"MA/leis-ordinarias/2011/lei-9515-2011","altera":{"MA/leis-ordinarias/2010/lei-9120-2010":[]}}
-{"norma":"MA/leis-ordinarias/2011/lei-9519-2011","altera":{"MA/leis-ordinarias/2005/lei-8258-2005":["Art. 8","Art. 19","Art. 36","Art. 67","Art. 70","Art. 75","Art. 89","Art. 104","Art. 114","Art. 139","Art. 141","Art. 148"]}}
+{"norma":"MA/leis-ordinarias/2011/lei-9519-2011","altera":{"MA/leis-ordinarias/2005/lei-8258-2005":["Art. 8","Art. 19","Art. 36","Art. 67","Art. 70","Art. 75","Art. 89","Art. 104","Art. 114","Art. 117","Art. 120","Art. 139","Art. 141","Art. 148"]}}
 {"norma":"MA/leis-ordinarias/2011/lei-9520-2011","altera":{"MA/leis-ordinarias/2011/lei-9479-2011":["Art. 5"]}}
 {"norma":"MA/leis-ordinarias/2011/lei-9527-2011","altera":{"MA/leis-ordinarias/2010/lei-9121-2010":[]}}
 {"norma":"MA/leis-ordinarias/2011/lei-9528-2011","acrescenta":{"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 36, Inciso X"]}}
@@ -500,7 +500,7 @@
 {"norma":"MA/leis-ordinarias/2012/lei-9583-2012","altera":{"MA/leis-ordinarias/1994/lei-6043-1994":["Art. 1"]}}
 {"norma":"MA/leis-ordinarias/2012/lei-9585-2012","revoga":{"MA/leis-ordinarias/2011/lei-9506-2011":["Art. 6"]}}
 {"norma":"MA/leis-ordinarias/2012/lei-9612-2012","revoga":{"MA/leis-ordinarias/1994/lei-6225-1994":[""]}}
-{"norma":"MA/leis-ordinarias/2012/lei-9629-2012","altera":{"MA/leis-ordinarias/2011/lei-9340-2011":["Art. 16","Art. 27","Art. 54"]}}
+{"norma":"MA/leis-ordinarias/2012/lei-9629-2012","altera":{"MA/leis-ordinarias/2011/lei-9340-2011":["Art. 16","Art. 27","Art. 54","Art. 55"]}}
 {"norma":"MA/leis-ordinarias/2012/lei-9630-2012","altera":{"MA/leis-ordinarias/2005/lei-8332-2005":["Anexo I"]}}
 {"norma":"MA/leis-ordinarias/2012/lei-9631-2012","altera":{"MA/leis-ordinarias/1994/lei-6107-1994":["Art. 84, § 1"]}}
 {"norma":"MA/leis-ordinarias/2012/lei-9633-2012","altera":{"MA/leis-ordinarias/2011/lei-9340-2011":["Art. 15","Art. 54","Art. 55, Inciso XXXIII"]}}
@@ -512,7 +512,7 @@
 {"norma":"MA/leis-ordinarias/2012/lei-9679-2012","altera":{"MA/leis-ordinarias/2012/lei-9579-2012":[]},"acrescenta":{"MA/leis-ordinarias/2012/lei-9579-2012":["Art. 69, Inciso IV"]}}
 {"norma":"MA/leis-ordinarias/2012/lei-9680-2012","revoga":{"MA/leis-ordinarias/2009/lei-9085-2009":[""]}}
 {"norma":"MA/leis-ordinarias/2012/lei-9687-2012","altera":{"MA/leis-ordinarias/2004/lei-8077-2004":["Art. 11-C, Parágrafo Único","Art. 17","Art. 19-A","Art. 5, § 2","Art. 15"]},"acrescenta":{"MA/leis-ordinarias/2004/lei-8077-2004":["Art. 16, Parágrafo Único"]}}
-{"norma":"MA/leis-ordinarias/2012/lei-9688-2012","altera":{"MA/leis-ordinarias/2004/lei-8077-2004":["Anexo II"]}}
+{"norma":"MA/leis-ordinarias/2012/lei-9688-2012","altera":{"MA/leis-ordinarias/2004/lei-8077-2004":["Anexo II","Anexo"]}}
 {"norma":"MA/leis-ordinarias/2012/lei-9704-2012","altera":{"MA/leis-ordinarias/2004/lei-8199-2004":["Art. 1, Parágrafo Único"]}}
 {"norma":"MA/leis-ordinarias/2012/lei-9707-2012","altera":{"MA/leis-ordinarias/2012/lei-9579-2012":[]}}
 {"norma":"MA/leis-ordinarias/2012/lei-9709-2012","acrescenta":{"MA/leis-ordinarias/2009/lei-8959-2009":["Art. 25, § 5"]}}
@@ -520,7 +520,7 @@
 {"norma":"MA/leis-ordinarias/2012/lei-9731-2012","altera":{"MA/leis-ordinarias/2012/lei-9664-2012":[]}}
 {"norma":"MA/leis-ordinarias/2012/lei-9743-2012","altera":{"MA/leis-ordinarias/2005/lei-8331-2005":[]},"acrescenta":{"MA/leis-ordinarias/2005/lei-8331-2005":["Art. 19-D"]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9755-2013","altera":{"MA/leis-ordinarias/2009/lei-9109-2009":["Art. 13"]}}
-{"norma":"MA/leis-ordinarias/2013/lei-9764-2013","altera":{"MA/leis-ordinarias/2011/lei-9340-2011":["Art. 11, Inciso IV"]}}
+{"norma":"MA/leis-ordinarias/2013/lei-9764-2013","altera":{"MA/leis-ordinarias/2011/lei-9340-2011":["Art. 11, Inciso IV","Art. 16"]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9768-2013","altera":{"MA/leis-ordinarias/2007/lei-8744-2007":[]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9771-2013","altera":{"MA/leis-ordinarias/2011/lei-9504-2011":["Art. 1"]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9784-2013","altera":{"MA/leis-ordinarias/2013/lei-9764-2013":["Art. 2","Art. 5"]}}
@@ -531,6 +531,7 @@
 {"norma":"MA/leis-ordinarias/2013/lei-9825-2013","altera":{"MA/leis-ordinarias/2007/lei-8568-2007":[]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9831-2013","revoga":{"MA/leis-ordinarias/2013/lei-9761-2013":[""]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9832-2013","altera":{"MA/leis-ordinarias/1994/lei-6130-1994":["Art. 2"]}}
+{"norma":"MA/leis-ordinarias/2013/lei-9835-2013","revoga":{"MA/leis-ordinarias/1996/lei-6665-1996":[""]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9851-2013","altera":{"MA/leis-ordinarias/2013/lei-9788-2013":["Art. 1"]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9857-2013","altera":{"MA/leis-ordinarias/2012/lei-9749-2012":["Art. 3, Inciso II"]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9860-2013","revoga":{"MA/leis-ordinarias/1994/lei-6110-1994":[""]}}
@@ -543,26 +544,28 @@
 {"norma":"MA/leis-ordinarias/2013/lei-9901-2013","revoga":{"MA/leis-ordinarias/2003/lei-7844-2003":["Art. 36"]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9920-2013","altera":{"MA/leis-ordinarias/2013/lei-9769-2013":["Art. 1"]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9925-2013","altera":{"MA/leis-ordinarias/2004/lei-8077-2004":["Art. 17, Caput","Art. 17-A"]},"acrescenta":{"MA/leis-ordinarias/2004/lei-8077-2004":["Art. 17-B"]}}
+{"norma":"MA/leis-ordinarias/2013/lei-9936-2013","altera":{"MA/leis-ordinarias/2005/lei-8258-2005":["Art. 90"]},"revoga":{"MA/leis-ordinarias/2003/lei-7994-2003":[""],"MA/leis-ordinarias/2007/lei-8594-2007":[""],"MA/leis-ordinarias/2008/lei-8836-2008":[""],"MA/leis-ordinarias/2011/lei-9406-2011":[""]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9940-2013","altera":{"MA/leis-ordinarias/2011/lei-9340-2011":["Art. 27"]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9952-2013","altera":{"MA/leis-ordinarias/2011/lei-9437-2011":[]},"acrescenta":{"MA/leis-ordinarias/2011/lei-9437-2011":["Art. 3, Parágrafo Único"]}}
 {"norma":"MA/leis-ordinarias/2013/lei-9953-2013","altera":{"MA/leis-ordinarias/2011/lei-9436-2011":[]},"acrescenta":{"MA/leis-ordinarias/2011/lei-9436-2011":["Art. 3, Parágrafo Único"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10002-2014","altera":{"MA/leis-ordinarias/2012/lei-9578-2012":["Art. 1"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10011-2014","altera":{"MA/leis-ordinarias/1966/lei-2653-1966":["Art. 7"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10035-2014","altera":{"MA/leis-ordinarias/2004/lei-8077-2004":[]}}
+{"norma":"MA/leis-ordinarias/2014/lei-10043-2014","revoga":{"MA/leis-ordinarias/2011/lei-9432-2011":[""]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10044-2014","revoga":{"MA/leis-ordinarias/2012/lei-9664-2012":["Art. 40, Inciso II"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10062-2014","altera":{"MA/leis-ordinarias/2008/lei-8838-2008":["Anexo VIII"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10073-2014","revoga":{"MA/leis-ordinarias/2012/lei-9662-2012":["Art. 2"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10074-2014","revoga":{"MA/leis-ordinarias/2012/lei-9662-2012":["Art. 3"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10075-2014","altera":{"MA/leis-ordinarias/2012/lei-9664-2012":["Anexo VII"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10076-2014","altera":{"MA/leis-ordinarias/2006/lei-8432-2006":["Art. 1"]},"acrescenta":{"MA/leis-ordinarias/2006/lei-8432-2006":["Art. 1, § 6"]}}
-{"norma":"MA/leis-ordinarias/2014/lei-10079-2014","altera":{"MA/leis-ordinarias/1999/lei-7374-1999":[]}}
+{"norma":"MA/leis-ordinarias/2014/lei-10079-2014","altera":{"MA/leis-ordinarias/1999/lei-7374-1999":[]},"revoga":{"MA/leis-ordinarias/1999/lei-7374-1999":["Art. 24"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10093-2014","revoga":{"MA/leis-ordinarias/2012/lei-9585-2012":[""]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10094-2014","altera":{"MA/leis-ordinarias/1997/lei-6915-1997":[]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10098-2014","altera":{"MA/leis-ordinarias/2004/lei-8105-2004":["Art. 6"],"MA/leis-ordinarias/2010/lei-9120-2010":["Art. 5, § 2"],"MA/leis-ordinarias/2009/lei-9094-2009":["Art. 5"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10111-2014","altera":{"MA/leis-ordinarias/2008/lei-8853-2008":["Art. 1","Art. 3"]},"revoga":{"MA/leis-ordinarias/2008/lei-8853-2008":["Art. 2"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10114-2014","altera":{"MA/leis-ordinarias/2012/lei-9663-2012":["Art. 3, Caput"]},"acrescenta":{"MA/leis-ordinarias/2012/lei-9663-2012":["Art. 5, § 5"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10116-2014","revoga":{"MA/leis-ordinarias/2014/lei-10073-2014":["Art. 1"]}}
-{"norma":"MA/leis-ordinarias/2014/lei-10117-2014","altera":{"MA/leis-ordinarias/2011/lei-9479-2011":["Art. 4","Art. 5","Art. 6","Art. 8"]},"revoga":{"MA/leis-ordinarias/2011/lei-9470-2011":["Art. 6, § 1"]}}
+{"norma":"MA/leis-ordinarias/2014/lei-10117-2014","altera":{"MA/leis-ordinarias/2011/lei-9479-2011":["Art. 4","Art. 5","Art. 6"]},"revoga":{"MA/leis-ordinarias/2011/lei-9470-2011":["Art. 6, § 1"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10118-2014","altera":{"MA/leis-ordinarias/2001/lei-7595-2001":["Art. 8"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10129-2014","altera":{"MA/leis-ordinarias/2007/lei-8712-2007":[]},"acrescenta":{"MA/leis-ordinarias/2007/lei-8712-2007":["Art. 3"]}}
 {"norma":"MA/leis-ordinarias/2014/lei-10131-2014","altera":{"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 120","Art. 13, § 1"]}}
@@ -657,7 +660,7 @@
 {"norma":"MA/leis-ordinarias/2016/lei-10516-2016","altera":{"MA/leis-ordinarias/2016/lei-10440-2016":["Art. 1"]}}
 {"norma":"MA/leis-ordinarias/2016/lei-10520-2016","altera":{"MA/leis-ordinarias/1964/lei-2457-1964":["Art. 1"]}}
 {"norma":"MA/leis-ordinarias/2016/lei-10521-2016","revoga":{"MA/leis-ordinarias/2006/lei-8437-2006":[""],"MA/leis-ordinarias/2009/lei-8989-2009":[""]}}
-{"norma":"MA/leis-ordinarias/2016/lei-10522-2016","altera":{"MA/leis-ordinarias/2002/lei-7799-2002":[]},"revoga":{"MA/leis-ordinarias/2008/lei-8838-2008":["Art. 14, § 1"]}}
+{"norma":"MA/leis-ordinarias/2016/lei-10522-2016","altera":{"MA/leis-ordinarias/2002/lei-7799-2002":[]},"acrescenta":{"MA/leis-ordinarias/2002/lei-7799-2002":["Art. 178-A"]},"revoga":{"MA/leis-ordinarias/2008/lei-8838-2008":["Art. 14, § 1"]}}
 {"norma":"MA/leis-ordinarias/2016/lei-10532-2016","altera":{"MA/leis-ordinarias/2016/lei-10489-2016":["Art. 1"]},"acrescenta":{"MA/leis-ordinarias/2016/lei-10489-2016":["Art. 1, § 1"]}}
 {"norma":"MA/leis-ordinarias/2016/lei-10534-2016","altera":{"MA/leis-ordinarias/2009/lei-9109-2009":[]}}
 {"norma":"MA/leis-ordinarias/2016/lei-10535-2016","revoga":{"MA/leis-ordinarias/1992/lei-5405-1992":["Art. 89"]}}
@@ -704,16 +707,16 @@
 {"norma":"MA/leis-ordinarias/2017/lei-10751-2017","revoga":{"MA/leis-ordinarias/2012/lei-9656-2012":["Anexo II"]}}
 {"norma":"MA/leis-ordinarias/2017/lei-10752-2017","altera":{"MA/leis-ordinarias/2016/lei-10505-2016":["Art. 1"]}}
 {"norma":"MA/leis-ordinarias/2017/lei-10755-2017","altera":{"MA/leis-ordinarias/2016/lei-10489-2016":["Art. 1, § 1"]}}
-{"norma":"MA/leis-ordinarias/2017/lei-10756-2017","altera":{"MA/leis-ordinarias/2008/lei-8912-2008":[]},"revoga":{"MA/leis-ordinarias/2008/lei-8912-2008":["Art. 6, § 2"]}}
+{"norma":"MA/leis-ordinarias/2017/lei-10756-2017","altera":{"MA/leis-ordinarias/2008/lei-8912-2008":[]}}
 {"norma":"MA/leis-ordinarias/2017/lei-10763-2017","altera":{"MA/leis-ordinarias/1976/lei-3754-1976":["Art. 1"]}}
-{"norma":"MA/leis-ordinarias/2017/lei-10765-2017","altera":{"MA/leis-ordinarias/2010/lei-9125-2010":[]}}
+{"norma":"MA/leis-ordinarias/2017/lei-10765-2017","altera":{"MA/leis-ordinarias/2010/lei-9125-2010":[]},"revoga":{"MA/leis-ordinarias/2000/lei-7583-2000":[""]}}
 {"norma":"MA/leis-ordinarias/2017/lei-10772-2017","altera":{"MA/leis-ordinarias/2007/lei-8715-2007":["Anexo IV"],"MA/leis-ordinarias/2007/lei-8727-2007":[]}}
 {"norma":"MA/leis-ordinarias/2018/lei-10806-2018","altera":{"MA/leis-ordinarias/2013/lei-9936-2013":[]}}
 {"norma":"MA/leis-ordinarias/2018/lei-10807-2018","altera":{"MA/leis-ordinarias/2017/lei-10693-2017":["Art. 4, Inciso III"]}}
 {"norma":"MA/leis-ordinarias/2018/lei-10808-2018","altera":{"MA/leis-ordinarias/2013/lei-9860-2013":[]}}
 {"norma":"MA/leis-ordinarias/2018/lei-10810-2018","altera":{"MA/leis-ordinarias/2016/lei-10546-2016":["Art. 1, Caput"]}}
 {"norma":"MA/leis-ordinarias/2018/lei-10815-2018","altera":{"MA/leis-ordinarias/2009/lei-9067-2009":["Art. 1"]}}
-{"norma":"MA/leis-ordinarias/2018/lei-10816-2018","altera":{"MA/leis-ordinarias/2013/lei-9878-2013":[],"MA/leis-ordinarias/2007/lei-8702-2007":[]}}
+{"norma":"MA/leis-ordinarias/2018/lei-10816-2018","altera":{"MA/leis-ordinarias/2013/lei-9878-2013":[]}}
 {"norma":"MA/leis-ordinarias/2018/lei-10823-2018","altera":{"MA/leis-ordinarias/2002/lei-7760-2002":["Art. 5"]}}
 {"norma":"MA/leis-ordinarias/2018/lei-10824-2018","altera":{"MA/leis-ordinarias/2015/lei-10238-2015":[],"MA/leis-ordinarias/2006/lei-8508-2006":["Art. 5","Art. 7"]}}
 {"norma":"MA/leis-ordinarias/2018/lei-10825-2018","altera":{"MA/leis-ordinarias/2017/lei-10583-2017":["Art. 2"]}}
@@ -787,7 +790,7 @@
 {"norma":"MA/leis-ordinarias/2020/lei-11290-2020","altera":{"MA/leis-ordinarias/2017/lei-10711-2017":["Art. 2"]}}
 {"norma":"MA/leis-ordinarias/2020/lei-11295-2020","altera":{"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 120"]}}
 {"norma":"MA/leis-ordinarias/2020/lei-11298-2020","altera":{"MA/leis-ordinarias/2020/lei-11274-2020":["Art. 3"]},"acrescenta":{"MA/leis-ordinarias/2020/lei-11274-2020":["Art. 5"]}}
-{"norma":"MA/leis-ordinarias/2020/lei-11299-2020","altera":{"MA/leis-ordinarias/2020/lei-11259-2020":["Art. 1, Caput","Art. 3, Parágrafo Único","Art. 4, Caput"]}}
+{"norma":"MA/leis-ordinarias/2020/lei-11299-2020","altera":{"MA/leis-ordinarias/2020/lei-11259-2020":["Art. 1, Caput","Art. 3, Parágrafo Único","Art. 4, Caput","Art. 6, Caput"]}}
 {"norma":"MA/leis-ordinarias/2020/lei-11303-2020","altera":{"MA/leis-ordinarias/2018/lei-10789-2018":["Art. 1","Art. 2, Caput"]}}
 {"norma":"MA/leis-ordinarias/2020/lei-11310-2020","altera":{"MA/leis-ordinarias/1997/lei-6915-1997":["Art. 4"]}}
 {"norma":"MA/leis-ordinarias/2020/lei-11311-2020","altera":{"MA/leis-ordinarias/2015/lei-10279-2015":["Art. 7"]}}
@@ -816,7 +819,7 @@
 {"norma":"MA/leis-ordinarias/2021/lei-11424-2021","altera":{"MA/leis-ordinarias/2020/lei-11270-2020":[]}}
 {"norma":"MA/leis-ordinarias/2021/lei-11427-2021","altera":{"MA/leis-ordinarias/2002/lei-7799-2002":["Art. 13, Caput"]}}
 {"norma":"MA/leis-ordinarias/2021/lei-11432-2021","altera":{"MA/leis-ordinarias/2021/lei-11426-2021":["Art. 1","Art. 2, Caput"]}}
-{"norma":"MA/leis-ordinarias/2021/lei-11433-2021","altera":{"MA/leis-ordinarias/2015/lei-10305-2015":["Art. 3"],"MA/leis-ordinarias/2003/lei-8044-2003":["Art. 1","Art. 5","Art. 8"],"MA/leis-ordinarias/2015/lei-10213-2015":["Art. 52, Inciso VIII"]}}
+{"norma":"MA/leis-ordinarias/2021/lei-11433-2021","altera":{"MA/leis-ordinarias/2015/lei-10305-2015":["Art. 3","Art. 4"],"MA/leis-ordinarias/2003/lei-8044-2003":["Art. 1","Art. 5","Art. 8"],"MA/leis-ordinarias/2015/lei-10213-2015":["Art. 52, Inciso VIII"]}}
 {"norma":"MA/leis-ordinarias/2021/lei-11447-2021","altera":{"MA/leis-ordinarias/2016/lei-10505-2016":["Art. 2","Art. 3"]}}
 {"norma":"MA/leis-ordinarias/2021/lei-11451-2021","altera":{"MA/leis-ordinarias/2012/lei-9612-2012":["Art. 1, Caput"]}}
 {"norma":"MA/leis-ordinarias/2021/lei-11459-2021","altera":{"MA/leis-ordinarias/2019/lei-11136-2019":[]}}
@@ -923,7 +926,7 @@
 {"norma":"MA/leis-ordinarias/2024/lei-12219-2024","altera":{"MA/leis-ordinarias/2002/lei-7769-2002":["Art. 1, Caput","Art. 2"]},"acrescenta":{"MA/leis-ordinarias/2002/lei-7769-2002":["Art. 1, § 3","Art. 2-A"]},"revoga":{"MA/leis-ordinarias/2002/lei-7769-2002":["Art. 1, § 2"]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12222-2024","altera":{"MA/leis-ordinarias/2020/lei-11206-2020":["Art. 4"]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12223-2024","altera":{"MA/leis-ordinarias/2019/lei-11105-2019":[]}}
-{"norma":"MA/leis-ordinarias/2024/lei-12224-2024","altera":{"MA/leis-ordinarias/2012/lei-9663-2012":[]},"acrescenta":{"MA/leis-ordinarias/2012/lei-9663-2012":["Art. 2, Inciso IV"]}}
+{"norma":"MA/leis-ordinarias/2024/lei-12224-2024","altera":{"MA/leis-ordinarias/2012/lei-9663-2012":["Art. 3, Caput"]},"acrescenta":{"MA/leis-ordinarias/2012/lei-9663-2012":["Art. 2, Inciso IV","Art. 3, § 4"]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12225-2024","altera":{"MA/leis-ordinarias/2009/lei-9109-2009":["Art. 13"]},"acrescenta":{"MA/leis-ordinarias/2009/lei-9109-2009":["Art. 13, Inciso XIV"]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12243-2024","altera":{"MA/leis-ordinarias/2015/lei-10213-2015":[]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12256-2024","altera":{"MA/leis-ordinarias/2016/lei-10512-2016":["Art. 1"]}}
@@ -949,13 +952,13 @@
 {"norma":"MA/leis-ordinarias/2024/lei-12416-2024","altera":{"MA/leis-ordinarias/2023/lei-12121-2023":["Anexo II"]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12417-2024","altera":{"MA/leis-ordinarias/2003/lei-7901-2003":["Art. 8"]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12420-2024","altera":{"MA/leis-ordinarias/2017/lei-10758-2017":[]},"revoga":{"MA/leis-ordinarias/2017/lei-10758-2017":["Art. 1, § 1"]}}
-{"norma":"MA/leis-ordinarias/2024/lei-12423-2024","altera":{"MA/leis-ordinarias/2013/lei-9936-2013":["Art. 21"]}}
+{"norma":"MA/leis-ordinarias/2024/lei-12423-2024","altera":{"MA/leis-ordinarias/2013/lei-9936-2013":["Art. 21","Art. 21, § 1"]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12426-2024","altera":{"MA/leis-ordinarias/2002/lei-7799-2002":["Art. 23, Inciso III"],"MA/leis-ordinarias/2004/lei-8205-2004":["Art. 5"],"MA/leis-ordinarias/2023/lei-12120-2023":[]},"acrescenta":{"MA/leis-ordinarias/2002/lei-7799-2002":["Art. 11-A, § 5","Art. 23, Inciso VIII","Art. 59-A","Art. 59-B","Art. 66, § 11","Art. 80, § 7","Art. 243-C"]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12428-2024","altera":{"MA/leis-ordinarias/2005/lei-8246-2005":["Art. 3, Inciso VI"]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12431-2024","altera":{"MA/leis-ordinarias/2017/lei-10639-2017":[]}}
-{"norma":"MA/leis-ordinarias/2024/lei-12433-2024","altera":{"MA/leis-ordinarias/2001/lei-7704-2001":["Art. 2"],"MA/leis-ordinarias/2020/lei-11349-2020":["Art. 1, Inciso II"]},"revoga":{"MA/leis-ordinarias/2001/lei-7704-2001":["Art. 1, Inciso III"]}}
+{"norma":"MA/leis-ordinarias/2024/lei-12433-2024","altera":{"MA/leis-ordinarias/2001/lei-7704-2001":["Art. 2"],"MA/leis-ordinarias/2020/lei-11349-2020":["Art. 1, Inciso II","Art. 2, Inciso III"]},"revoga":{"MA/leis-ordinarias/2001/lei-7704-2001":["Art. 1, Inciso III"]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12437-2024","altera":{"MA/leis-ordinarias/2005/lei-8258-2005":[]}}
-{"norma":"MA/leis-ordinarias/2024/lei-12438-2024","altera":{"MA/leis-ordinarias/2013/lei-9936-2013":[]}}
+{"norma":"MA/leis-ordinarias/2024/lei-12438-2024","altera":{"MA/leis-ordinarias/2013/lei-9936-2013":["Anexo II"]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12439-2024","altera":{"MA/leis-ordinarias/2013/lei-9936-2013":[]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12443-2024","altera":{"MA/leis-ordinarias/2004/lei-8077-2004":[]}}
 {"norma":"MA/leis-ordinarias/2024/lei-12447-2024","altera":{"MA/leis-ordinarias/2004/lei-8077-2004":["Art. 9"]}}
@@ -965,9 +968,9 @@
 {"norma":"MA/leis-ordinarias/2024/lei-12465-2024","revoga":{"MA/leis-ordinarias/2008/lei-8838-2008":[""],"MA/leis-ordinarias/2023/lei-11944-2023":[""]}}
 {"norma":"MA/leis-ordinarias/2025/lei-12480-2025","altera":{"MA/leis-ordinarias/2024/lei-12418-2024":["Art. 7","Art. 1"]}}
 {"norma":"MA/leis-ordinarias/2025/lei-12493-2025","altera":{"MA/leis-ordinarias/2020/lei-11206-2020":["Art. 4, Caput"]}}
-{"norma":"MA/leis-ordinarias/2025/lei-12494-2025","altera":{"MA/leis-ordinarias/2024/lei-12357-2024":["Art. 1","Art. 9","Art. 14","Art. 15","Art. 16","Art. 17","Art. 4"]}}
+{"norma":"MA/leis-ordinarias/2025/lei-12494-2025","altera":{"MA/leis-ordinarias/2024/lei-12357-2024":["Art. 1","Art. 9","Art. 14","Art. 15","Art. 16","Art. 17","Art. 4","Art. 5"]},"acrescenta":{"MA/leis-ordinarias/2024/lei-12357-2024":["Art. 15-A"]},"revoga":{"MA/leis-ordinarias/2024/lei-12357-2024":["Art. 7","Art. 13"]}}
 {"norma":"MA/leis-ordinarias/2025/lei-12495-2025","altera":{"MA/leis-ordinarias/2020/lei-11384-2020":["Art. 8"]}}
-{"norma":"MA/leis-ordinarias/2025/lei-12496-2025","altera":{"MA/leis-ordinarias/2015/lei-10213-2015":["Art. 11, Inciso IV"]}}
+{"norma":"MA/leis-ordinarias/2025/lei-12496-2025","altera":{"MA/leis-ordinarias/2015/lei-10213-2015":["Art. 11, Inciso IV","Art. 53, Inciso XXVI"]}}
 {"norma":"MA/leis-ordinarias/2025/lei-12499-2025","altera":{"MA/leis-ordinarias/2013/lei-9936-2013":["Anexo II"]}}
 {"norma":"MA/leis-ordinarias/2025/lei-12500-2025","altera":{"MA/leis-ordinarias/2019/lei-11134-2019":[]},"revoga":{"MA/leis-ordinarias/2019/lei-11134-2019":["Art. 14"]}}
 {"norma":"MA/leis-ordinarias/2025/lei-12501-2025","altera":{"MA/leis-ordinarias/2005/lei-8258-2005":["Art. 86"]}}
@@ -1026,7 +1029,7 @@
 {"norma":"MA/leis-ordinarias/2026/lei-12822-2026","altera":{"MA/leis-ordinarias/2013/lei-9936-2013":["Anexo II","Anexo III"],"MA/leis-ordinarias/2019/lei-11170-2019":["Art. 3"]},"revoga":{"MA/leis-ordinarias/2013/lei-9936-2013":["Art. 26, Parágrafo Único"]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12841-2026","altera":{"MA/leis-ordinarias/2025/lei-12759-2025":[]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12844-2026","altera":{"MA/leis-ordinarias/2024/lei-12339-2024":["Art. 1, § 2"]}}
-{"norma":"MA/leis-ordinarias/2026/lei-12846-2026","altera":{"MA/leis-ordinarias/2015/lei-10213-2015":["Art. 53, Inciso XI"]}}
+{"norma":"MA/leis-ordinarias/2026/lei-12846-2026","altera":{"MA/leis-ordinarias/2015/lei-10213-2015":["Art. 53, Inciso XI"],"MA/leis-ordinarias/2025/lei-12733-2025":["Art. 2"]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12848-2026","altera":{"MA/leis-ordinarias/2020/lei-11206-2020":["Art. 4, Caput"]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12862-2026","altera":{"MA/leis-ordinarias/2014/lei-10145-2014":["Art. 2"]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12863-2026","altera":{"MA/leis-ordinarias/2002/lei-7799-2002":["Art. 35, § 4"],"MA/leis-ordinarias/2020/lei-11382-2020":[]},"acrescenta":{"MA/leis-ordinarias/2002/lei-7799-2002":["Art. 35, § 6"]},"revoga":{"MA/leis-ordinarias/2020/lei-11382-2020":["Art. 2, § 2"]}}
@@ -1039,9 +1042,9 @@
 {"norma":"MA/leis-ordinarias/2026/lei-12900-2026","altera":{"MA/leis-ordinarias/2015/lei-10213-2015":["Art. 51, Inciso IV"]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12906-2026","altera":{"MA/leis-ordinarias/2012/lei-9664-2012":["Anexo III"],"MA/leis-ordinarias/2009/lei-8972-2009":["Art. 4"]},"revoga":{"MA/leis-ordinarias/2011/lei-9502-2011":["Art. 2"]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12907-2026","altera":{"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 120-A"],"MA/leis-ordinarias/2002/lei-7760-2002":["Art. 5"]},"acrescenta":{"MA/leis-ordinarias/2002/lei-7760-2002":["Art. 5, Parágrafo Único"],"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 120-A"]},"revoga":{"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 120, § 4"]}}
-{"norma":"MA/leis-ordinarias/2026/lei-12913-2026","altera":{"MA/leis-ordinarias/2009/lei-8957-2009":["Art. 50-A, Parágrafo Único"]}}
-{"norma":"MA/leis-ordinarias/2026/lei-12914-2026","altera":{"MA/leis-ordinarias/2012/lei-9664-2012":["Art. 7, Inciso III"]},"revoga":{"MA/leis-ordinarias/2009/lei-8957-2009":["Art. 11, Parágrafo Único"]}}
-{"norma":"MA/leis-ordinarias/2026/lei-12915-2026","altera":{"MA/leis-ordinarias/2012/lei-9664-2012":["Art. 13, Inciso II"]}}
+{"norma":"MA/leis-ordinarias/2026/lei-12913-2026","altera":{"MA/leis-ordinarias/2009/lei-8957-2009":["Art. 50-A, Parágrafo Único","Art. 11-A, Caput","Art. 11-A"],"MA/leis-ordinarias/2023/lei-12121-2023":["Anexo III"]}}
+{"norma":"MA/leis-ordinarias/2026/lei-12914-2026","altera":{"MA/leis-ordinarias/2012/lei-9664-2012":["Art. 7, Inciso III","Art. 13"]},"revoga":{"MA/leis-ordinarias/2009/lei-8957-2009":["Art. 11, Parágrafo Único"]}}
+{"norma":"MA/leis-ordinarias/2026/lei-12915-2026","altera":{"MA/leis-ordinarias/2012/lei-9664-2012":["Art. 13, Inciso II","Art. 33, Parágrafo Único"]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12938-2026","altera":{"MA/leis-ordinarias/2019/lei-11134-2019":[],"MA/leis-ordinarias/2013/lei-9936-2013":[]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12946-2026","altera":{"MA/leis-ordinarias/2024/lei-12463-2024":["Art. 1, Caput"]}}
 {"norma":"MA/leis-ordinarias/2026/lei-12949-2026","altera":{"MA/leis-ordinarias/1995/lei-6513-1995":["Art. 9"]}}

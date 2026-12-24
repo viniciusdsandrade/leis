@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \^^.JÍa
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 ,EI N°.353 DE 21 DE NOVEMBRO DE 2002
 
 "Dispões sobre o reconhecimento da LIBRAS O-»

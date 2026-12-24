@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico para os devidos fins, que esta
-
-LEI E ino DOE, nesta Data 1b/ 04/09 3l Irene Ger- Legash e
-
-ESTADO DA PARAIBA
-
-LEI N° 8.764 DE 15 DE ABRIL DE 2009.
+LEI Nº 8.764, DE 15 DE ABRIL DE 2009.
 
 Concede o Título de Cidadão Paraibano ao Senhor Diocélio Bezerra Barbosa.
 

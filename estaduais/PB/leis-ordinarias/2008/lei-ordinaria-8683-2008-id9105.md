@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta 1 foi cubicada aDOE, nesta bala
-
-Perância Executiva de Registro de Atos e P. sigo do Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.683 , DE 07 DE NOVEMBRO DE 2008
+LEI Nº 8.683, DE 07 DE NOVEMBRO DE 2008.
 
 Dispõe sobre a isenção do pagamento do valor da terra nua, para OS trabalhadores rurais que obtiverem o direito 20 título definitivo da propriedade, nos termos da Lei Estadual n" 4.500/83, e sobre a doação de terras a pequenos agricultores do Projeto de Irrigação das Várzeas de Sousa e dá outras providências.
 

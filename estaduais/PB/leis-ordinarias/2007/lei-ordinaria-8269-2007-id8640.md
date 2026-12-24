@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-:: ~ ".'~.:, tl8ra os devidos fIns, .,.EI foi publicada no DOE, nesta Data .OI I 0;t0t 7cUíiV;;; .. , erência E Registro de Atos r, ." .. '- " »CasaCivildoGovemadol
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.26 9 , DE 06 DE JULHO DE 2007
+LEI Nº 8.269, DE 06 DE JULHO DE 2007.
 
 Concede Título de Cidadão Paraibano ao Professor Dr. Ivo Hélcio Jardim de Campos Pitallguy e dá outras providências.
 

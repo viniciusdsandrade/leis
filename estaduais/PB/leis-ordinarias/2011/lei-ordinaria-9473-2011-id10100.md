@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para ~$ devidos fins. que e.
+LEI Nº 9.473, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOr
-
-N.S 0 ,d.itl- XJ7Q\ Jf} C:'· uO ~..~.. Gerência Executiva ~a Registro de Atu,; L.eglalaçio da Casa Civil do Go.... ernador
-
-ESTADO DA PARAiBA
-
-LEI N° 9.473 , DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Institui no Estado da Paraíba o Índice Paraibano de Responsabilidade Social - IPRS e dá outras providências.
 

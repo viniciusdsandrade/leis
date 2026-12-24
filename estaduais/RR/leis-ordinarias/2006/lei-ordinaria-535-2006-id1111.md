@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 D.0 W5\_
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 5 3 5 DE 14 DE MARÇO DE 2006.
 
 "Autoriza o Poder Executivo a contratar operação de crédito interna, com a Caixa Econômica Federal, para financiamento do empreendimento "Otimização e § Ampliação do Sistema de Abastecimento H de água de Boa Vista", no valor e jÉ condições que especifica". g

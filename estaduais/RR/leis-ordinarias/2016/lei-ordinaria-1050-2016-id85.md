@@ -67,8 +67,6 @@ Palácio Senador Hélio Campos/RR,/'h 9 de maio de 2016.
 
 :ltcámp< Governadora do Estado dfe Roraima
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabineie (agabgov.rr.gov.br Fone/Fax: (95) 212\7930 / 21217932
-
 ## ANEXO I
 
 ORGANOGRAMA DO CENTRO DE GEOTECNOLOGIA, CARTOGRAFIA E PLANEJAMENTO TERRITORIAL - CGPTERR (Secretaria de Estado do Planejamento e Desenvolvimento - SEPLAN)

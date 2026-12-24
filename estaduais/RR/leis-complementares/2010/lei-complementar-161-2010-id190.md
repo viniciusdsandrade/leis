@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazónia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N" 161 DE 5 DE MAIO DE 2010.
 
 "Altera art. 1° da Lei Complementar n° 150, dc 13 de novembro de 2009 c dá outras providências."
@@ -34,5 +32,3 @@ Art. 1" O dispositivo a seguir relacionado da Lei Complementar Estadual n° 150,
 Palácio Senador Hélio Campos, 5 de maio dc 2010.
 
 8:4386/9511e18e883920J5ENBLEICI 11615111TRIMINIM1 .10SE 1-W, ANCHIF fA :1141012. Governad r do Esta o dc Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR Brasil Fone/Fax: 0—(95) 2121-7926/2121-7930

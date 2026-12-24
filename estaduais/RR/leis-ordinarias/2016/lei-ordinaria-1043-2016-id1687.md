@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 j-V-- -...A--
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1043 DE 13 DE MAIO DE 2016.
 
 "Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Universidade Estadual de Roraima, Crédito Suplementar por Superávit Financeiro, no valor global de RS 2.637.063,50 (dois milhões, seiscentos e trinta e sete mil, sessenta e três reais e cinquci.ia centavos), para os fins que especifica."

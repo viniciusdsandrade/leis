@@ -52,5 +52,3 @@ IV - controle da observância dos requisitos técnidòsl dpntra incêndios em pr
 V-
 
 VI - atividades cd^çalhas-dc-pii6tçção ao meio ambic
-
-Palácio Antônio Martins - Praça do Centro Cívic 202 - PABX: (95) 623-151 lefax: (95)\§2y- )033 CEP: 69301-380 Boa Vista Roraima Brasil

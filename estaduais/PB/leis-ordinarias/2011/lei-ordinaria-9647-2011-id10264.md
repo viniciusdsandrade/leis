@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesta Data, 20 12 12011 Vera dúcia sá Gerência Execuliva de Resto LuAlusa Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.647 , DE 29 DE DEZEMBRO DE 2011
+LEI Nº 9.647, DE 29 DE DEZEMBRO DE 2011.
 
 AUTORIA: DEPUTADO JANDUHY CARNEIRO
 

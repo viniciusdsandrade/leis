@@ -39,8 +39,6 @@ III - o Orçamento-de investimento das Empresas e que o Estado, direta ou indire
 
 **Art. 2°** A receita total estimada nos Orçamen Fiscal, da Seguridade Social e de Investimentos é de R$ 3.629.636.294,00 (três bilhões seiscein s e vinte e nove milhões seiscentos e trinta e seis mil duzentos e noventa e quatro reais), conform discriminada no Quadro I - Receita Orçamentária e no Quadro II — Fontes de Recursos.
 
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — elefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Inte et: www.alsr.lea.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" ASSEMBLEIA LE3SLATMa DIERCIIIMM •••••••■••■•.~..
 
 QUADRO I RECEITA ORÇAMENTÁRIA
@@ -63,8 +61,6 @@ CÓDIGO FONTES DE RECURSOS VALOR 100 Recursos Ordinários — RO 428.335.082 101
 
 102 Imposto de Renda Retido nas Fontes Sobre o Rendi ento do Trabalho - IRRF 87.017.757 103 Cota-Parte do Imposto Sobre Produtos Industrializad s - IPI 125.249 104 Transferências do Salário Educação 7.049.037
 
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.alsr.lea.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO E RORAIMA "Amazônia: Patrimônio dos Brasileiros" ASSEMBLEIA IsraelANA OR RORAR4A ~111■ISMÉNY.
 
 105 IOF OURO 782 106 Fundo Especial 8.648.685 107 Transferências de Recursos do Sistema Único de Saúde - SUS 88.574.539 108 Convênios com Órgãos Federais 128.896.952 109 Transferências Constitucionais para a Saúde 558.912.853 116 Transferências Constitucionais para os Municípios O 117 Operações de Crédito Internas 3.174.855 118 Operações de Crédito Externas 500.000 133 Cota-Parte da Contribuição de Intervenção no Domínio Econômico - CIDE 12.569.576 134 Transferências do FUNDES 411.706.568 145 Transferências Constitucionais para a Educação 185.785.306 150 Recursos Próprios da Entidade 139.862.012 164 Convênios com Órgãos Integrantes da Estrutura do GER 1.241.124 170 Transferência Financeira do ICMS — Desoneração — LC 87/96 368.189 171 Compensação Financeira de Extração Mineral 70.838 172 FEX — Auxílio Financeiro às Exportações 588.114 173 Transferência Financeira Lei Pele — Lei n° 9.615/98 219.200 174 Transferência de Recursos do Fundo Nacional de Desenvolvimento da Educação - FNDE 9.277.417
@@ -80,8 +76,6 @@ TOTAL GERAL 3.629.636.294 Nota: O valor total por fontes de recursos, no montant
 ##### SEÇÃO II Da Fixação da Despesa
 
 **Art. 3°** A Despesa Orçamentária, no mesmo valor da Receita Orçamentária, é fixada em R$ 3.355.246.312,00 (três bilhões trezentos e cinquenta e cinco milhões duzentos e quarenta e seis mil
-
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internr.t: www.alsr.lee.br
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Património dos Brasileiros" ASSEMBLEIA Fr" ATNA ROIWMA
 
@@ -103,8 +97,6 @@ ESPECIFICAÇÃO VALOR
 
 Fundo Especial do Poder Judiciário do Estado de Roraima — EUNDEJURR 10.500.000
 
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.alsr.letz.br
-
 ASSEMBLEIA LEGISLATIVA IX) ESTADO L1E RORAIMA "Amazónia: Património dos Brasileiros" ASSEMBLEIA LEGISLATIVA DIE ROIU1141
 
 3. MINISTÉRIO PÚBLICO DO ESTADO DE RORAIMA 90.237.216 Ministério Público do Estado de Roraima 89.892.654 Fundo Especial do Ministério Público do Estado de Roraima — FUEMP/RR 344.562
@@ -119,8 +111,6 @@ Secretaria de Estado da Gestão Estratégica e Administração 19.239.899 Secret
 
 Agência de Fomento do Estado de Roraima — AFERR 5.774.182
 
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — T lefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Inte t: www.al.rr.lee.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazónia: Património dos Brasileiros" e ASSEMBLEIA LB3BLATIVA DE ROIIMMA 1~11••■•■
 
 Fundo de Desenvolvimento Econômico e Social do Estado de Roraima - 1.279.365 FUNDER
@@ -130,8 +120,6 @@ Fundo Estadual de Aval 219.952 Fundo de Desenvolvimento Industrial do Estado de 
 Secretaria de Estado da Segurança Pública 7.314.854 Corpo de Bombeiros Militar do Estado de Roraima 57.391.471 Policia Militar do Estado de Roraima 142.972.722 Academia de Polícia Integrada 1.398.359 Polícia Civil do Estado de Roraima 125.088.291 Departamento Estadual de Trânsito de Roraima — DETRAN/RR 50.545.370 Fundo de Reequipamento do Corpo de Bombeiros Militar de Roraima — 800.000 FREBOM
 
 Fundo de Reaparelhamento e Aperfeiçoamento da Polícia Militar — FREA/PM 300.000 Companhia de Águas e Esgotos de Roraima — CAER 11.368.431 Fundo Estadual de Saúde 647.487.392 Secretaria de Estado da Infraestrutura 156.912.140 Companhia Energética de Roraima — CERR 61.014.101 Fundo Estadual de Infraestrutura de Transportes — FEIT 12.443.880 Secretaria de Estado da Fazenda 64.900.000 Operações Especiais 116.823.608 Junta Comercial do Estado de Roraima — JUCERR 5.595.180
-
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.alsr.lesz.br
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazónia: Património dos Brasileiros" ASSEMBLEIA I.BOISLATIVa DIRCIRAINA
 
@@ -147,11 +135,7 @@ CAPÍTULO M DA AUTORIZAÇÃO PARA ABERTURA DE CRÊ ITOS SUPLEMENTARES
 
 I - da reserva de contingência, nas situações previ s no art. 23, Lei n° 1.198, de 24 de julho de 2017 - Lei de Diretrizes Orçamentárias para o exercício e 2018;
 
-II - do excesso de arrecadação, nos termos do art. 43 § 3°, da Lei n° 4.320, de 17 de março
-
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — elefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Inte et: www.aLrr.le2.br
-
-e de 1964; -4 ASSEMBLEIA LEGISLATIVA DO ESTADO E RORAIMA "Amazónia: Património doa Brasileiros" ASSEMBLEIA U33ISLATTON De INCIINAIMA le•••••nafflant
+II - do excesso de arrecadação, nos termos do art. 43 § 3°, da Lei n° 4.320, de 17 de março e de 1964; -4 ASSEMBLEIA LEGISLATIVA DO ESTADO E RORAIMA "Amazónia: Património doa Brasileiros" ASSEMBLEIA U33ISLATTON De INCIINAIMA le•••••nafflant
 
 III - do superávit financeiro do Estado, apurado a balanço patrimonial do exercício de 2016, nos termos do art. 43, § 2°, da Lei n° 4.320, de 17 de março de 1964;
 
@@ -173,8 +157,6 @@ V - de anulação parcial ou total de dotações orçame tárias, nos termos do 
 
 **Art. 9°** Os recursos acrescidos ao Orçamento da ssembléia Legislativa do Estado de ROraima, Tribunal de Contas do Estado de Roraima, Tribun 1 de Justiça do Estado de Roraima, Ministério Público do Estado de Roraima, Defensoria Públi do Estado de Roraima e Ministério Público de Contas do Estado de Roraima, para o Exercici de 2018, decorrentes de Emendas Parlamentares, não deverão ser considerados como referência Programação Orçamentária para os exercícios seguintes.
 
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — elefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Inte et: www.al.rr.lea.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" ASSEMBLELA LEGISLATIVA OU RORAIMA
 
 **Art. 10.** Os mecanismos de transferências constitucionais e legais aos municípios, mediante a contabilização por dedução da receita, serão adotados nesta Lei, consoante o que estabelece a Portaria Conjunta n° 2, de 22 de dezembro de 2016, da Secretaria do Tesouro Nacional/MF e da Secretaria de Orçamento Federal/MPOG e Portaria n° 840, de 21 de dezembro de 2016, da Secretaria do Tesouro Nacional do Ministério da Fazenda.
@@ -186,8 +168,6 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasilei
 Pala io Antônio Augusto Martins, 05 de março de 2018.
 
 Deputado AS 1° Vice-Presidente da Ass stado de Roraima
-
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380
 
 -61 ffi o m A p rn rn m 2, c .g2 g-2:, R FrI m A R omm H 9 9 (); mg g 1 m m, . 9o51 (,) m 8 r- .m co ° 2 8 F g rn z2 m RoC m g
 

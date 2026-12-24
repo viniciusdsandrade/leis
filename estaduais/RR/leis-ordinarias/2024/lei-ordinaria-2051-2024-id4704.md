@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 16/09/2024, 20:12 SEI/GRR - 14478603 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.051, DE 16 DE SETEMBRO DE 2024.
 
 Institui a Semana Estadual de Educação, Intensificação do Diagnóstico, Prevenção e Combate ao Preconceito contra a Hanseníase no Calendário de Eventos do Estado de Roraima.
@@ -47,7 +43,7 @@ V - contribuição ao debate sobre a conscientização e combate ao preconceito 
 
 **Parágrafo único.** Para o cumprimento das diretrizes de que trata este artigo, o poder público poderá firmar contrato de direito público ou convênio com pessoas jurídicas de direito privado, com preferência por aquelas sem fins lucrativos.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937929&infra\_sistem. 1/3 16/09/2024.20:12 SEI/GRR - 14478603 - Lei Ordinária
+1/3 16/09/2024.20:12 SEI/GRR - 14478603 - Lei Ordinária
 
 **Art. 3º** O estado poderá adotar medidas complementares de apoio ao atendimento já prestado às pessoas com hanseníase, no âmbito do Sistema Único de Saúde - SUS, observados os seguintes objetivos:
 
@@ -81,8 +77,6 @@ Palácio Senador Hélio Campos/RR, 16 de setembro de 2024.
 
 (assinatura eletrônica) ANTONIO DENARIUM
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937929&infra\_sistem... 2/3
-
 | 16/09/2024, 20:12 | SEI/GRR - 14478603 - Lei Ordinária |
 |---|---|
 |  | Governador do Estado de Roraima |
@@ -92,10 +86,6 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 | eletrónica E/2019. |  |
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14443836 e o código 3 CRC 74A22A31.
-
-13101.0002206/2024.17 14478603v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15:937929&infra\_sistem... 3/3
 
 ill
 
@@ -128,5 +118,3 @@ Palácio Antônio Augusto Martins, 11 de novembro de 2024.
 Deputado Esedual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro LETT 59301-380 -- Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-FR na internet: https://al.rr.leg.br/.

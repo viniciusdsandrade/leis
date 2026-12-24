@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8666"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8666/8666_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.295, de 16 de agosto de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-• ESTADO DA PARAlBA ASSEMBLÉIA LEGJSLATlVA "Casa de Epitácio Pessoa" Ge\_rflnaa Executiva de Registro de Atos c l.t?~ is!:.lt;:~o ela Casa Civil do Governador
-
-LEI N° a. 295 , DE 16 DE AGOSTO DE 2007
+LEI Nº 8.295, DE 16 DE AGOSTO DE 2007.
 
 Altera dispositivos da Lei no 7.419, de 15 de outubro de 2003, e dá outras providências.
 

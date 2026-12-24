@@ -187,8 +187,6 @@ IV - conhecimento, pelo servidor, resultado da avaliação, sendo-lhe oportuniza
 
 **§1°** Na hipótese de o período das férias programadas coincidir, parcial ou totalmente, com o período da licença ou afastamento, as férias do exercício correspondente serão reprogramadas, vedada a acumulação para o exercício seguinte em decorrência da licençaou afastamento.
 
-Praça do CentroCívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 **§2°** O servidor que não tenha completado doze meses de efetivo exercício e que entrar em licença por um dos motivos abaixo especificados deverá, quando do retorno, completar o referido período:
 
 I - por motivo de doença em pessoa da família, sem remuneração;
@@ -482,8 +480,6 @@ DATL/Casa Civil - dati.casacivil.rr@bol.com.br
 Palácio Senador Hélio Campos/RR, 13 de/àetembro de 2013.
 
 JOSÉ DEÍANCHIÉTA JÚNIOR Governad >rdo Estado de Roraima
-
-Praça do CentroCívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 LEI N° 925 DE 13 DE SETEMBRO DE 2013.
 

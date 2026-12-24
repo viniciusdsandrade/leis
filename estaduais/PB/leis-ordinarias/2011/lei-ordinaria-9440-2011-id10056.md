@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.440, DE 14 DE SETEMBRO DE 2011.
 
-LEI foi publicado no DOE, Nesta Data. j"J I oG .J.-!.:. ~f.'i \_\_+--\_I. . .:. . . \_. J,.
-
-tk\. I~ q ~V\ 01 ç,c1 ~, \_\_\_\_.' Gertncia Executiva de Registro de Atos tl L.eolelaçAo da Cala Ctvll do Governador
-
-LEI N° 9.440 ,DE 14 DE SETEMBRO DE 2011 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre a criação do "Projeto Cultura Cidadã", no Estado da Paraíba e dá outras providências.
 

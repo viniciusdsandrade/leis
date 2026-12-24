@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEIN0 149 de 20 de Setembro de 1996.
 
 "Dispõe sobre a denominação de Rodovia Estadual, e dá outras providências".

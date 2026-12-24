@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-\* Certlfi co. pare os devidos fins. que esta ~~~~DOE.nestaData r i. . \_ "fi 'SO\,r Gerência Executiva de Registro de Atos e Legislaçao da Casa CIvil do Governador
-
-ESTADO DA P ARAÍBA
-
-LEIN° 8.459 , DE 08 DE JANEIRO DE 2008
+LEI Nº 8.459, DE 08 DE JANEIRO DE 2008.
 
 Concede Titulo de CidadAo Paraibano ao Juiz Antônio Eymar de Lima e dá outras providências.
 

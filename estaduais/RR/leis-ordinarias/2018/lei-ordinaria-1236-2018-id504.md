@@ -35,8 +35,6 @@ IV - possibilitar aos idosos a convivência fora da instituição, proporcionand
 
 **Art. 3°** As pessoas interessadas em apadrinhar os idosos deverão procurar os órgãos competentes e afirmar sua disponibilidade e vontade de exercer o afeto, solidariedade e amor, bem como possuir recursos financeiros para proporcionar uma melhoria na qualidade de vida do apadrinhado.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete (e4gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 **Art. 4°** Ao beneficiário do Programa fica assegurado e garantido o convívio familiar, ainda que parcial, promovido por visitas ao lar do seu "padrinho", convivência comunitária, troca de experiências e de valores éticos.
 
 **Art. 5°** O padrinho poderá, quando o estado de saúde do idoso permitir, retirar o seu apadrinhado nos feriados e finais de semana, possibilitando a convivência fora da instituição.
@@ -48,5 +46,3 @@ Art. 7" Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos, 22 de janeiro de 2018.
 
 a,,tt SULY CA OS Governadora do Estad de Roraima
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete ggabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 7

@@ -45,8 +45,6 @@ III - adoção de campanhas educacionais para a conscientização pública da re
 
 **Art. 6°** Para efetivação desta Lei, o Poder Público viabilizará as seguintes medidas:
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA all Roraima Assembleia Legislativa
 
 1 - destinação, por órgão público competente, de meios tecnológicos para divulgação dos animais disponibilizados para adoção, bem como local para a sua manutenção e exibição, devendo ser aberto à visitação pública, onde os animais serão separados conforme critério de compleição física, de idade e de temperamento;
@@ -74,5 +72,3 @@ Palácio Antônio Augusto Martins, 30 de junho de 2025.
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assem Neia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

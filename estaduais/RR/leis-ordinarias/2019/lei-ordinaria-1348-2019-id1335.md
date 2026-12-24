@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 "Amazônia: Patrimônio dos Braaiciros" ASSEMDLEW LECISI ATIVA DE RORAIMA
 
 LEIN" 1.348, DE 8 DE NOVEMBRO DE 2019
@@ -58,5 +56,3 @@ Palácio Antônio Augusto Martins, 8 de novembro de 2019.
 Deputado Estadual\*
 
 Presidente da Assembleia Legislava do Estado de Roraima
-
-Praça do Centro Civico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima Brasil - ALE-RR na internet: www.al.rr.gov.br

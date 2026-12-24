@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-fico, para os devior tas r
-
-(B) 14 a 08D0E. nesta Dota
-
-Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° ( 8.685 , DE 13 DE NOVEMBRO DE 2008
+LEI Nº 8.685, DE 13 DE NOVEMBRO DE 2008.
 
 Denomina de Cel. PM João Gadelha de Oliveira a Organização Policial Militar (OPM) na cidade de Conceição, neste Estado.
 

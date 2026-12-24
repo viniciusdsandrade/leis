@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1207 DE 31 DE OUTUBRO DE 2017. Dispõe sobre a distribuição de vagas por curso na Universidade Estadual de Roraima (UERR) para candidatos provenientes da Capital do Estado e do interior, provenientes de instituições privadas ou públicas e dá outras providências.
 
 A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:

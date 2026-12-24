@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA Amazõnia: Património dos Brasileiros
-
 LEI N' \l;Nb DE d3 DE FEVEREIRO DE 2020
 
 Cria o programa Prata da Casa, tornando obrigatório que a abertura de eventos musicais que contem financiamento público estadual seja iniciada por bandas, cantores ou instrumentistas locais e dá outras providências.
@@ -36,5 +34,3 @@ Art. 4' Esta Lei entra em vigor na data de sua publicação
 Palácio Senador Hélio Campos, (=:;b .de..fevereiíüd
 
 ANTONIO DENARIUM '' Govemador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no - CEP: 69.301 -380 -Boa Vista-RR Brasil E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:(95) 21217930/ 21217932

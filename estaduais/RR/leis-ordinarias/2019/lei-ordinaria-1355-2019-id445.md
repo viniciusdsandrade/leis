@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-"Amazônia: Património dos Brasileiros"
-
 LEIN° 1.355 DE 25 DE NOVEMBRO DE 2019.
 
 Institui o Fundo Estadual de Segurança Pública do Estado de Roraima (FESP/RR) e dá outras providências.
@@ -46,8 +44,6 @@ VII - multas e juros previstos em contratos no âmbito da Secretaria Estadual da
 VIII - outros recursos que lhe forem destinados. TV - empréstimos contraídos junto a organismos nacionais e internacionais, obscrvada a legislação vigente.
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n® - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gahinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
@@ -81,8 +77,6 @@ X - serviço de recebimento de denúncias, com garantia de sigilo para o usuári
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabineto @gabgov.rr.gov.br
 
 XI - premiação em dinheiro por informações que auxiliem na elucidação de crimes, a ser regulamentada em ato do Poder Executivo Estadual;
@@ -112,8 +106,6 @@ II - em despesas com pessoal, que constituem vencimentos pelo exercício funcion
 III - em unidades de órgãos e de entidades destinadas exclusivamente à realização de atividades administrativas.
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/o\* - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinete@gabgov.rr.gov.br
 
@@ -149,8 +141,6 @@ VIII - prestar contas da arrecadação e aplicação de recursos destinados ao F
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br
 
 **Art. 7°** Os ordenadores de despesas, mencionados no artigo anterior, submeter-se-ão, anualmente, à apreciação do Conselho Gestor do FESP/RR, relatório das atividades desenvolvidas instruído com a competente prestação de contas dos atos de sua gestão, sem prejuízo da comprovação perante o Tribunal de Contas do Estado.
@@ -171,8 +161,4 @@ Palácio Senador Hélio Campos, 25 de novembro de 2019.
 
 ANTONIO DENARIUM-
 
-Governador do Estado de Roraima
-
-Praça do Centro Cívico Palácio s/n° - Senador -CEP: 6930 Hélio - an-Boa Campos Vista-R - Brasil
-
-mail gabinete @gabgov.r.gov. Fone/Fax: (95) 21217930/21217932
+Governador do Estado de Roraima mail gabinete @gabgov.r.gov. Fone/Fax: (95) 21217930/21217932

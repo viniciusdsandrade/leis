@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 çXs^M-A
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
-
 LEI N° 415 DE 08 DE JANEIRO DE 2004.
 
 Estima a receita e fixa a despesa do 5 Estado para o exercício financeiro de J 2004. S
@@ -89,8 +87,6 @@ Palácio Senador riéiio Campos - Praça do Centro Cívico - Centro - Boa Vista 
 
 rv.V\_-'^-^íí<i
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 111 - orçamento de investimento das empresas, em R$ 41.297.950,00 (quarenta e um milhões, duzentos e noventa e sete mit, novecentos e cinqüenta. reaís>.
 
 QUADRO I! - DISTRIBUIRÃO DA DESPESA POR PODER E ORGAO RS 1.00
@@ -140,8 +136,6 @@ FUNDEF 112.727.321
 P-U^ S-~?5bf H4(f<! Ci«"~?» - p"y?y •\*> «?<•«•»? C'«\*?> - C«ní» - 8~?V>t\*? - \*w!n\*? - Bra»'' • CEP A9.-30? -?80 T»i: {095} 623-1663/623-1979/ 623-1410- Fax (095) 623-2410 ?^aaMOM^^UMK Idrv - 2 - 9/1/7004 13:57:4o Çttláaaáo-t?iwií
 
 i,h\\_-o-.^!Í-
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 Fundaçãode Ensino Superior do Estado de Roraima 5.775.330 Secretaria de Estado da Agricultura e Abastecimento 36.612.820
 
@@ -197,8 +191,6 @@ TeU.: {095) 623-1663/ 623-1979/ 623-1410 - Fa\* (095) 623.24!C OOVBNO M tOtAíMA
 
 r^-^ --—wí2-
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 CAPÍTULO ni PA AUTORIZAÇÃO PARA ARERTIJRA DF. CRÉDITOS SUPLEMENTARES
 
 Art 4o Fica o Poder Executivo autorizado a:
@@ -236,8 +228,6 @@ IX - transposição, remanejamento ou transferência de recursos de uma categori
 Art 5o Conforme dispõe o art. 54 Lei n° 389de 24 de julho de 2003, Lei de Diretrizes Orçamentárias para o exercício de 2004; fica o Poder Executivo autorizado a contratar operações de crédito, por antecipação de receita, até o limite de dez por cento das receitas correntes estimadas nesta Lei, nos termos do inciso IL art. 7o, da Lei n°4.320, de 17 de março de 1964 e do art. 38, da Lei n° 101, de 04 de maio de 2000.
 
 Art 6o Em cumprimento ao disposto no art. 32, § Io, L da Lei de Responsabilidade Fiscal, fica autorizada a contratação das operações de crédito até o limite das despesas de capital, previstas nesta Lei. GAftNtni DO GOVERNADOR Palácio Senador Hélio Compôs - Praça do Centro Cívico - Centro - Boa Vijto - Roraima - Brasil - CEP 69.301-380 leis.: (095) 623-1663/ 623-19/9/ 623-14 10 Fax: (095) 623-2410 GOVERNO DE ROBAIMA tdr.-• 2 9/!'2004 !2:59:3! Cumanao tte fvc&
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 CAPITULO VI DAS DISPOSIÇÕES FINAIS
 

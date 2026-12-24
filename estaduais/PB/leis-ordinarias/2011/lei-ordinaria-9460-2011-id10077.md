@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.460, DE 11 DE OUTUBRO DE 2011.
 
-LEI foi publicada no ,?o~, Nesta Data. C',/<..1\_\_~o \_\_\_\_l C1C C( ,...2::•• \_",
-
-C/"~ryO !. ,( C.1..,~ZO: Gerência Executiva de Registro de AtoS f;I LegislaçlO da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.460 , DE 11 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO
+AUTORIA: DEPUTADO MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO
 
 Denomina de Empresário José Nilson Crispim o Distrito Industrial de João Pessoa, neste Estado.
 

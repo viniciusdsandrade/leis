@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos iins, qu::: e
-
-LEI foi publicada no DOE. nesta 0<:!\a
-
--~iv'v;;,~a. Se~ Serêr1cb Executtva de Registre de A. tos e r. l1 ,..."' ··r;f1r (la a::.! Civi! do Gc. 'em• ·dor
-
-LEIN° 8.644 , DE 01 DE SETEMBRO DE 2008
+LEI Nº 8.644, DE 1º DE SETEMBRO DE 2008.
 
 Institui a bandeira do Poder Judiciário e determina outras providências.
 

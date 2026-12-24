@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.108, DE 19 DE FEVEREIRO DE 2025.
 
 Considera como Patrimônio Cultural Imaterial do estado de Roraima a Paçoca de carne de sol.
@@ -40,9 +36,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 19/02/2025, às eletrônica
 
 10:34, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16213696 e o código CRC CE4A2915.
-
-13101.0000182/2025.34 16383624V2
 
 1 a Aminária PARA CINATI ERIC ATIVA 1820269A

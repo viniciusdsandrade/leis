@@ -45,15 +45,15 @@ Contribuintes do Imposto sobre Operações Relativas à Circulação de Mercador
 
 II - tenha receita bruta anual que não exceda ao valor nominal de 300 (trezentas) Unidades Fiscais do Estado de Roraima - UFERR, tomando-se por referência a conversão da receita bruta men sal em cruzeiros pelo valor da UFERR do mês de referência e totali zando-se tais valores para os 12 (doze) meses que compreendem o ano base.
 
-**§ 12** - integram a receita bruta todas as receitas aufe ridas pela empresa no ano base, decorrentes da exploração habitual de suas atividades, quer na prestação de serviços, no comércio de mercadorias, na venda de máquinas e equipamentos do ativo permanen te, quer provenientes de rendimentos e aplicações de qualquer natu reza.
+**§ 1º** - integram a receita bruta todas as receitas aufe ridas pela empresa no ano base, decorrentes da exploração habitual de suas atividades, quer na prestação de serviços, no comércio de mercadorias, na venda de máquinas e equipamentos do ativo permanen te, quer provenientes de rendimentos e aplicações de qualquer natu reza.
 
-**§ 22** - define-se como ano base, para os fins desta Lei cada ano-calendário em relação ao que lhe é subsequente.
+**§ 2º** - define-se como ano base, para os fins desta Lei cada ano-calendário em relação ao que lhe é subsequente.
 
-**§ 32** - Na apuração da receita bruta anual da empresa , considerar-se-á o período de 12 de janeiro a 31 de dezembro do ano base.
+**§ 3º** - Na apuração da receita bruta anual da empresa , considerar-se-á o período de 12 de janeiro a 31 de dezembro do ano base.
 
-**§ 42** - Na apuração da receita bruta anual não serão con siderados os valores referentes às mercadorias já incluídas no re gime de substituição tributária, devendo a exclusão ser efetuada me diante a conversão de tais valores em UFERRs, tomando-se por base o valor da Unidade Fiscal em cada mês.
+**§ 4º** - Na apuração da receita bruta anual não serão con siderados os valores referentes às mercadorias já incluídas no re gime de substituição tributária, devendo a exclusão ser efetuada me diante a conversão de tais valores em UFERRs, tomando-se por base o valor da Unidade Fiscal em cada mês.
 
-**§ 52** - No primeiro ano de atividade, o limite dos valo res de receitas definidos no inciso II do caput deste artigo será obtido proporcionalmente ao número de meses decorridos entre o mês de constituição da empresa e o dia 31 de dezembro do mesmo ano.
+**§ 5º** - No primeiro ano de atividade, o limite dos valo res de receitas definidos no inciso II do caput deste artigo será obtido proporcionalmente ao número de meses decorridos entre o mês de constituição da empresa e o dia 31 de dezembro do mesmo ano.
 
 **Art. 3º** - Considera-se pequena empresa, para os fins desta ei, a firma individual ou a sociedade por quotas de responsabili ade limitada que tenha receita bruta anual que não exceda ao ya
 
@@ -77,17 +77,17 @@ VI - que realize operações relativas a armazena - mento e depósito de produto
 
 VII - que tenha por objeto a prestação de serviços de transportes.
 
-**§ 12** - o disposto nos incisos III e IV deste arti go não se aplica à participação da micro ou pequena empresa em cen trais de compras ou de vendas, em consórcio de exportações ou em associações assemelhadas.
+**§ 1º** - o disposto nos incisos III e IV deste arti go não se aplica à participação da micro ou pequena empresa em cen trais de compras ou de vendas, em consórcio de exportações ou em associações assemelhadas.
 
-**§ 22** - Para os efeitos desta Lei, a firma indivi dual equipara-se a pessoa jurídica.
+**§ 2º** - Para os efeitos desta Lei, a firma indivi dual equipara-se a pessoa jurídica.
 
-**§ 32** - Consideram-se interligadas duas ou mais empresas, pa ra os fins desta Lei, quando um ou mais sócios de uma, ou o cônjuge de sócio ou de titular, ou filho menor do titular, detiver parcelas do capital da outra.
+**§ 3º** - Consideram-se interligadas duas ou mais empresas, pa ra os fins desta Lei, quando um ou mais sócios de uma, ou o cônjuge de sócio ou de titular, ou filho menor do titular, detiver parcelas do capital da outra.
 
 **Art. 5º** - Deixará de ser considerada microempresa, para os fins estabelecidos nesta Lei, a firma individual ou a sociedade por quotas de responsabilidade limitada que, após registrada na Fazenda estadual como microempresa, realizar receita bruta anual superior ao limite fixado no art. 22 desta Lei, por 02 (dois) anos consecuti vos ou por 3 (três) anos intercalados.
 
-**§ 12** - Também perderá os benefícios concedidos por esta Lei a microempresa que deixar de apresentar, mensalmente, à Fazenda Es. tadual, relação das notas fiscais de aquisição de bens e serviços junto a outras empresas, equivalente a percentual de sua receita bruta mensal a ser definido pelo Poder Executivo.
+**§ 1º** - Também perderá os benefícios concedidos por esta Lei a microempresa que deixar de apresentar, mensalmente, à Fazenda Es. tadual, relação das notas fiscais de aquisição de bens e serviços junto a outras empresas, equivalente a percentual de sua receita bruta mensal a ser definido pelo Poder Executivo.
 
-**§ 22** - Ocorrendo as hipóteses previstas neste artigo, o im posto será apurado e devido somente com respeito às operações que forem realizadas após ultrapassado o limite fixado no art. 22.
+**§ 2º** - Ocorrendo as hipóteses previstas neste artigo, o im posto será apurado e devido somente com respeito às operações que forem realizadas após ultrapassado o limite fixado no art. 22.
 
 **Art. 6º** - Na hipótese de a empresa passar ao regime normal de apuração e pagamento do Imposto, fica assegurado o direito da recuperação do crédito, em relação às mercadorias anteriormente tri butadas, existentes em estoque, e cujas saídas devam ocorrer com o débito integral do imposto.
 
@@ -97,7 +97,7 @@ Parágrafo Único - Na impossibilidade ou dificuldade de de\_ terminação do cr
 
 **Art. 7º** - Para a inscrição como microempresa, no Cadastro de Contribuintes da Fazenda Estadual, será observado procedimento es pecial simplificado, na forma a ser definida em ato do Secretário da Fazenda.
 
-**§ 12** - Tratando-se de empresa já constituída, a inscrição será feita junto à repartição de seu domicílio fiscal, mediante a entrega de formulário próprio no qual constará:
+**§ 1º** - Tratando-se de empresa já constituída, a inscrição será feita junto à repartição de seu domicílio fiscal, mediante a entrega de formulário próprio no qual constará:
 
 I - a identificação da empresa;
 
@@ -107,11 +107,11 @@ III - declaração de que a empresa não se enquadra em ne nhuma das hipóteses 
 
 IV - outras informações de interesse da Fazenda Estadual.
 
-**§ 22** - Para os fins desta Lei, considera-se empresa já cons tituída aquela existente no ano anterior ao da função da isenção.
+**§ 2º** - Para os fins desta Lei, considera-se empresa já cons tituída aquela existente no ano anterior ao da função da isenção.
 
-**§ 32** - Na hipótese de a empresa constituída ter paralizado suas atividades, não tendo auferido receita no período anterior, a empresa apresentará declaração de que a receita prevista não ultra passa o limite fixado no art. 22 ou, se for o caso, a proporciona lidade prevista nesta Lei.
+**§ 3º** - Na hipótese de a empresa constituída ter paralizado suas atividades, não tendo auferido receita no período anterior, a empresa apresentará declaração de que a receita prevista não ultra passa o limite fixado no art. 22 ou, se for o caso, a proporciona lidade prevista nesta Lei.
 
-**§ 42** - 0 Poder Executivo, mediante decreto,regulamentara a forma de registro, cadastramento e enquadramento da microempresa ob jetivando a simplificação operacional do processo.
+**§ 4º** - 0 Poder Executivo, mediante decreto,regulamentara a forma de registro, cadastramento e enquadramento da microempresa ob jetivando a simplificação operacional do processo.
 
 **Art. 8º** - Feita a inscrição e, independentemente de altera ção dos atos constitutivos, a microempresa adotará, em seguinda a Razão Social, a expressão "Microempresa" ou,abreviáaâmente,,ME,,•
 
@@ -129,11 +129,11 @@ III - de taxas de serviços dos emolumentos remuneratorios
 
 da Junta Comercial;
 
-**§ 12** - A isenção prevista nos incisos I e II deste artigo não se estende às saídas de mercadorias submetidas ao regime de
+**§ 1º** - A isenção prevista nos incisos I e II deste artigo não se estende às saídas de mercadorias submetidas ao regime de
 
 substituição tributária.
 
-**§ 22** - 0 disposto no inciso III deste artigo não se aplica aos emolumentos remuneratorios da Junta Comercial, relativos a atos
+**§ 2º** - 0 disposto no inciso III deste artigo não se aplica aos emolumentos remuneratorios da Junta Comercial, relativos a atos
 
 subsequentes ao registro da microempresa, os quais nao poderão exce der, na data do pagamento, o valor nominal de 1 (uma) UFERR.
 
@@ -143,13 +143,13 @@ I - remessa para fins de industrialização, beneficiamento, lavagem, secagem, t
 
 II - devolução de mercadorias de que trata o inciso ante rior.
 
-**§ 12** - No caso do inciso II deste artigo, o valor adicionado pela microempresa e isento do Imposto, por força do disposto no
+**§ 1º** - No caso do inciso II deste artigo, o valor adicionado pela microempresa e isento do Imposto, por força do disposto no
 
 art. 92, inciso I, desta Lei.
 
-**§ 22** - a suspensão do pagamento do Imposto somente ocorre rá quando observadas as disposições desta Lei, de regulamentos e dos atos baixados pela Secretaria da Fazenda.
+**§ 2º** - a suspensão do pagamento do Imposto somente ocorre rá quando observadas as disposições desta Lei, de regulamentos e dos atos baixados pela Secretaria da Fazenda.
 
-**§ 32** - Quando não forem atendidos a destinação da mercado ria e os demais requisitos que condicionam a suspensão, o imposto, cujo pagamento tinha sido suspenso, tornar-se-á imediatamente exigível do remetente da mercadoria e, no caso de destinação diferente da que condicionou a suspensão, tornar-se-á exigível solidariainente do recebedor.
+**§ 3º** - Quando não forem atendidos a destinação da mercado ria e os demais requisitos que condicionam a suspensão, o imposto, cujo pagamento tinha sido suspenso, tornar-se-á imediatamente exigível do remetente da mercadoria e, no caso de destinação diferente da que condicionou a suspensão, tornar-se-á exigível solidariainente do recebedor.
 
 **Art. 11** - As isenções de que tratam os artigos 92 e 10 des. ta Lei abrangem a dispensa do cumprimento de obrigações tributárias acessórias, exceto as seguintes, conforme se dispuser em regulamen to: !
 
@@ -159,9 +159,9 @@ II - a emissão de documentos fiscais, ainda que sim - plifiçados, salvo os cas
 
 III - a apresentação das notas fiscais de compra de mercadorias e serviços de outras empresas, na proporção ou nos per centuais previstos no parágrafo 12 do art. 52 desta Lei.
 
-**§ 12** - o Poder Executivo instituirá registro simplificado das operações das microempresas.
+**§ 1º** - o Poder Executivo instituirá registro simplificado das operações das microempresas.
 
-**§ 22** - a microempresa que, nos termos desta Lei,tiver sus pensas as isenções de que trata o art. 92, cumprirá, a partir da da ta da suspensão dos benefícios, todas as obrigações acessórias pre vistas na legislação tributária estadual, como se microempresa não fosse.
+**§ 2º** - a microempresa que, nos termos desta Lei,tiver sus pensas as isenções de que trata o art. 92, cumprirá, a partir da da ta da suspensão dos benefícios, todas as obrigações acessórias pre vistas na legislação tributária estadual, como se microempresa não fosse.
 
 **Art. 12** - A isenção instituída por esta Lei não dispensa a microempresa do recolhimento das parcelas relativas aos tributos e contribuições devidos por terceiros e por ela retidos.
 
@@ -225,9 +225,9 @@ Art. 19-0 Poder Executivo remeterá à Assembléia Legis lativa do Estado projet
 
 **Art. 21** - Ficam asseguradas às micro e pequenas empre - sas do Estado de Roraima condições de financeiamento e taxas espe cialmente favorecidas nas operações com recursos do FUNDER:, tendo co mo limite máximo juros anuais de 6% (seis por cento).
 
-**§ 12** - Excetuadas as exigências referentes a informa ções cadastrais e à idoneidade do tomador, respeitadas as normas do Banco Central, a aprovação de operações de financiamento para micro e pequenas empresas não estará sujeita a exigências de saldo médio ou à comprovação de cumprimento de obrigações fiscais, nem .a nenhuma outra.
+**§ 1º** - Excetuadas as exigências referentes a informa ções cadastrais e à idoneidade do tomador, respeitadas as normas do Banco Central, a aprovação de operações de financiamento para micro e pequenas empresas não estará sujeita a exigências de saldo médio ou à comprovação de cumprimento de obrigações fiscais, nem .a nenhuma outra.
 
-**§ 22** - Compete ao Poder Executivo disciplinar, no que couber, o disposto neste artigo e fiscalizar o seu cumprimento.
+**§ 2º** - Compete ao Poder Executivo disciplinar, no que couber, o disposto neste artigo e fiscalizar o seu cumprimento.
 
 #### CAPÍTULO VIII DO DESENVOLVIMENTO EMPRESARIAL
 

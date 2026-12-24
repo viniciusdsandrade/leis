@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEi foi publicada no DOE, nesta Data 306Kp 17 110000 Gerência Executiva de Registro de Atos e
-
-ESTADO DA PARAÍBA Legistação da Casa Civil do Gove-macor
-
-ASSEMBLÉIA LEGISLATIVA
-
-"Casa de Epitácio Pessoa"
-
-LEI N° 8.675 , DE 29 DE OUTUBRO DE 2008
+LEI Nº 8.675, DE 29 DE OUTUBRO DE 2008.
 
 Altera dispositivos da Lei n° 8.447, de 02 de janeiro de 2008.
 

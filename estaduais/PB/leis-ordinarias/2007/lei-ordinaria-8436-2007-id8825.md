@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8825"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8825/8825_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.436, de 17 de dezembro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-r :.}fico, para os devidos fins, qt!€' esta L .~ l foi publicada no DOE, nesta Data
-
-;~g 0t! ~:. \* : erêncla Executiva de Registro de Atc:s o Lf>f ~ ·~ ~-- -1, CasaCivildo 3ovemador
-
-•
-
-LEI No 8.436 ,DE 11 DE DEZEMBRO DE 2007
+LEI Nº 8.436, DE 17 DE DEZEMBRO DE 2007.
 
 Institui o Plano de Cargos, Carreira e Remuneração dos profissionais do Grupo Ocupacional Serviços de Informática - SEI- 2000, da Administração Direta do Poder Executivo, criado pela Lei no 4.974, de 07 de outubro de 1987, e define normas para sua consolidação.
 

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fi:ts, que esta
+LEI Nº 9.578, DE 07 DE DEZEMBRO DE 2011.
 
-LEI foi pubUend8 no DOE, Ne'," [)O,,,,..o",~J.)!2.,.12Qi.1 (" , / r \_ ,,1,.::.&.10\_ ' "\_"-1.0,..,,,.52\,- G. "lCHl Executiva ,:H~ Regb1n, de Atos e L;gi~lação da Casa Civil do Governador
-
-LEI N° 9.578 ,DE 07 DE DEZEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza a doação de área que meuciona, no Muuicípio de Itaporanga, e dá outras providências.
 

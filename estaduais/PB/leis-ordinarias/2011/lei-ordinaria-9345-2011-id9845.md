@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertiTlco. para os devidos fIns, que esta LEIto; pu licada no DOr·'.,
+LEI Nº 9.345, DE 07 DE ABRIL DE 2011.
 
-Nesta O"'. • . • L~\_j:.;:\ J r \ ~,-- =c'±,;5..!.1 Q> C/' •.•. V. C:i Gerência E.Xl'J·.:utiva de Regif;tro de Alu'; e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N" 9.345 ,DE 07 DE ABRIL DE 2011 AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
+AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
 
 Reconbece de Utilidade Pública a Associação dos Moradores do Conjnnto Cidade Verde, localizada no Município de João Pessoa, neste Estado.
 

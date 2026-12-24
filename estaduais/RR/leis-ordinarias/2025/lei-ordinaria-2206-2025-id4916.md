@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.206, DE 13 DE MAIO DE 2025.
 
 Dispõe sobre a Política Estadual de Assistência Social de Roraima e sua organização na forma do Sistema Único de Assistência Social (Suas).
@@ -52,8 +48,6 @@ V - divulgação ampla dos beneficios, serviços, programas e projetos socioassi
 ##### Seção II Das Diretrizes
 
 **Art. 4º** A organização da assistência social no estado observará as seguintes diretrizes:
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182352&infra\_siste.. 1/12
 
 1 - descentralização político-administrativa e comando único das ações, com respeito às diferenças e características socioterritoriais locais;
 
@@ -99,8 +93,6 @@ j) inserção precária ou não inserção no mercado de trabalho formal e infor
 
 k) estratégias e alternativas diferenciadas de sobrevivência que podem representar risco pessoal e social.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182352&infra\_siste. 2/12
-
 **Art. 7°** São entidades e organizações de assistência social aquelas sem fins lucrativos que, isolada ou conjuntamente, prestam atendimento e assessoramento aos beneficiários desta Lei, bem como as que atuam na defesa e garantia de direitos, nos termos do art. 3º da Lei n° 8.742, de 7 de dezembro de 1993.
 
 **§ 1°** São consideradas de atendimento aquelas que, de forma continuada, permanente e planejada, prestam serviços, executam programas ou projetos e concedem benefícios de Proteção Social Básica ou especial, dirigidos às famílias e aos indivíduos em situações de vulnerabilidade ou risco social e pessoal.
@@ -138,8 +130,6 @@ VI - gestão financeira e orçamentária.
 **Art. 11.** A Vigilância Socioassistencial tem como objetivo a produção, sistematização, analise e disseminação de informações territorializadas:
 
 1 - das situações de vulnerabilidade e risco que incidem sobre famílias e indivíduos e dos eventos de violação de direitos em determinados territórios;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182352&infra\_siste... 3/12
 
 II - do tipo, volume e padrões de qualidade dos serviços ofertados pela rede socioassistencial.
 
@@ -191,8 +181,6 @@ d) serviço de Proteção em Situações de Calamidades Públicas e de Emergênc
 
 **Art. 13.** O conjunto articulado de serviços, programas, projetos e benefícios no âmbito do Suas pode se organizar da seguinte forma:
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182352&infra\_siste... 4/12
-
 I - serviços socioassistenciais: são consideradas as atividades continuadas que visem à melhoria de vida da população e cujas ações estejam voltadas para suas necessidades básicas, observados os objetivos, princípios e diretrizes estabelecidas nesta Lei e na Lei Orgânica da Assistência Social; e
 
 I - beneficios eventuais: provisões suplementares e provisórias que integram organicamente as garantias do Suas e são prestadas aos cidadãos e às famílias em virtude de nascimento, morte, situações de vulnerabilidade temporária e de calamidade pública;
@@ -227,11 +215,7 @@ Lei e a Lei Orgânica da Assistência Social, com prioridade para o enfrentament
 
 **§ 2°** O Suas se fundamenta na cooperação entre a União, os estados, o Distrito Federal e os municípios e estabelece as respectivas competências e responsabilidades comuns e específicas.
 
-**§ 3°** A gestão da Política Estadual de Assistência Social de Roraima (Peas/RR) considerará fatores inerentes à região amazônica, além de outras situações e especificidades regionais e locais, como
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182352&infra\_siste... 5/12
-
-existência de grupos populacionais tradicionais e específicos; vulnerabilidades inerentes a territórios com fronteiras internacionais; e emergências e calamidades públicas.
+**§ 3°** A gestão da Política Estadual de Assistência Social de Roraima (Peas/RR) considerará fatores inerentes à região amazônica, além de outras situações e especificidades regionais e locais, como existência de grupos populacionais tradicionais e específicos; vulnerabilidades inerentes a territórios com fronteiras internacionais; e emergências e calamidades públicas.
 
 **Art. 15.** O Suas comporta quatro tipos de gestão: da União; dos estados; do Distrito Federal; e dos municípios. No âmbito dos estados, apresentam-se as seguintes responsabilidades:
 
@@ -272,8 +256,6 @@ V - apoiar os municípios na implantação e na organização dos serviços, pro
 VI - prover a infraestrutura necessária ao funcionamento do Ceas/RR, garantindo recursos materiais, humanos e financeiros;
 
 VII - gerir o Fundo Estadual de Assistência Social (Feas/RR), como instrumento de gestão orçamentária e financeira, no qual poderão ser alocados recursos repassados pela União e do tesouro estadual, bem como executadas as despesas relativas ao conjunto de ações, serviços, programas, projetos e benefícios socioassistenciais;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182352&infra\_siste... 6/12
 
 VIII - coordenar, cofinanciar e executar a Política Nacional de Educação Permanente do Sistema Único de Assistência Social - Pnep/Suas, em seu âmbito, com base nos princípios da Norma Operacional Básica de Recursos Humanos - NOB-RH/Suas garantindo dotação orçamentária para sua execução;
 
@@ -320,8 +302,6 @@ III - diretrizes e prioridades deliberadas;
 IV - ações estratégicas para sua implementação;
 
 V - metas preestabelecidas;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182352&infra\_siste... 7/12
 
 VI - resultados e impactos esperados;
 
@@ -373,7 +353,7 @@ Seção 1 Do Financiamento da Política Estadual de Assistência Social
 
 **Parágrafo único.** São instrumentos da gestão financeira e orçamentária do Suas o orçamento da assistência social e o fundo de assistência social.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182352&infra\_siste.. 8/12 13/05/25. 18:50 SEI/GRR - 17475834 - Lei Ordinária
+8/12 13/05/25. 18:50 SEI/GRR - 17475834 - Lei Ordinária
 
 **Art. 22.** O financiamento da Política Estadual de Assistência Social em Roraima é previsto e executado através dos instrumentos de planejamento orçamentário estadual, que se desdobram no Plano Plurianual, na Lei de Diretrizes Orçamentárias e na Lei Orçamentária Anual.
 
@@ -461,8 +441,6 @@ III - Plano de Assistência Social.
 
 **§ 1º** A proposta orçamentária do Fundo Estadual de Assistência Social (Feas/RR) constará das políticas e programas anuais e plurianuais do governo estadual e será submetida à apreciação e à aprovação do Conselho Estadual de Assistência Social (Ceas/RR).
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182352&infra\_siste... 10/12
-
 **§ 2°** O orçamento do Fundo Estadual de Assistência Social (Feas/RR) integrará o orçamento do órgão gestor estadual da política de assistência social.
 
 **Art. 31.** A prestação de contas da utilização de recursos estaduais de que tratam os incisos I, II e III do art. 27 da presente Lei, repassados para os fundos de assistência social dos municípios, será realizada de acordo com legislação específica.
@@ -493,8 +471,6 @@ II - do tipo, volume e padrões de qualidade dos serviços ofertados pela rede s
 
 II - características e distribuição da oferta da rede socioassistencial instalada vistas na perspectiva do território, considerando a integração entre a demanda e a oferta.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182352&infra\_siste... 11/12
-
 **Art. 38.** Constituem responsabilidades específicas do estado acerca da área da Vigilância Socioassistencial:
 
 I - desenvolver estudos para subsidiar a regionalização dos serviços de proteção social especial no âmbito do estado;
@@ -520,9 +496,3 @@ Palácio Senador Hélio Campos/RR, 13 de maio de 2025.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 13/05/2025, às 18:21, conforme Art, 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17366679 e o código CRC 1073348B.
-
-23101.010786/2024.16 17475834v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182352&infra\_siste... 12/12

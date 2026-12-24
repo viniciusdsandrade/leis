@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.577, DE 07 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Ncc,\<, r"ta, G~ -QM'I;". ieJ.J."IJü.l1 r \_.,::JúJ.t:Lo.\_~'-1 0\ ;::.QJ.~\_ GcrcHcia [xücuUV:J ti€! Hegi5tro ds Atos e Legislação da Casa. Civil do Governador
-
-LEI N° 9.577 ,DE 07 DE DEZEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a organização, composição, competências e funcionamento do Conselho Estadual da Segnrança e da Defesa Social a que se refere o Art. 43, § 4° com a redação dada pela Emenda Constitucional n° 25, de 06 de novembro de 2007, da Constituição do Estado, e dá outras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N.° 1187 DE 20 DE JUNHO DE 2017.
 
 Dispõe sobre parcelamento de Tributos Estaduais, e dá outras providências.
@@ -38,5 +36,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA, no uso de suas atribuições legais, faz sab
 Palácio Senador Hélio Campos, 20 de junho de 2017.
 
 )s-v-2,7 PO Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinetc @ligabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

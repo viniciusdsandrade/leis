@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 24/09/2020 SEI/GRR - 0667657 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN° 1.434 DE 23 DE SETEMBRO DE 2020.
 
 Altera e acrescenta dispositivos na Lei n° 986, de 22 de janeiro de 2015, que dispõe sobre procedimentos técnicos para elaboração, apresentação, execução e avaliação técnica de Plano de Manejo Florestal Sustentável - PMFS nas florestas nativas e formações sucessoras no estado de Roraima e dá outras providências.
@@ -49,7 +45,7 @@ II - análise do controle interno quanto ao documento apresentado.
 
 [.]
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=770493&infra\_sistema=... 1/2 24/09/2020 SEI/GRR - 0667657 - Lei Ordinária
+1/2 24/09/2020 SEI/GRR - 0667657 - Lei Ordinária
 
 **Art. 3º** O Anexo VIII da Lei n° 986, de 22 de janeiro de 2015, passa a vigorar com a redação dada pelo Anexo Único desta Lei.
 
@@ -63,13 +59,7 @@ Governador do Estado de Roraima
 
 sei! A Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 23/09/2020, às 19:29, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletronica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr. gov.br/autenticar informando o código verificador 0667657 e o código CRC 361C1249.
-
-13101.003219/2020.26 0667657v4
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=770493&infra\_sistema=... 2/2 24/09/2020 SEI/GRR - 0667676 - Anexo
-
-Governo do Estado de Roraima Casa Civil do Estado de Roraima "Amazônia: patrimônio dos brasileiros"
+2/2 24/09/2020 SEI/GRR - 0667676 - Anexo
 
 ANEXO ÚNICO
 
@@ -106,7 +96,7 @@ Local/Data
 
 Proprietário do imóvel/Procurador
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=770512&infra\_sistema=.. 1/2 24/09/2020 SEI/GRR - 0667676 - Anexo CPF n°
+1/2 24/09/2020 SEI/GRR - 0667676 - Anexo CPF n°
 
 RG n°
 
@@ -129,9 +119,3 @@ CPF n°
 RG n°
 
 sei! assinatura eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.n. gov.bv/autenticar informando o código verificador 0667676 e o código CRC 9B343398.
-
-13101.003219/2020.26 0667676v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=770512&infra\_sistema=... 2/2

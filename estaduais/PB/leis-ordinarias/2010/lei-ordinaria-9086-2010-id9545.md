@@ -10,18 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9545"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9545/9545_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.086, de 05 de maio de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qu~ estô
-
-LEI foi publ~cada no DOE, nesta DatiJ
-
-\_:'-",,'á~;~~ii"""",~";;;~"",,,-c{\_\_\_\_, Gerência Ex,~cuti'lo de Registro de .I-\~')$ f' leqlslaçêo da Casa Civil dG Governarjo' ESTADO DA PARAÍBA
-
-LEI N. 9,086 João Pessoa ,DE OS DE MAIO DE 2010.
+LEI Nº 9.086, DE 05 DE MAIO DE 2010.
 
 Concede o Trtulo de Cidadão Paraibano ao Senhor Wagner Caetano Alves de Oliveira.
 

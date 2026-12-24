@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8785"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8785/8785_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.398, de 27 de novembro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pari oo dévlclos fii1S., que estt~
-
-LEI foi pvbticada no DOE, neste Data
-
-::~~~·- (~erér'ICI?. Executiva de n,~\_.\~i~;lro d€ Atos e l cq·~lação de C9Sa Civ1; uo (;o,.,c-mado• ESTADO DA PARAÍBA
-
-LEI N" 8.398 , DE 21 DE NOVEMBRO DE2007
+LEI Nº 8.398, DE 27 DE NOVEMBRO DE 2007.
 
 Reconhece de Utilidade Pública Estadual o Sistema de Assistência Social e de Saúde, localizado na cidade de Campina Grande, neste Estado, e dá outras providências.
 

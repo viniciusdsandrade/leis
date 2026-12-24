@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.647, DE 22 DE FEVEREIRO DE 2022.
 
 Dispõe sobre a alteração da Lei nº 1.370, de 15 de janeiro de 2020, que dispõe sobre o Plano Plurianual - PPA, para o quadriênio 2020-2023.
@@ -183,7 +181,3 @@ Para: 17.301 IERR
 sei! ED Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 22/02/2022, às eletrônica
 
 J 13:23, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov. br/autenticar informando o código 12u. verificador 4173525 e o código CRC 26511B5D.
-
-16101.000226/2022.26 4195409V2

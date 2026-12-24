@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.224, DE 2 DE JULHO DE 2025.
 
 Institui a Política Estadual de Mudanças Climáticas - PEMC, no âmbito do território do estado de Roraima e dá outras providências.
@@ -645,10 +641,6 @@ Denarium, Governador do Estado de Roraima, em 02/07/2025, às assinatura elętro
 
 17:46, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18170292 e o código CRC OBE5289A.
-
-13101.0001696/2025.15 18194731V2
-
 4mywa
 
 ASSEMBLELA LEGISLATIVA DO ESTADO DE RORAIMA MIl Roraima
@@ -687,8 +679,6 @@ V - incentivos fiscais.
 
 **Art. 13.** L...]
 
-Praça do Centro Civico. 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR. na internet: https://al.rr.leg.br/
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (=] Roraima
 
 **§2°** O Poder Público orientará a sociedade sobre os fins desta lei por meio de outros instrumentos normativos, normas técnicas e manuais de boas práticas.
@@ -710,8 +700,6 @@ XXV - [.]
 a) desestímulo ao transporte motorizado individual e à demanda de infraestrutura urbana por veículos particulares, por meio, entre outros, da expansão e integração, inclusive tarifária, de outros modais de viagem, tais como o sistema sobre trilhos, o sistema sobre pneus de média capacidade e o sistema aquaviário;
 
 b) modais ambientalmente preferíveis para o
-
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA /Fil Roraima
 
@@ -742,5 +730,3 @@ Dados: 2025.11.11
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

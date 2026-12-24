@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 807 DE 26 DE MAIO DE 2011.
 
 "Altera artigos da Lei n° 323, de 31 de dezembro de 2001, acrescenta dispositivos e dá outras providências."
@@ -46,8 +44,6 @@ VII - falta ou insuficiência de pessoal para a execução de serviços essencia
 VI - atividades de vigilância e inspeção, relacionadas à defesa agropecuária, para atendimento de situações emergenciais de iminente risco à saúde animal, vegetal oi humana;" (NR)
 
 Lebb- 25/05/2011 15:26 DATUCasa Civil GOVERNO DO ESTADO DE RORAIMA Pubficado no DOE/RR N10 7^53 Em &6 / Of PR
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 4o** Fica acrescido o §5° ao art. 3o da Lei n° 323, de 31 de dezembro de 2001, com a seguinte redação:
 

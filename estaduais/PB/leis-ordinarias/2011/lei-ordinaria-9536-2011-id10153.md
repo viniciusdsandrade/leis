@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.536, DE 30 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE,
-
-/'-'(":.:i.. Nesta Dat., 1/X.rJ 2.J.-y,' L&.1.JE.# ~~ \_\_ .~<6.i&,\_" . \,~,.\_m- Gerência Executiva :18 Re;}:st;;J J(, ,(\lQS!3 Legislaç:!lo da Casa Civl! do Governador
-
-ESTADO DA PARAiBA
-
-LEi N" 9.536 ,DE 30 DE NOVEMBRO DE 2011 AI'roRIA: DEPUTADO DODA DE TIÃO
+AI'roRIA: DEPUTADO DODA DE TIÃO
 
 Dispõe sohre a obrigatoriedade das escolas públicas e privadas do Estado da Paraíba, adotarem pelo menos dois livros paradidáticos de autores paraibanos e dá outras providências.
 

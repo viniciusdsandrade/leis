@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Centulico, para us tevidos fins 400 esta LEl fol publicada no D DE. RiGiDa 15 / 12/2012
-
-Gerencia Executiva da Registro do Alos e Legislação de Casa Civil do Governado
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.935 , DE 14 DE DEZEMBRO DE 2012
+LEI Nº 9.935, DE 14 DE DEZEMBRO DE 2012.
 
 AUTORIA: PODER EXECUTIVO
 

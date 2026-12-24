@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Cataco, para os devidos fias, que est L. T.: foi publicada no D CE 155: 07.30 далиста . Gerias e Legislaçao de Cosa Cra A Comedor
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.923, DE 27 DE NOVEMBRO DE 2012.
+LEI Nº 9.923, DE 27 DE NOVEMBRO DE 2012.
 
 AUTORIA: DEPUTADO ASSIS QUINTANS
 

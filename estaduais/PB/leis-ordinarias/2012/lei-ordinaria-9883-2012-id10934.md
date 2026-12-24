@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para oa dévhios fins, que esta ~- n \="- L E I f o i pu b il cada n o LJ ····' ..: ,
+LEI Nº 9.883, DE 19 DE SETEMBRO DE 2012.
 
-C xn ~ . . ;....1. J \ • ·-·~-.. 01' o\ 00\ · -···~'''·····~···-.,·-- Gerêrn;ia Ex~utiva de Reg1s\ro ue Ato.; e Lst"staçao da Casa CivU do Governador
-
-" ESTADO DA PARAIBA
-
-LEI N° 9.883 , DE 19 DE SETEMBRO DE2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera a Lei no 6.379, de 2 de dezembro de 1996, que trata do ICMS, e dá outras providências.
 

@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 79173
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.810, DE 11 DE ABRIL DE 2023.
 
 Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos efetivos ativos e inativos da Assembleia Legislativa do Estado de Roraima
@@ -44,8 +40,6 @@ Palácio Senador Hélio Campos/RR, 11 de abril de 2023.
 (assinatura eletrônica) ANTONIO DENARIUM
 
 Governador do Estado de Roraima
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8333027 SEI 13101.0001082/2023.63/pg. 1
 
 ## ANEXO 1
 
@@ -166,9 +160,3 @@ PADRÃO
 eletrónica
 
 20:19, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código : verificador 8332002 e o código CRC A70B62FC.
-
-13101.0001082/2023.63 8333027V2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8333027 SEI 13101.0001082/2023.63/ pg. 4

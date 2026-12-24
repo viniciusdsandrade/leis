@@ -39,8 +39,6 @@ SEÇÃOI DA ESTIMATIVA DA RECEITA Da Receita Total
 
 **Art. 2o** A Receita Orçamentária é estimada em R$ 405.003.693,00 (quatrocentos e cinco milhões, três mil, seiscentos e noventa e três reais).
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 **Parágrafo único.** Integra à despesa fixada neste artigo a parcela de R$ 9.400.000,00 (nove milhões e quatrocentos mil reais), que compõe o Orçamento de Investimentos das Empresas em que o Estado detém a maioria do capital com direito a voto.
 
 **Art. 5o** A despesa fixada à conta dos recursos previstos no presente Capítulo, observada a programação constante dos Anexos I e II desta Lei, apresenta por órgão o seguinte desdobramento:

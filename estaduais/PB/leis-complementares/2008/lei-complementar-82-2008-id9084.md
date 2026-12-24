@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certi1~~c. para os devidos~·.·,:·. f - .. · · · 1 ,, EI COMPLEMENTAR fot puf •Ire ...~ . :;. ,\_ ' ~! Q ;JOE nesta Data .12.Li...J 01:\_.J)•..i.1.. r -... .... ,..~
-
-b . --·-·-,..-'Xli:::EIWWWft17n1~
-
--i~ia Ex2
-
--w- ~·,~, .=--;~,.cutiv ·1e Registro de A10-. •.: ;!!'>. cas<:! ·':vil rlo Gove·.,~~.\_:1.\_ ESTADO DA PARAÍBA
-
-LEI COMPLEMENTAR Nº 82 , DE 03 DE MARÇO DE 2008
+LEI COMPLEMENTAR Nº 82, DE 03 DE MARÇO DE 2008.
 
 Cria as t~s Varas das Comarcas de Ingá e São João do Rio do Peixe e determina outras providências.
 

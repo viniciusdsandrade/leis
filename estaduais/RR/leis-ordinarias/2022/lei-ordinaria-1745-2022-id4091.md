@@ -25,6 +25,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 2º** Fica instituída, no estado de Roraima, a Semana Estadual da Conscientização no Trânsito a ser realizada, anualmente, na semana de setembro que incluir o dia 23 (vinte e três).
 
-**Art. 3º** Esta lei entra em vigor na data da sua publicação. Palácio Senador Hélio Campos/RR, 1º de dezembro de 2022. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 01/12/2022, às assinatura eletrônica 20:40, conforme Art. 5º, XIII, 'b", do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7030320 e o código CRC 82487F50. 13101.0004158/2022.21 7045603v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7045603 SEI 13101.0004158/2022.21 / pg. 1
+**Art. 3º** Esta lei entra em vigor na data da sua publicação. Palácio Senador Hélio Campos/RR, 1º de dezembro de 2022. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 01/12/2022, às assinatura eletrônica 20:40, conforme Art. 5º, XIII, 'b", do Decreto Nº 27.971-E/2019. 13101.0004158/2022.21 7045603v3

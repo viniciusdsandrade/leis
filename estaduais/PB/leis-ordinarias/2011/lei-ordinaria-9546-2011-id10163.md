@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que esta
+LEI Nº 9.546, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicnda no DO!', .. -0-, 1-' I o·"~1 Nesta Data, \_LLL ..\_\_ ..\_~. "\_... \_.~k' (\_~/ I' /", =~~""f!:S't~~Y-I...CZL..:;;;1-'a\_".- Gerência Exac;utiva de H8~Jistro de Atos e LegislaçAo da Casa Civil do Governador
-
-ESTADO DA PARAlsA
-
-LEI N° 9.546 , DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO BRANCO MENDES
+AUTORIA: DEPUTADO BRANCO MENDES
 
 Dispõe acerca da elaboração de estatística e divulgação sobre a violência contra a mulher, na forma em que especifica.
 

@@ -43,10 +43,6 @@ Lei abrange as atividades/ empreendimentos definidos no anexo único, seu porte 
 
 **Art. 3°** A regularização ambiental das atividades de impacto ambiental local somente será expedida mediante apresentação, quando couber, da outorga de direito dos recursos hídricos ou da reserva de disponibilidade hídrica emitida pelo Estado ou pela União.
 
-Praça do Centro CiV103, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
-
-Amazônia: Património dos Brasileiros
-
 A Por“, do Fiava
 
 **Art. 4°** Serão implementadas ações de divulgação e educação ambiental, visando a conscientização dos responsáveis por atividades/ empreendimentos de impacto ambiental local, a regularização ambiental junto aos órgãos competentes.
@@ -58,5 +54,3 @@ A Por“, do Fiava
 Palácio Antônio Martins, 17 de abril de 2014.
 
 Deput AGAS 2° Vice-Presidente da Asse a do Estado de Roraima
-
-Praça do Centro Cheios. 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www al.rr.gov br

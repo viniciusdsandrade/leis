@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ?s$?í3i \_:8:çjiTivfi to»\*"^ m-jmis w& 001807 2/2
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1002 DE 20 DE JULHO DE2015.
 
 Dispõe sobre a divulgação, em todos os Estabelecimentos Públicos de Ensino do Estado de Roraima, da Lei Federal n° 13.106/15, que altera o art. 243 da Lei n° 8.069, de 1990 - Estatuto da Criança e do Adolescente (ECA) - tornando mais severas as penas para quem vender bebida com teor alcoólico para menor de idade.

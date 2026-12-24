@@ -110,5 +110,3 @@ IV - A prevenção é o melhor caminho! Pense antes. Junte-se a nós nessa luta.
 Palácio Antônio Martins, 24 de setembro de 2024.
 
 Deputado Estaturl SOLDADO SAMPAIO
-
-Praça do Centro Civico, 202, Centro - CEP: 69.301-380 | Boa Vista-RR

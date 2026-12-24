@@ -158,8 +158,4 @@ CARGOS COMISSIONADOS DA SECRETARIA DE ESTADO DE GOVERNO DIGITAL - SEGOD
 
 sei! 8 Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 12/05/2023, às eletrónica 12:09, conforme Art. 5º, XIII, '"b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8616130 e o código CRC ECCAE4BA.
-
-13101.0000050/2023.41 8667291V2
-
 CE| 13101 A000050 0030 11 1na a

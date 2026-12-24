@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-t~ifico,.para os davidos fins, que es I fOI publicada no DOE ...Ir- Nesta Dpta, :::::t,...':1.' ..Q I" {, J ( /i5 ~ Gerêocia E~' , ' -- ... \_,L.,..!..'1.- A c: ",:;; n .-
+LEI Nº 9.487, DE 27 DE OUTUBRO DE 2011.
 
-LEI N° 9.487 ,DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO JOÃO GONÇALVES
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Torna obrigatória a inserção de placas em Braille nos órgãos públicos estadnais da Administração Direta e Indireta.
 

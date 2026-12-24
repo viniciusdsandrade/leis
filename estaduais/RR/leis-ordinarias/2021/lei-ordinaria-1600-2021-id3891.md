@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Roraima
-
 0 Pcjdcirdo pcwo
 
 LEI N' 1.600,DE 27 DE DEZEMBRO DE 2021
@@ -49,8 +47,6 @@ Art. 3' Para ter direito à prioridade de que trata o artigo I', as beneficiári
 
 IV - todas as beneficiárias deverão estar inscritas no Cadastro de BeneHlciadosem Programas Habitacionais do Govemo do Estado ou outro cadastro detemlinado pelo Poder Executivo.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fome(95) 4009-5500/5501 ALE-RR na internet: httDs://al.rr:!çg.br/.
-
 Roraíma
 
 --. 0 Podar do Fogo
@@ -72,5 +68,3 @@ Art. 7' As despesas decorrentes da aplicação desta lei correrão à conta de d
 Art. 8' Esta lei entra em vigor na data de sua publicação.
 
 Palácio Antânio N4artins,27 de dezembro de 202 1
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista Roraima Brasil. Fode(95) 4009-5500/5501 ALE-RR na intemet: hltDs://al.rr,leg.br/.

@@ -40,5 +40,3 @@ Palácio Senador Hélio Campos - RR./ de abril de 2003.
 FRANCISCO FLAMARION PORTELA
 
 Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241 Ayora nós sumor cuidar di socê Idrv - 04/10/2002-11:16

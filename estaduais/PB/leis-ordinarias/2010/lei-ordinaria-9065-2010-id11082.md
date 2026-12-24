@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEL foi publigada no DOE, nesta Dsla 21103/10
-
-Gerência Executive de Registro de Alos e Leaslacão da Cena Cistro Gruemade:
-
-LEI N°. 9.065 DE 19 DE MARÇO DE 2010
+LEI Nº 9.065, DE 19 DE MARÇO DE 2010.
 
 AUTORIA: DEPUTADO ASSIS QUINTANS
 

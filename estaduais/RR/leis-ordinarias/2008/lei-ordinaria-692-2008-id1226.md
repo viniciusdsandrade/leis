@@ -85,8 +85,6 @@ Art 42. [...]
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 responsáveis, por qualquer um dos meios dispostos nesta Lei, antes de encaminhar oAuto de Infração ou a Notificação para julgamento administrativo.
 
 **§5°** Para os efeitos da solidariedade disposta no §4o deste artigo, deverá ser juntado ao respectivo processo administrativo fiscal o termo ou declaração de fiança e/ou fiel depositário das mercadorias, emitido de conformidade com odisposto nos artigos 872 a 878 do Decreto 4.335, de 2001, podendo recair na pessoa do próprio destinatário das mercadorias, desde que regularize, previamente, sua situação junto ao fisco estadual.

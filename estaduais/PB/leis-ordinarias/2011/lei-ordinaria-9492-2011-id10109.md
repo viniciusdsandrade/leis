@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que esta
+LEI Nº 9.492, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicadf,l no DOE,
-
-Nesta Dat~;: '12.·'1'11L ""~~~\_"""~} ; \_ k..· <7'- V Q, \_",\_Q...\_. GerfmeJa Executiva de Registro de Atos e legislação da C8isa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.492 ,DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO JANDHUY CARNEIRO
+AUTORIA: DEPUTADO JANDHUY CARNEIRO
 
 Denomina de Colégio da Polícia Militar Estudante Rebeca Cristina Alves Simões o Colégio da Polícia Militar da Parafua, localizado no Bairro de Mangabeira, no Município de João Pessoa, neste Estado.
 

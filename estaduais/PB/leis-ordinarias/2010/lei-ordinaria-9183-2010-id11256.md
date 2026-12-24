@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devIdos f\n~, (,,;, .. :~Sk
+LEI Nº 9.183, DE 09 DE JULHO DE 2010.
 
-LEI foi publicada no DOE, nesta Data
-
-3i:rL~ L..0 \_ \_\_ Gerênri8 Executiva de Hegistro de At(j~;-e ~ f~g'slaç~jü da G;JSB CivIl do Gove~nad0.'
-
-LEI N° 9.183 ,DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre a comercialização, confecção e distribuição de vestuário próprio da Polícia Militar, Polícia Civil, Corpo de Bombeiros e dos demais Órgãos de Segurança Pública do Estado da Paraíba e dá outras providências.
 

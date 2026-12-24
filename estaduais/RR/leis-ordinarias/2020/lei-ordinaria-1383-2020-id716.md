@@ -43,8 +43,6 @@ Art. 4' Deferido o pedido de isenção, a fruição desse incentivo terá iníci
 
 Art. 5' O incentivo fiscal de que trata esta Lei não gera direito adquirido e não autoriza a restituição nem a compensação de importâncias recolhidas anteriormenteà data de publicação do seu deferimento.
 
-Praça do Centro Cívico, 202 Centro Pane(95) 3623-1395 -- Telefax:(95) 3623-3623 CEP: 69.301-380 - Boa Vista Roraima - Brasil -- ALE-RR na internet: }yww.al.rr. uov.br
-
 ASSai\4BLEL4 LEGisLATiVA D(:) ESTADO r)E RORATMA l\nlazânia : Patrinlõnio Lias Brasileiros' ,ASSEMBLEIA LEGISLA:T'lVA DE RORAlliiIA
 
 Art. 6' O Executivo Estadual, em forma de reconhecimentopúblico, realizará a condecoração através de uin certificado denominado Certificado Empresa Cidadã, contendo a assinatura do Governador do Estado e do Secretário Estadual de Fazenda, a ser entregueàs empresasque aderirem ao Programa Bom Samaritano.
@@ -56,5 +54,3 @@ Art. 8' Revogadas as disposições em contrário, esta Lei entra em vigor na dat
 13 de abril de 2020
 
 De Presidente da
-
-Praça do Centro Cívico, 202 Centro Fine(95) 3623-1395 Telefax:(95) 3623-3623 CEP: 69.301-380 BoaVista Roraima -- Brasil ALE-RR na internet: www.al.rr.gov.br

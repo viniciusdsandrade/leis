@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 D ,^ 3 j~ I S aJ o 4
 
-"Amazonia: Patrimanio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 82 DE 17 DE DEZEMBRO DE 2004.
 
 "Aprova o Cbdigo Estadual de Protecao Contra Incendio e Emergencia de Roraima e da outras providencias".
@@ -65,11 +63,7 @@ II - residencias exclusivamente unifamiliares localizadas no pavimento superior 
 
 **§ 3°** Para que a ocupacao mista se caracterize. e necessario que a area ► esti da as ocupacees principais divcrsas, excluindo-se a maior delas, seja superior a 10% (dez por cento) da area otal do pavimento onde se situa. § Nao se considera como ocupacao mista o local onde predomine u vidade principal juntamente com atividades subsidiarias, fundamentais para sua concretizacao.
 
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 •
-
-"Amazonia: Patrimanio dos Brasileiros"
 
 **§ 5°** Sao consideradas existentes as edificacOes e areas de risco construidas ou regularizadas anteriormente a publicacao destc Codigo. com documentacao comprobatoria, desde que mantidas as areas e ocupacOes da epoca. CAPiTULO III DO SERVIc0 DE SEGURANCA CONTRA INCENDIO E PANICO
 
@@ -119,8 +113,6 @@ CAPFTULO IV DOS PROCEDIMENTOS ADMINISTRATIVOS
 
 **Art. 10.** A vistoria nas edificacOes e areas de risco s ta mediante solicitacao do proprietario, responsavel pelo uso, responsavel tecnico ou autoridade compete
 
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
-
 "Amazania: Patrim onio dos Brasileiros" • 9,
 
 **§ 1°** O Laudo de Vistoria sera expedido, desde que verificados 'm /oco o funcionamento e execucao das medidas de seguranca contra incendio e panico. de acordo com o processo aprovado em analise ou. ainda, desde que sanadas as possiveis observacOes apontadas em vistoria.
@@ -158,8 +150,6 @@ II - tomar as providencias cabiveis para a adequacao da edificacao e areas de ri
 **Art. 18.** O proprietario do imovel ou o responsavel pelo u obrig -se a manter as medidas de seguranca contra incendio e panico em condicOes de utilizacao, provid ciand sua adequada manutencao, sob pena de cassacao do Laudo de Vistoria, independentemente das respon bilida s civis e penais cabiveis.
 
 **Art. 19.** O projeto, a instalac;ao e a manutencao dos sistema revencao contra incendio e panico deverao ser executados por profissionais ou empresas credenciados junt CBMRR.
-
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 "Amazonia: PatrimOnio dos Brasileiros" CAPITULO VI DA ALTURA E AREA DAS EDIFICAcOES
 
@@ -229,11 +219,7 @@ VIII - elevador de emer
 
 IX - controlc de fumaca;
 
-Praca do Centro Civico s/n° • CEP: 69.301-380 - Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
-
 e
-
-"Amazonia: PatrimOnio dos Brasileiros"
 
 X - gerenciamento de risco de incendio;
 
@@ -295,10 +281,6 @@ I - das ocupacaes do Grupo A (residen nde a exig'encia ocorrera quando a altura 
 
 II - das ocupacaes do Grupo H, divi (hospitais e assemelhados), onde a exigencia ocorrera quando a altura for superior a 12 (doze) metros.
 
-Praca do Centro Civico s/n° • CEP: 69.301-380 - Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
-
-"Amazonia: Patrimonio dos Brasileiros"
-
 **Art. 30.** As edificacees e areas de risco devem ter suas instalacees eletricas e sistema de protecao contra descargas atmosfericas executados de acordo com as prescricOcs das normas brasileiras oficiais e normas das concessionarias dos servicos locais.
 
 **Art. 31.** As edificacees e areas dc risco existentes na data da publicacao deste Codigo devem atender as exigencias contidas na Tabela 4, em anexo.
@@ -333,11 +315,7 @@ cAptruLo XII DAS PENALIDADES E SUAS MODALIDADES
 
 **Art. 36.** Cabera ao Corpo de Bombeiros Militar d una estabelecer os proccdimentos necessarios a aplicacao das penalidades previstas na Lei especifica, atrav de Norma Tecnica.
 
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 •
-
-"Amazonia: Patrimonio dos Brasileiros"
 
 CAPITULO XI DAS DISPOSICOES FINAIS
 
@@ -357,8 +335,6 @@ Palacio Senador Helio Campos/RR. 1 7 de Dezembro de 2()()4.
 
 OTTOMAR DE SOUSA PIN Governador do Estado de Rora
 
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 GOVERNO DE RORA I MA "AmazOnia: Patrim onio dos Brasileiros"
 
 LE I COMPLEMENTAR N" DE DE DE 2004.
@@ -369,8 +345,6 @@ TABELA 1 CLASSIFICACAO DAS EDIFICACOES E AREAS DE RISCO QUANTO A OCUPACAO
 
 Ocupacito/Cso Di■ isito Descricao E xemplos Casas terreas ou assobradadas (isoladas e 11:(, Fam A-1 Habitacao unifamiliar isoladas) e condominios horizontais Habitacao multifamiliar Editicios de apartamento ein geral Residencial A-2 Peasiowtos. internatos. alojamentos, mosteiros. Habitacao coleti•a com-entos, residencias geriatricas. Capacidade maxima de 16 leitos Hoteis. moteis. pensOes, hospedarias, pousadas. Hotel e assemethado albergues. casas de c6modos e divis.io A3 com SerNico de mais de 16 leitos. E assemelhados Hospedagem lloteis e assemelhados com cozinha prOpria nos Hotel residencial a partamentos (incluem-se apart-hoteis. hote is residenciais ) e assemelhados Cotnercio com baix2 carua de Armarinhos. artigos de metal, loucas. artigos incendio hospitalares e outros Edificios de lojas de departamentos. magazines, Caliardel Comercio cont media e alta galerias comeretais. supennercados em geral. carga de incendio mercados e outros Shoppaws centers Centro de coinpras em geral (shoppinu center) EscritOrios administrativos ou tec nicos, instituicoes Local para pre:\*acao de tinanceiras (que nao estejam incluidas em D-2). servico profissional ou reparticoes pnblicaa cabeleireiros, centros conducao de negocios protissionais e assemelhados Ser■ • Agencia bancaria Atzencias bancarias e assemelhados profissional Lavanderias. assistencla tecnica. reparacao e Ser•ico de reguacao (exeeto manutencao de arxtrelhos eletrodomesticos, os classificados em G4) chaveiros. pintura de letreiros e outros Laborakirios de analises chnica.s ,em internacao. Laboratono laborat6rios quinacos. fot ►graticos e assemelhados Escolas de primeiro. segundo e terceiro graus, Escola em geral cursos supletivos e pre-universijario e assemelhados Escolas de artes e artesanato. de de cultura Escola especial geral. de cultura estranueira. escolas religiosas e assentelhados Locais de easino e ou praticas de artes marciais. Educaci4► al 2inastica (artistica, danca. tnusculacao e outros) cultura fisica Fspayo para cultura tisica esportes coletivos (tenis. futebol e outros que nao estejam inel is em F-3). sauna. casas de fis ter ia e assetnelhados Centro de treinamento Es olas )fissik->nais em geral protission•l Pre-escola Creches. e olas naternais.jarditts-de-infancia Escola para portadores de Escolas pa ex pci► nais, deticientes visuais e defieiencias itjVos e assemelhados
 
-Praca do Centro Clvico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil ✓ABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 GOVERNO DE RORAlMA "AmazOnia: PatrimOnio dos Brasileiros"
 
 ...continuacao da Tabela anterior. Local onde ha oleto de valor Museus. centro de documentos hisioricos, inestitnavel bibliotecas e assemelhados Igrejas, capelas. sinagogas. mesquitas, tetuplos. Local relialoso e velorio cemiterios, crernatOnos. necroterios, salas de funerais e assemelhados Estadios. ginasios e piscinas com arquihancadas. Centro esportivo e de exibicao rodeios. autodromos. sambedromos. arenas em geraL academias. pista de patinacao e assemelhados Estaci.ses rodoferroviarias e maritimas. portos, Estacao e terminal de tnetrO. aeroportos. heltponto. estacoes de passas:eini transbordo em geral e assemelhados 88~81#1" Teatros em geral. cinemas, operas. auditorios de I meal de Reuni ►o de F-5 Arte cenica e a► ditorio estadios de radio e televisao. auditotios em geral e Pablieo assemelhados Boates. clubes em geral, salOes de b ►ile, F-6 Clube social e Diversao restaurantes datwantes, clubes sociais, bumo. bilhares, tiro ao alvo, boliche e assemelhados rr-' F-7 C onstrucao provisoria Circos e as.semelhakk,s Restaurantes. lanchonetes. txtres, cafes, refeitorios, F-8 Local para refeicao cantinas e assemelhados Jardim zoolOeico, parques recreativos e Recreacao publica as.wmelhados. Edificacoes permanentes SalOes e salas de exi)osicao de objetos e animais, Exposicao de objetos e F-10 show-room. galerias de arte. aquarios. planeta► ios e animais assemelhados. EdificacOes permanentes Gara2em sem acesso de G-I Garagens automaticas L\_ publico e sem abastecimento Garageas coletivas sem automacao, em geral sem Garagetu com acesso de ,G-2 pUblico e sem ahastecimento abastecimento (exceto veiculos de carga e 1118 coletivos) Senieo Local dotado de ab►siecimento Postos de abastecimento e sen•ico. garagens (exceto autontotivo de combustivel veiculos de carga e coletivos) e assemelhados Oficinas de conserto de veiculos. borracharia (sem Servico de c4.-> nsen•a4ao. reca ►chutagem). Oficinas e garaueas de veiculos de manuteapio e reparos carga e coletivos. ► aquinas atiricolas e rodoviarias. retific ►doras de motores Hamares Ab•igos para aeronaves com ou sem abastecimento Hospitais, clinicas e con.sultOrios vekrinarios e Hospital vetennario e assemelhados (inclui-se alojamento com ou sem assemelhados adestramento)
@@ -379,11 +353,7 @@ Local onde as pessoas Asilos. otfanatos, abristos geriatricos, hospitais requere
 
 EdificacOe utrto, Legislativo e Judiciario, Reparticao publica. editicacises H-1 tribunais, rt► ritr, quarteis, centrais de pohcia. das t-orcas armadas e policiais IŅ delegac ipostos policiais e assemelhados
 
-Praca do Centro Civico sln° - CEP. 69 301-380 Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 - Fax 0\*\*(95) 623-2344/623-9945
-
 -
-
-"Amazonia: Patrimonio dos Brasileiros"
 
 ...continuacao da Tabela anterior. Hospitais psiquiatricos, inanicomios. reformatorios. Local onde a liherdade das prisOes ein geral de deteneao. penitenciarias. H-5 pessoas sotre re!ieOes presidios) e instituieOes assemelhadas. Todos com -- celas
 
@@ -413,10 +383,6 @@ L-2 I ndust na IndUstna de ma enal explosri-o.
 
 L-3 Dep ►sito DepOsito terial explosivo.
 
-Praca do Centro Civico s/n° - CEP: 69.301-380 • Boa Vista-RR — Brasii PABX: 0\*\*(95) 623-1410 • Fax: 0\*"(95) 623-2344/623-9945
-
-"Amazonia: Patrimanio dos Brasileiros"
-
 ...continua "do da Tabela anterior. Tnnel rodo-ferroviario e maritnlio. destinado ao M-1 Timel transporte de pastgeiros ou careas diversas.
 
 Edificacao destinada a producao. manipulacao, M-2 Tanques ou Parque de Tanques armazenamentt) e distribuicao de liquidos ou gases combusriveis e intlamaveis. .~ Central telefOnica. centros de comunkacao, centrais Central de comunicacao e A1-3 de transmissao ou de distribuicao de energia e enereia assemelhados.
@@ -428,10 +394,6 @@ Propriedade destinada at, processamento. I■ 1-5 Processamento de lixo reciclag
 Floresta. rese • a ecolo ica parque florestal e 111-6 Terra sei.va,em asseme ados.
 
 Area abe ao armazenamento de Patio de Containers ainers
-
-Praca do Centro Civico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazonia: Patrimonio dos Brasiteiros"
 
 LEI COMPLEMENTAR DE DE DE 2004.
 
@@ -450,8 +412,6 @@ RISCO IW,A 1)E I ‘‘ ( ) Baixo ate 300MJ Entre 301 e 1.200MJ"M= .X1to Acima d
 TABELA 4 EXIGENCIAS MINIMAS PARA EDIFICAcOES EXISTENTES
 
 ‘REA CONSTRI: iDA < '750 m2 ARE A CONSTRI:IDA > 750 m2 PERIODO DE EXIST.NCIA DA ejou EDIFICACrk 0 12: ..-kREAs DE RISCO FURA < 12 m ALTURA >12 nt Saida de rgene Manne de ANTERIOR ENTRADA ENI Saida de Emergencia: 11unnnacao de ca-0 Emergencia: VIGOR DESTE DE(RETO Emergencia: Extintores e Sinaliza0o Extintores; liza o e Hidrantes
-
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
 
 "Amazonia: Patrimc3nio dos Brasileiros"
 
@@ -478,8 +438,6 @@ NOTAS ESPECIFICAS:
 I — Somente para as edificacoes com altura superior a 5m: 2 —Estao isentos os moteis que nao possuam corredores internos de servicos; 3 - Para edifieacao com lotacao superior a 50 pessoas ou altura superior a 5m; e 4 — Luminarias a prova de explosao.
 
 NOTAS GENERICAS: a— Para a divisao M> ver tabelas especificas: b — A Divisao L I (Explosivos) esta limitada a edifieacao terrea ate 100 m2 (observar Inst Te<alica especifica): e —Para as Divisoes L2 e L3 somente poderao ser amlisadas mediante Comissao Teenica: d —Os subsolos das edificaeoes devem ser compartimentados com PCF P-90 em relaca-o demais pisos contiguos.
-
-Praca do Centro Civico s/n° • CEP: 69.301-380 Boa Vista-RR Brasil PABX: 0\*\*(95) 623-1410 Fax: 0""(95) 623-2344/623-9945
 
 GOVERNO DE RORA IMA "Amazonia: Patrimorno dos Brasileiros"
 
@@ -543,10 +501,6 @@ Chm-eiros Automaticos
 
 NOTAS ESPECIFICAS: . Pode ser substituido por sistema de chm-erros autornaticos; 2 Pode ser substituido por sistema de deteccao de incendio e cht r s aittOinatick-iS: . - 3 - Pode ser substituldo por sistema de controle de fumaca. de o de mcencho e ehm-eiros automaticos. exceto para as compartimentacoes das fachadas e dos shqfts e dutos de instalack 4 Estao isentos os moteis que nao possuam corredores internos d 5 -Os detectores de incendio clevein ser instalados em todos os q s: () -Os acionadores manuais dex-em ser instalados nos eorredores: e 7 -Recomendado.
 
-Praca do Centro Cl‘pco sin° • CEP: 69 301-380 • Boa \Asta-RR — Brasil PABX: 0—(95) 623-1410 - Fax 0\*\*(95) 623-2344/623-9945
-
-"Amazonia: Patrimonio dos Brasileiros"
-
 LEI COMPLEMENTAR DE DE DE 2004.
 
 TABELA 6C EDIFICAOES DO GRUPO C COM AREA SUPERIOR A 750 M2 OU ALTURA SUPERIOR A 12,00 M
@@ -558,10 +512,6 @@ Divisao C-1. C-2 e C-3 4010011~111.11 Medidas de Seguranca Contra Ciassificaeao 
 Acesso de Viatura na Edifieasao X X X X X- X- Seguransa Estrutural Contra X Incendio Compartimentasao Horizontal Compartimentasao Ve rtical Controle de Materiais de Aeakunento Saidas de Emeruencia Plano de Intervensao de Incendio BriQada de Inee► dio Iltuninasao de Emergencia Detec.s.ao de Ineendio Alarme de Ith.-endio Sinalizasao de Emergencia ,:k41..>":\*\* 17"kW,k. :«`%:»1\*-It Extintores ................. Wk$,,S3:44.?: `"' Hidrante e Ma► olinhk->s X X -: X. . :X . •X szikk.4" ‹o. Chtweiros Automaticos ;$3,a,"4„. •‹, • , •
 
 NOTAS ESPECIFICAS: 1 - Po.de ser substitutdo por sistema de ehuveiros autornancos; 2 P. ser substituldo por sistema de detecsao de incendio e ehtweiros auto taticos: 3 - Pode:ser substituido por sistema de controIe de fumasa.. detecsao de inee e ch eiros automaticos; exe,eto para as ... compartimentasoes das fachadas e selagens dos shat'ts e dutos de instalasOes; . . 4 Somente para edificases acima de 60m, (refere-se ao art 27 -controle de sas art 28 -elevador de emerzencia 5 - Somente para as areas de depositos superiores a 750m2: 6 Somente para editicasoes de divisao C-3 (Shopping centers): e 7 - Recomendado para as vias de acesso e faixa de eacionamento\_ ra portao de acesso ao condomimo et.m.nercial
-
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR Brasi PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazonia: Patrimanio dos Brasileiros"
 
 LEI COMPLEMENTAR N° DE DE DE 2004.
 
@@ -597,10 +547,6 @@ Controle cle Fumaca x 4
 
 NOTAS ESPECIFICAS: 1 - Pode ser substituido por sistema de chuveiros automaticos; 2 - Pode ser substituido por sistema de deteccao de incendio e chuveiros a aticos: 3 - Pode ser substituido por sistema de controle de fumaca, deteccao de in to e chuveiros automaticos; exceto para as compartimentacoes das fachadas e selagens dos shafts e dutos de instalacOes; 4 - Somente para edificacoes acima de 60m; 5 - Somente para as areas de dep6sitos superiores a 750m2; e 6 - Recomendado.
 
-Praca do Centro Civico sin° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0"(95) 623-1410 • Fax: 0 (95) 623-2344/623-9945
-
-"Amazonia: Patrimanio dos Brasileiros"
-
 LEI COMPLEMENTAR DE DE DE 2004.
 
 TABELA 6E
@@ -626,10 +572,6 @@ Extintores X X Hidrante e Mangotinhos X ....X X Chin-eiros Autotithtic,e;
 NOTAS ESPECIFICAS: 1 A compartimentacao vertical sera con.siderada para as fachadas e selagens dos shafts e dutos de instalacOes; 2 - Podera ser substituido por controle de fumaca, deteccao de inc'endio e chuveiros automaticos, exceto para as compartimentacOes das fachadas e selagens dos shafts e dutos de instalacoes; e 3 - Recomendado.
 
 NOTAS GENERICAS: a- Edificacoes destinadas a escolas que possuam alojamentos ou dormitorio devem ser protegidas pelo sistema de deteccao de fumaca nos quartos; e b - Os locais destinados a laboratorios devem ter protecao em funcao dos pr s utilizados.
-
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"AmazOnia: Patrimanio dos Brasileiros"
 
 LEI COMPLEMENTAR DE DE DE 2004.
 
@@ -668,10 +610,6 @@ Ilidrante e Mangotinhos X X X X X X X X
 C htn eir0a Antomatieos
 
 NOTAS ESPECIFICAS: 1 - A compartimentacab vertical sera considerada para as fachadas e sel ens dos shafts e dutos de instalacOes; 2 - Pode ser substituido por sistema de chuveiros automaticos quando • I er aberturas entre pavimentos, exceto para as compartimentacOes das fachadas e selagens dos shafts e dutos de instalacOes: e 3 - Recomendado. 4 - Somente para locais com pablico acima de 1000 pessoas.
-
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazonia: Patrimonio dos Brasileiros"
 
 LEI COMPLEMENTAR N° DE DE DE 2004.
 
@@ -715,10 +653,6 @@ NOTAS ESPECiFICAS: 1 A compartimentacao vertical sera considerad para as fachada
 
 NOTAS GENERICAS: a -Os locais de comercio ou atividades distintas ivisoes F3 e F4 terao as medidas de protecao conforme suas respectivas ocupacoes.
 
-Praca do Centro Civico sIn° • CEP: 69.301-380 Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazonia: Patrimonio dos Brasiteiros"
-
 LEI COMPLEMENTAR N° DE DE DE 2004.
 
 TABELA 6F.3 EDIFICACOES DE DIVISA0 F-5, F-6 E F-8 COM AREA SUPERIOR A 750 M2 OU ALTURA SUPERIOR A 12,00 M
@@ -744,10 +678,6 @@ Chuveiros Automatieos
 NOTAS ESPECIFICAS: 1 - Pode ser substituido por sistema de deteceao de incendio e chuveiros automaticos; 2 - Pode ser substituido por sistema de controle de fwnaea, deteceao de incendio e chuveiros automaticos; exceto para as compartimentaeoes das fachadas e selagens dos s s dutos de instalaeoes; 3 - Somente para as divisoes F-5 e F-6 para os locais enide ha carga de incendio, como depositos, escritOrios, cozinhas, pisos tecnicos, casa de maquinas etc, bem como, nos locais de re -ao onde ouver teto ou forro falso com revestimento combustivel; e 4 - Somente para locais com pablico acima de 1000 - ssoas. 5 - Recomendado.
 
 NOTAS GENERICAS: a -Nos locais de concentracao de pablico, e obrigatoria, do inicio de cada evento, a explanacao ao publico da localizacao das saidas de emergencia, bem como, dos sistemas de seguranea c ► incendio existentes no local.
-
-Praca do Centro Civico s/n° CEP: 69.301-380 - Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"AmazOnia: Patrimanio dos Brasileiros"
 
 LEI COMPLEMENTAR N° DE DE DE 2004. TABELA 6F.4 EDIFICAcOES DE DIVISA.0 F-7 E F-10 COM AREA SlUPERIOR A 750 M2 OU ALTURA SUPERIOR A 12,00 M
 
@@ -782,10 +712,6 @@ Chuveiros Automatieos
 NOTAS ESPECIFICAS: 1 — Pode ser substituido por sistema de chuveiros automatico 2 — Pode ser substituido por sistema de deteccao de ince uveiros automaticos,exceto para as comparnmentacOes das fachadas e selagens dos shafts e dutos de instalacOes; 3 - Recomendado. 4 — Somente para locais com publico acima de 1000 pessoas.
 
 NOTAS GENERICAS: a— A Divisao F-7 com altura superior a 6 metros sera submetida omissao Tecnica para definicao das medidas de Seguranca contra ince'ndio.
-
-Praca do Centro Civico s/n° - CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazonia: PatrimOnio dos Brasileiros"
 
 LEI COMPLEMENTAR N° DE DE DE 2004.
 
@@ -822,8 +748,6 @@ chuveiros Automaticos X ,,,, ,, ,
 NOTAS ESPECiFICAS:
 
 1 - A compartimentacao vertical sera considerada para as fachadas e selagen.s dos shaf dutos de instalasOes; 2 Deve haver pelo menos um acionador manual, por pavimento, a no maximo 5 m d da de emergencia; e 3 - Recomendado.
-
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 "Arnazonia: Patrimonto dos Brasileiros"
 
@@ -867,10 +791,6 @@ NOTAS ESPECIFICAS: 1 - Pode ser substituldo por sistema de chuveiros automaticos
 
 NOTA GENERICA: a- As exigencias acima referem-se as ocupac'oes de divisoes G-3 e G-4. A ocupae'ao rvisao G-5 sera analisada em Comissao Tecnica.
 
-Praca do Centro Civico s/n° - CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazonia: Patrimanio dos Brasileiros"
-
 LEI COMPLEMENTAR DE DE DE 2004. TABELA 6H.1 EDIFICACoES DE DIVISA0 H-1 E H-2 COM AREA SUPERIOR A 750 M2 OU ALTURA SUPERIOR A 12,00 M
 
 (:rupo de ocupack) e uso GRI - P0 11- S•RVIcOS DE SAO)F E INSTITUCIONAI,
@@ -903,8 +823,6 @@ eirt)s Automatic.os X ,,
 
 NOTAS ESPECiFICAS: 1 - Os detectores deverao ser instalados em todos os quartos; 2 - Acionadores manuais serao obrigatorios nos corredores; 3 - Pode ser substituido por sistema de controle de fumaca, deteccao de ndio e chuveiros automaticos, exceto as compartimentacoes das fachadas e selagens dos shafts e dutos de instalacoes; e 4 - Recomendado.
 
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 "Arnazonia: Patrimonio dos Brasileiros"
 
 LEI COMPLEMENTAR N° DE DE DE 2004. TABELA 6H.2 EDIFICACOES DE DIVIS/i0 H-3 E H-4 COM AREA SUPERIOR A 750 M2 OU ALTURA SUPERIOR A 12,00 M
@@ -932,8 +850,6 @@ Ex-tintores X X X X X X X X X X Hidrante e Mangotinhos X X X X X X X X X X
 Chtn-eiros Automatieos X • X
 
 NOTAS ESPECIFICAS: 1 -Os detectores deverAo ser instalados em todos os q 2 - Acionadores manuais serao obrigatorios nos corredor 3 Pode ser substituido por sistema de controle de fu a, deteccao de incendio e chuveiros automaticos, exceto as compartimentacoes das fachadas e selagens dos shafts e dutos de talacoes: e 4 - Recomendado.
-
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 "Amazonia: Patrimo nio dos Brasileiros"
 
@@ -972,8 +888,6 @@ Hidrante e Mang.otinhos X X X X X X X X X X
 Chuveiros Automatieos X X..•
 
 NOTAS ESPECIFICAS: 1 - Para a Divisao H-5, as prisoes em geral (Casas de Detencao, Pe tenclartas, Presidios etc.) nao sera necessario deteccao automatica de incendio. Para os hospitais psiquiatricos e assemelhados, prever teccao em todos os quartos; 2 - Caso haja internacao na Divisao H-6 (clinica), a edificacao sera enq rada como H-3; 3 - Pode ser substituido por sistema de controle de fumaca, detec de incendio e chuveiros automaticos. exceto as compartimentacoes das fachadas e selagens dos shafts e dutos de instalacOes; e 4 - Recomendado.
-
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 "Amazonia: Patrim onio dos Brasileiros"
 
@@ -1015,10 +929,6 @@ Chm-eiros Automaticos
 
 NOTAS ESPECIFICAS: 1 -Pode ser substituldo por sistema de chuveiros automaticos e deteccao de i ndio; e 2 - Recomendado para as vias de acesso e faixas de estacionamento. Exigid p a o portao de acesso ao condominio industrial.
 
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazonia: Patrimonio dos Brasileiros"
-
 LEI COMPLEMENTAR DE DE DE 2004.
 
 TABELA 6L2
@@ -1059,8 +969,6 @@ Hidrante e ManIzotinhos X X
 
 NOTAS ESPEC1F1CAS: 1 - Pode ser substituido por sistema de chuveiros a matico ; e 2 - Recomendado.
 
-Praca do Centro Civico s/n° • CEP: 69.301-380 • B.•ista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/ 9945
-
 "Arnazonia: Patrimanio dos Brosileiros"
 
 LEI COMPLEMENTAR N° DE DE DE 2004.
@@ -1097,8 +1005,6 @@ Chuveiros Automatieos X
 
 NOTAS ESPECIFICAS: 1 — Pode ser substituido por sistema de chuveiros automaticos; 2 — Somente para shafis e dutos de instalacoes e fachadas; e 3 — Recomendado.
 
-Praca do Centro Civico s/n° - CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
-
 "AmazOnia: Patrimonio dos Braslleiros"
 
 LEI COMPLEMENTAR DE DE DE 2004. TABELA 6J.2 EDIFICACOES DE DIVISA0 J-3 E J4 COM AREA SUPERIOR A 750 Mz OU ALTURA SUPERIOR A 12,00 M Grupo de oeupacao GRUPO J - DEPONRO uso
@@ -1133,8 +1039,6 @@ Chuveiros Automaticos X
 
 NOTAS ESPECIFICAS: 1 - Pode ser substitutdo por sistema de chuveiros automaticos; e 2 Recomendado.
 
-Praca do Centro Civico sin° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0"(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
-
 -7-
 
 "Amazonia: Patrim Onio dos Brasileiros"
@@ -1150,10 +1054,6 @@ Divisao L-1 (('OMEK10)
 Medidas de Seg,uranca Classificacao quanto a altura (ent metros) ('ontra Ineendio Terrea H\_c.6 1.1 12
 
 NOTA GENERICA: a - Sera permitida somente editicac.qo com area ate 100 m2 - Vide Tabela 5
-
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazonia: Patrimonio dos Brasileiros"
 
 LEI COMPLEMENTAR N° DE DE DE 2004.
 
@@ -1179,8 +1079,6 @@ Sistema de C omuutc.asao
 
 Sistema de Protecao p ►r Extintores Sistema de Hidrantes e de Mangotinhos
 
-"Amazonia: Patrimonao dos Brasileiros"
-
 LEI COMPLEMENTAR N° DE DE DE 2004.
 
 TABELA 61VL2 EDIFICACOES E AREAS DE RISCO DE DIVISA0 M-2 (QUALQUER AREA E ALTURA)
@@ -1194,10 +1092,6 @@ NOTAS E SPECIFICAS:
 I - Somente quando a area construida for superior a 750 m2, excluidas as coberturas de bombas de combustivel, desde que nao sejam utilizadas para outros fins; 2 - Somente para liquidos inflamaveis e combustiveis, conforme exigencias da IT-25 (sistema de protecao por espuma); 3 Luminarias a prova de explosao; e 4 Recomendado.
 
 NOTAS GENERICAS: a- deverao ser verificadas as exigencias quanto ao armazenamento constantes das IT-27 (armazenamento de liquidos infiamaveis e combustiveis); IT-28 (comercializacao e ufilizacao de GLP) e IT -29 (comercializacao e ufilizacao de GN e GNL)
-
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazonia: Patrimonio dos Brasileiros"
 
 LEI COMPLEMENTAR DE DE DE 2004. TABELA 6114.3 ED I FICACOES DE DIVISA0 M-3 COM AREA SUPERIOR A 750 M2 OU ALTURA SUPERIOR A 12,00 M
 
@@ -1233,10 +1127,6 @@ NOTAS ESPECIFICAS: 1 - O sistema de chuveiros automaticos para a divisAo M-3 pod
 
 NOTA GENERICA: a- Para as subestacees eletricas deve-se observar tambem os criterios da NTCB de "protecao contra incendio em subesta0es eletricas”.
 
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazonia: Patrimanio dos Brasileiros"
-
 LE I COMPLEMENTAR DE DE DE 2004.
 
 TABELA 61114 EDIFICACOES DE DIVISA0 M-4, M-5, M-6 E M-7 COM AREA SUPERIOR A 750 M 2 OU ALTURA SUPERIOR A 12 M
@@ -1254,5 +1144,3 @@ Sinalizactio tle Emergencia
 Extiatores x x x x
 
 NOTA GENERICA: (, 1 —Nas divises M-5-, M-6 e M-7. quand ► houver edifieacao (construcao)com area superior a 750m2. o processo deve ser analisado atraves de Comis.sao Tecnica.
-
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR Brasil PABX: 0\*\*(95) 623-1410 Fax: 0\*\*(95) 623-2344/623-9945

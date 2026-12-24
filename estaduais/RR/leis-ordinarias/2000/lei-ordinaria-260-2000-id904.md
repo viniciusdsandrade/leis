@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Assembléia Lerlrlativo do Estado da Roraima Protocolado emjâéjJà6j.QS~ As )<h ter3S—""'"
 
-GOVERNO DE RORAIMA "AMAZÔNIA» PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN0 260 de 30 de maio de 2000.
 
 1Cria o Diploma Empresa do Ano e dá outras providências."

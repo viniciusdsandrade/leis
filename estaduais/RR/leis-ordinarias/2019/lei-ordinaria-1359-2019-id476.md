@@ -49,8 +49,6 @@ alácio Senador Hélio Campo
 
 E-mail.:gabinete @gabgov.rr.gov.br
 
-"Amazônia: Património dos Brasileiros"
-
 **Art. 7°** Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos, 29 de novembro de 2019.
@@ -60,8 +58,6 @@ ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete@gabgov.rr.gov.br
 
 ANEXO I - QUADRO DE CARGOS DE PROVIMENTO EM COMISSÃO E
 
@@ -83,8 +79,6 @@ CÓDIGO
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
-
 ANEXO II - ORGANOGRAMA - GTEGE/SEINF
 
 GTEGE
@@ -100,8 +94,6 @@ MEMBRO TÉCNICO
 MEMBRO ADMINISTRATIVO
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 e-mail. gabinete @gabgov.rr.gov.br
 
@@ -139,8 +131,6 @@ relatórios e demais necessidades do GTEGE; manter atualizado os dados de cada e
 
 alácio Senador Hélio Camp
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Br
-
 E-mail gabinete @gabgov.rr.gov.br de decisão sobre as soluções que melhor atender o empreendimento; atuar a nível estratégico e operacional nas atividades e demandas propostas pela coordenação. Informar e participar das atividades técnicas, no planejamento e controle das atividades operacionais; manter o coordenador geral atualizado sob os andamentos dos empreendimentos gerenciados pelo GTEGE; atuar no âmbito da comunicação e informes necessários ao progresso e
 
 | MEMBRO | aproveitamento | dos | recursos |
@@ -158,7 +148,5 @@ GTEGE necessárias para fortalecimento de ajustes técnicos/jurídicos aos proje
 |  | técnicos. |  |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasi
 
 E-mail.:gabinete@gabgov.rr.gov.br

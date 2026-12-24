@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.938, DE 29 DE FEVEREIRO DE 2024. Institui o Selo Empresa Mão Amiga às empresas que promovem a inserção no mercado de trabalho de jovens que prestaram o serviço militar obrigatório no âmbito do Estado de Roraima.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -33,8 +31,4 @@ II - estimular as empresas a concederem política interna permanente destinada a
 
 **Art. 5°** A presente Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 29 de fevereiro de 2024. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11893475 SEl 13101.0000282/2024.80 / pg. 1
-
-Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 29/02/2024, às assinatura eletrônica 20:24, conforme Art. 5°, XIII, "b", do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11764297 e o código CRC 6924582E. 13101.0000282/2024.80 11893475v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11893475 SEI 13101.0000282/2024.80 / pg. 2
+Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 29/02/2024, às assinatura eletrônica 20:24, conforme Art. 5°, XIII, "b", do Decreto Nº 27.971-E/2019. 13101.0000282/2024.80 11893475v2

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-:ertlfico. para os devidoz finE . ,..,. - r "
-
-LEI foi publicada no DOE. nesta Dat" :)1 I 10 I Oi w'Ô Gerênciaixecutiva de Registro de Ato~ (l Legosla<;ao da Casa Civil do Govemador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 .347 ,DE 19 DE OUTUBRO DE 2007
+LEI Nº 8.347, DE 19 DE OUTUBRO DE 2007.
 
 Cria o Polígono Irrigável do Médio Pira nhas e dá outras providências.
 

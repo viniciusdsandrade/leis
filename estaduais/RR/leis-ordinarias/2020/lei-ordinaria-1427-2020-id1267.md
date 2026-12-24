@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.427 DE 5 DE AGOSTO DE 2020. Dispõe sobre a redução proporcional do valor das mensalidades da Rede Privada de Ensino no Estado de Roraima durante o estado de calamidade pública decorrente da pandemia da COVID-19.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -43,6 +41,6 @@ II - 30%(trinta por cento), as Instituições de Ensino que possuem mais de 200 
 
 **Art. 4º** O desconto de que trata a presente Lei será automaticamente cancelado com o fim do estado de calamidade pública decorrente da pandemia da COVID-19, desde que as Instituições de Ensino retomem as aulas na modalidade presencial praticada antes da decretação do estado de calamidade, sendo aplicado o desconto proporcional à quantidade de dias afetados.
 
-**Art. 5º** O descumprimento da presente Lei ensejará a aplicação das multas previstas na Lei n° 8.078, de 11 de setembro de 1990 - Código de Defesa do Consumidor, pelos Orgãos de Fiscalização, em especial, o Procon Assembleia e o Procon Boa Vista. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=518881&infra\_sistema=... 1/2
+**Art. 5º** O descumprimento da presente Lei ensejará a aplicação das multas previstas na Lei n° 8.078, de 11 de setembro de 1990 - Código de Defesa do Consumidor, pelos Orgãos de Fiscalização, em especial, o Procon Assembleia e o Procon Boa Vista.
 
-**Art. 6°** Esta Lei entrará em vigor na data de sua publicação, com vigência enquanto perdurar o estado de calamidade pública relacionada à COVID-19. Palácio Senador Hélio Campos, 5 de agosto de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima 0445963v6 13101.003505/2020.91 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=518881&infra\_sistema=…. 2/2
+**Art. 6°** Esta Lei entrará em vigor na data de sua publicação, com vigência enquanto perdurar o estado de calamidade pública relacionada à COVID-19. Palácio Senador Hélio Campos, 5 de agosto de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima 0445963v6 13101.003505/2020.91

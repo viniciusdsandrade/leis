@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 LEI N° 1155 DE 28 DE DEZEMBRO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Fazenda- SEFAZ, Crédito Suplementar no valor global de RS11.152.790,79 (onze milhões, cento e cinquenta e dois mil, setecentos e noventa reais e setenta e nove centavos), para reforço de dotações constantes da Lei Orçamentária vigente.
@@ -42,8 +40,6 @@ Palácio Senador HéliwCampos Praça do Centro Cívico sfn° CEP: 69.30!-380 -Bo
 E-mail.:gabinete gabgov.rr.gov.br Fone/Pax: (95)21217930/21217932
 
 r PÍOLL o. em 4’ Qjjs ) mm
-
-GOVERNO DE RORAIMA “Amazõnia: Patrimônio dos Brasileiros”
 
 ## ANEXO 1
 
@@ -91,8 +87,6 @@ Palácio Senador Hélio Campos Praça do Cenlro Cívico s/n° CEP: 69.301-380 -B
 
 flojSiat’VQ do EtÂado de Roraima protocoioerniUL’QQ As fltJ1S.1fL mm
 
-GOVERNO DE RORAIMA “Amazónia: Património dos Brasileiros”
-
 339033 PASSAGENS E DESPESAS COM 196.228,00 -
 
 100 196.228,00 LOCAÇÃO 339036 OUTROS SERVIÇOS DE -
@@ -137,8 +131,6 @@ Palácio Senador Hélio Campos Praça do CcnLro Cívico s/n°- CEP: 69.301-380 -
 
 -t c— \* J; r ¼— : 1’ ItJ,<
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 DESPESAS CAPITAL 100 15,000,00 15.000,00 449052- EQUIPAMENTOS E MATERIAL 100 15.000,00 PERMANENTE 15.000,00
 
 APARELHAMENTO DE UNIDADES DO 04.129.051.3315 APARELI lO ARRECADADOR DESPESAS CAPITAL 100 263.000,00 264.00000 439052 EQUIPAMENTOS E MATERIAL IDO -
@@ -162,8 +154,6 @@ APERFEIÇOAMENTO DA GESTÃO FINANCERA E 04.123.0512294 CONFÁBIL DESPESAS CORREN
 IDO 1.606.027,50 1.606 027.50 TERCEIROS PESSOA JURÍDICA -
 
 TOTAL 1.576.043,52 9.576.747,24 11.152.7911,76
-
-Palácio Senador Hélio Campos Praça do Centro Cívico sln° CEP: 69.301-380 -Boa Vista-RR— Brasil -
 
 E-mail.:gabinete ?Igabgov.rr.gov.br Fone/Fax: (95)21217930/21217932
 

@@ -10,14 +10,15 @@ publicacao: "DIÁRIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/8264"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1951/8264/8264_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 664, de 12 de dezembro de 1951
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 664, DE 12 DE DEZEMBRO DE 1951.
 
-LEI foi publicada no DOE 11791 Nesta Data, - GOVÊRNO DA PARAÍBA Gerencia Executiva de Registro de Atos: Legislação da Casa Civil do Governade LIT Nº 664, de 12 de dezembro de 1951. Gria cur: os no Departamento de Saude e da utras providencias.
+Gria cur: os no Departamento de Saude e da utras providencias.
 
 O Governador do Estado da Paraiba, Faço saber que o Pode Legislativo decreta e eu sanciono a seguinte Lei:
 

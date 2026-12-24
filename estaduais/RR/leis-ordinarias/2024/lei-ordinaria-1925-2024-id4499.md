@@ -41,8 +41,6 @@ V - criação de legislação estadual para a aquisição de produtos da agricul
 
 **Art. 4º** O Poder Executivo regulamentará esta Lei nos termos do art. 62 da Constituição do Estado de Roraima, de 31 de dezembro de 1991.
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br -
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima Assembleia Legislativa - O poder da pous
 
 **Art. 5°** Esta lei entra em vigor na data de sua publicação.
@@ -52,5 +50,3 @@ Palácio Antônio Martins, 30 de janeiro de 2024.
 Deputado Estudal CIDADO SAMPAIO
 
 Presidente da Assemboia I agislativa do Estado de Roraima
-
-Palácio Antonio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

@@ -50,5 +50,3 @@ Art. 5' Os programas deverão ser aplicados em todas as escolas públicas estadu
 Art. 6' Esta lei entra em vigor na data de sua publicação.
 
 Palácio Antõnio Martins, 23 de novembro de 202 1
-
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: !!!!pg;Zdg!:rE:!Êg:br/.

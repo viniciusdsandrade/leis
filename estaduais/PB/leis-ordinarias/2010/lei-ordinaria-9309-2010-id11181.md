@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico para or de dor nos este cola Daia
-
-30L 1212010 Vita Vicia Sá Gerência Executiva de Regizi: G1.. 05 € Legislação da Casa Civil du Devernado:
-
-LEI N° 9.309 29 DE DEZEMBRO DE 2010
+LEI Nº 9.309, DE 29 DE DEZEMBRO DE 2010.
 
 AUTORIA: DEPUTADO LINDOLFO PIRES
 

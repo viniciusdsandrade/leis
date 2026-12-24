@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 tx^AA^ H$\dt< V-tVOb
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 LEIN^DE 29 DE DEZEMBRO DE 2006. «
 
 "Institui e organiza o funcionamento do § Grupo Técnico Especializado em Construção 1 e Recuperação de Estradas do Estado de § Roraima e dá outras providências." s sx\*
@@ -49,11 +47,7 @@ Art 4o Para a execução das atividades fins instituídas por esta Lei, o Grupo 
 
 Art 5o Fica o Grupo Técnico Especializado em Construção ye Recuperação de Estradas do Estado de Roraima - GTECRE/RR, obrigado a apresentar rejatrcio circunstanciado das atividades desenvolvidas ao Chefe do Poder Executivo Estadual, mensalmente ou sempre que solicitado por este.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 '\^^J-u
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 Art 6o As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias do Poder Executivo.
 
@@ -63,11 +57,7 @@ Art T Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos/RR, 29 de dezembro de 2006.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 ^x,
-
-"Amazônia: Patrimônio dos Brasileiros''
 
 ANEXO ÚNICO DA LEI N°579 DE 29 DE DEZEMBRO DE 2006.
 
@@ -78,8 +68,6 @@ GRUPO TÉCNICO ESPECIALIZADO EM CONSTRUÇÃO E RECUPERAÇÃO DE ESTRADAS DO ESTA
 COD. CARGOS QUANT. VALOR TOTAL^ PADRÃO f J Subsidio Coordenador 01 R$ 7.807,59 R$ 7.SW7,59
 
 Subsídio Membros 10 R$ 6.246,07 R$\>2&60,70 TOTAL 11 R$ W68,29
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 PROJETO DE LEI N° 082/06.
 
@@ -155,8 +143,6 @@ OTTOMAR DE SOUSA PINTO Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos / SSCSCTS- Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0"(95)623-1410 • Fax: 0"(95) 623-2344/623-99
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 PROJETO DE LEI N° DE 07 DE DEZEMBRO DE 2006.
 
 "Institui e organiza o funcionamento do Grupo Técnico Especializado em Construção e Recuperação de Estradas do Estado de Roraima e dá outras providências."
@@ -183,10 +169,6 @@ Art 3o Ficam criados os cargos em comissão para o Grupo Técnico Especializado 
 
 **Art. 4o** Para a execução das atividades fins, instituída» por esta Lei, Grupo Técnico Especializado em Construção eRecuperação de Etodas dó Estado de Roraima - GTECRE/RR terá o apoio da Secretaria de Estado da IrAáp^rutura, que fornecera os recursos humanos e materiais necessários.
 
-Praça do Centro Cfvico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX- 0"(95) 623-1410- Fax: 0"(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 Art 5o Fica o Grupo Técnico Especializado em Construção e Recuperação de Estradas do Estado de Roraima - GTECRE/RR, obrigado a apresentar relatório circunstanciado das atividades desenvolvidas ao Chefe do Poder Executivo Estadual, mensalmente ou sempre que solicitado por este.
 
 **Art. 6o** As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias do Poder Executivo. Art. V Esta Lei entra em vigor nadata de sua publicação.
@@ -199,12 +181,8 @@ P^ído C^nüo Cfvico s/n» -CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0"(95
 
 )
 
-"Amazônia: Patrimônio dos Brasileiros''
-
 ANEXO ÚNICO DA LEI N° DE 07 DE DEZEMBRO DE 2006.
 
 QUADRO DE CARGOS EM COMISSÃO GRUPO TÉCNICO ESPECIALIZADO EM CONSTRUÇÃO E RECUPERAÇÃO DE ESTRADAS DO ESTADO DE RORAIMA - GTECRE/RR
 
 COD. CARGOS QUANT. VALOR í TOTXL PADRÃO Subsídio Coordenador 01 R$ 7.807,59 \ R$ 7Í07,59 Subsidio Membros 10 R$ 6.246,07 \ R$ 62.460,70 TOTAL 11 MS 7/0.268,29
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 • Fax 0"(95) 623-2344/623-9945

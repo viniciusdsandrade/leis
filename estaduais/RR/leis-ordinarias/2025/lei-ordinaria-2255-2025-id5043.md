@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 = -
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.255, DE 14 DE OUTUBRO DE 2025.
 
 Dispõe sobre a permanência de ambulância nos locais de realização de provas para vestibulares, seleções, concursos públicos ou privados e demais eventos similares, no âmbito do estado de Roraima, e dá outras providências.
@@ -66,9 +62,3 @@ Documento assinado eletronicamente por Antonio sei!
 Denarium, Governador do Estado de Roraima, em 14/10/2025, às assinatura eletrônica
 
 16:42, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19679479 e o código CRC C86B15B7.
-
-13101.0002649/2025.81 19703799v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19703799 SEI 13101.0002649/2025.81 / pg.2

@@ -269,8 +269,6 @@ CARTORÁRIAS DIRETOR-GERAL DE CONTROLE INTERNO 01 DIRETOR-GERAL DE TECNOLOGIA DA
 
 Fone/Fax: 0\*\*(95)2121-792672121-7930
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 766 DE 28 DE JANEIRO DE 2010.
 
 ANEXO n FUNÇÕES GRATIFICADAS TABELA DE FUNÇÕES, GRATIFICAÇÕES E QUANTITATIVOS
@@ -377,8 +375,6 @@ PLENO Plenário Ordinário/Administrativo laCAM Ia Câmara 2aCAM 2a Câmara CONS
 
 DIAAP Divisão de Apoio e Avaliação de Pessoal DIPRE Divisão de Previdência DEPAD Departamento Administrativo DJDOB Divisão de Documentação e Biblioteca DIPRO Divisão de Protocolo DITRA Divisão de Transporte DISEG Divisão de Serviços Gerais DIMAP Divisão de Material e Patrimônio DIVAL Divisão de Almoxarifado DTI Diretoria de Tecnologia da Informação DISUP Divisão de Suporte DISIN Divisão de Segurança da Informação DIDES Divisão de Desenvolvimento de Sistemas DINFRA Divisão de Infra-estrutura DIBAN Divisão de Banco de Dad
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
-
 LEIN° 766 DE 28 DE JANEIRO DE 2010.
 
 ANEXO XI ESTRUTURA ORGANIZACIONAL
@@ -418,10 +414,6 @@ Chefia de Gabinete: 1 Chefe de Gabinete (CC)
 Assessoria Técnica: 1 Assessor Técnico (CC)
 
 Pessoal de Apoio: 1 Assessor Administrativo III (CC)
-
-Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 CORREGEDORIA (COGED):
 

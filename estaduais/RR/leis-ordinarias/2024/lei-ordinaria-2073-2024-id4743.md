@@ -341,8 +341,4 @@ Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024
 
 Documento assinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 16/12/2024, às 10: 19, conforme Art. 5', Xlll, "b'', do Decre:toN' 27.971-E/2019
 
-A autenticidade do documento pode ser conferida no endereço !iU12s:Z/SÊ!:u:gex:!zdalilÊ!!!içar infomaando o código verificador 1561 5849 e o código CRC OB03D491.
-
-13101.0002978/2024.41 15654472v2
-
 https://sei.rr.gov.br/seí/controlador.php?acao:documento.imprimir: web&acao. origem=arvore.visualizar&iddocumento=1 7207522&infra riste . l l/l l

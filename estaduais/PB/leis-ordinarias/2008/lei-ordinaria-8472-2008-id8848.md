@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlflco, para os devidos fins, que esta ~EI foi pu~rda no DOE, nesta Data
-
-' ot%f~~~0 ~e>( -
-
-Gerência Executiva de Registro de Atos e L(" • · "' ~ .-~~ Casa Civil dv Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.472 ,DE 08 DE JANEIRO DE 2008
+LEI Nº 8.472, DE 08 DE JANEIRO DE 2008.
 
 Institui o Programa de Incentivo ao Esporte Amador, via Federações Esportivas, denominado Faz Esporte e dá outras providências.
 

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesta Data, 221 09 120/0
-
-Gerência Executiva de Registro de Alos e Legislação da Casa Civil do Governador
-
-LEI N° 9.239 , DE 21 DE SETEMBRO DE 2010
+LEI Nº 9.239, DE 21 DE SETEMBRO DE 2010.
 
 AUTORIA:DEPUTADO RODRIGO SOARES
 

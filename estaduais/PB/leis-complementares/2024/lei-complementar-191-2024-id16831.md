@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/16831"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2024/16831/16831_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 191, de 26 de abril de 2024
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que esto
+LEI COMPLEMENTAR Nº 191, DE 26 DE ABRIL DE 2024.
 
-LEI COMPLEMENTAR foi publicad UC r.
-
-DOE, Nesta Data a > 7 o M L A j JOK wS àCa Ò.x f)O i Gerência Executiva de Registro de Atos e Leaislacão da Casa Civil do Governadrr
-
-LEI COMPLEMENTAR N° / ? / DE cMs> DE ABRIL DE 2024. AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a Organização Estrutural e Funcional do Corpo de Bombeiros Militar da Paraíba; revoga as Leis n° 8.443, de 28 de dezembro de 2007, e n° 8.444, de 28 de dezembro de 2007, e determina outras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1203 DE 22 DE AGOSTO DE 2017.
 
 Fixa o índice de revisão geral anual, preceituado no art. 37, X, da CF/88, exercício 2017, para as remunerações, proventos e pensões dos servidores ativos, inativos e pensionistas da Defensoria Pública do Estado de Roraima.
@@ -32,5 +30,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apr
 Palácio Senador Hélio Campos, 22 de agosto de 2017.
 
 K)C,Lt i. CAMPOS Governadora do Estado de Ítoraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n"- CEP: 69.30 I -3S0 -Boa Vista-RR — Brasil E-maiEgabinete gabgov.rr.gov.hr Fone/Fax: (95)21217930 / 21217932

@@ -42,5 +42,3 @@ AMPAIO:6837176 SAMPAIO:683717642 Dados: 2025.11.26 12:15
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Civico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

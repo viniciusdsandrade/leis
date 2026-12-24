@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.734, DE 4 DE NOVEMBRO 2022.
 
 Altera a Lei n° 1.666, de 8 de abril de 2022, e dá outras providências.
@@ -35,7 +31,7 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 **Art. 5°** [...]
 
-§ 19[…]
+§ 1º[…]
 
 **§ 2º** Para enquadramento dos servidores conforme previsto no caput deste artigo, deverá ser nomeada uma comissão por ato do chefe do Poder Executivo, a qual terá a seguinte composição 1 - 02 (dois) empregados públicos da Companhia gem extinção, indicados pelo Sindicato que representa a categoria; || - 02 (dois) representantes da Diretoria da CERR;
 
@@ -52,9 +48,5 @@ Governador do Estado de Roraima
 Impede me PAGAR DANAPPARRIDAEr
 
 Documento assinado eletronicamente por Antonio Denarium, sei. Governador do Estado de Roraima, em 04/11/2022, às 16:33, assinatura eletrônica conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 6750665 e o código CRC 8CEB39C5.
-
-13101.0003837/2022.83 6772459v2
 
 KI0AT8SA793C.

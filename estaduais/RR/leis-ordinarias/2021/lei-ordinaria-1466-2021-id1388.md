@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.466, DE 20 DE ABRIL DE 2021.
 
 Dispõe sobre penalidades a serem aplicadas pelo não cumprimento da ordem de vacinação dos grupos prioritários, de acordo com a fase cronológica definida no plano nacional e/ou estadual de imunização contra a Covid-19.
@@ -49,8 +45,6 @@ II - a pessoa imunizada ou seu representante legal.
 
 **§ 6º** A aplicação das sanções previstas nesta lei não prejudicará a aplicação das demais sanções previstas na legislação em vigor.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2043450&infra\_sistema=100...
-
 PROTOCOLO LEGISLATIVO/RR 20-0BR-2021 18:60 00453B
 
 **Art. 3°** As penalidades previstas nesta lei não se aplicam em casos devidamente justificados, nos quais a ordem de prioridade da vacinação não foi observada para evitar o desperdício de doses da vacina.
@@ -75,8 +69,4 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 1795684 e o código CRC A5391F49.
-
-13101.0001349/2021.51 1795684v8
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2043450&infra\_sistema=100... 2/:
+2/:

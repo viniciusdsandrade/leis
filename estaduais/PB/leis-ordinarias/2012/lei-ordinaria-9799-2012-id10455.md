@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.799, DE 14 DE JUNHO DE 2012.
 
-LEI foi publicada no DOE, Neste Data. .ÍP í'JZJSjÚ^Lã^ Gerência CKOcuíívafl.? i;\«gisvtrc •. .. .•.• ; Legislação da Casa Civil dt> Gc/cmac-.vr
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitâcio Pessoa
-
-LEI N° 9.799,DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Institui o Programa Bombeiro Mirim nas unidades do Corpo de Bombeiros do Estado da Paraíba.
 

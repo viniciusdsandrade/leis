@@ -69,16 +69,6 @@ sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governa
 
 20:24, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11893495 SEI 13101.0000298/2024.92 / pg. 2
-
-verificador 11872142 e o código CRC 5DACFF9E.
-
-13101.0000298/2024.92 11893495v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11893495 SEI 13101.0000298/2024.92/ pg. 3
-
 Roraima Assembleia Legislativa
 
 a moder do pov
@@ -100,5 +90,3 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8�
 **§2°** O Poder Executivo deve indenizar as benfeitorias feitas por particular em imóvel estatal, quando a ocupação exercida pelo particular em área pública se revela de boa-fé como ocupação consolidada por no mínimo de 20 (vinte) anos; cabendo, portanto, a indenização pelas benfeitorias úteis e necessárias efetivadas no imóvel; com pagamento da indenização no prazo máximo de 60 (sessenta) dias após o Pedido por Escrito de Desapropriação.
 
 Palácio Antônio Augusto Martins, 06 de maio de 2024.
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

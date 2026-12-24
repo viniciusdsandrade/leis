@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Assembléia Legislativo vi\* do Estado de Roraima Protocolado em CÁ 106 IQ&\_. As , 1,6 ,hs.^Sè>" min
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 258 de 28 de abril de 2000.
 
 Dispõe sobre o Prêmio Imprensa Educativa e dá outras providências.
@@ -40,8 +38,6 @@ I. emissora de televisão mais atuante e dinâmica; II. melhor cobertura jornal�
 Art 5o Os recursos financeiros necessários ao custeio das despesas com a aplicação da presente Lei são previstos na dotação orçamentária estadual, para comunicação social.
 
 ÀAÀÃ GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP DE RORAIMA 69.301 -380 O&b^ío^ Te|s . (095) 623.)663/ 623-1979/ 623-1410- Fax: (095) 623-2410
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 6o** O PoderExecutivo Estadual, em regulamento, criará comissão de avaliação dos programas constantes da presente Lei, para posterior seleção dostrabalhos concorrentes e premiação dos ganhadores, composta pelos seguintes membros:
 

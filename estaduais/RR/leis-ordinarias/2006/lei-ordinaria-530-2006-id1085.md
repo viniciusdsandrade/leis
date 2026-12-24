@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 0.0 ^ /
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 530 DE 22 DE FEVEREIRO DE 2006.
 
 "Altera a redação do § 4o do art 2o g da Lei n° 499, de 19 de julho de | 2005." S
@@ -38,5 +36,3 @@ Art.2°( )
 Palácio Senador Hélio Campos/RR, 22 de fevereiro de 2006.
 
 OTTOMAR DE SOUSAflPINTO Governador do Estado áJRoraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

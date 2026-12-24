@@ -75,8 +75,6 @@ VIII - Estabelecer a estrutura organizacional dos Módulos de Atendimento, inclu
 
 **Art. 6o** - O Estado destinará ao convênio recursos financeiros^aseados em valor "per-capita" sobre a população a ser atendida.
 
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro- Boa Vista - Roraima- Brasil - CEP:69.301-970
-
 **Parágrafo único** - O valor "per-capita" bem como o índice da população a ser atendida pelo PAI/SAÚDE em relação à população total serão definidos no Termo de Convênio.
 
 **Art. 7o** - O financiamento das ações de saúde no modelo de Gestão Compartilhada decorrerá:

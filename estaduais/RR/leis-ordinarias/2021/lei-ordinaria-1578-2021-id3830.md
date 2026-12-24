@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros
-
 LEI Ng 1.578, DE 13 DE DEZEMBRO DE 2021
 
 Institui o Programa Escola de Ensino Médio em tempo Integral - EM'n, no âmbito do Estado de Roraima, integrante da rede pública estadual de ensino, na estrutura da Secretaria de Estado da Educaçãoe Desporto - SEED,e dá outras providências.

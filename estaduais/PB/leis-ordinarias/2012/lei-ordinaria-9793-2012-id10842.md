@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cer1WicO , parU os devidos fins, que os la
+LEI Nº 9.793, DE 14 DE JUNHO DE 2012.
 
-LEI foi p'.Jblicada no D O F: . '''lo ",. \_,{f2j;2.º\_G.L~ "'-\ '!{fl.. /r =~:c5Võ?: . :::\_0. .\_\_\_""\_~.\_"-0\_\_ GorOnc:la EXl'}cu!lva dl'l ilflgl:tro cl t' ,'\!"'S d Loglslação do Casô1 Civil do Govurni\do(
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Cosa do Eplléclo Pessoa
-
-LEI N" 9.793, DE 14 DE JUNDO DE 2012 AUTORIA: DEPUTADO RANlERY PAULINO
+AUTORIA: DEPUTADO RANlERY PAULINO
 
 Dispõe sobre n obrigatoriedade dos enfermeiros possuírem certificado de especialista ou especialização em emergência, para assumir cargo de gestão em unidades de emergência no âmbito do Estado da Paraíba c dá outras providências.
 

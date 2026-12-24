@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.300, DE 29 DE DEZEMBRO DE 2025.
 
 Concede parcela pecuniária extraordinária aos servidores do quadro do Magistério Público Estadual e demais profissionais vinculados à função educação da Secretaria de Estado da Educação e Desporto - SEED.
@@ -74,8 +70,6 @@ Palácio Senador Hélio Campos/RR, 29 de dezembro de 2025.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 29/12/2025, às 20:42, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrönica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 20688380 e o código CRC 1C8B0159.
 
 20688482v2
 

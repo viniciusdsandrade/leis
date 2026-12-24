@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N" 9 6 DE 22 DE FEVEREIRO DE 2006.
 
 "Altera o Anexo II - Tabela I - Soldo, da Lei a Complementar N" 051 de 28 de Dezembro de B 2001 que dispõe sobre a Carreira, Remuneração g e o Quadro de Organização e Distribuição do ^ Efetivo da Polícia Militar do Estado de ^ Roraima.\*\* ^
@@ -38,10 +36,6 @@ Art. 5®. Esta Lei Complementar entra em vigor na data de sua publicação.
 Palácio Senador H9Ue-€a{npos /RR, 22 de fevereiro de^06.
 
 OTTOMAR DE SOU^A PINTO Governador do Estado/ae Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Ctvico s/n" • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410- Fax: 0\*^(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO ÚNICO DA LEI COMPLEMENTAR No96 DE 22 dE FEVEREIRO DE 2006
 

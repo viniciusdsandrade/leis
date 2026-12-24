@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ç zortificO:. pnr.a .o~deyidos fins,.que eeta .... ~, u:1 foi pub~ic?.dr, '10 .O.OF .:usstaoà&a.. ' . '~~ :2iSdro)=. ~ .... • . •
-
-ESTADO DA PARAÍBA y(AfÃ.c
-
-LEI N• 8.212 , DE 14 DE MAIO DE2007
+LEI Nº 8.212, DE 14 DE MAIO DE 2007.
 
 Reconhece de Utilidade Pública o Centro Comunitário dos Pr·oprictários e Residentes do Loteamento Nova Mangabeira do Município de Joio Pessoa, neste Estado, c dá outras providências.
 

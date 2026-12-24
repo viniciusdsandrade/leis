@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-certifico, para os devidos fins, que est -El foi publicada no DO Nasta Datar 28/ 12 12011
-
-Gerência Exaculiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.626 , DE 27 DE DEZEMBRO DE 2011
+LEI Nº 9.626, DE 27 DE DEZEMBRO DE 2011.
 
 AUTORIA: DEPUTADO MÁRCIO ROBERTO
 

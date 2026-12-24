@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta L.El foi publicada no DoE. 08 | 07: 2012 Nesta Data, ara dúcia Sá Geráncia Exacutiva de Registro de A10o i Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.818 , DE 06 DE JULHO DE 2012
+LEI Nº 9.818, DE 06 DE JULHO DE 2012.
 
 AUTORIA:: DEPUTADA OLENKA MARANHÃO
 

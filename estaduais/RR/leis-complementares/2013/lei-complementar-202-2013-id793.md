@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 RSSB8LE1R LEfilSLfiTIUa / R08MHR 2WAH-2813 11:26 680882 2/2
 
-GOVERNO DE RORAIMA
-
 LEI COMPLEMENTARN° 202 DE 23 DE JANEIRO DE 2013.
 
 "Cria a gratificação por encargo de curso no âmbito do Poder Judiciário do Estado de Roraima."

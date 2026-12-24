@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. lI~ltt t'!H~
+LEI Nº 8.950, DE 04 DE NOVEMBRO DE 2009.
 
-LEI foi publicada no DOE. neste Oc.ta
-
-°&;;06:':; ~ B Gerênoa Executiva de Registro (10 Alur. iJ -' letl'slaçêo da Casa Civil do Governél(IC~
-
-ESTADO DA PARAiBA ASSE"BL~IA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 8.950, DE 04 DE NOVEMBRO DE 2009. AUTORIA: DEPUTADO RODRIGO SOARES
+AUTORIA: DEPUTADO RODRIGO SOARES
 
 Dispõe sobre a criação da 14" Região Geo-Administrativa no Município de Mamanguape, neste Estado.
 

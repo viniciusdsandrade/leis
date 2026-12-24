@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros "
-
 LEIN^8:bE 16 DE JANEIRO DE 2007. "Dispõe sobre o Plano de Cargos, Carreiras e Remunerações da Universidade Estadual de Roraima - UERR, e dá outras providências." S
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -77,8 +75,6 @@ m - a valorização do servidor através/iIe~l^muneração escalonada por desemp
 
 IV - o desenvolvimento do profissionalA na/respéctiva carreira, com base no princípio da igualdade de oportunidades, do desempenjip funcional, do conhecimento, da qualificação profissional e do esforço pessoal;
 
-Praça do Centro Cívico s/h° • CEP: 69.301-380 • Boa Vfsta-RR - Brasil
-
 V - a progressão horizontal e a progressão vertical, através de mudanças de referências, padrões, níveis e classes, conforme cada carreira, considerando a titulação, o tempo de serviço e o resultado da avaliação de desempenho do servidor.
 
 seção n Dos Conceitos
@@ -109,8 +105,6 @@ c) a código, se integrante de cargo/em^ comissão, direção, chefia ou assesso
 
 VI - Padrão, conjunto de vencimentos básicos dos cargos de provimento efetivo da carreira de técnico-administrativos expressos emnúmeros de um acatorze;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax 0\*\*(95) 623-2344/623-9945
-
 ^M.
 
 VH - Referência, a posição distinta na faixa de vencimento básico dos cargos de provimento efetivo da carreira de técnico-administrativos, dentro de cada padrão, expressa em letras de A até G, correspondentes ao posicionamento horizontal de um ocupante de cargo;
@@ -136,8 +130,6 @@ a) o padrão e a referência da respectiva classe, se integrante da carreira de 
 b) a classe e o nível, se integrante das carreiras de professor do magistério superior e titular;
 
 XVI - Progressão Vertical, naWgem] do servidor efetivo de uma classe para outra, em nível salarial superior, da correspondente(série de classes, no exercício do mesmo cargo, atendidos os requisitos estabelecidos detitulação e, se for o caso, detempo de serviço e de avaliação de desempenho, considerando-se por pase:
-
-Praça do Centro Cívico s/n° • CEP: 69.301-080 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax 0\*\*(95) 623-2344/623-9945
 
 ^—Í1.
 
@@ -186,8 +178,6 @@ a) Especialista, níveis I, D, lH e IV, oom título de pós-graduação "lato-se
 b) Especialista Sênior, níveis I, n,/ni>e Iw, com título de pós-graduação "lato- sensu" e, no mínimo, doze anos de docência superior/como especialista;
 
 c) Mestre, níveis I, II, TB. e IV, corWtítulp de pós-graduação "stricto-sensu" em nível de mestrado; fsrt /
-
-Praça do Centro Cívico s/h° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 d) Mestre Sênior, níveis I, II, III e IV, com título de pós-graduação "stricto-sensu" em nível de mestrado e, no mínimo, doze anos de docência superior como mestre. e)Doutor, níveis I, n, III e IV, com título de pós-graduação "stricto-sensu" em nível de doutorado;
 
@@ -307,8 +297,6 @@ II - reduzida para o mínimo de vinte horas semanais, cujo vencimento é proporc
 
 I - vinte horas semai
 
-Praça do Centro Cívico s/n°f CEP: 69.301-380 •Boa Vista-RR - Brasil
-
 II - quarenta horas semanais.
 
 **Parágrafo único.** Os cargos a serem preenchidos para cada uma das jornadas serão definidos no respectivo Edital de concurso público.
@@ -388,8 +376,6 @@ IV - eficiêi
 V - capaci
 
 VI - prodi Vn-eficá\
-
-Praça do Centro Cívico s/h° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 **Art. 23.** As avaliações dar-se-ão em etapas autônomas entre si, que ocorrerão a cada seis meses, até o fim do estágio probatório. § Io Os resultados serão apurados em pontos.
 
@@ -559,8 +545,6 @@ IV - participarde órgão de deliberação coletiva ou outros relacionados com a
 
 **Art. 39.** A Gratificação de Interiorização atribuída ao servidor, pelo efetivo desempenho das suasfunções, que esteja lotado emunidades da UERRlocalizadas no interior do Estado de Roraima, terá o seu valor estabelecido de conformidade nos seguintes termos e condições: 1-15% (quinze por cento) do valor referente ao vencimento básico do cargo ao servidor que esteja servindo em unidades localizadas a até 100 (cem) quilômetros do município de Boa Vista;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
-
 ^x
 
 II - 25% (vinte e cinco por cento) do valor referente ao vencimento básico do cargo ao servidor que esteja servindo em unidades localizadas a distâncias superiores a 100 (cem) quilômetros e inferiores ou iguais a 250 (duzentos e cinqüenta) quilômetros do município de Boa Vista;
@@ -607,10 +591,6 @@ c) Tabela HJ - cargos de direção superior; e
 
 d) Tabela IV - cargos de fi/neão intermediária.
 
-Praça do CentroCívico s/n° • CEP: 6^.301-380• Boa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros "
-
 V - Anexo V, Retribuições de Cargos de Provimento em Comissão, Direção, Chefia ou Assessoramento ou de Natureza Especial, inclusive Eletivos:
 
 a) Tabela Única - Tabela Financeira composta pelas retribuições e quantitativos de cargos de provimento em comissão, direção, chefia ou assessoramento ou de natureza especial, inclusive eletivos.
@@ -651,8 +631,6 @@ PABX- 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 f-A\_^\_^£
 
-"Amazônia: Patrimônio dos Brasileiros "
-
 LEIN°581 DE 16 DE JANEIRO DE 2007.
 
 ANEXO I QUADRO DE CARGOS DE PROVIMENTO EFETIVO
@@ -664,8 +642,6 @@ PADRÃO/REFERÊNCIA QUANTIDADE CARGO CLASSE FINAL 2007 APÓS INICIAL 2008. I Adm
 i Economista ii 7E 10D 0 04 iii i Engenheiro Civil ii 7E 10D 0 01 ra i
 
 ii Engenheiro Elétrico 7E 10D 0 01 m ra i Engenheiro Mecânico ii 7E 10D 0 01 m
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 I Estatístico n 7E 10D 0 01 m I Fisioterapeuta II 7E 10D 0 01 m i Historiador ii 7E 10D 0 01 in i Pedagogo ii 7E 10D 04 03 ra i Promotor Cultural ii 7E 10D 0 01 iii i Promotor Desportivo n TE 10D 0 01 ra i Psicólogo n 7E 10D 0 03 iii i Secretário-Executivo n 7E 10D 0 09 ra i Terapeuta Ocupacional ii 7E 10D 0 01 ra i Psicólogo n 7E 10D/ 0\ 03 ra i Secretário-Executivo n 7E íop - 0 / 09 ra i Terapeuta Ocupacional ii 7E 10fv) o/ 01 ra
 
@@ -697,8 +673,6 @@ CARGO VIDRACEBRO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Méd
 
 '\^-J»
 
-"Amazônia: Patrimônio dos Brasileiros "
-
 LEI N° 581 DE 16 DE JANEIRO DE 2007.
 
 ANEXO O
@@ -720,8 +694,6 @@ REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior com registro profissio
 CARGO ANTROPÓLOGO PAD 7E REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior.
 
 PABX 0\*\*(95) 623-1410 • Fax 0\*\*(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros1
 
 CURSO ESPECIFICO | Antropologia ATRIBUIÇÕES GENÉRICAS Realizar, acompanhar e analisar estudos e levantamentos sociológicos e sócio-econômicos das populações ou grupos sociais e os contextos em que estão inseridos e voltados à ciência, à extensão, à produção e ao desenvolvimento. respeitados a formação, a legislação profissional e os regulamentos do Serviço.
 
@@ -765,8 +737,6 @@ PABX: 0\*\*(95) 623-1410 • Fax 0\*\*(95)623-2344/623-9945
 
 0l-^v^£
 
-"Amazônia: Patrimônio dos Brasileiros "
-
 LEI N° 581 DE 16 DE JANEIRO DE 2007.
 
 ANEXO n REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL
@@ -779,8 +749,6 @@ REQUISITOS PARA INGRESSO ESCOLARIDADE Especialista Sênior. ATRIBUIÇÕES Além 
 
 organizar e apücar os instrumentos de avaliaç eitamento e julgar os resultados apresentados pelos alunos;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-300• Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax 0\*\*(95) 623-2>344/623-9945
-
 fornecer ao setor competente as notas correspondentes aos traballios. provas e exames, bem como. a freqüência dos alunos, dentrodos prazosfixados pela Coordenação do curso: observar o regime disciplinar da Universidade; participar das reuniões e trabalhos dos órgãos colegiados a que pertencer e das comissões para as quais for designado; comparecer a reuniões e solenidades programadas pela Universidade; responder pela ordem na turma para a qual estiver lecionando, pelo uso do material e pela sua conservação; orientar os trabalhos acadêmicos e quaisquer atividadesextracurricularesrelacionadas com a disciplina. participar no planejamento, orientação e execução de projetos de pesquisas científicas, estudos e publicações. participar no planejamento, orientação e execução de projetos e programas de extensão; comparecer ao serviço, mesmo no período de recesso letivo, sempre que necessário, por convocação; elaborar, quando convocado, questões para os processos seletivos, aplicar as provas e fiscalizar a sua realização; participar da elaboração do projeto pedagógico e institucional da Universidade; exercer as demais atribuições que lhe forem previstas em Lei, no Estatuto e no Regimento Geral da Universidade.
 
 CARGO PROFESSOR Nível Inicial I REQUISITOS PARA INGRESSO ESCOLARIDADE Mestre. ATRIBUIÇÕES Além das atribuições do Professor Especialista Sênior, participar das bancas MÍNIMAS examinadoras dos cursos de pós-graduação "lato-sensu" e dos concursos públicos para Professor Especialista, assim como. coordena a elaboração ou re-eiaboração de Projetos Pedagógicos de curso de graduaçãoe orienta alunos em projetosde iniciação cientifica. ATRIBUIÇÕES GENÉRICAS elaborar o plano de ensino de soa disciplina ou atividade; orientar, dirigir e ministrar o ensino de sua disciplina, cumprindo, integralmente, o programa e carga horária'. registrar a matéria lecionada e controlar a freqüênciados alunos; organizar e aplicaros instrumentos de avaliação de aproveitamento e julgar os resultados apresentados pelos alunos; fornecer ao setor competente as notas correspondentes aos trabalhos, provas e exames, bem como, a freqüência dosalunos, dentrodos prazos fixados pelaCoordenação do curso; observar o regime disciplinar da Universidade; participar dasreuniões e trabalhos dosórgãos colegiados a que pertencer e das comissões para as quais for designado; comparecera reuniõese solenidadesprogramadas pela Universidade; responder pela ordem na turma para a qual estiver lecionando, pelo uso do material e pela sua conservação; orientaros trabalhos acadêmicos e quaisquer atividades extracurriculares relacionadas com a disciplina: participar no planejamento, orientação e execução de projetos de pesquisas cientificas, estudos e publicações: participar noplanejamento, orientação e execução de projetos e programai de extensão; comparecer ao serviço, mesmo no período de recesso letivo, sempre qde necessário, por convocação; elaborar, quando convocado, questões para os processos seletivos, aplicar as provas e fiscalizar a sua realização; • participar da elaboração do projeto pedagógico e institucional da Universidade; exercer as demais atribuições que lhe forem previstas em Lei, no Estatuto e no Regimento Geral da Universidade.
@@ -788,8 +756,6 @@ CARGO PROFESSOR Nível Inicial I REQUISITOS PARA INGRESSO ESCOLARIDADE Mestre. A
 CARGO PROFESSOR ível Inicial
 
 PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Mestre Sênior. ATRIBUIÇÕES Além das atribuições do Professor Mestre, realizar atividades de docência nos cursos MÍNIMAS de pós-graduação "stricto-sensu" em nível de mestrado, incluindo orientação de dissertações. ATRIBUIÇÕES GENÉRICAS elaboraro plano de ensino de sua disciplina ou atividade: orientar, dirigir e ministrar o ensino de sua disciplina, cumprindo, integralmente, o programa e carga horária: registrara matéria lecionada e controlar a freqüência dos alunos; organizar e aplicaros instrumentos de avaliação de aproveitamentoe julgar os resultadosapresentados pelos alunos; fornecer ao setor competente as notas correspondentes aos trabalhos, provas e exames, bem como, a freqüência dos alunos, dentro dos prazosfixados pelaCoordenação do curso; observar o regime disciplinar da Universidade; participar das reuniões e trabalhos dos órgãos colegiados a que pertencer e das comissões para as quais for designado; comparecer a reuniões e solenidades programadas pelaUniversidade; responder pela ordem na turma para a qual estiver lecionando, pelo uso do material e pela sua conservação; orientar os trabalhos acadêmicos e quaisquer athidades extracurriculares relacionadas coma disciplina: participar no planejamento, orientação e execução de projetos de pesquisas cientificas, estudos e publicações: participar no planejamento, orientação e execução de projetos e programas de extensão; comparecer aoserviço, mesmono período de recesso letivo, sempre quenecessário, porconvocação; elaborar, quando convocado, questões para os processos seletivos, aplicar as provas e fiscalizar a sua realização; participar daelaboração do projeto pedagógico e institucional daUniversidade; exercer as demais atribuições que lhe forem previstas em Lei, no Estatuto e no Regimento Geral da Universidade. CARGO PROFESSOR Nível Inicial I
 
@@ -805,13 +771,7 @@ CARGO PROFESSOR Nível Inicial I
 
 REQUISITOS PARA INGRESSO Carreira Titular. ATRIBUIÇÕES Além das atribuições do Professor DoutòrSênior. participar das bancas examinadoras MÍNIMAS de concurso público para Professor Tjwilar e de curspsde pós-doutorado ATRIBUIÇÕES GENÉRICAS • elaborar o plano de ensino de sua disciplina ou atividac
 
-• orientar, dirigir e ministrar o ensino de sua disciplina, ídp, integralmente, o programa e carga horária; • registrar a matéria lecionada e controlar a freqüência dos
-
-Praça do Centro Cívico s/n° • CEP: 69.301-38(8\*1 )a Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/ 523-9945
-
-organizar e aplicar os instrumentos de avaliação de aproveitamento e julgar os resultados apresentados pelos alunos; fornecer ao setor competente as notas correspondentes aos trabalhos, provas e exames, bem como, a freqüência dosalunos, dentro dos prazos fixados pelaCoordenação do curso; observaro regime disciplinar da Universidade: participar das reuniões e trabalhos dos órgãos colegiados a que pertencer e das comissões para asquais for designado; comparecera reuniões e solenidades programadas pelaUniversidade; responder pela ordem na turma para a qual estiver lecionando, pelo uso do material e pela sua conservação; orientar os trabalhos acadêmicos e quaisquer atividades extracurriculares relacionadas com a disciplina; participar no planejamento, orientação e execução de projetos de pesquisas cientificas, estudos e publicações; participarno planejamento, orientação e execução de projetos e pro ensão; comparecer ao serviço, mesmo no período de recesso letivo, sempre o, por convocação; elaborar, quando convocado, questões para os processos seletivos, rovas e fiscalizar a sua realização; participarda elaboração do projeto pedagógico e institucional da U exercer as demais atribuições que lhe forem previstas em Lei, e no Regimento Geral da Universidade.
-
-"Amazônia: Patrimônio dos Brasileiros "
+• orientar, dirigir e ministrar o ensino de sua disciplina, ídp, integralmente, o programa e carga horária; • registrar a matéria lecionada e controlar a freqüência dos organizar e aplicar os instrumentos de avaliação de aproveitamento e julgar os resultados apresentados pelos alunos; fornecer ao setor competente as notas correspondentes aos trabalhos, provas e exames, bem como, a freqüência dosalunos, dentro dos prazos fixados pelaCoordenação do curso; observaro regime disciplinar da Universidade: participar das reuniões e trabalhos dos órgãos colegiados a que pertencer e das comissões para asquais for designado; comparecera reuniões e solenidades programadas pelaUniversidade; responder pela ordem na turma para a qual estiver lecionando, pelo uso do material e pela sua conservação; orientar os trabalhos acadêmicos e quaisquer atividades extracurriculares relacionadas com a disciplina; participar no planejamento, orientação e execução de projetos de pesquisas cientificas, estudos e publicações; participarno planejamento, orientação e execução de projetos e pro ensão; comparecer ao serviço, mesmo no período de recesso letivo, sempre o, por convocação; elaborar, quando convocado, questões para os processos seletivos, rovas e fiscalizar a sua realização; participarda elaboração do projeto pedagógico e institucional da U exercer as demais atribuições que lhe forem previstas em Lei, e no Regimento Geral da Universidade.
 
 LEI N° 581 DE 16 DE JANEIRO DE 2007.
 
@@ -845,8 +805,6 @@ PADRÃO A B C D E F G
 
 5.188,78 5.292,56 5.398,41 5.506,38 3 Y-l 5.728,83 5.843,41
 
-"Amazônia: Patrimônio dos Brasileiros "
-
 LEI N° 581 DE 16 DE JANEIRO DE 2007.
 
 ANEXO III RETRIBUIÇÕES DOSCARGOS DOQUADRO GERAL DE PESSOAL
@@ -870,8 +828,6 @@ Especialista Sênior 1.416,01 1.486,87 1.501,21 ) 1.639,27 Mestre 1.721,23 1.807
 Doutor Sênior 3.091,09 3.245,64 3.4V/3/ 3.578,32 Titular 3.757,24 Y /
 
 < 4. \^JL>
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 LEI N° 581 DE 16 DE JANEIRO DE 2007.
 
@@ -905,8 +861,6 @@ Chefe de Gabinete da Reitoria /
 
 '\-^JL>
 
-"Amazônia: Patrimônio dos Brasileiros "
-
 LEI N° 581 DE 16 DE JANEIRO DE 2007.
 
 ANEXO IV QUADRO DE CARGOS DE PROVIMENTO EM COMISSÃO, DIREÇÃO, CHEFIA OU ASSESSORAMENTO OU DE NATUREZA ESPECIAL, INCLUSIVE ELETIVOS
@@ -935,8 +889,6 @@ Assessor Especial / | CNES-IV Chefede ControleInternflf 1
 
 Chefe de Gabinete da Reitoria /
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista4RR - Brasil
-
 LEI N° 581 DE 16 DE JANEIRO DE 2007.
 
 TABELA III CARGOS DE DIREÇÃO SUPERIOR
@@ -964,8 +916,6 @@ cn-in Secretário
 PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95)623-2344/623-9945
 
 \\_^Ji, \*\*#\* \ \*•
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 LEI N° 581 DE 16 DE JANEIRO DE 2007.
 

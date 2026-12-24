@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 SEXELEIA LEGISLATIVA / RORAIKA 81-FEL-28131545 880131 22
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 898 DE 1° DE FEVEREIRO DE 2013.
 
 "Revoga a Lei n° 885, de 8 de janeiro de 2013."
@@ -34,5 +30,3 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 Palácio Senador Hélio Campos/RR, 1° de fevereiro de 2013.
 
 JOSÉ DE ANCHIETA JUNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no . CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0 (95) 2121-7926/2121-7930 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

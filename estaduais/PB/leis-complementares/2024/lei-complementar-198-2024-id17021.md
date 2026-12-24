@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17021"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2024/17021/17021_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 198, de 29 de julho de 2024
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que e~t-
+LEI COMPLEMENTAR Nº 198, DE 29 DE JULHO DE 2024.
 
-LEI COMPLtMENTAR foi publicad;, r,.: DO~. Nes~ata 30 I 0-1-- I aM4 . Vmo CJ;i:q °' ~ , Gerência Executiva de Registro de Atos e ESTADO DA PARAIBA Leaislacão da casa Civil do Governadw
-
-LEI COMPLEMENTAR Nº ~ 98 DE ~ DE JULHO DE 2024. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Acresce, altera e revoga dispositivos da
 

@@ -71,8 +71,6 @@ UnSEVOA MAIAROR 3O -son.cin d
 
 GOVERNO DE RORAIMA
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Art. 2º** Fica criado o Sistema de Controle Interno do Poder Executivo, organizado e integrado da seguinte forma.
 
 1 - a Auditoria - Geral do Estado, como órgão central do Sistema de Controle Interno do Poder Executivo, responsável pela execução centralizada das atividades de auditoria, fiscalização e avaliação de gestão;
@@ -109,8 +107,6 @@ Tels.: (095) 623-1663/ 623-1879/623-1410-Fax: (095) 623-2410
 
 GOVERNO DE RORAIMA
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **§ 2°** Os dirigentes de órgãos, diretores, chefes de divisão e chefes de seção e qualquer responsável por bens, dinheiro e valores conhecimento de qualquer irregularidade ou ilegalidade, dela dará ciência ao órgão central do Sistema de Controle Interno, sob pena de responsabilidade solidária.
 
 **§ 3°** Verificadas, em auditoria ou análise de prestação de contas, irregularidades ou ilegalidades que não tenham sido comunicadas tempestivamente ao orgao central do Sistema de Controle Interno, provada a omissão, as pessoas indicadas no § 1º ficarão sujeitas às sanções previstas em lei.
@@ -138,8 +134,6 @@ tili GABINETE DO GOVERNADOR GOVERNO Patácio Senador Héllo Campos - Praça do C
 69.301-380 Tels: (095) 623-1663/ 623-1979/623-1410-Fax: (095) 623-2410
 
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 7º** As unidades setoriais de Controle Interno de que trata o Art. 6° serão estruturadas de acordo com a natureza e complexidade das atividades exercidas pelos órgãos e entidades, ficando seus gestores autorizados a tomar às providências necessárias à criação ou adequação das referidas unidades às estruturas existentes.
 

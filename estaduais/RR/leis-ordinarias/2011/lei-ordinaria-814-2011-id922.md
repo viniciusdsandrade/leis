@@ -39,8 +39,6 @@ Art. T Os servidores integrantes da estrutura organizacional da Representação 
 
 **Art. 8o** Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado Lei Orçamentaria Anual n° 801, de 12 de janeiro de 2011. em favor da SERBRAS, Crédito Especial no valor global de R$ 1.952.556,00 (um milhão, novecentos e cinqüenta e dois mil, quinhentos e cinqüenta e seis reais), para atender à programação constante dos Anexos I, II e III desta Lei. §Io ODecreto de abertura de crédito especial estabelecerá seu detalhamento, por naturezJ de despesa, observadas as disposições contidas nesta Lei ena legislação vigente.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 •Boa Vista-RR - Brasil
-
 Lebb - 06/07/2011 20:1032 DATL/Casa Civil
 
 § 2o Os recursos necessários à execução do disposto no artigo 8o desta Lei decorrerão de anulação de dotações, conforme indicado no Anexo II desta Lei.
@@ -75,8 +73,6 @@ III- Cinco outros membros escolhidos edesignados pelo Governador do Estado. (1)[
 
 §1°[...]
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 •Boa Vista-RR - Brasil
-
 Lebb - 06/07/2011 20:10:32 DATL/Casa Civil
 
 § 2" O Secretário de Estado mencionado no inciso I deste artigo, na impossibilidade de comparecer a uma reunião de Conselho, deverá fazer-se representar pelo respectivo Secretário de Estado Adjunto. (NR)
@@ -90,8 +86,6 @@ Lebb - 06/07/2011 20:10:32 DATL/Casa Civil
 Palácio Senador Hélio Campos/RR, 7 de julho de 2011.
 
 JOSÉ DE/ANCHltíTA JÚNIOR Governador do Estado de Roraima
-
-Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 •Boa Vista-RR - Brasil
 
 Lebb - 06/07/2011 20:10:32 DATUCasa Civil
 
@@ -133,8 +127,6 @@ ADMINISTRAÇÃO .931.079 .931.079
 
 JH>
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 APOIO ADMINISTRATIVO 1.947.229 1.947.229
 
 PROVER OS ÓRGÃOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARA A IMPLEMENTAÇÃO E GESTÃO DE SEUS PROGRAMAS FINALISTICOS.
@@ -159,8 +151,6 @@ TOTAL 1.952.556 1.952.556
 
 P^
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 13000 GOVERNADORIA 13101 CASA CIVIL
 
 FONTE: 101 - FUNDO DE PARTICIPAÇÃO DOS ESTADOS R$ 1,00
@@ -182,8 +172,6 @@ PROVER OS ÓRGÃOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARA A IMPLEMENTAÇÃO E 
 101 1.604.180 1.604.180 OUTRAS DESPESAS CORRENTES
 
 TOTAL 1.604.180 1.604.180
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 13000 GOVERNADORIA 13109 REPRESENTAÇÃO DO GOVERNO FONTE: 001 - FUNDO DE PARTICIPAÇÃO DOS ESTADOS RS 1,00
 
@@ -207,8 +195,6 @@ OUTRAS DESPESAS CORRENTES 3.327
 
 „ TOTAL 348.376
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ## ANEXO III
 
 FONTE: 101 - FUNDO DE PARTICIPAÇÃO DOS ESTADOS
@@ -220,8 +206,6 @@ CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00) 1700.00.00 Transferências Correntes 1.9
 Total 1.952.556- {
 
 Legislação: Portaria Conjunta STN/SOF n° 3, de 14/10/2008 <T ryf
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 Lebb - 06/07/2011 20:10:32 DATL/Casa Civil
 
@@ -250,7 +234,5 @@ Despesas Correntes 263.899 263.899 Despesas de Capital 12.150 12.150
 Despesas Correntes 1.604.180 1.604.180
 
 Despesas de Capital 5. Ações de Informática 4.000 4.000 Despesas Correntes 4.000 4.000 Despesas de Capital
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 •Boa Vista-RR - Brasil
 
 Lebb - 06/07/2011 20:10:32 DATL/Casa Civil

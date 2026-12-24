@@ -60,5 +60,3 @@ Palácio Senador Hélio Campos/RR, 19 de julho de 2022.
 (assinatura eletrônica) ANTONIO DENARIUM
 
 Governador do Estado de Roraima
-
-13101.0002765/2022.57 5406274v4

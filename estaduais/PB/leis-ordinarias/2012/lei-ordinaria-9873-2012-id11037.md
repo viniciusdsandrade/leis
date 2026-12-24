@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11037"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/11037/11037_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.873, de 15 de agosto de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que está
+LEI Nº 9.873, DE 15 DE AGOSTO DE 2012.
 
-LEI foi publicada no DOE, '~ rj\C),'IIC) Nect;3 Dat.l, \_i\_' I \_~\_,\_,,\_.J.\_~+!:~ \_ Ld >::n 0\~ ~.VJ .,.'La'l \_.\_ í2I r- Gerência Execulfv3de Registro de Atos e Legislação da Casa ClvU do Governador
-
-ESTADO nA PARAÍBA
-
-LEI N° 9,B73 ,DE 15 DE AGOSTO DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza o Estado da Paraíba a contrair empréstimo interno junto nos termos da Resolução 4.109/2012 do Banco Central do Brasil, mediante prestação de garantia pela União, e á outras providências.
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.884, DE 6 DE DEZEMBRO DE 2023.
 
 Assegura a prioridade à vaga de matrícula escolar para o aluno cujos pais ou responsáveis sejam idosos ou pessoa om deficiência, em Escola da Rede Pública próxima de su residência, conforme especifica.
@@ -45,14 +41,8 @@ Palácio Senador Hélio Campos/RR, 6 de dezembro de 2023.
 
 Governador do Estado de Roraima - em Exercício
 
-Lei Ordinária CASA CIVIL/DATU/LEGISLATIVO 11018004 SEI 13101.0003464/2023.21/ pg. 1
-
 Documento assinado eletronicamente por Edilson Damião sei. Lima, Governador do Estado de Roraima em Exercício, em assinatura eletrônica 06/12/2023, às 17:39, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-
 
 E/2019.
 
-A autenticidade do documento pode ser conferida no ;endereço nttps://sei.rr.gov.br/autenticar informando o código f verificador 10932400 e o código CRC B6C2CCC6.
-
-13101.0003464/2023.21 11018004v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11018004 SEI 13101.0003464/2023.21/ pg. 2
+A autenticidade do documento pode ser conferida no ;endereço nttps://sei.rr.gov.br/autenticar informando o código f

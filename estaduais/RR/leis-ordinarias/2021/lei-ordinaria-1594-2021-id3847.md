@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 23/12/2021, 22:46 SEI/GRR - 3718714 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.594, DE 23 DE DEZEMBRO DE 2021
 
 Dispõe sobre a instituição de programa de certificação do artesanato indígena no estado de Roraima.
@@ -49,7 +45,7 @@ III — a representatividade da cultura indígena, assim como o caráter criativ
 
 IV - a adequação para o seu processo de produção.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171315&infra\_sistema= 100000100&infr... 1/:
+100000100&infr... 1/:
 
 23/12/2021,22:46 SEI/GRR - 3718714 - Lei Ordinária
 
@@ -63,10 +59,4 @@ Palácio Senador Hélio Campos, 23 de dezembro de 2021.
 
 Governador do Estado de Roraima
 
-sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 23/12/2021, às 22:20, conforme Art. 5° XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3710606 e o código CRC 0F4122F9.
-
-13101.0004846/2021.19 3718714v2
-
-https:/iseias.gov.br/seircontrclacorphp?scsosdocemen40\_imprimir\_ne02xc20\_origene2/80re\_visualizardaid\_dozumentowd171315Stinfra\_sicema=|00000100&infr... 25
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 23/12/2021, às 22:20, conforme Art. 5° XIII, "b", do Decreto N° 27.971-E/2019. eletrônica https:/iseias.gov.br/seircontrclacorphp?scsosdocemen40\_imprimir\_ne02xc20\_origene2/80re\_visualizardaid\_dozumentowd171315Stinfra\_sicema=|00000100&infr... 25

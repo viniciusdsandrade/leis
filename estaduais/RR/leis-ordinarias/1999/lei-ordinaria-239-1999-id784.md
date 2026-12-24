@@ -38,5 +38,3 @@ Art 5o Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campos - RR, 12 de novembro de 1999.
 
 IRQ£AM?OS o de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

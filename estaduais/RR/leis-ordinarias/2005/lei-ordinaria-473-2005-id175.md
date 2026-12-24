@@ -83,8 +83,6 @@ QUADRO n - DISTRD3UIÇÂO DA DESPESA POR PODER EÓRGÃO R$1,00 ESPECIFICAÇÃO V
 
 Fundo de Infra-Estrutura de Transportes iCompanhia Energética de Roraima - CER
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380• Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 laodctia -7/1120051242:50
-
 Companhia de Águas e Esgotos de Roraima - CAER 4.772.575
 
 Secretaria de Estado da Fazenda 86.922.699l Secretaria de Estado do Trabalho e Bem-Estar Social 34Í74.918Í Fundo Estadual de Assistência Social 1.756.089; Secretaria de Estado da Justiça e da Cidadania 1U95.659J 3.234.202 Secretariade Estado do índio Departamento de Estradas de Rodagem - cmExtinção 1.000.000;
@@ -110,8 +108,6 @@ b) do excesso de arrecadação, nos termos do aitA&r\*§ 3°, da Lei n° 4.320, 
 c) do superávit financeiro do Estado, apurado nó balando patrimonial do exercício de 2004, nos termos do art. 43, § 2o, da Lei n°4.320, de 1961; e
 
 d) do produto de operações de crédito e àí s/respectivas variações monetária e cambial, até o limite autorizado por esta Lei. í A
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380• Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 .7/1120051247:50
 
 ,\\_-.-.-X
 
@@ -150,8 +146,6 @@ CAPITULO VI Das Disposições Finais
 PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 Uodctb -«1/20051008:13
 
 A\_-^/-1,
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 8o** Esta Lei entra em vigor na data de sua publicação.
 

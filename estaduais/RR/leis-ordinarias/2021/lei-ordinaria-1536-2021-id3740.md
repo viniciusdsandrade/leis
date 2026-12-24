@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Roraima Assembleia Legislativa
-
 LEI N. 1.536, DE 25 DE OUTUBRO DE 2021 Dispõe sobre a obrigatoriedade da inclusão de telefone e endereço do PROCON nas notas fiscais consumidor emitidas pelos de venda ao estabelecimentos comerciais do estado. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
 **Art. 1°** Fica obrigada a inclusão de telefone e endereço do PROCON/RR na nota fiscal de venda ao consumidor emitida pelos estabelecimentos comerciados sediados ou que efetuem venda no estado de Roraima.

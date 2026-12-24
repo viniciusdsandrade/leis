@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEl foi publicada no DOE, nesta Data 06/12
-
-Gerência Exacótiva de Registro de Atos e Legistação da Casa Civil do Governade'
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.714 , DE 05 DE DEZEMBRO DE 2008
+LEI Nº 8.714, DE 05 DE DEZEMBRO DE 2008.
 
 Reconhece de Utilidade Pública Estadual o Instituto Social Manoel Moreira D'Nóbrega, localizado na cidade de João Pessoa, neste Estado.
 

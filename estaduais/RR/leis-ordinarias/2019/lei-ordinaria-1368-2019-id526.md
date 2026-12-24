@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1368 DE 24 DE DEZEMBRO DE 2019.
 
 Institui o Dia Estadual de Aniversário da Federação Bandeirantes do Brasil no calendário oficial do estado de Roraima.
@@ -42,8 +38,6 @@ ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:governador@governadoria.rr.gov.br
 

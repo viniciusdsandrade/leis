@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 19/04/2023. 11:52 SEI/GRR - 8416974 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.818, DE 19 DE ABRIL DE 2023.
 
 Altera a denominação da Secretaria de Estado do Índio para Secretaria de Estado dos Povos Indígenas - SEPI, e dá outras providências.
@@ -53,7 +49,7 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 V - Secretaria de Estado dos Povos Indígenas - SEPI; e (NR)
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9347793&infra\_sistema. 1/3 -
+1/3 -
 
 19/04/2023, 11:52 SEI/GRR - 8416974 - Lei Ordinária
 
@@ -88,7 +84,3 @@ Palácio Senador Hélio Campos/RR, 19 de abril de 2023.
 Governador do Estado de Roraima
 
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 19/04/2023, às 11:36, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019. eletrónic
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8374789 e o código CRC AB046DCB.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9347793&infra\_sistema... 2/3

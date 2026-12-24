@@ -55,8 +55,6 @@ XIV - Inancy Rayanne Silva - Presidente da Comissão de Ética da 1ª gestão co
 
 somente por mulheres;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (1 Roraima Assembleia Legislative
 
 XV - Janynnie Matos de Freitas - Técnica em Saúde Bucal, palestrante voluntária sobre prevenção do parto prematuro;
@@ -98,5 +96,3 @@ Palácio Antônio Augusto Martins, 30 de setembro de 2025.
 eputado estadual SOLDADO SAMPAI
 
 residente da A pembleia Legislativa do Estado de Roraima
-
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

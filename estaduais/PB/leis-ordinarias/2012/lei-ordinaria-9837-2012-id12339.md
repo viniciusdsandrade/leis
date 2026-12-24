@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certiiico, para os devidos fins, que esta
+LEI Nº 9.837, DE 06 DE JULHO DE 2012.
 
-LEI foi publicada n o DO E, Nasta Data O XI 0.3=.0.D..1 J. \_ (~0\.Mí c,'O\ 5"cÁ Gerência Exocutiva de Regis tro de Atos o Legislação d:l Ca sa Civil do Governador
-
-LEI N° 9.837 ,DE 06 DE JULHO DE 2012 AUTORIA: DEPUTADO JOÃO HENRrQUE
+AUTORIA: DEPUTADO JOÃO HENRrQUE
 
 Dispõe sobre a exibição de filme publicitário de advertência contra a pedofilia e ao abuso e a exploração sexual de crianças c adolescentes antes das sessões dos cincmas do ·Estado.
 

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C,rtifico, para os devidos fins, que esta
+LEI Nº 9.657, DE 06 DE JANEIRO DE 2012.
 
-LEI foi publicada no DOE, Nesta Ddte,'/50 ,a..-I., O· \_.IJolO f..r( ow,\_." ... ( 'r\_\_' \_---1.....::.' ' 0 \ í./l' ( ' -' O, Gerência EAocutlva do Registro da Atos e i.eSi8laçao ~~....Civlt do \_~
-
-LEI N° 9,657 • DE 06 DE JANEIRO DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Institui o Plano Plurianual do Estado da Paraíba para o periodo 2012-2015.
 

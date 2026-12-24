@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certos, para os devido \*\*. \* 1E: 18 12 Sucias trema xeria eu Prete de Aros e GerEncio Exociva de Registro de Aior e Legislação da Ceca Civil de Govornado
-
-LEI N" 9.277 , DE 17 DEdezembro DE 2010
+LEI Nº 9.277, DE 17 DE DEZEMBRO DE 2010.
 
 AUTORIA: DEPUTADO GUILHERME ALMEIDA
 

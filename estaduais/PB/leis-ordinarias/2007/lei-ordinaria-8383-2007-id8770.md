@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-( ::{~ico, para os devidos fins, que esta L E! f o! publicada no DOE, nesta Data
-
-~4---r ... ., ~ç.. S,) tx ... Gerência Er.:::cutiv<:l de f~egistro de Atos e L(:g:sJaçãv c!3 Ca2o C~vii de Governador
-
-LEI No 8.383 ,DE 13 DE NOVEMBRO DE 2007
+LEI Nº 8.383, DE 13 DE NOVEMBRO DE 2007.
 
 Autoriza remanejamento de dotações e dá outras providências.
 

@@ -51,14 +51,8 @@ c) implementar mecanismos de incentivo à prática de corridas de rua.
 
 Palácio Senador Hélio Campos/RR, 1° de julho de 2026.
 
-(assinatura eletrônica)
-
 FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino
 
 sei® Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do
 
 Estado de Roraima, em 01/07/2026, às 17:54, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletrônica 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 23094423 e o código CRC AF8F0916.
-
-13101.0001749/2026.71 23126992v2

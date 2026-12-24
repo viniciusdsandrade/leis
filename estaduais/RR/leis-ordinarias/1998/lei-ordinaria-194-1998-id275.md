@@ -33,8 +33,6 @@ Parágrafo Único - Para o investimento dos recursos constantes da presente lei,
 
 Parágrafo Único - Em caso de inadimplemento, a União fica autorizada a sacar do Fundo de Participação dos Estados - FPE as importâncias necessárias à satisfação dos compromissos constantes da presente Lei, assumidos pelo Estado.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 **Art. 4o** - O Poder Executivo consignará no Orçamento Plurianual dotações suficientes ao atendimento do pagamento das obrigações constantesda presenteLei.
 
 Art 5o - Esta Lei entra em vigor na data de sua publicação.
@@ -44,8 +42,6 @@ Art 5o - Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos - RR, 23 de Março de 1998.
 
 NEUDO RÍBEIRO/CAMPOS Governador/do Estado de Roraima
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 
 V
 

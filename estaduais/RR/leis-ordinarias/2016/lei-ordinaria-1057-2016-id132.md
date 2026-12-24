@@ -52,5 +52,3 @@ Art. 2°(...)
 Palácio Senador Hélio Campos/RR, 3jHlcp ¥A1° de 2016
 
 CAM^OÍ Governadora do Estadode Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Visla-RR - Brasil E-mail.:gabinclc (figabuov.rr.gov.br Fone/Fax: (95) 21217930/21217932

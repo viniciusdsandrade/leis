@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, par. os devidos tons, Que es~a
+LEI Nº 9.226, DE 21 DE SETEMBRO DE 2010.
 
-LEI foi publicada nO DOE. N••ta Data, t!;iJ;{)~~L ;;pIo ~ 0\ r C1 1(/\ ~Gi\_ ~, Gerência Executiva de RaQístro de Atos e legislaçAo da Casa Civil do Governador
-
-LEI N° 9.226 • DE 21 DE SETEMBRO DE 2010 AUTORIA: DEPUTADO RICARDO BARBOSA
+AUTORIA: DEPUTADO RICARDO BARBOSA
 
 Concede o Título de Cidadão Paraibano ao Senhor Wilson Sales Belchior.
 

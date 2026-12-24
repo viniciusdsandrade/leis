@@ -47,8 +47,6 @@ VIII - as disposi alterações na legislação tributária estadual e medidas pa
 
 IX - as disposições
 
-Praça do Centro Cívico s/h° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 h-X—-"^—\*£
 
 #### CAPÍTULO I DAS PRIORIDADES E METAS DA ADMINISTRAÇÃO PÚBLICA ESTADUAL
@@ -107,8 +105,6 @@ I - não será consignada dotação para investimento com duração superior a u
 
 II - observado o inciso anterior, a inclusão de líovos projetos somente será admitida depois de atendidos adequadamente os projetos\em Andamento e contempladas as despesas de conservação do patrimônio público, conforme disposto no art 45 da Lei Complementam0 101/2000;
 
-Praça do Centro Cívico s/n° • CEP: 69:301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 III - os recursos alocados deverão ser suficientes para a conclusão de uma ou mais unidades de execução do projetoou de uma de suas etapas, neste caso, se a sua duração exceder a mais de um exercício.
 
 **§ 1°** - Entende-se como projeto em andamento, para fins do previsto neste artigo, aquela ação, inclusive uma das suas unidades de execução ou etapas de investimento programado, cuja realização física prevista, até o final do exercício de 2006, seja de, no mínimo, 25% (vinte e cinco por cento) do total programado, independentemente da execução financeira, excluindo-se, dessa regra, os projetos, inclusive suas ações ou etapas, que sejam atendidos com recursos oriundos de operações de crédito ou convênios.
@@ -161,8 +157,6 @@ Art 13. Na elaboração, aprovação e execução da Lei Orçamentária 2007 dev
 
 § 2o Na hipótese de ocorrência do disposto no § 1 ° deste artigo, o Poder Executivo comunicará aos demais Poderes e ao Ministério) Público, até o término do mês subseqüente ao bimestre, o montante que caberá a/cada um na limitação de empenho e da movimentação financeira, especificando os parâmetros adotados e as estimativas de receita e despesa, ficando facultada aos mesmos a distribuição Áa. contenção entre os conjuntos de despesas citados no § 1.° e conseqüentemente^ entre os projetos/atividades/operações especiais contidos nas suas programações orç
 
-Praça do Centro Cívico sM> • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*{95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 § 3o Os Poderes e o Ministério Público do Estado, com base nacomunicação de que trata o § 2.° deste artigo, publicarão ato próprio, até o final do mês subseqüente ao encerramento do respectivo bimestre, promovendo limitação de empenho e movimentação financeira, nos montantes necessários, estabelecendo os montantes disponíveis para empenho e movimentação financeira em cada um dos conjuntos de despesas mencionados no § 1.° deste artigo.
 
 § 4o O Poder Executivo encaminhará à Assembléia Legislativa, no prazo estabelecido no caputdo art. 9.° da Lei Complementar Federal n.° 101, de 4 de maio de 2000, relatório contendo a memória de cálculo das novas estimativas de receita e despesa, revisão das projeções das variáveis de que trata o anexo das Metas Fiscais desta Lei e justificativa da necessidade de limitação de empenho e da movimentação financeira nos percentuais, montantes e critérios estabelecidos nesta Lei.
@@ -180,8 +174,6 @@ I - ao pagamento de precatórios judiciários e sentenças judiciais transitadas
 § 4o- O Poder Executivo apresentará, até o dia 21 de julho de 2006, aos demais Poderes e ao Ministério Público as informações das reeeiTBs^orçamentárias estimadas para o exercício de 2007, inclusive da receitacorrente líquic
 
 Art 15. Para fins de consolidação e encaminhamento da propostaorçamentária do Estado à Assembléia Legislativa, observadas\ as disposições desta Lei, os Poderes Executivo, Legislativo e Judiciário, bem como, o Mhrtstérip Público deverão:
-
-Praça do Centro Cívico s/n° • CEP/69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 l\^^£
 
@@ -210,8 +202,6 @@ I - dotação para pessoal e seus encargos;
 II - serviço da dívida;
 
 III - transferências tributárias constituciona\s/para Municípios;
-
-Praça do Centro Cívico s/n° • CEP: 69>301-380- Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-23447623-9945
 
 IV - de precatórios judiciais;
 
@@ -281,11 +271,7 @@ II - sejam vinculadas a organismos internacionais de natureza filantrópica, ins
 
 Art 27. Os recursos para compor a contrapartida estadual de empréstimos internos e externos e para o pagamento de sinal, amortização, juros e outros encargos, observados os cronogramas financeiros das respectivas operações, não poderão ter destinação diversa das referidas finalidades, exceto se por meio da abertura de créditos adicionais com autorização específica
 
-Art 28. E vedada à inclusão, na Lei Orçamentária A/mal e em seus créditos adicionais, de dotações para atender despesas com pagamento, a qualquer título, a servidor da administração pública estadual, direta ou indireta, por serviços\da/consultoria ou assistência técnica custeados com recursos provenientes de convênios ououtp$ instrumentos congêneres,
-
-Praça do Centro Cívico s/n° • CEP: 69.301-360 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623^344/623-9945
-
-firmados pelos órgãos ou entidades a que pertencer o servidor ou por aquele em que estiver eventualmente em exercício.
+Art 28. E vedada à inclusão, na Lei Orçamentária A/mal e em seus créditos adicionais, de dotações para atender despesas com pagamento, a qualquer título, a servidor da administração pública estadual, direta ou indireta, por serviços\da/consultoria ou assistência técnica custeados com recursos provenientes de convênios ououtp$ instrumentos congêneres, firmados pelos órgãos ou entidades a que pertencer o servidor ou por aquele em que estiver eventualmente em exercício.
 
 **Parágrafo único.** Não se aplica o disposto neste artigo a pesquisadores de instituições de pesquisas e a instrutores de programas de treinamento de recursos humanos.
 
@@ -339,8 +325,6 @@ Art 32. A inclusão de dotações na Lei Orçamentaria de 2007 destinadas ao pag
 
 I - os créditos individualizados por beneficiário, [cujoyvalor seja superior a60 (sessenta) salários-rnínimos, serão objeto de parcelamento em taJéYo (dez) parcelas iguais, anuais e sucessivas, estabelecendo-se que o valor de cada parcBa/não poderá ser inferior a esse valor, excetuando-se o resíduo, se houver; /V
 
-Praça do Centro Cívico s/h° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 II - os precatórios originários de desapropriação de imóvel residencial do credor, desde que comprovadamente único à época da imissão na posse, cujos valores individualizados ultrapassem o limite disposto no inciso I, serão divididos em duas parcelas, iguais e sucessivas, estabelecendo-se que o valor de cada parcela não poderá ser inferior a 60 (sessenta) salários-rnínimos, excetuando-se o resíduo, se houver;
 
 III - será incluída a parcela a ser paga em 2007, decorrente do valor parcelado dos precatórios relativos aos exercícios de 2001 a 2006; e
@@ -361,11 +345,7 @@ Art 34. As transferências voluntárias de recursos para os municípios, consign
 
 § Io ao órgão ou entidade responsável pela/U-ansferênpia de recursos aos municípios caberá:
 
-1- verificar a implementação das condições previstas neste artigo, mediante a apresentação pelo Município de declaração que ateste o cumorimento dessas disposições,
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 - 0oa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
-
-acompanhada dos balanços contábeis 2006 ou de 2005, da Lei Orçamentária de 2007 e dos correspondentes documentos comprobatórios;
+1- verificar a implementação das condições previstas neste artigo, mediante a apresentação pelo Município de declaração que ateste o cumorimento dessas disposições, acompanhada dos balanços contábeis 2006 ou de 2005, da Lei Orçamentária de 2007 e dos correspondentes documentos comprobatórios;
 
 II - proceder ao bloqueio das dotações pertinentes bem como ao empenho e registros contábeis correspondentes no SIAFEM;
 
@@ -391,11 +371,7 @@ art. 26, da Lei Complementar n° 101/2000.
 
 seção n DAS DIRETRIZES DOS ORÇAMENTOS FISCAL E ÚA SEGURIDADE SOCIAL
 
-Art 36. Os orçamentos fiscal e da segurklaaer social compreenderão as receitas e as despesas dos Poderes e do Ministério Público çç> Jsstado, seus órgãos, fundos,
-
-Praça do Centro Cfvico s/h° • CEP: 69.301-360 • Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 • Fax: 0\*\*(95) 623-2
-
-autarquias e fundações instituídas e mantidas pelo Poder Público, bem assim das empresas públicas, das sociedades de economia mista e das demais entidades em que o Estado, direta ou indiretamente, detenha a maioria do capital social com direito a voto e que dele recebam recursos do Tesouro Estadual.
+Art 36. Os orçamentos fiscal e da segurklaaer social compreenderão as receitas e as despesas dos Poderes e do Ministério Público çç> Jsstado, seus órgãos, fundos, autarquias e fundações instituídas e mantidas pelo Poder Público, bem assim das empresas públicas, das sociedades de economia mista e das demais entidades em que o Estado, direta ou indiretamente, detenha a maioria do capital social com direito a voto e que dele recebam recursos do Tesouro Estadual.
 
 § Io Para fins desta Lei e nos termos do art 2o, inciso III, da Lei Complementar 101/2000, serão consideradas empresas estatais dependentes as empresas controladas referidas no caput deste artigo cujos recursos recebidos do Tesouro Estadual sejam destinados ao pagamento de despesas com pessoal ou de custeio em geral ou de capital, devendo a respectiva execução orçamentária e financeira do total das receitas e despesas ser registrada no SIAFEM.
 
@@ -417,8 +393,6 @@ Art 37. O orçamento da seguridade social abrangerá os recursos e dotações de
 
 Art 38. O orçamento de investimento compreendem as empresas em que o Estado, direta ou indiretamente, detenha a maioria do capital socWcom direito a voto, e que recebam recursos do Tesouro Estadual pelas formas previstas no/§)£0 do art. 36 desta Lei.
 
-Praça do Centro Cívico s/h° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0~(95) 623-1410 • Fax: 0\*\*(95)623-2344/623-9945
-
 § Io O orçamento de investimento detalhará, por empresa, as fontes de financiamento, de modo a evidenciar a origem dos recursos, e a despesa, segundo a classificação funcional, as categorias programáticas até seu menor nível, categoria econômica e o grupo de despesa, nos quais serão aplicados os recursos.
 
 § 2o - As empresas estatais cujas receita e despesa constem integralmente no orçamento fiscal, de acordo com o disposto nesta Lei, não comporão o orçamento de que trata este artigo.
@@ -436,8 +410,6 @@ Art 39. As empresas integrantes do orçamento de investimento, para fins de pres
 **Art. 41.** Havendo a necessidade da limitação do empenho das dotações orçamentárias e da movimentação financeira para atingir as metas fiscais previstas no Anexo II desta Lei, adotar-se-ão os seguintes procedimentos:
 
 I - definição, em separado, do percentual de limitação para o conjunto de projetos, atividades finalísticas, atividades de manutenção e op&rações especiais, calculado de forma proporcional à participação dos Poderes e do Mmistério yrolico, no total das dotações fixadas inicialmente na Lei Orçamentária de 2007, em caAcategoria de programação
-
-Praça do Centro Cívico s/rt° • CEP: 69301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95)623-2344/623-8945
 
 r\*\^^^J&
 
@@ -467,8 +439,6 @@ c) outras despesas correntes.
 
 **Art. 43.** Para fins de transposição, remanejamento píTtransferência de recursos de uma categoria de programação para outra, ou de um órgão para outro, fica autorizada a abertura de elementos de despesa àLei Orçamentária Anual, qua/tqo se/izer necessário.
 
-Praça do Centro CfvÉco s/h° • CEP: 69.301-380 • BoaVeta-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/e
-
 ###### SUBSEÇÃO II Dos Créditos Adicionais
 
 **Art. 44.** Os projetos de lei relativos a créditos adicionais apresentados à Assembléia Legislativa e os decretos de créditos suplementares editados pelo Poder Executivo obedecerão, sob pena de nulidade, à forma e aos detalhamentos estabelecidos na Lei Orçamentária Anual.
@@ -488,8 +458,6 @@ CAPITULO III DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO ESTADO COM PESSOAL E EN
 **Art. 47.** As despesas com pessoal e encargos sociais serão estimadas, para o exercício de 2007. com base nas despesas realizadas nos meses de janeiro a maio de 2006. adicionando-se ao somatório da base projetada eventuais acréscimos legais, alterações nos sistemas de remuneração, inclusive subsídios e planos de carreira e admissões para preenchimento de cargos, sem prejuízo do disposto no artigo seguinte/desta Lei, observado, além da legislação pertinente em vigor, os limites previstos na^Lei Complementar n° 101/2000.
 
 **Parágrafo único.** Na estimativa das despesas de q/ie teata 6 caput deste artigo, serão considerados ainda os valores referentes ao 13° salário, férias, Contribuições sociais, impactos do salário mínimo e outras variáveis que afetam as desf^esas/ae pessoal e encargos sociais.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 - BofeVista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 **Art. 48.** Para fins de atendimento no § Io, inciso II, artigo 169, da Constituição Federal, atendido o inciso I do mesmo dispositivo, ficam autorizadas as concessões de quaisquer vantagens, aumentos de remuneração, criação de cargos, empregos e funções, alterações de estrutura de carreiras, bem como, admissões ou contratações de pessoal, a qualquer título.
 
@@ -515,8 +483,6 @@ Lei Complementar n° 101/2000, e aquelas referentes a ressarcimento de despesa d
 
 I - sejam acessórias, instrumentais ou comrJiemeAtares aos assuntos que constituem área decompetência legal e regulamentar do órgão oWentidade;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0~(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 II - não sejam inerentes às categorias funcionais abrangidas por plano de cargos do quadro de pessoal do órgão ou entidade, salvo expressa disposição legal em contrário, ou quando se tratar de cargo ou categoria em extinção.
 
 § 2o Para os efeitos deste artigo, não serão considerados os contratos de terceirização de mão-de-obra para execução de serviços de limpeza, vigilância e segurança patrimonial e outros de atividades-meio, desde que as categorias funcionais específicas existentes no quadro de pessoal do órgão ou entidade sejam remanescentes de fusões institucionais ou de quadros anteriores, não comportando a existência de vagas para novas admissões ou contratações.
@@ -538,8 +504,6 @@ IV - geração de receita própria pelas entidades da administração indireta, 
 CAPITULO V DA POLÍTICA DE APLICAÇÃO DE RECURSOS PELAS AGÊNCIAS FINANCEIRAS ESTADUAIS DE FOMENTO
 
 **Art. 52.** A concessão de crédito, mediante financiamento e prestação de garantias, fianças e/ou avais, por agência financeira oficial de fomento do Estado, além da sua compatibilização com as diretrizes do Plano Plurianual 2004-^307/ observará as seguintes linhas de aplicações:
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 -/Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 • Fax: 0\*\*(95) 623-23447623-9945
 
 I - fortalecimento da agricultura familiar através do financiamento das atividades agropecuárias e outras exploradas pelo emprego direto da força de trabalho do produtor rural e da sua família;
 
@@ -577,11 +541,7 @@ IV - discriminação da legislação da receita e^da^espesa, referente aos orça
 
 V - demonstrativos e informações complemente
 
-§ Io O anexo dos orçamentos fiscal e da seguridade social será composto de quadros ou demonstrativos, com dados consolidados e isolados, inclusive dos referenciados
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-no art 22 da Lei Federal n° 4.320, de 17 de março de 1964, observadas as alterações posteriores, conforme a seguir discriminados:
+§ Io O anexo dos orçamentos fiscal e da seguridade social será composto de quadros ou demonstrativos, com dados consolidados e isolados, inclusive dos referenciados no art 22 da Lei Federal n° 4.320, de 17 de março de 1964, observadas as alterações posteriores, conforme a seguir discriminados:
 
 I - a receita e despesa, segundo as categorias econômicas, de forma a evidenciar o déficit ou superávit corrente, na forma do Anexo I integrante da Lei n° 4.320/64;
 
@@ -634,8 +594,6 @@ IV - Projeto: instrumento de programação para alcançar o objetivo de um progr
 V - Atividade: instrumento de Bíogramação para alcançar o objetivo de um programa, envolvendo um conjunto de operações que se realizam de modo contínuo e permanente, das quais resulta um produto necessário à manutenção da ação do governo;
 
 VI - Operação Especial: instrumento que engloba despesas que não contribuem para a manutenção das ações de governo, dàs guaiy não resulta um produto, e não geram contraprestação direta sob a forma de bens e
-
-Praça do Centro Cívico s/n? • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX. 0\*\*(95) 623-1410 • Fax 0\*\*(95) 623-2344/623-9945
 
 § Io Para fins de planejamento e orçamento, considera-se categoria de programação a denominação genérica que engloba programa, atividade, projeto e operação especial, e o termo ação, a que engloba as três últimas categorias.
 
@@ -699,8 +657,6 @@ CAPITULO vn DAS DISPOSIÇÕES FINAIS
 
 **Art. 61.** Para efeito do art. 16 da Lei Complementar 101/2000, as informações exigidas nos incisos I e II do mencionado artigo dalLei Complementar integrarão o processo administrativo de que trata o art 38, da Lei Rederal/n° 8.666/1993, assim como os procedimentos relativos à dispensa ou mexigibilidaWqé licitação e de desapropriação de imóveis urbanos a que se refereo § 3o, do art. 182,da Constituição Federal;
 
-Praça do Centro Cívico s/h° • CEP: 69.301-380 - Boa Vista-RR - Brasil PABXr 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 **Art. 62.** Para cumprimento do disposto no art. 42, da Lei Complementar 101/2000, considera-se:
 
 I - contraída a obrigação no momento da formalização do contrato administrativo ou outro instrumento congênere;
@@ -716,8 +672,6 @@ II - compromissadas, no caso de despesas relativas à prestação de serviços j
 **Art. 66.** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos, 26 de Julho de 2006.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 ANEXO I METAS E PRIORIDADES LEIS DE DIRETRIZES ORÇAMENTÁRIA-2007
 
@@ -756,8 +710,6 @@ Tribunal aparelhado Unidade AT
 => Realização de Fiscalização Orçamentária, Financeirae Contábil
 
 Auditoria Realizada Unidade 121
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 v-V—^—/La>
 
@@ -805,8 +757,6 @@ Município Assessorado AT 15
 
 Município Apoiado AT 15
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 Formulação e Implementação de Projetos de Induçãoao DesenvolvimentoLocal e Sustentável e de Fortalecimento a Cidadania Município Atendido Unidade PJ 15
 
 Formulação e Implementação do Sistemade Informações Municipais e Monitoramento das AçõesMunicipais e dos InvestimentosEstaduais nos Municípios Sistema Implantado Percentual PJ 27
@@ -848,10 +798,6 @@ Manutenção Realizada Unidade AT
 Postos e Agências Reformados e Equipados PJ
 
 PROGRAMA: Operacionalização da Representação Civil e Políticado G OBJETIVO: PromoverAssessoramentoDireto ao Governador, em Assuntos deNi Social e Parlamentar.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Ações Unid Tipo 2007 Produto Medida
 
@@ -907,11 +853,7 @@ Precatório Pago OE
 
 Recursos Transferidos bde OE
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 r^\\_..'~--\_A'-
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Transferência de Recursosao FundoNacionalde Segurança e Educação de Trânsito-FUNSET
 
@@ -961,10 +903,6 @@ Museu Aparelhado Unidade
 
 Pessoa Capacitada Pessoa 100
 
-Praça do Centro Ctvêco s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 => Desenvolvimentodas Plataformas Tecnológicaspara o Desenvolvimento Sustentável APLs Apoiadas Unidade PJ
 
 => Infra-estrutura do Museu Integrado de Roraima
@@ -1013,11 +951,7 @@ Documento Unidade 18
 
 => Operacionalizaçãodo Fundo de Modernizaçãoe Desenvolvimento Fazendário - FUNSEFAZ
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax:0\*\*(95)623-2344/623-9945
-
 r-A\_^"\*^£.
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Fundo Operaãonalizado Unidade AT
 
@@ -1063,11 +997,7 @@ Patrimônio Gerenciado Unidade AT
 
 Unidade Ampliada 400
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX. 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 >\\_^^M~«,
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Aparelhamento e Reaparelhamento das Unidades da Administração
 
@@ -1115,11 +1045,7 @@ Plano Implementado UnidadeX PJ 25
 
 Rede Implantada Percentual V PJ 25
 
-Praça do Centro Cívico s/W»• CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 rA\_-^-^i
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 Modernização e Ampliação da Infra-estruturaem TJ.
 
@@ -1166,8 +1092,6 @@ ManifestaçãoProduzida tudade AT 7.000
 => Assessoramento Jurídico
 
 Parecer Realizado AT 39.000
-
-Praça do Centro Cívico s/n°•CEP: 69.301-380/- Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 A\_,---^£--|A
 
@@ -1221,8 +1145,6 @@ SistemaModernizado PJ 30
 
 Pessoa Atendida AT 5.000
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX- 0\*\*(95)623-1410 • Fax:0\*\*(95)623-2344/623-9945
-
 r-\\_-^^£
 
 PROGRAMA: Telecomunicaçõespara o Interior OBJETIVO: Integrara População Atravésdas Telecomunicações.
@@ -1274,8 +1196,6 @@ PROGRAMA: Geraçãode EnergiaElétrica OBJETIVO: Ampliar a Capacidade de Geraç�
 Ações Tipo 2007 Produto
 
 => Formulação e Implementação da Políticade Energia no Estado
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95)623-2344/623-9945
 
 Política Implementada N°de AT 4 Eventos => ManutençãoAdministrativada CompanhiaEnergéticade Roraima
 
@@ -1333,10 +1253,6 @@ Rede Expandida Km 60
 
 Rede Mantida Km 400
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 Manutenção das Redes de Distribuição
 
 Rede Elétrica Mantida km AT 455
@@ -1387,11 +1303,7 @@ Ponte Construída PJ 25
 
 Porto Construído PJ
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX 0~(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 v\\_-^--\_A-1a
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 => Desenvolvimentoda Infra-estruturade Transportes
 
@@ -1447,8 +1359,6 @@ Palácio Senador HéOo Campos Praça do Centro Cívico s/n° • CEP: 69.301-380
 
 i-A—-^-JÍL\*
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 PROGRAMA: Estratégia Institucional da Infra-estrutura OBJETIVO: Promover a Consolidação e Ampliaçãoda Malha Viária.
 
 Ações Unid Tipo 2007 Produto Medida
@@ -1494,8 +1404,6 @@ Produto Processado AT 1.460
 => Apoio a Comercialização da Produção Agrícola
 
 Produto Comercializado AT 30.000
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 => Construção da Central de Abastecimento
 
@@ -1553,11 +1461,7 @@ Produtor Assistido 12.000
 
 Evento Apoiado 12
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95)623-2344/623-9945
-
 r-^\\_-^v-~^-<
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 PROGRAMA: Desenvolvimento dos Setores Produtivos OBJETIVO: Melhoraro desempenho dos setores produtivos
 
@@ -1607,11 +1511,7 @@ Ações Unid 2007 Produto Medida
 
 Produtor Assistido Pessoa 25
 
-Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 -x-^-^JÁ^
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 => Apoio ao Desenvolvimentoda Produção Animal
 
@@ -1661,8 +1561,6 @@ Ações Unid 2007 Produto Medida
 
 Tipo de Programa: 2 Gestão de Políticas Públicas
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 PROGRAMA: Meio Ambiente e Desenvolvimento Sustentável OBJETIVO: Fortalecer e Ampliar osMecanismos deGestão Ambientale Viabihzar aAdoção deModelos de Desenvolvimento Sustentável no Estado.
 
 Ações Unid Tqw 2007 Produto Medida
@@ -1705,8 +1603,6 @@ Unidade A tendida Unidade
 
 Unidade Construída Unidade
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
-
 PROGRAMA: Qualificaçãode Profissionaispara a Educação OBJETIVO: Habilitare CapacitarosProfissionaisdaÁrea de Educaçãopara oAperfeiçoamento doEnsino Público
 
 Ações Unid Tipo 2007 Produto Medida
@@ -1747,11 +1643,7 @@ Ações Unid 2007 Produto Medida
 
 Biblioteca Atendida Unidade
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0"(95) 623-2344/623-9945
-
 -\\_^^j£'\
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 => Construção deUnidades eÁreas deLazerComponentes doPatrimônio Cultural
 
@@ -1800,8 +1692,6 @@ Unidade Reformada PJ 51
 => ReintegraçãoSocial
 
 Pessoa Reintegrada AT 70
-
-Praça do Centro Cívico s/ri» • CEP: 69.301-380• BoaVista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 PROGRAMA:Segurança e Defesa do Cidadão OBJETIVO: Promover a DefesadoCidadão, Aprimorando a Capacidade Gerencial e Operacional dosÓrgãos de Segurança
 
@@ -1859,8 +1749,6 @@ SistemaImplantado Unidt
 
 Veiculo Licenciado Unidade Ntf AT 54.000
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
-
 r-\\_^-^-^'
 
 PROGRAMA: Segurançae Defesa do Cidadão OBJETIVO: Promover aDefesa doCidadão, Aprimorando aCapacidade Gerencial e Operacional dosÓrgãos de Segurança
@@ -1900,8 +1788,6 @@ Municipios Assessorados Unidade AT 15
 Municipios Assessorados Unidade 15
 
 => Implementação do Programa Vigilância Epidenúològica e Ambiental, Prevenção e Controle de Doenças Municipios Atendidos Unidade 15
-
-Praça do Centro Cívico siri9• CEP: 69.301-380 • Boa Vista-RR - Brasil PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 PROGRAMA: Habitaçõesde InteresseSocial OBJETIVO: Permitiro Acesso aMoradia, visando a Redução doDéficitHabitacional deacordo com a LOAS.
 
@@ -1951,8 +1837,6 @@ Pessoa Beneficiada 6.000
 
 => Reforma das Unidades deAtendimento paraGeração de Trabalho, Emprego e Renda UnidadeAdequada e Equipada Unidade
 
-Praça do Centro Cívico s/n° • CEP:69.301-380 • Boa Vista-RR -Brasil PABX: 0"(95) 623-1410 • Fax:0\*\*(95)623-2344/623-9945
-
 'IA- 1Si..',••.•. '• '.' .:'-.4:.-'• >;"• •'•" '-'
 
 . í •ír/í-" :.'"A , V •;; • .V :.",
@@ -1972,8 +1856,6 @@ s-i.a-.u :•
 •ii''-i' luní. ^(•'t;:fiC-i(,
 
 ~\\_^~^JLl^
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 PROGRAMA: ProteçãoSocial Especial OBJETIVO: Garantir o direito à assistênciade pessoas em risco pessoal e social no Estado
 
@@ -2019,11 +1901,7 @@ Consumidor Atendido AT 9.443
 
 Instrumento Aferido AT 5.571
 
-Praça do Centro Cívicos/h° - CEP:69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95)623-2344/623-9945
-
 ->\\_—-^^M"\
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 => Serviçode Inspeção e Segurança Veicular
 
@@ -2072,8 +1950,6 @@ Profissional Capacitado e Habilitado 370
 => Reforma das Unidades Educacionais da Educação Superior
 
 Unidade Reformada
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380• Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax 0\*\*(95) 623-2344/623-9945
 
 --•\\_-'"--\_^í^
 
@@ -2125,11 +2001,7 @@ Unidade Construída M2 5.705
 
 ServiçosImplementados Unidade /\ A 12
 
-Praça do Centro Cívico s/n°• CEP: 69.301-380 • BoaVista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95)623-2344/623-9945
-
 ^•\\_—'~^jj,--
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 => Implementação e Melhoria dos Serviçosde Atenção Médico-Hospitalares
 
@@ -2189,11 +2061,7 @@ Unidade Mantida Unidade AT 76
 
 Unidade Mantida Unidade 266
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • BoaVfeta-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 \^^ji\
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Manutenção e Fortalecimento daEducaçãoInfantil
 
@@ -2247,8 +2115,6 @@ UnidadeAparelhada Unidade
 
 Projeto Apoiado Unidade 20
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vfeta-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 => Construçãode Unidadesde Proteção SocialBásica
 
 Unidade Construída Unidade PJ
@@ -2297,11 +2163,7 @@ Ações Unid 2007 Produto Medida
 
 Comunidade Indígena Atendida Unidade 70
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vfeta-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95)623-2344/623-9945
-
 r\^^j!L
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 \*> Apoio os AçõesSociais aos Povos Indígenas
 
@@ -2313,11 +2175,7 @@ ComunidadesIndígenasAtendidas AT 256
 
 \*> Promoção daIdentidade Étnica ePatrimônio Sóão-Cultural dosPovos Indígenas Comunidade Beneficiada AT 32
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vfeta-RR - Brasil PABX- 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 X^.J.
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO II
 
@@ -2343,8 +2201,6 @@ I - RECEITAS FISCAIS
 
 Total das Receitas Fiscais (I) 1.048.485 1.147.711 1.205/097 1.253.301 1.319.099 1.371.863
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 As J.
 
 Contn.
@@ -2364,8 +2220,6 @@ Total das Despesas Fiscais (II) 1.004.359 1.099.409 1.154.379 1.20D.555 / 1.263.
 III - RESULTADO PRIMÁRIO (I - II) 44.126 48.302 50.718 sM 55.515 57.736
 
 FONTE: Secretaria de Estado da Fazenda/ Lei Orçamentária Anual 2006.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 r\-—-\*£
 
@@ -2391,8 +2245,6 @@ Praçado Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX
 
 \--^1
 
-"Amazônia: Patrimônio dos Brasileiros "
-
 ANEXO IV EVOLUÇÃO DO PATRIMÔNIO LÍQUIDO DETALHAMENTO DO BALANÇO PATRIMONIAL DO ESTADO ( Art. 4o ,§ 2o, Inciso III, da Lei Complementar n° 101, de 2000)
 
 1. PATRIMÔNIO 2004 2005 2006 PIB=4.5 LIQUIDO Valor % Valor % Valor ( % Projeção ) Patrimônio/ Capital 648.638.358,3 100 848.786.521, 10 922.461.191.77 100 1 69 0 Reservas 0,00 0,00 /ó!oo ] Resultado Acumulado 0,00 0,00
@@ -2415,8 +2267,6 @@ Outras Despesas de Capital 0,00 0,00 \ o\)o
 
 III- SALDO A APLICAR (MI) 0,00 0,00 ^ # Fonte: Balanços Gerais do Estado de Roraima Secretaria de Estado da Fazenda - Departamento de Contabilidade
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 V-^.
 
 ## ANEXO V
@@ -2428,8 +2278,6 @@ Art 4o, § 2o, Inciso IV,a, da Lei Complementar n° 101 de 2000. AVALIAÇÃO DA 
 QUADRO 5- Projeção Atuarial
 
 Ano ROCSÜSI Despesas Seldo 2005 37.482241.78 2.169.167.72 35.313.074.05 2006 36.955.938.13 3.963.041.06 32.992.895.08 2007 33.300.391.67 4.355.746.44 32.445.145.23 2008 36.648.980.95 4.724.78a 89 31.924.192.06 2009 36292.466.56 5.370.411.62 31.022.054.94 2010 36.167289.59 5.995.087.33 30.172.202.26 2011 35 J89B.917.87 5.766207,80 29.132.710.07 2012 34516.045.23 9.151.989.14 25.664.056.14 2013 34252.79a68 10.670.252.38 23.582.541.30 2014 32.723.510.23 14.292.080,70 13.431.429,53 2016 31.986.916.31 16.316.941.25 15.669.975.06 2016 31243265.84 13.554.339.27 12.689.026.58 2017 30284.017.28 21.448.122.38 8 835 £94.90 2018 29239.071.56 24.336.588.34 4.952.483.22 2019 28237.708.19 27.590.234.77 747.473.42 2020 27.188261.17 31.302.161.92 -4.113.900.75 2021 26.050.086.40 35.058.957.65 -9.003.371.25 2022 24554.524.73 39.262.298.36 -14.407.774.13 2023 23.715.115.25 43.323.760.74 -19.608.645.49 2024 22.458.940.47 48.066.105.57 -25.607.165,10 2025 21259.087.88 52.579.016.47 -31.319.928.59 2026 19.926 JO 37.70 57.602.517.34 -37576.479.64 2027 15229520.82 73.467.117.97 -57.637.297.15 2028 14.570.974.71 78.204.647.05 -63j633.672.33 2029 13245.597.45 33.131.543.73 -69.93S.94fc28-\ 2030 11.957.983.01 87.985.35S. 57 -76.02Pi373.56 \ 2031 10.551.197.70 93.226.349.09 -82.675.651.39 / 2032 9.282.326.99 97.889.958,04 -88.6(07.631.05 / 2033 7.127.720.54 105.956.073.54 -98.828.352.99 / 2034 5.880.176.48 110.414.166.43 -l04.Aa3.989.96'
-
-Praça do Centro Cívico siri\* • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 QUADRO 5- Projeção Atuarial xoniinuaçao)
 
@@ -2443,8 +2291,6 @@ QUADRO 5 - Projeção Atuarial :continua:3oi Ano Receia Despesas Saldo
 
 Fonte: Avaliação Atuarial 2005.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0"(95) 623-2344/623-9945
-
 r\^.JL
 
 ## ANEXO VI
@@ -2456,10 +2302,6 @@ LEI DE DIRETRIZES ORÇAMENTÁRIAS RENÚNCIA FISCAL (ART. 4", § 2", V. da Lei Co
 ICMS 8.826 9.592 10.455 Isenção Micro Empresa - Lei 124 96 ICMS 5.597 6.083 6.630 Isenção Grão Norte Lei 21598; máq e complem agrícolas Conv 62 03 ICMS 33» 359 391 Crédito Programa 1 Emprego- Lei 334 02 ICMS Isenção Artesanato - Convênio 32 95 ICMS 18 20 21 Isenção Cadeira de Rodas paraDeficientes Convênio 47 97 ICMS 838 911 992 Isenção Hortifnítigranjeiros- Convênio 44 75 ICMS 1.031 1.121 1.221 Isenção Leite in luituru - Convênio 07 77 ICMS 18 20 21 Isenção Equipamentos deInformática SEFAZ Convênio 94 96:61 97 ICMS Isenção veiculo adaptado p deficiente físico Convênio 77 04 ICMS 427 464 Mb Isenção Codesaima - Convênio 16 91 ICMS 3.882 4.219 4.598 Isenção. Redução Base Cálculo Insinuo Agropecuário Convênio 100 97 ICMS 4.891 5.315 5.793 Isenção Exportação ZFM - Convênio 65 88 ICMS 5.217 5.669 6.179 Outras Isenções. ConcedidasAtravésde Comemos ICMS 246 267 291 Outras ReduçõesBase CálculoConcedidasAtravés^onvénios SUB-TOTAL 01 38.131 40.629 37.109 IPVA 74 80 87 Redução de aliquota - Lei 291 01 IPVA Isenção de veiculo de propriedade de deficiente físjco LeiÍ>M97 2005 IPVA 602 654 712 Isenção Táxi e Máq Agric Lei 059 93 - Projeto Grãò^Iorte Xei 215 98 SUB-TOTAL 02 617 742 808 S TOTAL 38.748 41.371 37.917 (1+2)
 
 1 - FONTE: SEFAZ/DEPTO DA RECEITA 2- Projeção com base na reestimativa dareceita orçada para 2007. mais o PIB de4,75% e o IGP-DI de4,50% para 2008 PIB 5,00% e IGP-DI 4,00% e para2009 PIB 5,25% e 4,00%.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 ANEXO v n
 
@@ -2479,11 +2321,7 @@ Especificação 2007 2008 2009 PIB 4,75% 5% 5,25% IGP-DI 4,5% 4% 4%
 
 Desse modo, as Receitas Fiscais e Despesas Fiscais do Estado projetadas para 2007, conforme anexo H, contam com o valor total de R$ 1.147.711 milhões e o resultado primário estimado atinge um montante de R$ 24 milhões.
 
-O Estado de Roraima, acumulou ao longo de sua trajetória fiscal/ diversos compromissos que podem afetar o equilíbrio fiscal. Não obstante, esses compromissos
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX 0\*\*(95)623-1410 • Fax 0\*\*(95)623-2344/623-9945
-
-estão sendo avaliados e liquidados. Além disso, o Estado busca o equilíbrio financeiro, adotando medidas como:
+O Estado de Roraima, acumulou ao longo de sua trajetória fiscal/ diversos compromissos que podem afetar o equilíbrio fiscal. Não obstante, esses compromissos estão sendo avaliados e liquidados. Além disso, o Estado busca o equilíbrio financeiro, adotando medidas como:
 
 I. Renegociação da dívida fundada e flutuante; II. Incremento de receitas próprias através da melhoria na qualidade da tributação, combate a sonegação e evasão fiscal; III. Contingenciamento de recursos e normatização da execução orçamentária. IV. Implementação do comitê Gestor do Estado de Roraima. V. Implantação do Programa de Reforma Organizacional e Administrativa do Estado de Roraima- PROAGE.
 
@@ -2496,10 +2334,6 @@ Dessa forma, Roraima compatibiliza sua política econômica doméstica com a pol
 n - DOS RISCOS n.i- DÍVIDA
 
 Os riscos da Dívida Pública Estadual são decorrentes de variações das taxas de juros e de câmbio, afetando o volume de recursos necessários ao pagamento do sepóçç e do estoque da dívida. É importante ressaltar que um volume significativo da Dívj< se deve a controvérsias sobre indexação e controle de preços praticados dui estabilização e das soluções propostas para sua compensação, questionamentos judiciaisjunto a União estão sendoefetivados pelo Governo
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR f Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 O esforço para atingir o equilíbrio financeiro é influenciado pela conjuntura econômica nacional e pelas própriascaracterísticas da economia local.
 
@@ -2514,10 +2348,6 @@ A renúncia de receitas é um outro fator que afeta as receitas do tesouro, vist
 Por outro lado, o Estado deve buscar, uma política de expansão da arrecadação própria por incremento do esforço de arrecadação e do crescimento econômico. Por fim, asmetas fiscais podem serafetadas por vários fatores. No momento evidenciam-se as mais coerentes.
 
 Em suma, as metas fixadas confirmam o comprometimento do [Governo Estadual com aresponsabilidade fiscal, contribuindo para aestabilidade das contas! públicas e propiciando a criação das condições necessárias para o crescimentjr\sustentado com inclusão social.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 ANEXO Vffl
 
@@ -2541,8 +2371,6 @@ Dívida Financeira / Receita Líquida Real
 
 Prevista Realizada 1 1,00 —üiV
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 Fonte: Balanços Gerais/Sefaz
 
 Conforme valores apresentados acima, podemos observar que a Meta 1 foi atingida de maneira satisfatória, considerando que o Estado manteve a Dívida / Receita Líquida Real abaixo de 1.
@@ -2557,8 +2385,6 @@ No resultado obtido foi considerado o cancelamento de Restos a Pagar não Proces
 
 c) META 3 =DESPESAS COM FUNCIONALISMO PÚBLICO A Meta 3 do Programa de Ajuste Fiscal, consiste em limitar as despesas com pessoal em 60% da Receita Corrente Líquida (RCL). Conforme contido no Programa, a projeção de comprometimento da Receita Corrente Liquida com despesa de pessoal e a meta realizada no exercido 2005, são as seguintes: Despesa com Pessoal / Receita Corrente Liquidarem %)
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 43,28 I 40,58 Fonte: Balanços Gerais/Sefaz Observa-se, conforme demonstrativo acima, que o Estado cumpriu a meta, alcançando um resultado de 40,58% do comprometimento da RCL, ficando dentro do previsto, que era de 43,28%. Podemos registrar que o concurso público para contratação de pessoal em diversas áreas, dentro da real necessidade do Estado, proporcionou condições suficientes para o alcance da meta prevista, o que poderá trazer em definitivo o equilíbrio das despesas compessoal.
 
 d) META 4 =RECEITA DE ARRECADAÇÃO PRÓPRIA Nesta meta do Programa, o Estado se comprometeu em alcançar o valor total mínimo de R$ 197 milhões de Receita de Arrecadação Própria, conforme quadroabaixo:
@@ -2570,10 +2396,6 @@ Prevista Realizada 197 205 Fonte: Balanços Gerais/Sefaz
 Os valores acima consideraram as projeções e as arrecadações efetivadas no exercício 2005, as receitas tributárias (ICMS, IPVA, Taxa e ITCD), receitas de contribuições, receitas patrimoniais, receitas de serviços e outras receitas correntes e de capital.
 
 O resultado obtido se deve em decorrência da intensificação do Controle do Sistema de Arrecadação por substituição tributária; monitoramento e/fiscalização efetiva dos cem maiores contribuintes do Estado; e a utilização do Sistema dj( Controle Tributário da Sefaz / Portal Encate.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 e) META 5 = REFORMA DO ESTADO, AJUSTE PATRIMONIAL E ALIENAÇÃO DE ATIVOS
 
@@ -2601,8 +2423,6 @@ O Estado não cumpriu o compromisso, porque, embora jtenha sido formalmente cons
 
 to Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
-"Amazônia: Patrimônio dos Brasileiros "
-
 do Estado, na prática verificou-se que tal comissão ainda não exerce pleno acompanhamento do Programa de Ajuste Fiscal.
 
 f) manter gestões junto a Assembléia Legislativa do Estado visando aprovação do projeto que tramita naquele poder objetivando a extinção da Companhia de Desenvolvimento do estado - Codesaima.
@@ -2620,7 +2440,5 @@ A Meta 6 consiste em limitar os gastos com investimentos aos percentuais da Rece
 Despesas com Investimento/Receita Líquida Real em %
 
 Prevista Realiz ada 14,23 Fonte: Balanços Gerais/Sefaz
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 \ A

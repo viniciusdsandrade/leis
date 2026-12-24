@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certll!CG, para os devidos fin.:: "'re t;st& :\_EI foi pJbhcadC! no DOE, ne:sW Data
+LEI Nº 8.934, DE 27 DE OUTUBRO DE 2009.
 
-~tK~\_::;,{ .\_ Gerém:la Executiv.'l d~ Regi~lro de A,-(,:;. e 1 "'o'~la':~o m C~S3 C'VII do Gn"ernat1r:~
-
-LEI N° 8.934 ,DE 27 DE OUTUBRO DE 2009 AUTORIA: DEPUT ADO NIVALDO MANOEL
+AUTORIA: DEPUT ADO NIVALDO MANOEL
 
 Concede o título de Cidadão Paraibano ao Senbor Francisco Olímpio Queiroga.
 

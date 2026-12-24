@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1014 DE 17 DE SETEMBRO DE 2015.
 
 Institui o dia 14 de junho como o Dia Estadual do Doador de Sangue no Território do Estado de Roraima. g I « A GOVERNADORA DO ESTADO DE RORAIMA: ^ Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -36,5 +34,3 @@ w Art. Io E instituído o dia 14 de junho como o "Dia Estadual do Doador de Sang
 Palácio Senador Hélio Campos/RR, 17 de setembro de 2015.
 
 CAMPOSX Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete i7jgabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930 / 21217932 -R0<U,MA- jose.lessa - 15/09/2015 09:26:38

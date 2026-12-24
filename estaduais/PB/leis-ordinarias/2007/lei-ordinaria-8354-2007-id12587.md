@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertIfico. para os devidos fins, Que e1)
-
-LEI foi PUiôlCada no DOE, nesta Dala :JLt 101- Ioh.vx GerênclaifxeCUiív8 de Registro,de AiOll e Le9'slaçao da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.354 ,DE 19 DE OUTUBRO DE 2007
+LEI Nº 8.354, DE 19 DE OUTUBRO DE 2007.
 
 Dispõe sobre a obrigatoriedade de afIXação de cartazes com informações sobre doenças sexualmente transmissíveis - DST's - nos sanitários públicos do Estado da Paraíba.
 

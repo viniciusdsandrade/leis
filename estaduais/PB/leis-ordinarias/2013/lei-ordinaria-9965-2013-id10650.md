@@ -10,18 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/10650"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2013/10650/10650_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.965, de 20 de fevereiro de 2013
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os deviaca lins, que esta LE! foi publicada no DO E Nesta Raia 21/28/13
-
-Gerencia Executiva Ce Casua o Legislação da Casa Cra de Oerem...
-
-ESTADO DA PARAÍBA
-
-, DE DE fevereiro DE 2013.
+LEI Nº 9.965, DE 20 DE FEVEREIRO DE 2013.
 
 AUTORIA: TRIBUNAL DE CONTAS 20 DO ESTADO
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 364, DE 29 DE DEZEMBRO DE 2025.
 
 Dispõe sobre a criação da Delegacia de Recuperação de Ativos, altera a Lei Complementar n° 055, de 31 de dezembro de 2001, a Lei Complementar n° 131, de 8 de abril de 2008, e a Lei n° 1.240, de 22 de janeiro de 2018, que trata do Fundo de Modernização, Manutenção e Desenvolvimento da Polícia Civil do Estado de Roraima - Fundespol/RR, e dá outras providências.
@@ -60,8 +58,6 @@ a) 1 (uma) função gratificada de Delegado Titular de Polícia (FDAS-VI);
 b) 1 (uma) função de Escrivão-Chefe de Cartório de Delegacia (FGPC-IV); e
 
 c) 1 (uma) função de Agente-Chefe de Investigações de Delegacia (FGPCV)." (NR)
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22632999&infra\_sistem... 1/6
 
 **Art. 2°** O Caput do art. 49 da Lei Complementar n° 55, de 2001, passa a vigorar com a seguinte redação:
 
@@ -195,8 +191,6 @@ III - Agente-Chefe de Investigações de Delegacia (FGPC-V): 43 (quarenta e trê
 
 **Art. 12.** A Lei n° 1.240, de 22 de janeiro de 2018, passa a vigorar com as seguintes alterações:
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22632999&infra\_sistem... 4/6
-
 "Art. 5° [...]
 
 III - 30% (trinta por cento) dos recursos resultantes da alienação de bens apreendidos e arrecadados pela Polícia Civil de Roraima, leiloados pelo Poder Judiciário;
@@ -235,9 +229,7 @@ Governador do Estado de Roraima
 |---|---|
 | assinatura | Roraima, em 29/12/2025, às 20:43, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019. |
 | eletrônica |  |
-|  | https://sei.rr.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=22632999&infra_sistem….. 5/6 |
-
-A autenticidade do documento pode ser conferida no endereço https://sei.ur. gov.br/autenticar informando o código verificador 20652957 e o código CRC FEC1067B.
+|  | 5/6 |
 
 ANEXO ÚNICO
 
@@ -248,7 +240,3 @@ QUADRO DA CARREIRA DE DELEGADOS DA POLÍCIA CIVIL DO ESTADO DE RORAIMA CARGO
 Delegado de Polícia Classe Especial
 
 Delegado de Polícia Classe Intermediária Delegado de Polícia Classe Substituta Delegado de Polícia Classe Inicial
-
-19105.020264/2025.04 20688494v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22:632999&infra\_sistem... 6/6

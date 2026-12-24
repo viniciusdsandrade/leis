@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlflco, psm os devidos fins, que éàfe lpl P'ubjll;aóa riqJ:IOE. nesta Data
-
-LEI N" 8.220 , DE 14 DE MAIO DE2007
+LEI Nº 8.220, DE 14 DE MAIO DE 2007.
 
 Autoriza a transferência de uma faixa de terra do domínio do Estado da Paralba, por doação, para o Municlpio de João Pessoa.
 

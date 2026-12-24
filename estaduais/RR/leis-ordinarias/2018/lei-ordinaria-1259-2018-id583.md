@@ -33,8 +33,6 @@ Palácio Senador Hélio Campos, 12 de março de 018. a É
 
 ,a,00 1 SUELY CA1V11) • Governadora do Estado e otnima
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - ã Vista-RR — Brasil 1 Fone/Fax: (95) 21217930 / 2121'7932 I
-
 ANEXO ÚNICO
 
 Tabela 1 (Altera a tabela do Anexo C da Lei ?25/2013)
@@ -44,5 +42,3 @@ Tabela 2 (Altera a tabela do Anexo I da Lei no \*25/2013)
 DESCRIÇÃO SUMÁRIA DOS CARGOS M COMISSÃO
 
 O exercício do carg de Assessor Especial consiste em assessorar o Procurailor-Geral de Contas nas atividades MPC/DAS-3 ASSESSOR ESPECIAL institucionais e jurisdicionais — quando cabível — pesquisando e miinitando os atos procedimentais afetos à atuação instituc4mill do Ministério Público de Contas.
-
-Praça do Centro Cívico s/& - CEP: 69.301-380 -Boa Vista-RR — Brasil 2 Fone/Fax: (95) 21217930 / 21217982

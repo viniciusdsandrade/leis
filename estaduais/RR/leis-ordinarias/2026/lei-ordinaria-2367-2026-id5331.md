@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.367, DE 1º DE ABRIL DE 2026.
 
 Aprova a prorrogação do prazo de duração das Secretarias de Estado Extraordinárias que especifica.
@@ -35,8 +31,6 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 Palácio Senador Hélio Campos/RR, 1º de abril de 2026.
 
-(assinatura eletrônica)
-
 EDILSON DAMIÃO LIMA
 
 Governador do Estado de Roraima
@@ -44,7 +38,3 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Edilson Damião sei! 8 Lima, Governador do Estado de Roraima, em 01/04/2026, às assinatura 22:53, conforme Art. 5°, XIII, "b", do Decreto Nº 27.971- eletronicz
 
 E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21863341 e o código CRC 07CF1D16.
-
-13101.0000321/2024.49 21864103v2

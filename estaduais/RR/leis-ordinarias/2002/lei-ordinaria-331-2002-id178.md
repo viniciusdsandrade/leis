@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA 'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 331 de 19 de Abril de 2002.
 
 "Dispõe sobre a revisão geral anual das remunerações, das aposentadorias e pensões dos Servidores Públicos Estaduais dos Poderes Executivo, Legislativo e Judiciário do Estado, das Autarquias e Fundações Públicas Estaduais."

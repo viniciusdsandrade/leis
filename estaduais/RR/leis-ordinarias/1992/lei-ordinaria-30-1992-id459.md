@@ -153,9 +153,9 @@ Art. 20-0 exercício financeiro do ITERAIMA coinci dirá com o do Estado de Rora
 
 Art. 21-0 Presidente do instituto apresentará, em prazo hábil, ao Conselho Deliberativo o Plano de Trabalho e a respe£ tiva Proposta Orçamentária.
 
-**§ 12** - 0 Conselho Deliberativo decidirá no prazo de trinta (30) dias, contados a partir da data de sua apresentação, o Plano de Trabalho e a Proposta orçamentária.
+**§ 1º** - 0 Conselho Deliberativo decidirá no prazo de trinta (30) dias, contados a partir da data de sua apresentação, o Plano de Trabalho e a Proposta orçamentária.
 
-**§ 22** - Em todo prazo fixado, sem a devida manifesta ção do Conselho Deliberativo, vigorará a proposta apresentada pelo Presidente do Instituto.
+**§ 2º** - Em todo prazo fixado, sem a devida manifesta ção do Conselho Deliberativo, vigorará a proposta apresentada pelo Presidente do Instituto.
 
 **Art. 22** - Osi resultados do Exercício serão lançados no Fundo Patrimonial ou em fundos e reservas especiais, de acordo com a decisão do Conselho Deliberativo.
 

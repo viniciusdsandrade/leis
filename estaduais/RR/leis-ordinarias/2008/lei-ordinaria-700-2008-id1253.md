@@ -41,8 +41,6 @@ Art.T As denominações, os quantitativos e os vencimentos básicos dos cargos d
 
 **Art. 14.** Sempre que ocorrer Acesso, é facultado ao servidor de carreira investido em cargo comissionado optar pela remuneração integral deste ou pela remuneração de seu carf efetivo, acrescido de 50% (cinqüenta por cento) do cargo em comissão.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
-
 Art. 14.Sempre que ocorrer Acesso, é facultado ao servidor de carreira investido em cargo comissionado optar pela remuneração integral deste ou pela remuneração de seu cargo efetivo, acrescido de 50% (cinqüenta por cento) do cargo em comissão.
 
 **Art. 29.** A jornada de trabalho dos servidores do Ministério Público do Estadode Roraima será, a critério da Administração, ressalvadas as exceções previstas em lei:
@@ -68,8 +66,6 @@ Art 13° Esta Lei entra em vigor na data de sua publicação, com efeitos financ
 Palácio Senador Hélio Campos/RR, 31 de dezembro de 2008.
 
 JOSÉ DE i JS TAJÜNIOR Govemadoi o de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX:0\*\*(95) 3623-1410 • Fax:0\*\*(95) 2121-7926/2121-7930
 
 LEI N° 700 DE 31 DEDEZEMBRO DE 2008.
 
@@ -117,8 +113,6 @@ VBICIMBITO QUANT. TOTAL CÓDIGO CARGO INICIAL
 
 7.686,55 7.686,55 MBDAS-1 IDRETOR GERAL 6.987.77 27.951,08 MRfDAS-2 iDÍRETORDEDgARTAM&frO 6.568,50 151.075.50 MFyDAS-3 [ASSESSOR JURlDCO ~ 23 5.590.22 11.180,44 MRfDAS-4 [ASSESSOR CONTÁBIL 5.590.22 5.590,22 MF\*DAS-4 ASSESSOR DE CONTROLE NTBWO 4.888.90 73.333.50 MF/DAS-5 [ASSESSOR JURÍDICO DE PROMOTORIA 15 4.888,90 MTrTJAS-5 [cHffEDEGABINETE DO PROC-GB3AL JUSTIÇA 4.888,90 4.888.90 MF/DAS-5 [CHEFE DE GABINETE DO CORREGBJOR-GmÃL 4.888,90 4.888,90 MF»TJAS-5 ICHffE DE GABINETE DO SBCRETÁRP-GERÃT 4.888.90 4.620,00 4.620,00 MF/DAS-6 SSESSOR DE COMUNICAÇÃO SOCIAL 4.620.00 4.620,00 MRfDAS-6 ASSESSORDESEGURANÇA BMSTTTUCIONAL 4.611,93 13.835,79 MRfCCA-1 CHffE DE SBCRETARIA 4.611.93 4.611,93 MRfCCA-1 CHffE DE CERIMONIAL 4.611.93 32.283.51 MRfCCA-1 CHEFE DEDIVISÃO 4.472.17 13.416.51 MRTCCA-2 CHffE DEGABINETE DECOORDBMADORIA CHH=E DEGABINETE ADJUNTO DOPROCURADOR-GffíAL DE 4.472.17 4.472.17 MWCCA-2 JUSTIÇA 20 3.773.40 75.468.00 MF/CCA-3 CHffE DE SEÇÃO 10 3.773.40 MRfCCA-3 ASSESSOR TÉCNICO 25 2.096.34 MRTCCA-4 ASSESSOR ADMINISTRATIVO CHEFE DESEGURANÇA ETRANSPORTE DEGABINETE 1.816,82 MRTCCA-5 TOTAL 128
 
-Praça do Centro Cívico s/n° •CEP:69.301-380 • BoaVista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
-
 LEIN°700 DE 31 DE DEZEMBROBE 2008.
 
 ANEXO VI TABELA DEVENCIMENTO INICIAL DOS CARGOS DE PROVIMENTO EFTIVO
@@ -152,8 +146,6 @@ TÍTULO DO CARGO: ANALISTAEM SAÚDE GRUPO OCUPACIONAL: NS-1 DESCRIÇÃO SUMÁRIA
 DESCRIÇÃO DAS TAREFAS: Subsidiar técnica ecientificamente as atuações fiscalizadoras einterventivas do Ministério Público; Funcionar, quando designado, como assistente do Ministério Público, em procedimentos judiciais, observadas as formalidades legais; a-a~a~,. Executar diligências eelaborar relatório avaliativo das constatações verificadas nas coletas de dados, Desenvolver estudos e avaliações na áreade saúde; Auxiliar na definição epadronização de indicadores para realizar omonitoramento de serviços de saúde Pr™ar eanalisar informações relativas àsaúde pública, visando àelaboração de estudos ediagnóstico P^fpar de atividades relacionadas àprevenção de doenças eàpromoção epreservação da saúde, inclusive demembros e servidores doMinistério Público; e Executar outras atividades correlatas.
 
 REOUISITO PARA PROVIMENTO: diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Enfermagem, fornecido por instituição de ensino oficial ereconhecido pelo Ministério da Educação. INDICAÇÃO DE LOTAÇÃO: Diretoria-Geral.
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
 LEIN°700 DE 31 DE DEZEMBRODE 2008.
 
@@ -225,8 +217,6 @@ Palácio Senador Hélio Campos/RR, 23 de janeiro de 2009.
 
 JOSE DE ANCHIÉTA JÚNIOR iddrdo Estado de Roraima Governador
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95)2121-792672121-7930
-
 ERRATA
 
 No Diário Oficial do Estado de Roraima n° 990, de 26 de janeiro de 2009, referente à§ ERRATA de 23 de janeiro de 2009, da Lei 700 de 31 de dezembro de 2008, § CE
@@ -242,5 +232,3 @@ Leia-se: Art. Io O Quadro de Provimento Efetivo e Cargos Comissionados constante
 Palácio Senador Hélio Campos/RR, n de fevereiro de 2009.
 
 JOSÉ DE AnCHIE^A JÚNIOR Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0M(95) 3623-1410 • Fax: 0\*\*(95) 2121-792672121-7930

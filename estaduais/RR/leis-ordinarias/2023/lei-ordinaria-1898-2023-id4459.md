@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.898, DE 19 DE DEZEMBRO DE 2023.
 
 Estabelece direitos às mulheres que venham a sofrer perda gestacional e neonatal em estabelecimentos de saúde do Estado de Roraima.
@@ -47,8 +43,6 @@ IV - não ser constrangida a permanecer em silêncio;
 
 V - escolher se quer ou não ter direito de contato pele com pele com o bebê, imediatamente após o nascimento, em caso de natimorto, desde que preservada sua saúde;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11170612 SEI 13101.0003591/2023.21/pg. 1
-
 VI - VETADO;
 
 VII - ser respeitado o tempo para o luto da mãe e de seu acompanhante;
@@ -68,12 +62,6 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 19/12/2023, às eletrônica
 
 20:36, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11053484 e o código CRC 3CC59834.
-
-13101.0003591/2023.21 11170612v2
-
-Lei Ordinária CASA CIVIL/DATULEGISLATIVO 11170612 SEI 13101.0003591/2023.21 / pg. 2
 
 П-Il
 
@@ -106,5 +94,3 @@ Palácio Antônio Augusto Martins, 12 de abril de 2024.
 Deputado Estadua SOLDADO SAMPAIO
 
 Presidente da Assemblei a Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

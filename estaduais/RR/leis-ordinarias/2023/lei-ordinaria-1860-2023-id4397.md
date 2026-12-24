@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.860, DE 18 DE SETEMBRO DE 2023.
 
 Concede isenção da taxa de expedição da segunda via da carteira de identidade aos integrantes de comunidades ribeirinhas e indígenas do Estado de Roraima, acrescenta o Art. 132-C à Lei n° 59, de 28 de dezembro de 1993, que dispõe sobre o Sistema Tributário Estadual e dá outras providências.
@@ -49,8 +45,6 @@ sei! 8 Documento assinado eletronicamente por Antonio assinatura Denarium, Gover
 
 em 1 nn000900 0 ma
 
-A autenticidade do documento pode ser conferida no 4 endereço https://sei.rr.gov.br/autenticar informando o código verificador 9997003 e o código CRC 8B97F3B3.
-
-13101.0002628/2023.01 10108289v2
+A autenticidade do documento pode ser conferida no 4 endereço https://sei.rr.gov.br/autenticar informando o
 
 95| 13101

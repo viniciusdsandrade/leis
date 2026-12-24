@@ -50,5 +50,3 @@ Art. 2' A Mesa Diretora adotará as providências necessárias à reali2;ação 
 Art. 3' Este decreto legislativo entra em vigor na data de sua publicação.
 
 Palácio Antânio Augusto Martins, 04 de novembro de 2025
-
-Praça do Centro Cívico, 202 -- Centro-- CEP 69301-380 Boa Vista Roraima Brasil. Fone (95) 4-D09-5500/5501 ALE-RR na internet: !!gD$;ü!:D'.lçg:br/.

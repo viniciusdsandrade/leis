@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros
-
 LEI Ne 2.167, DE 24 DE ABRIL DE 2025
 
 Institui a Política Estadual de Proteção e Bem-Estar Animal, com diretrizes para ações educativas e preventivas voltadas à conscientização da população sobre a tutela responsável e a prevenção de maus-tratos contra animais, no âmbito do estado de Roraima.
@@ -86,7 +84,5 @@ Art. I' O artigo 6' da Lei n. 2.167, de 24 de abril de 2025, passaa vigorar com 
 Art. 6' A ülscalizaçãodas práticas de maus-tratos e abandon-ode animais será promovida pelo Departamento do Bem-estar Animal ou departamento congênere, vinculado à Fundação Estadual do Meio Ambiente e Recursos Hídricos (Femarh), com o apoio das polícias estaduaise da sociedadecivil, por meio de ações de conscientização, campanhasde denúncia e parceria com ONGs, que poderão ser beneÊlciadaspor programas de incentivo e apoio do estado.
 
 Palácio Antõnio Augusto Martins, 06 de junho de 2025
-
-Praça do Centro Cívico, 202 Centro CEP69301-380 BoaVista-- Roraima Brasil.Fone(ç)5)4009-5500/550
 
 ALE-RR na internet: https://al.n.ieg.br/.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA -AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 LEIN°463 DE 19 DE OUTUBRO DE 2004
 
 "Altera a Lei-Delegada n° 08 de 16 de janeiro de 2003, que trata da reestruturação da Secretaria de Estado de Obras e Serviços Públicos e dá outras providências."

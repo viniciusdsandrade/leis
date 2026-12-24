@@ -57,8 +57,6 @@ XV - 01(um) representante do Instituto Nacional de Colonização e Reforma Agrá
 
 GABINETE DO GOVERNADOR alácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA wiss - 2- 18/08/03 - 18:00 Cuidando de exó
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 XVI - 01 (um) representante do Instituto Brasileiro do Meio Ambiente e Recursos Naturais de Roraima - IBAMA/RR;
 
 XVII - 01 (um) representante da Associação das Prefeituras do Estado de Roraima;

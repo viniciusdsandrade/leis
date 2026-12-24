@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publibda no QOE, nesta Data VbI o I O) -~ »~- Gerência Executivo de Reg!stro de Atos o Lf'!'"1r,;~~:;::- ::·:: C::is;:\ Ci·iif do Govcmador
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7. 775 , DE 23 DE JUNHO DE 2005
+LEI Nº 7.775, DE 23 DE JUNHO DE 2005.
 
 Concede Titulo de Cidadão Paraibano ao Ministro Francisco Cândido de Melo Falcão Neto.
 

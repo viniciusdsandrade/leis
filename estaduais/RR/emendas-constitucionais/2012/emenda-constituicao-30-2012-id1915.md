@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Ar^--^M$' ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Piilrimòni» dos Brasileiros ASStMDlMA L(f.l'iU'.llVA
 
-A Força do Povo
-
 EMENDA CONSTITUCIONAL N° 030, DE 23 DE OUTUBRO DE 2012
 
 Altera dispositivos normativos à Constituição do Estado de Roraima.

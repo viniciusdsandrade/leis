@@ -87,8 +87,6 @@ Art. 5\* O artigo 22 da Lei Complementar n° 194, de 13 de fevereiro de 2012, pa
 
 **§12.** O Quadro Complementar de Oficiais (OCO) do Corpo de Bombeiros Militar de Roraima será formado pelos 2o Tenentes, Io Tenentes, Capitães, Majores e Tenente- Coronéis cujo acesso ao primeiro posto dar-se-á mediante mérito intelectual, de acordo com a classificação final no curso de habilitação de oficiais, cujo ingresso, no curso, dar-se-á entre os subtenentes combatentes, até 04 (quatro) vezes o número de vagas existentes para a promoção de 2o Tenente. (AC)
 
-Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 jose.lessa-9/12/2013 17:03
 
 l-o Curso de Habilitação de Oficiais para o Quadro Complementar de Oficiais (OCO) do Corpo de Bombeiros Militar reger-se-ápor normas editadaspelo Comandante-Geral; (AC)
@@ -110,10 +108,6 @@ a) façam opção, mediante requerimento, para composição inicial do QPS, nopr
 b) apresentar, ao entregar seu requerimento, Certificado ou Diploma de nível superior reconhecido ou autorizado pelo MEC, nas especialidades elencadas no artigo 2o desta Lei.
 
 **§15.** Para realização do Curso de Aperfeiçoamento de Sargentos (CAS) do Quadro de Praças Combatentes Bombeiros Militares (QPCBM), do Quadro de Praças Especialistas Bombeiros Militares (QPEBM) e do Quadro de Praças de Saúde (QPS) e para o Curso de Habilitação de Oficiais (CHO) de todos os quadros do Corpo de Bombeiros Militar, será obrigatória a realização do exame de saúde e do teste de avaliação física (TAF), todos de caráter eliminatório. (AC) r^ A)
-
-Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95)2121-7926 7 2121-7930 jose.lessa - 9/12/2013 17:03
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **§16.** Para realização do Curso de Formação de Sargentos e de Cabos, do Quadro Especial de Praças (QEP), e para o Curso de Aperfeiçoamento de Sargentos (CAS) de todos os quadros e do Curso de Habilitação de Oficiais (CHO) de todos os quadros da Polícia Militar, será obrigatória a realização do exame de saúde, de caráter eliminatório. (AC)
 

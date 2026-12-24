@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "'Amazónia; Patrimônio dos Brasileiros"
-
 LEI N° 1246 DE 02 DE FEVEREIRO DE 2018.
 
 Dispõe sobre o Dia do Pastor(a) no âmbito do Estado de Roraima.
@@ -34,5 +32,3 @@ Art. 2" O Poder Público, por meio de órgão competente, poderá organizar even
 Palácio Senador Hélio Campos. 02 de fevereiro de 2018.
 
 gi SUELY CAMP S Governadora do Estado dè Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico sin' - CEP: 69.301-380 -Boa V ista-RR — Brasil E-mail.:gabinete ii(lgabgov.rrgov.br Fone/Fax: (95)21217930/ 21217932

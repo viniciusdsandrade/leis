@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 378, de 02 de julho de 2026
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 378 , DE 2 DE JULHO DE 2026.
 
 Altera a Lei Complementar nº 55, de 31 de dezembro de 2001, para adequar a Lei Orgânica da Polícia Civil do Estado de Roraima à Lei Federal nº 14.735, de 23 de novembro de 2023; altera a Lei nº 1.240, de 22 de janeiro de 2018; e dá outras providências.
@@ -78,8 +76,6 @@ VI - Um Oficial Investigador de Polícia;
 VII - Um Perito Oficial Criminal de Polícia.
 
 **§ 1º** Serão considerados membros natos os referidos nos incisos I a IV, e membros eleitos os referidos nos incisos V a VII, do caput deste artigo.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290487&infra\_siste… 1/11
 
 **§ 2º** Para cada cargo elencado nos incisos V a VII, serão eleitos, pelos respectivos pares, em eleição direta e secreta, 1 (um) membro titular e 1 (um) suplente, em pleito organizado pela Delegacia-Geral, para mandato de 2 (dois) anos, permitida 1 (uma) recondução, ficando facultada às entidades de classe a fiscalização do processo eleitoral.
 
@@ -152,8 +148,6 @@ III - Gerenciar o acervo bibliográfico e documental da Polícia Civil;
 IV - Coletar, compilar, analisar e difundir dados estatísticos sobre a criminalidade e a violência, bem como elaborar estudos sobre a mancha criminal no Estado;
 
 V - Fomentar a produção de doutrina policial, padronização de procedimentos de polícia judiciária e a pesquisa científica aplicada à segurança pública.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290487&infra\_siste… 2/11
 
 **§ 2º** A Escola Superior da Polícia Civil será dirigida por Delegado de Polícia de Classe, em atividade e da classe mais elevada, e contará com a seguinte estrutura:
 
@@ -231,7 +225,7 @@ IV - os Núcleos Regionais de Perícias.
 
 I - Delegado de Polícia;
 
-II - Oficial Investigador de Polícia; e https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290487&infra\_siste… 3/11
+II - Oficial Investigador de Polícia; e
 
 III - Perito Oficial Criminal.
 
@@ -306,8 +300,6 @@ XXI - determinar e coordenar a realização de oitivas de vítimas, testemunhas,
 XXII - coordenar ou executar políticas e ações institucionais visando:
 
 a) aproximação comunitária;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290487&infra\_siste… 4/11
 
 b) promoção da cultura de paz;
 
@@ -405,8 +397,6 @@ XXXIV - desenvolver estratégias e metodologias investigativas complexas;
 
 XXXV - efetuar a análise avançada de informações e elaboração de relatórios detalhados;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290487&infra\_siste… 5/11
-
 XXXVI - integrar equipes de investigação interinstitucionais exercendo atividades de polícia interestadual em parceria com Polícias Civis de outros Entes da Federação;
 
 XXXVII - executar ações de infiltração, ação controlada e monitoramento;
@@ -483,11 +473,7 @@ XVII - exercer outras atividades correlatas à perícia oficial de natureza crim
 
 **§ 3º** A distribuição de exames, procedimentos, chefias, coordenações, lotações e encargos funcionais observará a necessidade do serviço, a área de atuação pericial, a especialidade e a capacidade técnico-operacional da unidade.
 
-**§ 4º** O Perito Oficial Criminal poderá ser designado para atividades, cargos e funções de direção, chefia, coordenação, supervisão, assessoramento, ensino, pesquisa, planejamento, gestão e representação institucional em órgãos da administração pública
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290487&infra\_siste… 6/11
-
-municipal, estadual, federal ou em organismos nacionais e internacionais, quando houver interesse público e compatibilidade com as atribuições do cargo.
+**§ 4º** O Perito Oficial Criminal poderá ser designado para atividades, cargos e funções de direção, chefia, coordenação, supervisão, assessoramento, ensino, pesquisa, planejamento, gestão e representação institucional em órgãos da administração pública municipal, estadual, federal ou em organismos nacionais e internacionais, quando houver interesse público e compatibilidade com as atribuições do cargo.
 
 **§ 5º** É privativo do Perito Oficial Criminal de Classe Final o exercício de atividades de direção, chefia, coordenação, supervisão, planejamento, controle, assessoramento, gestão técnica, gestão administrativa e representação institucional em unidades, equipes, setores, núcleos, institutos ou departamentos de perícia oficial criminal, quando designado pela autoridade competente.
 
@@ -549,8 +535,6 @@ II - licença remunerada para o desempenho de mandato classista concedida a 4 (q
 
 I - primeira instância de revisão: recurso voluntário ao Conselho Superior da Polícia Civil;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290487&infra\_siste… 7/11
-
 II - última instância de revisão: recurso hierárquico impróprio ao Chefe do Poder Executivo." (NR)
 
 **Art. 20.** O art. 97 da Lei Complementar nº 55, de 31 de dezembro de 2001, passa a vigorar com a seguinte redação: “Art. 97. As funções de confiança da Polícia Civil do Estado de Roraima são privativas de servidores policiais civis efetivos, em atividade e em efetivo exercício na instituição, vedada a nomeação ou designação de pessoa estranha ao quadro efetivo da Polícia Civil.” (NR)
@@ -602,8 +586,6 @@ II - 01 (uma) função de Diretor do Departamento Geral de Perícias, símbolo F
 III - 01 (uma) função de Diretor do Departamento de Identificação Civil, símbolo FDAS-III, privativa de Policial Civil da classe mais elevada, com habilitação específica;
 
 IV - 01 (uma) função de Chefe da Ouvidoria da Polícia Civil, símbolo FDAS-IV, privativa de delegado de polícia civil em atividade.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290487&infra\_siste… 8/11
 
 **§ 2º** Ficam criadas 03 (três) funções de Chefe de Instituto, símbolo FGPC IA, privativas de integrantes da carreira de Perito Oficial Criminal, destinadas à chefia dos Institutos de Criminalística, de Identificação e Médico-Legal.
 
@@ -661,11 +643,7 @@ III - os candidatos ao cargo de Perito Criminal de Polícia Civil serão vincula
 
 **Art. 34.** O disposto nesta Lei Complementar aplica-se imediatamente aos processos administrativos disciplinares em curso, preservados os atos regularmente praticados antes de sua vigência.
 
-**§ 1º** Os processos administrativos disciplinares em curso que possam resultar em demissão, cassação de aposentadoria ou cassação de disponibilidade e que ainda não tenham sido julgados serão encaminhados, após conclusão pela Corregedoria-Geral de Polícia Civil, ao Delegado-Geral
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290487&infra\_siste… 9/11
-
-de Polícia Civil para decisão.
+**§ 1º** Os processos administrativos disciplinares em curso que possam resultar em demissão, cassação de aposentadoria ou cassação de disponibilidade e que ainda não tenham sido julgados serão encaminhados, após conclusão pela Corregedoria-Geral de Polícia Civil, ao Delegado-Geral de Polícia Civil para decisão.
 
 **§ 2º** Os processos administrativos disciplinares já julgados pelo Delegado-Geral de Polícia Civil, mas ainda não definitivamente decididos, observarão o duplo grau de revisão administrativa, mediante recurso ao Conselho Superior da Polícia Civil e, em última instância, ao Chefe do Poder Executivo.
 
@@ -711,11 +689,7 @@ Palácio Senador Hélio Campos/RR, 2 de julho de 2026.
 
 Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do Estado de Roraima, em 02/07/2026, às 20:20, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 23131170 e o código CRC C39C68D1.
-
 ANEXO I - NOVO ANEXO I DA LEI COMPLEMENTAR N° 55 DE 31 DE DEZEMBRO DE 2001 QUANTITATIVO DE CARGOS DO GRUPO DA POLÍCIA CIVIL DO ESTADO DE RORAIMA
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290487&infra\_siste… 10/11
 
 CLASSE CÓDIGO QUANTITATIVO Oficial Investigador de Polícia NIPC 1430 Oficial Investigador de Polícia (Transformação do cargo de Auxiliar de Perito Criminal SGPC 60 e Auxiliar de Necropsia) Perito Oficial Criminal de Polícia - Especialidade Criminalística, Medicina Legal NSPC 110 e Odontologia Legal.
 
@@ -730,7 +704,3 @@ VENCIMENTO UNIT. VENCIMENTO TOTAL CÓDIGO FUNÇÃO VAGAS (R$) (R$) Diretor de De
 ANEXO IV - DESCRIÇÃO DAS FUNÇÕES CRIADAS
 
 CÓDIGO NOME DA FUNÇÃO DESCRIÇÃO SUMÁRIA DAS ATIVIDADES Planejar, dirigir, coordenar e controlar as atividades das unidades subordinadas; assessorar a Delegacia-Geral em FDAS-III Diretor de Departamento assuntos de sua competência; expedir normas e instruções de serviço no âmbito do departamento. Dirigir, coordenar e supervisionar as atividades da Ouvidoria, recebendo, registrando, analisando, encaminhando e Chefe da Ouvidoria da acompanhando manifestações relativas aos serviços da Polícia Civil, zelando pela resposta ao interessado, pela proteção FDAS-IV Polícia Civil de dados pessoais, pelo sigilo legal, pela transparência, pela qualidade do atendimento e pelo aprimoramento institucional. Dirigir técnica e administrativamente o Instituto; coordenar a execução das perícias e a emissão de laudos; gerir FGPC IA Chefe de Instituto as escalas de serviço e o desempenho das equipes periciais; zelar pela custódia de vestígios. Assistir o Diretor da Escola Superior no desempenho de suas funções; organizar a agenda e a representação social; Chefe de Gabinete do FGPC II coordenar o fluxo de informações e documentos do gabinete; supervisionar o cerimonial e as atividades de comunicação Diretor da Escola Superior interna. Planejar, coordenar e supervisionar as atividades de ensino, formação e aperfeiçoamento profissional; elaborar grades Chefe da Coordenação FGPC II curriculares e projetos pedagógicos; acompanhar o desempenho do corpo docente e discente; propor métodos de Pedagógica e de Ensino avaliação. Gerir o registro e controle acadêmico; organizar a secretaria escolar, mantendo atualizados os assentamentos dos alunos; Chefe da Coordenação FGPC II supervisionar a disciplina do corpo discente e instruir procedimentos disciplinares escolares; expedir certidões e Acadêmica e Disciplinar certificados. Chefe da Coordenação de Fomentar e coordenar grupos de estudos e pesquisas científicas; gerenciar o acervo bibliográfico; promover a produção e FGPC II Pesquisa e Doutrina de Polícia difusão de doutrina policial; organizar eventos científicos e publicações institucionais. Judiciária Fomentar e coordenar grupos de estudos e pesquisas técnico-científicas em perícias forenses; gerenciar o acervo Chefe da Coordenação de bibliográfico e documental da área pericial; promover a produção e difusão de doutrina pericial; organizar eventos FGPC II Pesquisa e Doutrina em científicos, publicações institucionais, protocolos e materiais técnicos voltados ao aperfeiçoamento da perícia oficial Perícias Forenses criminal. Chefe da Coordenação de Coletar, compilar, analisar e difundir dados estatísticos sobre criminalidade e violência; elaborar estudos sobre a mancha FGPC II Estatística e Análise Criminal criminal no Estado; produzir relatórios de inteligência estatística para subsidiar o planejamento operacional. Chefe da Coordenação Planejar e executar as atividades de apoio administrativo e logístico da Escola; gerir o patrimônio, o almoxarifado, o FGPC II Administrativa e de Logística transporte e a manutenção predial; controlar o suprimento de materiais necessários às atividades de ensino. Exercer chefia de equipes ou seções especializadas de perícia; coordenar trabalhos de campo e laboratório em sua área FGPC I Perito Chefe de atuação; orientar tecnicamente os peritos subordinados e revisar procedimentos operacionais padrão.
-
-19105.011643/2026.86 23145899v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290487&infra\_siste… 11/11

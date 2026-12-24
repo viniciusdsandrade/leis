@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que está
+LEI Nº 9.232, DE 21 DE SETEMBRO DE 2010.
 
-LEI foi publicada no OOõC. ~J. O q ':k>'- Nest rV22:z Da7.---~~""-J."-.~'" os. , - < ,.IV .. ~0.....\_:<' ~."' " ~ Gerência Executiva de Ht;-gislro 11& ":\(0:" d Legislação da Catia Clvn do GO\lernador
-
-LEI N° 9.232 ,DE 21 DE SETEMBRO DE 2010 AUTORIA:DEPUTADO TRÓCOLLI JÚNIOR
+AUTORIA:DEPUTADO TRÓCOLLI JÚNIOR
 
 Denomina de Walter Serrano l\tlachado, a Quadra Poliesportiva da Escola Estadual de Educação Infantil e Ensino Fundamental SteUa da Cunha Santos, localizada no Complexo do Centro de Treinamento de Professores "Professora Idelzuith Gomes de Sá", no Município de Sapé, neste Estado.
 

@@ -19,8 +19,6 @@ ais. D.0~ 106
 
 08/06/04
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 LEI COMPLEMENTAR N° 74 DE 07 DE Junho DE 2004.
 
 Altera e acresce dispositivos da Lei Complementar n° 051, que "Dispõe sobre a Carreira, a Remuneração e o Quadro de Organização e Distribuição do Efetivo da Polícia Militar do Estado de Roraima, e dá outras providências", de 28 de dezembro de 2001, e dá outras providências.
@@ -57,13 +55,9 @@ XI - OMISSIS.
 
 **§ 5º** O 2° Sargento QEPM, ao completar 25 (vinte e cinco) anos de serviço, estando no mínimo no comportamento ótimo, será promovido à graduação de
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 GOVERNO DE RORAIMA Tar: 0-040604 10-220079/ 623-1410- Fax: (095) 623-2410
-
 • .
 
 GOVERNO DE RORAIMA
-
-"AMAZÓNIA: PATRIMÓNIO DOS BRASILEIROS"
 
 1° Sargento QEPM, observado o limite de 10% (dez por cento) do efetivo de 3° Sargento do Quadro de Praças Policiais Militares (QPPM). (NR)
 
@@ -95,13 +89,9 @@ II - 1° Tenente PM - 54 anos; e
 
 III - 2° Tenente PM - 52 anos. (AC)
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 GOVERNO DE RORAIMA Ldrv - 2 - 04/06:04 10:29:00
-
 •
 
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
 
 **Art. 5°** O art. 18 passa a ter a seguinte redação:
 
@@ -124,5 +114,3 @@ Palácio Senador Hélio Campos - RR, 07 de Junho de 2004.
 FRANCISCO FLAMARION PORTELA
 
 Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA Ldrv - 2 - 04/06/04 10:29:00

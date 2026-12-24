@@ -37,8 +37,6 @@ Palácio Antônio Martins, 10 de a«osto de 20
 
 Deputado Erancisco de Sales Guerra Neto Presidente
 
-Praça do CentroCívico, 202 - PABX: (95)4009-5500 - Telefax: (95) 3623-1767 - Ramais: 4009-5650 / 4009-5641 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.bl - e-mail: legislativo\_rr@yahoo.com.br
-
 \ A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimôniü dos Brasileiros
 
 LEI N° 818, DE 10 DE AGOSTO DE 2011.
@@ -58,5 +56,3 @@ Art. Io Atendendo aos princípios do art. 37. caput, da Constituição da Repúb
 Palácio Antônio Martins, 10 de agosto de 20
 
 Deputado Francisco de Sales Guerra Neto Presidente
-
-Praça do Centro Cívico, 202 - PABX: (95) 4009-5500 - Telefax: (95) 3623-1767 - Ramais: 4009-5650 / 4009-5641 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www al.rr.gov.bi - e-mail: legislativo\_rr@yahoo.com.br

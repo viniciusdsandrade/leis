@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazõnia: património dos brasileiros"
-
 LEI COMPLEMENTAR N' 361, DE 24 DE OUTUBRO DE 2025
 
 Altera dispositivos da Lei Complementarn' 164, de 119de maio de 2010, que dispõe sobre a reorganização da Defensoria Pública .do Estado de Roraima e estabelecea competência e estrutura dos seus órgãos, a organização e estatuto da respectiva carteira.
@@ -48,7 +46,5 @@ https://seí.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.orig
 Documento assinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 24/10/2025,às 09:01, conformeA:rt. 5', X]]], "b", do Decreto]q' 27.971-E/2019
 
 A autenticidade do documento pode ser conferida no endereço1lgt2$;Z/$S!:U:gQz:bdalllg!!ligar informando o código veriüicador 198(}4336e o código CRC E9964582.
-
-13101.0002922/2025.77 19847269v2
 
 https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.orígem=arvore.visualizar&iddocumento=21 73'1123&infra sistem. 2/2

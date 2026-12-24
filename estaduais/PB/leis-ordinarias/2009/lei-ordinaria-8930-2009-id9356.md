@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que e5T~-,
+LEI Nº 8.930, DE 27 DE OUTUBRO DE 2009.
 
-LEI foi publicada no DOE, nesta Data
-
-:~M;~:iI:·; ~ aí \_.
-
-• ~. . . ;'";t>ff,r\cia Executiva de Registro dePYoS c --L ,~w~:)r!'l~ rl:=! CasCl Civil do Grw-zrnt"lc!ry
-
-LEI N" 8.930 ,DE 27 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO ZENÓBIO TOSCANO
+AUTORIA: DEPUTADO ZENÓBIO TOSCANO
 
 Concede o título de Cidadã Paraibana à Escritora, Dramaturga, Professora e Pesquisadora Maria de Lourdes Nunes Ramalho.
 

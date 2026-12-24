@@ -44,5 +44,3 @@ III - tênis ou sapatos na cor preta.
 Palácio Antônio Martins, 04 de setembro de 2024.
 
 Deputado Estad dal SOLDADO SAMPAIO a Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

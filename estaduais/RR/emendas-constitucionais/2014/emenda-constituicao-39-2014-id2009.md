@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazónia: Património dos Brasileiros
-
 A forçado Povo
 
 EMENDA CONSTITUCIONAL N° 039, DE 25 DE NOVEMBRO DE 2014.
@@ -36,5 +34,3 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o P
 Palácio Antônio Martins, 25 de novembro de 2014.
 
 OS Presidente em exercício da Asse lativa de Roraima
-
-PALÁCIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Civico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69,301-380 - Boa Vista - Roraima - Brasil - Site: www.alsr.gov.br

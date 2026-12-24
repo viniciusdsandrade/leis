@@ -10,22 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10210"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10210/10210_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.593, de 15 de dezembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.593, DE 15 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOL,
-
-:.s,~!L-SL;2f!1( -'L.d:±í c" 'g,\_;[g~ \_\_ Gerênc!a Exocutiva de Registro ~-'1 ,\,,' ~ legi8laçao da Casa Civil do Governadúr
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa -de Epitácio Pessoa
-
-9.593
-
-LEI N° , DE15DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ANDRÉ GADELHA
+AUTORIA: DEPUTADO ANDRÉ GADELHA
 
 Isenta o pagamento de taxas para obtenção de segunda via, aquelas pessoas que tiverem seus documentos perdidos ou danificados para os municípios que decretaram estado de calamidade por ocasião das enchentes no Estado da Paraiba.
 

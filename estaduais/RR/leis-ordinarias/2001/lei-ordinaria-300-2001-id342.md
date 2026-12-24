@@ -36,5 +36,3 @@ Roraima vinculada à Secretaria de Estado da Educação, Cultura e Desporto.
 Palácio Antônio Martins, 18 de outubro de 2001.
 
 Dep CBiJojaetrarGtnES waiwüerley Presidente em exercício
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 623-1516 - Telefax: (95) 623-0033 CEP: 69301-380 Boa Vista Roraima Brasil

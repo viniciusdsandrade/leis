@@ -29,19 +29,19 @@ Art. 1º - Esta Lei regula a obrigatoriedade da prévia inspeção e fiscalizaç
 
 **Art. 3º** - A atuação da SEAAB é exclusiva nesse setor,im plicando a proibição da duplicidade de fiscalização sanitária de ou tros Órgãos do Governo do Estado de Roraima nos estabelecimentos in dustriais ou entrepostos de produtos de origem animal.
 
-**Art. 49** - Fica ressalvada a competência da União, atra vés do MinibLério da Agricultura e Reforma Agrária na inspeção e fiscalização de que trata esta Lei, quando a produção for destinada ao Comércio Interestadual ou Internacional, sem prejuízo da colabo ração da SEAAB.
+**Art. 4º** - Fica ressalvada a competência da União, atra vés do MinibLério da Agricultura e Reforma Agrária na inspeção e fiscalização de que trata esta Lei, quando a produção for destinada ao Comércio Interestadual ou Internacional, sem prejuízo da colabo ração da SEAAB.
 
-**Art. 50** - a inspeção e fiscalização de que trata a pre sente Lei abrangem os aspectos industrial e sanitário dos produtos de origem animal, comestíveis e não-comestíveis, sejam ou não adi cionados de produtos vegetais, preparados, transformados, deposita dos ou em trânsito.
+**Art. 5º** - a inspeção e fiscalização de que trata a pre sente Lei abrangem os aspectos industrial e sanitário dos produtos de origem animal, comestíveis e não-comestíveis, sejam ou não adi cionados de produtos vegetais, preparados, transformados, deposita dos ou em trânsito.
 
 - 1 -
 
 GOVi;il.\0 ÜO ESTADO 1112 HOHAIMA
 
-**Art. 69** - Os estabelecimentos industriais e entrepostos de produtos de origem animal somente poderão funcionar na forma da legislação Federal e Estadual vigentes e mediante registro prévio da SEAAB, observando o disposto no Art. 49.
+**Art. 6º** - Os estabelecimentos industriais e entrepostos de produtos de origem animal somente poderão funcionar na forma da legislação Federal e Estadual vigentes e mediante registro prévio da SEAAB, observando o disposto no Art. 49.
 
 Parágrafo Onico - Constitui incumbência da SEAAB coibir o abate clandestino de animais e a respectiva industrialização, po dendo para tanto requisitar força policial.
 
-**Art. 79** - A inspeção e a fiscalização de que trata esta
+**Art. 7º** - A inspeção e a fiscalização de que trata esta
 
 lei sorão procedidas, entre outras:
 
@@ -57,7 +57,7 @@ V - nos entrepostos que de modo geral, recebam, mani pulem, armazenem, conservem
 
 VI - nos apiários.
 
-**Art. 89** - Serão objeto de inspeção e fiscalização pre vistas nesta lei, entre outros:
+**Art. 8º** - Serão objeto de inspeção e fiscalização pre vistas nesta lei, entre outros:
 
 I - os animais destinados ao abate, seus produtos , subprodutos e matéria-primas;
 
@@ -73,7 +73,7 @@ IV - os ovos e seus derivados;
 
 V - o mel de abelha, e a cera e seus derivados.
 
-**Art. 99** - Os laboratórios da rede oficial, quando, so licitados, darão apoio técnico para a feitura de análises referen tes aos produtos de origem animal.
+**Art. 9º** - Os laboratórios da rede oficial, quando, so licitados, darão apoio técnico para a feitura de análises referen tes aos produtos de origem animal.
 
 **Art. 10** - Os produtos, dos incisos IV e V do artigo 79, destinados ao comércio no Estado, que não puder\*.'m ser fiscalizados nos centros de produção e nos postos de embarque, serão posterior #fc> mente inspecionados nos entrepostos e em outros estabelecimentos Io calizados nos centros consumidores, na forma que for estabelecida no regulamento da presente lei.
 
@@ -99,13 +99,13 @@ IV - suspensão das atividades dos estabelecimentos , se causarem risco ou amea�
 
 V - interdição total ou parcial do estabelecimento quando a infração consistir na falsificação ou adulteração de pro dutos ou se verificar a inexistência de condições higiênico-sanitá- rias adequadas.
 
-**§ 19** - As multas poderão ser elevadas até o máximo de cinco vezes, quando o volume do negócio do infrator faça prever que a punição será ineficaz.
+**§ 1º** - As multas poderão ser elevadas até o máximo de cinco vezes, quando o volume do negócio do infrator faça prever que a punição será ineficaz.
 
-**§ 29** - Contituem agravantes o uso de artifícios, ardil, simulação, desacato, embaraço ou resistência ã ação fiscal.
+**§ 2º** - Contituem agravantes o uso de artifícios, ardil, simulação, desacato, embaraço ou resistência ã ação fiscal.
 
-**§ 39** - A interdição poderá ser levantada após o aten dimento das exigências que motivarem a sanção.
+**§ 3º** - A interdição poderá ser levantada após o aten dimento das exigências que motivarem a sanção.
 
-**§ 49** - Se a interdição não for levantada nos termos do parágrafo anterior, decorridos 12 (doze) meses, será cancelado o respectivo registro.
+**§ 4º** - Se a interdição não for levantada nos termos do parágrafo anterior, decorridos 12 (doze) meses, será cancelado o respectivo registro.
 
 **Art. 16** - As penalidades impostas na forma do artigo precedente serão aplicadas pela Divisão de Inspeção de Produtos de Origem Animal e Vegetal - DIVAV, da SEAAB, nos termos da legislação tributária estadual e do regulamento desta lei.
 

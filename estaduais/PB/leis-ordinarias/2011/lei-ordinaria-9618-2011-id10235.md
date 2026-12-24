@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,. para os devidos hns, que esta
+LEI Nº 9.618, DE 27 DE DEZEMBRO DE 2011.
 
-LEI fOI publicada no DOE , fLS', (~...LiJ.g{f Na... Dota, .' D~::61 g, Il,."«p, ;;-;. ~ GerêncIa Executiva de Hegistro de·~.';;~;7 Legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.618 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: FRENTE PARLAMENTAR EM DEFESA DA ADVOCACIA PÚBLICA
+AUTORIA: FRENTE PARLAMENTAR EM DEFESA DA ADVOCACIA PÚBLICA
 
 Institui o Dia do Procurador do Estado da Paraíba e dá outras providências.
 

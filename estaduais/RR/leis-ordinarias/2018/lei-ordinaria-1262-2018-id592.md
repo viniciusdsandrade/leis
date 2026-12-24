@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1262 DE 0 5 DE ABRIL DE 2018.
 
 Institui a Gratificação Permanente de Atividade Complexa — GPAC e altera a
@@ -40,5 +38,3 @@ IV — outras gratificações, previstas em leis específi as." (NR)
 Palácio Senador Hélio Campos,05 de abril de 2018.
 
 CAMPO Governadora do Estado d oraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil Fone/Fax: (95) 21217930 / 21217932

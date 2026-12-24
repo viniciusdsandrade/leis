@@ -139,8 +139,6 @@ II Conselho Permanente de Justica, para processar e julgar os pracas da ativa.
 
 GOVERNO Polacio Senador Helo Compos Praca do Centro Civico - Centro Boa Visto Rorairno - Brosil - CEP 69.301-380 DE RORAIMA Tals.: (095) 623-1663/ 623-1979/ 623-1 4 10 Fax: (095) 623-2410 0 e Ldrv — 24.10.01
 
-"AMAZoNIA: PATRIMONIO DOS BRASILEIROS"
-
 **§ 2°** O Conselho Permanente de Justica sera constituido do Juiz-Auditor e de um oficial subalterno, sob a presidencia do primeiro.
 
 **§ 3°** Caso nao existam na ativa oficiais de igual ou superior posto e maior antiguidade, serao convocados oficiais da inativa.

@@ -31,5 +31,3 @@ Parágrafo único: Ao Centro Social Estadual José Luiz Ferreira Lira a que se r
 Art. 2' Este decreto Legislativo entra em vigor na data de sua publicação
 
 Palácio Antõnio Augusto Mastins, 04 de julho de 2023
-
-Praça do Centro Cívico, 202Centro CEP 69301-380 Boa Vista-- Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na intemet: htbs://al.rr.lea.br/.

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.823, DE 28 DE ABRIL DE 2023.
 
 Institui, no âmbito do Estado de Roraima, o Programa Estadual de Habitação Aqui Tem Morar Melhor e a Política Estadual de Assistência Técnica em Habitação de Interesse Social, e dá outras providências.
@@ -42,8 +38,6 @@ Ili - aquisição de terrenos destinados à construção de moradias;
 IV - produção de lotes urbanizados para fins habitacionais;
 
 V - urbanização, produção de equipamentos comunitários, regularização fundiária e urbanística;
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8477418 SE: 18501.003201/2022.05/ pg. 1
 
 VI - aquisição de materiais para construção, reforma e ampliação de moradias;
 
@@ -116,9 +110,3 @@ Governador do Estado de Roraima
 sei. Documento assinado eletronicamente por Antonio Denarium, Governador
 
 do Estado de Roraima, em 28/04/2023, às 19:47, conforme Art. 5°, XIII, "b", assinatura eletronica do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8477418 e 0 código CRC ACD5A479.
-
-18501.003201/2022.05 8477418v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8477418 SEI 18501.003201/2022.05 / pg.4

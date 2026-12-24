@@ -41,6 +41,4 @@ Art. 8' Esta lei entrará em vigor na data de sua publicação, revogadas todas 
 
 Martins, 23 de setembrode 2019
 
-Praça do Centro Cívico, 202 - Centro - CEP 6930 1-380 -- Boa Vista - Roraima Brasil. Fone(95) 4009-5500/550
-
 ALE-RR na intemet: https://al.rr.leg.br/

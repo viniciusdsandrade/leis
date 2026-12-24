@@ -51,4 +51,4 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei. 804:2/ UtenSCAFIVA DE RORAIMA informando o código verificador 0160868 e o código CRC D417F16B SUPERINTENDÊNCIA LEGISLATIVA PROTOCOLO LEGISLATIVO Recebido em: 07/05/2020 às 18 hrs 13101.002257/2020.61 0160868v6
+SUPERINTENDÊNCIA LEGISLATIVA PROTOCOLO LEGISLATIVO Recebido em: 07/05/2020 às 18 hrs 13101.002257/2020.61 0160868v6

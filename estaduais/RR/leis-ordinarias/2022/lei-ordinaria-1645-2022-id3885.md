@@ -248,5 +248,3 @@ kLsstllatttl a eietl'ânicci] ANTONIO DENARIUM Governador do Estado de Roraima
 Documentoassinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima. em 02/02/2022, às 22:3 1, con6onne Art. 5', Xlll, "b", do Decreto N' 27.971 -E/20 19.
 
 A autenticidade do documento pode ser conferida no endereço!!U}2S:ZZ8Ê!:nga)!:!zlZalllÊ1111çal informando o código vcriHicador 3756516 e o código CRC l B887147. '
-
-18301.006991/2021.48 3997395v2

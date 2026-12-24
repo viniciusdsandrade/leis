@@ -15,19 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEi foi publicada no DO E, Neon 0a3 10 205/2013 ducia sos
-
-Coroncia Erecasca na Registro d6 Atos 6 Legislação da Casa Civil do Govemador
-
-ESTADO DA PARAÍBA
-
-ASSEMBLEIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.977, DE 13 DE MAIO DE 2013.
+LEI Nº 9.977, DE 13 DE MAIO DE 2013.
 
 Dispõe sobre a proibição de utilização de aparelhos sonoros em transportes públicos na Paraíba.
 

@@ -46,5 +46,3 @@ Art. Io O art. 34 da Constituição Estadual passa a vigorar com as seguintes al
 § 9oNo exercício do seu mandato, o Deputado terá livre acesso ás repartições públicas e aos órgãosda Administração Pública Estadual Direta e Indireta.
 
 \)l^
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 621-4000 - Telefax: (95) 623-1420 CEP: 69301-380 Boa Vista Roraima Brasil ALE-RR na internet: www.al.rr.gov.br

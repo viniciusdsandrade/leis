@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17129"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2024/17129/17129_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 202, de 20 de setembro de 2024
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-oentíico, para OS ueviuus nus que caie
+LEI COMPLEMENTAR Nº 202, DE 20 DE SETEMBRO DE 2024.
 
-LEI COMPLEMENTAR foi publicada nc E, Nesta O a ta J M JJ&jMÉ/t
-
-ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e leaíslacão da Casa Civil do Governado-
-
-LEI COMPLEMENTAR N° S Q g , DE â£) DE SETEMBRO DE 2024. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Altera e acrescenta dispositivos à Lei Complementar n° 96, de 03 de dezembro de 2010 .
 

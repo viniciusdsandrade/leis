@@ -33,5 +33,3 @@ Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050,
 Art. 2' Este decreto legislativo entre em vigor na data de sua publicação
 
 Palácio Antõnio Augusto Martins, 30 de abril de 2024
-
-Praça do Centro Cívico, 202 -- Centro ALE-RR CEP 69301-380 na internet: Boa https://al.rr.lea.br/.Vista Roraima -- Brasil. Forte (95) 4009-5500/5501

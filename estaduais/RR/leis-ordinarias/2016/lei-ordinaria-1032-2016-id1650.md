@@ -41,8 +41,6 @@ IV - possibilitar o desenvolvimento profissional do servidor, mediante processos
 
 Palácio Senador Hélio Campo
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Bras
-
 Fone/Fax: (95) 21217930/ 21217932
 
 - RORAIMA - Dennyson.Athan - 22/01/2016 12:39:35
@@ -71,8 +69,6 @@ VII - Sistema de Avaliação de Desempenho - SAD: o sistema geral de gestão de 
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 - RORAIMA - Dennvson.Athan - 22/01/2016 12:39:35
@@ -98,8 +94,6 @@ XI - Progressão Vertical: é a passagem do servidor efetivo estável para a ref
 **§1°** O Executivo Estadual constituirá Comissão de Enquadramento deste PCCR, e observará os seguintes critérios: se
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
@@ -127,13 +121,9 @@ IV - Cargos de Nível Superior: Administrador, Administrador de Banco de Dados, 
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil VER E-mail.:gabinete @gabgov.rr.gov.br DOi Fone/Fax: (95) 21217930 / 21217932 -PORA.
-
 Dennyson. Athan - 22/01/2016 12:39:35
 
 0 30
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 7°** A jornada de trabalho dos titulares dos cargos que compõem o Quadro Geral de Pessoal será de 40 (quarenta) horas semanais, sendo 8 (oito) horas diárias ou mediante horário corrido de 6 (seis) horas diárias; ou ainda:
 
@@ -192,8 +182,6 @@ Dennyson.Athan - 22/01/2016 12:39:35
 **§1°** O servidor efetivo ocupante de cargo do Quadro Geral de Pessoal, quando nomeado para cargo de provimento em comissão, será avaliado no desempenho das correspondentes atribuições.
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil POI Fone/Fax: (95) 21217930 / 21217932 - RORAIMA -
 
 Dennyson. Athan - 22/01/2016 12:39:35
 
@@ -279,8 +267,6 @@ III - equilíbrio emocional;
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br
 
 OVER POV Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - Dennyson. Athan - 22/01/2016 12:39:35
@@ -351,8 +337,6 @@ III - estarem efetivo exercício das atribuições do cargo, ressalvadas as situ
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil VERI POV Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - Dennyson.Athan - 22/01/2016 12:39:35
-
 IV - não ter mais do que 10 (dez) faltas injustificadas nos 24 (vinte e quatro) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD;
 
 V - não ter sofrido punição disciplinar nos 24 (vinte e quatro) últimos meses imediatamente anteriores à data da homologação do respectivo resultado da APD;
@@ -380,8 +364,6 @@ VI - não ter sido destituído ou exonerado de cargo de provimento em comissão 
 ##### SEÇÃO IV Da qualificação profissional
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO Do POVO Fonc/Fax: (95) 21217930/ 21217932 - RORAIMA -
 
 Bennyson. Athan . 22-01.2016 12-39:35
 
@@ -438,8 +420,6 @@ DA REMUNERAÇÃO E VANTAGENS R
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n® - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - bennyson Alhan . 2001/2016 12.30:35
-
 "Amazönia: Patrimônio dos Brasileiros" vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, do Governador do Estado.
 
 **Parágrafo único.** No mínimo 20% dos cargos Comissionados serão exercidos exclusivamente por servidores ocupantes de cargos efetivos e por aqueles declarados estáveis, bem como os cargos comissionados, em igual percentual, os quais se destinam apenas às atribuições de direção, chefia e assessoramento, a serem regulamentados por meio de Decreto do Chefe do Executivo.
@@ -462,11 +442,7 @@ III - 20 % (vinte por cento) incidente sobre o vencimento básico, para os servi
 
 **Art. 34.** A ajuda de custo se destina a compensar as despesas de instalação do servidor que, no interesse do serviço, passar a ter exercício em nova sede, com mudança de
 
-Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - Dennyson.Athan - 22/01/2016 12:39:35
-
-domicílio, com permanência de, no mínimo, 12(doze) meses, vedado o duplo pagamento de indenização a qualquer tempo no caso de o(a) cônjuge ou companheiro(a), que detenha também a condição de servidor, vier a ter exercício na mesma sede.
+Palácio Senador Hélio Campos domicílio, com permanência de, no mínimo, 12(doze) meses, vedado o duplo pagamento de indenização a qualquer tempo no caso de o(a) cônjuge ou companheiro(a), que detenha também a condição de servidor, vier a ter exercício na mesma sede.
 
 **§1°** A ajuda de custo será calculada sobre a remuneração do servidor, conforme se dispuser em regulamento, não podendo exceder a importância correspondente a 03 (três) meses.
 
@@ -496,8 +472,6 @@ IV - promover a lotação regular e sistemática dos servidores nos diversos ór
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br
 
 OVERN
@@ -509,8 +483,6 @@ Fone/Fax: (95) 21217930 21217932
 Leer
 
 ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 V - adotar as seguintes diretrizes gerenciais:
 
@@ -637,8 +609,6 @@ Parágrafo único.Fica ressalvado o direito aos ocupantes dos cargos efetivos de
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br
 
 VER DOI Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - Dennyson. Athan - 22/01/2016 12:39:35
@@ -658,8 +628,6 @@ SUELY CAMPOS
 Governadora do Fado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br
 
 VER DOT Fone/Fax: (95) 21217930/21217932 - RORAIMA - bennyson Allan - 22/01/2016 12:39:35
 
@@ -716,8 +684,6 @@ GRUPO OCUPACIONAL - QUANTITATIVO DE VAGAS
 1 7
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil OVERN • POV Fone/Fax: (95) 21217930 / 21217932 - RORAMA - Dennyson. Athan - 22/01/2016 12:39:35
 
 |  |  | REF. | REF. |  |  | QUANT. |
 |---|---|---|---|---|---|---|
@@ -877,8 +843,6 @@ GRUPO OCUPACIONAL - QUANTITATIVO DE VAGAS
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil VERI POV Fone Fax: (95) 21217930 / 21217932 - RORAIMA - Dennyson.Athan - 22/01/2016 12:39:35
-
 |  |  | REF. | REF. |  |  | QUANT. |
 |---|---|---|---|---|---|---|
 | CARGO | CLASSE |  |  | G.O. QUANT. |  |  |
@@ -929,8 +893,6 @@ Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil VERI POV
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil VER
-
 Fone/Fax: (95) 21217930 / 21217932
 
 - RORAIMA - Dennyson.Athan - 22/01/2016 12:39:35|
@@ -972,8 +934,6 @@ Artesão 1 INF UA 1 1 9 ш < 1 9 1 9
 | TOTAL |  |  |  | 227 | 88 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil VERI pOV Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - Dennyson.Athan - 22/01/2015 12:39:35
 
 TABELA IV
 
@@ -1020,8 +980,6 @@ Motorista 1 INF 257 150 D E 1
 | TOTAL |  | 2.382 | 1.703 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil VERI E-mail.:gabinete@gabgov.rr.gov.br POV Fone/Fax: (95) 21217930 / 21217932 - RORAIMA -
 
 Dennyson. Athan - 22/01/2016 12:39:35
 
@@ -1073,8 +1031,6 @@ ATRIBUIÇÕES GENÉRICAS
 Administrar a estrutura básica da Rede, topologias, protocolos e serviços em redes associados aos
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 E-mail.:gabinete @gabgov.rr.gov.br
 
@@ -1133,8 +1089,6 @@ REQUISITOS PARA INGRESSO
 ESCOLARIDADE Educação Superior CURSO Área de Informática
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 E-mail.:gabinete@gabgov.rr.gov.br
 
@@ -1204,8 +1158,6 @@ ATRIBUIÇÕES GENÉRICAS
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 - RORAIMA - Jennvson. Athan - 22/01/2016 12:39:3:
@@ -1261,8 +1213,6 @@ REQUISITOS PARA INGRESSO
 ESCOLARIDADE Educação Superior.
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.:gabinete @@gabgov.rr.gov.br DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA
 
 Dennyson. Athan - 22/01/2016 12-39:35
 
@@ -1323,8 +1273,6 @@ Planejamento, execução, acompanhamento e controle das atividades da Administra
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete@gabgov.rr.gov.br
 
 VER
@@ -1384,8 +1332,6 @@ Planejamento, execução, acompanhamento e controle das atividades da Administra
 
 Palácio Senador Hélio Campo
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Bras
-
 Fone/Fax: (95) 21217930/ 21217932
 
 - RORAMA -
@@ -1442,8 +1388,6 @@ Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as ati
 CURSO
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 E-mail.:gabinete @gabgov.rr.gov.br
 
@@ -1506,8 +1450,6 @@ ESCOLARIDADE Eric airo igualizante em Desenho CURSO ESPECÍFICO
 ATRIBUIÇÕES GENÉRICAS
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNC
 
 Fone/Fax: (95) 21217930 / 21217932
 
@@ -1655,8 +1597,6 @@ Je
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n® - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 -mail.:gabinete@gabgov.rr.gov.
 
 OVERN BOU Fone/Fax: (95) 21217930 / 212179 RORAIMA - Dennyson. Athan - 22/01/2016 12:39:35
@@ -1759,8 +1699,6 @@ Operação de máquinas e equipamentos rodoviários de usinagem de asfalto, resp
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n® - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete (@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 • RORAIMA - Dennyson. Athan - 22/01/2016 12:39:35
@@ -1816,8 +1754,6 @@ E-mail.:gabinete (@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 M
 
 ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 |  |  | SUPERIOR |  |  | NÍVEL | BÁSICO | NÍVEL |
 |---|---|---|---|---|---|---|---|
@@ -1931,8 +1867,6 @@ ESTADO DE RORAIMA
 | 3.594,44 2.922,61 2.376,35 1.932,19 1.571,05 |  | 2.915,39 1.927,42 1.567,17 1.274,25 |  | 3.815,94 3.102,71 2.522,79 | 1.667,86 |
 |  |  | 2.370,48 |  |  |  |
 | 3.702,28 3.010,29 2.447,64 1.990,16 1.618,18 |  | 3.002,86 2.441,60 1.985,24 1.614,18 1.312,48 |  | 3.930,42 3.195,79 2.598,47 2.112,79 1.717,89 |  |
-
-"Amazônia, Patrimônio dos Brasileiros"
 
 | BÁSICO | NÍVEL | BÁSICO | NÍVEL | BÁSICO | NÍVEL |
 |---|---|---|---|---|---|

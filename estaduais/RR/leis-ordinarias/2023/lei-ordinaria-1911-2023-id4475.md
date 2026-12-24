@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.911, de 28 de dezembro de 2023
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.911, DE 28 DE DEZEMBRO DE 2023.
 
 Dispõe sobre o quadro de pessoal efetivo e o Plano de Cargos, Carreiras e Remunerações da Assembleia Legislativa do Estado de Roraima.
@@ -52,8 +50,6 @@ VI - Auxiliar Legislativo.
 **Art. 2º** As carreiras da ALERR têm como princípios basilares:
 
 I - adoção de sistema permanente de treinamento e capacitação;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_siste… 1/38
 
 II - reconhecimento do mérito funcional, tempo de serviço e participação em programas e projetos de capacitação e educação continuada, com foco na gestão por competências como instrumento de desenvolvimento organizacional, profissional e pessoal, levando-se em conta o interesse público, as necessidades estratégicas da ALERR e os legítimos interesses do servidor efetivo;
 
@@ -93,7 +89,7 @@ III - carreira: agrupamento de cargos do quadro de pessoal efetivo com a mesma c
 
 IV - padrão: posicionamento do servidor dentro de determinada carreira em que se encontra na tabela de vencimentos e progressões, em razão de seu desempenho e do tempo de serviço no respectivo cargo, com escalonamento identificado por números romanos;
 
-V - vencimento básico: retribuição pecuniária mensal devida ao servidor pelo efetivo exercício do cargo, cujo valor será o correspondente ao padrão em que se encontra posicionado na carreira; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_siste… 2/38
+V - vencimento básico: retribuição pecuniária mensal devida ao servidor pelo efetivo exercício do cargo, cujo valor será o correspondente ao padrão em que se encontra posicionado na carreira;
 
 VI - progressão funcional por tempo de serviço: passagem do servidor ocupante de cargo de provimento efetivo de um padrão para outro imediatamente subsequente, dentro da mesma carreira a que pertença o cargo, condicionada ao tempo mínimo de efetivo exercício, ao resultado positivo da avaliação de desempenho e ao atendimento de requisitos legais;
 
@@ -131,9 +127,7 @@ V - Auxiliar Legislativo - Nível Fundamental (NF).
 
 **Parágrafo único.** O provimento observará a ordem de classificação, sendo que, durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados para assumir o cargo na carreira.
 
-**Art. 8º** O concurso público de provas ou de provas e títulos, acessível àqueles que atendam aos requisitos legais, será realizado de uma só vez ou em etapas, de acordo com as normas fixadas em edital e as exigências de conhecimentos https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_siste… 3/38
-
-específicos, quando necessários, para a ocupação do cargo.
+**Art. 8º** O concurso público de provas ou de provas e títulos, acessível àqueles que atendam aos requisitos legais, será realizado de uma só vez ou em etapas, de acordo com as normas fixadas em edital e as exigências de conhecimentos específicos, quando necessários, para a ocupação do cargo.
 
 **Art. 9º** O edital de concurso público para provimento dos cargos que compõem as carreiras da ALERR estabelecerá os critérios, as normas e as condições para a sua realização, e os requisitos exigidos para cada cargo a ser provido, respeitado o disposto nesta lei.
 
@@ -170,8 +164,6 @@ II - das 12h30min às 18h30min, sendo seis horas ininterruptas, com carga horár
 **Art. 13.** Para os fins de que trata esta lei, define-se:
 
 I - teletrabalho: modalidade de trabalho realizada de forma remota, com a utilização de recursos tecnológicos;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_siste… 4/38
 
 II - superintendência ou setor equiparado: divisão administrativa da Assembleia Legislativa dotada de gestor ou superintendente;
 
@@ -213,8 +205,6 @@ III - aptidão comprovada do servidor para a realização do teletrabalho.
 
 I - a descrição das atividades a serem desempenhadas pelo servidor;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_siste… 5/38
-
 II - as metas a serem alcançadas;
 
 III - o prazo em que o servidor estará sujeito ao regime de teletrabalho, permitida a prorrogação, desde que a avaliação da chefia imediata comprove o desempenho satisfatório do servidor nessa modalidade;
@@ -254,8 +244,6 @@ IV - que tenham filhos com até doze anos de idade incompletos;
 V - que atendam aos requisitos legais para concessão de licença para acompanhamento de cônjuge ou companheiro;
 
 VI - que demonstrem comprometimento e habilidades de autogerenciamento do tempo e de organização.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_siste… 6/38
 
 **Art. 21.** A autorização para realizar teletrabalho compete à chefia imediata e ao superintendente ou equiparado que responda pelo setor no qual o servidor solicitante esteja lotado, formalizada por resolução específica assinada pelo Superintendente de Gestão de Pessoas, observadas as seguintes diretrizes:
 
@@ -301,8 +289,6 @@ I - cumprir, no mínimo, a meta de desempenho estabelecida, com a qualidade exig
 
 II - atender às convocações para reuniões ou para cursos de capacitação, sempre que houver necessidade ou interesse da Administração;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_siste… 7/38
-
 III - manter dados cadastrais e telefones de contato permanentemente atualizados e os aparelhos eletrônicos ativos durante o horário regular de funcionamento da Assembleia Legislativa de Roraima;
 
 IV - ter e consultar diariamente a sua caixa de correio eletrônico institucional;
@@ -341,7 +327,7 @@ III - por solicitação da chefia imediata ou do Superintendente, desde que o fa
 
 IV - por descumprimento dos deveres previstos nos artigos 25 e 26 desta lei.
 
-**Art. 28.** A interrupção do teletrabalho será formalizada por ato do Superintendente de Gestão de Pessoas e, a partir da notificação do servidor, resultará na obrigatoriedade do retorno deste ao trabalho presencial nos seguintes prazos: https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_siste… 8/38
+**Art. 28.** A interrupção do teletrabalho será formalizada por ato do Superintendente de Gestão de Pessoas e, a partir da notificação do servidor, resultará na obrigatoriedade do retorno deste ao trabalho presencial nos seguintes prazos:
 
 I - trinta dias, nas hipóteses dos incisos II e III do artigo 27;
 
@@ -382,8 +368,6 @@ III - dois membros suplentes, que auxiliarão os titulares e os substituirão em
 **§ 3º** O presidente da CAD poderá requerer apoio necessário de outros servidores, a fim de atender às demandas da comissão.
 
 **§ 4º** Os integrantes da CAD farão jus à percepção de gratificação nos termos desta lei.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_siste… 9/38
 
 **§ 5º** A composição da CAD deverá ser alterada a cada dois anos, permitida aos seus integrantes uma recondução.
 
@@ -427,7 +411,7 @@ II - participar, crítica e responsavelmente, de todas as fases do processo aval
 
 III - atuar de maneira imparcial;
 
-IV - identificar, mediante análise conjunta, as medidas específicas para a melhoria do desempenho e para o desenvolvimento profissional; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 10/38
+IV - identificar, mediante análise conjunta, as medidas específicas para a melhoria do desempenho e para o desenvolvimento profissional;
 
 V - zelar pelo caráter confidencial de todos os dados e informações;
 
@@ -471,7 +455,7 @@ IV - executar outras atribuições correlatas.
 
 **§ 1º** Na elaboração das razões do recurso, o servidor deverá ater-se aos quesitos componentes da ficha de avaliação de desempenho, indicando aqueles que forem objeto de contestação e as eventuais irregularidades ou injustiças constatadas na apuração dos resultados.
 
-**§ 2º** A CAD receberá o recurso e o enviará à chefia imediata do servidor para que, no prazo de até quinze dias úteis, contados da data de recebimento do documento, analise a possibilidade de retratação ou justificação em relação à nota atribuída ao avaliado. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 11/38
+**§ 2º** A CAD receberá o recurso e o enviará à chefia imediata do servidor para que, no prazo de até quinze dias úteis, contados da data de recebimento do documento, analise a possibilidade de retratação ou justificação em relação à nota atribuída ao avaliado.
 
 **§ 3º** Caso ocorra a retratação, a CAD instruirá o processo e adotará as medidas administrativas necessárias para ciência do servidor.
 
@@ -511,8 +495,6 @@ III - capacidade de iniciativa;
 
 IV - produtividade; e
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 12/38
-
 V - responsabilidade.
 
 **Art. 49.** Será avaliado o servidor investido em cargo de provimento efetivo, ainda que se encontre no exercício de cargo de provimento em comissão ou de função de confiança.
@@ -548,8 +530,6 @@ V - responsabilidade.
 **Art. 56.** A APD terá por base o acompanhamento do servidor, aferindo aspectos funcionais de atuação e elementos relativos ao comportamento no ambiente de trabalho, mediante a observância dos seguintes fatores:
 
 I - assiduidade;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 13/38
 
 II - disciplina;
 
@@ -597,8 +577,6 @@ IV - sofrer prisão decorrente de decisão judicial transitada em julgado.
 
 **Art. 63.** Progressão funcional por tempo de serviço é a passagem do servidor ocupante de cargo de provimento efetivo de um padrão para outro imediatamente subsequente e será processada de forma automática, desde que atendidos cumulativamente os seguintes requisitos:
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 14/38
-
 I - cumprimento do interstício de dois anos de efetivo exercício em cada padrão; e
 
 II - nota igual ou superior a setenta em cada avaliação de desempenho, no interstício considerado para a progressão, considerando o limite máximo de cem pontos.
@@ -636,8 +614,6 @@ III - ao servidor de nível superior: progressão de um padrão quando concluíd
 **§ 7º** O servidor somente fará jus a uma progressão para cada tipo de titulação adquirida, contidas nos inciso I, II e III deste artigo.
 
 **§ 8º** A ALERR, por intermédio da Escola do Legislativo (ESCOLEGIS), poderá celebrar acordo de cooperação técnica ou convênios com objetivo de permitir a revalidação de títulos, após o ingresso no Território Nacional, para fins de seleção, aproveitamento ou outra finalidade interna voltada ao aprimoramento das atividades, melhoria na prestação de serviços e progressão funcional do servidor.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 15/38
 
 **§ 9º** A progressão por qualificação será requerida pelo servidor na SGP, com apresentação de diploma, certificado ou título reconhecido pelo respectivo Conselho de Educação, ou caso obtido no exterior, revalidado nos termos da legislação pertinente.
 
@@ -677,8 +653,6 @@ I - um dirigente em entidades com até duzentos filiados;
 
 II - dois dirigentes em entidades com mais de duzentos e até quatrocentos filiados;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 16/38
-
 III - três dirigentes em entidades com mais de quatrocentos e até seiscentos filiados;
 
 IV - quatro dirigentes em entidades com mais de seiscentos e até oitocentos filiados; e
@@ -716,8 +690,6 @@ III - modular: é aquele em que o servidor desenvolve, de forma concentrada, as 
 **Art. 73.** O afastamento do servidor para qualificação deverá estar vinculado a projeto de pesquisa e atender à política de qualificação da Assembleia Legislativa.
 
 **Parágrafo único.** Nas previsões das políticas de qualificação, deverão ser priorizadas aquelas relacionadas às atividades típicas e atípicas do Poder Legislativo.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 17/38
 
 **Art. 74.** A concessão de afastamento para qualificação dos servidores efetivos da ALERR deverá atender aos seguintes critérios:
 
@@ -759,8 +731,6 @@ IV - servidor com maior idade;
 
 **§ 1º** Caso o servidor não encaminhe à SGP o relatório semestral no prazo estipulado no caput deste artigo, será notificado a retornar imediatamente à ALERR e assumir as atividades inerentes ao seu cargo.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 18/38
-
 **§ 2º** A avaliação periódica de desempenho do servidor afastado para participar de programa de pós-graduação stricto sensu será realizada nos termos do § 2º do artigo 49 desta lei, condicionada à apresentação dos relatórios semestrais de que trata este artigo.
 
 **§ 3º** O afastamento para qualificação não impede a progressão do servidor por tempo de serviço.
@@ -801,8 +771,6 @@ IV - relatório final das atividades do curso;
 
 **§ 1º** Os valores dos vencimentos básicos dos ocupantes dos cargos do quadro de pessoal efetivo da ALERR regidos por esta lei são os constantes das tabelas dos anexos VI, VII e VIII em padrões identificados por algarismos romanos, sendo o primeiro o valor do vencimento inicial.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 19/38
-
 **§ 2º** A data-base para a revisão geral anual do vencimento básico do servidor ativo e inativo da ALERR é o dia 1º março de cada ano.
 
 ##### Seção II Dos Adicionais
@@ -842,8 +810,6 @@ III - dez por cento, no caso de penosidade.
 **Art. 86.** O direito aos adicionais de insalubridade, periculosidade ou penosidade cessa com a eliminação das condições ou dos riscos que deram causa à sua concessão, vedada a incorporação ao vencimento do servidor.
 
 **Parágrafo único.** Caso sejam reduzidas as condições ou riscos que deram origem à concessão do adicional de insalubridade, pela ação de medidas saneadoras, será reduzido proporcionalmente o percentual concedido.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 20/38
 
 **Art. 87.** A caracterização das atividades insalubres, perigosas ou penosas, com a finalidade de concessão desses adicionais, será definida mediante laudo médico-pericial, expedido por profissionais habilitados nos órgãos competentes, observadas as situações previamente estabelecidas em legislação específica, em regulamentos e em normas regulamentadoras.
 
@@ -887,7 +853,7 @@ VI - as medidas corretivas necessárias para eliminar ou neutralizar o risco ou 
 
 **Art. 93.** O servidor efetivo da ALERR fará jus a um adicional de vinte e cinco por cento sobre o valor-hora, quando prestar serviços em período noturno.
 
-**Parágrafo único.** Considera-se período noturno de trabalho, para fins desta lei, aquele realizado entre as vinte e duas horas de um dia e as cinco horas do dia seguinte, computando-se cada hora como cinquenta e dois minutos e trinta segundos. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 21/38
+**Parágrafo único.** Considera-se período noturno de trabalho, para fins desta lei, aquele realizado entre as vinte e duas horas de um dia e as cinco horas do dia seguinte, computando-se cada hora como cinquenta e dois minutos e trinta segundos.
 
 **Art. 94.** Compete à chefia imediata solicitar ao servidor a realização de serviço noturno de que trata esta lei, mediante justificativa fundamentada do responsável pela solicitação.
 
@@ -931,7 +897,7 @@ III - prazo de duração e horário.
 
 **Art. 102.** A ALERR, a qualquer tempo fora da data-base, poderá proceder a ajustes necessários na tabela de vencimentos e progressões, objetivando a promoção de justa remuneração e consequente adequação das carreiras.
 
-**Art. 103.** O cargo efetivo, de nível fundamental, Auxiliar de Serviços Gerais fica transformado em Auxiliar Legislativo - Especialidade: Auxiliar Administrativo, sendo os seus atuais ocupantes automaticamente enquadrados nos termos desta lei. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 22/38
+**Art. 103.** O cargo efetivo, de nível fundamental, Auxiliar de Serviços Gerais fica transformado em Auxiliar Legislativo - Especialidade: Auxiliar Administrativo, sendo os seus atuais ocupantes automaticamente enquadrados nos termos desta lei.
 
 **Parágrafo único.** Os servidores enquadrados nos termos deste artigo manterão as progressões e os direitos adquiridos, conforme o disposto nesta lei.
 
@@ -969,8 +935,6 @@ Palácio Senador Hélio Campos/RR, 28 de dezembro de 2023.
 
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 23/38
-
 ANEXO I CARGOS E VAGAS DE NÍVEL SUPERIOR DO QUADRO DE PESSOAL EFETIVO
 
 CÓDIGO CARGO VAGAS ALE/CL CONSULTOR LEGISLATIVO 9
@@ -983,7 +947,7 @@ CARGO: TÉCNICO LEGISLATIVO ESPECIALIZADO CÓDIGO ESPECIALIDADE VAGAS ALE/TLE PR
 
 ANEXO III CARGOS E VAGAS DE NÍVEL MÉDIO DO QUADRO DE PESSOAL EFETIVO
 
-CARGO: TÉCNICO LEGISLATIVO CÓDIGO ESPECIALIDADE VAGAS ALE/TL ASSISTENTE LEGISLATIVO 25 ALE/TL DIGITADOR 3 ALE/TL REPÓRTER CINEMATOGRÁFICO 0 ALE/TL REPÓRTER FOTÓGRAFO 1 ALE/TL SECRETÁRIA 1 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 24/38
+CARGO: TÉCNICO LEGISLATIVO CÓDIGO ESPECIALIDADE VAGAS ALE/TL ASSISTENTE LEGISLATIVO 25 ALE/TL DIGITADOR 3 ALE/TL REPÓRTER CINEMATOGRÁFICO 0 ALE/TL REPÓRTER FOTÓGRAFO 1 ALE/TL SECRETÁRIA 1
 
 TOTAL 30
 
@@ -1003,8 +967,6 @@ ANEXO VII TABELA DE VENCIMENTOS DOS CARGOS EFETIVOS DA ALERR PARA O EXERCÍCIO D
 
 PADRÃO ALE/AXL ALE/TL ALE/TLE ALE/AL ALE/CL I R$ 2.974,02 R$ 5.071,21 R$ 6.199,01 R$ 9.641,95 - II R$ 3.271,42 R$ 5.578,33 R$ 6.818,90 R$ 10.606,13 - III R$ 3.598,57 R$ 6.136,16 R$ 7.500,79 R$ 11.666,75 - IV R$ 3.958,42 R$ 6.749,77 R$ 8.250,87 R$ 12.833,42 - V R$ 4.115,95 R$ 7.424,76 R$ 9.075,96 R$ 14.116,76 - VI R$ 4.789,70 R$ 8.167,23 R$ 9.983,56 R$ 15.528,44 - VII R$ 5.268,67 R$ 8.983,95 R$ 10.981,91 R$ 17.081,29 R$ 14.650,06 VIII R$ 5.795,53 R$ 9.882,35 R$ 12.080,10 R$ 18.789,41 R$ 16.115,06 XIX R$ 6.375,09 R$ 10.870,59 R$ 13.288,12 R$ 20.668,35 R$ 17.726,57 X R$ 7.012,59 R$ 11.957,64 R$ 14.616,93 R$ 22.735,19 R$ 19.499,23 XI R$ 7.713,85 R$ 13.153,41 R$ 16.078,63 R$ 25.008,71 R$ 21.449,16
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 25/38
-
 XII R$ 8.485,24 R$ 14.468,75 R$ 17.686,48 R$ 27.509,58 R$ 23.594,07 XIII R$ 9.333,77 R$ 15.915,62 R$ 19.455,13 R$ 30.260,54 R$ 25.953,48 XIV R$ 10.267,14 R$ 17.507,18 R$ 21.400,64 R$ 33.286,59 R$ 28.548,83 XV R$ 11.293,86 R$ 19.257,91 R$ 23.540,72 R$ 36.615,25 R$ 31.403,71
 
 ANEXO VIII TABELA DE VENCIMENTOS DOS CARGOS EFETIVOS DA ALERR PARA O EXERCÍCIO DE 2026
@@ -1021,8 +983,6 @@ ESPECIALIDADE: ADMINISTRADOR CÓDIGO: ALE/AL NÍVEL SUPERIOR PADRÃO: I DESCRIÇ
 
 ESPECIALIDADE: ADMINISTRADOR LEGISLATIVO CÓDIGO: ALE/AL NÍVEL SUPERIOR PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Planejar, coordenar e executar ações relativas à gestão das atividades legislativas; elaborar planos de ação que visem à participação popular nas esferas da ALE-RR; elaborar e redigir textos normativos e proposições; executar outras tarefas de mesma natureza e nível de complexidade no âmbito da ALE-RR. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Administração Legislativa fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 26/38
-
 ESPECIALIDADE: ANALISTA AMBIENTAL CÓDIGO: ALE/AL NÍVEL SUPERIOR PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Planejar, coordenar e executar ações relativas ao diagnóstico ambiental, avaliação de riscos e de impactos ambientais, ordenamento territorial, monitoramento e controle ambiental, conforme legislação vigente, no âmbito da ALE-RR ou do interesse desta, bem como executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Agronomia, Ciências Biológicas, Ecologia, Gestão em Meio Ambiente ou Engenharia Florestal fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação.
 
 ESPECIALIDADE: ANALISTA DE SISTEMAS CÓDIGO: ALE/AL NÍVEL SUPERIOR PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Realizar atividades de nível superior, de natureza técnica, relacionadas à gestão, assessoramento, pesquisa e desenvolvimento, que envolverá tarefas inerentes às seguintes áreas de atuação: desenvolvimento e manutenção de sistemas de informação e processo eletrônico, plataformas e metodologias de gestão de projetos e produtos. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de conclusão do curso de Análise de Sistemas ou habilitação legal equivalente fornecido por instituição de ensino superior reconhecida pelo Conselho Estadual de Educação, pelo Ministério da Educação ou pelos seus respectivos Sistemas de Ensino, e comprovação de registro no órgão fiscalizador do exercício profissional.
@@ -1037,8 +997,6 @@ ESPECIALIDADE: ECONOMISTA CÓDIGO: ALE/AL NÍVEL SUPERIOR PADRÃO: I DESCRIÇÃO
 
 ESPECIALIDADE: ENFERMEIRO
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 27/38
-
 CÓDIGO: ALE/AL NÍVEL SUPERIOR PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Planejar, coordenar e executar atividades de enfermagem visando promover a melhoria das condições de saúde dos servidores e parlamentares da ALE-RR. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Enfermagem fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
 
 ESPECIALIDADE: ENGENHEIRO CIVIL CÓDIGO: ALE/AL NÍVEL SUPERIOR PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Desenvolver atividades inerentes à sua formação profissional nas áreas de projeto e construção; elaborar relatórios, pareceres, laudos periciais, planilha de detalhamento de serviços, orçamentos e memoriais descritivos de obras e outros serviços que requeiram conhecimentos especializados na área de engenharia civil; proceder à análise e prestar esclarecimentos técnicos na elaboração de editais e contratos referentes a serviços de engenharia civil no âmbito da ALE-RR. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Engenharia Civil fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
@@ -1048,8 +1006,6 @@ ESPECIALIDADE: ENGENHEIRO ELÉTRICO CÓDIGO: ALE/AL NÍVEL SUPERIOR PADRÃO: I D
 ESPECIALIDADE: GESTOR PÚBLICO CÓDIGO: ALE/AL NÍVEL SUPERIOR PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Executar as atividades de diagnóstico, formulação, planejamento, implementação e avaliação de políticas públicas no âmbito da ALE-RR ou do interesse desta; prestar assessoramento na elaboração de projetos que contemplem estratégias eficazes de administração, propondo alternativas e dimensionando riscos para otimização de resultados; conhecer e utilizar teorias contábeis, financeiras e orçamentárias, de modo a assessorar os diversos órgãos da ALE-RR, buscando a minimização de riscos econômicos e promoção do desenvolvimento; fornecer laudos técnicos e pareceres no assessoramento ao planejamento e gerenciamento públicos; executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Gestão Pública fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
 
 ESPECIALIDADE: JORNALISTA CÓDIGO: ALE/AL NÍVEL SUPERIOR PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Realizar as atividades de comunicação social da instituição, fazendo cumprir os recursos e técnicas de comunicação e divulgação de informações de caráter interno e institucional, de acordo com as políticas e diretrizes previamente elaboradas no planejamento estratégico da área de comunicação; assessorar nas atividades de comunicação, de acordo com as estratégias e políticas definidas pela instituição; projetar e promover a imagem institucional para o público externo e interno; efetuar o tratamento das informações institucionais, planejando e elaborando junto com os publicitários e com as agências de publicidade as campanhas publicitárias; recolher, redigir, registrar mediante imagens e sons, interpretar e organizar informações e notícias a serem difundidas, expondo, analisando e comentando os acontecimentos; selecionar, preparar e revisar as matérias jornalísticas a serem divulgadas nos meios de comunicação; organizar e coordenar entrevistas; apresentar programas de rádio e televisão; ancorar os programas, noticiar fatos, ler textos e entrevistar pessoas; assessorar as diretorias, coordenadorias e demais setores nos assuntos inerentes às suas atribuições; prestar assessoria de imprensa em todos as atividades de comunicação institucional no tocante ao conteúdo editorial e de plasticidade das produções exibido pela TV ALE e veiculado pela Rádio e Web; atuar na divulgação dos eventos, na gravação, transmissão e exibição de sessões, reuniões, audiências públicas e outras atividades legislativas, institucionais ou de interesse público à divulgação jornalística; promover a manutenção da comunicação atualizada no Portal da ALE-RR; atuar na manutenção e atualização de banco de dados com imagens e fotos de interesse institucional; elaborar textos e executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Comunicação Social, com habilitação em Jornalismo, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 28/38
 
 ESPECIALIDADE: MÉDICO CLÍNICO GERAL CÓDIGO: ALE/AL NÍVEL SUPERIOR PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Planejar, coordenar e executar atividades relativas à assistência à saúde na área de clínica geral; proceder a exames em pacientes; realizar diagnósticos e tratamentos clínicos e de natureza profilática; requisitar e interpretar exames complementares para os servidores e parlamentares da ALE-RR. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Medicina fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
 
@@ -1064,8 +1020,6 @@ ESPECIALIDADE: RELAÇÕES PÚBLICAS E CERIMONIAL CÓDIGO: ALE/AL NÍVEL SUPERIOR
 ESPECIALIDADE: REVISOR CÓDIGO: ALE/AL NÍVEL SUPERIOR PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Planejar, coordenar e executar atividades relativas à análise, revisão e adequação gramatical e de estilo dos textos técnicos, administrativos, legislativos e outras produções; elaborar textos e executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Letras, com habilitação em Língua Portuguesa, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação.
 
 ESPECIALIDADE: SECRETÁRIO EXECUTIVO BILÍNGUE (ESPANHOL) CÓDIGO: ALE/AL NÍVEL SUPERIOR PADRÃO: I
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 29/38
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Executar tarefas e atividades relativas à anotação, redação, digitação e organização de documentos, procedendo de acordo com normas específicas para assegurar e facilitar o fluxo de trabalhos administrativos; atuar na tradução de textos em língua espanhola; elaborar textos e executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Secretariado Executivo, com habilitação em Espanhol, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
 
@@ -1083,8 +1037,6 @@ ESPECIALIDADE: TAQUÍGRAFO CÓDIGO: ALE/TLE NÍVEL MÉDIO TÉCNICO PADRÃO: I DE
 
 ESPECIALIDADE: TÉCNICO EM ENFERMAGEM CÓDIGO: ALE/TLE NÍVEL MÉDIO TÉCNICO PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Auxiliar médicos e enfermeiros no atendimento de servidores e parlamentares da ALERR; realizar serviços de higienização ou preparação dos pacientes para exames; zelar pela limpeza, conservação e assepsia do material e instrumental destinado ao uso médico; prestar aos enfermos cuidados de enfermagem e de higiene, criando-lhes condições de conforto e de tranquilidade; executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 30/38
-
 REQUISITO PARA O PROVIMENTO: Certificado devidamente registrado de conclusão do ensino médio, certificado devidamente reconhecido de conclusão de curso técnico em Enfermagem e comprovação de registro no órgão fiscalizador do exercício profissional.
 
 ESPECIALIDADE: TÉCNICO EM EDIFICAÇÕES CÓDIGO: ALE/TLE NÍVEL MÉDIO TÉCNICO PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Realizar levantamentos topográficos e planialtimétricos; desenvolver e legalizar projetos de edificações sob supervisão de um Engenheiro Civil; planejar a execução de projetos; orçar suprimentos e supervisionar a execução de obras e serviços; treinar mão de obra e realizar o controle tecnológico de materiais e do solo; executar outras atividades de natureza correlata e mesmo grau de complexidade, no âmbito da ALE-RR ou do interesse desta. REQUISITO PARA O PROVIMENTO: Certificado devidamente registrado de conclusão do ensino médio e certificado devidamente reconhecido de conclusão de curso técnico em Edificações e comprovação do registro no órgão fiscalizador do exercício profissional.
@@ -1100,8 +1052,6 @@ ANEXO XII DESCRIÇÃO DAS ESPECIALIDADES DO CARGO TÉCNICO LEGISLATIVO
 ESPECIALIDADE: ASSISTENTE LEGISLATIVO CÓDIGO: ALE/TL NÍVEL MÉDIO PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Executar tarefas e atividades relativas à anotação, redação, digitação e organização de documentos e arquivos diversos, procedendo de acordo com normas específicas para assegurar e facilitar o fluxo de trabalhos da Superintendência Legislativa, das Comissões Permanentes, Especiais e Temporárias, lideranças de partido, blocos partidários, Mesa Diretora e demais unidades organizacionais da ALE-RR ou do interesse desta; executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Certificado devidamente registrado de conclusão do ensino médio.
 
 ESPECIALIDADE: DIGITADOR CÓDIGO: ALE/TL NÍVEL MÉDIO PADRÃO: I
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 31/38
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Executar tarefas e atividades relativas à digitação de documentos e textos diversos, assim como organização e arquivamento dos mesmos, procedendo de acordo com normas específicas, para assegurar e facilitar o fluxo de trabalhos administrativos das unidades organizacionais da ALE-RR; executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Certificado devidamente registrado de conclusão do ensino médio profissionalizante na área de Informática ou médio completo acrescido de certificado devidamente reconhecido de conclusão de curso de Digitação.
 
@@ -1121,8 +1071,6 @@ OBJETIVO: Avaliar o servidor público da Assembleia Legislativa do Estado de Ror
 
 INSTRUÇÕES: 1. Ler atentamente cada fator e respectivos quesitos antes de realizar a avaliação. 2. Após análise criteriosa, atribuir uma nota que mais fielmente traduza o desempenho do servidor. 3. As notas de cada quesito variam de 1 a 5. 4. Caso necessário, preencha também o quadro Observações do Avaliador.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 32/38
-
 IDENTIFICAÇÃO DO AVALIADO NOME: CARGO: MATRÍCULA: UNIDADE DE LOTAÇÃO: PERÍODO DA AVALIAÇÃO (mês/ano): \_\_\_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_\_ a \_\_\_\_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_\_
 
 FATOR QUESITOS NOTA Comparece regularmente ao trabalho, cumprindo a carga horária estabelecida para as suas atividades. Informa tempestivamente imprevistos que impeçam o seu comparecimento ao trabalho ou ASSIDUIDADE cumprimento de horário. É pontual e permanece no local de trabalho durante o expediente. Avisa sempre que precisa se ausentar do setor de trabalho. Cumpre as normas e os regulamentos estabelecidos pela instituição. Observa os níveis hierárquicos nas relações funcionais e tem comportamento respeitoso e DISCIPLINA profissional no trato com as pessoas. Segue as orientações da chefia com relação às atividades e às rotinas do trabalho no setor. Demonstra zelo pelo trabalho, observando atentamente os deveres funcionais. Busca novos conhecimentos profissionais visando ao aprimoramento das rotinas de trabalho para execução das atividades desenvolvidas. Apresenta ideias, sugestões e informações com vistas à melhoria das atividades a seu encargo e CAPACIDADE dos serviços a encargo do setor. DE Busca orientação para solucionar problemas e dirimir dúvidas, encaminhando adequadamente INICIATIVA os assuntos que fogem à sua alçada decisória. Auxilia os colegas de trabalho sempre que necessário, com vistas à consecução dos objetivos do setor, cooperando e participando efetivamente dos trabalhos em equipe. Realiza suas atividades com critério e atenção, primando pela qualidade e evitando o retrabalho. Executa o trabalho em prazo compatível com a natureza e complexidade das atividades realizadas. PRODUTIVIDADE Dedica-se à execução das tarefas, evitando interrupções e interferências alheias. Dentro da sua área de atuação, possui domínio e aplica adequadamente conhecimentos e habilidades técnicas necessárias à execução das atividades que desempenha. Assume a responsabilidade pelo trabalho que executa, não se eximindo das obrigações de seu cargo. Mostra capacidade para distinguir as tarefas, priorizando aquelas de maior urgência. RESPONSABILIDADE Zela pelo patrimônio da instituição e utiliza os recursos à sua disposição com economia e adequação. É cuidadoso com informações sigilosas obtidas no setor de trabalho e com documentos que estejam sob sua responsabilidade. NOTA TOTAL
@@ -1131,7 +1079,7 @@ OBSERVAÇÕES DO AVALIADOR:
 
 OBSERVAÇÕES DO AVALIADO:
 
-DATA \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_ DATA\_\_\_\_/\_\_\_\_/\_\_\_\_\_\_ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 33/38
+DATA \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_ DATA\_\_\_\_/\_\_\_\_/\_\_\_\_\_\_
 
 ( ) CONCORDO ( ) DISCORDO
 
@@ -1152,8 +1100,6 @@ IDENTIFICAÇÃO DO AVALIADO NOME: CARGO: MATRÍCULA: UNIDADE DE LOTAÇÃO: PERÍ
 FATOR QUESITOS NOTA Comparece regularmente ao trabalho, cumprindo a carga horária estabelecida para as suas atividades. Informa tempestivamente imprevistos que impeçam o seu comparecimento ao trabalho ou cumprimento ASSIDUIDADE de horário. É pontual e permanece no local de trabalho durante o expediente. Avisa sempre que precisa se ausentar do setor de trabalho. Cumpre as normas e os regulamentos estabelecidos pela instituição. Observa os níveis hierárquicos nas relações funcionais e tem comportamento respeitoso e profissional no DISCIPLINA trato com as pessoas. Segue as orientações da chefia com relação às atividades e às rotinas do trabalho no setor. Demonstra zelo pelo trabalho, observando atentamente os deveres funcionais. Busca novos conhecimentos profissionais visando ao aprimoramento das rotinas de trabalho para execução das atividades desenvolvidas. Apresenta ideias, sugestões e informações com vistas à melhoria das atividades a seu encargo e dos CAPACIDADE serviços a encargo do setor. DE Busca orientação para solucionar problemas e dirimir dúvidas, encaminhando adequadamente os INICIATIVA assuntos que fogem à sua alçada decisória. Auxilia os colegas de trabalho sempre que necessário, com vistas à consecução dos objetivos do setor, cooperando e participando efetivamente dos trabalhos em equipe. Realiza suas atividades com critério e atenção, primando pela qualidade e evitando o retrabalho. Executa o trabalho em prazo compatível com a natureza e complexidade das atividades realizadas. PRODUTIVIDADE Dedica-se à execução das tarefas, evitando interrupções e interferências alheias. Dentro da sua área de atuação, possui domínio e aplica adequadamente conhecimentos e habilidades técnicas necessárias à execução das atividades que desempenha. Assume a responsabilidade pelo trabalho que executa, não se eximindo das obrigações de seu cargo. Mostra capacidade para distinguir as tarefas, priorizando aquelas de maior urgência. RESPONSABILIDADE Zela pelo patrimônio da instituição e utiliza os recursos à sua disposição com economia e adequação. É cuidadoso com informações sigilosas obtidas no setor de trabalho e com documentos que estejam sob sua responsabilidade. NOTA TOTAL
 
 OBSERVAÇÕES DO AVALIADOR:
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 34/38
 
 OBSERVAÇÕES DO AVALIADO:
 
@@ -1177,8 +1123,6 @@ IDENTIFICAÇÃO DO AVALIADO NOME: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 FATOR QUESITOS NOTA Tem pontualidade em relação ao cumprimento dos prazos e das metas estabelecidas ou atividades demandadas. Informa tempestivamente imprevistos que impeçam a realização das atividades e metas estabelecidas. ASSIDUIDADE Mantém contatos institucionais e pessoais atualizados e ativos nos dias úteis e horários acordados no plano de trabalho, respondendo sempre que demandado. Atende às reuniões programadas com a chefia imediata para avaliação e ajuste de metas/atividades. Cumpre as normas e os regulamentos estabelecidos pela instituição. Observa os níveis hierárquicos nas relações funcionais e tem comportamento respeitoso e profissional no trato com as pessoas. DISCIPLINA Segue as orientações da chefia com relação às atividades e metas acordadas, bem como quanto às rotinas do trabalho. Demonstra zelo pelo trabalho, observando atentamente os deveres funcionais.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 35/38
-
 Busca novos conhecimentos profissionais visando ao aprimoramento das rotinas de trabalho para execução das atividades e metas. Apresenta ideias, sugestões e informações com vistas à melhoria das atividades a seu encargo e dos CAPACIDADE serviços a encargo do setor. DE Busca orientação para solucionar problemas e dirimir dúvidas, encaminhando adequadamente os INICIATIVA assuntos que fogem à sua alçada decisória. Procura estar em contato com a equipe para alinhar as atividades que desenvolve no teletrabalho àquelas executadas no regime presencial. Realiza suas atividades com critério e atenção, primando pela qualidade e evitando o retrabalho. Executa o trabalho em tempo compatível com a natureza e complexidade das atividades realizadas. Produz volume de trabalho proporcional às metas estabelecidas (ou demandas encaminhadas) e aos PRODUTIVIDADE recursos disponíveis. Dentro da sua área de atuação, possui domínio e aplica adequadamente conhecimentos e habilidades técnicas necessárias à execução das atividades e metas definidas. Assume a responsabilidade pelo trabalho que executa, não se eximindo das obrigações de seu cargo. Mostra capacidade para distinguir as tarefas, priorizando aquelas de maior urgência. RESPONSABILIDADE Mostra-se envolvido com o alcance das metas de trabalho e dos objetivos institucionais. É cuidadoso com informações sigilosas obtidas em sua unidade de trabalho e com documentos que estejam sob sua responsabilidade. NOTA TOTAL
 
 OBSERVAÇÕES DO AVALIADOR:
@@ -1195,7 +1139,7 @@ EM CASO DE DISCORDÂNCIA POR PARTE DO SERVIDOR AVALIADO, É FACULTADA A INTERPOS
 
 ANEXO XVII TERMO DE ADESÃO AO REGIME DE TELETRABALHO
 
-DADOS DO SERVIDOR SERVIDOR MATRÍCULA TELEFONE E-MAIL UNIDADE DE LOTAÇÃO https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 36/38
+DADOS DO SERVIDOR SERVIDOR MATRÍCULA TELEFONE E-MAIL UNIDADE DE LOTAÇÃO
 
 CHEFIA IMEDIATA
 
@@ -1225,8 +1169,6 @@ ANEXO XVIII PLANO DE TRABALHO PARA ATIVIDADES REMOTAS
 
 1 – IDENTIFICAÇÃO DO SERVIDOR
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 37/38
-
 Nome: Cargo: Matrícula: E-mail: Telefone: Unidade de lotação:
 
 1.1 – IDENTIFICAÇÃO DA CHEFIA IMEDIATA Nome: Telefone:
@@ -1242,9 +1184,3 @@ SERVIDOR CHEFIA IMEDIATA Cidade e data: Cidade e data:
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Assinatura Assinatura
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 28/12/2023, às 18:57, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11252654 e o código CRC ED2CCD9B.
-
-13101.0003746/2023.29 11254516v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 38/38

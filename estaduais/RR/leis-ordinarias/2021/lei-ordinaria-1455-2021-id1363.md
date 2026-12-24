@@ -39,12 +39,8 @@ e) Projeto de monitoramento da qualidade higiênico sanitária, mediante roleta 
 
 t) Prometode estímulo ao associativismo e ao cooperativismo, de forma a propiciar a inserção de produtores no mercado.
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima Brasil.Fone (9514009-5500/5501 ALE-RR na internet: !111n$ ;//al.rr.leg.br/
-
 Art. 3' Para a implementaçãodo Programa Estadual de Qualidade do Açaí, o Estado de Roraima poderá firmar convênios e acordos de cooperação técnica com entidades públicas ou privadas e instituições de notório saber e experiência técnica, visando fundamentar suas decisões e estruturar estratégias e projetos.
 
 Art. 4' Esta Lei, por instituir um programa, entra em vigor no exercício seguinte ao de sua publicação.
 
 Palácio Augusto Antânio Martins, 24 de fevereiro de 2021
-
-Praça do Centro Cívico, 202 -- Centro - CEP69301-380 -- Boa Vista -- Roraima Brasil.Fone (9514009-5500/5501 ALE-RR na internet: https://al.rr.lea.br/.

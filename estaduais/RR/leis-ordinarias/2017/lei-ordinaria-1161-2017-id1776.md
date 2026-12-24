@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 0-151-2817 11858 030979 1/2
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros»
-
 LEI N° 1.161DE4 DE JANEIRO DE 2017
 
 "Dispõe sobre a prestação de assistência especial a parturientes cujos filhos recém-nascidos sejam portadores de deficiências ou patologias."
@@ -42,7 +38,5 @@ So cuper
 Governadora do Estado de Roraima
 
 alácio Senador Helio Campos
-
-Praça do Centro Civico sro , CEP. 69 301-380 -Bon Visto-RR - Brasil --mail gabinete one/Fax: (95) 579 gubgov, o gov.l :17930 / 2121793 Assembléia Legislativo do Estado de Roraima Protocolo em C4 101117
 
 PG 01/01

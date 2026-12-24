@@ -209,8 +209,6 @@ Escolaridade: 2° grau Conhecimento Específico: Controle de estoque e distribui
 
 Divisão de Material e Serviços Gerais
 
-Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970
-
 TITULO DO CARGO: Chefe da Seção de Protocolo
 
 Coordenar o recebimento, processamento, classificação, tramitação, remessa e informação de documentos generalizados.

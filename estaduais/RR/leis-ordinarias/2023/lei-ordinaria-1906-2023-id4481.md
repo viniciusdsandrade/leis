@@ -40,5 +40,3 @@ FRANCISCO [)OS t: Assinado de forma digita] por
 SANTOS .': ;:iRÊ :9Í,=~-'s SAMPA10:68371 764200 Dados: 2024.01.09 09;03:0s -04'00
 
 Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 BoaVista Roraima Brasil. Fonç(95) 4009-5500/5501 ALE-RR na internet: httos://al.rr.leu.br/.

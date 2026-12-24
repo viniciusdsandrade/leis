@@ -81,8 +81,6 @@ TJ/DCA-5 9.082,0łł 445.020,45 TJ/DCA-6
 
 2.597.381,12
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO B - Resumo do Quadro de Pessoal Cargos Quantidade Subtotal (RS) Efetivos
 
 3.216.285,43 Comissionados 2.597.381,12

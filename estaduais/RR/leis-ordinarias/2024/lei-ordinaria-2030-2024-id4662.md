@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.030, DE 5 DE AGOSTO DE 2024.
 
 Dispõe sobre a obrigatoriedade dos proprietários de bares, restaurantes e similares disponibilizarem em seus estabelecimentos o mobiliário adequado à acessibilidade dos cadeirantes, na forma que especifica.
@@ -49,10 +45,4 @@ Governador do Estado de Roraima
 
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de issinatur Roraima, em 05/08/2024, às 18:52, conforme Art. 5°, XIII, "6", do Decreto N° 27.971-E/2019. eletrônic
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15329010&infra\_sistem... 1/2
-
 A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 13859162 e o código 9 CRC 7850B253.
-
-13101.0001829/2024.64 13916206v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15329010&infra\_sistem... 2/2

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para 08 devidos fins. que esla
+LEI Nº 9.388, DE 21 DE JUNHO DE 2011.
 
-LEI foi publicada no DOre, f)/J.. I C6 L~OJ1 N.... o.l•. , {.; /Wa ~'C410 <r '-'0I, - Gerência Executiva de Regittro de Atos e Leglslaçlo da C ... eMI do Go>Iernador
-
-ESTADO DA PARAÍBA
-
-LEI N' 9.388 ' DE 21 DE JUNHO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza o Poder Executivo a abrir crédito especial no valor de R$ 12.438.127,26 e dá outras providências.
 

@@ -45,8 +45,6 @@ Art. 3' Altera a alínea "l" do inciso l do parágrafoúnico do artigo 207 do Re
 
 decreto legislativo destinando-sea regular providências externas à Assembleia, seÊ;findo o seu objetivo, podem ser de caráter: l ]
 
-Praça do Centro Cívico N9 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-13623 CEP: 69.300-000 -- Boa Vista -- Roraima -- Brasil -- ALE-RR na internet: }8(38(36(:a!:r!::ggv:br
-
 @ ASSZMBI.EiA l.EGisi,ATAVA DO ESTADO DE RORAIMA M .:'Í$ Eoraima
 
 1) sustaçãode ato do Poder Executivo que exorbite do poder regulamentar ou do!; limites de delegaçãolegislativa, proposta por comissão ou parlamentar. [. . .]" (NR)
@@ -76,5 +74,3 @@ Constituição Federal ou deste Regimento Interno, quando dependente de as:;inat
 Art. 7' Esta resolução legislativa entra em vigor na data de sua publicaçâ.o
 
 Palácio Antõnio Martins, 12 de agosto de 2025
-
-Praça do Centro Cívico NQ202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-:!623 CEP: 69.300-000 - Boa Vista - Roraima - Brasil -- ALE-RR na internet: SB(}B(}M:a!:rE:gev:b.

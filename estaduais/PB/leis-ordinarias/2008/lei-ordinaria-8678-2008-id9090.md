@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que e LE foi publicada no DOE, nesta Da 30/ 101108
-
-Gerência Executiva de Registro de Atos Legislação da Casa Civil do Governado
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.678 , DE 29 DE OUTUBRO DE 2008
+LEI Nº 8.678, DE 29 DE OUTUBRO DE 2008.
 
 Altera dispositivos da Lei n° 8.620, de 15 de julho de 2008, que dispõe sobre as diretrizes para a elaboração da Lei Orçamentária para o exercício de 2009 e dá outras providências.
 

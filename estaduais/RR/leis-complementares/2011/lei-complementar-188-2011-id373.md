@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA -Anwiónue iminno dos IfiaNdeitoN
 
-A Força do Povo
-
 LEI COMPLEMENTAR N° 188, DE 1° DE DEZEMBRO DE 2011.
 
 Altera e acresce dispositivos à Lei Complementar n° 003/94, que dispõe sobre a Lei Orgânica do Ministério Público do Estado de Roraima e dá outras

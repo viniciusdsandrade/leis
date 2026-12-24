@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certific.., para os devidos fins, que est- LE 3 publicada no DOE, nesta Data 10z
-
-Ferência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.304 , DE 22 DE AGOSTO DE 2007
+LEI Nº 8.304, DE 22 DE AGOSTO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Associação Progressista dos Trabalhadores Rurais de Lagoa do Saco e Carnaúba, localizada na cidade de Itapororoca, neste Estado, e dá outras providências.
 

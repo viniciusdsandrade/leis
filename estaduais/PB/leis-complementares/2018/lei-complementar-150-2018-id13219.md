@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/13219"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2018/13219/13219_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 150, de 12 de julho de 2018
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--- "
+LEI COMPLEMENTAR Nº 150, DE 12 DE JULHO DE 2018.
 
-LEI COMPLEMENTAR foi publicado n·.! DO~D~IJ ~ª I 01 f ~'o, 50. GerénClc E>: ccutlVC de Reglslro de AIO' e legisloçõ":, - C""I 00 G o J o r" o~ •
-
-LEI COMPLEMENTAR N° , 150 DE l.'l DE JULHO DE 2018. AUTORIA: PODER JUDICIARIO
+AUTORIA: PODER JUDICIARIO
 
 Altera o Anexo V da Lei Complementar n° 96, de 03 de dezembro de 2010, que dispõe sobre a
 

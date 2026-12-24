@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.127, DE 7 DE MARÇO DE 2025.
 
 Institui a Política Estadual de Apoio às Associações que Prestam Assistência às Pessoas com Deficiência no estado de Roraima.
@@ -42,8 +38,6 @@ III - implementação de medidas de fortalecimento das entidades sem fins lucrat
 IV - viabilização de ações permanentes que visem o desenvolvimento e a sustentabilidade das associações de que trata esta Lei;
 
 V - valorização dos trabalhos assistenciais voltados às pessoas com deficiência;
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583986 SEI 13101.0000370/2025.62/pg. 1
 
 VI - VETADO.
 
@@ -83,12 +77,6 @@ Denarium, Governador do Estado de Roraima, em 07/03/2025, às 16:48, conforme Ar
 
 017310
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583986 SEI 13101.0000370/2025.62 / pg.2
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16476655 e o código CRC 4801FC78.
-
-13101.0000370/2025.62 16583986v2
-
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583986 SEI 13101.0000370/2025.62 / pg. 3 . "
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA a Roraima Assembleia legislativa
@@ -123,8 +111,6 @@ L.]
 
 VI - oferecer rede intersetorial de apoio às atividades assistenciais desenvolvidas;
 
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 .
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [FIl Roraima
@@ -142,5 +128,3 @@ Palácio Antônio Augusto Martins, 28 de abril de 2025.
 Deputado Estada fi SOLDADO SAMPAIO
 
 ia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

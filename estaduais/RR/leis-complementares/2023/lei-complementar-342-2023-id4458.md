@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 342, DE 19 DE DEZEMBRO DE 2023.
 
 Altera o anexo D da Lei Complementar Estadual nº 227, de 4 de agosto de 2014, que dispõe sobre a Organização do Quadro de Pessoal e o Plano de Carreira dos Servidores do Poder Judiciário do Estado de Roraima.
@@ -45,8 +41,6 @@ Tem Técnico informática, código TINM, transformados no cargo de Judiciário, 
 
 **Art. 4º** O Anexo E - Descrição sumária das atividades e requisitos dos Cargos Efetivos, da Lei Complementar nº 227/2014, passa vigorar com a seguinte alteração:
 
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 11170637 SEI 13101.0003750/2023.97 / pg. 1
-
 NÍVEL MÉDIO - TJ/NM "TÍTULO DO CARGO: TÉCNICO JUDICIÁRIO REQUISITOS DE ESCOLARIDADE: Ensino Médio completo. ESPECIALIDADE: OFICIAL DE JUSTIÇA DA INFÂNCIA E JUVENTUDE DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Cumprir os Mandatos Judiciais e Ordens da Justiça da Infância e Juventude. Fazer cumprir os Mandados Judiciais e Ordens da Justiça de 1ª e 2ª Instâncias da Capital do Estado. COMPETÊNCIAS ESPECÍFICAS: Não há necessidade." (NR)
 
 **Art. 5º** As despesas decorrentes da execução desta Lei Complementar correrão à conta dos recursos orçamentários consignados ao Poder Judiciário do Estado de Roraima.
@@ -70,9 +64,3 @@ sei! 8 Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 19/12/2023, às assinatura eletronica
 
 20:36, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11145218 e o código CRC 49C5B57A.
-
-13101.0003750/2023.97 11170637v2
-
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 11170637 SEI 13101.0003750/2023.97 / pg. 2

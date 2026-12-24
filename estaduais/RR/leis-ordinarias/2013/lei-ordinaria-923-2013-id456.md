@@ -54,5 +54,3 @@ I - As prestações dos termos de parcelamento e reparcelamento de que trata est
 Palácio Senador Hélio Campos/RR, 29 de Agosto de 2013.
 
 JOSÉ DE ANCHIETA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 DATL/Casa Civil

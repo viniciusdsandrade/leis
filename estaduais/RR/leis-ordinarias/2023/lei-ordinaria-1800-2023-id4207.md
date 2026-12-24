@@ -51,10 +51,6 @@ II - multa de 1 (um) mil UFIRs a cada reincidência;
 
 § 1°O valor arrecadado com as multas deverá ser revertido para Fundo Estadual de Defesa do Consumidor - FEDC.
 
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assombiaia Leglslativa
 
 **Art. 6º** O poder público regulamentará a presente lei, a fim de possibilitar a sua devida execução.
@@ -64,7 +60,5 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assombiaia Leglslativa
 Palácio Antônio Augusto Martins, 08 de fevereiro de 2023.
 
 Presidente Deputado da Assembleia, Estadual egislativa do SOLDADO Estado SAMPAIO de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
 
 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.m.les.br

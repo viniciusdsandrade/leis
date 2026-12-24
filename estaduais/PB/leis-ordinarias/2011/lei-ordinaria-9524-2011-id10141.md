@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.para os ?evidos fins, que esta
+LEI Nº 9.524, DE 24 DE NOVEMBRO DE 2011.
 
-LEI fOI Dub!Jcad.:l n8 DOE • Ne"e.Dat.J5 /- f ~ 1------"f ""'Q'-'IA T;-- ~0v'7 O< ~ ",- '" ~ ~m\_ ~er~ncja ExecuTt:'ãd~·i{égl;tN.'''Jd~iõs-;;;- eglslação da Casa CjyjJ do Governador
-
-ESTADO DA PARAlsA
-
-LEI N° 9.524 , DE 24 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre a obrigatoriedade da divulgação de informações contra o uso de drogas nos eventos que específica e dá outras providências.
 

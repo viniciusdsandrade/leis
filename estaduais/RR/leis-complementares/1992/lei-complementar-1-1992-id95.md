@@ -101,7 +101,7 @@ Lei que crie Município se o resultado do plebiscito lhe tiver sido favorável p
 
 **Art. 14** - De posse do resultado do plebiscito, a Comissão de Constituição, Justiça e Redação Final, dentro de 10 (dez) dias elaborará Projeto de Lei criando o novo Município, fixando-lhe os limites, a sede, a denominação e a data da instalação..
 
-**§ 12** - Na fixação dos limites poderão ser excluídas, a requerimento da maioria dos eleitores, as respectivas áreas que se tenham manifestado contrárias à emancipação, desde que sem prejuízo de continuidade para os Municípios.
+**§ 1º** - Na fixação dos limites poderão ser excluídas, a requerimento da maioria dos eleitores, as respectivas áreas que se tenham manifestado contrárias à emancipação, desde que sem prejuízo de continuidade para os Municípios.
 
 **§ 22** - Havendo exclusão de área, deverá a Comissão de Constituição, Justiça e Redação Final, verificar se a área restante permanece com os requisitos exigidos no artigo 22 desta Lei, podendo solicitar diligências. g 32 - Verificado que a exclusão referida importa na perda de requisitos exigidos para a emancipação, o pedido de exclusão sere indeferido.
 
@@ -135,7 +135,7 @@ II - na designação de novos topônimos não serão utilizados nomes de pessoas
 
 **Art. 19** - Quando faltarem ao Município condições mínimas para a sua subsistência, o Estado poderá extingui-lo, anexando o respectivo território ao de outros municípios, na forma desta Lei.
 
-**§ 12** - A extinção será feita mediante Lei, precedida de parecer técnico do Tribunal de Contas do Estado.
+**§ 1º** - A extinção será feita mediante Lei, precedida de parecer técnico do Tribunal de Contas do Estado.
 
 § 2Q - De posse do parecer, a Assembléia Legislativa determinará, por Resolução, a realização de consulta plebiscitaria á população do Município, que se manifestará quanto à preferência relativamente às anexaçGes territoriais conseqüentes.
 
@@ -145,9 +145,9 @@ II - na designação de novos topônimos não serão utilizados nomes de pessoas
 
 **Art. 21** - Enquanto não for instalado o novo Município, a Prefeitura de origem obrigar-se-á aplicar na área emancipanda os recursos nela gerados, sob pena de crime de responsabilidade.
 
-**§ 12** - A administração e a contabilidade de sua receita e despesa serão feitas em separado pelos órgãos competentes das Prefeituras dos Municípios que lhe deram origem.
+**§ 1º** - A administração e a contabilidade de sua receita e despesa serão feitas em separado pelos órgãos competentes das Prefeituras dos Municípios que lhe deram origem.
 
-**§ 22** - Dentro de 45 (quarenta e cinco) dias, a contar da instalação do novo Município, as Prefeituras dos Municípios de origem enviarão àquele os livros de escrituração e a prestação de contas devidamente documentada.
+**§ 2º** - Dentro de 45 (quarenta e cinco) dias, a contar da instalação do novo Município, as Prefeituras dos Municípios de origem enviarão àquele os livros de escrituração e a prestação de contas devidamente documentada.
 
 **Art. 22** - O novo Município será instalado com a posse do Prefeito, Vice-Prefeito e Vereadores.
 
@@ -161,21 +161,21 @@ II - do Município de maior renda, em caso de fusão.
 
 **Art. 24** - Instalado o Município, deverá o Prefeito, no prazo de 15 (quinze) dias, remeter á Camara Municipal a proposta orçamentária para o respectivo exercício e projeto de Lei da estrutura administrativa acompanhado do respectivo quadro de pessoal.
 
-**§ 19** - Em caso de criação, de incorporação e de desmembramento, ressalvado o direito de opção, o pessoal lotado na área, relacionado nos termos do inciso VI, do artigo 59 desta Lei, respeitados os direitos adquiridos do servidor, será aproveitado nos cargos criados; em caso de fusão o aproveitamento será automático.
+**§ 1º** - Em caso de criação, de incorporação e de desmembramento, ressalvado o direito de opção, o pessoal lotado na área, relacionado nos termos do inciso VI, do artigo 59 desta Lei, respeitados os direitos adquiridos do servidor, será aproveitado nos cargos criados; em caso de fusão o aproveitamento será automático.
 
-**§ 29** - O servidor não constante da relação de que trata o inciso VI do artigo 59 desta Lei, poderá, havendo acordo entre as Prefeituras e desde que o requeira no prazo de 3 (três) meses a contar da data da instalação, ser aproveitado no quadro de pessoal do novo Município.
+**§ 2º** - O servidor não constante da relação de que trata o inciso VI do artigo 59 desta Lei, poderá, havendo acordo entre as Prefeituras e desde que o requeira no prazo de 3 (três) meses a contar da data da instalação, ser aproveitado no quadro de pessoal do novo Município.
 
-**§ 32** - O Município de origem encaminhará, até a data da instalação, todos os documentos relativos ao pessoal lotado na área desmembrada.
+**§ 3º** - O Município de origem encaminhará, até a data da instalação, todos os documentos relativos ao pessoal lotado na área desmembrada.
 
-**§ 42** - Na hipótese de incorporação, de fusão e de desmembramento de área, para se anexar a outro Município, serão observadas as disposições da presente Lei, relativas à criação de Municípios, naquilo em que forem aplicáveis.
+**§ 4º** - Na hipótese de incorporação, de fusão e de desmembramento de área, para se anexar a outro Município, serão observadas as disposições da presente Lei, relativas à criação de Municípios, naquilo em que forem aplicáveis.
 
 **Art. 25** - Os bens móveis e imóveis municipais situados no território desmembrado, relacionados nos termos do inciso V do artigo 52 desta Lei, passarão, respectivamente, à propriedade e administração do novo Município, na data de sua instalação.
 
-**§ 12** - Os serviços e obras públicos não sofrerão solução de continuidade enquanto durar c processo emancipacionista.
+**§ 1º** - Os serviços e obras públicos não sofrerão solução de continuidade enquanto durar c processo emancipacionista.
 
-**§ 22** - O Município originário transferirá ao novo Município os equipamentos, veículos e máquinas, integrantes do seu parque viário, proporcionalmente á população e à extensão das rodovias municipais existentes na área desmembrada.
+**§ 2º** - O Município originário transferirá ao novo Município os equipamentos, veículos e máquinas, integrantes do seu parque viário, proporcionalmente á população e à extensão das rodovias municipais existentes na área desmembrada.
 
-**§ 39** - Os bens e equipamentos de uso comum serão administrados através de consórcio, nos termos da Lei.
+**§ 3º** - Os bens e equipamentos de uso comum serão administrados através de consórcio, nos termos da Lei.
 
 **Art. 26** - Publicada a Lei de criação de Município, a Assembléia Legislativa dará conhecimento do seu teor ao IBGE e ao Tribunal de Contas da União.
 

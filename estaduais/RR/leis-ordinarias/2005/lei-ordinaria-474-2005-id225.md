@@ -33,8 +33,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que aAssembléia Legislativa apro
 
 OTTOMAR DE SOUSA Governador do Estado de
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 •Fax: (T\*(95) 623-2344/623-9945 Ihs-4/1/2005 10:42:30 ',
-
 DE 2005.
 
 ANEXO ÚNICO DA LEI N° 474 DE 26 DE JANEIRO
@@ -54,5 +52,3 @@ CNETA-VII Controlador Técnico de Aeronave
 CNETA-IX Motorista
 
 CNETA-X Serviços Gerais
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95)623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 Ihs-4/1/200510:42:30

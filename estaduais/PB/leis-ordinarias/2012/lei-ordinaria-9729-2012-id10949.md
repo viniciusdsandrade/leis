@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ertilico, pai!lOS d:l\lldos lins, q~e ~~\_t;' EI foi publicada n.:' ~c.- ' , oi ; ,x.O{.:I--. (lola. ":.jr.~o.i~\_~~;: .. ' ".
+LEI Nº 9.729, DE 1º DE JUNHO DE 2012.
 
-de o ~~ ., ESTADO DA PA~d9C8 58CIVlldOGOV Ornador
-
-LEI N" 9.729 ,DE 01 DE JUNHO DE 2012 AUTORIA: DEPUTADOHERVÁZIO BEZERRA
+AUTORIA: DEPUTADOHERVÁZIO BEZERRA
 
 Dispõe sobre a afixação dos endereços e horários de funcionamento da Defensoria Pública do Estado, nos locais que específica.
 

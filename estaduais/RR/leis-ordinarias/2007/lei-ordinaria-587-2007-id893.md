@@ -56,5 +56,3 @@ Art. 5oEsta Lei entra em vigor na data de sua publicação.
 Art 6o Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos/RR, 09 de abril de 2007.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil

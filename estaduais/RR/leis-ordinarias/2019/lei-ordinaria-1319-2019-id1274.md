@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 2 За
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1.319 DE 28 DE JUNHO DE 2019.
 
 Dispõe sobre incentivos à implantação de sistemas de produção agroecológica pelos agricultores familiares no Estado de Roraima.
@@ -45,17 +41,11 @@ meeiros, parceiros e assentados rurais.
 
 **Parágrafo único** - Serão criados mecanismos que permitam o concurso integrado dos órgãos e entidades de que trata o "caput" deste artigo, em especial as universidades, institutos de pesquisa e entidades do terceiro setor.
 
-Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
-nail. gabinete @gabgov.r.gov
+Palácio Senador Hélio Campos nail. gabinete @gabgov.r.gov
 
 =
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 6°** A adesão das Prefeituras Municipais ao sistema de que trata esta Lei, será
 
@@ -78,7 +68,5 @@ ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 -mail.:gabinete @gabgov.rr.gov.br

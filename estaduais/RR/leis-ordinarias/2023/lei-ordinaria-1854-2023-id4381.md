@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI Ne 1.854, DE 21 DE AGOSTO DE 2023
 
 Altera a Lei ne 1.545, de 9 novembro de 2021, que disciplina a concessão de incentivos fiscais de estímulo à realizaçãode projetos culturais no Estado de Roraima.
@@ -38,7 +36,5 @@ l Documento assinado eletronicamente por Antonio lã i Denarium, Governador do E
 E;çiB;U ! 11:29, conforme Art. 5e, Xlll, "b'', do Decreto Ne 27.971-E/2019
 
 A autenticidade do documento pode ser conferida no endereço informando o código verificador 9693852 e o código CRCC2822EB8.
-
-13101.0002390/2023.14 9785664v3
 
 Lel Ordlnãrl CASA CIVIL/DÂ'rl/LEGISLATIVO 9785684 $Et13101.0002390/2023.14/pg.2

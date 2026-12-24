@@ -19,8 +19,6 @@ j.saembleia Len ar3 o . .3 Estado de Roraima Proteerd +ri" em 22 'c -9- I (.... 
 
 J
 
-" AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS
-
 LEI COMPLEMENTAR N2 037 de 19 de MAIO de 2000.
 
 "Organiza e estrutura a Defensoria Pública do Estado de Roraima, cria a carreira de Defensor Público, estabelece o Regime Jurídico de seus membros e dá outras providências."
@@ -69,7 +67,7 @@ X - atuar junto aos Juizados Especiais Cíveis e Criminais;
 
 XI - patrocinar os direitos e interesses do consumidor lesado que, na IMIIM da I comprovar insuficiência de recursos.
 
-**§ 19.** A Defensoria Pública do Estado prestará assistência jurídica aos
+**§ 1º.** A Defensoria Pública do Estado prestará assistência jurídica aos
 
 necessitados, cru todos os graus de jurisdição e instâncias administrativas do Estado.
 
@@ -78,8 +76,6 @@ necessitados, cru todos os graus de jurisdição e instâncias administrativas d
 'Ir dm na i s Superiores, inclusive ao Supremo Tribunal Federal, quando cabíveis.
 
 GABINETE 00 GOVERNADOR eme)) )( 0 C6~ - Pinça do Cenho Clvico - Cenho - Boo Vh10 - Rortalmo 661.1,io Spoodor 1-01■ O OVERIIÔ DE normumA 69.301 3130 fel--; (095) 623-1663/ 623-1979/ 623 1410 - Net (095) 623-2410
-
-"AMAZÔNIA. PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 42.** As funções institucionais da Defensoria Pública do Estado serão exercidas inclusive contra as pessoas jurídicas de Direito Público.
 
@@ -119,8 +115,6 @@ d) Coordenadoria de Assuntos Jurídicos;
 
 GOVERNO Falaria Senador HElio Campos • Pare do Centro Cívico - Centro - Boa Vista - Rorolma - Brasil CEP DF RORAIMA 69 304300 Tels (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410
 
-"AMAZÔNIA. PATRIMÔNIO DOS BRASILEIROS"
-
 e) Coordenadotia de Planejamento, Administração e Finanças;
 
 Coordenadoria de Estudos e Orientação Social;
@@ -153,8 +147,6 @@ Publica do Estado, além de fixar o local e horário de funcionamento do Órgão
 
 tÀÃÃ Palácio Senador Hélio Campos • Praça da Centro Cívico - Centro - Boa Visto • Roraima Brasil - CEP GOVERNO DE RORAIMA 69 301-380 Tels 1095, 623-1663/ 623-1979/ 623-1110- for (0951 623-2410
 
-"AMAZÓNIA PATRIMÓNIO DOS BRASILEIROS"
-
 IV — apresentar ao Governador do Estado, até o dia 15 (quinze) de fevereiro, relatório das atividades da Defensoria Pública realizadas no exercício anterior e, se necessário, sugerir providências, mesmo legislativas, para adequar seu funcionamento;
 
 V — convocar o Conselho Superior da Defensoria Pública, presidir suas Sessões e executar suas deliberações quando necessário;
@@ -181,8 +173,6 @@ Narro Senador Helio Campos - Praça do Centro Cldco - Centro - Boa Vista - Rorai
 
 lir RORAIMA 69.301-300 Tels.: 095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
-"AMAZÓNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 XIV — requisitar, dos órgãos da Administração Pública, documentos, certidões, exames, pericias, vistorias, diligências, processos, informações, esclarecimentos e demais providências necessárias à atuação da Defensoria Pública do Estado;
 
 XV — designar Defensor Público do Estado para o exercício de suas atribuições, em departamento ou órgão de atuação diverso de sua lotação ou para atuar perante órgão jurisdicional ou oficio não incluído entre os estabelecidos para a sua categoria;
@@ -201,8 +191,6 @@ III — coordenar o Estágio Forense.
 
 GOVERNO Palódo Senador Hélio Campos - Praça do Centra Cívico - Contra - Boa Vislu • Rosana° • Brasil - CEP OE RORAIMA 69.301.380 Tels : 095) 623-1663/ 623-1979/ 623-1410 - For (095) 623-2410
 
-"AMAZÔNIA. PATRIMÔNIO DOS BRASILEIROS"
-
 SEÇÃO 11 Do Conselho Superior da Defensoria Pública do Estado
 
 **Art. 10.** O Conselho Superior da Defensoria Pública do Estado será composto pelo Defensor Público-Geral, pelo Subdefensor Público-Gemi e pelo Corregedor-Geral, estes na qualidade de membros natos, e 04 (quatro) membros da categoria especial, eleitos com a participação dos demais membros da Defensoria.
@@ -220,8 +208,6 @@ SEÇÃO 11 Do Conselho Superior da Defensoria Pública do Estado
 **Art. 11.** Ao Conselho Superior da Defensoria Pública do Estado compete:
 
 GOVERNO Palácio Senador Hélio Compor - Praça do Centro Cívico - Centro - Boa Veta - Roraima • Brasil - CEP oF RORAIMA 69.301-390 Leis.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
 
 I — exercer o poder normativo no âmbito da Defensoria Pública do Estado;
 
@@ -245,8 +231,6 @@ XI — deliberar sobre a organização de Concurso Público para ingresso na car
 
 GOVERNO Palreio Senador Hélio Campos - Proço do Centro Cívico - Centro - Boo Veto - Roraima - Brasil DF RORAIMA 69.301-360 Tais.: 095) 623-1663/ 623-1979/ 673-1410 - Fax: (095) 623-2410
 
-"AMAZÔNIA. PATRIMÔNIO DOS BRASILEIROS"
-
 XII — organizar os concursos para provimento dos cargos da carreira de Defensor Público do Estado e os seus respectivos regulamentos;
 
 XIII — recomendar a realização de correições extraordinárias;
@@ -268,10 +252,6 @@ SEÇÃO 111 Da Corregedoria-Geral da Defensoria Pública do Estado
 n itt GOVERNO
 
 **Art. 14.** À Corregedoria-Geral da Defensoria Pública do Estado compete: -
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP DE RORAIMA 69.301.380 1095) 623-1663/ 623-1979/ 623-1410 - For. {095) 623-24W
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 I — realizar correições e inspeções funcionais;
 
@@ -296,8 +276,6 @@ XI — exercer outras atribuições que lhe sejam cometidas pelo Regimento Inter
 ttlet GOVERNO HE RORAIMA
 
 Policio Sanados Hélio Campos - Provi do Centra Cfrica - Centro - Boo Visto Roraima Brasil - CEP 69.301 3110 leis (095) 623-1663/ 623-1979/ 623-1410 Faz (095) 623-2410
-
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
 
 ##### SEÇÃO IV Dos Órgãos de Atuação
 
@@ -335,8 +313,6 @@ V -- interpor recursos para qualquer grau de jurisdição e promover revisão cr
 
 GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima Brasil CEP DE RORAIMA 69.301-380 Tels : (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
-
 VI — sustentar, oralmente ou por memorial, os recursos interpostos e as razões apresentadas por intermédio da Defensoria Pública da Capital e dos Núcleos da Defensoria Pública do Estado;
 
 VII — defender os acusados em processo disciplinar.
@@ -358,8 +334,6 @@ II — Defensor Público de 1' Categoria (intermediária);
 lll — Defensor Público de Categoria Especial (final).
 
 MA GOVERNO GARITIFTE DO GOVERNADOR Palócio Senador Helio Campos Prosa do Centro Cívico - Centro - Boa Vi3k1 - Romima - Brasil - CEP DE RORAIMA 69.301 380 TPIC., (095) 623-1663/ 623-1979/ 623-1410- Fax: 1096) 623-2410
-
-"AMAZÓNIA PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 22.** Os Defensores Públicos de todas as categorias, previstas no
 
@@ -425,8 +399,6 @@ I". As promoções obedecerão aos critérios de antigüidade e merecimento, alt
 
 1611111f II DO GOVERNADOR .()VEIEI ir) Eular io Senador Ilélio Campos - Moça do Cenho Delco - Centro - Boa Visla - Ronahna - BnasII - CEP Ilr P017/1/M/N 67 111 II I Lb - 10951 623-1663/ 623-1979/ 623 1410- Fax (095) 623-2410
 
-"AMAZÔNIA- PATRIMÓNIO DOS BRASILEIROS"
-
 **Art. 31.** O Conselho Superior da Defensoria Pública do Estado fixará os critérios de ordem objetiva para aferição de merecimento dos membros da Instituição, considerando-se, entre outros, a eficiência e a presteza demonstrada no desempenho da função e a aprovação em cursos de aperfeiçoamento de natureza jurídica promovidos ou patrocinados pela Instituição ou por estabelecimentos de ensino superior oficialmente reconhecidos § I° São considerados aperfeiçoamentos, para os fins deste artigo, as atividades de:
 
 I — publicação de trabalho sobre assunto de relevância jurídica, de sua autoria;
@@ -470,8 +442,6 @@ da vaga por promoção
 **Parágrafo único.** A remoção por permuta será concedida mediante requer 'mento dos interessados, na forma disciplinada nesta Lei e no Regimento Interno.
 
 CAPINE Ir 1/0 GOVIRNM1013 Ifrra Campos • Praça do Limito Circo - Cenlro • Boa Visto - Roraima BrasilCEP 69.301 3130 {UM) 673-1663/ 623-1979/ 623-1410 - roei 1095) 6232410
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 CAPITULO V . DOS DIREITOS, DAS GARANTIAS E DAS PRERROGATIVAS DOS
 
@@ -561,8 +531,6 @@ CA11111117 DO GOVERNADOR
 
 Sennflor Hélio Compo, - Poça do Cenlro CNIco - Cenho - Boo Visto - Roraima Broa - CEP GOvER110 ur POPAIL1/1 6,9 901 3fl0 ()5) 623-1663/ 6231979/ 623-1410 ror (095) 623-2410
 
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
-
 I — receber intimação pessoal em qualquer processo e grau de jurisdição, contando-se-lhe em dobro todos os prazos;
 
 II — não ser preso, senão por ordem judicial escrita, salvo em flagrante delito, caso em que a autoridade fará imediata comunicação ao Defensor Público-Geral;
@@ -639,8 +607,6 @@ I - exercer a advocacia fora das atribuições institucionais;
 
 Á-0[k GABINETE DO GOVERNADOR GOVERNO Palacio Senador Hélio Campos • Pinça do Centro Cívico • Cerda/ - Boa Vista - Roraima °mal • CEP IW RORAIMA 69 30 I -380 !els (095) 623-1663/ 623-1979/ 673-1410 - Nue (095) 623-2410
 
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
-
 II — requerer, advogar ou praticar, em juízo ou fora dele, atos que
 
 de qualquer liana colidam com as funções inerentes ao seu cargo, ou com os preceitos éticos de sua profissão; III — receber, a qualquer titulo e sob qualquer pretexto, honorários, percentagens ou custas processuais em razão de suas atribuições; IV exercer o comércio ou participar de sociedade comercial, exceto corno quotista ou acionista;
@@ -663,8 +629,6 @@ X-GOveR110 41-4- Pulá, GAI1111111 1)0 GOVERNADOR
 
 g .,,clor 1141lio Compra .1.■ - Nuca do Centro ClvIco • C,nlro Boo Visto - Romeiro() - Noà11 • CEP Ur RonAitan 69 101 MO 1..1: (059 671\_1663/ 623-1979/ 623 1410 \_ FOR: (095) 623.2410
 
-"AMAZÔNIA. PATRIMÓNIO DOS BRASILEIROS"
-
 V — em que qualquer das pessoas mencionadas no inciso III, funcione ou haja funcionado como magistrado, membro do Ministério Público, autoridade policial, escrivão de polícia, ou auxiliar da justiça;
 
 VI — em que houver dado à parte contrária parecer verbal ou escrito sobre o objeto da demanda;
@@ -684,8 +648,6 @@ II — correição extraordinária, realizada pelo Corregedor-Geral da Defensori
 GOVERNO
 
 Pulócia Senado( Hélio Campos Praça da Cenho abico - Cesto - Boa Vista - Roraima - Brasil - CEP DE RORAIMA 69.301 380 Tela. (095) 623-1663/ 623-1979/ 623.1410.- Fax: (095) 623-2410
-
-"AMAZÔNIA. PATRIMÓNIO DOS BRASILEIROS"
 
 § l' Concluída a correição, o Corregedor-Geral de Defensoria Pública do Estado apresentará ao Defensor Público-Geral. do Estado relatório dos fatos apurados e das providências a serem adotada&
 
@@ -707,25 +669,21 @@ V — cassação de aposentadoria. § r. A advertência será aplicada por escri
 
 GOVERNO Pulecio Senador H6lio Campos . Praça do Centro Clvico • Centro Boo Vista - Roraima - Brasil DE RORAIMA 69.301-380 Tels : (095) 623-1663/ 623-1979/ 623-1410 Fox: (095) 623-2410
 
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
-
-**§ 52.** A pena de demissão será aplicável nas hipóteses previstas em lei, e no caso de reincidência em falta punida com suspensão ou remoção compulsória.
+**§ 5º.** A pena de demissão será aplicável nas hipóteses previstas em lei, e no caso de reincidência em falta punida com suspensão ou remoção compulsória.
 
 § 6". As penas de demissão e cassação de aposentadoria serão aplicadas pelo Governador do Estado e as demais pelo Defensor Público-Geral do Estado, garantida sempre ampla defesa, sendo, em qualquer hipótese, obrigatório o inquérito administrativo.
 
-**§ 79.** Prescrevem em dois anos, a contar da data em que foram cometidas, as faltas puníveis com advertência, suspensão e remoção compulsória, e em cinco anos as infrações puníveis com demissão e cassação de aposentadoria.
+**§ 7º.** Prescrevem em dois anos, a contar da data em que foram cometidas, as faltas puníveis com advertência, suspensão e remoção compulsória, e em cinco anos as infrações puníveis com demissão e cassação de aposentadoria.
 
 **Art. 53.** A qualquer tempo poderá ser requerida revisão do processo disciplinar, quando se aduzirem fatos novos ou circunstâncias suscetíveis de provar a inocência do apenado ou de justificar a imposição de pena mais branda.
 
-**§ 12.** Poderá requerer a instauração de processo revisional o próprio interessado ou, se falecido ou interdito, o seu cônjuge ou companheiro, ascendente, descendente ou colateral em 2° grau.
+**§ 1º.** Poderá requerer a instauração de processo revisional o próprio interessado ou, se falecido ou interdito, o seu cônjuge ou companheiro, ascendente, descendente ou colateral em 2° grau.
 
 **§ 2°.** Se for procedente a revisão, será tornado sem efeito o ato punitivo ou aplicada a penalidade adequada, restabelecendo-se os direitos atingidos pela punição na sua plenitude.
 
 TITULO RI DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 GOVERNO Palácio Senador Hélio Campos - Praça do Centro CNP.° - Centro - Boa Vista -Roraima - Brasil - CEP OF RORAIMA 69 301 380 1eis. (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 54.** Os membros da Defensoria Pública do Estado estão sujeitos ao regime jurídico especial desta Lei Complementar e gozam de independência no exercício de suas funções, aplicando-se-lhes, subsidiariamente, as normas pertinentes ao regime instituído pela Lei Complementar Estadual n2 010, de 30 de dezembro de 1994, sem prejuízo da Lei Complementar Federal 80, de 12 de janeiro de 1.994.
 
@@ -740,8 +698,6 @@ Art 56. O Regimento Interno a que se refere a presente Lei Complementar será el
 **Art. 58.** A Defensoria Pública do Estado adotará providências no sentido de selecionar, como estagiários, para prática forense, Acadêmicos do Curso de Direito que comprovadamente estejam matriculados nos 4 (quatro) últimos semestres do Curso, ministrado por estabelecimento de ensino oficialmente reconhecido.
 
 GOVERNO Polido Senador Hélio Campos - Froco do Cenho Cívico - Cenho - Boo Vislo Roraimo - Brasil - CEP Or FORMAM 69.301-380 reis. (0951623.1663/ 623-1979/ 623- HM Fine (0951623-21 )0
-
-"AMAZÔNIA. PATRIMÔNIO DOS BRASILEIROS"
 
 § ls. Os estagiários serão designados pelo Defensor-Geral para período
 
@@ -768,8 +724,6 @@ III — do Quadro de Cargos Comissionados dos órgãos e serviços auxiliares da
 **Art. 61.** Enquanto não preenchidos os cargos de carreira, a Chefia da Defensoria Pública do Estado será exercida por advogado nomeado 'pra tempere", escolhido, livremente, pelo Chefe do Executivo Estadual.
 
 GOVERNO Partido Senador Helio Compor • Prisco do Centro Cívica - Centra - Boa Viris) - Rombo° - Brasil - CEP DE RORAIMA 69 301-380 leis : (095) 623-1663/ 623-1979/ 623-1410- Fax (095) 6232410
-
-"AMAZÔNIA. PATRIMONIO DOS BRASILEIROS"
 
 **Art. 62.** Ficam criados 45 (quarenta e cinco) Cargos em Comissão de Assistente Jurídico da Defensoria Pública, em caráter excepcional e provisório de livre nomeação e exoneração pelo Chefe do Poder Executivo, sem distinção de categorias, com a remuneração individual de R$ 1.380,00 (um mil trezentos e oitenta reais) mensais, que serão extintos, de uma só vez, quando da investidura dos primeiros Defensores Públicos de Carreira, conforme previsão do Anexo 1 desta Lei Complementar.
 
@@ -820,8 +774,6 @@ NEU O RIBEI
 overnador do
 
 tA-4-11/ GOVERII0 4-Ã- Poluo GA11111111 DO GOVERNADOR Sonnflot Hélio Campos • Praça do Centro C1v1co - Centra Boa Roraima - CEP Or ROPAINIA 69 301 380 lok 1rn51 673-1663/ 623-1979/ 623-1410 Eme. 1095) 623-2410
-
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
 
 LEI COMPLEMENTAR N2 037 de 19 de MAIO de 2000.
 
@@ -876,8 +828,6 @@ PAI II Motorista de Gabinete 01 395,95
 TOTAL, 18 17.098,69
 
 GAIIIIII1F DO GOVERNADOR GOVERNO rn rionaclor Flélio Campos - Praça do Centro Ceco - Cenho - Boo Ana Romeno • Brasil - CEP DE PORAIMA 69.301-390 loh.' 10951623.1663/ 623-1979/ 623.1110 Fale (095) 623-2410
-
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
 
 ANEXO IV ORGANOGRAMA ADMINISTRATIVO DA DEFENSORIA PÚBLICA ESTADUAL
 

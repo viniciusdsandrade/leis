@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI Ne 1.847, DE 24 DE JULHO DE 2023
 
 Autoriza alienação de bem imóvel pertencente ao Património Público Estadual do Estado de lk)raima, e dá outras providências.

@@ -10,14 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17479"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2025/17479/lc_206.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 206, de 21 de fevereiro de 2025
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins .' queesta ~ LEI COMPLEMENTAR foi publicada no ~ DOE. Nesta Data~~/~ ESTADO DA PARAÍBA - ~O\ . ~~ Gerencia Executiva de Registro de Atos e o., ~ A Leaislacão da Casa Civil do Governadw
+LEI COMPLEMENTAR Nº 206, DE 21 DE FEVEREIRO DE 2025.
 
-LEI COMPLEMENTAR Nº o<JVP DE ~/ I DE FEVEREIRO DE 2025. AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera a Lei Complementar nº 86, de 1° de dezembro de 2008; a Lei nº 9.004, de 30 de dezembro de 2009; e dá outras providências.
 

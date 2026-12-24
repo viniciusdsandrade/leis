@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.164, DE 24 DE ABRIL DE 2025.
 
 Estabelece aos hospitais e maternidades das redes públicas e privadas de saúde do estado de Roraima a obrigatoriedade de orientar e fornecer treinamento e capacitação aos pais e responsáveis sobre a manobra de Heimlich (manobra de desengasgo) e prevenção de morte súbita de recém-nascidos durante o acompanhamento de pós-natal.
@@ -52,9 +48,5 @@ Governador do Estado de Roraima
 sei. 8 Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 24/04/2025, às eletronica
 
 19:44, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17125867 e o código CRC D9F5BFCB.
-
-13101.0000983/2025.08 17250961V2
 
 }=: paulistir amparat

@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesta Data, 28 1 41. 12008 Lúcio sá
-
-Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.700 , DE 27 DE NOVEMBRO DE 2008
+LEI Nº 8.700, DE 27 DE NOVEMBRO DE 2008.
 
 Altera dispositivos das Leis n°s 8.441 e 8.442, de 28 de dezembro de 2007, e dá outras providências.
 

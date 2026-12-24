@@ -32,5 +32,3 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA: Faço saber que Ple
 Palácio Antô \*o Augusto Martins, 28 de novembro de 2018.
 
 1/411/4)\I Deputado Estad NEL HA AS Vice-Presidente da Assemb tiva i o Estado de Roraima
-
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 — 1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.rr.gov.br

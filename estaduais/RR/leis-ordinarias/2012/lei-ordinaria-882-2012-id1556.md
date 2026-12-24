@@ -39,8 +39,6 @@ Art. Io Fica instituída a Taxa de Serviços Ambientais - TSA no âmbito da Fund
 
 Ronilson.Sousa - 28/12/2012 18:21:30
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 II - 50% (cinqüenta por cento) transferidos para a conta do Fundo Especial da FEMARH/RR - FUNDEMARH/RR destinados ao pagamento da Gratificação de Produtividade Ambiental - GPA.
 
 **Art. 6o** As receitas do FUNDEMARH/RR não integram o orçamento da FEMARH/RR do Estado de Roraima.
@@ -183,8 +181,6 @@ Pahkio Senador Hélio Campos
 
 Ronilson.Sousa - 28/12/2012 18:38:29
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 H.l - Poços tubulares para uso não industrial: Profundidade (m) Valor em RS Até 50 R$ 250,00 De 50,1 alOOm R$ 500,00 A partir de 100 m R$ 750,00
 
 H.2 - Poços tubulares para uso industrial: Profundidade (m) Valor em RS Até 50 R$ 500,00 De 50,1 a 100 m R$ 750,00 A partir de 100 m R$ 1000,00
@@ -222,8 +218,6 @@ Valor = RS 200,00 + VT
 \* São isentos dessas taxas os produtores rurais que desenvolvam agricultura familiar, conforme art. 14 desta Lei. 'O
 
 Fone/Fax: 0\*\*(95) 21217926 / 21217930 Ronilson.Sousa - 28/12/2012 18:39:22
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO IV DA LEI N° 882 DE 28 DE DEZEMBRO DE 2012.
 

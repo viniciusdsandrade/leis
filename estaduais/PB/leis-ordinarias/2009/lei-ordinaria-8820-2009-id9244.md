@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os ceviclos r.r:~,. -!!."' ~::: ...
+LEI Nº 8.820, DE 12 DE JUNHO DE 2009.
 
-\* ~~
-
-LEI fo1 publicodt; no 00c. nes:a O.;Jta
-
-1[Zf:-L~. -~-ç( ~ GcrO::nda E:w:ecut1Y:;J ·ic R.ef,l \_·~o ce Atos e r\_ f'~lSl<:c.:no dt.l Casa c r~ ! dCI Govcrnaí!O!
-
-LEI No 8. 820 , DE 12 DE JUNHO DE 2009 AUTORIA: DEPUTADO DUNGA .JUNIOR
+AUTORIA: DEPUTADO DUNGA .JUNIOR
 
 Obriga a Implementação do Processo de Coleta Seletiva de Lixo em Shoppings Centers e outros estabelecimentos e dá outras providências.
 

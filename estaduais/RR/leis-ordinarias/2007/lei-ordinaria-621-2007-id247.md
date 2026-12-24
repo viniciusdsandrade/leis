@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 t^X^^^jí
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros "
-
 LEI N° 621 DE 14 DE DEZEMBRO DE2007.
 
 "Aprova a prorrogação do prazo de duração da Secretaria de Estado Extraordinária das Relações Institucionais com Paises Fronteiriços, com alteração de sua denominação para Secretaria de Estado Extraordinária para Assuntos Internacionais, e ampliação de suas atribuições."
@@ -46,7 +44,5 @@ Art 3o Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 14 de Dezembro de 2007.
 
 JOSÉ DE ANCHffiTA JÚNIOR Governaaor do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vtsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926A2121-7930 PuhV.ceúz r<© Diário Oficiai
 
 N8 „™„tíe „J /

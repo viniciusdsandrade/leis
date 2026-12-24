@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Va.^v O 'v:\3 ; í^ ^
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 i
 
 LEI COMPLEMENTAR N° 112 DE 3 DE OUTUBRO DE 2006.
@@ -45,10 +43,6 @@ Palácio Senador Hélio Campos/RR, 3 de outubro de 2006.
 
 OTTOMAR DE SOUSA PINT< Governador do Estado de Roraii^ía
 
-Praça do Centro Cívico s/n®• CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0-(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasiíoiros"
-
 s
 
 LEI COMPLEMENTAR N° 112 DE 3 DE OUTUBRO DE 2006. i
@@ -74,5 +68,3 @@ Art. 2® Os efeitos financeiros desta Lei terão inicio em 15 de agosto de 2006.
 Palácio Senador Hélio Campos/RR, 3 de Outubro de 2006.
 
 OTTOMAR DE SOüSA PINTO Governador do Estaáo de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX; 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

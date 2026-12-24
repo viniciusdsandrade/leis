@@ -35,8 +35,6 @@ art.43 da Constituição Estadual, promulgo a seguinte Lei Complementar:
 
 **Parágrafo único.** O serviço é considerado essencial em força da necessidade de atendimento dessa população citada e pouco assistida pelo oder público.
 
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 — 1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-1{R na internet: www.al.rr.gov.br
-
 ASSEMBLEIA LEGISLAITVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" V ASSFMR1 FIA LEGSLATIVA DE RORAIMA
 
 **Art. 5°** As despesas decorrentes da aplicação da presente Lei correrão à custa da dotação orçamentária dos órgãos onde ocorrerá a prestação do serviço.
@@ -46,5 +44,3 @@ ASSEMBLEIA LEGISLAITVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasilei
 Palácio Antônio Augusto Martins, 28 de novembro de 2018.
 
 Deputado Es HAGAS Vice-Presidente da Assemb ia •.'slati a do Estado de Roraima
-
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3 3 — 1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE- na internet: www.al.rr.gov.br

@@ -19,8 +19,6 @@ baixado_em: 2026-10-13
 
 30.06.06
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 549 DE 27 DE JUNHO DE 2006.
 
 "Institui no calendário oficial do Estado de Roraima o dia da Maçonaria."

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1048 DE 19 DE MAIO DE 2016.
 
 institui o auxílio alimentação para os Agentes Penitenciários do Estado de Roraima, e dá outras
@@ -60,5 +58,3 @@ VI - estar à disposição para outro órgão ou entidade integrante da administ
 Palácio Senador Hélio Campos/RR, 19 de ®jM de 2016.
 
 SUELYTÂMPOS Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.:gabineic (óigabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930 / 21217932

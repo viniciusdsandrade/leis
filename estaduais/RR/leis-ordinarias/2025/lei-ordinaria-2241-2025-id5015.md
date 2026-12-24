@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 <
 
-Estado de Roraima
-
-'Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.241, DE 22 DE AGOSTO DE 2025.
 
 Dispõe sobre o Programa de Incentivo à Aposentadoria - PIA, destinado aos servidores efetivos do Tribunal de Contas do Estado de Roraima, e dá outras providências.
@@ -99,6 +95,4 @@ Roraima, em 22/08/2025, às 15:41, conforme Art. 5°, XIII, "b", do Decreto N° 
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18930078 e o código 8 CRC 42303DA5.
 
-13101.0002314/2025.62 18930349v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20744669&infra\_sistem... 212
+212

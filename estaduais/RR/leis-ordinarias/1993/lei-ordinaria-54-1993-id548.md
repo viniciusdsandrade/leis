@@ -27,11 +27,11 @@ Art. is - Fica instituído no âmbito das Escolas Públicas Es taduais o Program
 
 Art. 2£ - O Programa de Medicina Preventiva inclui atendi mento clínico que será prestado nas unidades educacionais, por es pecialistas designados pela Secretaria de Saúde em cooperação com a Secretaria de Educação e de acordo com um cronograma previamente estabelecido.
 
-**§ 12** - o cronograma de atendimento nas escolas será ela borado por técnicos das Secretarias de Educação e Saúde, e terá pe riodicidade anual devendo ser amplamente divulgado junto às unida des educacionais.
+**§ 1º** - o cronograma de atendimento nas escolas será ela borado por técnicos das Secretarias de Educação e Saúde, e terá pe riodicidade anual devendo ser amplamente divulgado junto às unida des educacionais.
 
-**§ 22** - a diretoria da unidade educacional reservará um espaço adequado para o médico realizar o atendimento.
+**§ 2º** - a diretoria da unidade educacional reservará um espaço adequado para o médico realizar o atendimento.
 
-**§ 32** - o material necessário (para o médico) será forne cido pela Secretaria de Saúde. No caso de material permanente, es te será removido à sua unidade de origem, logo após o período de atendimento clínico.
+**§ 3º** - o material necessário (para o médico) será forne cido pela Secretaria de Saúde. No caso de material permanente, es te será removido à sua unidade de origem, logo após o período de atendimento clínico.
 
 Art. 32-0 Programa compreenderá entrevista, exames clíni cos e acompanhamento necessário.
 

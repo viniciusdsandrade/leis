@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10110"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10110/10110_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.493, de 27 de outubro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlllco, para os devIdos fins, que esta
+LEI Nº 9.493, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi pu~~iC"d" no 00::, Nesta "ala, /'~ J":'L ....J.Q. ...Lld.. ( , ./.-- .J0 v)0 :::.(4... ... \_ Gerência Ex.ecutlva de Registro de Atos B legislação da Casa Civil do GQvernadol'
-
-ESTADO DA PARAiBA
-
-LEI N° !l.493 , DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO JANDUHY CARNEIRO
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Institni O Dia do Cerimonialista Público e de Eventos no Calendário Oficial do Estado da Paraíba, e dá outras providências.
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 REPUBLICAÇÃO DA LEI N° 417 DE 15 DE JANEIRO DE 2004, PUBLICADA NO DIÁRIO OFICIAL DO ESTADO N° 010 DE 16 DE JANEIRO DE 2004, POR INCORREÇÃO NA EPÍGRAFE.
 
 LEI COMPLEMENTAR N° 73 DE 22 DE JANEIRO DE 2004.
@@ -45,13 +41,9 @@ FRANCISCO FLAMARION PORTELA
 
 Governador do Estado de Roraima
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Ldrv -2 - 22/1/2004 11:31:57 Coragem de mudar -
 
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 LEI N° 417 DE 15 DE JANEIRO DE 2004.
 
@@ -74,5 +66,3 @@ Palácio Senador Hélio Campos-RR, 15 de janeiro de 2003.
 FRANCISCO FLAMARION PORTELA
 
 Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410 GOVERNO DE RORAIMA Мер II - 15/1/2004 14:47:37 Cuidando de cocê

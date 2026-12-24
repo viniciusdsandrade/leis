@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 846 DE 18 DE JANEIRO DE 2012.
 
 "Altera Dispositivos da Lei n° 832, de 26 de dezembro de 2011, que Dispõe sobre o Plano de Cargos, Carreiras e Remunerações (PCCR) dos Servidores LT)
@@ -38,5 +36,3 @@ I - Cargo, unidade básica da estrutura organizacional, de caráter genérico, c
 Palácio Senador Hélio Campos/RR. 18 de janeiro de 2012.
 
 FRANCISCO DE ASSIS RODRIGUES Governador do Estado de Roraima, em exercício
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone • Fax: (95) 2121-7926 / 2121-7930 DATUCasa Civil

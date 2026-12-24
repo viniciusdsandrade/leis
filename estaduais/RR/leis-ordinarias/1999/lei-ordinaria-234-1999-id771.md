@@ -33,8 +33,6 @@ Art. Io Os dispositivos da Lei n° 095 de 1610/95 que "Dispõe sobre o pagamento
 
 § 2o A Carteira Estudantil terá validade até 31 de março do ano subsequente ao da sua expedição."
 
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663/623 1979/623 1410 - Fax: (095) 623 2440
-
 **Art. 2o** Esta Lei entra em vigor na data de sua publicação
 
 **Art. 3o** Revogam-se as disposições em contrário.
@@ -42,5 +40,3 @@ Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 T
 Palácio Senador Hélio Campos - RR, 31 de agosto de 1999.
 
 TPOS Governador b de Roraima
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

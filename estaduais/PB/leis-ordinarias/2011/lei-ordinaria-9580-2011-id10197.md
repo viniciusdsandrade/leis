@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esto
+LEI Nº 9.580, DE 09 DE DEZEMBRO DE 2011.
 
-LEI foi publicado no [)C':::', 'IÍf• • A,', Nesta Data, ...:'U A" •.L\_ M,.~L.,\;,k.~ <"'di 'totV,J.. ( /;J, (Ã, (\ ::- a:: "G"'.r"ên~c"::ia:'iE~x':!.C~USli"VaJ.id",M~'?:·f{~"d ~ .;~ ';~$"~ • Legislação da Casa Civil do Governador
-
-LEI N" 9.580 ,DE 09 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO GERVÁSIO MAIA
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
 Dispõe sobre a obrigatoriedade de bancos e agências bancárias disporem de divisórias nos caixas de atendimento,
 

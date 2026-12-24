@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 K\\-^J,
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N" 782 DE 7 DE JULHO DE 2010.
 
 "Institui no Estado de Roraima a Semana Estadual de g Prevenção a Gravidez na Adolescência." £
@@ -46,5 +44,3 @@ II - panfletos sobre o tema deverão ser distribuídos ao público em geral.
 Palácio Senador Hélio Campos/RR, 7 de julho de 2010.
 
 JOSÉ DE ANCHIETA JÚNIOR Governado ' do Estarlo de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930

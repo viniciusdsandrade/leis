@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.553, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.ta Data, .ll..LL.1.2\_..l...t.Q1! ! -\-. /- t -<in 0\ C1:i:\ (,:.1 ç;;,. :-- <2'\ Ge~ncia Executiva de Registro de Atos e Leglstação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.553 , DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA GILMA GERMANO
+AUTORIA: DEPUTADA GILMA GERMANO
 
 Denomina de Rodovia Fausto Germano, a PB -117 que liga o Município de Frei Martinho à Picui, neste Estado.
 

@@ -35,8 +35,6 @@ Palácio Senador Hélio Campos/RR, 30 de dezembro de 2005.
 
 OTTOMAR DE SOUSA FINTO Governador do Estado de Roraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil DHPfllMfl PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95)623-2344/623-9945
-
 GOVERNO DE RORAIMA
 
 ANEXO ÚNICO DA LEI N° 515 DE 30 DE DEZEMBRO DE 2005. ITEM 3 DO ANEXO H DA LEI N° 059/93

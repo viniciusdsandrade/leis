@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8975"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8975/8975_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.605, de 30 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os deVIdos fins, que esté.
-
-\*. •
-
-LEI fo: publicada no DOE, nesta Data ~9J:\_~ c;tf - ( -~;.i; '1;Lt- ~ \_, ("'\ • ESTADO DA PARAÍBA Gerência Executiva de l~egistro de Atos e Loq,slação de Casa Civli de Governado•
-
-LEI N° a . 6os ,DE 30 DE JUNHO DE 2008
+LEI Nº 8.605, DE 30 DE JUNHO DE 2008.
 
 Reconhece de Utilidade Pública a Associação dos Artesãos a Serviço da Vida - AASERVI, localizada na cidade de João Pessoa, neste Estado.
 

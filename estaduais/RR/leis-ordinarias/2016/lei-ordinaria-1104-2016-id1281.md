@@ -30,5 +30,3 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz
 Palácio Martins, 16 de setembro de 2016.
 
 Dep o NIER Presidente da Assembleia
-
-Praça do Centro Cívico no 202 — Centro — Fone 05) 4009-5500 — CEP 69309-330 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.rr.leg.br

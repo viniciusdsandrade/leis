@@ -51,8 +51,6 @@ d) participação em eventos e competições.
 
 Art. 3oCompete ao Conselho Estadual de Esportes fiscalizar o cumprimento desta Lei. .>y
 
-Praça do Centro Cívico s/nc- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 /.t/:i/.íio>i :ui o^íi.T/Ok)
 
 .W0£.:IC1 -.,.. . :K\ ••• }\<i
@@ -92,5 +90,3 @@ II - vedação ao patrocínio oficial.
 Palácio Senador Hélio Campos, 22 de julho de 2009.
 
 JOSÉ DE AkcHIEJA JÚNIOR Governador Ido EstadA de Roraima
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vlsta-RR - Brasil

@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cert ificc, par;) os de'lidos fins. qlí~ esta 1.. El foi publicad;j no DOE nes tr.: 0 8t:':l '~?f;~j,V!!Ij} H CA ~J'-: . -- L"" -0\_ ' M"~'c.a;,(;~~. \_ \_ ., , l:;nrórocifll:X1;");<:utiv3 do Rogi5tro de/:"!O!i e ESTADODAPARAIBA t t!(JI~!;;)c:10 d;~ Cr.:.;a Cillil 00 GOl/ern<:!d (,~ ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
+LEI Nº 9.048, DE 13 DE JANEIRO DE 2010.
 
-LEI N" 9.048, DE 13 DE JANEIRO DE 2010. AUTORIA: MESA DIRETORA DA ASSEMBLEIA
+AUTORIA: MESA DIRETORA DA ASSEMBLEIA
 
 Altera e inclui dispositivos na Lei nO 8.072, de 16 de agosto de 2006, que dispõe sobre o Plano de Cargos, Carreiras e Remuneração do Quadro Permanente dos Servidores Efetivos da Assembléia Legislativa do Estado da Paraíba.
 

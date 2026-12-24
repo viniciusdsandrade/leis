@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 IA LEGISLATIVA / RORAIRfl ei-flSO-2912 13:14 086338 3/3
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 863 DE 31 DE JULHO DE 2012.
 
 "Institui o CUIDAR - Programa de Alimentação Complementar, por meio da oferta de complemento lácteo (leite), e dá outras providências.
@@ -48,8 +46,6 @@ I - um kit composto por 4 (quatro) latas de 400g de complemento lácteo (leite),
 II - um kit composto por 8 (oito) latas de 400g de complemento lácteo (leite^ para os destinatários previstos no inciso II do art. 3o desta Lei.
 
 Fone / Fax: (95) 2121-7926 / 2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 5°** A presente Lei implementará o CUIDAR, tendo como referência as políticas públicas de assistência social e de segurança alimentar e nutricional desenvolvidas no Estado de Roraima, em especial:
 

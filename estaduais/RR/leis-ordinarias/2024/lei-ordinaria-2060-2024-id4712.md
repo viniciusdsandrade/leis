@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.060, DE 1º DE OUTUBRO DE 2024.
 
 Cria o Selo Estadual Empresa Pela Mulher destinado a estimular boas práticas empresariais para coibir e prevenir a violência doméstica e familiar contra a mulher, bem como fomentar liderança corporativa de alto nível para a igualdade de gênero.
@@ -86,7 +82,5 @@ Documento assinado eletronicamente por Antonio sei!
 Denarium, Governador do Estado de Roraima, em 01/10/2024, às assinatura eletrónica 10:50, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14523671 e o código CRC BCAЗA302.
-
-13101.0002372/2024.13 14671176v2
 
 IMAR MACA AMAM CACI AR

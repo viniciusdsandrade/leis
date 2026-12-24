@@ -135,8 +135,6 @@ a) P Secao (PM/1): assuntos relativos a pessoal e legislacao;
 
 b) 2a Secao (PM-2): assuntos relativos a inteligencia e contra-inteligencia;
 
-Palacio Senador Helio Campos - Praca do Centro Cfvico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 < in141,1 ,
-
 c) 3a Secao (PM-3): assuntos relativos a operacOes, doutrina, pesquisa, ensino e instrucao;
 
 d) 4a Secao (PM-4): assuntos relativos a logistica, servicos, manutencao e patrimonio;
@@ -169,8 +167,6 @@ a) Secao de expediente; e
 
 b) Almoxarifado,
 
-Palacio Senador Helio Campos - Praca do Centro Clvico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 larttgeto tk nutdar
-
 Ii - Companhia de Comando e Servico:
 
 a) Secao de Comando; e
@@ -200,8 +196,6 @@ III - Divisao de Folha de Pagamento.
 **Art. 16.** As Assessorias, constituidas eventualmente para determinados estudos que escapem as atribuicOes normais e especificas dos orgaos de direcao, destinam-se a dar flexibilidade a estrutura da CorporacAo, particularmente em assuntos especializados, podendo ser constituidas de militares e servidores civis postos a disposicao da Instituicao pelo Poder Executivo ou por outros orgaos governamentais.
 
 Paragrafo unico. Os Oficiais e Pracas indicados para compor eventualmente essas assessorias continuarao a fazer jus aos direitos e vantagens que lhes sao assegurados por r."
-
-Palacio Senador Helio Campos - Praca do Centro CIvico - Ce r - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 mri .h r.
 
 leis, decorrentes dos cargos e funcOes compativeis com sua situacao hierarquica, previstos no Quadro de Organizacao da Corporacao, por nao se tratar de apenas um encargo, mas de uma funcao especifica de assessoria, poderao ser agregados como em funcao de natureza policial militar.
 
@@ -263,8 +257,6 @@ b) P-1/P-4;
 
 c) P-2/P-3;
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORIMMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 < h, Lebb II - 10/11/2004 18:38:45
-
 d) Centro de Coordenacao de OperacOes Policiais Militares (CECOP); e
 
 e) Secao de Justica e Disciplina (SJD).
@@ -290,8 +282,6 @@ I - 1° Batalhao de Policia Militar (1° BPM): e a unidade sediada na Capital qu
 III - Companhia Independente de OperacOes Especiais (CIOE): e a unidade sediada na Capital especialmente treinada para o desempenho de missOes que extrapolem as competencias do policiamento ostensivo de rotina, com atribuicOes em todo o territorio do Estado, constituida de 04 (quatro) Pelotoes de Policia Militar, conforme desdobramento e escalonamento em grupos, especificados no Quadro Organizacional da Corporacao.
 
 IV - Esquadrao Independente de Policiamento Montado: e a unidade sediada na Capital que tem a seu encargo as missOes de policiamento ostensivo montado, com atribuicOes em todo o territorio do Estado, constituida de 02 (dois) PelotOes de Policiamento Montado, conforme desdobramento e escalonamento em grupos, especificados no Quadro Organizacional da Corporacao.
-
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORA1MA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
 **Art. 26.** O Comando de Policiamento do Interior (CPI), responsavel perante o Comandante-Geral pela preservacao da ordem publica no interior do Estado, de acordo com as diretrizes e ordens emanadas do Comando-Geral, sera constituido de:
 
@@ -564,10 +554,6 @@ TiTULO IV DAS DISPOSIOES TRANSITORIAS E FINAIS
 **Art. 37.** O pessoal do Quadro em Extincao do Ex-Territorio Federal de Roraima continuara percebendo vencimentos e vantagens atraves da consignacao especifica do Orcamento Geral da Unia,o.
 
 **Art. 38.** Compete ao Governador do Estado, atraves de decreto, mediante proposta do Comandante-Geral da Policia Militar, a implantacao, a transformacao e a denominacao dos orgaos de direcao, apoio e execucao da Policia Militar, de acordo com a organizacao basica prevista nesta Lei Complem ntar e dentro dos limites de efetivo fixado em normas especificas.
-
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-"AMAZONIA: PATRIMoN10 DOS BRASILEIROS"
 
 **Art. 39.** As despesas com a execucao desta Lei Complementar correrao por conta das dotacOes proprias consignadas no orcamento da Policia Militar do Estado de Roraima.
 

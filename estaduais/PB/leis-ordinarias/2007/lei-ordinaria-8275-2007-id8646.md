@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-r. .•:~ricú, para os devidos fins, (jiJC esta ,\_EI foi publicada no DOE, nesta Data O:r O 'lrência E cutiva de Registro de Atos '" " 'I Casa Civil do GovernadcI
-
-ESTADO DA PARAíBA
-
-LEI N" 8 , 275 ,DE 06 DE JULHO DE 2007
+LEI Nº 8.275, DE 06 DE JULHO DE 2007.
 
 Denomina de .José Mangueira de Sousa a rodovia PB-374 no trecho compreendido entre os Municípios de Santana de MangueiJ-a e Ibiara, neste Estado, e dá outr'as providências.
 

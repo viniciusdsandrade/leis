@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos nos, que esta
+LEI Nº 9.350, DE 12 DE ABRIL DE 2011.
 
-LEI foi PLJl:>liCadÍtn~) DOE, Ne.ta 00"" ( J.~~9,.,."",,-,Jt ,<' r ----1-:,:,-e!.Ll,,º"-"•• \_ 0,"'",-""Q..,.\_ Gerêiicm L;\~;:utiva de Rogistro de Al0S e Lugisl80h:. da Casa Civil do Go...·emador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.350 , DE 12 DE ABRIL DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Transforma Órgão Estadual, altera dispositivos da Lei nO 8.186, de 17 de março de 2007, e dá outras providências.
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.615, DE 12 JANEIRO DE 2022
 
 Dispõe sobre a utilização do símbolo internacional de acessibilidade e dá outras providências.
@@ -52,7 +48,3 @@ Governador do Estado de Roraima
 NOVO SÍMBOLO INTERNACIONAL DE ACESSIBILIDADE
 
 Documento assinado eletronicamente por Antonio \* sei! B Denarium, Governador do Estado de Roraima, em 12/01/2022, às assinatura eletrónica 20:38, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3814424 e o código CRC 71709CFD.
-
-13101.0004987/2021.23 3849655v2

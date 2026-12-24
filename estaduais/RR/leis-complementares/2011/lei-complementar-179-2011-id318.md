@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 179 DE 28 DE JUNHO DE 2011.
 
 "Fixa o índice de revisão geral anual, preceituada no art. 37, X, da CF/88, exercício 2010, para os subsídios dos membros ativos, inativos e pensionistas da Defensoria Pública do Estado de Roraima."
@@ -32,5 +30,3 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembléia Legislativa apr
 Palácio Senador Hélio Campos/RR, 28 de junho de 2011.
 
 JOSÉ D ANCHI A JUNIOR Governa do Est o de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 DATL/Casa Civil

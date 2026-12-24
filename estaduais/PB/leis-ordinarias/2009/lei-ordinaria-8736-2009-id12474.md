@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, q"c ' :'!;;
-
-LEI foi publicada o DOE, neste Data
-
-ESTADO DA PARAÍBA ASSEMBLÉIA .L EG ISLATIVA Gerência Executiva de Registro de Aios c Casa de Epitácio Pessoa 'LP~ ,<laçllO da Casa Civil do GovernaDo'
-
-LEI N° 8.736, DE 24 DE MARÇO DE 2009
+LEI Nº 8.736, DE 24 DE MARÇO DE 2009.
 
 Institui o Programa Acelera Paraíba, para o incentivo aos pilotos de automobilismo nascidos e vinculados ao Estado da Paraíba, e dá outras providências.
 

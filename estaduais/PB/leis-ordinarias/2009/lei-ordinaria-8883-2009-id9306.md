@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 8.883, DE 25 DE AGOSTO DE 2009.
 
-LEI foi publicada no DOE neste Data ~~~~ , : (:\_.~'2> :::i GerênCIa Executiva de Registro de At~s e l ~nlslacêo da Casa Civil do Govt'tf'nado!
-
-LEI N" 8.883 ,DE 25 DE AGOSTO DE 2009 AUTORIA: DEPUTADO QUINTO DE SAL"ITA RITA
+AUTORIA: DEPUTADO QUINTO DE SAL"ITA RITA
 
 Autoriza o Poder Executivo Estadual, a implantár cursos profissionalizantes em bairros carentes do Estado da Paraiba.
 

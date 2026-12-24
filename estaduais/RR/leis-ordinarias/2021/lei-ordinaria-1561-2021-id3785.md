@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.561, DE 23 DE NOVEMBRO DE 2021 Dispõe sobre a isenção do pagamento de valores a título de inscrição em concursos públicos, no âmbito do Estado de Roraima, para os eleitores convocados e nomeados que tenham prestado serviço eleitoral.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -35,4 +33,4 @@ IV - designado para auxiliar os trabalhos da Justiça Eleitoral, inclusive aquel
 
 concurso deverão inserir em seus editais o benefício da isenção e as regras para sua obtenção.
 
-**Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 23 de novembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 23/11/2021, às assinatura 21:13, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3413726 e o código CRC FAE81C21. 13101.0004281/2021.61 3453716v2 I ei Ordinário PARA CR DATI #ECIRI ATB 345271R CEl 12101 0004081/2021 81 768 0
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 23 de novembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 23/11/2021, às assinatura 21:13, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. eletrônica 13101.0004281/2021.61 3453716v2 I ei Ordinário PARA CR DATI #ECIRI ATB 345271R CEl 12101 0004081/2021 81 768 0

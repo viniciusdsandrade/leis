@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 637 DE 18 DE JANEIRO DE 2008. S & £2
 
 •—
@@ -38,5 +36,3 @@ Art 2o O Governo do Estado recrutará em seus próprios quadros, ou admitirá po
 Palácio Senador Hélio Campos/RR, 18 de janeiro de 2008.
 
 \*1 JOSÉ DE ANCHÍfeTA JÚNIOR Governado/ do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121 - 7930

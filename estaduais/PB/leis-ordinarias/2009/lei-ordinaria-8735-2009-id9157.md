@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9157"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9157/9157_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.735, de 10 de março de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cerlífíco J)éira O$ devidos fins, que ;·stc.
-
-LEI }o' publicada no DOE nesta Data ..d-"áe~/4~ ,;· s e{ .. Gerência Executiva de Regtstro de Atos e ESTAOO DA PARAÍBA LPq•stt=~<;ao da Casa Civtl do Governadnr ASSEMBLÉIA LEGISLATIVA C'asa de Epitilcio Pcsso<~
-
-LEI No c;{,.t- 35 , DE 10 DE MARÇO DE 2009
+LEI Nº 8.735, DE 10 DE MARÇO DE 2009.
 
 Dispõe sobre o reajuste dos proventos de aposentadorias e pensões do Grupo Ocupacional Magistério do Estado da Paraíba e dá outras providências.
 

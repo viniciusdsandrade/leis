@@ -10,18 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9252"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9252/9252_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.828, de 12 de junho de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, p:mJ os devido~ fi n3. que es~:::·
+LEI Nº 8.828, DE 12 DE JUNHO DE 2009.
 
-LEI fc•i publlcodr' rv> D ··,r. rzc:~ta Data
-
-·~JJJ-k:ti!~· \_u (r ~~·r -- (,:'."'~r)Ci2 E:,(ec·.lti'· .J ac Rcgist1 o de .:.tos e 1~"''· f, f<Jç-.ào c!~ Cr::;a Civil do Governaticr
-
-LEI No 8. 8?8 , OE l? DE JUNHO DE 2009 AUTORIA: DEPUTADO BRANCO MENDES
+AUTORIA: DEPUTADO BRANCO MENDES
 
 Concede o Título de Cidadão Paraibano ao Professor Doutor Antônio Colaço Martins.
 

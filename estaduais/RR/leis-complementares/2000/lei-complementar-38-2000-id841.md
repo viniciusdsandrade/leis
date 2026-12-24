@@ -69,8 +69,6 @@ Art. 6" Para a concessão dos incentivos fiscais constantes da Legislação Esta
 
 Art. 7" Os recursos financeiros que se fizerem necessários à implementação das atividades e desenvolvimento dos programas, ou subsídios de projetos, são aqueles constantes da Lei Orçamentária Estadual e Legislação es
 
-Palácio Antônio Martins - Praça do Centro Chaco, 202 - PABX (95) 823-1516 - Telefax (95) 623-1420
-
 **Art. 8°** O Poder Executivo regulamentará a presente Lei, disciplinando a área geográfica de cada Microrregião constante desta norma, as culturas, criações e atividades agro-industriais ou agropastoris, de interesse do Estado, para fins de localização, bem como concessão de incentivos fiscais aplicáveis à produção
 
 **Art. 9°** Esta Lei entra em vigor na data de sua publicação.
@@ -80,5 +78,3 @@ Palácio Antônio Martins - Praça do Centro Chaco, 202 - PABX (95) 823-1516 - T
 Palácio Antônio Martins, 17 de outubro 2000
 
 Dep ado DIO VIEIRA LOPE
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 623-1516 - Telefax (96) 623-1420 CEP: 69.301-390 Boa Vista Roraima - Brasil

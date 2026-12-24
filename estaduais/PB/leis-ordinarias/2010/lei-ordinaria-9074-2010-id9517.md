@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos (15, tu tel foi publicada no D06. nestaData 10134128/6 -Credu Gerência Executiva de Registro de Atos q Legislação da Casa Civil do Governador
-
-LEI N°. 9.074 DE 09 DE ABRIL DE 2010
+LEI Nº 9.074, DE 09 DE ABRIL DE 2010.
 
 AUTORIA: PODER JUDICIÁRIO
 

@@ -57,8 +57,6 @@ III - somente adotar medidas administrativas ou judiciais restritivas após o cu
 
 Palácio Senador Hélio Campos/RR, 08 de abril de 2026.
 
-(assinatura eletrônica)
-
 EDILSON DAMIÃO LIMA
 
 Governador do Estado de Roraima
@@ -66,7 +64,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de
 
 Roraima, em 08/04/2026, às 18:32, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrónica E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 21901563 e o código CRC 53113E33.
-
-13101.0000711/2026.81 21937114v2

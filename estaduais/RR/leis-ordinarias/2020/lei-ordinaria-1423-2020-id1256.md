@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 30/07/2020 SEI/GRR - 0414516 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN° / •423 DE 29 DE JULHO DE 2020
 
 Dispõe sobre alteração da Lei n° 1.371, de 15 de janeiro de 2020, que estima a Receita e Fixa a Despesa do Estado para o Exercício de 2020, com a redação dada pela Lei n° 1.420, de 7 de julho de 2020.
@@ -47,9 +43,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em assinatura 29/07/2020, às 20:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
 eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sci.r.gov.br/autenticar informando o código verificador 0414516 e o código CRC 637932FE.
-
-16101.000384/2020.14 0414516v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=482879&infra\_sistema=... 1/1

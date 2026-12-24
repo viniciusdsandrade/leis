@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 @
 
-Amazõnia: Património dos Brasileiros
-
 LEI N .l .33Z nE 2ó DE AGOSTO nE 20i9
 
 Estabelece normas de segurança nas Escolas das Redes Pública e Privada, institui a Área Escolar de Segurança, no âmbito do Estado de Roraima, e dá outras providências.
@@ -83,8 +81,6 @@ Palácio Senador Praça do Centro Cívico s/n' - CEP: 69.
 
 Fone/Fax:(95) 21217930/21217932
 
-Amazõnia: Património dos Brasileiros
-
 c) demais produtos ou artefatos que possam sel-utilizados em alas de vandalismo ou expor as pessoas a perigo;
 
 XI - coibição da exposição ou distribuição de desenhos, pinturas, gravuras, estampas, escritosou qualquer objeto pornográfico ou obsceno;
@@ -123,8 +119,6 @@ Art. 4' As áreas referidas no art. 2' devem ser indicadas, em todo seu entorno,
 
 Art. 5' VETADO
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 Fone/Fax:(95) 21217930/212]7932
 
 =1:1:1;'==â..==,"'mO,""'"i"" \SSEMBT,ETA LEGTSLATTVA DO ESTADO DE RO'RAINHA """"E" Antazõitia: P=itrinlõniodos Brasileiros fl CONSIDERANDO que o veto parcial aposto à Lei 1.332, de 26 de agosto de 2019, foi rdeitado na sessão ordinária de 26 de setembro de 2019, PUBLIQUE-SE o dispositivo vetado, omitido na publicação da referida lei
@@ -155,8 +149,6 @@ Art. 2' O art. 5' da Lei 1.332, de 26 de agosto de 2019, passa a vigorar com a s
 
 Art. 5' Caberá aos órgãos de segurançapública, em parceria çom as diretorias das escolas, as Associações de Pais e Mestres e a comunidade escolar, promover ações que colaborem com a prevenção à violência e criminalidade locais.
 
-Praça do Centro Cívico, 202 -- Centro -- Fone (95) 3623-1 395 -- Telefax (95) 3623-3623 -- CEP: 69300-000 -- Boa Vista - Roraima -- Brasi]. ALE-RR na intemet: www.a].rr.aov.br.
-
 ASSEÀ4BLFTA LEGTSLATTVA Do ESTAR)O DE RARA:l:MA \nlazânia: Patriniânio dos Bi nsileiros
 
 Art. 3' O art. 8' da Lei 1.332, de 26 de agosto de 2019, passa a vigorar com a seguinte redação
@@ -166,5 +158,3 @@ Art. 8' Esta Lei entrará em vigor 60 dias após a sua publicação,sendo este p
 art. 2' desta lei
 
 Palácio Antõnio Augusto Marfins, 10 de outubro de 2019
-
-Praça do Centro Cívico, 202 -- Centro -- Fone (95) 3623-1395 --Telefax (95) 3623-3623 --CEP: 69300-000 Boa Vista -- Roraima -- Brasil. ALE-RR na internet:www:ê!:t!.:gQ!:b..

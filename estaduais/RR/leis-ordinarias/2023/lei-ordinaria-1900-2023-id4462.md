@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros'
-
 LEI Ne 1.900, DE 19 DE DEZEMBRO DE 2023
 
 Altera a Leí ne 1.157 de 29 de dezembro de 2016

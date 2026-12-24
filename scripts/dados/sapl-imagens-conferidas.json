@@ -1,0 +1,169 @@
+{
+ "criterio": "Imagens que se repetem nos PDFs das Assembleias (SAPL), abertas e olhadas uma a uma em 23/12/2026: brasão, logotipo, timbre, selo de assinatura eletrônica e os pontos soltos do timbre de Roraima. Nenhuma tem texto da norma. A chave é o SHA-256 do PNG que o pdfimages extrai.",
+ "imagens": {
+  "097b863c87be37d8cced9ecebbdbdc317f5304b7feb44bc8f5c88829c6ea16aa": {
+   "uf": "AL",
+   "dimensoes": "179x202"
+  },
+  "5bf3d9dad45317e5d4515be9638dd025d3590e03b117dc8beef55f6ead47367d": {
+   "uf": "AL",
+   "dimensoes": "234x192"
+  },
+  "83d9ac28bc3e742d9a524a9c7d126b43be920cda723f496c3d4c572a796f2545": {
+   "uf": "AL",
+   "dimensoes": "177x202"
+  },
+  "9d3451952b80122cb16535d50b1a2760119ff27b88149ade03a860eb50933818": {
+   "uf": "AL",
+   "dimensoes": "179x202"
+  },
+  "fb65b9ab8131be1d2e992d5922a24141a7d8fdc91934a244c40a1a1f5dab2147": {
+   "uf": "AL",
+   "dimensoes": "234x192"
+  },
+  "18fb8645fc6b47e1a936330b22258462f06e42d4318dd4a533a3779c5814eb33": {
+   "uf": "AM",
+   "dimensoes": "245x348"
+  },
+  "2dbf36416f977984f92b1fdf1b2817a1a8ad26e6668941ff152863a9793dde05": {
+   "uf": "AM",
+   "dimensoes": "587x174"
+  },
+  "85e89de3184662459230f29e322bbd5612b1e802e511a0694ac6482b9758bad0": {
+   "uf": "AM",
+   "dimensoes": "587x174"
+  },
+  "ba8c56e22e06ad7715e1c01efaf6a7ba1f98699bcf8f2bbba1d1e9cd92a30455": {
+   "uf": "AM",
+   "dimensoes": "245x348"
+  },
+  "fe3e98b005e6c05455c6f43790847061185da8c38f7095a2a399cb119b71ffc8": {
+   "uf": "AM",
+   "dimensoes": "245x348"
+  },
+  "22949a6223a2fdf88fd97d39aff83b3eed7a7a6f2185b6eadb1bf2fba1859e94": {
+   "uf": "PB",
+   "dimensoes": "169x320"
+  },
+  "c1f4740bccc897198f6cbabe91a7ab6d7e34521e707c4a5fe7d38300df208ad9": {
+   "uf": "PB",
+   "dimensoes": "231x204"
+  },
+  "0cb5117438935c9d0a2cdad69a671af6acadc3b208f01a84604894be6ee8396f": {
+   "uf": "PI",
+   "dimensoes": "1043x225"
+  },
+  "99c94828dc465005ce51c7669c6efd4039e96dda22c20ebe45899b46916f01cd": {
+   "uf": "PI",
+   "dimensoes": "95x109"
+  },
+  "cff09164d00686f6bcb8d962f263a924273558d3cd9d80eca4e1b3ee7e34d8a4": {
+   "uf": "PI",
+   "dimensoes": "1043x225"
+  },
+  "9fc78d6da3451bf90c0dfc319d6f33fc4a2704bda3c630acf989a32748d43c1b": {
+   "uf": "PI/RO",
+   "dimensoes": "89x60"
+  },
+  "5b4d473fa49c11e3873bf860f4f3c46191b445b03feeb6cb6701ab81a43d0471": {
+   "uf": "RO",
+   "dimensoes": "89x60"
+  },
+  "729b78cc06e9c6739e8cef05bdf901271cdb0c2e506c7318924152b8f2f5256f": {
+   "uf": "RO",
+   "dimensoes": "800x1132"
+  },
+  "9e5de1a2f20ab8bf89e1ca19ba5c15475c5293306a9a0b9697f1e9dcbcf4036a": {
+   "uf": "RO",
+   "dimensoes": "150x182"
+  },
+  "ce5a13fed1edfa7fb5b03161b73506368ea002dcf68573e926427d7c3e0c4395": {
+   "uf": "RO",
+   "dimensoes": "150x182"
+  },
+  "fd0cc89d4f622bee70e4ba352105b97863b271f9f99eb49db5271390ad7ca3a5": {
+   "uf": "RO",
+   "dimensoes": "86x86"
+  },
+  "00102b276e7f2abb38501e0d7f732738169ce306f46658ca550f2f513a3f48f0": {
+   "uf": "RR",
+   "dimensoes": "2x2"
+  },
+  "20f881866d1db19f9be59cebc7a05d6c49f758257c45a0015b756c64a65edd9c": {
+   "uf": "RR",
+   "dimensoes": "368x409"
+  },
+  "299332625e6c5164112467c1b238e2a81f5b194df587d8b91b22fad5f506b7ad": {
+   "uf": "RR",
+   "dimensoes": "1x2"
+  },
+  "2c67898837edb651b65d215bda23e7360662f460ac0b8454d509ed4e8aefddbb": {
+   "uf": "RR",
+   "dimensoes": "2x2"
+  },
+  "32eacd0878c9c81d6789e85d043da4893ce67eebbd0821967809ebdfb1187182": {
+   "uf": "RR",
+   "dimensoes": "2x3"
+  },
+  "3ab4038bb0dc45746641a104bc3a6d76684d54106154bdf5fa4530f6dc2373a7": {
+   "uf": "RR",
+   "dimensoes": "368x409"
+  },
+  "4c8c32114eb5e8363fff7ea98e7596515a6aa8991ba5de80cfd74d366e2a18fc": {
+   "uf": "RR",
+   "dimensoes": "361x155"
+  },
+  "53b6034168cfb0d247e24139f4b70c86c83b86c13250cd2532a8f89e1bccc151": {
+   "uf": "RR",
+   "dimensoes": "343x228"
+  },
+  "62412818bb0d7050cf71d032f6be3ad9e8a6a755e6eee561bc87bfe643fe72ef": {
+   "uf": "RR",
+   "dimensoes": "343x228"
+  },
+  "68b7e2a82bdae9ba47c0ef84fadea4d012e356281f2a327ddff9e5334a133ee1": {
+   "uf": "RR",
+   "dimensoes": "5x1"
+  },
+  "897f11ee00f5a34c83156148bd97d46dfbfff0d57672563ebc252aee0f91431f": {
+   "uf": "RR",
+   "dimensoes": "2x2"
+  },
+  "92f3e97b9069287aaa4834a6bdb7e4913460cb7fddcb767776dbfdf290f14f6f": {
+   "uf": "RR",
+   "dimensoes": "3x4"
+  },
+  "be898bda744ee66552609e57899c624f375194d25982e104624991608602d4ad": {
+   "uf": "RR",
+   "dimensoes": "2x2"
+  },
+  "c57ee6d8deaa3e6448b627d8855a89d23aaabef1ffea2a00b80723267579d0eb": {
+   "uf": "RR",
+   "dimensoes": "2x2"
+  },
+  "c6f846c0609103cd33d71ff0987cc2cdb99fe0ae4995a5a25b61ab462fe7fd6c": {
+   "uf": "RR",
+   "dimensoes": "361x155"
+  },
+  "c83ceef016ee2009f7951a0095df8b55b747ba42345fcc2549a2601dc95aa068": {
+   "uf": "RR",
+   "dimensoes": "2x6"
+  },
+  "d606b53bee998501b83d4be8496cfa3a8f21030f07db3e1d0610d299998f7dfb": {
+   "uf": "RR",
+   "dimensoes": "1x4"
+  },
+  "e5044b0f5fac3f9cb72670be0ad21dd100f5a611cdc5585aff147136e972c573": {
+   "uf": "RR",
+   "dimensoes": "1x6"
+  },
+  "f84263ce6bca1d708e20968b4ed6e4bdc87c4cfd81fde2808eff5620d9155699": {
+   "uf": "RR",
+   "dimensoes": "1x1"
+  },
+  "fcc7893fd344def1c2b31d267aa69513d280900971082db183cf527e064d387e": {
+   "uf": "RR",
+   "dimensoes": "2x1"
+  }
+ }
+}

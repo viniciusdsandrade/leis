@@ -19,8 +19,6 @@ baixado_em: 2026-10-13
 |---|---|---|
 | "Amazônia: Patrimônio dos Brasileiros |  | Gasta |
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 EMENDA CONSTITUCIONAL N° 020, DE 05 DE DEZEMBRO DE 2007. Ironias: rt 1000110220 p.3 1
 
 Altera dispositivos da Constituição do Estado de Roraima.
@@ -107,8 +105,6 @@ X - a fiscalização rodoviária e o rádio-patrulhamento terrestre, aéreo, lac
 
 §§ 1ºa 3°
 
-Palácio Antônio Martins - Praça do Centro Civico, 202 - PABX (95) 3621-4000 • Telefax: (95) 3623 - 0033 / 3623 - 9409 CEP: 69.301-380 • Boa Vista Roraima - Brasil - ALE-RR na intemet: www.al.r.gov.br
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA bior
 
 "Amazônia: Patrimônio dos Brasileiros ASSEMBLÉTA LEGISLATIVA DO ESTADO DE RORAIMA
@@ -140,7 +136,5 @@ Deputado RENDIO MONAI C
 Deputado MA {CELO CABRAL
 
 4° Secretário
-
-Palácio Antônio Martins - Praça do Centro Civico, 202- PABX (95) 3621-4000 - Telefax: (95) 3623-0033 / 3623-9409
 
 CEP: 69.301-380 Boa Vista Roraima - Brasil - ALE-RR na intemet: www.al.rr.gov.br

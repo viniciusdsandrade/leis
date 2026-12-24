@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.787, DE 17 DE JANEIRO DE 2023. Institui a Semana de Conscientização e Prevenção sobre os Males Causados pelo Uso Intenso de Celulares, Tablets e Computadores por Bebês e Crianças.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -31,6 +29,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 5°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 17 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, sei. Governador do Estado de Roraima, em 17/01/2023, às 11:04, assinatura eletrônica conforme Art. 59, XIII, ibi, do Decreto Nº 27.971-E/2019. SEI 13101 0000016/2023.76 / pg. 1 Lel Ordinaria CASA CIVIL/DATL/LEGISLATIVO 7446024
 
-: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7403755 e o código CRC 67676677. 7446024v2 13101.0000016/2023.76
+7446024v2 13101.0000016/2023.76
 
 Lei Ordinaria CASA CIVIL/DATL/LEGISLATIVO 7446024 SEI 13101 0000016/2023 76 / pg 2

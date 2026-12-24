@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 0be ores h
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1.199 DE 24 DE JULHO DE 2017
 
 Fixa o Efetivo da Polícia Militar do Estado de Roraima e dá outras providências.
@@ -43,15 +39,11 @@ Parágrafo Único - Nas promoções no âmbito interna corporis, participarão e
 
 **Art. 5º** - As despesas com a execução desta Lei correrão por conta das dotações próprias consignadas no orçamento da Polícia Militar do Estado de Roraima.
 
-Praça do Centro CiPielsin CaP: 6H60 - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 :-mail.: gabinete @gabgov.rr.gov.bi Fone/Fax: (95) 21217930 / 2121793:
 
 3024 a00
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 6°** - Revogam-se as Leis anteriores que dispunham sobre as distribuições dos Quadros de Efetivos da Polícia Militar de Roraima, tais quais: Lei n° 345, de 27 de setembro de 2002; Lei n° 904, de 23 de maio de 2013 e Lei 969, de 04 de abril de 2014.
 
@@ -67,11 +59,7 @@ Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO ÚNICO QUADRO DE DISTRIBUIÇÃO DO
 
@@ -120,11 +108,7 @@ PM
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 II - QUADRO DE
 
@@ -163,5 +147,3 @@ II - QUADRO DE
 |  | EFETIVO TOTAL |  | 3.500 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil :-mail.: gabinete @gabgov.rr.gov.b Fone/Fax: (95) 21217930 / 2121793

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 23/12/2024, 21:12 SEI/GRR - 15752154 - Lei Ordinária
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.088 DE 23 DE DEZEMBRO DE 2024. Altera a Lei nº 2.036, de 19 de agosto de 2024, que dispõe sobre as diretrizes para a elaboração e execução da Lei Orçamentária Anual para o exercício financeiro de 2025 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -46,9 +44,3 @@ b) As projeções de renúncia de receita referentes à regulamentação já imp
 c) Impactos a serem considerados na estimativa de receita da lei orçamentária de 2025, nos termos do inciso I do art. 14 da Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal).
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 23/12/2024, às 20:38, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15734798 e o código CRC A8743EE8.
-
-22101.009911/2024.82 15752154v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17312383&infra\_sistem… 1/1

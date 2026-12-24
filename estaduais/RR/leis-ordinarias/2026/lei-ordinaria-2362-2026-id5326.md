@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.362, DE 1º DE ABRIL DE 2026.
 
 Dispõe sobre revisão geral anual de 2026 e fixa data-base para revisão geral anual das remunerações, salários, subsídios, proventos e pensões servidores civis militares, ativos, inativos pensionistas da Administração Direta, Autárquica e Fundacional do Poder Executivo do Estado de Roraima, e dá outras providências.
@@ -45,8 +41,6 @@ Constituição da República, e do art. 20-C, da Constituição do Estado, fica 
 
 Palácio Senador Hélio Campos/RR, 1º de abril de 2026.
 
-(assinatura eletrônica)
-
 EDILSON DAMIÃO LIMA
 
 Governador do Estado de Roraima
@@ -54,7 +48,3 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Edilson Damião sei! Lima, Governador do Estado de Roraima, em 01/04/2026, às assinatura 22:53, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971- eletronica
 
 E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21862914 e o código CRC C0619B88.
-
-13101.0000782/2026.83 21863934v2

@@ -43,8 +43,6 @@ $2' O afastamento para exercício de mandato em federação, confederação, ass
 
 11 - 02 (dois) dirigentes para entidades com mais de duzentos e até quatrocentos associados;
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380-- Boa Vista -- Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na internet: hUDs://al.rr.leg.br/.
-
 @ ASSEMBLEIA i.EGISI.ATAVA DO ESTADO nE RORAmIA IÍI ii'iil W=!y$ma
 
 111 - 03 (três) dirigentes para entidades com mais de quatrocentos.
@@ -58,5 +56,3 @@ Art. 2' Esta Lei entra em vigor na data de sua publicação
 p89cig..â::Hnio â!!guElp Martins, 06 de maio de 2025 SANTOS lü/; ! :3lág=i?H'H U:âr8E SAMPAi0:68371 764 IE1 17ÉH=:='":'"": Loçn1lZaÇ& / l ll l :::l:lira jg::j:jlData::2Q2S.OS.16 09:5123.04'00
 
 Deputado Estadual SOLDA'DO"SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 Centro- CEP69301-380-- Boa Vista -- Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: hüps://al.rr.lez.br/.

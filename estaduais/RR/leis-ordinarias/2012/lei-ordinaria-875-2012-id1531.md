@@ -101,10 +101,6 @@ NATUREZA DA DESPESA: INVESTIMENTOS 117 50.000.000,00
 
 TOTAL 50.000.000,00 50.000.000,00
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Ai—í -i
-
-'Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO II LEI N° 875 DE 12 DE DEZEMBRO DE 2012
 
 QUADRO DE RECEITA

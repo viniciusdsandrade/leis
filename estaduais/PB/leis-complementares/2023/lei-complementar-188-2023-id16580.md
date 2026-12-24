@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/16580"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2023/16580/16580_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 188, de 18 de dezembro de 2023
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-tertifico, para os devidos fins quê esta
+LEI COMPLEMENTAR Nº 188, DE 18 DE DEZEMBRO DE 2023.
 
-LEI COMPLEMENTAR foi publicada no TOE. NesjaData 1 9 1
-
-ESTADO DA PARAÍBA <3eréncia Executiva de Registro de Atos e lenislacão da Casa Civil do Governado\*-
-
-Lei com pemliOtaR, 198 DE 'Is DE dezembro de 2023. AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a criação da Fundação Parque Tecnológico Horizontes da Inovação - FPTHI, nos termos do Decreto
 

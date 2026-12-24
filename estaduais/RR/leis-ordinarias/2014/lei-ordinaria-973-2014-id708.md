@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 SEfSLEIfl LESISLfiTIUfi / ROM 18-JUN-2814 68:36 891243 1/2
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 973 DE 9 DE JUNHO DE 2014.
 
 "Institui a Semana de Promoção e Prevenção em Saúde do trabalhador e o Dia Estadual em Memória às Vítimas de Acidentes e Agravos Relacionados ao Trabalho".
@@ -40,8 +38,6 @@ Art. Io Fica o Poder Executivo autorizado a instituir a Semana de Promoção e P
 Palácio Senador Hélio Campos/RR, 9 de junho de 2014.
 
 FRANCISCOÍ)ItÁSSIS RODRIGUES Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA Fone ' Fax: (95) 2121-7926 / 2121-7930 UM OOVERNO PARA TOOOS DATL/CSSa ClVll
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros OS ASSEMSIEIA LEGISLATIVA
 
@@ -70,5 +66,3 @@ Palácio Antônio Martins, 15 de agosto de 2014.
 ^^4 Deputado FRANCISCO DE SALES GUERRA NETO -<\*
 
 Presidente da Assembléia Legislativado Estado de Roraima
-
-PALÁCIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Cívico, 202 - Centro - PABX:(95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.Qov.br

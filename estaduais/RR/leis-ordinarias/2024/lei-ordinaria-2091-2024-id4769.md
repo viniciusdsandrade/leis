@@ -19,10 +19,6 @@ SEI/GRR - 15777790 - Lei Ordinária
 
 27/12/24, 15:13
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.091, DE 27 DE DEZEMBRO DE 2024.
 
 Incorpora à legislação tributária estadual os Convênios ICMS n° 22, n° 27 e n° 28, todos de 14 de abril de 2023, celebrados no âmbito do Conselho Nacional de Política Fazendária - Confaz.
@@ -51,8 +47,6 @@ Palácio Senador Hélio Campos/RR, 27 de dezembro de 2024.
 
 Governador do Estado de Roraima
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17339920&infra\_sistem... 1/2
-
 | 27/12/24, 15:13 | SEI/GRR - 15777790 - Lei Ordinária |
 |---|---|
 | sei! | Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de |
@@ -61,7 +55,3 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 eletrônica
 
 A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 15666633 e o código 2 CRC 4FE2B57E.
-
-22101.008008/2023.13 15777790v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17339920&infra\_sistem.. 2/2

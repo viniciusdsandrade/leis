@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Gerência Executiva de Registro de Ato.'3 ~ Leol'5laçaO da Casa Civíl do GovernadC'~ Crê0 .
+LEI Nº 8.963, DE 30 DE OUTUBRO DE 2009.
 
-LEI N° 8.963 , DE 30 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO JOÃO GONÇALVES
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Concede Título de Cidadão Paraibano ao Senhor Carlos Roberto de Oliveira (Roberto Dinamite).
 

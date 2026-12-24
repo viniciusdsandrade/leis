@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9153"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9153/9153_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.731, de 29 de dezembro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certmco, pa ra os devidos fins. que est:i L E 1 foi publlcacla no D O E, 'fosta Da~.-~LÍ~ tJloo8 -~.\_;--~~"~":'"(' ~Ç?\ ~o( ee ncia xecutiva dt! Registro de Atm; e Leglskly.io ela Casa Civil do Go11eft"S1' ADO D A p ARAÍBA
-
-LEI Nº a. 731 ,DE 29 DE DEZEMBRO DE 2008
+LEI Nº 8.731, DE 29 DE DEZEMBRO DE 2008.
 
 Altera dispositivos da Lei nº 6.402, de 23 de dezembro de 1996 e dá outras providências.
 

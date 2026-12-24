@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que 8-:.\8
+LEI Nº 9.775, DE 08 DE JUNHO DE 2012.
 
-LEI foI public8,'j,:(! fl1') ...r·l'(~>::~ ~ .... '... ,
-
-LEI N° 9.775 ,DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre a Política de Prevenção ao Tabagismo no Estado da Paraíba e dá ontras providências.
 

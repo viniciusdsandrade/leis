@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-rico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 28// 102
-
-Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.405 , DE 27 DE NOVEMBRO DE 2007
+LEI Nº 8.405, DE 27 DE NOVEMBRO DE 2007.
 
 Fica proibida, em todo o Estado da Paraíba, a utilização de animais selvagens em espetáculos públicos de qualquer natureza, especialmente os circenses e teatrais.
 

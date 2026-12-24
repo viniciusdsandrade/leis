@@ -37,8 +37,6 @@ II - promover qualificação e formação para o desenvolvimento de atividaclés
 
 III - oferecer suporte à convivência familiar e comunitária às mulheres nas diversas políticas públicas;
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil
-
 IV - prestar assessoria técnica visando a eficiência no gerenciamento de atividades que envolvam a geração de trabalho e renda, seja de forma empreendedora individual ou de forma empreendedora cooperada com monitoramento, avaliação e implementação do projeto.
 
 **Art. 3°** Compete à Secretaria de Trabalho e Bem Estar Social — SETRABES, através do Departamento de Trabalho, Emprego e Renda — DPTER, a coordenação e execução dos projetos que farão parte do Clube de Mães, em parceria com as demais Secretarias de Estado, Órgãos Federais e demais entidades;
@@ -54,5 +52,3 @@ IV - prestar assessoria técnica visando a eficiência no gerenciamento de ativi
 Palácio Senador Hélio Campos/RR, 11 de novembro de 2016.
 
 CAMP Governadora do Estado de Roraima
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR — Brasil

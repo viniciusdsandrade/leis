@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fiha, que éS!'"
+LEI Nº 9.389, DE 21 DE JUNHO DE 2011.
 
-LEI foi pUblicada no DOE,
-
-tr;;?t; .OÁ~/}!?-'I N •• -O- vO\y G....ncla Executiva de Reglatro de Atos Q LegIsfaOlO da Casa eMI do Governador
-
-LEI N° 9.389 ,DE 21 DE JUNHO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza o Poder Executivo a efetivar Remanejamento de Dotações Orçamentárias no valor que especifica e dá outras providências.
 

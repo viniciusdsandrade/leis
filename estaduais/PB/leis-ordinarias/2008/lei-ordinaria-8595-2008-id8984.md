@@ -10,22 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8984"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8984/8984_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.595, de 30 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os dev1dos fins quf' esté-.
-
-LEI f01 publicada no DOE. nesta Data
-
-\* o f i ol;t'?8 (Á...'-~0, : Mcw1g yQ ( ,
-
-• Gerenc•FI Executiva de Reg1stro de Atos e L· ·c•slação da Cas;; C1vil do Govemadar
-
-ESTADO DA PARAÍBA
-
-LEI No 8.595 , DE 3o DE JUNHO DE 2008
+LEI Nº 8.595, DE 30 DE JUNHO DE 2008.
 
 Concede o Título de Cidadão Paraibano ao Padre Marcelo Arruda Firmo da Silveira e dá outras providências.
 

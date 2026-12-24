@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/16896"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2024/16896/16896_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 193, de 15 de maio de 2024
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos rins que esc
+LEI COMPLEMENTAR Nº 193, DE 15 DE MAIO DE 2024.
 
-LEI COMPLEMENTAR foi publicada nc DOE, Nesta,Data \Ç> / 05 I M Ít ÇyxnOy ^ A £/\C \ \_\_ E S T A D O D A P A R A ÍB A Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Govemadrr
-
-LEI COMPLEMENTAR N° y]0 3 DE DE MAIO DE 2024. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Altera dispositivo da Lei Complementar n° 96, de 03 de dezembro de 2010, dispondo sobre a reestruturação do segundo grau de jurisdição do Tribunal de Justiça do Estado da Paraíba.
 

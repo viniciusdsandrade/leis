@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11261"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11261/11261_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.302, de 29 de dezembro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico para os devidos fins, que esta
-
-e penado no pas, neste Dala 1212010 14a min
-
-Geréncia Execuliva do Rogistro de Alos e Legislação da Casa Civil du Governado:
-
-LEI N° 9.302 DE DEZEMBRO DE 2010
+LEI Nº 9.302, DE 29 DE DEZEMBRO DE 2010.
 
 AUTORIA: PODER EXECUTIVODE 29
 

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifiw, para os devidos fins, que esta L EI foi publicaà a 110 DOE, ~"-'-'-J, O ..?-!........L~J.;;.. r \ ~,- ~~~~~~~~1~0\~~2L-\_ Gerência Executiva da Regi!;;tro de Atos e Legi91açAo da Ca sa Civil do Governador
+LEI Nº 9.832, DE 06 DE JULHO DE 2012.
 
-ESTADO DA PARAíBA
-
-LEI N° 9.832 , DE 06 DE JULHO DE 2012 AUTORIA: DEPUTADO ADRIANO GALDINO
+AUTORIA: DEPUTADO ADRIANO GALDINO
 
 Estadualiza a estrada que liga a cidade de Pocinhos à BR- 230, passando pelo Distrito de Nazaré, neste Estado.
 

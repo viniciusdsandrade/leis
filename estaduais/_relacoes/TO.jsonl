@@ -9,7 +9,7 @@
 {"norma":"TO/emendas-constitucionais/2022/emenda-constituicao-47-2022-id513","altera":{"TO/constituicao/1989/constituicao-to":["Art. 15"]}}
 {"norma":"TO/emendas-constitucionais/2022/emenda-constituicao-48-2022-id514","altera":{"TO/constituicao/1989/constituicao-to":["Art. 15, § 3"]}}
 {"norma":"TO/emendas-constitucionais/2023/emenda-constituicao-49-2023-id679","altera":{"TO/constituicao/1989/constituicao-to":["Art. 114"]},"acrescenta":{"TO/constituicao/1989/constituicao-to":["Art. 114, § 6"]}}
-{"norma":"TO/emendas-constitucionais/2023/emenda-constituicao-50-2023-id680","altera":{"TO/constituicao/1989/constituicao-to":["Art. 23"]}}
+{"norma":"TO/emendas-constitucionais/2023/emenda-constituicao-50-2023-id680","altera":{"TO/constituicao/1989/constituicao-to":["Art. 23"]},"acrescenta":{"TO/constituicao/1989/constituicao-to":["Art. 39-A","Art. 64, § 4"]}}
 {"norma":"TO/emendas-constitucionais/2023/emenda-constituicao-51-2023-id721","altera":{"TO/constituicao/1989/constituicao-to":["Art. 81"]}}
 {"norma":"TO/emendas-constitucionais/2024/emenda-constituicao-56-2024-id1126","altera":{"TO/constituicao/1989/constituicao-to":["Art. 39"]}}
 {"norma":"TO/emendas-constitucionais/2025/emenda-constituicao-55-2025-id1147","altera":{"TO/constituicao/1989/constituicao-to":["Art. 81, § 10"]}}
@@ -61,7 +61,7 @@
 {"norma":"TO/leis-complementares/2026/lei-complementar-178-2026-id1617","altera":{"TO/leis-complementares/1999/lc-20-1999":[]}}
 {"norma":"TO/leis-ordinarias/1989/lei-106-1989","revoga":{"TO/leis-ordinarias/1989/lei-70-1989":[""]}}
 {"norma":"TO/leis-ordinarias/1989/lei-107-1989","altera":{"TO/leis-ordinarias/1989/lei-2-1989":[]}}
-{"norma":"TO/leis-ordinarias/1989/lei-20-1989","altera":{"TO/leis-ordinarias/1989/lei-1-1989":["Art. 9"]}}
+{"norma":"TO/leis-ordinarias/1989/lei-20-1989","altera":{"TO/leis-ordinarias/1989/lei-1-1989":["Art. 9"],"TO/leis-ordinarias/1989/lei-4-1989":["Anexo"]}}
 {"norma":"TO/leis-ordinarias/1989/lei-63-1989","altera":{"TO/leis-ordinarias/1989/lei-1-1989":[]}}
 {"norma":"TO/leis-ordinarias/1989/lei-64-1989","altera":{"TO/leis-ordinarias/1989/lei-2-1989":[]}}
 {"norma":"TO/leis-ordinarias/1989/lei-84-1989","altera":{"TO/leis-ordinarias/1989/lei-72-1989":["Art. 7, Inciso III","Art. 43","Art. 59"]}}
@@ -100,7 +100,7 @@
 {"norma":"TO/leis-ordinarias/1991/lei-347-1991","altera":{"TO/leis-ordinarias/1990/lei-126-1990":[]}}
 {"norma":"TO/leis-ordinarias/1992/lei-374-1992","altera":{"TO/leis-ordinarias/1991/lei-255-1991":["Art. 111"]},"revoga":{"TO/leis-ordinarias/1989/lei-54-1989":["Art. 1, § 1"]}}
 {"norma":"TO/leis-ordinarias/1992/lei-388-1992","altera":{"TO/leis-ordinarias/1991/lei-348-1991":[]}}
-{"norma":"TO/leis-ordinarias/1992/lei-389-1992","altera":{"TO/leis-ordinarias/1990/lei-126-1990":[]}}
+{"norma":"TO/leis-ordinarias/1992/lei-389-1992","altera":{"TO/leis-ordinarias/1990/lei-126-1990":[]},"revoga":{"TO/leis-ordinarias/1990/lei-126-1990":["Art. 67, § 5"]}}
 {"norma":"TO/leis-ordinarias/1992/lei-395-1992","altera":{"TO/leis-ordinarias/1990/lei-152-1990":[]}}
 {"norma":"TO/leis-ordinarias/1992/lei-396-1992","altera":{"TO/leis-ordinarias/1991/lei-251-1991":["Art. 4, Inciso IX"]}}
 {"norma":"TO/leis-ordinarias/1992/lei-469-1992","altera":{"TO/leis-ordinarias/1991/lei-251-1991":["Art. 4, Inciso XXXVIII"]}}
@@ -154,6 +154,7 @@
 {"norma":"TO/leis-ordinarias/1996/lei-884-1996","altera":{"TO/leis-ordinarias/1993/lei-578-1993":[]},"revoga":{"TO/leis-ordinarias/1994/lei-697-1994":[""]}}
 {"norma":"TO/leis-ordinarias/1996/lei-886-1996","revoga":{"TO/leis-ordinarias/1995/lei-725-1995":[""]}}
 {"norma":"TO/leis-ordinarias/1996/lei-887-1996","altera":{"TO/leis-ordinarias/1990/lei-152-1990":[]},"revoga":{"TO/leis-ordinarias/1992/lei-395-1992":[""]}}
+{"norma":"TO/leis-ordinarias/1996/lei-888-1996","revoga":{"TO/leis-ordinarias/1995/lei-805-1995":[""]}}
 {"norma":"TO/leis-ordinarias/1997/lei-894-1997","altera":{"TO/leis-ordinarias/1995/lei-791-1995":[]}}
 {"norma":"TO/leis-ordinarias/1997/lei-902-1997","altera":{"TO/leis-ordinarias/1991/lei-255-1991":["Art. 123, Caput","Art. 123, § 3","Art. 147, Parágrafo Único"]}}
 {"norma":"TO/leis-ordinarias/1997/lei-916-1997","altera":{"TO/leis-ordinarias/1989/lei-72-1989":["Art. 43"]},"revoga":{"TO/leis-ordinarias/1989/lei-84-1989":["Art. 1"]}}
@@ -174,7 +175,7 @@
 {"norma":"TO/leis-ordinarias/1998/lei-1031-1998","altera":{"TO/leis-ordinarias/1992/lei-351-1992":["Art. 13","Art. 14","Art. 16","Art. 17","Art. 19","Art. 20","Art. 21","Art. 22","Art. 23","Art. 24","Art. 25","Art. 26","Art. 27","Art. 28","Art. 29","Art. 30","Art. 31","Art. 32","Art. 33","Art. 34","Art. 35","Art. 36","Art. 37","Art. 38","Art. 39","Art. 43","Art. 45","Art. 47","Art. 48","Art. 49","Art. 52","Art. 53","Art. 54","Art. 55","Art. 56","Art. 57","Art. 58","Art. 59","Art. 60","Art. 61","Art. 62","Art. 63","Art. 64","Art. 65","Art. 66","Art. 67","Art. 68","Art. 69","Art. 70","Art. 71","Art. 72","Art. 73","Art. 74","Art. 75","Art. 76","Art. 77","Art. 78","Art. 79","Art. 80","Art. 81","Art. 82","Art. 88","Art. 92","Art. 93","Art. 94","Art. 95","Art. 96","Art. 97","Art. 98","Art. 99","Art. 100","Art. 102","Art. 103","Art. 104","Art. 105","Art. 106","Art. 107","Art. 108","Art. 109","Art. 110","Art. 114","Art. 115","Art. 116","Art. 117","Art. 118","Art. 119","Art. 120","Art. 121","Art. 122","Art. 123","Art. 124","Art. 125","Art. 126","Art. 127","Art. 128","Art. 129","Art. 130","Art. 131","Art. 132","Art. 133","Art. 134","Art. 135","Art. 136","Art. 137","Art. 138","Art. 139","Art. 140","Art. 141","Art. 142","Art. 143","Art. 144","Art. 145","Art. 146","Art. 147","Art. 148","Art. 149","Art. 86, § 1","Art. 101, § 1"]},"revoga":{"TO/leis-ordinarias/1993/lei-581-1993":["Art. 7","Art. 10","Art. 11","Art. 15","Art. 16","Art. 17","Art. 18","Art. 19","Art. 20","Art. 21","Art. 22","Art. 23","Art. 24","Art. 26","Art. 27","Art. 28","Art. 29","Art. 30","Art. 31","Art. 32","Art. 33","Art. 34","Art. 35","Art. 57","Art. 58","Art. 59","Art. 60","Art. 61","Art. 62","Art. 63","Art. 64","Art. 65","Art. 66","Art. 67","Art. 68","Art. 69","Art. 70","Art. 71","Art. 72","Art. 74","Art. 75","Art. 76","Art. 77","Art. 78","Art. 79","Art. 80","Art. 81","Art. 82","Art. 83","Art. 84","Art. 85","Art. 86","Art. 87","Art. 88","Art. 89","Art. 90","Art. 91","Art. 92","Art. 93","Art. 94","Art. 95","Art. 96","Art. 97","Art. 98","Art. 99","Art. 100","Art. 101","Art. 102","Art. 103","Art. 104","Art. 105","Art. 106","Art. 107","Art. 108","Art. 109","Art. 110","Art. 111","Art. 112","Art. 113","Art. 114","Art. 115","Art. 116","Art. 117","Art. 119","Art. 121","Art. 123","Art. 124","Art. 126","Art. 127","Art. 128"]}}
 {"norma":"TO/leis-ordinarias/1998/lei-1034-1998","altera":{"TO/leis-ordinarias/1989/lei-72-1989":["Art. 7","Art. 8","Art. 41","Art. 50, Caput","Art. 51","Art. 53","Art. 54, Inciso I","Art. 55, Caput","Art. 56"]},"acrescenta":{"TO/leis-ordinarias/1989/lei-72-1989":["Art. 5, Caput"]},"revoga":{"TO/leis-ordinarias/1989/lei-72-1989":["Art. 52"]}}
 {"norma":"TO/leis-ordinarias/1998/lei-1036-1998","revoga":{"TO/leis-ordinarias/1996/lei-886-1996":[""]}}
-{"norma":"TO/leis-ordinarias/1998/lei-1037-1998","altera":{"TO/leis-ordinarias/1996/lei-888-1996":["Art. 22","Art. 27, Inciso I","Art. 50, Caput","Art. 63"]},"acrescenta":{"TO/leis-ordinarias/1996/lei-888-1996":["Art. 65, § 6"]}}
+{"norma":"TO/leis-ordinarias/1998/lei-1037-1998","altera":{"TO/leis-ordinarias/1996/lei-888-1996":["Art. 22","Art. 27, Inciso I","Art. 50, Caput","Art. 63","Art. 66, Caput","Art. 86, § 1","Art. 87, Caput"]},"acrescenta":{"TO/leis-ordinarias/1996/lei-888-1996":["Art. 65, § 6"]}}
 {"norma":"TO/leis-ordinarias/1998/lei-1038-1998","revoga":{"TO/leis-ordinarias/1994/lei-653-1994":[""]}}
 {"norma":"TO/leis-ordinarias/1998/lei-1039-1998","altera":{"TO/leis-ordinarias/1995/lei-780-1995":["Art. 1, Inciso IV"]},"acrescenta":{"TO/leis-ordinarias/1995/lei-780-1995":["Art. 2, Parágrafo Único"]}}
 {"norma":"TO/leis-ordinarias/1998/lei-965-1998","revoga":{"TO/leis-ordinarias/1997/lei-939-1997":[""]}}
@@ -194,7 +195,7 @@
 {"norma":"TO/leis-ordinarias/1999/lei-1051-1999","revoga":{"TO/leis-ordinarias/1995/lei-724-1995":[""]}}
 {"norma":"TO/leis-ordinarias/1999/lei-1054-1999","altera":{"TO/leis-ordinarias/1990/lei-127-1990":[],"TO/leis-ordinarias/1990/lei-125-1990":[]}}
 {"norma":"TO/leis-ordinarias/1999/lei-1055-1999","altera":{"TO/leis-ordinarias/1998/lei-1036-1998":["Art. 1, § 1","Art. 2","Art. 3, Inciso VI"]},"revoga":{"TO/leis-ordinarias/1998/lei-1036-1998":["Art. 3, § 5"]}}
-{"norma":"TO/leis-ordinarias/1999/lei-1056-1999","altera":{"TO/leis-ordinarias/1996/lei-888-1996":["Art. 22, § 5","Art. 58","Art. 63","Art. 66, Caput","Art. 139","Art. 154","Art. 157, Caput"]}}
+{"norma":"TO/leis-ordinarias/1999/lei-1056-1999","altera":{"TO/leis-ordinarias/1996/lei-888-1996":["Art. 22, § 5","Art. 58","Art. 63","Art. 66, Caput","Art. 86, § 1","Art. 87, Caput","Art. 139","Art. 145, Parágrafo Único","Art. 149, Inciso V","Art. 154","Art. 157, Caput","Art. 185","Art. 189, § 1"]}}
 {"norma":"TO/leis-ordinarias/1999/lei-1059-1999","altera":{"TO/leis-ordinarias/1997/lei-930-1997":[]}}
 {"norma":"TO/leis-ordinarias/1999/lei-1062-1999","altera":{"TO/leis-ordinarias/1999/lei-1046-1999":[],"TO/leis-ordinarias/1999/lei-1048-1999":["Anexo II"]}}
 {"norma":"TO/leis-ordinarias/1999/lei-1063-1999","altera":{"TO/leis-ordinarias/1999/lei-1050-1999":["Art. 71, Inciso I","Art. 72"]}}
@@ -254,6 +255,7 @@
 {"norma":"TO/leis-ordinarias/2021/lei-ordinaria-3804-2021-id223","revoga":{"TO/leis-ordinarias/1991/lei-261-1991":["Art. 12","Art. 13","Art. 14","Art. 15","Art. 16","Art. 17"]}}
 {"norma":"TO/leis-ordinarias/2021/lei-ordinaria-3818-2021-id226","altera":{"TO/leis-ordinarias/2020/lei-ordinaria-3666-2020-id259":["Art. 9"]}}
 {"norma":"TO/leis-ordinarias/2022/lei-ordinaria-3896-2022-id347","altera":{"TO/leis-ordinarias/2020/lei-ordinaria-3730-2020-id138":[]}}
+{"norma":"TO/leis-ordinarias/2022/lei-ordinaria-3910-2022-id367","altera":{"TO/leis-ordinarias/2020/lei-ordinaria-3.684-2020-id101":["Art. 1"]}}
 {"norma":"TO/leis-ordinarias/2022/lei-ordinaria-3913-2022-id356","altera":{"TO/leis-ordinarias/2021/lei-ordinaria-3832-2021-id334":[]}}
 {"norma":"TO/leis-ordinarias/2022/lei-ordinaria-3959-2022-id427","altera":{"TO/leis-ordinarias/2021/lei-ordinaria-3832-2021-id334":["Art. 1, § 2"]},"acrescenta":{"TO/leis-ordinarias/2021/lei-ordinaria-3832-2021-id334":["Art. 1, § 4"]},"revoga":{"TO/leis-ordinarias/2021/lei-ordinaria-3832-2021-id334":["Art. 1, § 3"]}}
 {"norma":"TO/leis-ordinarias/2022/lei-ordinaria-4004-2022-id480","altera":{"TO/leis-ordinarias/2021/lei-ordinaria-3828-2021-id250":[]},"revoga":{"TO/leis-ordinarias/2021/lei-ordinaria-3828-2021-id250":["Art. 5"]}}
@@ -271,7 +273,7 @@
 {"norma":"TO/leis-ordinarias/2023/lei-ordinaria-4258-2023-id737","altera":{"TO/leis-ordinarias/2023/lei-ordinaria-4106-2023-id543":["Art. 4"]},"revoga":{"TO/leis-ordinarias/2023/lei-ordinaria-4106-2023-id543":["Art. 4, Parágrafo Único"]}}
 {"norma":"TO/leis-ordinarias/2023/lei-ordinaria-4345-2023-id910","altera":{"TO/leis-ordinarias/2023/lei-ordinaria-4237-2023-id714":[]}}
 {"norma":"TO/leis-ordinarias/2023/lei-ordinaria-4346-2023-id766","altera":{"TO/leis-ordinarias/2023/lei-ordinaria-4240-2023-id713":["Art. 27"]}}
-{"norma":"TO/leis-ordinarias/2024/lei-ordinaria-4.394-2024-id880","altera":{"TO/leis-ordinarias/2023/lei-ordinaria-4.172-2023-id856":[]}}
+{"norma":"TO/leis-ordinarias/2024/lei-ordinaria-4.394-2024-id880","altera":{"TO/leis-ordinarias/2023/lei-ordinaria-4.172-2023-id856":["Art. 1, Caput","Art. 1, § 2","Art. 2"]}}
 {"norma":"TO/leis-ordinarias/2024/lei-ordinaria-4.400-2024-id884","altera":{"TO/leis-ordinarias/2023/lei-ordinaria-4208-2023-id682":[]}}
 {"norma":"TO/leis-ordinarias/2024/lei-ordinaria-4367-2024-id817","revoga":{"TO/leis-ordinarias/2022/lei-ordinaria-4075-2022-id510":[""]}}
 {"norma":"TO/leis-ordinarias/2024/lei-ordinaria-4391-2024-id845","altera":{"TO/leis-ordinarias/2022/lei-ordinaria-3905-2022-id363":[]}}

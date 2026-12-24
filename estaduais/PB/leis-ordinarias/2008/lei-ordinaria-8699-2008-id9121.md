@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9121"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9121/9121_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.699, de 27 de novembro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certi fico , parn os devidos fins;, que estfl L E! foi í)~1 ~:·fi·:~iY.~ :" n i-; DUE. ~·i.;;st;~ Data ~.~.,[~~ \* .. ' n: M - , "°' r ,\_,,,.,."J., ~.,\,,~.11~, .. .,~~-..l2n.1u1't:!..1u.u...,.~ •. . \_ J(.j
-
-•
-
-Gerênc.:ir~ Ex.::GL·t:,;::! >:K: ;-\.::ji;im de Atase Leg1slaç8r.• d"1C:<;:;c: (.:/vil do Covernad.&,
-
-LEI Nº 8.699 , DE 21 DE NOVEMBRO DE 2008
+LEI Nº 8.699, DE 27 DE NOVEMBRO DE 2008.
 
 Institui o Plano de Cargos, Carreira e Remuneração dos Servidores da Fundação Centro Integrado de Apoio ao Portador de Deficiência - FUNAD e define normas para a sua consolidação.
 

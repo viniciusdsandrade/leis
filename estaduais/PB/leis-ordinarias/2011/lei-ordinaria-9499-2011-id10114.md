@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CeI1iJico, para os devidos fins, que esta
+LEI Nº 9.499, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, N..t. Data, ..l.9L}Il.L ~Qj) I· / Xfl º' d-M' ~ (do. /r ><! Q! Gerênçia Executiva de Rtlgistro de Atos li! ESTADO DA PARAÍBxgislação da Casa Civil do Governador
-
-LEI N° 9.499 , DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO HERVÁZIO BEZERRA
+AUTORIA: DEPUTADO HERVÁZIO BEZERRA
 
 Determina que os bancos, as empresas de cartão de crédito, as operadoras de serviços de telefonia móvel, provedores de Internet e TV por assinatura, disponibilizem aos usuários, mecanismos capazes de gerar algum tipo de recibo, que lhes permita comprovar documentalmente, o teor e a data de suas solicitações.
 

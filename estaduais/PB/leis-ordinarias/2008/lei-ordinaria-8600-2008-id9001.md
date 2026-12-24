@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devido511 ns, que t:SUo
-
-LEI fOI publicada no DOE. nesta Data
-
-o/~!J:!:tA 9> 7?\~ GerênCia E,<ücuti";a de Rcg!slm de Atos e Lf'q\slaçãQ da Casa Civil do Govemado~
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 . 600 ,DE 30 DE JUNHO DE 2008
+LEI Nº 8.600, DE 30 DE JUNHO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação Menino Jesus, localizada na cidade de João Pessoa, neste Estado, e dá outras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--
-
 LEI N° 1.081 DE 2 DE AGOSTO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Instituto de Amparo à Ciência, Tecnologia e Inovação do Estado de Roraima, Crédito Suplementar no valor global de RS 500.000,00 (quinhentos mil reais), para reforço de dotações constantes da Lei Orçamentária vigente.
@@ -40,8 +38,6 @@ SUELYCAMP\* Governadora do Estado de Roraima
 o--
 
 SE
-
-Praça do Centro Cívico s/n" - CEP: 69.301 -380 -Boa Visia-RR - Brasil co E-mail.:gabineie (oJgabgov.rr.gov.br ~ Fone/Fax: (95) 21217930 / 21217932 ~
 
 ## ANEXO I
 
@@ -84,5 +80,3 @@ CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00)
 1110.00.00 Impostos 500.000,00
 
 Total 500.000,00
-
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Visla-RR - Brasil E-mail.:gabinete (ffgabgov.rr.gov.br

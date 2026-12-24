@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1268 DE 25 DE JUNHO D 2018
 
 Dispõe sobre a revisão geral anual da remuneração dos servidores públicos ativos do Tribunal de Contas do Estado de Rorai4ia e dá outras providências.
@@ -34,5 +32,3 @@ Ur
 Palácio Senador Hélio Campos, 25 de junho de 201
 
 SUELY CAMPOS Governadora do Estado de R rai a
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vi ta-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

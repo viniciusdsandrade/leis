@@ -51,8 +51,6 @@ V - saúde mental do cuidador e da pessoa cuidada.
 
 **Art. 5º** O Poder Executivo regulamentará esta lei, definindo critérios de seleção, certificação, acompanhamento e fiscalização dos cuidadores participantes.
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assembleia Legislativa
 
 **Art. 6°** As despesas decorrentes da execução desta lei correrão por conta de dotações orçamentárias próprias.
@@ -64,5 +62,3 @@ Palácio Antônio Augusto Martins, 27 de julho de 2026.
 Deputado Estadual JORGE EVERTON
 
 Presidente em exereieio da Assembleia Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Civico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros'
-
 LEIN°750 DE 20 DE NOVEMBRO DE 2009. "Inclui testes para detecção do HTV e da sífilis g nos exames pré-natais edá outras providências." j
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que aAssembléia Legislativa aprovou eeu sanciono aseguinte Lei:
@@ -30,8 +28,6 @@ Art. Io Fica obrigatória a apresentação, pelas gestantes, de testes para dete
 Palácio Senador Hélio Campos/RR, 20 de novembro de 2009.
 
 JOSÉ DE ÁNCHlriTA JÚNIOR Governador do Estafk> de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930
 
 «\*;?& <ó W< t -•--' -'if
 

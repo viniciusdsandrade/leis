@@ -95,8 +95,6 @@ VI - anotação de Responsabilidade Técnica - ART, do profissional responsável
 
 Art. T [...]
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ##### SEÇÃO II
 
 **Art. 8o** A FEMARH/RR, no exercício de sua competência de controle e monitoramento, expedirá a LAU, para fins de regularização de empreendimentos rurais, com validade de 10 (dez) anos, na qual são indicadas todas as atividades que poderão ser exploradas na referida posse ou propriedade. (NR)
@@ -122,8 +120,6 @@ Art. T [...]
 a) [...]
 
 b) mediante o depósito, em conta específica do Fundo Estadual do Meio Ambiente - FEMA, de valor definido pelo Instituto de Terras e Colonização de Roraima - ITERAIMA, correspondente à área de reserva legal degradada, podendo ser parcelado na forma do regulamento, destinando-se esses recursos para as políticas ambientais e ao RR SUSTENTÁVEL. (NR)
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
 
 **§1°** A proposta de regularização da reserva legal, apresentada pelo interessado, quando do registro no CAR, deverá ser analisada pela FEMARH/RR, que verificará a sua viabilidade técnica, nos termos desta Lei Complementar. (NR)
 
@@ -158,8 +154,6 @@ Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
 $
 
 DATUCasa Civil
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 20.** Verificada a sobreposição de áreas nos processos de licenciamento ambiental de imóveis rurais, os autos serão suspensos e os proprietários e/ou possuidores, notificados regularizar a situação junto ao órgão competente. (NR) §l°ao§3°[...]
 
@@ -242,8 +236,6 @@ Boa Vista, de de .
 Assinatura: (Requerente ou Representante Legal)
 
 Nome do Representante Legal (quando houver): CPF: Função / Cargo: Carimbo da Empresa:
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 PREENCHIMENTO OBRIGATÓRIO PELO RESPONSÁVEL TÉCNICO
 

@@ -36,5 +36,3 @@ Palácio Antônio Augusto Martins, 22 de outubro de 2025. Assinado de forma digi
 FRANCISCO DOS FRANCISCO DOS SANTOS SANTOS SAMPAIO:68371764200 SAMPAIO:68371764200 Dados: 2025.11.11 09:32:52 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

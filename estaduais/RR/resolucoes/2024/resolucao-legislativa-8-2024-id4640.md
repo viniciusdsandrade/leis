@@ -117,8 +117,6 @@ V - coordenar a realização de processo seletivo, definindo as condições de r
 
 VI - lavrar o Termo de Compromisso de Estágio a ser assinado pelo estudantee p{3lainstituição de ensino;
 
-Praça do Centro Cívico ng 202 -- Centro -- Fone [95) 4009-5602 -- CEP69.309-380 Boa Vista - Roraima - Brasil - ALE na Internet: www:al:rr:leg:br
-
 ® M J
 
 gãã8Hr ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMIA Roraima A=embieia Legislativa a $odor « Pw
@@ -229,8 +227,6 @@ $ ] o O valor mensal da bolsa-estágio será definido nos termos do Anexo l dest
 
 $2' Os valoresda bolsa-estágio bem como do auxílio-transporte, estabelecid.os no Anexo l, poderão ser revisados anualmente por meio da aplicação do Índice Nacional de Preços ao Consumidor - IPCA, acumulado dos doze últimos meses,com data-basea contar da data da publicação desta resolução, mediante Ato da Mesa Diretora da ALERR.
 
-Praça do Centro Cívico n9 202 - Centro -- Fine(95) 4009-5602 -- CEP69.309-380 Boa Vista - Roraima - Brasil ALE na Internet: www.al.rr.lea.br
-
 @ 15$BpãqKI ASSEmBI.EiA LEGisLATIvA DO ESTADO ax Roja.ALMA IÍl:iii cora ma
 
 definido no Anexo l destareseiuç=1).pagoem pecúnia por dia efetivamente est.agrado,no valor
@@ -264,8 +260,6 @@ $3' A comprovação de que trata o inciso 111do caput deverá ser apresentadaao 
 **Art. 20.** É permitida a realizaçãode estágio obrigatório concomitantementecom um estágio não obrigatório, desdeque haja compatibilidadede horário e que a carga horária semanalnão ultrapasse quarenta horas.
 
 **Art. 21.** Os estágios não obrigatórios de cursos que altemam teoria e prática, nos períodos em que não estão programadas aulas presenciais, poderão ter jornada de até quarenta horas semanais, desde que isso estala previsto no prometopedagógico do curso e da instituição de ensino.
-
-Praça do Centro Cívico ng 202 -- Centro - Fone (95) 4009-5602 - CEP 69.309-380 Boa Vista Roraima - Brasil -- ALE na Internet: www.al.rr.lea.br
 
 a igK MBLEIA LEGISLATIVA DO ESTADO DE ROR-AljWA
 
@@ -355,8 +349,6 @@ XI - assinatura do representante, ou assistente legal do estagiário, e do agem:
 
 Xll - condições de desligamento do estágio;
 
-Praça do Centro Cívico ng 202 - Centro -- Fine(95) 4009-5602 - CEP69.309-380 DAnv;.+. Dn-n;.n D,A.:l Alrn. In+n.nn+'--"'.....l ,.Innl.
-
 @ yr ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORmNIA @iH 8$FlgB
 
 Xlll - menção do contrato a que se vincula o estudante e do convênio ou acordo de cooperação, se for o caso, ao qual se vincula a pare concedente e a instituição de ensino;
@@ -394,8 +386,6 @@ $ 2' Em casosexcepcionais, e a critério da ALERR, poderá ser firmado TCE comev
 **Art. 33.** A duração do estágio na ALERR não poderá exceder a dois anos, salvo quando se tratar de estagiário com deficiência, que poderá permanecer até o término do curso.
 
 ##### Seção IX Do desligamento do estágio
-
-Praça do Centro Cívico ng 202 - Centro - Fine (9514009-5602 -- CEP69.309-380 BoaVista -- Roraima -- Brasil-- ALEna Internet: www.al:rE:jeg:br
 
 ® a$êK ASSEMBI.EiA LEGiSLAnvA DO ESTADO DE ROn.UB'iA lilil EI)ra ma
 
@@ -517,8 +507,6 @@ IV - acumular estágiosque ultrapassema carga horária máxima permitida de trin
 
 **Art. 43.** O estudante contratado será acompanhado por servidor que atuará como supervisor do estágio.
 
-Praça do Centro Cívico ng 202 - Centro -- Fine 195)4009-5602 - CEP69.309-380 BoaVista - Roraima - Brasil- ALEna Internet: www:al:rr:leg:br
-
 @ gr ASSEMBI.EIA LEGISI.ATAVA DO ESTADO DE RORAIMA li.!il cora ma gl'o supervisor de estágio poderá orientar e supervisionar até dez estagiários simultaneamente $2' O supervisor do estágio será designado pelo chefe da unidade em que o estudante desenvolver suas atividades.
 
 $3' A designação do servidor para atuar nessa condição deverá observar os requisitos e a modalidade de ensino do estagiário:
@@ -549,8 +537,6 @@ IX - autorizar o período de fruição do receosoremunerado,durante a vigência 
 
 X - comunicar fomlalmente à SGP a necessidadede alteraçãono TCE ou Plano de Atividades do estagiário, bem como qualquer fato que interfira na manutenção do contrato do estudante sob sua responsabilidade; e
 
-Praça do Centro Cívico ng 202 - Centro -- Fine l95) 4009-5602 - CEP 69.309-380 Boa Vista -- Roraima -- Brasil -- ALE na Internet: www.al.rr.lea.br
-
 @ $$gh ASSEMBLEIA LEGISLATIVA DO ESTADO DE R0]iAllWA M XI - atuar em conformidade com as orientações da SGP acerca dos r)rocedimentos de monitoramento e controle das atividades de estágio.
 
 **Art. 45.** Fica vedada a supervisão de estágio por cõnjttge, companheiro ou parente até o terceiro grau civil do estudante.
@@ -580,8 +566,6 @@ VI - dar ciência à ALERR acerca das normas complementares e instrumentos de av
 Vll - disponibilizar aos estudantes ou à ALERR o calendário de datas de realização de avaliações escolares ou acadêmicas, para fins de autorização de redução da carga horária regular do estágio;
 
 Vlll - respaldar a elaboração conjunta do Plano de Atividades do estagiát'io, para devida incorporação ao TCE, avaliando progressivamente o desempenhodo estudante e sugerindo, se for caso, alterações por meio de aditivos; e
-
-Praça do Centro Cívico ng 202 - Centro -- Fone {95) 4009-5602 - CEP69.309-380 Boa Vista -- Roraima -- Brasil -- ALE na Internet: www a .rr.lea.br
 
 © W #.
 
@@ -621,8 +605,6 @@ CAPITULO Vlll DOAGENTEDE]NTEGRAÇÃO
 
 **Parágrafo único.** O agente de integração atuará como interlocutor entre a ALERR, a instituição de ensino e o estagiário, na execução das ações do Programa de Estágio.
 
-Praça do Centro Cívico ng 202 - Centro - Fone(95) 4009-5602 - CEP 69.309-380 Boa Vista -- Roraima -- Brasil -- ALE na Internet: www.al:rr:jgg:bt
-
 © $g!?$$igxi ASSEMBLEIA i,EGiSI,ATAVA no ESTADO DE ROnmlaA lil=BI EI)raima
 
 **Art. 52.** Compete ao agente de integração:
@@ -658,8 +640,6 @@ Xlll - garantir a observância dos aspectos legais e jurídicos relacionados ao 
 XIV - realizar ações de integração e capacitação que estimulem a reflexão e aprimorem o desempenhodas atividades pessoais e profissionais do estudanteno âmbito do estágio; e
 
 XV - assumir as demais obrigações e atribuições operacionais da SGP constantes;nesta resolução, bem como outrasque Ihe forem atribuídasem cláusulasde contrato.
-
-Praça do Centro Cívico ng 202 - Centro -- Fone (9514009-5602 -- CEP69.309-380 BoaVista- Roraima- Brasil- ALEna Internet: www:aj:lr:jgg:bt
 
 © p!$% ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROR'MATA M Roraima Assembleia Legislatin a hdK+ For
 
@@ -699,8 +679,6 @@ VI - demais documentaçõesque se fizerem necessáriasà formalização do TCE
 
 **Art. 58.** É permitida a realizaçãode estágioobrigatório concomitantementecom um estágionão obrigatório, desdeque haja compatibilidadede horário e que a carga horária semanalnão ultrapasse quarenta horas.
 
-Praça do Centro Cívico ng 202 - Centro -- Fine (95} 4009-5602 -- CEP 69.309-380 Boa Vista -- Roraima - Brasil - ALE na Internet: www.al.rr.lea.br
-
 @ @n ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAll\IA
 
 CAPITULOX m DAS DISPOSIÇÕES GERAIS
@@ -720,8 +698,6 @@ CAPITULOX m DAS DISPOSIÇÕES GERAIS
 rRANCiscoDos f:HãêiiÉÊIãX$ilr8 Martins, 03 de julho de 2024 SAMPAI0:68371 764 ilal;i;:ã;4.07.1 5 1zw;oz 200 , :f -04'00'
 
 Deputado Estadual SOLDADO SAMPAIO Presidenteda Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico n9 202 -- Centro -- Fine j9S) 4009-5602 -- CEP 69.309-380 BoaVista -- Roratma - Brasll- ALEna Internet: www.al.rr.lea.br
 
 ® ç5Hh ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAllWA M
 
@@ -747,8 +723,6 @@ l . Iniciativa (disposição e atuação efetiva) ã 2. Relacionamento interpess
 
 ASPECTOSTÉCNICOS ''Í 'r2:l 3 l 4 l 5 1. Assimilação das rotinas de trabalho 2. Capacidadede sug 3. Conhecimento 3. Conhecimento íteóricn (teórico e e nráticn\ Prático) nnç ãTNhtii''Apanrnnn.tn. das atribuições nronostas 4. Alcance das metas propostas (quantidade e qualidade) 5. Capacidade de incorporar e utilizar os ensínament(n e orien ações técnicas 6. Efetividade das atividades realizadas (qualidade) brme os Informe os nroHssionais profissionais envolvidos envolvidos nn na supervisão do seu estágio: Com que frequência você recebe orientação do seu supera sor? ( ) diariamente ( ) semanalmente r ) mensalmente r ) outros. anal? Quais novas atividades de estágio você gostaria de aprender? Observações: Observações: / / Assinatura Estudante
 
-Praça do Centro Cívico ng 202 -- Centro -- Fine (95) 4009-5602 -- CEP69.309-380 Boa Vista -- Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
-
 @ u5111ã8Blxi ASSEMBI.EiA i,ZGisLAnvA DO ESTADO DX RORAilKA H:il el:lplma
 
 i. iÚiéi i.k 2. Relacionamento interpessoal com a eauine rintePrn( ãn) 3. Comunicaçãocn 3. Comunicacãn com o suoervisor 4. Pontuali 5. Ágil;ini 1.Comnrometimentn 6. Comprometimento 7. Disciolina 8. Éticaproflssionài ( não contrariem o que é certo e justo) 9. Disposição para res 10. Capacidade de c postura profissional (vestuário. uso de aparelhos eletrânicns etc )
@@ -771,8 +745,4 @@ ANEXOlll M ASSEMBLEIA LEGISLATIVA Do ESTÀbtÍ ijÍ:ÊijiiÃíW,t TERMO DE Ril:A
 
 ESPECIFICACAO l 2 3 4 5 1 - As atividades realizadas estão/estavam de acordo com o Plano de Atividades. 2 - O estágio possibilita/possibilitou a aquisição de novas competências relacionadas à minha formação enquanto estudante, bem como ao mercado de trabalho. 3 - Vivendo/vivenciei temáticas estudadas em sala de aula, na execução das atividades de estágio. 4 - Há/houve supervisãodireta, com a devida orientaçãopara execução das atividades. 5 - Há/houve um bomrelacionamento como supervisor e os integrantes da eauíoe. 6 - Considero que o estágio contribui/contribuiu para o meu
 
-Praça do Centro Cívico n9 202 - Centro -- Fine (95) 4009-5602 -- CEP 69.309-380 BoaVista - Roraima -- Brasil- ALEna Internet: www:al:rr:leg:br
-
 © yXI ASSEMBI.EIA i.EGiSI,ATAVA DO ESTADO DE RORmlUA IÍlii8i cora ma
-
-Praça do Centro Cívico ng 202 - Centro -- Fone(95) 4009-5602 - CEP 69.309-380 BoaVista - Roraima -- Brasil- ALEna Internet: www:gl:Er:lgg:br

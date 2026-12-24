@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazõnia: Património dos Brasileiros"
-
 i.EI N' \3\.'q nE 'Lq nE DEZEMBRO OE 20i9
 
 Obriga bares, restaurantes e casas noturnas a adotar medidas de auxílio à mulher que se sinta em situação de risco.
@@ -40,5 +38,3 @@ noventa dias após. g
 Palácio Senador Hélio Campos, 23A de dezembro de 2019
 
 ANTONIO DENARIUM Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.:gabinete (@gabgov.rr.gov.br Fone/Fax:(95) 21217930/ 21217932

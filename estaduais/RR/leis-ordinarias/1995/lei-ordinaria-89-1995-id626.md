@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-Assembléia Legislativa
-
 LEI NQ 089 DE 05 DE MAIO DE 1995
 
 "INSTITUI PROGRAMA DE ALIMENTAÇÃO COMPLEMENTAR A GESTANTES, NUTRIZES ^ CRIANÇAS CARENTES E DÁ OUTRAS PROVIDÊNCIAS".

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cortlflco, para os devidos fins, que esta
-
-LEI foi pUbl~da no DOE, nesta Data lIi{;e \_ 2: ~~, 9 P> Aº'r Gerência Executiva de Registro de Atos o lCÇjls!:>çâo da Caso Civil do Govemodor
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa"
-
-LEI N° 8.298 ,DE 16 DE AGOSTO DE 2007
+LEI Nº 8.298, DE 16 DE AGOSTO DE 2007.
 
 Cria empregos públicos na Adm inistração Direta do Poder Executivo e dá outras providências.
 

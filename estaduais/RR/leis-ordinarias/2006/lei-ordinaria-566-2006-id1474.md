@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 566 DE 21 DE NOVEMBRO DE 2006.
 
 "Altera o inciso HI, do Anexo Único, da Lei n° 466, de 10 de novembro de 2004, que dispõe sobre o efetivo da Polícia Militar, constante da carreira policial militar, acresce dispositivos e dá outras providências."
@@ -41,8 +39,6 @@ Art 4o A indicação para freqüentar o Curso de Capacitação ao Oflcialato Sup
 
 A^.^
 
-"Amazônia: Patrimônio dos Brasileiros''
-
 **§2°** VETADO
 
 **Art. 6o** Esta Lei entra em vigor na data de sua publicação;
@@ -52,5 +48,3 @@ A^.^
 Palácio Senador Hélio Campos/RR, 21 de Novembro de 2006.
 
 OTTOMAR DE SOUS/L PINTO Governador do Estado/le Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

@@ -53,8 +53,6 @@ Palácio Senador Hélio Campos/RR, 23 de junho de 2020
 
 Documentoassinadoeletronicamentc por Antonio Denarium, Governador do Estado de Roraima, cm 23/06/2020, às 17:13, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço ]lUízs:Z/ggL!.cgQ)::bli/;1111Ê1111cu informando o código verificador 0273982 e o código CRC 663BC6DI.
-
 13 101.002857/2020 .20 0273982v3
 
 https://sei.rr.gov.br/sei/controlada r. php?acao=documento.imprimir.web&aca o.origem=a rvore.visualiza r&id.documento=321814&infrasistema: 2/2

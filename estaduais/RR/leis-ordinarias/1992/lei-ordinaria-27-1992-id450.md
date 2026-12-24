@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI NO 27 DE 23 DE DEZEMBRO DE 1992.
 
 "DISPÕE SOBRE O DIREITO DE ATENDIMENTO PREFERENCIAL AOS DEFICIENTES, ÃS GES TANTES E AOS IDOSOS E DÃ OUTRAS PROVI DÊNCIAS".

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO RORAIMA "Amazônia: Património dos Brasileiros"
-
 LEI COMPLEMENTAR N° 163 DE 19 DE MAIO DE 2010.
 
 "Altera os artigos 31 c 41 da Lei Complementar 0" 002, de 22 dc setembro de 1993, c dá outras providências".

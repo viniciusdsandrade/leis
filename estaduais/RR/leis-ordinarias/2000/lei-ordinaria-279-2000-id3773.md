@@ -95,8 +95,6 @@ V - promover o desenvolvimento sustentável através do estímulo à produção 
 
 Tels.: (095) 623-1410 - Ramais: 278 / 219 - Fax: (095) 623-2344 O frituro é aque
 
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 **Art. 6°** Ficam criados 18 (dezoito) cargos Comissionados de Direção e Chefia e 36 (trinta e seis) Funções Gratificadas, conforme Anexo 1, com as remunerações que lhes são correspondentes.
 
 #### CAPÍTULO VI DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
@@ -152,8 +150,6 @@ Assistente FAI-V 9.785,21
 TOTAL PARCIAL 41.161
 
 TOTAL GERAL
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS
 
 LEI N°
 

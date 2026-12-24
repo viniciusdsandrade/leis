@@ -35,8 +35,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA: g Faço saber que a Assembléia Legislativa a
 
 Art. 3" Ficará o hospital ou a maternidade responsável pela emissão e distribuição do cartão de acompanhamento do teste da orelhinha e de entregá-lo aos pais, juntamente com o cartão de vacinação, contendo o dia que os riais deverão comparecer ao estabelecimento hospitalarou aos serviços /\
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930
-
 \ JL
 
 de fonoaudiologia convcniados para realizar o exame.
@@ -64,5 +62,3 @@ Art. 5" O Poder Executivo regulamentará por Decreto a presente Lei, no que coub
 Palácio Senador Hélio Campos/RR, 16 de setembro de 2010.
 
 )A "-) JOSÉ DE ÁINCHIETA JÚNIOR Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Visla-PxR - Brasil Fone /Fax: (95) 2121-7926 / 2121-7930

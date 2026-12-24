@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 312, de 30 de março de 2022
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 MENSAGEM GOVERNAMENTAL Nº 20, DE 30 DE MARÇO DE 2022.
 
 EXCELENTÍSSIMO SENHOR PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA E EXCELENTÍSSIMOS SENHORES DEPUTADOS E SENHORAS DEPUTADAS ESTADUAIS,
@@ -30,16 +28,6 @@ Palácio Senador Hélio Campos, 30 de março de 2022.
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 30/03/2022, às 12:51, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-Mensagem Governamental CASA CIVIL/DATL/LEGISLATIVO 4531731 SEI 19105.003353/2022.35 / pg. 1
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4520618 e o código CRC F1EB340E.
-
-19105.003353/2022.35 4531731v2
-
-Mensagem Governamental CASA CIVIL/DATL/LEGISLATIVO 4531731 SEI 19105.003353/2022.35 / pg. 2
-
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
 LEI COMPLEMENTAR Nº 312, DE 30 DE MARÇO DE 2022.
 
@@ -71,8 +59,6 @@ II - avaliação médica, comprovada em inspeção de saúde a cargo da junta m�
 
 III - participação em curso de aperfeiçoamento com aproveitamento que versem sobre matéria relacionada com a atividade Policial Civil; e (AC)
 
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 4531761 SEI 19105.003353/2022.35 / pg. 3
-
 IV - avaliação funcional satisfatória. (AC)
 
 **Art. 2º** O Anexo VI, da Lei Complementar nº 55, de 31 de dezembro de 2001, passa a vigorar conforme a redação do Anexo I desta Lei Complementar.
@@ -101,8 +87,6 @@ Palácio Senador Hélio Campos/RR, 30 de março de 2022.
 
 (assinatura eletrônico) ANTONIO DENARIUM Governador do Estado de Roraima
 
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 4531761 SEI 19105.003353/2022.35 / pg. 4
-
 ANEX O I (Anexo VI, da Lei Complementar nº 55, de 31 de dezembro de 2001, com redação dada pela Lei Complementar n° 269, de 26 de julho de 2018)
 
 CARREIRA POLICIAL CIVIL CARGO CLASSE SUBSÍDIO Final 30.206,87 Especial 27.213,40 Médico Legista, Odontolegista e Perito Criminal Intermediária 20.158,08 Substituta 16.126,46 Inicial 12.901,17 Final 14.576,93 Especial 11.661,54 Escrivão de Polícia, Agente de Polícia, Agente Carcerário e Perito Intermediária 8.231,67 Papiloscopista Substituta 6.448,48 Inicial 5.053,55 Final 9.717,97 Especial 7.774,38 Auxiliar de Perito Criminal e Auxiliar de Necropsia Intermediária 5.487,78 Substituta 4.299,82 Inicial 3.369,03 VALORES EM R$ 1,00
@@ -112,9 +96,3 @@ ANEX O II (Anexo I da Lei Complementar nº 287, de 07 de janeiro de 2020)
 CARGO QUANTITATIVO Delegado de Polícia Classe Especial 56 Delegado de Polícia Classe Intermediária 21 Delegado de Polícia Classe Substituta 28 Delegado de Polícia Classe Inicial 35
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 30/03/2022, às 12:51, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4502351 e o código CRC C3CD57EB.
-
-19105.003353/2022.35 4531761v4
-
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 4531761 SEI 19105.003353/2022.35 / pg. 5

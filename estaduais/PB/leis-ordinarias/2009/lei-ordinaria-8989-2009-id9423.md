@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C ~r t i fi cc , para os devidos fins, lIue ~::Hé.
-
-LEI foi pu blicada no DOE. nesta Data
-
-.f3dd: H'3cx -;se;
-
-LEI N" 8.989 DE 11 DE DEZEMBRO DE 2009 ~~p(Jrência Execut iva de Registro de Atos e I "' I ~r:::i(1 <ia Casa Civil do Governado! I
+LEI Nº 8.989, DE 11 DE DEZEMBRO DE 2009.
 
 AUTORIA : DEPUTADO JOÃO GONÇALVES
 

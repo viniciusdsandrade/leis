@@ -83,8 +83,6 @@ títulos.
 
 - ••,.- •• // •,
 
-"Amazônia: Patrimônio dos Brasifeíros"
-
 ##### SEÇÃO III Dos Cargos em Comissão
 
 **Art. 9°** Cargo em comissão integra o quadro do Tribunal de Contas, de provimento cm caráter provisório, sendo de livre nomeação e exoneração pelo Presidente do Tribunal.
@@ -118,8 +116,6 @@ III - acesso.
 **Art. 12.** Progressão funcional c a passagem do servidor ocupante de cargo de provimento efetivo de um nível para outro imediatamente subsequente, dentro da mesma classe, atendidos, cumulativamente, os seguintes requisitos: ^>
 
 I - cumprimento do interstício mínimo de 02 (dois) anos de efetivo exercício em cadaf-mvel,
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Visia-RR - Brasil E-mail.: gabinete @gabgOV.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 \ .-• A-,
 
@@ -221,8 +217,6 @@ I - objetividade e adequação dos processos e instrumentos de avaliação ao co
 
 II - periodicidade;
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVBRNO E-maii.: gabinete(agabgov.rr.gov.br ooPOVO — RCSAIMA — Fone/Fax: (95) 21217930 / 21217932
-
 ,' :1 -• // •
 
 "Amaxôniô'. Patrimônio cfos Brasffesros"
@@ -285,8 +279,6 @@ III - auxílios.
 
 w>/ Palácio Senador Hélio Campos j K, Praça do Centro Cívico s/n" -CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete (r^gabgov.rr.gov.br ooPOVO Fone/Fax: (95) 21217930 / 21217932 — RC9AIMA —
 
-'Amazônia: Patrimônio dos Brasifeiros"
-
 ##### SEÇÃO I Das Indenizações
 
 **Art. 31.** Nos casos de exoneração, demissão ou destituição de cargo em comissão, dispensa de função gratificada, aposentadoria ou falecimento, será devida indenização relativa ao período de férias não usufruídas, acrescidas do respectivo adicional de férias, observada a data de entrada cm efetivo exercício, assim como 13° (décimo terceiro) proporcional c o saldo de salário.
@@ -309,11 +301,7 @@ w>/ Palácio Senador Hélio Campos j K, Praça do Centro Cívico s/n" -CEP: 69.3
 
 ###### SUBSEÇÃO II Da Gratificação de Qualificação
 
-**Art. 35.** Fica instituída a Gratificação de Qualificação destinada aos servidores de Carreira do Quadro de Pessoal do TCERR, em razão dos conhecimentos adicionais adquiridos, comprovados por meio de títulos, diplomas ou certificados de cursos de graduação e pós-graduação em sentido amplo ou estrito,
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (S-gabgov.rr.gov.br Fone/Fax: (95) 21217930 /212\ 7932
-
-em áreas de interesse institucional.
+**Art. 35.** Fica instituída a Gratificação de Qualificação destinada aos servidores de Carreira do Quadro de Pessoal do TCERR, em razão dos conhecimentos adicionais adquiridos, comprovados por meio de títulos, diplomas ou certificados de cursos de graduação e pós-graduação em sentido amplo ou estrito, em áreas de interesse institucional.
 
 **§1°** A Gratificação de que trata este artigo não será concedida quando o curso constituir requisito para ingresso no cargo.
 
@@ -349,11 +337,7 @@ título, diploma ou certificado em vigor, implica na renúncia da utilização e
 
 **§7°** Para efeito do recebimento da gratificação a que se refere este artigo, serão aceitos os
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete(«<gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 Mi... //
-
-"Amazônia\*. Patrimônio dos Brasiteiros"
 
 títulos ou certificados expedidos anteriormente à edição desta Lei, ainda não utilizados para efeito deste artigo.
 
@@ -382,8 +366,6 @@ I - incorporado ao vencimento, remuneração, proventos ou considerado vantagem 
 II - caracterizado como salário-utilidade ou prestação salarial in natura: Ç^<f
 
 III - percebido cumulativamente com outros de espécies semelhantes, tais como cesta básica
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (ágabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 • -'' ' ;
 
@@ -433,8 +415,6 @@ XIII - no caso de servidor cedido, quanto este optar pelo recebimento do benefí
 
 Roraima, em valor correspondente a até 10% (dez por cento) calculados sobre o vencimento do cargo
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Visla-RR - Brasil E-mail.: gabinete (ogabgov.rr.gov.br Fone/Fax: (95) 21217930 /212\7932
-
 -'..,- /'/ ,
 
 "Amazônia: Patrimônio cios Brasiíoiros"
@@ -460,8 +440,6 @@ CAPITULO VII Da Jornada de Trabalho
 **Parágrafo único.** A fiscalização tratada no caput deste artigo, quando não for possí^efou viável o registro do ponto, não gera direito á concessão de horas extras ou de qualquer tipo de compensação.
 
 **Art. 47.** O Tribunal poderá, a critério da administração e nos termos de ato normativo próprio,
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVBRNO E-mail.: gabinete ("Jgabgov.rr.gov.br ix>POVO — CCRAIMA — Fone/Fax: (95) 21217930 / 21217932
 
 \ .• Jl 1
 
@@ -491,11 +469,7 @@ implantar controle eletrônico de ponto, inclusive com sistema de banco de horas
 
 **Art. 57.** Ficam criadas 2 (duas) vagas da função gratificada de Pregoeiro TC/FG-I.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete (frgabgov.rr.gov.br ooPOVO — RCRA « i - Fone/Fax: (95) 21217930 / 21217932
-
 .' • - • /' ,
-
-"Amazônia\*. Patrimônio dos Brasiteiros"
 
 **Art. 58.** Ficam criadas 15 (quinze) vagas do cargo em comissão de Assessor Administrativo III, TC/CAI-3.
 
@@ -524,8 +498,6 @@ V - corrupção.
 **Art. 65.** As despesas decorrentes da aplicação desta Lei correrão à conta da dotação orçamentária do Tribunal de Contas do Estado de Roraima.
 
 **Art. 66.** Esta Lei entra cm vigor na data de sua publicação.
-
-Praça do Centro Cívico s/n" - CEP: 69.301 -380 - Boa Visla-RR - Brasil GOVERNO E-mail.: gabinete (ri'gabgov.rr.gnv.br ix>POVO Fone/Fax: (95) 21217930 / 21217932 — RCOAXA —
 
 \ --''':
 
@@ -583,8 +555,6 @@ Contabilidade
 
 SUIS-TOTAL 48
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete (ggabgov.rr.gov.br DO POVO Fone/Fax: (95) 21217930 / 21217932 — RO«A!MA —
-
 \... ,/.
 
 Oficial de Mandado Jurisdicional 5
@@ -625,11 +595,7 @@ TC/AG A B RS 2.714,28 RS 2.985,71 RS 3.284,28 RS 3.612,70 RS 3.973,98
 
 C RS 4.371,37 RS 4.808,51 RS 5.289,36 RS 5.818,30 RS 6.400,13
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Visla-RR - Brasil GOVERNO E-mail.: gabinete (ugabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930 / 21217932 — RCRAIMA —
-
 f-'i.-- •-.//-
-
-'Amazônia: Patrimônio dos Brasifeiros"
 
 LEI N0],,023 DE 24 DE DEZEMBRO DE 2015.
 
@@ -664,8 +630,6 @@ TC/CAI-2 ASSESSOR ADMINISTRATIVO II 2.553,55 42
 TC/CAI-1 ASSESSOR ADMINISTRATIVO I 1.702,38 27
 
 TOTAL GERAL 205
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Visla-RR - Brasil GOVERNO E-mail.: gabinete (ojgabgov.rr.gov.br DO POVO Fone/Fax: (95) 21217930 /21217932 — RORAIMA —
 
 \* '
 
@@ -706,8 +670,6 @@ c) Instruir processos relativos a contas, atos sujeitos a registro e fiscalizaç
 d) Acompanhar e fiscalizar as fases interna e externa de qualquer modalidade de licitação nos órgãos e entidades jurisdicionados do TCE/RR;
 
 e) Acompanhar c fiscalizar processos de aquisições de bens e serviços, assim como a execução de
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete (rrgabgov.rr.gov.br DO POVO Fone/Fax: (95) 21217930 /21217932 — RORAIMA —
 
 "Amazônia: Patrimônio dos Srasiteiros"
 
@@ -752,8 +714,6 @@ h) Acompanhar o desenvolvimento da estrutura administrativa do TCE;
 i) Elaborarestudos de layout:
 
 j) Proceder estudos visando a padronização do mobiliário, formulários, publicações e da identidade
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (ãgabgov.rr.gov.hr Fone/Fax: (95) 21217930 / 21217932
 
 -\ .-••• . i - . \ . -•••- Jl ,
 
@@ -807,8 +767,6 @@ p) Supervisionar o ordenamento de obras nas estantes e zelar por sua conservaç�
 
 q) Realizar consulta às editoras via internei;
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil Ai E-mail.: gabinete @gabgov.rr.gov.br GOVERNO do POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA —
-
 "Amazônia\*. Patrimônio dos Bra&iteiros"
 
 r) Realizar empréstimos de livros e/ou periódicos promovendo o seu devido controle;
@@ -847,8 +805,6 @@ j) Desempenhar outras atribuições correlatas inerentes ao exercício do cargo.
 
 REQUISITOS PARA PROVIMENTO Prévia habilitação em concurso público; Diploma de graduação, como Bacharel em Comunicação Social, devidamente reconhecido; Registro profissional no respectivo conselho de classe, quando exigido por lei.
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil ,,,,\_;,, E-mail.: gabinete («-gabgov.rr.gov.br ••oPOVO Fone/Fax: (95) 21217930 / 21217932 — RC«A!MA —
-
 CARGOS DE PROVIMENTO EFETIVO DE NÍVEL SUPERIOR II - POR ESPECIALIDADE
 
 CARGO CÓDIGO ANALISTA ADMINISTRATIVO TC/AAD DESCRIÇÃO SUMARIA 0 exercício do cargo de Analista Administrativo (TC/AAD) consiste em desenvolver atividades de apoio técnico-Administrativo e jurídico em assuntos referentes à sua área de formação. ESPECIALIDADE CONTABILIDADE DESCRIÇÃO DETALHADA
@@ -885,10 +841,6 @@ a) Planejar, coordenar e controlar o desempenho das atividades orçamentárias e
 
 b) Efetuar levantamentos necessários para elaboração de trabalhos especializados em sua área de atuação;
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Visia-RR - Brasil GOVERNO E-mail.: gabinete (agabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — BCRAIMA —
-
-"Amazônia: Patrimônio dos Brasifeiroe"
-
 c) Elaborar pareceres técnicos que requeiram conhecimentos especializados;
 
 d) Elaborar propostas orçamentárias anuais, levantando, qualificando e quantificando dados, estimando despesas, bem como proceder ao acompanhamento da sua execução;
@@ -918,8 +870,6 @@ g) Exercer suas atribuições cm qualquer unidade em que for requisitado;
 h) Desempenhar outras atribuições correlatas inerentes ao exercício do cargo.
 
 REQUISITOS PARA PROVIMENTO Prévia habilitação em concurso público; Diploma de graduação, em Engenharia Elétrica, devidamente reconhecido; Registro profissional no respectivo conselho de classe, quando exigido por lei.
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (r/.-gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 \. Á.
 
@@ -954,10 +904,6 @@ REQUISITOS PARA PROVIMENTO Prévia habilitação em concurso público; Diploma d
 CARGOS DE PROVIMENTO EFETIVO DE NÍVEL SUPERIOR II - POR ESPECIALIDADE CARGO CÓDIGO ANALISTA ADMINISTRATIVO TC/AAD DESCRIÇÃO SUMÁRIA 0 exercício do cargo de Analista Administrativo (TC/AAD) consiste em desenvolver atividades de apoio técnico-Administrativo e jurídico em assuntos referentes à sua ái ea de formação. ESPECIALIDADE JURÍDICA DESCRIÇÃO DETALHADA
 
 a) Prestarorientação em assuntos de caráterjurídico;
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (frgabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
-
-"Amazônia: Patrimônio dos Brasifoiros"
 
 b) Elaborar minutas de contratos, convênios, acordos, editais e outros documentos de interesse institucional pertinente à sua área de atuação;
 
@@ -1001,8 +947,6 @@ j) Participar do processo de desligamento de servidores, no que se refere à exo
 
 k) Exercer suas atribuições em qualquer unidade em que for requisitado: 1) Desempenhar outras atribuições correlatas inerentes ao exercício do cargo.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (agabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 REQUISITOS PARA PROVIMENTO Prévia habilitação em concurso público; Diploma de graduação, em Psicologia, devidamente reconhecido; Registro profissional no respectivo conselho de classe, quando exigido por lei.
 
 ANEXO G
@@ -1040,8 +984,6 @@ m) Elaborar propostas para contratação de bens e serviços de tecnologia da in
 n) Proceder à análise de propostas para fornecimento de equipamentos e serviços de tecnologia da informação, envolvendo osseguintes aspectos: especificações e técnicas de preços;
 
 o) Desempenhar outras atribuições correlatas inerentes ao exercício do cargo.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete (rlgabgov.rr.gov.br "oPOVO — RORAIMA — Fone/Fax: (95) x ' 21217930 / 21217932
 
 'Amazônia: Patrimônio tíos Brasifeiros"
 
@@ -1088,8 +1030,6 @@ r) Desempenhar outras atribuições correlatas inerentes ao exercício do cargo.
 REQUISITOS PARA PROVIMENTO Prévia habilitação em concurso público. Diploma de Bacharel cm Tecnologia da Informação, Bacharel cm Ciências da Computação ou Tecnólogo cm Análise e Desenvolvimento de Sistemas, com o curso devidamente reconhecido pelo MEC.
 
 X=
-
-Praça do Centro Cívico s/n" - CEP:69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete (agabgov.rr.gov.br D° POVO Fone/Fax: (95) 21217930 / 21217932 — RÚMMA —
 
 Y. /.
 
@@ -1140,8 +1080,6 @@ v) Assessorar nas atividades de apoio técnico-administrativo;
 w) Desempenhar outras atribuições correlatas inerentes ao exercício do cargo.
 
 REQUISITOS PARA PROVIMENTO Prévia habilitação em concurso público. Diploma de Bacharel em Tecnologia da Informação ou Bacharel em Ciências da Computação, com o curso devidamente reconhecido pelo MEC.
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete (iwgabgov.rr.gov.br DO POVO Fone/Fax: (95) 21217930 / 21217932 — RCRAIMA —
 
 -'-.,- /t . "• m..
 
@@ -1223,8 +1161,6 @@ CARGOS DE PROVIMENTO EFETIVO POR ESPECIALIDADE GRUPO DE ATIVIDADE DE NÍVEL MÉD
 
 CARGO ESPECIALIDADE CÓDIGO ADMINISTRATIVA, PROGRAMADOR, TÉCNICO ADMINISTRATIVO TAQUÍGRAFO, TC/TAD TÉCNICO EM CONTABILIDADE. DESCRIÇÃO SUMARIA D exercício do cargo de Técnico Administrativo (TC/TAD) consiste em executar atividades de ipoio técnico-administrativo e operacional em assuntos referentes à sua área de formação. DESCRIÇÃO DETALHADA
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (agabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 "Amazônia: Patrimônio tíos Brasiteircs"
 
 a) Executar serviços administrativos, tais como: arquivo, documentação, classificação de documentos, informação de processos, serviços atinentes à rotina de administração de pessoal e folha de pagamento;
@@ -1266,8 +1202,6 @@ CARGO FORMAÇÃO CÓDIGO OFICIAL DE MANDADO GERAL TC/OFM
 DESCRIÇÃO SUMARIA O exercício do cargo de Oficial de Mandado (TC/OFM) consiste em executar atividades de apoio técnico-administrativo e operacional em assuntos referentes à sua área de atuação. DESCRIÇÃO DETALHADA
 
 a) Cumprir mandados de citação, notificação, cientificação, comunicação e outras diligências próprias do seu ofício, certificando no mandado o ocorrido;
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil governo E-mail.: gabinete (ú)gabgov.rr.gov.br DO POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA —
 
 \ .. -•> ,.
 
@@ -1319,8 +1253,6 @@ q) Registrar na ficha do veículo sob sua responsabilidade todas as ocorrências
 
 tj •'•• ••- '' .
 
-"Amazônia: Patrimônio dos Brasiteiros"
-
 retorno, quilômetros rodados, motivo da saída, troca de óleo e abastecimento;
 
 r) Manter o veículo sob sua responsabilidade cm bom estado de conservação, zelando pela aparência interna e externa, providenciando a sua limpeza, quando necessário;
@@ -1330,5 +1262,3 @@ s) Exercer suas atribuições em qualquer unidade que for requisitado;
 t) Desempenhar outras atribuições correlatas inerentes ao exercício do cargo.
 
 REQUISITOS PARA PROVIMENTO Prévia habilitação em concurso público; Certificado de conclusão de curso de nível fundamental, devidamente reconhecido pelo MEC. Carteira Nacional de Habilitação, categoria C.
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (rigabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

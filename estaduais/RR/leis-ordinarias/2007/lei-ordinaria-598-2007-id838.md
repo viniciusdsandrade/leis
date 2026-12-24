@@ -33,8 +33,6 @@ Art. Io Ficam instituídos o Regime de Dedicação Exclusiva (DE), e os regimes 
 
 Art 3o Os profissionais médicos submetidos ao regime de 20 horas semanais serão remunerados pelo Padrão 12, Referência B, fixado no Anexo HE - Tabela Financeira, Composta pelos Vencimentos Básicos dos Cargos do Quadro Geral de Pessoal Jornada de V\ Trabalho de 40 horas Semanais, da Lei n° 392, de 2003. F\ ^j)
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PABX: 0\*\*(95)3623-1410 • Fax 0\*\*(95)3623-2344/3623-9945
-
 Art 4o Os profissionais médicos em Regime de 40 horas semanais sem Dedicação Exclusiva serão remunerados pelo Padrão 17, Referência B, fixado no Anexo III - Tabela Financeira, composta pelos Vencimentos Básicos dos Cargos do Quadro Geral de Pessoal, da Lei n° 392, de 14 de agosto de 2003.
 
 **Art. 5o** No Regime de Dedicação Exclusiva (DE) admitir-se-á:
@@ -84,10 +82,6 @@ Art 8o O cargo de Fisioterapeuta, Padrão II, Referência E, será acrescido de 
 Palácio Senador Hélio Campos/RR, 11 de j unho de 2007.
 
 JOSÉ DE ÁNCHÍETAJUNIOR Governador, em ej/ercíciol do Estado deRoraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PABX: 0\*\*(95)3623-1410 • Fax. 0\*\*(95J 3623-2344/3623-9945
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 598 DE 11 DE JUNHO DE2007
 

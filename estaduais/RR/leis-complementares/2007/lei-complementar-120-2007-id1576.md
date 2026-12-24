@@ -42,5 +42,3 @@ Art. 6® Revogam-se os arts. 12, 12-B e parágrafo, e 12-C da Lei Complementar n
 Palácio Senador Hélio Campos/RR, 30 de maio de 2007.
 
 JOSÉ DE ^a^TA JÚNIOR Governador, em exercíciqf, do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX- 0\*\*(95)3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945

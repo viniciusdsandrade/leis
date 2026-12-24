@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEi foi publicada no DO E Nesta Data, 30 05,2013 Lera ducia 5a Gerencia Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-ASSEMBLEIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.998, DE 29 DE MAIO DE 2013.
+LEI Nº 9.998, DE 29 DE MAIO DE 2013.
 
 AUTORIA: DEPUTADO JUTAY MENESES
 

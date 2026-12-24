@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1219 DE 01 DE DEZEMBRO DE 2017.
 
 "Dispõe sobre a obrigatoriedade da realização do `Teste do Quadril' (exame para detectar a Displasia do desenvolvimento dos Quadris) em todos os recém-nascidos nos berçários das Maternidades do Estado de Roraima."
@@ -32,5 +30,3 @@ Artigo 3° Esta lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos. 01 de dezembro de 2017.
 
 SUELY CAMP Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete ..((lgabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

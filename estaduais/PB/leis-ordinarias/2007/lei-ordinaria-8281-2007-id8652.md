@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Csrtlfico , para os devidos fins, que esta
-
-LEI foi publicada no DOE, neste Data 01-lott!+ : o.. . GerênCla~ de Registro deAt06 e Lcg' sl aç~n da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 .281 ,DE 06 DE JULHO DE 2007
+LEI Nº 8.281, DE 06 DE JULHO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Associação Comunitária Monsenh or Odilon Alves Pedrosa, localizada na cidade de Sapé, neste Estado, e dá outras providências.
 

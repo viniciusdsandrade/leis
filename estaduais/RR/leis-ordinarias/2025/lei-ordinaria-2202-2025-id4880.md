@@ -19,10 +19,6 @@ baixado_em: 2026-10-13
 
 13/05/25, 18:49 SEI/GRR - 17440115 - Republicação
 
-Governo do Estado de Roraima Casa Civil do Estado de Roraima
-
-'Amazônia: patrimônio dos brasileiros"
-
 REPUBLICAÇÃO
 
 REPUBLIQUE-SE, por erro material, conforme OFÍCIO N. 113/2025-SL/ALERR, a Lei n° 2.202, de 7 de maio de 2025.
@@ -63,8 +59,6 @@ VAGAS DE CARGO EM EXTINÇÃO OCUPADAS
 | MP/NS-1 ANALISTA DE BANCO DE DADOS |  | 10.758,11 | 21.516,22 |
 | MP/NS-1 ANALISTA DE SISTEMAS |  | 1 10.758,11 | 10.758,11 |
 | MP/NS-1 / ANALISTA JURÍDICO |  | 1 10.758,11 | 10.758,11 |
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19143998&infra\_sistem.. 1/5
 
 | 13/05/25, 18:49 |  | SEI/GRR - 17440115 - Republicação |  |
 |---|---|---|---|
@@ -135,8 +129,6 @@ Vencimento (R$)
 | XIV | 37.139,86 | 18.570,33 | 10.635,53 |
 | XV | 40.853,85 | 20.427,36 | 11.699,08 |
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19143998&infra\_sistem... 2/5
-
 | 13/05/25, 18:49 | SEI/GRR - 17440115 - Republicação |  |  |  |
 |---|---|---|---|---|
 |  | ANEXO V |  |  |  |
@@ -196,7 +188,7 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 |  | MP/NS | 10.758,11 |  |  |
 |  | MP/NM | 5.379,15 |  |  |
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19143998&infra\_sistem... 3/5 13/05/25, 18:49 SEI/GRR - 17440115 - Republicação
+3/5 13/05/25, 18:49 SEI/GRR - 17440115 - Republicação
 
 ## ANEXO VII
 
@@ -263,7 +255,7 @@ Vencimento (R$)
 | MP.FC.IV | 20 | 4.654,85 | 93.097,00 |
 | MP.FC.V | 20 | 3.103,25 | 62.065,00 |
 | TOTAL | 50 |  | 224.984,50 |
-|  |  |  | https://sei.rr.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=19143998&infra_sistem... 4/5 |
+|  |  |  | 4/5 |
 
 13/05/25, 18:49 SEI/GRR - 17440115 - Republicação
 
@@ -271,8 +263,4 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 13/05/2025, às 18:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando c código verificador 17440115 e o código CRC 366CBOC4.
-
 13101.0001326/2025.70 17440115vl
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19143998&infra\_sistem.. 5/5

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico , para os devidos fins, <l'.lê esta
+LEI Nº 8.892, DE 23 DE SETEMBRO DE 2009.
 
-lEI foi publicada no DOE, neste Data .L 03 L D'f ~7~'CG~~ r~~:~~~~~~q~'\_\_\_\_\_ \_ ESTADO DA PARAÍBA Gwénciê Execllt:va de Reg:slro de J\,ng (I. ASSEMBLÉIA LEGISLATIVA l en'!:':üçtio c!Lt C~Sil Civil do GO.... 6ma d~r Casa de Epitácio Pessoa
-
-LEI N° 8.892, DE 23 DE SETEMBRO DE 2009. AUTORIA: DO DEPUTADO RANlERY PAULINO
+AUTORIA: DO DEPUTADO RANlERY PAULINO
 
 Dispõe sobre o prazo máximo de dez dias para a emissão de parecer em processos que tenha corno interessado pessoa idosa, no âmbito dos órgãos estaduais, incluídas as antarquias e fundações.
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.366, DE 1º DE ABRIL DE 2026.
 
 | Dispõe | sobre | revisão dos | vencimentos |
@@ -43,8 +39,6 @@ Art. 82, 29 da lei n° 1.911/2023 e art. 43, § 2º da lei n° 1.912/2023; e art
 
 Palácio Senador Hélio Campos/RR, 1º de abril de 2026.
 
-(assinatura eletrônica)
-
 EDILSON DAMIÃO LIMA
 
 Governador do Estado de Roraima
@@ -52,8 +46,6 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Edilson Damião sei! Lima, Governador do Estado de Roraima, em 01/04/2026, às assinatura 22:53, conforme Art. 5°, XIII, "b" , do Decreto Nº 27.971- eletrónica
 
 E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21863242 e o código CRC 4AFF5C21.
 
 ## ANEXO I
 

@@ -41,8 +41,6 @@ III - nível de Assessoramento, relativos às funções de apoio direto ao Secre
 
 IP \*OVEM° CG NOM"
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Cenho - Boa Vista - Roraima Trás.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Brasil 2T CEP 69.3101 O
-
 IV - nível de Atuação Instrumental, com funções relativas às atividades setoriais de planejamento, compreendendo a elaboração de planos, programas, projetos e orçamento setorial, modernização administrativa, informática, estatística, bem como a representação dos demais serviços necessários ao funcionamento da Secretaria.
 
 CAPÍTULO ru DA ESTRUTURA ORGANIZACIONAL BÁSICA
@@ -107,13 +105,9 @@ Palácio Senador Hélio Campos - RR, 16 de Janeiro de 2003.
 
 FRANCISCO FLAMA ma a0 PORTELA Governador o E o de Roraima
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 11110WINOMI !OVAM Geándo de voa
-
 ## ANEXO I
 
 QUADRO DE CARGOS COMISSIONADOS DA SECRETARIA DE ESTADO DE ARTICULAÇÃO MUNICIPAL E POLÍTICA URBANA
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- fax (095) 623-2410 eavaito ai sONAINA Cadeado de rac4
 
 ANEXO II ORGANOGRAMA DA SECRETARIA DE ESTADO DE ARTICULAÇÃO MUNICIPAL E POLÍTICA URBANA SECRETÁRIO DE ESTADO SECRETÁRIO ADJUNTO
 

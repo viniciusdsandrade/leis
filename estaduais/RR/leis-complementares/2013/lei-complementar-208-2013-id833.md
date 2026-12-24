@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 IA LE6ISU™ / RORAIHA 8HEV-2813 15:47 809133 2/2
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 208 DE Io DE FEVEREIRO DE 2013.
 
 "Altera o parágrafo único do art. 2o da Lei Complementar n° 166, de 16 de julho de 2010, que Institui a Carreira e o Cargo de Agente Penitenciário e dá outras providências."
@@ -36,5 +34,3 @@ Art. Io O parágrafo único do artigo 2o, da Lei Complementar n° 166, de 16 de 
 Palácio Senador Hélio Campos/RR, Io de fevereiro de 2013.
 
 .h JOSÉ DE ÀNCHIEttA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 Leandro.Bastos - 01/02/2013 14:58:02 DATLACasa Civil - datl.casacivil.rr@bol.com.br

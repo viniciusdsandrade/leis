@@ -43,8 +43,6 @@ Palácio Antônio Martins, 27 de dezembro de 2005.
 
 O5^^ Deputado FRANCISCO DE SALES GUERRA NETO Vice-Presidente
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefax: (95) 3623-0033 / 3623-9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.oov.br
-
 \ià:MM:niyiiisi AilMúútíiTUiWiít teiiii«A
 
 ## ANEXO I

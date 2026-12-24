@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos flns, que esta :!!% LEI foi publicada "9 DOE. nesta Data <15 I 5 I Q"i- . V&a e.. J..í.<A0. ';;, ov •. Gerência Executiva de Registro ds-Atos e"'" \_L ,~rlltilar;.à·':'' ':!'eCas~ C!v\1 de GrN~d.ot ESTADO DA PARAÍBA
-
-LEI N" 8.213 ,DE 14 DE MAIO DE2007
+LEI Nº 8.213, DE 14 DE MAIO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Entidade COOAGMINAS - Cooperativa Agrícola e Mineração, no Município de Puxinani, neste Estado, e dá outras providências.
 

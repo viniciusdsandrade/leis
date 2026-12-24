@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI N2 10 DE 11 DE SETEMBRO DE 1991
 
 Dispõe sobre critérios de distribuição <.'.!'. do produto da arrecadação do imposto sobre circulação e serviços - ICMS,per tencentes aos municípios e dá outras providências. '

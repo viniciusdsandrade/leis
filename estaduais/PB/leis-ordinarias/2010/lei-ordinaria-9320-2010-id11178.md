@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11178"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11178/11178_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.320, de 30 de dezembro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que asia
-
-LEI foi publicada no DOE, 311/2 12040 Nesta Data, Vera duna Gerência Executiva de Registro de Atos e Legisiação da Casa Civil do Governador
-
-LEI N° 9.320 DE DEZEMBRO DE 2010
+LEI Nº 9.320, DE 30 DE DEZEMBRO DE 2010.
 
 AUTORIA: PODER EXECUTIVO DE 30
 

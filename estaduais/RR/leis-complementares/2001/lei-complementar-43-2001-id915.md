@@ -111,8 +111,6 @@ IV - considerar, na formação dos alunos da educação básica, suas caracterí
 
 xii\* GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA els.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O fitino 6 aqui
-
 V - sistematizar e socializar a reflexão sobre a prática docente.
 
 **Art. 10.** Visando a assegurar a especificidade e o caráter orgânico do processo de formação profissional, o Instituto Superior de Educação de Roraima terá projeto institucional próprio de formação de professores, que articule os projetos pedagógicos dos cursos e integre:

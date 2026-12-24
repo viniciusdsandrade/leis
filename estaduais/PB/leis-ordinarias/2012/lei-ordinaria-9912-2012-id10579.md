@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para O~ dovldoa fins, quo 0"1,, .
+LEI Nº 9.912, DE 31 DE OUTUBRO DE 2012.
 
-LEI foi publicada rIO DO '" Nasl ( .Dal a d..i-:lL ..i. o~?(Jf~J ~.. , J .' , ./..,- - , .~ -,V\ O. ,,7\ Gerênci a E x"o cutlva do R OI"I;stro' . 1·..'6- ··..·:·" O·' L ~I . I ," "U Mo .- ...... lt a .....,.o dn Cn~ a Ci O/fi do G.::vfJrn ~'1dor ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA
-
-C- de Epitáclo p....".
-
-LEI N° 9.912. DE 31 DE OUTUBRO DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Institui auxílio financeiro denominado Pr6- Produtor; abre crédito extraordinário em favor da FAC e dá outras providências.
 

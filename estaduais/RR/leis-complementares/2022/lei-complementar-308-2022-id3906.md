@@ -39,8 +39,6 @@ o) a readaptaçãoem ftlnção compatívelcom sua capacidadefísica e intelectua
 
 $ 2' O Cabo QPC PM/BM ou QEP PM/BM, ao completar lO (dez) anosde tempode efetivoserviço,estando no mínimono comportamento "bom", observada a antiguidade e a disponibilidade
 
-Praça do Centro Cívico, 202 -- Centro -- Fone (95) 3623-] 395 -- Telefax (95) 3224-7777 CEP 69309-380 Boa Vista -- Roraima -- Brasil ALE na Internet: WWW:3LD.:jçg:br
-
 OPaderdoPa.o
 
 de vaga, mediante requerimento, fará jus a ser matriculado no Curso de Formação de Sargentos (CFS), o qual, concluído com aproveitamento, o habilitará a ingressar ou permanecer no Quadro Especial de Praças-- QEP PM/BM, na graduação de 3' Sargento QEP PM/BM, definida sua antiguidade por meio da ordem de classificação no referido curso. (NR) g 3' 0 3' SargentoQEP PM/BM, ao completar13 (treze) anosde tempo de efetivo serviço, estando no mínimo no comportamento "bom", observada a antiguidade e a disponibilidade de vagas, íàrá jus à promoção de 2' Sargento QEP PM/BM. (NR) $ 4' 0 2' Sargento QEP PM/BM, ao completar 15 (quinze) anos de tempo de efetivo serviço, estando no mínimo no comportamento "bom", será promovido à graduação de I' Sargento QEP PM/BM, observada a antiguidade e a disponibilidade de vagas. (NR) $ 5' O I' Sargento QEP PM/BM, ao completar 17 (dezassete)anos de tempo de efetivo serviço, estando no mínimo no comportamento "bom", será promovido à graduaçãode SubtenenteQEP PM/BM, observada a antiguidade e a disponibilidade de vaga. (NR)
@@ -83,8 +81,6 @@ b) pelo Govemador, ou mediante sua autorização, nos demais casos. (AC)
 
 **Art. 115-D.** O militar que permaneceragregado em cargo público civil, temporário, não eletivo, inclusive da administração direta, indireta ou fündacional, somente poderá ser promovido por antiguidade, desde que possua tempo mínimo de serviço anegimentado; (AC) $ 1' Terá o tempo de serviço contado apenaspara promoção por antiguidade e para transferência para a inatividade, sendo, depois de 2 (dois) anos de afastamento contínuo ou não, transferido para reserva
 
-Praça do Centro Cívico, 202 Centro Pane (95) 3623-1395 Telefax (95) 3224-7777 -- CEP 69309-380 Boa Vista -- Roraima Brasil ALE na Intemet: )ylyW:al:r!.:l9z:br
-
 O Poder do Povo
 
 remunerada com proventos proporcionais ao posto ou graduação, caso incida nos requisitos para reserva remuneradade oHcio, conforme a
@@ -110,8 +106,6 @@ Art 2 0 art. 73, inciso IV, da Lei Complementar n' 194, de 13 de fevereiro de 20
 AH. 73. [.. .] IV - po.ç/-mo/"/em, visa expressar o reconhecimento, por parte do Estado, ao militar estadual que falecer no cumprimento do dever ou em consequênciadele, e será efetivada na data do falecimento. em uma das seguintes situações:
 
 a) em açãode preservaçãoda ordem pública ou em decorrênciadela: (NR)
-
-Praça do Centro Cívico, 202 Centro -- cone (95) 3623- 1395 -- Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima -- Brasil ALE na Intemet: ]yWW:ê!:DLJçg:br
 
 O Pcéer do Povo
 
@@ -163,8 +157,6 @@ j 8' O militar da atiça nomeado para aduar nas situações especiais previstas 
 
 **Art. 100-E.** O art. 5' da Lei n' 1.225, de 15 de janeiro de 2018, passa vigorar com a seguinte redução:
 
-Praça do Centro Cívico, 2 CEP 69309-380 Boa Vista -- Roraima -- Brasil - ALE na Internet: )l:li:ji::a!:n.:!eg:bli
-
 Roraíma
 
 O Poder da pego
@@ -214,5 +206,3 @@ P oraima
 O Poder do Povo
 
 TABEI,A VI(AC) Função gratinlcadados policiais e bombeiros militares do corpo especial, designadosnos termos da alínea"f', $ 1', do art. I' da Lei n' 1.225, de 15 dejaneiro de 2018. VALORPERCENTUAL Que incide sobre os FT llqrnFq PRIVATIVO subsídios de Coronel, QUANTIDADE previstos na Lei Complementarn' 224/2014 Coordenador-Geral Oficial 25% 0] Coordenador-Geral Adjunto OHícial 21% 01 Assessor Técnico Oficial/Praça 16% 06 Aooio Administrativo Oficial/Praga 14% 08
-
-Praça do Centro Cívico, 202 Centro Fone(95) 3623-1395 Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima -- Brasil ALE na Intemet: xww:al:u:!ea:br

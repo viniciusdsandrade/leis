@@ -43,8 +43,6 @@ Palácio SenadorHélio Campos/RR, 1Q de novembro de 2007
 
 OTTOMAR DE SOUSA P Governador do Estado de Rocáíma
 
-Palácio Senador Hélio Campos Praça do CentroCívicos/n° • CEP: 69.301-380• BoaVista-RR- Brasil PABX: 0\*\*(95) 3623-1410• Fax: 0\*\*(95) 3623-2344/3623-9945
-
 .i\\*ji/-.>t\)>í .''í'- "^'ir.Vr'.'^."-'.- 'i ;•
 
 :''• »•••'\*. ' >:'!' !.'i i'.r"0 Oi.' <>:í:V '\*'• ''.'

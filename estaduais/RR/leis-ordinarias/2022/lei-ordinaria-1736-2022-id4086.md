@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.736, DE 24 DE NOVEMBRO DE 2022.
 
 Institui o dia estadual em memória das vítimas da pandemia do novo coronavírus (Covid-19) no estado de Roraima.
@@ -48,9 +44,5 @@ Governador do Estado de Roraima, em 24/11/2022, às 12:48, assinatura eletrónic
 conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
 €66 1401 „02000099 6
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 6820034 € o código CRC DO0EOD96.
-
-13101.0003980/2022.75 6972157V2
 
 loideae PACA CMUNATIERCIATIVA C07915Z {61 901 992

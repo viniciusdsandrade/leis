@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 'A LESISLfíTIUfl i RQRflIHR 89-JGN-2913 89:33 088019 1/3
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 887 DE 8 DE JANEIRO DE 2013.
 
 "Aprova a prorrogação do prazo de duração da Secretaria de Estado Extraordinária para Assuntos Internacionais - SEAI."
@@ -34,5 +32,3 @@ Art. Io Fica aprovada a prorrogação do prazo de duração da Secretaria de Est
 Palácio Senador Hélio Campos/RR, 8 de janeiro de 2013.
 
 A JOSE DItf ANCHIfíTA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb-08/01/2013 16:39:10 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

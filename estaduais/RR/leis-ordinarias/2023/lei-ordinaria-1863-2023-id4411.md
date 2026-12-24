@@ -38,5 +38,3 @@ Art. 5' O Poder Executivo regulamentará a presente lei no que for necessário.
 Art. 6' Esta lei entra em vigor na data de sua publicação.
 
 Palácio Antânio Augusto Martins, 23 de setembro de 2023
-
-Praça do Centro Cívico, 202 Centro -- Fone (95) 3623-1395 -- Telefax (95) 3224-7777 -- CEP 69309-380 Boa Vista Roraima -- Brasil -- ALE na Intemet: )yww:alar:lea:br

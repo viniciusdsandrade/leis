@@ -43,7 +43,7 @@ III - os restos a pagar processados decorrentes de obrigações empenhadas, liqu
 
 **§ 5º** O volume de recursos orçamentários e financeiros disponíveis para o pagamento das obrigações por meio de Oferta Pública de Desconto de Crédito será divulgado em ato conjunto da Secretaria de Estado de Fazenda - SEFAZ e da Secretaria de Planejamento e Desenvolvimento — SEPLAN, de acordo com o fluxo de caixa e observando-se a necessidade de manutenção do equilíbrio fiscal do Estado de Roraima.
 
-**§ 6º** Ficam excluídas da sistemática de que trata esta Lei as obrigações referentes a servidores e encargos da folha, a serviço da Dívida Pública Interna, Externa e Refinanciamento, a Tributos, a Precatórios, a Sentenças Judiciais e https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1334716&infra\_sistema…. 1/2
+**§ 6º** Ficam excluídas da sistemática de que trata esta Lei as obrigações referentes a servidores e encargos da folha, a serviço da Dívida Pública Interna, Externa e Refinanciamento, a Tributos, a Precatórios, a Sentenças Judiciais e
 
 31/12/2020 àqueles suportados por recursos vinculados de convênios e operações de crédito, bem como os créditos de pequeno valor, conforme definido em ato do Chefe Poder Executivo.
 
@@ -77,4 +77,4 @@ VI - procedimentos que garantam a prioridade ao pagamento de pequenos credores.
 
 **Art. 6º** A Secretaria de Estado de Fazenda - SEFAZ e a Secretaria de Planejamento e Desenvolvimento - SEPLAN, conjuntamente, poderão editar normas complementares necessárias à execução desta Lei.
 
-**Art. 7°** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário. Palácio Senador Hélio Campos, SO de dezembro de 2020. (assinatura eletrônica)) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 30/12/2020, às 20:37, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. assinatura eletronica A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 1167510 e o código CRC CAC76E17. 1167510v5 13101.000859/2020.84 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1334716&infra\_sistema... 2/2
+**Art. 7°** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário. Palácio Senador Hélio Campos, SO de dezembro de 2020. (assinatura eletrônica)) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 30/12/2020, às 20:37, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. assinatura eletronica 1167510v5 13101.000859/2020.84

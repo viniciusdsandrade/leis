@@ -75,8 +75,6 @@ X - discriminem por razões que se relacionem à cor, idade, sexo, nível de esc
 
 XI - discriminem a mulher por estar em estado de gravidez, parto ou puerpério, impedindo ou negando o exercício do seu mandato e o gozo dos seus direitos sociais reconhecidos por lei;
 
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 -- Boa Vista Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: httDs://al.rr.leg.br/.
-
 O Poder do f)evo
 
 Xll - divulguem ou revelem informações pessoais e privadas de mulheres com o objetivo de ofender a sua dignidade e/ou, contra a sua vontade, obter a renúncia ou licença do cargo exercido ou postulado;

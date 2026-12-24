@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para 0$ devidos fins, qU8 osta
+LEI Nº 9.454, DE 06 DE OUTUBRO DE 2011.
 
-LEI foi publicada no eJe;E., '"'LU --I.a. . ,-" ~Q '1".•/ \_\_ .. I Nesta Dãta • .Q~-;:J:. ...j"
-
-C!UlO~..c~.. \_-~ ESTADO DA PARAIBA Gerência Exucutiva de Registro ele ;~t;:,:; 9 ASSEMBLtlA LEGISLATIVA l ·...1 ..... &0 da Casa Clvn do GovemD{br CQSlJ tk EpitdckJ PQ80(l agi.,....,.,. ~
-
-LEI N° 9.454, DE 06 DE OUTUBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Institui o Programa Gestão Pactuada, dispõe sobre a qualificação de Organizações Sociais e dá outras providências.
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 CONSIDERANDO o expediente oriundo da Assembleia Legislativa do Estado de Roraima, sob o n° Ofício n° 082/2017/S.L/PRES., que informa a derrubada parcial do veto aposto a referida Lei. Republique-se.
 
 LEI N° 1.191 DE 06 DE JULHO DE 2017.
@@ -57,11 +53,7 @@ Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br
-
 Fone/Fax: (95) 21217930 / 21217932 FicO briza
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 1.191 DE 6 DE JULHO DE 2017.
 
@@ -94,5 +86,3 @@ Palácio Senador Hélio Campos, 6 de julho de 2017.
 SUELY CAMPOS Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932 1: 36

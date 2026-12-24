@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N" 1245 DE 02 DE FEVEREIRO DE 2018.
 
 Dispõe sobre a proibição de atividades pedagógicas que visem à reprodução do conceito de ideologia de gênero na grade curricular das Escolas Estaduais públicas e privadas do Estado de Roraima, e dá outras providências.
@@ -53,10 +51,6 @@ atividade docente, especialmente no que se refere à ideologia de gênero.
 
 **Art. 5°** O Conselho Estadual de Educação de Roraima não permitirá que sejam incluídos nos Planos de Ensino Estaduais disciplinas que tratem sobre ideologia de gênero. 2
 
-Praça do Centro Cívico s/n1) - CEP: 69.301-380 -Boa Vista-RR— Brasil Fone/Fax: (95) 21217930 21217932
-
-"Amazónia: Património dos Brasileiros"
-
 **Art. 6°** Cabe à Secretaria Estadual de Educação de Roraima e ao Conselho Estadual de Educação de Roraima fiscalizar o exato cumprimento desta Lei.
 
 **Art. 7°** Os servidores públicos que transgredirem o disposto nesta Lei estarão sujeitos às sanções e às penalidades previstas no Código de Ética Funcional dos Servidores Públicos, e as do Art. 114 da
@@ -68,5 +62,3 @@ Lei 053/01 que trata sobre a responsabilidade do servidor no exercício irregula
 Palácio Senador Hélio Campos, 02 de fevereiro de 2018.
 
 ÍtiLIA-1)5717 :gtELY CAMOS Governadora do Estado de Roraima
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil Fnne/Fax• (951 nIll '79111 / n121701",

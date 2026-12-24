@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI N° 155 DE 06 DE NOVEMBRO DE 1996.
 
 "Dá nova denominação a Escola de Io Grau Tiradentes, localizada na Vila do Mutum".

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.735, DE 24 DE NOVEMBRO DE 2022.
 
 Institui, no Calendário Oficial do Estado de Roraima, o Dia do Escrivão de Polícia Civil.
@@ -46,9 +42,5 @@ sei. Documento assinado eletronicamente por Antonio Denarium,
 Governador do Estado de Roraima, em 24/11/2022, às 12:48, assinatura eletronica
 
 conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 6801185 e o código CRC 309241E4.
-
-13101.0003979/2022.41 6971948V2
 
 0El 10104 A002070/3009 41 1na 1

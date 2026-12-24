@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos li~s, qU@ ésta
+LEI Nº 9.459, DE 11 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, Nasta Dat~~ 12' / C , :;1!z/'t' -~.J---I\_:..l..\_.\_.,.~.',\_
-
-~ /?0 0, (41 '-1 r~':;::;,L\_ Ge nela Exec:utiva de RegIstro de Atou e Leglslaçlo da Casa CIvil do Go .... ermu;lof
-
-ESTADO DA PARAíBA
-
-LEI N° 9.459 ,DE 11 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Reconhece o Muuicípio de Campina Grande como a Capital do Forró do Estado da Paraíba.
 

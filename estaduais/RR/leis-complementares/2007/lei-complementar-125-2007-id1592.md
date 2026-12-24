@@ -45,8 +45,6 @@ b) afastar-se do cargo em virtude de licença senl remun^ção.
 
 §3® Para concessão da licença-prêmio, observa»&e-á4empre os princípios da conveniência e oportunidade.
 
-Praça do Centro Cívico s/n® • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 3623-1410 • Fax: 0^(95) 3623-2344/3623-9945 -30/8000710:21:35
-
 Art 3° As despesas decorrentes das alterações previstas nesta Lei Complementar correrão à conta das dotações orçamentárias próprias do Ministério Público.
 
 **Art. 4°** Esta Lei Complementar entra em vigor na data de sua publicação.
@@ -54,5 +52,3 @@ Art 3° As despesas decorrentes das alterações previstas nesta Lei Complementa
 Palácio Senador Hélio Campos/RR, 04 de Setembro de 2007.
 
 OTTOMAR DE SOUSA PmTO Governador doEstado deRo/aima
-
-Praça do Centro Cívico s/n®• CEP: 69.301-380 • Boa Vísta-RR - Brasil PABX: 0'^{95) 3623-1410 - Fax: 0\*\*(95) 3623-2344/3623-9945 -30/8/2007 1020:33

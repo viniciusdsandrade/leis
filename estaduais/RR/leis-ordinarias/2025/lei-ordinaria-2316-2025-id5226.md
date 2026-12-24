@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 30/12125, 19:16 SEI/GRR - 20702792 - Lei Ordinária
 
-Estado de Roraima
-
 "Amazônia: patrimônio dos brastleiros\*
 
 LEI N° 2516, DE 3- DE DEZEMBRO DE 2025.

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 A NEREIA LEGISLATUWA / RORAIMA 04-RBR-2014 11:38 000574 22
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 969 DE 4 DE ABRIL DE 2014.
 
 "Altera o Quadro de Distribuição de Efetivo da Polícia Militar do Estado de Roraima - QDE, constante da Lei n° 345, de 27 de setembro de 2002, alterada pela Lei n° 904, de 23 de maio de 2013."
@@ -53,5 +51,3 @@ a) [...]:
 Palácio Senador Hélio Campos/RR, 4 de abril de 2014.
 
 JOSÉ DE ANCHIETA JUNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 DATLICasa Civil - datl.casacivil.rr@bol.com.br

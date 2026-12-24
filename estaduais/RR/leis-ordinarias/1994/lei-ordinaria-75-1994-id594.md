@@ -101,7 +101,7 @@ Decreto Governamental, na forma estabelecida no Regulamento desta Lei.
 
 § 1Q - o início do período de vigência do incentivo fiscal é a data da publicação do Decreto Concessivo no Diário Oficial do Estado de Roraima, passando a produzir seus efeitos com a aprovação, através de laudo técnico de inspeção do implemento das condições exigidas para a concessão do Incentivo Fiscal, expedido até 30 (trinta) dias do seu requerimento.
 
-**§ 29** - As empresas deverão colocar, em linha de produção, os produtos incentivados no prazo máximo de 06 (seis) meses, a contar da data da publicação do ato concessivo no Diário Oficial do Estado de Roraima, sob pena de anulação da concessão e recolhimento aos cofres estaduais dos valores comprometidos, relativos ao imposto restituído à beneficiária.
+**§ 2º** - As empresas deverão colocar, em linha de produção, os produtos incentivados no prazo máximo de 06 (seis) meses, a contar da data da publicação do ato concessivo no Diário Oficial do Estado de Roraima, sob pena de anulação da concessão e recolhimento aos cofres estaduais dos valores comprometidos, relativos ao imposto restituído à beneficiária.
 
 § 3Q - a pena de anulação da concessão estipulada no parágrafo anterior não se aplica, quando houver prévia e fundamentada justificativa, instruída com a apresentação de novo cronograma de implantação e início da produção, aprovada pela Secretaria de Estado de Planejamento, Indústria e Comércio.
 
@@ -165,21 +165,21 @@ VI - produtos agropecuários; e
 
 VII - turismo ecológico.
 
-**§ 19** - são consideradas empresas de base tecnológica aquelas de micro e pequeno portes, cujos sócios ou profissionais dominem o conhecimento da tecnologia de produtos, sendo o bem resultante, conseqüência de pesquisa e desenvolvimento próprio, contendo inovação tecnológica e que apresentem forte interligação com o setor industrial do Estado de Roraima.
+**§ 1º** - são consideradas empresas de base tecnológica aquelas de micro e pequeno portes, cujos sócios ou profissionais dominem o conhecimento da tecnologia de produtos, sendo o bem resultante, conseqüência de pesquisa e desenvolvimento próprio, contendo inovação tecnológica e que apresentem forte interligação com o setor industrial do Estado de Roraima.
 
-**§ 29** - são considerados bens intermediários, para efeito de restituição do ICMS, os produtos industrializados destinados à incorporação no processo produtivo de outro estabelecimento industrial.
+**§ 2º** - são considerados bens intermediários, para efeito de restituição do ICMS, os produtos industrializados destinados à incorporação no processo produtivo de outro estabelecimento industrial.
 
-**§ 39** - São ainda considerados bens intermediários os produtos destinados:
+**§ 3º** - São ainda considerados bens intermediários os produtos destinados:
 
 I - a embalagens, manuais de instrução e certificados de garantia, indispensáveis ao transporte e/ou comercialização dos bens industrializados; e
 
 II - ao mercado de reposição, como peças para reparos e/ou consertos de bens finais, desde que não ultrapassem ao limite de 10% (dez por cento) da qualidade total das saídas dos respectivos bens finais, no período da apuração do imposto.
 
-**§ 49** - São considerados bens de capital, os produtos finais destinados à produção de outros bens.
+**§ 4º** - São considerados bens de capital, os produtos finais destinados à produção de outros bens.
 
-**§ 59** - Considera-se matéria-prima regional aquela de origem animal, vegetal ou mineral, produzida, extraída e integralmente processada no Estado de Roraima.
+**§ 5º** - Considera-se matéria-prima regional aquela de origem animal, vegetal ou mineral, produzida, extraída e integralmente processada no Estado de Roraima.
 
-**§ 69** - Para ser classificado no inciso III do artigo 13 desta Lei, o produto deverá utilizar, na composição dos custos de seus componentes, no mínimo 30% (trinta por cento) de matéria-prima regional.
+**§ 6º** - Para ser classificado no inciso III do artigo 13 desta Lei, o produto deverá utilizar, na composição dos custos de seus componentes, no mínimo 30% (trinta por cento) de matéria-prima regional.
 
 ##### SEÇÃO V
 
@@ -193,11 +193,11 @@ b) até 50% (cinqüenta por cento) para os bens considerados pelo inci/
 
 - 05 -
 
-**§ 19** - No caso de exploração do turismo ecológico, as empresas que mantiverem meios de hospedagem com alimentação, e contribuindo para o desenvolvimento da indústria turística do Estado de Roraima, serão enquadradas na alínea "a" do caput deste artigo.
+**§ 1º** - No caso de exploração do turismo ecológico, as empresas que mantiverem meios de hospedagem com alimentação, e contribuindo para o desenvolvimento da indústria turística do Estado de Roraima, serão enquadradas na alínea "a" do caput deste artigo.
 
-**§ 29** - Bens intermediários, produzidos por empresas interdependentes, gozarão no mesmo nível de restituição dos produtos a que se destinam.
+**§ 2º** - Bens intermediários, produzidos por empresas interdependentes, gozarão no mesmo nível de restituição dos produtos a que se destinam.
 
-**§ 39** - Para fins desta Lei, considerar-se-ão interdependentes duas ou mais empresas quando se enquadrarem em quaisquer das seguintes situações:
+**§ 3º** - Para fins desta Lei, considerar-se-ão interdependentes duas ou mais empresas quando se enquadrarem em quaisquer das seguintes situações:
 
 I - uma delas por si, ou seus sócios ou acionistas, ou respectivos cônjuges e filhos menores, considerados isoladamente ou em conjunto, forem titulares de mais de 50% (cinqüenta por cento) do capital da outra.
 
@@ -209,11 +209,11 @@ IV - quando uma delas, por qualquer forma ou título, for única adquirente de u
 
 V - quando uma vender à outra, mediante contrato de participação ou ajuste semelhante, produto que tenha fabricado.
 
-**§ 49** - As empresas incentivadas, regidas por esta Lei, consignarão ao Fundo de Desenvolvimento do Estado de Roraima (FUNDER), 5% (cinco por cento) do imposto a ser restituído pelo Estado.
+**§ 4º** - As empresas incentivadas, regidas por esta Lei, consignarão ao Fundo de Desenvolvimento do Estado de Roraima (FUNDER), 5% (cinco por cento) do imposto a ser restituído pelo Estado.
 
-**§ 59** - O regulamento desta Lei estabelecerá os critérios para caracterização e enquadramento dos produtos incentivados para efeito de restituição do ICMS.
+**§ 5º** - O regulamento desta Lei estabelecerá os critérios para caracterização e enquadramento dos produtos incentivados para efeito de restituição do ICMS.
 
-**§ 69** - Os níveis de restituição estabelecidos para os produtos beneficiados com o incentivo do ICMS, previstos nesta Lei, serão reduzidos progressivamente, em percentual e prazo definidos em laudo conclusivo da análise dos projetos, realizada pela Secretaria de Estado de Planejamento, Indústria e Comércio e, nos aspectos fiscais, pela Secretaria de Estado da Fazenda.
+**§ 6º** - Os níveis de restituição estabelecidos para os produtos beneficiados com o incentivo do ICMS, previstos nesta Lei, serão reduzidos progressivamente, em percentual e prazo definidos em laudo conclusivo da análise dos projetos, realizada pela Secretaria de Estado de Planejamento, Indústria e Comércio e, nos aspectos fiscais, pela Secretaria de Estado da Fazenda.
 
 **Art. 15** - Para fins de cálculo do valor de restituição do ICMS, previsto na forma desta Lei, somente gozarão do crédito as empresas cujos produtos satisfizeram as seguintes condições:
 
@@ -353,15 +353,15 @@ a) não enviar à Secretaria de Estado de Planejamento, Indústria e Comércio a
 
 b) deixar de manter placa alusiva à concessão do benefício fiscal no local do empreendimento, conforme especificações contidas na legislação.
 
-**§ 19** - No caso de reincidência de infração, no período de 12 (doze) meses, haverá um agravamento das penalidades, obedecendo às seguintes condições:
+**§ 1º** - No caso de reincidência de infração, no período de 12 (doze) meses, haverá um agravamento das penalidades, obedecendo às seguintes condições:
 
 a) para as infrações penalizadas com 60 (sessenta) UFERR, aplicar-se-ão 120 UFERR;
 
 b) para as infrações penalizadas com 100 (cem) UFERR, aplicar-se- á a suspensão dos incentivos até a regularização.
 
-**§ 29** - A penalidade em UFERR quando se tratar de micro e pequena empresas e as localizadas no interior do Estado, terá dedução de 50% (cinqüenta por cento).
+**§ 2º** - A penalidade em UFERR quando se tratar de micro e pequena empresas e as localizadas no interior do Estado, terá dedução de 50% (cinqüenta por cento).
 
-**§ 39** - O regulamento desta Lei disporá sobre o procedimento e a competência para aplicação das penalidades e a sistemática para apresentação de defesa e recursos.
+**§ 3º** - O regulamento desta Lei disporá sobre o procedimento e a competência para aplicação das penalidades e a sistemática para apresentação de defesa e recursos.
 
 #### CAPÍTULO V
 

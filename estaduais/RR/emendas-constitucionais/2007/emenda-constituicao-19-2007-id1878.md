@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros
-
 «ssemmím ugblmiva do
-
-ESTADO DE RORAIMA
 
 EMENDA CONSTITUCIONAL N° 019, DE 22 DE JUNHO DE 2007.
 

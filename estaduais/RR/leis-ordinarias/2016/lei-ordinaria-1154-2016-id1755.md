@@ -37,8 +37,6 @@ Palácio Senador Hélio Campos, 28 de dezembro de 2016. -
 
 cEøtr SUELY CAMPOS! Governadora do Estado de oraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa vista-Rg— Brasil -
-
 E-mail.:gabinete @gabgov.rtgov,br Fonc/Fax: (95)21217930/21217932
 
 vo - - ê\*-,, E
@@ -100,8 +98,6 @@ OUTRAS DESPESAS CAPITAL. 101 - - -
 TOTAL 1 534 828,00 - I 534 828,00
 
 TOTAL GERAL I.534.828jI{) II OIL000.IIII 2.634.8284)1)
-
-Palácio Senador Hélio Campos Praça do Centro Cívico sfn° CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabioete ‘gabgov.rr.gov.br Fone/Fax: (95)21217930121217932
 
 -cl
 

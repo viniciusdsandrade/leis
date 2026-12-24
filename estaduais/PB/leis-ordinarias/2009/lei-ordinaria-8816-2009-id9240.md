@@ -10,18 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9240"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9240/9240_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.816, de 09 de junho de 2009
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esla L.Ei foi publicada no DOE, nesta Data
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA 14106/09 radicia Fá
-
-Casa de Epitácio Pessoa carência Executiva de Registro de Atos el \*e sagão da Casa Civido Govemador
-
-LEI N" 8.816 , DE 9 DE JUNHO DE 2009
+LEI Nº 8.816, DE 09 DE JUNHO DE 2009.
 
 Altera os Anexos I, 1, II e III da Lei n° 8.734, de 10 de março de 2009.
 

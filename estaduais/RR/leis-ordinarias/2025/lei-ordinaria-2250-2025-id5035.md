@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.250, DE 9 DE SETEMBRO DE 2025.
 
 Declara a Escola Bíblica Dominical como Patrimônio Imaterial do estado de Roraima.
@@ -40,9 +36,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 09/09/2025, às assinatura eletrônica
 
 19:20, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19091180 e o código CRC 2DD1432D.
-
-13101.0002345/2025.13 19182300V2
-
-Lei Ordinária CASA CIVIL/DATU/LEGISLATIVO 19182300 SEI 13101.0002345/2025.13 / pg. 1

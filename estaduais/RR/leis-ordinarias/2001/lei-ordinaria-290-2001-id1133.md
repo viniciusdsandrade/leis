@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 I
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN.°290 DE 06 DE JULHO DE 2001.
 
 "Autoriza o Poder Executivo a alienar a título oneroso os bens imóveis que especifica e ja regularizar, mediante alienações não onerosas, às ocupações das áreas mencionadas, e dá outras providências."
@@ -41,8 +39,6 @@ II - cópias da Carteira de Identidade, CPF e comprovante de residência;
 
 ÀAÀA GABINETE DO GOVERNADOR GOVERNO PalácioSenadorHélioCampos - Praçado Centro Cívico - Centro- BoaVista - Roraima - Brasil - CEP69.301 -3 DE RORAIMA Tels.: (095) 623-1063/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O futitfto- 6 tatftU
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 III - protocolo ou documento similar expedido pela Secretaria do Trabalho e Bem Estar Social / SETRABES, que comprove a ocupação do lote objeto da solicitação; e
 
 IV- Certidão de Cadastro, emitida pela Prefeitura Municipal de Boa Vista / RR, do qual constem os limites e confrontações do lote, e/oucomprovantes do pagamento do último exercício do IPTU.
@@ -64,8 +60,6 @@ IV- Certidão de Cadastro, emitida pela Prefeitura Municipal de Boa Vista / RR, 
 **§ 5°** Cada um dos beneficiários formalizará requerimento de regularização de cada unidade urbana, junto à Procuradoria Geral do Estado.
 
 Kkkn GABINETE DO GOVERNADOR GOVERNO Patádo Senador Hélio Campos- Praçado Centro Cívico - Centro - BoaVista • Roraima - Brasil - CEP 69.301-360 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O fuLuto- é aqui.
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 § 6o Em cada caso, a Procuradoria Geral do Estado providenciará, junto ao Cartório do Registro de Imóveis da Comarcade Boa Vista, os cancelamentos dos registros e averbações anteriores e a abertura denova matrícula, em favor dos requerentes, mediante a apresentação dos instrumentos dos atos bilaterais necessários, firmados pelas partes e, se for o caso, da documentação indispensável.
 

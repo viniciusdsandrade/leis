@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 iTIUfl / RORflIHfl 13-DEZ-2812 89:56 891828 1/3
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 874 DE 12 DE DEZEMBRO DE 2012
 
 "Autoriza o Poder Executivo a Alienar Ações da Companhia Energética de Roraima S/A - CERR, e dá outras providências."
@@ -34,5 +32,3 @@ Art. Io Fica o Chefe do Poder Executivo autorizado a alienar até 99% (noventa e
 Palácio Senador Hélio Campos/RR, 12 de dezembro de 2012.
 
 A A. JOSÉ Dfí ANCHfrETA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 leandro.bastos - 12/12/2012 11:51:42 DATL\Casa Civil - datl.casaciviI.rr@boI.com.br

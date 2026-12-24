@@ -73,11 +73,7 @@ III - seja visível na hipótese do uso de uniforme que comporte camisa de manga
 
 **§ 6º** Constatada incapacidade temporária proveniente das atividades, acidente em serviço, ou em razão deste, ou ainda, de doença decorrente da atividade militar, exigidas no curso de formação ou habilitação, o militar ficará à disposição da sua respectiva instituição a que pertencer, desempenhando funções administrativas, conforme a limitação de sua incapacidade até que cesse seu impedimento. (AC)
 
-**§ 7º** O militar estadual que obtiver aprovação no concurso público para o Curso de Formação de Oficiais Combatentes ou Habilitação de Oficiais de Saúde, ficará agregado na graduação originária até a conclusão do respectivo curso, sendo interrompido o interstício e o tempo arregimentado
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
-na data da matricula, e não ingressará no quadro de acesso para promoção, fazendo jus apenas ao subsídio de cadete (AC).
+**§ 7º** O militar estadual que obtiver aprovação no concurso público para o Curso de Formação de Oficiais Combatentes ou Habilitação de Oficiais de Saúde, ficará agregado na graduação originária até a conclusão do respectivo curso, sendo interrompido o interstício e o tempo arregimentado na data da matricula, e não ingressará no quadro de acesso para promoção, fazendo jus apenas ao subsídio de cadete (AC).
 
 **§ 8º** Os militares estaduais enquadrados na condição do parágrafo anterior, que porventura sejam desligados do curso de formação de oficiais ou habilitação de oficiais de saúde por falta de aproveitamento intelectual, serão revertidos à graduação ocupada na época da matrícula no curso, sendo vedada a promoção por ressarcimento de preterição. (AC)
 
@@ -104,8 +100,6 @@ IX - [...]
 **Art. 22** [...]
 
 I - [.]
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 a) a e) [...]
 
@@ -206,8 +200,6 @@ b) Curso de Aperfeiçoamento de Sargentos: 1. Funções de: 2° Sargento, 1° Sa
 **§3°** No caso do Oficial Superior nomeado ter a necessidade de fixar moradia para atuar no âmbito do Congresso Nacional em Brasília - DF, fica limitado ao saque máximo de 15(quinze) diárias mensais em seu favor, sendo vedado o pagamento de ajuda de custo a este caso específico, cuja restrições aplicar-se-ão ao artigo 19 e 23 da Lei Complementar n° 224, de 28 de janeiro de 2014.
 
 **Art. 8°** Adita-se § 2° ao art. 40 da Lei Complementar n° 194, de 13 de fevereiro de 2012, com a seguinte redação:
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 40.** [.] { 1° []
 
@@ -483,8 +475,6 @@ c) o afastamento será contado da data do óbito.
 
 **§4°** Instalação é o período de afastamento total de serviço concedido ao militar, após o término do trânsito, quando de sua apresentação na Organização Militar para onde foi transferido; (NR)
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 **Art. 22.** Acrescenta o inciso X no artigo 77 da Lei Complementar n° 194, de 13 de fevereiro de 2012, que passa a vigorar com a seguinte redação:
 
 **Art. 77** [...] I a IX - [...]
@@ -733,8 +723,6 @@ IV - for sancionado à reforma administrativa disciplinar, nos termos do Código
 
 **§ 7º** O militar reformado na forma do inciso IV deste artigo poderá retornar ativo mediante decisão administrativa devidamente serviço fundamentada.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 § g° Na inatividade, o militar que venha a ser enquadrado em uma das situações descritas no art. 118 e seus parágrafos desta Lei Complementar, desde que declarado por Junta Médica Militar da Corporação, terá direito à revisão dos seus proventos, nas condições estabelecidas no art. 120.
 
 **§ 9º** Para o cálculo do valor inicial dos proventos de reforma proporcionais ao tempo de contribuição previstos nesta Lei Complementar, será utilizada fração cujo numerador será o total desse tempo e o denominador o tempo necessário à respectiva reforma com proventos integrais, correspondendo a 30 (trinta) anos de contribuição, se homem, e 25 (vinte e cinco) anos de contribuição, se mulher.
@@ -949,8 +937,6 @@ e) decorrido em cumprimento de pena privativa da liberdade, por sentença transi
 
 **Art. 27.** [...]
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 **§ 6°** […]
 
 a) [￾•] 6) Quadro de Oficiais Capelães (QOCap)
@@ -1002,8 +988,6 @@ XIII - indenização de risco de vida. (AC)
 **Art. 59.** VETADO.
 
 **Art. 60.** VETADO
-
-#Amazônia: Patrimônio dos Brasileiros
 
 **Art. 61.** Fica a Administração Pública Estadual responsável por enviar a essa Casa Legislativa, num prazo máximo de 90 (noventa) dias a contar da data da publicação desta Lei Complementar, projeto de lei que dispõe sobre a Lei de Promoção dos Militares Estaduais. (AC)
 
@@ -1268,8 +1252,6 @@ II - Ser transferida automaticamente para o serviço administrativo, mediante ap
 **§ 3º.** As Instituições Militares Estaduais ficam responsáveis por providenciar imediatamente o devido reconhecimento dos cursos de que trata a alínea e" do inciso "III" deste artigo." (AC)
 
 **§4°.** VETADO
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 XIX - auxílio reclusão, devido aos dependentes do militar preso e/ou por sentença transitada em julgado, desde que a pena não comine a perda do cargo militar, sendo devido a contar da data em que o segurado preso deixar de receber subsidio, e será mantido enquanto durar a prisão, obedecidas as disposições da legislação previdenciária; (AC)
 
@@ -1849,11 +1831,7 @@ e) o militar estadual que, intimado ou citado, for prestar, no período de folga
 
 **Art. 123-C.** O benefício previdenciário de reforma por ter sido julgado incapaz, definitivamente, para o serviço militar, terá seus efeitos financeiros a partir da data da publicação de portaria do diretor de concessão de benefício dos militares estaduais.
 
-**§ 1°** O militar estadual reformado por ter sido julgado incapaz, definitivamente, para o serviço militar será submetido à avaliação médica pela Junta Médica Militar, periódica e anual nos 5 (cinco) primeiros anos de
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
-reforma, para atestar a permanência das condições que lhe causaram a incapacidade laboral.
+**§ 1°** O militar estadual reformado por ter sido julgado incapaz, definitivamente, para o serviço militar será submetido à avaliação médica pela Junta Médica Militar, periódica e anual nos 5 (cinco) primeiros anos de reforma, para atestar a permanência das condições que lhe causaram a incapacidade laboral.
 
 **§ 2º** Havendo recusa do militar estadual em se submeter à perícia da Junta Médica Militar ou do IPER, será determinada a suspensão do pagamento de seus proventos até que seja efetivada a perícia.
 
@@ -1878,8 +1856,6 @@ a) [...]
 b) ter sido deferido o registro da candidatura a cargo eletivo, desde que conte com menos de 10 (dez) anos de efetivo serviço na Corporação Militar do Estado de Roraima, nos termos Constituição Federal;
 
 c) durante o estágio probatório, após processo regular, for considerado inapto para exercício do cargo. §§ 4° a 6°[…]
-
-"Amazônia: Patrimônio dos Brasileiros\*
 
 **Art. 45.** Adita-se parágrafo único ao art. 133 da Lei Complementar n° 194, de 13 de fevereiro de 2012, que passa a vigorar com a seguinte redação:
 
@@ -2040,8 +2016,6 @@ g) ao consumo de drogas ilícitas e/ou a prática de crimes.
 III - seja visível na hipótese do uso de uniforme que comporte camisa de manga curta e bermuda, correspondente ao uniforme operacional de verão.
 
 **§ 7º** O requisito disposto no inciso IV, não se aplica ao militar estadual da ativa da Polícia Militar ou do Corpo de Bombeiros Militar do Estado de Roraima que contar com menos de 20 (vinte) anos de Tempo de Efetivo Serviço. (AC) Parágrafo Unico - Aplicar-se-á os dispositivos deste artigo, aos militares estaduais da ativa, nos termos da regulamentação das Corporações.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 **Art. 2º** Da nova redação ao § 1° e acrescenta os §§ 4° ao 8° no art. 18 da Lei Complementar n° 194, de 13 de fevereiro de 2012, que passam a vigorar com a seguinte redação:
 
@@ -2495,8 +2469,6 @@ I - será convertida em pecúnia na passagem para a inatividade, a titulo de ind
 
 **§8°** Depois de completado o primeiro quinquênio, os períodos de licença especial não gozados pelo militar estadual que for licenciado a pedido ou ex-officio, demitido, exonerado, excluído ou falecido, serão convertidos em valor equivalente a 01 (uma) remuneração do militar estadual para cada mês a que possuir direito, vigente na data do pagamento, para cada mês que possuir direito (NR)
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 **Art. 24.** O artigo 79 da Lei Complementar n° 194, de 13 de fevereiro de 2012, que passa a vigorar com a seguinte redação:
 
 **Art. 79.** A licença para tratar de interesse particular é a autorização para afastamento total do serviço, concedida ao militar estadual estável, não podendo exceder 02 (dois) anos de afastamento. (NR)
@@ -2653,8 +2625,6 @@ III - No mínimo, 20 (vinte) anos de efetivo serviço na Polícia Militar do Est
 
 **Art. 34.** Inclui o artigo 115A da Lei Complementar n° 194, de 13 de fevereiro de 2012, que passa a vigorar com a seguinte redação:
 
-\*Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 115** A A transferência para a reserva remunerada com proventos proporcionais ao posto ou da graduação, a pedido, será concedida mediante requerimento do militar que conte no mínimo de 20 (vinte) anos, se homem, e 15 (quinze anos) anos, se mulher de serviço em Corporação Militar do Estado de Roraima.
 
 **§ 1º** O Militar poderá somar tempo de contribuição federal, estadual, municipal ou na iniciativa privada, para o cálculo dos proventos proporcionais.
@@ -2722,8 +2692,6 @@ IV - for sancionado à reforma administrativa disciplinar, nos termos do Código
 **§ 6º** Os proventos de reforma, reserva remunerada e pensão serão revistos na forma prevista na lei de previdência dos militares estaduais.
 
 **§ 7º** O militar reformado na forma do inciso IV deste artigo poderá retornar ativo mediante decisão administrativa devidamente ao serviço fundamentada.
-
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Bras
 
 **§ 8º** Na inatividade, o militar que venha a ser enquadrado em uma das situações descritas no art. 118 e seus parágrafos desta Lei Complementar, desde que declarado por Junta Médica Militar da Corporação, terá direito à revisão dos seus proventos, nas condições estabelecidas no art. 120.
 
@@ -2848,8 +2816,6 @@ e) o militar estadual que, intimado ou citado, for prestar, no período de folga
 **§ 3º** No transcurso dos primeiros 05 (cinco) anos de reforma por incapacidade, se for verificada, por intermédio de laudo médico-pericial da Junta Médica Militar, a cessação dos motivos de doença determinantes da reforma, cessar-se-á o benefício de reforma por incapacidade, retornando o militar estadual à situação anterior da reforma, nos termos do Estatuto dos Militares do Estado de Roraima.
 
 **§ 4º** O valor dos proventos da reforma por incapacidade definitiva do militar que necessitar da assistência permanente de outra pessoa será acrescido de 25% (vinte e cinco por cento).
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 **§ 5º** O acréscimo de que trata o parágrafo anterior:
 

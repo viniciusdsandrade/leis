@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que ee
-
-LEI foi publicada no DOE
-
-Nosta Dara, 211 12 12010 Vera dúva 5á Serêncía Executiva de Registro de Atos egislação da Casa Civil do Governado
-
-LEI N° 9.319 , DE 30 DE DEZEMBRO DE 2010
+LEI Nº 9.319, DE 30 DE DEZEMBRO DE 2010.
 
 AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
 

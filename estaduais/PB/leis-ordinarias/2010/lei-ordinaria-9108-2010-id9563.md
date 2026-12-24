@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos ins, que esta
-
-LEI foi publicada no DOE, nesse Cara 12012210
-
-Gerência Executiva de Registio de Airo e Legisiacão da Casa Civil de Governado
-
-\*
-
-LEI N° 9.108 ,DE 07 DE MAIO DE 2010
+LEI Nº 9.108, DE 07 DE MAIO DE 2010.
 
 AUTORIA: DEPUTADO ASSIS QUINTANS
 

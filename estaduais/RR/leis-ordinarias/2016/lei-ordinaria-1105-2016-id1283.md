@@ -34,5 +34,3 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz
 Palácio Augusto Antônio Marfins, 16 de setembro de 2016.
 
 Deputado Presidente da Assembleia Le a do Estado de Roraima
-
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 4009-5500 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.rr.leg.br

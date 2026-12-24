@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-é ert ifico, parâ bs devidos fins, que esta ~ foi publicada no DOE, nesta Data 9I 9 /Ot Gerência Executiva de Registro de Atoe e Legislaçf'to da Casa Civil do Governador
-
-LEI N• 8 . 327 ,DE 28 DE SETEMBRO DE2007
+LEI Nº 8.327, DE 28 DE SETEMBRO DE 2007.
 
 Altera a Lei n• 8.264, de 27 de junho de 2007, e dá outras providências.
 

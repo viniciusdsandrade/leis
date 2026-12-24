@@ -34,5 +34,3 @@ art. 254, parágrafo 69 do Regimento Interno" deste Poder, promulgo as seguintes
 Palácio Antônio Martins, em 5 de abril de 1993. y
 
 Deputado Airt Presidente da Assemblé ativa
-
-Praça do Centro Cívico n.° 202 - Centro — Fone: (095) 224-9424 Fax: 224-9272 Boa Vista Roraima

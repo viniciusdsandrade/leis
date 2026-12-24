@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1-085 DE 2 DE AGOSTO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Polícia Civil do Estado de Roraima, Crédito Suplementar no valor global de RS 243.637,11 (duzentos e quarenta e três mil, seiscentos e trinta e sete reais e onze centavos), para reforço de dotações constantes da Lei Orçamentária vigente.
@@ -88,5 +86,3 @@ CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00)
 1000.00.00 Receitas Correntes 243.637,11 1100.00.00 Receitas Tributária 243.637,11 1120.00.00 Taxas 243.637,11
 
 Total 243.637,11
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabineie (ggabgov.rr.gov.br

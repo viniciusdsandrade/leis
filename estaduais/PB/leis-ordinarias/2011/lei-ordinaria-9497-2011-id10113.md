@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.497, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, N••ta Data, 3-~L.1Q \_\_LJOl} C( /::Q,'Q, d4' L10 /:..;c,a/ G8r~nc::ia ExecuU'w'a de Registro de Alos';- Uglsla~o da Casa Civil do Governador
-
-ESTADO DA PARAiBA
-
-LEI N° 9,497 ,DE 27 DE outubro DE 2011 AUTORIA: DEPUTADO GENIVAL MATIAS
+AUTORIA: DEPUTADO GENIVAL MATIAS
 
 Institui em todos os estabelecimentos do Sistema Estadual de Educação, o Programa de Eusino sobre os Direitos do Consumidor.
 

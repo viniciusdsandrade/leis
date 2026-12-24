@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.590, DE 23 DE DEZEMBRO DE 2021
 
 Institui, no Estado de Roraima, o Dia do Profissional da Gastronomia, a ser celebrado anualmente no dia 11 de agosto, e dá outras providências.
@@ -65,8 +61,4 @@ sei! a Documento assinado eletronicamente por Antonio Denarium, Governador do Es
 
 Roraima, em 23/12/2021, às 22:20, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 3702568 e o código CRC A18E7ACS.
-
-13101.0004831/2021.42 3718701v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171300&infra\_sistema=100000100&infr... 2/:
+2/:

@@ -36,5 +36,3 @@ Art4° Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campos/RR, 15 de maio de 2006.
 
 OTTOMAR DE SOUSA PI Governador do Estado de
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

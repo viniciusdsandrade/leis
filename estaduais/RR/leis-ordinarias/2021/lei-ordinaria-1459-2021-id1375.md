@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 29/03/2021 SEI/GRR - 1584889 - Lei Ordin6ria
 
-Estado de Roraima 'Amaz6tlia: patrim6nio dos brasileiros''
-
 LEI N ' 1.459 DE 29 MARgo DE 2021
 
 Concede iseng5o do ICMS incidents nas operag6es e correspondences prestag6es de servigo de transports realizadas no imbito das mcdidas de prevent:io ao contagio e de enftentamento a pandemia causada polo novo agents do Caro/zav/rus fSHRS-Co r-2y.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN°70g DE 30 DE MARÇO DE 2009 s ••\*
 
 "Altera dispositivos da Lei n° 702, de 15 d| janeiro de 2009, que dispõe sobre os vencimentos dos cargos do Quadro de Pessoal do Podeg Legislativo e dá outras providências." 2 esa
@@ -38,5 +36,3 @@ Art. 6oEsta Lei entra em vigor na data de sua publicação.
 PalácioSenadorHélio Campos/RR, 30 de março de 2009.
 
 JOSÉ DE AÍíCHIETÁ JÚNIOR Governador flo Estado ide Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930

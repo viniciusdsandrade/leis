@@ -50,5 +50,3 @@ ililiDli i Palácio Antonio Martins - Praça do Centro Chiei, 202 - PA BA (095) 
 Palácio An 21 de maio de 1998.
 
 SÁ ente
-
-Palácio Antonio Martins - Praça do Centro Cívico, 202 - PABX (095) 623-1516 - Telefax (095) 623-1120 11111111 1 CEP: 69.301-350 Boa Vista Roraima Brasil

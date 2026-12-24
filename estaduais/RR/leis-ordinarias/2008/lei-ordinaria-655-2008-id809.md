@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 655 DE 11 DE ABRIL DE2008.
 
 "Dispõe sobre a criação da Olimpíada Escolar de § Literatura e Artes Plásticas." B IO

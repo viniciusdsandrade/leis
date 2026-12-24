@@ -63,8 +63,6 @@ Palácio Senador
 
 ANTON10 DENJ\RIUM Governador do Estado de Roraima 16101.001084/2020 .52 1268631vll
 
-® Governo do Estado de Roraima Casa Civil do Estado de Roraima 'Amazânia: património dos brasileiros"
-
 ANEXOI INCLUSÃO DE AÇÕES EM PROGjiAMAS 1. Secretaria Estadual de Educação e Desporto-SEED
 
 No Programa 80: Desenvolvimentoda Educação Básica Ações 2490 -- Remuneração dos Profissionais do Magistério do Ensino Fundamental Indígena -- FUNDEB 60%; Cód/Função: 12-Educação Cód/Subftlnção: 361- Ensino Fundamental Tipo: Atividade Unid. Executou: 17.601-FUNDEB Modo Implementação:Direta Produto: Proâssional Remunerado. Unidade de Medida: Pessoa Região: Estado Ano Metas Físicas 2021 1.687 2022 1.700 2023 1.700
@@ -123,8 +121,6 @@ ANO DESPESA CORjiENTE DESPESA DE CAPIT)ii l TOT:AL 2021 250.000.00 150.000.00 40
 
 16101.001084/2020 .52 1268641v3
 
-Governo do Estado de Roraima Casa Civil do Estado de Roraima 'Amazõnia: património dos brasileiros"
-
 ## ANEXO ll
 
 EXCLUSÃO DE AÇÕES
@@ -136,8 +132,6 @@ No Programa 54: Mais Emprego Ação 2085 -- Intermediação de Mão de Obra e Se
 No Programa 82: Gestão Ambiental e Promoção do Desenvolvimento Sustentável Ação 2391 -- Gestão de Florestas Públicas e Concessões Florestais. Unidade Executara: IACTI
 
 No Programa 90: Gestão de Infonnação, Estudo e Ação 2265 -- Estudos e Pesquisas Socioeconómicas Unidade Executou: SEPLAN 16101 .001084/2020 .52
-
-Governo do Estado de Roraima Casa Civil do Estado de Roraima 'Amazânia: património dos brasileiros"
 
 ## ANEXO lll
 

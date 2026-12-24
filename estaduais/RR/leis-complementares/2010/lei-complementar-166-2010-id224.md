@@ -43,8 +43,6 @@ Arit. 3" Cs ocunmmic dra; \_rreirti de A',:;ente Penitenciário do Estado dc Ror
 
 ArL 4° O ingresso iiii carao dei ai P,1 mciário do Estado de Roraima dar-se-á no Nível 1 da Classe A da Tabela de 1cniowinclite ,:e- }i'::in lte do Anexo Único desta Lei, mediant - apresentação de certificado de conclusáe de '.;ia no N'ft:',:lie, ou habilitação legal equivalente, emitido pok instituição autorizada por ;',1-gáo ca'iaia l, O .Jpiov;w:-in em co;1010,50 i -,áblico,
 
-Praça do Centro Cívico shr CEP: 0"):Ot Fone / Fax: 0'195) 2121-7920/2121-e
-
 GOVERNO DE RORAIIVIA
 
 Art. 5" O concurso público para provimento dos cargos criados por esta Lei será realizado cm 2 (duas) fases:
@@ -77,8 +75,6 @@ Art. 7' O Concurso Público para ingresso no Cargo de Agente Penitenciário ter�
 
 Art. ;3" O desenvolvimento do servidor na Carreira de que trata esta Lei far-se-á me ian progressão funcional e promoção, na :Forma prevista em Regulamento.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa vista-RB -- Brasil Fone / Fax: 0195) 2121-7926/2121-7930
-
 GOVErRNO IDE RORAIMA
 
 **§ 1°** Para os fins desta I.ei, progressão é a passagem do servidor para a Classe dc vencimento imediatamente superior dentro dc um mesmo nível e promoção, a passagem do servidor cio Ultimo padrão dc urna classe para o primeiro da classe imediatamente superior.
@@ -107,8 +103,6 @@ XII — exercer outras atividades que lhe Forem cometidas, compatíveis com o se
 
 **§ 1** 0 O porte de arma de fogo do Agente Penitenciário será regrado pela legislação vigente.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-330 !loa Vislo Prasil Fone / Fax: 0'195) 2121-7926/2121-7930
-
 GOVERIN) NORAIMA
 
 - ')" O Agente Penitenciário lotado em estabelecimento penal será hierarquicamente subordinado ao Diretor do respectivo esia;-)elecimento
@@ -133,8 +127,6 @@ Arl. 13. Aos integrantes da Carreira dc Agente Penitenciário do Estado de Rorai
 
 **Art. 14.** Somente poderá haver cessão de servidor ocupante de cargo da Carreira de que trata esta Lei para exereicio de cargo de provimento em comissão após 5 (cinco) anos de efetivo ex reíeiq no Sistema Penitenciário do Estado de Roraima.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-38O - Boa — Brasil Fone / Fax: 0\*\*(95) 2121-7926/2121-7330
-
 f.;OVERNO DE ROIRAIMA
 
 **Art. 15.** Será instituído e regulamentado prm/rarna de capacitação para os servidores ocupantes do cargo de Agente Penitcliciário a ser definido por ato do Chefe do Poder Executivo.
@@ -151,8 +143,6 @@ Palácio Senador Hélio Campos/RR, 16 ele julho dc 2010.
 
 ,3t1S1J:1 11)11i1 ,,1 1^le1litittlil"1 A .1Ià1OR Governador ielo Estad dc Roraima
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 Boa Visln-RR — Brasil Fone / Fax: 0"'(95) 2121-7926/2121-7930
-
 RORAIMA
 
 ANEXO ÚNICO DA LEI COMPLEMENTAR N" 166 DE 16 DE JULHO DE 2010.
@@ -162,5 +152,3 @@ TABELA DE SALÁRIOS - A(;EN'VE PENITENCIÁRIO DE POLICIA CIVIL
 CR,ASS VENCIMENTO NÍVEL BÁSICO (R$) 1 940,06 II 987,06 IH 1.042,69 IV 1.088,24 V 1.142,65 I 1.199,78 II 1.259,76 III 1.322,76 IV 1.388,90 V 1.458,34 1 1.531,26 11 1.607,82 III 1.688,21 IV 1.772,62 V 1.861,26 I 1.954,31 11 2.052,03
 
 N) III 2.154,63 IV 2.262,37 V 2.375,48
-
-Praça do Centro Cívico 5/00 • CEP: 69.301-380 • Boa Vista-PR Brasil Fone / Fax: 0\*\*(95) 2121-79213/2121-7930

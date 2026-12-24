@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10097"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10097/10097_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.485, de 27 de outubro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esla
+LEI Nº 9.485, DE 27 DE OUTUBRO DE 2011.
 
-t1
-
-LEI foi publicada no DOE. N•• . I/)01 'I t.O.t. , }. º' . 1.( .// /C< I C10 ,,,'" . Ger6ncia Executiva de Registro do Atos e LegislaçAo da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEr N° 9.485 , DE 27 DE OUTUBRO DE 2011 Al1TORIA: DEPUTADO CAIO ROBERTO
+Al1TORIA: DEPUTADO CAIO ROBERTO
 
 Institni a Semana Estadual da Paz uo Trânsito.
 

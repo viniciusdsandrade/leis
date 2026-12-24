@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os de dos lins 300 205
-
-\*0. LEI foi publicada e :
-
-Geroncia Executiva do Ragistro du Aic.1 Legisiação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.886 , DE 27 DE SETEMBRO DE 2012
+LEI Nº 9.886, DE 27 DE SETEMBRO DE 2012.
 
 AUTORIA: DEPUTADO BRANCO MENDES
 

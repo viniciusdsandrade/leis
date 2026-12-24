@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 9.386, DE 16 DE JUNHO DE 2011.
 
-LEI f oi publicada n o DOE, ~~, ~~\_.. \f.::. L .\_\_
-
-li N.~ '" \_J.\_\_ .\_t .... \_.\_.:. .. \_\_ gJ:1..0~ C1 '0\ Q c\ C:iHrt; l!l..o iu l:: ). I·.:U ti'f\J tio Registro do AIos o L8aislação C.1 CaiXI Civil ao GOVQlnaaor ESTADO DA PARAíBA
-
-LEI N° 9.386 ,DE 16 DE JUNHO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza remanejamento total ou parcial de dotações orçamentárias para suplementação de dotações vinculadas a despesas obrigatórias de caráter continuado e dá outras providências.
 

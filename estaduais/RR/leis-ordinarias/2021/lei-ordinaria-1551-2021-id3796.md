@@ -38,5 +38,3 @@ Art. 3' A identificação por meio do nome afetivo ocorrerá nos casosem que a c
 Art. 4' Esta lei entra em vigor na data de sua publicação
 
 Pa[ácio Antõnio Marfins, 23 de novembro de 202]
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima -- Brasil. cone (95) 4009-5500/5501 ALE-RR na íntemet: !!Uns://al.rr.lee.br/.

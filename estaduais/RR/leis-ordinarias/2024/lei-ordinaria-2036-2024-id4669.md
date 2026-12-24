@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.036, de 19 de agosto de 2024
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.036, DE 19 DE AGOSTO DE 2024.
 
 Dispõe sobre as diretrizes para a elaboração e execução da
@@ -45,8 +43,6 @@ VIII - as disposições finais.
 
 **Art. 2º** A elaboração e aprovação do Projeto de Lei Orçamentária para 2025 e a execução da respectiva lei deverão considerar as prioridades, metas e
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 1
-
 riscos fiscais constantes dos Anexos I, II e III desta lei.
 
 **Art. 3º** As prioridades da administração pública estadual para o exercício de 2025, atendidas as despesas que constituem obrigação constitucional ou legal do estado e as de funcionamento dos órgãos, fundos e entidades que integram os Orçamentos Fiscal e da Seguridade Social, correspondem às iniciativas do PPA 2024-2027 destacadas no Anexo I desta lei, para os quais será observado o seguinte:
@@ -67,11 +63,7 @@ II - serão ressalvadas, sempre que possível, as programações associadas ao P
 
 **§ 1º** Os órgãos e entidades da administração pública estadual deverão manter atualizados registros dos cadastros dos processos administrativos e judiciais passíveis de futuro desembolso financeiro no Sistema Integrado de Planejamento, Contabilidade e Finanças do Estado de Roraima (Fiplan), bem como dados relativos aos precatórios judiciários existentes na unidade respectiva.
 
-**§ 2º** A Procuradoria-Geral do Estado deverá manter relação das
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 2
-
-potenciais condenações judiciais e acordos judiciais e extrajudiciais, que imponham obrigações pecuniárias à Administração Direta e Indireta do Poder Executivo, enviando informações individualizadas sobre os valores e riscos de desembolso à Seplan até o dia 15 de abril de 2025.
+**§ 2º** A Procuradoria-Geral do Estado deverá manter relação das potenciais condenações judiciais e acordos judiciais e extrajudiciais, que imponham obrigações pecuniárias à Administração Direta e Indireta do Poder Executivo, enviando informações individualizadas sobre os valores e riscos de desembolso à Seplan até o dia 15 de abril de 2025.
 
 #### CAPÍTULO III DA ESTRUTURA E ORGANIZAÇÃO DOS ORÇAMENTOS
 
@@ -99,8 +91,6 @@ art. 22 da Lei n. 4.320, de 17 de março de 1964, observadas as alterações pos
 
 **Art. 8º** Para fins de integração do planejamento e orçamento, assim como de elaboração e execução dos orçamentos e dos seus créditos adicionais, a despesa orçamentária será especificada mediante a identificação do tipo de orçamento, das classificações institucional e funcional, da natureza da despesa, da estrutura programática discriminada em programa e projeto, atividade ou operação especial, de forma a dar transparência aos recursos alocados e aplicados para consecução dos objetivos e das metas governamentais correspondentes.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 3
-
 **Art. 9º** Considera-se Unidade Orçamentária (UO) o órgão, entidade ou fundo da administração pública estadual direta e indireta, a que serão consignadas dotações na Lei Orçamentária Anual ou em seus créditos adicionais para a execução das ações integrantes do Programa de Trabalho aprovado pelos referidos atos.
 
 **Parágrafo único.** As dotações destinadas ao atendimento de despesas ou encargos da administração pública estadual que não sejam específicos de determinado órgão ou secretaria ou cuja gestão e controle centralizados e que atendam ao interesse da Administração, com vistas à sua melhor gestão financeira e patrimonial, serão alocadas na Unidade Orçamentária 22102 - Operações Especiais, sob gestão da Secretaria de Estado da Fazenda.
@@ -124,8 +114,6 @@ II - GND 2 - Juros e Encargos da Dívida;
 III - GND 3 - Outras Despesas Correntes;
 
 IV - GND 4 - Investimentos;
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 4
 
 IV - GND 4 - Investimentos;
 
@@ -151,11 +139,7 @@ VI - GND 6 - Amortização da Dívida.
 
 ##### Seção I Das Diretrizes Gerais
 
-**Art. 12.** O Projeto de Lei Orçamentária Anual 2025 será elaborado com
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 5
-
-observância às diretrizes estabelecidas nesta lei, à Constituição do Estado, à Lei Federal n. 4.320, de 17 de março de 1964, e à Lei Complementar Federal n. 101, de 4 de maio de 2000.
+**Art. 12.** O Projeto de Lei Orçamentária Anual 2025 será elaborado com observância às diretrizes estabelecidas nesta lei, à Constituição do Estado, à Lei Federal n. 4.320, de 17 de março de 1964, e à Lei Complementar Federal n. 101, de 4 de maio de 2000.
 
 **Art. 13.** Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos Poderes Legislativo e Judiciário, Ministério Público, Defensoria Pública, Tribunal de Contas e Ministério Público de Contas, ser-lhes-ão entregues até o dia 20 de cada mês, em duodécimos.
 
@@ -179,11 +163,7 @@ VI - outras despesas administrativas, investimentos e inversões financeiras.
 
 **Parágrafo único.** Os recursos oriundos de contratos, convênios ou outros ajustes serão programados de acordo com o estabelecido nos respectivos termos, independentemente da ordem de prioridade prevista neste artigo.
 
-**Art. 15.** A programação das ações de investimento e finalísticas da administração pública direta e indireta, na Lei Orçamentária e em seus créditos adicionais, além do atendimento às prioridades e metas estabelecidas nesta lei,
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 6
-
-deverá considerar aquelas definidas na Lei do Plano Plurianual, devendo, ainda, observar o disposto na Lei Complementar n. 101, de 4 de maio de 2000, quanto às seguintes regras:
+**Art. 15.** A programação das ações de investimento e finalísticas da administração pública direta e indireta, na Lei Orçamentária e em seus créditos adicionais, além do atendimento às prioridades e metas estabelecidas nesta lei, deverá considerar aquelas definidas na Lei do Plano Plurianual, devendo, ainda, observar o disposto na Lei Complementar n. 101, de 4 de maio de 2000, quanto às seguintes regras:
 
 I - não será consignada dotação para investimento com duração superior a um Exercício Financeiro que não esteja previsto no Plano Plurianual ou em
 
@@ -211,11 +191,7 @@ V - outras despesas administrativas e operacionais;
 
 VI - investimentos e inversões financeiras.
 
-**§ 1º** O atendimento total de uma das despesas referidas neste artigo,
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 7
-
-com recursos do Tesouro Estadual, deverá ser compensado com a alocação de recursos próprios, para cobrir o outro tipo de despesa subsequente, observada a ordem de prioridades estabelecida.
+**§ 1º** O atendimento total de uma das despesas referidas neste artigo, com recursos do Tesouro Estadual, deverá ser compensado com a alocação de recursos próprios, para cobrir o outro tipo de despesa subsequente, observada a ordem de prioridades estabelecida.
 
 **§ 2º** Os recursos oriundos de contratos, convênios ou outros ajustes serão programados em conformidade com o previsto nos termos pertinentes.
 
@@ -243,8 +219,6 @@ IV - sentenças judiciais transitadas em julgado constantes de precatórios judi
 
 **Art. 19.** A Lei Orçamentária Anual para o exercício financeiro de 2025 poderá fixar a despesa em valor superior à receita estimada, estabelecendo meta de déficit primário para o exercício de 2025 e fixando, em caráter indicativo, as metas para os exercícios de 2026 e 2027, conforme demonstrado nos Anexos II e III desta
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 8
-
 lei.
 
 **§ 1º** Fica o Poder Executivo autorizado a adotar medidas com vistas a eliminar o déficit projetado, ao buscar redução do crescimento das despesas obrigatórias, revisão e aperfeiçoamento dos programas estaduais de benefícios tributários, bem como promover processo de revisão sistemática de gastos e avaliar oportunidades e mecanismos alternativos de financiamentos das despesas públicas.
@@ -262,8 +236,6 @@ lei.
 **§ 1º** VETADO.
 
 **§ 2º** Para fins de consolidação e encaminhamento da Proposta Orçamentária do Estado à Assembleia Legislativa, observadas as disposições desta lei, os Poderes Executivo, Legislativo e Judiciário, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas deverão:
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 9
 
 I- adotar os procedimentos de elaboração dos orçamentos estabelecidos para a administração pública estadual pelo Órgão Central de Planejamento Estadual;
 
@@ -286,8 +258,6 @@ II - emendas parlamentares coletivas de execução obrigatória, em montante cor
 ###### Subseção I Das Emendas ao Projeto de Lei Orçamentária
 
 **Art. 29.** As propostas de emendas ao Projeto de Lei Orçamentária
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 10
 
 Anual ou aos projetos que o modifiquem, somente podem ser aprovadas caso:
 
@@ -317,11 +287,7 @@ b) com os dispositivos de texto do Projeto de Lei.
 
 **Parágrafo único.** Considera-se equitativa a execução das programações de caráter obrigatório que observe critérios objetivos e imparciais e que atenda de forma igualitária e impessoal às emendas apresentadas, independentemente da autoria.
 
-**Art. 32.** As emendas parlamentares impositivas não serão de execução
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 11
-
-obrigatória nos casos de impedimentos de ordem técnica.
+**Art. 32.** As emendas parlamentares impositivas não serão de execução obrigatória nos casos de impedimentos de ordem técnica.
 
 **§ 1º** Serão considerados impedimentos de ordem técnica:
 
@@ -351,8 +317,6 @@ art. 166-A, inciso I, da Constituição da República e do art. 113-A, inciso I,
 
 I - Unidade Orçamentária 20601 – Fundo Estadual de Saúde, no caso das emendas individuais impositivas destinadas a ações e serviços públicos de saúde, nos termos do art. 166, § 9º, da Constituição da República;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 12
-
 II - Unidade Orçamentária 22102 - Operações Especiais, nos demais casos de emendas individuais impositivas não classificadas no inciso I do caput deste artigo.
 
 **Art. 36.** Na hipótese de emendas individuais alocadas na forma do inciso I do art. 35, a transferência dos recursos dar-se-á mediante transferência fundo a fundo, sendo creditada diretamente no respectivo Fundo Municipal de Saúde.
@@ -374,8 +338,6 @@ I - início de construção, ampliação, reforma, aquisição e locações ou a
 II - aquisição de mobiliário e equipamento para unidades residenciais de representação funcional, exceto para as ocupadas pelo governador e pelo vice-governador do estado, e dos titulares dos demais Poderes, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas;
 
 III - clubes e associações de servidores ou quaisquer outras entidades congêneres, excetuadas creches e escolas para o atendimento pré-escolar, bem como as entidades de utilidade pública estadual com finalidade voltada ao amparo dos trabalhadores da defesa social;
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 13
 
 IV - compra de títulos públicos por parte de órgãos da Administração Indireta estadual, exceto para atividades legalmente atribuídas ao órgão;
 
@@ -405,8 +367,6 @@ b) à custa de anulação de dotações destinadas a projetos em andamento.
 
 **Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentária financeira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 14
-
 ###### Subseção III Das Disposições sobre Precatórios
 
 **Art. 47.** O Projeto e a Lei Orçamentária para o exercício de 2025 contemplarão o pagamento de precatórios judiciários, na forma do disposto na Constituição da República e em suas respectivas Emendas Constitucionais, observadas ainda as normas específicas que tratam da matéria.
@@ -428,8 +388,6 @@ II - certidão de que não tenham sido opostos embargos ou qualquer impugnação
 **Art. 49.** O Poder Judiciário, sem prejuízo do envio das relações dos dados cadastrais dos precatórios aos órgãos ou entidades devedoras, encaminhará à Secretaria de Estado de Planejamento e Orçamento, até o dia 12 de agosto de 2024, a relação dos débitos oriundos de sentenças transitadas em julgado constantes de precatórios judiciários apresentados até 2 de abril, visando sua inclusão na Proposta Orçamentária de 2025, conforme determina o art. 100, da Constituição da República, discriminada por órgão da Administração Direta, autarquias e fundações e por grupo de despesas, conforme estabelecido nos arts. 10 e 11 desta lei, especificando:
 
 I - número do processo;
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 15
 
 II - número do precatório;
 
@@ -455,8 +413,6 @@ V - valor do precatório a ser pago.
 
 **§ 3º** A contrapartida do município deverá ser exclusivamente financeira e será estabelecida em termos percentuais do valor previsto no instrumento de transferência voluntária, tendo como limite mínimo 2% (dois por cento) do valor total a ser pactuado.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 16
-
 **Art. 51.** O ato de entrega dos recursos a outro ente federativo a título de transferência voluntária é caracterizado no momento da assinatura do convênio ou instrumento congênere e dos aditamentos que impliquem aumento dos valores a serem transferidos, e não se confunde com as efetivas liberações financeiras, que devem obedecer ao respectivo cronograma de desembolso.
 
 **§ 1º** A regularidade do ente federativo beneficiário deverá ser verificada quando da assinatura dos instrumentos a que se refere o caput deste artigo.
@@ -477,11 +433,7 @@ III - acompanhar e controlar a execução das ações desenvolvidas com os recur
 
 ###### Subseção V Das Transferências para o Setor Privado
 
-**Art. 53.** A destinação de recursos orçamentários às entidades privadas sem fins lucrativos a título de subvenções sociais, contribuições ou auxílios, que estejam consignados na Lei Orçamentária e em seus créditos adicionais, deverá observar a Lei Federal n. 13.019, de 31 de julho de 2014 e suas alterações,
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 17
-
-regulamentada pelo Decreto Estadual n. 32.112 de 26 de abril de 2022, que dispõe sobre o regime jurídico das parcerias entre a administração pública e as Organizações da Sociedade Civil.
+**Art. 53.** A destinação de recursos orçamentários às entidades privadas sem fins lucrativos a título de subvenções sociais, contribuições ou auxílios, que estejam consignados na Lei Orçamentária e em seus créditos adicionais, deverá observar a Lei Federal n. 13.019, de 31 de julho de 2014 e suas alterações, regulamentada pelo Decreto Estadual n. 32.112 de 26 de abril de 2022, que dispõe sobre o regime jurídico das parcerias entre a administração pública e as Organizações da Sociedade Civil.
 
 **Parágrafo único.** Para fins do disposto no caput deste artigo, entende-se por:
 
@@ -503,8 +455,6 @@ I - termo de fomento ou de colaboração.
 
 **§ 3º** A destinação de recursos à entidade privada não será permitida nos casos em que o agente político dos Poderes Executivo, Legislativo e Judiciário, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas, tanto quanto dirigente de órgão ou entidade da Administração pública, de qualquer esfera governamental, ou seu cônjuge ou companheiro, bem como parente em linha reta, colateral ou por afinidade, até o segundo grau, seja integrante de seu quadro dirigente, ressalvados os casos em que a nomeação decorra de previsão legal.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 18
-
 **Art. 55.** É facultado ao estado firmar instrumentos de cooperação com órgãos e entidades públicas e com entidades privadas, com ou sem transferência de recursos, visando ao incentivo do desenvolvimento científico, da pesquisa, da capacitação científica e tecnológica e da inovação, nos termos dos arts. 218 a 219-B da Constituição da República.
 
 ##### Seção II Das Diretrizes dos Orçamentos Fiscal e da Seguridade Social
@@ -521,11 +471,7 @@ Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / p
 
 ##### Seção III Das Diretrizes do Orçamento de Investimento das Empresas
 
-**Art. 58.** O orçamento de investimento compreenderá as empresas em
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 19
-
-que o estado, direta ou indiretamente, detenha a maioria do capital social com direito a voto e que recebam recursos do Tesouro Estadual por uma das seguintes formas:
+**Art. 58.** O orçamento de investimento compreenderá as empresas em que o estado, direta ou indiretamente, detenha a maioria do capital social com direito a voto e que recebam recursos do Tesouro Estadual por uma das seguintes formas:
 
 I - participação acionária;
 
@@ -547,11 +493,7 @@ III - integração de recursos financeiros a fundo de investimento gerido por Ag
 
 **Art. 61.** Se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o cumprimento das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais, os Poderes, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas do Estado promoverão, por ato próprio e nos montantes necessários, nos trinta dias subsequentes, limitação de empenho e movimentação financeira, de forma proporcional à queda de arrecadação estimada.
 
-**§ 1º** Na hipótese prevista no caput deste artigo, o Poder Executivo comunicará aos demais Poderes e Órgãos o montante que corresponder a cada um na limitação de empenho e movimentação financeira, acompanhado de memória de
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 20
-
-cálculo e da justificação do ato, explicitando os riscos fiscais envolvidos.
+**§ 1º** Na hipótese prevista no caput deste artigo, o Poder Executivo comunicará aos demais Poderes e Órgãos o montante que corresponder a cada um na limitação de empenho e movimentação financeira, acompanhado de memória de cálculo e da justificação do ato, explicitando os riscos fiscais envolvidos.
 
 **§ 2º** Os Poderes, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas publicarão ato estabelecendo os montantes que, calculados na forma definida no caput deste artigo, caberão aos respectivos órgãos na limitação de empenho e de movimentação financeira, discriminados por ação orçamentária.
 
@@ -575,11 +517,7 @@ V - ajustes na codificação orçamentária, decorrentes da necessidade de adequ
 
 **Parágrafo único.** As alterações a que se refere este artigo também poderão ocorrer quando da abertura de créditos suplementares autorizados na Lei Orçamentária.
 
-**Art. 64.** Ato do Poder Executivo poderá transpor, remanejar, transferir ou utilizar, total ou parcialmente, as dotações orçamentárias aprovadas na Lei Orçamentária de 2025 e nos créditos adicionais, em decorrência da extinção, transformação, transferência, incorporação ou do desmembramento de órgãos e entidades, bem como de alterações de suas competências ou atribuições, inclusive mediante a criação ou a alteração de ações orçamentárias ou de seus atributos,
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 21
-
-títulos, descritores, metas e objetivos, detalhamento por esfera orçamentária, GND, fontes de recursos, modalidades de aplicação e identificadores de uso.
+**Art. 64.** Ato do Poder Executivo poderá transpor, remanejar, transferir ou utilizar, total ou parcialmente, as dotações orçamentárias aprovadas na Lei Orçamentária de 2025 e nos créditos adicionais, em decorrência da extinção, transformação, transferência, incorporação ou do desmembramento de órgãos e entidades, bem como de alterações de suas competências ou atribuições, inclusive mediante a criação ou a alteração de ações orçamentárias ou de seus atributos, títulos, descritores, metas e objetivos, detalhamento por esfera orçamentária, GND, fontes de recursos, modalidades de aplicação e identificadores de uso.
 
 **Art. 65.** O chefe do Poder Executivo poderá delegar, total ou parcialmente, ao secretário de Estado de Planejamento e Orçamento, as alterações orçamentárias referentes à transposição, o remanejamento ou à transferência de recursos a que se refere o § 5º do art. 167 da Constituição da República, vedada a subdelegação.
 
@@ -609,8 +547,6 @@ decreto governamental.
 
 **Art. 70.** As despesas totais com pessoal dos Poderes Executivo,
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 22
-
 Legislativo e Judiciário, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas observarão, além da legislação pertinente em vigor, os limites previstos na Lei Complementar n. 101, de 4 de maio de 2000.
 
 **§ 1º** As propostas orçamentárias referentes ao grupo “Pessoal e Encargos Sociais” serão calculadas com base na despesa com a folha de pagamento, considerando a despesa referente ao exercício 2024 e eventuais acréscimos gerais, alterações de planos de carreiras e admissões para preenchimento de cargos.
@@ -631,8 +567,6 @@ II - houver dotação orçamentária suficiente para atender às despesas corres
 
 **§ 1º** Não se considera como substituição de servidores e empregados públicos, para efeito do caput deste artigo, os contratos de terceirização que tenham por objeto a execução indireta de atividades que, não representando relação direta de emprego, preencham simultaneamente as seguintes condições:
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 23
-
 I - sejam acessórias, instrumentais ou complementares aos assuntos que constituem área de competência legal e regulamentar do órgão ou entidade;
 
 II - não sejam inerentes às categorias funcionais abrangidas por plano de cargos do quadro de pessoal do órgão ou entidade, salvo expressa disposição legal em contrário, ou quando se tratar de cargo ou categoria em extinção.
@@ -650,8 +584,6 @@ II - não sejam inerentes às categorias funcionais abrangidas por plano de carg
 #### CAPÍTULO VI DA POLÍTICA DE APLICAÇÃO DE RECURSOS PELAS AGÊNCIAS FINANCEIRAS OFICIAIS DE FOMENTO
 
 **Art. 75.** A concessão de crédito, mediante financiamento e prestação de garantias, fianças ou avais, por Agência Financeira Oficial de Fomento do Estado, além da sua compatibilização com as diretrizes do Plano Plurianual, observará as seguintes linhas de aplicações:
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 24
 
 I - fomento ao microcrédito, para pessoas físicas e/ou pessoas jurídicas, mediante a ampliação da oferta de crédito produtivo, possibilitando a manutenção e ampliação das alternativas de trabalho para a população com dificuldade de acesso a créditos junto a instituições financeiras;
 
@@ -672,8 +604,6 @@ VIII - apoio a projetos de implantação, expansão, modernização ou relocaliz
 IX - apoio à pecuária de leite, sob os critérios de sustentabilidade, em municípios de inequívoca vocação, além do incentivo à implantação de agroindústrias e cooperativas e melhoria das já existentes, bem como agroindustrialização dos derivados de origem vegetal e animal no âmbito das associações, empresas, cooperativas e de produtores individuais.
 
 **Parágrafo único.** Os projetos e empreendimentos apoiados pela Agência de Fomento devem gerar benefícios diretos e mensuráveis para o estado e sua população, atendendo aos requisitos de geração de emprego e renda, preservação e melhoria do meio ambiente, modernização e ampliação das atividades econômicas formais e informais no estado, de acordo com os preceitos estabelecidos no portfólio de produtos vigente da Agência de Fomento, bem como especificações nos projetos em parceria, convênio e/ou cooperação técnica.
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 25
 
 #### CAPÍTULO VII DAS DISPOSIÇÕES SOBRE ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA DO ESTADO E MEDIDAS PARA INCREMENTO DA RECEITA
 
@@ -703,8 +633,6 @@ III - quando atendidos demais requisitos constantes da Lei Complementar n. 101, 
 
 #### CAPÍTULO VIII
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 26
-
 DAS DISPOSIÇÕES FINAIS
 
 **Art. 78.** Para cumprimento do disposto no art. 42 da Lei Complementar n. 101, de 4 de maio de 2000, considera-se:
@@ -727,8 +655,6 @@ II - compromissadas, no caso de despesas relativas à prestação de serviços j
 
 Lei Orçamentária de 2025, a despesa executada na forma do caput deste artigo.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 27
-
 **Art. 82.** Esta lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos/RR, 19 de agosto de 2024.
@@ -736,14 +662,6 @@ Palácio Senador Hélio Campos/RR, 19 de agosto de 2024.
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 19/08/2024, às 17:47, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14025064 e o código CRC 058A78FD.
-
-16101.000640/2024.05 14104285v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 28
-
-Governo do Estado de Roraima Casa Civil do Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
 ANEXO I PRIORIDADES DA ADMINISTRAÇÃO PÚBLICA ESTADUAL 2025
 
@@ -771,15 +689,9 @@ QUADRO: PRIORIDADES DA ADMINISTRAÇÃO PÚBLICA ESTADUAL – 2025
 
 METAS FÍSICAS PROGRAMA AÇÕES UNIDADE DE QUANTIDADE MEDIDA EIX O - DESENVOLVIMENTO SUSTENTÁVEL • Defesa sanitária animal Unidade 19.800 • Inspeção e fiscalização de produtos Unidade 1.732 Defesa agropecuária de origem animal • Serviços de inspeção e fiscalização Unidade 261.882 vegetal • Incentivo à aquisição da produção agropecuária, extrativista, florestal e Tonelada 1.053 agroindustrial • Organização da produção e abastecimento de centrais de Tonelada 10 distribuição de produtos da Abastecimento agricultura familiar agroalimentar • Suporte a comercialização da produção agropecuária, extrativista, Tonelada 30.028 florestal e agroindustrial • Suporte ao processamento de identificação da produção Tonelada 484 agropecuária, extrativista, florestal e agroindustrial • Georreferenciamento e titulação de Unidade 1.115 lotes em áreas rurais Regularização • Gestão e regularização de áreas de Unidade 1.360 fundiária propriedade do estado • Implementação da Política de Unidade 1.500 Colonização e de Assentamento • Apoio à produção e difusão de Pessoa 3.000 tecnologias agropecuárias Assistência técnica e • Fortalecimento das unidades de Unidade 50 extensão rural assistência técnica e extensão rural • Implementação dos serviços de Pessoa 42 assistência técnica e extensão rural • Apoio financeiro ao setor produtivo Unidade 250 (Funder)
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 29
-
 • Apoio às unidades de produção, Unidade 10 industrialização e mineração • Desenvolvimento da agroindústria Unidade 4 familiar • Estímulo à Geração de Negócios e à Competitividade dos Setores Unidade 1.200 Produtivos • Fomentar a criação de startups e negócios inovadores, a Unidade 12 transformação digital, e o empreendedorismo inovador • Fomento ao desenvolvimento Desenvolvimento dos Unidade 700 sustentável dos setores produtivos setores produtivos • Fortalecimento ao Unidade 752 empreendedorismo • Fortalecimento do associativismo, cooperativismo e empreendimentos Unidade 20 rurais • Implementação do Programa de Desenvolvimento do Turismo em Unidade 15 Roraima - Prodetur/RR • Implementação do Programa de Unidade 15 Regionalização do Turismo • Promoção e desenvolvimento Unidade 96 industrial e agroindustrial • Promoção e desenvolvimento dos Pessoa 100 setores de comércio e serviços • Apoio ao desenvolvimento da Pessoa 880 produção animal • Apoio ao desenvolvimento da Pessoa 1.603 produção vegetal • Desenvolvimento de projetos de Unidade 108 irrigação e drenagem Desenvolvimento e fortalecimento da • Gestão da Política Estadual do Pessoa 1.500 agropecuária Agronegócio • Implantação de projetos de fortalecimento de novas técnicas Unidade 11 para o extrativismo sustentável • Recuperação de áreas degradadas e apoio a projetos de sistemas Unidade 2 agroflorestais • Apoio ao Sistema Estadual de Unidade 15 Unidade de Conservação (Seuc/RR) • Desenvolvimento florestal Unidade 15 sustentável Gestão ambiental e • Gestão do Cadastro Ambiental Unidade 550 promoção do Rural desenvolvimento • Gestão do monitoramento e Unidade 219 sustentável fiscalização ambiental • Gestão dos recursos hídricos Unidade 950 • Gestão e controle florestal Hectare 21.000 • Licenciamento e gestão ambiental Unidade 798 • Promoção da educação ambiental Unidade 26 • Articulação de programas sociais e Unidade 247 ambientais aos povos indígenas • Fomento às atividades produtivas Gestão das políticas autossustentáveis em Terras Unidade 369 de Indígenas etnodesenvolvimento • Promoção da identidade étnica e patrimônio sociocultural dos povos Unidade 81 indígenas EIX O - EDUCAÇÃO • Adequação da rede física da Desenvolvimento da Pessoa 20.000 educação profissional educação profissional • Manutenção e fortalecimento da Unidade 8 educação profissional • Capacitação e habilitação de Pessoa 1.400 profissionais para a educação Qualificação de • Habilitação e capacitação de profissionais para a Pessoa 50 profissionais do Ierr educação • Qualificação de profissionais para Pessoa 5.708 educação básica • Apoio a eventos desportivos e de Unidade 24 lazer comunitário Desenvolvimento do • Fortalecimento do desporto escolar Unidade 10 desporto e do lazer • Manutenção e implementação das Unidade 10 unidades desportivas • Reforma de unidades desportivas Unidade 8 • Atividade de extensão, graduação Pessoa 2.800 e pós-graduação • Desenvolvimento do ensino Pessoa 1.550 superior • Fortalecimento e manutenção dos Desenvolvimento da centros multimídias para a educação Percentual 20 educação superior à distância • Incentivo a pós-graduação e Unidade 80 pesquisa científica docente e discente • Realização de cursos de extensão Pessoa 900 universitária • Ampliação de unidades educacionais de ensino fundamental Unidade 5 indígena • Ampliação de unidades Unidade 5 educacionais do ensino fundamental • Ampliação de unidades educacionais do ensino médio Unidade 10 indígena • Ampliação de unidades Unidade 10 educacionais e de apoio pedagógico • Construção de unidades Unidade 4 educacionais do ensino fundamental • Construção de unidades educacionais do ensino fundamental Unidade 5 indígena • Construção de unidades Unidade 1 educacionais do ensino médio • Construção de Unidades Educacionais do Ensino Médio Unidade 10 Indígena • Construção de unidades Unidade 10 educacionais e de apoio pedagógico • Construção de unidades educacionais e de apoio pedagógico - Unidade 2 ensino fundamental indígena
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 30
-
 • Construção de unidades educacionais e de apoio pedagógico - Unidade 2 ensino médio indígena • Construção de unidades educacionais e de apoio pedagógico Unidade 5 do ensino fundamental • Fortalecimento da educação Pessoa 1.692 especial para educação básica • Fortalecimento da educação de jovens e adultos para educação Pessoa 7.952 básica • Fortalecimento do ensino médio Pessoa 21.363 • Gestão da Política Educacional Pessoa 23.018 • Manutenção e fortalecimento da educação básica e assistência ao Pessoa 32.369 educando • Manutenção e fortalecimento da 1.956 educação especial • Manutenção e fortalecimento da Pessoa 6.394 educação de jovens e adultos • Manutenção e fortalecimento do Pessoa 32.902 ensino fundamental • Manutenção e fortalecimento do Pessoa 12.927 ensino fundamental indígena • Manutenção e fortalecimento do Pessoa 15.162 ensino fundamental indígena • Manutenção e fortalecimento do Pessoa 23.018 ensino médio • Manutenção e fortalecimento do Pessoa 20.604 ensino médio indígena • Manutenção e fortalecimento do Pessoa 3.168 ensino médio indígena • Reforma de unidades educacionais Unidade 5 do ensino fundamental Desenvolvimento da • Reforma de unidades educacionais Unidade 5 educação básica do ensino fundamental indígena • Reforma de unidades educacionais Unidade 1 do ensino médio • Reforma de unidades educacionais Unidade 10 do ensino médio indígena • Reforma de unidades educacionais Unidade 10 e de apoio pedagógico • Reforma de unidades educacionais e de apoio pedagógico do ensino Unidade 2 fundamental • Reforma de unidades educacionais e de apoio pedagógicos - ensino Unidade 2 fundamental indígena • Reforma de unidades educacionais e de apoio pedagógicos - ensino Unidade 5 médio indígena • Remuneração do pessoal técnico administrativo do ensino fundamental Pessoa 1.234 - 30% • Remuneração do pessoal técnico administrativo do ensino fundamental Pessoa 100 (Fundeb) - 30%. • Remuneração do pessoal técnico administrativo do ensino fundamental Pessoa 110 indígena - (Fundeb) 30% • Remuneração do pessoal técnico administrativo do ensino fundamental Pessoa 25 indígena (Fundeb) - 30%. • Remuneração do pessoal técnico Pessoa 653 administrativo do ensino médio - 30% • Remuneração do pessoal técnico administrativo do ensino médio Pessoa 50 (Fundeb) - 30% • Remuneração do pessoal técnico administrativo do ensino médio Pessoa 15 indígena -(Fundeb) 30% • Remuneração do pessoal técnico administrativo do ensino médio Pessoa 10 indígena (Fundeb) - 30% • Remuneração dos profissionais do magistério de ensino fundamental - Pessoa 4.379 70% • Remuneração dos profissionais do magistério do ensino fundamental Pessoa 600 (Fundeb) - 70% • Remuneração dos profissionais do magistério do ensino fundamental Pessoa 3.077 indígena (Fundeb) - 70% • Remuneração dos profissionais do magistério do ensino fundamental Pessoa 100 indígena (Fundeb) - 70% • Remuneração dos profissionais do Pessoa 2.248 magistério do ensino médio - 70% • Remuneração dos profissionais do magistério do ensino médio (Fundeb) Pessoa 200 - 70% • Remuneração dos profissionais do magistério do ensino médio Pessoa 367 indígena (Fundeb) - 70% • Remuneração dos profissionais do magistério do ensino médio indígena Pessoa 50 (Fundeb) - 70% EIX O - SEGURANÇA • Ações sociais do Corpo de Pessoa 12.400 Bombeiro Militar de Roraima • Construção das unidades de Unidade 1 Bombeiros Militares Prevenção, combate • Execução das atividades de defesa Unidade 4 a sinistro e defesa civil civil ao cidadão • Prevenção e combate a sinistros Unidade 9.300 • Suporte pré-hospitalar e proteção à Pessoa 3.000 vida • Valorização profissional e qualidade Pessoa 6.900 de vida • Aparelhamento de unidades Gestão do sistema Unidade 8 prisionais penitenciário • Manutenção do sistema de prisional Pessoa 5.664 • Ações sociais da PMRR Pessoa 7.469 • Desenvolvimento de políticas de segurança pública, prevenção e Percentual 25
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 31
 
 enfrentamento à criminalidade • Educação para o trânsito Unidade 240 • Emissão e renovação da carteira Unidade 48.000 nacional de habilitação • Formação, aperfeiçoamento e especialização dos profissionais da Pessoa 1.300 segurança pública e defesa social • Gestão das políticas de segurança Unidade 3 pública Segurança e defesa • Gestão de políticas de garantia dos do cidadão Pessoa 2.330 direitos do cidadão • Gestão de projetos de Unidade 3 fortalecimento da cidadania • Implementação dos serviços de Pessoa 5.000 saúde da Policlínica da Polícia Militar • Licenciamento de veículos Unidade 195.000 • Perícia criminal Unidade 23.000 • Policiamento preventivo Pessoa 55.100 • Polícia Judiciária Civil Unidade 260.000
 
@@ -787,17 +699,11 @@ enfrentamento à criminalidade • Educação para o trânsito Unidade 240 • E
 
 EIX O - SAÚDE • Implementação das políticas de Unidade 1.000 vigilância sanitária Vigilância em saúde • Implementação de ações das vigilâncias Epidemiológica e Ambiental Percentual 70 para a prevenção e o controle de doenças • Ampliação de unidades de saúde Percentual 70 • Aparelhamento de unidades de Unidade 2 saúde • Assistência especializada em saúde Unidade 3.900.000 • Assistência farmacêutica e insumos Unidade 600.000 estratégicos Atenção integral à • Atenção em Urgência e Emergência Unidade 78.000 saúde • Construção de unidades de saúde Percentual 70 • Fortalecimento da atenção primária Unidade 13.000 à saúde • Reforma de unidades de saúde Percentual 70 • Regulação em saúde integrada aos Unidade 14 serviços do SUS • Formulação e implementação da Unidade 13 Política de Saúde • Gestão do processo de regionalização e descentralização da Unidade 13 Gestão da Política de saúde Saúde • Recursos de Emendas Parlamentares na modalidade Unidade 1 transferências especiais destinadas a ações de saúde EIX O - BEM ESTAR • Apoio à produção cultural Unidade 1 • Execução das atividades do Museu Proteção, produção Unidade 3 Integrado de Roraima (Mirr) e difusão cultural • Fomento à difusão cultural Unidade 30 • Proteção do patrimônio cultural Unidade 1 • Apoio das atividades do setor Unidade 500 Programa Estadual habitacional de Habitação • Construção e melhoria de unidades Unidade 1.700 habitacionais • Fomento a geração de trabalho, Pessoa 4.425 emprego e renda • Fortalecimento da Política do Pessoa 17.400 Mais Emprego Trabalho • Implementação da qualificação social e profissional para o Pessoa 160 trabalhador formal e informal • Cofinanciamento de ações da proteção social especial em parceria Unidade 15 com outros órgãos Proteção Social • Execução de atividades na área de Especial defesa dos direitos dos migrantes e Pessoa 182 refugiados • Fortalecimento dos serviços de Pessoa 1.367 Proteção Social Especial • Construção de Unidades de Unidade 1 Fiscalização e Aferição do IPEMRR Proteção e • Defesa dos interesses do segurança ao Pessoa 3.300 consumidor consumidor • Serviço de fiscalização da qualidade Unidade 5.760 • Serviço de Metrologia Legal Unidade 8.197 • Apoio à gestão do Programa Unidade 5 Acessuas Trabalho • Apoio à gestão do Programa Benefício de Prestação Continuada Unidade 15 (BPC) • Apoio à gestão do Programa Bolsa Unidade 15 Família • Apoio à gestão do Programa Proteção Social Primeira Infância no Suas/Criança Unidade 15 Básica Feliz • Cofinanciamento de ações sociais descentralizadoras da Assistência Unidade 15 Social Básica • Desenvolvimento da Primeira Família 63.000 Infância no Suas • Fortalecimento da Proteção Social Família 26.315 Básica • Atenção Integral À Política de Enfrentamento às Drogas no Estado Pessoa 3.000 de Roraima • Fortalecimento da Política Pública Pessoa 26.260 para a Juventude • Fortalecimento da Política Pública Pessoa 27.500 para as Mulheres • Fortalecimento da Política da Pessoa 1.200 Pessoa Idosa • Fortalecimento da Política de Unidade 3.500 Igualdade Racial Desenvolvimento • Fortalecimento da Política de Social Inclusão e Atenção Integral à Pessoa Pessoa 1.700 com Deficiência • Fortalecimento da Política de
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 32
-
 • Fortalecimento da Política de Pessoa 197.360 Segurança Alimentar e Nutricional • Fortalecimento do Sistema Pessoa 402 Socioeducativo • Fortalecimento do Sistema de Segurança Alimentar e Nutricional de Pessoa 523 Roraima • Gerenciamento da Casa da Mulher Unidade 4.000 Brasileira • Mais Esporte - Mais Cidadania Pessoa 40.000 • Aparelhamento das Unidades do Unidade 23 Suas-RR Estruturação das • Construção das unidades do Suas- Unidade 5 unidades do Suas-RR RR • Reforma das unidades públicas do Unidade 6 Suas-RR • Apoio à gestão no fortalecimento Unidade 15 das Políticas Públicas Intersetoriais • Apoio às ações de planejamento, monitoramento e controle do Suas- Unidade 89 RR • Aprimoramento da gestão do trabalho e educação permanente do Pessoa 1.400 Suas-RR • Fortalecimento da vigilância Unidade 69 Planejamento e socioassistencial gestão das Políticas • Fortalecimento do Conselho Unidade 41 de Assistência Social Estadual da Pessoa com Deficiência • Fortalecimento do Conselho Unidade 64 Estadual de Assistência Social • Fortalecimento do Conselho Estadual de Defesa dos Direitos da Unidade 68 Pessoa Idosa • Gestão do Conselho Estadual da Unidade 49 Criança e do Adolescente • Manutenção do funcionamento do Unidade 17 Conselho Estadual do Trabalho EIX O - INFRAESTRUTURA • Ampliação de prédios públicos Unidade 1 • Construção de prédios públicos Unidade 1 Infraestrutura em • Elaboração e gestão de projetos de obras públicas e Unidade 2 obras públicas urbanismo • Obras de infraestrutura urbanística Unidade 4 • Reforma de prédios públicos Unidade 5 • Apoio e pesquisa em energia por Mega
 
 fontes sustentáveis Watt-Hora Geração de energia • Execução e gestão de projetos de Mega infraestrutura de geração de energia 15 Watt-Hora por fontes alternativas Transmissão, distribuição e • Execução e gestão de projetos de Quilômetro 222 comercialização de infraestrutura em energia elétrica energia elétrica • Execução e gestão de projetos de Quilômetro 55 infraestrutura em saneamento básico Infraestrutura do saneamento básico • Execução e gestão de projetos de infraestrutura em saneamento básico Quilômetro 1 em áreas rurais • Construção de estradas vicinais Quilômetro 300 • Construção de obras de arte Metro 457 especiais • Desenvolvimento da infraestrutura Quilômetro 12 de transportes • Elaboração e gestão de projetos de Unidade 8 infraestrutura Infraestrutura do • Manutenção de estradas vicinais Quilômetro 230 sistema viário • Manutenção de obras de arte Metro 1.437 especiais • Manutenção de rodovias estaduais Quilômetro 190 • Manutenção de rodovias federais Quilômetro 1 • Pavimentação de rodovias Quilômetro 15 estaduais • Pavimentação de rodovias federais Quilômetro 18 EIX O - CIÊNCIA, TECNOLOGIA E INOVAÇÃO • Apoio à geração de empreendimentos inovadores e Unidade 50 tecnológicos • Apoio às iniciativas de inovação dos Unidade 300 empreendimentos rurais • Gestão da Política de Ciência, Ciência, tecnologia, Unidade 4 Tecnologia e Inovação pesquisa e desenvolvimento • Implementação e gestão das Unidade 900 plataformas tecnológicas rurais • Informação, produção e Unidade 1 desenvolvimento científico no Mirr • Promoção da pesquisa do conhecimento científico, tecnológico e Unidade 476 inovador EIX O - GESTÃO E ECONOMIA • Gestão dos instrumentos de Unidade 3 planejamento do estado Gestão do planejamento • Planejamento, desenvolvimento e governamental implementação do Zoneamento Unidade 6 Ecológico-Econômico do Estado de Roraima (ZEE/RR) Fortalecimento e • Programa de modernização da modernização da Unidade 1 gestão fiscal - Profisco gestão fiscal Gestão da Previdência Social do • Educação previdenciária Pessoa 120 estado de Roraima Operacionalização da • Segurança de autoridades Unidade 20 representação civil e • Transporte aéreo interno e externo política do governo Hora 300 a serviço do estado estadual
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 33
-
 ANEXO II - METAS FISCAIS
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 34
 
 NOTA EXPLICATIVA (Anexos II-A, II-B e II-C) 2025 O Anexo de Metas Fiscais da Lei de Diretrizes Orçamentárias para o exercício de 2025 compõem-se do Anexo II.A – Metas Anuais, do Anexo II.B – Avaliação do Cumprimento de Metas do Exercício Anterior e do Anexo II.C – Metas Fiscais Atuais comparadas com as fixadas nos Três Exercícios Anteriores e foram consolidados a partir de dados e informações da Secretaria de Estado de Planejamento e Orçamento (Seplan), Secretaria de Estado da Fazenda (Sefaz) e Controladoria Geral do Estado (Coger).
 
@@ -827,11 +733,7 @@ Os principais parceiros comerciais do estado foram: Venezuela, China, Guiana, Pa
 
 Nesse contexto, o Projeto de Lei Orçamentária Anual (PLOA), elaborado pelo Poder Executivo, é encaminhado à apreciação do Poder Legislativo até o dia 30 de setembro e devolvido para sanção governamental até 30 de dezembro do ano anterior ao de sua vigência (Lei Complementar Estadual n. 66/2003).
 
-A Lei Orçamentária Anual (LOA) conterá a estimativa das receitas e a fixação das despesas do estado para o exercício financeiro a que se refere, de modo a compreender o orçamento fiscal, orçamento de investimento e o orçamento da
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 35
-
-seguridade social.
+A Lei Orçamentária Anual (LOA) conterá a estimativa das receitas e a fixação das despesas do estado para o exercício financeiro a que se refere, de modo a compreender o orçamento fiscal, orçamento de investimento e o orçamento da seguridade social.
 
 1.2.2 Execução Orçamentária A execução orçamentária é o processo de realização das receitas e despesas apresentadas na LOA.
 
@@ -855,8 +757,6 @@ Tabela 3: Receitas de Capital - 2023 RECEITAS DE PREVISÃO PREVISÃO RECEITAS RE
 
 Tabela 4: Despesas Orçamentárias - 2023 DESPESAS DESPESAS DOTAÇÃO DOTAÇÃO DESPESAS DESPESAS EMPENHADAS ORÇAMENTÁRIAS INICIAL ATUALIZADA LIQUIDADAS PAGAS (REALIZADAS)\* Despesas 5.649.417.193,38 6.939.447.486,44 6.547.545.400,81 6.425.773.452,67 6.325.796.005,04 correntes Despesas de 577.070.536,58 1.739.796.824,89 641.866.569,79 458.972.261,91 437.983.379,71
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 36
-
 577.070.536,58 1.739.796.824,89 641.866.569,79 458.972.261,91 437.983.379,71 capital Reserva de 310.476.814,00 220.899.403,00 contingência Despesas intra- 322.458.338,04 316.861.686,24 283.808.896,33 280.160.632,78 277.687.908,25 rçamentárias Subtotal das 6.859.422.882,00 9.217.005.400,57 7.473.220.866,93 7.164.906.347,36 7.041.467.293,00 despesas Superávit 145.308.291,93 TOTAL 6.859.422.882,00 9.217.005.400,57 7.618.529.158,86 7.164.906.347,36 7.041.467.293,00 Valores em Reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício financeiro de2023, período de referência: 6º bimestre (Anexo 01 / Tabela 1.1 - Balanço Orçamentário), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 64. \*Obs.: Sob o aspecto orçamentário, considera-se realizada no exercício financeiro as despesas nele legalmente empenhadas (Lei n. 4.320/1964).
 
 1.2.2.2.1 Despesas Correntes A Tabela 5 especifica o montante das despesas correntes empenhadas: 61,80% equivaleram ao grupo despesas com Pessoal e Encargos Sociais; 0,98% foram com Juros e Encargos da Dívida e 37,22% com o grupo Outras Despesas Correntes.
@@ -874,8 +774,6 @@ DESPESAS DESPESAS DOTAÇÃO DOTAÇÃO DESPESAS DESPESAS EMPENHADAS CORRENTES INI
 Destaca-se que as Outras Despesas, no montante de R$ 1.597.915.101,13, expressam valores do conjunto das demais funções que compõem o orçamento do estado: Previdência Social, Direitos da Cidadania, Essencial à Justiça, Agricultura, Assistência Social, Trabalho, Energia, Urbanismo, Cultura, Comunicações, Organização Agrária, Comércio e Serviços, Desporto e Lazer, Gestão Ambiental, Saneamento, Ciência e Tecnologia, Habitação, Indústria, Defesa Nacional, Relações Exteriores, Reserva de Contingência e Despesas Intra-Orçamentárias (Tabela 7).
 
 Tabela 7: Despesas Orçamentárias - 2023 (Classificadas por Função) DOTAÇÃO DOTAÇÃO DESPESAS EMPENHADAS FUNÇÃO INICIAL ATUALIZADA (REALIZADAS) Educação 1.157.876.213,00 1.703.545.011,13 1.554.657.528,41 Saúde 1.035.258.164,00 1.460.956.033,74 1.402.437.656,23 Segurança 672.391.269,00 819.453.675,47 746.229.863,97 Pública Administração 512.673.992,00 923.674.973,55 495.375.785,91 Legislativa 459.582.246,00 495.273.929,07 490.208.168,29 Encargos 426.806.786,00 485.161.074,25 466.160.594,43 especiais Judiciária 339.975.078,00 372.545.078,00 372.545.078,00 Transporte 272.195.772,00 716.921.723,19 347.691.090,56 Outras 1.982.663.362,00 2.239.473.902,17 1.597.915.101,13
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 37
 
 1.982.663.362,00 2.239.473.902,17 1.597.915.101,13 despesas TOTAL 6.859.422.882,00 9.217.005.400,57 7.473.220.866,93 Valores em reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício financeiro de 2023, período de referência: 6º bimestre (Anexo 02 / Tabela 2.0 - Demonstrativo da Execução das Despesas por Função/Subfunção), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 65.
 
@@ -909,8 +807,6 @@ Por um lado, a Venezuela passa por um processo de crise humanitária, em setembr
 
 No primeiro caso, o crescente contingente migratório de venezuelanos faz com que exista uma pressão de adequação das políticas públicas no estado de
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 38
-
 Roraima, que continua em processo. Entretanto, a introdução dessas novas pessoas no cenário econômico do estado ajudou a estreitar laços entre empresas roraimenses e venezuelanas. Além disso, a crescente demanda por alimentos do país vizinho, fez com que as exportações, principalmente de alimentos, de Roraima para a Venezuela, atingissem patamares recordes desde 2017 quando o processo migratório se intensificou.
 
 Em convergência, mas por motivos ligados ao crescimento econômico do país vizinho, as exportações do estado de Roraima para a Guiana também cresceram nos últimos anos e essa relação comercial pode se intensificar ainda mais nos próximos períodos se a estrada que liga Lethem (cidade de fronteira com o Brasil) a Georgetown (capital do país) for concluída. Essa estrada proporcionará uma saída para as exportações do estado de Roraima pelo mar do Caribe, podendo gerar uma redução do custo de transporte em relação a rota atual, ajudando no escoamento das commodities do agronegócio que são exportadas atualmente pelo porto de Itacoatiara, no estado do Amazonas. Além disso, a saída para o mar poderá proporcionar um aumento do comércio com a Ásia (via canal do Panamá), o que pode gerar mudanças consideráveis na estrutura produtiva do estado. Essa nova dinâmica econômica poderá criar incentivos favoráveis para um desenvolvimento mais robusto nos próximos anos.
@@ -935,8 +831,6 @@ Quando observada a participação relativa dos grandes setores da economia no va
 
 Gráfico 2 – PIB per capita das Unidades da Federação em 2021 (em reais).
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 39
-
 Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieaf.
 
 Gráfico 3 – Participação relativa dos setores da economia no VAB de 2021.
@@ -953,8 +847,6 @@ Além disso, é importante mencionar que entre 2019 e 2021, Roraima realizou uma
 
 Figura 2 – Participação da administração pública e agropecuária no VAB de Roraima.
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 40
-
 Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieaf.
 
 Esse significativo crescimento na agropecuária foi alavancado pela agricultura, em especial o agronegócio vinculado à produção da soja. Em 2021, a agricultura foi responsável por 58,6% do VAB da agropecuária, obtendo uma taxa de crescimento real de 41,7% e no acumulado entre 2019 e 2021 de 72,8%, a maior do Brasil.
@@ -967,8 +859,6 @@ Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieaf.
 
 Figura 4 – Comparativo da taxa de crescimento real de 2021 e acumulada entre 2019 e 2021 das Unidades da Federação do Brasil.
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 41
-
 Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieaf.
 
 Figura 5 – Comparativo do crescimento do PIB real de Roraima, região Norte e Brasil.
@@ -978,8 +868,6 @@ Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieaf.
 Com relação ao PIB dos municípios do estado de Roraima, os destaques são Bonfim e São João da Baliza que apresentaram uma variação nominal de mais de 20% na comparação entre os anos de 2020 e 2021. Além deles, também se destacaram com taxas de crescimento muito elevadas os municípios de: Amajarí (18,2%), Rorainópolis (12,9%), Iracema (11,4%), e Mucajaí (11,2%). O único município com taxa de crescimento nominal negativa foi Alto Alegre (-5,1%). Isso complementa os números agregados, apresentados anteriormente, e mostra que o estado de Roraima vem atravessando um período de forte crescimento econômico e que esse crescimento não é concentrado em apenas uma região.
 
 Figura 6 – Comparativo do PIB dos municípios de Roraima (2021).
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 42
 
 Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieaf.
 
@@ -993,11 +881,7 @@ A taxa de crescimento apresentada no Gráfico 5, referente ao período 2021-2022
 
 Gráfico 5 - Taxa de crescimento real do PIB de Roraima para os anos 2021 a 2027.
 
-3.2. Balança comercial. Como discutido anteriormente, a taxa de crescimento do setor agropecuário do estado de Roraima vem se destacando nos últimos anos e parte
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 43
-
-significativa dessa produção é exportada para outros países, fazendo com que a balança comercial do estado tenha se mantido constantemente superavitária e que as exportações tenham batido recordes entre os anos de 2019 e 2022, de acordo com os dados do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), divulgados por meio do Portal Comex Stat, como pode ser visto no Gráfico 5 a seguir.
+3.2. Balança comercial. Como discutido anteriormente, a taxa de crescimento do setor agropecuário do estado de Roraima vem se destacando nos últimos anos e parte significativa dessa produção é exportada para outros países, fazendo com que a balança comercial do estado tenha se mantido constantemente superavitária e que as exportações tenham batido recordes entre os anos de 2019 e 2022, de acordo com os dados do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), divulgados por meio do Portal Comex Stat, como pode ser visto no Gráfico 5 a seguir.
 
 Gráfico 5 – Exportações do estado de Roraima (em milhões de US$).
 
@@ -1018,8 +902,6 @@ Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieco.
 O principal produto exportado foi a soja e seus derivados, representando 52% das exportações do ano, sendo 27% maior do que o ano anterior (em US$). Quando analisamos por quilograma líquido, é possível verificar um aumento ainda mais favorável, as exportações de soja e derivados foram 49% maior do que o ano anterior, saindo de 224 milhões para 334 milhões em 2023, em que o maior impacto foi na exportação de derivados da soja.
 
 Os cinco principais produtos exportados em 2023 foram a soja (33,6%), os extratos de malte (11,9%), a margarina (11,8%), resíduos de óleo de soja (9,6%) e óleo de soja (8,3%). E os principais parceiros comerciais foram Venezuela, China e Guiana, como pode ser visto no Gráfico 7 abaixo. Mostrando que as transformações econômico, político e sociais nos dois países fronteiriços estão impactando positivamente no comércio internacional do estado de Roraima.
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 44
 
 Gráfico 7 – Principais parceiros comerciais de Roraima em 2023 (em milhões de US$).
 
@@ -1045,8 +927,6 @@ Por outro lado, com relação a gestão territorial, o estado de Roraima possui 
 
 Figura 8 – Mapa resumo do Zoneamento Ecológico-Econômico (ZEE) de Roraima.
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 45
-
 Fonte: ZEE-RR.
 
 O ZEE busca identificar as potencialidades e limitações do território, estabelecendo diretrizes para a ocupação e o desenvolvimento sustentável de uma determinada região. O território foi dividido em três áreas, as zonas urbanas, as zonas de uso especial (Terras Indígenas, unidades de conservação, áreas militares e áreas inalienáveis) e a zona de uso produtivo, onde foram definidas subzonas com características próximas relativas à fertilidade e vulnerabilidade do solo, aptidão agrícola, características predominantes dos recursos naturais. Essas unidades de planejamento possuem um mapa das principais vocações naturais do local, da atual estrutura de conservação dos ecossistemas, das áreas de proteção dos recursos naturais e das atividades econômicas compatíveis. Um resumo dessa estratégia de organização territorial pode ser visualizado na Figura 8.
@@ -1058,8 +938,6 @@ Figura 9 – Infraestrutura logística do estado de Roraima
 Fonte: Seplan/RR.
 
 Por outro lado, a BR-401, que interliga Roraima a Guiana, atualmente só é pavimentada até Bonfim/Lethem, cidades na fronteira entre os dois países. Essa é outra rodovia de extrema importância para o estado, uma vez que, com o início das obras de pavimentação entre Lethem e Georgetown, ela pode se tornar a principal rota do comércio internacional de Roraima, já que dará ao estado uma saída para os oceanos Atlântico e Pacífico (via canal do Panamá) muito mais próxima que o
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 46
 
 caminho venezuelano. Além disso, a ligação terrestre entre os dois países facilitaria o comércio e o transporte de pessoas e mercadorias entre a capital guianense e o estado de Roraima. No entanto, é importante ressaltar que esse é um cenário futuro, uma vez que parte significativa dessa rodovia ainda não está completamente pavimentada, existindo trechos que são de estrada de terra, o que pode dificultar o tráfego, especialmente durante a estação chuvosa. Portanto, a execução dessa obra de pavimentação é fundamental para melhorar a relação comercial entre os dois países e criar uma nova rota de desenvolvimento para Roraima.
 
@@ -1087,8 +965,6 @@ Fonte: Fiplan-RR. Elaboração: Seplan/CGEES/Dieaf.
 
 Gráfico 10 – Arrecadação de ICMS por atividade (acumulado em 2023).
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 47
-
 Fonte: Fiplan-RR. Elaboração: Seplan/CGEES/Dieaf.
 
 Pelo lado das despesas, no acumulado de 2023, as funções do estado de Roraima com maior volume de dispêndio foram educação, saúde e segurança pública, que juntas representaram 53,7% das despesas totais do estado, como pode ser visto no Gráfico 11. Além disso, foram repassados aos municípios o valor de R$ 486,2 milhões em transferências, tendo a capital Boa Vista recebido 59,2% deste montante.
@@ -1111,11 +987,7 @@ Com relação a população dos municípios, os impactos relativos ao processo m
 
 Tabela 3 - População residente dos municípios do estado de Roraima. 2010 2022 Variação Amajarí 9.327 16.994 82,20% Alto Alegre 16.448 23.582 43,37% Boa Vista 284.313 408.157 43,56% Bonfim 10.943 16.169 47,76% Cantá 13.902 18.030 29,69% Caracaraí 18.398 20.780 12,95% Caroebe 8.114 10.555 30,08% Iracema 8.696 11.000 26,49% Mucajaí 14.792 17.058 15,32% Normandia 8.940 15.264 70,74% Pacaraima 10.433 19.317 85,15% Rorainópolis 24.279 29.932 23,28% São João da Baliza 6.769 8.011 18,35% São Luiz 6.750 6.192 -8,27% Uiramutã 8.375 13.764 64,35% Fonte: Censo - IBGE (2022). Elaboração: Seplan/CGEES/Dieaf.
 
-De acordo com os censos de 2010 e 2022, Pacaraima e Boa Vista
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 48
-
-tiveram um crescimento populacional de aproximadamente 85,15% e 43,56%, respectivamente. A Tabela 12 mostra a população para os 15 municípios do estado nos anos de 2010 e 2022 e mostra a taxa de variação da população de cada município entre os dois períodos analisados. Além disso, os dados deixam claro a característica concentrada da população na capital Boa Vista, que representava aproximadamente 63,11% da população de Roraima em 2010 e passou a representar 64,30% em 2022. Os municípios de Rorainópolis, Alto Alegre, Caracaraí e Pacaraima compõem as quatro maiores populações, excluindo Boa Vista, representando em conjunto, 14,75% da população do estado em 2022. Por fim, a Tabela 4 apresenta a projeção da população do estado de Roraima, de acordo com os dados do IBGE:
+De acordo com os censos de 2010 e 2022, Pacaraima e Boa Vista tiveram um crescimento populacional de aproximadamente 85,15% e 43,56%, respectivamente. A Tabela 12 mostra a população para os 15 municípios do estado nos anos de 2010 e 2022 e mostra a taxa de variação da população de cada município entre os dois períodos analisados. Além disso, os dados deixam claro a característica concentrada da população na capital Boa Vista, que representava aproximadamente 63,11% da população de Roraima em 2010 e passou a representar 64,30% em 2022. Os municípios de Rorainópolis, Alto Alegre, Caracaraí e Pacaraima compõem as quatro maiores populações, excluindo Boa Vista, representando em conjunto, 14,75% da população do estado em 2022. Por fim, a Tabela 4 apresenta a projeção da população do estado de Roraima, de acordo com os dados do IBGE:
 
 Tabela 4 – Projeção da população de Roraima para os anos de 2022 a 2027. 2022 2023 2024 2025 2026 2027 Projeção da população 670.267 683.769 695.116 706.235 717.117 727.762 Fonte: IBGE (2022). Elaboração: Seplan/CGEES/Dieaf.
 
@@ -1136,8 +1008,6 @@ O processo migratório foi tão intenso em Roraima que o estado obteve uma taxa 
 Para se ter uma estimativa adequada do estoque de migrantes no estado de Roraima no período posterior a 2015, tem-se que considerar que antes de 2018 o controle de entrada dos migrantes venezuelanos no Brasil era muito incipiente. A fronteira não tinha nem de perto o controle que existe nos dias de hoje e o fluxo de entrada e saída era intenso, mas estava vinculado ao comércio entre a população das cidades fronteiriças de Pacaraima (Brasil) e Santa Elena de Uairén (Venezuela). Após 2017, quando o fluxo migratório se intensifica, as autoridades passam a controlar e contabilizar com maior segurança estatística as entradas de venezuelanos no Brasil, que agora não tinham mais planos de voltar, mas sim de estabelecer moradia no nosso país, principalmente no estado de Roraima.
 
 Desta forma, para realizar uma estimativa mais confiável do estoque de migrantes venezuelanos no estado de Roraima, foi considerado os registros de migrantes do Sistema de Registro Nacional Migratório (SisMigra) da Polícia Federal do
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 49
 
 Brasil entre os anos de 2018-2022 e, para os anos de 2016-2017, foi realizada uma interpolação linear entre os anos de 2018 e 2015, considerando que em 2015 tiveram zero registros de entrada no estado (escolha do menor valor possível por precaução) e considerando que 2018 é o primeiro ano da série com dados mais confiáveis. No Gráfico 12, pode-se visualizar a estimativa do estoque de migrantes no estado de Roraima entre os anos de 2016 e 2022.
 
@@ -1165,8 +1035,6 @@ Precisariam, portanto, segundo a ABDE, implementar medidas estratégicas que as 
 
 Dentre os objetivos da Desenvolve Roraima, encontram-se o apoio a programas, projetos de desenvolvimento econômico e social no estado de Roraima, mediante a concessão de financiamentos de capital fixo, semifixo e de giro associado, através de recursos próprios e/ou fundos constitucionais, estaduais, municipais, e de organismos nacionais e internacionais de desenvolvimento, entre outros.
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 50
-
 As ações definidas no planejamento estratégico da Desenvolve Roraima têm sido norteadas a partir do plano de desenvolvimento sustentável de longo prazo do governo do estado de Roraima, o Roraima 2030.
 
 5.2 A definição das prioridades setoriais para a concessão de créditos, financiamentos e outros decorrentes das autorizações e condições de concessão pela Agência A Desenvolve Roraima tem trabalhado com linhas de crédito voltadas para pessoas físicas e jurídicas (autônomos, microempreendedor individual, microempresas optantes pelo Simples Nacional e empresas de pequeno porte), além de pequenos e médios produtores rurais, buscando promover a economia por meio da oferta de recursos para aqueles que empreendam atividades que incentivem a promoção do desenvolvimento do estado de Roraima.
@@ -1191,27 +1059,11 @@ Os recursos do Funder são aplicados com interveniência da Desenvolve Roraima e
 
 Dessa forma, a Desenvolve Roraima disponibilizará esse valor de recursos próprios, advindos de aporte do acionista majoritário, e estima que serão disponibilizados para o Funder o mesmo valor, R$ 50.000.000,00 (cinquenta milhões de reais), de forma que possamos financiar empreendimentos diversos, com linhas de crédito voltadas para pessoas físicas e jurídicas (autônomos, microempreendedor individual, microempresas optantes pelo Simples Nacional e empresas de pequeno porte), além de pequenos e médios produtores rurais da agricultura familiar, indígena e extrativista, buscando promover a economia por meio da oferta de recursos para aqueles que empreendam atividades que incentivem a promoção do desenvolvimento do estado de Roraima.
 
-5.4 Demais informações sobre os assuntos e competências da Agência de Fomento do Estado de Roraima A Desenvolve Roraima, portanto, continuará adotando, como prática
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 51
-
-de gestão, regras de governança corporativa, de transparência e de estruturas voltadas para o gerenciamento de riscos e controles internos, em consonância com as disposições regulamentadas por lei, ou por normas editadas pelo Conselho Monetário Nacional, por resoluções do Banco Central do Brasil e quaisquer recomendações dos órgãos fiscalizadores. Permanecerá em busca do aprimoramento constante de processos e de normas que afetam diretamente o desempenho da agência.
+5.4 Demais informações sobre os assuntos e competências da Agência de Fomento do Estado de Roraima A Desenvolve Roraima, portanto, continuará adotando, como prática de gestão, regras de governança corporativa, de transparência e de estruturas voltadas para o gerenciamento de riscos e controles internos, em consonância com as disposições regulamentadas por lei, ou por normas editadas pelo Conselho Monetário Nacional, por resoluções do Banco Central do Brasil e quaisquer recomendações dos órgãos fiscalizadores. Permanecerá em busca do aprimoramento constante de processos e de normas que afetam diretamente o desempenho da agência.
 
 A alta administração da Desenvolve Roraima ratifica que o governo do estado, na condição de acionista majoritário, vem enviando esforços para o viabilizar a sustentabilidade e continuidade dessa instituição e para permitir sua atuação em consonância com sua missão e com seus valores institucionais, de forma a oferecer soluções financeiras e técnicas para o desenvolvimento do estado, com ética, transparência e imparcialidade para o atendimento ao interesse coletivo da sociedade roraimense.
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 52
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 53
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 54
-
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 19/08/2024, às 17:47, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14026054 e o código CRC 9D17DD07.
-
-16101.000640/2024.05 14026054v5
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 55
 
 INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA - IPER
 
@@ -1226,8 +1078,6 @@ Exacttus Consultoria Atuarial Março/2024
 ANTONIO Assinado de forma OLIVERIO digital por ANTONIO OLIVERIO GARCIA DE GARCIA DE ALMEIDA:306826141
 
 ALMEIDA:30 Dados: 2024.08.19 682614149 18:12:10 -04'00'
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 56 / pg. 1
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -1269,8 +1119,6 @@ ANEXO IV – DEMONSTRAÇÃO DE VIABILIDADE DO PLANO DE CUSTEIO .......... 50
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 i
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 57 / pg. 2
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 1 Sumário Executivo
@@ -1295,8 +1143,6 @@ A alíquota de contribuição mensal dos segurados ativos, inativos e pensionist
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 2
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 58 / pg. 3
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 1. até R$ 5.000,00 (cinco mil reais), 11% (onze por cento);
@@ -1315,8 +1161,6 @@ IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 3
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 59 / pg. 4
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Principais resultados:
@@ -1333,8 +1177,6 @@ O valor presente dos aportes do Ente é de R$ 882.457.592,56 para Benefícios a 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 4
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 60 / pg. 5
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 O valor presente dos aportes do Ente é de R$ 2.031.376.268,79 para Benefícios a Conceder e o valor presente dos aportes dos servidores é de R$ 1.961.328.811,25 para Benefícios a Conceder, resultando em déficit atuarial de R$ 595.885.478,57.
@@ -1350,8 +1192,6 @@ Salientamos que os resultados desta avaliação atuarial são extremamente sens�
 São Paulo, 25 de março de 2024.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 5
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 61 / pg. 6
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -1371,8 +1211,6 @@ O objetivo desta Avaliação é averiguar se o cenário ao qual está inserida a
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 6
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 62 / pg. 7
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 e relatar a situação técnico-atuarial do Regime Próprio de Previdência Social dos Servidores do Estado de Roraima, legalmente designado pela sigla IPER, cuja gestão única é de responsabilidade Instituto de Previdência do Estado de Roraima - IPER. Através da experiência verificada, ano a ano, e das consequentes constatações tomar-se- ão as devidas providências para acertar quaisquer desvios de percurso ocorridos neste Plano.
@@ -1384,8 +1222,6 @@ Os cálculos atuariais levaram em consideração as particularidades individuais
 A presente avaliação atuarial está posicionada com data base de 31 de dezembro de 2023. Utilizamos, para cálculos dos valores apresentados, critérios atuariais internacionalmente aceitos.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 7
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 63 / pg. 8
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -1419,8 +1255,6 @@ Fundo Previdenciário:
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 8
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 64 / pg. 9
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Dados Cadastrais
@@ -1430,8 +1264,6 @@ Em relatório específico apresentamos as estatísticas relativas à Base de Dad
 A data-base dos dados para a Avaliação Atuarial de 2024 está posicionada em 31/12/2023.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 9
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 65 / pg. 10
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -1456,8 +1288,6 @@ a) pensão por morte.
 Este estudo considerou a Emenda Constitucional n.º 103/2019, a Emenda Constitucional nº 41/2003, a Lei nº 9.717/99 e a Portaria MF nº 1.467, de 02 de junho de 2022.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 10
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 66 / pg. 11
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -1487,8 +1317,6 @@ A contribuição dos ativos, inativos e pensionistas seguem com alíquotas progr
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 11
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 67 / pg. 12
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 6 Premissas, Hipóteses Atuariais e Financeiras
@@ -1508,8 +1336,6 @@ Foi alterada a taxa real de crescimento salarial conforme estudo específico rea
 Hipóteses Valores Taxa de Juros Real (a.a.) 5,03% Taxa Real de Crescimento do Salário por Mérito (a.a.) 9,14%\* Projeção de Crescimento Real do Salário por Produtividade (a.a.) 0,00% Projeção de Crescimento Real dos Benefícios do Plano (a.a.) 0,00% Fator de Determinação do Valor Real ao Longo do Tempo dos 100,00% Salários (a.a.) Fator de Determinação do Valor Real ao Longo do Tempo dos 100,00% Benefícios (a.a.) \*Conforme estudo atuarial específico
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 12
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 68 / pg. 13
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -1537,8 +1363,6 @@ O Fator (taxa) de Determinação do Valor Real do Longo do Tempo dos Salários n
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 13
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 69 / pg. 14
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Fator de Determinação do Valor Real ao Longo do Tempo dos Benefícios (aa)
@@ -1558,8 +1382,6 @@ Novos Entrados:
 Não há reposição de novos entrados, uma vez que o plano foi criado a partir de uma data de corte de entrados e prevê que somente a população atual permaneça até a sua completa extinção.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 14
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 70 / pg. 15
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -1589,8 +1411,6 @@ Não foram utilizadas outras tábuas no estudo de Avaliação Atuarial do Instit
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 15
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 71 / pg. 16
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Composição Familiar
@@ -1615,8 +1435,6 @@ Salientamos que o déficit apresentado no Fundo Financeiro será totalmente cobe
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 16
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 72 / pg. 17
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 6.2 Fundo Previdenciário:
@@ -1639,8 +1457,6 @@ Essa taxa impacta nos resultados do Valor Atual dos Salários Futuros e Valor At
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 17
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 73 / pg. 18
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Projeção de Crescimento Real do Salário por Produtividade (a.a) = 0,00%
@@ -1661,8 +1477,6 @@ O Fator (taxa) de Determinação do Valor Real ao Longo do Tempo dos Benefícios
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 18
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 74 / pg. 19
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 6.2.2 Hipóteses Biométricas
@@ -1682,8 +1496,6 @@ Tábua de Mortalidade de Válido (evento gerador sobrevivência)
 Para a presente Avaliação Atuarial, a IBGE 2022 é a que está sendo utilizada. Como a Tábua IBGE 2022 prevê uma maior longevidade da população (mais adequada à realidade atual) ocasiona uma pequena elevação dos encargos do plano.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 19
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 75 / pg. 20
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -1709,8 +1521,6 @@ Conforme Base de Dados Informada
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 20
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 76 / pg. 21
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 6.2.3 Regime Financeiro:
@@ -1729,8 +1539,6 @@ Regime Financeiro: Critério de financiamento do plano de benefícios.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 21
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 77 / pg. 22
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 • Regime Financeiro de Repartição Simples: Regime que objetiva que o custeio anual seja suficiente para garantir o pagamento dos benefícios, ocorridos no ano, e avaliados sob esse regime.
@@ -1744,8 +1552,6 @@ Método de Financiamento: Metodologia adotada pelo atuário responsável pelo ac
 Despesas Administrativas: A taxa de administração calculada nesta avaliação atuarial é de 2%.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 22
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 78 / pg. 23
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -1768,8 +1574,6 @@ Este custo, quando requerido junto ao Regime ao qual o servidor estava vinculado
 ▪ Responsabilidade integral da do Ente Público.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 23
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 79 / pg. 24
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -1799,8 +1603,6 @@ O déficit atuarial calculado no valor de R$ 6.348.330.713,93 será equacionado 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 24
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 80 / pg. 25
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Fundo Previdenciário
@@ -1829,8 +1631,6 @@ Os cálculos demonstram que o plano apresenta um déficit atuarial no montante d
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 25
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 81 / pg. 26
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Saldo Inicial (-) Pagamento Ano Aportes (R$) Juros (R$) Saldo Final (R$) (R$) (R$) 2024 12.176.539,81 595.885.478,57 (12.176.539,81) 29.973.039,57 613.681.978,33 2025 12.176.539,81 613.681.978,33 (12.176.539,81) 30.868.203,51 632.373.642,02 2026 24.353.079,63 632.373.642,02 (24.353.079,63) 31.808.394,19 639.828.956,59 2027 40.633.365,12 639.828.956,59 (40.633.365,12) 32.183.396,52 631.378.987,99 2028 40.633.365,12 631.378.987,99 (40.633.365,12) 31.758.363,10 622.503.985,96 2029 40.633.365,12 622.503.985,96 (40.633.365,12) 31.311.950,49 613.182.571,34 2030 40.633.365,12 613.182.571,34 (40.633.365,12) 30.843.083,34 603.392.289,55 2031 40.633.365,12 603.392.289,55 (40.633.365,12) 30.350.632,16 593.109.556,60 2032 40.633.365,12 593.109.556,60 (40.633.365,12) 29.833.410,70 582.309.602,18 2033 40.633.365,12 582.309.602,18 (40.633.365,12) 29.290.172,99 570.966.410,05 2034 40.633.365,12 570.966.410,05 (40.633.365,12) 28.719.610,43 559.052.655,35 2035 40.633.365,12 559.052.655,35 (40.633.365,12) 28.120.348,56 546.539.638,79 2036 40.633.365,12 546.539.638,79 (40.633.365,12) 27.490.943,83 533.397.217,51 2037 40.633.365,12 533.397.217,51 (40.633.365,12) 26.829.880,04 519.593.732,43 2038 40.633.365,12 519.593.732,43 (40.633.365,12) 26.135.564,74 505.095.932,05 2039 40.633.365,12 505.095.932,05 (40.633.365,12) 25.406.325,38 489.868.892,31 2040 40.633.365,12 489.868.892,31 (40.633.365,12) 24.640.405,28 473.875.932,47 2041 40.633.365,12 473.875.932,47 (40.633.365,12) 23.835.959,40 457.078.526,76 2042 40.633.365,12 457.078.526,76 (40.633.365,12) 22.991.049,90 439.436.211,53 2043 40.633.365,12 439.436.211,53 (40.633.365,12) 22.103.641,44 420.906.487,85 2044 40.633.365,12 420.906.487,85 (40.633.365,12) 21.171.596,34 401.444.719,07 2045 40.633.365,12 401.444.719,07 (40.633.365,12) 20.192.669,37 381.004.023,32 2046 40.633.365,12 381.004.023,32 (40.633.365,12) 19.164.502,37 359.535.160,57 2047 40.633.365,12 359.535.160,57 (40.633.365,12) 18.084.618,58 336.986.414,03 2048 40.633.365,12 336.986.414,03 (40.633.365,12) 16.950.416,63 313.303.465,54 2049 40.633.365,12 313.303.465,54 (40.633.365,12) 15.759.164,32 288.429.264,73 2050 40.633.365,12 288.429.264,73 (40.633.365,12) 14.507.992,02 262.303.891,63 2051 40.633.365,12 262.303.891,63 (40.633.365,12) 13.193.885,75 234.864.412,26 2052 40.633.365,12 234.864.412,26 (40.633.365,12) 11.813.679,94 206.044.727,07 2053 40.633.365,12 206.044.727,07 (40.633.365,12) 10.364.049,77 175.775.411,73 2054 40.633.365,12 175.775.411,73 (40.633.365,12) 8.841.503,21 143.983.549,82 2055 40.633.365,12 143.983.549,82 (40.633.365,12) 7.242.372,56 110.592.557,25 2056 40.633.365,12 110.592.557,25 (40.633.365,12) 5.562.805,63 75.521.997,76 2057 40.633.365,12 75.521.997,76 (40.633.365,12) 3.798.756,49 38.687.389,13 2058 40.633.365,12 38.687.389,13 (40.633.365,12) 1.945.975,67 (0,32)
@@ -1838,8 +1638,6 @@ Saldo Inicial (-) Pagamento Ano Aportes (R$) Juros (R$) Saldo Final (R$) (R$) (R
 O novo plano de equacionamento foi calculado considerando a aderência e os efeitos da Portaria MPS N.º 861/2023.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 26
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 82 / pg. 27
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -1869,8 +1667,6 @@ CÓDIGO TÍTULO VALORES
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 27
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 83 / pg. 28
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 10 Previsão Orçamentária
@@ -1895,8 +1691,6 @@ Os principais parâmetros e hipóteses, adotados para esse estudo, foram definid
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 28
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 84 / pg. 29
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Para definição dos custos com Administração, considerou-se que o valor arrecadado será gasto com o pagamento das despesas em cada exercício, o Fluxo Financeiro reflete a entrada e saída de valores, apenas para demonstração.
@@ -1910,8 +1704,6 @@ Pode-se verificar através das tabelas ao final do Anexo II-PREVISÃO ORÇAMENT�
 Os resultados aqui apresentados somente se verificarão e serão válidos se efetivamente ocorrer na prática às hipóteses formuladas e se as contribuições forem realizadas conforme indicado nesta avaliação atuarial.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 29
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 85 / pg. 30
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -1933,8 +1725,6 @@ O plano de custeio mostrou-se adequado nesta Avaliação Atuarial.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 30
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 86 / pg. 31
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 12 Limitações
@@ -1943,15 +1733,11 @@ Este relatório foi preparado para uso exclusivo do IPER, seus respectivos dirig
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 31
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 87 / pg. 32
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ## Anexos
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 32
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 88 / pg. 33
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -1977,8 +1763,6 @@ Massa DRAA 2022 DRAA 2023 Var. % DRAA 2024 Var. % ATIVOS 8.111 8.671 6,90% 9.687
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 33
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 89 / pg. 34
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Efetuamos testes de consistências e, consoantes com informações do IPER os dados foram considerados os mínimos suficientes para fins de cálculo atuarial, inclusive comparado com os dados do DRAA de anos imediatamente anteriores.
@@ -2003,8 +1787,6 @@ Calculamos também o Valor Atual dos Benefícios Futuros Concedidos, que compara
 
 DRAA 2024 = R$ 2.509.475.653,65 DRAA 2023 = R$ 2.026.054.493,47 DRAA 2022 = R$ 1.424.226.856,82 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 34
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 90 / pg. 35
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ALÍQUOTAS DE CUSTEIO O plano de custeio ora calculado das aposentadorias e pensões dos servidores estaduais, prevê uma contribuição constante das remunerações dos ativos, tendo o Estado participação de 14,43% da contribuição e os ativos, inativos e pensionistas contribuindo com alíquotas progressivas conforme Lei Complementar n.º 301 de 23 de julho de 2021.
@@ -2024,8 +1806,6 @@ Recomendamos a implantação em lei Estadual das novas alíquotas de custeio cal
 Com base nos fatos apresentados, concluímos que o Fundo Financeiro do Estado de Roraima - IPER encontra-se em situação de déficit financeiro-atuarial, devidamente equacionado com aportes do Ente, entretanto, salientamos que os resultados desta avaliação atuarial são extremamente sensíveis às variações das hipóteses, premissas e base de dados utilizadas e aplicadas.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 35
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 91 / pg. 36
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -2051,8 +1831,6 @@ O plano apresentou déficit de R$ 595.885.478,57. Informamos que o déficit atua
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 36
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 92 / pg. 37
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 de 5,03% ao ano, considerando pagamentos postecipados (ao final de cada período), conforme plano de amortização demonstrado no Relatório de Avaliação Atuarial 2024.
@@ -2075,8 +1853,6 @@ São Paulo, 25 de março de 2024.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 37
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 93 / pg. 38
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ANEXO II – PREVISÃO ORÇAMENTÁRIA
@@ -2089,15 +1865,11 @@ Fundo Previdenciário
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 38
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 94 / pg. 39
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Fundo Financeiro
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 39
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 95 / pg. 40
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -2113,8 +1885,6 @@ PERÍODO DE REFERÊNCIA: 2024 A 2099 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO F
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 40
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 96 / pg. 41
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
@@ -2129,8 +1899,6 @@ PERÍODO DE REFERÊNCIA: 2024 A 2099 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO F
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 41
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 97 / pg. 42
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Notas: 1) Projeção atuarial elaborada em 25/03/2024 e oficialmente enviada para o Ministério da Previdência 2) Este demonstrativo utiliza as seguintes hipóteses: 2.a. Hipóteses Financeiras: Hipóteses Valores Taxa de Juros Real (a.a.) 5,03% Taxa Real de Crescimento do Salário por Mérito (a.a.) 9,14% Projeção de Crescimento Real do Salário por Produtividade (a.a.) 0,00% Projeção de Crescimento Real dos Benefícios do Plano (a.a.) 0,00% Fator de Determinação do Valor Real ao Longo do Tempo dos Salários (a.a.) 100,00% Fator de Determinação do Valor Real ao Longo do Tempo dos Benefícios (a.a.) 100,00%
@@ -2143,15 +1911,11 @@ Hipóteses Valores Novos Entrados Não Utilizada Tábua de Mortalidade de Válid
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 42
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. / pg. 43
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Fundo Previdenciário
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 43
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 99 / pg. 44
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -2167,8 +1931,6 @@ PERÍODO DE REFERÊNCIA: 2024 A 2099 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO F
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 44
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 100/ pg. 45
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ESTADO DE RORAIMA / RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
@@ -2182,8 +1944,6 @@ ORÇAMENTO DA SEGURIDADE SOCIAL
 PERÍODO DE REFERÊNCIA: 2024 A 2099 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO FINANCEIRO DO EXERCÍCIO PREVIDENCIÁRIAS PREVIDENCIÁRIAS PREVIDENCIÁRIO EXERCÍCIO (d) = ("d" (a) (b) (c = a - b) exercício anterior + c) 2058 608.585.419,07 1.571.833.894,56 (963.248.475,49) 14.921.333.231,76 2059 630.930.258,36 1.579.112.958,12 (948.182.699,76) 14.723.693.593,56 2060 656.167.468,70 1.585.812.503,04 (929.645.034,34) 14.534.650.346,98 2061 682.414.167,45 1.591.877.110,36 (909.462.942,92) 14.356.280.316,52 2062 709.710.734,14 1.597.249.487,35 (887.538.753,21) 14.190.862.463,23 2063 738.099.163,51 1.601.868.925,30 (863.769.761,79) 14.040.893.083,34 2064 767.623.130,05 1.605.669.400,83 (838.046.270,78) 13.909.103.734,65 2065 798.328.055,25 1.608.580.409,80 (810.252.354,55) 13.798.479.297,96 2066 830.261.177,46 1.610.527.419,54 (780.266.242,08) 13.712.276.564,56 2067 863.471.624,56 1.611.434.005,66 (747.962.381,10) 13.654.041.694,66 2068 898.010.489,54 1.611.220.017,35 (713.209.527,81) 13.627.630.464,09 2069 933.930.909,12 1.609.797.879,95 (675.866.970,83) 13.637.233.305,61 2070 971.288.145,49 1.607.074.822,65 (635.786.677,16) 13.687.399.463,72 2071 1.010.139.671,31 1.602.954.662,16 (592.814.990,85) 13.783.060.665,90 2072 1.050.545.258,16 1.597.347.284,55 (546.802.026,38) 13.929.546.591,01 2073 1.092.567.068,49 1.590.148.117,83 (497.581.049,34) 14.132.621.735,19 2074 1.136.269.751,23 1.581.244.836,21 (444.975.084,98) 14.398.517.523,49 2075 1.181.720.541,28 1.570.524.325,07 (388.803.783,79) 14.733.959.171,13 2076 1.228.989.362,93 1.557.874.745,27 (328.885.382,34) 15.146.191.935,10 2077 1.278.148.937,44 1.543.183.540,50 (265.034.603,05) 15.643.010.786,38 2078 1.329.274.894,94 1.526.409.535,57 (197.134.640,62) 16.232.719.588,31 2079 1.382.445.890,74 1.507.431.384,76 (124.985.494,02) 16.924.239.889,59 2080 1.437.743.726,37 1.486.147.946,47 (48.404.220,10) 17.727.124.935,93 2081 1.495.253.475,42 1.462.476.159,03 32.777.316,39 18.651.576.636,60 2082 1.555.063.614,44 1.436.343.068,33 118.720.546,11 19.708.471.487,53 2083 1.617.266.159,02 1.407.699.545,19 209.566.613,82 20.909.374.217,18 2084 1.681.956.805,38 1.376.504.998,94 305.451.806,44 22.266.567.546,74 2085 1.749.235.077,59 1.342.761.871,91 406.473.205,69 23.793.049.100,03 2086 1.819.204.480,70 1.306.563.068,73 512.641.411,96 25.502.480.881,72 2087 1.891.972.659,93 1.268.007.055,14 623.965.604,79 27.409.221.274,86 2088 1.967.651.566,32 1.227.250.108,25 740.401.458,08 29.528.306.563,07 2089 2.046.357.628,98 1.184.442.868,96 861.914.760,02 31.875.495.143,21 2090 2.128.211.934,14 1.139.757.827,95 988.454.106,18 34.467.286.655,09 2091 2.213.340.411,50 1.093.522.948,55 1.119.817.462,95 37.320.808.636,79 2092 2.301.874.027,96 1.046.005.298,32 1.255.868.729,64 40.453.914.040,86 2093 2.393.948.989,08 997.466.183,57 1.396.482.805,51 43.885.228.722,62 2094 2.489.706.948,64 948.205.608,64 1.541.501.340,00 47.634.157.067,37 2095 2.589.295.226,59 898.569.357,52 1.690.725.869,07 51.720.881.036,93 2096 2.692.867.035,65 849.010.242,22 1.843.856.793,43 56.166.298.146,51 2097 2.800.581.717,08 800.015.172,11 2.000.566.544,97 60.992.029.488,25 2098 2.912.604.985,76 751.818.336,15 2.160.786.649,61 66.220.715.221,12 2099 3.029.109.185,19 704.673.451,44 2.324.435.733,75 71.876.052.930,50
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 45
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 101/ pg. 46
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -2203,8 +1963,6 @@ Hipóteses Valores Novos Entrados Não Utilizada Tábua de Mortalidade de Válid
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 46
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 102/ pg. 47
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ANEXO III – GANHOS E PERDAS ATUARIAIS
@@ -2222,8 +1980,6 @@ Os ganhos e (perdas) atuariais das provisões matemáticas é a diferença entre
 O resultado positivo indica ganho; o negativo, perda.
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 47
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 103/ pg. 48
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -2249,8 +2005,6 @@ Considerando a contribuição projetada para o ano de 2023, a rentabilidade dos 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 48
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 104/ pg. 49
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 Fundo Previdenciário
@@ -2275,8 +2029,6 @@ Considerando a contribuição projetada para o ano de 2023, a rentabilidade dos 
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 49
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 105/ pg. 50
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 ANEXO IV – DEMONSTRAÇÃO DE VIABILIDADE DO PLANO DE CUSTEIO
@@ -2291,8 +2043,6 @@ Será demonstrado os indicadores e seus resultados da análise do impacto do pla
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 50
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 106/ pg. 51
-
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
 1- Do percentual acima do limite prudencial estabelecido na Lei Complementar nº 101/2000
@@ -2304,8 +2054,6 @@ DESPESAS EXECUTADAS DESPESA COM PESSOAL (Últimos 12 Meses) DESPESA BRUTA COM PE
 APURAÇÃO DO CUMPRIMENTO DO LIMITE LEGAL VALOR RECEITA CORRENTE LÍQUIDA - RCL (V) 6.818.343.049,26 % do DESPESA TOTAL COM PESSOAL - DTP sobre a RCL (VI) = (IV/V)\*100 56,95% LIMITE MÁXIMO (incisos I, II e III, art. 20 da LRF) - <%> 60,0% LIMITE PRUDENCIAL (parágrafo único, art. 22 da LRF) - <%> 57,0% LIMITE DE ALERTA (inciso II do § 1º do art. 59 da LRF) - <%> 54,0%
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 51
-
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 107/ pg. 52
 
 IPER Relatório Avaliação Atuarial Anual Março/2024.
 
@@ -2333,8 +2081,6 @@ Impacto do déficit atuarial após a inclusão no quociente do limite de endivid
 
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Tirso Martins, 100, cj 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 52
 
-Anexo Anexo RELATÓRIO IPER\_AVAL\_ATU\_CIVIS\_31\_12\_2023 DO IPER (14104366) (12213707) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 108/ pg. 53
-
 INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA - IPER
 
 REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DOS SERVIDORES DO ESTADO DE RORAIMA
@@ -2346,8 +2092,6 @@ Data-base: 31/12/2023
 Exacttus Consultoria Atuarial Março, 2024
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 109 / pg. 1
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2370,8 +2114,6 @@ Sumário
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 2
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 110 / pg. 2
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2397,8 +2139,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 111 / pg. 3
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Demonstramos a seguir a evolução da massa e folha de ativos, inativos e pensionistas:
@@ -2419,8 +2159,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 112 / pg. 4
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 O presente relatório apresenta as estatísticas relativas à Base de Dados dos Civis enviada pelo Instituto de Previdência Do Estado de Roraima – IPER, para a realização da Avaliação Atuarial do IPER.
@@ -2433,8 +2171,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 113 / pg. 5
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 2 Introdução e Objetivo
@@ -2446,8 +2182,6 @@ Além disso, permite o acompanhamento da evolução dos servidores ativos, inati
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 6
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 114 / pg. 6
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2463,8 +2197,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 115 / pg. 7
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Servidores Ativos – Previdenciário Civil
@@ -2474,8 +2206,6 @@ Ocorrência Código Descrição do Problema Identificado Metodologia Aplicada Qu
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 8
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 116 / pg. 8
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2487,8 +2217,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 SEI 15301.000180/2024.98 / pg. 117 / pg. 9
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Inativos - Previdenciário Civil
@@ -2498,8 +2226,6 @@ Ocorrência Código Descrição do Problema Identificado Metodologia Aplicada Qu
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 10
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 118 / pg. 10
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2511,8 +2237,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 119 / pg. 11
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Pensionistas – Previdenciário Civil
@@ -2522,8 +2246,6 @@ Ocorrência Código Descrição do Problema Identificado Procedimento Adotado Qu
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 12
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 120 / pg. 12
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2545,8 +2267,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 121 / pg. 13
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 4.1. Distribuição Servidores Ativos
@@ -2565,8 +2285,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 122 / pg. 14
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Sexo e por Tipo de Atividade
@@ -2578,8 +2296,6 @@ Analisando o quadro acima, podemos chegar à conclusão de que a maior quantidad
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 15
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 123 / pg. 15
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2594,8 +2310,6 @@ Notamos que a maior quantidade de ativos tem entre 46 a 50 anos, representando 3
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 16
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 124 / pg. 16
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2615,8 +2329,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 125 / pg. 17
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Faixa Salarial Quantidade Faixa Salarial Quantidade Quantidade Quantidade Quantidade Percentual Salário Médio Folha Salarial (R$) Percentual Acumulada (salários mínimos) Acumulada Acumulada (%) Acumulada (%) 0À2 496 7,39% 496 7,39% R$ 1.984,05 R$ 984.087,79 1,68% R$ 984.087,79 1,68% 2À3 1.150 17,13% 1.646 24,52% R$ 3.414,45 R$ 3.926.615,73 6,70% R$ 4.910.703,52 8,38% 3À4 639 9,52% 2.285 34,04% R$ 4.601,22 R$ 2.940.179,66 5,02% R$ 7.850.883,18 13,39% 4À5 522 7,78% 2.807 41,81% R$ 5.838,20 R$ 3.047.538,19 5,20% R$ 10.898.421,37 18,59% 5 À 10 3.301 49,17% 6.108 90,99% R$ 9.834,01 R$ 32.462.066,39 55,38% R$ 43.360.487,76 73,97% 10 À 15 258 3,84% 6.366 94,83% R$ 15.590,49 R$ 4.022.345,54 6,86% R$ 47.382.833,30 80,83% 15 À 20 92 1,37% 6.458 96,20% R$ 22.604,15 R$ 2.079.582,17 3,55% R$ 49.462.415,47 84,38% Acima de 20 255 3,80% 6.713 100,00% R$ 35.907,33 R$ 9.156.369,68 15,62% R$ 58.618.785,15 100,00% Total 6.713 100,00% R$ 8.732,13 R$ 58.618.785,15 100,00%
@@ -2630,8 +2342,6 @@ Podemos observar que a maior faixa salarial está concentrada entre 5 à 10 sal�
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 18
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 126 / pg. 18
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2653,8 +2363,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 127 / pg. 19
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Ano de Admissão Idade Média de Ano de admissão Quantidade Percentual Admissão Anteriores a 2000 598 8,91% 27 2001 47 0,70% 29 2002 918 13,67% 31 2003 1.674 24,94% 29 2004 3.471 51,71% 31 2005 3 0,04% 28 2006 0 0,00% 0 2007 0 0,00% 0 2008 0 0,00% 0 2009 0 0,00% 0 2010 0 0,00% 0 2011 0 0,00% 0 2012 0 0,00% 0 2013 1 0,01% 35 2014 0 0,00% 0 2015 0 0,00% 0 2016 0 0,00% 0 2017 0 0,00% 0 2018 0 0,00% 0 2019 1 0,01% 48 2020 0 0,00% 0 2021 0 0,00% 0 2022 0 0,00% 0 2023 0 0,00% 0 TOTAL 6.713 100,00% 30
@@ -2664,8 +2372,6 @@ Nos últimos 23 anos, podemos observar que a maior contratação foi em 2004, co
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 20
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 128 / pg. 20
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2681,8 +2387,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 129 / pg. 21
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Sexo e por Tipo de Atividade
@@ -2694,8 +2398,6 @@ Podemos observar que maior é a quantidade de mulheres classificadas como Demais
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 22
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 130 / pg. 22
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2709,8 +2411,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 131 / pg. 23
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Masculino Quantidade Quantidade Folha Salarial Folha Salarial Faixa Etária Quantidade Quant. (%) Salário Médio (R$) Folha Salarial (R$) Folha Sal (%) Acumulada Acumulada (%) Acumulada Acumulada (%) Até 20 0 0,00% 0 0,00% R$ 0,00 R$ 0,00 0,00% R$ 0,00 0,00% 21 - 25 45 1,07% 45 1,07% R$ 5.571,53 R$ 250.718,77 0,68% R$ 250.718,77 0,68% 26 - 30 235 5,60% 280 6,68% R$ 6.164,89 R$ 1.448.750,07 3,94% R$ 1.699.468,84 4,62% 31 - 35 561 13,38% 841 20,06% R$ 6.594,28 R$ 3.699.393,75 10,06% R$ 5.398.862,59 14,68% 36 - 40 847 20,20% 1.688 40,26% R$ 7.404,21 R$ 6.271.367,15 17,05% R$ 11.670.229,74 31,73% 41 - 45 951 22,68% 2.639 62,94% R$ 8.064,60 R$ 7.669.435,10 20,85% R$ 19.339.664,84 52,58% 46 - 50 719 17,15% 3.358 80,09% R$ 10.503,16 R$ 7.551.774,37 20,53% R$ 26.891.439,21 73,11% 51 - 55 418 9,97% 3.776 90,05% R$ 10.443,20 R$ 4.365.257,06 11,87% R$ 31.256.696,27 84,98% 56 - 60 199 4,75% 3.975 94,80% R$ 12.042,40 R$ 2.396.437,14 6,52% R$ 33.653.133,41 91,50% 61 - 65 137 3,27% 4.112 98,07% R$ 14.337,59 R$ 1.964.249,44 5,34% R$ 35.617.382,85 96,84% Acima de 65 81 1,93% 4.193 100,00% R$ 14.349,48 R$ 1.162.307,53 3,16% R$ 36.779.690,38 100,00% Total 4.193 100,00% R$ 8.771,69 R$ 36.779.690,38 100,00%
@@ -2723,8 +2423,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 132 / pg. 24
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Faixa Salarial Quantidade Faixa Salarial Quantidade Quantidade Quantidade Quantidade Percentual Salário Médio Folha Salarial (R$) Percentual Acumulada (salários mínimos) Acumulada Acumulada (%) Acumulada (%) 0À2 671 6,93% 671 6,93% R$ 1.697,42 R$ 1.138.969,75 1,55% R$ 1.138.969,75 1,55% 2À3 2.162 22,32% 2.833 29,25% R$ 3.574,80 R$ 7.728.712,18 10,50% R$ 8.867.681,93 12,05% 3À4 962 9,93% 3.795 39,18% R$ 4.643,03 R$ 4.466.599,62 6,07% R$ 13.334.281,55 18,12% 4À5 2.517 25,98% 6.312 65,16% R$ 5.760,47 R$ 14.499.092,98 19,70% R$ 27.833.374,53 37,82% 5 À 10 2.309 23,84% 8.621 89,00% R$ 8.975,98 R$ 20.725.548,25 28,16% R$ 48.558.922,78 65,98% 10 À 15 549 5,67% 9.170 94,66% R$ 15.550,07 R$ 8.536.988,84 11,60% R$ 57.095.911,62 77,58% 15 À 20 113 1,17% 9.283 95,83% R$ 22.725,86 R$ 2.568.021,77 3,49% R$ 59.663.933,39 81,07% Acima de 20 404 4,17% 9.687 100,00% R$ 34.489,30 R$ 13.933.678,93 18,93% R$ 73.597.612,32 100,00% Total 9.687 100,00% R$ 7.597,57 R$ 73.597.612,32 100,00%
@@ -2736,8 +2434,6 @@ Feminino Quantidade Faixa Salarial Quantidade Quantidade Quantidade Quantidade P
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 25
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 133 / pg. 25
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2759,8 +2455,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 134 / pg. 26
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Por Ano de Admissão Idade Média de Ano de admissão Quantidade Percentual Admissão Anteriores a 2000 3 0,03% 30 2001 0 0,00% 0 2002 0 0,00% 0 2003 4 0,04% 35 2004 13 0,13% 27 2005 945 9,76% 31 2006 251 2,59% 37 2007 128 1,32% 31 2008 1.180 12,18% 31 2009 467 4,82% 32 2010 192 1,98% 34 2011 376 3,88% 33 2012 168 1,73% 31 2013 1.785 18,43% 32 2014 282 2,91% 32 2015 756 7,80% 33 2016 165 1,70% 32 2017 879 9,07% 36 2018 113 1,17% 34 2019 42 0,43% 35 2020 7 0,07% 33 2021 421 4,35% 30 2022 1.182 12,20% 36 2023 328 3,39% 35 TOTAL 9.687 100,00% 33
@@ -2770,8 +2464,6 @@ Observando o quadro acima, vimos que o ano que teve a maior quantidade de ativos
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 27
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 135 / pg. 27
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2791,8 +2483,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 136 / pg. 28
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por faixa etária
@@ -2804,8 +2494,6 @@ Na faixa etária de 56 à 60 anos está concentrado a maior quantidade de inativ
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 29
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 137 / pg. 29
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2820,8 +2508,6 @@ Acima vimos que a quantidade de mulheres aposentadas é superior ao de homens, p
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 30
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 138 / pg. 30
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2841,8 +2527,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 139 / pg. 31
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por ano de início de benefício Ano de Início do Quantidade Percentual Benefício Anteriores a 2000 0 0,00% 2001 0 0,00% 2002 0 0,00% 2003 2 0,16% 2004 0 0,00% 2005 0 0,00% 2006 1 0,08% 2007 1 0,08% 2008 2 0,16% 2009 7 0,55% 2010 5 0,39% 2011 8 0,63% 2012 12 0,95% 2013 14 1,10% 2014 40 3,16% 2015 70 5,52% 2016 36 2,84% 2017 30 2,37% 2018 36 2,84% 2019 90 7,10% 2020 307 24,23% 2021 298 23,52% 2022 166 13,10% 2023 142 11,21% TOTAL 1.267 100,00%
@@ -2852,8 +2536,6 @@ Em 2020 teve a maior quantidade de novos beneficiários, representando 307 novos
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 32
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 140 / pg. 32
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2869,8 +2551,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 141 / pg. 33
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por faixa etária
@@ -2882,8 +2562,6 @@ Na distribuição por faixa etária, podemos observar que as maiores concentraç
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 34
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 142 / pg. 34
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2898,8 +2576,6 @@ Feminino Percentual da Faixa Etária Benefício Quantidade Percentual Folha de B
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 35
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 143 / pg. 35
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2917,8 +2593,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 144 / pg. 36
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por ano de início de benefício Ano de Início do Quantidade Percentual Benefício Anteriores a 2000 0 0,00% 2001 0 0,00% 2002 0 0,00% 2003 0 0,00% 2004 0 0,00% 2005 0 0,00% 2006 0 0,00% 2007 0 0,00% 2008 0 0,00% 2009 0 0,00% 2010 1 0,56% 2011 1 0,56% 2012 1 0,56% 2013 6 3,39% 2014 7 3,95% 2015 15 8,47% 2016 5 2,82% 2017 7 3,95% 2018 13 7,34% 2019 21 11,86% 2020 23 12,99% 2021 24 13,56% 2022 17 9,60% 2023 36 20,34% TOTAL 177 100,00%
@@ -2928,8 +2602,6 @@ Podemos observar que de 2023 houve a maior quantidade de novos aposentados, send
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 37
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 145 / pg. 37
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2949,8 +2621,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 146 / pg. 38
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por faixa etária
@@ -2962,8 +2632,6 @@ Na análise por faixa etária, podemos observar que maiores são os pensionistas
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 39
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 147 / pg. 39
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -2979,8 +2647,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 148 / pg. 40
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Feminino
@@ -2992,8 +2658,6 @@ Como podemos observar nos quadros de análise por faixa etária e sexo, a quanti
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 41
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 149 / pg. 41
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -3011,8 +2675,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 150 / pg. 42
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Distribuição de pensões por ano de início de benefício Abaixo está considerada a distribuição do início do benefício dos pensionistas. Ano de Início do Quantidade Percentual Benefício Anteriores a 2000 0 0,00% 2001 0 0,00% 2002 0 0,00% 2003 0 0,00% 2004 0 0,00% 2005 0 0,00% 2006 0 0,00% 2007 1 0,20% 2008 52 10,34% 2009 12 2,39% 2010 10 1,99% 2011 16 3,18% 2012 18 3,58% 2013 23 4,57% 2014 17 3,38% 2015 14 2,78% 2016 25 4,97% 2017 29 5,77% 2018 31 6,16% 2019 43 8,55% 2020 57 11,33% 2021 93 18,49% 2022 40 7,95% 2023 22 4,37% TOTAL 503 100,00%
@@ -3022,8 +2684,6 @@ Em observação no quadro acima em 2021 houve a maior quantidade de novos pensio
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 43
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 151 / pg. 43
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -3039,8 +2699,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 152 / pg. 44
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Análise por faixa etária
@@ -3052,8 +2710,6 @@ Acima vimos que a maioria dos pensionistas é de até 19 anos, sendo 41,12% do t
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 45
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 153 / pg. 45
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -3069,8 +2725,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 154 / pg. 46
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Feminino
@@ -3082,8 +2736,6 @@ Como podemos observar nos quadros de análise por faixa etária, maiores são as
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 47
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 155 / pg. 47
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -3101,8 +2753,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 156 / pg. 48
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Distribuição de pensões por ano de início de benefício
@@ -3114,8 +2764,6 @@ Em observação no quadro acima em 2021 houve a maior quantidade de novos pensio
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 49
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 157 / pg. 49
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -3137,8 +2785,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 158 / pg. 50
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Ativos Previdenciário: BASE DE DADOS - 2024
@@ -3155,8 +2801,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 159 / pg. 51
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Inativos Financeiro:
@@ -3170,8 +2814,6 @@ Para os INATIVOS FINANCEIRO, as características conferem de um ano para outro.
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 52
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 160 / pg. 52
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -3187,8 +2829,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 161 / pg. 53
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Pensionista Financeiro:
@@ -3203,8 +2843,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 162 / pg. 54
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 Pensionista Previdenciário:
@@ -3218,8 +2856,6 @@ Para os PENSIONISTAS PREVIDENCIÁRIO, as características conferem de um ano par
 EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martins, 100, Conj. 616, Vila Mariana, São Paulo, SP, CEP 04120-050 exacttus@exacttus.com.br – Tel 11 5083.9734 www.exacttus.com.br 55
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
-
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 163 / pg. 55
 
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
@@ -3241,8 +2877,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 164 / pg. 56
-
 IPER Relatório Estatístico da Base de Dados Março, 2024
 
 7 Limitações
@@ -3253,8 +2887,6 @@ EXACTTUS Consultoria Atuarial Ltda CNPJ 08.401.147/0001-03 Rua Dr. Thirso Martin
 
 Anexo RORAIMA\_RELAT\_ESTATISTICO\_31\_12\_2023
 
-Anexo RELATÓRIO DO IPER (14104366) (12213748) SEI 16101.000640/2024.05 / SEI 15301.000180/2024.98 pg. 165 / pg. 57
-
 Projeção de Contribuições Instituto de Previdência do Estado de Roraima - IPER
 
 Projeção das Contribuições Aliquotas Progressivas versus Alíquota Uniforme
@@ -3262,8 +2894,6 @@ Projeção das Contribuições Aliquotas Progressivas versus Alíquota Uniforme
 Exacttus Consultoria Atuarial Novembro/2023
 
 Anexo ESTUDO
-
-Anexo-RELATÓRIO PROJEÇÃO DE DO IPER CONTRIBUIÇÕES (14104366) (10839494) SEI 16101.000640/2024.05 / SEI 15301.002846/2021.08 pg. 166 / pg. 1
 
 IPER-RR Projeção de Contribuições Novembro/2023
 
@@ -3282,8 +2912,6 @@ O IPER encaminhou à Exacttus, por email, demanda para o estudo da projeção do
 1 EXACTTUS Consultoria Atuarial www.exacttus.com.br - F:(11) 5083-9734
 
 Anexo ESTUDO
-
-Anexo-RELATÓRIO PROJEÇÃO DE DO IPER CONTRIBUIÇÕES (14104366) (10839494) SEI 16101.000640/2024.05 / SEI 15301.002846/2021.08 pg. 167 / pg. 2
 
 IPER-RR Projeção de Contribuições Novembro/2023
 
@@ -3304,8 +2932,6 @@ Alíquotas Alíquota FAIXA DE CONTRIBUIÇÃO (R$) LC N.º 103/21 Projeto de Lei 
 2 EXACTTUS Consultoria Atuarial www.exacttus.com.br - F:(11) 5083-9734
 
 Anexo ESTUDO
-
-Anexo-RELATÓRIO PROJEÇÃO DE DO IPER CONTRIBUIÇÕES (14104366) (10839494) SEI 16101.000640/2024.05 / SEI 15301.002846/2021.08 pg. 168 / pg. 3
 
 IPER-RR Projeção de Contribuições Novembro/2023
 
@@ -3329,8 +2955,6 @@ Em ambos os fundos percebe-se grande concentração de servidores nas primeiras 
 
 Anexo ESTUDO
 
-Anexo-RELATÓRIO PROJEÇÃO DE DO IPER CONTRIBUIÇÕES (14104366) (10839494) SEI 16101.000640/2024.05 / SEI 15301.002846/2021.08 pg. 169 / pg. 4
-
 IPER-RR Projeção de Contribuições Novembro/2023
 
 3.3 Resultados das Projeções das Contribuições
@@ -3349,8 +2973,6 @@ Os cálculos também demonstraram que a alíquota efetiva média das “alíquot
 
 Anexo ESTUDO
 
-Anexo-RELATÓRIO PROJEÇÃO DE DO IPER CONTRIBUIÇÕES (14104366) (10839494) SEI 16101.000640/2024.05 / SEI 15301.002846/2021.08 pg. 170 / pg. 5
-
 IPER-RR Projeção de Contribuições Novembro/2023
 
 3.3.2 Fundo Financeiro Simulação Alíquotas Contribuição Alíquotas - FAIXA DE Quantidade Folha Anual Contribuição Anual Progressivas - Anual vigente P.L. 14% Diferença (R$) CONTRIBUIÇÃO (R$) de Ativos (R$) com Alíquota Linear Vigente (R$) Uniforme de 14% (R$) até 5.000,00 2972 116.330.516,77 11,0% 12.796.356,84 14,0% 16.286.272,35 3.489.915,50 de 5.000,01 até 7.500,00 1892 158.063.936,94 11,5% 18.177.352,75 14,0% 22.128.951,17 3.951.598,42 de 7.500,01 até 12.000,00 2017 263.261.491,74 12,0% 31.591.379,01 14,0% 36.856.608,84 5.265.229,83 de 12.000,01 até 16.000,00 166 29.297.650,85 12,5% 3.662.206,36 14,0% 4.101.671,12 439.464,76 de 16.000,01 até 19.000,00 39 8.777.718,69 13,0% 1.141.103,43 14,0% 1.228.880,62 87.777,19 de 19.000,01 até 35.000,00 203 67.678.368,16 13,5% 9.136.579,70 14,0% 9.474.971,54 338.391,84 Acima de 35.000,00 158 75.521.153,50 14,0% 10.572.961,49 14,0% 10.572.961,49 - Total 7447 718.930.836,65 87.077.939,58 100.650.317,13 13.572.377,55 Valores em R$ 12,11% 14,00%
@@ -3364,8 +2986,6 @@ Os cálculos também demonstraram que a alíquota efetiva média das “alíquot
 5 EXACTTUS Consultoria Atuarial www.exacttus.com.br - F:(11) 5083-9734
 
 Anexo ESTUDO
-
-Anexo-RELATÓRIO PROJEÇÃO DE DO IPER CONTRIBUIÇÕES (14104366) (10839494) SEI 16101.000640/2024.05 / SEI 15301.002846/2021.08 pg. 171 / pg. 6
 
 IPER-RR Projeção de Contribuições Novembro/2023
 
@@ -3383,8 +3003,6 @@ São Paulo, 23 de novembro de 2023.
 
 Anexo ESTUDO
 
-Anexo-RELATÓRIO PROJEÇÃO DE DO IPER CONTRIBUIÇÕES (14104366) (10839494) SEI 16101.000640/2024.05 / SEI 15301.002846/2021.08 pg. 172 / pg. 7
-
 SISTEMA DE PROTEÇÃO SOCIAL DOS MILITARES DO ESTADO DE RORAIMA - SPSM
 
 Relatório da Avaliação Atuarial
@@ -3392,8 +3010,6 @@ Relatório da Avaliação Atuarial
 Data-base dos Cálculos: 31/12/2023 Data-base dos Dados: 31/12/2023
 
 Exacttus Consultoria Atuarial Fevereiro/2024.
-
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 173
 
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
@@ -3427,8 +3043,6 @@ ANEXO II – PREVISÃO ORÇAMENTÁRIA ..........................................
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados i
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 174
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 1 Sumário Executivo
@@ -3447,8 +3061,6 @@ O custo total apurado do Plano de Benefícios é de 25,76%, calculado na data-ba
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 175
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 Importante:
@@ -3462,8 +3074,6 @@ Salientamos que os resultados desta avaliação atuarial são extremamente sens�
 São Paulo, 29 de fevereiro de 2024.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
-
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 176
 
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
@@ -3483,8 +3093,6 @@ O objetivo desta Avaliação é averiguar se o cenário ao qual está inserida a
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 177
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 Através da experiência verificada, ano a ano, e das consequentes constatações tomar-se-ão as devidas providências para acertar quaisquer desvios de percurso ocorridos neste Plano.
@@ -3498,8 +3106,6 @@ A presente avaliação atuarial está posicionada com data base de 31 de dezembr
 Não é objeto da Avaliação Atuarial a auditoria dos dados fornecidos pelo Instituto – SPSM – IPER - RR.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
-
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 178
 
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
@@ -3520,8 +3126,6 @@ Dados Cadastrais
 A data-base dos dados para a Avaliação Atuarial de 2024 está posicionada em 31/12/2023.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
-
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 179
 
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
@@ -3545,8 +3149,6 @@ b) Pensão por desaparecimento do militar;
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 180
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 5 Plano de Custeio
@@ -3566,8 +3168,6 @@ A alíquota atual do ENTE é de 14,00%, desta arrecadação, 2,00% correspondem 
 Considerando que a alíquota do Ente é de 14,00% (considerando que 2% da arrecadação correspondem a taxa de administração) e a alíquota calculada nesta avaliação atuarial é de 15,26%, recomendamos a adequação da alíquota vigente do Ente.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
-
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 181
 
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
@@ -3591,8 +3191,6 @@ Quanto maior a taxa de juros adotada, menor será a necessidade presente de recu
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 182
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 Taxa Real de Crescimento do Salário por Mérito (a.a) = 1,00%
@@ -3608,8 +3206,6 @@ Fator de Determinação do Valor Real ao Longo do Tempo dos Benefícios (a.a)
 O Fator (taxa) de Determinação do Valor Real ao Longo do Tempo dos Benefícios não foi considerado. Essa taxa impacta nos resultados do Valor Atual dos Benefícios Futuros, influenciando diretamente no Custo do Plano.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
-
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 183
 
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
@@ -3635,8 +3231,6 @@ Observa o parâmetro mínimo estabelecido no art. 36º da Portaria 1.467/22 (IBG
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 184
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 Tábua de Entrada em Invalidez
@@ -3659,8 +3253,6 @@ Esclarecemos que todos os cálculos são efetuados com base nos dados individuai
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 185
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 6.3 Regime Financeiro:
@@ -3681,8 +3273,6 @@ Método de Financiamento: Metodologia adotada pelo atuário responsável pelo ac
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 186
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 • Método de Crédito Unitário Projetado (PUC): Método de financiamento em que a reserva matemática é definida como o valor atual do benefício projetado até a data prevista de início de pagamento de benefício, multiplicado pela razão entre o tempo de serviço atingido na data da avaliação e o tempo de serviço que será alcançado na data da concessão do benefício.
@@ -3694,8 +3284,6 @@ Dependentes: dependentes reais, quando da concessão de benefícios de risco.
 Despesas Administrativas: 2,00% da folha de remuneração proventos e pensões dos segurados vinculados ao regime, apurado no exercício financeiro anterior.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
-
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 187
 
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
@@ -3725,8 +3313,6 @@ Os cálculos demonstram que o plano apresenta um déficit no montante de R$372.6
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 188
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 8 Previsão Orçamentária
@@ -3751,8 +3337,6 @@ Os principais parâmetros e hipóteses, adotados para esse estudo, foram definid
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 189
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 Para definição dos custos com Administração, considerou-se que o valor arrecadado será gasto com o pagamento das despesas em cada exercício, o Fluxo Financeiro reflete a entrada e saída de valores, apenas para demonstração.
@@ -3768,8 +3352,6 @@ Ressaltamos ainda que o processo no acompanhamento de ocorrências de concessão
 Os resultados aqui apresentados somente se verificarão e serão válidos se efetivamente ocorrer na prática às hipóteses formuladas e se as contribuições forem realizadas conforme indicado nesta avaliação atuarial.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
-
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 190
 
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
@@ -3795,23 +3377,17 @@ Recomendamos a adequação da alíquota normal do Ente para 15,26%.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 191
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 10 Limitações Este relatório foi preparado para uso exclusivo do IPER - SPSM, seus respectivos dirigentes, conselheiros, demais gestores e órgãos fiscalizadores. Nenhum item deste relatório poderá ser compartilhado com qualquer outra parte sem a expressa aprovação, por escrito, da EXACTTUS.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 192
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 11 Anexos
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
-
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 193
 
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
@@ -3837,8 +3413,6 @@ A base de dados utilizada na presente avaliação atuarial foi considerada satis
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 194
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 Resultados da Avaliação Atuarial
@@ -3863,8 +3437,6 @@ Os cálculos demonstram que o plano apresenta um déficit no montante de R$372.6
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 195
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 Considerações Finais
@@ -3876,8 +3448,6 @@ Salientamos que os resultados desta avaliação atuarial são extremamente sens�
 São Paulo, 29 de fevereiro de 2024.
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
-
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 196
 
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
@@ -3895,8 +3465,6 @@ PERÍODO DE REFERÊNCIA: 2024 A 2096 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO F
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 197
-
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
 ESTADO DE RORAIMA - RR RELATÓRIO RESUMIDO DA EXECUÇÃO ORÇAMENTÁRIA
@@ -3910,8 +3478,6 @@ ORÇAMENTO DA SEGURIDADE SOCIAL
 PERÍODO DE REFERÊNCIA: 2024 A 2096 R$ 1,00 RECEITAS DESPESAS RESULTADO SALDO FINANCEIRO DO EXERCÍCIO PREVIDENCIÁRIAS PREVIDENCIÁRIAS PREVIDENCIÁRIO EXERCÍCIO (d) = ("d" (a) (b) (c = a - b) exercício anterior + c) 2058 119.878.980,90 419.842.817,98 - 299.963.837,08 - 2059 121.017.133,85 421.257.968,31 - 300.240.834,46 - 2060 122.166.668,34 422.473.441,57 - 300.306.773,23 - 2061 123.327.698,17 423.470.546,82 - 300.142.848,65 - 2062 124.500.338,29 424.230.699,31 - 299.730.361,02 - 2063 125.684.704,82 424.735.003,08 - 299.050.298,26 - 2064 126.880.915,01 424.963.014,81 - 298.082.099,79 - 2065 128.089.087,31 424.891.910,48 - 296.802.823,17 - 2066 129.309.341,33 424.497.254,70 - 295.187.913,38 - 2067 130.541.797,88 423.754.495,06 - 293.212.697,18 - 2068 131.786.579,01 422.639.017,72 - 290.852.438,71 - 2069 133.043.807,94 421.125.310,51 - 288.081.502,56 - 2070 134.313.609,17 419.186.410,73 - 284.872.801,56 - 2071 135.596.108,40 416.793.232,51 - 281.197.124,11 - 2072 136.891.432,63 413.921.390,53 - 277.029.957,89 - 2073 138.199.710,10 410.542.838,40 - 272.343.128,30 - 2074 139.521.070,35 406.631.575,80 - 267.110.505,45 - 2075 140.855.644,20 402.164.270,71 - 261.308.626,51 - 2076 142.203.563,79 397.117.334,73 - 254.913.770,94 - 2077 143.564.962,57 391.467.696,53 - 247.902.733,96 - 2078 144.939.975,34 385.239.678,38 - 240.299.703,04 - 2079 146.328.738,24 378.420.732,16 - 232.091.993,92 - 2080 147.731.388,76 370.994.966,87 - 223.263.578,10 - 2081 149.148.065,80 362.951.868,74 - 213.803.802,95 - 2082 150.578.909,60 354.284.158,12 - 203.705.248,52 - 2083 152.024.061,84 345.000.399,82 - 192.976.337,98 - 2084 153.483.665,60 335.145.931,13 - 181.662.265,53 - 2085 154.957.865,40 324.783.180,27 - 169.825.314,86 - 2086 156.446.807,20 313.937.768,83 - 157.490.961,62 - 2087 157.950.638,42 302.634.081,69 - 144.683.443,27 - 2088 159.469.507,95 290.910.421,24 - 131.440.913,29 - 2089 161.003.566,17 278.829.457,42 - 117.825.891,25 - 2090 162.552.964,98 266.497.948,56 - 103.944.983,58 - 2091 164.117.857,77 254.003.219,80 - 89.885.362,02 - 2092 165.698.399,50 241.411.073,84 - 75.712.674,34 - 2093 167.294.746,64 228.778.012,59 - 61.483.265,95 - 2094 168.907.057,25 216.170.095,27 - 47.263.038,02 - 2095 170.535.490,97 203.670.326,38 - 33.134.835,41 - 2096 172.180.209,02 191.428.490,38 - 19.248.281,36 - 2097 173.841.374,26 179.475.843,59 - 5.634.469,33 - 2098 175.519.151,14 167.846.548,43 7.672.602,72 - 2099 177.213.705,80 156.578.846,64 20.634.859,16 -
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
-
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 198
 
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
@@ -3931,15 +3497,9 @@ Hipóteses Valores Novos Entrados Não Utilizada Tábua de Mortalidade de Válid
 
 EXACTTUS Consultoria Atuarial Exatidão de Resultados
 
-Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 199
-
-Governo do Estado de Roraima Casa Civil do Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 ANEXO III - DEMONSTRATIVO DE RISCOS FISCAIS E PROVIDÊNCIAS 2025 ARF (LRF, art 4º, § 3º) PASSIVOS CONTINGENTES PROVIDÊNCIAS Descrição Valor (R$ 1,00) Descrição Controle das potenciais condenações judiciais e acordos judiciais e extrajudiciais que imponham obrigações pecuniárias ao Poder Executivo. Demandas Judiciais 255.653.549,73 Abertura de créditos adicionais a partir da Reserva de Contingência e de acordo as execuções judiciais; Dívidas em Processo de - - Reconhecimento Apesar de este ente possuir operações de crédito com garantia da União, há anos Avais e Garantias as honras de avais não são executadas pela Secretaria do Tesouro Nacional (STN), - Concedidas em virtude do pagamento em dias por esta Sefaz, o que em tese, afasta os riscos fiscais. Assunção de Passivos - - Assistências Diversas - - Outros Passivos - - Contingentes SUBTOTAL 255.653.549,73
 
 DEMAIS RISCOS FISCAIS PASSIVOS PROVIDÊNCIAS Descrição Valor (R$ 1,00) Descrição Frustração de Arrecadação - - Restituição de Tributos a - - Maior Discrepância de Projeções: - - Outros Riscos Fiscais - - SUBTOTAL - - TOTAL 255.653.549,73 -
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 200
 
 FONTE: SEI 12664425, PROCURADORIA-GERAL DO ESTADO DE RORAIMA, Data da emissão 30/04/2024 e hora de emissão 12:29; SEI 12778242, SECRETARIA DE ESTADO DA FAZENDA, Data de emissão 30/04/2024 e hora de emissão12:29. NOTA: A Procuradoria-Geral do Estado de Roraima apresentou informações quanto às potenciais condenações judiciais e acordos judiciais e extrajudiciais capazes de afetar as contas públicas de modo imprevisto. Da consolidação das informações repassadas (Ofício n. 6/2024/PGE/GAB/ASSEP-SEI 12664425) destacam-se: \* Procuradoria Trabalhista: “de acordo com o levantamento feito pela chefe do setor, as possíveis condenações do estado podem chegar à cifra de R$ 4.347.000,00 (quatro milhões trezentos e quarenta e sete mil reais) somando-se o valor das causas e das sentenças já proferidas nas ações com valor da causa mais significativo.”; \* Contencioso Fiscal: os procuradores do estado apresentam relatório de possíveis condenações do estado em embargos à execução fiscal - vide documento 12447150, no valor total de R$ 230.107.825,98; \* Procuradoria Imobiliária: “De acordo com as informações levantadas pelo chefe do setor, as potenciais condenações do estado somam o montante de R$ 19.000,000,00 (dezenove milhões) - vide Memorando 37- 12231412 e Memorando 39 - 12233451” Ressalta-se que algumas especializadas como a Procuradoria de Pessoal e a Procuradoria Judicial Comum apresentaram apenas o volume de processos ativos, sem mensurar os possíveis riscos fiscais para 2025: \* Procuradoria de Pessoal: “não foi possível realizar o levantamento das possíveis condenações do Estado no prazo avençado, em razão do enorme volume de processos desta especializada (mais de 4.000 processos), uma vez que a análise deverá ser feita manualmente”; \* Procuradoria Judicial Comum: “De acordo com as informações prestadas pelo Procurador do Estado, Dr Temair Carlos de Siqueira, por meio do Memorando 35 - 8319088, em razão da ausência de uma ferramenta tecnológica que contemple informação segura acerca de potenciais condenações judiciais, o que se pode informar é que existem centenas de ações vinculadas ao tema SAÚDE PÚBLICA, que constituem o chamado fenômeno da Judicialização da Saúde. E que, segundo o relatório do Comitê Estadual de Saúde de Roraima – Núcleo de Apoio Técnico do Judiciário, o valor médio por processo em 2022 foi de R$ 58.566,69 (cinquenta e oito mil, quinhentos e sessenta e seis reais e sessenta e nove centavos). Ao final, informa sobre a existência da ação popular em que se discute os efeitos da Lei estadual n. 1.687/2022 e os atos administrativos dela decorrentes, mais especificamente o repasse financeiro no valor de R$ 69,8 milhões aos 12 municípios do interior do Estado que decretaram situação de emergência/calamidade em decorrência dos efeitos causados pelas fortes chuvas que assolam municípios. (Processo n. 0823088-22.2022.8.23.0010).”
 
@@ -3952,8 +3512,6 @@ A base legal desta disposição é o art. 4º, § 3º da Lei de Responsabilidade
 As informações consolidadas sobre o tema estão dispostas a seguir: O objetivo maior do estado é promover o bem estar da população. Para tanto, deve exercer de forma eficiente e eficaz a atividade financeira que lhe compete, captando e gerindo a aplicação dos recursos. Assim, atividade financeira exercida pelo estado abarca tanto as receitas quanto as despesas públicas. As obrigações financeiras estaduais apresentam-se como um ramo da atividade financeira do estado, englobando os compromissos governamentais destinados ao funcionamento da Administração pública. O Manual de Demonstrativos Fiscais (MDF), elaborado pela Secretaria do Tesouro Nacional define os Riscos Fiscais da seguinte forma: “Riscos Fiscais podem ser conceituados como a possibilidade da ocorrência de eventos que venham impactar negativamente as contas públicas, eventos estes resultantes da realização das ações previstas no programa de trabalho para o exercício ou decorrentes das metas de resultado, correspondendo, assim, aos riscos provenientes das obrigações financeiras do governo”.
 
 Além da definição de Risco Fiscal, o MDF evidencia a classificação das obrigações financeiras do governo, conforme demonstrado abaixo: Quanto à Transparência: Explícitas – estabelecidas por lei ou contrato; Implícitas – obrigação moral ou esperada do governo, devido a expectativas do público, pressão política ou à histórica intervenção do Estado na economia.
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 201
 
 Quanto à possibilidade de ocorrência: Direta – de ocorrência certa, previsíveis e baseadas em algum fator bem conhecido; Contingentes – associadas à ocorrência de algum evento particular, que pode ou não acontecer, e cuja probabilidade de ocorrência e magnitude são difíceis de prever; em outras palavras, as obrigações contingentes podem ou não se transformar em dívida, dependendo da concretização de determinado evento.
 
@@ -3973,11 +3531,7 @@ DEMANDAS JUDICIAIS Foram prestadas informações pela Procuradoria-Geral do Esta
 
 DA RECEITA E DESPESA Os riscos orçamentários se constituem dos desvios entre as projeções das receitas e despesas durante a elaboração do orçamento e os seus valores efetivamente realizados durante a execução orçamentária, assim como as variáveis e coeficientes que se relacionam diretamente aos valores estimados. Os desvios podem ocorrer em razão de alterações no cenário econômico e índices observados de inflação, e ainda, em função de modificações constitucionais e legais que introduzam novas obrigações para o estado.
 
-A projeção de receita do estado de Roraima para o período de 2021/2024 tem como base a estimativa de receita do Tesouro Estadual e a Lei Orçamentária Anual de 2023, adotando como parâmetros de projeção que as receitas e despesas serão orçadas a valor corrente de 2023, considerando-se ainda,
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 202
-
-o cenário apresentado nos meses anteriores ao seu encaminhamento, quanto a realização da receita de 2023. Especificação 2024 2025 2026 2027 2028 IPCA 3,73% 3,60% 3,50% 3,50% 3,50% Fontes: Focus – Relatório de Mercado 19/04/2024 – Banco Central do Brasil SEFAZ/TESOURO – Projeção de Arrecadação
+A projeção de receita do estado de Roraima para o período de 2021/2024 tem como base a estimativa de receita do Tesouro Estadual e a Lei Orçamentária Anual de 2023, adotando como parâmetros de projeção que as receitas e despesas serão orçadas a valor corrente de 2023, considerando-se ainda, o cenário apresentado nos meses anteriores ao seu encaminhamento, quanto a realização da receita de 2023. Especificação 2024 2025 2026 2027 2028 IPCA 3,73% 3,60% 3,50% 3,50% 3,50% Fontes: Focus – Relatório de Mercado 19/04/2024 – Banco Central do Brasil SEFAZ/TESOURO – Projeção de Arrecadação
 
 Deve-se ressaltar que o estado de Roraima depende dos recursos de transferências da União (em torno de 64,37% do total das Receitas Orçamentárias), sendo o Fundo de Participação do Estado (FPE) a Fonte de Recursos mais importantes das receitas disponíveis. FPE Previsão de Previsão Arrecadado Variação Previsão Variação FONTE Arrecadação 2023 2023 % LOA 2024 % 2024 FPE (valor em R$ 4,583 4,513 -1,53% 4,846 5,506 13,62% bilhões) Fonte: FIP 729 - Demonstrativo da Receita Orçada e Arrecadada /FIPLAN Projeção de Arrecadação — exercício 2024 — Tesouro Estadual — (12663018)
 
@@ -3998,8 +3552,6 @@ A dívida estadual tem influência fundamental na realização das despesas corr
 Nos últimos anos houve uma redução no estoque da dívida, não comprometendo a capacidade de investimentos do estado.
 
 ESTOQUE DA DÍVIDA FUNDADA INTERNA – R$ bilhões PERÍODO 2016 2017 2018 2019 2020 2021 2022 2023 Saldo ao final do exercício 1,849 2,037 1,911 1,692 1,663 1,554 1,332 1.236 Previsão final 2025 1,176
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 203
 
 Fonte: SEFAZ/TESOURO Todavia, no que tange ao atingimento de metas, quanto à Dívida Consolidada Líquida em 2023, o comprometimento da Receita Corrente Líquida (RCL) permanece com o percentual abaixo do estabelecido na Resolução n. 40/2001 do Senado Federal.
 
@@ -4027,8 +3579,6 @@ Estadual – Lei n. 059/93 produtividade e eficácia na aplicação dos recursos
 
 em Compliance legislação, sob uso irrestrito do lastro ético; cumprimento inarredável da integridade dos dados e informações. Implantação de cobrança via Enquadramento de dívidas tributárias administrativas e extrajudiciais à plataforma integradora de empresa de processamento 10 informações a fim de registro de inadimplências dos impostos estaduais, permitindo agilidade, de crédito (SPC, SERASA e baixo custo e alto retorno pecuniário. afins) Criação de módulo IPVA no Assunção da SEFAZ em assumir a gestão do IPVA, a partir da atualização da legislação e 11 Sistema de Informação planejamento, organização e controle sistemático do imposto, permitindo a redução brusca da
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 204
-
 Tributário inadimplência. Criação de módulo ITCD no Aumento de arrecadação a partir de convênios com SRF e cartórios de imóveis, no controle 12 Sistema de Informação tributário na gestão do imposto, pelo planejamento, organização e controle. Tributário Criação do Grupo de Trabalho para implantação de Junta de Conciliação e Redução efetiva e economicamente viável de créditos tributários, pelas vias não protestadas e não
 
 Mediação Tributária – em executadas fases administrativa e extrajudicial (dívida ativa) Nomeação de Auditores Geração de auditorias por segmento e por maiores devedores, considerando o último quinquênio,
@@ -4055,8 +3605,6 @@ NOTAS EM COMPLEMENTO AO ANEXO III
 
 “Senhor Coordenador, Ao cumprimentá-lo, venho apresentar informações sobre o solicitado no Memorando Circular 7 (12216672), explicando que a Procuradoria Trabalhista atua pelo sistema PJE- TRT11, representando o Estado de Roraima principalmente em processos: 1 – Ações Civis Públicas impetradas pelo Ministério Público do Trabalho; 2 – Ações onde se busca
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 205
-
 Ministério Público do Trabalho; 2 – Ações onde se busca responsabilidade subsidiárias do Estado de Roraima, por débitos trabalhistas, decorrentes de contratação de empresas terceirizadas; 3 – Ações que envolvem empresas pública e sociedades de economia mista; 4 - Ações que envolvem o Cartório de Registro de Imóveis; 5 – outras matérias relacionadas a relações de emprego. Em face do já apresentado, venho inicialmente informar os números de processos que apresentam no Acervo Geral da PGE no sistema PJE-TRT11, número que totaliza 3.957 (três mil, novecentos e cinquenta e sete) processos no 1º grau e 1831 (mil, oitocentos e trinta e um) processos no 2º grau, em 27 de março de 2023, tendo como objeto, em vultosa maioria, ações onde se busca a responsabilidade subsidiária do Estado de Roraima em face de débitos de empresas contratadas de forma terceirizada pela administração pública. Em que pese inexistir ferramenta tecnológica ou banco de dados que contemple informações para o controle interno dos processos, mormente, potenciais condenações, venho aqui dar cumprimento parcial ao objeto solicitado indicando apenas as Ações Civis Públicas em trâmite, e ao lado apresentado os possíveis valores de condenação:
 
 Valor da Descrição N. do Processo Sentença causa ACÓRDÃO POSTO ISSO, ACORDAM os Membros integrantes da TERCEIRA TURMA do Tribunal Regional do Trabalho da 11ª Região, por unanimidade de votos, em conhecer dos recursos ordinários, rejeitar a preliminar de cerceamento de defesa, suscitado pelo réu ESTADO DE RORAIMA e, no mérito, por maioria, dar parcial provimento a ambos; ao do Autor, MINISTÉRIO PÚBLICO DO TRABALHO DA 11ª REGIÃO, para majorar o valor da indenização por dano moral coletivo para R$ 100.000,00 (cem mil reais); e ao do Réu para restringir as astreintes à multa de R$ 10.000,00 Ação Civil Pública por dia de descumprimento de qualquer das obrigações de fazer definidas na sede da na fundamentação, limitada a R$ 1.000.000,00 (um milhão de reais); Secretaria de 0000266- R$ estabelecer o dia 30 de junho de 2023 como prazo final para o Estado da 28.2022.5.11.0052 200.000,00 cumprimento deste julgado; bem assim majorar a indenização por danos Agricultura, morais coletivos para R$ 100.000,00 (cem mil reais). Mantida a sentença Desenvolvimento e recorrida nos demais termos. Tudo na forma da fundamentação supra. Inovação Custas majoradas de R$ 2.000,00, pelo Estado de Roraima, calculadas sobre o valor líquido da indenização por dano moral coletivo (R$ 100.000,00), de cujo pagamento fica isento, na forma da lei. Voto parcialmente divergente da Exma. Desdora. Ruth Barbosa Sampaio, quanto aos danos morais coletivos, pois dava provimento ao recurso para fins de aumentar o valor da condenação por danos morais coletivos ao importe de R$ 150.000,00 (cento e cinquenta mil reais), bem como para fins de não limitar a cobrança das astreintes, em caso de não cumprimento da obrigação de fazer. ISSO POSTO, DECIDE A TERCEIRA VARA DO TRABALHO DE BOA VISTA ACOLHER, EM PARTE, os pedidos formulados pelo MINISTÉRIO PÚBLICO DO TRABALHO nos autos da presente AÇÃO CIVIL PÚBLICA, para o fim de condenar o ESTADO DE RORAIMA, como de fato condena, na forma dos fundamentos elencados em linhas precedentes, parte integrante da presente sentença, nas obrigações de fazer abaixo elencadas, no prazo de 180 (cento e oitenta) dias, independentemente do trânsito em julgado da presente sentença, prazo Ação Civil Pública este fixado com base no princípio da razoabilidade, quais sejam: na sede da 0000237- R$ (1) a (29) Secretaria de 09.2021.5.11.005 100.000,00 As obrigações de fazer retro enumeradas devem ser cumpridas sob pena Estado da Cultura de multa coercitiva no valor de R$1.000,00 (um mil reais) por dia até o limite de 90 dias, independentemente da imposição de outras medidas executivas necessárias para a efetivação da tutela jurisdicional específica ou para a obtenção do resultado prático equivalente. O valor a título de multa deverá ser depositado em conta à disposição do Juízo, cujo destino será objeto de análise pelo Juízo da Execução, após prévio pronunciamento do autor.
@@ -4065,15 +3613,11 @@ CONCLUSÃO Ante todo o exposto e em conclusão, a MM. Segunda Vara do Trabalho d
 
 I - ABSTER-SE DE MANTER (...) atualmente 46.2019.5.11.0052 100.000,00 Condená-lo, ainda, ao pagamento de multa no valor de R$ 30.000,00 por localizada no descumprimento da tutela antecipada, a ser revertido a instituição indicada Hospital de pelo MPT em liquidação. Custas no importe de R$ 600,00, de cujo Campanha recolhimento é isento o requerido, nos termos legais. Intimem-se as partes. Cumpra-se. Presente a parte ré ESTADO DE RORAIMA, representado(a) pelo(a) procurador(a) Sr.(a) ROSIRENE APARECIDA RIBEIRO, assim como Dra. CECÍLIA SMITH LORENZON BASSO, Secretária de Saúde Estadual, bem como os prepostos da SESAU/RR, Srs. Elton Clayton de Oliveira Lima e Ação Civil Pública Diegho Gomes Cabral de Macedo. na cozinha do 0001079- R$ INICIADA A AUDIÊNCIA DE CONCILIAÇÃO EM EX ECUÇÃO. Hospital Geral de 62.2016.5.11.0053 100.000,00 As partes declaram cumpridas as obrigações de fazer. Roraima Pactuam as partes quanto às astreintes em R$ 150.000,00 e os danos morais atualizados em R$ 200.000,00. Pelo Juízo: HOMOLOGA O
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 206
-
 PRESENTE ACORDO PARA QUE SURTAM SEUS JURÍDICOS E LEGAIS EFEITOS. EX PEÇA-SE PRECATÓRIO. CONCLUSÃO Ante o exposto, a Segunda Vara do Trabalho de Boa Vista, na Ação Civil Pública movida pelo MINISTÉRIO PÚBLICO DO TRABALHO em face do ESTADO DE RORAIMA, DECIDE julgar PARCIALMENTE PROCEDENTES os pedidos para, confirmando a tutela de urgência concedida, determinar que Ação Civil Pública 0000720- R$ o Estado de Roraima deverá: no Hospital Geral de 13.2019.5.11.0052 100.000,00 I - Exigir que a CIPA realize reuniões Roraima (...) Condena-se o Estado de Roraima ao pagamento de multa de R$30.000,00, a ser revertido a instituição indicada pelo MPT em liquidação. Custas no importe de R$600,00, de cujo recolhimento é isento o requerido, nos termos legais. Cumpra-se. Intimem-se as partes.
 
 III – DISPOSITIVO ISSO POSTO, DECIDE A TERCEIRA VARA DO TRABALHO DE BOA VISTA ACOLHER os pedidos formulados pelo MINISTÉRIO PÚBLICO DO TRABALHO nos autos da presente AÇÃO CIVIL PÚBLICA com pedido de concessão de tutela provisória, para o fim de condenar o ESTADO DE RORAIMA, como de fato condena, nas obrigações de fazer e não fazer encartadas na exordial – itens 1 a 9 retro transcritos –, no prazo de Ação Civil Pública 90 (noventa) dias imediatamente a partir da intimação desta sentença, na Unidade Básica independentemente do trânsito em julgado, sob pena de multa diária de de Saúde - UBS da 0000305- R$ R$ 2.000,00/dia, até o limite de R$ 180.000,00 (cento e oitenta mil Penitenciária 56.2021.5.11.0053 380.000,00 reais), a ser revertida conforme destinação a ser indicada oportunamente Agrícola de Monte pelo Ministério Público do Trabalho, sob aval judiciário; assim como Cristo na obrigação de pagar a quantia de R$200.000,00 (duzentos mil reais) a título de indenização por danos morais coletivos, conferindo destinação a ser indicada oportunamente pelo Ministério Público do Trabalho, sob aval judiciário, ratificando-se, por fim, e tornando definitivos, os termos da decisão de tutela anteriormente concedida (id. 308f33e), o que faz nos termos dos fundamentos elencados em linhas precedentes, parte integrante da presente sentença. DECISÃO PJe-JT Vistos, etc. Ação Civil Pública I. Intime-se o Estado de Roraima, para que comprove o cumprimento das no Centro 0000930- R$ obrigações constantes dos itens 23, 24 e 25 (id. e654741; id. 1cfcbe4), Socioeducativo de 27.2020.5.11.0053 100.000,00 com a aquisição e substituição das cadeiras da sala da EQUIPE TÉCNICA e Roraima Homero de sala de ESCUTA 1 do CSE, conforme especificado no relatório de inspeção Souza Cruz Filho do MPT, no prazo de 30 dias, sob pena de aplicação de multa; II. Após, façam-se os autos conclusos;
 
 III – DISPOSITIVO ISSO POSTO, DECIDE A TERCEIRA VARA DO TRABALHO DE BOA VISTA ACOLHER os pedidos formulados pelo MINISTÉRIO PÚBLICO DO TRABALHO nos autos da presente AÇÃO CIVIL PÚBLICA, para o fim de condenar o ESTADO DE RORAIMA, como de fato condena, na forma dos fundamentos elencados em linhas precedentes, parte integrante da presente sentença, nas obrigações de fazer abaixo elencadas, no prazo de 150 (cento e cinquenta) dias imediatamente a partir da publicação desta sentença, prazo este fixado com base no princípio da razoabilidade, Ação Civil Pública 0000080- independentemente do trânsito em julgado da presente sentença, quais no Hospital Delio de R$ 90.000,00 07.2019.5.11.0053 sejam: Oliveira Tupinambá (...) As obrigações de fazer retro delineadas devem ser cumpridas sob pena de multa coercitiva no valor de R$1.000,00 (um mil reais) por dia até o limite de 90 dias, independentemente da imposição de outras medidas executivas necessárias para a efetivação da tutela jurisdicional específica ou para a obtenção do resultado prático equivalente. O valor a título de multa deverá ser depositado em conta à disposição do Juízo, cujo destino será objeto de análise pelo Juízo da Execução, após prévio pronunciamento do autor. Ação Civil Pública no Departamento 0000674- R$ de Imprensa Oficial - 65.2021.5.11.0053 100.000,00 do Estado de Roraima Ação Civil Pública na sede da Secretaria 0000697- R$ Estadual de - 17.2012.5.11.0051 100.000,00 Infraestrutura de Roraima ACÓRDÃO ACORDAM os Membros integrantes da TERCEIRA TURMA do Tribunal Regional do Trabalho da 11ª Região, por unanimidade de votos, em Ação Civil Pública na conhecer do Recurso Ordinário do Ministério Público do Trabalho, e dar-lhe Unidade de provimento para deferir a tutela de urgência e também acolher em caráter Processamento de definitivo a pretensão formulada pelo MPT para determinar que o Estado 0001530- Roupas da Clínica R$ 7.000,00 de Roraima adote as medidas imediatas de combate e prevenção de 80.2022.5.11.0052 Médica incêndios, constantes no item 33 da inicial e estipuladas na Especializada fundamentação, no prazo de 90 dias, a contar da publicação deste Coronel Mota decisum, sob pena de multa no valor de R$7.000,00, por cada subitem descumprido, tudo nos termos do art. 11 da Lei n. 7.347/85. Custas pelo reclamado no valor de R$140,00, calculadas sobre o valor da ação (R$7.000,00), dos quais fica isento. Tudo conforme fundamentação. Ação Civil Pública no 0001346- R$
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 207
 
 0001346- R$ Instituto Médico - 24.2022.5.11.0053 100.000,00 Legal - IML
 
@@ -4086,8 +3630,6 @@ a) REJEITAR as questões preliminares de incompetência material da Justiça do 
 b) ACOLHER a questão preliminar de ausência de pressuposto de desenvolvimento válido e regular do processo, extinguindo o feito sem resolução de mérito em relação à ré COMPANHIA DE ÁGUAS E ESGOTOS DE RORAIMA - CAER, na forma do artigo 485, IV, do Código de Processo Civil/2015;
 
 c) no mérito, JULGAR PARCIALMENTE PROCEDENTES os pedidos para: (1) DECLARAR a ilegalidade de todos os cargos comissionados existentes para atividades meramente burocráticas, técnicas e operacionais da empresa ré (EMPRESA RÁDIO E TELEVISÃO DIFUSORA DE RORAIMA - RADIORAIMA) e das sociedades de economia mista COMPANHIA ENERGÉTICA DE RORAIMA - CERR e COMPANHIA DE DESENVOLVIMENTO DE RORAIMA - CODESAIMA, com fundamento na tese n. 1.010 firmada no Recurso Extraordinário n. 1.041.210/SP do Excelso Supremo Tribunal Federal; (2) DETERMINAR às sociedades de economia mista rés (COMPANHIA ENERGÉTICA DE RORAIMA - CERR e COMPANHIA DE DESENVOLVIMENTO DE RORAIMA - CODESAIMA) e à empresa pública ré (EMPRESA RÁDIO E TELEVISÃO DIFUSORA DE RORAIMA - RADIORAIMA): (i) a obrigação de não-fazer no sentido de (a) absterem-se de contratar ou admitir empregados sem o devido processo do concurso público, na forma do permissivo constitucional, e ainda (b) que todas as funções de confiança e os cargos em comissão existentes sejam ocupados, exclusivamente, para as atividades de direção, chefia e assessoramento; (ii) a obrigação de não fazer consistente em (a) promover a exoneração Ação Civil Pública de pessoas nomeadas em violação ao dispositivo constitucional, no prazo inconstitucionalidade de cento e vinte dias, contados da publicação desta sentença, e que seja no provimento de autorizada apenas contratação temporária para atender a excepcional cargos e empregos interesse público, nos moldes do inciso IX, artigo 37, da Constituição 0001502- R$ comissionados no Federal; (b) providenciar, no prazo de 30 (trinta) dias, contados da 20.2019.5.11.0052 3.000.000,00 âmbito do estado publicação desta sentença, a relação completa e atualizada de todas as de Roraima e de pessoas nomeadas para funções de confiança, cargos e empregos em suas estatais comissão e temporários, contendo os nomes dessas pessoas, a econômicas. denominação dos cargos, o número do ato de nomeação e a data da nomeação e exercício, a informação sobre a secretaria de lotação, além do valor mensal dos gastos para o pagamento de cada uma dessas funções de confiança e cargos em comissão ocupados e definidos em lei; (3) ESTABELECER tutela específica, como medida de apoio ao cumprimento das obrigações de fazer e não fazer determinadas, cominando multa (astreintes) de R$ 10.000,00 (dez mil reais), por dia, para cada trabalhador não exorado em descumprimento de qualquer das obrigações de fazer no prazo fixado (cento e vinte dias para as obrigações de fazer consistentes na dispensa dos contratados sem concurso que não exerçam cargo de chefia, assessoria e gestão; trinta dias para a publicação da relação de nomes, ambos contados da publicação da sentença), ou para cada novo nomeado sem concurso público em descumprimento das obrigações de não fazer estabelecidas nesta sentença, ou mesmo qualquer violação às obrigações impostas nesta sentença, constatáveis a qualquer tempo, ficando esclarecido ainda que as determinações trazidas nesta sentença devem ser dadas cumprimento independentemente do trânsito em julgado (existência ou pendência de recursos), observado os prazos fixados acima, não estando as multa diária sujeita à limitação imposta pelo artigo 412 do Código Civil Brasileiro, e podendo tal multa ser agravada a qualquer tempo, sem prejuízo das comunicações aos órgãos responsáveis para as ações criminais e
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 208
 
 responsabilidade civil dos administradores e gestores; (4) CONDENAR os réus a pagar indenização por danos morais coletivos no importe de R$ 3.000.000,00 (três milhões de reais), que deverá ser acrescida de juros de mora e correção monetária, na forma dos parâmetros de liquidação fixados nesta sentença; (5) DETERMINAR que todas as penalidades (multa e indenizações fixadas nesta sentença) deverão ser revertidas a um Fundo Para Pagamento de Execuções Trabalhistas Frustradas desta Meritíssima Vara e a Projetos Específicos de Coordenação, Orientação ou Indicação do Ministério Público do Trabalho - MPT de fortalecimento à estrutura de proteção trabalhista dos órgãos públicos ou orientação da sociedade, ou mesmo a entidades ou grupos de apoio de interesse social. (6) DECLARAR a responsabilidade solidária do ESTADO DE RORAIMA pelas obrigações de fazer e não fazer fixadas nesta sentença e pela condenação imposta;
 
@@ -4103,11 +3645,7 @@ anexo). Atendendo à orientação deste Gabinete (PGE) e do Secretário Adjunto 
 
 2.4.1 Dados extraídos do Contencioso Fiscal através do MEMORANDO N. 30/2024/PGE/GAB/ADJ/CF/1PCF, assinado em 12/04/2024 (12446920), tendo como Anexo o Relatório (12447150) que apresenta possíveis condenações do estado em embargos à execução fiscal:
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 209
-
 ANEXO (12447150): J. EST. / J. FED. Classe Processual Número do Processo Parte Valor da Causa J. EST. Procedimento Ordinário 0804801-89.2014.8.23.0010 FRILLER BRASIL ALIMENTOS 2.133.940,94 J. EST. Procedimento Ordinário 0801415-17.2015.8.23.0010 FRANCISCO DE ASSIS DA SILVA 1.512.647,37 J. EST. Procedimento Ordinário 0801748-32.2016.8.23.0010 ASSIS E BORGES LTDA 3.996.049,46 J. EST. Procedimento Ordinário 0804278-09.2016.8.23.0010 ASSIS E BORGES LTDA 1.058.228,39 J. EST. Procedimento Ordinário 0810600-45.2016.8.23.0010 R$906.080,21 J. EST. Procedimento Ordinário 0826731-95.2016.8.23.0010 OLIVEIRA ENERGIA GERAÇÃO E SERVIÇOS LTDA 8.112.906,88 J. EST. Procedimento Ordinário 0813898-74.2018.8.23.0010 DISTRIBUIDORA RODRIGUES EIRELI – LTDA ME 6.701.853,80 J. EST. Procedimento Ordinário 0814700-72.2018.8.23.0010 FRIOSTRANS COMERCIO E TRANSPORTES DE CARGAS LTDA 2.118.510,14 J. EST. Procedimento Ordinário 0811013-19.2020.8.23.0010 PETROBRAS DISTRIBUIDORA S/A 4.454.042,91 J. EST. Procedimento Ordinário 0817151-02.2020.8.23.0010 JOSÉ SARAIVA DE ARAUJO JUNIOR THIARA MARCELLE TEIXEIRA SARAIVA 1.127.854,15 J. EST. Procedimento Ordinário 0818139-23.2020.8.23.0010 C G DA SILVA R$5.650.087,29 J. EST. Procedimento Ordinário 0824980-34.2020.8.23.0010 SUPERMERCADO GOIANA LTDA 2.802.971,58 J. EST. Procedimento Ordinário 0825053-06.2020.8.23.0010 SUPERMERCADO GOIANA LTDA 2.802.971,58 J. EST. Procedimento Ordinário 0800254-59.2021.8.23.0010 OI TELEMAR NORTE LESTE S/A 4.613.532,80 J. EST. Embargos à Execução Fiscal 0839019- 46.2014.8.23.0010 INTELIG TELECON 2.183.420,75 J. EST. Embargos à Execução Fiscal 0814223- 54.2015.8.23.0010 PETROBRAS DISTRIBUIDORA S/A 18.430.545,63 J. EST. Embargos à Execução Fiscal 0820853- 29.2015.8.23.0010 AMBEV S.A AROSUCO AROMAS E SUCOS LTDA- AROSUCO CERVEJARIA REUNIDAS SKOL CARACU S/A 1.617.406,08 J. EST. Embargos à Execução Fiscal 0820574- 72.2017.8.23.0010 TELEFONICA BRASIL S/A 8.802.212,87 J. EST. Embargos à Execução Fiscal 0813171- 18.2018.8.23.0010 AMBEV S.A AROSUCO AROMAS E SUCOS LTDA- AROSUCO 2.374.720,04 J. EST. Embargos à Execução Fiscal 0832366- 18.2020.8.23.0010 LÚCIO ÉLBER LICARIÃO TÁVORA 1.905.868,38 J. EST. Embargos à Execução Fiscal 0808337- 40.2016.8.23.0010 PETROBRAS PETROBRAS DISTRIBUIDORA S/A 20.188.845,28 J. EST. Embargos à Execução Fiscal 0813415- 78.2017.8.23.0010 BRASIL NORTE BEBIDAS LTDA 4.647.495,81 J. EST. Embargos à Execução Fiscal 0827768- 26.2017.8.23.0010 TELEFONICA BRASIL S/A 4.533.878,41 J. EST. Embargos à Execução Fiscal 0813403- 30.2018.8.23.0010 LOTEMOC DISTRIBUIDORA LTDA. 1.821.216,23 J. EST. Embargos à Execução Fiscal 0813323- 66.2018.8.23.0010 DANIELLE MARIA BARBOSA OLIVEIRA 1.821.216,23 J. EST. Embargos à Execução Fiscal 0813361- 78.2018.8.23.0010 JOSE CARLOS DE OLIVEIRA 1.821.216,23 J. EST. Embargos à Execução Fiscal 0813364- 33.2018.8.23.0010 MARCELO DE ASSIS GUERRA 1.821.216,23 J. EST. Embargos à Execução Fiscal 0813322- 81.2018.8.23.0010 KELMA DE SA TORRES LAGE 1.821.216,23 J. EST. Embargos à Execução Fiscal 0814502-
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 210
 
 J. EST. Embargos à Execução Fiscal 0814502- 35.2018.8.23.0010 VIVO - TELEFÔNICA BRASIL S.A 4.040.440,56 J. EST. Embargos à Execução Fiscal 0815782- 41.2018.8.23.0010 TRANSNORTE ENERGIA S A 14.097.630,96 J. EST. Embargos à Execução Fiscal 0833245- 93.2018.8.23.0010 BRASIL NORTE BEBIDAS LTDA 11.995.397,10 J. EST. Embargos à Execução Fiscal 0805780- 75.2019.8.23.0010 AGGREKI REST OF WORLDHOLDINGS BV AGGREKO ENERGIA LOCAÇÃO DE GERADORES LTDA AGGREKO ENERGIA LOCAÇÃO DE GERADORES LTDA AGGREKO HOLDING LIMITED DIOGENES PAOLI NETO 1.507.605,20 J. EST. Embargos à Execução Fiscal 0013562- 84.2010.8.23.0010 CENTRAIS ELETRICAS DO NORTE DO BRASIL S/A - ELETRONORTE 32.809.148,58 J. EST. Embargos à Execução Fiscal 0834338- 57.2019.8.23.0010 MERCANTIL NOVA ERA LTDA 1.382.647,98 J. EST. Embargos à Execução Fiscal 0815574- 86.2020.8.23.0010 MARCILIO FIGUEIREDO CARVALHO 1.153.085,94 J. EST. Embargos à Execução Fiscal 0828560- 72.2020.8.23.0010 J. VALERIO-ME 1.211.006,44 J. EST. Embargos à Execução Fiscal 0804273- 11.2021.8.23.0010 SC TRANSPORTES E CONSTRUCOES LTDA 11.703.852,12 J. EST. Embargos à Execução Fiscal 0804274- 93.2021.8.23.0010 SC TRANSPORTES E CONSTRUCOES LTDA 11.703.852,12 J. FED Embargos à Execução Fiscal 0001899- 14.2019.4.01.4200 UNIÃO FEDERAL 910.044,64 J. FED Execução Fiscal 0004251-76.2018.4.01.4200 IBAMA 13.482.000,00 J.FED Execução Fiscal 0002873-85.2018.4.01.4200 UNIAO FEDERAL 910.044,64 J.EST. Procedimento Ordinário 0830850-55.2023.8.23.0010 NERLI DE FARIA ALBERNA 1.419.099,80
 
@@ -4115,27 +3653,15 @@ J. EST. Embargos à Execução Fiscal 0814502- 35.2018.8.23.0010 VIVO - TELEFÔN
 
 “Senhor Procurador Geral do Estado, Ao cumprimentá-lo, sirvo-me do presente para, em atenção ao Memorando-Circular 1 (8135048) de V. Exa., informar que, não obstante a relevância da informação requerida pela SEPLAN/RR para o planejamento fiscal do Estado nos próximos anos, esta Procuradoria Previdenciária não possui nenhum tipo de sistema de banco de dados, ferramenta tecnológica ou andamento processual interno de processos judiciais ou administrativos em trâmite na PGE que permita, tecnicamente, projetar eventuais e/ou potenciais condenações judiciais de forma célere e precisa, o que é absolutamente necessário. Contudo, ao realizarmos um levantamento manual dentro do acervo de processos desta especializada chegou-se ao seguinte resultado:
 
-VALOR DA FASE ATUAL DO PROCESSO AUTOR VARA RESUMO DA SENTENÇA CAUSA PROCESSO ‘Condeno, ainda, o requerido, no pagamento das diferenças apuradas dos valores pagos a menor ao autor, corrigidos monetariamente e com juros de mora, desde a data em que os valores deveriam ter sido pagos. Condeno, ainda, pelas razões acima explicitadas, considerando a importância de prevenir novas lides como a Aguardando o FERNANDO 2ª Vara da presente (efeito educativo e preventivo) e o 0702184- julgamento do ARAUJO Fazenda R$ 240.780,00 efeito reparador (suprir a dor da espera pela 56.2011.8.23.0010 recurso de MACEDO Pública revisão por mais de dez anos) o requerido Apelação ao pagamento de indenização por dano moral na importância de R$ 30.000,00 (trinta mil reais). Os valores de atualização e de diferenças, bem como relativo ao dano moral – corrigido desde a data da sentença - , deverão ser rateados entre os beneficiários
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 211
-
-da pensão por morte do ex-servidor Hudson Araújo Macedo’. ‘5) Aos réus Estado de Roraima e IPER/RR, a condenação por danos morais, no valor de R$ 1.500,00, a cada um dos entes, com aplicação de juros de mora, estes incidentes sobre o valor da condenação, sua aplicação deve se dar na forma prevista na atual redação do art. 1º-F da Lei n. 9.494/97, ou seja, com base nos juros aplicados à caderneta de poupança, a contar da citação. Sobre a correção monetária, deverá ser feita a partir do evento danoso, determinando a incidência do IPCA-E, conforme repercussão geral n. 870947, tema 810. Indefiro o pedido quanto ao Vara da DURVAL Estado de Roraima, em a condenação nos 0800994- Fazenda Tramitação MELO R$ 31.044,35 termos do art. 186 e 927, ambos do CC, 32.2019.8.23.0060 Pública de suspensa UCHOA pela indenização do período que laborou São Luiz sem receber a sua aposentadora de 15/01/2009 a 23/07/2014, bem como a restituição dos valores descontados a título de contribuição previdenciária, de 15/01/2009 a 23/07/2014; Quanto ao pedido de litigância de má-fé (mov. 20.1), rejeito considerando que a parte apresentou seus pedidos dentro do que prevê a legislação processual, não incidindo em nenhuma das hipóteses do art. 80 do CPC. Isento de custas, condeno as partes requeridas em honorários advocatícios que arbitro em 10% do valor da causa, tudo nos termos do art. 85, § 3º, inciso I, do CPC’. ‘Do exposto, JULGO PROCEDENTE os pedidos constantes na petição inicial, para condenar o ESTADO DE RORAIMA e o INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA– ELTON 1ª Vara da IPER na obrigação de revisar os proventos 0802699- Liquidação da PANTOJA Fazenda R$ 80.771,40 de reforma do Autor, que passará a receber 55.2018.8.23.0010 Sentença AMARAL Pública os proventos do posto de 1º SARGENTO BM, bem como a PAGAR os valores retroativos que deixou de receber, a contar o Requerimento Administrativo de 07 de agosto de 2017, com juros e correção monetária’. Juizado ‘ANTE O EXPOSTO, julgo procedente o Aguardando o AMAZONINO Especial da pedido inicial para ondenar a parte Ré ao 0803779- julgamento do ALVINO DE Fazenda R$ 30.471,63 pagamento dos valores retroativos 49.2021.8.23.0010 recurso de OLIVEIRA Pública de decorrentes das progressões concedidas à Apelação Boa Vista parte Autora’. ‘Por todo o exposto, JULGO PROCEDENTES os pleitos deduzidos pela requerente LEONARDA DA SILVA COSTA, resolvendo o mérito da lide, conforme inteligência do art. 487, inciso I, do CPC, em consequência determino que o ESTADO DE RORAIMA implemente as progressões horizontais a que faz jus a demandante, com efeitos financeiros a contar de 26/09/2016, o que foi reconhecido na Portaria n. Aguardando o LEONARDA 2ª Vara da 001/18/SEED/GAB/RR, datada de 0807026- julgamento do DA SILVA Fazenda R$ 84.118,73 02/01/2018; e a implementação e 38.2021.8.23.0010 recurso de COSTA Pública pagamento da revisão de sua Apelação aposentadoria, desde a data do pedido administrativo: 15/02/2018. Como já fundamentado os valores retroativos decorrentes da progressão concedida à parte autora serão apurados em fase executiva, com os devidos de juros moratórios (flutuantes [4]) da citação e correção monetária de cada parcela/mensal (pelo IPCA-e)’. ‘Ante o exposto, JULGO PROCEDENTE o pedido do Autor CRISTIAN DE AGUIAR CALÚ, com resolução do mérito, nos termos do
+VALOR DA FASE ATUAL DO PROCESSO AUTOR VARA RESUMO DA SENTENÇA CAUSA PROCESSO ‘Condeno, ainda, o requerido, no pagamento das diferenças apuradas dos valores pagos a menor ao autor, corrigidos monetariamente e com juros de mora, desde a data em que os valores deveriam ter sido pagos. Condeno, ainda, pelas razões acima explicitadas, considerando a importância de prevenir novas lides como a Aguardando o FERNANDO 2ª Vara da presente (efeito educativo e preventivo) e o 0702184- julgamento do ARAUJO Fazenda R$ 240.780,00 efeito reparador (suprir a dor da espera pela 56.2011.8.23.0010 recurso de MACEDO Pública revisão por mais de dez anos) o requerido Apelação ao pagamento de indenização por dano moral na importância de R$ 30.000,00 (trinta mil reais). Os valores de atualização e de diferenças, bem como relativo ao dano moral – corrigido desde a data da sentença - , deverão ser rateados entre os beneficiários da pensão por morte do ex-servidor Hudson Araújo Macedo’. ‘5) Aos réus Estado de Roraima e IPER/RR, a condenação por danos morais, no valor de R$ 1.500,00, a cada um dos entes, com aplicação de juros de mora, estes incidentes sobre o valor da condenação, sua aplicação deve se dar na forma prevista na atual redação do art. 1º-F da Lei n. 9.494/97, ou seja, com base nos juros aplicados à caderneta de poupança, a contar da citação. Sobre a correção monetária, deverá ser feita a partir do evento danoso, determinando a incidência do IPCA-E, conforme repercussão geral n. 870947, tema 810. Indefiro o pedido quanto ao Vara da DURVAL Estado de Roraima, em a condenação nos 0800994- Fazenda Tramitação MELO R$ 31.044,35 termos do art. 186 e 927, ambos do CC, 32.2019.8.23.0060 Pública de suspensa UCHOA pela indenização do período que laborou São Luiz sem receber a sua aposentadora de 15/01/2009 a 23/07/2014, bem como a restituição dos valores descontados a título de contribuição previdenciária, de 15/01/2009 a 23/07/2014; Quanto ao pedido de litigância de má-fé (mov. 20.1), rejeito considerando que a parte apresentou seus pedidos dentro do que prevê a legislação processual, não incidindo em nenhuma das hipóteses do art. 80 do CPC. Isento de custas, condeno as partes requeridas em honorários advocatícios que arbitro em 10% do valor da causa, tudo nos termos do art. 85, § 3º, inciso I, do CPC’. ‘Do exposto, JULGO PROCEDENTE os pedidos constantes na petição inicial, para condenar o ESTADO DE RORAIMA e o INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA– ELTON 1ª Vara da IPER na obrigação de revisar os proventos 0802699- Liquidação da PANTOJA Fazenda R$ 80.771,40 de reforma do Autor, que passará a receber 55.2018.8.23.0010 Sentença AMARAL Pública os proventos do posto de 1º SARGENTO BM, bem como a PAGAR os valores retroativos que deixou de receber, a contar o Requerimento Administrativo de 07 de agosto de 2017, com juros e correção monetária’. Juizado ‘ANTE O EXPOSTO, julgo procedente o Aguardando o AMAZONINO Especial da pedido inicial para ondenar a parte Ré ao 0803779- julgamento do ALVINO DE Fazenda R$ 30.471,63 pagamento dos valores retroativos 49.2021.8.23.0010 recurso de OLIVEIRA Pública de decorrentes das progressões concedidas à Apelação Boa Vista parte Autora’. ‘Por todo o exposto, JULGO PROCEDENTES os pleitos deduzidos pela requerente LEONARDA DA SILVA COSTA, resolvendo o mérito da lide, conforme inteligência do art. 487, inciso I, do CPC, em consequência determino que o ESTADO DE RORAIMA implemente as progressões horizontais a que faz jus a demandante, com efeitos financeiros a contar de 26/09/2016, o que foi reconhecido na Portaria n. Aguardando o LEONARDA 2ª Vara da 001/18/SEED/GAB/RR, datada de 0807026- julgamento do DA SILVA Fazenda R$ 84.118,73 02/01/2018; e a implementação e 38.2021.8.23.0010 recurso de COSTA Pública pagamento da revisão de sua Apelação aposentadoria, desde a data do pedido administrativo: 15/02/2018. Como já fundamentado os valores retroativos decorrentes da progressão concedida à parte autora serão apurados em fase executiva, com os devidos de juros moratórios (flutuantes [4]) da citação e correção monetária de cada parcela/mensal (pelo IPCA-e)’. ‘Ante o exposto, JULGO PROCEDENTE o pedido do Autor CRISTIAN DE AGUIAR CALÚ, com resolução do mérito, nos termos do
 
 art. 487, I do CPC, condenando o INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA na obrigação de revisar o benefício previdenciário, devendo levar em CRISTIAN DE 1ª Vara da consideração os proventos do grau 0812672- Cumprimento de AGUIAR Fazenda R$ 123.406,20 hierárquico superior ao que se encontrava o 63.2020.8.23.0010 Sentença CALU Pública Autor quando de sua reforma, no prazo de 10 (dez) dias, sob pena de multa a ser arbitrada. Condeno, ainda, ao pagamento da diferença entre o que deveria receber
 
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 212
-
-(grau hierárquico superior) e o que efetivamente recebeu (soldado) retroativos à data do requerimento administrativo (15/08/2017)’. ‘ANTE O EXPOSTO, julgo procedente o pedido inicial para determinar que os Requeridos: a) efetivem a progressão por merecimento relativa ao ano de 2013, a qual coloca o(a) Requerente no Nível 3, Padrão III do cargo de Técnico de Tributos Estaduais-TTE; b) promovam a implementação das progressões sucessivas desde o ano de 2014 até o ano de 2017, as Juizado quais colocam a parte Requerente no Nível JANETE Especial da 0817343- Especial, Padrão I; c) os efeitos financeiros Cumprimento de TEIXEIRA DO Fazenda R$ 33.059,89 03.2018.8.23.0010 contarão, para cada progressão e Sentença NASCIMENTO Pública de promoção, a partir de janeiro do respectivo Boa Vista ano, motivo pelo qual condeno a parte Ré efetuar o pagamento dos valores retroativos das progressões e promoções concedidas nos itens “a” e “b” deste dispositivo. Ressalte-se que caberá ao Estado de Roraima arcar com a condenação até a data da aposentadoria da parte Autora e, após essa data, os efeitos da condenação recairão sobre o IPER’. ‘Ante o exposto, julgo PROCEDENTE o pedido da Parte Autora, com resolução do mérito, nos termos do art. 487, I, do CPC, para CONDENAR o ESTADO DE RORAIMA e o INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA – IPER na obrigação de proceder à análise do pleito revisional, mediante o suprimento da ficha financeira atualizada, a fim de que se considere como última remuneração percebida o valor de R$ ELIZEU 1ª Vara da 7.934,00 (sete mil, novecentos e trinta e 0823282- Cumprimento de PESSOA DA Fazenda R$ 165.172,07 quatro reais), tendo como base de 56.2021.8.23.0010 Sentença SILVA Pública enquadramento a Classe B, Padrão V – 40 Horas, bem como, em caso de concessão do pleito, obedecidas as demais formalidades estabelecidas na Instrução Normativa n. 01/2018, CONDENAR o INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA – IPER ao pagamento da diferença dos valores que o Autor deixou de receber, desde a concessão inicial do benefício, mediante o recolhimento das contribuições previdenciárias devidas, em observância ao princípio do equilíbrio atuarial e financeiro’. ‘Ante ao exposto, com base no artigo 487, inciso I, do NCPC, bem como no texto original do §5º, do artigo 40, da Constituição da República de 1988, este Juízo julga procedentes os pedidos iniciais, para: I. RECONHECER a prescrição das prestações vencidas antes do quinquênio anterior à propositura da ação. Levando em consideração que o presente feito fora distribuído em 30/11/2017, a prescrição da pretensão somente atinge as prestações vencidas anteriores a 30/11/2012. II. DETERMINAR que o ESTADO DE RORAIMA, RETIFIQUE o valor da pensão por morte paga à Requerente FERNANDA MARIA ESTEVAM DIAS, viúva de ANDRÉ ROCHA DIAS, que ocupava o cargo de Assistente de Alunos, devendo, para tanto, observar toda FERNANDA a evolução da carreira, do início até os dias 1ª Vara da 0831612- MARIA presentes, considerando, ainda, todos os Liquidação da Fazenda R$ 124.148,80 81.2017.8.23.0010 ESTEVAM benefícios e vantagens como se estivesse Sentença Pública DIAS em exercício. III. DETERMINAR que o ESTADO DE RORAIMA, apresente tabela com a evolução da carreira de Assistente de Alunos, desde o seu início até os dias presentes, devendo constar todos os benefícios e vantagens, bem como a evolução salarial da carreira, no prazo de 10 (dez) dias. IV. CONDENAR o ESTADO DE RORAIMA ao pagamento da diferença entre o valor recebido e o valor que a Requerente deveria receber, das parcelas não atingidas pelo fenômeno da prescrição até que tenha o valor da pensão devidamente retificado, cujos cálculos deverão ser liquidados por
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 213
-
-cálculo aritmético levando em consideração o que determina o item III, do presente dispositivo e a tabela que deverá ser apresentada pelo Estado de Roraima’. ‘ANTE O EXPOSTO, julgo procedente o pedido inicial para determinar que o Estado Requerido:
+(grau hierárquico superior) e o que efetivamente recebeu (soldado) retroativos à data do requerimento administrativo (15/08/2017)’. ‘ANTE O EXPOSTO, julgo procedente o pedido inicial para determinar que os Requeridos: a) efetivem a progressão por merecimento relativa ao ano de 2013, a qual coloca o(a) Requerente no Nível 3, Padrão III do cargo de Técnico de Tributos Estaduais-TTE; b) promovam a implementação das progressões sucessivas desde o ano de 2014 até o ano de 2017, as Juizado quais colocam a parte Requerente no Nível JANETE Especial da 0817343- Especial, Padrão I; c) os efeitos financeiros Cumprimento de TEIXEIRA DO Fazenda R$ 33.059,89 03.2018.8.23.0010 contarão, para cada progressão e Sentença NASCIMENTO Pública de promoção, a partir de janeiro do respectivo Boa Vista ano, motivo pelo qual condeno a parte Ré efetuar o pagamento dos valores retroativos das progressões e promoções concedidas nos itens “a” e “b” deste dispositivo. Ressalte-se que caberá ao Estado de Roraima arcar com a condenação até a data da aposentadoria da parte Autora e, após essa data, os efeitos da condenação recairão sobre o IPER’. ‘Ante o exposto, julgo PROCEDENTE o pedido da Parte Autora, com resolução do mérito, nos termos do art. 487, I, do CPC, para CONDENAR o ESTADO DE RORAIMA e o INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA – IPER na obrigação de proceder à análise do pleito revisional, mediante o suprimento da ficha financeira atualizada, a fim de que se considere como última remuneração percebida o valor de R$ ELIZEU 1ª Vara da 7.934,00 (sete mil, novecentos e trinta e 0823282- Cumprimento de PESSOA DA Fazenda R$ 165.172,07 quatro reais), tendo como base de 56.2021.8.23.0010 Sentença SILVA Pública enquadramento a Classe B, Padrão V – 40 Horas, bem como, em caso de concessão do pleito, obedecidas as demais formalidades estabelecidas na Instrução Normativa n. 01/2018, CONDENAR o INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA – IPER ao pagamento da diferença dos valores que o Autor deixou de receber, desde a concessão inicial do benefício, mediante o recolhimento das contribuições previdenciárias devidas, em observância ao princípio do equilíbrio atuarial e financeiro’. ‘Ante ao exposto, com base no artigo 487, inciso I, do NCPC, bem como no texto original do §5º, do artigo 40, da Constituição da República de 1988, este Juízo julga procedentes os pedidos iniciais, para: I. RECONHECER a prescrição das prestações vencidas antes do quinquênio anterior à propositura da ação. Levando em consideração que o presente feito fora distribuído em 30/11/2017, a prescrição da pretensão somente atinge as prestações vencidas anteriores a 30/11/2012. II. DETERMINAR que o ESTADO DE RORAIMA, RETIFIQUE o valor da pensão por morte paga à Requerente FERNANDA MARIA ESTEVAM DIAS, viúva de ANDRÉ ROCHA DIAS, que ocupava o cargo de Assistente de Alunos, devendo, para tanto, observar toda FERNANDA a evolução da carreira, do início até os dias 1ª Vara da 0831612- MARIA presentes, considerando, ainda, todos os Liquidação da Fazenda R$ 124.148,80 81.2017.8.23.0010 ESTEVAM benefícios e vantagens como se estivesse Sentença Pública DIAS em exercício. III. DETERMINAR que o ESTADO DE RORAIMA, apresente tabela com a evolução da carreira de Assistente de Alunos, desde o seu início até os dias presentes, devendo constar todos os benefícios e vantagens, bem como a evolução salarial da carreira, no prazo de 10 (dez) dias. IV. CONDENAR o ESTADO DE RORAIMA ao pagamento da diferença entre o valor recebido e o valor que a Requerente deveria receber, das parcelas não atingidas pelo fenômeno da prescrição até que tenha o valor da pensão devidamente retificado, cujos cálculos deverão ser liquidados por cálculo aritmético levando em consideração o que determina o item III, do presente dispositivo e a tabela que deverá ser apresentada pelo Estado de Roraima’. ‘ANTE O EXPOSTO, julgo procedente o pedido inicial para determinar que o Estado Requerido:
 
 a) efetive a promoção por merecimento relativa ao ano de 2013, a qual coloca o(a) Requerente no Nível Especial, Padrão I do cargo de FISCAL DE TRIBUTOS ESTADUAIS – F.T.E.;
 
 b) promova a implementação das progressões sucessivas, por antiguidade, desde o ano de 2014 até o ano de 2019, as Juizado quais colocam a parte Requerente no Nível ENIAS Especial da Aguardando o 0834664- Especial, Padrão III; PEIXOTO DE Fazenda R$ 66.000,00 julgamento do 46.2021.8.23.0010 c) os efeitos financeiros contarão, para cada OLIVEIRA Pública de Recurso Inominado progressão e promoção, a partir de janeiro Boa Vista do respectivo ano, motivo pelo qual condeno a parte Ré efetuar o pagamento dos valores retroativos das progressões concedidas nos itens “a” e “b” deste dispositivo, limitados aos 05 (cinco) anos anteriores à propositura da ação. Ressalte-se que caberá ao Estado de Roraima arcar com a condenação até a data da aposentadoria da parte Autora e, após essa data, os efeitos da condenação recairão sobre o IPER’. ‘ANTE O EXPOSTO e, analisado tudo mais que dos autos consta, com fulcro na fundamentação supra, julgo PROCEDENTE o pedido inicial, a fim de condenar o IPER - Instituto de Previdência do Estado de Roraima e, subsidiariamente o Estado de Roraima, ao pagamento ao autor do adicional de 25% (vinte e cinco por cento) Aguardando o MARCOS 1ª Vara da sobre o seu benefício de aposentadoria, na 0835642- julgamento do LANDVOIGT Fazenda R$ 58.363,56 forma do § 4º do art. 4º da LC n. 268/18, 91.2019.8.23.0010 recurso de BONELLA Pública desde a data do requerimento/protocolo Apelação administrativo (PA n. 101/2019). Tais valores serão corrigidos monetariamente pelo IPCA-E, desde o vencimento de cada parcela, e acrescidos de juros de mora, conforme os índices da caderneta de poupança, desde a citação, nos termos das teses firmadas nos Temas n° 810 do C. STF e n° 905 do C. STJ’. ‘Ante o exposto, JULGO PARCIALMENTE PROCEDENTE o pedido autoral, com resolução de mérito, nos termos do art. 487, inciso I, do Código de Processo Civil para condenar o requerido: ao pagamento do valor referente à 3 (três) licenças especiais não gozadas pelo requerente; ao pagamento do valor referente à 10 (dez) férias anuais não gozadas; ao pagamento de férias referentes a 2018 e 2019; ao pagamento do valor retroativo que o requerente deixou de receber no período de agosto de 2017 a maio de 2019. Os valores acima deverão ser apurados em sede de execução de sentença, acrescido correção 2ª Vara da monetária de cada parcela/mensal (pelo RICHARLEY Fazenda – 0837666- IPCA-E) e juros a partir da citação, na forma Cumprimento de DA SILVA Execução e R$ 274.911,90 92.2019.8.23.0010 prevista na atual redação do art. 1º-F da Lei Sentença CARNEIRO cumprimento n. 9.494/97, ou seja, com base nos juros de sentença aplicados à caderneta de poupança, conforme entendimento firmado em sede de repercussão geral n. 870947, tema 810, Supremo Tribunal Federal. Sem custas, conforme art. 8º, I, da Lei n.º 1.157/2016. Fixo a proporção mínima de 8% (oito por cento) do valor do proveito econômico obtido como honorários sucumbenciais, sendo estes devidos na ordem de 70% para o patrono da autora e 30% aos patronos do requerido, devido a sucumbência recíproca, nos termos do art. 85, §3º, II, do Código de Processo Civil. Observada a suspensão em razão da gratuidade da justiça em relação ao requerente’. ‘Apresentação de novos cálculos pela contadoria (EP 182), cujo resultado foi a quantia de R$ 27.788,75 (vinte e sete mil, setecentos e oitenta e oito reais e setenta e
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 214
 
 cinco centavos) concernente ao valor principal e R$ 5.557,75 (cinco mil, quinhentos e cinquenta e sete reais) referentes aos honorários sucumbenciais. Aquiescência pela parte autora (EP 188). Discordância pela parte ré, apresentando novos cálculos. No EP 192, o juízo determinou nova intimação ao Estado para apresentar manifestação acerca dos cálculos apresentados no EP 190; exarando ciência no EP 195, o Estado de Roraima. R$ 27.788,75 - 2º Núcleo de Assim sendo, homologo os cálculos de EP valor principal JOSINARA Justiça 4.0 - 183 e determino ao Cartório: No montante 0905153- Cumprimento de PINHO DOS Saúde - de R$ 5.557,75(cinco mil, quinhentos e 31.2009.8.23.0010 R$ 5.557,75 - Sentença REIS Fazenda cinquenta e sete reais e setenta e cinco honorários Pública centavos), expedir RPV em favor da sucumbenciais Defensoria Pública Estadual, a ser depositado em favor do Fundo Especial da Defensoria Pública do Estado de Roraima – FUNDPE/RR, com pagamento mediante depósito na conta bancária n. 6390-8, agência 3797-4, do Banco do Brasil S/A, a
 
@@ -4145,16 +3671,6 @@ Ademais, ressalta-se que os valores das condenações acima ainda podem sofrer r
 
 2.4.3 - Dados extraídos do MEMORANDO N. 36/2024/PGE/GAB/ADJ/CP/1PP, assinado em 26/04/2024 (12639709):
 
-“ ( . . . ) Assunto: Estimativa de Valor em Potenciais Condenações Judiciais e Acordos Judiciais e Extrajudiciais. Senhor Procurador-Geral e Coordenador de Pessoal, Ao cumprimentá-los, sirvo-me do presente para, em atenção ao MEMORANDO-CIRCULAR N. 7/2024/PGE/GAB/ADJ/CP (12216672), expor o que se segue. Informa-se que o acervo da Procuradoria de Pessoal, composta por 8 Procuradorias, possui diversos processos judiciais em trâmite, sendo impossível mensurar valores de potenciais condenações, dada a inexistência de um sistema de gestão processual nesses setores, de maneira que cada setor atua, em média, em mais de 300 ações judiciais. A título de exemplo, esta Procuradoria está atuando na ação coletiva n. 0832888-40.2023.8.23.0010, que versa sobre a Gratificação de Incentivo à Docência pelo Atendimento Educacional Especializado (GIDAE), cuja sentença foi desfavorável ao Estado nos seguintes termos: ‘Ante ao exposto, acolho os pedidos iniciais, motivo pelo qual condeno o Estado de Roraima à obrigação de fazer consistente na implementação do pagamento mensal da Gratificação de Incentivo à Docência pelo Atendimento Educacional Especializado (GIDAE) em favor de todos os professores que atuem, executem,
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 215
-
-favor de todos os professores que atuem, executem, prestem atendimento, acompanhamento de alunos especiais com deficiência, conforme as atribuições descritas no Anexo IX da Lei n. 892/2013, e preencham os requisitos legais. Consequentemente, condeno o Estado requerido ao pagamento das parcelas vencidas (últimos cinco anos anteriores ao ajuizamento da ação) e vincendas (até efetiva implementação) a todos os professores que fizerem jus à GIDAE, acrescidas de juros e correção monetária’. Logo, em razão da condenação implicar em obrigação de fazer e pagamento de valores retroativos de centenas de professores, resta impossível mensurar o valor exato da condenação. Além disso, informo que não participei de realização de acordos judiciais ou extrajudiciais que imponham obrigações pecuniárias à Administração Direta e Indireta do Poder Executivo. Por fim, como bem colocado pelos demais Procuradores, informo que a unidade que poderia fornecer informações sobre o impacto financeiro no orçamento do estado em face das condenações sofridas pelo ente público, seria o Núcleo de Execuções - NUEX, contudo, como sabemos, a referida unidade, assim como a Procuradoria Geral do Estado como um todo, não dispõe de um sistema do qual possam ser extraídas informações precisas (...)”.
+“ ( . . . ) Assunto: Estimativa de Valor em Potenciais Condenações Judiciais e Acordos Judiciais e Extrajudiciais. Senhor Procurador-Geral e Coordenador de Pessoal, Ao cumprimentá-los, sirvo-me do presente para, em atenção ao MEMORANDO-CIRCULAR N. 7/2024/PGE/GAB/ADJ/CP (12216672), expor o que se segue. Informa-se que o acervo da Procuradoria de Pessoal, composta por 8 Procuradorias, possui diversos processos judiciais em trâmite, sendo impossível mensurar valores de potenciais condenações, dada a inexistência de um sistema de gestão processual nesses setores, de maneira que cada setor atua, em média, em mais de 300 ações judiciais. A título de exemplo, esta Procuradoria está atuando na ação coletiva n. 0832888-40.2023.8.23.0010, que versa sobre a Gratificação de Incentivo à Docência pelo Atendimento Educacional Especializado (GIDAE), cuja sentença foi desfavorável ao Estado nos seguintes termos: ‘Ante ao exposto, acolho os pedidos iniciais, motivo pelo qual condeno o Estado de Roraima à obrigação de fazer consistente na implementação do pagamento mensal da Gratificação de Incentivo à Docência pelo Atendimento Educacional Especializado (GIDAE) em favor de todos os professores que atuem, executem, favor de todos os professores que atuem, executem, prestem atendimento, acompanhamento de alunos especiais com deficiência, conforme as atribuições descritas no Anexo IX da Lei n. 892/2013, e preencham os requisitos legais. Consequentemente, condeno o Estado requerido ao pagamento das parcelas vencidas (últimos cinco anos anteriores ao ajuizamento da ação) e vincendas (até efetiva implementação) a todos os professores que fizerem jus à GIDAE, acrescidas de juros e correção monetária’. Logo, em razão da condenação implicar em obrigação de fazer e pagamento de valores retroativos de centenas de professores, resta impossível mensurar o valor exato da condenação. Além disso, informo que não participei de realização de acordos judiciais ou extrajudiciais que imponham obrigações pecuniárias à Administração Direta e Indireta do Poder Executivo. Por fim, como bem colocado pelos demais Procuradores, informo que a unidade que poderia fornecer informações sobre o impacto financeiro no orçamento do estado em face das condenações sofridas pelo ente público, seria o Núcleo de Execuções - NUEX, contudo, como sabemos, a referida unidade, assim como a Procuradoria Geral do Estado como um todo, não dispõe de um sistema do qual possam ser extraídas informações precisas (...)”.
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 19/08/2024, às 17:47, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14044442 e o código CRC CF53FCE9.
-
-16101.000640/2024.05 14044442v7
-
-Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 216

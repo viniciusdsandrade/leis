@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 01/08/2024, 19:38 SEI/GRR - 13879083 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.024, DE 1º DE AGOSTO DE 2024.
 
 Institui, no âmbito do estado de Roraima, o Dia Estadual da Educação Legislativa.
@@ -40,9 +36,3 @@ Palácio Senador Hélio Campos/RR, 1° de agosto de 2024.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de ssinatur Roraima, em 01/08/2024, às 12:37, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. letronic
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 13781354 e o código CRC ADE5598C.
-
-13101.0001809/2024.93 13879083v4
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15288848&infra\_sistem... 1/1

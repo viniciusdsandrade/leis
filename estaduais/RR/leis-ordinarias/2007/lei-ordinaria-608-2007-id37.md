@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 608 DE 17 DE JULHO DE 2007. n,
 
 Dispõe sobre a obrigatoriedade das instituiç||s bancárias instalarem bebedouros e sanitários if&s SE
@@ -38,5 +36,3 @@ OGOVERNADOR DO ESTADO DE RORAIMA: | Faço saber que a Assembléia Legislativa ap
 Palácio Senador Hélio Campos/RR, 17 de JULHO de 2007.
 
 OTTOMAR DE SOUSAJPINTO Governador do Estado de/Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)3623-1410 • Fax: 0\*\*(95) 3623-2344A3623-9945 -16/7/200712:33:40

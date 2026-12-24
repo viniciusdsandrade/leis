@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1077 DE 22 DE JULHO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Infraestrutura, Crédito Suplementar no valor global de RS 2.630.545,28 (dois milhões, seiscentos e trinta mil, quinhentos e quarenta c cinco reais e vinte e oito centavos) para reforço de dotações constantes da Lei Orçamentária vigente.
@@ -43,8 +41,6 @@ Praça cio Centro Cívico s/n" - CEP: 69.301-380 -Boa Vis(a-RR - Brasil E-mail.:
 
 C-.-../17 /e\s\ t i i i -jn-m / -11 "> t n n i i
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 ## ANEXO I
 
 21 SECRETARIA DE ESTADO DE INFRAESTRUTURA 21.101 SECRETARIA DE ESTADO DE INFRAESTRUTURA
@@ -68,10 +64,6 @@ INFRA-ESTRUTURA DO SISTEMA VIÁRIO 2.630.545,28 2.630.545,28 PROMOVER A AMPLIAÇ
 OUTRAS DESPESAS CAPITAL - -
 
 TOTAL GERAL - 2.630.545,28 2.630.545,28
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinetc (agabgov.rr.gov.br i7~-«'r?„... íticx - > n i -intn I i n i -jm->
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO II
 
@@ -103,11 +95,7 @@ DESENVOLVER PROCESSOS PERMANENTES E CONSTRUTIVISTAS, VISANDO A FORMAÇÃO DE COM
 
 ?0 606 058 7209 MVivvUtvwUtMbv? IMPLEMENTAÇÃO DOS SERVIÇOS DE ASSISTÊNCIA TÉCNICA E EXTENSÃO RURAL OUTRAS DESPESAS CORRENTES 101
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR - Brasil Õ E-maiI.:gabinete (fogabgov.rr.gov.br i7„-„/rr /nc\ i m -imr\ nni mn
-
 ,-V -
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 - 550.000.00 550.000,00
 
@@ -140,10 +128,6 @@ ADMINISTRAÇÃO 295.000,00 295.000,00
 ADMINISTRAÇÃO GERAL 295.000,00 295.000,00 .
 
 APOIO ADMINISTRATIVO
-
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.-.gabinete (fogabgov.rr.gov.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 295.000,00 295.000,00 PROVER OS ORGAOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARA A IMPLEMENTAÇÃO E GESTÃO DESEUS PROGRAMAS FINALÍSTICOS.
 
@@ -181,10 +165,6 @@ RECURSOS HÍDRICOS 130.000,00 130.000.00
 
 GESTÃO AMBIENTAL INTEGRADA E PROMOÇÃO DO DESENVOLVIMENTO 130.000.00 130.000.00
 
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete (fogabgov.rr.gov.br r? /n—. fnc\ 1 n 1 -7mo n m nnt-t
-
-'Amazônia: Patrimônio dos Brasileiros'
-
 SUSTENTÁVEL PROMOVER E EXECUTAR AS POLÍTICAS DE MEIO AMBIENTE, DEFESA, PRESERVAÇÃO, USO, CONSERVAÇÃO E RECUPERAÇÃO DOS RECURSOS NATURAIS.
 
 18.544.082.2421 GESTÃO DOS RECURSO HIDRÍCOS OUTRAS DESPESAS CORRENTES 101 - 108.000,00 108.000,00
@@ -208,5 +188,3 @@ OUTRAS DESPESAS CAPITAL 101 55.545,28
 TOTAL 185.545,28 845.000,00 1.030.545,28
 
 TOTAL GERAL 185.545,28 2.445.000,00 2.630.545,28 |
-
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete (fogabgov.rr.gov.br r:—„ít7„... / n e \ T i i n n m i i n i -rmi

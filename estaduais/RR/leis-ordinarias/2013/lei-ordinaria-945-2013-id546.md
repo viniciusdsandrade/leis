@@ -19,8 +19,6 @@ A ^ /.
 
 J fiSSEHBLElfi LEGISlflTI» \* RüRfllHR 82-JftN-2Q14 16:29 006088 i/2
 
-ESTADO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 945 DE 30 DE DEZEMBRO DE 2013.
 
 Autoriza o Poder Executivo a transferir o Hospital das Clínicas à Universidade Federal de Roraima - UFRR.
@@ -40,5 +38,3 @@ Federal de Roraima - UFRR, de forma não-onerosa, o Hospital das Clínicas e a �
 Palácio Senador Hélio Campos/RR, 30 de dezembro de 2013.
 
 JOSÉ DE ANCHIÉTA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95)2121-7926 / 2121-7930 DATUCasa Civil - datl.casacivil.rr@bol.com.br

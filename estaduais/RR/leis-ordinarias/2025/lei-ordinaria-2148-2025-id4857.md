@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amaz6nia: património dos brasileiros"
-
 LEI Ne 2.148, DE 13 DE MARÇO DE 2025
 
 Dispõe sobre a organização e ordenação do uso do solo e fixação da faixa de domínio de rodovias estaduais de Rora ima .
@@ -319,6 +317,6 @@ Palácio Senador Hélio Campos/RR, 13 de março de 2025
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em l:i/03/2025 as 20:19, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
 
-W A autenticidadedo documento pode ser conferida no endereço informando o código verificador 16663696 e o código CRC 403E4297
+W A autenticidadedo documento pode ser conferida no endereço informando o
 
 21101.002745 /2022.69 1667].001v2

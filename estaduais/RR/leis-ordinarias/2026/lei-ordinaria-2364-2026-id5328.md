@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 REPUBLIQUE-SE a Lei n° 2.364, de 1º de abril de 2026, erro material, conforme OFICIO Nº 037/2026-SL/PRES/ALERR Assembleia Legislativa de Roraima.
 
 LEI Nº 2.364, DE 1º DE ABRIL DE 2026.
@@ -41,8 +37,6 @@ Faço saber que a Assembleia Legislativa aprovou \_ e eu sanciono a seguinte Lei
 
 Palácio Senador Hélio Campos/RR, 08 de abril de 2026.
 
-(assinatura eletrônica)
-
 EDILSON DAMIÃO LIMA
 
 Governador do Estado de Roraima
@@ -52,8 +46,6 @@ Documento assinado eletronicamente por Edilson Damião sei! Lima, Governador do 
 18:32, conforme Art. 5°, XIII, "b", do Decreto Nº 27.971- eletrónica
 
 E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21920163 e o código CRC 68482CF9.
 
 Anexo I CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO - VAGAS DE CARGO EM
 

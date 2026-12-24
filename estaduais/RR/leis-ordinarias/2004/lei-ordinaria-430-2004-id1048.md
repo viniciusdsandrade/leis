@@ -75,8 +75,6 @@ III - não for possível à prorrogação.
 
 Art. T O desligamento do Soldado PM Temporário ou do Soldado Bombeiro Temporário ocorrerá nas seguintes hipóteses:
 
-Palácio SenadorHélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OovsrnÒ oi RORAIMA Tels-: I095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 .• ' . Lara^em de mudar Mcp II - 15/4/2004 08:36:05
-
 rA„^-^^u
 
 I - ao final do período de prestação de serviço, nos termos do art. 6o desta Lei;
@@ -110,8 +108,6 @@ VI - assistência médica, hospitalar e odontológica prestada pela Polícia Mil
 **Art. 11.** A prestação do Serviço Auxiliar Voluntário não gera vínculo empregatício, nem obrigação de natureza trabalhista, previdenciária ou afim.
 
 **Parágrafo único.** Fica vedada a criação de cargos em decorrência da instituição do Serviço Auxiliar Voluntário.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 oevKNOoiroraima Tols-: I095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 J •" Coragem de mudar Mcp II - 15/4/2004 08:36:05
 
 **Art. 12.** Os municípios poderão responsabilizar-se pelos custos dos Soldados PM Temporário ou dos Soldados Bombeiros Temporários em exercício nas Organizações Policiais Militares, bem como, nas Organizações do Corpo de Bombeiros Militar sediadas nos respectivos territórios, incumbindo à Polícia Militar e ao Corpo de Bombeiros Militar, mediante planejamento estratégico, observadas as prioridades administrativas e a disponibilidade de recursos, empregar os policiais militares e os Bombeiros Militares por eles substituídos nas atividades operacionais locais, na forma a ser definida em convênio.
 

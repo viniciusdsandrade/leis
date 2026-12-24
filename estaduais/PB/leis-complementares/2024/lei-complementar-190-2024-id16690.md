@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/16690"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2024/16690/16690_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 190, de 22 de janeiro de 2024
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-uertinco, para os aeviaos rins que esta
+LEI COMPLEMENTAR Nº 190, DE 22 DE JANEIRO DE 2024.
 
-LEI COMPLEMENTAR foi publicada no DOE, Nesta Data % 3 l o f IS o z\*
-
-ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e Leaislacão da Casa Civil do Governado-
-
-LEI COMPLEMENTAR N° / O DE $ $ DE JANEIRO DE 2024. AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera dispositivos na Lei Complementar n° 58, de 30 de dezembro de 2003, que Dispõe sobre o Regime Jurídico dos Servidores Públicos Civis do Estado da Paraíba e dá outras providências.
 

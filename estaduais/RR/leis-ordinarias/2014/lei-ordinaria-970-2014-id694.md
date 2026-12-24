@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Ê6ISLATIDA / RORPIHfl 14-ÍBR-2814 69:89 680642 1/2
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 970 DE 11 DE ABRIL DE 2014.
 
 "Propõe Comemorações em Homenagem à Semana da Cultura Nordestina no Estado de Roraima, e dá outras providências ."

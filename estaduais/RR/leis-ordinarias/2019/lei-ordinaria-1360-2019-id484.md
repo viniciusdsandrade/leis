@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1 360 DE 29 DE NOVEMBRO DE 2019
 
 Dispõe sobre a doação de imóvel de propriedade do Estado de Roraima utilizado pelo Instituto de Pesos e Medidas do Estado de Roraima ao Instituto Nacional de Metrologia, Qualidade e Tecnologia - INMETRO.
@@ -44,7 +40,5 @@ ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

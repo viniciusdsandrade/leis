@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qlle osta
+LEI Nº 9.805, DE 14 DE JUNHO DE 2012.
 
-LEI foi publicada no De r:; , Nos'. )~'o, ' ot"\ L .g ':!J;Z ",..-.- (AVI. ..) 0\
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Gorêncla EX8CIJli vil d (~fi·p.gls1r(, a:Z:'':~ !~l $'O Logisl.!lçêQ da Casa Civil do (:I'J \,(l rnLJd o (
-
-Casa de Epltácio Pessoa
-
-LEI N° 9.805, DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADO JANDUHY CARNEIRO
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Torna obrigatória a instalação, utilizoção e manutenção de aparelho de ar condicionado em ambulâncias, e dá outras providências.
 

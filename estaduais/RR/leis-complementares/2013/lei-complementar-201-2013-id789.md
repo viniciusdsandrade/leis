@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 irusMWfl / mm m&m 11:37 088021 n
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTARN° 201 DE 9 DE JANEIRO DE 2013.
 
 "Altera o art. 2o da Lei Complementar n° 166, de 16 de julho de 2010, que institui a Carreira e o Cargo de Agente Penitenciário e dá outras providências."
@@ -34,5 +32,3 @@ Art. Io O artigo 2o da Lei Complementar n° 166, de 16 de julho de 2010, passa a
 Palácio Senador Hélio Campos/RR, 9 de janeiro de 2013.
 
 JOSÉ DE ANCHIETA JÚNIOR Governaáor do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 Dyuske.Rodrigues - 08/01/2013 16:42:52 DATIACasa Civil —datl.casacivil.rr@bol.com.br

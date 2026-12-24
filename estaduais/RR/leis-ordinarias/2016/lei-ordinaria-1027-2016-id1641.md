@@ -69,11 +69,7 @@ d) Operação Especial: despesas que não contribuem para a manutenção, expans
 
 **Art. 6o** Os valores estabelecidos para as ações orçamentárias constantes deste Plano Plurianual são estimativos, não se constituem em limites à programação e à execução das despesas expressas nas leis orçamentárias e seus créditos adicionais.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.:gabinete @gabgov. rr.gov. br ""POVO Fone/Fax: (95) 21217930/21217932 lcandro.bastos - 15/01/2016 16:50:28
-
 \ ,/.
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Art. T A exclusão ou alteração dos Programas constantes desta Lei ou a inclusão de novos Programas serão propostos pelo Poder Executivo, por meio de projeto de lei de revisão anual ou mediante leis específicas, observado o disposto nos arts. 8o e 11 desta Lei.
 
@@ -113,8 +109,6 @@ III - alterar os indicadores dos programas e seus respectivos índices;
 
 IV - incluir, excluir ou alterar ações e respectivas metas, no caso de ações não- orçamentárias; e
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.:gabinetc @gabgov.rr.gov.br ™POVO Fone/Fax: (95)21217930/21217932 R0RAWA Ieandro.bastos -15/01/2016 16:50:28
-
 V - adequar a meta física de ação orçamentária para compatibilizá-la com alterações no seu valor, produto, ou unidade de medida, efetivadas pelas leis orçamentárias e seus créditos adicionais.
 
 **Parágrafo único.** O Órgão Central do Sistema de Planejamento e Orçamento Estadual dará publicidade ao Plano atualizado, pelo menos uma vez em cada um dos anos subsequentes à aprovação, em função de alterações ocorridas conforme o capiU do artigo.
@@ -136,5 +130,3 @@ V - adequar a meta física de ação orçamentária para compatibilizá-la com a
 Palácio Senador Hélio Campos/RR, 15 de4aneiro de 2016.
 
 :amros Governadora do Estado/de Roraima
-
-Praça do Centro Cívico s/n°- CEP: 69.301 -380 -Boa Vista-RR - Brasil GOVERNO E-mail.:gabinete @gabgov.rr.gov.br °°JW>VO — RORAIMA— Fone/Fax: (95)21217930/21217932 v ' leandro.bastos - 15/01/2016 16:50:28

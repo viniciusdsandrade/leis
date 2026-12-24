@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 10-1 Roraima Assembleia Legislativ
 
 EMENDA À CONSTITUIÇÃO N. 090, DE 13 DE DEZEMBRO DE 2023
@@ -69,8 +67,6 @@ proteção aos povos indígenas, em conformidade com o que dispõe a
 
 Constituição Federal. (NR)
 
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
 Boa Vista - Roraima - Brasil- ALE na Ipternet: www.al.rr.leg.br ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAMA fill Roraima Roraima
 
 **Parágrafo único.** Será assegurada aos povos indígenas promoção à integração socioeconômica de suas comunidades, mediante programas de autossustentação considerando as especificidades ambientais, culturais e tecnológicas do grupo ou comunidade. (NR)
@@ -90,8 +86,6 @@ Boa Vista - Roraima - Brasil- ALE na Ipternet: www.al.rr.leg.br ASSEMBLEIA LEGIS
 **§ 6º** O Estado facilitará a relocação de posseiros não-indígenas em suas terras devolutas, quando a União os retirar das terras indígenas que ocupem ilegalmente:(AC)
 
 **§ 7°** Serão beneficiados, pelo disposto no parágrafo anterior, os posseiros não-indígenas qualificáveis para receber área de terra do processo de reforma agrária;(AC)
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3023-1395 - Telefax (95) 3224-7777 - CEP 69309-380
 
 ASSEMBLEL ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROT Roraima Assembleia Legislativa
 
@@ -114,5 +108,3 @@ Deputado estadual JORGE EVERTON
 Deputada Estadual AUR VA MEDEIROS
 
 2ª Secretária da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380

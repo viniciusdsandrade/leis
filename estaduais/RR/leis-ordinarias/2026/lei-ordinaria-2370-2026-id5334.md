@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.370, DE 1º DE ABRIL DE 2026.
 
 Altera dispositivos do Decreto nº 1.836, de 04 de dezembro de 1989, recepcionado com força de Art. 14
@@ -43,8 +39,6 @@ habilitado habilitado, nas datas previstas no 32 deste artigo, dentre os postos 
 
 Palácio Senador Hélio Campos/RR, 1º de abril de 2026.
 
-(assinatura eletrônica)
-
 EDILSON DAMIÃO LIMA
 
 Governador do Estado de Roraima
@@ -52,7 +46,3 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Edilson Damião sei! Lima, Governador do Estado de Roraima, em 01/04/2026, às assinatura eletrónica 22:53, conforme Art. 5º, XIII, "b" , do Decreto N° 27.971-
 
 E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21863405 e o código CRC 34F60ACB.
-
-13101.0000976/2026.89 21864178v2

@@ -55,5 +55,3 @@ SANTOS SAMPAIO:683717 6 amo
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - B03 Vista - Roraima - Brasil - Site: https://al.rr.leg.br

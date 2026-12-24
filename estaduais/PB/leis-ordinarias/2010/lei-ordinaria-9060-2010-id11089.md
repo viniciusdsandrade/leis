@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C1M1ifICC, para os devidos fins. c, .. L~~ /Oi pub1icads r.o DOE. nesta D2ii.? ~.1.a.3...-L:..o... . r \_....J.:::ii:J..\a.;~.9-.I..Q...\_. Gerênôa E)-,ecufiva de Registro de I-\~,;;~~ f- leQlslação tia C~S8 Ci'/i) do Gov0rna(it~{
+LEI Nº 9.060, DE 19 DE MARÇO DE 2010.
 
-LEI N". 9.060 DE 19 DE MARÇO DE 2010 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Denomina de Severino Cosmo Guimarães a Rodovia Estadual PB·248, que liga os Municípios de Ouro Velho, Amparo e Sumé, no Cariri Paraibano.
 

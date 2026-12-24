@@ -55,8 +55,6 @@ b) os Reformados, quando, tendo passado por uma das situações anteriores, este
 
 f .
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 5°** O serviço Policial Militar e Bombeiro Militar ativo consistem no exercício das atividades inerentes a sua Instituição, compreendendo todos os encargos e atribuições previstas na legislação em vigor.
 
 **Art. 6°** A carreira de militar estadual é caracterizada por atividade continuada e inteiramente devotada às finalidades precípuas, denominada atividade militar.
@@ -159,8 +157,6 @@ VII - não ter sido isentado do serviço militar por incapacidade física defini
 
 VIII - ser aprovado nos exames intelectuais e ter aptidão para a carreira militar, aferida através de exames médicos, odontológicos, toxicológicos, físicos, psicológicos e de investigação ocial, que terão caráter eliminatório.
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 GOVERNO DE RO RAI MA "Amazônia: Patrimônio dos Bra ileiros"
 
 **§1°** Para o Quadro de Oficiais de Saúde, o candidato deverá apresentar diploma de curso de nível superior reconhecido pelo MEC, na área exigida dentro do quadro.
@@ -195,11 +191,7 @@ títulos e empossado em cargo de provimento efetivo adquirirá a estabilidade no
 
 **§ 2°** Após a conclusão, com aproveitamento, do curso de formação de oficiais, o cadete será declarado de imediato a Aspirante-a-Oficial, por ato do Governador do Estado, e, concluso o período, de estágio, será promovido ao primeiro posto, independente do calendário das promoções regulare
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 DATL/Casa Civil
-
-"Amazônia: Patrimônio dos BraSileiros"
 
 **Art. 21.** Até alcançar a estabilidade de que trata o artigo anterior, o militar encontrar-se-á em estágio probatório e será submetido à avaliação de desempenho técnico profissional e conduta social e civil pela unidade a que servir, observados, entre outros, os seguintes requisitos:
 
@@ -263,8 +255,6 @@ d) Quadro de Praças Músicos (QPM).
 
 **§1°** O Quadro de Oficiais Combatentes será formado pelos militares aprovados em concurso público de provas ou de provas e títulos e que tenham concluído, com aproveitamento, o Curso de Formação de Oficiais PM/BM, nas academias de Polícia Militar e Bombeiro Militar, e o respectivo estágio probatório como Aspirante-a-Oficial, de no mínimo 6 (seis) meses, iniciando no posto de 2° Tenente, podendo alcançar até o posto de Coronel, obedecendo aos critérios da Lei de Promoção e Oficiais.
 
-"Amazônia: Patrimônio dos BraSileiros"
-
 **§2°** O Quadro Complementar de Oficiais será formado pelos 2° Tenentes, 1° Tenentes, Capitães, Majores e Tenentes-Coronéis, cujo acesso ao primeiro posto dar-se-á mediante mérito intelectual, de acordo com a classificação final no curso de habilitação de oficiais, cujo ingresso, no curso, dar-se-á entre os subtenentes combatentes pelo critério de antiguidade.
 
 **§3°** O Quadro de Oficiais de Saúde será formado pelos profissionais de curso superior nas áreas de saúde, reconhecido ou autorizado pelo MEC, inscritos no Conselho Regional respectivo de sua área, aprovados em concurso público de provas ou de provas e títulos, e promovidos pelo Governador do Estado ao posto de 1° Tenente, após a conclusão, com aproveitamento, do curso de habilitação para oficial de saúde, podendo alcançar até o posto de Tenente-Coronel, de acordo com a Lei de Promoção de Oficiais.
@@ -284,8 +274,6 @@ d) Quadro de Praças Músicos (QPM).
 **§10.** Os quadros previstos no caput deste artigo serão acrescentados da sigla PM, em se tratado da Polícia Militar, e da sigla BM, em se tratando de militar do Corpo de Bombeiros.
 
 **§11.** O processo de seleção para acesso aos cursos de formação de Sargentos e de Cabos do Quadro de Praças Combatentes (QPC) incluirá, além do exame de conhecimento, o exame de saúde ç o teste de avaliação fisica, todos de caráter eliminatório.
-
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil
 
 DATL/Casa Civil
 
@@ -379,11 +367,7 @@ b) Quadro de Praças: 1) Quadro de Praças Combatentes (QPC); 2) Quadro de Praç
 
 **Art. 30.** O provimento de cargo militar se faz por nomeação da autoridade competente.
 
-**Parágrafo único.** Consideram-se autoridades competentes, para fins deste artigo, o Governa
-
-"Amazônia: Património dos Brasileiros"
-
-do Estado e o Comandante Geral das respectivas instituições.
+**Parágrafo único.** Consideram-se autoridades competentes, para fins deste artigo, o Governa do Estado e o Comandante Geral das respectivas instituições.
 
 **Art. 31.** A vacância do cargo público militar decorrerá de:
 
@@ -435,11 +419,7 @@ IV - os considerados, por ato do Governador do Estado, como de natureza militar.
 
 **§2°** A cessão far-se-á mediante decreto publicado no Diário Oficial do Estado.
 
-**Art. 37.** Os Militares Estaduais que forem nomeados para cargos não especificados no Quadro de Organização das Instituições Militares, serão considerados em atividade de natureza civil, exceto qua do designados para cargos considerados de natureza ou de interesse policial militar ou de bombeir ili
-
-"Amazônia: Patrimônio dos Brasileiros"
-
-que assim forem definidos através de lei.
+**Art. 37.** Os Militares Estaduais que forem nomeados para cargos não especificados no Quadro de Organização das Instituições Militares, serão considerados em atividade de natureza civil, exceto qua do designados para cargos considerados de natureza ou de interesse policial militar ou de bombeir ili que assim forem definidos através de lei.
 
 **Parágrafo único.** Os militares nomeados para cargos no Colégio Militar Estadual e os colocados à disposição, ou no exercício da docência na referida Unidade de Ensino, serão considerados como em função de natureza policial militar.
 
@@ -491,8 +471,6 @@ IX - garantir assistência moral e material a sua família;
 
 X - zelar pelo bom nome da instituição militar a que pertencer, bem como de cada um seus integrantes;
 
-"Amazónia: Património dos Brasileiros"
-
 XI - abster-se de fazer uso do posto ou da graduação para obter facilidades pessoais de qualquer natureza ou para encaminhar negócios particulares, ou de terceiros;
 
 XII - abster-se, mesmo na reserva remunerada, do' uso das designações hierárquicas:
@@ -541,8 +519,6 @@ IV - o respeito e acatamento integral à disciplina e à hierarquia;
 
 V - o rigoroso cumprimento das obrigações, deveres e ordens legais
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 Boa Vista-RR — Brasil
-
 GOVERNO DE RORAI A "Amazônia: Patrimônio dos Bra ileiros"
 
 VI - a obrigação de tratar a todos com dignidade, justiça e urbanidade;
@@ -578,8 +554,6 @@ X - a integral observância da ética militar.
 **Art. 45.** O Oficial é preparado ao longo da carreira para o exercício de comando e de assessoramento das Organizações Militares, dentro de seus respectivos quadros.
 
 **Art. 46.** Os Subtenentes e Sargentos auxiliam e complementam as atividades d s ofic a• na instrução, na administração ou na execução de atividades militares.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil
 
 DATL/Casa Civil
 
@@ -637,11 +611,7 @@ XVII - escala de serviço operacional e administrativo, a ser regulamentada e im
 
 a) serviço operacional — a proporção mínima de uma hora trabalhada para tr^s ho a
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil
-
 DATL/Casa Civil
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 de folga, facultada a prestação do serviço voluntário após o gozo obrigatório do primeiro terço da folga;
 
@@ -683,11 +653,7 @@ I - Transferência para a reserva remunerada;
 
 II - Reforma; e
 
-III - Retorno a inatividade após convocação ou designação para o serviço ativo,
-
-"Amazónia: Patrimônio dos Brasileiros"
-
-se encontrava na Reserva Remunerada.
+III - Retorno a inatividade após convocação ou designação para o serviço ativo, se encontrava na Reserva Remunerada.
 
 **Art. 68.** Suspende-se temporariamente o direito do militar a percepção dos proventos na reserva remunerada, na data da sua apresentação a Organização Militar competente, quando, na forma da legislação em vigor, retornar a ativa, for convocado ou designado para o desempenho de cargo ou comissão na sua Corporação Militar.
 
@@ -720,8 +686,6 @@ III - do ato da exclusão, a bem da disciplina, para a Praça;
 **§6°** Ao Cabo combatente, ao completar no mínimo três anos na graduação de cabo, estando pelo menos no comportamento ótimo, poderá ser assegurado, em edital, um terço das vagas previstas no processo seletivo ao Curso de Formação de Sargentos, obedecida a antiguidade, além dos critéri estabelecidos na lei de promoção de Praças.
 
 DATL/Casa Civil
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 72.** A carreira dos militares deverá assegurar um fluxo regular e equilibrado, a fim de permitir o acesso gradual e sucessivo.
 
@@ -773,8 +737,6 @@ IV - trânsito: até vinte dias.
 
 **§3°** Instalação é o período de afastamento total de serviço concedido ao militar, após o término d trânsito, quando de sua apresentação na Organização Militar para onde foi transferido;
 
-"Amazónia: Patrimônio dos Brasileiros"
-
 **§4°** Trânsito é o afastamento total do serviço concedido ao militar, cuja movimentação implique, obrigatoriamente, mudança de sede e destina-se aos preparativos decorrentes da mudança.
 
 **Art. 76.** As férias e outros afastamentos mencionados nesta seção serão concedidos com a remuneração total e serão computados como tempo de efetivo serviço, para todos os efeitos legais.
@@ -825,10 +787,6 @@ IX - licença para qualificação profissional.
 
 **§1°** A licença de que trata este artigo será sempre concedida com prejuízo da remuneração contagem de tempo de efetivo serviço;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazônia: Património dos Brasileiros"
-
 **§2°** A concessão da licença para tratar de interesse particular é regulada pelo Comandante Geral, de acordo com o interesse do serviço.
 
 **Art. 80.** A licença para tratamento de saúde de pessoa da família é a autorização para afastamento total do serviço e será concedida ao militar que a requerer com a finalidade de acompanhar seus familiares em linha reta e colateral até o 3° grau em tratamento de saúde, ou parente por finidade até o 2° grau, regulado em legislação específica.
@@ -861,13 +819,7 @@ Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil
 
 **Art. 87.** A concessão das licenças constantes nesta seção será regulada pelo Comandante Geral.
 
-**Art. 88.** Será concedida licença ao militar para acompanhar o cônjuge ou companheiro(a) que fo deslocado para outro ponto do território nacional ou exterior designado para cursos de forr çã (is
-
-Praça do Centro Cívico s/n° CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
-habilitação e especialização de interesse das instituições, sem prejuízo da remuneração, nos seguintes termos:
+**Art. 88.** Será concedida licença ao militar para acompanhar o cônjuge ou companheiro(a) que fo deslocado para outro ponto do território nacional ou exterior designado para cursos de forr çã (is habilitação e especialização de interesse das instituições, sem prejuízo da remuneração, nos seguintes termos:
 
 I - trinta dias, para cursos com duração de seis meses a doze meses;
 
@@ -906,8 +858,6 @@ IV - o militar estadual não poderá cumprir prisão processual ou penal em comp
 V - a pena privativa da liberdade será cumprida em unidade da respectiva Corporação;
 
 VI - os militares estaduais da ativa, no exercício de funções militares do Estado de Roraima, são dispensados do serviço de Conselho de Sentença do Tribunal do Júri e dos servi cks d
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil
 
 GOVERNO DE RORAIM "Amazônia: Patrimônio dos Brasileiros"
 
@@ -991,8 +941,6 @@ n) ter sido condenado a pena de suspensão do exercício do posto ou da graduaç
 
 **§8°** O militar estadual agregado ficará sujeito às obrigações disciplinares concernentes as suas relações com outros militares e autoridades civis, salvo quando ocupar cargo que lhe dê precedênci funcional sobre outros militares mais antigos.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil
-
 DATL/Casa Civil
 
 GOVERNO DE RORAIIV14 "Amazônia: Patrimônio dos Brasileiros"
@@ -1030,8 +978,6 @@ IV - ter cessado o motivo que determinou sua reforma por incapacidade definitiva
 **§2°** O militar estadual na situação de excedente é considerado como em efetivo serviço, para todos os efeitos e concorre, respeitando os requisitos legais, em igualdade de condições e sem nenhuma restrição, a qualquer cargo de militar estadual e à promoção.
 
 **§3°** O militar estadual promovido por bravura, sem que haja a respectiva vaga, ocupará a primeir' vaga aberta, deslocando o princípio da promoção a ser seguida para ,a vaga seguinte.
-
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil Fone I Fax: 0\*\*(95) 2121-7926/2121-7930
 
 GOVERNO DE RORAIM "Amazônia: Patrimônio dos Brasileiros"
 
@@ -1082,8 +1028,6 @@ IX - falecimento; e
 X - extravio.
 
 **Parágrafo único.** O desligamento do serviço ativo será processado após a expedição do ato do Governador do Estado de Roraima, ou da autoridade a qual tenham sido delegados poderes para esse fim, a contar da data do ato que iniciou o processo de desligamento.
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 112.** O desligamento do militar estadual deverá ser feito após a publicação, em Diário Oficial do Estado, do ato oficial correspondente, e não poderá exceder a trinta dias da data dessa publicação.
 
@@ -1207,8 +1151,6 @@ b) tiverem a ocorrência de atividade clínica após a alta, isto é, recidiva;
 
 DATL/Casa Civil
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 **§1°** VETADO
 
 **§2°** VETADO
@@ -1261,8 +1203,6 @@ IV - demais casos previstos em lei.
 
 **Art. 126.** A demissão aplicada aos oficiais se efetua mediante ex-oficio, respeitados os prin ípios
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 Boa Vista-RR — Brasil
-
 GOVERNO DE RORAINL4 "Amazônia: Patrimônio dos Brasilei►os"
 
 da ampla defesa e do contraditório.
@@ -1302,8 +1242,6 @@ a) sem indenização, desde que o militar estadual tenha exercido suas funções
 b) com indenização das despesas relativas a sua preparação e formação, quando computar o exercício de suas funções laborais inferior ao último curso realizado.
 
 **§2°** O cálculo das indenizações a que se referem o parágrafo anterior, será efetuado pelo órg
-
-Praça do Centro Cívico s/n° CEP: 69.301-380 Boa Vista-RR — Brasil
 
 GOVERNO DE RORAIMA, "Amazônia: Patrimônio dos Brasileiras"
 
@@ -1345,8 +1283,6 @@ II - que incidirem nos casos que motivaram o julgamento pelo Conselho de Discipl
 
 Fone / Fax: 0"(95) 2121-7926/2121-7930
 
-"Amazônia: Património dos Brasileiros"
-
 Da Deserção
 
 **Art. 137.** A deserção do militar estadual acarreta interrupção do serviço, com a consequente demissão ex-oficio para o Oficial ou exclusão do serviço ativo para a Praça.
@@ -1380,8 +1316,6 @@ Da Deserção
 **§1°** Considera-se como data de inclusão, para os fins deste artigo, a do ato de inclusão em uma Organização Militar, a de matrícula em qualquer órgão de formação de Oficiais ou Praças, ou a d
 
 ■
-
-"Amazônia: Património dos Brasileiros"
 
 apresentação para o serviço em caso de nomeação.
 
@@ -1429,10 +1363,6 @@ e) decorrido em cumprimento de pena restritiva da liberdade, por sentença trans
 
 **Art. 145.** O tempo que o militar estadual passou, ou vier a passar, afastado do exercício de suas, funções, em consequência de ferimentos recebidos em acidente quando em serviço, na preservarão d
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: 0— (95) 2121-7926/2121-7930
-
-"Amazónia: Património dos Brasileiros"
-
 ordem pública, em operações militares, ou de moléstia adquirida no exercício de qualquer função militar, será computado como se ele estivesse em efetivo exercício daquelas funções.
 
 **Art. 146.** A data-limite estabelecida para final de contagem dos anos de serviço para inatividade será a prevista no artigo 117 desta lei, ocasião na qual o militar ficará adido ao Departamento de Pessoal, para fins de anotações e remuneração, aguardando apenas o ato de desligamento.
@@ -1475,11 +1405,7 @@ III - em decorrência de prescrição médica.
 
 **Art. 153.** Fica unificado o Quadro Auxiliar de Oficial do Corpo de Bombeiros Militar de Roraima ao Quadro de Oficiais de Administração do Corpo de Bombeiros (QOABM), que passa a ter a
 
-Praça do Centro Cívico s/n° • CEP: 69,301-380 Boa Vista-RR — Brasil
-
 DATL/Casa Civil
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 denominação de Quadro Complementar de Oficiais (QCO BM), este previsto no artigo 22, inciso I, alínea "b" desta Lei.
 
@@ -1510,10 +1436,6 @@ c) 01(uma) vaga por antiguidade e 02(duas) por merecimento, para o posto de Tene
 Palácio Senador Hélio Campos/RR, 13 de fevereiro de 2012. /
 
 JOSÉ DENCHIET JÚNIOR Governado do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 LEI COMPLEMENTAR N° 194 DE 13 DE FEVEREIRO DE 2012
 
@@ -1546,9 +1468,5 @@ LEI COMPLEMENTAR N° 194 DE 13 DE FEVEREIRO DE 2012
 TABELA 2 Perfil Profissional dos Militares do Estado de Roraima consiste nas características e parâmetros abaixo estabelecidos:
 
 Controle Emocional Habilidade de reconhecer as próprias emoções diante de um estímulo, Elevado controlando-as de forma que não interfiram em seu comportamento. Ansiedade Diminuída Preocupação antecipada com aceleração das funções orgânicas, que pode afetar sua capacidade de reação diante de situações de estresse. Impulsividade Diminuída Incapacidade de controlar as emoções e tendência a reagir de forma brusca e intensa, diante de um estímulo interno ou externo. Atitude de autodomínio, presença de espírito e confiança nos próprios Autoconfiança Adequada recursos, estabelecendo contatos de forma resoluta e decidida, acreditando em si mesmo. Habilidade de manter suas atividades em bom nível, quando privado da Resistência à Frustração satisfação de uma necessidade pessoal, em uma dada situação profissional Elevada ou pessoal. Domínio psicomotor Habilidade cinestésica para movimentar o corpo com equilíbrio, atendendo Adequado às solicitações psíquicas e/ou emocionais. Memória Elevada Capacidade para memorizar sons e imagens principalmente fisionomias, tornando-as disponíveis para a lembrança imediata. Inteligência Adequada Grau de inteligência global dentro da faixa média, aliado à capacidade de incorporar novos conhecimentos e reestruturar conceitos já estabelecidos. Capacidade do indivíduo em tomar decisões, assumindo suas Responsabilidade Elevada consequências. Elevada Energia que dispõe o indivíduo a enfrentar situações adversas, Agressividade Levemente direcionando-a de forma que seja benéfica para si e para a sociedade mostrando-se uma pessoa prudente e combativa. Capacidade de o indivíduo adaptar seu comportamento às mais diversas Adaptabilidade Elevada situações. Fluência Verbal Elevada Capacidade em comunicar-se de forma compreensível e agradável. Capacidade em conviver em grupos de forma a proporcionar a Sociabilidade Elevada possibilidade de trocas afetivas e do exercício da empatia. Dinamismo Elevado Capacidade de desenvolver atividades intensas. Medo irracional ou patológico de situações específicas como: animais, Fobias Ausentes altura, água, sangue, fogo, que levam o indivíduo a desenvolver evitação ou crises de pânico. Disposição para se manter ligado a uma atividade ou tarefa, levando-a a Persistência termo. Capacidade de empreender novas idéias e/ou atitudes tomando a frente nas Iniciativa diversas situações. I \, Capacidade de estabelecer relações abstratas em situações novas--Rara s
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 Raciocínio abstrato quais se possui pouco conhecimento previamente aprendido. Disposição para controlar o próprio trabalho e o de terceiros, medindo, Controle avaliando e regulando atividades em desenvolvimento. Disposição de atingir objetivos em conformidade com as normas e técnicas Conformidade pré-definidas. Disposição em se ocupar de atividades relativas a ordem das coisas, Organização atividades, tempo, definição de papéis. Disposição para assumir riscos de uma linha de ação não rotineira com Decisão presteza para atingir metas estabelecidas. Disposição para estabelecer e prover objetivos, definindo planos de ação, Planejamento prazos e recursos necessários para uma determinada atividade. Grau de proximidade ou consideração do indivíduo, em suas ações, com pessoas ou grupos. Aferir tendências de dependência, lealdade, colaboração Habilidade social ou individualismo. L\_

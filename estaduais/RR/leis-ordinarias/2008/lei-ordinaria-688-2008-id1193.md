@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 688 DE 24 DE OUTUBRO DE 2008.
 
 "Aprova os vencimentos, gratificações e auxílios aos cargos e funções criados pelas Resoluções nos 048/05, 049/05, 035/06, 039/07 e 019/08 do Poder Legislativo Estadual e dá outras providências."
@@ -36,8 +34,6 @@ Art Io Ficam aprovados os vencimentos, gratificações e auxílios, com respecti
 Palácio Senador Hélio Campos/RR, 24 de outubro de 2008.
 
 ANTÔNIO MECIAB PEREIRA DE JESUS Governador do Estado de Roraima, em Exercício
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
 S." /••'.:•
 

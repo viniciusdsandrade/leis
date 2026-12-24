@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.839, DE 10 DE JULHO DE 2023. Altera a Lei n° 1.048, de 19 de maio de 2016, que institui o auxílio-alimentação para os Agentes Penitenciários do Estado de Roraima, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -27,6 +25,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do E
 
 **§ 1°** O valor mensal do auxílio-alimentação será de R$ 500,00 (quinhentos reais). (NR) [..]
 
-**Art. 2°** Esta lei entra em vigor na data de sua publicação, com efeitos a partir de 1° de maio de 2023. FROYOCOLO LESSELATIVO/ARR Palácio Senador Hélio Campos/RR, 10 de julho de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 10/07/2023, às assinatura 11:02, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 9059849 e o código CRC 8193E490. 9291037v2 13101.0000667/2023.66 SEI 13101.0000667/2023.66 / pg. 1
+**Art. 2°** Esta lei entra em vigor na data de sua publicação, com efeitos a partir de 1° de maio de 2023. FROYOCOLO LESSELATIVO/ARR Palácio Senador Hélio Campos/RR, 10 de julho de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 10/07/2023, às assinatura 11:02, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica 9291037v2 13101.0000667/2023.66 SEI 13101.0000667/2023.66 / pg. 1
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9291037

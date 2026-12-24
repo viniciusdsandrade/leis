@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlfico, para os devidos fins, que as$
-
-LEI i publicada no DOE, nesta Data o Gerência Executlva de Registro de Ato!; o L('r-·c:•~r-" - ,..a Casa Civil dv Governador ESTADO DA PARAÍBA
-
-LEI No 8.468 ,DE 08 DE JANEIRO DE 2008
+LEI Nº 8.468, DE 08 DE JANEIRO DE 2008.
 
 Denomina de Pedro Vaz Ribeiro o acesso principal à cidade de Massaranduba, Rodovia PB-095.
 

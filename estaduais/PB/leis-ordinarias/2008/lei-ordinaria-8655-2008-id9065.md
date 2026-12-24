@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CcJ11fico. par'à os oév1CIOS f:ns, que esta
-
-r~arénci a Executiva de Registro de fi! - - ·' Lt·"!·:d~ç;1o da Cas8 Civil do Gove1 n:::dvl
-
-ESTADO DA PARAÍBA
-
-LEIN° 8.655 , DE 08 DE SETEMBRO DE 2008
+LEI Nº 8.655, DE 08 DE SETEMBRO DE 2008.
 
 Reconhece de Utilidade Pública Estadual o Serviço Brasileiro de Agentes da Cidadania - SEBAC, localizado na cidade de Campina Grande, neste Estado.
 

@@ -47,8 +47,6 @@ Art. 4' O descumprimentodo disposto nesta lei implicará multa no valor de 20 (v
 
 Art. 5' O Poder Executivo regulamentará esta lei
 
-Praça do Centro Cívico, 202 Centro -- cone (95) 3623-1395 Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima -- Brasil ALE na Internet: www:al.rr.leg:br
-
 ASSEMBLEIA LEGISLAUVA DO ESTADO DE ROR.ALMA "Amazõnia: Patrhiânio dos Bmsileüos:
 
 Art. 6' Esta lei entra em vigor na data de sua publicação

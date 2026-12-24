@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 991 DE ô DE MAIO DE 2015.
 
 "Reajusta os valores constantes dos anexos I a VII da Lei n° 153, de 01 de outubro de 1996, e I suas alterações, que dispõem sobre os vencimentos dos servidores do Ministério
@@ -55,8 +53,6 @@ X - 10 (dez) vagas para o cargo de Auxiliar de Limpeza e Copa, código MP/NB-1.
 
 Íl^A
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 I - Coordenador de Arquitetura e Engenharia, código MP/DAS-3, 1 (uma) vaga;
 
 II - Coordenador de Assessoria Contábil, código MP/DAS-3, 1 (uma) vaga;
@@ -85,8 +81,6 @@ Art. T Ficam criadas 7 (sete) vagas para o cargo de Assessor Técnico, código M
 
 Fone/Fax: (95)2121-7926 / 2121-7930
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 11.** Fica fixada, em Io de janeiro de cada ano, a data - base para revisão dos vencimentos e proventos dos servidores públicos ativos e inativos do Ministério Público do Estado de Roraima, nos termos do artigo 37, inciso X, da Constituição Federal.
 
 **Art. 12.** As despesas resultantes da execução desta Lei correrão à conta dos recursos orçamentários do Ministério Público do Estado de Roraima, fixados anualmente, conforme a Legislação pertinente.
@@ -102,8 +96,6 @@ Palácio Senador Hélio Campos/RR, 6 de maio de 2015.
 Fone/Fax: (95)2121-7926 / 2121-7930
 
 [Ov—-^—/í-
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO I
 
@@ -127,8 +119,6 @@ MP/NM-1 OPERADOR DE SOM 2 3.068,31 6.136.62 TOTAL 142 435.700,02
 
 Fone/Fax: (95)2121-7926 / 2121-7930 DATL/Casa Civil - datl.casacivil.rr@bol.com.br
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 ## ANEXO III
 
 CARGOS DE NÍVEL BÁSICO (AUXILIAR) DE PROVIMENTO EFETIVO
@@ -146,8 +136,6 @@ PROGRESSÃO FUNCIONAL NÍVEIS DE VENCIMENTO CÓD1G CARCO O i II III IV V VI VII 
 MP/NS-1 Administrador. Analista 6 156.51 (.750,18 7.42330 8.167.72 8,984.49 K(n,« lo 871.: 11.9383 13.154.1 I4.469.fi 15 916.5 19259.0 21 184.96 23303.4 3 5 9 1 7 1 5 6 Ambiental, Analista de Banco de Dados. Analista de Redes. Analista de Sistemas, Analista em Saúde. Analisla Jurídico. Arquiteto, Assistente Social, Bibliotcconomista, Contador, Engenheiro Civil, Estatistico, Medico, Pedagogo, Psicólogo. MP/NM- Assistente Administrativo, Oficial ii.KiS.3l 1.375.14 3.712.65 4083.92 4.49131 4 941.54 5 435.69 5.979.26 6.577.1'; 7 234.91 7 9ÍS.4ÍI 8.754.24 9.629.66 10592.63 II 651.8 1 de Diligência, Oficial de 9
 
 Promotoria do Interior,Técnico em Informática, Alendcntc (Telefonista/Recepcionista), Operador de Som. MP/NB- Auxiliar de Manutenção. Moiorisa. 1.757.27 1 933JX 2.126.30 2.33.93 2 572.82 2.830.10 3.113,11 3 424.42 3.766,86 4 143.55 4.557.91 5.013.70 5 515.07 6066,58 6.673.24 1 Auxiliar de Limpeza c Copa
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO V CARGOS COMISSIONADOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO
 
@@ -203,10 +191,6 @@ CÓDIGO VENCIMENTO INICIAL
 
 MP/NS-1 6.136,53 MP/NM-1 3.068,31 MP/NB-1 1.757,27
 
-Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 ## ANEXO VII
 
 QUADRO DE FUNÇÕES DE CONFIANÇA DO MPRR
@@ -249,8 +233,6 @@ DESCRIÇÃO DETALHADA:
 
 1. Efetuar serviços de recuperação, reforma e manutenção de bens permanentes e instalações do Ministério Público; 2. Executar serviços básicos de eletricidade, hidráulica e marcenaria; 3. Transpormóveis, utensílios e equipamentos, quando solicitado;
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 4. Ajardinar as áreas dos prédios do Ministério Público, mantendo os gramados limpos e as plantas tratadas e podadas periodicamente; 5. Manter limpo o ambiente de trabalho, removendo entulhos das áreas internas e externas dos prédios do Ministério Público; 6. Zelar pela conservação e guarda de material de serviço; 7. Executar outras tarefas correlatas com o exercício do cargo.
 
 REQUISITOS PARA O PROVIMENTO: Ensino Fundamental Completo, com conhecimentos específicos de eletricidade, hidráulica, marcenaria ejardinagem.
@@ -285,8 +267,6 @@ VINCULAÇÃO ADMINISTRATIVA: Diretoria Geral
 
 TITULO DO CARGO: COORDENADOR DE ARQUITETURA E ENGENHARIA
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 GRUPO OCUPACIONAL: DAS-3
 
 DESCRIÇÃO SUMÁRIA DE ATIVIDADES:
@@ -309,8 +289,6 @@ DESCRIÇÃO SUMARIA DE ATIVIDADES: Planejar, orientar, supervisionar c coordenar
 
 \^jL
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 DESCRIÇÃO DAS TAREFAS: 1. Coordenar, orientar e supervisionar trabalhos relativos a perícia e auditoria contábil em processos requeridos por Membros do Ministério Público seja em Primeira ou Segunda Instância; 2. Proceder a exame em demonstrações contábeis e prestações de contas, escrita contábil e documentação pertinente a fundações, termos de ajustamento de conduta, transações penais, etc; 3. Coordenar a elaboração das minutas de regulamentos ou instruções normativas que se relacionem a Assessoria Contábil e suas atividades. 5. Assessorar os Membros e Servidores em assuntos relacionados a sua área de atuação: 6. Exercer outras atividades correlatas.
 
 REQUISITOS PARA PROVIMENTO: Certificado de nível superior em Ciências Contábeis, expedido por instituição oficial de ensino reconhecida pelo Ministério da Educação - MEC, assim como estar registrado no Conselho Regional de Contabilidade do Roraima.
@@ -330,10 +308,6 @@ Planejar, coordenar, orientar e controlar as atividades internas das unidades ad
 DESCRIÇÃO DAS TAREFAS:
 
 1. Planejar, coordenar e supervisionar as atividades auditorias, inspeções, e fiscalizações sob sua responsabilidade. 2. Avaliar o cumprimento das metas previstas no plano plurianual e a execução do orçamento e programas desenvolvidos pelo órgão; 3. Coordenar o acompanhamento e a avaliação dos resultados da gestão administrativa, operacional, contábil, orçamentária, financeira, patrimonial e de recursos humanos do Ministério Público do Estado de Roraima quanto à legalidade, legitimidade, eficácia, efetividade e economicidade. 4. Coordenar o acompanhamento, analise, avaliação e constatação de forma previa a legalidade de todos os atos e fatos administrativos gerenciados pelo órgão. 5. Coordenar o acompanhamento dos sistemas patrimonial, operacional, orçamentário e financeiro do órgão; 6. Acompanhar a elaboração dos Relatórios de Gestão Fiscal. 7. Apoiar o Controle Externo no exercício de sua missão institucional. 8. Assistir direta e indiretamente o gestor do Ministério Público de Roraima no que diz respeito aos processos licitatórios, cálculos financeiros, aplicação de penalidades a empresas e a transparência da gestão. 9. Assinar o Certificado de Auditoria sobre as contas anuais da PGJ e do FUEMPRR;
-
-Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 10. Acompanhar a elaboração das minutas de regulamentos ou instruções normativas que se relacionem ao Controle Interno e suas atividades; 11. Executar outras atividades correlatas.
 
@@ -365,8 +339,6 @@ GRUPO OCUPACIONAL: CCA-3
 
 DESCRIÇÃO SUMÁRIA DE ATIVIDADES: Assessorar tecnicamente os Promotores das diversas áreas, Diretorias, Departamentos e Secretarias.
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 DESCRIÇÃO DAS TAREFAS:
 
 1.Prestar assessoramento técnico e administrativo em atividades especiais requeridas pelo Ministério Público Estadual; 2.Prestar assessoramento relacionado com trabalhos auxiliares de pesquisa, análise e interpretação, identificados com os expedientes jurídicos que lhe forem encaminhados; 3.Realizar diligências, perícias acompanhadas de relatórios documentados, sempre que requisitadas pelas Promotorias e/ou Procuradorias; 4.Apontar aspectos controvertidos nos expedientes sob análise, mencionando a legislação discutida; 5.Auxiliar na obtenção de dados ou elementos técnicos necessários para estudo dos processos ou expedientes; ó.Executar trabalhos de digitação; 7.Efetuar serviços de protocolo, arquivo e documentação; 8.Proceder a movimentação de processos e documentos, conforme determinação superior; 9.Assessorar os membros em assuntos pertinentes a sua área de atuação; 10.Exercer suas atribuições em qualquer unidade em que for requisitado; 11.Arquivar documentos e manter organizado os arquivos físicos e virtuais; 12.Executar outras atividades correlatas.
@@ -376,5 +348,3 @@ REQUISITOS PARA PROVIMENTO: Diploma ou Certificado de nível superior em qualque
 INDICAÇÃO DE LOTAÇÃO: Procuradorias de Justiça, Corregedoria-Geral, Secretaria-Geral, Promotorias de Justiça, Comarcas do Interior e unidades administrativas do órgão.
 
 VINCULAÇÃO ADMINISTRATIVA: Diretoria-Geral
-
-Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 604 DE 10 DE JULHO DE 2007.
 
 "Altera a Lei n° 484, de 28 de março de s 2005, que institui o Fundo Especial da § Procuradoria-Geral do Estado de g Roraima - FUNDEPRO/RR." ~ cr»
@@ -42,5 +40,3 @@ Art 3o Esta Lei entra em vigor na data da publicação, com efeitos financeiros 
 **Art. 4o** Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos/RR, 10 de julho de 2007.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 - 2/7/2007 1059:51

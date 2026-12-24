@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 30/12/25. 18:16 SEI/GRR - 20702761 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia; patrimônio dos brasileiros"
-
 LEI N° 235 , DE 31 DE DEZEMBRO DE 2025.
 
 Altera e adita a Lei Ordinária n° 1490, de 23 de julho de 2021, que dispõe sobre o Plano de Cargos, Carreiras e Remuneração dos servidores da Agência de Defesa Agropecuária do Estado de Roraima - ADERR.

@@ -37,8 +37,6 @@ Art 3o A coordenação, fiscalização e a execução das ações técnicas atin
 
 § 2o Na emissão de Guia Fiscal para trânsito de animais, a SEFAZ exigirá a apresentação da autorização de trânsito regularmente emitida pela SEAAB, na forma desta Lei, relativa aos animais a serem movimentados para quaisquer fins.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima- Brasil CEP: 69.301-970
-
 Art 4o Os proprietários dos animais serão diretamente responsáveis por mantê-los em boas condições de saúde, adotando as práticas de profilaxia de doenças e higiene geral recomendadas.
 
 CAPITULO n DAS DEFINIÇÕES
@@ -73,8 +71,6 @@ X - PRODUTOS VETERINÁRIOS, são todas as substâncias ou preparados de forma si
 
 XI - PROPRIEDADE OU UNIDADE DE CRIAÇÃO, considera-se o local no qual se criem ou se mantenham animais sob condições comuns de manejo para qualquer finalidade;
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima- Brasil CEP: 69.301-970
-
 XII - PROPRIETÁRIO, considera-se qualquer cidadão que seja possuidor, depositário ou que, a qualquer título, mantenha em seu poder ou sob sua guarda um ou mais animais; XHI - ESTABELECIMENTO PECUÁRIO, denomina-se a instituição cuja atividade seja voltada para a exploração, beneficiamento ou comercialização de animais ou de produtos e insumos pecuários, tais como frigoríficos, indústria de laticínios, parque de exposições, feiras de animais, leilões e outros eventos, além do comércio em geral;
 
 XIV - DEFESA ANIMAL, considera-se atividades relativas a medidas gerais e específicas de proteção animal;
@@ -88,8 +84,6 @@ capitulo ra DO COMBATE ÀS DOENÇAS TRANSMISSÍVEIS DOS ANIMAIS
 Art 6o O combate das doenças, com vistas a sua erradicação ou controle, será efetuado prioritariamente em doenças transmissíveis com grande poder de difusão, cujas conseqüências sócio-econômicas e de saúde pública podem ser graves e de importância no comércio interno ou internacional de animais vivos e de produtos de origem animal.
 
 Art 7o O médico veterinário oficial terá livre acesso às propriedades onde existam ammais a inspecionar e poderá determinar a adoção das seguintes medidas de defesa
-
-Praça do Centro Chico - Centro - BoaVista - Roraima - Brasil CEP: 69.301-970
 
 VIII - botulismo nos bovinos;
 
@@ -175,8 +169,6 @@ VI - brucelose nos bovinos, bubalinos, suínos, ovinos, caprinos e eqüídeos;
 
 VII - carbúnculo hemático nosbovinos, bubalinos, suínos, caprinos e eqüídeos^
 
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 **Parágrafo único.** Controles regulares, com base em testes sorológicos ou alérgicos nas diferentes espécies de animais, poderão ser efetuados com objetivo de monitorar a situação com respeito a diferentes doenças animais.
 
 Art 16. Os médicos veterinários, laboratórios de diagnósticos, hospitais e clínicas veterinárias e outros serviços veterinários de qualquer natureza, são obrigados a fornecer à SEAAB os dados sobre doenças animais por eles identificadas
@@ -196,8 +188,6 @@ Art 21. Não será permitido o ingresso, no Estado, de animais acometidos ou sus
 Art 22. O trânsito de bovinos, bubalinos, suínos, ovinos, caprinos e eqüideos, no território do Estado de Roraima, somente será permitido quando acompanhado de autorização de trânsito, conforme modelo aprovado e expedido pela SEAAB.
 
 § Io Os transportadores de animais, que não tenham autorização de trânsito intra- estadual, ficam obrigados a retornar ao local de origem, arcando com as despesas daí decorrentes e sujeitando-se, ainda, às sanções previstas nesta Lei.
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima- Brasil CEP:69.301-970
 
 s; "üViOíiíKjríi! ob o/ii;.'!d'; ítíov ^(/^iüjjJíü'-!!^. oibobo:; ..:.i.:; r:i. ;••!.• :.-"'.: .Mi/srfi!:!:; yjy^Àj >.y-!:,::r'..:\ :• ; o.'?
 
@@ -243,8 +233,6 @@ CAPITULO VI DA FISCALIZAÇÃO DOCOMÉRCIO DE PRODUTOS VETERINÁRIOS
 
 Art 26. Fica estabelecida a obrigatoriedade de fiscalização do comércio e do empre produtos veterinários em todo o território estadual.
 
-Praça do Centro Chico - Centro - Boa Vista - Roraima- Brasil CEP: 69.301-970
-
 **Art. 27.** Os produtos de uso veterinário, elaborados no país ou importados, somente poderão ser comercializados no Estado de Roraima depois de licenciados pelo Ministério da Agricultura.
 
 Art 28. Os estabelecimentos que comercializem ou armazenem vacinas e outros produtos biológicos, cuja conservação exija cuidados especiais, somente poderão funcionar com a prévia licença expedida pela Vigilância Sanitária Estadual, ouvido o órgão de Defesa Sanitária Animal da SEAAB.
@@ -270,8 +258,6 @@ II - multa de 10 (dez) UFIR por bovino, bubalino ou equídeo, por lote de 5 (cin
 III - multa de 750 (setecentos e cinqüenta) por veículo, pela infração ao Art. 19;
 
 IV - multa de 15 (quinze) UFIR por bovino ou equídeo, por lote de 5 (cinco) suínos ou fração; por lote de 10 (dez) ovinos, caprinos ou fração; por lote de 100 (cem) avelou fração, destinados ao abate, pela infração ao Art. 21;
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 
 V - multa de 15 (quinze) UFIR por bovino, bubalino ou equídeo, por lote de 5 (cinco) suinos ou fração; por lote de 10 (dez) ovinos, caprinos ou fração; por lote de 100 (cem) aves ou fração, destinados à reprodução, recria ou engorda, pela infração às normas do Art. 21;
 
@@ -299,8 +285,6 @@ Art 34. Os estabelecimentos produtores de laticínios e congêneres somente pode
 
 Art 35. Os funcionários da SEAAB encarregados da execução dos atos constantes desta Lei, mediante apresentação da Carteira de Identidade Funcional, terão livre acesso às propriedades rurais, recintos de exposições, feiras e leilões, estabelecimentos comerciais ou outro lugar qualquer onde possam existir animais ou despojos ammais a inspecionar.
 
-Praça do Centro Chico - Centro - BoaVista- Roraima - Brasil CEP: 69.301-970
-
 **Parágrafo único.** Os referidos funcionários poderão requisitar o auxílio de força pública para as diligências que se fizerem necessárias na execução das atividades previstas nesta Lei.
 
 Art 36. O Poder Executivo, no prazo de 60 (sessenta) dias, contados da data da publicação desta, baixará o regulamento necessário à execução da presente Lei.
@@ -312,5 +296,3 @@ Art 38. Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campos - RR, 16 de Julho de 1998.
 
 HXC5MPOS Governador do/Estado de Roraima
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

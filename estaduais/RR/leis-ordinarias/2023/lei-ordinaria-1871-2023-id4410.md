@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI Ne 1.871, DE 2 DE OUTUBRO DE 2023
 
 Cria o Fundo Estadual de segurança dos Magistrados - FUNSEGe dispõe sobre suas receitas e a aplicação de seus recursos e dá outras providências.
@@ -100,7 +98,3 @@ Laí OrdináriaCASA Civil/DATL/LEGISLATIVO ] 02ü343$ $E113q01.0002816/2023.21 /
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima,em 02/10/2023,às 18:49, conforme Art. 5e, Xlll, "b'', do Decreto Ne 27.971-E/2019.
 
 A autenticidade do documento pode ser conferida no endereço informando o código verificador 10106052 e o código CRCOB3475B2.
-
-13101.0002816/2023.21 10293418v2
-
-Leí Ordinária CASA CIVIL/D/\TL/LEGiSLÂTlyO ] G29343$ SEl13101.0002816/2023.21 / Pg.4

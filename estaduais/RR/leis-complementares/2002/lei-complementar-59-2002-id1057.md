@@ -37,8 +37,6 @@ b) 1- 2- 3 — Quadro Especial de Pracas Bombeiro Militar (QEPBM).
 
 **§ 11.** As vagas destinadas ao Quadro Especial de Pracas Bombeiro Militar — QEPBM, serao reincorporadas, automaticamente, ao efetivo do Quadro de Pracas Combatentes Bombeiro Militar — QPCBM, nos casos de promocao ou passagem para a inatividade, desde
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 nstm,”• mcp - 3/10/2002 11:13:44
-
 ♦ ,
 
 : 4
@@ -56,8 +54,6 @@ que caracterizada a impossibilidade de ocupacao da vaga por inexistencia de efet
 **§ 16.** O 3° Sargento do Quadro Especial de Pracas Bombeiro Militar — QEPBM, ao completar 20 (vinte) anos de efetivo servico, estando no minimo no comportamento "BOM", sera promovido a graduacao de 2° Sargento QEPBM.
 
 **§ 17.** O 2° Sargento do Quadro Especial de Pracas Bombeiro Militar — QEPBM, ao completar 25 (vinte e cinco) anos de efetivo servico, estando no minimo no c±mportamento "BOM", sera promovido a graduacao de 1° Sargento QEPBM. '4
-
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 mcp - 3/10/2002 11:13:44
 
 **§ 18.** O 1° Sargento do Quadro Especial de Pracas Bombeiro Militar — QEPBM, ao completar 28 (vinte e oito) anos de efetivo servico, estando no minimo no comportamento "BOM", sera promovido a graduacao de Subtenente QEPBM.
 
@@ -82,10 +78,6 @@ Paragrafo unico. O Oficial ou Praca beneficiado no "caput" deste artigo nao mais
 § 30
 
 §
-
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 .4cumo et45, ramw• ,uida• mcp - 3/10/2002 11:13:44
-
-"AMAZoNIA: PATRIMONIO DOS BRASILEIROS"
 
 **§ 5°** A partir da aprovacao da presente Lei, ficam estabelecidas, para as promocoes no Corpo de Bombeiros Militar do Estado de Roraima, as seguintes datas:
 

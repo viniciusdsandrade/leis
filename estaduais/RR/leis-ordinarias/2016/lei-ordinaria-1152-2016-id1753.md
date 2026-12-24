@@ -35,13 +35,9 @@ SUELY CAMPOS Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasi
-
 E-mail..gabinete @gabgov.r.gov.br Fone/Fax: (95) 21217930/ 21217932 Assemht a Legislativo do Eclado de Roraima | Protocolo em 28/12 /16 2 Raim 23m
 
 88o1
-
-ESTADO DE RORAIMA "Amazônia: Património dos Brasileiros"
 
 ## ANEXO I
 
@@ -88,8 +84,6 @@ raça do Centro Cívico sin CEl: 61301--Boa Visa-R - CEP: 69.301-380 -Boa Vista-
 
 8& 0z
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 ## ANEXO II
 
 18 SECRETARIA DE ESTADO DE AGRICULTUA, PECUÁRIA E ABASTECIMENTO
@@ -106,7 +100,5 @@ FONTE: 150 - RECURSO PRÓPRIO DA ENTIDADE
 | 1900.00.00 | Outras Receitas Correntes | Total | 00*000 092 |
 
 CÓDIGO ESPECIFICAÇÃO Palácio Senador Hélio Campos VALOR (RS 1,00) 00\*00m09Z
-
-Praça do Centro Civico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail. gabinele @ gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 Assembléia Legislativo do Estado de Roraima / Protocolo em 28/ 12116 AS 17 hs. 28 m Rai da
 
 8$ 03 / 03

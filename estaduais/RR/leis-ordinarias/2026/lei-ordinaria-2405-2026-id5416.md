@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.405, de 15 de julho de 2026
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.405, DE 15 DE JULHO DE 2026. Institui, no âmbito do estado de Roraima, o Programa Estadual de Apoio às Mulheres na Menopausa e no Climatério no Ambiente de Trabalho.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -46,7 +44,3 @@ Palácio Senador Hélio Campos/RR, 15 de julho de 2026.
 (assinatura eletrônica) FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino
 
 Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do Estado de Roraima, em 15/07/2026, às 18:26, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 23099181 e o código CRC 152614F7.
-
-13101.0001990/2026.08 23291038v2

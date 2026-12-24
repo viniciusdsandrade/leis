@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 - 16/07/2024, 21:11 SEI/GRR - 13663682 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.009, DE 16 DE JULHO DE 2024.
 
 Proibe, no âmbito do estado de Roraima, o constrangimento ou embaraço a vigilantes que se encontrem no exercício da profissão, sob pena de multa.
@@ -49,7 +45,7 @@ VI - ameaça: promessa, através de palavra, escrito ou gesto, ou qualquer outro
 
 **Art. 3º** O cometimento de qualquer uma das condutas descritas nesta Lei será passível de multa, em valor não inferior a R$ 1.000,00 (um mil reais) e não superior a R$ 10.000,00 (dez mil reais).
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055435&infra\_sistem... 1/2 . : 16/07/2024. 21:11 SEI/GRR - 13663682 - Lei Ordinária
+1/2 . : 16/07/2024. 21:11 SEI/GRR - 13663682 - Lei Ordinária
 
 §1ºAs multas serão aplicadas cumulativamente quando o infrator cometer simultaneamente duas ou mais infrações e em casos de reincidência, o infrator sofrerá a penalidade em dobro.
 
@@ -72,9 +68,3 @@ Palácio Senador Hélio Campos/RR, 16 de julho de 2024.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 16/07/2024, às 20:24, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.n.gov.br/autenticar informando o código verificador 13523399 e o código CRC 70460DB7.
-
-13101.0001615/2024.98 13663682v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055435&infra\_sistem... 2/2

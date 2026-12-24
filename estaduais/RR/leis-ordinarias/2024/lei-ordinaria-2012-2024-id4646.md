@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.012, DE 16 DE JULHO DE 2024.
 
 Dispõe sobre a redução da base de cálculo do ICMS nas operações de importação realizadas por remessas postais ou expressas, nos termos do Convênio ICMS n° 81, de 22 de junho de 2023, e dá outras providências.
@@ -49,16 +45,8 @@ II - em relação ao art. 2°, nas importações de bens e mercadorias remetidas
 
 Palácio Senador Hélio Campos/RR, 16 de julho de 2024.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055444&infra\_sistem... 1/2
-
 (assinatura eletrônica) ANTONIO DENARIUM
 
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletrónica Roraima, em 16/07/2024, às 20:24, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13406293 e o código CRC 6683F65C.
-
-22101.008001/2023.00 13663691v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055444&infra\_sistem.. 2/2

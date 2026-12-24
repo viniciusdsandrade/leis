@@ -51,8 +51,6 @@ II — livro de tombo de bens arqueológicos, antropológicos e etnográficos Wa
 
 **Art. 46-A.** Fica autorizado o governo do Estado, através da Secretaria Estadual de Cultura, a realizar convênios com entidades privadas sem fins lucrativos e/ou secretarias municipais responsáveis pela preservação, proteção e gestão do patrimônio cultural local, para melhor atender as ações voltadas à preservação, proteção e promoção do patrimônio cultural disposto no art. 1° desta Lei. (AC)
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR— Brasil Fone/Fax: (95) 21217930/ 21217932
-
 **Parágrafo único.** Na execução do objeto de convênio, o exequendo não poderá ultrapassar o limite de 50% dos recursos financeiros para contratação de orquestras, bandas, grupos musicais ou cantores solos para apresentações culturais; neste caso, sendo obrigatória a cota de uma contratação de artista roraimense para cada contratação realizada de atração nacional. (AC)
 
 Art. 5" Revogam-se as disposições contrárias.
@@ -62,5 +60,3 @@ Art. 5" Revogam-se as disposições contrárias.
 Palácio Senador Hélio Campos, 07 de fevereiro 018.
 
 AMPO Governadora do Estado delkoráima
-
-Praça do Centro Cívico s/ne - CEP: 69.301-380 -Boa Vista-RR — Brasil Fone/Fax: (95) 21217930 / 21217932

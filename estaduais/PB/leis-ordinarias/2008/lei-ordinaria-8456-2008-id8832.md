@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertIfico, para os devidos fins, que esta
-
-1':fi~~/ JJ!!r Th'
-
-LEI foi publicada no DOE nesta Data
-
-Q Gerência Executiva de Registro de Atos e Legislacao da Casa Civil do GovemadcI] ESTADO DA PARAÍBA
-
-LEI N° 8.456 ,DE 08 DE JANEIRO DE 2008
+LEI Nº 8.456, DE 08 DE JANEIRO DE 2008.
 
 Concede o Título de Cidadão Paraibano ao Diretor-Geral da Polícia Federal Luiz Fernando Corrêa e dá outras providências.
 

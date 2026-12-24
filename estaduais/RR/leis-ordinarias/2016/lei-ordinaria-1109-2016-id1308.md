@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 283 VI
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1.109 DE 4 DE OUTUBRO DE 2016.
 
 "Institui a Política Estadual de Incentivo à Geração e Aproveitamento da Energia Solar, Eólica e Biomassa e, dá outras providências."
@@ -43,13 +41,9 @@ I - apoiar a implantação e o desenvolvimento de projetos que contemplem como f
 
 II - apoiar a implantação de sistemas de produção de energia solar fotovoltaica.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabincic @gabgov.rr.gOv.br Fone/Fax: (95) 21217930 / 21217932
-
 Assembléia Legislativo do: 3 Roraima Protocoío em Ofo$DU& r\s\_JCL^s.^g min
 
 PC • QV.
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 fototérmica, eólica e biomassa para consumo.
 
@@ -77,13 +71,9 @@ XII - elaborar estudos para implantação da energia solar e eólica nos órgão
 
 I - microgeração distribuída: central geradora de energia elétrica com potência instalada menor ou igual a 100 kW e que utiliza fontes com base em energia hidráulica, solar, eólica, biomassa, biogás ou cogeração qualificada, conforme regulamentação da ANEEL, conectada na
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- CEP: 69.301-380-Boa Visla-RR - Brasil E-mail.:gabinctc tágabgov.rr.gov.br Fone/Fax: (95) 21Í17930 / 21217932
-
 Assembléia Legislativo do Estado cie Roraima Protocolo em QkjJ/QtÂâ. As IO hs.<&% min
 
 <P€>. O^L
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 rede de distribuição por meio de instalação de unidades consumidoras.
 
@@ -107,13 +97,9 @@ Art. T A isenção prevista nesta lei vigerá pelo prazo de 20 (vinte) anos, con
 
 **Art. 8°** Para todos os efeitos desta lei. deverão ser respeitadas as normas contidas na
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabineic@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 Assemk e/a Legfelativo Proíocolo em As Ss^min
 
 V^-os
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 Resolução Normativa n° 482. de 17 de abril de 2012. da ANEEL e. quaisquer outras resoluções emitidas por esse órgão que versarem sobre geração distribuída de energia elétrica.
 
@@ -139,13 +125,9 @@ VI - a viabilização de espaços públicos, em parceria com os municípios e a 
 
 **Art. 12.** A não obediência, por ação ou omissão, ao disposto nesta lei, por parte do poder público apurada em processo regulai; constitui falta de exação no cumprimento do dever.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabineic (i7igabgov.rr.gov.br Fone/Fax: (95) 2121793Í) / 21217932
-
 Assembléia Legislativo do Estado de Roraima Protocoloeir, Ç&JtQjJ0 As hs. c£%
 
 9&- OU
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 13.** O Poder Executivo regulamentará a presente lei.
 
@@ -154,8 +136,6 @@ GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 Palácio Senador Hélio Campos/RR, 4 de outubro de 2016.
 
 SUELY CAMPOS Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - Cf-P: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 Assemhh doEi •egistefiVo Protocoii As
 

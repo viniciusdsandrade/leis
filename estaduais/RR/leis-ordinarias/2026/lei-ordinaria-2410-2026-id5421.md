@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.410, de 27 de julho de 2026
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.410, DE 27 DE JULHO DE 2026.
 
 Dispõe sobre a inclusão de literatura e cultura roraimenses em concursos públicos e vestibulares.
@@ -38,7 +36,3 @@ III - o impacto da literatura roraimense na formação cultural regional e nacio
 Palácio Senador Hélio Campos/RR, 27 de julho de 2026.
 
 (assinatura eletrônica) FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do Estado de Roraima, em 27/07/2026, às 18:33, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 23257529 e o código CRC 62C25B08.
-
-13101.0002121/2026.92 23461158v2

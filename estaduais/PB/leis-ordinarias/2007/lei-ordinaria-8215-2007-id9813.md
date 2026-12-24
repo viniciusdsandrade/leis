@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9813"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/9813/9813_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.215, de 14 de maio de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Qfle esta L,EI foi publicadn no DOE, n~.sta Oalil
-
--v: e:~!-'\/~ 7t:Q& . c. ' '1;11~·- -à~rêncla E.xacutrva do R~stro eda Atos ESTADO DA PARAÍBA lo!J•Gtao;a•JdoC""'CMI --o•
-
-LEIN• e.21s ,DE 14 DE MAIO DE2007
+LEI Nº 8.215, DE 14 DE MAIO DE 2007.
 
 Reconhece de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais - APAE, do Município de Cacimba de Dentro, neste Estado, e dá outras providências.
 

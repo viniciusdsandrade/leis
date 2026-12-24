@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.827, DE 23 DE MAIO DE 2023.
 
 Institui a Semana de Conscientização sobre o Controle Populacional Animal no âmbito do Estado de Roraima e dá outras providências.
@@ -39,8 +35,6 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 Palácio Senador Hélio Campos/RR, 23 de maio de 2023.
 
-(assinatura eletrônica)
-
 FRANCISCO DOS SANTOS SAMPAIO
 
 Governador do Estado de Roraima em exercício
@@ -50,9 +44,5 @@ Documento assinado eletronicamente por Francisco dos Santos sei. Sampaio, Govern
 E/2019.
 
 a 10101 A001457m092 asina y
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8732885 e o código CRC 53557E2D.
-
-13101.0001457/2023.95 8786396v3
 
 C-I190A001ae7M0ge ociad

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros'
-
 LEIN0 8 67 DE 21 DE SETEMBRO DE 2012.
 
 "Institui o Dia do Radialista no âmbito estadual, e dá outras providências."
@@ -38,5 +36,3 @@ JOSÉ DEf ANCHÍETA JÚNIOR Governador do Estado de Roraima ^ en
 I Sá s
 
 cr. CO
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95)2121-7926 / 2121-7930 Lebb -21/09/2012 12:48:47 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

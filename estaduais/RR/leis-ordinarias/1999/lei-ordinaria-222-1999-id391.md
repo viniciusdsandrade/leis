@@ -34,5 +34,3 @@ Art 3oRevogam-se as disposições em contrário.
 Palácio SenadorHélio Campos- RR, 30 de junho de 1999.
 
 NEUDORHg ÍQ&- -Governador dj5"Estado de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

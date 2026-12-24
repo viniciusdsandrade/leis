@@ -44,5 +44,3 @@ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 A autenticidadedo documento pode ser conferida no
 
 W endereço informando o código verificador 11237161 e o código CRC4EE93FDI.
-
-13101.0003749/2023.62 11287969v2

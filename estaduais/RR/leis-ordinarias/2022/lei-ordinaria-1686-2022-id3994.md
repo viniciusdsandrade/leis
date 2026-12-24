@@ -91,9 +91,3 @@ Governador do Estado de Roraima
 | 1 | GABINETE |  | 5.000,00 |
 
 sei. Documento assinado eletronicamente por Antonio assinatura Pizar controverta Sor lo estado de Rt N N27 9708/2012022, às eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5222256 e o código CRC 6452COCC.
-
-13101.0002450/2022.18 5247022V2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 5247022 SEI 13101.0002450/2022.18/ pg. 2

@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 DIario 385 28-07.06
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 107 DE 26 DE JULHO DE 2006.
 
 Dispõe sobre o subsídio dos membros do Tribunal de Contas de Roraima, referido no art. 96, inciso II, alínea "b", da Constituição Federal e § 4° do art. 46 da Constituição do Estado, e dá outras providências.
@@ -44,5 +40,3 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa apr
 Palácio Senador Hélio Campos/RR, 26 de julho de 2006.
 
 OTTOMAR DE SOUSA PINTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\* (95) 623-1410- Fax: 0\*\*(95) 623-2344/623-9945

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 17 8 DE 18 DE MAI O DE 2011
 
 "Cria a Gratificação Especial, no âmbito do fb Grau de jurisdição, nas comarcas da capitará' interior."
@@ -34,5 +32,3 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 Palácio Senador Hélio Campos/RR, 18 de maio de 2011.
 
 ■ JOSÉ DE ANCHIE A JUNIOR Governad r do Esta o de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil Fone / Fax: 0\*\*(95) 2121-7926 / 2121-7930 Lebb 17/5/2011 DATUCasa Civil

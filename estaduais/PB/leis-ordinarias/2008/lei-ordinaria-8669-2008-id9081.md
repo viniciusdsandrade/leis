@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-certifico, para os devidos fins, que esta 1 foi publicada na DOE. nesta Data 10/04a00
-
-Serine Executiva de Registro de Atos e
-
-ESTADO DA PARAÍBA Lecasse Soro Casa Civado Sovernarr
-
-LEI N° 8.669 , DE 25 DE SETEMBRO DE 2008
+LEI Nº 8.669, DE 25 DE SETEMBRO DE 2008.
 
 Reconhece de Utilidade Pública Estadual o Centro Pastoral e Social Senhora Sant'Ana - CEPAS, localizado no município de João Pessoa, neste Estado.
 

@@ -47,6 +47,4 @@ sei! 6D Documento assinado eletronicamente por Antonio Denarium, Governador do E
 
 eletrônica (
 
-A autenticidade do documento pode ser conferida no endereço https://sci.r.gov.br/autenticar informando o código verificador 0160676 e o código CRC D1CF04D1.
-
 13101.002250/2020.40 01606765

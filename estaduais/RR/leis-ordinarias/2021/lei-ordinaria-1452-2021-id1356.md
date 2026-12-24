@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 08/02/2021 SEI/GRR - 1362615 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN" 1.452 DE 5 DE FEVEREIRO DE 2021
 
 Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos, ativos e inativos, do Ministério Público de Contas do Estado de Roraima.
@@ -51,13 +47,7 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 eletrónica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 1362615 e o código CRC B60107F7.
-
-13101.0000482/2021.90 1362615v5
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1555550&infra\_sistema... 1/1 08/02/2021 SEI/GRR - 1362667 - Anexo
-
-Governo do Estado de Roraima Casa Civil do Estado de Roraima "Amazônia: patrimônio dos brasileiros"
+1/1 08/02/2021 SEI/GRR - 1362667 - Anexo
 
 ## ANEXO I
 
@@ -83,13 +73,7 @@ B-R$6.421,28 C RS8.195,37 D - R$8.605,13
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em assinatura 05/02/2021, às 21:03, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019. eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.m. gov.br/autenticar informando o código verificador 1362667 e o código CRC E279C155.
-
-13101.0000482/2021.90 1362667v4
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1555610&infra\_sistema... 1/1 08/02/2021 SEI/GRR - 1362678 - Anexo
-
-Governo do Estado de Roraima Casa Civil do Estado de Roraima "Amazônia: patrimônio dos brasileiros"
+1/1 08/02/2021 SEI/GRR - 1362678 - Anexo
 
 ## ANEXO II
 
@@ -106,13 +90,7 @@ TABELA DE FUNÇÕES GRATIFICADAS
 
 eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r. gov.br/autenticar informando o código verificador 1362678 e o código CRC F7007016.
-
-13101.0000482/2021.90 1362678v5
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1555622&infra\_sistema... 1/1 08/02/2921 SEI/GRR - 1362692 - Anexo
-
-Governo do Estado de Roraima Casa Civil do Estado de Roraima "Amazônia: patrimônio dos brasileiros"
+1/1 08/02/2921 SEI/GRR - 1362692 - Anexo
 
 ## ANEXO III
 
@@ -169,8 +147,6 @@ CARGOS COMISSIONADOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO
 | 3 |  |  |  |  |
 | MPC/CCA- | ASSESSOR ADMINISTRATIVO II | 6 | 1.509,66 | 2.057,96 |
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1555636&infra\_sistema... 1/2
-
 | 08/02/2021 | SEI/GRR - 1362692 - Anexo |  |  |  |
 |---|---|---|---|---|
 | 2 |  |  |  |  |
@@ -180,9 +156,3 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 | sei! | Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, |  |  |  |
 
 em 05/02/2021, às 21:03, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.n. gov.br/autenticar informando o código verificador 1362692 e o código CRC 58BE9E7E.
-
-13101.0000482/2021.90 1362692v4
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1555636&infra\_sistema... 2/2

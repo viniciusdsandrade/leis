@@ -63,8 +63,6 @@ III - 20% (vinte por cento) para os precatórios que, atualizados, tenham valor 
 
 **Art. 4°-B** O pagamento do precatório pelo estado de Roraima, em qualquer modalidade, ou a celebração de acordo direto pelo credor, para
 
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [+1l Roraima Assembleia Legislativa - O POTAY da PAR
 
 fins de recebimento na forma disciplinada nesta lei, ou de compensação na forma do artigo anterior importam renúncia a qualquer direito de discutir eventual dívida ou crédito, nas formas e nos prazos admitidos pelo direito, sem interrupção ou suspensão de qualquer prazo da legislação, exceto em relação aos critérios de cálculo do valor objeto de quitação ou compensação.
@@ -78,5 +76,3 @@ fins de recebimento na forma disciplinada nesta lei, ou de compensação na form
 Palácio Antônio Augusto Martins, 15 de outubro de 2024.
 
 Deputado Estalei Nal SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

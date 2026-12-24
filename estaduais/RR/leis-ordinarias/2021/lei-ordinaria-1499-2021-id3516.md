@@ -51,7 +51,7 @@ II - ter, no mínimo, 18 anos de idade;
 
 III - ter boa conduta, o que significa não possuir condenação criminal na justiça estadual e federal, bem como não possuir nenhuma condenação administrativa no âmbito do Estado de Roraima;
 
-IV - gozar de boa saúde física e mental e não ser portador de deficiência incompatível com o cargo; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3228305&infra\_sistema... 1/2
+IV - gozar de boa saúde física e mental e não ser portador de deficiência incompatível com o cargo;
 
 09/09/2021 16:22 SEI/GRR - 2861505 - Lei Ordinária
 
@@ -67,7 +67,7 @@ VI - ter sido habilitado em processo seletivo, legalmente organizado pelo Estado
 
 **Parágrafo único.** A oportunidade de escolha será dada pela ordem de classificação, sendo o primeiro colocado aquele que escolherá primeiro e, assim, sucessivamente, até que o último colocado seja lotado na última vaga que restar.
 
-**Art. 5°** Esta Lei entra em vigor na data de sua publicação, com efeitos retroativos a 1° de fevereiro de 2021. Palácio Senador Hélio Campos/RR, 08 de setembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de sei! Roraima, em 08/09/2021, às 22:57, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 2859917 e o código CRC 5BC70DD1. TS 13101.0003450/2021.46 2861505v5 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3228305&infra\_sistema... 2/2
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação, com efeitos retroativos a 1° de fevereiro de 2021. Palácio Senador Hélio Campos/RR, 08 de setembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de sei! Roraima, em 08/09/2021, às 22:57, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura E/2019. eletrônica TS 13101.0003450/2021.46 2861505v5
 
 Roraima Assembleia Legislativa CONSIDERANDO que o veto parcial aposto à Lei n. 1.499, de 08 de setembro de 2021, foi rejeitado na sessão ordinária de 13 de outubro de 2021, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, §8°, da Constituição Estadual de Roraima.
 

@@ -19,8 +19,6 @@ L.
 
 iaittiioi^insiüai uman 9^8883 \WWto 31:68
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 811 DE 7 DE JULHO DE 2011.
 
 "Altera dispositivo da Lei n° 687, de 17 de outubro de 2008, que dispõe sobre a cartilha dos direitos do paciente."
@@ -40,5 +38,3 @@ XXIX - o paciente tem direito a acompanhante, se desejar, tanto nas consultas co
 Palácio Senador Hélio Campos/RR, 7 de julho de 2011.
 
 JOSÉ Dfi ANCHIÉTA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 DATLVCasa Civil

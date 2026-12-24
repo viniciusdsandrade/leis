@@ -39,8 +39,6 @@ Art. 6' A periodicidade e a metodologia do Programa serão decididas em conjunto
 
 Art. 7' O Programa será composto e realizado por meio de: 1 - trabalho psicossocial de reflexão e reeducação promovido por proHlssionais habilitados;
 
-Praça do Centro Cívico, 202 Centro--Fone(95) 3623-1395--Telefax:(95) 3623-3623 CEP: 69.300-000 -- Boa Vista Roraima - 13rasil-- ALE-RR na internet: WWW:B!:lC:g{)v,br
-
 A.SSEM]E3LEIA LE(.+rSLA]'.[VA [)(..) ESTAI.)(,) ]t)E R(]IRAtM.A .\innzõiiia : flntriinõiiio (Itls 13rasilcii-ü$t' f) t.E(3iSI.AI ivn DE RORAl1-4A
 
 11- palestras promovidas por profissionais capacitados; e 111- orientação e assistência social.
@@ -52,5 +50,3 @@ Art. 9' As despesas decorrentes da execução desta Lei Hlcam a cargo de dotaç�
 **Art. 10.** 0 Poder Executivo regulamentará esta Lei no prazo doze meses, contados da data de sua publicação
 
 Palácio Antânio Augusto Martins, 3 1 de julho de 2019.
-
-Praça do Centro Cívico, 202 Centro -- cone(95) 3623-1395 - Telefax:(95) 3623-3623 CEP: 69.300-000 - Boa Vista ltoraima - Brasil - ALE-RR na internet: wJv%41:lr:gQy:br

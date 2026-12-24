@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi p~blicada no DOE Msta O t 020, I ItVJ.' aa
-
-Gerência Exefutiva de Registro de Atos e L"'rl~h,.. . =, .-. " .':1. Cas~ ~. C·IV;!. do ,-"ovemador "
-
-LEI N° 8.328 ,DE 28 DE SETEMBRO DE 2007
+LEI Nº 8.328, DE 28 DE SETEMBRO DE 2007.
 
 Altera dispositivos da Lei n° 7.518, de 09 de janeiro de 2004.
 

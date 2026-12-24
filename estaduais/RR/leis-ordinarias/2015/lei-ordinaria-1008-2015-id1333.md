@@ -183,8 +183,6 @@ IV - promovam a articulação estadual e municipais na implementação das polí
 
 GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930/21217932 -rorwma— iici.Arin \_ m/nonmç oiorvn
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 9o** O Estado e os Municípios encaminharão ao Poder Legislativo competente projetos de leis específicos para os seus sistemas de ensino, disciplinando a gestão democrática da educação pública nos respectivos âmbitos de atuação, no prazo de 2 (dois) anos, contados da publicação desta Lei, adequando, quando for o caso, a legislação local já adotada com essa finalidade.
 
 **Art. 10.** Os Planos Plurianuais de Investimento - PPA, as Leis de Diretrizes Orçamentárias - LDO e as Leis Orçamentarias Anuais - LOA, do Estado e dos Municípios serão formulados de maneira a assegurar a consignação de dotações orçamentárias compatíveis com as diretrizes, metas e estratégias desse PEE, a fim de viabilizar suaplena execução.
@@ -218,8 +216,6 @@ Palácio Senador Hélio Campos/RR, 03 de setembro de 2015.
 íelVcampíDs/ Governadora do Estado pe Roraima
 
 Praça do Cenlro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA — iic.Anni. m/nanniK oion--J7
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO I
 
@@ -397,8 +393,6 @@ GOVERNO E-mail.: gabinete @gabgov.rr.gov.br ^R£°V°. Fone/Fax: (95) 21217930 /
 
 5. autorizar, a partir do segundo ano da vigência desse PEE, somente o funcionamento de
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - BoaVista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br 2ESH Fone/Fax: (95) 21217930 / 21217932 Ilcnírlrt . OT/OQ/701Ç 7t-70--Í7
-
 LtA ..«\*.\*.Afi
 
 instituições de Ensino Médio público ou privado, que sua infraestrutura atenda às normas de acessibilidade eesteja em consonância com o Programa Nacional e Reestruturação de Escola.
@@ -557,11 +551,7 @@ específicas por localidade.
 
 13. implantar, através do Órgão Regulador do Sistema Estadual, programa de avaliação institucional da Educação Superior Estadual, assegurando a divulgação dos resultados para que o processo tenha caráter público.
 
-14. ampliar a capacidade física e de recursos humanos da IES estadual rkra garantir atendimento aos professores da Educação Básica, nos cursos de Pós- Graduação lato
-
-Praça do Centro Cívico s/n°- CEP: 69.301 -380- BoaVista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br ™J5SX°. Fone/Fax: (95) 21217930/21217932 I Icuórir» . O-J/OODOl Ç 7 1 00-17
-
-sensu e stricto sensu, assegurando padrão de qualidade acadêmica, sobretudo no processo de formação e realização de pesquisa.
+14. ampliar a capacidade física e de recursos humanos da IES estadual rkra garantir atendimento aos professores da Educação Básica, nos cursos de Pós- Graduação lato sensu e stricto sensu, assegurando padrão de qualidade acadêmica, sobretudo no processo de formação e realização de pesquisa.
 
 15. assegurar o afastamento dos profissionais em educação para capacitação em cursos de Mestrado, Doutorado e Pós-Doutorado.
 
@@ -645,8 +635,6 @@ ESTADO DE RORAÍMA
 
 GOVERNO E-mail.: gabinete @gabgov.rr.gov.br ooPOVO Fone/Fax: (95)21217930/21217932 RORA1MA~ nciiAriri - 07/O0/\*>01 « Tl-OO-17
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 Educação - SEED/RR, Secretarias Municipais de Educação, Fóruns de Educação, Secretaria de Justiça e Cidadania - SEJUC, instituições privadas eIES, criando mecanismos de participação efetiva no processo de decisão das propostas educativas da EJA eprocessos de formação de professores.
 
 8. avaliar, de dois em dois anos, a partir da vigência desse Plano, a proposta curricular desenvolvida pelas escolas, garantindo a readequação dos objetivos propostos e melhoria desta modalidade de ensino.
@@ -659,13 +647,7 @@ Educação - SEED/RR, Secretarias Municipais de Educação, Fóruns de Educaçã
 
 12. estabelecer canal de informação entre as Secretarias de Educação estadual e municipais, com a implantação de um sistema de rede integrada para subsidiar o trabalho de acompanhamento, monitoramento e avaliação das escolas que ofertam esta modalidade de ensino.
 
-13. articular as políticas educacionais com outras políticas sociais, que assegurei ao jovem, adulto eidoso trabalhador oacesso aprogramas de formação profissionalizante, de geração de emprego e renda, assistência à saúde e outras medidas que possibilitem a permanência
-
-PraÇa do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br - J55X2 Fone/Fax: (95) 21217930 / 21217932 i TeiiArfA . m/oonoi <; oi -in-in
-
-'Amazônia: Patrimônio dos Brasileiros"
-
-na escola.
+13. articular as políticas educacionais com outras políticas sociais, que assegurei ao jovem, adulto eidoso trabalhador oacesso aprogramas de formação profissionalizante, de geração de emprego e renda, assistência à saúde e outras medidas que possibilitem a permanência na escola.
 
 14. realizar, a cada dois anos, avaliação para aferir os índices de aprendizagem e domínio das competências e habilidades básicas de leitura eescrita dos jovens e adultos com 15 (quinze) anos oumais inseridos em programas de alfabetização.
 
@@ -719,8 +701,6 @@ GOVERNO E-mail.: gabinete @gabgov.rr.gov.br ^POVO — RÍ1PA1HÀ.— Fone/Fax: (
 
 GOVERNO E-mail.:gabinete @gabgov.rr.gov.br 00POVO Fone/Fax: (95)21217930/21217932 """\*'"" IIcnirirt.OT/OQ/001's 110(1-77
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 7. EDUCAÇÃO ESPECIAL
 
 7.1 Estratégias -to'
@@ -738,8 +718,6 @@ GOVERNO E-mail.:gabinete @gabgov.rr.gov.br 00POVO Fone/Fax: (95)21217930/2121793
 6. priorizar, nos dez anos de vigência desse Plano, o acesso dos alunos com deficiência, transtornos globais do desenvolvimento, altas habilidades ou superdotação na Educação Infantil e no Ensino Fundamental, inclusive através de parcerias entre os municípios, provendo, quando necessário, transporte escolar acessível aos alunos que apresentem dificuldades de locomoção.
 
 GOVERNO E-mail.: gabinete@gabgov.rr.gov.br 00POVO Fone/Fax:(95) 21217930/21217932 RORA1MA I fcitfrin - OI/OQ/OOI \* 01 OA-Í7
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 7. assegurar e ampliar o acesso à escolarização a todas as pessoas com deficiências em todos os níveis e modalidades da Educação Básica, disponibilizando os diversos apoios pedagógicos especializados, bem como as flexibilizações curriculares requeridas pelo processo educacional especializado, garantindo a aceleração da escolaridade aos alunos com altas habilidades ou superdotação, de acordo com o seu desempenho escolar, implementados pela Educação Especial.
 
@@ -825,8 +803,6 @@ para ampliar e incentivar a oferta de Educação Profissional em todos os nívei
 
 9. ampliar e expandir a oferta de Educação Profissional Técnica nas instituições pWicase privadas de formação técnica de nível médio, de forma a atender aos jovens, adultos e idosos, priorizando apopulação das áreas ribeirinhas, indígenas edo campo, como também os privados de liberdade, reduzindo assim, as desigualdades étnico-raciais e regionais, levando em consideração suas especificidades, inclusive mediante a adoção de políticas afirmativas na forma da lei.
 
-Praca do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil governo E-mail.: gabinete @gabgov.rr.gov.br Ü?RS2Í? Fone/Fax: (95)21217930/21217932 ITci.ónV» . O1/O0/0O1\* 01-0O-17
-
 \.^M
 
 ESTADO DE RORAÍMA
@@ -881,8 +857,6 @@ GOVERNO E-mail.: gabinete @gabgov.rr.gov.br t>°POVO Fone/Fax: (95) 21217930/212
 
 O; ..^^./í-.
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 34. expandir nos próximos cinco anos, a partir da vigência desse plano a oferta da educação profissional nas escolas de ensino médio da capital e dos municípios em atendimento a demanda loco-regional vinculada à política de geração de emprego e renda. 35. criar no Conselho Estadual de Educação a Câmara de Educação Profissional, garantindo acompanhamento dos cursos e mecanismos de avaliação.
 
 36. criar a partir da vigência desse Plano no prazo máximo de 3 (três) anos, um sistema integrado de informações entre as escolas, centro de educação profissional, órgãos governamentais e instituições privadas que orientem a política e a avaliação da educação profissional, com atualização profissional.
@@ -921,8 +895,6 @@ garantir formação continuada.
 
 M Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR- Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930/21217932 -RORAIMA- Ilcirin. O1/OO/0O1 Ç 01 -00-17
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 6. valorizar as especificidades da educação infantil indígena na organização das redes escolares, garantindo o atendimento da criança de 3 (três) a 5 (cinco) anos em estabelecimentos que atendam a parâmetros nacionais de qualidade, e a articulação com a etapa escolar seguinte, visando ao ingresso do aluno de 6 (seis) anos de idade no ensino fundamental, respeitando a resolução 05/13 CNE.
 
 7. discutir com as comunidades indígenas e suas instituições representativas a implantação do ensino em tempo integral para estabelecer plano de organização e processos pedagógicos diferenciados.
@@ -940,8 +912,6 @@ livros didáticos e paradidáticos adequados às faixas etárias e às necessida
 12. fomentar e assegurai" a produção de material didático específico, bèm como o desenvolvimento de currículos, conteúdos e metodologias específicas para o desenvolvimento da educação escolar indígena, fonnulando um programa estadual para
 
 GOVERNO E-mail.: gabinete@gabgov.rr.gov.br ^ POVO Fone/Fax: (95) 21217930 / 21217932 iicnirio. oi/oo/ooi\* oi-on-n
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 dotação das escolas indígenas com recursos dessa natureza.
 
@@ -1083,8 +1053,6 @@ Palácio Senador HélioCampos \f\ Praça do Centro Cívico s/n° -CEP: 69.301-38
 
 \^M
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 o Ministério da Educação, Instituições de Ensino Superior, de modo a atender as especificidades dos grupos étnicos existentes em Roraima.
 
 7. implementar, nos currículos dos cursos de Licenciaturas, processos pedagógicos inovadores que incorporem as tecnologias de informação e comunicação, em articulação a Base Nacional Comum correspondente à Educação Básica, articulando a formação geral, formação na área do saber e didáticas específicas.
@@ -1098,8 +1066,6 @@ o Ministério da Educação, Instituições de Ensino Superior, de modo a atende
 11. definir, em parceria com os municípios e instituições de Ensino Superior, a oferta de Pós- Graduação em Nível de Especialização demandada pelas redes de ensino em atendimento às necessidades dos professores da Educação Básica pública.
 
 12. tomar como referência a prova nacional para docentes realizada por iniciativa do Ministério da Educação, para subsidiar o Estado e os Municípios na realização de concursos públicos de admissão de profissionais do magistério da Educação Básica pública.
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br -°I£S!X Fone/Fax: (95) 21217930 / 21217932 Ilcnirín . OT/OOnOI<; 01O0-17
 
 13. instituir comissões permanentes de profissionais da educação de todos os sistemas de ensino para subsidiar os órgãos competentes na elaboração, reestruturação e implementação dos Planos de Carreira dos Profissionais da Educação.
 
@@ -1194,8 +1160,6 @@ GOVERNO E-mail.: gabinete @gabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930 / 212
 1. apoiar a constituição dos Fóruns Permanentes de Educação, com o intuito de coordenar as Conferências Estaduais e Municipais, bem como efetuar o acompanhamento da execução desse PEE eampla participação no processo de avaliação acada dois anos. \/x
 
 2. garantir, em todas as redes de Educação Básica, a constituição e o fortalecimento, de
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR-Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br ^JWVO Fone/Fax: (95) 21217930 / 21217932 1 Iciiórír. . OI/OQOOl S 7100-17
 
 t-V.-'-—^
 
@@ -1313,8 +1277,6 @@ GnvT-Q..Jo E-mail.: gabinete@gabgov.rr.gov.br oopoVO Fone/Fax: (95)21217930/2121
 
 A--'--^
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 45. assegurar, em regime de colaboração, atendimento aos alunos da EJA por meio de programas suplementares de alimentação, transporte e saúde, atendimento oftalmológico com o fornecimento de óculos gratuito, visando à permanência e o sucesso escolar aos alunos dessa modalidade de ensino.
 
 46. assegurar, em regime de colaboração, recursos financeiros para a construção e ampliação de centros de multimídias para a expansão do atendimento à distância através da oferta de cursos de formação inicial e continuada de todos os profissionais daeducação.
@@ -1326,8 +1288,6 @@ A--'--^
 50. fortalecer o funcionamento e organização das escolas do campo em articulação a Projetos Políticos Pedagógicos (PPP) próprios, diversidade curricular específica e o calendário escolar adequado às necessidades e características locais em observância aos dispositivos das Leis Educacionais do país e direitos e garantias constitucionais.
 
 51. fortalecer as políticas da Educação do Campo efetivando as leis e-n^rrnãTqúe regulamentam o funcionamento das Escolas do Campo e esclarece quem são seus beneficiários e seus direitos.
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br 5S8S Fone/Fax: (95) 21217930/21217932 Ilc.iórlr,. 01/00/701\* 71-70-17
 
 ;r-V.---—â-
 
@@ -1350,8 +1310,6 @@ Lei da Merenda Escolar na garantia de que pelo menos mínimo (30%) seja comprado
 13.1. Estratégias
 
 1. instituir, apartir da aprovação desse Plano, a Comissão Permanente de Acompanhamento e Monitoramento e Avaliação do Plano, composta por representantes da Secretaria Estadual de Educação, dos Conselhos, dos Fóruns constituídos, Ministério Público Estadual, Tribunal de Contas do Estado, Controladoria Geral do Estado e outros Conselhos, Comissão de Educação da Assembléia Legislativa; União Nacional de Dirigentes Municipais de Educação (UNDIME); União Nacional dos Conselhos
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.:gabinete @gabgov.rr.gov.br S£2X? Fone/Fax: (95) 21217930 / 21217932 I Ifilírirv . O-J/OQ/OOl <: "71 O0--37
 
 Municipais de Educação (UNCME); IES e Sindicato de Professores e representações de classes da área educacional, com vista à elaboração de instrumentos de acompanhamento, monitoramento e Avaliação a serem aplicados a cada dois anos, resultando relatório a ser socializado com os pares.
 
@@ -1389,8 +1347,6 @@ Anos iniciais do Ensino Fundamental 5,2 5,5 5,7 6,0 Anos finais do Ensino Fundam
 
 GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95)21217930 / 21217932 — MRMHA — nvuérfn. ni/nonni<: ->ioo-i7
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 ## ANEXO III
 
 1. INTRODUÇÃO
@@ -1412,8 +1368,6 @@ As metas do PEE estão alinhadas ao Plano Nacional de Educação refletindo sobr
 O referido plano traz projeções, quanto à aplicação dos investimentos públicos, perspectivas democráticas e inclusivas, garantia dos direitos que visem à superação das desigualdades, das injustiças socioeconômica e cultural, raciais, de gênero, orientação sexual, condição de deficiência dentre outros.
 
 O PEE se coloca como um norte para a elevação global do nível da escolaridade da população roraimense, que compreende a melhoria da qualidade de ensino em todas as etapas, níveis e modalidades; a redução das desigualdades sociais e regionais, ampliação do acesso, permanência e sucesso nos estudos, democratização do ensino e da gestão escolar, obedecendo aos princípios da participação dos profissionais da educação na elaboração dos projetos pedagógicos da escola, e participação das comunidades escolares, conselhos escolares ou equivalentes, rompendo, sobretudo, com a cultura da unilateralidade da proposição das políticas em (educarão através do fortalecimento das políticas setoriais e intersetoriais.
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br ooPOVO Fone/Fax: (95) 21217930/ 21217932 -RORAIMA- HmWn -M/fíÚnM\* OI 00-17
 
 \ .--^
 
@@ -1452,8 +1406,6 @@ Ensino médio 4,3 4,7 5,0 5,2
 Meta 8: elevar a escolaridade média da população de 18 (dezoito) a 29 (vinte e nove) anos, de modo a alcançar, no mínimo de 12 (doze) anos de estudo no último ano de vigência do Plano, para as populações do campo, da região de menor escolaridade no país e dos 25% (vinte e cinco por cento) mais pobres, e igualar a escolaridade média entre negros e não negros declarados à Fundação Instituto Brasileiro de Geografia e Estatística - IBGE.
 
 Meta 9: elevar a taxa de alfabetização da população com 15 (quinze) anos ou mais para 93,5% (noventa e três inteiros e cinco décimos por cento) até 2015 e, até o final da vigência do PNE, erradicar o analfabetismo absoluto e reduzir em 50% (cinqüenta pfor péváo) a taxa de analfabetismo funcional.
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - i icu-irir,. n i / o o n o i ^ oion-17
 
 i^\_-^--üs
 
@@ -1522,8 +1474,6 @@ Creche - - - - \*"
 FEDERAL Pré-Escola - - - - • "
 
 Creche 93 0 0 0 0 rV
-
-Praça do Centro Cívico s/n°- CEP:69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930/21217932 -RORAIMA- iic.iArírt. mtiwnnt\* m-in-n
 
 O Plano Estadual de Educação de Roraima se constitui, num planejamento norteador que define a política educacional local a partir de indicadores e tendências de crescimento das diversas etapas, níveis e modalidades da educação numa perspectiva desafiadora de execução, implementação, monitoramento e avaliação de suas proposições ao longo dos próximos 10 (dez) anos.
 
@@ -1637,8 +1587,6 @@ N° MUNICÍPIO CRECHE
 
 14 São Luiz o n //
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - BoaVista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95)21217930/21217932 — RORAIMA — t icn-Srír.. m/nonni \* i i -on-n
-
 15 Uiramutã 0
 
 Fonte: Setor de Estatística SEED/RR 2007/2011
@@ -1663,8 +1611,6 @@ Fonte: Dados 2010 - Censo Populacional (Sugestão de Trajetória MEC)
 
 Verifica-se que para a concretização dessa política pública no estado garantindo o acesso a todas as crianças de 4 (quatro) a 5 (cinco) anos nas escolas por meio da expansão de matrículas, saindo de um atendimento em 2010 de 13.725 alunos matriculados que corresponde a 71,2% para atingir em 2016, 19.083 alunos matriculados significa um acréscimo de 28,8% de novas matrículas, totalizando 100% da demanda no prazo estabelecido pelo PNE. No entanto, por se tratar de uma Meta exclusiva para os municípios, a realidade local quanto ao atendimento, exige compreensão acerca da necessidade de que neste PEE o prazo de universalização da educação infantil para crianças de 4(quatro) a 5(cinco) anos seja estendido até 2020, conforme demonstrado Tabela 5.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - BoaVista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA —
-
 Tabela 5 -Pré - Escola: Projeção de Universalização - PEE
 
 Ano 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020
@@ -1686,8 +1632,6 @@ No Brasil, o atendimento em creches nos últimos anos tem apresentado um crescim
 Em Roraima essa realidade não é diferente. Há uma grande demanda de crianças na faixa etária de 0 (zero) a 3 (três) anos, o que se constata um déficit de atendimento bastante elevado, pois ao tomar como referência o ano de 2010 o atendimento a essa faixa etária não foi significativo, das 38.408 crianças na faixa etária de 0 (zero) a 3 (três) anos de idade, apenas 5.998 tiveram assegurada seus direitos, correspondendo a 15,6% da população.
 
 Nesse sentido, os esforços e implementação de políticas públicas, tornam-se urgentes e necessários para a garantia dos direitos assegurados as crianças nesta faixa^etariaf conforme demonstrado na Tabela 5.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR- Brasil governo E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA — t leu\*™ .MJMtryni\* oi-oo.-n
 
 Tabela 6 - Creche: ampliação da Educação Infantil
 
@@ -1719,11 +1663,7 @@ Fonte: Dados 2010 - Censo Populacional (Sugestão de Trajetória MEC)
 
 Verifica-se ainda na (Tabela 6), um acréscimo de matrícula pouco expressivo entre os anos de 2011 a 2013, e para ampliai" esta oferta de forma a atender, no mínimo, cinqüenta por cento (50%) das crianças até o final da vigência do PEE é necessário o esforço com a implementação de políticas públicas fortemente estabelecidas e amparadas pelo regime de cooperaçâp pafaque n 2024 alcance 42,4% da população alvo.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR- Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA — tTetv&rfo \_01/OQ/001<; ">1on-?7
-
 L|S.\ \*'S»~M\*'
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 1.2. Diretrizes
 
@@ -1756,8 +1696,6 @@ Meta 5: alfabetizar todas as crianças, no máximo, até o final do 3o (terceiro
 O ensino fundamental, nível constitutivo da educação básica está dividida em duas etapas, ensino fundamental dos anos iniciais e ensino fundamental dos anos finais, visando à formação e o exercício à cidadania. AConstituição Federal - CF de 1988, o Estatuto da Criança e do Adolescente - ECA - Lei n° 8.069/90 ea Lei de Diretrizes e Bases da Educação Nacional - LDB n° 9.394/96 asseguram este nível como obrigatório e gratuito a todas as crianças em idade escolar e também aos jovens, adultos e idosos que não tiveram acesso ou que não tiveram a oportunidade de continuidade ao processo de escolarização na idade devida.
 
 A oferta do ensino fundamental se pauta, sobretudo, no dever do poder público. Onão oferecimento ou oferta irregular dessa etapa implica em responsabilidade da autoridade competente. Porém, apenas a garantia do acesso, não reduz o problema da exclusão social e^fão pouco à
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR- Brasil governo E-mail.: gabinete @gabgov.rr.gov.br Í?!S88 Fone/Fax: (95) 21217930 /21217932
 
 V^^JL
 
@@ -1835,8 +1773,6 @@ Rede Municipal
 
 Rede Federal
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95)21217930/21217932 -ROUJMA- Ilcnárir» . OI/OQ/IOI <C 11 •00-T7
-
 A- fW,
 
 Rede Privada
@@ -1896,8 +1832,6 @@ Matrícula 89677 89946 90175 90370 90535 90535 90535 90535
 Fonte: Dados 2010- Censo Populacional (Sugestão de Trajetória MEC)
 
 Fica demonstrada na (Tabela 10), a universalização real de atendimento antes da vigência do plano. Torna-se visível que o problema não está na oferta e sim na conclusão da etapa na idade recomendada. Já em 2011, do universo de 10.250 alunos com 15 (quinze) anos, somente 49,1% concluíram o ensino fundamental na idade recomendada, o que pode ter como fatores decisivos o abandono escolar e os índices de retenção, implicando assim, a necessidade de considerar os processos formais com mais qualidade, melhoria dos ambientes escolares, acompanhamento, monitoramento do acesso, permanência e aproveitamento escolar, bem como implantação da escola de tempo integral, ampliando ajornada escolar p^ra no^mínimo 7(sete) horas diárias.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR- Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — ROfWMA— IWtArin -Ol/OOnOIS 0100-17
 
 tirt
 
@@ -1967,8 +1901,6 @@ Nesse sentido, a concretização dessa meta exige um tratamento diferenciado, ad
 
 A oferta qualitativa deve ser garantida em todo percurso desta etapa de ensino, assegurando a formação básica do cidadão, garantindo continuidade nas séries seguintes, mefliánte:
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - BoaVista-RR -Brasil , E-mail.: gabinete @gabgov.rr.gov.br coPOVO Fone/Fax: (95) 21217930/21217932 -RORAiHA- iicKÍrm.m/nonnHii-in-n
-
 .r-.^—-\*---#'
 
 o pleno domínio da leitura, da escrita e do cálculo; a compreensão do ambiente natural e social, tendo em vista a formação de atitudes e valores; a formação da consciência crítica pautada numa construção dinâmica e coletiva entre os sujeitos escolares. Compreende-se, desta forma que o currículo escolar deve alicerçar-se também nos novos direcionamentos das conquistas sociais, considerando os temas transversais como elo interdisciplinar dos conteúdos curriculares com ênfase aos conhecimentos históricos, geográficos e culturais da Amazônia Brasileira, além da criação de projetos artísticos nas diferentes linguagens que valorizem o indivíduo como agente de aproximação das diferenças. A elevação da qualidade do ensino fundamental requer ainda, inovação didático-pedagógica nos processos de ensino-aprendizagem, ênfase à alfabetização até os 8 (oito) anos de idade, garantindo acesso precoce aos gêneros discursivos de circulação social e as situações de interação em que as crianças se reconheçam como protagonistas de suas próprias histórias, qualificação dos profissionais para o exercício de suas atividades, implantação de mecanismos de gestão participativa e concretização deprogramas sociais. Aliado a tais aspectos, deve-se assegurar a melhoria da infraestrutura física das escolas, ampliando as condições para utilização das tecnologias educacionais em multimídia, além de uma construção física com adaptações adequadas aos alunos com deficiência e espaços especializados de atividades artístico-culturais, esportivas, recreativas e adequação de equipamentos.
@@ -1982,8 +1914,6 @@ o pleno domínio da leitura, da escrita e do cálculo; a compreensão do ambient
 Praçado Centro Cívico s/n° - CEP: 69.301-380 - BoaVista-RR - Brasil E-mail.: gabinete @gabgov.rr.gov.br GOVERNO ropOVO Fone/Fax: (95) 21217930 / 21217932 -RORAM\*- ItciárSrv \_ OI/OÜ/OOI\* 01 00-77
 
 f-\\_—<s^\*£
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Oensino médio, etapa fmal da educação básica, tem como objetivo o aprofundamento dos conhecimentos adquiridos no ensino fundamental, apreparação básica para otrabalho e cidadania, o aprimoramento como pessoa humana, aformação ética eodesenvolvimento da autonomia intelectual e crítica do aluno. Possibilita ao educando a compreensão dos fundamentos e conhecimentos científicos e tecnológicos dos processos produtivos entre teoria e prática.
 
@@ -2072,8 +2002,6 @@ Rede Federal Pacaraim Rorainóp a - - 4093 - - - - - - - - - - ~ -
 Rede Privada olis - - 6185 - - - - - - - 166 - JSoão Bdaliza - - ~
 
 Fonte: Setor de Estatística SEED/RR LSuãizo Adnauoá De acordo com os dados do Setor de Estatística SEED/RR, no ano de 2010, o quantitativo de alunos freqüentando o Ensino Médio atingiu uma cobertura de 18.434 alunos representando um déficit de 5.499 que corresponde a 22,97% para atender a projeção inicial do MEC que era de 23.933, demonstrando que o cumprimento desta Meta no prazo estabelecido torna-se. impossível já que o estado além de não cumprir aprojeção do MEC ainda tem um déficit acumulapW^
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930 / 21217932 - IIORAJMA - Usuário-03/09/2015 21:20:37
 
 GOVERNO DE RORAIMA
 
@@ -2183,8 +2111,6 @@ governo E-mail.: gabinete @gabgov.rr.gov.br °°POVO — ROÍ? «VIH A —— Fo
 
 A\_--~--«£-]/
 
-GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros"
-
 Tabela 18: Médias Nacionais para o IDEB.
 
 IDEB l°ano 3o ano 5o ano 7o ano 10° ano
@@ -2265,8 +2191,6 @@ A elevação dos índices propostos até o final da década nos anos finais do E
 
 Na (Tabela 22), apresentam-se os resultados comparativos da Prova Brasil em Língua Portuguesa e Matemática dos anos finais do ensino fundamental, tendo como ppnjuação referência para Língua Portuguesa 275 pontos e Matemática 300 pontos.
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR- Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930/21217932 Usuário-03/09/2015 21:20:37
-
 GOVERNO DE RORAIMA
 
 Tabela 22: Resultado da Prova Brasil/SAEB/2009 - 2011/ Anos Finais
@@ -2300,8 +2224,6 @@ Brasil 3.6 3,7 3,9 4,3 4,7 5 5,2
 Roraima 3,4 3,8 4 4,4 4,8 5,1 5,3
 
 Fonte: Dados 2010 - Censo Escolar (Sugestão de trajetórias MEC)
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Visla-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95)21217930/21217932 — RORAIMA — Usuário-03/09/2015 21:20:37
 
 GOVERNO DE RORAIMA
 
@@ -2360,8 +2282,6 @@ Tempo Integral
 % 5,4 6,2 7,0 8,0 9,0 10,2 11,5
 
 Fonte: Dados 2011- Censo Escolar (Sugestão de trajetórias MEC)
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil GOVERNO E-niail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930/21217932 — RORAIMA — Usuário-03/09/2015 21:20:37
 
 A-^j
 
@@ -2429,8 +2349,6 @@ Meta 14: elevar gradualmente o número de matrículas na pós-graduação strict
 
 GOVERNO E-mail.: gabinete @gabgov.rr.gov.br t»POVO Fone/Fax: (95) 21217930 /21217932 — RORAIMA - Usuário - 03/09/2015 21:20:37
 
-GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros'
-
 5.1. Diagnóstico
 
 Para a elevação dos índices de desenvolvimento social e crescimento econômico de qualquer estado, a oferta de educação superior com qualidade torna-se um imperativo. Quanto maior a escolaridade da população, maiores serão as possibilidades de produção e, consequentemente, resultados positivos nos indicadores sociais.
@@ -2455,10 +2373,6 @@ Quanto a expansão da rede privada, o Estado comporta hoje quatro Instituições
 
 Na (Tabela 27), ficam demonstradas as Instituições de Educação Superior no Estado, com suas respectivas organizações acadêmicas e categoria administrativa. No que se refere à categoria administrativa, 57% das IES são privadas e 43% públicas, estas sendo representadas em termos percentuais por 14,28% de âmbito estadual e 28,57% correspondente a cate^oria/a^hinistrativa federal.
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br 00POVO Fone/Fax: (95) 21217930/21217932 "R0RA1MA~ Usuário-03/09/2015 21:20:37
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 Tabela 27 - Instituições de Educação Superior em Roraima
 
 IES ORGANIZAÇÃO CATEGORIA ACADÊMICA ADMINISTRATI VA
@@ -2482,8 +2396,6 @@ Fonte: Site institucional das IES
 As proposições de políticas para expansão da educação superior no Brasil, e particularmente para cumprimento da Meta 12 no âmbito do estado, se apresentam como um desafio significativo, especialmente por considerar o atendimento
 
 desta oferta - taxa bruta comparada à população (Tabela 28) e, mais particularmente, da taxa líquida com atendimento a população das pessoas na idade de 18 (dezoito) a 24 (^mte^quatro) anos, conforme Tabela 28. y-
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95)21217930/21217932 — RORAJHA — Usuário - 03/09/2015 21:20:37
 
 GOVERNO DE RORAIMA
 
@@ -2510,8 +2422,6 @@ Alunos
 37622 38614 39606 40532 41523 42449 43375 ciclo\_ RR
 
 % 56,9 58,4 59,9 61,3 62,8 64,2 C/9 Fonte: Dados 2010 - Censo Populacional (Sugestão de trajetórias há
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR- Brasil GOVBWO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA — Usuário - 03/09/2015 21:20:37
 
 ^ •••-~\_^-l/
 
@@ -2603,8 +2513,6 @@ As (Tabelas 32 e 33) apresentam as projeções do número de concluintes em curs
 
 GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930/21217932 — RORAIMA — Usuário-03/09/2015 21:20:37
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 Tabela 32 - Projeção do Número de concluintes em cursos de mestrado.
 
 201 201 Ano 2011 2 2013 2014 5 2016 2017 2018 2019
@@ -2660,8 +2568,6 @@ Nesse sentido, o desenvolvimento estratégico da Educação Superior no Estado i
 Não se trata apenas de expandir a oferta da educação superior, mas, sobretudo, reconhecer os grupos historicamente desfavorecidos ou marginalizados, tais como: os indígenas, povos da floresta, pessoas com deficiências, com transtorno global e altas habilidades ou superdotação, os idosos, os ribeirinhos e o público de baixa renda. As políticas e ações estratégicas devem concretizar e garantir formas democráticas de inclusão desses segmentos no ensino superior, inclusive, reconhecer e adotar os resultados do Exame Nacional de Ensino Médio - ENEM para democratizar o acesso aos alunos oriundos da escola básica pública.
 
 Entre as medidas prioritárias, a garantia crescente dos jovens dentro da faixa etária de 18 (dezoito) a 24 (vinte e quatro) anos é um fator essencial. Por isso, deve ser assumido em termos de ações institucionais, o procedimento de mapeamento dessa população exclusa que permite fomentar o seu acesso ao ensino superior, considerando, nessa expansão, as condições necessárias para elevar a qualidade da aprendizagem dos alunos; priorizar a qualificação dos professores wuvetóiuinos cm
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA — Usuário-03/09/2015 21:20:37
 
 GOVERNO DE RORAIMA
 
@@ -2719,8 +2625,6 @@ Brasil 11,8 26,0 10,4 22,2 10,0 21,0
 
 Região 9,8 24,7 11,3 25,6 10,7 24,2 Norte r/7
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - BoaVista-RR- Brasil GOVERNO E-mail.: gabinete tôjgabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - Usuário - 03/09/2015 21:20:37
-
 GOVERNO DE RORAIMA
 
 Roraima 12,0 27,7 8,3 20,1 9,3 17,8
@@ -2775,8 +2679,6 @@ GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930/2121
 
 A-4
 
-GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros"
-
 EJA (INTEG. A ED. 0 0 0 0 0 PROFISSIONAL)
 
 EJA Fundamen 321 185 180 214 213 1113
@@ -2806,8 +2708,6 @@ anos
 % 92,6 93,6 94,5 95,3 ( X
 
 Fonte: IBGE (2010)
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -' Boa Vista-RR - Brasil E-niail.: gabinete@gabgov.rr.gov.br GOVERNO ooPOVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - Usuário-03/09/2015 21:20:37
 
 GOVERNO DE RORAIMA
 
@@ -2901,11 +2801,7 @@ Tot. anos de estudo 9154 10143 10891 11427 11795 12041 12203 12309 12376
 
 % 8,8 9,74 10,46 10,97 11,33 11,56 11,72 11,82 11,88
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA — Usuário-03/09/2015 21:20:37
-
 . \\_---^£
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 Ano 2019 2020 2021 2022 2023 2024 2025 2026
 
@@ -2925,8 +2821,6 @@ A necessidade de contínuo desenvolvimento de capacidades e competências para e
 
 Entende-se, portanto, que a política da EJA, no estado de Roraima, não deve limitar-se apenas ensinar a ler ou escrever, para inserir a população no exercício pleno da cidadania, melhorar sua qualidade de vida, de fruição no tempo livre e ampliar suas oportunidades no mercado de trabalho, como também compreender oportunizar o acesso, permanência e sucesso em todos os processos formativos ou nos exames de reclassificação e de certificação, inclusive implantar a EJA na forma integrada à educação profissional nos anos finais do ensino fundamental e médio.
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br co POVO Fone/Fax: (95) 21217930/21217932 — RORAIMA — Usuário -03/09/2015 21:20:37
-
 GOVERNO DE RORAIMA
 
 O avanço das políticas que asseguram a especificidade da EJA se insere num conjunto de estratégias que deve envolver a revisão dos programas, das práticas pedagógicas, dos processos de formação e capacitação de professores, implantação de um processo de avaliação que possibilite uma maior articulação entre Poder Público e comunidade civil organizada quanto às decisões do delineamento da política na EJA.
@@ -2942,8 +2836,6 @@ O alcance desse novo patamar de política pública, que objetiva claramente a co
 6.3 Estratégias contidas no anexo I
 
 7. EDUCAÇÃO ESPECIAL
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - BoaVista-RR - Brasil (-0v=P,n E-mail.: gabinete @gabgov.rr.gov.br ooPOVO Fone/Fax: (95)21217930/21217932 -R0RAIMA- Usuário-03/09/2015 21:20:37
 
 ^-\\_----^-j
 
@@ -2962,8 +2854,6 @@ A Constituição Federal de 1988, assim como outros documentos oficiais, consoan
 Nesse sentido, a garantia da educação a todos passa pela oferta da educação especial com qualidade. Uma modalidade de ensino que deve ser assegurada e promovida em todos os níveis, etapas e modalidades com atendimento de alunos que apresentam deficiências, transtornos globais do desenvolvimento e altas habilidades/ superdotação.
 
 Trata-se de uma questão objetiva, ou seja, dever do Estado e direito subjetivo da pessoa em ter acesso, permanecer e atingir o sucesso na escola independente de sua condição física e intelectual. Está insculpida entre os princípios constitucionais, a garantia de acesso aos níveis mais elevados do
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oopoVO Fone/Fax: (95) 21217930/21217932 -R0RAIMA- Usuário - 03/09/2015 21:20:37
 
 GOVERNO DE RORAIMA
 
@@ -3013,8 +2903,6 @@ Tabela 42 - População residente, por tipo de deficiência permanente 2010
 
 GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oopOVO Fone/Fax: (95)21217930/21217932 ~RORA,MA~ Usuário - 03/09/2015 21:20:37
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros3
-
 População residente, por tipo de deficiência permanente -2010
 
 Brasil, Grande Região e Unidade da Variável
@@ -3048,8 +2936,6 @@ Nenhuma dessas 354.705 78,74
 deficiências
 
 Sem declaração ri? Fonte: IBGE- Censo demográfico- 2010
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - BoaVista-RR - Brasil E-mail.: gabinete@gabgov.rr.gov.br GOVERNO do POVO Fone/Fax: (95) 21217930 / 21217932 — ROfiAiHA — Usuário - 03/09/2015 21:20:37
 
 • .
 
@@ -3143,8 +3029,6 @@ GOVERNO E-mail.: gabinete @gabgov.rr.gov.br co POVO Fone/Fax: (95) 21217930 / 21
 
 \\_.^jL<
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ED.PROF. NÍVEL 0 0 0 0 0
 
 TÉCNICO
@@ -3205,8 +3089,6 @@ Torna-se necessário ainda, que a perspectiva das políticas educacionais propos
 
 GOVERNO E-mail.: gabinete@gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930/21217932 — RORAIMA — Usuário - 03/09/2015 21:20:37
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 ela não pode mais se omitir, pois justiça social, inclusão e direitos humanos constituem eixos centrais para a efetivação de uma educação pública democrática, laica e com qualidade.
 
 Reconhece-se, portanto, que a inclusão escolar se fundamenta em pressupostos éticos e democráticos de reconhecimento e valorização da diversidade, como características inerentes à constituição de qualquer sociedade, com princípios éticos e políticos estabelecidos no cenário dos Direitos Humanos, afirmando a importância de garantir o acesso e a participação de todos, a todas às oportunidades, independentemente das peculiaridades dos alunos.
@@ -3238,8 +3120,6 @@ O atendimento educacional especializado deve ser ofertado mediante a atuação d
 7.3 Estratégias contidas no anexo I
 
 GOVERNO E-mail.: gabinete @gabgov.rr.gov.br coPOVO Fone/Fax: (95) 21217930/21217932 — RORAIMA — Usuário - 03/09/2015 21:20:37
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 8. EDUCAÇÃO PROFISSIONAL INTEGRADA AO ENSINO MÉDIO
 
@@ -3275,11 +3155,7 @@ FEDERAL 932 859 967 820 520 4098
 
 MUNICIPAL 0 0 0 0 0 o r . ^
 
-Praça do Centro Cívico s/n° - CEP: 69.301 -380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930/21217932 — RORAIMA - Usuário-03/09/2015 21:20:37
-
 A..^.jlá
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 PRIVADA 131 114 112 90 122 569
 
@@ -3395,8 +3271,6 @@ Atualmente a formação para o trabalho exige níveis cada vez mais altos de edu
 
 Por isso, a oferta da educação profissional, nos níveis básico, técnico e/ ou tecnológico deve ser ministrada considerando-se o compromisso com a promoção do desenvolvimento sustentável, o respeito aos valores éticos, políticos e estéticos, visando uma sociedade solidária, humanista^ejusta,
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR- Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930/21217932 — RORAIMA — Usuário-03/09/2015 21:20:37
-
 A-—-A
 
 pautada no pluralismo de idéias, de concepções pedagógicas e na coexistência de instituições governamentais e não governamentais de ensino.
@@ -3413,11 +3287,7 @@ Prevê-se, ainda, a integração desses dois tipos de formação: a formal adqui
 
 É necessário também, e cada vez mais, contar com recursos das próprias empresas, as quais devem financiar a qualificação dos seus trabalhadores, como ocorre nos países desenvolvidos. A política de educação profissional é, portanto, tarefa que exige a colaboração de múltiplas instâncias do Poder Público e da sociedade civil.
 
-As metas do Plano Estadual de Educação estão voltadas para a implantação de uma nova educação profissional e para a integração de inciativa local para o fortalecimento de uma^política
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930/21217932 -R0RA)MA- Usuário-03/09/2015 21:20:37
-
-integrada à geração de renda e emprego com foco ao atendimento regional, inclusive, atenção ao setor primário da economia.
+As metas do Plano Estadual de Educação estão voltadas para a implantação de uma nova educação profissional e para a integração de inciativa local para o fortalecimento de uma^política integrada à geração de renda e emprego com foco ao atendimento regional, inclusive, atenção ao setor primário da economia.
 
 Nesta perspectiva, a formação de profissionais para assegurar a qualidade da educação profissional se torna um imperativo; investimento em edificação, instalação e ordenamento de espaços físicos para a oferta de cursos, com vistas aassegurar aqualidade e aefetividade do processo de ensino; organização de currículos que atendam às peculiaridades regionais, ensejando a inserção do egresso no mundo do trabalho são outros aspectos a serem motivados para o alcance da meta, sobretudo, generalizar as oportunidades de formação para o trabalho, de treinamentos, forma especial, o trabalhador rural.
 
@@ -3469,11 +3339,7 @@ Para enfrentar os desafios postos no contexto da educação escolar indígena co
 
 Além desta questão, outro desafio está em garantir o acesso, permanência e sucesso escolar, inclusive, com ações efetivas que colaborem para que os estudantes concluam ^ducação básica no tempo e idade apropriada.
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR- Brasil ;()> „ . C-mail.: gabinete @gabgov.rr.gov.br ocPOVO Fone/Fax: (95) 21217930 / 21217932 -R0RA™- Icandro.bastos - 04/09/2015 08:10:11
-
 Alto Alegre
-
-Amazônia: Patrimônio dos Brasileiros"
 
 Tabela 52 - Distribuição d e Matrículas/ Municípios
 
@@ -3516,8 +3382,6 @@ TOTAL GERAL-13.914
 Fonte: Setor de Estatística SEED/RR - Dados 2013
 
 Atender às especificidades da educação escolar indígena passa também pelo entendimento de que escola se organiza em torno da própria comunidade, principalmente nas áreas mais distantes e que não tem como agregar em uma única escola os alunos de várias comunidades indígenas, fato este, que, para resguardar o direito à educação escolar, os 13.914 estudantes estão distribuídos em
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - BoaVista-RR - Brasil E-mail.: gabinete Qgabgov.rr.gov.br GOVERNO do POVO Fone/Fax! (95) 21217930 / 21217932 — RORAMA — leandro.bastos - 04/09/2015 08:25:43
 
 \-^JÍ\
 
@@ -3627,8 +3491,6 @@ IV - MAGISTÉRIO DA EDUCAÇÃO BÁSICA
 
 Meta 15: garantir, em regime de colaboração entre a União, os Estados, o Distritc-^éderal e os Municípios, no prazo de 1 (um) ano de vigência do PNE, política nacional de formação dos profissionais da educação de que tratam os incisos I, II e III do caput do art. 61 da Lei n° 9.394, de 20 de dezembro de 1996, assegurando que todos os professores e as professoras da educação básica
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RIl - Brasil E-mail.: gabinete @gabgov.rr.gov.br SpoVO Fone/Fax: (95) 21217930 / 21217932 - rorawa- kandro.bastos - 04/09/2015 08:10:11
-
 \—^
 
 possuam formação específica de nível superior, obtida em curso de licenciatura na área de conhecimento em que atuam.
@@ -3646,8 +3508,6 @@ O sistema educacional brasileiro vem se desenvolvendo através de um conjunto or
 Nesse sentido, apartir das novas terminologias que direcionam e exigem outros requisitos para atender efazer cumprir as políticas públicas em educação de forma mais satisfatória ecom qualidade, uma questão central pauta-se na grande dívida com os profissionais da educação, particularmente no que se refere às perspectivas de valorização.
 
 Conforme estabelecido nos arts. 61 e 67 da LDB n° 9.394/96, a formação eVároirécrÇao dos profissionais da educação devem constitui-se em referenciais nas atuais políticas públicas em educação e devem ser apreciados sob novos patamares, direcionamentos, sobretudo clareza quanto
-
-Praça do Centro Cívieo s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete@gabgov.rr.gov.br SpoVO Fone/Fax: (95) 21217930 / 21217932 -rowha- leandro.bastos - 04/09/2015 08:10:11
 
 jlv.^^1
 
@@ -3730,8 +3590,6 @@ o) Uiramutâ: 1% possui Ensino Fundamental Incompleto; 23% possuem Ensino Fundam
 Na (Tabela53), encontra-se demonstrada a realidade do Estado quanto à função docente na Educação Básica, um indicativo preocupante em face da realidade local. Pelo quantitativo expresso na tabela, percebe-se que vários docentes atuam em duas e até três redes de ensino com turmas diferentes, etapas e modalidades de ensino. Para cada um desses indicadores, os resultados censitários identificam a duplicidade de contagem de docentes ocorrida em cada nível de agregação analisado (etapa ou modalidade de ensino, rede administrativa, localização, turno^escola^urma ou disciplina).
 
 E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 212Í7930 / 21217932 leandro.bastos - 04/09/2015 08:10:11
-
-"Amazônia: Patrimônio dos Brasileiros1
 
 Tabela 56- Função Docente em Relação à Formação/Aérea de Atuação
 
@@ -3823,8 +3681,6 @@ Docente com 2563 2733 2908 3087 3268 3452 form.cont
 
 Tf' Fonte: Dados 2011- Censo Escolar (Sugestão de Trajetórias MEC)
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil GOVERNO E-niail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930 / 21217932 — RORA'KA — leandro.bastos - 04/09/2015 08:10:11
-
 \^J,
 
 Quanto ao atendimento de 100% professores em cursos de fonnação continuada, o desafio quantitativo é expressivo, especialmente frente à realidade apresentada na tabela 54, que evidenciou a vinculação do docente em mais de uma rede de ensino, mas também o desafio se configura na proposta da formação continuada. A proposta deve considerar a realidade dos professores quanto as suas necessidades formativas, o que implica, por parte das instituições promotoras organizarem as propostas a partir de um diagnóstico realizado com os próprios profissionais da educação no contexto da escola.
@@ -3852,8 +3708,6 @@ Para isso, o professor deve se constituir em partícipe em sua própria carreira
 É nesse sentido que o PEE prevê um conjunto de estratégias possíveis e exeqüíveis para estabelecimento de parcerias e implementação do regime de colaboração entre diversos órgãos e instâncias para efetivar uma política de formação que atenda as reais necessidades dos profissionais da educação do estado de Roraima.
 
 Trata-se, portanto, de assumir o compromisso com a carreira do magistério e dos profissionais não docentes, visto que a formação e valorização profissional desempenham papel fundamental para motivar os profissionais para a atualização científica, hábitos, atitudes e comportamentos, ou seja, mudança de paradigma, possibilitando assim, a melhoria c>á qualidade da educação.
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil -Tj E-mail.: gabinete ^gabgov.rr.gov.br doPOVO Fone/Fax: (95)21217930/21217932 -ROftA"JA- Icandro.bastos-04/09/2015 08:10:11
 
 De acordo com o PNE e diretrizes apresentadas neste PEE, com referência a valorização do magistério implica, pelo menos, os seguintes requisitos:
 
@@ -3904,8 +3758,6 @@ Nesse sentido, o conhecimento do financiamento e gestão dos recursos destinados
 Os percentuais constitucionalmente vinculados à manutenção e ao desenvolvimento do ensino devem representar o ponto de partida para a formulação e a implementação de políticas públicas educacionais. Dada à natureza federativa do Estado brasileiro, a Constituição Federal de 1988 definiu a divisão de responsabilidades, entre a União, Estados e Municípios, estabelecendo ainda, a possibilidade dos sistemas de ensino se articularem por meio do regime de colaboração.
 
 De acordo com o artigo 212 da Constituição Federal de 1988, a União deve aplicar a manutenção e desenvolvimento do ensino público, anualmente, nunca menos que 18% e os Estados, o Distrito Federal e os Municípios nunca menos que 25%, ou o que consta nas respectivas Constituições ou Leis Orgânicas da receita resultante de impostos, compreendidas as transferências constitucionais. Essa receita inclui os impostos transferidos da União para os estados^ municípios, e
-
-Praça do Centro Cívico s/n°- CEP: 69.301 -380- Boa Vista-RR - Brasil -ovtono E-mail.: gabinete @gabgov.rr.gov.br coPOVO Fone/Fax: (95)21217930/21217932 - "o\*\*™~ icandro.bastos - 04/09/2015 08:10:11
 
 dos estados para os municípios, o que não significa, porém, a receita bruta dos orçamentos federais, estaduais e municipais.
 
@@ -3959,8 +3811,6 @@ O FUNDEB tem por escopo o desenvolvimento da educação básica e a remuneraçã
 
 Nos artigos 70 e 71 da LDB 9394/96, encontra-se definido o que significa manutenção e desenvolvimento do ensino público. São despesas realizadas com vistas à consecução dos objetivos básicos das instituições educacionais de todos os níveis, compreendendo as^ue^destinam a y^
 
-Praça do Centro Cívico s/n° - CEP: 69.301 -380 - BoaVista-RR - Brasil , ,.\_ E-mail.: gabinete @gabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930 / 21217932 -R0RAWA- leandro.bastos - 04/09/2015 08:10:11
-
 remuneração e ao aperfeiçoamento de pessoal docente e demais profissionais da educação, a aquisição, manutenção, conservação de instalações e equipamentos necessários ao ensino, despesas de realização de atividades meio necessárias ao funcionamento dos sistemas de ensino, despesas decorrentes da concessão de bolsas de estudos a alunos de escolas públicas e privadas, despesas decorrentes da aquisição de material didático-escolar e despesas decorrentes da manutenção de programas de transporte escolar.
 
 De acordo com os dados gerenciais do FUNDEB do Estado de Roraima de 2012 e 2013, o imposto que tem o maior peso na composição do FUNDO é o Fundo de Participação dos Estados (FPE), aportando em media 65% dos recursos. Em seguida vem o Imposto sobre Circulação de Mercadorias e Serviços (ICMS) com 20% e por último os Municípios através do Fundo de Participação dos Municípios (FPM) com uma média de 10%. Esses recursos são distribuídos com base no número de alunos da Educação Básica pública (creches, Educação Infantil, Ensino Fundamental, Ensino Médio, Educação Especial e Educação de Jovens e Adultos), com cálculo referenciado no último Censo Escolar, ou seja, do ano anterior ao ano a sua execução.
@@ -3974,8 +3824,6 @@ Outras fontes de financiamento:
 a) Programas do FNDE/MEC
 
 • Programa Nacional de Renda-Mínima (Bolsa-Escola); • Programa de Apoio à Educação de Jovens e Adultos; • Brasil Profissionalizado; • ProgramaNacional de Inclusão de Jovens - PROJOVEM;
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - BoaVista-RR - Brasil E-mail.: gabinete@gabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930 / 21217932 -\*\*"\*- leandro.bastos - 04/09/2015 08:10:11
 
 • Programa Dinheiro Direto na Escola - PDDE; • Brasil Alfabetizado;
 
@@ -4063,8 +3911,6 @@ Fonte: IBGE (publicado: https://wmvxkeDaskxom/2oes?paze=roraima-Confb'a-a-distr�
 
 De acordo com o documento Perfil Educacional do Estado de Roraima (GAI EED&011), verifica-se ofinanciamento das etapas de ensino, conforme representado na tabela &À
 
-Praça do Centro Cívieo s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-niail.: gabinete @gabgov.rr.gov.br GOVERNO do POVO Fone/Fax: (95) 21217930/ 21217932 — RORAIMA — leandro.bastos - 04/09/2015 08:10:11
-
 Tabela 61 - Perfil Educacional do Estado de Roraima -2011
 
 ETAPAS DE ENSINO PER CAPITA - FUNDEB
@@ -4109,8 +3955,6 @@ Educação Indígena R$ 0,60
 
 Prosrama mais educação R$ 0.60
 
-Praça do Centro Cívico s/n° - CEP: 69.301 -380 - Boa Vista-RR - Brasil E-mail.: gabinete @gabgov.rr.gov.br GOVERNO ooPOVO Fone/Fax: (95) 21217930 / 21217932 — ROfcVKA — leandro.bastos - 04/09/2015 08:10:11
-
 Fonte: FNDE/MEC
 
 O incremento dos recursos da educação com seu aumento em relação ao PIB não é, contudo, obrigação apenas da União. Aos estados e municípios cabe, também, contribuir para o aumento das despesas com a educação, visando a efetividade de uma educação com qualidade.
@@ -4124,8 +3968,6 @@ A gestão educacional está em uma esfera macro, sendo que a esta compete assegu
 A vinculação de recursos tributários para o financiamento da educação é um preceito constitucional, então, as questões referentes ao financiamento da Educação no Estado de Roraima merecem atenção especial, tendo como fundamento principal a responsabilidade objetiva do Poder Público em garantir o direito das crianças, jovens e adolescentes à educação básica pública de qualidade, afirmando, sobretudo, o princípio dagestão democrática da educação.
 
 Assim, o financiamento da educação deve ser compreendido e praticado como instrumento para o exercício da cidadania, para o desenvolvimento humano e para a melhoria da qualidade de vida da população roraimense, cabendo ao Poder Público Estadual eMunicipais aadequ^da^fovisão e a judiciosa aplicação dos recursos.
-
-Praça do Centro Cívicos/n°- CEP: 69.301-380 - BoaVista-RR - Brasil E-mail.: gabinete @gabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930 / 21217932 -«\*»\*- leandro.bastos - 04/09/2015 08:10:11
 
 Por força do princípio constitucional instituído no art. 212 da CF de 1988, os recursos destinados anualmente à educação em Roraima não podem ser inferiores ao percentual mínimo de 25% da receita resultante de impostos próprios ou provenientes de transferências da receita União para o Estado e Municípios.
 
@@ -4150,8 +3992,6 @@ Entende-se que o Financiamento e Gestão estão intrinsecamente ligados e soment
 Para o Estado cumprir todas as metas estabelecidas no PEE necessitará expandir e melhorar a qualidade da educação escolar em Roraima, empreitada que exige mais recursos do que os disponíveis no Tesouro do Estado. Recursos esses que conforme os Gerenciais do FUNDEB de 2012 e 2013 demonstram que as despesas correntes chegam a quase 100% (cem por cento), das receitas do Fundo, com destaque para as despesas com pessoal e encargos que, em 2013 chegaram a 91, 76%. registrando um aumento de um ano para o outro de mais de 4, 66%.
 
 Dessa forma, implica na tomada de decisão de uma política pública a ser estabelecida localmente quanto à possibilidade concreta de elevar os investimentos em educação, para que se atinja o padrão mínimo de qualidade. Conforme o disposto na legislação vigente, ir além do valor mínimo por aluno, por meio de recursos que permitam ao Estado atingir o desejado custo aluno - q^iali^ade, custo que será maior que o sugerido pelo CNE.
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil E-mail.: gabinete @gabgov.rr.gov.br dcPOVO Fone/Fax: (95) 21217930 / 21217932 -\*\*\*"\*- leandro.bastos - 04/09/2015 08:10:11
 
 12.3.Estratégias contidas no anexo I
 

@@ -201,10 +201,6 @@ Art 24. O início da operação do serviço deverá ocorrer no primeiro dia apó
 
 Art 25. O passageiro em viagem, mesmo que tenha direito a transporte gratuito, deverá estar munido de seu bilhete de passagem ou autorização de viagem, salvo as crianças de colo, com idade a máxima de 05 (cinco) anos. f\ $Jl
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 § Io O bilhete de passagem poderá ser emitido por processo mecânico, eletrônico ou similar, e deverá conter os dados exigidos pela Secretaria de Estado da Fazenda.
 
 § 2o A venda de bilhete de passagem será efetuada diretamente pela delegatána ou por agentes credenciados, sujeitos a controle dos órgãos de transporte e fazendários competentes.
@@ -273,8 +269,6 @@ Art 37. O CRE/RR elaborará planilha de cálculo tarifário para os diversos tip
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95)2121-7926/2121-7930
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 § 3o A concessionária que praticar preços abusivos ou inexeqüíveis em relação aos custos operacionais, evidenciando a prática de concorrência danosa, terá as concessões canceladas.
 
 § 4o Os valores a que se refere o caput deste artigo terão apenas o objetivo de indicativo de valores médios, não servindo como fixação de tarifa.
@@ -306,8 +300,6 @@ PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95)2121-7926/2121-7930
 § 2o As alterações de que trata este artigo constarão do novo Quadro de Regime de Funcionamento da linha.
 
 PABX: 0\*\*(95) 3623-1410 • Fax 0\*\*(95) 2121-7926/2121-7930 4
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 43.** Em áreas urbanas, o itinerário será estabelecido pelo CRE/RR, de acordo com as normas locais de trânsito.
 
@@ -370,8 +362,6 @@ I - a localidade indicada como novo ponto extremo não reunir condições necess
 II - a distância entre o ponto extremo original e o pretendido não for superior, em nenhumg hipótese, a 50% (cinqüenta por cento) do itinerário inicial, estabelecido no contrato de concessão;
 
 III - os novos pontos extremos não forem coincidentes com os de outra linha;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX: 0\*\*(95)3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
 IV - não causar concorrência ruinosa a serviço existente; e
 
@@ -479,8 +469,6 @@ VII - reservar nos veículos comerciais 1 (um) lugar para a fiscalização do CR
 
 VIII - fornecer todasas informações solicitadas pelo CRE/RR no prazodeterminada
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 IX - comunicar ao CRE/RR, no prazo de até 10 (dez) dias do conhecimento do ocorrido, qualquer incidente no serviço;
 
 X - reembolsar ao passageiro o valor da passagem não utilizada, quando o serviço não tiver sido prestado, consoante a legislação de defesa do consumidor;
@@ -553,8 +541,6 @@ III - a descrição sucinta da falta cometida, com indicação do local, dia e h
 
 § 2o As constatações de faltas que forem apuradas posteriormente, em procedimento próprio ou específico, garantido o direito ao contraditório, poderão ser objeto de autuação e remetidas à delegatária sob recibo ou sob registropostal.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 **§3°** Em nenhum caso poderá o Auto de Infração serinutilizado após lavrado, nem sustado o seu processo até decisão final do órgão estadual competente, ainda que haja ocorrido erro em sua lavratura, hipótese em que o engano será expressamente apontado pelo servidor que o perceber, mesmo que seja quem o tenha lavrado.
 
 seção n Das Penalidades
@@ -592,8 +578,6 @@ I - ausência no veículo de documento que ali deveria estar;
 II - inexistência ou más condições de funcionamento, de conservação do veículo, de equipamentoobrigatório e do exigido para cada linha;
 
 III - falta de indicação dos pontos extremos da linhana parte dianteira do veículo;
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 IV - transporte de bagagemou encomenda fora do lugar próprio;
 
@@ -635,8 +619,6 @@ HI - recusa de venda de passagemsem motivo justo;
 
 IV - permanência de veículo em serviço contra aexpressa determinação do CRE/RR; í\ \*JÍ Palácio Senador Hélio Campos \ Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil > PABX: 0\*\*(95)3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 V - transporte de substância inflamável, objeto ou animal, produto perigoso proibido por Lei, que comprometa o conforto ou a segurança do passageiro;
 
 VI - alteração do regime de funcionamento da linha em desacordo com esta Lei ou Regulamento;
@@ -674,8 +656,6 @@ VIII - cancelamento de viagem, quandojá houver sido efetuada venda de passagem.
 I - cometer falta grave, apurada em processo administrativo por comissão designada pelo CRE/RR; e
 
 II - apresentar coeficiente de infração maior ou igual a 0,10, apurado entre janeiro e junho er entre julho e dezembro de um mesmo ano.
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Parágrafo único.** O coeficiente de infração mencionando no inciso II deste artigo será calculado pela relação entre o número de multas e o número de viagens realizadas na linha do período considerado.
 
@@ -776,8 +756,6 @@ II - retomar a delegação, findo o prazo estipulado no inciso anterior.
 **Parágrafo único.** O prazo, cujo vencimento cair em dia em que não haja expediente no CRE/RR, ficará prorrogado atéo primeiro diaútil seguinte. f\ A
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-792672121-7930
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 96.** Ficam mantidas as autorizações de Serviço de Transporte Coletivo Intermunicipal de Passageiros, realizadas até a data de publicação desta Lei, cujos operadores permanecerão até o início da operaçãodas concessionárias contratadas, mediante processo licitatório.
 

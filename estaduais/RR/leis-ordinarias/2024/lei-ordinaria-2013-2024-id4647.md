@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 16/07/2024, 21:13 SEI/GRR - 13663696 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN° 2.013, DE 16 DE JULHO DE 2024.
 
 Dispõe sobre o sigilo de informações de servidoras públicas atendidas com medidas protetivas de que trata a Lei Federal n° 11.340, de 7 de agosto de 2006, nos Portais de Transparência do Estado de Roraima.
@@ -43,8 +39,4 @@ Governador do Estado de Roraima
 
 sei! a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatur Roraima, em 16/07/2024, às 20:24, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13545676 e o código CRC 08250DF8.
-
 13101.0001608/2024.96 1366369673
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055449&infra\_sistem... 1/1

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para O~ devldM fins, que esta
+LEI Nº 9.486, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.t.Oata,' , .to. L (, i jé!I l s,.- I" ~' /iQ C A w '" ~--0\ Gerência Executiva de Registro de Atos e Legislaçlo da Cala Civil do Go .... ernaQQr
-
-ESTADO DA PARAíBA
-
-LEI N° 9.486 ,DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO HERVÁZJO BEZERRA
+AUTORIA: DEPUTADO HERVÁZJO BEZERRA
 
 Estabelece normas para utilização de bibliotecas universitárias por inscritos em concurso público.
 

@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEl foi publicada no DOE, Mesa D: 22/ 12/3011 (erei súcia Ec Gerencia Executiva da Ragistro de Atos e
-
-ESTADO DA PARAÍBA Legislação da Casa Civil do Governador
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N" 9.602, DE 21 DE DEZEMBRO DE 2011
+LEI Nº 9.602, DE 21 DE DEZEMBRO DE 2011.
 
 AUTORIA: DEPUTADO DOUTOR ANÍBAL
 

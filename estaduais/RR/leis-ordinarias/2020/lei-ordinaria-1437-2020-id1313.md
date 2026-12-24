@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 24/11/2020 SEI/GRR - 0989233 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN° j•437 DE 24 DE NOVEMBRO DE 2020.
 
 Altera o caput do artigo 55 e seu § 1° da Lei Estadual n° 925, de 13 de setembro de 2013, do Quadro de Pessoal do Ministério Público de Contas do Estado de Roraima.
@@ -46,9 +42,3 @@ Governador do Estado de Roraima
 sel! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em assinatura 23/11/2020, às 22:52, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
 eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 0989233 e o código CRC 5586A69F.
-
-13101.005170/2020.46 0989233v4
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1134878&infra\_sistema... 1/1

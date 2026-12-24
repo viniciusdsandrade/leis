@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fine, que esta LEl foi puplicada no DOE, nesta Data 04104 12000
-
-rde Registro de Atos e
-
-Gerencia Exes Civil do Governador
-
-ESTADO DA PARAÍBA Legistian da c
-
-LEI N° 8.507 , DE 03 DE ABRIL DE 2008
+LEI Nº 8.507, DE 03 DE ABRIL DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Entidade Mik-- Núcleo de Integração Rural, localizada no município de Alagoa Nova, neste Estado, e dá outras providências.
 

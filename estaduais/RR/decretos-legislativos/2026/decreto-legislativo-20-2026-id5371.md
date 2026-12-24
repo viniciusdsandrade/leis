@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 Roraima Astembleia Legislativa
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 DECRETO LEGISLATIVO N. 020/2026
 
 Concede a Comenda Ordem do Mérito Legislativo, na categoria Grande Mérito, a Luiz Aimberê Soares de Freitas.
@@ -36,5 +34,3 @@ Palácio Antônio Augusto Martins, 09 de junho de 2026.
 Deputado Estadual JORGE EVERTON
 
 Presidente em e da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

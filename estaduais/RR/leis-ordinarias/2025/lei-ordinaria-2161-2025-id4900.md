@@ -45,8 +45,6 @@ IV - local das invasões.
 
 **Art. 5°** A secretaria ou órgão nomeado pelo Poder Executivo ficará responsável por
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA /-Il Roraima
 
 estabelecer ferramentas e mecanismos de acesso aos envolvidos, bem como colher informações pertinentes sobre a invasão, através dos quais será emitido um relatório final.
@@ -56,5 +54,3 @@ estabelecer ferramentas e mecanismos de acesso aos envolvidos, bem como colher i
 Palácio Antônio Augusto Martins, 11 de abril de 2025.
 
 Sual SOLDADO SAMPAIO leia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

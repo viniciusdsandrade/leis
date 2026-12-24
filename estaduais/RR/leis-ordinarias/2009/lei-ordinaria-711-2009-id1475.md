@@ -35,8 +35,6 @@ Palácio Senador Hélio Campos/RR, 5 de maio de 2009.
 
 £ JOSÉ DE A NCHIETA JÚNIOR Governador io Estada de Roraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
-
 «rs
 
 / »/ (/ MO.i ;í<1 0/:Ji}170í.

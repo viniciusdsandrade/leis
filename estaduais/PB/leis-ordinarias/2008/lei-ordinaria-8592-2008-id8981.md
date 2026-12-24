@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pn~a os devidos fins qu.~ P-S\8 )oi publicadA no .DOE, nesh.:t Data \* LEI
-
-=~Z;~t~e ..-o, • • ele Gerênml Executiva Regislro de P.tos ~ L~"'Qtslacão da Casa C•vil do Gov'3rna::10' ESTADO DA PARAÍBA
-
-LEI No 8.592 , DE 30 DE JUNHO DE 2008
+LEI Nº 8.592, DE 30 DE JUNHO DE 2008.
 
 Concede Título de Cidadã Paraibana à Psicóloga Viviane Senna.
 

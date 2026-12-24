@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA Amazõnia: Património dos Brasileiros:
-
 LEI N' /. 3.23 DE 3 / DE JoZ-HO DE 2019
 
 Institui o Dia Estadual da..Conquista do Voto Feminino no Brasil no Calendário Oficial do Estado de Roraima.
@@ -34,5 +32,3 @@ Palácio Senador Hélio Campos, 31 de >/4o de 2019
 q
 
 ANTONIO DENARIUM Govemador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil E-mail.:gabinetc@gabgov.rr.gov.br Fine/Fax:(95) 21217930/ 2]217932

@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que esia
-
-LEI foi publicada no DOE, nesta Data 0412212
-
-tensincão da Casa Civil do Gorams
-
-ESTADO DA PARAÍBA
-
-LEI N" 8.709 , DE 03 DE DEZEMBRO DE 2008
+LEI Nº 8.709, DE 03 DE DEZEMBRO DE 2008.
 
 Concede Título de Cidadão Paraibano ao Doutor José Maria Eymael.
 

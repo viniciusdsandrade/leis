@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que esta
-
-\*.
-
-LEI foi publrc-ada no DOE nec;,t• Data JO ~ Ofi' ~ ' "" uz 211 (2 S:z,- •
-
-Gerência EYACU!iva Cic 1:\e.;,istro de Atos e l.i'q'"'aç<'\o rln Case! Civil do Governador
-
-LEI No 8.640 ,DE 19 DE AGOSTO DE 2008
+LEI Nº 8.640, DE 19 DE AGOSTO DE 2008.
 
 Institui o Dia do Forró, de seus Compositores e Intérpretes.
 

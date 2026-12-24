@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.613, DE 06 DE JANEIRO DE 2022 Altera a Lei Estadual n° 1.160, de 29 de dezembro de 2016.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -25,6 +23,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa apro
 
 Lei 1.160 de 2016 e posteriores alterações, devendo ser a nova denominação registrada em seus assentos funcionais.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 06 de janeiro de 2022. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 06/01/2022, às assinatura eletrônica 18:49, conforme Art. 59, XIII, ibi, do Decreto Nº 27.971-E/2019. : A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3805885 e o código CRC OFFB42E4. 5E1 121510000010/2029 20 514
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 06 de janeiro de 2022. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 06/01/2022, às assinatura eletrônica 18:49, conforme Art. 59, XIII, ibi, do Decreto Nº 27.971-E/2019. 5E1 121510000010/2029 20 514
 
 13101.0000019/2022.29 3807379v3 24 1202 000n040/2023 2024 4

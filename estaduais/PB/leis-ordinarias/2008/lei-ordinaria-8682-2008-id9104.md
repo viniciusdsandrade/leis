@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-( para os devidos ia er 2e
-
-07/ PI Thoran Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.682 , DE 06 DE NOVEMBRO DE 2008
+LEI Nº 8.682, DE 06 DE NOVEMBRO DE 2008.
 
 Autoriza o remanejamento de créditos orçamentários e dá outras providências.
 

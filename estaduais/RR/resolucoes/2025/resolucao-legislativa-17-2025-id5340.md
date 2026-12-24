@@ -43,8 +43,6 @@ OLDADO SAMPAIO
 
 Presidente da Assemble a Legislativa do Estado de Roraima.
 
-Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
-
 CEP: 69.300-000 - Boa Vista - Roraima - Brasil-ALE-RR na internet: www.al.rr.gov.br
 
 Roraima
@@ -85,8 +83,6 @@ TABELA DE VENCIMENTOS- GABINETES DEPUTADOS DA MESA
 |  | LIDO-II Assistente Parlamentar | 1.621,00 | 4 |
 |  | Chefe de Gabinete | 1.621,00 | 2 |
 |  | TOTAL DE VAGAS |  | 10 |
-
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
 
 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.bi
 
@@ -135,10 +131,6 @@ TABELA DE VENCIMENTOS - PRESIDÊNCIA
 
 TOTAL DE VIGAS
 
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
-
 Roraima
 
 |  | ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA |  | comboia Log slativa |
@@ -175,8 +167,6 @@ Roraima
 | VIII |  |  |  |
 |  | TOTAL DE VAGAS |  | 107 |
 
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
-
 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.r.leg.br
 
 |  | "Amazônia: Patrimônio dos Brasileiros" |  | §FIs. 45 |
@@ -196,8 +186,6 @@ Boa Vista - Roraima - Brasil - ALE na Internet: www.al.r.leg.br
 | OG-V | Assessor Administrativo | 1.800,00 | 10 |
 | OG-VI | Assistente Técnico | 1.621,00 | 17 |
 |  | TOTAL DE VAGAS |  | 49 |
-
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
 
 Boa Vista - Roraima - Brasil -- ALE na Internet: www.al.rr.leg.br tiria le s
 
@@ -245,8 +233,6 @@ TOTAL DE VAGAS
 
 ¡Praça do Centro Civico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
 
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
-
 "Amazônia: Patrimônio dos Brasileiros\* 2 Fls. 47 ASS.
 
 TABELA DE VINCIMENTOS-SUPERINTENDÊNCIA DE COMPRAS
@@ -277,8 +263,6 @@ TABELA DE VINCIMENTOS-SUPERINTENDÊNCIA DE COMPRAS
 |  | CT-V | Assistente Técnico | 1.621,00 | 11 |
 |  |  | TOTAL DE VAC |  |  |
 
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
-
 Boa Vista - Roraima - Brasil - 1LE na Internet: www.al.rr.leg.br
 
 "Amazônia: Património dos Brasileiros"\* /FIs. 48 V Ass Estado d
@@ -296,8 +280,6 @@ TABELA DE VENCENE IOS- PROTOCOLO GERAL
 |  | TOTAL DE VAGAS |  | 15 |
 
 7
-
-Praça do Centro Cívico n° 202 - Centro -- Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
 
 Boa Vista - Roraima - Brasil -- ALE na Internet: www.ai.n.jeg.br
 
@@ -339,8 +321,6 @@ TABELA DE VENCIMENTOS = SUPERINTENDÊNCIA ADMINISTRATIVA Quantidade de
 |  | SA-VIII Assistente Técnico | 1.621,00 | 20 |
 |  | TOTAL DE VAGAS |  | 144 |
 
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
-
 Boa Vista - Roraima - Brasil -- ALE na Internet: www.al.rr.leg.br
 
 "Amazônia: Patrimônio dos Brasileiros\* V Ass. Estador
@@ -365,10 +345,6 @@ TABELA DE VENCIMENTOS-SUPERINTENDÊNCIA LEGISLATIVA
 | SL-XII | Chefe de Núcleo | 1.621,00 | 6 |
 | SL-XIII | Assistente Parlamentar | 1.021,00 | 21 |
 |  | TOTAL DE VAGAS |  | 113 |
-
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
 
 "Amazônia: Patrimônio dos Brasileiros" -FIs. 51 V ASs. Sado it
 
@@ -397,8 +373,6 @@ TABELA DE VENCIMENTOS - COMISSOES PERMANENTES
 | COM-XV | Assistente Administrativo dás Comissões | 1.621,00 | 11 | 242 |
 |  | TOTAL DE VAGAS • |  | 29 | 638 |
 
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
-
 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.bi
 
 Танта .
@@ -423,10 +397,6 @@ TABELA DEVENCIMENTOS -SUPERINTENDÊNCIA DE PLANEJAMENTO E ORÇAMENTO Vencimento 
 |  | SPO-VI Gerente | 2.300,00 4 |
 |  | SPO-VII Assistente Técnico de Planejamento | 1.621,00 11 |
 |  | TOTAL DE VAGAS | 124 |
-
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 — CEP 69.309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
 
 "Amazônia: Patrimônio dos Brasileiros" Fls.\_ 53 V Ass. Estado
 
@@ -463,8 +433,6 @@ TABELA DENENGMENTOS-SUPERINTENDÊNCIA FINANCEIRA
 | SLP-X | Chefe de Núcleo | 1.621,00 | 5 |
 | SLP-XI | Assistente Administrativo | 1.621,00 | 41 |
 |  | TOTAL DE VAGAS |  | 116 |
-
-Praça do Centro Cívico n" 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
 
 Boa Vista - Roraima -- Brasil - ALE na Internet: www.al.rr.leg.br
 
@@ -508,10 +476,6 @@ Boa Vista - Roraima -- Brasil - ALE na Internet: www.al.rr.leg.br
 | SPI-X | Chefe de Núcleo | 1.621.00 | 1 |
 | SPI-XI | Assistente Técnico | 1.621,00 | 20 |
 |  | TOTAL DE VAGAS |  | 59 |
-
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
 
 "Amazônia: Patrimônio dos Brasileiros\* \_FIs. 55 V Ass. Estado d
 
@@ -573,8 +537,6 @@ DE POLITICAS PUBLICAS E INTEGRACAO TEMATICA Vencimento Quantidade de
 | SEDI-VI | Assistente Administrativo | 1.621,00 | 20 |
 |  | TOTAL DE VAGAS |  | 112 |
 
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
-
 Boa Vista - Roraima - Brasil -- ALE na Internet: www.al.rr.leg.br
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Cancia 12i
@@ -613,8 +575,6 @@ DOS PROGRAMAS ESPECIAIS TABELA DE VENCIMENTOS - SUPERINTENDÊNCIA DE PROGRAMAS 1
 |  | PDHC-VII Assistente Técnico | 1.621,00 | 21 |
 |  | TOTAL DE VAGAS |  | 50 |
 
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
-
 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.bı
 
 |  | "Amazônia: Patrimônio dos Brasileiros" |  | E FIs. 58. |
@@ -652,8 +612,6 @@ Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.bı
 | PRC-IX | Assistente Administrativo | 1.621.00 | 27 |
 |  | TOTAL DE VAGAS |  | 60 |
 
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
-
 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.bt
 
 |  | 'Amazônia: Patrimônio dos Brasileiros" |  | 59 |
@@ -687,10 +645,6 @@ Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.bt
 | ECL-IX | Assistente de Gabinete | 1.021.00 | 15 |
 | ECL-X | Assistente Técnico | 1.621,00 | 40 |
 |  | TOTAL DE VAGAS |  | 113 |
-
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
 
 |  | "Amazônia: Patrimônio dos Brasileiros* |  | 60 |
 |---|---|---|---|
@@ -729,10 +683,6 @@ Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
 | CCJ-VIII | Assistente Técnico | 1.621.00 | 30 |
 |  | TOTAL DE VAGAS |  | 65 |
 
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
-
 4 Fls. 61
 
 |  | TABELA DE VENCIMENTOS —CENTRO DE ESTUDOS E PROJETOS EM |  | V |
@@ -765,8 +715,6 @@ Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
 | CEINE-VII | Assistente Operacional | 1.800,00 | 20 |
 |  | CEINE-VIII Assistente Técnico | 1.621,00 | 30 |
 |  | TOTAL DE VAGAS |  | 68 |
-
-Praça do Centro Cívico n° 202 - Centro-Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
 
 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.ieg.br
 
@@ -806,10 +754,6 @@ Vencimento Quantidade de
 | PBEA-IV | Diretor Administrativo | 7.000,00 | 1 |
 | PBEA-V | Assessor Técnico Especial | 6.000,00 | 5 |
 
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
-
 \_FIs. 63 V Ass
 
 | PBEA-VI | Assessor de Diretoria | 5.000.00 | 10 |
@@ -822,7 +766,5 @@ Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
 | PBEA-XII | Assistente Administrativo | 1.621.00 | 15 |
 
 TOTAL DE VAG
-
-Praça do Centro Cívico n" 202 - Centro - Fone (95) 4009-5583/4009-5576 - CEP 69.309-380
 
 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.r.leg.br

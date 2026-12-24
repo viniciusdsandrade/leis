@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 642 DE 4 DE ABRIL DE 2008.
 
 "Altera dispositivos da Lei n° 587, de 09 de abril de 2007, que dispõe sobre a revisão anual da remuneração e vencimentos dos cargos de Presidente, Diretor-Presidente, Reitor, Vice- Presidente, Vice-Reitor e Diretores das Autarquias e Fundações, Sociedades de Economia Mista e Institutos do Estado de Roraima e dá outras providências.'9
@@ -42,5 +40,3 @@ Art 6o Revogam-se as disposições em contrário, em especial, a Lei n° 587, de
 Palácio Senador Hélio Campos/RR, 4 de abril de 2008.
 
 JOSÉ DE ÀNCláETA JÚNIOR Idrdo Governador do Estado de Roraim
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-793

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA “Amazónia: Património dos Brasileiros’
-
 LEI N° 1142 DE 26 DE DEZEMBRO DE 2016.
 
 “Dispõe sobre o fornecimento de leite sem lactose para crianças de baixa renda do estado de Roraima.”

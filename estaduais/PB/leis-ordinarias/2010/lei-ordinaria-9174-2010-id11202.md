@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-( . ·.. ' i/Ír;o , p~\ iá os devidOs fin:::, q ~: ': :;- ' : .U foi publicada no DOE, neslil De ",
+LEI Nº 9.174, DE 09 DE JULHO DE 2010.
 
-/Io/?;)\_~; i~ (CO 5 ,,,' \_\_..\_ . -:-' ~: r.~ r1 cia Executiva de Renistro dG;.\to:.'~ i. f'O l:~I ;'Jr.~". rI::J C~sa C iV il (i '1 GOVI11! "'~r.Io.."
-
-LEI NU 9.174 ,DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADO MANOEL LUDGÉRIO
+AUTORIA: DEPUTADO MANOEL LUDGÉRIO
 
 Concede o Título de Cidadão Paraibano ao Senhor Antônio Maroja Guedes Filho.
 

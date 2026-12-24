@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 340 de 19 de Julho de 2002.
 
 "Altera dispositivos da Lei n° 217, de 30 de dezembro de 1998 que dispõe sobre a Estrutura Original, o Quadro de Pessoal e o Plano de Cargos e Salários do Tribunal de Contas do Estado de Roraima e dá outras providências."
@@ -59,13 +57,7 @@ XVI - Comissão Permanente de Jurisprudência.
 
 **Art. 3o** O artigo 10, captit, da Lei n° 217, de 30 de dezembro de 1998, passa vigorar com a seguinte redação:
 
-**Art. 10.** O Grupo de Atividades de Nível Especial compreende os cargos de Auditore Procurador de Contas, que têm natureza vitalícia, nomeados mediante aprovação em concurso público de provas e títulos, observada a ordem de classificação, dentre
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - BoaVista- Roraima - Brasil - CEP69.301-380 OOVWWOWROBAIMA Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
-cidadãos brasileiros graduados em Curso Superior em Ciências Contábeis, ou Jurídicas, ou Econômicas ou Ciências da Administração, no caso de Auditor, e, exclusivamente, em Ciências Jurídicas para Procurador de Contas.
+**Art. 10.** O Grupo de Atividades de Nível Especial compreende os cargos de Auditore Procurador de Contas, que têm natureza vitalícia, nomeados mediante aprovação em concurso público de provas e títulos, observada a ordem de classificação, dentre cidadãos brasileiros graduados em Curso Superior em Ciências Contábeis, ou Jurídicas, ou Econômicas ou Ciências da Administração, no caso de Auditor, e, exclusivamente, em Ciências Jurídicas para Procurador de Contas.
 
 **Art. 4o** Acrescenta-se o artigo 26-A à Lei n° 217, de 30 de dezembro de 1998, com as seguintes redações:
 
@@ -103,8 +95,6 @@ FRANSICO FLAM RIO» PORTELA Governador do E tado de Roraima
 
 PalácioSenador Hélio Campos - Praça do Centro tro - Boa Vista - Roraima - Brasil - CEP 69.301-380 oovraNOMBOBAtMA Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095>62\*2410
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO I
 
 CARGOS EM COMISSÃO TABELA DE VICBVIENTOS
@@ -116,10 +106,6 @@ anexo n
 CARGOS DE PROVIMENTOS EFETIVO GRUPO DE ATTVTDADE DE NÍVEL ESPECIAL
 
 CARGOS DE PROVIMENTO EFETIVO GRUPO DE ATTVTDADE DE NÍVEL ESPECIAL
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOVEBNO DS RORAIMA Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 vt#Mi \*á\* m\*mto\* «•\*•</•\* Jé $oat
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ANEXO m
 
@@ -138,5 +124,3 @@ DESCRIÇÃO DAS TAREFAS
 REQUISITOS PARA PROVIMENTO
 
 ESCOLARIDADE: Nível Superior em Ciências Jurídicas.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista- Roraima - Brasil - CEP 69.301-380 OOVIRMO DS RORAIMA Tels.: (095)623-1663/ 623-1979/623-1410 - Fax: (095)623-2410 Aaoru HÓS mmm fHteUrJ\* NM>

@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlfico . ... -.."' .. -: ··,. ., ·i·1~ fJn~. q~ ~
-
-LEI foi put:·i!~~, ...,E.; nv U,OE, nes~ Data ,151,.~./~ .... - ' . iàa e:. J 6.l c4k <;;, "'--" Gcrénclft F.xacuttva do Rttglstro d&Atos e I e l f!UrGf!!c:\'J d!;l CE!'8i! CMJ dQ ~tmu1Qr' ESTADO DA PARAÍBA
-
-LEI N" 8217 ,DE 14 DE MAIO DE2007
+LEI Nº 8.217, DE 14 DE MAIO DE 2007.
 
 Reconbece de Utilidade Pública a Associação de Moradores do Condomínio Residencial Paulo Miranda, no Município de João Pessoa, neste Estado, e dá outras providêcias.
 

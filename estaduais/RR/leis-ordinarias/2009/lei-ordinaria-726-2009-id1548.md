@@ -59,8 +59,6 @@ III - de 50% (cinqüenta por cento), se pagar o débito no prazo de liquidação
 
 IV - o art. 175 passa a vigorar com a seguinte redação:
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
-
 "Art. 175. Ocorrendo confissão da dívida através do pedido de parcelamento, será concedido um desconto de 40% (quarenta por cento) do valor total da multa, em qualquer fase de cobrança administrativa do débito e independentemente do número de parcelas." (NR)
 
 **Art. 2o** Esta Lei entra em vigor na data de sua publicação.
@@ -68,5 +66,3 @@ Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
 Palácio Senador Hélio Campos/RR, 13 de julho de 2009.
 
 JOSÉ DE ÀNCH TA JÚNIOR Governado\* do Es do de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 187 DE 25 DE OUTUBRO DE 2011.
 
 "Altera dispositivo da Lei Complementar n° 002, de 2 de setembro de 1993, e dá outras providências."
@@ -40,5 +38,3 @@ Art. 1" O parágrafo único do art. 116 da Lei Complementar n° 002, de 2 de set
 Palácio Senador Hélio Campos/RR, 25 de outubro de 2011.
 
 JOSÉ DENCH TA JUNIOR Governado do Est do de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone • Fax: (95) 2121-7926 / 2121-7930 Lebb- 06/07/2011 20:10:32 DATL/Casa Civil

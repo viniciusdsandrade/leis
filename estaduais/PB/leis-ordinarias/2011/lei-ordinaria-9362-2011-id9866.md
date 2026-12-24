@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certdico, para os devidos firis, Que esta
+LEI Nº 9.362, DE 1º DE JUNHO DE 2011.
 
-LEI foi pub!icélda no 00'-::-,
-
-Nes'(%,c:,7tiE I;:X:!'\_\_\_ ~ Oi ~~S--",\_~-0 Gerência Executiva de Begis!r(J óe Atos e legislaçAo da Casa Civil do Governador
-
-LEI N° 9.362 , DE 01 DE JUNHO DE 2011 AUTORIA: DEPUTADO GERVÁSIO MAIA
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
 Dispõe sobre a obrigatoriedade de bancos, disporem de banheiros sanitários para os seus clientes em atendimento.
 

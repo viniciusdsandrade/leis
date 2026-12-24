@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.575, DE 07 DE DEZEMBRO DE 2011.
 
-LEI foi publicada nO DOE, NestDa",...D.~i l 11QJ~ .L\_. ............. • " I" /r \_ .~'Jç~/,\_,.\_ . .CA\.~~\_.~~~~ Gerência [XOClJti\'.;1 cu H€;~j!'.>tlo d" A.o" e Legislação da Casa Civil <.lo GOlJernador
-
-LEI N° 9.575 , DE 07 DE DEZEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza o Estado da Paraíba a contrair empréstimo interno junto ao Banco Nacional de Desenvolvimeuto Econômico e Social - BNDES, e dá outras providências.
 

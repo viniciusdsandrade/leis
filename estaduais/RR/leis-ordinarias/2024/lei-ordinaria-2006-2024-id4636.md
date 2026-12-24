@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.006, DE 2 DE JULHO DE 2024.
 
 Institui a Política Estadual de Agroecologia e Produção Orgânica do Estado de Roraima (PEAPO) e dá outras providências.
@@ -38,8 +34,6 @@ I - agroecologia: ciência ou campo do conhecimento transdisciplinar que estuda 
 II - produção de base agroecológica: aquela que busca otimizar a integração entre capacidade produtiva, uso e conservação da biodiversidade e dos demais recursos naturais, equilíbrio ecológico, eficiência econômica, justiça e igualdade social, abrangida ou não pelos mecanismos de controle de que trata a Lei Federal n° 10.831, de 23 de dezembro de 2003, e sua regulamentação;
 
 III - transição agroecológica: processo gradual de mudança de práticas e de manejo de agroecossistemas tradicionais ou convencionais, por meio da transformação das bases produtivas e sociais do uso da terra e dos recursos naturais, que levem a sistemas de agricultura que incorporem princípios e tecnologias de agroecologia e produção orgânica, conforme Decreto Federal n° 7.794, de 20 de agosto de 2012;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875147&infra\_sistem... 1/7
 
 IV - sociobiodiversidade: resulta da inter-relação entre a biodiversidade e a diversidade sociocultural da agricultura familiar, povos e comunidades tradicionais, que se expressa por meio de sistemas agrícolas e extrativistas tradicionais, da agrobiodiversidade, dos conhecimentos, das culturas e no manejo dos recursos naturais;
 
@@ -65,8 +59,6 @@ XIV - segurança alimentar e nutricional: consiste na realização do direito de
 
 XV - economia solidária: forma de organizar a produção de bens e serviços, a distribuição, o consumo e o crédito que tenha por base os princípios da autogestão da cooperação e da solidariedade;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875147&infra\_sistem... 2/7
-
 XVI - pagamentos ou incentivos condicionados: pagamentos ou incentivos de natureza monetária ou não monetária, decorrentes das atividades de manutenção, preservação, restauração, recuperação, uso sustentável ou melhoria dos ecossistemas, realizados pelos provedores os quais estão condicionados à verificação periódica por parte do pagador, para efeitos de constatar o fornecimento de serviços ecossistêmicos;
 
 XVII - assistência técnica e extensão rural: serviço de educação não formal, de caráter continuado, no meio rural, que promove processos de gestão, produção, beneficiamento e comercialização de produtos e serviços agropecuários e não agropecuários, inclusive das atividades agroflorestais, agroextrativistas, florestais e artesanais;
@@ -90,8 +82,6 @@ II - desenvolver e incentivar a estruturação de circuitos de produção, agreg
 III - garantir a autonomia e gestão da agricultura familiar camponesa, urbana e periurbana e dos povos e comunidades tradicionais na conservação e no uso sustentável dos recursos naturais para a manutenção da agrobiodiversidade e da sociobiodiversidade;
 
 IV - promoção de sistemas justos e sustentáveis de produção, distribuição e consumo de alimentos, que aperfeiçoem as funções econômica, social e ambiental da agricultura e do extrativismo, e priorize o apoio institucional aos beneficiários da Lei Federal n° 11.326, de 24 de julho de 2006;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875147&infra\_sistem... 3/7
 
 V - internalizar a perspectiva agroecológica nas instituições de ensino, pesquisa e extensão, assegurando a participação protagonista de agricultura familiar camponesa, povos e comunidades tradicionais, nos campos, nas florestas e nas cidades nos processos de construção e socialização de conhecimentos;
 
@@ -126,8 +116,6 @@ IV - a educação ambiental;
 V - a assistência técnica e extensão rural;
 
 VI - a pesquisa e a sistematização de conhecimentos populares e tradicionais, bem como sua divulgação para a sociedade;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14375147&infra\_sistem... 4/7
 
 VII - o abastecimento, a comercialização, agroindustrialização e o acesso aos mercados;
 
@@ -171,8 +159,6 @@ II - objetivo;
 
 III - diagnóstico;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875147&infra\_sistem.. 5/7
-
 IV - estratégias;
 
 V - programas, projetos, ações;
@@ -207,8 +193,6 @@ XI - uso e gestão de recursos hídricos e comitês de bacias hidrográficas.
 
 **Art. 7º** O Estado poderá criar um sistema participativo de certificação de produtos organicos e de base agroecológica, cujo selo será destinado exclusivamente ao público da Lei Federal n 11.326, de 24 de julho 2006, a partir de ato a ser regulamentado pelo Poder Executivo e em compatibilidade às normas e procedimentos adotados, no âmbito federal, pelo Ministério da Agricultura, Pecuária e Abastecimento (MAPA) e pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro).
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875147&infra\_sistem... 6/7
-
 **Art. 8º** Poderão constituir fontes de financiamento da Política Estadual de Agroecologia e Produção Orgânica do Estado de Roraima (PEAPO):
 
 1 - recursos do Tesouro do Estado de Roraima;
@@ -230,12 +214,6 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 Roraima, em 02/07/2024, às 22:08, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrônica E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13411307 e o código CRC B73B19CE
-
-13101.0001493/2024.30 13496876v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14375147&infra\_sistem... 7/7
 
 Roraima Assembleia Legislativa
 
@@ -262,5 +240,3 @@ Palácio Antônio Augusto Martins, 15 de outubro de 2024.
 Deputado Estadal SOLDADO SAMPAIO
 
 Presidente da Assemoleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

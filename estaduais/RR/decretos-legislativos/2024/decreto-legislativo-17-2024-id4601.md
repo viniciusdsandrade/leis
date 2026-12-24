@@ -35,5 +35,3 @@ Especial, ao Senhor Marcus Vinicius Furtado Coêlho, nos termos do Decreto Legis
 Especial de entrega da comenda constante no presente instrumento nomaativo . Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação.
 
 Palácio Antânio Augusto Martins, 07 de maio de 2024
-
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista Roraima Brasil. Fode (ç'5) 4009-5500/5501 ALE-RR na internet: !!!!p$;Z/a!:!L:!gg:bd.

@@ -45,8 +45,6 @@ c) a identificação dos cargos por meio de nomenclaturas que correspondam à na
 
 d) a instituição de um sistema de retribuição reunindo cargos em grupos específicos, de acordo com o nivel de escolaridade e o grau de complexidade das suas atribuiçõesi por intermédio de escalas de vencimentos, compostas de classes, referências epadrões. ^JhH
 
-Palácio Senador Hélio Campos - Praça do Centro Cfvlco - Centro - Boa Vista - Roraima - Brasil- CEP 69.301-380
-
 ~»«~ \*£%^^.S979/623-141°"Fax:[095)623-24,° \*\*""- aiBUCADO NO DIÁRIO OFICIAL; N»JfLS-/ deJS-J-&J& x
 
 ##### Seção II Da Organização dos Cargos e da Jornada de Trabalho
@@ -87,8 +85,6 @@ eOVfcKNAUUK « Palácio Senador Hélio Campos - Praça doCentro Cívico -Centro 
 
 2,
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 VI - Vencimento Básico: é a retribuição pecuniária, criada por lei, devida ao servidor público pelo efetivo exercício do cargo em jornada de trabalho de 40 horas semanais, correspondente ao padrão e à referência da respectiva classe, se cargo integrante de uma série de classes, ou ao padrão e referência, se cargo isolado, em conformidade com a Tabela Financeira;
 
 VII - Padrão dos Cargos de Provimento Efetivo: é o conjunto de vencimentos básicos para ajornada de trabalho de 40 horas semanais, expressos em números de 1 a 19 em conformidade com a Tabela Financeira; VIU - Referência: é a posição distinta na faixa de vencimento básico para a jornada de trabalho de 40 horas semanais, dentro de cada padrão, identificada por 07 letras, de A até G, correspondentes ao posicionamento horizontal de um ocupante de cargo em conformidade com a Tabela Financeira;
@@ -106,8 +102,6 @@ XI - Subsistema de Avaliação Especial de Desempenho - SAED: instrumento de apl
 XII - Subsistema de Avaliação Periódica de Desempenho - SAPD: instrumento de aplicação e implementação da Avaliação Periódica de Desempenho - APD, destinada a avaliar o desempenho do servidor efetivo estável no exercício de suas atribuições, identificando suas qualidades e deficiências, de modo a viabilizar sistemas de treinamento, melhoria das condições de trabalho e a habilitá-lo à mobilidade funcional; Xm - Progressão Horizontal: é a passagem do servidor efetivo estável, mediante habilitação em procedimento de avaliação periódica de desempenho, para a referência imediatamente seguinte, dentro do mesmo padrão. Alcançada a última referência do padrão em que se encontra, o deslocamento dar-se-á para a primeira referência do padrão seguinte; XTV - Progressão Vertical: é a passagem do servidor efetivo estável para a classe seguinte da correspondente série de classes, na mesma referência que se encontrava, mediante habilitação em procedimento de avaliação periódica de desempenho e aprovação em avaliação interna de conhecimentos que o habilite à progressão.
 
 T
-
-Palácio Senador HélioCampos - Praça do Centro CMco - Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 Tete.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ^aK>™"SÜSf\* Ldw -2- 13/08/03 08:46:58 CuêJanJa a\* vud
 
 CAPÍTULO n DO QUADRO GERAL DE PESSOAL DO PODER EXECUTIVO
 
@@ -177,8 +171,6 @@ VII - eficácia.
 
 **Art. 14.** O Subsistema de Avaliação Periódica de Desempenho - SAPD, obedecerá à periodicidade de doze meses, iniciando-se em Io de abril de cada exercício e encerrando-sejem >-seiem 31 de março do exercício seguinte.
 
-Palácio Senador Hélio Campos - Praça do Centro CMco - Centro - Boa Vista- Roraima - Brasil - CEP69.301 -380 Teto.: (095)623-1663/ 623-1979/ 623-1410 - Fax:(095)623-2410
-
 Ldrv-2- 13/08/03 08:46:58 CuiaanJa a\* oucâ
 
 **Parágrafo único.** Os dados da avaliação periódica de desempenho serão apurados em pontos, entre Io de abril e30 de junho de cada exercício, enoticiado ao servidor em documento de caráter sigiloso.
@@ -214,8 +206,6 @@ III - incentivar a qualificação profissional e o aprimoramento das técnicas e
 I- aqualificação, aformação e o aperfeiçoamento dos servidores públicos; JJ - a participação em cursos como um dos requisitos para a progressão na correspondente série de classes; IJJ - o resultado positivo em avaliação periódica de desempenho;
 
 IV - amelhoria do desempenho do servidor ao executar as atribuições do cargo; I
-
-Palácio Senador Hélio Campos- Praça do Centro Cívico -Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 TelS.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 ?\*?v^RN0'!í.\*í^?!^ Ldrv-2- 13/08/0308:46:58 CmaaaJa Ja vtmS
 
 V - os conhecimentos específicos para o exercício das atribuições decorrentes da Progressão Vertical.
 
@@ -255,8 +245,6 @@ VI - não ter sido destituído ou exonerado de cargo de provimento em comissão 
 
 **Art. 23.** A Progressão Vertical poderá ser concedida, mediante critérios de merecimento verificados em Avaliação Periódica de Desempenho - APD, ao servidor efetivo estável que atenda cumulativamente às seguintes exigências:
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - cW 69.301 -380 «««««•««««•«» Tete-: l095'623-1663/623-1979/623-1410 -Fax: (095) 623-2410 00,«MI0«^^«\* Ldrv-2- 13/08/03 08:46:58 CuíaanJa A\* vocâ
-
 I - ter completado pelo menos cinco anos de efetivo exercício na classe em que se encontra;
 
 II - obter conceito igual ou superior a oitentapor cento dos pontos possíveis em todos os procedimentos de Avaliação Periódica de Desempenho;
@@ -291,8 +279,6 @@ I - o estabelecimento da possibilidade de progressão funcional;
 
 II - a formação inicial, a preparação do servidor para o exercício das atribuições; dos cargos, propiciando conhecimentos, métodos, técnicas e habilidades adequadas;
 
-Palácio Senador Hélio Campos - Praça do Centro CMco -Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 ««\*«.«.« .«..,„. Tels-: í095)623"1663l623-1979' 623\*1410 - Fax: (095) 623-2410 ?°^ÍNO™.«.e^!\*IA Ldiv-2- 13/08/03 08:46:58 CutJanJo Je vucò
-
 III - nos cursos regulares de aperfeiçoamento, a habilitação do servidor para o desempenho eficiente das atribuições inerentes à classe imediatamente superior,
 
 IV - nos cursos de natureza gerencial, a preparação do servidor para o exercício de funções de direção, coordenação e assessoramento;
@@ -322,8 +308,6 @@ III - detalhar, com base no quadro quantitativo de pessoal, o planejamento e a g
 V - adotar as seguintes diretrizes gerenciais:
 
 a) implementação e operacionalização de um cadastro central de recursos hwfianos abrangendo todo o Poder Executivo;
-
-Palácio Senador Hélio Campos - Praça do Centro CMco - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE ROMIMA Ldrv-2- 13/08/03 08:46:58 CuiaanJo as vuei
 
 b) estudo das propostas de criação, transformação e extinção de cargos e funções de quaisquer natureza; e
 
@@ -365,8 +349,6 @@ b) Tabela II - cargos de nível médio, com as respectivas: 1 - classes, padrõe
 
 c) Tabela III - cargos de nível básico, com os respectivos padrões, grupos ocupaqjonais e quantitativos.
 
-Palácio Senador Hélio Campos - Praça do Centro CMco - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax:(095) 623-2410 e??aNt"?™Xt?!\* Ldrv - 2- 13/08/0308:46:56 Cuidando de vud
-
 AO
 
 II - Anexo II: Requisitos de Investidura e Atribuições Genéricas dos Cargos do Quadro Geral de Pessoal do Poder Executivo:
@@ -400,8 +382,6 @@ Lei n° 068, de 18 de abril de 1994.
 Palácio Senador Hélio Campos - RR, 14 de agosto de 2003.
 
 FRANCISCO FXAMARIOljfl PORTELA Governador do Est ido de Roraima
-
-Palácio Senador Hélio Campos - Praça do Centro CMco - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
 
 Tels.: |095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 Ldrv-2- 14/08/0312:42:10 CsàdanJa Aa vud
 
@@ -469,8 +449,6 @@ APL
 
 ll-E 10 Inspetor de Ensino II fãvWM APE 06 fllll II I ÍMI III im& 'i&\*.<%\* 04
 
-Palácio Senador Hélio Campos- Praça do Centro CMco -Centro - Boa Vista - Roraima - BrasO.- CER69.301 -380 goveoíodsroraima T^:<ro5)623-l663/623-1979/623-1410-l\*x: (095)623-2410 00V^'ol!f.?0.^Mft Ldrv-2- 13/08/03 08:46:58
-
 LU
 
 Continuação da tabela anterior.. rara\* ao. <$m CARGO CLASSE R£F. INICIAL
@@ -507,8 +485,6 @@ lh
 
 Continuação da tabela anterior.
 
-Palácio Senador Hélio Campos - Praça do Centro CMco - Ceniro - Boa Vista - Roraima - Brasil - CEP69.301-380 Tels.: (095)623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410
-
 Ldrv-2- 13/08/03 08:46:58 CufJanao Ao voc&
 
 J5
@@ -516,8 +492,6 @@ J5
 LEI N° 392 DE 14 DE AGOSTO DE 2003.
 
 TABELA H CARGOS DE NÍVEL MÉDIO - CLASSE - PADRÃO -REFERENCU GRUPO OCUPACIONAL - QUANTITATIVOS
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - BrasilMTEP 69.301-380
 
 Teb.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410 Ldrv - 2- 14/08/03 12:45:57 CukionJo Ao UMÜ
 
@@ -577,8 +551,6 @@ Operador de Usina de Asfalto e Pista 4-D INF
 
 Piloto Prático de Navegação 3-B INF
 
-Palácio Senador HélioCampos - Praça do Centro Cívico - Centro - Boa vista - Roraima - Brasil - CEP69.301-380 GOVERNÕ-D8RORA.MA „ , ••••• ,T\*": l™>f^t6?' ^979/ «3-1410-Fax: (095, 623-2410 Ldrv-2- 14/08/03 12:45:57 CtnaaitJi» Ao nxú
-
 i8
 
 LEI N° 392 DE 14 DE AGOSTO DE 2003.
@@ -591,8 +563,6 @@ REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissi
 
 CARGO mmm PADRAO/REF ll-E NIVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECIFICO Ciências Jurídicas ou Direito. ATRIBUIÇÕES GENÉRICAS Assistência técnico-juridica às atividades administrativas, respeitada a formação e legislação profissional e os regulamentos doServiço. 1MS CARGO •mwmmmm, í PADRAO/REF ll-E NIVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior. CURSO ESPECIFICO Todas asáreas. ÃTRD3UIÇÕES GENÉRICAS" Planejamento, execução, acompanhamento e controle das atividades da Administração, na área técnica administrativa, voltadas à ciência, à extensão, à produção e ao desenvolvimento, respeitada a formação e legislação profissional e os regulamentos do Serviço. CARGO PADRÃO/REF ll-E NIVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior. CURSO ESPECIFICO Turismo. ATRIBUIÇÕES GENÉRICAS" Planejamento, execução, acompanhamento e controle de atividades administrativas, na área de Turismo, respeitada a formação c legislação profissional e osregulamentos do Serviço.
 
-Palácio Senador Hélio Campos - Praça do Centro CMco - Centro - Boa Vista - Roraima- Brasil - CEP 69301-380 governo de Roraima .Tels" 'P95' 623\_.1'663/ \*?3-1 '79/ 623-1410 - Fax: (095) 623-2410 Ldrv-2- 14/08/0312:45:57 Cuidando d\* tv«4
-
 Continuação da Tabela anterior. CARGO III PADRAO/REF I ll-E NTVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior. CURSO ESPECÍFICO Todas as áreas ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle de atividades administrativas voltadas à gestão de recursos humanos, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, CURSO ESPECD7ICO Área de Informática ATRIBUIÇÕESGENÉRICAS" Planejamento, execução, acompanhamento e controle de atividades administrativas, na área de informática, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
@@ -602,8 +572,6 @@ REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, CURSO ESPECÍFICO |Á
 CARGO ^^^^P^^^^\* BHHI PADRAO/REF | ll-E NTVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior. CURSO ESPECIFICO | Todas as áreasde formação em Educação. ATRD3UIÇÔES GENÉRICAS" Planejamento, execução, acompanhamento e controle de atividades administrativas voltadas à Educação, respeitada a formação, a legislação profissional e osregulamentos doServiço.
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional ou equivalência legal. CURSO ESPECIFICO Comunicação Social comhabilitação em Jornalismo ou Propaganda, Relações Públicas ou Publicidade. ATRIBUIÇÕES GENÉRICAS" Planejamento, execução, acompanhamento e controle das atividades da Administração, na área de comunicação social, respeitada aformação, alegislação profissional eos regulamentos do Serviço.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil -CEP 69.301 -380 OOVERNODERORAIMA -T6lS" I0951-623"1 6Ó3/ 623-' 979/ 623° 41 ° " FQX: (095> 623-2410 Ldrv-2- 13/08/03 08:46:58 Cuidando d\* :\*\*•$
 
 JÜ3
 
@@ -628,8 +596,6 @@ REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissi
 CARGO mm H PADRÃO/REF ll-E NTVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECIFICO Ciências Contábeis ATRIBUIÇÕES GENÉRICAS" Planejamento, execução, acompanhamento e controle de atividades administrativas voltadas às finanças, contabilidade pública, planejamento e controle interno, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECIFICO Ciências Econômicas ou Economia ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle de atividades administrativas voltadas às finanças, economia, planejamento e controle interno, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
-
-Palácio Senador Hélio Campos - Praça do Centro CMco - Centro - BoaVista - Roraima - Brasil - CEP 6' oovraoDE Roraima .TelS" L095,A23:,.663/ ^ 979' 623-1410 - Fax: (095) 623-2410 Ldrv-2- 13/08/03 08:46:58 Cuidando de t\*\*J
 
 2S>.
 
@@ -673,8 +639,6 @@ REQUISITOS PARA INGRESSO ESCOLARTOADE Educação Superior, com registro profissi
 
 CARGO liÉWÉÉl • mm PADRAO/REF ll-E NÍVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECÍFICO [Medicina Veterinária. ÃTRD3UIÇ0ES GENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas à ciência, à extensão, à saúde, ao bem-estar social e à produção na área de medicina veterinária, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
 
-Palácio Senador Hélio Campos- Praça do Centro Cfvlco -Centro - Boa Vista - Roraima - Brasil -CEP 69.301 -380 eoVERNOBEMRAiMA ^ LW?1623-1 °63/623-1979/623-1410 - Fax: (095)623-2410 Ldrv-2- 13/08/03 08:46:58 CitiJanJo Jg wrJ
-
 ss
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECÍFICO Nutrição ATRIBUIÇÕES GENÉRICAS" Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas à ciência, à extensão, à saúde e ao bem-estar social na área de nutrição, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
@@ -700,8 +664,6 @@ REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior. CURSO ESPECIFICO Secr
 REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior. CURSO ESPECD7ICO | Ciências Sociais ou Sociologia. ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas à ciência, à extensão, à saúde e ao bem-estar social na área da sociologia, respeitada, a formação e legislação profissional e os regulamentos do Serviço.
 
 CARGO mmm I PADRAO/REF ll-E NTVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior. CURSO ESPECÍFICO | Pedagogia com habilitação em Supervisão Escolar. ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas à supervisão escolar, área da educação, respeitada a formação, a legislação profissional e osregulamentos do Serviço.
-
-Palácio Senador Hélio Campos - Praça do Centro CMco - Centro - BoaVista - Roraima- Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO BE RORAIMA Ldrv-2- 13/08/03 08:46:58 CmAanaa Ao vucS
 
 &
 
@@ -733,8 +695,6 @@ padrão/reF 6-F NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARTOADE Ensino médio c
 
 REQUISITOS PARA INGRESSO ESCOLARTOADE Ensino médio completo. CURSO ESPECIFICO Auxiliar de enfermagem. ATRD3UIÇÕES GENÉRICAS" Executar ou auxiliar a execução detarefas e trabalhos relacionados com asatividades-meio e asatividades-fim do órgão de lotação, entre elas aatenção aos idosos, respeitada aformação eos regulamentos do serviço.
 
-Palácio Senador Hélio Campos - Praça do CentroCMco- Centro- Boa Vista - Roraima - Brasil CEP 69.301-380 âOVEKNOMRORAiMA Tels" (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 ,,.. .•-; Ldrv-2- 14/08/03 12:45:57 Lutaando de vucÃ
-
 SH
 
 Continuação da Tabela anterior.
@@ -749,8 +709,6 @@ CARGO mmÊÊmÊmmsÊÊsmsm padraq/ref 6-A NTVEL CNM REQUISITOS PARA INGRESSO ESC
 
 CARGO I1I1IM PADRÃO/REF NTVEL CNM REQUISITOS PARA INGRESSO ESCOLARTOADE Ensino médio completo. CURSO ESPECÍFICO |Técnico em Eletrotécnica ou equivalente ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e atividades-fim do órgão de lotação, respeitada a formação, as normas técnicas, a legislação profissional e os regulamentos do Serviço.
 
-Palácio Senador Hélio Campos - Praça do CentroCívico - Centro - Boa Vista - Roraima- Brasil - CEP 69.301-380 OOVERNO DE RORAiMA Ldrv-2- <>??\*MO's?.y™}?\* ^ (095)13/08/03 623°663/ 623°979/ 623'1 41° " FQX: l095' °23-2410 08:46:58 CitiJando da uutif
-
 Continuação da Tabela anterior.
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino médio completo. CURSO ESPECD7ICO | Curso Técnico ou Profissionalizante em Programação ATRIBUIÇÕES GENÉRICAS Executar, ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, nas áreas de informática e computação, incluídas as atividades de desenvolvimento de programas, digitação, identificação de falhas nos sistemas, de verificação das condições de operação dos computadores, respeitados as normas técnicas e os regulamentos do Serviço.
@@ -762,8 +720,6 @@ REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino médio completo. CURSO ESPECIFICO |
 REQUISITOS PARA INGRESSO ESCOLARTOADE Ensino médio completo. CURSO ESPECIFICO |Técnico em Agrimensura. ATRIBUIÇÕES GENÉRICAS" Executar, ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, respeitada a formação, as normas técnicas, a legislação profissional e os regulamentos do Serviço.
 
 — PADRAO/REF 6-A NTVEL CNM REQUISITOS PARA INGRESSO ESCOLARTOADE Ensino médio completo. CURSO ESPECIFICO Técnico Agrícola ou Técnico em Agropecuária ATRIBUIÇÕES GENÉRICAS" Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, respeitada aformação, alegislação profissional eos regulamentos do Serviço.
-
-Palácio Senador Hélio Campos - Praça do Centro CMco -Centro - BoaVista - Roraima - Brasil - CEP 69.301 -380 OOVERNOceroraima TelS" P5) ó23-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Ldrv-2- 13/08/03 08:46:58 Cuidando Je vaca
 
 .?/
 
@@ -778,8 +734,6 @@ REQUISITOS PARA INGRESSO ESCOLARTOADE Ensino médio completo. CURSO ESPECD7ICO T
 REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino médio completo. CURSO ESPECÍFICO Técnico em Enfermagem, com registro profissional. ATRIBUIÇÕES GENÉRICAS" Auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e atividades-fim dos órgãos e unidades de saúde, respeitada a área de formação, as normas técnicas e os regulamentos do Serviço.
 
 CARGO 1W Ml PADRÃO/REF I 6-A NTVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino médio completo. CURSO ESPECD7ICO Técnico emEstradas. ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execuçãode tarefas e trabalhos relacionados com as atividades-meioe atividades-fimdo órgão de lotação, respeitada a formação, as normas técnicas, a legislação profissional e os regulamentos do Serviço.
-
-Palácio Senador HélioCampos - Praça do Centro CMco - Centro - Boa Vista - Roraima - Brasil - CEP69!301 -380 Tels.: (095)623-1663/623-1979/623-1410-Fax: (095)623-2410
 
 Ldrv-2- 13/08/03 09:16:13 CuiAanAo Ao nn4
 
@@ -796,8 +750,6 @@ REQUISITOS PARA INGRESSO ESCOLARTOADE Ensino médio completo. CURSO ESPECPICO | 
 PADRÃO/REF 6-A NTVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino médio completo. CURSO ESPECD7ICO Técnico ou profissionalizante em refrigeração ATRIBUIÇÕES GENÉRICAS" Executar, ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão delotação, respeitada a formação, asnormas técnicas, a legislação profissional e osregulamentos do Serviço.
 
 REQUISITOS PARA INGRESSO ESCOLARTOADE Ensino médio completo. CURSO ESPECIFICO Técnico em Secretariado. ATRIBUIÇÕES GENÉRICAS" Acompanhamento e controle das atividades da Administração em nível de técnico em secretariado, redação de textos, controle deagendas e arquivos, respeitada a formação, a legislação profissional e os regulamentos doserviço.
-
-Palácio Senador Hélio Campos- Praça do Centro CMco - Centro - Boa Vista - Roraima - Brasil -CEP 69.301 -380 oovebnoDEBOBai»a TelS" (095) 623"1663/ 623'1979' °23-'\*10- Fax: (095) 623-2410 íllí^.™!»!!!\* Ldrv-2- 13/08/03 08:46:58 Cuidando da sm-J
 
 Continuação da Tabela anterior.
 
@@ -828,8 +780,6 @@ REQUISITOS PARA INGRESSO ESCOLARTOADE Ensino fundamental completo,
 ATRIBUIÇÕES GENÉRICAS" Auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e atividades-fim dos órgãos de lotação ou unidades de saúde, respeitadas as normas técnicas e os regulamentos do Serviço.
 
 CARGO ]HH^^HI^^nnH^9UEiâí>ii£õ^ 1-A NÍVEL CNB REQUISITOS PARA INGRESSO ESCOLARTOADE Alfabetizado. CURSO ESPECIFICO ATRIBUIÇÕES GENÉRICAS Execução de tarefas de baixa complexidade que exijam habilidade motora e médio esforço físico de apoio às atividades administrativas nas áreas de copa, limpeza, vigilância e jardinagem, em conformidade com os regulamentos do Serviço.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 oüvssnomRoraima Teb" (095) 623-,é43/ 623-1979/ 623-1410- Fax: (095) 623-2410 Ldrv-2- 14/08/03 12:45:57 Cuidando Ae vaca
 
 Continuação da Tabela anterior.. CARGO WÊÊmWmmmÊsm mm&m&m — I PADRÃO/REF |~TÃ NTVEL CNB REQUISITOS PARA INGRESSO
 
@@ -871,8 +821,6 @@ ANEXOm TABELA FINANCEIRA, COMPOSTA PELOS VENCIMENTOS BÁSICOS DOS CARGOS DO QUAD
 
 REFERÊNCIA A n \*-• D U r m msmm í 400,00 408,00 416,16 424,48 432,97 441,63 450,46 2 459,47 468,66 478,04 487,60 497,35 507,30 517,44 3 527,79 538,35 549,11 560,10 571,30 582,72 594,38 4 606,27 618,39 630,76 643,37 656,24 669,37 682,75 5 696,41 710,34 724,54 739,04 753,82 768,89 784,27 6 799,96 815,95 832,27 848,92 865,90 883,22 900,88 7 918,90 937,28 956,02 975,14 994,64 1.014,54 1.034,83 8 1.055,52 1.076,64 1.098,17 1.120,13 1.142,53 1.165,38 1.188,69 9 1.212,47 1.236,72 1.261,45 1.286,68 1.312,41 1.338,66 1.365,43 10 1.392,74 1.420,60 1.449,01 1.477,99 1.507,55 1.537,70 1.568,45 11 1.599,82 1.631,82 1.664,46 1.697,75 1.731,70 1.766,33 1.801,66 12 1.837,69 1.874,45 1.911,94 1.950,18 1.989,18 2.028,96 2.069,54 13 2.110,93 2.153,15 2.196,21 2.240,14 2.284,94 2.330,64 2.377,25 14 2.424,80 2.473,29 2.522,76 2.573,22 2.624,68 2.677,17 2.730,72 15 2.785,33 2.841,04 2.897,86 2.955,82 3.014,93 3.075,23 3.136,74 16 3.199,47 3.263,46 3.328,73 3.395,30 3.463,21 3.532,47 3.603,12 17 3.675,19 3.748,69 3.823,66 3.900,14 3.978,14 4.057,70 4.138,86 18 4.221,63 4.306,07 4.392,19 4.480,03 4.569,63 4.661,02 4.754,24 19 4.849,33 4.946,32 5.045,24 5.146,15 5.249,07 5.354,05 5.461,13
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP 69301-380 ÔOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 Ldrv-2- 14/08/03 12:45:57 Cuidando da nr\*ii
-
 LEI N° 392 DE 14 DE AGOSTO DE 2003.
 
 ANEXO IV QUADRO DE AMPLITUDE COMPOSTO PELO PADRÃO E REFERÊNCIAS INICIAIS E FINAIS
@@ -880,8 +828,6 @@ ANEXO IV QUADRO DE AMPLITUDE COMPOSTO PELO PADRÃO E REFERÊNCIAS INICIAIS E FIN
 TABELAI CARGOS DE EDUCAÇÃO SUPERIOR
 
 AMPLITUDE AMPLITUDE CARGO CARGO INICIAL FINAL INICIAL FINAL Administrador ll-E 14-D Fonoaudiólogo ll-E 14-D Analista de Recursos Humanos ll-E 14-D Geógrafo ll-E 14-D Analista de Sistemas ll-E 14-D Geólogo ll-E 14-D Analista de Suporte ll-E 14-D Historiador ll-E 14-D Analista Educacional ll-E 14-D Matemático ll-E 14-D Analista em Comunicação Social ll-E 14-D Médico 16-C 19-B Analista Técnico Administrativo ll-E 14-D Médico Veterinário ll-E 14-D Analista Técnico-Jurídico ll-E 14-D Nutricionista ll-E 14-D Analista Técnico em Turismo ll-E 14-D Cirurgião Dentista 12-C 15-B Antropólogo ll-E 14-D Psicólogo ll-E 14-D Arquiteto ll-E 14-D Químico ll-E 14-D Assistente Social ll-E 14-D Revisor ll-E 14-D Bibliotecário ll-E 14-D Sanitarista ll-E 14-D Biólogo ll-E 14-D Secretário-Executivo ll-E 14-D Biomédico ll-E 14-D Secretário-Executivo Bilingüe ll-E 14-D Bioquímico ll-E 14-D Sociólogo ll-E 14-D Contador ll-E 14-D Tecnólogo em Engenharia 11-C 14-B Economista ll-E 14-D Tecnólogo em Radiologia 11-C 14-B Enfermeiro 12-C 15-B Terapeuta Ocupacional ll-E 14-D Engenheiro ll-E 14-D Zootecnista ll-E 14-D
-
-Palácio Senador Hélio Campos -Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69 301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Ldrv-2- 14/08/0312:45:57 CufJonAo Ao MMTÍ
 
 tt
 

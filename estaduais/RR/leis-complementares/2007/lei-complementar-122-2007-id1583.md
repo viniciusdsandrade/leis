@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N® 122 DE 10 DE JULHO DE 2007
 
 ^'Altera dispositivos da Lei Delegada n" 17, de 13 de fevereiro de 2003, que dispõe sobre a reestruturação do Gabinete Militar do Governo do Estado de Roraima, transformando-o em Casa Militar, por força da Lei n° 499, de 19 de julho de 2005, e dá outras cja tSZí CSCI
@@ -47,10 +45,6 @@ I - será considerado vôo noturno aquele realizado entre as 18h do dia em curso
 
 § 4® O adicional de que nat^^o parágrafo anterior somente será devido se o ocupante do cargo de (^manoMe Coordenador Operacional do Transporte Aéreo for exercido por um piloto deM^nave.
 
-Praça do Centro Cívico s/n®• CEP: 69.301-380 • Vista-RR - Brasil PABX: 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 **Art. 2°** Esta Lei Complementar entra em vigor na data da publicação.
 
 **Art. 3°** Revogam-se as disposições em contrário.
@@ -58,5 +52,3 @@ Praça do Centro Cívico s/n®• CEP: 69.301-380 • Vista-RR - Brasil PABX: 36
 Palácio Senador Hélio Campos/RR, 10^ de j ulho de 2007.
 
 OTTOMAR DE SOUSA^NTO Governador do Estado de^oraima
-
-Praça do Centro Cívico s/n® • CEP; 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax; 0\*\*(95) 3623-2344/3623-9945

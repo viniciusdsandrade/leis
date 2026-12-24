@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GABINETE DO GOVERNADOR
-
 LEI N° 204 de 12 de Junho de 1998.
 
 'Dispõe sobre a obrigatoriedade dos hospitais públicos e particulares notificarem os casos de morte cerebral à Secretaria de Estado da Saúde e dá outras providências."
@@ -38,5 +36,3 @@ Art. Io - Os hospitais públicos e particulares, situados no Estado de Roraima, 
 Palácio Senadorüélíó"Campòlv RR, 12 de Junho de 1998.
 
 Govemadorydo Estado de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

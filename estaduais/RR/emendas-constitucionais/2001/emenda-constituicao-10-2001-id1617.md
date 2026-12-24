@@ -44,5 +44,3 @@ títulos a ser realizado simultaneamente ao certame destinado ao preenchimento d
 Dep. JALSER Io
 
 Dep. VERA "TÜE1 2-J-Secretáriír
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 623-1516 - Telefax: (95) 623-0033 CEP: 69301-380 Boa Vista Roraima Brasil

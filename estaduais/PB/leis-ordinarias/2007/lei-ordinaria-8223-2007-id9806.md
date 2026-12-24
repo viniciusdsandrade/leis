@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta W LEI foi publicada nq DOiz .. nesta Data , .At ~·~ :;,\_ - ; -- ·~.S<1 ~ r Ge~ncia Executiva de Reg~ó-~tOSe- • ESTADO DA PARAÍB;eg•slaçao da Casa Civil do Governador
-
-LEI N• 8.223 ,DE 16 DE MAIO DE2007
+LEI Nº 8.223, DE 16 DE MAIO DE 2007.
 
 Dispõe sobre a criação de órgãos e cargos na estrutura do Tribunal de Justiça da Paraíba e dá outras providências.
 

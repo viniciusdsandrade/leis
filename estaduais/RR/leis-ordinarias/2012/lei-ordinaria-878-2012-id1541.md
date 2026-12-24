@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Wfl / RÜRfllHA 13-DEZ-2812 08:59 681024 2/3
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 878 DE 12 DE DEZEMBRO DE 2012
 
 "Altera dispositivos da Lei n° 017, de 25 de junho de 1992, que dispõe sobre a composição e organização do Conselho Estadual de Saúde."
@@ -82,8 +80,6 @@ l) 01 (um) representante da Central Única dos Trabalhadores - CUT;
 m) 01 (um) representante do Conselho Estadual dos Deficientes ". (NR)
 
 Fone/Fax: (95) 2121-7926 / 2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 2o** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário, especialmente a Lei n° 079, de 12 de setembro de 1994.
 

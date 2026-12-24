@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN°704 DE 15 DE JANEIRO DE 2009.
 
 "Autoriza o Poder Executivo Estadual à permuta de imóveis entre o Estado (Polícia Militar de mm «0 1S Roraima) e a Congregação Cristã no Brasil e dá outras providências."
@@ -34,5 +32,3 @@ Art 3o Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 15 de janeiro de 2009.
 
 JOSÉDEANC J> TA JÚNIOR Governador do Estddo de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930

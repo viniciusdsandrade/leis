@@ -65,8 +65,6 @@ r) Vereador Thiago Coelho Fogaça;
 
 s) Vereador Thiago Duarte Saraiva.
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASSEMBLEIA LEGISLATIVA ESTADO Roraima Roraima ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativa
 
 Il - Câmara Municipal de Caracaraí
@@ -130,8 +128,6 @@ h) Vereador Kauan Souza de Oliveira;
 j) Vereador Radamés Pereira de Melo;
 
 k) Vereador Valdenir Soares Alves.
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima Assembleia Legislativa → O Pato dos to
 
@@ -197,8 +193,6 @@ VIII - Câmara Municipal do Caroebe
 
 a) Vereadora Ivonilde da Silva Nascimento;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASPARLAZA LEGAL ATIVA DO ESTADO DE RECKANA E Roraima Roraima
 
 b) Vereadora Regiane Aparecida da Silva Schumar;
@@ -262,8 +256,6 @@ c) Vereador Eraldo Nunes Mendes;
 d) Vereador Júlio César Carvalho de Oliveira Júnior;
 
 e) Vereador Leandro Nascimento da Silva;
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
 
 ASSEMBLEMA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima
 
@@ -329,8 +321,6 @@ b) Vereadora Janielly Salazar Pontes;
 
 c) Vereador Fagner de Matos;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/ ..
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima Assembleia Legislativa
 
 d) Vereador Benilson Freitas Moreira;
@@ -374,5 +364,3 @@ Palácio Antônio Augusto Martins, 30 de setembro de 2025.
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

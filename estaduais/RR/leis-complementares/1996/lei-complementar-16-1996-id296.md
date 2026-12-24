@@ -82,5 +82,3 @@ II - REVOGADO
 Palácio Senador Hélio RR, 19 de abril de 1996.
 
 NE CDO s Governado .. Estado de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima -Brasil - CEP 69.301-970 Tels.: 095-623-1603.623-1979. 623-1410 -FAX: 095-623-2440

@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesta Data, 2E1 64
-
-Gerência Executiva da Registro de Atos o
-
-EMBORA ESLATIVA Legislação da Casa Civil do Governador
-
-LEIN" 9.356 , DE 19 DE ABRIL DE 2011
+LEI Nº 9.356, DE 19 DE ABRIL DE 2011.
 
 AUTORIA: PODER EXECUTIVO
 

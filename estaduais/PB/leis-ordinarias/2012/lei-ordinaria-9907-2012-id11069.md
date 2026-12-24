@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-.... - •• , •• - . """1"-..,. ... "',",'IUV~ 111 ' -.lI, '1V ... V~'Q
+LEI Nº 9.907, DE 10 DE OUTUBRO DE 2012.
 
-LEI foi publlcadé] no DO~, Nesta Deta, LJ,Q\_.. 1G).c:f/:l. .\ r { ",.. / .. o.. ().M Vi 0\ ..>C.\ Gerência Executiva da RegiSt;õdã·;~·.v. -ã Leglalaçllo da Casa Civil do Governador
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epltécio Pessoa
-
-LEI N° 9.907 DE 10 DE OUTUBRO DE 2012 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre o tempo máximo de espera para atendimento dos consumidores nos caixas de supermercados e hipermercados instalados no Estado da Paraíba, e dá outras providências.
 

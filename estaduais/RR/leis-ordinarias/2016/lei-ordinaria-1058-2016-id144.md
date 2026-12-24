@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1058 DE 2 DE J^HÒ DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Fundo Especial do Poder Judiciário do Estado de Roraima, Crédito Suplementar por Excesso de Arrecadação, no valor global de RS 2.616.000,00 (dois milhões, seiscentos e dezesseis mil reais), para os fins que especifica.
@@ -74,5 +72,3 @@ CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00)
 10.00.00.00 Receitas Correntes 2.616.000,00 11.00.00.00 Receitas Tributárias 2.616.000,00 11.20.00.00 Taxas 2.616.000,00 11.22.00.00 Taxa pela Prestação de Serviços 2.616.000,00 2.616.000,00
 
 Total 2.616.000,00
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinetc (agabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

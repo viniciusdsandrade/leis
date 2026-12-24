@@ -19,8 +19,6 @@ f - — 4
 
 X^J,
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 383 DE 04 DE JULHO DE 2003.
 
 Abre ao Orçamento Fiscal do Estado, em s favor da Secretaria de Estado do b Desenvolvimento Econômico, crédito g especial no valor global de RS 3.180.870,00 S (três milhões, cento e oitenta mil, oitocentos g esetenta reais), para os fins que especifica. §
@@ -38,8 +36,6 @@ Art 3o Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos - RR, 04 de julho de 2003.
 
 FRANCISCO FLAMARK PORTELA Governador do e Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista • Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/623-1410-Fax: (095) 623-2410 OOVHNO Dí RORAIMA Idrv- 7/4/03 10:54:09 AM
 
 SECRETARIA DE ESTADO DO PLANEJAMENTO EORÇAMENTO EXERCÍCIO: 2003
 

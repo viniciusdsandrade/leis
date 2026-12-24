@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devrdos fins. Que esta
+LEI Nº 9.625, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE ,
-
-Ger6ncla executiva de Regl8tro de Aios e lOGiolll9lo da Ca.. Civil do Go.emadof
-
-ESTADO DA PARAiBA
-
-LE! N° 9,625 , DE 27 DE DEZEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Institui o Código Estadual de Proteção Coutra Incêndio, Explosão e Controle de Pânico e dá outras providências.
 

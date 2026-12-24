@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. Que esta
+LEI Nº 9.502, DE 14 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no Do':':. N.... Dal •• ft,.Ltf-\_\_ '29 a ( >R4Gi.. LI h: 0lC\~;-;~~ ~ ..,",\_. \_\_ ,~ Gerênct. Executiva de Registro de At0~; " LegiIIaçIo da Casa Civil do GovõJrnador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.502 , DE 14 DE NOVEMBRO DE 2011 AUTORIA: DEPTUADO VITUARIANO DE ABREU
+AUTORIA: DEPTUADO VITUARIANO DE ABREU
 
 Denomina de Antônio Pereira de Sousa a Escola Estadual de Ensino Fundamental, localizada no Sítio Riacho do Meio, no Município de Cajazeiras, neste Estado.
 

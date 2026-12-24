@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devIdos trns, que esta
+LEI Nº 9.613, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE , Nesta Da~ ~ ,1" .1 J..1!?f/. ./:1(; A ," r u C ~::éÁ < - Gerência Executiva de Registro de Atos a Legislação da Casa Civil do GO\lernador
-
-ESTADO DA PARAisA
-
-LEI N" 9.613 , DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ARNALDO MONTEIRO
+AUTORIA: DEPUTADO ARNALDO MONTEIRO
 
 Institui a Semana Estadual do Autismo, e dá outras providências.
 

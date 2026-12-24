@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.758, DE 27 DE DEZEMBRO DE 2022.
 
 Institui o Dia Estadual da Perícia Oficial de Natureza Criminal no âmbito do Estado de Roraima.
@@ -42,9 +38,5 @@ sei. Documento assinado eletronicamente por Antonio Denarium,
 Governador do Estado de Roraima, em 27/12/2022, às 12:35, assinatura eletrónica
 
 conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7185163 e o código CRC E5EB9001.
-
-13101.0004304/2022.19 7278581V2
 
 C5/ 42104 nnmaanam0so 10ina 1

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 /
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
-
 a
 
 LEIN2 267 de 02 de agosto de 2000.
@@ -57,8 +55,6 @@ Art 2o Em consonância com o Art. 112 da Constituição Estadual, as Metas e as 
 
 ÀÃÀÂ GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O fàttxtr 6 acftt\*
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 capítulo n DA ORGANIZAÇÃO E ESTRUTURA DOS ORÇAMENTOS
 
 **Art. 3o** Para efeito desta Lei, entende-se por:
@@ -88,8 +84,6 @@ IV - investimentos;
 V - inversões financeiras, incluídas quaisquer despesas referentes à constituição ou aumento de capital de empresas; e
 
 AAÀA GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/623-1979/ 623-1410- Fax: (095) 623-2410
-
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 VI - amortização da dívida.
 
@@ -127,8 +121,6 @@ III - resumo da receita dos orçamentos fiscal e da seguridade social, por categ
 
 Khhn GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 DE RORAIMA Tels.: (095) 623.1663/623-1979/623-1410- Fax: (095) 623-2410
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 IV - resumo das despesas dos orçamentos, fiscal e da seguridade social, por categoria econômica e origem dos recursos;
 
 V - receita e despesa dos orçamentos fiscal e da seguridade social, conforme Anexo I da Lei 4.320 de 1964 e suas alterações;
@@ -156,8 +148,6 @@ Art 8o No Projeto de Lei Orçamentária para o exercício de 2001, as receitas e
 § Io Os valores expressos, na forma deste artigo, poderão ser atualizados na Lei Orçamentária, antes do início da execução orçamentária ou no seu decorrer, com base na variação do índice Geral de Preços - Disponibilidade Interna, da Fundação Getúlio Vargas,, apurada no período depois de 30 de junho de 2000 e antes de 1°de janeiro de 2001.
 
 Kkkn GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos • Praça do Centro Cívico - Centro - Boa Vista • Roraima • Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095)623-2410
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **§ 2°** Para efeito do disposto no parágrafo anterior, a correção dos referidos valores fica limitadaà atualização monetária e ao crescimento positivo da receita no mesmo período.
 
@@ -187,8 +177,6 @@ Art 13. As receitas vinculadas e as diretamente arrecadadas por órgãos, fundos
 
 Kkhh GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista • Roraima - Brasil - CEP69.301-380 DE RORAIMA Teb.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
-
 Art 14. Os recursos para compor a contrapartida de empréstimos internos e externos e para o pagamento de sinal, amortização, juros e outros encargos, observados os cronogramas financeiros das respectivas operações, não poderão ter destinação diversa das referidas finalidades, exceto se comprovado documentalmente erro na fixação desses recursos.
 
 **Parágrafo único.** Excetua-se do disposto neste artigo a destinação, mediante a abertura de crédito adicional com prévia autorização legislativa, de recursos de contrapartida para a cobertura de despesas com pessoal e encargos sociais, sempre que for evidenciado a impossibilidade da sua aplicação original.
@@ -208,8 +196,6 @@ Art 16. As emendas ao Projeto de Lei Orçamentária Anual devem estar em conform
 Art 18. As descentralizações e transferências de recursos do Estado, consignadas na Lei Orçamentária Anual, para os municípios, a qualquer título, inclusive auxílios financeiros e contribuições, serão realizados exclusivamente mediante convênio, acordo, ajuste ou outros instrumentos congêneres, ressalvadas aquelas decorrentes de recursos originários da repartição de receitas previstas em legislação específica, de repartições de receitas tributárias, de operações de crédito externas e das destinadas a atender estado de calamidade pública
 
 Kkkn GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 legalmente reconhecido, e dependerão da comprovação por parte da unidade beneficiada, no ato da assinatura do instrumento original, de que:
 
@@ -237,8 +223,6 @@ Art 19. É vedada a inclusão, na Lei Orçamentária Anual e em seus créditos a
 
 kkkk GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 DERORA1MA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095)623-2410
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Art. 21.** O Poder Judiciário, sem prejuízo do envio das relações dos dados cadastrais dos precatórios aos órgãos ou entidades devedoras, encaminhará à Secretaria de Estado do Planejamento, Indústria e Comércio a relação dos débitos constantes de precatórios judiciários a serem incluídos na proposta orçamentária de 2001, conforme determina o Art. 100, § Io, da Constituição Federal, discriminada por órgão da administração direta, autarquias e fundações, e por grupo de despesas, conforme detalhamento constante do Art. 4o desta Lei, especificando:
 
 I - número do processo;
@@ -264,8 +248,6 @@ Art 23. A proposta orçamentária destinará recursos específicos para os Poder
 **Art. 24.** O orçamento de investimento, previsto no Art. 112 da Constituição Estadual, na forma do Art. 165, § 5o, n, da Constituição Federal, será apresentado para cada empresa em que o Estado, direta ou indiretamente, detenha a maioria do capital social com direito a voto.
 
 kkkk GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 § Io Para efeito dacompatibilidade da programação orçamentária a que se refere este artigo com a Lei n° 6.404, de 15 de dezembro de 1976, serão considerados investimentos as despesas com aquisição do ativo imobilizado, excetuados as relativas à aquisição de bens para arrendamento mercantil.
 
@@ -319,8 +301,6 @@ X;'/i • ••-• '.--•.. ;..(
 
 ira: owasvoa A>Yi!AS303 50
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 III - o estímulo à criação de emprego e ampliação da oferta de produtos de consumo popular, mediante o apoio à expansão e ao desenvolvimento das micro, pequenas e médias empresas e ao agente autônomo, deconformidade com a Lei Estadual n° 124, de26 de março de 1996;
 
 IV - a promoção e o desenvolvimento da indústria com ênfase à capacitação tecnológica, à melhoria da competitividade e à geração de emprego;
@@ -351,8 +331,6 @@ Art 34. A concessão ou ampliação de incentivo, isenção ou benefício de nat
 
 kkkk GABINETE DO GOVERNADOR OOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 «•ORAIMA Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 CAPITULO vni DAS DISPOSIÇÕES FINAIS
 
 **Art. 35.** São vedados quaisquer procedimentos pelos ordenadores de despesa no âmbito dos sistemas de orçamento, programação financeira e contabilidade, que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de dotação orçamentária.
@@ -379,8 +357,6 @@ III - pagamento do serviço da dívida; ///
 
 kkkk GABINETE DO GOVERNADOR GOVERNO PalácioSenador HélioCampos - Praça do Centro Cívico - Centro - BoaVista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095)623-2410
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 IV- pagamento de bolsa de estudo;
 
 V - transferências constitucionais a Municípios;
@@ -405,15 +381,11 @@ NElJDO^IBgSQ^^08 jvernador doEstado de Roraima
 
 kkkk GOVERNO GABINETE DO GOVERNADOR Polócio Senador Hélio Campos - Praça do Contra Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 & /tOZüuré- açu\*
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 serem revistos em função da própria trajetória do endividamento e das variáveis que o determinam.
 
 O Estado de Roraima, no período 1996-1997, apresentou resultado primário negativo, porém decrescente, em suas contas públicas. Em 1998, o resultado primário importou em um superávit de R$ 16 milhões, superando os R$ 5 milhões acordados no Programa de Ajuste Fiscal, em 1999 foi atingido o superávit primário de R$ 21 milhões, superior aos R$ 16 milhões projetados, obtendo aumento principalmente nas transferências do Governo Federal. Os esforços de ajuste fiscal e financeiro desenvolvidos pelo Governo Estadual, são movidos pelo objetivo de assegurar um atendimento adequado das demandas da população a longo prazo, ao mesmo tempo em que contribuem para a manutenção do equilíbrio macroeconômico do Estado no curto prazo. Nesse sentido, o Governo do Estado de Roraima continuará trabalhando para a reestruturação das contas públicas objetivando o equilíbrio entre receitas e despesas.
 
 kkkk GOVERNO GABINETE DO GOVERNADOR Polócio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP DE RORAIMA 69.301-380 OAs» 6^ Teb . (qo5j 623.1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ANEXO DE METAS FISCAIS II
 
@@ -432,8 +404,6 @@ U-DESPESA TOTAL 523.358.575 573.701.978 620.691.497
 in -RESULTADO PRIMÁRIO 35.000.000 40.000.000 45.000.000
 
 kkkk GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP OE RORAIMA 69.301-380 O âw 6«f- Te|s . jqojj 623.,663/623-1979/ 623-1410 - Fax: (095) 623-2410
-
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ANEXO DE METAS FISCAIS UI
 

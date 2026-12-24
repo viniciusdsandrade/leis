@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.780, DE 16 DE JANEIRO DE 2023. Institui ações de enfrentamento ao feminicídio no âmbito do estado de Roraima.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -93,8 +91,4 @@ X - oferta às mulheres em situação de violência e sobreviventes de feminicí
 
 XI - criação de indicadores de avaliação das políticas públicas de enfrentamento às violências contra as mulheres e feminicídios no estado de Roraima.
 
-**Art. 5°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura eletrônica 14:49, conforme Art. 59, XIII, 'b", do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7392399 e o código CRC 4EA40138. SEI 13101.0000027/2023.56 / pg. 4
-
-13101.0000027/2023.56 7438574v4
-
-Lei Ordinaria CASA CIVIL/DATL/LEGISLATIVO 7438574 SEI 13101.0000027/2023.56 / pg. 5
+**Art. 5°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura eletrônica 14:49, conforme Art. 59, XIII, 'b", do Decreto Nº 27.971-E/2019. SEI 13101.0000027/2023.56 / pg. 4

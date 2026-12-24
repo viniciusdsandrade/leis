@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEL foi publicada no DOE, neuta Data
-
-24/4 22009 5
-
-Gerência Erecurva de Reto de Ator e Lerastado de Cam Ovar mind\*
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.973 «DE 23 DE novembro DE 2009.
+LEI Nº 8.973, DE 23 DE NOVEMBRO DE 2009.
 
 Autoriza o Poder Exccutivo da Paraíba a contratar operação de crédito externo com o FIDA - Fundo Internacional de Desenvolvimento no valor de até USS
 

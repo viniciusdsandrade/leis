@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-16042090E, neste Date P/ Trene Geendie Erowetiva de Regis 03 /ne 5 Legislarão da Caso Ori do Govemador
-
-ESTADO DA PARAIBA
-
-LEI N° 8.770 DE 15 DE ABRIL DE 2009.
+LEI Nº 8.770, DE 15 DE ABRIL DE 2009.
 
 Reconhece de Utilidade Pública a Associação do Assentamento da Fazenda Riachão ASFAR, localizada no Município de São José dos Ramos, neste Estado.
 

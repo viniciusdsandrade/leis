@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 367 DE 28 DE JANEIRO DE 2003
 
 "Cria o Programa de Incentivo à Apicultura do Estado de Roraima - PROMEL - e dá outras providências."

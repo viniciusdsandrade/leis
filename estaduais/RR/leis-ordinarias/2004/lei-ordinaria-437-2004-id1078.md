@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ^\^-^~JÍ-
 
-GOVERNO DE RORAIMA "AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 437 DE 01 DE Junho DE 2004.
 
 Torna obrigatório o uso do Receituário Agronômico para o g Estado de Roraima e dá outras 29

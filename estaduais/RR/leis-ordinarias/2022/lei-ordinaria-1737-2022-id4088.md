@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazõnia: património dos brasileiros
-
 LEI Ng 1.737, DE 24 DE NOVEMBRODE 2022
 
 Institui, no Calendário de Eventos do Estado de Roraima. a campanha Março Roxo.
@@ -42,8 +40,6 @@ Documento assinado eletronicamente por Antonio Denarium, 8 Governador do Estado 
 {''"j\ (= /\ f"''-lv'ê Ê /Í"'} Ã.'l"$ /: {=f":$4=! A "i":v'f'»l ê\'Íli-7'')KÍI q.=1 4 Qqn'} flf\Í'\'êonq/'lÍ\'lQ 'jy /
 
 A autenticidadedo documento pode ser conferida no endereço informando o código verificador 6959861 e o código CRCD9F89EC8.
-
-13101.0003983/2022.17 6972250v2
 
 f"'! }« .-{
 

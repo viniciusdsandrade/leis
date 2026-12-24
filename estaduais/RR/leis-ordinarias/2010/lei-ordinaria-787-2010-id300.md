@@ -43,8 +43,6 @@ Art. 5" Ato do Poder Executivo Estadual fixará o número de famílias a serem
 
 contempladas, os termos a serem assinados, bem como a forma de entrega e o período a ser cumprido noA) uso dos equipamentos.
 
-Praça do Centro Cívico s/n°- Cenlro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 **Art. 6°** Não poderão ser contemplados com o presente programa aqueles que já sejam possuidores de equipamentos de informática e que tenham renda mensal superior a 03 (três) salários mínimos mensais.
 
 Art. 7" As despesas decorrentes da aplicação da presente Lei correrão à conta da dotação orçamentária do SETRABES - Assistência Social Geral.
@@ -54,5 +52,3 @@ Art. 7" As despesas decorrentes da aplicação da presente Lei correrão à cont
 Palácio Senador Hélio Campos/RR, 15 de setembro de 2010.
 
 JOSÉ DE ANCHÍETA JÚNIOR Governador do Estado tle Roraima
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil

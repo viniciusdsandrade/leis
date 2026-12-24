@@ -157,10 +157,6 @@ IX - as administradoras de shopping center, de centro comercial ou assemelhado, 
 
 X - as administradoras de cartão de crédito ou de débito, em relação às operações ou prestações realizadas pelos estabelecimentos de contribuintes, cujos pagamentos^ seja^r^eitos por meio de seus sistemas de crédito, débito ou similares." (AC)
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 XIII - fica revogado o §2° do art. 51.
 
 **Art. 2o** Esta Lei entra em vigor na data de sua publicação.

@@ -243,8 +243,6 @@ Lei Orçamentária, poderão ser atualizados na Lei Orçamentária, para preços
 
 h
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tek.: (095)623-1663/623-1979/623-1410-Fax: (095)623-2410 Slebb \_ lll. 23/7/2004 - 15:27:30 GOVERNO DE RORAtt
-
 0}
 
 **Parágrafo único.** Os valores constantes do anexo a que se refere o "caput" poderão ser atualizados em conformidade com o art. 12 desta Lei, se verificado que o comportamento das receitas e despesas e as metas de resultado primário indicam necessidade de revisão.
@@ -317,8 +315,6 @@ II- sejam vinculadas a organismos internacionais de natureza filantrópica, inst
 
 rff
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico . Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fai: (095)623-2410 \_ llebb - III - 23/7/2004 - 15:27:30 GOVERNO DE RORAU
-
 § Io Para habilitar-se ao recebimento de subvenções sociais, a entidade privada sem fins lucrativos deverá apresentar declaração de funcionamento regular nos últimos cinco anos, emitida no exercício de 2005 por três autoridades locais, e comprovante de regularidade do mandato de sua diretoria.
 
 § 2o É vedada a celebração de convênio, para fins deste artigo, com entidade que se encontre inadimplente em relação à prestação de contas referente a recursos recebidos da administração pública estadual.
@@ -338,8 +334,6 @@ Palácio Senador Hélio Campos - Praça do Centro Cívico . Centro - Boa Vista -
 **§ 2°** E vedada a realização de atos de gestão orçamentária, financeira e patrimonial no âmbito dos sistemas de orçamento, programação financeira e contabilidade, após o último dia útil do exercício, exceto para fins de apuração do resultado, os quais deverão ocorrer até o trigésimo dia de seu encerramento.
 
 \*
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista• Roraima - Brasil - CEP69.301 -3B0 IpW TeU.: (095)623-1663/623-1979/623-1410-Fa«: (095)623-2410 <mj>" ILebb - III - 23/7/2004 - 15:44:34 GOVERNO DE RORAU
 
 \0
 
@@ -374,8 +368,6 @@ I - certidão de trânsito em julgado dos embargos à execução; e
 II - certidão de que não tenham sido apostos embargos ou qualquer impugnação aos respectivos cálculos.
 
 § 3o Os precatórios judiciais não pagos durante a execução do orçamento em que houverem sido incluídos integram a dívida consolidada, para fins de aplicação dos limites. jf
-
-Palácio Senador Hélio Campos - Praça do Centro Chico - Centro - Boo Vista- Roraima - Brasil - CEP69.301-380 TeU.: (095)623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 . Itebb - III - 23/7/2004 - 15:44:34 GOVERNO DE RORA»
 
 w
 
@@ -444,8 +436,6 @@ III - decorrente da participação acionária do Estado;
 IV - oriundos de operações de crédito; e
 
 V - de outras fontes.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil - CEP69.301 -380 Tels.: (095) 623-1663/623-1979/ 623-1410- Fax: (095) 623-2410 iLebb - III- 23/7/2004 -15:44:34 R n u n t i n nc p o s a u
 
 **§ 4°** As empresas cuja programação conste integralmente no orçamento fiscal ou no orçamento da seguridade social, de acordo com o disposto no art. 4o desta Lei, não integrarão o orçamento de investimento das estatais.
 
@@ -533,8 +523,6 @@ CAPÍTULO VHI DAS DISPOSIÇÕES SOBRE ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA
 
 **Art. 46.** Em caso de necessidade, o Poder Executivo encaminhará à Assembléia Legislativa projeto de lei dispondo sobre alterações na legislação tributária estadual e incremento da receita, incluindo: jy
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista- Roraima - Brasil - CEP69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ILebb - III- 23/7/2004 - 15:44:34 GOVERNO DE RORAU
-
 Jé
 
 I - adaptação e ajustamento da legislação tributária às alterações na legislação federal e demais recomendações oriundas da União;
@@ -613,13 +601,9 @@ FRANCISCO FLAMAI IO PORTELA Governador do Estac o de Roraima
 
 VJ
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico -Centro - Boa Vista - Roraima - Brasil -CEP 69 301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 Mcp IV -28/07/2004 10:51:44 A ivra&m de imulur
-
 È'
 
 li -1 • >l"
-
-"AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
 
 ANEXO I METAS E PRIORIDADES
 
@@ -654,8 +638,6 @@ Ações Unid. Tipo 2005 Produto
 -•s>>
 
 Palácio Senador Hélio Compo» - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil - CEP 69.301 -380 governo DE RORAIMA Tels" (095) 623-,6°3' 623-1979/ 623-1410- Fax: (095) 623-2410 vlss I I iimsrui A- tauikir
-
-"AMAZÔNIA\* PATRIMÔNIO DOS BRASILEIROS"
 
 PROGRAMA: Atuação do Poder Judiciário —1 OBJETIVO: Garantir o Direito do cidadão aoacesso a um sistema judiciário ágil e eficiente PÚBLICO ALVO: População doEstado
 
@@ -767,8 +749,6 @@ PalácioSenodor Hélio Campos • Praça do Centro Cívico - Centro - Boa Vista 
 
 A---^
 
-"AMAZÔNIA\* PATRIMÔNIO DOS BRASILEIROS"
-
 PROGRAMA: Operações Especiais OBJETIVO: Em elaboração\* PÚBLICO ALVO: Órgãos e Entidades Públicas.
 
 Ações Unid. Tipo 2005 Produto
@@ -813,8 +793,6 @@ wlss III - .1 timtyvt de muiktr
 
 A—í£
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 PROGRAMA: Extinção e Liquidação de Entidades Públicas Estaduais OBJETIVO: Em elaboração\* PÚBLICO ALVO: Empresas em Extinção
 
 Ações Unid. Tipo 2005 Produto
@@ -851,11 +829,7 @@ Ações Unid. Tipo 2005 Produto
 
 => Coordenação de Gestão dos Instrumentos de Unidade AT 24 Relatório Elaborado Planejamento e Orçamento '••A
 
-Palácio SenadorHélio Campos - Praça do CentroCívico - Centro - BooVista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA ^".í095» 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 wlss I .1 coraçtm de tmutar
-
 rX.~--^u
-
-"AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
 
 PROGRAMA: Gestão do Planejamento Governamental OBJETIVO: Promover a gestão, o acompanhamento e a avaliação doPlanejamento Estadual PÚBLICO ALVO: Entidades daAdministração Publica Estadual
 
@@ -887,13 +861,7 @@ PROGRAMA: Gestãoda Logística de Transporte OBJETIVO: Otimizar o Gerenciamento 
 
 Ações Unid. Tipo 2005 Produto
 
-=> Administração e Manutenção da Logística de Unidade AT 1 Serviço Mantido Transporte
-
-Palácio Senador HélioCampos - Praça do Centro Cívico - Centro - Boo Vista - Roraima - Brosil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-wlss III - .1 irmnxut de niiahr
-
-"AMAZÔNIA! PATRIMÔNIO DOS BRASILEIROS"
+=> Administração e Manutenção da Logística de Unidade AT 1 Serviço Mantido Transporte wlss III - .1 irmnxut de niiahr
 
 PROGRAMA: Gestão da Logística de Transporte =1 OBJETIVO: Otimizar o Gerenciamento dosMeios deTransporte doGoverno doEstado. PÚBLICO ALVO: órgãos daAdministração Pública do Estado.
 
@@ -931,8 +899,6 @@ kções Unid. Tipo 2005 Produto
 
 È ;,J GABINETE DO GOVERNADOR «&\*\*? Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil - CEP 69.301 -380 GOVERNO DE RORAIMA T\*\*" ^ wlss III • "^'&63/ 623"1979/ 623'U' ° " F°\* (095) 623-241 O .1 ««turin de mudar
 
-"AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
-
 PROGRAMA: Gestão de Suprimento 1 OBJETIVO: Integração e Informatização de todas asAtividades necessárias para a Operação e Gestãode Suprimentos. PÚBLICO ALVO: Órgãos daAdministração Pública do Estado.
 
 Ações Unid. Tipo 2005 Produto
@@ -967,8 +933,6 @@ Polócio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista -
 
 Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095)623-2410 wlss III • .1 enruçan de tundar
 
-"AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
-
 PROGRAMA: Gestão de Infomiações para o Desenvolvimento Sócic-econômico "Zl OBJETIVO: Produzir e difundir informações sódo-ecortõmicas. PÚBLICO ALVO: Setores Público e Privado do Estado
 
 Ações Unid Tipo 2005 Produto
@@ -998,10 +962,6 @@ Ações Unid. Tipo 2005 Produto
 => Elaboração deProjetos de Desenvolvimento Unidade PJ 15 Projeto Elaborado Regional
 
 => Geração deEstudos de Espadalização Unidade AT 15 Estudo Elaborado
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 governo de Roraima ^"J095' 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 wlss I .1 wmgem de mudar
-
-"AMAZÔNIA! PATRIMÔNIO DOS BRASILEIROS"
 
 PROGRAMA: Integração Regional e Relações Fronteiriças Zl OBJETIVO: Implernentarprojetos earticular aço» prornotorasofeinse^cb Estado no contata vizinhos PÚBLICO ALVO: Órgãos e Entidades daAdministração Estadual e setor privado
 
@@ -1073,8 +1033,6 @@ wlss III - .1 irmixeui de mudar
 
 A^-^
 
-"AMAZÔNIA» PATRIMÔNIO DOS BRASILEIROS"
-
 PROGRAMA: Transmissão e Distribuição de Energia Elétrica OBJETIVO: Garantir a Manutenção e aAmpliação dos Sistemas de Transmissão e Distribuição de Energia Elétrica PÚBLICO ALVO: População do Estado
 
 Ações Unid. Tipo 2005 Produto => Conservação de Energia Elétrica % AT 10 Redução de Perdas
@@ -1108,8 +1066,6 @@ Ações Unid. Tipo 2005 Produto
 => Construção de Estradas Vicinais Km PJ 282 Vicinal Construída
 
 £v GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista • Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA WJSS m . I enravrm de mudar
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
 
 => Construção de Obras deArtes Especiais Km PJ 390 Ponte Construída
 
@@ -1151,8 +1107,6 @@ PalácioSenador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - 
 
 wlss III - .1 eirnnxm de muthr
 
-"AMAZÔNIAs PATRIMÔNIO DOS BRASILEIROS"
-
 PROGRAMA: Defesa Sanitária OBJETIVO: Assegurar a Defesa Sanitária e a Inspeção de Produtos de Origem Vegetal e Estimular a Expansão e a Modernização da Produção Vegetal. PÚBLICO ALVO: População doEstado.
 
 Ações Unid. Tipo 2005 Produto
@@ -1188,8 +1142,6 @@ PROGRAMA: Regularização Fundiária OBJETIVO: Proteger a Integridade do Territ�
 Palácio Senador Hélio Campos - Praço do Centro Cívico - Centro - Boa Visto - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
 wlss III - .1 tangem de mudar
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
 
 => Demarcação e Titulação de Terras Lote PJ 250 Lote Titulado
 
@@ -1231,8 +1183,6 @@ Ações Unid. Tipo 2005 Produto
 
 wlss III - .1 wrueew de mudar
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 Comércio e Serviços
 
 => Apoio Financeiro aoSetor Produtivo -FDI Unidade PJ 12 Projeto Apoiado
@@ -1268,8 +1218,6 @@ PROGRAMA: Desenvolvimento do Agronegócio OBJETIVO: Contribuir para a Expansão 
 => Apoio ao Desenvolvinento da Produção AT 600 Produtor Assistido
 
 Polócio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraimo - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/623-1410- Fax: (095) 623-2410 GOVERNO DE RORAIMA ^ ,,| . .1 ívrwpm ítr ntuikir
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
 
 Animal
 
@@ -1311,8 +1259,6 @@ Palácio Senodor Hélio Campos - Praça doCentro Cívico - Centro - Boa Vista - 
 
 wlsslll- I iimnxui de uiudur
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 Agropecuária Familiar
 
 AT 13.000 Produtor Assistido => Incentivo a Agropecuária Familiar
@@ -1344,10 +1290,6 @@ Unid. Tipo 2005 Produto
 => Aparelhamento da Fundação do Meio Percentual PJ 25 Prédio Aparelhado Ambiente, Ciência e Tecntogia de Roraima
 
 PROGRAMA: Gestão Ambiental Integrada e rjesenvofvimento Sustentável OBJETIVO: Fortalecer e AmpSar os Mecanismos deGestão Ambiental e Viabilizar a Adoção deModelos deDesenvolvimento Sustentável no Estado. PÚBLICO ALVO: População do Estado
-
-Palácio SenadorHélio Campos - Praça do CentroCívico - Centro- Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA . ,||[ .•I vorttvew de mudar
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
 
 Unid. Tipo 2005 Produto Ações AT 40 PessoaCapacitada
 
@@ -1383,8 +1325,6 @@ Ações Unid. Tipo 2005 Produto
 
 lUw 1 Palácio SenadorHélio Campos- Praçado CentroCívico - Centro- BoaVista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/623-1410- Fax: (095) 623-2410 GOVERNO DE RORAIMA W|M |,|. .1 cnmerm de mutltir
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 PROGRAMA: Qualificação deProfissionais para a Educação Zl OBJETIVO: Habilitar eCapacitar os Profissionais da Área de Educação para oAperfeiçoamento do Ensino Público PÚBLICO ALVO: Docentese Técnicos
 
 Unid. Tipo 2005 Produto Ações
@@ -1417,13 +1357,7 @@ Unid. Tipo 2005 Produto
 
 => Construção deUnidades e Áreas deLaser Unidade PJ Prédns Construídos Componentes do Patrimônio Cultural
 
-=> Formação deAgentes para o Desenvolvimento Pessoa AT 22 Agentes Capacitados Cultural nosMunicípios
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brosil - CEP 69.301-380 Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410
-
-wlss III • .1 íoratrrn ih- mudar
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
+=> Formação deAgentes para o Desenvolvimento Pessoa AT 22 Agentes Capacitados Cultural nosMunicípios wlss III • .1 íoratrrn ih- mudar
 
 => Implantação deBrbfioteca-Pólo Unidade AT
 
@@ -1461,8 +1395,6 @@ f£ \ J GABINETE DO GOVERNADOR Polócio Senador Hélio Campos - Praça do Centro
 
 wlss I .1 iwnft.ni? de mudar
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 28.800 Cidadão Habilitado => Emissão eRenovação da Carteira Nacional de Carteira AT Expedida Habilitação
 
 => Formulação e Implementação de Política de Pessoa AT 148.000 Cidadão Atendido Garantia dos Direitosdo Cidadão
@@ -1499,8 +1431,6 @@ Ações Unid. Tipo 2005 Produto
 
 (f^j GABINETE DO GOVERNADOR x&^V Palácio Senodor Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraimo - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095)623-2410 GOVERNO DE RORAIMA ^((j. . I iimiuati (fV\* tuuttitr
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 Unidade AT 15 Política Implementada => Implemenl Epidemiológica
 
 38 Melhoria dos Indicadores => Implementação das Políticas deVigilância AT Sanitária
@@ -1525,8 +1455,6 @@ Ações Unid. Tipo 2005 Produto => Gestão doPrograma Integração das Política
 
 Polócio Senador Hélio Compôs - Praça doCentro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095)623-1663/623-1979/623-1410-Fax: (095)623-2410 GOVERNO DE RORAIMA ^ |||. . I voraerut «A\* mudar
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 PJ 150 Pessoa Beneficiada => Implementação do Programa Bolsa Qualificação => Implementação do Programa Estadual de PJ 6.000 Qualificação e Requalificação Profissional Pessoa Beneficiada AT 6.300 => Intermedeção deMão-de-Obra e Seguro Desemprego Unidade PJ 3 Unidade Adequada => Reformadas Unidadesde Atendimento para e Equipada Geração deTrabalho, Emprego e Renda
 
 lPROGRAMA: Proteção e Defesa dos Direitos da Criança e do Adolescente OBJETIVO: Garantir aDefesa dos Direitos da Criança edo Adolescente mediante Ações Preventivas ede Medkias Sócios Educativas para Autores e Atos Infracionários de Natureza Grave. PÚBLICO ALVO: Crianças eAdolescentes de 0a 18Anos em Situação de Risco Social Unid Tipo 2005 Produto Ações 0 Unidade Aparelhada => Aparethamento e Reapareíhamento de Unidade PJ e Reaparethada Unidades de Atendimento à Criança e ao Adolescente
@@ -1542,8 +1470,6 @@ IPROGRAMA: Proteção e Defesa dosDireitos da Criança e doAdolescente Zl OBJETI
 ft\*\ GABINETE DO GOVERNADOR Polócio Senodor Hélio Campos - Praço do Centro Cívico - Centro - Boo Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
 wlss III - .1 eanitem th1mudar
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
 
 PROGRAMA: Proteção e Segurança ao Consumidora zi OBJETIVO: Divulgar e Fiscalizar osDireitos doConsumidor à Sociedade. PÚBLICO ALVO: População doEstado
 
@@ -1568,8 +1494,6 @@ PJ 1.670 Professor Habilitado => Formação Superior para Docente daEducação S
 => Realização deCursos deExtensão ePós- PJ 105 Profissional Capacitado e Habilitado Graduação PJ 3 Unidade Reformada => Reformadas Unidades Educacionais da Educação Superior
 
 (|X\ GABINETE DO GOVERNADOR Polócio Senodor Hélio Compôs - Praça do Centro Cívico - Centro - Boa Vista - Roraimo - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO 0E RORAIMA wlss I .1 ctmvem de mudar
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
 
 PROGRAMA: SegurançaAlimentara
 
@@ -1603,8 +1527,6 @@ PJ 2 Unidade Construída => Construção de Unidades Educacionais do Unidade Ens
 
 GABINETE DOGOVERNADOR reii«wnfin \*j Polócio Senador Hélio Compôs -Praça do Centro Cívico -Centro -Boo Vista -Rora.mo -Bros.l -CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 GOVERNO DE RORAIMA ^ |M , .1 taneem de mudar
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 PROGRAMA: Desenvolvimento da Educação BásicatJ • ' OBJETTVO: Desenvolver efortalecer oensino com condições de qualidade nos diversos níveis emodalidades PÚBLICO ALVO: População doente Tipo 2005 Produto Ações Unid. AT 60 Política Formulada => Formulação e Gestão da Política Educacional Percentual
 
 51.803 AlunoBeneficiado =>lniDlantaç&elrrí)lementaçãock)F,ro9Tarna\* Pessoa AT Inclusão Digital AT 16.200 Aluno Beneficiado => Manutenção e Fortalecimento daEducação à Pessoa Distância
@@ -1630,8 +1552,6 @@ OBJETIVO: Promover Ações Conjuntas para garantir oAtendimento das Necessidades
 Unid. Tipo 2005 Produto Ações => Aparetttamento das Unidades deAssistência Unidade AT 0 Unidade Aparelhada Social
 
 £ J GABINETE DO GOVERNADOR h^Ç Palácio Senodor Hélio Campos - Praça doCentro Cívico - Centro - Boa Vista - Roraimo - Brosil - CEP 69.301 -380 TeU.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA ^ |||\_ .1 ívtagem de mudar
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
 
 Unidade PJ 20 => Apoio Financeiro para Ações Sociais Descentralizadas da Assistência Social
 
@@ -1669,8 +1589,6 @@ Palócio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boo Vista -
 
 wlss III - .-I íimtiFW de muttar
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 459/04
 
 ANEXOn
@@ -1693,8 +1611,6 @@ wlss III • (etwagem de mudar
 
 \^.y,.,
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 459/04
 
 ANEXO UI
@@ -1716,8 +1632,6 @@ RESULTADO NOMINAL (B - A) 71.173.152,57 4.141.184 6.693.188 7.308.9611 7.943.388
 FONTE: Secretaria de Estadoda Fazenda/BalançosGerais do Estado. Obs.: 1)para ocálcdas proj. ref. ao ano de 2004 considerou-se PIB=3,5% eIGP-DI=7,50%;2005 considerou-se PIB=4% eIGP-DI= 5%; para 2006 P1B=4,5% e IGP-DI=4% e para oano de 2007 P1B=4,5% e IGP-DI=4%
 
 4 PalácioSenador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 GOVERNO OE RORAIMA wlss III - -1 eiwaxrm de mudar
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
 
 LEI N- 459/04
 
@@ -1757,15 +1671,11 @@ V Polócio Senador Hélio Compôs - Praço do Centro Cívico - Centro • Boa Vi
 
 l\^-:JÍ
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 ANO RECEITA DESPESA RESULTADO
 
 .2044 23.053.638,79 107.347.191,17 (84.293.552.38) .2045 23.133.640,21 108.706.293,85 (85.572.653,64) .2046 23.079.730,95 108.429.592,24 (85.349.86U9) .2047 23.134.307,36 109.344.112,05 (86.209.804,69) .2048 23.123.349,56 108.978.512,28 (85.855.162.72) .2049 23.156.492,39 109.621.993,96 (86.465.501.57) .2050 23.123.110,90 109.025.994,31 (85.902.883,41) .2051 23.164.065,07 109.461.731,52 (86.297.666,45) .2052 23.136.119,75 108.588.198,34 (85.452.078,59) .2053 23.162.636,00 108.602.816,00 (85.440.180,00) .2054 21.932.87U8 106.962.637,07 (85.029.765,79) .2055 21.173.392,25 106.402.714,40 (85.229.322,15) .2056 20.123.318,59 104.938.460,12 (84.815.141,53) .2057 18.924.358,53 104.386.003,67 (85.461.645.14) .2058 17.738.371,87 102.741.753,58 (85.003.381,71) .2059 16.777.392,06 101.640.081,91 (84.862.689.85) .2060 15.677.124,39 99.735.996,22 (84.058.871,83) .2061 14.642.789,49 98.339.995,12 (83.697.205,63) .2062 13.395.203,80 96.346.483,72 (82.951.279,92) .2063 12.506.007,85 94.789.231,42 (82.283.223,57) .2064 11.555.218,06 92.391.773,35 (80.836.555,29) .2065 10.724.629,30 90.435.218,94 (79.710.589,64) .2066 9.763.905,25 88.074.508,06 (78310.602.81) .2067 9.035.200,77 85.747.515,57 (76.712.314,80) .2068 8.237.710,63 83.129.646,52 (74.891.935,89) .2069 7.596.983,59 81.006.059,32 (73.409.075,73) .2070 6.795.559,03 78.623.988,73 (71.828.429,70) .2071 6.055.667,40 76.242.714,39 (70.187.046,99) .2072 5.422.913,58 73.960.720,76 (68.537.807,18) .2073 4.831.434,46 71.795.927,01 (66.964.492,55) .2074 4.148.695,44 69.451.946,81 (65.303.25U7) .2075 3.633.285,63 67.315.012,00 (63.681.726,37) .2076 3.158.895,23 64.995.154,95 (61.836.259,72) .2077 2.587.655,96 62.750.386,35 (60.162.730,39) FONTE: Instituto de Previdência do Estado de Roraima - IPER
 
 Polócio Senador HélioCampos - Proço do Centro Cívico - Centro - Boa Vista - Roraimo - Brasil - CEP 69.301-380 governo DE Roraima ^ (<»5) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410
-
-"AMAZÔNIA\* PATRIMÔNIO DOS BRASILEIROS"
 
 LEI N° 459/04
 
@@ -1783,13 +1693,9 @@ a) PIB de 4,00% e IGP-DIde 5,00% para 2005; e
 
 b) PIB de 4,50% e IGP-DIde 4,00% para 2006 e 2007
 
-Palácio SenadorHélio Campos- Praça do CentroCívico - Centro - BoaVista - Roraima - Brasil - CEP 69.301-380
-
 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 wlss III -
 
 •\.^-u/-
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
 
 LEI N° 459/04
 
@@ -2419,8 +2325,6 @@ A coragem de mudar
 
 r^\.-<^--\*"h/s 3N
 
-"AMAZÔNIA:PATRIMÔNIO DOS BRASILEIROS"
-
 => Promoção e Apoio a Eventos Agropecuários Feira/Exposição PJ 12 EventoApoiado
 
 PROGRAMA: Desenvolvimento dos Setores Produtivos OBJETIVO: Melhorar o Desempenho dos Setores Produtivos. PÚBLICO ALVO: Empreendedores e Empresários
@@ -2783,8 +2687,6 @@ PalácioSenodor Hélio Campos - Praça do CeniroOvico - Centro- BooVisla - Rorai
 
 A coragemde mudar
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 459/04
 
 ANEXO n
@@ -2807,8 +2709,6 @@ GABINETE DO GOVERNADOR . . Palácio Senador Hélio Campos -Praça do Centro Cív
 
 wlss III - Catvjíein de mudar
 
-"AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 459/04
 
 ANEXO m
@@ -2824,8 +2724,6 @@ PROJEÇÃO" PROJEÇÃO PROJECAO~ BALANÇO BALANÇO PROJEÇÃO 2007 2006 DISCRIMI
 wlss III - I iimixrm ile mudar
 
 Mtf
-
-"AMAZÔNIAs PATRIMÔNIO DOS BRASILEIROS"
 
 LEI N° 459/04
 

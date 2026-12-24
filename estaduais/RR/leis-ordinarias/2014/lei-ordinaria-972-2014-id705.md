@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 RTtUfl / RüffllM 2WW-MÍ4 63:53 688932 1/2
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 972 DE 23 DE MAIO DE 2014.
 
 "Dispõe sobre o parcelamento convencional de débitos do Estado de Roraima com o Instituto de Previdência do Estado de Roraima."

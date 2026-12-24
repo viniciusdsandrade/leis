@@ -39,8 +39,6 @@ b) 08 (oito) cargos de Promotor de Justiça de 1ª entrância;
 
 **Art. 4°** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 30 de maio de 2007. JOSÉ DE ANCHIETA JUNIOR
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945
-
 DIÁRIO OFICIAL ESTADO de RORAIMA Ottomar de Sousa Pinto - Governador do Estado + IMPRENSA
 
 Boa Vista-RR, (quarta-feira) 30 de maio de 2007 1944 OFICIAL Roraima - ano XVI SUMÁRIO JOSÉ DE ANCHIETA JÚNIOR Página

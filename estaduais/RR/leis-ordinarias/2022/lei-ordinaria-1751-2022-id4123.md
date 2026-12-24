@@ -40,5 +40,3 @@ Art. 4' Caberá ao Poder Executivo regulamentar a presente lei em todos os aspec
 Art. 5' Esta lei entra em vigor na data de sua publicação.
 
 Palácio Antõnio Marfins, 14 de dezembro de 2022
-
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 -- Boa Vista Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: Lias;//al.rr:leg:br/.

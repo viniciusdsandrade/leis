@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazõnia: património dos brasileiros
-
 LEI Ne 1.878, DE 30 DE OUTUBRO DE 2023
 
 Veda a utilização obrigatória de uniformes cedidos por campeonatos de todas as modalidades de esporões amadores ou profissionais custeados com recursos públicos,no âmbito do Estadode Roraima.e dá outras providências.
@@ -51,6 +49,6 @@ Palácio Senador Hélio Campos/RR, 30 de outubro de 2023
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 30/10/2023 as 11:54, conforme Art. 5e, Xlll, ''b", do Decreto Ne 27.971-E/2019.
 
-W A autenticidadedo documento pode ser conferida no endereço informando o código verificador 10545160 e o código CRC A48DE9DA.
+W A autenticidadedo documento pode ser conferida no endereço informando o
 
 13101.000309 9/2023.55 10588109v2

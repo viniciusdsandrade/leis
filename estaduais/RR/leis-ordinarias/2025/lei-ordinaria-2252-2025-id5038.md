@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.252, DE 23 DE SETEMBRO DE 2025.
 
 Autoriza o Poder Executivo a doar área de propriedade do estado de Roraima para fins de construção de moradias destinadas à alienação no âmbito do Programa Minha Casa, Minha Vida e dá outras providências.
@@ -62,9 +58,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 23/09/2025, às assinatura eletrônica 15:19, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19391873 e o código CRC 3EDE7BF2.
-
-18501.001362/2024.18 19394601v2
 
 CEI10CA4 0A4323MA34101A4

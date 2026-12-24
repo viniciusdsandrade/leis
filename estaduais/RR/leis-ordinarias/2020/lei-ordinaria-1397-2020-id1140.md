@@ -41,4 +41,4 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 0160880 e o código CRC E95B2DID. ASSEMBLEIA LEGISLATIVA DE RORAIM! SUPERINTENDÊNCIA LEGISLATIVA PROTOCOLO LEGISLATIVO Recebido em: 0710512020 às 18 00hrs 13101.002253/2020.83 0160880v6
+ASSEMBLEIA LEGISLATIVA DE RORAIM! SUPERINTENDÊNCIA LEGISLATIVA PROTOCOLO LEGISLATIVO Recebido em: 0710512020 às 18 00hrs 13101.002253/2020.83 0160880v6

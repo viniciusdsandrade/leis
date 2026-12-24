@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Roraima Assembleia Legislativa
-
 LE] N. 1.907,DE 20 DE DEZEMBRO DE 2023
 
 Dispõe sobre a implementação de rastreamento e teste genético para detecção precoce dc câncer, no âmbito do Estado de Roraima, e dá outras providências.

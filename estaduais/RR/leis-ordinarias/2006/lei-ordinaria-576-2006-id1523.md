@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 d^u> m^ ^e i/./z.O^
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN^gDE 29 DE DEZEMBRO DE 2006.
 
 "Dispõe sobre a desafetação e doação deg imóvel público à Caixa Econômica j§ Federal, para a construção de unidades § habitacionais." §
@@ -46,8 +44,6 @@ Art 7o Revogam-se todas as disposições em contrário.
 Palácio Senaieff^íeTíoCarnpòXfe, 29 de dezembro /de 2006.
 
 OTTOMAR DE SOUSA PINTO Governador do Estadoyae Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 \s'
 
@@ -103,8 +99,6 @@ Com o repasse desse imóvel estaremos dando oportunidade para alguns senadores r
 
 1)TTOMAR4)E SOUSAjPINTO Governador do Estado deAoraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa V.sta-RR - Bras.l PABX: 0\*\*(95) 623-1410 •Fax: 0\*\*(95) 623-2344/623-9945
-
 •\.^"-^.^-
 
 PROJETO DE LEI N° DE 15 DE DEZEMBRO DE 2006. "Dispõe sobre a desafetação e doação de imóvel público à Caixa Econômica Federal para aconstrução de unidades habitacionais".
@@ -124,5 +118,3 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que aAssembléia Legislativa apro
 Palácio Senador Heíio Campos/RRX/s de dezembro de 2006.
 
 OTTOMAR DE SOUSVPlNfO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° •CEP: 69.301-380 vBoa Vista-RR - Brasil PABX- 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-23/4/623-9945

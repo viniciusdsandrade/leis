@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE. Nosta Dara Q6l.. 001.2012 Lara Junior sen Geróncia Executivo de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.735 , DE 04 DE JUNHO DE 2012
+LEI Nº 9.735, DE 04 DE JUNHO DE 2012.
 
 AUTORIA: DEPUTADA OLENKA MARANHÃO
 

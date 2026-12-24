@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 667 DE 30 DE ABRIL DE 2008.
 
 "Dispõe sobre a autorização de concessão de ganhos adicionais do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB, em caráter excepcional, aos projfissionais da Carreira do Magistério Público Estadual em efetivo exercício de suas atividades na Educação Básica, em conformidade com a Lei n° 11.494, de 20 C>4

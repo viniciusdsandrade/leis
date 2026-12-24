@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 287 de 17 de maio de 2001.
 
 "Dispõe sobre o parcelamento dos débitos de EPVA e de multas de trânsito e dá outras providências.\*\*
@@ -66,8 +64,6 @@ iíírírf:;• r>; ->'• í>.'..í.
 :mMi:.;: :".í::-;.\*\;;.ri7 :>í:iYVY; ':••;.•.;•;.• :- . .• i..
 
 ' ::':, :\ :.-• . If ;:::r::;,."i
-
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 § 2o O beneficio previsto neste artigo nãoassegura o direito à restituição de valores já pagos.
 

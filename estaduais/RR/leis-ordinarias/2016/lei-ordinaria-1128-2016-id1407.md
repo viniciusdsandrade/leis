@@ -60,5 +60,3 @@ DESENVOLVIMENTO DO DESPORTO E DO LAZER 738561,49 - 738561,30 PROMOVER O DESENVOL
 114.280,49
 
 TOTAL - 738.561,49 738.56149
-
-Praça do Centro Cívico s/n” CEP: 69.301-380 Boa Vista-RR - - Brasil E-mail.: gabinete gahgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

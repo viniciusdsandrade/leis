@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-53t bad no DoE, nesta Data.
-
-Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governade:
-
-LEI N° 8.754 , DE 02 DE ABRIL DE 2009
+LEI Nº 8.754, DE 02 DE ABRIL DE 2009.
 
 Reconhece de Utilidade Pública Estadual a Comunidade Vida Nova - CNV, localizada no Município de Campina Grande, neste Estado.
 

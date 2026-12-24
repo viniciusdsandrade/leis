@@ -57,8 +57,6 @@ Art. 6U O Programa Mutirão Universitário incluirá as mais diferentes especial
 
 Fone/Fax: 0"(95J 2121-7926/2121-7930
 
-"Amazônia: Patrimônio dos Brasileiros''
-
 assistência materno-infantil ao apoio à terceira idade, passando pelo ensino da informática e assistência jurídica até a prevenção das doenças sexualmente transmissíveis.
 
 Art. T O Mutirão Universitário contará com a participação de estudantes e de professores de todas as áreas de formação.

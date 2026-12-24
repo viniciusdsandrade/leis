@@ -33,5 +33,3 @@ Art. I' Fica declarada de utilidade pública, nos tempos da Lei Estadual n. 050,
 Art. 2' Este Decreto Legislativo entre em vigor na data de sua publicação.
 
 Palácio Antânio Augusto Mastins, 07 de maio de 2024
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 --Boa Vista Roraima Brasil. Fone (1)5) 4009-5500/5501 ALE-RR na internet: !!EDsüêLu:lçg.br/.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 542 DE 28 DE ABRIL DE 2006.
 
 "Altera a Lei n° 059, de 28 de dezembro g de 1993, que dispõe sobre o Sistema g Tributário Estadual." | CO

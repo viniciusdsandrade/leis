@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Roraima Assembleia Legislativa
-
 LEI N. 1.484, DE 11 DE JUNHO DE 2021 Dispõe sobre a proibição do manuseio, da utilização, da queima e da soltura de fogos de estampidos e de artifícios, assim como de quaisquer artefatos pirotécnicos de efeito sonoro ruidoso no Estado de Roraima, e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
 LEI COMPLEMENTAR N° 294 DE 1A DE SETEMBRO DE 2020. "Altera a Lei Orgânica da Procuradoria-Geral do Estado de Roraima, nos dispositivos que menciona e dá outras providências."
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei Complementar: S
@@ -39,13 +37,11 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do E
 
 **Art. 5º** Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos financeiros a partir de janeiro de 2022, sendo assegurado a irredutibilidade do atual subsídio. Palácio Senador Hélio Campos/RR, 19 de setembro de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
-às 18:07, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=565797&infra\_sistema=... 1/2
+às 18:07, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
 Civil, em 17/09/2020, às 18:12, conforme Art. 5°, XIII, bi, do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sci.r.gov.br/autenticar informando o código verificador 0487502 e o código CRC 33F3C606.
-
-0487502v15 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=565797&infra\_sistema=... 212
+0487502v15 212
 
 SEI/GRR - 0487509 - Anexo
 
@@ -57,6 +53,4 @@ ANEXO ÚNICO R$ 35.462,22 (trinta e cinco mil quatrocentos e sessenta e dois rea
 
 Civil, em 17/09/2020, às 13:11, conforme Art. 5°, XIII, bi, do Decreto N° 27.971-E/2019.
 
-: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0487509 e o código CRC 9FE76694. 0487509v4
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=565804&infra\_sistema=... 1/1
+0487509v4

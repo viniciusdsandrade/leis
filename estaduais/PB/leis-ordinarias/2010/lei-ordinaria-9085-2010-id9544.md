@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, q:.lt: ,~",b
+LEI Nº 9.085, DE 05 DE MAIO DE 2010.
 
-LEI foi pubJicad~j no DOE, 116~itO f),;!t:.'l nJ.LJ:' fi ~7~~ .,.- c ESTADODAPARA1BA .. ~;; ~S::l~~""":2'1 ASSEMBLÉIA LEGISLATIVA Gerência t~xecutiva de Registro de Atm:, H Ca~(1deEpítácioPessoa l (~qIS 1aç.3(' - (1a l,a.S:.', ~ C"?!VII (j o I" 1 .,I)I/('Ir n8(O'
-
-LEI N' 9.085, DE 05 DE MAIO DE 2010. AUTORIA: DO PODER EXECUTIVO
+AUTORIA: DO PODER EXECUTIVO
 
 Dispõe sobre a atualização do piso salarial do magistério público da educação básica do Estado da Paraíba e dá outras providências.
 

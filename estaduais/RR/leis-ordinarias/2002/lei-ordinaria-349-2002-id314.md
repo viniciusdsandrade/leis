@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 LEI N° 349 DE 09 DE OUTUBRO DE 2002.
 
 "Altera dispositivo da Lei n° 059, de 28 de dezembro de 1993, acrescentando-lhe um inciso 18 no seu art 32, item I, alínea "b", e dá outras providências".

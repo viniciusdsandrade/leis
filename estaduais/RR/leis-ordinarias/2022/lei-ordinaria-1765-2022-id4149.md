@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.765, DE 29 DE DEZEMBRO DE 2022.
 
 Altera os valores dos cargos dos Grupos Ocupacionais I, Il e III descritos no Anexo I do Plano de Carreira regido pela Lei nº 537, de 24 de março de 2006 e suas alterações, e dá outras providências.
@@ -38,8 +34,6 @@ Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanci
 **Art. 3º** Fica instituído o Adicional de Qualificação - AQ, destinado aos servidores estáveis que compõem os grupos ocupacionais I, II e III, em razão dos conhecimentos adicionais comprovados por meio de títulos, diplomas ou certificados de cursos de graduação ou pós-graduação, em sentido amplo ou estrito, reconhecidos pelo Ministério da Educação.
 
 **Art. 4º** O Adicional de Qualificação - AQ incidirá sobre vencimento efetivo do servidor como retribuição pela participação com aproveitamento em curso de graduação e pós-graduação, em sentido amplo ou estrito, observados os seguintes percentuais e limites:
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7307976 SEL 16201.000939/2021.58/ pg. 1
 
 1 - 5% (cinco por cento) ao servidor que concluir curso de graduação, na modalidade Tecnólogo Superior, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educação e Cultura;
 
@@ -138,9 +132,3 @@ C 10.310,36 10.686,65 10.761,91 10.837,16 10.987,68 11.514,50 11.760,21 12.005,9
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 29/12/2022, às
 
 11:39, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7294410 e o código CRC C3204FDC.
-
-16201.000989/2021.68 7307976v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7307976 SEI 16201.000989/2021.681 pg. 4

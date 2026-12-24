@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 XÚ &£MKS .7:83 002378 11
 
-ESTADO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros"
-
 LEI N" 1007 DE 26 DE AGOSTO DE 2015
 
 Dispõe sobre o Hino Cultural do Estado de Roraima e dá outras providências.
@@ -49,8 +47,6 @@ b) Na abertura de todos os eventos folclóricos e culturais do Estado de Roraima
 
 c) Nos demais casos expressamente determinados pelos regulamentos de cerimônias de cortesias nacionais einterestaduais; ^yL^^ SR %f PalikioSenador Hélio Campos A';•,}[ Praça do Centro Cívico s/n° -CEP: 69.301-380 -Boa Visia-RR - Brasil governo K-mail.: gabinete @gabgOV.rr.gOV.br ^SSX? Fone/Fax: (95) 21217930 / 21217932 Pablo.Andre 25/08/2015 17:18:40
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 **§1°** A execução será instrumental, nos casos da alínea "a", e nos da alínea \*'b" será instrumental e vocal ou simplesmente vocal.
 
 **§2°** Será facultada a execução do Hino Cultural de Roraima na abertura de sessões cívicas, esportivas, nas cerimônias religiosas a que se associe sentido cívico, bem assim para exprimir regozijo público em ocasiões festivas, como na abertura das atividades escolares.
@@ -68,10 +64,6 @@ Palácio Senador Hélio Campos/RR. 26 de agosto de 2015.
 ,Y caiv :
 
 Governadora do Estac o de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Visia-RR - Brasil GOVERNO E-mail.: gabinete V7:gabgov.rr.gov.br POVO — RORAIMA — Fone/Fax: (95) 21217930 / 21217932 Pablo.Andre 25/08/2015 17:18:40
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO
 
@@ -126,8 +118,6 @@ da coragem, raça, força garimpeira
 cunhantã roceira, tão faceira
 
 diamante ouro, amo-te poeira, poeira...
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br ÜSSE Fone/Fax: (95) 21217930 /21217932 \* Jose.lessa 01/09/2015 17:37:58
 
 Roraimeira Extraído do disco "Xa Ponta do Sorte' "ranscricão:(ieorgc Farias c Jc Mercou Moraes Zeca F
 
@@ -193,8 +183,6 @@ D C Em Fine 52 C G
 
 (5) d.t mo - re - na l>o - ni ia dn a - ro-ma de pal-chu- lly— D.S. ai Fínt
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 RORAIMEIRA
 
 F#
@@ -214,5 +202,3 @@ G Em
 G és Alice neste pais tropical, D Em m f !> o o o o • o o o o o de um cruzeiro norteando as estrelas G Em A norte forte macuxi Roraimeira
 
 G da coragem, raça, -D força garimpeira Em iM n > G Em l cunhantã roceira, tão faceira G D Em B ( acordes • diamante ouro, amo-te poeira, poeira...
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO - RORAIMA - Fone/Fax: (95) 21217930 / 21217932 Jose.lessa 01/09/2015 17:37:58

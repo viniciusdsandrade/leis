@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/16979"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2024/16979/16979_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 194, de 17 de junho de 2024
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que estê
+LEI COMPLEMENTAR Nº 194, DE 17 DE JUNHO DE 2024.
 
-LEI COMPLEMENTAR foi publicada r,c DOE. Nesta OataJ.LI~/ cW~~ , ~J;;gg~ ESTADO DA PARAIBA Gerência Executiva de Registro de Atos e a 11 leaislacão da Casa Civil do Governadn-
-
-LEI COMPLEMENTAR Nº 1.::;1 DE ..f .':f-. DE JUNHO DE 2024. AUTORIA: DEFENSORIA PÚBLICA DO ESTADO DA PARAÍBA
+AUTORIA: DEFENSORIA PÚBLICA DO ESTADO DA PARAÍBA
 
 Altera o quadro dos cargos efetivos da carreira de Defensor Público do Estado da Paraíba, previsto na Lei Complementar nº 104, de 23 de maio de 2012, a fim de aumentar o número de cargos de Defensor Público Especial.
 

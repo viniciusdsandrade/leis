@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA! PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 447 DE 14 DE JUNHO DE 2004.
 
 "Dispõe sobre a destinação de espaços nos Órgãos da Administração Direta e Indireta Estadual para divulgação e exposição de obras artísticas e culturais e dá outras providências."
@@ -38,5 +36,3 @@ Art. Io ° Os órgãos da Administração Pública Direta e Indireta do Estado, 
 Palácio Senador Hélio Campos-RR, 14 de Junho de 2004.
 
 FRANCISCO FLAMARIONPORTELA Governador do Estagio de Roraima
-
-GABINETE DO GOVERNADOR Palácio SenadorHélioCampos - Praça do CentroCívico - Centro- Boa Vista - Roraima- Brasil- CEP69.301-380 oovebnombobaima Te,s"(°95)^-^ll 623-1979/ 623-1410 - Fax: (095)623-2410 Mcp 111-11/6/2004 11:18:28 Coragem de mudar

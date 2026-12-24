@@ -53,8 +53,6 @@ ESPECIFICAÇÃO VALOR (RS 1,00) CÓDIGO 876.574 1700.00.00 Transferências Corre
 
 Legislação: Portaria doMinistério da Fazenda n° 248, de28deabril de 2003. CONVÊNIOS: 089/00/FUNASA/GER -Construção eAmpliação do Sistema de Abastecimento de Água nos Municípios de Boa Vista, Pacarairaac Amajarí 2632/01/FUNASAGER-Execução deAções deSaneamento Básico em Municípios do Estado. ,\_.\_,,. , \_ . . 158/01/SUFRAMA/GER- Io e 2o Termo Aditivo - Viabilizar a Execução do Projeto "Construção de Rede Eletnca de1ransmissâo l 4,5 K
 
-Praça do Centro Cívico s/n° -CEP: 69.301-380 • BoaVista-RR - Brasil PABX: 0\*\*(95) 623-1410• Fax: 0"(95) 623-2344/623-9945
-
 "Amazônia: Patrimônio do3 Brasileiros' 21000 SECRETARIA DE ESTADO DA INFRA-ESTRUTURA 21001 SECRETARIA DE ESTADO DAJNFRA-ESTOUTURA FONTE: 001 - FUNDO DE PARTICIPAÇÃO DOS ESTADOS FONTE: 001 - FUNDO DEPARTICIPAÇÃO DOS ESTADOS FONTE: 008 - CONVÊNIOS COM ORGAOS FEDERAIS RS 1,00 CRÉDITO ESPECIAL
 
 ANEXO I PROGRAMADETRABALHO - (SUPLEMENTAÇÃO)

@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 02/ 09/ 08 /
-
-esadúcia Sc Gerência Executiva de Registro de Atos e Leaislacão da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.646 , DE 01 DE SETEMBRO DE 2008
+LEI Nº 8.646, DE 1º DE SETEMBRO DE 2008.
 
 Altera dispositivos da Lei n° 5.466, de 26 de setembro de 1991, e dá outras providências.
 

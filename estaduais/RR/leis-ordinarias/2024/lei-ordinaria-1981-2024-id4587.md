@@ -67,8 +67,6 @@ VIII - outros produtos de origem vegetal não mencionados, exceto enlatados e pr
 
 $ 3° A aquisição governamental dos produtos de origem animal e vegetal produzidos pela agricultura familiar de Roraima deverá ser regularizado por credenciamento, chamamento público ou edital
 
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone: (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA all Roraima Assembicía Legislativa
 
 especial emitido pela unidade orçamentária competente do Governo de Roraima.
@@ -98,5 +96,3 @@ Palácio Antônio Augusto Martins, 06 de maio de 2024.
 AI SOLDADO SAMPAIO
 
 Presidente da Assemb ia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

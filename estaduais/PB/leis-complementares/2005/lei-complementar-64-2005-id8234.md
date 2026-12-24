@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/8234"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8234/8234_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 64, de 04 de janeiro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C\_e r;\_i:-ir'.: :;~rn os devidos fins que esta L··l ' r,.,,. , r·ri ·'""/ T ' ~- · ln.,,!!- :..,:. ..:i: v AR foi publicada no DOE,
-
-Nos .o ?•<y--9.5J..Jf2l\_J~J2Q. S- .J.L\_,RJ]r- J .r \ < ~ ~ . -~~.C4..~~.QL\_\_ L er~ncr~ t:xecutiva de Regi:;tro de Ato-:>a egrslaçao da Casa Civil do Governador
-
-LEI COMPLEMENTAR Nº 64 ' DE o4 DE JANEmo DE 2005
+LEI COMPLEMENTAR Nº 64, DE 04 DE JANEIRO DE 2005.
 
 Modifica dispositivos da Lei de Organização Judiciária do Estado e dá outras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN0 509 DE 14 DE DEZEMBRO DE 2005. s Ü o\* \*•\*
 
 "Concede remissão relativa a multas % de trânsito e dá outras providências." § co
@@ -40,8 +38,6 @@ Art. Io Os veículos que, em razão de inadimplemento, estiverem apreendidos no 
 •"V '•;•> - Palácio Senador Hélio Campos j^L— PraÇ3 d0 Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 aov\*\*\*o iot«i4"«
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 6o** As autoridades representantes da Secretaria de Estado da Fazenda e do Departamento Estadual de Trânsito baixarão os atos formais complementares necessários ao fiel cumprimento das disposições desta Lei, tomando todas as providências para que se concretizem as liquidações dos débitos efetivamente remidos.
 

@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 01/08/2024, 19:39 SEI/GRR - 13879102 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.026, DE 1º DE AGOSTO DE 2024.
 
 Declara as cachoeiras, grutas, cursos de água, igarapés, nascentes e corredeiras, localizadas na serra do Tepequém, município de Amujari, como patrimônio material, histórico e cultural do estado de Roraima.
@@ -40,9 +36,3 @@ Palácio Senador Hélio Campos/RR, 1° de agosto de 2024.
 Governador do Estado de Roraima
 
 seil 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletronica Roraima, em 01/08/2024, às 12:37, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019:
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 13827914 e o código CRC B4B12BEB.
-
-13101.0001806/2024.50 13879102v4
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15288869&infra\_sistem.. 1/1

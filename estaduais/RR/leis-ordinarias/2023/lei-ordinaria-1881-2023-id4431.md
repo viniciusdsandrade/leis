@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.881, DE 7 DE NOVEMBRO DE 2023.
 
 Inclui no Calendário Oficial do Estado de Roraima o Dia Estadual da Defesa Agropecuária.
@@ -40,9 +36,5 @@ Palácio Senador Hélio Campos/RR, 7 de novembro de 2023.
 Governador do Estado de Roraima
 
 sei! 8 Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 07/11/2023, às eletrônica 21:26, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 10597424 e o código CRC A2F9FA47.
-
-13101.0003178/2023.66 10680851V2
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10680851 SEI 13101.0003178/2023.66 / P9.1

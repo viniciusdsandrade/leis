@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico para os clt~'.ddcs fin" í1h.! esio
-
-LEI fo1 pub:1cada 110 DOE ne~ta Uata o(~l~ I . 2Q . $" - . .- . :.U.0-~..............~ -~~---~---· Ger?.nc1a Er.ec..Jtiva e R-egistro de Atos e Leq,-;tação da Casa C1vll do Governado~
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 . 603 , DE 30 DE JUNHO DE 2008
+LEI Nº 8.603, DE 30 DE JUNHO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação Brasileira de Alzheimer - Regional Paraíba - ABRAz-PB, localizada na cidade de João Pessoa e dá outras providências.
 

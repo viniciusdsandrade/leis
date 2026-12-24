@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico para os devidos fins. toe esta o publicada no DOE. resto Dela
-
-Gerência Exculiva de Racisto g0 Als e Legistação da Casa Civil do Goverador
-
-LEI N° 8.773 , DE 15 DE ABRIL DE 2009
+LEI Nº 8.773, DE 15 DE ABRIL DE 2009.
 
 Inclui no Calendário de Eventos Turísticos da Paraíba a Festança do Bode de Município de Riacho de Santo Antônio, neste Estado.
 

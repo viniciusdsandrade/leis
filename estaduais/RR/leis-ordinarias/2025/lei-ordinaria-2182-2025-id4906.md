@@ -36,5 +36,3 @@ Art. 3' Revogam-se as disposições da Lei Estadual n. 1.73 1, de 27 de outub:ro
 Art. 4' Esta lei entra em vigor na data de sua publicação.
 
 Palácio Antânio Augusto Martins, 21gde abril de 2025
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista Roraima Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: httl)s://al.rr.leg.br/.

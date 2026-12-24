@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.666, DE 08 DE ABRIL 2022. Dispõe sobre a extinção da Companhia Energética de Roraima - CERR.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -57,6 +55,4 @@ VI - fica extinto o cargo de Liquidante da Companhia.
 
 Lei Ordinária 10456 2021.48 / pg. 2
 
-Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 08/04/2022, às assinatura 19:23, conforme Art. 5°, XIII, ibi, do Decreto Nº 27.971-E/2019. eletronica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3755546 e o código CRC 0E5F428C. 4630456v2 21501.001024/2021.48
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 4630456 SEI 21501.001024/2021.48 / pg. 3
+Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 08/04/2022, às assinatura 19:23, conforme Art. 5°, XIII, ibi, do Decreto Nº 27.971-E/2019. eletronica 4630456v2 21501.001024/2021.48

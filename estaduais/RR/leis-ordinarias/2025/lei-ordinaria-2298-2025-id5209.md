@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 26/12/2025, 22:36 SEI/GRR - 20668182 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.298, DE 26 DE DEZEMBRO DE 2025.
 
 Autoriza o Poder Executivo a aderir ao Programa de Pleno Pagamento de Dívidas dos Estados (Propag), de que trata a Lei Complementar n° 212, de 13 de janeiro de 2025, e a celebrar contratos e termos aditivos de contratos de refinanciamento de dívidas com a União no âmbito do Propag.
@@ -46,9 +42,3 @@ Palácio Senador Hélio Campos/RR, 26 de dezembro de 2025.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 26/12/2025, às 20:53, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrănica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 20652938 e o código CRC 36C4F0E1.
-
-22101.016030/2025.07 20668182v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22610422&infra\_sistem... 1/1

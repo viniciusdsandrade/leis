@@ -125,8 +125,6 @@ V - permuta;
 
 VI - venda.
 
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 **Art. 15** - A Autorização de Ocupação será outorgada àquele que, não sendo proprietário de imóvel rural, ocupe terras devolutas estaduais, com área não superior a 100 (cem) hectares, nelas residindo e tornando-as produtivas com o seu trabalho e de sua família.
 
 **Parágrafo único** - Considera-se ocupante de terras devolutas estaduais, para efeito desta Lei, aquele que exerce posse através de morada habitual e seu efetivo aproveitamento agrícola ou pastoril.
@@ -183,8 +181,6 @@ II - ao interesse econômico;
 
 III - à preservação do Meio Ambiente.
 
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979/623 1410 - Fax: (095) 623 2440
-
 % •
 
 .»
@@ -234,5 +230,3 @@ Art 34 - Esta Lei entra em vigor na data de sua publicação.
 Palácio Senaderflefiõ Campos - RR, 08 de abril de 1998.
 
 o Estado de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

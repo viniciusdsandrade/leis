@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 995 DE 19 DE MAIO DE 2015.
 
 Institui a Semana Estadual da Saúde do Coração.
@@ -46,5 +44,3 @@ Saúde, a Promotoria de Justiça da Saúde, as Entidades do Terceiro Setor, por 
 Palácio Senador Hélio Campos/RR. 19 de maio de 2015.
 
 :ly CAMPOS Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 josc.Iessa- 19/05/2015 10:44:42 DATLACasa Civil - datl.casacivil.rrf5~bol.coin.br

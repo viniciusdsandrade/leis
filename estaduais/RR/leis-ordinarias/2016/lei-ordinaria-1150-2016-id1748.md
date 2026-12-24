@@ -47,10 +47,6 @@ beneficiamento, nas operações internas. (NR)
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil Fom Fax: 05) 3131930/ 21217932 Assembléia Legislativo do Estado de Roraima Protocolo eni 38/12/16 As 17 hs. 22 min L Rainda P8 01
-
-ESTADO DE RORAIMA "Amazônia: Património dos Brasileiros"
-
 § 1°O direito de concessão de crédito presumido de que trata o caput será igual do valor do imposto que seria devido na origem se não houvesse a isenção. (AC)
 
 **§ 2°** Aplica-se o crédito presumido somente na aquisição de produtos agrícolas em estado natural e que sejam destinadas exclusivamente à industrialização de beneficiamento e posterior comercialização no estado de Roraima. (AC)
@@ -68,7 +64,5 @@ Palácio Senador Hélio Campos, 27 de dezembro de 2016.
 JOELY CAMPI Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.r.gov.br Fone/Fax: (95) 21217930 / 21217932 Assembléia Legislativo do Estado de Roraima | Protocolo en. 28 / 121/6 As 17 hs. 22 min - Rainda
 
 P& 02/02

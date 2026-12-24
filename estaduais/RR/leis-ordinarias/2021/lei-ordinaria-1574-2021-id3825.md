@@ -52,5 +52,3 @@ Art. 6' Fica autorizado ao Departamento Estadual de Trânsito -- DETRAN/RR fazer
 Art. 7' Esta lei entra em vigor na data de sua publicação.
 
 Palácio Antânio Martins, l ' de dezembro de 2021
-
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 Boa Vista Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: httDs://al.rr: jçg:br/.

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GGrtifico, para os devidos fins, !{UC esta
+LEI Nº 9.455, DE 06 DE OUTUBRO DE 2011.
 
-lEI foi publicada no DOE, Nesta Dat8>f21,\_L~iQ\_,.Lf),glf
-
-~-! ( /:0JQ\ " dM' ,,~ \_\_ \_ ~2'.:.,\_:::;,sa\_. ESTADO DA PARAtBA GorênCla Executiva de Registro UO Atos \) ASSEMBLElA LEGISLATIVA legislação da Casa Cjvl! do GO"'ernaoof Qua tI~ EpIt6do Pt:lIIHl
-
-LEI N° 9.455, DE 06 DE OUTUBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera a Lei nO 5.123, de 27 de janeiro de 1989, que institui o Imposto sobre Transmissão "Causa Mortis" e Doação de Quaisquer Bens ou Direitos - ITCD, e dá outras providências.
 

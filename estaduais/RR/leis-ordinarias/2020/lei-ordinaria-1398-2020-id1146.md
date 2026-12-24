@@ -70,5 +70,5 @@ Governador do Estado de Roraima
 | assinatura | em 07/05/2020, às 18:45, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. |
 | eletrónica |  |
 |  | A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar |
-| estA | informando o código verificador 0158406 e o código CRC 35FAAACC. |
+| estA | informando o |
 | 13101.002251/2020.94 | 0158406v7 |

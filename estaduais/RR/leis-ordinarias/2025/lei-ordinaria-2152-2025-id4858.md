@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.152, DE 13 DE MARÇO DE 2025.
 
 Altera Lei n° 1.253, de 19 de fevereiro de 2018, que autoriza o Poder Executivo a criar o Programa Bolsa-Atleta para jovens atletas no Estado de Roraima.
@@ -72,9 +68,5 @@ Palácio Senador Hélio Campos/RR, 13 de março de 2025.
 Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio sei 8 Denarium, Governador do Estado de Roraima, em 13/03/2025, às assinatura eletrônica 20:19, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16656232 e o código CRC A2388326.
-
-13101.0000482/2025.13 16671052v2
 
 1o Grinno / 2901707854 T 54712c\* puta a34

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 SUfflHI / RORftlMfl 13-DEZ-2812 83:57 601022 1/3
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 876 DE 12 DE DEZEMBRO DE 2012.
 
 "Autoriza o Poder Executivo a contratar Operação de Crédito Interna junto à Caixa Econômica Federal, destinada a sanar débitos junto ao sistema Eletrobras, mediante garantia da União, e dá outras providências."

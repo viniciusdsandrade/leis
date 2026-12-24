@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.897, DE 15 DE DEZEMBRO DE 2023.
 
 Institui o Dia Estadual de Conscientização, Prevenção e Combate Retinopatia Diabética, ser realizado, anualmente, no dia 14 de novembro.
@@ -48,7 +44,3 @@ Palácio Senador Hélio Campos/RR, 15 de dezembro de 2023.
 Governador do Estado de Roraima sei! 8 Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 15/12/2023, às assinatura eletronica 19:54, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11022684 e o código CRC 5A569DF4.
-
-13101.0003558/2023.09 11133049v2

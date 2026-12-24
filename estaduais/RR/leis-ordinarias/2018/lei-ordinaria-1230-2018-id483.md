@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1.230 DE 17 DE JANEIRO DE 2018.
 
 "Dá denominação de Rodovia Pedro Costa para a Estrada Estadual RR-205."
@@ -32,5 +30,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do 
 Palácio Senador Hélio Campos, 17 de janeiro de 2018.
 
 V CAMP Governadora do Estado
-
-Palácio Senador Hélio Campos Praça do Centro Cívico siri" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete CM:gabgov.rr.gov.br Fone/Fax: (95) 21217930 I 21 21 7932

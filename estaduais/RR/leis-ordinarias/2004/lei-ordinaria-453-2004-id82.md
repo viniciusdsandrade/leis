@@ -39,8 +39,6 @@ II - planejar, coordenar e executar programas de assistência técnica e extens�
 
 § 2o O poder Executivo poderá autorizar o aumento do capital da EMATER - Roraima, mediante a incorporação de lucros, reservas, transferências orçamentárias e outros recursos, reavaliação e correção monetária e participação da administração indireta do Estado, da União e dos Municípios, assegurada, sempre, a participação majoritária do/Estado.
 
-Palácio Antônio Martins -Praça do Centro Cívico, 202 -PABX: (95) 621-4000 -Teléfax: Í95) 623-0033 /623-9409 CEP: 69301-380 - Boa vista - Roraima - Brasil - ALE-RR na Internet: www.al.rr.gov.br
-
 **Art. 4o** Constituirão recursos da EMATER- Roraima:
 
 I - as transferências consignadas nosorçamentos anuais do Estado;
@@ -81,8 +79,6 @@ Art 6o O Poder Executivo aprovará o Estatuto da EMATER - Roraima no prazo de 30
 
 **Art. 8o** A Estrutura Organizacional, as atribuições de seus órgãos e os vencimentos dos cargos comissionados e do quadro de empregados públicos serão definidos em Lei específica de iniciativa do Poder Executivo.
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 • PABX: (95) 621-4000 -Telefax: (95) 623-0033 /623-9409
-
 **Art. 9o** A EMATER - Roraima, instituída por esta Lei, fica autorizada a absorver o acervo fisico, técnico e administrativo, bem como, saldos remanescentes do Departamento de Assistência Técnica c Extensão Rural do Estado de Roraima - DATER / SEAAB, assumindo suas funções.
 
 **Parágrafo único.** A absorção referida neste artigo deverá ser previamente consentida pela SEAAB.
@@ -108,5 +104,3 @@ IV - outros.
 nio Martins, 13 de julho de 2004.
 
 Dep MEÇIAS pE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 621-4000 •Telefax: (95) 623-0033 / 623-9409

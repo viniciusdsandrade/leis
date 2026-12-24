@@ -41,8 +41,6 @@ III - reduzir o número de cargos ao mínimo necessário, não permitindo o desv
 
 10\* ir
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 SEÇÃO ÚNICA Dos Objetivos
 
 **Art. 4o** O Plano de Cargos, Carreiras e Remunerações - PCCR, do IPER tem como objetivos:
@@ -76,8 +74,6 @@ VII - definir a forma de retribuição pecuniária dos ocupantes de cargos de pr
 **Art. 5o** As Carreiras do IPER têm como princípios básicos:
 
 DATUCasa Civil
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 I - a profissionalização, que pressupõe processo de formação e qualificação permanentes;
 
@@ -195,8 +191,6 @@ c) classe III.
 
 DATUCasa Civil
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 § Io As Tabelas I, II, III e IV do Quadro de Cargos de Provimento Efetivo, do Anexo I desta Lei, definem os respectivos Classes, Padrões e Referências iniciais e finais, além dos quantitativos dos respectivos cargos.
 
 § 2o As Tabelas I, II, III e IV de Retribuições dos Cargos do Quadro Geral de Pessoal, do
@@ -295,8 +289,6 @@ V - produtividade.
 
 § 3o Reprovado, em conformidade com o parágrafo anterior, o servidor será submetido a procedimento administrativo, do qual, após ser-lhe garantida a ampla defesa e em sendo confirmada a AN reprovação, decorrerá a sua exoneração.
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 ##### SEÇÃO III Do Subsistema de Avaliação Periódica de Desempenho - SAPD
 
 **Art. 17** O Subsistema de Avaliação Periódica de Desempenho - SAPD obedecerá à periodicidade de doze meses, iniciando-se em Io de abril de cada exercício e encerrando-se em 31 de março do exercício seguinte.
@@ -326,8 +318,6 @@ III - incentivar a qualificação profissional e o aprimoramento das técnicas e
 **Art. 20** O desenvolvimento funcional dar-se-á por Progressão Horizontal e por Progre oí> Vertical.
 
 DATUCasa Civil
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 21** As Progressões Horizontal e Vertical geram efeitos financeiros para o servidor, a partir do ato de sua publicação.
 
@@ -501,8 +491,6 @@ c) Tabela III - cargos de direção superior;
 
 VII - Anexo VII, Estrutura Organizacional (organograma) do IPER.
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 34** Para efeito de aposentadoria dos servidores serão aplicados o que dispõe a Lei Complementar n° 054 de 31 de dezembro de 2001, combinado com o disposto na Lei Complementar n° 079 de 10 de outubro de 2004.
 
 **Art. 35** Os candidatos aprovados no concurso público serão nomeados, observado o número de vagas, de acordo com a existência de recursos orçamentários.
@@ -514,8 +502,6 @@ VII - Anexo VII, Estrutura Organizacional (organograma) do IPER.
 Palácio Senador Hélio Campos/RR, 26 de dezembro de 2011
 
 J>J\ JOSÉ DE KNCHIfíTA JÚNIOR Governador do Estado de Roraima
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO I DA LEI N° 832 DE 26 DE DEZEMBRO DE 2011
 
@@ -535,8 +521,6 @@ PADRÃO/REFERENCIA CARGO CLASSE INICIAL FINAL QUANT. I IA 3G Administrador II 4A
 
 Lebb-04/08/2011 11:50:45
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 II 4A 5E 01 III 5F 7D I IA 3G Analista de Sistemas II 4A 5E 01 III 5F 7D I IA 3G Analista Previdenciário II 4A 5E 08 III 5F 7D I IA 3G Analista Técnico Jurídico II 4A 5E 02 III 5F 7D I IA 3G Assistente Social II 4A 5E 01 III 5F 7D I IA 3G Auditor Previdenciário II 4A 5E 02 III 5F 7D I IA 3G Contador II 4A 5E 02 III 5F 7D I IA 3G Economista II 4A 5E 02 III 5F 7D I IA 3G Psicólogo II 4A 5E 01 III 5F 7D I IA 3G Secretário-Executivo II 4A 5E 04 III 5F 7D TOTAL DE SERVIDORES EFETIVOS DE NÍVEL SUPERIOR ADMINISTRATIVO 26
 
 TABELA IV CARGOS DE MÉDICO-PERITO PREVIDENCIÁRIO - CLASSE - PADRÃO - REFERÊNCIA QUANTITATIVOS
@@ -548,8 +532,6 @@ Médico-Perito Previdenciário II 4A 6F 04
 III 6G 7G TOTAL DE SERVIDORES EFETIVOS MÉDICO-PERITO PREVIDENCIÁRIO
 
 / ,h\\_-/-^£
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO II DA LEI N° 832 DE 26 DE DEZEMBRO DE 2011
 
@@ -565,8 +547,6 @@ TABELA n TABELA FINANCEIRA COMPOSTA PELOS VENCIMENTOS DOS CARGOS DAS CARREIRAS D
 
 REFERÊNCIA R$ 1,00 PADRÃO A B C D E F G 1 1.029,14 1.049,72 1.070,71 1.092,13 1.113,97 1.136,25 1.158,97 2 1.182,15 1.205,80 1.229,91 1.254,51 1.279,60 1.305,19 1.331,29 3 1.357,92 1.385,07 1.412,77 1.441,03 1.469,85 1.499,25 1.529,23 4 1.559,81 1.591,01 1.622,83 1.655,29 1.688,39 1.722,16 1.756,61 5 1.791,74 1.827,57 1.864,12 1.901,40 1.939,43 1.978,21 2.017,78 6 2.058,13 2.099,30 2.141,28 2.184,11 2.227,79 2.272,35 2.317,79 7 2.364,15 2.411,43 2.459,96 2.508,85 2.559,03 2.610,21 2.662,41
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasi Fone • Fax: (95)2121-7926 / 2121-7930 Lebb-04/08/2011 11:50:45
-
 ANEXO II DO PROJETO DE LEI N° 832 DE 26 DE DEZEMBRO DE 2011
 
 RETRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL
@@ -580,8 +560,6 @@ TABELA II TABELA FINANCEIRA COMPOSTA PELOS VENCIMENTOS DOS CARGOS DAS CARREIRAS 
 REFERÊNCIA R$1,00 PADRÃO A B C D E F G 1 1.029,14 1.049,72 1.070,71 1.092,13 1.113,97 1.136,25 1.158,97 2 1.182,15 1.205,80 1.229,91 1.254,51 1.279,60 1.305,19 1.331,29 3 1.357,92 1.385,07 1.412,77 1.441,03 1.469,85 1.499,25 1.529,23 4 1.559,81 1.591,01 1.622,83 1.655,29 1.688,39 1.722,16 1.756,61 5 1.791,74 1.827,57 1.864,12 1.901,40 1.939,43 1.978,21 2.017,78 6 2.058,13 2.099.30 2.141,28 2.184,11 2.227,79 2.272,35 2.317,79 7 2.364,15 2.411,43 2.459,96 2.508,85 2.559,03 2.610,21 2.662,41
 
 DATUCasa Civil
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 TABELA III TABELA FINANCEIRA COMPOSTA PELOS VENCIMENTOS DOS CARGOS DAS CARREIRAS DE NÍVEL SUPERIOR ADMINISTRATIVO JORNADA DE TRABALHO DE 40 HORAS SEMANAIS
 
@@ -605,8 +583,6 @@ CARGO ARQUIVISTA PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Méd
 
 CARGO ASSISTENTE ADMINISTRATIVO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo. CURSO Operacionalização em informática. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas relacionadas com as atividades-meio e fim do órgão de lotação, incluídas as atividades que exijam datilografia ou digitação e elaboração de planilhas e textos, respeitados os regulamentos do Serviço.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil
-
 TABELA II CARGOS DE NÍVEL MÉDIO TÉCNICO
 
 CARGO TÉCNICO EM INFORMÁTICA PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo. CURSO Curso Técnico ou Profissionalizante em Suporte de Sistemas e Redes de ESPECÍFICO Informática, com noções básicas de elétrica e eletrônica. ATRIBUIÇÕES GENÉRICAS Executar, ou auxiliar a execução de tarefas e trabalhos relacionados às atividades-meio e fim do órgão de lotação, nas áreas de Informática e Computação, incluídas as atividades de desenvolvimento de programas, digitação, identificação de falhas nos sistemas, de verificação, manutenção e configuração das condições de operação dos computadores (hardware) e equipamentos em redes Intranet e Internet (software), respeitados as normas técnicas e os regulamentos do Serviço.
@@ -617,8 +593,6 @@ CARGO ADMINISTRADOR PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharel
 
 CARGO ANALISTA EM COMUNICAÇÃO PADRAO/REF IA SOCIAL REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado. CURSO Comunicação Social ou Jornalismo. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Executar atividades correspondentes à divulgação das ações institucionais, relativas às políticas e diretrizes corporativas e as atividades das áreas acadêmica, artística, plástica, científica e literária.
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 propiciando a integração do IPER com a sociedade, respeitada a formação, a legislação profissional e os regulamentos do Serviço. ^\_\_\_
 
 CARGO ANALISTA DE SISTEMAS PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado. CURSO Ciências da Computação ou Análise de Sistemas. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Criar, planejar, executar e acompanhar os projetos de sistemas que envolvam o processamento de dados ou a utilização de recursos de informática e automação, configuração de servidores web, email, banco de dados, firewall, rede de computadores, redes de comunicação de dados (Frame Relay) e sistema operacional AIX, desenvolver aplicações em ZIM/ZIMWEB e manter o parque de computadores e impressoras em funcionamento, além de elaborar orçamentos específicos e outras atividades correlatas respeitadas a formação, a legislação profissional e os regulamentos do Serviço.
@@ -626,8 +600,6 @@ CARGO ANALISTA DE SISTEMAS PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE B
 CARGO ANALISTA PREVIDENCIÁRIO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado. CURSO Aberto. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Desenvolver estudos e projetos, coletar dados e proceder à tabulação, elaborar relatórios específicos; formular, supervisionar, orientar e avaliar os trabalhos de natureza técnico-científica, assessorar, assistir, apreciar e/ou executar trabalhos de natureza complexa; coordenar e formular estudos e projetos relativos ao Sistema Previdenciário, compreendendo os três poderes; elaborar metodologia e gerir a elaboração de pesquisas, estudos estatísticos e projetos de natureza institucional e organizacional; promover e supervisionar, levantar, analisar e consolidar dados e gerar informações para a elaboração de planos, programas e projetos, emitir pareceres técnicos específicos, de acordo com a amplitude e complexidade de sua atuação; participar da elaboração da proposta orçamentária e nos estudos da composição da receita e despesa da autarquia; orientar a organização e constituição do acervo histórico documental do Instituto; analisar as necessidades de informações das diversas áreas, seus agrupamentos e relacionamentos, definindo a organização das bases de dados do Instituto e promovendo o seu controle e gerenciamento; implementar programas de trabalho, com vistas ao desenvolvimento humano técnico profissional; de acordo com a sua área de formação e outras atividades correlatas respeitadas a formação, a legislação profissional e os regulamentos do Serviço.
 
 CARGO ANALISTA TECNICO-JURÍDICO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO Ciências Jurídicas ou Direito.
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ESPECIFICO ATRIBUIÇÕES GENÉRICAS Prestar assistência técnico-jurídica às atividades administrativas, propondo a elaboração de normas e regulamentos e emitindo pareceres em matérias jurídicas; assessorar e orientar as chefias nos assuntos relacionados com os conhecimentos técnico-especializados da categoria com o assessoramento jurídico em geral, bem como a prática para o foro na defesa da autarquia e representação judicial, além de desempenhar outras atividades correlatas respeitadas a formação, a legislação e os regulamentos do Serviço.
 
@@ -644,8 +616,6 @@ CARGO PSICÓLOGO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado
 CARGO SECRETARIO EXECUTIVO PADRAO/REF IA REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado. CURSO Secretariado. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Assessorar direções, gerenciando informações e realizando atividades de redação e revisão de textos, o controle de agendas e arquivos, além de prestar serviços na tradução de idiomas, organização de reuniões e eventos, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
 
 Lebb-04/08/2011 11:50:45
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 TABELA IV CARGOS DE MÉDICO-PERITO PREVIDENCIÁRIO
 
@@ -676,8 +646,6 @@ Gerente de Unidade CNES-II Presidente da CPL
 Assessor Especial CNES-III Membro da CPL
 
 Chefe de Gabinete da Presidência
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 TABELA III CARGOS DE DIREÇÃO SUPERIOR
 
@@ -731,8 +699,6 @@ CARGO GERENTE DE UNIDADE CODIGO/PADRAO CNES-II REQUISITOS PARA INGRESSO ESCOLARI
 
 DATUCasa Civil
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 CARGO PRESIDENTE DA CPL CODIGO/PADRAO CNES-II REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior. CURSO Bacharelado em Administração ou Direito ou Tecnólogo em Gestão Pública. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Presidir e coordenar os procedimentos licitatórios, promovendo as medidas necessárias ao processamento e julgamento das licitações, zelando pela observância dos princípios constitucionais atinentes à Administração Pública, das normas gerais das legislações atinentes, da ordem dos trabalhos e daqueles que forem estipulados no ato convocatório, além de outras atribuições a serem definidas no Regimento Interno..
 
 CARGO ASSESSOR ESPECIAL PADRAO/REF CNES - III REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior. CURSO A ser definido no Regimento Interno, conforme as especificidades de cada ESPECÍFICO unidade ou ação. ATRIBUIÇÕES GENÉRICAS Assessorar, a presidência do IPER e demais setores, em assuntos relativos à sua especialização, elaborando pareceres, notas técnicas, minutas e informações, podendo articular-se com unidades da estrutura organizacional interna e órgãos e entidades públicas e privadas, nacionais e internacionais, visando firmar parcerias, convênios ou acordos de cooperação, além de outras atribuições a serem definidas no Regimento Interno.
@@ -741,11 +707,7 @@ CARGO MEMBRO DA CPL PADRAO/REF CNES - III REQUISITOS PARA INGRESSO ESCOLARIDADE 
 
 CARGO CHEFE DE GABINETE DA PADRAO/REF CNES - III PRESIDÊNCIA REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil
-
 Lebb-04/08/2011 11:50:45 DATUCasa Civil
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 CURSO Aberto. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Assistir ao Diretor-Presidente do IPER em sua representação social e política, incumbindo-se do preparo e despacho de seu expediente administrativo e pessoal, planejar, coordenar e supervisionar as atividades de comunicação interna, social e apoio parlamentar e, ainda, publicação, divulgação e acompanhamento das matérias de interesse do IPER, além de outras atribuições a serem definidas no Regimento Interno.
 
@@ -758,8 +720,6 @@ TABELA III CARGOS DE DIREÇÃO SUPERIOR
 CARGO CHEFE DE DIVISÃO CODIGO/PADRAO CDS-I REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior. CURSO A ser definido no Regimento Interno, conforme as especificidades de cada ESPECÍFICO unidade. ATRIBUIÇÕES GENÉRICAS Exercer o comando hierárquico sobre pessoal e serviços e a coordenação das competências administrativas de sua divisão, sob subordinação da respectiva gerência, além de outras atribuições a serem definidas no Regimento Interno.
 
 CARGO ASSESSOR DE DIRETORIA CODIGO/PADRAO CDS-II REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Médio CURSO A ser definido no Regimento Interno, conforme as especificidades de cada ESPECÍFICO unidade. ATRIBUIÇÕES GENÉRICAS Assessorar, diretamente, a diretoria do IPER, em assuntos relativos à área, elaborando pareceres, notas técnicas, minutas e informações, podendo articular-se com unidades da estrutura organizacional interna, além de outras atribuições a serem definidas no Regimento Interno.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil
 
 Lebb-04/08/2011 11:50:45 DATUCasa Civil
 

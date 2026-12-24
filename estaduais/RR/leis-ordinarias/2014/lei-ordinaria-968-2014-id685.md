@@ -38,5 +38,3 @@ O 2° VICE-PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições le
 Palácio Antônio Martins, 17 de abril de 2014.
 
 Depu 2° Vice-Presidente da Ass o Estado de Roraima
-
-PALÁCIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Clvico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br

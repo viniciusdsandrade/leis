@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1118 DE 7 DE NOVEMBRO DE 2016.
 
 "Autoriza o Poder Executivo a Doar à Universidade Estadual de Roraima - UERR, os imóveis que especifica".
@@ -36,8 +34,6 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 Palácio Senador Hélio Campos/RR, 7 de novembro de 2016.
 
 SUELY CAMP Governadora do Estad. de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 1°
 
 Assembléia Legislativo do Estado de Roraima Protocolo em gLiff / ler As hs. min
 

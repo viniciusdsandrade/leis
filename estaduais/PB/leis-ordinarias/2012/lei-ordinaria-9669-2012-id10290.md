@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que esta
+LEI Nº 9.669, DE 15 DE MARÇO DE 2012.
 
-LEI foi publ~C8d:::; nc' DOE, .. .'lj'7 . 4!t2 ~ , ~ -',- ", Ne",,-, l..",e'", " ........-., ,\_~.r\_ \_';-:"', \_, \_ ·0'"'0\. 01·0\ SJ -.---"" -"'-\_.\_-- ~----\_.\_ ...\_-.f4 GGr('iIU3 t~~,;;;.;';i"'.'é1 Oc h:e~::;t, c' de AtGS e legisJaç&o da Ca~a Civil do Governador
-
-'\* ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitécio Pessoa
-
-LEI N° 9.669, DE 15 DE MARÇO DE 2012 AUTORIA: DEPUTADO GERVÁSIO MAIA
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
 Dispõe sobre a regulamentação da cobrança da meia entrada em estabelecimentos comerciais, cinemas, casas de espetáculos, teatros, campos de futebol, entre outros.
 

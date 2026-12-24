@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.293, DE 11 DE DEZEMBRO DE 2025.
 
 Autoriza o Poder Executivo a remanejar recursos provenientes de receita de alienações de terras públicas do Estado de Roraima, no limite de R$ 30.000.000,00 (trinta milhões de reais), para reforço de dotações constantes da Lei Orçamentária vigente, para aplicação em investimentos no desenvolvimento do Estado de Roraima.
@@ -44,7 +40,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio Denarium,
 
 Governador do Estado de Roraima, em 11/12/2025, às 19:40, eletrónica \_conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 20385293 e o código CRC 6CFB0E17.
-
-18301.008654/2025.19 20488864v4

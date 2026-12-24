@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DL RORAIMA "Amu/onui l';ilrniu>nio do> Brusiliririni
 
-A Força do Povo
-
 LEI N" 885, DE 08 DE JANEIRO DE 2013.
 
 Dispõe sobre o cumprimento de obrigações contraídas no âmbito da Administração Estadual Direta e Indireta, e dá outras providências.
@@ -44,5 +42,3 @@ Art. 7" Esta Lei entra em vigor na data de sua publicação.
 Palácio Antônio Martins, 09 de janeiro de 2013.
 
 <3\*-^ Deputado ERANCISCO DE SALES GUERRsi NETO Presidente
-
-PALÁCIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Cívico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site www.al.rr.gov br

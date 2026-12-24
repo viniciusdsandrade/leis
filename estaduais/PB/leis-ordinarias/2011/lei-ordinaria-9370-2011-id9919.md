@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cértificó, pata os devidos fins, que esta
+LEI Nº 9.370, DE 03 DE JUNHO DE 2011.
 
-LEI foi publicada no DOE, Ne.ta Data. <'Y'; I O G li!E!L( (/-,;70, 6Cjo,\_~~\_ Gsrêncla Executiva de Registro d,j Abs e legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.370 , Df 03 DE JUNHO DE 2011 AUTORIA: DEPUTADO ARNAI.DO MONTEIRO
+AUTORIA: DEPUTADO ARNAI.DO MONTEIRO
 
 Reconhece de Utilidade Pública a Associação dos Registradores de Pessoas Naturais do Estado da Paraíba ARPEN-PB, localizada no Município de João Pessoa, neste Estado.
 

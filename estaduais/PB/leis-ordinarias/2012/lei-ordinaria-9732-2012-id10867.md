@@ -15,21 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE,
-
-Nosta Daa, 061 0612912
-
-Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.732, DE 04 DE JUNHO DE 2012
+LEI Nº 9.732, DE 04 DE JUNHO DE 2012.
 
 AUTORIA: DEPUTADO JOÃO GONÇALVES
 

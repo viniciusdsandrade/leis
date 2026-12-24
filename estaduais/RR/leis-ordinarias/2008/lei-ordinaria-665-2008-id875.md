@@ -37,8 +37,6 @@ Art. Io O art. 20 da Lei n° 508, de 02 de dezembro de 2005, passa a vigorar com
 
 ANEXO I CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO CÓDIGO CARGO QUANT. VENCIMENTO SUB-TOTAL DPE/NS-1 Analista Jurídico 4 2.500,00 10.000,00 DPE/NS-2 Administrador 2 2.250,00 4.500,00 DPE/NS-2 Analista de Sistema 2 2.250,00 4.500,00 \ DPE/NS-2 Assistente Social 2 2.250,00 4.500,00 M
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 36214000 - Telefex: (95) 3623 -0033 / 3623 -9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RRnaintemefcwww.al.rr.gov.br
-
 DPE/NS-2 Biblioteconomista 1 2.250,00 2.250,00 DPE/NS-2 Contador 2 2.250,00 4.500,00 DPE/NS-2 Economista 1 2.250,00 2.250,00 DPE/NS-2 Secretária Executiva 2 2.250,00 4.500,00 DPE/NS-2 Psicólogo 2 2.250,00 4.500,00 DPE/NS-2 Analista Administrativo 2 2.250,00 4.500,00 DPE/NS-2 Analista de Comunicação Social 1 2.250,00 2.250,00 TOTAL 21 48.250,00
 
 ANEXOU CARGOS DE NÍVEL MÉDIO DE PROVIMENTO EFETIVO
@@ -50,8 +48,6 @@ ANEXO III CARGOS DE NÍVEL BÁSICO (AUXILIAR) DE PROVIMENTO EFETIVO CÓDIGO CARG
 ## ANEXO IV
 
 NÍVEIS DE VENCIMENTOS (R$) CARGO I II III IV V VI VII DPE/NS-1 2.500,00 2.625,00 2.756,25 2.894,06 3.038,76 3.190,69 3.350,22 DPE/NS-2 2.250,00 2.362,50 2.480,62 2604,65 2.734,88 2.871,62 3.015,20 DPE/NM-1 1.500,00 1.575,00 1.653,75 1.736,44 1.823,26 1.914,42 2.010,14 DPE/NM-2 1.300,00 1.365,00 1.433,25 1.504,91 1.580,16 1.659,17 1.742,12 DPE/NB-1 800,00 840,00 882,00 926,10 972,41 1.021,03 1.077,08 DPE/NB-1 700,00 735,00 771,75 810,34 850,86 893,40 938,OJ7
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefex: (95) 3623 •0033 / 3623 -9409 CEP: 69.301-380 • Boa vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
 
 ANEXO V CARGOS COMISSIONADOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO
 
@@ -70,8 +66,6 @@ GRUPO OCUPACIONAL: NS-1 DESCRIÇÃO SUMARIA:
 Assessorar a administração geral e desenvolver a comunicação social da instituição, respeitadas a formação, a legislação profissional e osregulamentos dos serviços. DESCRIÇÃO DAS TAREFAS:
 
 Executar as atividades de: 1. Coleta de dados e informações, coberturas de eventos, reportagens em geral sobre todos os órgãos de atuação da instituição; 2. Coleta de notícias ou informações e preparando-as para divulgações; 3. Entrevistas, fotografias, filmagens isoladamente ou com equipe, para fins de publicações em jornais, revistas, etc; 4. Sinopse das notícias do dia, anotandoos assuntos de relevância; 5. Coleta de noticias ou informações sobre assuntos predeterminados, preparando-as e redigindo-as pi divulgação;
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefex: (95) 3623 -0033 / 3623 -9409 CEP: 69.301-380 - Boa vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
 
 6. Redaçãoe revisão de matérias, textos, notas, artigos,resumos e outros textos para divulgação; 7. Redação, interpretação e organização de notícias, transmitindo informações da atualidade e ocorrências cotidianas aos leitores, ouvintes e telespectadores; 8. Pesquisa e criação de idéias e imagens adequadas às mensagens educativas e à sensibilização da clientela; 9. Coordenação da organização de entrevistas individuais e coletivas de interesse da Defensoria Pública com a imprensa local, nacional e estrangeira;
 
@@ -96,8 +90,6 @@ REQUISITOS PARA PROVIMENTO:
 Curso profissionalizante na área de informática (Nível Médio) e experiência mínima de 02 (dois) anos. INDICAÇÃO DA LOTAÇÃO:
 
 Diretoria-Geral
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefax: (95) 3623 -0033 / 3623 - 9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
 
 00 ESTADO DE RORAIMA
 

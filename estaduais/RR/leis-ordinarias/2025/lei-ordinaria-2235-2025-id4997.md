@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.235, DE 16 DE JULHO DE 2025.
 
 Dispõe sobre a isenção em concurso público para os jurados que fizerem parte do Conselho de Sentença Tribunal do Júri.
@@ -50,7 +46,5 @@ A autenticidade do documento pode ser conferida no
 1oi Aminária PACA CATE A01C1 A78 18 242127 SA1101 0k67095 89: 1 no 1
 
 endereço https://sei.rr.gov.br/autenticar informando o código verteador 82493r o código CRC 2584A0EA.
-
-13101.0001846/2025.82 18382127v2
 
 PACÄTAR

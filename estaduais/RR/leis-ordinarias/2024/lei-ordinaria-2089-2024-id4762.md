@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.089, de 23 de dezembro de 2024
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.089, DE 23 DE DEZEMBRO DE 2024. Altera a Lei nº 1.912, de 28 de dezembro de 2024, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -51,8 +49,6 @@ X - exercer outras atribuições compatíveis com o desempenho do cargo.”
 
 **§3º** Ao vencimento básico do cargo de Consultor Legislativo serão acrescidas as revisões gerais anuais constitucionalmente concedidas aos servidores do Poder Legislativo Estadual, observado o teto constitucional do serviço público de que trata o inciso XI, do artigo 37, da Constituição Federal.”
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17312398&infra\_sistem… 1/5
-
 **Art. 4º** Acrescenta-se o art. 53-A à Lei nº 1.912, com a seguinte redação:
 
 “Art. 53-A. O Consultor Legislativo da Assembleia Legislativa poderá perceber outros adicionais que venham a ser instituídos pela Assembleia Legislativa do Estado de Roraima.”
@@ -81,11 +77,7 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 
 **Art. 56-D.** A remuneração do cargo de Consultor Legislativo da Assembleia Legislativa está sujeita ao teto constitucional do serviço público, estabelecido pelo inciso XI do artigo 37 da Constituição da República, excluídas as verbas de caráter indenizatórios previstas em lei, o auxílio-alimentação, o auxílio-transporte, o auxílio-natalidade, o auxílio-funeral, o adicional por tempo de serviço, a ajuda de custo, as diárias, a indenização de férias não gozadas, a indenização de transporte, o abono de permanência em serviço, no mesmo valor da contribuição previdenciária, a gratificação de magistério por hora-aula proferida no âmbito do Poder Público, a bolsa de estudo que tenha caráter remuneratório, os benefícios de plano de assistência médico-social e a devolução de valores tributários ou contribuições previdenciárias indevidamente recolhidos.
 
-**Parágrafo único.** Não podem exceder o valor do teto constitucional remuneratório, embora não se somem entre si e nem com a remuneração do
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17312398&infra\_sistem… 2/5
-
-mês em que se der o pagamento, os valores referentes à retribuição por exercício de função de confiança ou cargo em comissão, à gratificação por adiantamento de férias, à gratificação natalina, ao terço constitucional de férias, ao adicional noturno e ao adicional por trabalho extraordinário.”
+**Parágrafo único.** Não podem exceder o valor do teto constitucional remuneratório, embora não se somem entre si e nem com a remuneração do mês em que se der o pagamento, os valores referentes à retribuição por exercício de função de confiança ou cargo em comissão, à gratificação por adiantamento de férias, à gratificação natalina, ao terço constitucional de férias, ao adicional noturno e ao adicional por trabalho extraordinário.”
 
 **Art. 9º** O Capítulo V, intitulado "Do Programa de Capacitação", da Lei nº 1.912 passa vigorar com a seguinte redação:
 
@@ -115,11 +107,7 @@ mês em que se der o pagamento, os valores referentes à retribuição por exerc
 
 **§ 2º** A cessão de Consultor, ainda que em estágio probatório, para outro ente, órgão ou entidade da União, dos Estados, Municípios e Distrito Federal não suspende o estágio probatório nem a contagem do tempo para promoção na carreira.
 
-**§ 3º** O exercício de cargo em comissão ou função de confiança em regime de cessão não afasta o direito à percepção da remuneração do cargo efetivo de que está cedido, nem o direito reconhecido pela alínea “b” do inciso XVI do
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17312398&infra\_sistem… 3/5
-
-artigo 37 da Constituição da República e da respectiva remuneração, ficando, tão somente, afastado, por consequência lógica, do exercício temporário das atribuições do cargo efetivo, para que assim possa desempenhar as atribuições do cargo ou função que passa a ocupar na condição de cedido.”
+**§ 3º** O exercício de cargo em comissão ou função de confiança em regime de cessão não afasta o direito à percepção da remuneração do cargo efetivo de que está cedido, nem o direito reconhecido pela alínea “b” do inciso XVI do artigo 37 da Constituição da República e da respectiva remuneração, ficando, tão somente, afastado, por consequência lógica, do exercício temporário das atribuições do cargo efetivo, para que assim possa desempenhar as atribuições do cargo ou função que passa a ocupar na condição de cedido.”
 
 **Art. 13.** Acrescenta-se o art. 103-A à Lei nº 1.912, com a seguinte redação:
 
@@ -143,14 +131,8 @@ ANEXO ÚNICO TABELA DE VENCIMENTOS DO CARGO DE CONSULTOR LEGISLATIVO DA ALERR PA
 
 TABELA 2025 CONSULTOR LEGISLATIVO Padrão I R$ 17.788,61 II R$ 19.553,53 III R$ 22.877,63 IV R$ 27.224,38 ALE/CL V R$ 33.213,74 VI R$ 41.845,42
 
-TABELA 2026 CONSULTOR LEGISLATIVO Padrão I R$ 18.589,10 II R$ 21.377,46 III R$ 25.011,63 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17312398&infra\_sistem… 4/5
+TABELA 2026 CONSULTOR LEGISLATIVO Padrão I R$ 18.589,10 II R$ 21.377,46 III R$ 25.011,63
 
 ALE/CL IV R$ 29.763,84 V R$ 36.311,89 VI R$ 41.845,42
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 23/12/2024, às 20:38, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15734718 e o código CRC BAE4DF8C.
-
-13101.0003191/2024.04 15752168v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17312398&infra\_sistem… 5/5

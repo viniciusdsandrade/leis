@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta foi publicado no DOE, neste Data 17106/2008 -Vera ducia sá Geréncia Executiva de Registro de Atos e Legislação da Casa Civil ao Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.579 ,DE 16 DE JUNHO DE 2008
+LEI Nº 8.579, DE 16 DE JUNHO DE 2008.
 
 Concede 0 Título de Cidadão Paraibano ao Doutor Fernando Cotait Maluf.
 

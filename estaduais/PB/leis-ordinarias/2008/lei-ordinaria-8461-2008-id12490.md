@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data
-
--;'~rJ - ~~ o~l~ r ~Ço " ~0 r ~ \_, ~'r'" Gerência Executiva de Registro de AtOB e ~. .- •• :: "0
-
-Legislar."~ da Casa Civil de Governado. ESTADO DA PARAíBA -
-
-LEIN° 8.461 ,DE 08 DE JANEIRO DE 2008
+LEI Nº 8.461, DE 08 DE JANEIRO DE 2008.
 
 Concede o Titulo de Cidadão Paraibano a João Alberto Barone Reis e Silva, baterista do Grupo Paralamas do Sucesso, e dá outras providências.
 

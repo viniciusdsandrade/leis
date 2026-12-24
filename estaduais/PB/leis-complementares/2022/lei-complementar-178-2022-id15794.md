@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/15794"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2022/15794/15794_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 178, de 20 de outubro de 2022
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-tertifico, para os devidos fins que esta
+LEI COMPLEMENTAR Nº 178, DE 20 DE OUTUBRO DE 2022.
 
-LEI COMPLEMENTAR foi publicada no DOE Nesta Data JA /J..QJ ~ ~~~ 4 Gerência Executiva de Registro de Atods e ESTADO DA PARAÍBA LerJistacão da Casa Civil do Governa ti'
-
-LEI COMPLEMENTAR Nº 118 DE ~V DE OUTUBRO DE 2022. AUTORIA: PODER JUDICIÁRIO
+AUTORIA: PODER JUDICIÁRIO
 
 Altera dispositivos da Lei Complementar nº 166, de 11 de março de 2021.
 

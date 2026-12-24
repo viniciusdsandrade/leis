@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.792, DE 19 DE JANEIRO DE 2023. Declara como patrimônio cultural imaterial do Estado de Roraima a cultura Hip Hop e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -45,4 +43,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 7º** As despesas decorrentes da execução desta lei correrão por conta de dotação orçamentária própria, suplementadas se necessário.
 
-**Art. 8°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 19 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 19/01/2023, às assinatura 12:48, conforme Art. 59, XIII, obt eletrónica , do Decreto N° 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7451429 e o código CRC 878725A1. 7473104v3 13101.0000035/2023.01 I ai Ordinária PASA PI/II /NATI / EGIRI ATIVO 747210A SEl 13101 0000025/202201 / 00 2
+**Art. 8°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 19 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 19/01/2023, às assinatura 12:48, conforme Art. 59, XIII, obt eletrónica , do Decreto N° 27.971-E/2019. 7473104v3 13101.0000035/2023.01 I ai Ordinária PASA PI/II /NATI / EGIRI ATIVO 747210A SEl 13101 0000025/202201 / 00 2

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.254, DE 14 DE OUTUBRO DE 2025.
 
 Institui o Dia Estadual do Paradesporto.
@@ -42,9 +38,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 14/10/2025, às eletrônica
 
 16:42, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19589903 e o código CRC 53C904FA.
-
-13101.0002648/2025.36 19703789V2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19703789 SEI 13101.0002648/2025.36 1 pg. 1

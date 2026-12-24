@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa
-
 LEI N° 2.327, DE 23 DE JANEIRO DE 2026 Dispõe sobre o reconhecimento do Serviço de Transporte Intermunicipal Alternativo Cooperativo como serviço público de interesse social e essencial à mobilidade regional e regulamenta o Táxi Individual Intermunicipal sob Demanda, no âmbito do estado de Roraima. Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado, nos termos do § 4° do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promulgo a seguinte lei:
 
 #### CAPÍTULO I DISPOSIÇÕES GERAIS

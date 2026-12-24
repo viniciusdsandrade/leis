@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 860 DE 18 DE JULHO DE 2012.
 
 "Corrige o código padrão do cargo de Assistente Técnico Operacional I CDS-II para CDS-I, constante no Anexo II - Quadro de Cargos Comissionados do Centro de Geotecnoiogia, Cartografia e Planejamento Territorial - CGPTERR, da Lei n° 693, de 31 de dezembro de 2008."
@@ -32,5 +30,3 @@ Art. Io Fica alterado o código padrão do cargo de Assistente Técnico Operacio
 **Art. 2o** Esta Lei entra em vigor na data de sua publicação. I Palácio Senador Hélio Campos/RR, 18 de julho de 2012.
 
 JOSÉ DE ANCHÍETA JÚNIOR Governador do Es; ado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95)2121-7926 / 2121-7930 Lebb -17/07/2012 10:48:31 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

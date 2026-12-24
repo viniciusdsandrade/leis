@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1046 DE 13 DE MAIO DE 2016.
 
 "Autoriza o Poder Executivo a abrir ao Orçamento da Seguridade Social do Estado, em favor do Fundo Estadual de Saúde, Crédito Suplementar por Superávit Financeiro, no valor global de RS 1.233.001,23 (um milhão, duzentos e trinta e três mil, um real c vinte e três centavos), para os fins que especifica."

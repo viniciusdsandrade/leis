@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.260, DE 14 DE OUTUBRO DE 2025.
 
 Institui a Política Estadual de Proteção e Atenção às Mães Atípicas e a Semana Estadual das Mães Atípicas.
@@ -51,8 +47,6 @@ a) universidades e instituições de pesquisa para promover estudos e pesquisa s
 
 b) órgãos públicos e organização da sociedade civil para alcançar os fins previstos nesta Lei.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19703890 SEI 13101.0002662/2025.30 / pg. 1
-
 **Art. 3º** A Semana Estadual instituída por esta Lei tem por objetivos:
 
 1 - incentivar a promoção de políticas públicas de proteção às mães atípicas;
@@ -76,12 +70,6 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 14/10/2025, às letrôni 16:42, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19670185 e o código CRC 80393AOC.
-
-13101.0002662/2025.30 19703890v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19703890 SEI 13101.0002862/2025.30/ pg.2
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA F-1l Roraima Asserbieia Legislativa - o fudert
 
@@ -110,5 +98,3 @@ Palácio Antônio Augusto Martins, 1° de dezembro de 2025.
 Deputado E adual SOLDADO SAMPAIO
 
 Presidente da Asser bleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

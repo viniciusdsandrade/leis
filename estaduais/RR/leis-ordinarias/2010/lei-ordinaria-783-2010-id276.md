@@ -36,5 +36,3 @@ Art. 3" Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 15 de julho de 2010.
 
 ETA JÚNIOR Governador do Está do de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone • Fax: (95) 2121-7926 / 2121-7930 Roni -

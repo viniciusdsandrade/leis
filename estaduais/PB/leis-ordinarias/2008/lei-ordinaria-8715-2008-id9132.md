@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9132"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9132/9132_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.715, de 05 de dezembro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins . qUE esta i publicada no OE. Reste Dai s
-
-utiv de Regifotro de Ator, ., a Civil do Govemadol
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.715 ,DE o!:> DE DEZEMBRO DE 2008
+LEI Nº 8.715, DE 05 DE DEZEMBRO DE 2008.
 
 Rcconhece de Utilidade Pública Esta dual a Associaç.ão dos Produtores Rurais do P"ojeto de Assentamento Massa ngana 1, localizada no município de Cruz do Espírito Santo, neste ,E stado.
 

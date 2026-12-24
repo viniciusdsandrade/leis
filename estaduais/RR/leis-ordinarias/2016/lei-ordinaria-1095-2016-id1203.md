@@ -43,11 +43,7 @@ VIII - Anexos de Metas Fiscais e de Riscos Fiscais, conforme definidos na Lei Co
 
 #### CAPÍTULO I DAS PRIORIDADES, METAS E RESULTADOS FISCAIS DA ADMINISTRAÇÃO PÚBLICA ESTADUAL
 
-**Art. 2°** As metas e prioridades da Administração Pública Estadual para o exercício Oe rá: 2017, atendidas as despesas que constituem obrigação constitucional ou legal do Estado e as
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-funcionamento dos órgãos e entidades que integram o Orçamento Fiscal, correspondem, para o Poder Executivo, às metas relativas ao exercício de 2017, definidas para as ações consideradas prioritárias, constantes do Plano Plurianual 2016-2019, conforme discriminado no anexo I e, para o Poder Judiciário, o Poder Legislativo, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas, às metas consignadas nos respectivos programas finalísticos do mesmo Plano.
+**Art. 2°** As metas e prioridades da Administração Pública Estadual para o exercício Oe rá: 2017, atendidas as despesas que constituem obrigação constitucional ou legal do Estado e as funcionamento dos órgãos e entidades que integram o Orçamento Fiscal, correspondem, para o Poder Executivo, às metas relativas ao exercício de 2017, definidas para as ações consideradas prioritárias, constantes do Plano Plurianual 2016-2019, conforme discriminado no anexo I e, para o Poder Judiciário, o Poder Legislativo, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas, às metas consignadas nos respectivos programas finalísticos do mesmo Plano.
 
 **§1°** As Prioridades e Metas de que trata o caput deste artigo terão precedência na alocação de recursos nos orçamentos para o exercício de 2017, não constituindo limites à programação das despesas.
 
@@ -72,8 +68,6 @@ V - discriminação da legislação da receita e da despesa, referente aos orça
 VI - demonstrativos e informações complementares.
 
 **§1°** O anexo dos orçamentos fiscal e da seguridade social será composto de quadros ou demonstrativos, com dados consolidados e isolados, inclusive dos referenciados no art. 22 da Lei
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 Federal n° 4.320/64, observadas as alterações posteriores, conforme a seguir discriminados:
 
@@ -103,11 +97,7 @@ II - relação da legislação referente à receita, prevista nos orçamentos fi
 
 III - detalhamento das classificações orçamentárias da receita e da despesa utiliza na elaboração dos orçamentos;
 
-IV - demonstrativo dos recursos oriundos de operações de crédito internas e externas,
-
-Palácio Senador Hélio Campos Praça do Centro Cívico shf - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-com indicação da lei autorizativa e do montante alocado como contrapartida;
+IV - demonstrativo dos recursos oriundos de operações de crédito internas e externas, com indicação da lei autorizativa e do montante alocado como contrapartida;
 
 V - demonstrativo da compatibilidade das metas programáticas constantes da Proposta Orçamentária, com as previstas na Lei n° 1.027, de 15 de janeiro de 2016, que dispõe sobre o Plano Plurianual- PPA relativo ao período 2016/2019; e
 
@@ -122,8 +112,6 @@ VI - descrição sucinta das principais finalidades dos órgãos e entidades da 
 **Parágrafo único.** As dotações destinadas ao atendimento de despesas ou encargos da Administração Pública Estadual que não sejam específicos de determinado órgão ou secretaria ou cuja gestão e controle centralizados interessam à Administração, com vistas à sua melhor gestão financeira e patrimonial, serão alocadas na Unidade Orçamentária 22102 - Operações Especiais, sob gestão da Secretaria de Estado da Fazenda.
 
 **Art. 8°** A despesa orçamentária, com relação à classificação funcional e estrutura programática, será detalhada conforme previsto na Lei Federal n° 4.320/64, segundo a discriminação atualizada pela Portaria n° 42, de 14 de abril de 1999, do Ministério de Estado do
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 Orçamento e Gestão, observados os seguintes títulos e conceitos:
 
@@ -147,11 +135,7 @@ VI - Operação Especial: instrumento que engloba despesas que não contribuem p
 
 **§1°** As categorias econômicas são Despesas Correntes e Despesas de apitai, identificadas respectivamente pelos códigos 3 e 4.
 
-**§2°** Os grupos de despesas, que agrupam os elementos com as mesmas características
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-quanto ao objeto de gasto, são identificados pelos seguintes títulos e códigos:
+**§2°** Os grupos de despesas, que agrupam os elementos com as mesmas características quanto ao objeto de gasto, são identificados pelos seguintes títulos e códigos:
 
 I - grupo 1 - Pessoal e Encargos Sociais - 1;
 
@@ -199,8 +183,6 @@ XIV - Execução de Contrato de Parceria Público-Privada — PPP — 67;
 
 XV- Transferências a Instituições Multigovernamentais - 70;
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 XVI - Transferências a Consórcios Públicos - 71;
 
 XVII - Execução Orçamentária Delegada a consórcios públicos - 72;
@@ -237,11 +219,9 @@ XXIX - a definir - 99.
 
 **§6°** Quando da elaboração da Proposta Orçamentária para o exercício de 2017, os
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 Poderes, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas, deverão detalhar a programação até o nível de elemento de despesa para fins de consolidação e alimentação do Plano Anual de Trabalho- PAT, no sistema FIPLAN.
 
-**§70** Para os fins de registro, avaliação e controle da execução orçamentária e financeira da despesa pública, é facultado o desdobramento suplementar dos elementos de despesa pelos órgãos centrais de planejamento e de contabilidade do Estado.
+**§7º** Para os fins de registro, avaliação e controle da execução orçamentária e financeira da despesa pública, é facultado o desdobramento suplementar dos elementos de despesa pelos órgãos centrais de planejamento e de contabilidade do Estado.
 
 #### CAPÍTULO III DAS DIRETRIZES, ORIENTAÇÕES E CRITÉRIOS PARA A ELABORAÇÃO E EXECUÇÃO DOS ORÇAMENTOS FISCAL, DA SEGURIDADE SOCIAL E DE INVESTIMENTO DAS ESTATAIS
 
@@ -258,8 +238,6 @@ III - aumentar a eficiência na utilização dos recursos públicos disponíveis
 IV - garantir o atendimento de passivos contingentes e outros riscos fiscais capazes de afetar as contas públicas, constantes do Anexo III desta Lei.
 
 **Art. 11.** A alocação dos recursos na Lei Orçamentária Anual e em seus c ditos adicionais, bem como a respectiva execução, além de observar as demais diretrizes desta Lei e propiciar o controle de custos, o acompanhamento e a avaliação dos resultados das ações de governo, será feita:
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 I - por programa, projeto, atividade e operação especialobservando as classificações orçamentárias da despesa pública; ou
 
@@ -283,11 +261,7 @@ V - outras despesas administrativas, investimentos e inversões financeiras.
 
 I - não será consignada dotação para investimento com duração superior a um e ício financeiro que não esteja previsto no Plano Plurianual ou em lei que autorize a sua inclusão, conforme disposto no §1° do art. 167 da Constituição e no § 5° do art. 5° da Lei Complementar n° 101/00;
 
-II - observado o inciso anterior, a inclusão de novos projetos somente será admitida
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-depois de atendidos adequadamente os projetos em andamento e contempladas as despesas de conservação do patrimônio público, conforme disposto no art. 45 da Lei Complementar n° 101/00;
+II - observado o inciso anterior, a inclusão de novos projetos somente será admitida depois de atendidos adequadamente os projetos em andamento e contempladas as despesas de conservação do patrimônio público, conforme disposto no art. 45 da Lei Complementar n° 101/00;
 
 III - os recursos alocados deverão ser suficientes para a conclusão de uma ou mais unidades de execução do projeto ou de uma de suas etapas; neste caso, se a sua duração exceder a mais de um exercício.
 
@@ -311,11 +285,7 @@ V - investimentos e inversões financeiras.
 
 **§2°** Os recursos oriundos de contratos, convênios ou outros ajustes serão programados em conformidade com o previsto nos termos pertinentes.
 
-**Art. 15.** Não serão destinados recursos para atender despesas com pagam ,a qualquer título, a servidor ativo da Administração Pública direta e indireta pela prestação de serviços de consultoria ou assistência técnica, inclusive se custeados com recursos provenientes de convênios, acordos, ajustes ou instrumentos congêneres firmados com órgãos ou entidades de
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-direito público ou privado, nacionais ou internacionais.
+**Art. 15.** Não serão destinados recursos para atender despesas com pagam ,a qualquer título, a servidor ativo da Administração Pública direta e indireta pela prestação de serviços de consultoria ou assistência técnica, inclusive se custeados com recursos provenientes de convênios, acordos, ajustes ou instrumentos congêneres firmados com órgãos ou entidades de direito público ou privado, nacionais ou internacionais.
 
 **Art. 16.** A Lei Orçamentária e seus créditos adicionais discriminarão, em categoria de programação específica da unidade orçamentária competente dos Poderes, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas, seus órgãos e entidades vinculadas, inclusive as empresas estatais dependentes, as dotações destinadas ao atendimento de:
 
@@ -337,8 +307,6 @@ IV - sentenças judiciais transitadas em julgado constantes de precatórios judi
 
 **Art. 18.** Na elaboração, aprovação e execução da Lei Orçamentária de 2017, deverão ser consideradas as previsões das receitas e das despesas e a obtenção de superávit primário, discriminados nos anexos de metas fiscais que integram esta Lei e as metas e compromissos acordados no Programa de Reestruturação e Ajuste Fiscal do Estado de Roraima, com base nos seguintes parâmetros macroeconômicos utilizados no PLDO da União:
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 - Inflação prevista com base no Índice Geral de Preços ao Consumidor Amplo (IPCA), da Fundação Instituto Brasileiro de Geografia e Estatística (FIBGE);e - Variação do crescimento real do PIB.
 
 **§1°** VETADO
@@ -347,9 +315,9 @@ Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 
 
 **§3°** Durante a execução orçamentária do exercício, não poderá haver a realização de despesas ou a assunção de obrigações que extrapolem os limites estabelecidos na Lei de Diretrizes Orçamentárias, exceto se previamente autorizadas mediante a abertura de créditos suplementares ou especiais.
 
-**§40** O Poder Executivo apresentará, até o dia 29 de julho de 2016, aos demais Poderes, ao Ministério Público, à Defensoria Pública e ao Ministério Público de Contas, as informações das receitas orçamentárias estimadas para o exercício de 2017, da receita corrente líquida, inclusive da receita prevista para o Fundo de Participação dos Estados — FPE, que constará da Lei Orçamentária 2017.
+**§4º** O Poder Executivo apresentará, até o dia 29 de julho de 2016, aos demais Poderes, ao Ministério Público, à Defensoria Pública e ao Ministério Público de Contas, as informações das receitas orçamentárias estimadas para o exercício de 2017, da receita corrente líquida, inclusive da receita prevista para o Fundo de Participação dos Estados — FPE, que constará da Lei Orçamentária 2017.
 
-**§50** As receitas e as despesas serão orçadas a preços correntes de 2017, com base nos parâmetros macroeconômicos projetados para 2017, conforme discriminado nos anexos de Metas Fiscais desta Lei.
+**§5º** As receitas e as despesas serão orçadas a preços correntes de 2017, com base nos parâmetros macroeconômicos projetados para 2017, conforme discriminado nos anexos de Metas Fiscais desta Lei.
 
 **§6°** VETADO
 
@@ -360,8 +328,6 @@ Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 
 **Art. 19.** Para fins de consolidação e encaminhamento da Proposta Orçame ria do Estado à Assembleia Legislativa, observadas as disposições desta Lei, os Poderes Executivo, Legislativo e Judiciário, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas deverão:
 
 I - adotar os procedimentos de elaboração dos orçamentos estabelecidos para a
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete atigabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 Administração Pública Estadual pelo Órgão Central de Planejamento Estadual; e
 
@@ -378,8 +344,6 @@ II - encaminhar, através do Sistema Integrado de Planejamento, Contabilidade e 
 ###### SUBSEÇÃO I Das Emendas ao Projeto de Lei Orçamentária
 
 **Art. 24.** As propostas de emendas ao Projeto de Lei Orçamentária ou aos projetos que o modifiquem serão apresentadas em conformidade com o disposto no art. 113 da Constituição
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 Estadual e art. 33da Lei Federal 4320/64, admitidas desde que:
 
@@ -421,11 +385,7 @@ anexo específico da Lei Orçamentária Anual.
 
 I - início de construção, ampliação, reforma, aquisição e locações ou arrendamentos de imóveis residenciais;
 
-II - aquisição de mobiliário e equipamento para unidades residenciais de representação
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-funcional, exceto para as ocupadas pelo Governador e pelo Vice-Governador do Estado, e dos titulares dos demais poderes, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas;
+II - aquisição de mobiliário e equipamento para unidades residenciais de representação funcional, exceto para as ocupadas pelo Governador e pelo Vice-Governador do Estado, e dos titulares dos demais poderes, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas;
 
 III - clubes e associações de servidores ou quaisquer outras entidades congêneres, excetuadas creches e escolas para o atendimento pré-escolar, bem como as Entidades de Utilidade Pública Estadual com finalidade voltada ao amparo dos trabalhadores da defesa social;
 
@@ -455,8 +415,6 @@ b) à custa de anulação de dotações destinadas a projetos em andamento.
 
 I - apresentação de declaração do ordenador da despesa de que o aumento tem adequação orçamentária e financeira com a Lei Orçamentária Anual e compatibilidade com a Lei do
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 IV - sejam qualificadas como organizações sociais; e
 
 V - observância quanto às disposições do Decreto n° 19.850-E, de 3 de novembro de 2015, que estabelece normas sobre a celebração de Convênios, Termos de Cooperação e Acordo e outros instrumentos congêneres no âmbito da administração estadual.
@@ -477,11 +435,7 @@ art. 26, da Lei Complementar n° 101, de 4 de maio de 2000;
 
 ##### SEÇÃO II Das Diretrizes dos Orçamentos, Fiscal e da Seguridade Social
 
-**Art. 39.** Os orçamentos, fiscal e da seguridade social compreenderão as recei ás e as despesas dos Poderes, do Ministério Público do Estado, da Defensoria Pública e do Ministério Público de Contas, seus órgãos, fundos, autarquias e fundações, instituídas e mantidas pelo Poder Público, bem como das empresas públicas, das sociedades de economia mista e das demais
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-entidades em que o Estado, direta ou indiretamente, detenha a maioria do capital social, com direito a voto, e que dele recebam recursos do Tesouro Estadual.
+**Art. 39.** Os orçamentos, fiscal e da seguridade social compreenderão as recei ás e as despesas dos Poderes, do Ministério Público do Estado, da Defensoria Pública e do Ministério Público de Contas, seus órgãos, fundos, autarquias e fundações, instituídas e mantidas pelo Poder Público, bem como das empresas públicas, das sociedades de economia mista e das demais entidades em que o Estado, direta ou indiretamente, detenha a maioria do capital social, com direito a voto, e que dele recebam recursos do Tesouro Estadual.
 
 **§1°** Para fins desta Lei e nos termos do art. 2°, inciso III, da Lei Complementar 101/00, serão consideradas empresas estatais dependentes, as empresas controladas referidas no caput deste artigo, cujos recursos recebidos do Tesouro Estadual sejam destinados ao pagamento de despesas com pessoal ou de custeio em geral ou de capital, devendo a respectiva execução orçamentária e financeira do total das receitas e despesas ser registrada no Sistema Integrado de Planejamento, Contabilidade e Finanças — FIPLAN.
 
@@ -500,8 +454,6 @@ III - integração de recursos financeiros a fundo de investimento gerido por ag
 **Parágrafo único.** A proposta do orçamento da seguridade social contemplará também os recursos necessários à aplicação mínima em ações e serviços públicos de saúde, para cumprimento do disposto na Emenda Constitucional n° 29, de 13 de setembro de 2000.
 
 ##### SEÇÃO III
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rtgov.br Fone/Fax: (95) 21217930 / 21217932
 
 Das Diretrizes do Orçamento de Investimento das Empresas
 
@@ -522,8 +474,6 @@ Das Diretrizes do Orçamento de Investimento das Empresas
 **§2°** Os Poderes Executivo, Legislativo e Judiciário, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas, quando verificarem pelo Poder competente que a realização da receita está aquém do previsto, promoverão a limitação de empenho e movimentação financeira, adequando o cronograma de execução mensal de desembolso ao fluxo efetivo da receita realizada, em conformidade com o disposto nos arts. 8° e 9° da Lei Complementar n° 101/00.
 
 **Art. 44.** Havendo a necessidade da limitação do empenho das dotações orçament ias e
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 da movimentação financeira para atingir as metas fiscais previstas no Anexo II desta Lei, adotar-se- ão os seguintes procedimentos:
 
@@ -546,8 +496,6 @@ c) outras despesas correntes.
 **§2°** Caso ocorra a recuperação da receita prevista, total ou parcialmente, far-se-á a recomposição das dotações limitadas de forma proporcional às reduções realizadas.
 
 ###### SUBSEÇÃO I Das Alterações da Lei Orçamentária
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 **Art. 45.** As fontes de recursos aprovadas na Lei Orçamentária e em seus créditos adicionais poderão ser modificadas, justificadamente, para atender as necessidades de execução, se publicadas por meio de portaria do Secretário de Estado do Planejamento e Desenvolvimento.
 
@@ -573,11 +521,7 @@ decreto governamental.
 
 I - atender à insuficiência de dotações orçamentárias; e
 
-II - transpor, remanejar ou transferir recursos de uma categoria de programação para
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-outra ou de um órgão para outro.
+II - transpor, remanejar ou transferir recursos de uma categoria de programação para outra ou de um órgão para outro.
 
 #### CAPÍTULO IV DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO ESTADO COM PESSOAL E ENCARGOS SOCIAIS
 
@@ -599,15 +543,13 @@ II - houver dotação orçamentária suficiente para atender as despesas corresp
 
 **Parágrafo único.** No âmbito do Poder Executivo, são de competência da Secretaria de
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 á
 
 Estado da Administração e Gestão Estratégica, Secretaria de Estado do Planejamento e Desenvolvimento e Secretaria de Estado da Fazenda, a emissão de Nota Técnica declarando a propriedade da matéria, ficando a manifestação condicionada a sua área de competência.
 
 **Art. 53.** As despesas decorrentes de contratos de terceirização de mão de obra que se referem à substituição de servidores e empregados, de acordo com o § 1° do art. 18 da Lei Complementar n° 101/00, e aquelas referentes a ressarcimento de despesa de pessoal requisitado serão classificadas em dotação específica e computadas no cálculo do limite da despesa total com pessoal.
 
-**§10** Não se considera como substituição de servidores e empregados públicos, para efeito do caput deste artigo, os contratos de terceirização que tenham por objeto a execução indireta de atividades que, não representando relação direta de emprego, preencham simultaneamente as seguintes condições:
+**§1º** Não se considera como substituição de servidores e empregados públicos, para efeito do caput deste artigo, os contratos de terceirização que tenham por objeto a execução indireta de atividades que, não representando relação direta de emprego, preencham simultaneamente as seguintes condições:
 
 I - sejam acessórias, instrumentais ou complementares aos assuntos que constituem área de competência legal e regulamentar do órgão ou entidade;
 
@@ -618,8 +560,6 @@ II - não sejam inerentes às categorias funcionais abrangidas por plano de carg
 #### CAPÍTULO V DA POLÍTICA DE APLICAÇÃO DE RECURSOS PELAS AGÊNCIAS FINANCEIRAS OFICIAIS DE FOMENTO
 
 **Art. 54.** A concessão de crédito, mediante financiamento e prestação de arantias, fianças e/ou avais, por agência financeira oficial de fomento do Estado, além da sua compatibilização com as diretrizes da Lei n° 1.027, de 15 de janeiro de 2016, do Plano Plurianual relativo ao período 2016-2019, observará as seguintes linhas de aplicações:
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 I - fortalecimento da agricultura familiar, através do financiamento das atividades agropecuárias e outras exploradas pelo emprego direto da força de trabalho do produtor rural e da sua família;
 
@@ -647,8 +587,6 @@ XII - fomento à exportação de produtos fabricados no Estado.
 
 **Parágrafo único.** Os projetos e empreendimentos apoiados pela Agência de Fomento devem gerar benefícios diretos e mensuráveis para o Estado e sua população, atendendo aos requisitos de geração de emprego e renda, preservação e melhoria do meio ambiente bem como a modernização e ampliação das atividades econômicas formais e informais no Estado.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 #### CAPÍTULO VI
 
 DAS DISPOSIÇÕES SOBRE ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA DO ESTADO E MEDIDAS PARA INCREMENTO DA RECEITA
@@ -673,8 +611,6 @@ I - as informações exigidas nos incisos I e II do mencionado artigo da Lei Com
 
 II - entende-se como despesa irrelevante aquela cujo valor não ultrapasse, para bens e serviços, os limites dos incisos I e II do art. 24 da Lei no 8.666/93.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 **Art. 57.** Para cumprimento do disposto no art. 42 da Lei Complementar Federal 101/00, considera-se:
 
 I - contraída a obrigação no momento da formalização do contrato administrativo ou outro instrumento congênere; e
@@ -690,8 +626,6 @@ Lei Orçamentária, na forma do Orçamento realizado no exercício anterior.
 Palácio Senador Hélio Campos/RR, 11 de agosto de 2016.
 
 dk1 Governadora do Estado de
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 ## ANEXO 1
 
@@ -1150,8 +1084,6 @@ No Exercício de 2015 e 2016, observa-se um recurso a ser emitido que, embora j�
 2.2 RECEITA As receitas do Estado, projetadas com base no PIB e IPCA para os anos de 2017-2019, podem sofrer impacto de mudanças no cenário econômico nacional e, assim, ocorrer frustrações ou excesso de arrecadação. No caso de frustrações as metas deverão ser reavaliadas e o Estado adotará as medidas necessárias em termos de aumento de outras receitas e/ou diminuição de despesas, de forma a alcançar o
 
 superávit primário estabelecido, garantindo desta forma sua sustentação fiscal e financeira em bases permanentes. A renúncia de receitas é outro fator que afeta as receitas do tesouro, visto que o Estado deixa de arrecadar devido à concessão de algum benefício fiscal a certos setores e empresas, todavia, espera-se que o benefício social em termos de geração de emprego e renda compense a parcela de receita não arrecada. O Estado busca uma política de expansão da arrecadação própria por incremento do esforço de arrecadação e do crescimento econômico. Com vistas a essa expansão, pretendendo implementar no período de2016 a 2018 as seguintes ações: a. Melhorar a capacitação do aparelho fiscal, visando agregar maior conhecimento técnico-operacional, objetivando dar mais agilidade e qualidade aos trabalhos fiscais na busca da maior eficiência e eficácia das fiscalizações desenvolvidas. Aumentar a participação de servidores fazendários nos encontros realizados pelos Fiscos Estaduais (CONFAZ, ENCAT, Grupos de Trabalho) visando uma atualização técnico-profissional e das demandas tributárias a nível nacional; b. Desenvolver relatórios gerenciais que proporcionem com maior rapidez, eficiência e eficácia a identificação de indícios de irregularidades praticadas pelos contribuintes, visando o indicativo de fiscalização. Em especial o relatório da "malha fiscal", que, além de diversas informações, permitirá a utilização de índices de desempenho a fim de diagnosticar os contribuintes abaixo da média de cada setor de atividade econômica; c. Viabilizar os instrumentos necessários à utilização das informações provenientes dos cartões de crédito/débito e dos Equipamentos Emissores de Cupom Fiscal — ECF, para subsidiar as atividades de fiscalização, NF-e, da NFC-e e do SPED fiscal. Desde 01/07/15, passou a ser obrigatório o uso da Nota Fiscal de Consumidor eletrônica para empresas de regime normal, o que permite o acompanhamento diário dos documentos fiscais expedidos possibilitando uma fiscalização mais efetiva, porém o uso do ECF ainda é permitido até julho/2016; d. Intensificar a fiscalização de estabelecimentos através do monitoramento das operações realizadas pelos contribuintes, por setor econômico, com base nas informações extraídas do banco de dados existentes na SEFAZ em confronto com as informações levantadas junto aos contribuintes, visando o incremento da arrecadação tributária espontânea, bem como a repressão a sonegação fiscal; e. Intensificar a cobrança de débitos fiscais seja, declarado pelo contribuinte ou lançado de ofício, mediante a expedição de aviso de débito, as omissões de apresentação da Guia de Informação Mensal do ICMS - GIM, devidas pelos contribuintes obrigados a apresentação; f. Reestruturação dos postos fiscais, em especial o Posto Fiscal do Jundiá, realizando melhorias nas instalações e equipamento existentes, visando proporcionar melhores condições ao desenvolvimento das atividades de fiscalização realizadas naqueles órgãos de fiscalização:
-
-"Amazônia: Patrimônio dos Brasileiros
 
 g. Modernização e melhorias no serviço de atendimento via site da SEFAZ para os contribuintes e contadores, e ferramentas de trabalho via intranet para os servidores fazendários; h. Revisão e alteração da legislação tributária visando sua atualização e exclusão de lacunas existentes, por exemplo, das infrações referentes a documentos eletrônicos antes não existentes, em andamento. i. Lei n° 1.013/15, que instituiu o Programa de Estímulo a Cidadania Fiscal do Estado de Roraima chamado "Nota Fiscal Roraimense". Com isso, haverá aumento na emissão de Notas Fiscais eletrônicas com reflexo no aumento de controle e na arrecadação do ICMS; j. Em elaboração projeto de alteração de margem de valor agregado de produtos sujeitos à substituição tributária, com previsão de aumento de arrecadação para essa modalidade de tributação; k. Com a edição de emenda à Constituição Federal n° 87/2015 haverá rateio e de forma gradual, do ICMS diferencial de alíquotas para não contribuintes, entre o Estado remetente e o Estado consumidor. Atualmente todo imposto fica para o Estado do remetente. A partir de 2016, 40% do ICMS diferencial de alíquotas será devido ao Estado do destinatário, em 2017 será de 60%, em 2018 de 80% e a partir de 2019, será de 100%. Haverá incremento direto na arrecadação do Estado. Fonte: Departamento da Receita — SEFAZ/RR
 

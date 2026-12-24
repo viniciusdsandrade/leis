@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-\.:ertifico, para os devidos fins, que esta
+LEI Nº 9.509, DE 14 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE, \_1!LL.ij\_1 ~ç:if f../ Nesla Dala, I,, ,'&10~".s.:L\_ \_\_ ~
-
-Gerência Executiva de Regilltfo dr: I\tos e legislaçlto da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.509 ,DE 14 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO DODA DE TIÃO
+AUTORIA: DEPUTADO DODA DE TIÃO
 
 Institui o Dia e a Semana Estadual da Prevenção e Combate ao Bnllying.
 

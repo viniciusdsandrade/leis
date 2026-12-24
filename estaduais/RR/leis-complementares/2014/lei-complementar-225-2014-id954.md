@@ -45,8 +45,6 @@ XIV - decidir, em grau de recurso, sobre multas impostas por autoridades adminis
 
 XVIII- eleger o Presidente, o Vice-Presidente, o Corregedor, o Ouvidor e o Presidente dal} Escola de Contas; r\ H
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 [...]
 
 XXIV - fiscalizar e julgar a aplicação de quaisquer recursos repassados pelo Estado ou Município às pessoas jurídicas de direito público ou privado, inclusive às organizações não governamentais e às entidades qualificadas na forma da lei para prestação de serviços públicos, mediante convênio, acordo, ajuste ou qualquer outro instrumento congênere;
@@ -73,8 +71,6 @@ XXXIII - declarar e comunicar ao Governador do Estado a vacância de cargo de Co
 
 § 7o Havendo relevante interesse público devidamente motivado, a consulta, que versai sobre dúvida quanto à interpretação e aplicação de norma em caso concreto, poderá sQ conhecida, mas a resposta do Tribunal será sempre em tese.
 
-"Amazônia: Patrimônio dos Brasileiros''
-
 **Art. 2o** O caput e parágrafo único do art. 2o da Lei Complementar Estadual n° 006/94 passam a vigorar com a seguinte redação:
 
 "Art. 2oPara o desempenho desua competência o Tribunal receberá, em cadaexercício, o rol de responsáveis e suas alterações, e outros documentos ou informações queconsiderar necessários, naforma estabelecida no Regimento Interno ou em ato normativo próprio.
@@ -100,8 +96,6 @@ XVII - os representantes do Estado ou de Município na Assembléia Geral das emp
 **Art. 6o** O caput e os §§ Io e 2o do art. 6o da Lei Complementar Estadual n° 006/94 passam a vigorar com a seguinte redação:
 
 "Art. 6oAs contas dos responsáveis, a que se refere o art. 4o desta Lei, serão anualmente submetidaspara análise e julgamento do Tribunal sob a forma de prestação de contas, organizadas de acordo com as normas estabelecidas nesta Lei e em ato normativo própri do Tribunal.
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 § Io Nas prestações de contas a que alude este artigo, devem ser incluídos todos os recursos orçamentários e extraorçamentários geridos direta ou indiretamente pelo órgão ou entidade.
 
@@ -199,8 +193,6 @@ IX- outrasprovidências necessárias à instrução ou saneamento dos autos.
 
 Fone/Fax: 0\*\*^95)2A2A-7926/2121-7930 Leandro.Bastos - 29/1/2014 10:32:38
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 §4°A delegação de competência a que se refere o parágrafo anterior, no caso de citação e audiência, poderá, a critério do relator, ter seu alcance restringido a responsáveis ou a valores indicados no instrumento de delegação."
 
 **Art. 15.** O art. 14 da Lei Complementar Estadual n° 006/94 passa a vigorar com a seguinte redação:
@@ -261,10 +253,6 @@ Art 17-B. O Tribunal, por meio de ato normativo próprio, poderá definir a clas
 
 § 3oAplica-se a este artigo, noque couber, o disposto noparágrafo único do art. 18.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'\*
-
 **Art. 21.** O caput e parágrafo único do art. 20 da Lei Complementar Estadual n° 006/94 passam a vigorar com a seguinte redação:
 
 "Art 20. Quando julgar as contas irregulares, havendo débito, o Tribunal condenará o responsável ao pagamento da dívida atualizada monetariamente, acrescida de juros de mora devidos, podendo, ainda, aplicar-lhe as multas previstas nos artigos 62 e 63 desta Lei, sendo o instrumento da decisão, considerado título executivo para fundamentar a respectiva ação de execução.
@@ -290,8 +278,6 @@ Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 Art 22-A. A Audiência é o instrumento pelo qual o responsável ou interessado é chamgdo aos autospara apresentar as alegaçõesque entender de direito, nos seguintes casos:
 
 I-do Chefe do Poder Executivo, noprocesso de contas de governo; e
-
-Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 II- do agentepúblico competente, noprocesso de auditoriaoperacional.
 
@@ -333,8 +319,6 @@ Art 22-E. Quando o responsável ou interessado não atender à citação será d
 
 **Art. 22-F.** Intimação é o ato pelo qual se dá ciência ao responsável ou interessado ou a quem o tiver sucedido, dos atos e termos do processo, bem como para quefaça ou deixe de fazer alguma coisa.
 
-Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATUCasa Civil - datl.casacivil.rr@bol.com.br
 
 Art 22-G. A intimação será cumprida pela publicação no órgão oficial de imprensa, sendo que no caso dos responsáveis e interessados residentes nos municípios do interior do estado, poderá ocorrer nos termos dos incisosI, II, III e W do art. 22-C.
@@ -373,8 +357,6 @@ II - autorizar a cobrança judicial da dívida, por intermédio do Ministério P
 
 Leandro.Bastos - 29/1/2014 10:32:38
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 **Art. 29.** O art. 31 da Lei Complementar Estadual n° 006/94 passa a vigorar com a seguinte redação:
 
 "Art 31. Contar-se-á o prazo:
@@ -412,10 +394,6 @@ V- Pedido de Reexame. [...]
 § 6o Havendo mais de um responsávelpelas contas e todos com responsabilidade solidária ou corresponsabilidade devidamente identificada, e ainda, com procuradores diferentes, ser-lhe-ão contados em dobro os prazospara apresentação de defesa e recurso. [...]
 
 § 8o Apetição do recurso será dirigida ao Presidente do Tribunal que a encaminhará ao Relator sorteado para exame de admissibilidade, exceto a petição de agravo e^e embargos de declaração, que serão dirigidas ao Relator da decisão impugnada.
-
-Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 §9°A relatoria doprocesso de Recurso não caberá ao Conselheiro que tenha proferido o voto condutor da decisão recorrida. [...]
 
@@ -535,10 +513,6 @@ Art 39-A. As contas dos responsáveis, a que se refere o art. 2o desta Lei, obed
 
 "Art 45. Nenhum processo, documento ou informação poderá ser sonegado ao Tronai, ou a quem por ele credenciado, no exercício de suas competências.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 § Io Seráfixado prazopara a entrega dos documentos, informações e/ou esclarecimentos acerca do objeto auditado, nos termos do Regimento Interno ou em ato normativo próprio do Tribunal.
 
 § 2o Diante da não entrega dos documentos, informações e/ou esclarecimentos será reiterada a requisição.
@@ -564,8 +538,6 @@ I- determinará asprovidências estabelecidas noRegimento Interno, quando, não 
 **Art. 45.** O caput e os §§ Io e 3o do art. 48 da Lei Complementar Estadual n° 006/94 passam a vigorar com a seguinte redação:
 
 "Art 48. Verificada irregularidade em ato ou contrato, o Tribunal, naforma estabelecida no Regimento Interno, assinará prazo para que o responsável adote as providências
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 ^ , \ Leandro.Bastos - 29/1/201410:32:38 V
 
@@ -638,8 +610,6 @@ VI- as equipesde inspeção ou de auditoria, nos termos do art. 102-A;
 VII- as unidades técnicas do Tribunal; e
 
 Leandro.Bastos - 29/1/2014 10:32:38
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 VIII - outros órgãos, entidades ou pessoas que detenham essa prerrogativa por força de
 
@@ -765,8 +735,6 @@ VI- consolidar e disponibilizar os dados constantes dos relatórios estatístico
 
 Leandro.Bastos - 29/1/2014 10:32:38 DATUCasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 **Art. 66.** Os arts. 90, 91, 92 e 98 da Lei ComplementarEstadual n° 006/94 passam a vigorar com a seguinte redação:
 
 "Art 90. O Auditor, depois de empossado no cargo só o perderá por sentença judicial transitada emjulgado.
@@ -859,8 +827,6 @@ parágrafo único, com a seguinte redação:
 
 § Io O descumprimento de obrigações estabelecidas neste artigo ensejará a aplicação de multa, estabelecida no Art. 63 desta Leipelo Tribunal, que manterá em sigilo o conteúdo das declarações apresentadas e poderá solicitar os esclarecimentos que entengçr convenientes sobre a variaçãopatrimonial dos declarantes.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 § 2o O sigilo, assegurado no parágrafo anterior, poderá ser quebrado por decisão do Tribunal Pleno, em processo no qual fique comprovado enriquecimento ilícito por exercício irregulardafunção pública.
 
 § 3oA quebra de sigilo, sem autorização do Tribunal Pleno, constitui infração funcional punível naforma do Regime Jurídico Único dos Servidores Públicos Civis do Estado. "
@@ -898,8 +864,6 @@ Art 76-A. A critério do relator, os processos poderão ser submetidos, mediante
 **Art. 84-A.** Após cada qüinqüênio ininterrupto de exercício, o membro do Tribunal de Contasfará jus a 3 meses de licença a título de prêmio por assiduidade, com remuneraçc do cargo.
 
 Leandro.Bastos - 29/1/2014 10:32:38
-
-"Amazônia: Patrimônio dos Brasileiros'\*
 
 § Io Operíodo de licença prêmio será concedido sem prejuízo dos subsídios inerentes ao cargo, permitidosos descontos legais.
 

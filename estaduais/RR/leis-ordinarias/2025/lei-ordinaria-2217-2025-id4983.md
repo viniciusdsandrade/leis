@@ -83,6 +83,4 @@ Palácio Senador Hélio Campos/RR, 30 de junho de 2025
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 30/06/2025, às 08:03, conforme Art. 5e, Xlll, ''b'', do Decreto NO27.971-E/2019.
 
-W A autenticidadedo documento pode ser conferida no endereço informando o código verificador 18129351 e o código CRC BA55621B.
-
-22101.005199/2025.23 18133125v2
+W A autenticidadedo documento pode ser conferida no endereço informando o

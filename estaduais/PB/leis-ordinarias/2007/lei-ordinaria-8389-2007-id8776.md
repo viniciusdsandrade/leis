@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~:i pubHcada no DOE. nesta Data . tl(\_JfJi Gerência Executiva de Registro de Atos e Leg1slação da Casa Civil do Governador
-
-LEI No 8.389 , DE 27 DE NOVEMBRO DE 2007
+LEI Nº 8.389, DE 27 DE NOVEMBRO DE 2007.
 
 Fica instituído, no Estado da Paraíba, o Programa Capacitar e dá outras providências.
 

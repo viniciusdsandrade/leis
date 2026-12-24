@@ -27,7 +27,7 @@ Lei Orçamentária Anual vigente, conforme codificação especificada nos anexos
 
 **Art. 3º** Os recursos necessários à execução do disposto no artigo 1° decorrerão do cancelamento de dotações orçamentárias, da Unidade Orçamentária Secretaria de Estado da Educação e Desporto - SEED, no valor global de R$ 1.938,849,00 (um milhão, novecentos e trinta e oito mil, oitocentos e quarenta e nove reais), conforme especificado no Anexo II desta Lei.
 
-**Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 3O de dezembro de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 30/12/2020, às sei! 20:36, conforme Art. 5°, XIII, b, do Decreto N° 27.971-E/2019. assinatura A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 1159397 e o código CRC CFEC24A4. 1159397v4 16101.000003/2020.05 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1325712&infra\_sistema.…. 1/1
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 3O de dezembro de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 30/12/2020, às sei! 20:36, conforme Art. 5°, XIII, b, do Decreto N° 27.971-E/2019. assinatura 1159397v4 16101.000003/2020.05
 
 454.500,00 454.500,00 180.000,00 180.000,00 500.000,00 500.000,00 10.000,00 30.000,00 65.000.00 10.000,00
 

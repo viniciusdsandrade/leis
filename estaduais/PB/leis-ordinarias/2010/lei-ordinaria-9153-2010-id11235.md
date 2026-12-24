@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta .E, joi publicada no DOE. nesta Dal 41106/2011
-
-Gerência Executiva de Registre da Atos e i epslacho ria Casa Civi de Govemado
-
-LEI N° 9.153 DE 10 DE JUNHO DE 2010
+LEI Nº 9.153, DE 10 DE JUNHO DE 2010.
 
 AUTORIA: DEPUTADO ZENÓBIO TOSCANO
 

@@ -39,8 +39,6 @@ Palácio Senador Hélio Campos/RR, 22 de julho de 2016.
 
 CD i.j •::.'
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Visia-RR - Brasil E-mail.:gabinelc (agabgov.rr.gov.br
-
 ## ANEXO I
 
 21 SECRETARIA DE ESTADO DA INFRAESTRUTURA 21601 FUNDO ESTADUAL DE INFRAESTRUTURA DE TRANSPORTES - FEIT FONTE: 133- COTA-PARTE DA CONTRIBUIÇÃO DE INTERVENÇÃO DO DOMÍNIO ECONÔMICO - COMBUSTÍVEIS - CIDE RS 1.00
@@ -74,5 +72,3 @@ CÓDIGO ESPECIFICAÇÃO VALOR(RS 1.00) 1700.00.00 Transferências Correntes 3.25
 1721.00.00 Transferências da União 3.259.303,47 1721.01.00 Participação na Receita da União 3.259.303,47 1721.01.13 Cota Parte da Contribuição de Intervenção de Domínio Econômico - CIDE 3.259.303,47
 
 Total 3.259.303,47
-
-Praça do Centro Cívico s/n" - CEP: 69.301 -3S0 -Boa Visia-RR - Brasil E-mail.:gabincte (</gabgov.rr.gov.br

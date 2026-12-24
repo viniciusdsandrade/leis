@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.320, DE 12 DE JANEIRO DE 2026.
 
 Institui a Política Estadual de Incentivos às Bandas e Fanfarras.
@@ -58,9 +54,5 @@ Governador do Estado de Roraima - em exercício
 sei. Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de
 
 Roraima em Exercício, em 12/01/2026, às 18:07, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletrónica 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 20763265 e o código CRC TACEF5E5.
-
-13101.0003459/2025.81 20785162v2
 
 https://sei.rr.aov.br/sei/controlador.nhn?acan=dncumentn imnrimir wehlanan nrinem=arvnre dorumentn=20741Annlinfra cictam

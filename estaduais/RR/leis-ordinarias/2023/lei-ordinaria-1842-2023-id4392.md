@@ -43,8 +43,6 @@ IV - o desenvolvimento de práticas capazes de organizar as ações de extensão
 
 **Art. 3º** A Política Estadual de Incentivo à Permanência de Jovens e Adultos no Meio Rural por meio da qualificação da Oferta Educacional orienta-se pelos seguintes objetivos:
 
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
 Boa Vista - Roraima - Brasil - ALE na Internetwwwwial›melegubr
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1 1 Roraima Assembleia, paglulativa
@@ -76,7 +74,5 @@ Palácio Antônio Augusto Martins, 11 de julho de 2023.
 Deputado Estadua/SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
 
 Boa Vista - Roraima - Brasil - ALE na Internetwwww.al.Ioleg.or

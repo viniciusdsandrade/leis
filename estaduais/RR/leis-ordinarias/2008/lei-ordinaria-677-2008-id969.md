@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 677 DE 15 DE JULHO DE 2008.
 
 "Altera a Lei n° 25, de 21 de dezembro de 1992, que dispõe sobre a concessão de Incentivos Fiscais nas operações de internação de mercadorias industrializadas, nas Áreas de Livre Comércio de Bonfim e Pacaraima, nos dispositivos que menciona, e dá outras providências." C-J CO CO
@@ -47,10 +45,6 @@ art. 4o, acrescida da margem de agregação definida na legislação estadual do
 
 **§2°** O imposto previsto no art.Io será recolhido no prazo na legislação tributária que instituiu o regime de substituição tributária aplicável à mercadoria ou bem importado. (NR)" "
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 "Art. 7o Ficam excluídos dos beneficios destaLei os seguintes produtos: (NR) /- energia elétrica;
 
 II- armas e munições;
@@ -68,5 +62,3 @@ VI-produtos de perfumaria ou de toucador."
 Palácio Senador Hélio Campos/RR, 15 de julho de 2008.
 
 JOSÉ DE ANCHIETA JÚNIOR Governador do Estado de Roraima
-
-Praça do CentroCívico s/n° • CEP: 69.301-380• Boa Vista-RR - Brasil

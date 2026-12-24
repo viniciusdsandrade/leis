@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.976, DE 17 DE ABRIL DE 2024.
 
 Institui a Política Estadual Avança Paradesporto.
@@ -47,8 +43,6 @@ VIl - promover eventos paradesportivos, divulgando e massificando o paradesporto
 
 VIII - difundir a prática do paradesporto de alto rendimento gratuito como forma de inclusão social, contribuindo para a efetivação dos direitos e construção da cidadania das pessoas com deficiência;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 12515340 SEI 13101.0000750/2024.16/ pg. 1
-
 IX - incentivar parcerias entre proponentes e universidades, com vistas a estimular o desenvolvimento de novas tecnologias de acompanhamento avaliativo de desempenho dos atletas, de inovação na periodização dos treinamentos, de pesquisa e extensão científicas e estágios obrigatórios;
 
 X - impulsionar investimento nas melhorias de práticas e de equipamentos paradesportivos;
@@ -70,9 +64,3 @@ Palácio Senador Hélio Campos/RR, 17 de abril de 2024.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 17/04/2024, às eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 12335113 e o código CRC 8BCCB704.
-
-13101.0000750/2024.16 12515340v4
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 12515340 SEI 13101.0000750/2024.16 / pg. 2

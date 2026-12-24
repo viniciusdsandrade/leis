@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 '
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 1112 DE 27 DE OUTUBRO DE 2016
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Fundo Estadual de Infraestrutura de Transportes - FEIT, Crédito Suplementar, no valor global de RS2.786.717,54 (dois milhões, setecentos e oitenta e seis mil, setecentos e dezessete reais e cinqüenta e quatro centavos), para reforço de dotações constantes da
@@ -47,13 +45,9 @@ Governadora do Estado de/Roraima
 
 ••-•
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil E-mail.: gabinete Wgabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 Assembléi: ativo do; ima Protocolo em 31 lkQ)G> As K) hs. Sb^ min
 
 $3.oi
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 21 SECRETARIA DE ESTADO DE INFRAESTRUTURA 21601 FUNDO ESTADUAL DE INFRAESTRUTURA DE TRANSPORTES- FEIT FONTE: 102 - IMPOSTO DE RENDA RE I IDO NAS FONTES SOBRE OS RENDI.MENTOS DO TRABALHO - IRRF
 
@@ -79,13 +73,9 @@ DESPESAS CORRENTES 102 2.786.717.54 2.786.717,54
 
 TOTAL 2.786.717,54 2.786.717,54 -
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete @gabgOvjr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 ÇG-0&
 
 \ /,
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 18 SECRETARIA DE ESTADO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO 18.301 INSTITUTO DE FERRAS E COLONIZAÇÃO DO ESTADO DE RORAIMA - 11ERA1.MA FONTE: 102 - IMPOSTO DE RENDA RETIDO NAS FONTES SOBRE OS RENDIMENTOS DO TRABALHO - IRRF
 
@@ -110,8 +100,6 @@ DESPESAS CORRENTES 102 2.786.717.54 - 2.786.717,54
 3390.39 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA -
 
 TOTAL 2.786.717,54 2.786.717.54
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- CEP: 69.301-380- Boa Vista-RR - Brasil E-mail.: gabinete ^gabgov.rr.gov.br Fone/Fax\*! (95) 21217930 / 21217932
 
 asa
 

@@ -293,8 +293,6 @@ I - o Acompanhamento de Desempenho: caracterizado pela troca de informações en
 
 II - a Avaliação de Desempenho Individual: caracterizada pela atribuição dos pontos aos fatores preestabelecidos;
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 III - o Plano de Aperfeiçoamento do Servidor: caracterizado pelas recomendações relativas ao atendimento das necessidades de melhoria de desempenho e do desenvolvimento profissional do servidor. CAPITULO III DO DESENVOLVIMENTO FUNCIONAL
 
 ##### SEÇÃO I Disposições gerais
@@ -551,8 +549,6 @@ II - custeio do sepultamento, quando falecido em serviço;
 
 III - concessão de ajuda de custo, em caso de remoção ex-officio, para outro município, correspondente de um valor de um subsídio da classe e referência iniciais da carreira, observados os critérios de distância da nova sede de exercício e encargos de família, condicionado o pagamento à permanência no local pelo período mínimo de 24 (vinte e quatro) meses;
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 IV - matrícula em estabelecimento de ensino do Estado, na cidade ou localidade próxima à Unidade Prisional em que esteja lotado, para si e seus dependentes, em qualquer fase do ano letivo, independentemente de vaga, quando removido ex-officio.
 
 **Art. 54.** O Estado deverá encaminhar, prioritariamente, de forma imediata e sem delongas, para atendimento psicológico e psiquiátrico, os Agentes Penitenciários que apresentarem algum tipo de distúrbio ou doença mental.
@@ -756,8 +752,6 @@ II - cargo público: o conjunto de atribuições e responsabilidades previstas n
 III - progressão funcional: deslocamento funcional do servidor ocupante de cargo efetivo para a referência imediatamente posterior da respectiva carreira;
 
 IV - VETADO;
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 V - referência: posição distinta na faixa do subsídio básico para a jornada de trabalho de 40h (quarenta horas) semanais ou escala de plantão dentro de cada classe, identificada por algarismos de 1 a 4, correspondente ao posicionamento horizontal em conformidade com a Tabela Financeira;
 

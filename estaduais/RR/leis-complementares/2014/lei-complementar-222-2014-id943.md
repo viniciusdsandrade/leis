@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 28-3144-2814 gR:56. 000138 1,2
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 222 DE 27 DE JANEIRO DE 2014.
 
 "Dispõe sobre alterações na Lei Complementar n° 55, de 31 de dezembro de 2001, nos dispositivos que menciona."
@@ -59,10 +57,6 @@ IV — avaliação funcional satisfatória. (AC)
 
 Art. 62- B. O curso de aperfeiçoamento e a avaliação funcional serão definidos na forma e segundo critérios a serem fixados em regulamento do Poder Executivo do Estado, mediante proposta do Conselho Superior da Polícia Civil, que deverá ser publicado o(n 90 (noventa) dias após a edição desta Lei. (AC)
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazónia: Património dos Brasileiros"
-
 Art. 62- C. Não será promovido o Policial Civil que estiver cumprindo pena de suspensão disciplinar, preso em decorrência de flagrante delito ou por decisão judicial. (AC)
 
 Art. 62- D. Fica vedada a promoção per saltam. (AC)
@@ -91,10 +85,6 @@ VI - gratificação pelo exercício de cargo em comissão ou função gratificad
 
 I - 7% (sete por cento) para os Policiais Civis do Estado de Roraima que exerçam suas funções em Unidades Policiais localizadas nos municípios distantes até 100 do município de Boa Vista; (AC)
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 II - 10% (dez por cento) para os Policiais Civis do Estado de Roraima que exerçam suas funções em Unidades Policiais localizadas nos municípios compreendidos entre 101 km e 200 kin do município de Boa Vista; e (AC)
 
 III - 13% (treze por cento) para os Policiais Civis do Estado de Roraima que exerçam suas funções em Unidades Policiais localizadas nos municípios que se encontrem a mais de 200 km do município de Boa Vista." (AC)
@@ -119,8 +109,6 @@ Palácio Senador Hélio Campos/RR, 27 de janeiro de 2014.
 
 JOSÉ D ANCH1ETA JUNIOR Governa or do Estkdo de Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 ESTADO DE ROIA k.INI "Amazónia: Patrimônio dos Brasileiros"
 
 ANEXO ÚNICO
@@ -128,5 +116,3 @@ ANEXO ÚNICO
 ANEXO VI da Lei Complementar N° 55 de 31 de dezembro de 2001 QUADRO DA CARREIRA DA POLÍCIA CIVIL DO ESTADO DE RORAIMA
 
 . , SUBSÍDIO VIGENTE SUBSÍDIO VIGENTE SUBSÍDIO VIGENTE CARGO EM 01/01/2014 EM 01/01/2015 EM 01/01/2016 Médico-Legista de Polícia Civil Classe D R$ 15.838,14 R$ 17.817,91 RS 19.797,67 Médico-Legista de Polícia Civil Classe C R$ 12.670,51 R$ 14.254,33 R$ 15.838,14 Médico-Legista de Polícia Civil Classe B R$ 11.586,23 R$ 12.128,37 R$ 12.670,51 Médico-Legista de Polícia Civil Classe A R$ 10.136,41 R$ 10.136,41 R$ 10.136,41 Odonto-Legista de Polícia Civil Classe D R$ 15.838,14 R$ 17.817,91 R$ 19.797,67 Odonto-Legista de Polícia Civil Classe C R$ 12.670,51 R$ 14.254,33 R$ 15.838,14 Odonto-Legista de Polícia Civil Classe B R$ 11.586,23 R$ 12.128,37 R$ 12.670,51 Odonto-Legista de Polícia Civil Classe A R$ 10.136,41 R$ 10.136,41 R$ 10.136,41 Perito Criminal de Polícia Civil Classe D R$ 15.838,14 R$ 17.817,91 R$ 19.797,67 Perito Criminal de Polícia Civil Classe C R$ 12.670,51 R$ 14.254,33 R$ 15.838,14 Perito Criminal de Policia Civil Classe B R$ 11.586,23 R$ 12.128,37 R$ 12.670,51 Perito Criminal de Polícia Civil Classe A R$ 10.136,41 R$ 10.136,41 R$ 10.136,41 Escrivão de Polícia Civil Classe D R$ 6.467,60 R$ 7.361,03 R$ 8.254,45 Escrivão de Polícia Civil Classe C R$ 5.067,51 R$ 5.767,56 R$ 6.467,60 Escrivão de Policia Civil Classe B R$ 3.970,56 R$ 4.519,04 R$ 5.067,51 Escrivão de Policia Civil Classe A R$ 3.970,56 R$ 3.970,56 R$ 3.970,56 Agente de Polícia Civil Classe D R$ 6.467,60 R$ 7.361,03 R$ 8.254,45 Agente de Polícia Civil Classe C R$ 5.067,51 R$ 5.767,56 R$ 6.467,60 Agente de Policia Civil Classe B R$ 3.970,56 R$ 4.519,04 R$ 5.067,51 Agente de Polícia Civil Classe A R$ 3.970,56 R$ 3.970,56 R$ 3.970,56 Papiloscopista de Policia Civil Classe D R$ 6.467,60 R$ 7.361,03 R$ 8.254,45 Papiloscopista de Policia Civil Classe C R$ 5.067,51 R$ 5.767,56 R$ 6.467,60 Papiloscopista de Polícia Civil Classe B R$ 3.970,56 R$ 4.519,04 R$ 5.067,51 Papiloscopista de Polícia Civil Classe A R$ 3.970,56 R$ 3.970,56 R$ 3.970,56 Agente Carcerário de Polícia Civil Classe D R$ 6.467,60 R$ 7.361,03 R$ 8.254,45 Agente Carcerário de Polícia Civil Classe C R$ 5.067,51 R$ 5.767,56 R$ 6.467,60 Agente Carcerário de Polícia Civil Classe B R$ 3.970,56 R$ 4.519,04 R$ 5.067,51 Agente Carcerário de Policia Civil Classe A R$ 3.970,56 R$ 3.970,56 R$ 3.970,56 Auxiliar de Perito Criminal Classe D R$ 4.311,73 R$ 4.907,36 R$ 5.502,98 Auxiliar de Perito Criminal Classe C R$ 3.378,35 R$ 3.845,04 R$ 4.311.73 Auxiliar de Perito Criminal Classe B R$ 2.647,03 R$ 3.012,69 R$ 3.378,35 Auxiliar de Perito Criminal Classe A R$ 2.647,03 i R$ 2.647,03 R$ 2.647,03 Auxiliar de Necropsia Classe D R$ 4.311,73 R$ 4.907,36 R$ 5.502,98 Auxiliar de Necropsia Classe C R$ 3.378,35 R$ 3.845,04 R$ 4.311,73 Auxiliar de Necropsia Classe B R$ 2.647,03 R$ 3.012,69 R$ 3.378,35 Auxiliar de Necropsia Classe A R$ 2.647,03 R$ 2.647,03 R$ 2.647,03
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil

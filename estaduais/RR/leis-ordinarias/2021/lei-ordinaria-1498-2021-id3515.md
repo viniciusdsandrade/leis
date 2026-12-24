@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 09/09/2021 15:10 SEI/GRR - 2862112 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.498, DE 08 DE SETEMBRO DE 2021.
 
 Altera a Lei n° 059, de 28 de dezembro de 1993, que dispõe sobre o Sistema Tributário Estadual.
@@ -50,7 +46,5 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 Roraima, em 08/09/2021, às 23:04, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrónica E/2019.
 
 A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 2823832 e o código 2 CRC 567835BC.
-
-22101.003509/2021.41 2862112v3
 
 https://sei.r.gov.br/sel/controlacor.php? acao-documento\_imprimir\_web&acao\_origem=arvore\_visualizarid\_documento=32289848infra sistema.. 1/1

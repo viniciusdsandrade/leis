@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 16/12/24, 19:10 SEI/GRR - 15658281 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.077, DE 16 DE DEZEMBRO DE 2024.
 
 Dispõe sobre equiparação temporária de crianças e adolescentes vítimas de queimaduras de 2º ou 3º grau à pessoa com deficiência e dá outras
@@ -53,10 +49,6 @@ IV - a restrição de participação.
 
 Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024.
 
-(assinatura eletrônica)
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17211593&infra\_sistem... 1/2
-
 | 16/12/24, 19:10 | SEI/GRR - 15658281 - Lei Ordinária |
 |---|---|
 |  | ANTONIO DENARIUM |
@@ -66,11 +58,7 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 
 eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rı.gov.br/autenticar informando o código verificador 15588119 e o código CRC A9725B13.
-
-13101.0002984/2024.06 15658281v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento:=17211593&infra\_sistem.. 212
+212
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ||-] Roraima
 
@@ -91,5 +79,3 @@ Palácio Antônio Augusto Martins, 11 de abril de 2025.
 Deputado Esta tat SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

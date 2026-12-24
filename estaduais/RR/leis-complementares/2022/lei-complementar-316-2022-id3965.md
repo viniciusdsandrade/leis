@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 316, DE 17 DE MAIO DE 2022.
 
 Inclui o Inciso X ao artigo 99, e cria o §3° do art. 99, ambos da Lei Complementar nº 164/2010.
@@ -44,9 +40,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 17/05/2022, às assinatura eletrônica 20:04, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código 2 verificador 4958927 e o código CRC 95CD0553.
-
-13101.0002041/2022.11 4985639V2
 
 Lai Cornomant PACA CINATI ESCLATIVA 1085AZO

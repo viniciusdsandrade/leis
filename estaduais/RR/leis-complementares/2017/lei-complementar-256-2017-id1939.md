@@ -31,6 +31,4 @@ Lei Complementar n° 053, de 31 de dezembro de 2001, concedida aos servidores p�
 
 **Art. 3º** O Poder Executivo regulamentará esta Lei no prazo de noventa dias, contados da data de sua publicação. Praça do Centro Cívico nº 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69.309-380
 
-"Amazônia: Patrimônio dos Brasileiros®
-
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio Antônio Augusto Martins, 11 de julho de 2017. Deputado Estadual JALSER RENIER Presidente da Assembleia Legislativa do Estado de Roraima Praça do Centro Cívico n° 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69.309-380

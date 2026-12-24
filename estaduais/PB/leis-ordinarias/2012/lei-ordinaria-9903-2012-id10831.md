@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE,
-
-Nosta ala, O71 10 12012 (ara dícia sá Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.903 , DE 05 DE OUTUBRO DE 2012
+LEI Nº 9.903, DE 05 DE OUTUBRO DE 2012.
 
 AUTORIA: DEPUTADO RANIERY PAULINO
 

@@ -45,8 +45,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 9°** Fica Alterado o código do c onado de As essor Jurídico de Promotoria, de MP/DAS-5 para MP/DAS-4, e criadas mais 5 nco) vagas
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
 Leandra.Bastos- 25/7/2014 11:34 DATL/Casa Civil — datl.casacivil.rr@bol.com.br
 
 **Art. 10.** Fica criada a Gratificação de Atividade de Risco (GAR), destinada aos servidores do cargo de Motorista, código MP/NB-1, Oficial de Diligência, código MP/NM-1, Oficial de Promotoria do Interior, código MP/NM-1, Chefe de Segurança e Transporte de Gabinete, código MP/CCA-5.
@@ -64,8 +62,6 @@ Leandra.Bastos- 25/7/2014 11:34 DATL/Casa Civil — datl.casacivil.rr@bol.com.br
 Palácio Senador Hélio Campos/RR, 4 de agosto de 2014.
 
 FRANCISCO DE ASSIS RODRIGUES Governador do Estado de oraima
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
 
 Leandro.Bastos- 25/7/2014 11:34 DATL/Casa Civil — datleasacivilzr@bol.com.br
 
@@ -86,8 +82,6 @@ MP. FC.IV 10 2.415,01 24.150,10
 MP. FC.V 20 1.610,02 32.200,40
 
 TOTAL 45 (V4 1,4925,65
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
 
 Leandro.Bastos- 25/7/2014 11:34 DATL/Casa Civil — datLeasacivilsr@bol.com.br
 
@@ -116,7 +110,5 @@ Lla Série do 1° Grau completa, e carteira d
 INDICAÇÃO DE LOTAÇÃO:
 
 Diretoria Geral.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa vista-RR — Brasil
 
 Leandro.Bastos- 25/7/2014 11:34 DATL/Casa Civil — datl.casacivil.rr@bol.com.br

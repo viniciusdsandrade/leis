@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.208, DE 13 DE MAIO DE 2025.
 
 Institui a implementação de políticas para as pessoas com deficiência nas modalidades paradesportivas e paralímpicas nos Jogos Escolares no âmbito do estado de Roraima e dá outras providências.
@@ -61,8 +57,6 @@ XII - VETADO.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182364&infra\_sistem... 1/2
-
 Palácio Senador Hélio Campos/RR, 13 de maio de 2025.
 
 (assinatura eletrônica) ANTONIO DENARIUM
@@ -71,8 +65,6 @@ Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de sinatur letronle Roraima, em 13/05/2025, às 18:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no 4 endereço https://sei.rr.gov.br/autenticar informando o código verificador 17383664 e o código CRC 86A3C637.
-
-13101.0001164/2025.70 17475845v2
+A autenticidade do documento pode ser conferida no 4 endereço https://sei.rr.gov.br/autenticar informando o
 
 Pucacer cho escadonarente imorm: Nessacao occommanoro vitua documentoz documentos: 825sia sem.

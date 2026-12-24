@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 07/05/2021 SEI/GRR - 1881686 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.471, DE 5 DE MAIO DE 2021.
 
 Dispõe sobre a definição de data e horário de aplicação de provas de concursos públicos estaduais e dá outras providências.
@@ -46,7 +42,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, assinatura em 05/05/2021, às 20:05, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
 eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 1881686 e o código CRC A1EAB922.
-
-https://sei.rr.qov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2139591&infra\_sistema...

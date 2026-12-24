@@ -55,15 +55,11 @@ Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail. gabinete @gabgov.r.gov.b 17930/ Fone/Fax: (95) 21217930 / 27417932 21217932 Assembléia Legislativo do Estado de Roraima Protocolo em 24/12116 iAs 08 hs.Q2min
 
 рад. 01
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO I
 
@@ -95,8 +91,6 @@ E-mail.:gabinete @gabgov.rr.gov.bs Fone/Fax: (95) 21217930 / 21217932 Assembléi
 
 GOVERNO DE RORAIMA
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE R$ 1,00
 
 | ANEXO I |  |  |  |  | CRÉDITO ESPECIAL |
@@ -116,13 +110,9 @@ FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FED
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Bon Vista-RR - Brasil
-
 E-mail.:gabinele @ gubgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 Assembléia Legislativo do Estado de Roraima Protocolo em 29/12/16 As 08: hs. 20 min -Nayara рад. 03
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO II
 
@@ -150,8 +140,6 @@ PROMOVER ASSESSORAMENTO DIRETO AO GOVENADOR(A), EM ASSUNTOS DE NATUREZA POLÍTIC
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Bon Vista-RR - Brasil
-
 -mail.:gabinete @gabgov.rr.gov.b Fone/Fax: (95) 21217930 / 2121793:
 
 Assembléia legislativo do Estado de Roraima /Protocolo em 29/12/16 iAs 08hs. 20 min
@@ -161,8 +149,6 @@ Mayara
 рад. 04
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 13 GOVERNADORIA DO ESTADO DE RORAIMA 13.103 CASA MILITAR FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE RS 1,00
 
@@ -182,15 +168,11 @@ GOVERNO DE RORAIMA
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boo Vista-RR - Brasil
-
 :-mail. gabinete @ gabgov.rr.gov.b Fone/Fax: (95) 21217930 21217932 Assembléia Legislativo do Estado de Roraima Protocolo em 29/12416 iAs 08hs. 20 min nayara
 
 pag. os
 
 GOVERNO DE RORAIMA
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 I3 GOVERNADORIA DO ESTADO DE RORAIMA 13.104 SECRETARIA DE ESTADO DA COMUNICAÇÃO SOCIAL FONTE: 100 - RECURSOS ORDINÁRIOS - RO R$ 1,00
 
@@ -213,15 +195,11 @@ PROVER OS ÓRGÃOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARA A IMPLEMENTAÇÃO E 
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n\* - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 -mail.:gabinete @ gabgov.r.gov.b Fone/Fax: (95) 21217930 21217932 Assembléia legislativo do Estado de Roraima / Protocolo em 29/12416 lAs 08hs. 20
 
 \_min Nayara рад. 06
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 13 GOVERNADORIA DO ESTADO DE RORAIMA 13.105 CONTROLADORIA-GERAL DO ESTADO FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE RS 1,00
 
@@ -244,15 +222,11 @@ EXECUTAR PROCEDIMENTOS DE CONTROLE INTERNO, VISANDO A AVALIAÇÃO DE RESULTADOS,
 
 Polácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 -mail.: gabinete @gobgov.rr.gov.b one/Fax: (95) 21217930 / 2121793 Assembléia Legislativo do Estado de Roraima Protocolo em 29//Q119 IAs 08 hs. 20min Nayara
 
 pag. ot
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 13 GOVERNADORIA DO ESTADO DE RORAIMA 13.107 PROCURADORLA - GERAL DO ESTADO DE RORAIMA - PROGE FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE R$ 1,00
 
@@ -275,15 +249,11 @@ REPRESENTAR O ESTADO JUDICIAL E EXTRAJUDICIAL E INTERPRETAR ATOS NORMATIVOS, UNI
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380-Bon Visin-RR — Brasil
-
 Fonu Fas: (3) 21919930 1207932 Assembléia Legislativo do Estado de Roraima Protocolo em 29112/19 lAs 08hs 20 min Halara
 
 рад. 08
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 15 SECRETARIA DE ESTADO DA GESTÃO ESTRATÉGICA E ADMINISTRAÇÃO 15,101 SECRETARIA DE ESTADO DA GESTÃO ESTRATÉGICA E ADMINISTRAÇÃO FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL-FPE
 
@@ -307,13 +277,9 @@ PROGRAMA DE TRABALIIO - (CANCELAMENTO)
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:
-
 (95) 2 Assembléia Legislativo •do Estado de Roraima Protocolo em 29/1816 ¡As 08hs. 20 min passe рад. 09
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 16 SECRETARIA DE ESTADO DE PLANEJAMENTO E DESENVOLVIMENTO 16.101 SECRETARIA DE ESTADO DE PLANEJAMENTO E DESENVOLVIMENTO FONTE: 1D8 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FRE RS 1,00
 
@@ -332,15 +298,11 @@ GOVERNO DE RORAIMA
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 :-mpil.:gabinete@gabgov.rr.gov.b Fone/Fax: (95) 21217930/21217932 Assembléia Legislativo do Estado de Roraima ¡ Protocolo em 29/12116 iAs 08 hs. 20 min Nayara
 
 рад. 10
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 17 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO 17.101 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE RS 1.00D
 
@@ -360,15 +322,11 @@ GOVERNO DE RORAIMA
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69,301-380 -Boa Vista-RR - Brasil
-
 -mail.:gabinete @ gubgov.rr.gov.b Fone/Fax: (95) 21217930 31317932 Assembléia Legislativo do Estado de Roraima / Protocolo em 29/12/16
 
 рад. 11
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 18 SECRETARIA DE ESTADO DA AGRICULTURA, PECUÁRIA E ABASTECINENTO 18.001 SECRETARIA DE ESTADO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE
 
@@ -395,15 +353,11 @@ PROVER OS ÓRGÃOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARA A MPLEMENTAÇÃO E G
 
 Palácio Senador Hélio Campos
 
-Praca do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 -mail. gabinete @gabgov.r.gov.b Fone/Fux: (95) 21217930 / 21217932 Assembléia legislativo do Estado de Roraima Protocolo em 29/12/45 As 08 hs. do min Mayara.
 
 рад, 12
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 19 SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA 19.101 SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FIE
 
@@ -428,8 +382,6 @@ PROMOVER A DEFESA DO CIDADÃO, APRIMORANDO A CAPACIDADE JERENCIAL E OPERACIONAL 
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 -mail cabincte (a gobgov.r.gov.b Fone/Fax: (95) 21217930 21217932 Assembléia Legislativo do Estado de Roraima
 
 29//211€ 1 Protocolo em tAs 08 hs. 20 min L Navara
@@ -437,8 +389,6 @@ Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 pag. 13
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 19 SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA 19.102 CORPO DE BOMBEIROS MILITAR DO ESTADO DE RORAIMA FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE RS 1,00
 
@@ -461,13 +411,9 @@ PROVER OS ÓRGÃOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARA A IMPLEMENTAÇÃO E 
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380-Bou Vista-RR - Brasil -mail. gabinete @gabgov.rr.gov.bi Fone/Fux: (95) 21217930 / 2121793:
-
 Assembléia Legislativo do Estado de Roraima 1 Protocolo em 2912,16 lAs 08 hs.00 min \_noyara рад. 14
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 19 SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA 19.103 POLICIA MILITAR DO ESTADO DE RORAIMA FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE RS 1,00
 
@@ -490,11 +436,7 @@ PROMOVER A DEFESA DO CIDADÃO, APRIMORANDO A CAPACIDADI GERENCIAL E OPERACIONAL 
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gobinete @gabgov.rr.gov.b Fone/Fax: (95) 21217930 21217932 Assembléia Legislativo do Estado de Roraima Protocolo em 220/12/16 ¡As D8 hs. 20\_min Nossare рад. 15
-
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 19 SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA 19.10S POLICIA CIVIL DO ESTADO DE RORAINA FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FRE R$ 1,00
 
@@ -519,15 +461,11 @@ ROVER OS ÓRGÃOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARA / MPLEMENTAÇÃO E GE
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n\* - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 i-mail.:gabinete @gabgov.r.gov.b Fone/Fax: (95) 21217930 21217932 Assembléia legislativo do Estado de Roraima Protocolo em 29/1216 As 08hs. Do min [ Mayara
 
 рад. 16
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 21 SECRETARIA DE ESTADO DE INFRAESTRUTURA 21.101 SECRETARIA DE ESTADO DE INFRAESTRUTURA FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE R$ 1,00
 
@@ -550,13 +488,9 @@ PROVER OS ÓRGÃOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARA A IMPLEMENTAÇÃO E 
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail. gabinete @gabgov.r.gov.b cone/Fax: (95) 21217930 / 21217932 Assembléia Legislativo do Estado de Roraima | Protoca em 20112/226 As 08hs. 20\_mir nayore рад. 17
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 22 SECRETARIA DE ESTADO DA SEFAZ 22,101 SECRETARIA DE ESTADO DA SEFAZ FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE R$ 1,00
 
@@ -581,15 +515,11 @@ FORTALECER A ADMINISTRAÇÃO TRIBUTÁRIA, MODERNIZAR C SISTEMA DE ARRECADÃO E P
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 i-mail gabinete (a gabgov.r.gov.b Fone/Fax: (95) 21217930 / 2|21793 Assembléia Legislativo do Ectado de Roraima Protocolo em 29/ 121€ As 08hs. 20 min nayara рад. 18
 
 JA
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 20 SECRETARIA DE ESTADO DA JUSTIÇA E CIDADANIA I6IOI SECRETARIA DE ESTADO DA JUSTIÇA E CIDADANIA FONTE: I01 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FrE RS 1,00
 
@@ -614,13 +544,9 @@ PROVER OS ÓRGÃOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARA A IMPLEMENTAÇÃO E 
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 -mail.:gabinete @ gabgov.rr.gov.b Fone/Fax: (95) 21217930 / 2121793 Assembléia legislativo do Estado de Roraima 1 Protocolo em 29/1916 tAs 08 hs 20 min Dayara рад. 19
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 3А SECRETARIA DE ESTADO DA CULTURA 34,101 SECRETARIA DE ESTADO DA CULTURA FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DI DISTRITO FEDERAL- FRI RS 1,00
 
@@ -646,8 +572,6 @@ PROVER OS ÓRGÃOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARA A IMPLEMENTAÇÃO E 
 TOTAL GERAL L6.058.33 LN.533.05 113.192.28
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Clico Sin SCAP: -C8n-Boa Vise-R - CEP: 69.301-380 -Boa Visto-RR - Brasili
 
 -mail. gabincte (@gabgov.n.gov.b Fone/Fax: (95) 21217930 / 2121793:
 

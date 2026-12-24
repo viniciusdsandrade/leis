@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesta Data, 071 10 1 20/2 Serenda exal dício do Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.905 , DE 05 DE OUTUBRO DE 2012
+LEI Nº 9.905, DE 05 DE OUTUBRO DE 2012.
 
 AUTORIA: DEPUTADO CAIO ROBERTO
 

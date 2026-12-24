@@ -37,8 +37,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz
 
 **§1°** A remuneração dos membros da Diretoria, bem como do quadro de pessoal será definida por lei específica de iniciativa da Mesa Diretora. (NR)
 
-"Amazônia: Patrimônto dos Brasileiros
-
 **Art. 10.** Para atender ao disposto no inciso I do artigo 8° da Lei Complementar 185, de 15 de setembro de 2011, fica o Poder Executivo autorizado a abrir crédito especial no valor de R$ 500.000,00 (quinhentos mil reais), no exercício financeiro corrente, dos recursos destinados ao Poder Legislativo Estadual. (NR)
 
 **Art. 2°** Os dispositivos normativos, a seguir elencados, da Lei Complementar n° 185, de 15 de setembro de 2011, que dispõem sobre a Instituição da Fundação Rio Branco de Educação, Rádio e Televisão - FUNDALEGIS, vinculada à Assembleia Legislativa do Estado de Roraima, passam a vigorar acrescidos de novos comandos normativos, com seguinte redação:
@@ -64,8 +62,6 @@ IV - Procuradoria da Mulher; e (AC)
 V - Os Programas de Rádio e Televisão da ALE. (AC)
 
 **§1°** Os ocupantes dos cargos previstos no Caput deste artigo serão nomeados pela Mesa Diretora. PALÁCIO ANTONIO AUGUSTO MARTINS
-
-"Amazônia: Patrimonto dos Brasileiros
 
 **§2°** O Presidente da FUNDALEGIS será nomeado pela Mesa Diretora para mandato de 2 (dois) anos.
 
@@ -126,8 +122,6 @@ SEÇÃO IIÙ Do Conselho Fiscal
 a) a proposta orçamentária, a prestação de contas, os balanços e balancetes da FUNDALEGIS, em até 30 (trinta) dias, após a data de apresentação pela Diretoria Executiva; as propostas de alteração orçamentária, apresentadas pela Diretoria b) Executiva no decorrer do Exercício Financeiro; a aceitação de doações com encargos; c) a aquisição ou alienação de bens móveis e imóveis da d) FUNDALEGIS, sempre que solicitado pelo Conselho Curador ou pela Diretoria Executiva.
 
 II- Exercer o controle interno, podendo, para isso, proceder ao exame de livros, papéis, escrituração contábil e administrativa, estado de caixa e valores em depósito, e as devidas providências julgadas necessárias.
-
-"Amazônia: Patrimônio dos Brasileiros
 
 **§ 1º** A FUNDALEGIS manterá 20% (vinte por cento) da programação da emissora de rádio FM, resguardados os horários definidos pela Secretaria de Comunicação como prioritários para a divulgação das atividades do Poder Legislativo, à disposição das instituições de Ensino Superior do Estado de Roraima para veiculação de programas educativos.
 

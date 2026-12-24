@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 e'
 
-"AMAZONIA: PATRIMoN10 DOS BRASILEIROS"
-
 LEI COMPLEMENTAR N° 068 DE 07 DE JULHO DE 2003.
 
 "Institui o Programa de Bolsas de Estudo, nos termos do paragrafo unico do art. 151 da Constituicao do Estado de Roraima, e da outras providencias.". '
@@ -45,8 +43,6 @@ Palacio Senador Helio Campos - Pn3ca do Centro Civico - Centro - Boa Vista - Ror
 
 Ldrv - 2- 7/7/03 12:40:23 PM Cuidando
 
-"AMAZONIA: PATRIMONIO DOS BRASILEIROS"
-
 Paragrafo unico. Qualquer divergencia entre as informacoes apresentadas acarretara na desclassificacao do candidato.
 
 **Art. 5º** O candidato selecionado para a Bolsa de Estudo podera inscrever-se para o programa de Financiamento Estudantil (FIES), ou programa de Credito Educativo do Ministerio da Educacao-MEC, mantidos pelo Governo Federal, ou instituicoes financeiras.
@@ -68,8 +64,6 @@ Paragrafo unico. A concessao da Bolsa de Estudo sera renovada automaticamente, d
 c, .„ :" GOVERNO DE RORAINLA Palacio Senador Helio Campos - Proca do Centro Civico - Centro - Boa Vista - Roroima - Brosil - CEP .301-380
 
 Ldrv - 2- 7/7/03 12:40:23 PM Cuidaruio de tw.lt
-
-"AMAZCSNIA: PATRIMeN10 DOS BRASILEIROS"
 
 **Art. 12.** O requerimento de concessao de Bolsa de Estudo ocorrera nos termos e prazos estipulados e amplamente divulgados pelo DAE/SECD/RR.
 
@@ -97,11 +91,7 @@ II nao possuir curso concluido no mesmo nivel da Bolsa de Estudo pleiteada, nos 
 
 III - se estiver matriculado em curso, em periodo letivo anterior aquele para o qual requer a Bolsa de Estudos e satisfizer as seguintes condicOes:
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Visto - Roraima - Brosil - CEP .301-380
-
 Idrv - 2- 7/7/03 12:40:23 PM Cuidando
-
-"AMAZONIA: PATRIMONIO DOS BRASILEIROS"
 
 a) ter aproveitamento universitario satisfaterio conforme definido no art.18, salvo em se tratando da primeira vez, desde que se encontre matriculado no ensino superior.
 
@@ -130,8 +120,6 @@ III — conclus'ao do curso.
 **Art. 18.** Para efeito da presente regulamentac'ao, considera-se que o bolsista obteve exito nos estudos realizados no decorrer de um determinado periodo letivo, quando conseguir aprovacao de acordo com as condicOes minimas estabelecidas pelo orgao competente da insfituicao pUblica de ensino superior em que se encontra matriculado.
 
 **Art. 19.** O bolsista devera apresentar, semestralmente, o comprovante de aproveitamento minimo (Histerico Universitario), dentro dos seguintes prazos: ate 20 de julho, para o 1° semestre e, 20 de dezembro, para o 2° semestre.
-
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brosil - CEP 69.301-380
 
 Ldrv - 2- 7/7/03 12:40:23 PM Cuid.ndo
 

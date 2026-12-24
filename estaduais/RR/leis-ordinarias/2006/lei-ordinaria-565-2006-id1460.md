@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 565 DE 20 DE NOVEMBRO DE 2006. S
 
 "Autoriza o Poder Executivo a desenvolver ações e aporte g de Contrapartida Estadual para implementar o Programa § Carta de Crédito - Recursos FGTS na modalidade s Produção de Unidades Habitacionais, Operações s Coletivas, regulamentado pela Resolução do Conselho « Curador do FGTS, número 291/98 com as alterações da g Resolução n° 460/2004 de 14 de dezembro de 2004, publicada no D.O.U em 20 de dezembro de 2004 e C5D
@@ -38,8 +36,6 @@ Art 3o O Poder Público Estadual fica autorizado a disponibilizar áreas pertenc
 § 3o Os projetos de habitação popular sentóaesenvolvidos mediante planejamento global, envolvendo as Secretarias Estaduais dá Infra-estrutura, do Planejamento e Desenvolvimento, do Trabalho e Bem-Estar Social, da Fazenda, da Agricultura, Abastecimento ePecuária bem como aCompanhia de\Á£uasye Esgotos de Roraima - CAER. Palácio Senador Hélio Campos l/A /
 
 PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 § 4o Poderão ser integradas ao projeto outras entidades, mediante convênio, desde que tragam ganhos para aprodução, condução e gestão deste processo, que tem por finalidade a produção imediata de unidades habitacionais, regularizando-se, sempre que possível, as áreas invadidas e ocupações irregulares, propiciando o atendimento às famílias mais carentes.
 

@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-(;;ertlfico, para os devidos fins, que esta
-
-LEI foi publícada no DOE, nesta Data oIi /'1!l .. :':~ ~lOT . .. .\ @J Gerên~utiva de Registro de Ato" Le,~ slaçãQ da Casa Civil do Govemàti.~J
-
-LEI N° 8.356 ,DE 19 DE OUTUBRO DE 2007
+LEI Nº 8.356, DE 19 DE OUTUBRO DE 2007.
 
 Institui o Dia Estadual de Combate ao Fumo.
 

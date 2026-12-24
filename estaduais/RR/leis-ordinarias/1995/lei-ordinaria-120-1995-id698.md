@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI N° 120/95 Boa Vista - RR, 21 de dezembro de 1995.
 
 "Cria escritório de Representação do Estado na Estrutura do Gabinete Civil e dá outras providências".

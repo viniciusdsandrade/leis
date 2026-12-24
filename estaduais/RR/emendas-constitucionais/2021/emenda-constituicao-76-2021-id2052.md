@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Roraima Assembleia Legislativa
-
 EMENDA À CONSTITUIÇÃO N. 076, DE 2 DE JUNHO DE 2021 Acrescenta os incisos VI e VII ao § 1º do artigo 166 da Constituição do Estado de Roraima.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga a seguinte Emenda ao texto da Constituição do Estado de Roraima:

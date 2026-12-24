@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 1278 DE 25 DE JULHO DE 2018
 
 Altera o artigo 1°, 3°, 4° e 5°, da Lei 1.176, de 27 de abril de 2017, que estabelece condições e requisitos para a classificação de Estâncias Turísticas e dá outras providências.
@@ -45,8 +43,6 @@ Decreto do Poder Executivo, atendidos s requisitos estabelecidos nesta Lei, medi
 
 **Art. 5°** O primeiro Decreto Revisional das Estâncias deverá ser apresentado em até 4 (quatro) anos após a publicação desta Lei, período em que os
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil 1
-
 GOVER IMA "AmazônÉajfthilinfoRrénkfigimikiros" "Amazônia: Patrimônio dos Brasileiros" Municípios classificados como estâncias que não atenderem aos requisitos estabelecidos nesta Lei, deverão se adequar às suas exigências, à exceção do previsto no inciso V do artigo 2° desta lei, sob pena de perderem a sua condição de estância. (NR)
 
 Art. 5" Esta Lei entra em vigor na data de sua publiação.
@@ -54,5 +50,3 @@ Art. 5" Esta Lei entra em vigor na data de sua publiação.
 Palácio Senador Hélio Campos, 25 de julho de 20181.
 
 UELY CAMPOS Governadora do Estado dle Roraima
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa ista-RR — Brasil 2

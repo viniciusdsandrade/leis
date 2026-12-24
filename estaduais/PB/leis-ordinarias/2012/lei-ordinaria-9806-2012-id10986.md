@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertIfico, paro os devIdos fIns, que es la
+LEI Nº 9.806, DE 14 DE JUNHO DE 2012.
 
-LEI foI p'-!blicada no D C' ;:: , No.ta A i6íJ 6J.fJpJ~ C ~ o.. ~ 0.' !2L.\_\_ ::;9.\ \_ G erOncla Exocutíva de Rogl:;tro i! l ! "\:I.I~ c Loglsloçllo dD Ca," Civil du GOI' o:nil.J or ESTADO DA PARAIsA ASSEMBLÉIA LEGISLATIVA Casa de Epilácio PeSSOB
-
-LEI N° 9.806, DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADO JANDUHY CARNEIRO
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Dispõe sobre a ÍLxação, nas estações rodoviárias e nos terminais de integração com sede no Estado da Paraíba, de cartazes relativos ao desaparecimento de pessoas.
 

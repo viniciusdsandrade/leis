@@ -15,12 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--
-
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.713, DE 21 DE JULHO DE 2022.
 
 Institui, no Calendário Oficial do Estado de Roraima, o Dia D e a Semana Estadual do Combate ao Câncer Infanto-Juvenil.
@@ -49,8 +43,6 @@ V - o direcionamento especial da política às comunidades que registrem altos �
 
 Palácio Senador Hélio Campos/RR, 21 de julho de 2022.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 5643234 SEI 13101.0002771/2022.12/ pg. 1
-
 (assinatura eletrônica) ANTONIO DENARIUM
 
 Governador do Estado de Roraima
@@ -58,9 +50,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 21/07/2022, às 19:32, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5548608 e o código CRC 55EFCB99.
-
-13101.0002771/2022.12 5643234V2
-
-Lei Ordinaria CASA CIVIL/DATL/LEGISLATIVO 5643234 SEI 13101.0002771/2022.12/ pg. 2

@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10066"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10066/10066_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.453, de 05 de outubro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que os ta
+LEI Nº 9.453, DE 05 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.t~, Do'? ,~' ~P\_Li?<?/1 , (, .- r -:-::t:.:t'~C:,::·:-:; c, c-;-~.cll.-.....\_,,\_" Gerência Exocutiva da Registro {li! Atos (~ Legislação da Caaa Civil do GO'iernador
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.453 DE05 DE OUTUBRO DE 2011 AUTORIA: DEPUTADA FRANCISCA MOTTA
+AUTORIA: DEPUTADA FRANCISCA MOTTA
 
 Determina que 10% (dez por cento) das vagas das empresas com fins lucrativos, beneficiadas por incentivos fiscais dados pelo Estado, devem ser reservadas ao primeiro emprego.
 

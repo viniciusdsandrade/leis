@@ -256,5 +256,3 @@ Art. 31-0 Poder Executivo baixará as normas que se fizerem necessárias à apli
 Palácio Senador Hélio Campos^RR, 16 de Abril de 1997.
 
 JBO CAMPOS do de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - BoaVista - Roraima - Brasil - CEP 69.301-970 Tels.: 095-623-1663.623-1979.623-1410 - FAX: 095-623-2440

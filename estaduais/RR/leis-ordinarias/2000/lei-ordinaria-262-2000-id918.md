@@ -35,10 +35,6 @@ IV - a empresa poderá executar o débitojudicialmente, caso não ocorra a quita
 
 **Parágrafo único.** Para fins de negociação, fica estabelecido o parcelamento do débito, no mínimo em 06 (seis) vezes, sendo que a primeira parcela deverá ser paga no ato da negociação e as demais parcelas junto às faturas mensaisr;
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX(95)623 1516 - Telefax: (95) 623 0033 CEP: 69.3D1 -38D Boa Vista Roraima Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 Art. 2-. Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 32.** Revogam-se as disposições em contrário.

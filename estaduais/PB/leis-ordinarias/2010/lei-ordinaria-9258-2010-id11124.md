@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11124"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11124/11124_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.258, de 23 de novembro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico para os devi !. se D
-
-LEI 2411112010 Vera dunia Terência Executiva de Registro de Atos: Lepsiache da Casa Clvil no Governam
-
-LEIN° 9.258 , DE 2 DE NOVEMBRO DE 2010
+LEI Nº 9.258, DE 23 DE NOVEMBRO DE 2010.
 
 AUTORIA:DEPUTADO JOÃO GONÇALVES
 

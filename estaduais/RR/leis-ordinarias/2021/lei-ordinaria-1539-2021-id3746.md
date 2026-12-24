@@ -36,5 +36,3 @@ Art. 2' Sem prejuízo das sanções cabíveis, a candidata que prestar informaç
 Art. 3' Esta lei entra em vigor na data de sua publicação, não se aplicando aos concursos públicos cujos editais tenham sido anteriormente publicados.
 
 Palácio Antânío Martins, 01 de novembro de 2021
-
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista-- Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: httos://al.rr.lea.br/.

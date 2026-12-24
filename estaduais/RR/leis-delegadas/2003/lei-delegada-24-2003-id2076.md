@@ -44,5 +44,3 @@ Palácio Senador Hélio Campos - RR, 13de Fevereiro d
 FRANCISCO FLA 10 PORTELA Governador o Esta de R nuima
 
 9.•
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69301-380 Te Is.: (095)623-1661 623-1979/ 623-1410 — Fax: (095) 623-2410 GOVERNO DE 11011AAMA

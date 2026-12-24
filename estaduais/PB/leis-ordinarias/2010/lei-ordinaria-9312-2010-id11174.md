@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que este
-
-Lei foi publicada no DCE, nesta Data 30112 1000
-
-Gertruia Executiva de Rool: 120 0se Legislação da Cape Civis arengo;
-
-LEI N° 9.312 , DE 29 DE DEZEMBRO DE 2010
+LEI Nº 9.312, DE 29 DE DEZEMBRO DE 2010.
 
 AUTORIA: DEPUTADO JOÃO GONÇALVES
 

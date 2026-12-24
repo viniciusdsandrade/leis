@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.769, DE 30 DE DEZEMBRO DE 2022.
 
 Incorpora à legislação tributária estadual o Convênio ICMS Nº 199, de 22 de dezembro de 2022, celebrado no âmbito do Conselho Nacional de Política Fazendária - CONFAZ e altera a Lei n° 59, de 28 de dezembro de 1993, que dispõe sobre Sistema Tributário Estadual providências.
@@ -39,8 +35,6 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação no Diário Oficial do Estado, produzindo efeitos a partir de 1º de abril de 2023 e enquanto vigorarem as disposições da Lei Complementar n° 192/22 e do Convênio ICMS Nº 199/22 e suas alterações posteriores.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7312503 SEI 22101.013824/2022.68 / pg. 1
-
 Palácio Senador Hélio Campos/RR, 30 de dezembro de 2022.
 
 (assinatura eletrônica) ANTONIO DENARIUM
@@ -56,7 +50,3 @@ conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 A autenticidade do documento pode ser conferida no endereço
 
 bet https://sei.rr.gov.br/autenticar informando o código verificador 7294256 e Ei o código CRC 4E1891A8.
-
-22101.013824/2022.68 7312503v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7312503 SEI 22101.013824/2022.68 / pg. 2

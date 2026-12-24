@@ -42,5 +42,3 @@ Art 3o Revogam-se as disposições em contrário.
 Palácio Antônio Martins, 03 de janeiro de 2007.
 
 Dep. FRANCISCO DE SA NETO Presidente ei
-
-Palácio Antônio Martins Praça do Centro Cívico, 202 - PABX (95) 3621-4000 Telefax: (95) 3623-0033 / 3623-9409 CEP: 69.301-380 Boa Vista - Roraima - Brasil ALE-RR na internet: www.al.rr.gov.br

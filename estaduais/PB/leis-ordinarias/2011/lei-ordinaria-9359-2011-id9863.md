@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertiÚco, para os devidos tms, que esta
+LEI Nº 9.359, DE 25 DE MAIO DE 2011.
 
-LEI foi P':-4 b !!Gada no ~7f 7C ,'Y}./ ,~ 7,../ .L.;-::!.....\_~.J~)L <. • Nesta De:;" , J r r =~lVl~li4...,. cMÁ'?>:~\_5 fZ\ \_\_\_\_ \_ Gerênci;3 Executiva de Registro ;\_~" 1\(0~, ~ Legislaçã~ da Casa eMI do Gm/Bffl<:>do{
-
-LEI N° 9.359 , DE 25 DE MAIO DE 2011 AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
+AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
 
 Promove alteração no qnadro de servidores anxiliares do Ministério Público, e dá ontras providências.
 

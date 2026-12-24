@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 595 DE 8 DE MAIO DE 2007.
 
 "Dispõe sobre a obrigatoriedade dos g estabelecimentos de ensino do Estado e ^ demais órgãos públicos estaduais afixarem, g em local visível, os malefícios do fumo, das j§ bebidas alcoólicas e das drogas." J csa

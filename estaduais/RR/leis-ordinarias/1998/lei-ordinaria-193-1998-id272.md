@@ -33,8 +33,6 @@ ADOLFO^RATELLI Chefe do Gabinete Civil-Adjunto
 
 limo. Sr. MURILO BEZERRA DE MENEZES MD. Diretor do Departamento de Imprensa Oficial. NESTA/
 
-Governo do Estado de Roraima - Palácio SenadorHélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 9-
 
 v :
@@ -94,5 +92,3 @@ Art 6o - Esta Lei entra em vigor na data de sua publicação.
 Art T - Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio-Gampes-RR, 12 de Março de 1998.
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Chico - Centro- Boa Vista - Roraima- Brasil CEP: 69.301-970

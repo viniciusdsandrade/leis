@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esía
+LEI Nº 9.833, DE 06 DE JULHO DE 2012.
 
-LEI foi pub lic a da no DOE , Nesta ~i? I O l- 11:QJ;)... (:QJJ KC!'0 ~c:: Gerência Execut iva de Registro de AIos o LegIslação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.833 , DE 06 DE JULHO DE 2012 AUTORIA: DEPUTADO VITURIANO DE ABREU
+AUTORIA: DEPUTADO VITURIANO DE ABREU
 
 Estadualiza a estrada que liga a sede da cidade de Cajazeiras à Barragem Pública Lagoa do Arroz, situada no Município de Cajazeiras, e dá outras providências.
 

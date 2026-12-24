@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 Mi Roraima
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 DECRETO LEGISLATIVO N. 146/2025
 
 Concede a comenda Ordem do Mérito Legislativo, na categoria Mérito Especial, ao poeta, escritor, compositor, cronista e teólogo Antônio Barbosa da Silva (Antônio Poeta), e dá outras providências.

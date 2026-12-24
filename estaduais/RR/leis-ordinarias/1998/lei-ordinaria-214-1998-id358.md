@@ -60,5 +60,3 @@ Art. 9" Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos - RR, 27 de agosto de 1998.
 
 NEUbO kioeíro gampos- Governador dg^lístado de Roraima
-
-Governo do Estado de Roraima - Palácio SenadorHélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tcls.: (095) 623 1663 /623 1979 /(,23 1410 - Fax: (095) 623 2440

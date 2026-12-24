@@ -110,6 +110,32 @@ class Assembleias(unittest.TestCase):
                  "A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 4192592 e o código CRC 6CF777CE.\n")
         self.assertEqual(r.limpar("RO", corpo), f"# Lei\n\n{diario}\n\nLEI N° 6.586\n\n**Art. 1°** Texto.\n\n**Art. 2°** Texto.\n")
 
+    def test_rondonia_tira_a_marca_d_agua_que_caiu_em_cima_do_rodape(self):
+        marca = ("Lei N°do PortalDE de15 Legislação do Governo de Sergipe - LegisOn https://legislacao.se.gov.br/ 6.597, DE DEZEMBRO DE 2026. "
+                 "(79852908) SEI 0030.007627/2026-81 / pg. 1")
+        corpo = (f"# Lei\n\nLEI N° 6.606\n\n**Art. 3°** Somente produzirá efeito impeditivo à nomeação, designação, contratação ou\n\nLei N°do PortalDE inclusão, a "
+                 f"decisão definitiva.\n\n{marca}\n\n**Art. 4°** Texto.\n\nde modo a sinalizar\n\nLei N°do6.584, a mudança de comportamento.\n\nLei N°do PortalDE\n")
+        self.assertEqual(r.limpar("RO", corpo), "# Lei\n\nLEI N° 6.606\n\n**Art. 3°** Somente produzirá efeito impeditivo à nomeação, designação, contratação ou "
+                                                "inclusão, a decisão definitiva.\n\n**Art. 4°** Texto.\n\nde modo a sinalizar a mudança de comportamento.\n")
+        for certo in ("Lei N° do Estado, a mudança.", "Lei Nº 6.584, a mudança."):
+            self.assertEqual(r.limpar("RO", f"# Lei\n\nLEI N° 1\n\n{certo}\n"), f"# Lei\n\nLEI N° 1\n\n{certo}\n")
+
+    def test_roraima_tira_o_timbre_o_endereco_e_a_conferencia_do_sei(self):
+        corpo = ('# Lei\n\nEstado de Roraima\n\n"Amazônia: patrimônio dos brasileiros"\n\nLEI Nº 2.434, DE 2 DE DEZEMBRO DE 2026.\n\n**Art. 1º** Texto.\n\n'
+                 "Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 25297649 SEI 13101.0003449/2026.26 / pg. 1\n\nGOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”\n\n"
+                 "**Art. 2º** Texto. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 25297649 "
+                 "e o código CRC 5D06F0A1.\n\nPalácio Senador Hélio Campos, 2 de dezembro de 2026.\n\n(assinatura eletrônica)\n\n"
+                 "Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 02/12/2026\n\n13101.0003449/2026.26 25297649v3\n\n"
+                 "GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380\n")
+        self.assertEqual(r.limpar("RR", corpo), "# Lei\n\nLEI Nº 2.434, DE 2 DE DEZEMBRO DE 2026.\n\n**Art. 1º** Texto.\n\n**Art. 2º** Texto.\n\n"
+                         "Palácio Senador Hélio Campos, 2 de dezembro de 2026.\n\nDocumento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, "
+                         "em 02/12/2026\n")
+
+    def test_roraima_guarda_o_que_a_norma_diz_da_praca_e_do_lema(self):
+        corpo = ('# Lei\n\nLEI Nº 9\n\n**Art. 1º** O lema "Amazônia: Patrimônio dos Brasileiros" constará dos impressos.\n\n'
+                 "**Art. 2º** A feira ocorrerá na Praça do Centro Cívico, em Boa Vista.\n\nASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA\n")
+        self.assertEqual(r.limpar("RR", corpo), corpo)
+
     def test_alagoas_e_processo_sei_citado_na_norma(self):
         self.assertEqual(r.limpar("AL", "# Lei\n\nESTADO DE ALAGOAS GABINETE DO GOVERNADOR\n\nLEI Nº 9\n\nGABINETE DO GOVERNADOR\n"),
                          "# Lei\n\nLEI Nº 9\n\nGABINETE DO GOVERNADOR\n")

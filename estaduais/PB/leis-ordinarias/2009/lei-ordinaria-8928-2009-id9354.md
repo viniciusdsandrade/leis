@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-(... ert ifico. para os devIdos fins que f'SI. l.EI fOi publicada no DOE. nesta Dar::..
+LEI Nº 8.928, DE 27 DE OUTUBRO DE 2009.
 
-:2;\*'0) 50( Gerência Executiva de Regis!ro oe A IGS e ! Pq'$'iIÇ<~O da Casa Civii ao Gnvem;:t(j(...
-
-LEI N° 8.928 , DE 27 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO LINDOLFO PIRES
+AUTORIA: DEPUTADO LINDOLFO PIRES
 
 Concede o título de Cidadão Paraibano ao Professor Evanildo Cavalcante Becbara.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI IN" 510 DE 14 DE DEZEMBRO DE 2005.
 
 "Dispõe sobre a criação do Dia do Taxista no âmbito do Estado de Roraima."

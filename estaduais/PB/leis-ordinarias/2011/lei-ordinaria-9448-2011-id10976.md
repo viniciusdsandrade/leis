@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10976"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10976/10976_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.448, de 07 de outubro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-tertlficó, pá/a Os devidos fins, que esta
+LEI Nº 9.448, DE 07 DE OUTUBRO DE 2011.
 
-lEI foi pUblicada no DOE, N.... [).t~~g i3. r!~-J. c~ C7\ ~-o.. Gerê Executlvd de Registro de Atos 8 LegllflOlO di Câia Civil do Governador
-
-ESTADO DA PARAÍBA
-
-lEI N° 9.448 ,DE 07 DE OUTUBRO DE 2011 AUTORIA: DEPUTADA GILMA GERMANO
+AUTORIA: DEPUTADA GILMA GERMANO
 
 Denomina a Escola Estadual de Ensino Médio Olho D'Água das Onças de Escola Estadual de Ensino Médio Severino Gregório Dantas, localizada no Distrito de Santa Luzia do Seridó no Município de Picuí, neste Estado.
 

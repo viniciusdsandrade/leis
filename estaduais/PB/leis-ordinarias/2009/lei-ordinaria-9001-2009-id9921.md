@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico para os desdos N C 300 LE foi pubicano no COE. poste Data 31/12009
-
-LEIN" 9.001 , DE 30 DE DEZEMBRO DE 2009
+LEI Nº 9.001, DE 30 DE DEZEMBRO DE 2009.
 
 AUTORIA: PODER EXECUTIVO
 

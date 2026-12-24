@@ -36,5 +36,3 @@ Art. 3' O não cumprimento desta Lei implicará ao infrator a imposição de mul
 Art. 4' Esta Lei entra em vigor na data de sua publicação
 
 Palácio Senador Hélio Campos, Z4 de setembro de 2019
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.30 1-380 -Boa Vista-RR -- Brasil E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:(95)21217930/ 21217932

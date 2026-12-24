@@ -44,12 +44,8 @@ IX - ST BM Erberson Viana da Costa; X - I' SGT BM Messias Pinheiro dos Santos;
 
 XI - 2' SGT BM Jean Pereira da Salva; Xl1 - 2' SGT BM Diego Rodrigo da Silva Negreiros; Xl11 - 3' SGT BM Bruno Cássio Santos de Macedo; XIV - 3' SGT BM Jocimar do Nascimento Alvos Pereira; XV - 3' SGT BM Neilton Bueno Limo X
 
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista -- Roraima Brasil. Fone (9:i) 4009-5500/5501 ALE-RR na intemct: httos://al.rr.lea.brÍ. l$1?FalgK @ ASSEMBLEIA i,EGiSLATiVA DO ESTADO DE RORAIMA. ll:$1 ::1lU
-
 Art. 2' A Mesa Diretora adotará as providências necessárias à reallização da Sessão Especial de entrega da Comenda constante no presente instrumento normativo.
 
 Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação.
 
 Palácio Antânio Augusto Martins, 12 de junho de 2024
-
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 -- Boa Vista Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: httosl//êj:rr: lçg:blí.

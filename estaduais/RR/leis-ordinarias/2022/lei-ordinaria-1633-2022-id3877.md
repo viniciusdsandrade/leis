@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazõnla: património dos brasileiros"
-
 LEI N9 1.633, DE 18 DE JANEIRO DE 2022.
 
 Altera a Lei n' 853/2012, que dispõe sobre o quadro de pessoal e o Plano de Cargos e Salários dos Servidores da Defensoria Pública do Estado de Roraima e dá outras providências.
@@ -257,7 +255,7 @@ REQUISITOS.: Diploma, devidamente registrado, de conclusão de curso de Superior
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 18/01/2022, às 21:31, conforme Art. 59, Xlll, ''b'', do Decreto N927.971-E/2019.
 
-W A autenticidadedo documento pode ser conferida no endereço httos://sei.rr.gov.br/autenticar informando o código verificador 3774017 e o código CRC C80F3AB6. 1=11iC=\: (l;X'.='i'':;
+W A autenticidadedo documento pode ser conferida no endereço httos://sei.rr.gov.br/autenticar informando o 1=11iC=\: (l;X'.='i'':;
 
 13101.000003 0/2022.99 3893302v2
 

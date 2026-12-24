@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânía: património dos brasileiros"
-
 LEI Ne 1.812, DE 12 DE ABRIL DE 2023
 
 Dispõe sobre a obrigatoriedade de os condomínios residenciais e comerciais comunicarem aos órgãos de segurança pública competentes sobre a ocorrência ou indício de maus-tratos a animais nos condomínios residenciais localizados no Estado de Roraima.

@@ -43,7 +43,7 @@ Art. 3- - Os valores das receitas e das despesas con itidos na Lei Orçamentári
 
 § 1Ê - Não poderão ser fixadas despesas sem que est£ jam definidas as fontes de recursos.
 
-**§ 29** - A manutenção de atividades terá prioridade so bre as ações de expansão.
+**§ 2º** - A manutenção de atividades terá prioridade so bre as ações de expansão.
 
 **Art. 59** - Acompanharão a proposta orçamentária, além dos quadros exigidos pela legislação em vigor, os seguintes:
 
@@ -87,7 +87,7 @@ II - as despesas correntes com saúde e educação;
 
 III - (VETADO)
 
-**§ 29** - Deverão ser evitadas as despesas com aquisição ampliação, locação ou arrendamento de imóveis, inclusive residências, com finalidade administrativa.
+**§ 2º** - Deverão ser evitadas as despesas com aquisição ampliação, locação ou arrendamento de imóveis, inclusive residências, com finalidade administrativa.
 
 **Art. 10** - As subvenções sociais só poderão constarino Orçamento quando destinadas a entidades sem fins lucrativos de assistência social voltados para a educação, cultura, saúde, e assistência à infância, à velhice, à maternidade e ao deficiente
 

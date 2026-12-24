@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA
-
 LEI N° 1202 DE 22 DE AGOSTO DE 2017.
 
 Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos, ativos e inativos, do Ministério Público do estado de Roraima.
@@ -38,8 +36,6 @@ Art. 5" Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campos, 22 de agosto de 2017.
 
 (MI SC AMPOS Governadora do Estado de Roraima
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR Brasil E-mail.:gabinete gahgov.rr.gov.hr
 
 ANEXO CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO
 
@@ -108,5 +104,3 @@ TABELA DE VENCIMENTO INICIAL DOS CARGOS DE PROVIMENTO EFETIVO CÓDIGO VENCIMENTO
 QUADRO DE FUNÇÕES DE CONFIANÇA DO MPRR
 
 CÓDIGO QUANT. VALOR SUBTOTAL MP.FC.I 5 6.366,04 31.830,20 MP.FC.II 5 5.305,02 26.525,10 -MP.FC.III 5 4.244,00 21.220,00 MP.FC.IV 10 3.183,02 31.830,20 MP.FC.V 20 2.122,03 42.440,60 TOTAL 45 153.846,10
-
-Praça do Centro Cívico s/n° - CEP: 69.301 -380 -Boa Vista-RR — Brasil E-mail.:gabinete (ajgabgov.rr.gov.br

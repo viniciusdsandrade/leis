@@ -38,5 +38,3 @@ Art. 5' As despesasdecorrentes desta Lei correrão por conta das dotações orç
 Art. 6' O Poder Executivo regulamentará esta Lei, no que couber
 
 Palácio Antõnio Augusto Martins, 15 de abril de 2024
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista -- Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: !!gl2s #al:n.leg.br/.

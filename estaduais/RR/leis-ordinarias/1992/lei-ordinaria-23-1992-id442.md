@@ -57,21 +57,21 @@ II - financiamento de investimentos fixos ou mis
 
 tos, especialmente plantas industriais, para empresas de micro, pe queno, médio e grande porte, bem como para autônomos e produtores rurais.
 
-**§ 12** - Os limites de financiamento com recursos do FUNDER, condições de financiamento e taxas especialmente favoreci das serão estabelecidos no regulamento, com base no investimento to tal, na natureza da atividade econômica e no tamanho da empresa.
+**§ 1º** - Os limites de financiamento com recursos do FUNDER, condições de financiamento e taxas especialmente favoreci das serão estabelecidos no regulamento, com base no investimento to tal, na natureza da atividade econômica e no tamanho da empresa.
 
-**§ 22** - Para os fins deste artigo consideram-se encargos os juros, a correção monetária, a variação cambial, taxas, sobreta
+**§ 2º** - Para os fins deste artigo consideram-se encargos os juros, a correção monetária, a variação cambial, taxas, sobreta
 
 xas, e comissão de permanência.
 
-**§ 32** - A empresa indicará ao órgão gestor do FUNDER a forma mediante a qual deseja utilizar seu crédito, dentre as alter nativas constantes dos incisos I e II do caput deste artigo.
+**§ 3º** - A empresa indicará ao órgão gestor do FUNDER a forma mediante a qual deseja utilizar seu crédito, dentre as alter nativas constantes dos incisos I e II do caput deste artigo.
 
-**§ 42** - a empresa tomadora de recursos do FUNDER que atrasar, por mais de 6 (seis) meses, o recolhimento do ICMS, ou que infringir as leis fiscais e tributárias municipais, estaduais ou fe derais poderá, automaticamente, os benefícios assegurados por esta Lei, sem prejuízo das sanções legais cabíveis.
+**§ 4º** - a empresa tomadora de recursos do FUNDER que atrasar, por mais de 6 (seis) meses, o recolhimento do ICMS, ou que infringir as leis fiscais e tributárias municipais, estaduais ou fe derais poderá, automaticamente, os benefícios assegurados por esta Lei, sem prejuízo das sanções legais cabíveis.
 
 **Art. 4º** - a análise de viabilidade do projeto que se abilitar a receber recursos do FUNDER e a definição do incentivo
 
 financeiro a ser concedido competem ao Grupo de Estudos e Análi se Técnica - GEAT, órgão integrante da Secretaria Executiva do FUNDER.
 
-**§ 12** - Para a definição do incentivo financeiro a ser concedido serão observados os seguintes critérios básicos:
+**§ 1º** - Para a definição do incentivo financeiro a ser concedido serão observados os seguintes critérios básicos:
 
 a) a importância da atividade econômica para o Estado;
 
@@ -95,9 +95,9 @@ i) o grau de desconcentração espacial, tendo em vista a localização do empre
 
 j) o nível de preservação e de defesa dó meio ambiente, nos termos da legislação vigente.
 
-**§ 22** - O Grupo de Estudos e Análise Técnica - GEAT, a que se refere este artigo deverá contar com a participação de um representante do SEBRAE/RR em seus trabalhos, quando recursos do FUNDER forem solicitados para Projetos de micro, pequena ou média empresa.
+**§ 2º** - O Grupo de Estudos e Análise Técnica - GEAT, a que se refere este artigo deverá contar com a participação de um representante do SEBRAE/RR em seus trabalhos, quando recursos do FUNDER forem solicitados para Projetos de micro, pequena ou média empresa.
 
-**§ 32** - o Grupo de Estudos e Análise Técnica - GEAT, concluirá o estudo de viabilidade do Projeto por um parecer sus. cinto, que será submetido à deliberação do Conselho Diretor do FUNDER, para aprovação ou rejeição.
+**§ 3º** - o Grupo de Estudos e Análise Técnica - GEAT, concluirá o estudo de viabilidade do Projeto por um parecer sus. cinto, que será submetido à deliberação do Conselho Diretor do FUNDER, para aprovação ou rejeição.
 
 **Art. 52** - As diretrizes e deliberações relativas à aplica ção de recursos do FUNDER serão estabelecidas por um Conselho Dire tor, integrado pelo Governador do Estado, pelos Secretários de Pia nejamento, Indústria e Comércio, da Fazenda, da Agricultura, do Trabalho e Bem-Estar Social, pelo Presidente do Banco do Estado de i Roraima S/A, pelo Presidente da Companhia de Desenvolvimento de Ro raima - CODESAIMA e por 4 (quatro) representantes das classes em presariais, sendo necessariamente um representante dos micro empre sários.
 
@@ -107,7 +107,7 @@ Art. 62-0 Poder Executivo enviará à Assembléia Legisla tiva anualmente, junta
 
 Art. 72-0 Banco do Estado de Roraima S.A., atuará como agente financeiro e órgão gestor do FUNDER.
 
-**§ 12** - o Banco do Estado de Roraima S.A., manterá a es
+**§ 1º** - o Banco do Estado de Roraima S.A., manterá a es
 
 crituração do Fundo, devendo:
 
@@ -121,7 +121,7 @@ FUNDER à Secretaria da Fazenda;
 
 c) elaborar, semestralmente, relatórios circunstancia do acerca da execução financeira do FUNDER.
 
-**§ 22** - a prestação de contas da gestão financeira e admi nistrativa do FUNDER será apreciada em separado pelo Tribunal de Contas do Estado.
+**§ 2º** - a prestação de contas da gestão financeira e admi nistrativa do FUNDER será apreciada em separado pelo Tribunal de Contas do Estado.
 
 xv.
 

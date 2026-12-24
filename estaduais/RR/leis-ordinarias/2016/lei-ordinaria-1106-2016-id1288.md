@@ -45,8 +45,6 @@ Palácio Senador Hélio Campos Praça do Cenlro Cívico s/n° - CEP: 69.301-380 
 
 Assembléia Legislativo do Estado de Roraima Protocolo Mfír$3l<Pità Às JP hs. A 1 min
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 ## ANEXO I
 
 11 TRIBl NAL DE CONTAS DO ESTADO DE RORAIMA
@@ -91,13 +89,9 @@ DESPESAS DE CAPITAL 101 10.000.00 10.000.00
 
 TOTAL GERAI. . 3.000.000,00 3.000.000,00
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete <agabgov.rr.gov.br Fone/Fax: (95) 212 T79.Í012121793
-
 Asse:.' ' sgislativo doEct; ..j Roraima Protocolo em iQj3loi ê As A>0 ha. ( f min
 
 ffe. Oc$L
-
-ESTADO DE RORAIMA Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO II
 
@@ -121,13 +115,9 @@ DESPESAS CAPITAL 101
 
 TOTAL - 2.000.000,00 2.000.000,00
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete Sgabgov.rr.gov.br Fone/Fax: (95) 21217930 / 2121793
-
 Assembléia Legislativo do E ! de Roraima Protocolo QMoO.ZJCft j € As JUO hs.A I min I&ai í - IZ3
 
 Pc^OS
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 21 SECRETARIA DE ESTADO DA INFRAESTRUTÜRA 21.101 SECRETARIA DE ESTADO DA INFRAESTRITIRA FONTE: 101 - COTA-PARTE DO Fl NDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL - FPE RS 1.00
 
@@ -150,8 +140,6 @@ DESPESAS CAPITAL 101
 TOTAL 1.000.000,00 1.000.000.00 -
 
 TOTAL GERAL 3.000.000,00 3.000.000,00
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete tà)gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 2121793
 
 Assemb?; '• egisiativo rio Estaüu utí Roraima Protocolo em^BSÊiL& As 4S1. ^. I I min
 

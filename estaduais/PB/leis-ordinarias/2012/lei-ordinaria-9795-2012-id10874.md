@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pero os devidos íins, que asta
+LEI Nº 9.795, DE 14 DE JUNHO DE 2012.
 
-LEI foi publlcada no DO I:'. , Nesla Oôl,... -1..JE;,º6.J.. :J./?!:J..\_ '-, ..("" r
-
-~=---,,~.lQ10\_. \_.\_.~0 vq GerêncIa E."<:Jcutiv:l de rl. t~g h:.. ~rl,) .;.' . . . 1" Logislsç.êo da Ca sll CIv il tI ( 1 G o \,,,, ír. iJ d ~(
-
-ESTADO DA PARAisA ASSEMBLÉIA LEGISLATIVA Casa de Epitáclo Pessoa
-
-LEI N° 9.795, DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre o ingresso gratuito de ex-atletas profissionais em competições esportivas e dá outras providências.
 

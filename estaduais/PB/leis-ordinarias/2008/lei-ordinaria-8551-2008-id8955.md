@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8955"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8955/8955_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.551, de 04 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos finsy qL~8 esta
-
-LEI foi publicada no DOE, nesta Data ~..12.fiL..o.fJ.\_/f/11\_\_ r ESTADO DA PARAÍBA -·= ~0~~ ~9,).,\_, \_... ..........- - ASSEMBLÉIA LEGISLATIVA (C,cíôncia Executiv.0 dr:~ P<,:·1i~· ;rode Atos e [ ......~· .-:'" ,r:: . ..-. ,.~~ C:as:.:: (;ivH '-..'.:~ . .jOVernador "Casa de Epitâcio Pessoa"
-
-LEI Nº a. 551 , DE 04 DE JUNHO DE 2008
+LEI Nº 8.551, DE 04 DE JUNHO DE 2008.
 
 Altera disr>ositivos da Lei nº 7.376, de 11 de agosto de 2003.
 

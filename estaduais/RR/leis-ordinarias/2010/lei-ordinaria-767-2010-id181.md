@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA •Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 767 DE 18Í DE MARÇO DE2010.
 
 "Fixa datas para a participação da família dos g alunos das Escolas Públicas do Estado e dá outras 2 providências". |
@@ -36,8 +34,6 @@ Art 5o Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 18 de março de2010.
 
 Jy JOSÉ DEÍANCfflEtA JÚNIOR Govemadí \t do Estadp de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930
 
 OfífT (f. W ''i.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.515, DE 6 DE OUTUBRO DE 2021 Cria o Fundo Estadual dos Direitos dos Idosos de Roraima - FEDDIR e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -125,4 +123,4 @@ V - os Centros de Convivência de Idosos.
 
 **Art. 8°** Fica o Poder Executivo autorizado a abrir o Orçamento Fiscal do Estado, Lei Orçamentária Anual vigente, em favor do Fundo Estadual de Defesa dos Direitos dos Idosos de Roraima - FEDDIR, vinculado à respectiva Junta Administrativa.
 
-**Art. 9°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 6 de outubro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 06/10/2021, às assinatura 21:32, conforme Art. 5º, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3066910 e o código CRC 2650B06B. 0001.000183/2020.13 3073986v2 I si OrdináriA PACA CR/ DATI / ECICI ATRIO 207209A CE10001 0001 000182/2020 13/2
+**Art. 9°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 6 de outubro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 06/10/2021, às assinatura 21:32, conforme Art. 5º, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica 0001.000183/2020.13 3073986v2 I si OrdináriA PACA CR/ DATI / ECICI ATRIO 207209A CE10001 0001 000182/2020 13/2

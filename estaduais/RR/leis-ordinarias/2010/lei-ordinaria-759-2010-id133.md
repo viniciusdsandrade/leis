@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN°759 DE 13 DE JANEIRO DE 2010.
 
 "Acresce incisos ao art. 10 da Lei n° 696, de 31 de dezembro de 2008, e dá outras providências."
@@ -40,5 +38,3 @@ V - O Curso de Formação Profissional será ministrado em estabelecimento ofici
 Palácio Senador Hélio Campos/RR, 13 de janeiro de 2010.
 
 josé de/anchieta JÚNIOR Governador nad&r do do Esteio de Roraima p
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930

@@ -57,11 +57,7 @@ apresentações folclóricas e de músicas de raiz.
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 -mail.:gabinete (@gabgov.rr.gov.bi
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 4°** Os eventos declarados pela presente Lei poderão receber incentivos fiscais para
 
@@ -74,5 +70,3 @@ Palácio Senador Hélio Campos/RR, 21 de dezembro de 2016.
 curt UELY CAMPOS Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br

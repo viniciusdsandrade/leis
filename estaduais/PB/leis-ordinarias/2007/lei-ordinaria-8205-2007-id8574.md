@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8574"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8574/8574_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.205, de 12 de abril de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C:ertlfico, para os dévidos fins, que esta LEf~i publicada no DOE, nesta-Data
-
-. a::L~f ; ;c:- Gerência Executiva de Registro de Atos e . ESTADO DA PARAÍBA -.-e~-,,..,.":':,"~ Casa Civil do Gove~dor
-
-LEI N° a.2os ,DE 12 DE ABRIL DE 2007
+LEI Nº 8.205, DE 12 DE ABRIL DE 2007.
 
 Disciplina a concessão de gratificações no âmbito do Tribunal de Contas do Estado e dá outras providências.
 

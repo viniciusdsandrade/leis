@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.093, DE 07 DE MAIO DE 2010.
 
-LEI foi publicada no DOE, N••~ 09 I qX.\_.L:2<;~ç ,\. r . ./ ~ <7\ CMA""!7\ <L GerAReia Executiva de Registro de Atos e L8(Jislaçlo da Casa CivH do Governador
-
-LEI N° 9.093 ,DE 07 DE MAIO DE 2010 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Fica O Poder Executivo autorizado a abrir, uo corrente exercício, crédito especial no valor de até R$ 426.000,00 (quatrocentos e vinte e seis mil reais), tendo por fonte a anulação de R$ 300.000,00 (trezentos mil reais) relativo ao Programa Ciranda de Serviços e a transferência de recursos na ordem de R$ 126.000,00 (cento e vInte e seis mil reais) oriundos do Conselho Estadual dos Direitos da Mulher - CRDM. e dá outras providências.
 

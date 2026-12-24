@@ -35,5 +35,3 @@ Parágrafo tónico. À entidade a que se refere o caput deste artigo são assegu
 Art. 2' Este Decreto Legislativo entra em vigor na data de sua publicação. Art. 3' Revogam-se as disposições em contrário.
 
 Palácio Antõnio Augusto Martins, 13 de dezembro de 2023
-
-Praça do Centro Cívico, 202 -- Centro CEP 69301 -380 -- Boa Vista -- Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: !!!!i2s:#al.rr.leg.br/.

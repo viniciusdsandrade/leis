@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 830 DE 5 DE DEZEMBRO DE 2011.
 
 "Dispõe sobre a revisão geral anual do§| vencimentos e proventos dos servidores dôg Tribunal de Contas do Estado de Roraima g- dá outras providências".
@@ -38,8 +36,6 @@ Palácio Senador Hélio Campos/RR, 5 de dezembro de 2011.
 "-ti
 
 JOSÉ DE/ANCHfETA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95)2121-7926 / 2121-7930 DATI /Casa Civil
 
 s
 

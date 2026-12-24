@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 REPUBLICAÇÃO DA LEI N°673 DE 7 DEJULHO DE 2008, PORTER SIDO PUBLICADA SEM SEUS ANEXOS
 
 "Autoriza o Poder Executivo a contratar operação de crédito interna, com a Caixa Econômica Federal, para financiamento do empreendimento "Plano Diretor de Saneamento Integrado Município de Boa Vista", no valor que especifica."
@@ -63,8 +61,6 @@ rb !í;;-;i) ojfi'Jínfi:/)C) ou ^íii"iqòiq «rjô^ciob .•íjTrisfrjinun/í 
 
 íiOi/1'.M. AXiiü-f >a1. :\*ff a^f.í\*.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO I DA LEI N° 673 DE 7 DE JULHO DE 2008
 
 21000 SECRETARIA DE ESTADO DA INFRA-ESTRUTURA
@@ -94,8 +90,6 @@ TOTAL 5.400.000 5.400.000
 ) <— >
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO II DA LEI N° 673 DE 7 DE JULHO DE 2008
 
@@ -138,8 +132,6 @@ Art. 1" Fica o Poder Executivo autorizado a contratar operação de crédito Leg
 **Parágrafo único.** Os prazos de carência e amortização, a taxa de juros e atribuições que lhe confere o art. 62, inciso III, da Constituição demais encargos adicionais referentes à operação de crédito autorizadas Estadual, e tendo em vista a autorização contida no art. 4o, inciso II, por este artigo obedecerão às normas estabelecidas pelas autoridades parágrafo único da Lei Orçamentária Estadual n° 635, de 14 de janeiro monetárias encarregadas pela política econômica e financeira da União, de 2008. observadas as condições propostas pelo agente financeiro. DECRETA:
 
 **Art. 2o** O Poder Executivo fica autorizado a vincular, como garantia das Art. Io Fica aberto no Orçamento vigente da Administração Direta e operações de financiamento, as cotas de repartição constitucional Indireta, o Crédito Suplementar de R$ 631.642,00 (seiscentos e trinta e
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 LEIN°673 DE 7 DE JULHO DE 2008.
 

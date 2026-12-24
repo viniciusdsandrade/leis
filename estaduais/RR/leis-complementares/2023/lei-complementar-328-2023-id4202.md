@@ -31,8 +31,6 @@ Art. 2' O art. 2' da Lei ComplementarEstadua!n' 272, de 3 de agostode 2018, pass
 
 Art. 2' O excesso de despesatotal com pessoal do Poder Legislativo, incluído o Tribunal de Contas, disposto no art. I' desta lei deverá ser reduzido à razão de, pelo menos, 10% (dez por cento) a cada exercício financeiroa partir de 2023, nos termosdo art. 15 da Lei Complementar n' 178, de 13 de janeiro de 2021, de forma a se enquadrar, até o término do exercício de 2032, no limite estabelecido no art. 20 da Lei Complementar n' 101, de 4 de maio de 2000. g I' A regra dispostano caput deste artigo se aplica aos demais Poderes ou órgãos do Estado de Roraima. $ 2' A inobservânciado disposto no caput quanto ao prazo lixado sujeita o ente às restrições previstas no $ 3' do art. 23 da Lei Complementar n' 101, de 4 de l-naif de 2000. $ 3' A comprovação acerca do cumprimento da regra de eliminação do excessode despesascom pessoal prevista no caput deverá ser feita no último quadrimestrede cadaexercício, observadoo art. 18 da Lei Complementar n' 101, de 4 de maio de 2000. (NR)
 
-Praça do Centro Cívico, 202 Centro cone (95) 3623-1395 Telefax (95) 3224-7777 CEP 69309-380 Boa Vista -- Roraima Brasil ALE na Internet: www:d:rr:j$g:br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROR.ALMA "Amazânia: Património dos Bmsileü'os'
 
 Ú

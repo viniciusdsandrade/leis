@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8853"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8853/8853_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.477, de 08 de janeiro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'Certifico, para os devidos fins, que esta
-
-LEI i publicada no DOE, nesta Data
-
-' erência Executiva de Registro deAtr· ~ ........ ,."..., "~ Casa Civil de Govemar~~~r ESTADO DA PARAÍBA
-
-LEI N° 8.477 ,DE oa DE JANEIRO DE 2008
+LEI Nº 8.477, DE 08 DE JANEIRO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação Abrigo Comunidade Talita da cidade de Guarabira, neste Estado, e dá outras providências.
 

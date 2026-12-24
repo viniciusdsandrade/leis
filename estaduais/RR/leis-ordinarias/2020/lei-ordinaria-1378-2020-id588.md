@@ -55,8 +55,6 @@ III - o estabelecimento hospitalar onde o parto será preferencialmente efetuado
 
 IV - a equipe responsável, no plantão, pelo parto;
 
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 "Amazonia: Patrimônio dos Brasileiros\*\* ASSEMBLEI LEGISLATIVI DE RORAIMA
@@ -98,8 +96,6 @@ VII - o modo como serão monitorados os batimentos cardíacos fetais.
 **§ 1º** Os Planos de Parto Individuais deverão permanecer anexados ao Prontuário da paciente.
 
 **§ 2°** A gestante poderá protocolar o Plano de Parto individual antecipadamente na maternidade escolhida para o parto, durante o período do pré-natal, ou poderá protocolar no mesmo dia do parto.
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
 
 ASSEMBI FIA LEGISLATIVA DO ESTADO DE RORAIMA
 
@@ -155,8 +151,6 @@ III - ingerir líquidos e alimentos leves.
 
 **Parágrafo único.** O desrespeito a qualquer norma estabelecida na presente Lei e também estabelecida nas Diretrizes Nacionais de Assistência ao Parto Normal deverá ser imediatamente
 
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.ai.rr.gov.br
-
 ASSEMBLETA LEGISLATIVA DO ESTADO DE RORAIMA
 
 "Amazônia: Patrimônio dos Brasileiros\* ASSEMBLEI EGISLAT, DE RORAIMA
@@ -178,5 +172,3 @@ Palácio Antônio Augusto Martins, 4 de agosto de 2020.
 Deputado Estadual JALSER RENIEI
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil-ALE-RR na internet: www.alas.gov.br

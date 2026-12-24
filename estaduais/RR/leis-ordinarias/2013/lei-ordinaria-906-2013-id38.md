@@ -19,8 +19,6 @@ baixado_em: 2026-10-13
 
 Ift IfSISLflTWfl / RORfllKfl " 8&-.RM-281318:47 901296 7/1
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 906 DE 3 DE JUNHO DE 2013.
 
 "Fixa o índice de Revisão Geral Anual, exercício 2013, preceituada no art. 37, inciso X, da CF/88 e
@@ -42,5 +40,3 @@ Art. Io Fixa o índice de revisão geral anual, exercício 2013, prevista no art
 Palácio Senador Hélio Campos/RR, 3 de junho de 2013
 
 JOSÉ DE ANCHÍETA JÚNIOR Governa( or do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930 DATUCasa ChriJ

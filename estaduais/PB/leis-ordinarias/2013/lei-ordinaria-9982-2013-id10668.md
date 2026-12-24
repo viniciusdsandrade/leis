@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico., para os devidos fins. au\* ssta L £ 1 foi pisbücada no DOE.
+LEI Nº 9.982, DE 14 DE MAIO DE 2013.
 
-(^^S^...Ò^SÀ^.aÁ. Gísr^ncia Executiva c?g fôfígfstro do Atos ESTADO DA PARAÍBA e u3ís!n<^° rfa Casa Civii cla ^-v^nsdor
-
-LEIN° 9.982 ,DE 14 DE maio DE 2013. AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Denomina de Deputado Federal Álvaro Gaudêncio Filho a Rodovia Estadual PB- 200, que liga os Municípios de Serra Branca, Coxixola e Caraúbas, neste Estado.
 

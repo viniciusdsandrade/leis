@@ -19,10 +19,6 @@ D.0.325
 
 3/05/06
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 100 DE 28 DE ABRIL DE 2006.
 
 "Cria o Plantão Extra pelo acréscimo do inciso IV ao art. 47 da Lei Complementar n° 053, de 31 de dezembro de 2001 e dá outras providências."
@@ -53,8 +49,6 @@ Palácio Senador Hélio Campos PASX: 0\*(95) 0-(g5) 623-1410 62-1410- Fax 0\*\*(
 
 GOVERNO DE RORAIMA
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 4º** Os efeitos desta Lei Complementar retroagirão a 1° de janeiro de 2006.
 
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação.
@@ -64,5 +58,3 @@ GOVERNO DE RORAIMA
 Palácio Senador Hélio Campos /RR, 28 de Abril de 2006.
 
 OTTOMAR DE SOUSA PINI Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\* (95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 GOVEHNO SOLIDÁRIO

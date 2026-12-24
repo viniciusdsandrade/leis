@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \^\\_^-^jí'
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 615 DE 29 DE OUTUBRO DE 2007.
 
 "Altera dispositivos da Lei n° 547, de 23 de junho g de 2006, que dispõe sobre a política estadual de ^ recursos hídricos, institui o sistema estadual de s gerenciamento de recursos hídricos e dá outras J; providências." l,[
@@ -38,5 +36,3 @@ Art. 2oEsta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 29 de outubro de 2007.
 
 OTTOMAR DE SOUSA PINTO Governador do Estado de Iforaima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945

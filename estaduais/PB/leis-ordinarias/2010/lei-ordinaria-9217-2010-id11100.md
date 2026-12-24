@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE,
-
-Nosta Data, 041.09/2010
-
-Gerencia Executiva de Registro de Atos e" Legislação da Casa Civil do Governador
-
-LEI N° 9.217 , DE 08 DE SETEMBRO DE 2010
+LEI Nº 9.217, DE 08 DE SETEMBRO DE 2010.
 
 AUTORIA: DEPUTADO NIVALDO MANOEL
 

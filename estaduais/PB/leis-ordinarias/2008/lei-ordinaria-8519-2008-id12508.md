@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-• Gerência x , E ecutiva de f-.:: :v ::'; " 1 ' ."~ "" v ~ ' ~ de Aloo t (" ... ,,.1-.,...;; .... A:;\ Casa CIV,. '.l'... vGVÇi • ~n13n~, . .....
-
-LEI N° 8.519 ,DE 23 DE ABRIl. DE 2008
+LEI Nº 8.519, DE 23 DE ABRIL DE 2008.
 
 Cria e denomina escolas da rede pública estadual, em Municípios do Estado da Paraíba, e dá outras providências.
 

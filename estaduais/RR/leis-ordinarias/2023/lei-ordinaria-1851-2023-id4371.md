@@ -37,8 +37,6 @@ II - promover políticas públicas de debate e fornecimento de informação a re
 
 **Art. 4°** O Poder Executivo regulamentará a presente lei no que for necessário, implantando suas diretrizes, podendo contar com a participação de técnicos e representantes de associações sem fins lucrativos de apoio e pesquisa à cannabis e de associações representativas de pacientes.
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 69.201-380 - Boa 5CA Vista Visa - Roraima - Brasil - Site: https://al.rr.leg.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima Assembleia Legislativa — O foder do povo
 
 **Art. 5°** Esta lei entrará em vigor na data de sua publicação.
@@ -46,5 +44,3 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima Assembleia Legislativa 
 Palácio Antônio Martins, 27 de julho de 2023.
 
 residente da AssembleiA Legislativa do Estado de Rorain
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

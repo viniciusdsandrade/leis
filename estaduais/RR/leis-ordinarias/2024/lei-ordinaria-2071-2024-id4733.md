@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 : 19/11/24, 19:22 SEI/GRR - 15303056 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.071, DE 19 DE NOVEMBRO DE 2024.
 
 Torna obrigatório que as operadoras de telefonia móvel e fixa que atuam n âmbito do estado de Roraima disponibilizem em seus aplicativos de internet oferta da opção de cancelamento de contratos e troca de planos, e dá outras providências.
@@ -49,8 +45,6 @@ Palácio Senador Hélio Campos/RR, 19 de novembro de 2024.
 
 Governador do Estado de Roraima
 
-https://sei.r.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16829163&infra\_sistem... 1/2
-
 | 19/11/24, 19:22 | SEI/GRR - 15303056 - Lei Ordinária |
 |---|---|
 | sei. | Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de |
@@ -58,7 +52,3 @@ https://sei.r.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_ori
 | eletrônica | Roraima, em 19/11/2024, às 19:05, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. |
 
 A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 15245624 e o código 2 CRC 7B2255DB.
-
-13101.0002764/2024.74 15303056v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16829163&infra\_sistem. 2/2

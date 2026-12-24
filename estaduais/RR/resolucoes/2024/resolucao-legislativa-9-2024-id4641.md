@@ -32,7 +32,3 @@ SANTOSCO DOS ha alaro Antônio Martins, 03 de julho de 2024. SAMPAIO:68371 SAMPA
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico n° 202 - Centro -CEP 69.309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

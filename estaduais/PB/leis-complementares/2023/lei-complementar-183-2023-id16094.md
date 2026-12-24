@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/16094"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2023/16094/16094_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 183, de 18 de abril de 2023
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins que est:.
+LEI COMPLEMENTAR Nº 183, DE 18 DE ABRIL DE 2023.
 
-LEI COMPLEMENTAR foi publicada nc DOE. Nesta DataJ!Lt.....Qit ,JJ)i~ c~dfq65; Gerência Executiva de Registro de Atos e ESTADO DA PARAÍBA Leaislacão da Casa Civil do Governado·
-
-LEI COMPLeM6t.srAR N~ 183 DE ~ B DE ABRIL DE 2023. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Acrescenta o inciso VI e Parágrafo único ao art. 127 da Lei Complementar nº 96, de 03 de dezembro de 2010.
 

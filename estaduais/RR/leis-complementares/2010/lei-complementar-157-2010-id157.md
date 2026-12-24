@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Património dos Brasileiros"
-
 LEI COMPLEMENTAR N° 157 DE 5 DE ABRIL DE 2010.
 
 "Altera a Lei Complementar n" 051, de 28 de E\_1 dezembro de 2001, que dispõe sobre a Carreira, a Remuneração e o Quadro de Organização e Distribuição do Efetivo da Polícia Militar do Estado de Roraima, e dá outras providencias".
@@ -28,10 +26,6 @@ Art. 1" O Anexo II, Tabelas 1 e 11, da Lei Complementar n° 051, de 28 de dezemb
 ANEXO II TABELAS DE SOLDO E ESCALONAMENTO VERTICAL TABELAI-SOLDO
 
 POSTO OU GRADUAÇÃO VALOR (R$) 1. OFICIAIS SUPERIORES Coronel PM 3.043,72 Tenente Coronel PM 2.921,97 Major PM 2.791,09 2. OFICIAIS INTERMEDIÁRIOS Capitão PM 2.197,57 3. OFICIAIS SUBALTERNOS 1" Tenente PM 2.051,46 2^ Tenente PM 1.829,27 4. PRAÇAS ESPECIAIS Aspirante-a-Oficial PM 1.707,53 Cadete PM (todos os anos ) 1.537,08 5. PRAÇAS GRADUADOS Subtenente PM 1.537,08 1° Sargento PM 1.339,22 2° Sargento PM 1.144,44 3° Sargento PM 928,32 Cabo 824,84 6. DEMAIS PRAÇAS Soldado PM 1" Classe 733,54 Soldado PM 2' Classe 503,38 Aluno Soldado 432,21
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 ANEXO II TABELAS DE SOLDO E ESCALONAMENTO VERTICAL
 
@@ -54,5 +48,3 @@ Art. 4" Esta Lei Complementar entra em vigor na data de sua publicação, revoga
 Palácio Senador Hélio Campos, 5 de abril de 2010.
 
 JOSÉ D NCIIIE A fRIOR Governado do Estad de Roraima
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil Fonc / Fax: (95) 2121-7926 / 2121-7930

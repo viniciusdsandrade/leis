@@ -41,8 +41,6 @@ VI - transferências do fundo congênere de âmbito nacional;
 
 VII - recursos originários de contribuições, donativos e legados de pessoas fisicas e jurídicas, de direito público ou privado, nacionais ou internacionais;
 
-Praça do Centro Cívico s/n2 - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br
-
 ?t
 
 VIII - saldos de exercícios anteriores;
@@ -62,5 +60,3 @@ IX - recursos provindos de outras fontes que lhe venham a ser concedidos.
 Palácio Senador Hélio Campos/RR, 10 de julho de 2017.
 
 CAMP Governadora do Estado de Roraima
-
-Praça do Centro Cívico s/n 2 - CEP: 69.301-380 - Boa. Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.bl-

@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9823"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/9823/9823_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.211, de 14 de maio de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ç or(jfiiM : M~ d "d nns, que eeta ..'-':> 14-'•.o;; .oa; ev' . os
-
-U:l foi publicr-:dr. r')n 00~ ·. ,...!.~-
-
-~~~mi;.·~- 3mtm ~:x.ecuttva do Registro d&Atos e l"'~)·~.!. ·,,, 1.0 Cas~ Civil da <3®~ ESTADO DA PARAíBA
-
-LEI N• a.211 , DE 14 DE MAIO DE 2007
+LEI Nº 8.211, DE 14 DE MAIO DE 2007.
 
 Reconhece de Utilidade Pública Estadual o Clube de Mães de Monteiro, no Município de Monteiro, c dá outras providências.
 

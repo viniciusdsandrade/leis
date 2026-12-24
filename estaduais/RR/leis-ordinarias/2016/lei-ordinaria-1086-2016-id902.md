@@ -69,8 +69,6 @@ TOTAL - 1.469.000,00 1.469.000,00
 
 SÉ Palácio Senador Hélio Campos .-•-•
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete (agabgov.rr.gov.br Fone/Fax: (95) 21217930 /21217932
-
 ## ANEXO II
 
 18 SECRETARIA DE ESTADO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO 18.501 COMPANHIA DE DESENVOLVIMENTO DE RORAIMA QUADRO DE RECEITA
@@ -86,5 +84,3 @@ CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00)
 1990.08.00 Receitas de Vendas 1.469.000,00
 
 Total 1.469.000,00
-
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgOV.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

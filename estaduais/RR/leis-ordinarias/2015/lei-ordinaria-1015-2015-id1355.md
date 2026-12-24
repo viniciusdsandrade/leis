@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 •'-"" '"-^"lí
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1015 DE 16 DE SETEMBRO DE 2015.
 
 Altera dispositivo normativo da Lei n° 490, de 28 de março de 2005, que "Estabelece parâmetros para negociação de dívidas resultantes de financiamentos, concedidos com recursos do Fundo de Desenvolvimento Econômico e Social do Estado de Roraima - FUNDER"
@@ -44,8 +42,6 @@ IELY CAMPOS Governadora do Estaçio de Roraima
 • •:•
 
 s
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA —
 
 \SM V1BI BA I IUSI.AI IVAIHUS1 AIHMH RORAIMA DE RORAIMA A;».i.'i':m..: I^írímõtjill kit)
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI COMPLEMENTAR Ne 340, DE 6 DE DEZEMBRO DE 2023.
 
 regulamenta a função de magistério para fins previdenciários de concessão de aposentadoria especial junto ao fiegime Próprio de Previdência Social (RPPS) do Estado de Roraima.

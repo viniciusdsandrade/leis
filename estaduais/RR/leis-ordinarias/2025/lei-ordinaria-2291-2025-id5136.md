@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 09/12/2025, 22:19 SEI/GRR - 20448227 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.291, DE 9 DE DEZEMBRO DE 2025.
 
 Torna obrigatório às indústrias e às fábricas situadas no território do estado de Roraima informarem em seus produtos colocados para o comercio e o consumo em geral, a informação por meio de etiquetas ou outra forma assemelhada, que os produtos são industrializados e/ou fabricados no estado de Roraima.
@@ -51,10 +47,6 @@ Governador do Estado de Roraima
 
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de asinatur Roraima, em 09/12/2025, às 21:33, conforme Art. 5°, XIII, "b'", do Decreto N° 27.971-E/2019. letrônio
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 20279009 e o código CRC 2ABDB137.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22375695&infra\_sistem.. 1/2
-
 Roraima Assembleia Legislativa
 
 CONSIDERANDO que o veto parcial aposto à Lei n. 2.291, de 09 de dezembro de 2025, foi rejeitado na sessão ordinária de 10 de março de 2026, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
@@ -82,5 +74,3 @@ Dados: 202603.17 11:54:32-04'00'
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

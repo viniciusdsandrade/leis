@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 16/09/2024, 20:14 SEI/GRR - 14478612 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.054, DE 16 DE SETEMBRO DE 2024.
 
 Dispõe sobre a prioridade nas investigações para apuração de crimes de abuso, violência e/ou exploração sexual que tenham como vítimas crianças e/ou adolescentes no âmbito do estado de Roraima
@@ -45,8 +41,4 @@ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 Roraima, em 16/09/2024, às 19:56, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrónicz E/2019.
 
-A autenticidade do documento pode ser conferida no ¿ endereço https://sei.rr.gov.br/autenticar informando o código verificador 14405759 e o código CRC 5B52E230.
-
-13101.0002202/2024.21 14478612v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937939&infra\_sistem... 1/1
+A autenticidade do documento pode ser conferida no ¿ endereço https://sei.rr.gov.br/autenticar informando o

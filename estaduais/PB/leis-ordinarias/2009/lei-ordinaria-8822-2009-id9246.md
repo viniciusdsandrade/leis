@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos ins, que esta
-
-LEI foi publicada no DoL, neste Data 14106109
-
-Genericia Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-LEIN° 8.822 , DE 12 DE JUNHO DE 2009
+LEI Nº 8.822, DE 12 DE JUNHO DE 2009.
 
 AUTORIA: DEPUTADO DUNGA JÚNIOR
 

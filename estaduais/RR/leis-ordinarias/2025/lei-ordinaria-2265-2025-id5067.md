@@ -51,8 +51,6 @@ X-os servidores poderão ausentar-se do trabalho para acompanhamento médico por
 
 1 - ações preventivas, visando a manutenção de sua saúde mental;
 
-Palácio Antônio Martins - Praça do Centro Civico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima 1-1 Assembleia Legislativ
 
 Il - assistência integral aos acometidos de transtorno mental, visando a recuperação de sua saúde.
@@ -82,5 +80,3 @@ DOS SANTOS DOS SANTOS SAMPAIO:6837 SAN9AIO:08371764200 Dados: 2025.11.11
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

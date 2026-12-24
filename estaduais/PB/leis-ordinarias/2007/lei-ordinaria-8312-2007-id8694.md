@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-•Sia, para os devidos fins, 4. -- : fol publicada no DOE, nesta Data 107
-
-rência Executiva de Registro de Atos e atarin da Casa Civi do Govemador
-
-ESTADO DA PARAÍBA
-
-LEIN® 8.312 , DE 03 DE SETEMBRO DE 2007
+LEI Nº 8.312, DE 03 DE SETEMBRO DE 2007.
 
 Concede Título de Cidadão Paraibano ao Doutor João Fernando Silveira e dá outras providências.
 

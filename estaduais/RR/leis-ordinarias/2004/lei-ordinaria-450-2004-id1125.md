@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 450 DE 12 DE JULHO DE 2004.
 
 Autoriza o Departamento de Trânsito de Roraima a contratar serviços de empresas privadas para efetuarem a guarda de veículos apreendidos e dá outras providências.
@@ -44,8 +42,6 @@ Palócio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista
 s» « \*
 
 A^-~^
-
-"AMAZÔNIA! PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 5o** Esta Lei entra em vigor na data de sua publicação.
 

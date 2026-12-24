@@ -36,5 +36,3 @@ Art. Io Fica autorizada a revisão geral anual dos vencimentos e proventos dos s
 Palácio Senador Hélio Campos/RR, 21 de maio de 2013. I
 
 JOSÉ DE kNCHIETK JÚNIOR Governador do Estada de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa vlsta-RR - Brasil Fone • Fax: (95) 2121-7926 / 2121-7930 DATLACasn Civil - datl.casacivil.rr@bol.com.br

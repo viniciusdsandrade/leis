@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: património dos brasileiros
-
 LEI Ne 1.576, DE 13 DE DEZEMBRO DE 2021
 
 Altera o parágrafo único do artigo 2Qda Lei ng 484, de 28 de março de 2005, com a redação dada pela Lei ne 604, de ].0 dejulho de 2007.
@@ -44,7 +42,5 @@ c=i;'. Documento assinado eletronicamente por Antonio f""/\ {l=/\ ;?"''!\. :i'11
 Denarium, Governador do Estado de Roraima, em 13/12/2021 as 09:53, conforme Art. 5e, Xlll, ''b'', do Decreto Ne27.971-E/2019.
 
 W A autenticidadedo documento pode ser conferida no endereço informando o código verificador 3538317 e o código CRC 337BIE2E. '
-
-13107.001476/2021.54 3618739v2
 
 &e=/\ #''"':lvêÊ .j'ê"'\j\"'Í"ã /! Í=f"'=i! Ê .A "'Í'ivf''\ ':iÜ ''g[?lív

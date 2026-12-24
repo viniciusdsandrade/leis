@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-r,.)r1õf;c;cJ, ;Jara os devidos fins ,
-
-LEI foi publicada no DOE, nesta Data 0+ 0+ ~rência xecutiva de Registro de Atos r N,,~lac~o da Casa Civil do Governadol
-
-ESTADO DA PARAíBA LEIN° 8.2 74 ,DE 06 DE JULHO DE 2007
+LEI Nº 8.274, DE 06 DE JULHO DE 2007.
 
 Denomina de José Valdevino da Silva (Cazuza) a 48 CIRETRAN, sediada na cidade de Patos, e dá outras providências.
 

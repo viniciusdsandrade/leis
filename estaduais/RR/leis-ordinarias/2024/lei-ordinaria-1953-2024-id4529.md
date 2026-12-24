@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI Ne 1.953, DE 8 DE MARÇO DE 2024
 
 Altera a Lei ng 59, de 28 de dezembrode 1993, para limitar as penalidades a 100% do tributo devido ou não recolhido.
@@ -71,6 +69,4 @@ d Documento assinado eletronicamente por Antonio Denarium, Governador do Estado 
 
 16:48, conforme Art. 5e, XIII. 'b'', do Decreto NO 27.971-E/2019 }.Êiliiii##........J
 
-A autenticidadedo documento pode ser conferida no endereço httos://sei.rr.gov.br/autenticar informando o código verificador 11950676 e o código CRC 14BD89E2.
-
-13101.0000378/2024.48 12002194v2
+A autenticidadedo documento pode ser conferida no endereço httos://sei.rr.gov.br/autenticar informando o

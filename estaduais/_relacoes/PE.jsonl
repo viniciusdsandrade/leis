@@ -1475,6 +1475,7 @@
 {"norma":"PE/decretos/2013/dec-39635-2013-id15355","altera":{"PE/decretos/2006/dec-29298-2006-id15354":[]}}
 {"norma":"PE/decretos/2013/dec-39642-2013-id15362","altera":{"PE/decretos/2005/dec-27797-2005-id14836":["Art. 1"]}}
 {"norma":"PE/decretos/2013/dec-39671-2013-id15155","altera":{"PE/decretos/2010/dec-36014-2010-id15156":["Art. 1, Inciso XX","Anexo XX"]}}
+{"norma":"PE/decretos/2013/dec-39680-2013-id14942","altera":{"PE/decretos/2012/dec-38455-2012-id14943":["Art. 1"]}}
 {"norma":"PE/decretos/2013/dec-39681-2013-id14958","altera":{"PE/decretos/2005/dec-28170-2005-id14956":["Art. 1"],"PE/decretos/2006/dec-29120-2006-id14954":["Art. 1"]}}
 {"norma":"PE/decretos/2013/dec-39685-2013-id10189","altera":{"PE/decretos/2008/dec-32103-2008-id8075":["Anexo Único","Art. 15, § 6"]}}
 {"norma":"PE/decretos/2013/dec-39686-2013-id14967","altera":{"PE/decretos/2011/dec-36716-2011-id14966":["Art. 2"]}}
@@ -1497,7 +1498,7 @@
 {"norma":"PE/decretos/2013/dec-39800-2013-id631","altera":{"PE/decretos/2006/dec-30093-2006-id10193":[]}}
 {"norma":"PE/decretos/2013/dec-39869-2013-id14196","altera":{"PE/decretos/2013/dec-39786-2013-id10884":[]}}
 {"norma":"PE/decretos/2013/dec-39879-2013-id14213","altera":{"PE/decretos/2013/dec-39565-2013-id8781":["Art. 2"]}}
-{"norma":"PE/decretos/2013/dec-39886-2013-id14221","altera":{"PE/decretos/1999/dec-21618-1999-id14222":[]},"revoga":{"PE/decretos/1999/dec-21618-1999-id14222":["Anexo Único"]}}
+{"norma":"PE/decretos/2013/dec-39886-2013-id14221","altera":{"PE/decretos/1999/dec-21618-1999-id14222":[]}}
 {"norma":"PE/decretos/2013/dec-39893-2013-id14286","altera":{"PE/decretos/2005/dec-27788-2005-id14289":["Art. 1"]}}
 {"norma":"PE/decretos/2013/dec-39895-2013-id14293","altera":{"PE/decretos/2002/dec-24831-2002-id14633":["Art. 1"]}}
 {"norma":"PE/decretos/2013/dec-39897-2013-id14296","altera":{"PE/decretos/2009/dec-33876-2009-id5906":[]}}
@@ -1932,7 +1933,7 @@
 {"norma":"PE/decretos/2017/dec-44077-2017-id25901","altera":{"PE/decretos/1997/dec-20014-1997-id25902":["Art. 1"],"PE/decretos/2000/dec-22226-2000-id16086":["Art. 1"],"PE/decretos/2000/dec-22227-2000-id16810":["Art. 1"],"PE/decretos/2003/dec-25684-2003-id16087":["Art. 1"],"PE/decretos/2004/dec-27429-2004-id25903":["Art. 1"]}}
 {"norma":"PE/decretos/2017/dec-44094-2017-id25922","altera":{"PE/decretos/2008/dec-31644-2008-id25921":["Anexo Único"]}}
 {"norma":"PE/decretos/2017/dec-44097-2017-id25923","altera":{"PE/decretos/2012/dec-38540-2012-id1643":["Art. 7"]}}
-{"norma":"PE/decretos/2017/dec-44106-2017-id25939","altera":{"PE/decretos/2007/dec-30866-2007-id16400":["Art. 3"],"PE/decretos/2012/dec-38438-2012-id422":["Art. 6","Art. 13, § 2"],"PE/decretos/2016/dec-43525-2016-id24982":["Anexo II"]}}
+{"norma":"PE/decretos/2017/dec-44106-2017-id25939","altera":{"PE/decretos/2007/dec-30866-2007-id16400":["Art. 3"],"PE/decretos/2012/dec-38438-2012-id422":["Art. 3","Art. 4","Art. 6","Art. 13","Art. 13, § 2"],"PE/decretos/2016/dec-43525-2016-id24982":["Anexo II"]}}
 {"norma":"PE/decretos/2017/dec-44134-2017-id26981","revoga":{"PE/decretos/2013/dec-39200-2013-id4913":["Art. 6, § 2"]}}
 {"norma":"PE/decretos/2017/dec-44138-2017-id26982","altera":{"PE/decretos/2008/dec-32380-2008-id19795":[]}}
 {"norma":"PE/decretos/2017/dec-44139-2017-id26983","altera":{"PE/decretos/2005/dec-28729-2005-id23969":["Art. 1"]}}
@@ -2646,7 +2647,7 @@
 {"norma":"PE/decretos/2022/dec-52850-2022-id63143","altera":{"PE/decretos/2011/dec-37327-2011-id2597":[]}}
 {"norma":"PE/decretos/2022/dec-52856-2022-id63139","altera":{"PE/decretos/2017/dec-44105-2017-id25937":["Art. 17, § 6"]}}
 {"norma":"PE/decretos/2022/dec-52872-2022-id63198","altera":{"PE/decretos/2001/dec-23064-2001-id63199":[]}}
-{"norma":"PE/decretos/2022/dec-52906-2022-id63282","altera":{"PE/decretos/2021/dec-50984-2021-id56017":[]}}
+{"norma":"PE/decretos/2022/dec-52906-2022-id63282","altera":{"PE/decretos/2021/dec-50984-2021-id56017":["Art. 2"]}}
 {"norma":"PE/decretos/2022/dec-52907-2022-id63279","altera":{"PE/decretos/2003/dec-25845-2003-id2526":["Art. 3"]}}
 {"norma":"PE/decretos/2022/dec-52932-2022-id63370","altera":{"PE/decretos/2021/dec-51751-2021-id58545":["Art. 3"]}}
 {"norma":"PE/decretos/2022/dec-52934-2022-id63374","altera":{"PE/decretos/2020/dec-49355-2020-id51589":["Anexo I"]}}
@@ -3215,7 +3216,7 @@
 {"norma":"PE/decretos/2025/dec-58080-2025-id81925","altera":{"PE/decretos/2002/dec-24561-2002-id17450":["Art. 1"]}}
 {"norma":"PE/decretos/2025/dec-58081-2025-id81936","altera":{"PE/decretos/2012/dec-39030-2012-id15543":["Art. 1"]}}
 {"norma":"PE/decretos/2025/dec-58130-2025-id82108","altera":{"PE/decretos/2017/dec-44104-2017-id25936":[]}}
-{"norma":"PE/decretos/2025/dec-58131-2025-id82091","altera":{"PE/decretos/2021/dec-51651-2021-id58437":[],"PE/decretos/2023/dec-55861-2023-id75061":["Art. 19"],"PE/decretos/2023/dec-54700-2023-id72858":["Art. 4"]}}
+{"norma":"PE/decretos/2025/dec-58131-2025-id82091","altera":{"PE/decretos/2021/dec-51651-2021-id58437":["Art. 4, § 3","Art. 19, § 1"],"PE/decretos/2023/dec-55861-2023-id75061":["Art. 19"],"PE/decretos/2023/dec-54700-2023-id72858":["Art. 4"],"PE/decretos/2022/dec-53384-2022-id67318":["Art. 5"]}}
 {"norma":"PE/decretos/2025/dec-58190-2025-id82220","altera":{"PE/decretos/2020/dec-48659-2020-id49115":[]}}
 {"norma":"PE/decretos/2025/dec-58204-2025-id82278","altera":{"PE/decretos/2001/dec-23270-2001-id18363":[],"PE/decretos/2004/dec-27422-2004-id29715":[]}}
 {"norma":"PE/decretos/2025/dec-58207-2025-id82289","altera":{"PE/decretos/2023/dec-54802-2023-id72984":["Anexo Único"]}}
@@ -3622,7 +3623,8 @@
 {"norma":"PE/leis-complementares/1995/lc-15-1995-id3192","altera":{"PE/leis-complementares/1990/lc-1-1990-id5633":["Art. 6"]}}
 {"norma":"PE/leis-complementares/1996/lc-16-1996-id4480","altera":{"PE/leis-complementares/1990/lc-3-1990-id1395":["Art. 1, § 2"]}}
 {"norma":"PE/leis-complementares/1997/lc-19-1997-id6119","altera":{"PE/leis-ordinarias/1996/lei-11376-1996-id1176":["Art. 8","Art. 12"]}}
-{"norma":"PE/leis-complementares/1998/lc-21-1998-id7252","altera":{"PE/leis-complementares/1994/lc-12-1994-id4390":["Art. 3, § 3","Art. 4, Inciso VI","Art. 8, § 2","Art. 9","Art. 11","Art. 12","Art. 13","Art. 14","Art. 15","Art. 17","Art. 19, Inciso I","Art. 20","Art. 21","Art. 25, Caput","Art. 26","Art. 27, Caput","Art. 28","Art. 31","Art. 44","Art. 67"]}}
+{"norma":"PE/leis-complementares/1998/lc-21-1998-id7252","altera":{"PE/leis-complementares/1994/lc-12-1994-id4390":["Art. 3, § 3","Art. 4, Inciso VI","Art. 8, § 2","Art. 9","Art. 11","Art. 12","Art. 13","Art. 14","Art. 15","Art. 17","Art. 19, Inciso I","Art. 20","Art. 21","Art. 25, Caput","Art. 26","Art. 27, Caput","Art. 28","Art. 31","Art. 44","Art. 45","Art. 67"]}}
+{"norma":"PE/leis-complementares/1999/lc-26-1999-id4454","revoga":{"PE/leis-ordinarias/1989/lei-10295-1989-id9235":["Art. 6"]}}
 {"norma":"PE/leis-complementares/2000/lc-29-2000-id1837","altera":{"PE/leis-complementares/2000/lc-28-2000-id1044":["Art. 100"]}}
 {"norma":"PE/leis-complementares/2001/lc-31-2001-id7211","revoga":{"PE/leis-ordinarias/1998/lei-11569-1998-id4936":["Art. 15"]}}
 {"norma":"PE/leis-complementares/2001/lc-39-2001-id4414","altera":{"PE/leis-complementares/1993/lc-9-1993-id4464":["Art. 8","Art. 10","Art. 8, Inciso VII"]}}
@@ -3632,7 +3634,7 @@
 {"norma":"PE/leis-complementares/2003/lc-53-2003-id6379","altera":{"PE/leis-complementares/2001/lc-37-2001-id2139":["Art. 5"]}}
 {"norma":"PE/leis-complementares/2003/lc-56-2003-id3496","altera":{"PE/leis-complementares/2000/lc-28-2000-id1044":[]},"revoga":{"PE/leis-complementares/2000/lc-28-2000-id1044":["Art. 69, § 3"]}}
 {"norma":"PE/leis-complementares/2004/lc-57-2004-id1803","altera":{"PE/leis-complementares/1994/lc-12-1994-id4390":["Art. 42","Art. 71, Parágrafo Único"],"PE/leis-complementares/1998/lc-21-1998-id7252":[]}}
-{"norma":"PE/leis-complementares/2004/lc-58-2004-id1574","altera":{"PE/leis-complementares/2000/lc-28-2000-id1044":[]}}
+{"norma":"PE/leis-complementares/2004/lc-58-2004-id1574","altera":{"PE/leis-complementares/2000/lc-28-2000-id1044":[],"PE/leis-complementares/2003/lc-56-2003-id3496":["Art. 3"]},"revoga":{"PE/leis-complementares/2000/lc-28-2000-id1044":["Art. 44, § 3"]}}
 {"norma":"PE/leis-complementares/2004/lc-64-2004-id1463","altera":{"PE/leis-complementares/2000/lc-28-2000-id1044":["Art. 76","Art. 26","Art. 28","Art. 64, Inciso XII","Art. 65, Inciso XII"],"PE/leis-complementares/2001/lc-41-2001-id1811":["Art. 9"],"PE/leis-complementares/2002/lc-43-2002-id4392":["Art. 5"],"PE/leis-complementares/2003/lc-56-2003-id3496":[]}}
 {"norma":"PE/leis-complementares/2005/lc-68-2005-id10200","altera":{"PE/leis-complementares/2004/lc-60-2004-id4229":["Art. 1","Art. 2","Art. 3","Art. 5"]},"revoga":{"PE/leis-complementares/2004/lc-60-2004-id4229":["Art. 1, § 1"]}}
 {"norma":"PE/leis-complementares/2005/lc-69-2005-id5071","altera":{"PE/leis-complementares/2000/lc-28-2000-id1044":[]},"revoga":{"PE/leis-complementares/2000/lc-28-2000-id1044":["Art. 25-B, § 2"]}}
@@ -3653,7 +3655,7 @@
 {"norma":"PE/leis-complementares/2008/lc-110-2008-id6553","altera":{"PE/leis-ordinarias/2001/lei-12107-2001-id1681":["Art. 2"]}}
 {"norma":"PE/leis-complementares/2008/lc-121-2008-id4494","altera":{"PE/leis-ordinarias/1991/lei-10659-1991-id317":["Art. 5"]}}
 {"norma":"PE/leis-complementares/2008/lc-127-2008-id428","altera":{"PE/leis-complementares/2007/lc-98-2007-id1526":["Art. 3, Caput"]}}
-{"norma":"PE/leis-complementares/2008/lc-128-2008-id5545","altera":{"PE/leis-complementares/1994/lc-12-1994-id4390":[],"PE/leis-complementares/1998/lc-21-1998-id7252":[],"PE/leis-complementares/2004/lc-57-2004-id1803":[],"PE/leis-complementares/2006/lc-83-2006-id7629":[]},"revoga":{"PE/leis-complementares/1994/lc-12-1994-id4390":["Art. 61, Inciso II"]}}
+{"norma":"PE/leis-complementares/2008/lc-128-2008-id5545","altera":{"PE/leis-complementares/1994/lc-12-1994-id4390":[],"PE/leis-complementares/1998/lc-21-1998-id7252":[],"PE/leis-complementares/2004/lc-57-2004-id1803":[],"PE/leis-complementares/2006/lc-83-2006-id7629":[]}}
 {"norma":"PE/leis-complementares/2008/lc-130-2008-id1586","altera":{"PE/leis-complementares/2008/lc-112-2008-id1120":["Art. 1","Art. 5","Art. 6"],"PE/leis-complementares/2002/lc-43-2002-id4392":["Art. 10","Art. 11, § 1"],"PE/leis-complementares/2008/lc-115-2008-id4128":["Anexo III"]}}
 {"norma":"PE/leis-complementares/2008/lc-132-2008-id2682","revoga":{"PE/leis-complementares/1990/lc-3-1990-id1395":["Art. 17"]}}
 {"norma":"PE/leis-complementares/2008/lc-135-2008-id1369","altera":{"PE/leis-ordinarias/2003/lei-12476-2003-id1591":["Art. 1"]}}
@@ -3858,6 +3860,7 @@
 {"norma":"PE/leis-ordinarias/1974/lei-6695-1974-id37397","altera":{"PE/leis-ordinarias/1972/lei-6470-1972-id2258":[]}}
 {"norma":"PE/leis-ordinarias/1974/lei-6773-1974-id37492","altera":{"PE/leis-ordinarias/1973/lei-6561-1973-id38251":["Art. 5"]}}
 {"norma":"PE/leis-ordinarias/1975/lei-6894-1975-id33677","altera":{"PE/leis-ordinarias/1972/lei-6451-1972-id14277":["Art. 5","Art. 6","Art. 9, Parágrafo Único","Art. 6, § 1"]}}
+{"norma":"PE/leis-ordinarias/1975/lei-6933-1975-id9355","altera":{"PE/leis-ordinarias/1972/lei-6396-1972-id16562":["Art. 7"]}}
 {"norma":"PE/leis-ordinarias/1975/lei-6942-1975-id33658","altera":{"PE/leis-ordinarias/1974/lei-6795-1974-id34053":["Art. 2"]}}
 {"norma":"PE/leis-ordinarias/1975/lei-7005-1975-id33312","altera":{"PE/leis-ordinarias/1974/lei-6794-1974-id7297":["Art. 5","Art. 9","Art. 11","Anexo I"]},"revoga":{"PE/leis-ordinarias/1974/lei-6794-1974-id7297":["Art. 9, § 1"]}}
 {"norma":"PE/leis-ordinarias/1975/lei-7070-1975-id33089","altera":{"PE/decretos-lei/sem-ano/dl-285-sem-ano-id10443":["Art. 15","Art. 17","Art. 18"]}}
@@ -3871,7 +3874,7 @@
 {"norma":"PE/leis-ordinarias/1977/lei-7347-1977-id659","altera":{"PE/leis-ordinarias/1966/lei-5953-1966-id10380":["Art. 2, Inciso VI"]}}
 {"norma":"PE/leis-ordinarias/1977/lei-7379-1977-id16579","revoga":{"PE/leis-ordinarias/1971/lei-6292-1971-id31746":["Art. 2"],"PE/leis-ordinarias/1976/lei-7124-1976-id16576":["Art. 2"]}}
 {"norma":"PE/leis-ordinarias/1977/lei-7409-1977-id28556","altera":{"PE/leis-ordinarias/1965/lei-5654-1965-id31662":["Art. 1","Art. 9"]}}
-{"norma":"PE/leis-ordinarias/1977/lei-7501-1977-id28263","altera":{"PE/leis-ordinarias/1972/lei-6504-1972-id31339":[]}}
+{"norma":"PE/leis-ordinarias/1977/lei-7501-1977-id28263","altera":{"PE/leis-ordinarias/1972/lei-6504-1972-id31339":["Art. 3, Inciso V"]}}
 {"norma":"PE/leis-ordinarias/1977/lei-7504-1977-id28265","altera":{"PE/leis-ordinarias/1977/lei-7347-1977-id659":["Art. 4"]}}
 {"norma":"PE/leis-ordinarias/1977/lei-7540-1977-id148","altera":{"PE/leis-ordinarias/1972/lei-6451-1972-id14277":["Art. 2"],"PE/decretos-lei/1970/dl-198-1970-id31277":["Art. 3"]},"revoga":{"PE/leis-ordinarias/1972/lei-6451-1972-id14277":["Art. 4, Parágrafo Único"]}}
 {"norma":"PE/leis-ordinarias/1978/lei-7617-1978-id3080","revoga":{"PE/leis-ordinarias/1968/lei-6142-1968-id27786":["Art. 20"]}}
@@ -3990,12 +3993,14 @@
 {"norma":"PE/leis-ordinarias/1992/lei-10759-1992-id6401","altera":{"PE/leis-ordinarias/1986/lei-9861-1986-id9766":[]}}
 {"norma":"PE/leis-ordinarias/1992/lei-10760-1992-id6956","altera":{"PE/leis-ordinarias/1991/lei-10686-1991-id5004":["Art. 2"]}}
 {"norma":"PE/leis-ordinarias/1992/lei-10768-1992-id4994","revoga":{"PE/leis-ordinarias/1990/lei-10514-1990-id328":["Art. 3, § 2"]}}
-{"norma":"PE/leis-ordinarias/1992/lei-10782-1992-id1547","altera":{"PE/leis-ordinarias/1989/lei-10335-1989-id4989":[]}}
+{"norma":"PE/leis-ordinarias/1992/lei-10774-1992-id2265","revoga":{"PE/leis-ordinarias/1989/lei-10390-1989-id5617":["Art. 3"]}}
+{"norma":"PE/leis-ordinarias/1992/lei-10782-1992-id1547","altera":{"PE/leis-ordinarias/1989/lei-10335-1989-id4989":[]},"revoga":{"PE/leis-ordinarias/1973/lei-6656-1973-id8380":["Art. 21","Art. 22","Art. 23","Art. 25","Art. 27","Art. 28","Art. 29"],"PE/leis-ordinarias/1985/lei-9637-1985-id6200":["Art. 9","Art. 10"]}}
 {"norma":"PE/leis-ordinarias/1992/lei-10826-1992-id3358","altera":{"PE/leis-ordinarias/1986/lei-9931-1986-id4853":["Anexo II"]}}
 {"norma":"PE/leis-ordinarias/1992/lei-10841-1992-id602","altera":{"PE/leis-ordinarias/1991/lei-10669-1991-id9178":[]}}
 {"norma":"PE/leis-ordinarias/1992/lei-10856-1992-id5146","altera":{"PE/leis-ordinarias/1991/lei-10565-1991-id4545":[],"PE/leis-ordinarias/1991/lei-10638-1991-id2809":[],"PE/leis-ordinarias/1990/lei-10418-1990-id5503":[],"PE/leis-ordinarias/1989/lei-10335-1989-id4989":["Art. 6, § 1"]},"revoga":{"PE/leis-ordinarias/1986/lei-9914-1986-id3041":["Art. 3"],"PE/leis-ordinarias/1991/lei-10638-1991-id2809":["Art. 5"]}}
 {"norma":"PE/leis-ordinarias/1992/lei-10857-1992-id1788","altera":{"PE/leis-ordinarias/1990/lei-10426-1990-id1735":["Art. 33","Art. 33, Caput"]}}
 {"norma":"PE/leis-ordinarias/1993/lei-10866-1993-id1187","altera":{"PE/leis-ordinarias/1992/lei-10784-1992-id324":["Art. 4"],"PE/leis-ordinarias/1992/lei-10799-1992-id914":["Art. 2","Art. 5"],"PE/leis-ordinarias/1988/lei-10133-1988-id1957":[]},"revoga":{"PE/leis-ordinarias/1992/lei-10799-1992-id914":["Art. 4"]}}
+{"norma":"PE/leis-ordinarias/1993/lei-10881-1993-id228","altera":{"PE/leis-ordinarias/1991/lei-10652-1991-id1966":["Art. 1"]}}
 {"norma":"PE/leis-ordinarias/1993/lei-10902-1993-id774","altera":{"PE/leis-ordinarias/1993/lei-10859-1993-id1993":["Art. 2"]}}
 {"norma":"PE/leis-ordinarias/1993/lei-10910-1993-id337","altera":{"PE/leis-ordinarias/1991/lei-10690-1991-id2644":["Art. 1","Art. 17"]}}
 {"norma":"PE/leis-ordinarias/1993/lei-10911-1993-id506","altera":{"PE/leis-ordinarias/1990/lei-10426-1990-id1735":["Art. 27"]}}
@@ -4059,7 +4064,7 @@
 {"norma":"PE/leis-ordinarias/1998/lei-11525-1998-id4950","altera":{"PE/leis-ordinarias/1990/lei-10447-1990-id5448":["Art. 1"]}}
 {"norma":"PE/leis-ordinarias/1998/lei-11529-1998-id2317","altera":{"PE/leis-ordinarias/1990/lei-10426-1990-id1735":["Art. 61"]},"revoga":{"PE/leis-ordinarias/1986/lei-9816-1986-id8231":["Art. 5"]}}
 {"norma":"PE/leis-ordinarias/1998/lei-11560-1998-id6323","revoga":{"PE/leis-ordinarias/1973/lei-6551-1973-id873":[""]}}
-{"norma":"PE/leis-ordinarias/1998/lei-11568-1998-id591","altera":{"PE/leis-ordinarias/1993/lei-10881-1993-id228":["Art. 2"]}}
+{"norma":"PE/leis-ordinarias/1998/lei-11568-1998-id591","altera":{"PE/leis-ordinarias/1993/lei-10881-1993-id228":["Art. 2"]},"revoga":{"PE/leis-ordinarias/1972/lei-6425-1972-id11":["Art. 22, § 2"]}}
 {"norma":"PE/leis-ordinarias/1998/lei-11569-1998-id4936","altera":{"PE/leis-ordinarias/1996/lei-11404-1996-id2590":["Art. 6"]}}
 {"norma":"PE/leis-ordinarias/1998/lei-11574-1998-id3395","altera":{"PE/leis-ordinarias/1990/lei-10426-1990-id1735":["Art. 21"]},"revoga":{"PE/leis-ordinarias/1991/lei-10659-1991-id317":["Art. 3"]}}
 {"norma":"PE/leis-ordinarias/1998/lei-11586-1998-id6122","revoga":{"PE/leis-ordinarias/1997/lei-11504-1997-id8102":["Art. 1, Inciso VI"]}}
@@ -4178,7 +4183,7 @@
 {"norma":"PE/leis-ordinarias/2005/lei-12839-2005-id10104","altera":{"PE/leis-ordinarias/1995/lei-11304-1995-id2249":["Art. 48"]}}
 {"norma":"PE/leis-ordinarias/2005/lei-12842-2005-id4769","altera":{"PE/leis-ordinarias/2004/lei-12600-2004-id3932":[]}}
 {"norma":"PE/leis-ordinarias/2005/lei-12844-2005-id7364","altera":{"PE/leis-ordinarias/2004/lei-12595-2004-id1835":["Art. 24","Art. 29"]}}
-{"norma":"PE/leis-ordinarias/2005/lei-12850-2005-id8317","altera":{"PE/leis-ordinarias/2004/lei-12643-2004-id3182":["Art. 8","Art. 10","Art. 13","Art. 27","Art. 30","Art. 33","Art. 34","Art. 44","Art. 12","Art. 45","Anexo III","Anexo IV"]}}
+{"norma":"PE/leis-ordinarias/2005/lei-12850-2005-id8317","altera":{"PE/leis-ordinarias/2004/lei-12643-2004-id3182":["Art. 8","Art. 10","Art. 13","Art. 27","Art. 30","Art. 33","Art. 34","Art. 44","Art. 12","Art. 45","Anexo III","Anexo IV"]},"revoga":{"PE/leis-ordinarias/1998/lei-11569-1998-id4936":["Art. 12"]}}
 {"norma":"PE/leis-ordinarias/2005/lei-12852-2005-id8108","altera":{"PE/leis-ordinarias/1992/lei-10707-1992-id4901":["Art. 4, § 2"]}}
 {"norma":"PE/leis-ordinarias/2005/lei-12853-2005-id682","revoga":{"PE/leis-ordinarias/1972/lei-6425-1972-id11":["Art. 81"]}}
 {"norma":"PE/leis-ordinarias/2005/lei-12877-2005-id806","altera":{"PE/leis-ordinarias/1989/lei-10295-1989-id9235":[]}}
@@ -4386,7 +4391,7 @@
 {"norma":"PE/leis-ordinarias/2012/lei-14699-2012-id8657","altera":{"PE/leis-ordinarias/2011/lei-14406-2011-id7014":[]}}
 {"norma":"PE/leis-ordinarias/2012/lei-14702-2012-id896","altera":{"PE/leis-ordinarias/2011/lei-14454-2011-id3196":["Art. 15"]},"revoga":{"PE/leis-ordinarias/2011/lei-14454-2011-id3196":["Art. 16"]}}
 {"norma":"PE/leis-ordinarias/2012/lei-14704-2012-id3215","altera":{"PE/leis-ordinarias/2011/lei-14526-2011-id9461":["Art. 4, Caput"]}}
-{"norma":"PE/leis-ordinarias/2012/lei-14725-2012-id3592","altera":{"PE/leis-ordinarias/2004/lei-12600-2004-id3932":[]}}
+{"norma":"PE/leis-ordinarias/2012/lei-14725-2012-id3592","altera":{"PE/leis-ordinarias/2004/lei-12600-2004-id3932":["Anexo Único","Art. 30","Art. 31","Art. 32","Art. 33","Art. 34","Art. 50, Inciso II","Art. 54","Art. 55, § 1","Art. 56, Parágrafo Único","Art. 73, § 5","Art. 77, Inciso III","Art. 80","Art. 102, Inciso XII","Art. 103, Inciso IV","Art. 124","Art. 145, Parágrafo Único","Art. 146"]}}
 {"norma":"PE/leis-ordinarias/2012/lei-14731-2012-id4570","altera":{"PE/leis-ordinarias/2006/lei-13178-2006-id2257":[]}}
 {"norma":"PE/leis-ordinarias/2012/lei-14732-2012-id6915","altera":{"PE/leis-ordinarias/2011/lei-14532-2011-id4084":[]}}
 {"norma":"PE/leis-ordinarias/2012/lei-14735-2012-id1462","altera":{"PE/leis-ordinarias/2011/lei-14532-2011-id4084":[]}}
@@ -4616,7 +4621,7 @@
 {"norma":"PE/leis-ordinarias/2017/lei-16206-2017-id34244","altera":{"PE/leis-ordinarias/2017/lei-16121-2017-id31409":["Art. 1"]}}
 {"norma":"PE/leis-ordinarias/2017/lei-16210-2017-id34278","altera":{"PE/leis-ordinarias/2003/lei-12341-2003-id2123":["Art. 42, Inciso II","Art. 4, Inciso II"]}}
 {"norma":"PE/leis-ordinarias/2017/lei-16215-2017-id34284","altera":{"PE/leis-ordinarias/2017/lei-16039-2017-id27846":[],"PE/leis-ordinarias/2004/lei-12600-2004-id3932":["Art. 96, Inciso III","Art. 106"],"PE/leis-ordinarias/2004/lei-12595-2004-id1835":["Art. 6"]}}
-{"norma":"PE/leis-ordinarias/2017/lei-16226-2017-id34343","altera":{"PE/leis-ordinarias/1989/lei-10403-1989-id3311":[],"PE/leis-ordinarias/2016/lei-15921-2016-id25389":[]}}
+{"norma":"PE/leis-ordinarias/2017/lei-16226-2017-id34343","altera":{"PE/leis-ordinarias/1989/lei-10403-1989-id3311":[],"PE/leis-ordinarias/2006/lei-13178-2006-id2257":[],"PE/leis-ordinarias/2016/lei-15921-2016-id25389":[]}}
 {"norma":"PE/leis-ordinarias/2017/lei-16228-2017-id34345","altera":{"PE/leis-ordinarias/2007/lei-13354-2007-id1469":["Anexo Único"]}}
 {"norma":"PE/leis-ordinarias/2017/lei-16232-2017-id34350","altera":{"PE/leis-ordinarias/2010/lei-14249-2010-id5682":["Art. 74"]}}
 {"norma":"PE/leis-ordinarias/2017/lei-16233-2017-id34363","altera":{"PE/leis-ordinarias/2012/lei-14721-2012-id2105":[]}}
@@ -4767,7 +4772,7 @@
 {"norma":"PE/leis-ordinarias/2019/lei-16612-2019-id46383","altera":{"PE/leis-ordinarias/2004/lei-12585-2004-id5705":["Art. 1","Art. 2"]}}
 {"norma":"PE/leis-ordinarias/2019/lei-16613-2019-id46384","altera":{"PE/leis-ordinarias/2017/lei-16241-2017-id34393":[]}}
 {"norma":"PE/leis-ordinarias/2019/lei-16614-2019-id46385","altera":{"PE/leis-ordinarias/2017/lei-16241-2017-id34393":[]}}
-{"norma":"PE/leis-ordinarias/2019/lei-16615-2019-id46386","altera":{"PE/leis-ordinarias/2013/lei-15161-2013-id6418":["Art. 18-A"]}}
+{"norma":"PE/leis-ordinarias/2019/lei-16615-2019-id46386","altera":{"PE/leis-ordinarias/2013/lei-15161-2013-id6418":["Art. 18-A"]},"revoga":{"PE/leis-ordinarias/2013/lei-15161-2013-id6418":["Art. 18-A, § 4"]}}
 {"norma":"PE/leis-ordinarias/2019/lei-16621-2019-id46999","altera":{"PE/leis-ordinarias/2017/lei-16241-2017-id34393":[]}}
 {"norma":"PE/leis-ordinarias/2019/lei-16623-2019-id47241","altera":{"PE/leis-ordinarias/2009/lei-13995-2009-id912":[]}}
 {"norma":"PE/leis-ordinarias/2019/lei-16624-2019-id47242","altera":{"PE/leis-ordinarias/2017/lei-16241-2017-id34393":[]}}
@@ -5324,7 +5329,7 @@
 {"norma":"PE/leis-ordinarias/2022/lei-17796-2022-id63148","altera":{"PE/leis-ordinarias/2017/lei-16241-2017-id34393":[]}}
 {"norma":"PE/leis-ordinarias/2022/lei-17798-2022-id63304","altera":{"PE/leis-ordinarias/2019/lei-16559-2019-id41601":[]}}
 {"norma":"PE/leis-ordinarias/2022/lei-17800-2022-id63306","altera":{"PE/leis-ordinarias/2014/lei-15337-2014-id1035":["Art. 3"]}}
-{"norma":"PE/leis-ordinarias/2022/lei-17803-2022-id63302","altera":{"PE/leis-ordinarias/2010/lei-14028-2010-id608":[]}}
+{"norma":"PE/leis-ordinarias/2022/lei-17803-2022-id63302","altera":{"PE/leis-ordinarias/2010/lei-14028-2010-id608":["Anexo III","Art. 11, Inciso I","Art. 12","Art. 17, Inciso VIII"]},"revoga":{"PE/leis-ordinarias/2005/lei-12984-2005-id4223":["Art. 60, Inciso VII"]}}
 {"norma":"PE/leis-ordinarias/2022/lei-17808-2022-id66381","altera":{"PE/leis-ordinarias/2013/lei-15011-2013-id235":[],"PE/leis-ordinarias/2004/lei-12600-2004-id3932":[],"PE/leis-ordinarias/2004/lei-12595-2004-id1835":["Art. 8, § 3"]},"revoga":{"PE/leis-ordinarias/2013/lei-15011-2013-id235":["Art. 11","Art. 20-E","Art. 20-G","Art. 20-H"]}}
 {"norma":"PE/leis-ordinarias/2022/lei-17816-2022-id66545","altera":{"PE/leis-ordinarias/2010/lei-14090-2010-id3490":[]}}
 {"norma":"PE/leis-ordinarias/2022/lei-17818-2022-id66547","altera":{"PE/leis-ordinarias/2005/lei-12770-2005-id2416":["Art. 1"]}}

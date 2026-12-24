@@ -15,19 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certfico para os devidos fins que asi
-
-LEI COMPLEMENTAR foi put cada n
-
-DOE, Nesta Data 2112: 29 dicio 5o eTa Gerência Executiva de Registro de Atos + Legislação da Casa Civil do Governado
-
-ESTADO DA PARAIBA
-
-ASSEMBLEIA LEGISLATIVA
-
-Casa de Epitacio Pessoa
-
-LEI COMPLEMENTAR N° 127, DE 20 DE JANEIRO DE 2015.
+LEI COMPLEMENTAR Nº 127, DE 20 DE JANEIRO DE 2015.
 
 AUTORIA: DEPUTADO ANISIO MAIA
 

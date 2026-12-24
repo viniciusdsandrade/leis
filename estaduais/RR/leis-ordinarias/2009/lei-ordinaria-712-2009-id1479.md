@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 #
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN°712 DE 5 DE MAIO DE 2009
 
 "Aprova a prorrogação do prazo de duração da § Secretaria de Estado Extraordinária daj Promoção Humana e Desenvolvimento -?3 SEPHD." # E3
@@ -37,11 +35,7 @@ Lei n° 499, de 19 de julho de 2005, e regulamentada por força do Decreto n° 8
 
 Palácio Senador Hélio Campos/RR, 5 de maio de 2009.
 
-JOSÉ DE 4NCHIETA JÚNIOR Governadc r do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil PABX: 0\*\*(95) 3623-1410• Fax: 0\*\*(95) 2121-7926/2121-7930
-
-si '9 ã IliAílOM 'ín í//>»'•] "
+JOSÉ DE 4NCHIETA JÚNIOR Governadc r do Estado de Roraima si '9 ã IliAílOM 'ín í//>»'•] "
 
 ".iO'; 'Kl •:ki
 

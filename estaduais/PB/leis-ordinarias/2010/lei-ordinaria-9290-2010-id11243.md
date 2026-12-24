@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11243"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11243/11243_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.290, de 17 de dezembro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esu
-
-LEI foi publicada no DOS, nesta Date 220/0
-
-a re: Cana Civlido Governador
-
-LEI N° 9 , DE 17 DEdezembro DE 2010
+LEI Nº 9.290, DE 17 DE DEZEMBRO DE 2010.
 
 AUTORIA:DEPUTADO RUY CARNEIRO
 

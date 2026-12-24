@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.386 DE 23 DE ABRIL DE 2020.
 
 Dispõe sobre a criação do Programa Estadual de Transferência de Renda, denominado Programa Renda Cidadã de Roraima - PRCRR.
@@ -200,7 +196,3 @@ Governador do Estado de Roraima
 Sei A Documento assinado eletronicamente por Antonio Denarium, Governador de Estado de Roraima,
 
 MInAis da 10.1 conforma Art ço XII "" do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 0129307 e o código CRC F011937E.
-
-13101.002055/2020.10 0129307v11

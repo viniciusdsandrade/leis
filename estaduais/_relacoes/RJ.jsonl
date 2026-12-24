@@ -170,6 +170,7 @@
 {"norma":"RJ/decretos/1999/dec-25554-1999-d707d284f6","altera":{"RJ/decretos/1999/dec-25409-1999-e449b627ea":["Art. 1","Art. 2","Art. 3","Art. 5"]}}
 {"norma":"RJ/decretos/1999/dec-25573-1999-94dbb85884","regulamenta":{"RJ/leis-ordinarias/1998/lei-3161-1998-a2fc0bc47b":[]}}
 {"norma":"RJ/decretos/1999/dec-25599-1999-426ee53ed7","altera":{"RJ/decretos/1997/dec-23001-1997-8c6a40ff03":[],"RJ/decretos/1999/dec-25162-1999-dfc7f67b1e":["Anexo II"]}}
+{"norma":"RJ/decretos/1999/dec-25618-1999-222b9cf87c","altera":{"RJ/decretos/1999/dec-25162-1999-dfc7f67b1e":[]}}
 {"norma":"RJ/decretos/1999/dec-25624-1999-4b56bcca10","altera":{"RJ/decretos/1999/dec-25162-1999-dfc7f67b1e":[]}}
 {"norma":"RJ/decretos/1999/dec-25640-1999-28b92f32b8","altera":{"RJ/decretos/1999/dec-25162-1999-dfc7f67b1e":[]}}
 {"norma":"RJ/decretos/1999/dec-25645-1999-1c3efca44b","revoga":{"RJ/decretos/1997/dec-23058-1997-fa9e6b492d":[""]}}
@@ -208,7 +209,7 @@
 {"norma":"RJ/decretos/2000/dec-26028-2000-6a3915ac5b","altera":{"RJ/decretos/2000/dec-25996-2000-5fd4a41e03":[]}}
 {"norma":"RJ/decretos/2000/dec-26030-2000-a3deae7fbf","altera":{"RJ/decretos/2000/dec-25992-2000-28e049dceb":["Art. 22"]}}
 {"norma":"RJ/decretos/2000/dec-26044-2000-acd0edfc37","altera":{"RJ/decretos/1997/dec-22932-1997-f1cb90b90f":["Art. 1","Anexo I"]}}
-{"norma":"RJ/decretos/2000/dec-26121-2000-2bc5f78bc7","altera":{"RJ/decretos/1999/dec-25162-1999-dfc7f67b1e":[]}}
+{"norma":"RJ/decretos/2000/dec-26121-2000-2bc5f78bc7","altera":{"RJ/decretos/1999/dec-25162-1999-dfc7f67b1e":["Art. 1, § 1"]}}
 {"norma":"RJ/decretos/2000/dec-26172-2000-dada4196c5","altera":{"RJ/decretos/1999/dec-25409-1999-e449b627ea":["Art. 2","Art. 3"]}}
 {"norma":"RJ/decretos/2000/dec-26249-2000-d3005bdda8","revoga":{"RJ/decretos/1995/dec-21753-1995-6b3b3485e5":[""]}}
 {"norma":"RJ/decretos/2000/dec-26273-2000-e38e547b9e","regulamenta":{"RJ/leis-ordinarias/2000/lei-3394-2000-9c1fd671c5":[]}}
@@ -239,7 +240,7 @@
 {"norma":"RJ/decretos/2000/dec-27068-2000-0d646acc62","altera":{"RJ/decretos/1999/dec-25666-1999-f09ea8bd60":["Art. 1","Art. 1, Caput"]}}
 {"norma":"RJ/decretos/2000/dec-27088-2000-4a313ce136","altera":{"RJ/decretos/2000/dec-26172-2000-dada4196c5":["Art. 2","Art. 2, Inciso III"]}}
 {"norma":"RJ/decretos/2000/dec-27089-2000-84abcdd72e","altera":{"RJ/decretos/2000/dec-26753-2000-1bfe6bca2f":["Art. 3"]}}
-{"norma":"RJ/decretos/2000/dec-27092-2000-d2a4227c51","altera":{"RJ/decretos/2000/dec-26624-2000-b390e0d31f":["Art. 4"],"RJ/decretos/2000/dec-26625-2000-5227d6d616":["Art. 6"]}}
+{"norma":"RJ/decretos/2000/dec-27092-2000-d2a4227c51","altera":{"RJ/decretos/2000/dec-26624-2000-b390e0d31f":["Art. 4"],"RJ/decretos/2000/dec-26625-2000-5227d6d616":["Art. 6"],"RJ/decretos/2000/dec-26626-2000-b84977e664":["Art. 6"]}}
 {"norma":"RJ/decretos/2000/dec-27128-2000-50b64681a3","altera":{"RJ/decretos/2000/dec-26294-2000-1a256ab7ff":["Anexo IV"]}}
 {"norma":"RJ/decretos/2000/dec-27154-2000-d61bbef760","altera":{"RJ/decretos/2000/dec-26109-2000-3fdc818034":["Anexo VI"]}}
 {"norma":"RJ/decretos/2000/dec-27205-2000-6c5092cff2","altera":{"RJ/decretos/1999/dec-25597-1999-d99ee27a38":["Art. 1"]}}
@@ -260,7 +261,7 @@
 {"norma":"RJ/decretos/2000/dec-27519-2000-111c44431d","altera":{"RJ/decretos/1999/dec-25599-1999-426ee53ed7":["Art. 1"]}}
 {"norma":"RJ/decretos/2000/dec-27520-2000-db37ccc72d","altera":{"RJ/decretos/2000/dec-26658-2000-32c30a01f2":["Anexo I"]}}
 {"norma":"RJ/decretos/2000/dec-27535-2000-5f4e691ba7","altera":{"RJ/decretos/2000/dec-27344-2000-3c71e9f9fe":["Art. 4, § 1"]}}
-{"norma":"RJ/decretos/2000/dec-27547-2000-78d77636d1","altera":{"RJ/decretos/2000/dec-26140-2000-7010ce446b":["Art. 2","Art. 4","Art. 6","Art. 7","Art. 8","Art. 9"]}}
+{"norma":"RJ/decretos/2000/dec-27547-2000-78d77636d1","altera":{"RJ/decretos/2000/dec-26140-2000-7010ce446b":["Art. 2","Art. 4","Art. 6","Art. 7","Art. 8","Art. 9","Anexo"]}}
 {"norma":"RJ/decretos/2000/dec-27600-2000-560bc19316","altera":{"RJ/decretos/2000/dec-27537-2000-bca336160b":["Anexo"]}}
 {"norma":"RJ/decretos/2000/dec-27640-2000-c6603dd71f","altera":{"RJ/decretos/2000/dec-27348-2000-42ef4672c6":["Art. 1"]}}
 {"norma":"RJ/decretos/2001/dec-27772-2001-cdd4f7e7f5","altera":{"RJ/decretos/1976/dec-553-1976-9950280c47":[]}}
@@ -382,7 +383,7 @@
 {"norma":"RJ/decretos/2003/dec-32749-2003-d1fceac335","regulamenta":{"RJ/leis-ordinarias/1998/lei-2898-1998-320e9fc528":[]}}
 {"norma":"RJ/decretos/2003/dec-32765-2003-764370783f","altera":{"RJ/decretos/2003/dec-32661-2003-95adccb2eb":["Art. 4"]}}
 {"norma":"RJ/decretos/2003/dec-32766-2003-f1bd828493","altera":{"RJ/decretos/2003/dec-32716-2003-641399982e":["Art. 2"]}}
-{"norma":"RJ/decretos/2003/dec-32815-2003-f6b8660f10","altera":{"RJ/decretos/2003/dec-32661-2003-95adccb2eb":["Art. 4"]}}
+{"norma":"RJ/decretos/2003/dec-32815-2003-f6b8660f10","altera":{"RJ/decretos/2003/dec-32661-2003-95adccb2eb":["Art. 4"],"RJ/decretos/2003/dec-32621-2003-26655cf04e":["Anexo II"]}}
 {"norma":"RJ/decretos/2003/dec-32852-2003-94b00f2d63","altera":{"RJ/decretos/2003/dec-32626-2003-a548c70e76":[]}}
 {"norma":"RJ/decretos/2003/dec-32854-2003-24d1914a84","altera":{"RJ/decretos/2002/dec-31887-2002-271928b5b8":["Art. 1"]}}
 {"norma":"RJ/decretos/2003/dec-32862-2003-a3aeb4ada8","revoga":{"RJ/decretos/2002/dec-32225-2002-a7f4e301c6":[""]}}
@@ -591,11 +592,11 @@
 {"norma":"RJ/leis-complementares/2001/lc-100-2001-d02318ccb7","altera":{"RJ/leis-complementares/1977/lc-6-1977-e0a473c75c":["Art. 64"]}}
 {"norma":"RJ/leis-complementares/2001/lc-101-2001-bc8c302c05","altera":{"RJ/leis-complementares/1990/lc-69-1990-5bb1c8b022":["Art. 34"]}}
 {"norma":"RJ/leis-complementares/2001/lc-97-2001-ee5efc2f23","altera":{"RJ/leis-complementares/1997/lc-87-1997-eb26342129":["Art. 1","Art. 2"]}}
-{"norma":"RJ/leis-complementares/2002/lc-104-2002-249d485de2","altera":{"RJ/leis-complementares/1980/lc-15-1980-f4ff81f34a":["Art. 2","Art. 14","Art. 31","Art. 48","Art. 50","Art. 54","Art. 88"]}}
+{"norma":"RJ/leis-complementares/2002/lc-104-2002-249d485de2","altera":{"RJ/leis-complementares/1980/lc-15-1980-f4ff81f34a":["Art. 2","Art. 6","Art. 14","Art. 31","Art. 48","Art. 50","Art. 54","Art. 88"]}}
 {"norma":"RJ/leis-complementares/2002/lc-105-2002-623fa9ce62","altera":{"RJ/leis-complementares/1997/lc-87-1997-eb26342129":["Art. 1","Art. 12"]}}
-{"norma":"RJ/leis-complementares/2003/lc-107-2003-a5dbe241f9","altera":{"RJ/leis-complementares/1990/lc-69-1990-5bb1c8b022":["Art. 3","Art. 5","Art. 6","Art. 87, Caput","Art. 88","Art. 91, Inciso III","Art. 97, Caput","Art. 99","Art. 101","Art. 102","Art. 103","Art. 104","Art. 106","Art. 109, Inciso IV","Art. 110","Art. 113","Art. 116"]},"revoga":{"RJ/leis-complementares/1990/lc-69-1990-5bb1c8b022":["Art. 111"]}}
+{"norma":"RJ/leis-complementares/2003/lc-107-2003-a5dbe241f9","altera":{"RJ/leis-complementares/1990/lc-69-1990-5bb1c8b022":["Art. 3","Art. 5","Art. 6","Art. 36","Art. 81","Art. 87, Caput","Art. 88","Art. 91, Inciso III","Art. 97, Caput","Art. 99","Art. 101","Art. 102","Art. 103","Art. 104","Art. 106","Art. 109, Inciso IV","Art. 110","Art. 113","Art. 116"]},"revoga":{"RJ/leis-complementares/1990/lc-69-1990-5bb1c8b022":["Art. 111"]}}
 {"norma":"RJ/leis-complementares/2004/lc-108-2004-4156f330b8","revoga":{"RJ/leis-complementares/2003/lc-106-2003-1f29578c74":["Art. 86"]}}
-{"norma":"RJ/leis-complementares/2006/lc-111-2006-ca9aef2d59","altera":{"RJ/leis-complementares/1980/lc-15-1980-f4ff81f34a":["Art. 2","Art. 3","Art. 8","Art. 11","Art. 13, § 2","Art. 17, Inciso I","Art. 25","Art. 39","Art. 48","Art. 50","Art. 57-B","Art. 63, Inciso X","Art. 66, § 1","Art. 72, Inciso III","Art. 106, Inciso II","Art. 117","Art. 143"]},"revoga":{"RJ/leis-complementares/1980/lc-15-1980-f4ff81f34a":["Art. 57-A, § 1"]}}
+{"norma":"RJ/leis-complementares/2006/lc-111-2006-ca9aef2d59","altera":{"RJ/leis-complementares/1980/lc-15-1980-f4ff81f34a":["Art. 2","Art. 3","Art. 6","Art. 8","Art. 11","Art. 13, § 2","Art. 17, Inciso I","Art. 25","Art. 39","Art. 48","Art. 50","Art. 57-B","Art. 63, Inciso X","Art. 66, § 1","Art. 72, Inciso III","Art. 106, Inciso II","Art. 117","Art. 143"]},"revoga":{"RJ/leis-complementares/1980/lc-15-1980-f4ff81f34a":["Art. 57-A, § 1"]}}
 {"norma":"RJ/leis-complementares/2006/lc-112-2006-04357e208e","altera":{"RJ/leis-complementares/1977/lc-6-1977-e0a473c75c":["Art. 88","Art. 93"]},"acrescenta":{"RJ/leis-complementares/1977/lc-6-1977-e0a473c75c":["Art. 5, Inciso V"]}}
 {"norma":"RJ/leis-complementares/2006/lc-113-2006-01cdc668de","altera":{"RJ/leis-complementares/2003/lc-106-2003-1f29578c74":["Art. 2","Art. 6","Art. 11","Art. 34","Art. 39","Art. 85","Art. 86","Art. 91","Art. 99","Art. 104"]}}
 {"norma":"RJ/leis-complementares/2006/lc-114-2006-d46f07a2b7","altera":{"RJ/leis-complementares/2002/lc-102-2002-1dfe9b7a38":[]}}
@@ -616,15 +617,15 @@
 {"norma":"RJ/leis-complementares/2009/lc-132-2009-fa76024275","altera":{"RJ/leis-ordinarias/2007/lei-5109-2007-8ca9aff12c":["Anexo II"]}}
 {"norma":"RJ/leis-complementares/2009/lc-133-2009-441841587d","altera":{"RJ/leis-complementares/1997/lc-87-1997-eb26342129":["Art. 1, Caput"]}}
 {"norma":"RJ/leis-complementares/2009/lc-134-2009-fc625922fc","revoga":{"RJ/leis-ordinarias/1990/lei-1650-1990-dfd57eb88e":["Art. 5","Art. 6"]}}
-{"norma":"RJ/leis-complementares/2009/lc-135-2009-36b2aee7fc","altera":{"RJ/leis-complementares/1990/lc-69-1990-5bb1c8b022":["Art. 96, § 2","Art. 99","Art. 101","Art. 113-A"]}}
-{"norma":"RJ/leis-complementares/2010/lc-137-2010-20235ca275","altera":{"RJ/leis-ordinarias/1984/lei-772-1984-5d1b97982d":["Art. 3"],"RJ/leis-complementares/1980/lc-15-1980-f4ff81f34a":["Art. 10-A","Art. 11","Art. 11, § 1","Art. 32-A"]},"acrescenta":{"RJ/leis-complementares/1980/lc-15-1980-f4ff81f34a":["Art. 10-C"]}}
+{"norma":"RJ/leis-complementares/2009/lc-135-2009-36b2aee7fc","altera":{"RJ/leis-complementares/1990/lc-69-1990-5bb1c8b022":["Art. 96, § 2","Art. 99","Art. 101","Art. 113-A","Art. 113-B"]}}
+{"norma":"RJ/leis-complementares/2010/lc-137-2010-20235ca275","altera":{"RJ/leis-ordinarias/1984/lei-772-1984-5d1b97982d":["Art. 3"],"RJ/leis-complementares/1980/lc-15-1980-f4ff81f34a":["Art. 2","Art. 10-A","Art. 11","Art. 11, § 1","Art. 32-A"]},"acrescenta":{"RJ/leis-complementares/1980/lc-15-1980-f4ff81f34a":["Art. 10-C"]}}
 {"norma":"RJ/leis-complementares/2010/lc-139-2010-4d52dca0a0","altera":{"RJ/leis-ordinarias/2002/lei-4056-2002-554072cab7":["Art. 2","Art. 3"]}}
 {"norma":"RJ/leis-complementares/2011/lc-141-2011-940d41a229","altera":{"RJ/leis-complementares/2002/lc-102-2002-1dfe9b7a38":["Art. 2"]}}
 {"norma":"RJ/leis-complementares/2011/lc-142-2011-03e5540996","altera":{"RJ/leis-complementares/1990/lc-63-1990-4b2972bdc5":["Art. 27","Art. 29","Art. 30"]}}
 {"norma":"RJ/leis-complementares/2012/lc-143-2012-41023ab626","regulamenta":{"RJ/constituicao/1989/constituicao-rj-alerj":["Art. 77, Inciso XXIX"]}}
 {"norma":"RJ/leis-complementares/2012/lc-144-2012-9cf10e058f","altera":{"RJ/leis-complementares/2009/lc-131-2009-d6f3a54f83":["Art. 23"]}}
 {"norma":"RJ/leis-complementares/2012/lc-145-2012-18d586e907","revoga":{"RJ/leis-complementares/2003/lc-106-2003-1f29578c74":["Art. 15"]}}
-{"norma":"RJ/leis-complementares/2013/lc-146-2013-5792075c1d","altera":{"RJ/leis-complementares/2009/lc-132-2009-fa76024275":[]}}
+{"norma":"RJ/leis-complementares/2013/lc-146-2013-5792075c1d","altera":{"RJ/leis-complementares/2009/lc-132-2009-fa76024275":["Art. 5, Caput"]}}
 {"norma":"RJ/leis-complementares/2013/lc-148-2013-445b513f84","altera":{"RJ/leis-complementares/2013/lc-147-2013-962bc23584":["Art. 1, § 3"]}}
 {"norma":"RJ/leis-complementares/2013/lc-149-2013-a3bb631cdc","altera":{"RJ/leis-complementares/2003/lc-106-2003-1f29578c74":[]}}
 {"norma":"RJ/leis-complementares/2013/lc-150-2013-d71be43c8f","altera":{"RJ/leis-complementares/2009/lc-129-2009-10b97dd8f8":["Art. 7"]}}
@@ -674,7 +675,7 @@
 {"norma":"RJ/leis-complementares/2023/lc-211-2023-a645e64d99","altera":{"RJ/leis-complementares/2022/lc-204-2022-c2e7393e9b":[]}}
 {"norma":"RJ/leis-complementares/2023/lc-212-2023-f7d354a1cc","altera":{"RJ/leis-complementares/2018/lc-184-2018-1865e2c565":[]}}
 {"norma":"RJ/leis-complementares/2023/lc-213-2023-c6ad8482a7","altera":{"RJ/leis-complementares/2016/lc-178-2016-de5eb23d26":["Art. 3","Art. 7","Art. 2"]}}
-{"norma":"RJ/leis-complementares/2023/lc-214-2023-3f096d355a","altera":{"RJ/leis-complementares/2022/lc-200-2022-32c7e95565":["Art. 2, Inciso I","Art. 3","Art. 4","Art. 8, Caput","Art. 9","Art. 10, Caput","Art. 11","Art. 13"]},"revoga":{"RJ/leis-complementares/2022/lc-200-2022-32c7e95565":["Art. 1, § 4"]}}
+{"norma":"RJ/leis-complementares/2023/lc-214-2023-3f096d355a","altera":{"RJ/leis-complementares/2022/lc-200-2022-32c7e95565":["Art. 2, Inciso I","Art. 3","Art. 4","Art. 8, Caput","Art. 9","Art. 10, Caput","Art. 11","Art. 13","Art. 14"]},"acrescenta":{"RJ/leis-complementares/2022/lc-200-2022-32c7e95565":["Art. 1, § 9"]},"revoga":{"RJ/leis-complementares/2022/lc-200-2022-32c7e95565":["Art. 1, § 4"]}}
 {"norma":"RJ/leis-complementares/2023/lc-215-2023-b3537c796a","altera":{"RJ/leis-complementares/2003/lc-106-2003-1f29578c74":["Art. 7","Art. 8, § 3","Art. 9, Inciso I","Art. 10, Caput","Art. 13","Art. 14","Art. 17, Parágrafo Único","Art. 22, § 1","Art. 24","Art. 46, § 1","Art. 79, Inciso II","Art. 97","Art. 99","Art. 106","Art. 108","Art. 109","Art. 113","Art. 116, Inciso IV","Art. 134","Art. 140, § 3","Art. 146","Art. 147","Art. 147, § 6","Art. 148","Art. 150, Caput","Art. 155, Inciso IV","Art. 161"]}}
 {"norma":"RJ/leis-complementares/2023/lc-217-2023-20acc9033e","altera":{"RJ/leis-complementares/2023/lc-210-2023-1769d26d18":["Art. 1","Art. 2, Inciso IV"]}}
 {"norma":"RJ/leis-complementares/2024/lc-218-2024-22ca7987d0","altera":{"RJ/leis-complementares/2022/lc-200-2022-32c7e95565":["Art. 2, Inciso I","Art. 9"]}}
@@ -844,7 +845,7 @@
 {"norma":"RJ/leis-ordinarias/1991/lei-1865-1991-dd50bb4d44","revoga":{"RJ/leis-ordinarias/1987/lei-1201-1987-912c2fef78":["Art. 5","Art. 7"],"RJ/leis-ordinarias/1989/lei-1509-1989-b6b2e3762e":["Art. 1","Art. 4"]}}
 {"norma":"RJ/leis-ordinarias/1991/lei-1877-1991-eba770c4a6","altera":{"RJ/leis-ordinarias/1991/lei-1801-1991-c5d887dd85":["Art. 1","Art. 4, Inciso III"],"RJ/leis-ordinarias/1989/lei-1423-1989-a57ac8bfac":["Art. 17","Art. 39"]}}
 {"norma":"RJ/leis-ordinarias/1991/lei-1890-1991-b5ddcc9ce1","regulamenta":{"RJ/constituicao/1989/constituicao-rj-alerj":["Art. 92, Inciso IX"]}}
-{"norma":"RJ/leis-ordinarias/1991/lei-1900-1991-63fb4b3561","altera":{"RJ/leis-ordinarias/1981/lei-443-1981-b491b877b1":["Art. 48","Art. 57","Art. 60","Art. 96, § 1"]},"revoga":{"RJ/leis-ordinarias/1990/lei-1633-1990-41aef43d3c":[""],"RJ/leis-ordinarias/1981/lei-443-1981-b491b877b1":["Art. 96, Inciso XV"]}}
+{"norma":"RJ/leis-ordinarias/1991/lei-1900-1991-63fb4b3561","altera":{"RJ/leis-ordinarias/1981/lei-443-1981-b491b877b1":["Art. 48","Art. 57","Art. 60","Art. 96, § 1","Art. 99"]},"revoga":{"RJ/leis-ordinarias/1990/lei-1633-1990-41aef43d3c":[""],"RJ/leis-ordinarias/1981/lei-443-1981-b491b877b1":["Art. 96, Inciso XV"]}}
 {"norma":"RJ/leis-ordinarias/1991/lei-1903-1991-c065a05f99","altera":{"RJ/leis-ordinarias/1987/lei-1224-1987-729ae86102":[]}}
 {"norma":"RJ/leis-ordinarias/1991/lei-1908-1991-a18d491693","altera":{"RJ/leis-ordinarias/1985/lei-880-1985-7905bbf78d":["Art. 99"]}}
 {"norma":"RJ/leis-ordinarias/1991/lei-1925-1991-5a1bb804ca","altera":{"RJ/leis-ordinarias/1991/lei-1804-1991-64528fea32":["Art. 1"]},"acrescenta":{"RJ/leis-ordinarias/1991/lei-1804-1991-64528fea32":["Art. 2","Art. 3"]}}
@@ -870,20 +871,21 @@
 {"norma":"RJ/leis-ordinarias/1993/lei-2140-1993-58c59b9033","altera":{"RJ/leis-ordinarias/1991/lei-1873-1991-0a84fabe36":[]}}
 {"norma":"RJ/leis-ordinarias/1993/lei-2141-1993-1f4ac66c99","altera":{"RJ/leis-ordinarias/1989/lei-1423-1989-a57ac8bfac":[]}}
 {"norma":"RJ/leis-ordinarias/1993/lei-2173-1993-b8d59d2ecd","regulamenta":{"RJ/constituicao/1989/constituicao-rj-alerj":["Art. 89"]}}
+{"norma":"RJ/leis-ordinarias/1993/lei-2180-1993-b02cb056b5","revoga":{"RJ/leis-ordinarias/1993/lei-2139-1993-c0cb5379dc":[""]}}
 {"norma":"RJ/leis-ordinarias/1993/lei-2185-1993-7d68483cc4","altera":{"RJ/leis-ordinarias/1992/lei-2002-1992-491be2e8be":[]}}
 {"norma":"RJ/leis-ordinarias/1993/lei-2206-1993-d0db77e37b","altera":{"RJ/leis-ordinarias/1981/lei-443-1981-b491b877b1":["Art. 48"],"RJ/leis-ordinarias/1987/lei-1248-1987-ee58fa61dc":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/1993/lei-2207-1993-e45d4c753c","altera":{"RJ/leis-ordinarias/1989/lei-1423-1989-a57ac8bfac":[]}}
 {"norma":"RJ/leis-ordinarias/1993/lei-2209-1993-fa2483dcbf","altera":{"RJ/leis-ordinarias/1990/lei-1640-1990-e7beeedac3":["Art. 2"]}}
 {"norma":"RJ/leis-ordinarias/1994/lei-2216-1994-07dca6e7ee","altera":{"RJ/leis-ordinarias/1981/lei-443-1981-b491b877b1":["Art. 30, Inciso I"],"RJ/leis-ordinarias/1985/lei-880-1985-7905bbf78d":["Art. 27"]}}
 {"norma":"RJ/leis-ordinarias/1994/lei-2241-1994-925f49d8c5","altera":{"RJ/leis-ordinarias/1990/lei-1650-1990-dfd57eb88e":[]}}
-{"norma":"RJ/leis-ordinarias/1994/lei-2288-1994-71b06fee4e","altera":{"RJ/leis-ordinarias/1990/lei-1640-1990-e7beeedac3":["Art. 2"]}}
+{"norma":"RJ/leis-ordinarias/1994/lei-2288-1994-71b06fee4e","altera":{"RJ/leis-ordinarias/1990/lei-1640-1990-e7beeedac3":["Art. 2"]},"revoga":{"RJ/leis-ordinarias/1992/lei-2003-1992-7a28d5e815":[""],"RJ/leis-ordinarias/1993/lei-2209-1993-fa2483dcbf":[""]}}
 {"norma":"RJ/leis-ordinarias/1994/lei-2298-1994-708c03a4ee","regulamenta":{"RJ/constituicao/1989/constituicao-rj-alerj":["Art. 338"]}}
 {"norma":"RJ/leis-ordinarias/1994/lei-2311-1994-7f3992f74a","altera":{"RJ/leis-ordinarias/1994/lei-2281-1994-e665773505":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/1994/lei-2312-1994-415eb86549","altera":{"RJ/leis-ordinarias/1991/lei-1873-1991-0a84fabe36":["Art. 2, Caput"]}}
 {"norma":"RJ/leis-ordinarias/1994/lei-2315-1994-db810362a1","altera":{"RJ/leis-ordinarias/1981/lei-443-1981-b491b877b1":["Art. 48, Inciso II","Art. 99, § 6","Art. 112"]}}
 {"norma":"RJ/leis-ordinarias/1994/lei-2363-1994-675d62d691","altera":{"RJ/leis-ordinarias/1982/lei-530-1982-989211c478":["Art. 10, § 4"]}}
 {"norma":"RJ/leis-ordinarias/1994/lei-2366-1994-be841e340b","altera":{"RJ/leis-ordinarias/1979/lei-279-1979-c7863de979":["Art. 52"]}}
-{"norma":"RJ/leis-ordinarias/1994/lei-2368-1994-533340450b","altera":{"RJ/leis-ordinarias/1991/lei-1858-1991-dc38ef198f":[]}}
+{"norma":"RJ/leis-ordinarias/1994/lei-2368-1994-533340450b","altera":{"RJ/leis-ordinarias/1991/lei-1858-1991-dc38ef198f":[]},"revoga":{"RJ/leis-ordinarias/1993/lei-2207-1993-e45d4c753c":["Art. 10"]}}
 {"norma":"RJ/leis-ordinarias/1995/lei-2392-1995-1cd65a2068","altera":{"RJ/leis-ordinarias/1989/lei-1423-1989-a57ac8bfac":[]}}
 {"norma":"RJ/leis-ordinarias/1995/lei-2397-1995-400682b9e8","regulamenta":{"RJ/constituicao/1989/constituicao-rj-alerj":["Art. 20"]}}
 {"norma":"RJ/leis-ordinarias/1995/lei-2409-1995-dc70388ab5","altera":{"RJ/leis-ordinarias/1990/lei-1724-1990-6d5c335238":["Art. 1","Art. 9, Caput"]}}
@@ -961,7 +963,7 @@
 {"norma":"RJ/leis-ordinarias/1999/lei-3335-1999-2c417ad208","altera":{"RJ/leis-ordinarias/1997/lei-2877-1997-fa1a422b51":["Art. 10","Art. 5","Art. 11"]}}
 {"norma":"RJ/leis-ordinarias/1999/lei-3341-1999-c7f3485e22","altera":{"RJ/leis-ordinarias/1991/lei-1898-1991-37d62eca54":["Art. 10"]}}
 {"norma":"RJ/leis-ordinarias/1999/lei-3344-1999-f741b908d1","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":[]}}
-{"norma":"RJ/leis-ordinarias/1999/lei-3347-1999-6d8a69b863","altera":{"RJ/leis-ordinarias/1996/lei-2662-1996-3af1f1f33a":["Art. 9"],"RJ/leis-ordinarias/1982/lei-622-1982-0292329d71":["Art. 1"]},"revoga":{"RJ/leis-ordinarias/1997/lei-2823-1997-b9637b94f0":["Art. 4"]}}
+{"norma":"RJ/leis-ordinarias/1999/lei-3347-1999-6d8a69b863","altera":{"RJ/leis-ordinarias/1996/lei-2662-1996-3af1f1f33a":["Art. 9"],"RJ/leis-ordinarias/1982/lei-622-1982-0292329d71":["Art. 1"],"RJ/leis-ordinarias/1997/lei-2823-1997-b9637b94f0":["Art. 3"]},"revoga":{"RJ/leis-ordinarias/1997/lei-2823-1997-b9637b94f0":["Art. 4"]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3358-2000-b591ea9706","regulamenta":{"RJ/constituicao/1989/constituicao-rj-alerj":["Art. 24"]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3368-2000-c7d8fa047a","regulamenta":{"RJ/constituicao/1989/constituicao-rj-alerj":["Art. 340"]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3384-2000-96ee774136","altera":{"RJ/leis-ordinarias/1996/lei-2654-1996-1eb884d5ec":[]}}
@@ -976,7 +978,7 @@
 {"norma":"RJ/leis-ordinarias/2000/lei-3430-2000-1a6099f3e4","regulamenta":{"RJ/constituicao/1989/constituicao-rj-alerj":["Art. 32"]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3443-2000-c1394344a2","regulamenta":{"RJ/constituicao/1989/constituicao-rj-alerj":["Art. 27","Art. 261"]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3452-2000-b0be24efae","altera":{"RJ/leis-ordinarias/1999/lei-3317-1999-f52fa80e0c":["Art. 1"]}}
-{"norma":"RJ/leis-ordinarias/2000/lei-3453-2000-b46ec7d833","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 15","Art. 30"]}}
+{"norma":"RJ/leis-ordinarias/2000/lei-3453-2000-b46ec7d833","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 15","Art. 30","Art. 33, § 7","Art. 33","Art. 83","Art. 37"]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3454-2000-c981307793","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 5, § 3","Art. 8"]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3455-2000-bcf4ea50ad","altera":{"RJ/leis-ordinarias/1997/lei-2869-1997-11f0811ce7":["Art. 22, § 3"]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3457-2000-657da528f9","altera":{"RJ/leis-ordinarias/1997/lei-2804-1997-4ab78b66d0":["Art. 17, § 3"]}}
@@ -996,11 +998,11 @@
 {"norma":"RJ/leis-ordinarias/2000/lei-3505-2000-d097ca9e6c","altera":{"RJ/leis-ordinarias/1997/lei-2703-1997-58a58499d0":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3506-2000-d7e04d88bf","altera":{"RJ/leis-ordinarias/1979/lei-287-1979-ec546e9e25":["Art. 92","Art. 94, Inciso II"]},"revoga":{"RJ/leis-ordinarias/1979/lei-287-1979-ec546e9e25":["Art. 93, Parágrafo Único"]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3507-2000-9575dbb049","altera":{"RJ/leis-ordinarias/1997/lei-2877-1997-fa1a422b51":["Art. 4","Art. 5"]}}
-{"norma":"RJ/leis-ordinarias/2000/lei-3515-2000-5674071364","altera":{"RJ/leis-ordinarias/1989/lei-1427-1989-541098e046":[]}}
+{"norma":"RJ/leis-ordinarias/2000/lei-3515-2000-5674071364","altera":{"RJ/leis-ordinarias/1989/lei-1427-1989-541098e046":[]},"acrescenta":{"RJ/leis-ordinarias/1989/lei-1427-1989-541098e046":["Art. 1, Inciso IV"]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3518-2000-5ff9ef1af4","altera":{"RJ/leis-ordinarias/1997/lei-2877-1997-fa1a422b51":[]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3519-2000-60cc7bf97e","altera":{"RJ/leis-ordinarias/2000/lei-3478-2000-22838c307e":["Art. 3"]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3520-2000-7ef78152d1","altera":{"RJ/leis-ordinarias/1986/lei-1060-1986-10190914b8":["Art. 2","Art. 4","Art. 9"]}}
-{"norma":"RJ/leis-ordinarias/2000/lei-3521-2000-707e576295","altera":{"RJ/decretos/1975/dec-5-1975-ba7e07e887":["Art. 107","Anexo"]}}
+{"norma":"RJ/leis-ordinarias/2000/lei-3521-2000-707e576295","altera":{"RJ/decretos/1975/dec-5-1975-ba7e07e887":["Art. 107","Anexo"],"RJ/leis-ordinarias/1999/lei-3347-1999-6d8a69b863":[]},"revoga":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 57"],"RJ/leis-ordinarias/1997/lei-2877-1997-fa1a422b51":["Art. 20"]}}
 {"norma":"RJ/leis-ordinarias/2000/lei-3525-2000-b2532f50f9","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":[]}}
 {"norma":"RJ/leis-ordinarias/2001/lei-3539-2001-3fc826557f","altera":{"RJ/leis-ordinarias/2000/lei-3456-2000-e8852906c1":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2001/lei-3545-2001-1b2ed13a69","altera":{"RJ/leis-ordinarias/1998/lei-2990-1998-00808c1b06":["Art. 19, Inciso II"]},"revoga":{"RJ/leis-ordinarias/1998/lei-2990-1998-00808c1b06":["Art. 16, § 5"]}}
@@ -1032,7 +1034,7 @@
 {"norma":"RJ/leis-ordinarias/2002/lei-3783-2002-9d437cadb9","revoga":{"RJ/leis-ordinarias/1987/lei-1175-1987-7368e69735":[""]}}
 {"norma":"RJ/leis-ordinarias/2002/lei-3784-2002-2039c729cb","altera":{"RJ/leis-ordinarias/1999/lei-3189-1999-f1051b4b5f":["Art. 21"]}}
 {"norma":"RJ/leis-ordinarias/2002/lei-3786-2002-70737daf0a","acrescenta":{"RJ/leis-ordinarias/1979/lei-285-1979-16c3718b5e":["Art. 29, § 7"]}}
-{"norma":"RJ/leis-ordinarias/2002/lei-3793-2002-ac5d80acd7","altera":{"RJ/leis-ordinarias/1981/lei-443-1981-b491b877b1":["Art. 58"]}}
+{"norma":"RJ/leis-ordinarias/2002/lei-3793-2002-ac5d80acd7","altera":{"RJ/leis-ordinarias/1981/lei-443-1981-b491b877b1":["Art. 58","Art. 86"]}}
 {"norma":"RJ/leis-ordinarias/2002/lei-3798-2002-4330402b0d","altera":{"RJ/leis-ordinarias/1998/lei-3081-1998-dc25b108c2":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2002/lei-3802-2002-7b547d7f92","altera":{"RJ/leis-ordinarias/2000/lei-3495-2000-6eafab1650":[]},"acrescenta":{"RJ/leis-ordinarias/2000/lei-3495-2000-6eafab1650":["Art. 1, Inciso II"]}}
 {"norma":"RJ/leis-ordinarias/2002/lei-3811-2002-3730c98729","altera":{"RJ/leis-ordinarias/2002/lei-3768-2002-fd6b920e5b":["Art. 3"]}}
@@ -1113,7 +1115,7 @@
 {"norma":"RJ/leis-ordinarias/2005/lei-4494-2005-4ad121ddcc","altera":{"RJ/leis-ordinarias/1999/lei-3311-1999-5793e68212":[]}}
 {"norma":"RJ/leis-ordinarias/2005/lei-4507-2005-17055cbfa5","altera":{"RJ/leis-ordinarias/2004/lei-4457-2004-6b8889f731":["Art. 2"]}}
 {"norma":"RJ/leis-ordinarias/2005/lei-4509-2005-4b7c158d43","altera":{"RJ/leis-ordinarias/1992/lei-1989-1992-2a3b6632db":["Art. 1"]}}
-{"norma":"RJ/leis-ordinarias/2005/lei-4516-2005-6da6d3be9c","altera":{"RJ/leis-ordinarias/2003/lei-4170-2003-142467ef97":["Art. 7, § 2"]}}
+{"norma":"RJ/leis-ordinarias/2005/lei-4516-2005-6da6d3be9c","altera":{"RJ/leis-ordinarias/2003/lei-4170-2003-142467ef97":["Art. 7, § 2"],"RJ/leis-ordinarias/2003/lei-4171-2003-fdd1caab75":["Art. 7, § 2"],"RJ/leis-ordinarias/2003/lei-4172-2003-b04d27ac07":["Art. 2, Inciso VI","Art. 8, § 2"],"RJ/leis-ordinarias/2003/lei-4173-2003-b5cd092d96":["Art. 17"],"RJ/leis-ordinarias/2003/lei-4174-2003-af2bd498aa":["Art. 3"],"RJ/leis-ordinarias/2003/lei-4176-2003-470bd0af8e":["Art. 4, § 2"],"RJ/leis-ordinarias/2003/lei-4177-2003-5414f39f83":["Art. 13, § 2"],"RJ/leis-ordinarias/2003/lei-4178-2003-f81047b911":["Art. 7, § 2"],"RJ/leis-ordinarias/2003/lei-4181-2003-9749d29610":["Art. 11, § 2"],"RJ/leis-ordinarias/2003/lei-4182-2003-d03ec6e4d7":["Art. 15, § 2"],"RJ/leis-ordinarias/2003/lei-4185-2003-b843f393d3":["Art. 3, § 2"],"RJ/leis-ordinarias/2003/lei-4186-2003-1a9807e0cb":["Art. 3, § 2"]}}
 {"norma":"RJ/leis-ordinarias/2005/lei-4517-2005-b2903dec13","altera":{"RJ/leis-ordinarias/1988/lei-1356-1988-9469909dac":[]}}
 {"norma":"RJ/leis-ordinarias/2005/lei-4522-2005-3d678d2bcb","altera":{"RJ/leis-ordinarias/2004/lei-4308-2004-8484c87549":["Art. 1","Art. 2"]}}
 {"norma":"RJ/leis-ordinarias/2005/lei-4526-2005-265fda0ad4","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":[]}}
@@ -1229,7 +1231,7 @@
 {"norma":"RJ/leis-ordinarias/2008/lei-5327-2008-cb926bb293","altera":{"RJ/leis-ordinarias/2005/lei-4688-2005-104ffb4f7b":[]}}
 {"norma":"RJ/leis-ordinarias/2008/lei-5336-2008-c63a356c7f","altera":{"RJ/leis-ordinarias/2008/lei-5279-2008-13fc89bda8":["Art. 3"]}}
 {"norma":"RJ/leis-ordinarias/2008/lei-5347-2008-3d2a67e5dc","altera":{"RJ/leis-ordinarias/2001/lei-3527-2001-331c1e93c1":["Art. 1"]}}
-{"norma":"RJ/leis-ordinarias/2008/lei-5348-2008-405a075695","altera":{"RJ/leis-ordinarias/2005/lei-4583-2005-ca2b5fd0bb":["Art. 2, Caput"]}}
+{"norma":"RJ/leis-ordinarias/2008/lei-5348-2008-405a075695","altera":{"RJ/leis-ordinarias/2005/lei-4583-2005-ca2b5fd0bb":["Art. 2, Caput"],"RJ/leis-ordinarias/2001/lei-3694-2001-aa8a7c64db":["Art. 2, Caput"]}}
 {"norma":"RJ/leis-ordinarias/2008/lei-5352-2008-2ff23c9421","altera":{"RJ/leis-ordinarias/2008/lei-5260-2008-41862aadf3":[]}}
 {"norma":"RJ/leis-ordinarias/2008/lei-5353-2008-f2065f3b77","altera":{"RJ/leis-ordinarias/2007/lei-4990-2007-039b2f51c9":["Art. 7"]}}
 {"norma":"RJ/leis-ordinarias/2008/lei-5356-2008-e07a0a91f1","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 50","Art. 54","Art. 59"]}}
@@ -1296,7 +1298,7 @@
 {"norma":"RJ/leis-ordinarias/2010/lei-5781-2010-289671a6e6","altera":{"RJ/leis-ordinarias/1996/lei-2556-1996-c3673b92b1":[]}}
 {"norma":"RJ/leis-ordinarias/2010/lei-5792-2010-98a85df93e","altera":{"RJ/leis-ordinarias/2010/lei-5636-2010-ec48158e58":["Art. 7, Caput"]}}
 {"norma":"RJ/leis-ordinarias/2010/lei-5793-2010-ab07c57632","altera":{"RJ/leis-ordinarias/1981/lei-443-1981-b491b877b1":["Art. 96, § 1"]}}
-{"norma":"RJ/leis-ordinarias/2010/lei-5814-2010-57d53f1f61","altera":{"RJ/leis-ordinarias/2010/lei-5703-2010-b1ff12880d":["Art. 1, § 1"]}}
+{"norma":"RJ/leis-ordinarias/2010/lei-5814-2010-57d53f1f61","altera":{"RJ/leis-ordinarias/2010/lei-5703-2010-b1ff12880d":["Art. 1, § 1"],"RJ/leis-ordinarias/2003/lei-4177-2003-5414f39f83":["Art. 6"]}}
 {"norma":"RJ/leis-ordinarias/2010/lei-5824-2010-e2ae4fd54a","altera":{"RJ/leis-ordinarias/2006/lei-4725-2006-537775ba91":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2010/lei-5826-2010-02de0ccf49","altera":{"RJ/leis-ordinarias/1992/lei-1954-1992-1e79176fde":[]}}
 {"norma":"RJ/leis-ordinarias/2010/lei-5827-2010-f8c6a5d5c5","altera":{"RJ/leis-ordinarias/2003/lei-4128-2003-f8f6f89edc":["Art. 1"]}}
@@ -1347,7 +1349,7 @@
 {"norma":"RJ/leis-ordinarias/2011/lei-5996-2011-ee685dbaa6","altera":{"RJ/leis-ordinarias/1982/lei-622-1982-0292329d71":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2011/lei-5999-2011-770bee3286","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2011/lei-6003-2011-ae59b5ac45","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2011/lei-6007-2011-333a314b42","altera":{"RJ/leis-ordinarias/1996/lei-2592-1996-9a7db8809c":["Art. 7"]}}
+{"norma":"RJ/leis-ordinarias/2011/lei-6007-2011-333a314b42","altera":{"RJ/leis-ordinarias/1996/lei-2592-1996-9a7db8809c":["Art. 3","Art. 4","Art. 5","Art. 7"]}}
 {"norma":"RJ/leis-ordinarias/2011/lei-6008-2011-23486b385a","altera":{"RJ/leis-ordinarias/2008/lei-5257-2008-0de2167963":["Art. 2"]}}
 {"norma":"RJ/leis-ordinarias/2011/lei-6018-2011-fbdbba3cbe","altera":{"RJ/leis-ordinarias/1999/lei-3266-1999-53c6514437":[]}}
 {"norma":"RJ/leis-ordinarias/2011/lei-6025-2011-602a5a0fdd","altera":{"RJ/leis-ordinarias/2011/lei-5891-2011-70a000aa12":["Art. 47"]}}
@@ -1373,7 +1375,7 @@
 {"norma":"RJ/leis-ordinarias/2011/lei-6110-2011-a6be3a29aa","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2011/lei-6124-2011-8c0c6c591d","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2011/lei-6127-2011-bac07d417f","altera":{"RJ/leis-ordinarias/2007/lei-5139-2007-1f25dc35e2":["Art. 15, § 6","Art. 18, § 3"],"RJ/leis-ordinarias/1986/lei-1012-1986-a638cc557f":["Art. 1, Caput"]},"revoga":{"RJ/leis-ordinarias/1986/lei-1012-1986-a638cc557f":["Art. 1, § 1"]}}
-{"norma":"RJ/leis-ordinarias/2011/lei-6131-2011-b609ecd446","altera":{"RJ/leis-ordinarias/2007/lei-5080-2007-09944ed186":[]}}
+{"norma":"RJ/leis-ordinarias/2011/lei-6131-2011-b609ecd446","altera":{"RJ/leis-ordinarias/2007/lei-5080-2007-09944ed186":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2011/lei-6132-2011-4dec59f3b7","altera":{"RJ/leis-ordinarias/2006/lei-4742-2006-58b72b741f":[]},"revoga":{"RJ/leis-ordinarias/2006/lei-4742-2006-58b72b741f":["Art. 2","Art. 3"]}}
 {"norma":"RJ/leis-ordinarias/2011/lei-6133-2011-20c3354d3f","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2011/lei-6134-2011-1e0dc344d2","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
@@ -1399,7 +1401,7 @@
 {"norma":"RJ/leis-ordinarias/2012/lei-6197-2012-cf2b54315b","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6198-2012-19c8c16468","altera":{"RJ/leis-ordinarias/1995/lei-2389-1995-1634d3ccc1":[]},"acrescenta":{"RJ/leis-ordinarias/1995/lei-2389-1995-1634d3ccc1":["Art. 1, Parágrafo Único"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6199-2012-4a8a5bb6c3","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2012/lei-6200-2012-feb08befe6","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
+{"norma":"RJ/leis-ordinarias/2012/lei-6200-2012-feb08befe6","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6202-2012-fb2d395629","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6212-2012-08d41cf568","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6214-2012-fe1e377c45","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
@@ -1409,7 +1411,7 @@
 {"norma":"RJ/leis-ordinarias/2012/lei-6231-2012-fe251342af","altera":{"RJ/leis-ordinarias/2010/lei-5811-2010-1834279ea6":["Art. 1","Art. 2","Art. 3","Art. 4","Art. 5"],"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6232-2012-bdd3378b3c","altera":{"RJ/leis-ordinarias/2003/lei-4214-2003-1d79dd2ca1":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6234-2012-1dfa61988b","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2012/lei-6236-2012-558e926cc4","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
+{"norma":"RJ/leis-ordinarias/2012/lei-6236-2012-558e926cc4","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6237-2012-4e04358fee","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6238-2012-653cb6ee5e","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6243-2012-0b9cd84264","altera":{"RJ/leis-ordinarias/1999/lei-3189-1999-f1051b4b5f":["Art. 34"],"RJ/leis-ordinarias/2008/lei-5260-2008-41862aadf3":[]}}
@@ -1424,6 +1426,7 @@
 {"norma":"RJ/leis-ordinarias/2012/lei-6262-2012-5cc7767989","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6263-2012-f57ba5bc1a","altera":{"RJ/leis-ordinarias/2006/lei-4933-2006-366ae46189":[]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6265-2012-2087e8586c","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
+{"norma":"RJ/leis-ordinarias/2012/lei-6266-2012-1c8319facb","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6268-2012-0d82343230","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6269-2012-4edba11dcd","altera":{"RJ/leis-ordinarias/2011/lei-6127-2011-bac07d417f":[],"RJ/leis-ordinarias/2011/lei-6140-2011-a76a5980cb":["Art. 7"],"RJ/leis-ordinarias/1986/lei-1012-1986-a638cc557f":["Art. 1, Caput"]},"revoga":{"RJ/leis-ordinarias/1986/lei-1012-1986-a638cc557f":["Art. 1, § 1"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6270-2012-b7531793a5","altera":{"RJ/leis-ordinarias/2011/lei-6082-2011-cc7730714f":["Art. 1"]}}
@@ -1431,7 +1434,7 @@
 {"norma":"RJ/leis-ordinarias/2012/lei-6276-2012-8fc66d71f8","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":[]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6277-2012-94f6d21266","altera":{"RJ/leis-ordinarias/2008/lei-5344-2008-a9b0a7b9bd":[]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6278-2012-5a6cba9ba1","altera":{"RJ/leis-ordinarias/2011/lei-6086-2011-9ab0d1515e":["Art. 1"]}}
-{"norma":"RJ/leis-ordinarias/2012/lei-6279-2012-d93af9fcde","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
+{"norma":"RJ/leis-ordinarias/2012/lei-6279-2012-d93af9fcde","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6280-2012-61426f048e","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6282-2012-a58e772bf8","altera":{"RJ/leis-ordinarias/2005/lei-4620-2005-e6b71c2f18":[]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6286-2012-2b69ef50d1","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
@@ -1448,7 +1451,7 @@
 {"norma":"RJ/leis-ordinarias/2012/lei-6310-2012-3ca17c0611","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6311-2012-90608f8e62","altera":{"RJ/leis-ordinarias/2002/lei-3874-2002-b5649ceb56":[]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6314-2012-a9975f0287","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2012/lei-6321-2012-657f90f851","altera":{"RJ/leis-ordinarias/2011/lei-6103-2011-14ffa9a5a3":["Art. 3"]}}
+{"norma":"RJ/leis-ordinarias/2012/lei-6321-2012-657f90f851","altera":{"RJ/leis-ordinarias/2011/lei-6103-2011-14ffa9a5a3":["Art. 3","Art. 4"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6329-2012-0a02077d12","altera":{"RJ/leis-ordinarias/1985/lei-880-1985-7905bbf78d":["Art. 99","Art. 105","Art. 98"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6338-2012-1168ce0e90","altera":{"RJ/leis-ordinarias/1999/lei-3189-1999-f1051b4b5f":[]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6342-2012-14279639e8","altera":{"RJ/leis-ordinarias/2008/lei-5187-2008-e61ea2467f":["Art. 1"]}}
@@ -1459,13 +1462,13 @@
 {"norma":"RJ/leis-ordinarias/2012/lei-6347-2012-0c306114c5","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 4"]},"revoga":{"RJ/leis-ordinarias/2012/lei-6276-2012-8fc66d71f8":["Art. 1, Inciso I"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6351-2012-a0d2dcb8d7","altera":{"RJ/leis-ordinarias/1981/lei-443-1981-b491b877b1":["Art. 96"]},"revoga":{"RJ/leis-ordinarias/1981/lei-443-1981-b491b877b1":["Art. 96, § 6"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6352-2012-4e1b768603","altera":{"RJ/leis-ordinarias/2011/lei-6036-2011-8527e0717b":[]}}
-{"norma":"RJ/leis-ordinarias/2012/lei-6357-2012-9862b5aae7","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 25","Art. 73","Art. 75","Art. 80"]},"acrescenta":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 3-A","Art. 3-B","Art. 3-C","Art. 3-D","Art. 3-E","Art. 3-F","Art. 3-G","Art. 3-H","Art. 3-I","Art. 80-A","Art. 80-B"]},"revoga":{"RJ/leis-ordinarias/2011/lei-6140-2011-a76a5980cb":[""],"RJ/leis-ordinarias/1997/lei-2881-1997-9a6e5a0e36":["Art. 4"]}}
+{"norma":"RJ/leis-ordinarias/2012/lei-6357-2012-9862b5aae7","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 25","Art. 54","Art. 73","Art. 75","Art. 80"]},"acrescenta":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 3-A","Art. 3-B","Art. 3-C","Art. 3-D","Art. 3-E","Art. 3-F","Art. 3-G","Art. 3-H","Art. 3-I","Art. 80-A","Art. 80-B"]},"revoga":{"RJ/leis-ordinarias/2011/lei-6140-2011-a76a5980cb":[""],"RJ/leis-ordinarias/1997/lei-2881-1997-9a6e5a0e36":["Art. 4"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6358-2012-a9f724387c","altera":{"RJ/leis-ordinarias/2012/lei-6144-2012-5827ce3c76":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6367-2012-0b6fa00cc5","altera":{"RJ/leis-ordinarias/2007/lei-5139-2007-1f25dc35e2":["Art. 15, Caput"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6368-2012-78bc0307ea","altera":{"RJ/leis-ordinarias/2011/lei-6112-2011-dbccdea188":["Art. 1, Parágrafo Único"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6369-2012-7733033083","altera":{"RJ/leis-ordinarias/1999/lei-3350-1999-702e8c7a26":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6370-2012-4b4f4c17c5","altera":{"RJ/leis-ordinarias/1999/lei-3350-1999-702e8c7a26":["Art. 38","Art. 43, § 1","Art. 43, Inciso IX"]}}
-{"norma":"RJ/leis-ordinarias/2012/lei-6372-2012-0748d40387","altera":{"RJ/leis-ordinarias/2006/lei-4720-2006-269a1ea0ad":[],"RJ/leis-ordinarias/2008/lei-5256-2008-c6aeca26c3":[],"RJ/leis-ordinarias/2010/lei-5760-2010-d24597846e":[]}}
+{"norma":"RJ/leis-ordinarias/2012/lei-6372-2012-0748d40387","altera":{"RJ/leis-ordinarias/2006/lei-4720-2006-269a1ea0ad":["Anexo I","Anexo V"],"RJ/leis-ordinarias/2008/lei-5256-2008-c6aeca26c3":["Art. 1"],"RJ/leis-ordinarias/2010/lei-5760-2010-d24597846e":[]},"acrescenta":{"RJ/leis-ordinarias/2010/lei-5760-2010-d24597846e":["Art. 2, § 1"]}}
 {"norma":"RJ/leis-ordinarias/2012/lei-6374-2012-bd945f8748","altera":{"RJ/leis-ordinarias/2010/lei-5836-2010-127818edad":["Art. 5"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6377-2013-03171bb2b7","altera":{"RJ/leis-ordinarias/2007/lei-5047-2007-9f5b3f2363":["Art. 2"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6384-2013-a00fb7948b","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
@@ -1483,7 +1486,7 @@
 {"norma":"RJ/leis-ordinarias/2013/lei-6432-2013-ac5f9cd4ff","altera":{"RJ/leis-ordinarias/2008/lei-5192-2008-7ec12f911e":[]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6436-2013-a2741d69f1","altera":{"RJ/leis-ordinarias/1996/lei-2538-1996-f3ca2eed13":["Art. 4"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6438-2013-1316cdda8f","altera":{"RJ/leis-ordinarias/2006/lei-4799-2006-51033307d7":["Anexo I"]}}
-{"norma":"RJ/leis-ordinarias/2013/lei-6441-2013-6c691c9487","altera":{"RJ/leis-ordinarias/1999/lei-3345-1999-4d82124b0f":["Art. 7, Inciso II","Art. 8"]}}
+{"norma":"RJ/leis-ordinarias/2013/lei-6441-2013-6c691c9487","altera":{"RJ/leis-ordinarias/1999/lei-3345-1999-4d82124b0f":["Art. 7, Inciso II","Art. 8","Art. 13"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6446-2013-78eddb4cc5","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6447-2013-013c137e06","altera":{"RJ/leis-ordinarias/2008/lei-5244-2008-8fae002213":[]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6449-2013-3573d7eef9","altera":{"RJ/leis-ordinarias/2001/lei-3618-2001-bfb517019e":[]}}
@@ -1492,7 +1495,7 @@
 {"norma":"RJ/leis-ordinarias/2013/lei-6464-2013-52cf450120","altera":{"RJ/leis-ordinarias/2006/lei-4808-2006-6628191723":[]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6468-2013-835a1c488b","altera":{"RJ/leis-ordinarias/2002/lei-3926-2002-1bbfcc7177":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6469-2013-4587b4b293","altera":{"RJ/leis-ordinarias/2003/lei-4173-2003-b5cd092d96":["Art. 17"]}}
-{"norma":"RJ/leis-ordinarias/2013/lei-6471-2013-5f7f148a74","altera":{"RJ/leis-ordinarias/2005/lei-4620-2005-e6b71c2f18":["Art. 5"]}}
+{"norma":"RJ/leis-ordinarias/2013/lei-6471-2013-5f7f148a74","altera":{"RJ/leis-ordinarias/2005/lei-4620-2005-e6b71c2f18":["Art. 5","Art. 14"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6473-2013-e2c0e60be7","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6478-2013-33d91d5cc0","altera":{"RJ/leis-ordinarias/1996/lei-2554-1996-66086ccceb":["Art. 1","Art. 7","Art. 9"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6479-2013-be1ee56637","altera":{"RJ/leis-ordinarias/1990/lei-1614-1990-a580223ed9":["Art. 12, Parágrafo Único","Art. 30, Parágrafo Único","Art. 8"],"RJ/leis-ordinarias/2009/lei-5539-2009-f9d9c199d8":["Anexo III"]}}
@@ -1506,11 +1509,11 @@
 {"norma":"RJ/leis-ordinarias/2013/lei-6494-2013-d89baee32b","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6496-2013-330598137c","revoga":{"RJ/leis-ordinarias/1991/lei-1864-1991-cea053689e":[""]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6497-2013-fcac44defd","altera":{"RJ/leis-ordinarias/1997/lei-2837-1997-d563f731e0":["Art. 4"]}}
-{"norma":"RJ/leis-ordinarias/2013/lei-6500-2013-97dd8c8b55","altera":{"RJ/leis-ordinarias/2001/lei-3741-2001-343b4c403f":["Art. 3, Inciso XIII"]}}
+{"norma":"RJ/leis-ordinarias/2013/lei-6500-2013-97dd8c8b55","altera":{"RJ/leis-ordinarias/2001/lei-3741-2001-343b4c403f":["Art. 3, Inciso XIII","Anexo II"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6507-2013-4f92d7b489","revoga":{"RJ/leis-ordinarias/2013/lei-6412-2013-30cc9ee5aa":[""]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6509-2013-9d960ff150","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6515-2013-50daa4ac97","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2013/lei-6519-2013-898712cb08","altera":{"RJ/leis-ordinarias/2000/lei-3426-2000-87ad1089f0":["Art. 1","Art. 3"]}}
+{"norma":"RJ/leis-ordinarias/2013/lei-6519-2013-898712cb08","altera":{"RJ/leis-ordinarias/2000/lei-3426-2000-87ad1089f0":["Art. 1","Art. 2","Art. 3"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6520-2013-aaed94b6c6","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6522-2013-3676b3413d","altera":{"RJ/leis-ordinarias/1996/lei-2621-1996-1b19df357f":[]}}
 {"norma":"RJ/leis-ordinarias/2013/lei-6525-2013-c82f77b615","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
@@ -1595,8 +1598,8 @@
 {"norma":"RJ/leis-ordinarias/2014/lei-6760-2014-2257642648","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2014/lei-6762-2014-07dc673557","altera":{"RJ/leis-ordinarias/2012/lei-6326-2012-bd15277d11":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2014/lei-6763-2014-1e756c0467","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2014/lei-6764-2014-4e1ab9f057","altera":{"RJ/leis-ordinarias/2001/lei-3527-2001-331c1e93c1":[]}}
-{"norma":"RJ/leis-ordinarias/2014/lei-6771-2014-8d20f4b817","altera":{"RJ/leis-ordinarias/2003/lei-4223-2003-19744997dc":["Art. 2, Caput"]}}
+{"norma":"RJ/leis-ordinarias/2014/lei-6764-2014-4e1ab9f057","altera":{"RJ/leis-ordinarias/2001/lei-3527-2001-331c1e93c1":["Art. 1, Caput"]}}
+{"norma":"RJ/leis-ordinarias/2014/lei-6771-2014-8d20f4b817","altera":{"RJ/leis-ordinarias/2003/lei-4223-2003-19744997dc":["Art. 2, Parágrafo Único","Art. 2, Caput"]}}
 {"norma":"RJ/leis-ordinarias/2014/lei-6772-2014-00a077ec6c","altera":{"RJ/leis-ordinarias/2010/lei-5837-2010-e8c19b7054":[]}}
 {"norma":"RJ/leis-ordinarias/2014/lei-6780-2014-ab22cb03d8","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2014/lei-6782-2014-5936a60dae","altera":{"RJ/leis-ordinarias/2011/lei-6041-2011-f8d504d19b":["Art. 3, Parágrafo Único"]}}
@@ -1618,7 +1621,7 @@
 {"norma":"RJ/leis-ordinarias/2014/lei-6834-2014-83fbd209c9","altera":{"RJ/leis-ordinarias/2009/lei-5539-2009-f9d9c199d8":["Anexo III"],"RJ/leis-ordinarias/2006/lei-4802-2006-9582f5fad7":["Art. 10"]}}
 {"norma":"RJ/leis-ordinarias/2014/lei-6855-2014-3b541f5587","altera":{"RJ/leis-ordinarias/2010/lei-5772-2010-ec825b4eff":[]}}
 {"norma":"RJ/leis-ordinarias/2014/lei-6863-2014-071d9f8168","altera":{"RJ/leis-ordinarias/2013/lei-6439-2013-91bf5d2aed":[]},"revoga":{"RJ/leis-ordinarias/2013/lei-6439-2013-91bf5d2aed":["Art. 2, § 8"]}}
-{"norma":"RJ/leis-ordinarias/2014/lei-6864-2014-72974c34fa","altera":{"RJ/leis-ordinarias/2005/lei-4528-2005-c54d45eaf7":[]}}
+{"norma":"RJ/leis-ordinarias/2014/lei-6864-2014-72974c34fa","altera":{"RJ/leis-ordinarias/2005/lei-4528-2005-c54d45eaf7":["Art. 9","Art. 12","Art. 14"]}}
 {"norma":"RJ/leis-ordinarias/2014/lei-6871-2014-924b3a6007","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2014/lei-6874-2014-b9a6e570b6","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2014/lei-6875-2014-a6d0fe4538","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
@@ -1666,7 +1669,7 @@
 {"norma":"RJ/leis-ordinarias/2015/lei-7033-2015-9598239ff8","altera":{"RJ/leis-ordinarias/2000/lei-3469-2000-e925c41a40":[]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7038-2015-01a9238cfe","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7039-2015-bdbc5d50fe","altera":{"RJ/leis-ordinarias/2011/lei-6139-2011-8901a0830a":["Art. 1, § 2","Art. 5"]}}
-{"norma":"RJ/leis-ordinarias/2015/lei-7042-2015-3d2790cf0c","altera":{"RJ/leis-ordinarias/2009/lei-5592-2009-23d3220664":[]}}
+{"norma":"RJ/leis-ordinarias/2015/lei-7042-2015-3d2790cf0c","altera":{"RJ/leis-ordinarias/2009/lei-5592-2009-23d3220664":["Art. 5, Inciso I"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7043-2015-e34d0b31ba","altera":{"RJ/leis-ordinarias/2007/lei-5068-2007-465e374d41":[]},"revoga":{"RJ/leis-ordinarias/2011/lei-6089-2011-b919b2b397":[""]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7046-2015-313e69c658","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7047-2015-9fb9f064d8","altera":{"RJ/leis-ordinarias/1995/lei-2424-1995-a158150c9b":[]}}
@@ -1686,7 +1689,7 @@
 {"norma":"RJ/leis-ordinarias/2015/lei-7075-2015-007e1d8530","altera":{"RJ/leis-ordinarias/2011/lei-6068-2011-6d6d65f855":["Art. 5"]},"acrescenta":{"RJ/leis-ordinarias/2011/lei-6068-2011-6d6d65f855":["Art. 7, Parágrafo Único"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7076-2015-56fd144be2","altera":{"RJ/leis-ordinarias/1999/lei-3350-1999-702e8c7a26":["Art. 43, Inciso VII"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7080-2015-79b4c323de","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2015/lei-7082-2015-69ec25352a","altera":{"RJ/leis-ordinarias/2005/lei-4511-2005-2c529935cd":["Art. 1","Art. 1, § 2"]},"acrescenta":{"RJ/leis-ordinarias/2005/lei-4511-2005-2c529935cd":["Art. 1, § 3"]}}
+{"norma":"RJ/leis-ordinarias/2015/lei-7082-2015-69ec25352a","altera":{"RJ/leis-ordinarias/2005/lei-4511-2005-2c529935cd":["Art. 1","Art. 1, § 2","Art. 2"]},"acrescenta":{"RJ/leis-ordinarias/2005/lei-4511-2005-2c529935cd":["Art. 2-A","Art. 1, § 3"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7089-2015-21600ee22e","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7090-2015-1dd7308d5a","altera":{"RJ/leis-ordinarias/2012/lei-6161-2012-0030e0a8b8":["Art. 3","Art. 7","Art. 8"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7094-2015-dcf0ec537c","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
@@ -1694,13 +1697,13 @@
 {"norma":"RJ/leis-ordinarias/2015/lei-7098-2015-fbc0398610","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7099-2015-ce277b28b1","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7101-2015-7ff75547e1","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2015/lei-7103-2015-38c117d0b3","altera":{"RJ/leis-ordinarias/2001/lei-3576-2001-375f7352a7":[]}}
+{"norma":"RJ/leis-ordinarias/2015/lei-7103-2015-38c117d0b3","altera":{"RJ/leis-ordinarias/2001/lei-3576-2001-375f7352a7":["Art. 1","Art. 3"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7111-2015-2da2a34260","altera":{"RJ/leis-ordinarias/2005/lei-4582-2005-a7b223ad0d":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7113-2015-16ce60dd03","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7114-2015-829434d684","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7118-2015-63ee31858d","altera":{"RJ/leis-ordinarias/2009/lei-5421-2009-964a554bb6":[]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7120-2015-a1c4193724","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2015/lei-7121-2015-5256a99f29","altera":{"RJ/leis-ordinarias/1985/lei-880-1985-7905bbf78d":["Art. 54, § 3"]}}
+{"norma":"RJ/leis-ordinarias/2015/lei-7121-2015-5256a99f29","altera":{"RJ/leis-ordinarias/1985/lei-880-1985-7905bbf78d":["Art. 99","Art. 54, § 3"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7123-2015-ea811489bf","altera":{"RJ/leis-ordinarias/2004/lei-4291-2004-4a67b20c38":[],"RJ/leis-ordinarias/2005/lei-4510-2005-3b71428116":["Art. 1-A"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7124-2015-94dd2608c9","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2015/lei-7127-2015-c1637d53f2","altera":{"RJ/leis-ordinarias/1999/lei-3350-1999-702e8c7a26":["Art. 1, § 1","Art. 13","Art. 17, Caput","Art. 18, Inciso I","Art. 23","Art. 24","Art. 27","Art. 28","Art. 30","Art. 33"]}}
@@ -1771,13 +1774,13 @@
 {"norma":"RJ/leis-ordinarias/2016/lei-7391-2016-d246f9b0c3","altera":{"RJ/leis-ordinarias/1999/lei-3189-1999-f1051b4b5f":[]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7394-2016-ddf72f57b7","altera":{"RJ/leis-ordinarias/2013/lei-6590-2013-1dbed26340":[]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7395-2016-9e9e28b400","altera":{"RJ/leis-ordinarias/2013/lei-6419-2013-8865744620":["Art. 2"]}}
-{"norma":"RJ/leis-ordinarias/2016/lei-7396-2016-ea02d67771","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
+{"norma":"RJ/leis-ordinarias/2016/lei-7396-2016-ea02d67771","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7398-2016-6682d5ba16","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7404-2016-2a5c397e9b","altera":{"RJ/leis-ordinarias/2013/lei-6614-2013-d3f5b1f443":["Art. 2"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7408-2016-c92c1986f6","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7409-2016-1e11c4bd81","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7411-2016-19b6a4f80e","altera":{"RJ/leis-ordinarias/2007/lei-5161-2007-5d906de329":["Art. 1","Art. 2"]}}
-{"norma":"RJ/leis-ordinarias/2016/lei-7413-2016-91fa6a2939","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
+{"norma":"RJ/leis-ordinarias/2016/lei-7413-2016-91fa6a2939","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7414-2016-3365d3525e","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7415-2016-9313e2c8ef","altera":{"RJ/leis-ordinarias/2015/lei-7034-2015-e75769b87e":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7419-2016-6093365f77","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
@@ -1805,15 +1808,15 @@
 {"norma":"RJ/leis-ordinarias/2016/lei-7474-2016-2afbcb7cbd","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7475-2016-395abb1a31","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7476-2016-3eec91faf4","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2016/lei-7480-2016-1ad262960f","altera":{"RJ/leis-ordinarias/1994/lei-2230-1994-b5dd0ee985":["Art. 1, Caput"]}}
+{"norma":"RJ/leis-ordinarias/2016/lei-7480-2016-1ad262960f","altera":{"RJ/leis-ordinarias/1994/lei-2230-1994-b5dd0ee985":["Art. 1, Caput","Art. 2"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7481-2016-d9e24df6d3","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7484-2016-49233e9d2c","altera":{"RJ/leis-ordinarias/2006/lei-4892-2006-797b7f8a30":["Art. 1, Parágrafo Único"]}}
-{"norma":"RJ/leis-ordinarias/2016/lei-7486-2016-462d8db7e4","altera":{"RJ/leis-ordinarias/2002/lei-3879-2002-35217b6e92":["Art. 1","Art. 2"]}}
-{"norma":"RJ/leis-ordinarias/2016/lei-7489-2016-7dc0441b14","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
+{"norma":"RJ/leis-ordinarias/2016/lei-7486-2016-462d8db7e4","altera":{"RJ/leis-ordinarias/2002/lei-3879-2002-35217b6e92":["Art. 1","Art. 2","Art. 4"]}}
+{"norma":"RJ/leis-ordinarias/2016/lei-7489-2016-7dc0441b14","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7499-2016-443786d90d","altera":{"RJ/leis-ordinarias/2009/lei-5530-2009-f3cf520580":["Art. 2"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7503-2016-a4eca6e190","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7505-2016-948dffbdd7","altera":{"RJ/leis-ordinarias/2011/lei-6138-2011-6a199912bd":["Art. 7"],"RJ/leis-ordinarias/1997/lei-2804-1997-4ab78b66d0":["Art. 6"]}}
-{"norma":"RJ/leis-ordinarias/2016/lei-7506-2016-6071566a69","altera":{"RJ/leis-ordinarias/2009/lei-5628-2009-76de911502":["Art. 1","Art. 19"]}}
+{"norma":"RJ/leis-ordinarias/2016/lei-7506-2016-6071566a69","altera":{"RJ/leis-ordinarias/2009/lei-5628-2009-76de911502":["Art. 1","Art. 19","Art. 10"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7507-2016-71396658fb","altera":{"RJ/leis-ordinarias/2010/lei-5781-2010-289671a6e6":["Art. 26, Inciso I"]}}
 {"norma":"RJ/leis-ordinarias/2016/lei-7508-2016-75a124ab1b","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 14"]},"acrescenta":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 14, Inciso XXVII","Art. 24, § 11"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7511-2017-74c8c3e426","altera":{"RJ/leis-ordinarias/2007/lei-5101-2007-674aaff783":["Art. 2, § 1","Art. 7"]}}
@@ -1839,7 +1842,7 @@
 {"norma":"RJ/leis-ordinarias/2017/lei-7584-2017-ad1eb2ce86","altera":{"RJ/leis-ordinarias/2015/lei-7011-2015-3b11d6dd23":["Art. 2, § 3","Art. 4, § 5"]},"revoga":{"RJ/leis-ordinarias/2015/lei-7011-2015-3b11d6dd23":["Art. 2, § 2"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7589-2017-240ab57a32","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7591-2017-a98acafea7","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2017/lei-7593-2017-0e409da323","altera":{"RJ/leis-ordinarias/2016/lei-7428-2016-34e6ad2013":["Art. 15"]}}
+{"norma":"RJ/leis-ordinarias/2017/lei-7593-2017-0e409da323","altera":{"RJ/leis-ordinarias/2016/lei-7428-2016-34e6ad2013":["Art. 14","Art. 15"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7602-2017-f192e88cc0","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7605-2017-8881c5584d","altera":{"RJ/leis-ordinarias/2009/lei-5628-2009-76de911502":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7606-2017-e715d24bb9","altera":{"RJ/leis-ordinarias/1999/lei-3189-1999-f1051b4b5f":[]}}
@@ -1897,17 +1900,17 @@
 {"norma":"RJ/leis-ordinarias/2017/lei-7764-2017-cd6849d126","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7771-2017-5f3a74516d","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7775-2017-b44a675103","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2017/lei-7778-2017-be408bde25","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
+{"norma":"RJ/leis-ordinarias/2017/lei-7778-2017-be408bde25","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo Único"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7782-2017-19221bbe7f","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7783-2017-9074dc7530","altera":{"RJ/leis-ordinarias/2016/lei-7202-2016-1f5e98cc9b":[]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7786-2017-fd7bff4167","altera":{"RJ/leis-ordinarias/2015/lei-7174-2015-38c6d405dd":["Art. 8","Art. 26","Art. 27, § 1"]}}
-{"norma":"RJ/leis-ordinarias/2017/lei-7787-2017-114755d9f4","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 21, Inciso II"],"RJ/leis-ordinarias/2002/lei-4056-2002-554072cab7":["Art. 2, Inciso II"]},"acrescenta":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 21, Inciso VII"]}}
+{"norma":"RJ/leis-ordinarias/2017/lei-7787-2017-114755d9f4","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 21, Inciso II","Art. 24","Art. 24, § 10"],"RJ/leis-ordinarias/2002/lei-4056-2002-554072cab7":["Art. 2, Inciso II"]},"acrescenta":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 21, Inciso VII"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7791-2017-70ebc95d60","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7795-2017-274a867b8f","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7802-2017-01e9b4501a","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7805-2017-6e22872cc9","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7815-2017-d352857922","altera":{"RJ/leis-ordinarias/2015/lei-7077-2015-351492e485":["Art. 2"]},"acrescenta":{"RJ/leis-ordinarias/2015/lei-7077-2015-351492e485":["Art. 4-A"]}}
-{"norma":"RJ/leis-ordinarias/2017/lei-7822-2017-da48890d6b","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
+{"norma":"RJ/leis-ordinarias/2017/lei-7822-2017-da48890d6b","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2017/lei-7827-2017-ee0d6439d0","altera":{"RJ/leis-ordinarias/2009/lei-5390-2009-04113e2a7c":[]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7828-2018-70398e6f7c","altera":{"RJ/leis-ordinarias/2006/lei-4705-2006-cb8f7f64b6":[]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7830-2018-e7ec91ae89","altera":{"RJ/leis-ordinarias/2005/lei-4510-2005-3b71428116":["Art. 1"]}}
@@ -1915,14 +1918,14 @@
 {"norma":"RJ/leis-ordinarias/2018/lei-7833-2018-a1f9bc487b","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7834-2018-0e2a0e3d55","altera":{"RJ/leis-ordinarias/2010/lei-5808-2010-2f0f06f44a":[]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7842-2018-947dc1d520","altera":{"RJ/leis-ordinarias/1997/lei-2814-1997-6a34090339":["Art. 1","Art. 2"]}}
-{"norma":"RJ/leis-ordinarias/2018/lei-7845-2018-4f2ef70701","altera":{"RJ/leis-ordinarias/2014/lei-6908-2014-8d7d4f1016":["Art. 5"]}}
+{"norma":"RJ/leis-ordinarias/2018/lei-7845-2018-4f2ef70701","altera":{"RJ/leis-ordinarias/2014/lei-6908-2014-8d7d4f1016":["Art. 5","Art. 39, Caput"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7846-2018-e37edc4f3a","altera":{"RJ/leis-ordinarias/2005/lei-4508-2005-ddf43c9eba":["Art. 3"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7847-2018-8decedc7d0","altera":{"RJ/leis-ordinarias/1996/lei-2621-1996-1b19df357f":[]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7852-2018-579b04b124","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7853-2018-ccc2ad7e5f","altera":{"RJ/leis-ordinarias/2006/lei-4896-2006-b4ce4f9eb6":[]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7854-2018-03e4bc8eb6","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7858-2018-6dca501819","altera":{"RJ/leis-ordinarias/1981/lei-443-1981-b491b877b1":["Art. 11"]}}
-{"norma":"RJ/leis-ordinarias/2018/lei-7861-2018-53cabb885b","altera":{"RJ/leis-ordinarias/2009/lei-5451-2009-d4cb694747":[]}}
+{"norma":"RJ/leis-ordinarias/2018/lei-7861-2018-53cabb885b","altera":{"RJ/leis-ordinarias/2009/lei-5451-2009-d4cb694747":["Art. 1, Caput"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7862-2018-0263973707","altera":{"RJ/leis-ordinarias/2013/lei-6642-2013-5b661b8f01":[]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7864-2018-b41e864802","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo Único"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7868-2018-0273ddd80f","altera":{"RJ/leis-ordinarias/2014/lei-6854-2014-755f1acea9":["Art. 3"]}}
@@ -1941,14 +1944,14 @@
 {"norma":"RJ/leis-ordinarias/2018/lei-7913-2018-0d3811a1c7","altera":{"RJ/leis-ordinarias/2017/lei-7617-2017-be1a9f9a54":["Art. 1, Caput"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7916-2018-01fa4b86e3","altera":{"RJ/leis-ordinarias/1991/lei-1817-1991-0a623d27b4":[],"RJ/leis-ordinarias/1991/lei-1833-1991-e0a18bb78c":["Art. 1, Parágrafo Único"],"RJ/leis-ordinarias/1993/lei-2078-1993-401c1d98da":["Art. 1"],"RJ/leis-ordinarias/1993/lei-2154-1993-4a59cdb774":["Art. 1, Caput"],"RJ/leis-ordinarias/1993/lei-2157-1993-d38d020124":["Art. 1"],"RJ/leis-ordinarias/1995/lei-2440-1995-bf73a7bccd":["Art. 1"],"RJ/leis-ordinarias/1995/lei-2454-1995-ec513d553f":["Art. 1"],"RJ/leis-ordinarias/1995/lei-2476-1995-2b5e76a9b3":["Art. 1"],"RJ/leis-ordinarias/1996/lei-2506-1996-4328fab793":["Art. 2"],"RJ/leis-ordinarias/1996/lei-2515-1996-07867184d8":["Anexo Único"],"RJ/leis-ordinarias/1996/lei-2562-1996-3878c4aaef":["Art. 1"],"RJ/leis-ordinarias/1996/lei-2642-1996-80c5f327a8":["Art. 1"],"RJ/leis-ordinarias/1997/lei-2712-1997-daa404df1c":["Art. 1"],"RJ/leis-ordinarias/1997/lei-2796-1997-b18fb75df2":["Art. 1","Art. 2"],"RJ/leis-ordinarias/1998/lei-2988-1998-54161be646":[],"RJ/leis-ordinarias/1999/lei-3301-1999-dfd4ae56c3":["Art. 1"],"RJ/leis-ordinarias/2000/lei-3357-2000-46e6dc9528":["Art. 1"],"RJ/leis-ordinarias/2002/lei-3796-2002-6c610850dd":["Art. 1"],"RJ/leis-ordinarias/2002/lei-3884-2002-9a6d9ca542":["Art. 1"],"RJ/leis-ordinarias/2003/lei-4085-2003-ffb2df21af":["Art. 1"],"RJ/leis-ordinarias/2003/lei-4223-2003-19744997dc":["Art. 2, Parágrafo Único"],"RJ/leis-ordinarias/2003/lei-4225-2003-21f9a58e6c":["Art. 2"],"RJ/leis-ordinarias/2007/lei-5179-2007-8148d0e289":["Art. 1"],"RJ/leis-ordinarias/2008/lei-5187-2008-e61ea2467f":["Art. 1, Caput"],"RJ/leis-ordinarias/2008/lei-5316-2008-6f2daf26f3":["Art. 2, § 2"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7918-2018-192a9611ad","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2018/lei-7920-2018-8d4bb92c6c","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
+{"norma":"RJ/leis-ordinarias/2018/lei-7920-2018-8d4bb92c6c","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo Único"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7922-2018-f4f3314cef","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2018/lei-7931-2018-ba578e41ad","altera":{"RJ/leis-ordinarias/2006/lei-4734-2006-c30bdd5cf4":[]}}
+{"norma":"RJ/leis-ordinarias/2018/lei-7931-2018-ba578e41ad","altera":{"RJ/leis-ordinarias/2006/lei-4734-2006-c30bdd5cf4":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7938-2018-a6844819c1","altera":{"RJ/leis-ordinarias/1999/lei-3284-1999-979e9340db":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7956-2018-9ab9a26f7c","altera":{"RJ/leis-ordinarias/2011/lei-5891-2011-70a000aa12":["Art. 5"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7965-2018-56135d1bbe","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7967-2018-740f14b144","altera":{"RJ/leis-ordinarias/2006/lei-4710-2006-acc39b5592":["Art. 1"]}}
-{"norma":"RJ/leis-ordinarias/2018/lei-7973-2018-a93c289376","altera":{"RJ/leis-ordinarias/1999/lei-3325-1999-cdca1ff2e6":["Art. 10"]}}
+{"norma":"RJ/leis-ordinarias/2018/lei-7973-2018-a93c289376","altera":{"RJ/leis-ordinarias/1999/lei-3325-1999-cdca1ff2e6":["Art. 10","Art. 14, Parágrafo Único"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7978-2018-24355a4138","altera":{"RJ/leis-ordinarias/2013/lei-6382-2013-1a4c3ab839":["Art. 2"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7982-2018-8e4e3274e1","altera":{"RJ/leis-ordinarias/1996/lei-2657-1996-01cc04eee5":["Art. 14, Inciso XIII"]}}
 {"norma":"RJ/leis-ordinarias/2018/lei-7984-2018-692cbda16c","altera":{"RJ/leis-ordinarias/2015/lei-7013-2015-4fba57d08c":["Art. 2"]}}
@@ -2402,6 +2405,7 @@
 {"norma":"RJ/leis-ordinarias/2022/lei-9541-2022-8b40ff8f89","altera":{"RJ/leis-ordinarias/2014/lei-6908-2014-8d7d4f1016":["Art. 9, § 3"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9542-2022-0c8444cebd","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9546-2022-be293f4b5c","altera":{"RJ/leis-ordinarias/2021/lei-9494-2021-22be21c6ae":[]}}
+{"norma":"RJ/leis-ordinarias/2022/lei-9548-2022-0bd3d1b00f","altera":{"RJ/leis-ordinarias/2001/lei-3724-2001-111871eca0":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9556-2022-a100e41c46","altera":{"RJ/leis-ordinarias/2020/lei-8792-2020-a4df2ef1e4":[],"RJ/leis-ordinarias/2019/lei-8645-2019-5536b8ab9d":["Art. 7"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9557-2022-8c4918747d","altera":{"RJ/leis-ordinarias/2018/lei-8154-2018-5ba9c1a385":["Art. 3"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9561-2022-c86ecc3dd8","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
@@ -2425,7 +2429,7 @@
 {"norma":"RJ/leis-ordinarias/2022/lei-9628-2022-e45f795e8e","altera":{"RJ/leis-ordinarias/2014/lei-6855-2014-3b541f5587":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9630-2022-87c4f7566c","altera":{"RJ/leis-ordinarias/2011/lei-6114-2011-9ac139b43d":[]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9631-2022-e0550debb1","altera":{"RJ/leis-ordinarias/2013/lei-6601-2013-3eb6b6c7b0":[]}}
-{"norma":"RJ/leis-ordinarias/2022/lei-9632-2022-b4b17b6e18","altera":{"RJ/leis-ordinarias/2008/lei-5348-2008-405a075695":["Art. 3"]}}
+{"norma":"RJ/leis-ordinarias/2022/lei-9632-2022-b4b17b6e18","altera":{"RJ/leis-ordinarias/2008/lei-5348-2008-405a075695":["Art. 3"]},"acrescenta":{"RJ/leis-ordinarias/2008/lei-5348-2008-405a075695":["Art. 3, § 4"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9633-2022-660e51f6de","altera":{"RJ/leis-ordinarias/2015/lei-6979-2015-013731123a":["Art. 2"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9640-2022-81fbac03cc","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9641-2022-6bbe022285","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
@@ -2435,7 +2439,7 @@
 {"norma":"RJ/leis-ordinarias/2022/lei-9654-2022-7c5bf74355","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9660-2022-f400bedb7c","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9665-2022-2abc7d0d49","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2022/lei-9666-2022-49dfc2bb33","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
+{"norma":"RJ/leis-ordinarias/2022/lei-9666-2022-49dfc2bb33","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9669-2022-71fb1fca7a","altera":{"RJ/leis-ordinarias/2022/lei-9633-2022-660e51f6de":[],"RJ/leis-ordinarias/2015/lei-6979-2015-013731123a":["Art. 2"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9670-2022-24069a9dce","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9675-2022-ec50464ee0","altera":{"RJ/leis-ordinarias/2018/lei-8142-2018-50d3841fde":[]}}
@@ -2499,7 +2503,7 @@
 {"norma":"RJ/leis-ordinarias/2022/lei-9831-2022-113cd9e66d","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9834-2022-a02e5aa61a","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9838-2022-304b624282","altera":{"RJ/leis-ordinarias/2014/lei-6720-2014-835f36b32b":[]}}
-{"norma":"RJ/leis-ordinarias/2022/lei-9840-2022-f15d8cff69","altera":{"RJ/leis-ordinarias/1990/lei-1650-1990-dfd57eb88e":[],"RJ/leis-ordinarias/2014/lei-6846-2014-d22f1bf76f":["Art. 17, Parágrafo Único","Anexo IV"]}}
+{"norma":"RJ/leis-ordinarias/2022/lei-9840-2022-f15d8cff69","altera":{"RJ/leis-ordinarias/1990/lei-1650-1990-dfd57eb88e":["Art. 4, § 6"],"RJ/leis-ordinarias/2014/lei-6846-2014-d22f1bf76f":["Art. 17, Parágrafo Único","Anexo IV"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9841-2022-f6b76b644e","revoga":{"RJ/leis-ordinarias/1987/lei-1221-1987-68b2c40959":[""]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9845-2022-91042c7cde","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2022/lei-9847-2022-498a046a8f","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
@@ -2583,7 +2587,7 @@
 {"norma":"RJ/leis-ordinarias/2023/lei-10125-2023-054fffdabc","revoga":{"RJ/leis-ordinarias/1996/lei-2524-1996-e4192e66fd":[""]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10132-2023-94222557a2","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10135-2023-7f6f3e3111","acrescenta":{"RJ/leis-ordinarias/2021/lei-9235-2021-8c1923b001":["Art. 1-A"]}}
-{"norma":"RJ/leis-ordinarias/2023/lei-10138-2023-c0ae9e40e6","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
+{"norma":"RJ/leis-ordinarias/2023/lei-10138-2023-c0ae9e40e6","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10144-2023-44da11ad21","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10145-2023-eda6b2a9e2","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10146-2023-56dd741951","altera":{"RJ/leis-ordinarias/2001/lei-3669-2001-7d18a3115d":["Art. 1, Parágrafo Único","Art. 6"],"RJ/leis-ordinarias/2017/lei-7574-2017-0b02e369d3":["Art. 1","Art. 6","Art. 3"]}}
@@ -2594,7 +2598,7 @@
 {"norma":"RJ/leis-ordinarias/2023/lei-10160-2023-b1976f1de8","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10161-2023-b2b9fdc65e","altera":{"RJ/leis-ordinarias/2003/lei-4075-2003-84861473d0":[]},"revoga":{"RJ/leis-ordinarias/2003/lei-4075-2003-84861473d0":["Art. 4"]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10163-2023-6fe35d0332","altera":{"RJ/leis-ordinarias/1987/lei-1125-1987-80b5665975":["Art. 1"],"RJ/leis-ordinarias/1988/lei-1276-1988-9b5561b9de":["Art. 1"],"RJ/leis-ordinarias/1988/lei-1345-1988-1f2113106f":["Art. 1"],"RJ/leis-ordinarias/1995/lei-2413-1995-da44ae0c27":["Art. 5"],"RJ/leis-ordinarias/1996/lei-2592-1996-9a7db8809c":[],"RJ/leis-ordinarias/1997/lei-2695-1997-15d3433769":["Art. 4"],"RJ/leis-ordinarias/2003/lei-4199-2003-b0648efda5":["Art. 2"],"RJ/leis-ordinarias/2007/lei-5153-2007-944dde544a":["Art. 3, Parágrafo Único"],"RJ/leis-ordinarias/2009/lei-5628-2009-76de911502":["Art. 12"],"RJ/leis-ordinarias/2011/lei-6068-2011-6d6d65f855":["Art. 1, § 3"],"RJ/leis-ordinarias/2011/lei-6139-2011-8901a0830a":["Art. 1"],"RJ/leis-ordinarias/2016/lei-7368-2016-5bbc42d913":["Art. 2"],"RJ/leis-ordinarias/2018/lei-7989-2018-b66e1562bf":["Art. 19, § 3"],"RJ/leis-ordinarias/2020/lei-8729-2020-49f9cb6f5a":[]}}
-{"norma":"RJ/leis-ordinarias/2023/lei-10164-2023-947331026a","altera":{"RJ/leis-ordinarias/1986/lei-1060-1986-10190914b8":[]}}
+{"norma":"RJ/leis-ordinarias/2023/lei-10164-2023-947331026a","altera":{"RJ/leis-ordinarias/1986/lei-1060-1986-10190914b8":["Art. 4"]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10165-2023-09ac70df4e","altera":{"RJ/leis-ordinarias/2021/lei-9391-2021-d9c02a56ac":["Art. 5"]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10166-2023-42f0392302","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10167-2023-c93210a7e1","altera":{"RJ/leis-ordinarias/1979/lei-279-1979-c7863de979":["Art. 48, Inciso III"],"RJ/leis-ordinarias/1982/lei-600-1982-a7058b2748":["Art. 1","Art. 3"],"RJ/leis-ordinarias/1982/lei-622-1982-0292329d71":["Art. 1","Art. 2","Art. 6"]}}
@@ -2607,7 +2611,7 @@
 {"norma":"RJ/leis-ordinarias/2023/lei-10178-2023-62773b5842","altera":{"RJ/leis-ordinarias/2011/lei-6081-2011-9722ebe1d8":[]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10184-2023-c613de43af","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10185-2023-2de4342c7a","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2023/lei-10186-2023-797f92709f","altera":{"RJ/leis-ordinarias/2021/lei-9425-2021-15a3b5cbb8":[]}}
+{"norma":"RJ/leis-ordinarias/2023/lei-10186-2023-797f92709f","altera":{"RJ/leis-ordinarias/2021/lei-9425-2021-15a3b5cbb8":["Art. 3"]},"acrescenta":{"RJ/leis-ordinarias/2021/lei-9425-2021-15a3b5cbb8":["Art. 1, § 2"]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10187-2023-5e3012644d","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10188-2023-94aead18ca","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2023/lei-10192-2023-13c92de542","altera":{"RJ/leis-ordinarias/2000/lei-3364-2000-c1434e5a49":["Art. 1","Art. 4","Art. 5"]}}
@@ -2731,6 +2735,7 @@
 {"norma":"RJ/leis-ordinarias/2024/lei-10430-2024-dd659bc248","altera":{"RJ/leis-ordinarias/1995/lei-2398-1995-69f65b8c91":[]}}
 {"norma":"RJ/leis-ordinarias/2024/lei-10431-2024-4a333d9c56","revoga":{"RJ/leis-ordinarias/2021/lei-9510-2021-ebf860a827":[""]}}
 {"norma":"RJ/leis-ordinarias/2024/lei-10432-2024-8e4036d134","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
+{"norma":"RJ/leis-ordinarias/2024/lei-10433-2024-2e72c7894d","revoga":{"RJ/leis-ordinarias/2021/lei-9525-2021-86586190af":[""]}}
 {"norma":"RJ/leis-ordinarias/2024/lei-10434-2024-9a15be63f3","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2024/lei-10438-2024-9d86f8975f","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2024/lei-10441-2024-59aa8f7831","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
@@ -2872,7 +2877,7 @@
 {"norma":"RJ/leis-ordinarias/2025/lei-10783-2025-d419d8e9b3","altera":{"RJ/leis-ordinarias/2003/lei-4129-2003-6e5c4f55bc":[]}}
 {"norma":"RJ/leis-ordinarias/2025/lei-10784-2025-8c1934cf4c","altera":{"RJ/leis-ordinarias/1999/lei-3325-1999-cdca1ff2e6":[]},"acrescenta":{"RJ/leis-ordinarias/1999/lei-3325-1999-cdca1ff2e6":["Art. 10-A"]}}
 {"norma":"RJ/leis-ordinarias/2025/lei-10790-2025-0733d6ff4b","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2025/lei-10791-2025-f4a009d04d","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
+{"norma":"RJ/leis-ordinarias/2025/lei-10791-2025-f4a009d04d","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2025/lei-10794-2025-66f5d79b5d","altera":{"RJ/leis-ordinarias/2011/lei-6036-2011-8527e0717b":[]},"acrescenta":{"RJ/leis-ordinarias/2011/lei-6036-2011-8527e0717b":["Art. 8-B"]}}
 {"norma":"RJ/leis-ordinarias/2025/lei-10799-2025-8184014f4b","altera":{"RJ/leis-ordinarias/2021/lei-9456-2021-b042457bec":["Art. 1"]}}
 {"norma":"RJ/leis-ordinarias/2025/lei-10801-2025-a6979f4fb8","altera":{"RJ/leis-ordinarias/2016/lei-7447-2016-33511b3ef3":[]}}
@@ -2916,7 +2921,7 @@
 {"norma":"RJ/leis-ordinarias/2025/lei-10909-2025-b56314d877","altera":{"RJ/leis-ordinarias/2024/lei-10368-2024-554883abc8":[]}}
 {"norma":"RJ/leis-ordinarias/2025/lei-10910-2025-56c7ae5698","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2025/lei-10911-2025-6b80d87f64","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2025/lei-10912-2025-ee9768a9b6","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":[]}}
+{"norma":"RJ/leis-ordinarias/2025/lei-10912-2025-ee9768a9b6","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2025/lei-10913-2025-4969a9871a","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2025/lei-10929-2025-6f93cba7b2","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2025/lei-10931-2025-888b805d5e","altera":{"RJ/leis-ordinarias/2024/lei-10433-2024-2e72c7894d":["Art. 3, Parágrafo Único"]}}
@@ -2988,7 +2993,7 @@
 {"norma":"RJ/leis-ordinarias/2026/lei-11123-2026-09ca3306eb","altera":{"RJ/leis-ordinarias/2017/lei-7538-2017-4ea3aea2fd":[]}}
 {"norma":"RJ/leis-ordinarias/2026/lei-11125-2026-569ca92277","altera":{"RJ/leis-ordinarias/1988/lei-1340-1988-f9694b1306":[]},"acrescenta":{"RJ/leis-ordinarias/1988/lei-1340-1988-f9694b1306":["Art. 2, § 2"]}}
 {"norma":"RJ/leis-ordinarias/2026/lei-11126-2026-513a56c7f9","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
-{"norma":"RJ/leis-ordinarias/2026/lei-11127-2026-854e01ed76","altera":{"RJ/leis-ordinarias/2002/lei-3885-2002-90b6e8f969":[]}}
+{"norma":"RJ/leis-ordinarias/2026/lei-11127-2026-854e01ed76","altera":{"RJ/leis-ordinarias/2002/lei-3885-2002-90b6e8f969":["Art. 1, Inciso VII"]}}
 {"norma":"RJ/leis-ordinarias/2026/lei-11134-2026-264fb339d7","altera":{"RJ/leis-ordinarias/2013/lei-6418-2013-0d2d7302eb":[]}}
 {"norma":"RJ/leis-ordinarias/2026/lei-11136-2026-a1cd84deea","altera":{"RJ/leis-ordinarias/2010/lei-5645-2010-53ff854edd":["Anexo"]}}
 {"norma":"RJ/leis-ordinarias/2026/lei-11140-2026-34aec7e2c7","altera":{"RJ/leis-ordinarias/2011/lei-6036-2011-8527e0717b":[]},"acrescenta":{"RJ/leis-ordinarias/2011/lei-6036-2011-8527e0717b":["Art. 8-A"]}}

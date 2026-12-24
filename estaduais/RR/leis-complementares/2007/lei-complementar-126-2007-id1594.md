@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ff J
 
-''Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR 126 DE 29 DE NOVEMBRO DE 2007
 
 "Altera os artigos 6°, parágrafo único; 7°,
@@ -42,10 +40,6 @@ Art 1° O art. 6®, da Lei Complementar n° 051, de 28 de dezembro de 2001, pass
 Art 3° Os §§ 1° e 2®, do artigo 8°, da Lei Complementar n® 051, de 28 de dezembro de 2001, passam a vigorar com a seguinte redação:
 
 "Art. 8° § r Os Subtenentes PM integrantes do Quadro de Praças Policiais Militar (QPPM), os Subtenentes PM integrantes do Quadro de Praças Policiais Militares Músicos (QPPMM), os 2® Tenentes PM e os 1® Tenentes PM integrantes do Quadro de Ofíciais de Administração (QOAPM) e os 2® Tenentes PM do Quadro de Ofíciais Músicos Policiais Militares (QOMPM), após completarem vinte e nove anos e seis meses de serviço, computado o tempo para a inatividade, serão, mediante requerimento do interessado, promovidos ao pos^ imediatamente superior, de acordo com a disponibilidade de vagas, desde que U concluído, com aproveitamento, o Curso de Habilitação de Ofíciais (CHO). (NR)
-
-Praça do Centro Cívico s/n®• CEP: 69.301-380 • Boa Vista-RR PABX: 0\*\*(95) 623-1410 • Fax; 0\*\*(95) 623-2344/623-9945 r.o Di&ao CUcuí
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 §2®VETADO
 

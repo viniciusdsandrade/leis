@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, p<tr0 os d~vidos fins, que es~a
+LEI Nº 9.432, DE 20 DE JULHO DE 2011.
 
-LEI foi publicada no DOL,
-
-N•• ~J;t.:·Ll~f ~ a '!'f . ~ . \_\_ ( \_ f<l:Ql......>I\_'õ':L••.• . , Gerência Executlve de :.taghslro da Ato:> e LeglslaçAo da Casa Civil do Governador
-
-ESTADO DA PARAIBA ASSEMBL~IA LEGISLATIVA Casa de Epitádo Pessoa
-
-LEI N° 9.432, DE 20 DE JULHO DE 2011 AUTORIA: DEPUTADO GERVÁSIO MAIA
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
 Dispõe sobre o tempo de espera para atendimento em hospitais e clinicas particulares, e dá outras providências.
 

@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 02/07/2024, 23:08 SEI/GRR - 13496855 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.000, DE 2 DE JULHO DE 2024.
 
 Institui a "Semana Estadual de Prevenção, Orientação e Combate ao Retinoblastoma" no Calendário Oficial de Eventos do Estado de Roraima.
@@ -51,10 +47,6 @@ Formações sobre o reinoblastoma, a partir de variadas modalidades de dieta ben
 
 Palácio Senador Hélio Campos/RR, 2 de julho de 2024.
 
-(assinatura eletrônica)
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875125&infra\_sistem... 1/2
-
 | 021072024, 23:08 | SEI/GRR - 13496855 - Lei Ordinária |
 |---|---|
 |  | ANTONIO DENARIUM |
@@ -63,9 +55,3 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 |  | Roraima, em 02/07/2024, às 22:08, conforme Art. 5°, XIII, "'", do Decreto N° 27.971- |
 | assinatura |  |
 | eletronica E/2019. |  |
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 13453794 e o código CRC A37859E4.
-
-13101.0001487/2024.82 13496855v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875125&infra\_sistem... 2/2

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esla
+LEI Nº 9.413, DE 12 DE JULHO DE 2011.
 
-LEi foi publicad[~ no DOE, Nesta ~ZJLQX\_JJ.4- ---"~l3.--~~~ ~e::\_" Gerência Executiva Lle H-c~·;nro de 1\1os e Legisiaç,ão d;:i Casél Civil do Gc•;ornador
-
-LEI Nº 9;;413 , DE 12 DE julho DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Cria o Comitê Estadual para a Prevenção e Combate à Tortura na Paraíba - CEPCT/PB e o Mecanismo Estadual de e Prevenção Combate à Tortura na Paraíba - MEPCT/PB, e dá outras providências.
 

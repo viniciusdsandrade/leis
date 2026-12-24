@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 i-\\_ -'-.A-\
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1067 DE 4 DE JULHO DE 2016.
 
 Institui a Semana do Autismo, no âmbito do estado de Roraima, e dá outras providências.
@@ -40,5 +38,3 @@ ELTtrAMPO^ Governadora do Estado /fle Roraima
 1"
 
 •o -•:•
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabineie (agabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932

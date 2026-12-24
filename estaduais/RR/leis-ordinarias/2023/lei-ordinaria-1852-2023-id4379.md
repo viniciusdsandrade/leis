@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.852, DE 21 DE AGOSTO DE 2023. Dispõe sobre isenção de taxa de inscrição em concurso público e processo seletivo no âmbito do Estado de Roraima para as vítimas de violência doméstica.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -25,6 +23,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do E
 
 I - concurso público para a investidura de cargo ou emprego público; - processo seletivo para contratação de pessoal por tempo determinado.
 
-**Art. 2°** Esta Lei entrará em vigor na data da sua publicação. Palácio Senador Hélio Campos/RR, 21 de agosto de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 21/08/2023, às assinatura eletronica 11:29, conforme Art. 5º, XIII, 'b", do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 9694387 e o código CRC F6751D1D. 13101.0002388/2023.37 9785572v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9785572 SEl 13101.0002388/2023.37 / pg. 1
+**Art. 2°** Esta Lei entrará em vigor na data da sua publicação. Palácio Senador Hélio Campos/RR, 21 de agosto de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 21/08/2023, às assinatura eletronica 11:29, conforme Art. 5º, XIII, 'b", do Decreto Nº 27.971-E/2019. 13101.0002388/2023.37 9785572v3

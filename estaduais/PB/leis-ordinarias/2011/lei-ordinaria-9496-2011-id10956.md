@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.496, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, No.taData. :2 ~iJ\_0.:--.L§-(l!J (/" r' ,/' / x....:7O"v,.{/\,,'~......\o<'..Q..,.\_ Gerêocia Execullva de Registro de Ato;-, a L9$lislaçâo dõl Caga Civil do Governador
-
-ESTADO DA PARAIBA
-
-LEI N° 9.496 ,DE 27 DE outubro DE 2011 AUTORIA: DEPUTADA LÉA TOSCANO
+AUTORIA: DEPUTADA LÉA TOSCANO
 
 Dispõe sobre a implantação ao longo das rodovias estaduais de sinalização iudicativa de atrativos e equipamentos turísticos, bem como de infraestrutura de apoio ao turista, destinada à oríentação de seus usuáríos quanto aos locais de interesse turístico e dá outras providências.
 

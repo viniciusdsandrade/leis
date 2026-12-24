@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros\*'
-
 LEI N° 444 DE 07 DE JUNHO DE 2004
 
 Dispõe sobre o pagamento do 13° salário do servidor público estadual no mês do aniversário e dá outras providências.

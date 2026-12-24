@@ -33,8 +33,6 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apr
 
 . AH. 4° Identificados os proprietários das linhas telefônicas, na forma prevista no \*ligo anterior, serão enviados os respectivos relatórios aos órgãos competentes que, no seu glister constitucional, adotarão as medidas cabíveis, inclusive a lavratura do auto de infração.
 
-Praça do Centro Cívico s/n2 - CEP: 69.301-380 - Boa Vista-RR — Brasil
-
 GOVERNO DE RORAIMA
 
 **Art. 5°** A multa prevista no artigo 1° desta Lei será de R$ 1.000,00 (mil reais) para cada trote realizado, duplicando-se o valor em caso de reincidência.
@@ -46,5 +44,3 @@ GOVERNO DE RORAIMA
 Palácio Senador Hélio Campos/RR, 10 de maio de 2017.
 
 AM OS Governadora do Estad de Roraima
-
-Praça do Centro Cívico s/n9 - CEP: 69.301-380 - Boa Vista-RR — Brasil

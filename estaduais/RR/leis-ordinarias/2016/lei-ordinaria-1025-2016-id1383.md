@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ^^^JL^à
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 1025 DE 12 DE JANEIRO DE 2016.
 
 Dispõe sobre a uniformização do procedimento administrativo para constituição de crédito não tributário do Estado de Roraima, de suas Autarquias e Fundações Públicas e dá outras providências.
@@ -83,8 +81,6 @@ a %f Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301
 
 \ --^-^/Zi\
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 inscrição em Dívida Ativa e, quando for o caso, cobrança judicial.
 
 **Art. 5o** A impugnação apresentada pelo devedor ou responsável deverá ser apreciada no prazo de 30 (trinta) dias, em decisão fundamentada da autoridade imediatamente superior a que constituiu o crédito.
@@ -102,10 +98,6 @@ inscrição em Dívida Ativa e, quando for o caso, cobrança judicial.
 **Art. 9o** Decorrido o prazo previsto no artigo anterior sem o pagamento do débito, a autoridade competente deverá observar o procedimento previsto no artigo 4° desta Lei.
 
 **Art. 10.** Os créditos não tributários apurados mediante procedimentos previstos em legislação específica serão encaminhados, após o decurso do prazo para pagamento, à Procuradoria-
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil ,.•;. v. r; ;, E-mail.: gabinete («ygabgov.rr.gov.br ooPOVO Fone/Fax: (95) 21217930 / 21217932 -RC RAIMA —
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 Geral do Estado para inscrição em Dívida Ativa e, quando for o caso, cobrança judicial.
 
@@ -127,10 +119,6 @@ Geral do Estado para inscrição em Dívida Ativa e, quando for o caso, cobranç
 
 <ÍS-
 
-Praça do Centro Cívico s/n" - CEP: 69.301 -380 - Boa Vista-RR - Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 forma do artigo 13 desta Lei.
 
 **Art. 15.** O parcelamento previsto no artigo anterior deverá ser requerido junto à Procuradoria da Dívida Ativa, em formulário próprio.
@@ -149,16 +137,10 @@ forma do artigo 13 desta Lei.
 
 **Art. 18.** Esta Lei entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (r/jgabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 ,\ /
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 19.** Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos/RR, 12 de janeiro de 2016.
 
 \_ iüECY-eÁMPOS Governadora do Estado de Roraima
-
-Praça do Centro Cívico s/n" - CEP: 69.301-3S0 - Boa Visla-RR - Brasil GOVERNO E-mail.: gabinete fjí/gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 - GC»A -A -

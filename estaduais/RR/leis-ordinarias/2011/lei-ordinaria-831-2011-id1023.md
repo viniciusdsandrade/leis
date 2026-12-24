@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 .
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 831 DE 6 DE DEZEMBRO DE 2011.
 
 "Altera dispositivos da lei n" 392, de 14 de agosto de 2003, e dá outras providências."

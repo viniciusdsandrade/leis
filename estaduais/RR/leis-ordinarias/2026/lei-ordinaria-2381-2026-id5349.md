@@ -37,14 +37,8 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 Palácio Senador Hélio Campos/RR, 13 de maio de 2026.
 
-(assinatura eletrônica)
-
 FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino
 
 sei. Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do
 
 Estado de Roraima, em 13/05/2026, às 19:43, conforme Art. 5°, XIII, "b", do Decreto N° a naura eletrônica 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.u.gov.br/autenticar informando o código verificador 22304086 e o código CRC 8D0898B8.
-
-13101.0001154/2026.15 22438756v2

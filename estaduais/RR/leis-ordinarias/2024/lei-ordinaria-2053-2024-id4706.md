@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.053, DE 16 DE SETEMBRO DE 2024.
 
 Estabelece diretrizes gerais para o combate à violência contra mulher em ambiente escolar no estado de Roraima
@@ -47,8 +43,6 @@ V - recursos de proteção à vítima e garantia de distância entre ela e seu v
 
 **Art. 3º** Para fins do disposto no inciso III do artigo 2°, poderão as instituições de ensino escolar estadual, sem prejuízo de outras, implementar as seguintes ações:
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937937&infra\_sistem... 1/2
-
 I - obrigatoriedade da participação de membro representante de Centro, Diretório ou Grêmio Acadêmico no referido órgão;
 
 II - proibição da participação de discente, docente ou funcionário acusado ou cuja relação com a vítima seja de proximidade;
@@ -68,9 +62,3 @@ Palácio Senador Hélio Campos/RR, 16 de setembro de 2024.
 Governador do Estado de Roraima
 
 sei! a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 16/09/2021, às 19:56, conforme Art. 5", XIII, "b", do Decreto N° 27.971- letrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 14406092 e o código CRC A5E5256A.
-
-13101.0002201/2024.86 14478610v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937937&infra\_sistem. 2/2

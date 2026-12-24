@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN°585 DE 09 DE ABRIL DE 2007.
 
 "Altera a Lei n° 576, de 29 de g dezembro de 2006, que dispõe sobre a § doação de imóvel público à Caixa J Econômica Federal". §
@@ -38,5 +36,3 @@ Art Io O artigo 2o da Lei n° 576, de 29 de dezembro de 2006, passa a vigorar co
 **Art. 3°** Revogam-se as disposições em contrário
 
 Palácio Senador Hélio Campos/RR, 09 de ABRIL de 2007.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)3623-1410 • Fax: 0\*\*(95)3623-2344/3623-9945 -3/4/200712584)6

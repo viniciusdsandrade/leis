@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10948"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10948/10948_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.727, de 01 de junho de 2012
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesta Data, 021 05/ 2015 Lera ... dúcia vá
-
-ASSEMBLÉIA LEGISLATIViSiação da Casa Civil do Governador
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.727 DE01 DE JUNHO DE 2012
+LEI Nº 9.727, DE 1º DE JUNHO DE 2012.
 
 AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
 

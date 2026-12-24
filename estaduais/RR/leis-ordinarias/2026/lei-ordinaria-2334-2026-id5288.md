@@ -38,5 +38,3 @@ Palácio Senador Hélio Campos/RR, 2 de março de 2026
 Documentoassinadoeles'onicamentepor Antonio Denarium, Governadotr do Estado de Roraima, em 02/03/2026, às 20:52, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019
 
 A autenticidade do documento pode ser conferida no endereço]lülls;#se!.ugav:br1]aulel3J;icuinfomlando o código verificador 21]23815 e o código CRC68FDBOE6.
-
-13101.0000299/2026.07 21352922v2

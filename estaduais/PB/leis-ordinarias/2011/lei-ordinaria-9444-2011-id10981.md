@@ -15,17 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-eerlilico, para os devidos fins, que esta
+LEI Nº 9.444, DE 03 DE OUTUBRO DE 2011.
 
-;
-
-LEI foi pUblicada no De,!?"
-
-N•••a Da·· Z ( n<·2+!f! CXOlc ~ r 0\ Gerência Executiva de Registro d"ti'Atô~~a- Leglalaçlo d. Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.444 ,DE 03 DE OUTUBRO DE 2011 AITTORIA: DEPUTADO HERVÁZ.IO BEZ.ERRA
+AITTORIA: DEPUTADO HERVÁZ.IO BEZ.ERRA
 
 Reconhece de Utilidade Pública a Associação dos Moradores e Amigos do Bairro João Paulo 11, localizada uo Município de João Pessoa, neste Estado.
 

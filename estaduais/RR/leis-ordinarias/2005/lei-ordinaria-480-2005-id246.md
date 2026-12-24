@@ -79,8 +79,6 @@ X-agarantia de condições para realização do trabalho pedagógicAcoletivo.
 
 ###### Subseção I Disposições Gerais
 
-Praça do Centro Cívico s/n° •CEP: 69.301-3B0 •Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 L«x\*c6a -2VIO003 15íaS9
-
 **Art. 8o** A Carreira do Magistério Público Estadual é integrada pelo cargo de provimento efetivo de professor, PEB - Professor da Educação Básica e pelo cargo de Assistente Educacional. §Io Ocargo único de Professor da Educação Básica - PEB eestá distribuído em cinco níveis:
 
 a) PEB I - Professor da Educação Básica com Formação em nível médio, na modalidade Normal - Magistério;
@@ -111,8 +109,6 @@ Art 9o ACarreira do Magistério Público Estadual abrange a Educação Básica, 
 
 I - Assistente Educacional - na Educação Básica, com atüafcão na educação infantil, ensino fundamental eensino médio, esse profissional deverá tejycomo formação mínima o Ensino Médio;
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 •Fax: 0\*\*(95) 623-2344/623-9945 ' i -2<Í1(20051148SJ>
-
 II - PEB I - na Educação Básica, com atuação na educação infantil e séries iniciais do ensino fundamental, tendo como formação mínima à obtida em nível médio, na modalidade Normal Magistério; e
 
 III - PEB II - na Educação Básica, o profissional de educação deverá ter formação em nível superior em curso de Licenciatura Plena em Pedagogia ou Curso Normal Superior com atuação na Educação Infantil e no Ensino Fundamental ou formação em curso superior com Licenciatura Plena, nos termos da legislação vigente, com atuação nas series finais do EnsinoFundamental e EnsinoMédio.
@@ -140,8 +136,6 @@ II - experiência de, no mínimo, três anos de docência.
 §3o Onúmero de cargos preenchidos na Carreira do Magistério Público Estadual em cada área de formação, deverá ser divulgado anualmente, através do Díário/Oficial do Estado.
 
 §4o Onúmero de cargos previstos para aCarreira do Magistériáfrúblico Estadual, de acordo com cada área de formação, éoconstante dos Anexos VeVI díjstajLei.
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0"(95)623-1410 •Fax: 0\*\*(95) 623-2344/623-9945 Uatcb -24/IO00S 1SMJS
 
 **Art. 15.** Os níveis, referentes àhabilitação do titular do cargo de Assistente Educacional, são:
 
@@ -177,8 +171,6 @@ I - a média aritmética das avaliações aniais d< desempenho, valendo 30 ponto
 
 II - a pontuação da qualificação 30pontos; m - aavaliação de conhecimentos, valendo 30l pdntos; e
 
-Praça do Centro CMco s/n° •CEP: 69.301-380 •Boa Vista-RI^- Brasil PABX: 0"(95)623-1410 •Fax: 0"(95) 623-2344/623-9945 Ixxtcta -3V1G0051SS8Í»
-
 IV - otempo de serviço de efetivo exercício no cargo, valendo 10 pontos.
 
 § 7o Asoma dos fatores para promoção do integrante da Carreira do Magistério Público Estadual será de no mínimo setenta pontos.
@@ -202,8 +194,6 @@ Art 19. O ingresso na carreira, mediante concurso público de provas e títulos,
 **Art. 20.** Aprogressão vertical, para efeito desta Lei, éaelevação do profissional do magistério PEB II em nível da carreira superior ao que se encontra, mediante titulação, e depois de cumprido oestagio probatório condicionada aexistência de vagas. 8Io Os certificados de Pós-graduação lato sensu estricto sensu só serão considerados, para efeito de progressão na carreira do profissional do magistério, se obtidos em cursos çu programas vinculados àárea de educação em Instituição de Ensino Superior credenciada pelo MEC. 8VOprofessor com Licenciatura Plena que concluir Curso de Pós-graduação lato sensu exclusivamente na área de educação, passará, através de comprovação para acasse A do nível III ou, caso já esteja nesta ou em classe superior, passará para uma classe postenor a que seencontra. /^~\ 83o Oprofessor com Licenciatura Plena que concluir Curso de Pós-graduação stricto sensu - mestrado, exclusivamente na área de educação, passará, através dé comprovação, para a classe inicial do nível IV ou, caso já esteja nesta ou em classe superior, passara para uma classe posterior a que se encontra. ( /
 
 §4o Oprofessor com Licenciatura Plena que concluir Doutorado, exclusivamente na área de educação, passará, através de comprovação, para aclasse inímLdo nível Vou, caso ja esteja nesta ou em classe superior, passará para uma classe posterior a\*—ie se »- encontra. —/•««\*«• s
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945 Uoifetia • 2\*1(2005 16 Sfl 60
 
 \^- A-
 
@@ -235,8 +225,6 @@ V - não ter se afastado do exercício do cargo, contínua eu cumulativamente, p
 
 **Art. 26.** O professor beneficiário da licença para qualificação;profissional deverá prestar serviços ao Sistema Estadual de Educação pelo tempo eqüivalerão do afastamento concedido para freqüentar o curso.
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 •Fax: 0"(95) 623-2344/623-9945 luxfc&i -HIVXOS 1568Í0
-
 **Parágrafo único.** Onão cumprimento da contraprestação de serviços assumidos pelo professor implicará no ressarcimento aos cofres\_ públicos da importância equivalente ao período em que não houve a referida contraprestação.
 
 **Art. 27.** Alicença para qualificação profissional somente será concedida quando não houver prejuízo para ofuncionamento do Sistema Estadual de Educação.
@@ -262,8 +250,6 @@ II- vinte horas semanais com vencimentos proporcionais. 8\° Ajornada de trabalh
 **Art. 30.** Aremuneração do professor e do assistente^ucacional corresponde ao vencimento básico relativo à classe eao nível de habilitação/em lue se encontre, acrescido das vantagens pecuniárias a que se fizer jus. §Io Considera-se vencimento básico da Carreira ofixado para aclasse inicial, no nível mínimo dehabilitação. \ /
 
 §2o Aremuneração de que trata ocaput deste artigo cortsà das tabelas apresentadas nos Anexos III e IV, parte integrante desta Lei. \*
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0"(95)623-1410 • Fax: 0~(95) 623-2344/623-9945 Luxfefea -24/1(2006 144850
 
 SUBSEÇÃO n Dos vantagens
 
@@ -299,8 +285,6 @@ I - ajuda de custo;
 
 II - diárias; e
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 -11/3300317:14:15
-
 ITJ - transporte.
 
 Seção Vn Das Férias
@@ -329,8 +313,6 @@ V-tratar-se de liberação, de no máximo dois por enfidW para oexercício de ma
 
 §4o Para obter acessão não énecessário que as condições pjjjvistas nos incisos IaV sejam cumulativas.
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 •Fax: 0"(95) 623-2344/623-9945 Laoáeta -2\*1/2005 ISÍfl»
-
 ##### Seção IX Da Comissão de Gestão do Plano de Carreira
 
 **Art. 39.** Éinstituída aComissão de Gestão do Plano de Carreira do Magistério Público Estadual em caráter permanente com a finalidade de orientar sua implantação, implementação, operacionalização, monitoramento eavaliação do Plano de Carreira.
@@ -348,8 +330,6 @@ I-férias de quarenta ecinco dias, se no efetivo extercícioíde regência; e
 II - trinta dias nas demais funções.
 
 §6o Os servidores enquadrados passarão aperceber anova fdjnuneração apartir de 1 dejaneirode2005.
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa vlsta-RR - Brasil PABX: 0"(95) 623-1410 •Fax: 0~(95) 623-2344/623-9945 . „^„- -24/1C00S ISÍSi»
 
 § 7o Os professores com licenciatura curta serão enquadrados como PEB II B, desde que comprovem sua formação através de processo na Comissão de Gestão do Magistério Público Estadual - C. G. M.
 
@@ -378,8 +358,6 @@ títulos, conforme exigência Constitucional.
 I-classe A-1,00;
 
 II - classe B - 1,07;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945 Lio&cttl • 1V2S0OS 17:1639
 
 III - classe C- 1,14;
 
@@ -431,8 +409,6 @@ Praça doCentro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil HA PA
 
 -.»</-••
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 **Art. 51.** As disposições desta Lei aplicam-se no que não for peculiar da carreira por ela instituída, aos integrantes do Magistério Público Estadual nela não incluídos.
 
 **Art. 52.** As despesas decorrentes da aplicação desta Lei correrão àconta dos recursos consignados em orçamento do Poder Executivo.
@@ -460,8 +436,6 @@ Praça doCentro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil HA PA
 **Art. 60.** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 61.** Revogam-se as disposições em contrário, especialmente, aLei n° 321, de 31 de dezembro de 2001. j / Palácio Senador Hélip-eãmpto/RRr-- \ de / / de 2005.
-
-Praça do Centro Cívico s/n° •CEP: 69.301^380 •Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 62 J-2344/623-9945 -2\*1/2005 15Í3Í9
 
 ANEXO DA LEI N°480 DE 15 DE FEVEREIRO DE 2005.
 
@@ -505,8 +479,6 @@ ATRD3UIÇÕES
 
 Assistente Educacional é o titular do cargo da Carreira do Magistério Público Estadual, responsável pela execução eauxílio de tarefas relacionadas ao apoio dos professores e alunos. 1. Auxiliar nas tarefas relacionadas ao apoio dos professores e alunos: 1.1. participar da elaboração da Proposta Político Pedagógica da Escola; 1.2. elaborar e cumprir plano de trabalho segundo a Proposta Político Pedagógica da Escola; 1.3. zelar pela disciplina dos alunos; 1.4. zelar pela organização e limpeza da escola, contribuindo na educação dos alunos; 1.5. zelar pelo cumprimento dos dias letivos e horas-aula estabelecidos; 1.6. participar integralmente das atividadesjia escola, visando a melhoria da qualidade educacional e sua qualificação profissional; 1.7. colaborar com as atividades de articularão da escola com as famílias e a comunidade; e 1.8. desincumbir-se das demais tapé^a/índispensáveis ao atendimento dos fins educacionais da escola.
 
-Praça do CentroCívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 Uodoétl -24/1/2006 1548.59
-
 ANEXO DA LEI N° 480 DE 15 DE FEVEREIRO DE 2005.
 
 ANEXO III PROFESSOR DA EDUCAÇÃO BÁSICA CONTRATO DE 30 HORAS
@@ -520,8 +492,6 @@ EDUCAÇÃO BÁSICA 2.999,80 3.163,86 PEB
 4.499,71 4.745,79
 
 6.380,45 6.749,56 7.118,68
-
-Praça do Centro Cívico s/n°• CEP: 69.301-380 • BoaVista-RR - Brasil PABX: 0\*\*í95) 623-1410 • Fax: 0\*\*{95) 623-2344/623-9945 .2«1f2Õ0S 154849
 
 ANEXO DA LEI N° 480 DE 15 DE FEVEREIRO DE 2005. CONTRATO E JORNADA DE TRABALHO PROFESSOR DA EDUCAÇÃO BÁSICA SALA DE AULA HORA ATIVIDADE CONTRATO
 
@@ -539,8 +509,6 @@ AEDI 850,34 ASSISTENTE EDUCACIONAL
 
 AED AED II 1.275.51
 
-Praça do CentroCívico s/n°• CEP: 69.301-380 • BoaVista-RR - Brasil PABX: 0\*\*{95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 LoodoOa .2\*10003154849
-
 ANEXO DA LEI N°480 DE 15 DE FEVEREIRO DE 2005.
 
 ANEXO V PROFESSOR DA EDUCAÇÃO BÁSICA CONTRATO DE 30 HORAS
@@ -556,8 +524,6 @@ PROFESSOR PEB III 1.500 1.000 950 900 850"" \ 680 DA EDUCAÇÃO BÁSICA PEB PEB 
 PEBV 1.200 1.000 950 900
 
 -k- ' 680
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945 tudcéá -24/1Í200S 154850
 
 pjpwv
 
@@ -583,8 +549,6 @@ Assistente de Alunos
 
 TOTAL
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil JMA PABX: 0\*\*(95) 623-1410 • Fax: 0M(95) 623-2344/623-9945 IDIHBÍÍ laodoK, .24100051S485S
-
 \*\*l-
 
 GOVERNO DERORAIMA
@@ -598,5 +562,3 @@ CÓDIGO CARGO ÚNICO
 AEDI ASSISTENTE EDUCACIONAL
 
 AED AEDn
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0"(95)623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 • 24IÍI2006 153&SS

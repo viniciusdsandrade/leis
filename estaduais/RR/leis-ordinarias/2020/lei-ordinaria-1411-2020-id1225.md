@@ -39,8 +39,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
 **Art. 5°** O disposto nos artigos 1°, 2° e 3º aplica-se também aos serviços de transporte individual e coletivo, público e privado, de passageiros no âmbito do estado de Roraima, excluídos aqueles serviços de competência federal.
 
-Praça do Centro Cívico. 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 "Amazônia: Patrimônio dos Brasileiros"\* SSEMBLEL
@@ -56,5 +54,3 @@ Palácio Antônio Augusto Martins, 3 de junho de 2020.
 Deputado Estadual JALSER RENIER
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Civico. 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623

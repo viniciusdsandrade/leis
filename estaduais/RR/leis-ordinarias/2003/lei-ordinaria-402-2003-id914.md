@@ -43,8 +43,6 @@ II - ser aluno regulamente matriculado em escola de rede publicas estadual, curs
 
 GABINETE DO GOVERNADOR „-„„,„„„ Palácio Senador Hélio Campos - Praça doCentro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.3DI-3SU „. Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 OOVHMOOf boeajma Ldrv . 2 - 09/10/03 17:26:00 CuiaattJo Jeootíê
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Art. 6o** Oparticipante do programa será automaticamente desligado por ato do Diretor Presidente do DETRAN - RR, quando:
 
 I - completar 18 (dezoito) anos deidade;

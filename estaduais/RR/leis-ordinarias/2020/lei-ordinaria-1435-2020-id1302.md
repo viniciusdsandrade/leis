@@ -19,10 +19,6 @@ baixado_em: 2026-10-13
 
 :
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN° 1 435 DE 2 OUTUBRO DE 2020.
 
 "Dispõe sobre a Isenção de ICMS nas operações de Doação aos Órgãos da Justiça Eleitoral de produtos e materiais de combate e prevenção a Covid-19 durante a realização das Eleições Municipais de 2020."
@@ -55,13 +51,7 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 eletronica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0724323 e o código CRC DBF3A78F.
-
-22101.003005/2020.41 0724323v5
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=835145&infra\_sistema=... 1/1 02/10/2020 SEI/GRR - 0724589 - Anexo
-
-Governo do Estado de Roraima Casa Civil do Estado de Roraima "Amazônia: patrimônio dos brasileiros"
+1/1 02/10/2020 SEI/GRR - 0724589 - Anexo
 
 ANEXO ÚNICO
 
@@ -110,9 +100,3 @@ II. Propilenoglicol em conformidade com a Nomenclatura Comum do Mercosul 2905.32
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em assinatura 02/10/2020, às 13:24, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
 eletronica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 0724589 e o código CRC 26F847C0.
-
-22101.003005/2020.41 0724589v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=835449&infra\_sistema=... 1/1

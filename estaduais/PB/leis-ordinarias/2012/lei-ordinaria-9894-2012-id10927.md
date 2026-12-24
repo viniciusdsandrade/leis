@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEl foi pubicada no DOE. Masta Data, 07:1: /01.20/2 (ora dúcio cár Sorôncia Executiva da Registro 00 ais e Lecislação da Cara Civil do Governaso
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.894 , DE 05 DE OUTUBRO DE 2012
+LEI Nº 9.894, DE 05 DE OUTUBRO DE 2012.
 
 AUTORIA: DEPUTADO ASSIS QUINTANS
 

@@ -45,6 +45,24 @@ def de_pe(pagina):
                              for x, y, largura, altura, *resto in pagina[k]] for k in "tdsr" if pagina.get(k)}}
 
 
+# o carimbo que a Casa Civil da Paraíba põe ao lado do brasão: "Certifico, para os devidos fins que esta LEI foi publicada no DOE. Nesta Data,
+# 02/12/2026. Vera Lúcia Sá. Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador"
+CERTIDAO = re.compile(r"(?i)certifico, p.ra os |\bfoi publicad[ao] n[oa] ?D|executiva de registro|\bda casa civil d[oe] gov")
+
+
+def sem_certidao(pagina):
+    """A primeira página sem o carimbo de publicação do canto de cima, à direita. As duas frases dele provam que é o carimbo e dizem até onde vai: a
+    epígrafe, que às vezes começa na altura em que ele termina, fica."""
+    def do_carimbo(linhas):
+        return [linha for linha in linhas or () if linha[0] > 0.5 and linha[1] < 0.3 and CERTIDAO.search(linha[6])]
+    marcas = {leitor: do_carimbo((pagina or {}).get(leitor)) for leitor in "td"}
+    if max(map(len, marcas.values())) < 2:
+        return pagina
+    achadas = [linha for linhas in marcas.values() for linha in linhas]
+    esquerda, fim = min(linha[0] for linha in achadas) - 0.08, max(linha[1] + linha[3] for linha in achadas)
+    return {**pagina, **{k: [linha for linha in pagina[k] if linha[0] < esquerda or linha[1] + linha[3] / 2 > fim] for k in "tdsr" if pagina.get(k)}}
+
+
 ROTULO_DE_ARTIGO = re.compile(r"\W{0,2}Art(?:igo|\.)?\s*(\d+)", re.I)
 
 

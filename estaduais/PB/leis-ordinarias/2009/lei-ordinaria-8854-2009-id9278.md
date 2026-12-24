@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-¿tico, para os devidos fins, san se.3 El foi publicada no DOE neste Data el/07 109
-
-Gerência Executiva de Registro de Atos e Lenolação da Casa Civit do Governador
-
-LEIN" 8.854 , DE 30 DE JUNHO DE 2009
+LEI Nº 8.854, DE 30 DE JUNHO DE 2009.
 
 AUTORIA: PODER EXECUTIVO
 

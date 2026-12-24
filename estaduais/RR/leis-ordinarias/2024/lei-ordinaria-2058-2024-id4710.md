@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.058, DE 26 DE SETEMBRO DE 2024.
 
 Dispõe sobre a Revisão Geral Anual, no Exercício de 2024, para as remunerações, salários, subsídios, proventos e pensões dos servidores, civis e militares, ativos, inativos e pensionistas da Administração Direta, Autárquica Fundacional do Poder Executivo do Estado de Roraima, e dá outras providências.
@@ -46,9 +42,3 @@ Documento assinado eletronicamente por Antonio SelL a Denarium. Governador do Es
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14620339 SE: 13101.0002453/2024.13/ pg. 1 -
 
 I eletrônica 12:18, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14606280 e o código CRC C47556A4.
-
-13101.0002453/2024.13 14620339v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14620339 SEI 13101.0002453/2024.13/ pg. 2

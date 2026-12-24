@@ -77,8 +77,6 @@ ca cs Palácio Senador Hélio Campos r J
 
 E-mail.:g;ibinete (o.gabgov.rr.gov.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 DESPESAS CORRENTES 100 - 1.086.341,00 1.086.341.00 DESPESAS DE CAPITAL 100 - - -
 
 04.122.010.4420 ADMINISTRAÇÃO DE RECURSOS HUMANOS DA SEFAZ DESPESAS CORRENTES 100 - 40.000,00 40.000,00 DESPESAS DE CAPITAL 100 - - -

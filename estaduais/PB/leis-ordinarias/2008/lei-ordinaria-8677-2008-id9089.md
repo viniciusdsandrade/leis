@@ -15,19 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para ne devido
-
-LEi foi oublic 20601100
-
-Gerência E. Guty LegslaçãoenCa
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-"Casa de Epitácio Pessoa"
-
-LEI N" 8.677 , DE 29 DE OUTUBRO DE 2008
+LEI Nº 8.677, DE 29 DE OUTUBRO DE 2008.
 
 Altera o Art. 1" da Lei n" 8.415, de 04 de dezembro de 2007, que institui, no Estado da Paraiba, o Programa Bolsa Cidadania e dá outras providências.
 

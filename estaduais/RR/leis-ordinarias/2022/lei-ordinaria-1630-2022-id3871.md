@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.630, DE 18 DE JANEIRO DE 2022. Altera o parágrafo único do art. 1º da Lei nº 215, de 11 de setembro de 1998.
 
 O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -27,4 +25,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprov
 
 **Parágrafo único.** Somente farão jus às isenções dos tributos as cooperativas e associações que estiverem regulares perante a Fazenda Estadual. (NR)
 
-**Art. 2°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 18 de janeiro de 2022. PROTOCOLO LEGISLATIVO/RR (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 18/01/2022, às assinatura 21:42, conforme Art. 5º, XIII, 'b®, do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3789862 e o código CRC 72E2743C. 16101.002379/2021.27 3892938v2 100030
+**Art. 2°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 18 de janeiro de 2022. PROTOCOLO LEGISLATIVO/RR (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 18/01/2022, às assinatura 21:42, conforme Art. 5º, XIII, 'b®, do Decreto Nº 27.971-E/2019. eletrônica 16101.002379/2021.27 3892938v2 100030

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 379, DE 24 DE SETEMBRO DE 2026.
 
 Altera a alínea "p" do inciso I do art.
@@ -45,8 +41,6 @@ p) Vara das Garantias, Plantão Judicial e Audiências de Custódia; (NR) [...]"
 
 Palácio Senador Hélio Campos/RR, 24 de setembro de 2026.
 
-(assinatura eletrônica)
-
 FRANCISCO DOS SANTOS SAMPAIO
 
 Governador do Estado de Roraima - Interino
@@ -58,7 +52,3 @@ Decreto N° 27.971-E/2019.
 autenticidade do documento pode ser conferida no
 
 Hi endereço https://sei.rr.gov.br/autenticar informando o
-
-código verificador 24309835 e o código CRC 04B631A9.
-
-13101.0002827/2026.54 24363015v2

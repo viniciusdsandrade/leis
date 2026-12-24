@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.461, DE 11 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, / "L I O ,;)(>/1 Nesta D}Jta:<~ ,..l-,;-~.,.\_L."-::..-;. . V X-7 (À d,,,ú ("'.iL:::. "\ . .\_ Gerência Executiva de Registro de Abl:> e Leglslaçloda Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.461 , DE 11 DE OUTUBRO DE 2011 A UTORIA: DEPUTADO VITURIANO DE ABREU
+A UTORIA: DEPUTADO VITURIANO DE ABREU
 
 Denomina de Bairro Maria do Carmo Ribeiro o novo Conjunto Habitacional construido pela Companhia Estadnal de Habitação Popular - CEHAP, localizado no Município de Cajazeiras, neste Estado.
 

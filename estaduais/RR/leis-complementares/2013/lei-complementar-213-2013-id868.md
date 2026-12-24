@@ -49,8 +49,6 @@ Fone/Fax: 0•f(95) 21217926 / 21217930
 
 DATL \Casa Civil — datl.casacivil.rr@bol.com.br
 
-"Amazônia: Património dos Brasileiros"
-
 "Art. 7° [4 [.]
 
 §3°A extinção do Termo de Adesão, por iniciativa da instituição privada, não implicará em ônus para o Poder Público nem prejuízo para o aluno beneficiado pela Bolsa de Estudo Universitária que gozará do beneficio concedido, até a conclusão do curso, respeitadas as normas internas da instituição, inclusive disciplinares, e observado o disposto no art. 4° e parágrafo único do art. 2° desta Lei. (NR) b••1

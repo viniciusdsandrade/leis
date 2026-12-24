@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.604, DE 28 DE DEZEMBRO DE 2021
 
 Dispõe sobre a alteração da Lei 1.450 de 18 de janeiro de 2021, sobre o Plano Plurianual - PPA para o quadriênio 2020-2023.
@@ -85,9 +81,5 @@ Cód/Função: 04- Administração Cód/Subfunção: 121- Planejamento e Orçame
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 28/12/2021, às eletroniça
 
 J 14:38, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3729913 e o código CRC 893F5627.
-
-00012.000408/2021.85 3740250v2
 
 2i00313198402224 0520r4

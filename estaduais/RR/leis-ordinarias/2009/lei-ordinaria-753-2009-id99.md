@@ -41,8 +41,6 @@ IV - propor a elaboração de estudos e pesquisas que objetivem a melhoria da qu
 
 V- propor e incentivar a realização de campanhas, visando à prevenção de deficiências e à^ promoção dos direitos da pessoa com deficiência;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0"(95) 2121-792672121-7930
-
 /.ê'/iIAiü»í ia O/J-tfW;'.\*
 
 mü ••:.;-HO
@@ -88,8 +86,6 @@ XXII - elaborar seu Regimento Interno.
 **Art. 4o** O COEDE/RR será composto por 24 (vinte e quatro) membros titulares, com respectivos suplentes, assim distribuídos: 1-14 (quatorze) representantes de entidade civil organizada que atuam diretamente com pessoa com deficiência, conforme as indicações abaixo relacionadas: lX $
 
 a) 02 (dois) representantes de entidades de atenção àpessoa com deficiência mental; S^
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930
 
 .'•.WrMliyi Aí}\* •«-'lie?••\*«y}•
 
@@ -155,8 +151,6 @@ Art 5o Somente será admitida a participação no COEDE/RR de representante de e
 
 **Parágrafo único.** As entidades representantes da sociedade civil organizada serão eleitas e fóruns convocados especificamente para esse fim.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil Fone/Fax: 0"(95) 2121-7926/2121-7930
-
 **Art. 6o** Os representantes do Poder Público Estadual, titulares e suplentes, do COEDE/RR serão nomeados peloGoverno do Estado de Roraima.
 
 **Art. 7o** A atividade dos membros do COEDE/RR reger-se-á pelas disposições seguintes:
@@ -190,8 +184,6 @@ f) perder o seu mandato nos termos previstos no Regimento Interno do Conselho.
 **§4°** Será assegurada a participação de colaboradores nas sessões plenárias do COEDE/RKl A garantido apenas o direito a voz.
 
 \
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930
 
 •-WT:
 
@@ -232,5 +224,3 @@ Art 10. O COEDE/RR elaborará seu Regimento Interno no prazo máximo de 60 (sess
 Palácio Senador Hélio Campos, 28 de dezembro de 2009.
 
 JOSÉ DE ANCfflEfTAJÚNIOR JUN1 Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930

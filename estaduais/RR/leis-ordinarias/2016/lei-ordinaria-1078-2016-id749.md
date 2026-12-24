@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEINÜ 1078 DE 22 DE JULHO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Segurança Pública, Credito Suplementar no valor global de RS 1.270.000,00 (um milhão, duzentos e setenta mil reais), para reforço de dotações constantes da Lei Orçamentária vigente.
@@ -40,8 +38,6 @@ Lei n° 4.320/64.
 Palácio Senador Hélio Campos/RR, 22 de julho de 2016.
 
 \ CAI s '•-•' Governadora do Estafflo de Roraima
-
-Praça do Centro Cívico s/n"- CEP: 6^.301-380 -Boa Vista-RR - Brasil E-maiI.:gabincic ©gabgpV.ix.gOV.br
 
 ## ANEXO I
 
@@ -67,8 +63,6 @@ DESPESAS CAPITAL 102
 
 TOTAL - 1.270.000,00 1.270.000,00
 
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-maiI.:gabinete @gabgov,rr.gov.br
-
 ## ANEXO II
 
 19SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA 19101SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA
@@ -90,5 +84,3 @@ CÓDIGO ESPECIFICAÇÃO VALOR(RS 1,00)
 1112.04.31 Imposto de Renda Retido nas Fontes sobre os Rendimentos do Trabalho 1.270.000,00
 
 Total 1.270.000,00
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-maiI.:gabincie @gabgOV.rr.gov.br Fone/Fax: (95)21217930 / 21217932

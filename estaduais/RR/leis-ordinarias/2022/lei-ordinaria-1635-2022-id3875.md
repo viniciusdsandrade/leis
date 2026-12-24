@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 :
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 CONSIDERANDO o teor do OFICIO N° 43/2022 - SL/ALERR, republique-se por erro material, a Lei nº 1.635, de 18 de janeiro de 2022.
 
 LEI Nº 1.635, DE 18 DE JANEIRO DE 2022.
@@ -46,11 +42,3 @@ Governador do Estado de Roraima
 sei! a Documento assinado eletronicamente por Antonio Denarium, Governador
 
 do Estado de Roraima, em 15/06/2022, às 12:47, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 4404260 SEI 16101.000908/2020.77/ pg. 1
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4404260 e o código CRC 7AEB3145.
-
-16101.000908/2020.77 4404260v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 4404260 SEI 16101.000908/2020.77 4 pg. 2

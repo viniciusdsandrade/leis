@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 13/05/25, 18:52 SEI/GRR - 17475851 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.209, DE 13 DE MAIO DE 2025.
 
 Altera, na forma que especifica, a Lei Estadual 1. 1.172, de 10 de abril de 2017, que estabelece normas gerais relativas a concursos públicos.
@@ -49,8 +45,4 @@ Governador do Estado de Roraima
 
 sei. 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 13/05/2025, às 18:21, conforme Art. 5°, XIII, ''", do Decreto N° 27.971-E/2019. eletrónica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17452608 e o código CRC 9AF3BC06.
-
 13101.0001168/2025.58 1747585172
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19132370&infra\_sistem... 1/1

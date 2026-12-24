@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que e5tir
+LEI Nº 9.601, DE 21 DE DEZEMBRO DE 2011.
 
-LEI fei pubtic[~da no i"; -
-
-ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.601, DE 21 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO GUILHERME ALMEIDA
+AUTORIA: DEPUTADO GUILHERME ALMEIDA
 
 Cria o Programa Estadual de Peixamento das Principais Represas Paraibanas, e dá outras providências.
 

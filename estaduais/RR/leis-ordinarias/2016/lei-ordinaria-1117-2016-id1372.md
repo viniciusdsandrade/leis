@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1117 DE 27 DE OUTUBRO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Fundo Estadual de Infraestrutura de Transportes — FEIT, Crédito Suplementar, no valor global de RS 3.941.612,53(três milhões, novecentos e quarenta e um mil, seiscentos e doze reais e cinqüenta e três centavos), para reforço de dotações constante da Lei Orçamentária vigente.
@@ -40,8 +38,6 @@ Palácio Senador Hélio Campos. 2? de outubro de 2016.
 Governadora do Estado Ale Roraima
 
 . •
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil I>mail.:gabincle 'í/igabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 Assembléia Legislativo do Estado de Roraima Protocolo em ~$ lIOltQ As tQ hs. Bi. min MãcmQ. Pô-Oi
 
@@ -79,13 +75,9 @@ DESPESAS CAPITAL 133
 
 TOTAL 3.941.612.53 - 3.941.612.53
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- CEP: 69.301-380-Boa Visla-RR- Brasil E-mail.:gabinctc @gabgov.rr.gov.br Fone/Fax: (95) 21217930 f 21217932
-
 ativo do". í -Pf^ic hs. 3l min
 
 Pe.ooj
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO II
 
@@ -112,8 +104,6 @@ I000.ÜH.00 Receitas Correntes 3.941.61233
 1721.01.13 Cota Parte da Contribuição de Invenção de Domínio Econômico - CIDE 3.941.612.53
 
 Total 3.941.612.53
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP:69.301-380 -Boa Vista-RR - Brasil E-mail.:cabincte í/aabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 Assembléia Legislativo do Estado de Roraima Protocoio em 3l tiOl £L m:n
 

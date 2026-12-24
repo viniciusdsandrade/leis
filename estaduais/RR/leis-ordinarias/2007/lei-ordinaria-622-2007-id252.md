@@ -89,8 +89,6 @@ Palácio Senador Hélio Campos/RR, 20 de dezembro de 2007.
 
 JOSÉ DE A JÚNIOR Governad o de Roraima
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
-
 LEIN°622 DE 20 DE DEZEMBRO DE 2007.
 
 ANEXO I uri
@@ -106,8 +104,6 @@ CÓDIGO/ N° CARGOS QTD. ^ PADRÃO 01 Diretor de Escola Especializada CDSI 3 - 0
 QUADRO 2 QUADRO DE ALTERAÇÃO DA DENOMINAÇÃO DE CARGOS EM COMISSÃO
 
 CARGOS EXISTENTES CARGOS TRANSFORMADOS ESPECIFICAÇÃO ESPECIFICAÇÃO CÓDIGO QTD. CÓDIGO QTD. CARGO CARGO PADRÃO PADRÃO Diretor de Escola da Zona Urbana com mais Administrador CDII 48 CDII 48 de 1.000 alunos Educacional I Diretor de Escola da Zona Urbana com até Administrador CDin 178 CDI II 178 1.000 alunos Educacional II Diretor de Escola da Zona Rural de 60 a 150 CDIffl 38 alunos Vice-Diretor de Escola com mais de 1.000 CDIffl 102 alunos CDIffl Assistente Educacional 512 Vice-Diretor de Escola da Zona Urbana com CDIffl 302 até 1.000 alunos Vice-Diretor de Escola da Zona Rural com CDIffl 70 mais de 150 alunos TOTAL 738 TOTAL 738r\
-
-Praça do Centro Cívico s/n° \*CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
 V
 

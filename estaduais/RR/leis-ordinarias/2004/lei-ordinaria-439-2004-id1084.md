@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 439 DE 07 DE JUNHO DE 2004
 
 Torna obrigatória a exibição de filme publicitário esclarecendo as conseqüências do uso de drogas, antes das sessões principais, em todos os cinemas do Estado de Roraima.

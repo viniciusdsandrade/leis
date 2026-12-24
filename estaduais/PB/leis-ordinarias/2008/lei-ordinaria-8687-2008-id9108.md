@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-C. titico. para os devidos fins, que 9ria -9 foi puticada no DOE, neste Dare
-
-Gerência Executiva de Registro de Atos e Legetação da Casa Civil do Governare
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.687 , DE 13 DE NOVEMBRO DE 2008
+LEI Nº 8.687, DE 13 DE NOVEMBRO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Instituição Adventista Nordeste Brasileira de Educação e Assistência Social nome de fantasia Centro Adventista de Desenvolvimento Comunitário - CADEC, localizada no município de João Pessoa, neste Estado.
 

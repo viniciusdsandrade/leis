@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 732 DE 22 DE JULHO DE 2009.
 
 "Institui o Dia Estadual do Jornalista". S5 Í3
@@ -36,5 +34,3 @@ Art. Io Fica instituído o dia 13 de setembro como o dia do jornalista de Roraim
 Palácio Senador Hélio Campos/RR, 22 de julho de 2009.
 
 JOSÉ DE ANCfflETA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930

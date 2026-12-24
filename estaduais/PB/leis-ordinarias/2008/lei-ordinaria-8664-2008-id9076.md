@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para co devido: fins, que esta LE bola Data 23 09 08 chan Gerent
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.664 , DE 22 DE SETEMBRO DE 2008
+LEI Nº 8.664, DE 22 DE SETEMBRO DE 2008.
 
 Dispõe sobre a dispensa de créditos tributários de ICMS, constituídos ou não, relativos às operações com veículos automotores novos, efetuadas por meio de faturamento direto ao consumidor na modalidade de arrendamento mercantil, leasing, e dá outras providências.
 

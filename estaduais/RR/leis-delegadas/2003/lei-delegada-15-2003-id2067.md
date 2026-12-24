@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 LEI DELEGADA N° 15 DE 16 DE JANEIRO DE 2003.
 
 Dispõe sobre alteração de dispositivos da Lei re 332, de 29 de Abril de 2002 que extingue o Departamento de Estradas de Rodagem do Estado de Roraima — DER/RR, e dá outras providências.
@@ -45,12 +43,8 @@ Palácio Senador Mio Campos - Praça do Centro Cívico - Centro - Vista - Roraim
 
 Cuidando 4. uual
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO I
 
 QUADRO DE CARGOS COMISSIONADOS DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ESTADO DE RORAIMA— DER/RR EM EXTINÇÃO
 
 CÓD. CARGOS QTD. VALOR ILS TOTAL RS - Liquidante do DER/RR em extinção 01 7.807,59 7.807,59 CNES-II Assessor Especial - Jurídico 01 3.000,00 3.000,00 CNES-II Assessor Especial — Administrativo 01 3.000,00 3.000,00 CNES-11 Assessor Especial — Orçamentário, 01 3.000,00 3.000,00 Financeiro e Contábil TOTAL GERAL 04 16.807,59
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 11/P Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax (095) 623.2410 GOVININO Dl ROMA\* Cedendo 41. awa

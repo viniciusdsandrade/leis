@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os d~Wld'os fins, QU3 eSl
+LEI Nº 8.924, DE 14 DE OUTUBRO DE 2009.
 
-LEi 10 i publicada 110 DOE , nesla Data D (~i2!Uffi p, íãLnl~~ "l"'~ o
-
-Gerênaa ~Executlva de Registro de AIos. e leqlslaçao da Casa Civil do GQvernadtv
-
-LEIN" 8.924 ,DE 14 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO GUILHERME ALMEIDA
+AUTORIA: DEPUTADO GUILHERME ALMEIDA
 
 Autoriza O Governo do Estado da Paraíba a instituir o Programa de Incentivo à Quitação da Divida Ativa dos Clubes da l ' Divisão do Campeonato 'Paraibano de Futebol e dá ontras providências.
 

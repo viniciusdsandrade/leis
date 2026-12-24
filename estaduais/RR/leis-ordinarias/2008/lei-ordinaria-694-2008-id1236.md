@@ -78,5 +78,3 @@ VI - perfumes.
 Palácio Senador Hélio Campos/RR, 31 de de zembro de 2008.
 
 JOSÉ DE^NClSTAjtfNIOR Governador doEstado deRoraima
-
-Praça do CentroCívico s/n° • CEP:69.301-380 • BoaVista-RR - Brasil

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ÍSSD&EIÍI ÜSISATUfl 29-KflI-2913 12:38 881255 W
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 905 DE 29 DE MAIO DE 2013.
 
 "Dispõe sobre o deferimento para uso do porte de arma de fogo pelos integrantes do quadro efetivo de Agentes Penitenciários do Estado de Roraima, com base no art. 6o, inciso VII, da Lei Federal n° 10.826/03".
@@ -44,7 +42,5 @@ Art. Io É assegurado o deferimento do porte de arma de fogo aos integrantes do 
 Palácio Senador Hélio Campos/RR, 2 9 de Maio de 2013.
 
 JOSÉ DE ÂNCHIETA JÚNIOR Governado r do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa VistaJ-RR - Brasil Fone • Fax: (95) 2121-7926 / 2121-7930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 \y

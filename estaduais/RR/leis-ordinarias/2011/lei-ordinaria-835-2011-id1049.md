@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LE1N° 835 DE 30 DE DEZEMBRO DE 2011.
 
 "Aprova a prorrogação do prazo de duração; da Secretaria de Estado Extraordinária paraj Assuntos Internacionais — SEAI." j
@@ -34,5 +32,3 @@ Art. Io Fica aprovada a prorrogação do prazo de duração da Secretaria de Est
 Palácio Senador Hélio Campos/RR, 3 0 de dezembro de 2011.
 
 JOSÉ DE^ANCHIÉTA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95)2121-7926 / 2121-7930 DATL/Casa Civil

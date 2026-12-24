@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.775, DE 16 DE JANEIRO DE 2023. Institui, no âmbito do estado de Roraima, o Dia Estadual de Conscientização e Proteção ao Ciclista e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -43,4 +41,4 @@ VII - apoiar iniciativas da sociedade na área e os movimentos de cicloativismo.
 
 **Art. 3º** Poderão ser promovidos, no Dia Estadual de Conscientização e Proteção ao Ciclista, palestras educativas, simpósios, seminários, fóruns, oficinas, feiras, divulgação na mídia, boletins informativos e quaisquer outras atividades capazes de conscientizar e proteger os ciclistas no âmbito do estado de Roraima.
 
-**Art. 4°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7403735 e o código CRC 2CBAD8D3. 7438365v4 13101.0000039/2023.81 Ler Ordinária CASA CIVIL/DATL/LEGISLATIVO 7438365 SEI 13101.0000039/2023.81 / pg 2
+**Art. 4°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. eletrônica 7438365v4 13101.0000039/2023.81 Ler Ordinária CASA CIVIL/DATL/LEGISLATIVO 7438365 SEI 13101.0000039/2023.81 / pg 2

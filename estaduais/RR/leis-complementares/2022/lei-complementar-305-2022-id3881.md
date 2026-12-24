@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 305, de 18 de janeiro de 2022
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 305, DE 18 DE JANEIRO DE 2022.
 
 Dispõe sobre o Sistema de Proteção Social dos Policiais Militares e Bombeiros Militares do Estado de Roraima, altera a Lei Complementar nº 194, de 28 de janeiro de 2012 (Estatuto dos Militares Estaduais de Roraima), e dá outras providências.
@@ -1256,5 +1254,3 @@ Palácio Senador Hélio Campos, RR, 18 de janeiro de 2022.
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 18/01/2022, às 21:36, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3855634 e o código CR
-
-15301.001143/2021.54 3945848v5

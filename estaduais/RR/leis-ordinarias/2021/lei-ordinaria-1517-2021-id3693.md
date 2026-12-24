@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.517, DE 6 DE OUTUBRO DE 2021 Fica o Instituto de Pesos e Medidas do Estado de Roraima - IPEM/RR, autorizado a doar o imóvel de sua propriedade ao Instituto Nacional de Metrologia, Qualidade e Tecnologia - INMETRO.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -25,4 +23,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do E
 
 Lei n° 1.476, de 24 de maio de 2021, e demais disposições em contrário. Palácio Senador Hélio Campos/RR, 6 de outubro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 06/10/2021, às assinatura eletrônica 21:33, conforme Art. 5º, XIII, 'b", do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código І ві ПИВ САСА С8/ /ПАТІ ДЕЛІСІ АТВІ 207200R CL1 22202 000422/9024 28 / X
 
-verificador 3069337 e o código CRC A581E1E8. 3073996vîšŚ 22302.000422/2021.56 2E1 22202 00042219024 28 / 02 2
+3073996vîšŚ 22302.000422/2021.56 2E1 22202 00042219024 28 / 02 2

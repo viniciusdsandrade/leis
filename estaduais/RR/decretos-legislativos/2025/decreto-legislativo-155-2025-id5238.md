@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 155, de 22 de dezembro de 2025
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 DECRETO LEGISLATIVO N. 155/2025
 
 Aprova o Parecer da Comissão à Prestação de Contas do Governo do Estado de Roraima, referente ao exercício de 2020.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1055 DE 24 DE MAIO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Companhia Energética de Roraima, Crédito Suplementar por Excesso de Arrecadação, no valor global de R$1.000.000,00 (um milhão de reais), para os fins que especifica.
@@ -38,8 +36,6 @@ CAMPOS Governadora do Estado de Roraima
 -X,
 
 Sá
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Visia-RR - Brasil CO
 
 E-mail.:gabineie @gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
 
@@ -84,5 +80,3 @@ CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00)
 1110.00.00 Impostos 1.000.000,00
 
 Total 1.000.000,00
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR - Brasil

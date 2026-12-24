@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, jla", '}s devidos fins. que esta
-
-LEI fei'" .r-. ,.; . ~~r- f"!f"';r:~,''Der •• Da'~ - O ''' .. ..... ~u..
-
-~ I .•05;' , ,.9 Q
-
-'r-f ex - \_\_. , ,JV.J, Y\.0- 0,- <> , C" .d~\_~ r \_\_ Ge;\~r,,,.,:~ .' ',;' I .' '. :; .' : ;',~,,~ ."\ Lrn·:;I""r;;'G 'J ...-: C8~~ ~... '",.! ; ~ -.=,·.··-:r1iJr
-
-LEI N° 8.795 DE 06 DE MAIO DE 2009.
+LEI Nº 8.795, DE 06 DE MAIO DE 2009.
 
 Reconhece de Utilidade Pública a Igreja Evangélica Assembléia de Deus Ministério Plenitude Paraíba, localizada no Municipio de João Pessoa, neste Estado.
 

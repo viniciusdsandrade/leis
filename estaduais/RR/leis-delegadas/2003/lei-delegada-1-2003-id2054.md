@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI DELEGADA N° 01 DE 16 DE JANEIRO DE 2003
 
 Dispõe sobre a alteração dos cargos comissionados do Anexo III e valores da Tabela de Remuneração do Anexo 11). constantes da
@@ -51,8 +49,6 @@ FRANCISCO F PORTELA Governador do Es oraima
 
 REPRODUZIDO POR HAVER SIDO PUBLICADA COM INCORREÇÕES.
 
-"AMAZÓNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 ANEXO I TABELA DE CARGOS COMISSIONADOS
 
 CARGOS DE NATUREZA ESPECIAL SUPERIOR
@@ -71,17 +67,11 @@ Código/Padrão Especificação
 
 Chefe de Divisão Diretor de Escola Especializada CDS - I Diretor de Hospital do Miemo Gerente de Projetos de Informática I Membro da Comissão de Licitação
 
-"AMAZÓNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 CARGOS DE DIREÇÃO INTERAIEDIÁRIA
 
 Código/Padrdo Especificação Assessor de Gabinete Administrador de Unidade de Saúde Administrador de Vila Assessor 7'écnico Chefe da Casa do Produtor Rural Chefe da Feira do Produtor Rural Chefe de Agência de Renda Chefe de Auditoria de Sistema de Ensino Chefe de Biblioteca Chefe de Cartório de Central de Operação de Policia Chefe de Centro Regional de Educação CDI - I Chefe de Delegacia Regional Chefe de tiemocentro Chefe de Serviço Chefe de Teatro Chefe do Parque de Exposição Delegado Chefe Diretor de Escola acima de 1.000 alunos Diretor de Centro Profissionalizante Gerente de Projetos de Informática II Secretária Executiva do Governador Vice-Diretor de Escola Especializada Chefe de Seção Chefe de Núcleo Chefe de Posto Assistente de Projeto de Informática I Chefè de Farmácia Chefe do SAME Chefe de Pronto Socorro CDI - II Chefe de Unidades Mistas Chefe de Unidades de Otorrinolaringologista Chefe de un Assistente de Gabinete Diretor de Escola de Zona Urbana até 1.000 alunos Chefe de Centro de Unidade de Saúde Administrador de Unidades Culturais/Esportivas
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
-
 Tels.: (095) 623-1663/ 623-1979/ 623-1410 -- Fax: (095) 623-2410
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO II
 
@@ -92,7 +82,5 @@ ESPECIFIC4ÇÃO CÓDIGO VALOR J
 Cargos de Natureza Especial Superior CNES - I 4.286,52 CNES - II 3.000,00 CNES - BI 2.000,00 Cargo de Direção Superior CDS -I 1.500,00 Cargos de Direção Intermediária CDI - I 1,000,00 CDI - II 900.00 CDI - DI 575,42 CDI-IV 489,11
 
 to o. c.; e.c.. /IA t1 'i 42, 4', FAI - I 415,75 144/(P/k1 Árien'. I.- ,:,----- FAI - II 353,39 FM - III 300,37 FAI - IV 255,32 FAI - V 217,02
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
 
 Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410

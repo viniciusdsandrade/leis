@@ -101,8 +101,6 @@ XII - elaborar e produzir material de divulgação do GEFE local;
 
 XIII - prestar as informações solicitadas pelas instituições envolvidas na implementação d\$\ Programa de Educação Fiscal;
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasi Fone/Fax: (95) 2121-7926 / 2121-7930 Lebb-17/07/2012 18:05:52
-
 XIV - publicar, até o dia 10 de março de cada ano. relatório sobre o andamento do programa, detalhando os resultados alcançados no ano anterior, em relação às metas atingidas e os recursos aplicados;
 
 XV - instituir e alimentar rede de capacitação de disseminadores e professores envolvidos no PEEF/RR.

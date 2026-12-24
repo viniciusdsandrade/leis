@@ -43,8 +43,6 @@ V - orientação vocacional e planejamento de carreira.
 
 **Art. 5º** Para a consecução dos objetivos previstos nesta Lei, poderão ser celebrados convênios com órgãos públicos federais, estaduais e municipais, entidades da sociedade civil organizada e iniciativa privada.
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima Assembleia Legislativa
 
 **Art. 6°** Esta Lei entra em vigor na data de sua publicação.
@@ -52,5 +50,3 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima Assembleia Legislativa
 Palácio Antônio Augusto Martins, 28 de abril de 2025.
 
 Deputada Esta a SOLDADO SAMPAIO gia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

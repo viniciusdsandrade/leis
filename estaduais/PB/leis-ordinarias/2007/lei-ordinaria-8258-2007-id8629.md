@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-berthicv, para os devidos t"in~. ~..:-~-= e~-
-
-LEI foi publicada no DOE, nesta Data ,Jb I 06 I o 9- kb&?- GerênciiExecutiva de Registro de Atós r.. I r~; c::':->~""'..-~., Casa Civil do Govemado1
-
-LEI No 8.258 ,DE 25 DE JUNHO DE 2007
+LEI Nº 8.258, DE 25 DE JUNHO DE 2007.
 
 Assegura o percentual mínimo de 5%, (cinco por cento) das unidades habitacionais financiadas pela Companhia de Habitação Popular (CEHAP) para pessoas portadoras de deficiência e dá outras providências.
 

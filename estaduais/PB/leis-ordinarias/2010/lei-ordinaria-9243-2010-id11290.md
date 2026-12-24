@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que o9i LEl fol publicada no DOE, nesta Data 221 00 1201
-
-Gerencia Executiva de Registro 30 At05 r Legistactão da Casa Civil do Govemado
-
-LEI N° 9.243 , DE 21 DE SETEMBRO DE 2010
+LEI Nº 9.243, DE 21 DE SETEMBRO DE 2010.
 
 AUTORIA: DO TRIBUNAL DE CONTAS DO ESTADO
 

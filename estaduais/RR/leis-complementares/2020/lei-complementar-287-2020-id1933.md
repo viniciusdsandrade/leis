@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Amazõnía: Património dos Brasileiros
-
 LEI COMPLEMENTAR ZqÀ DE n;X DE JANEIRO DE 2020
 
 Altera e acrescentadispositivosna Lei Comp[ementar n' ]31, de 08 de abria de 2008 e suas alterações, e dá outras providências.
@@ -44,8 +42,6 @@ $2' Além do subsídio os delegadosde polícia civil do Estado fazemjus ao adici
 Art. 3' O artigo 3' da Lei Complementar n' 131, dc 08 de abril de 2008 passa a vigorar com as seguintes alterações:
 
 Art. 3' O Delegado de Polícia Civil do Estado de Roraima que exerça suas funções em Município do Interior do Estado de Roraima fará jus a uma verba indenizatória de interiorização metlsai, caicutada sobre o sut)sl(lio aa carreira de L)elevado de Polícia, Classe Inicial, na proporção seguinte: 1 - 1% (um por cento) para os Delegados de Polícia Civil que exerçam suas fun! Unidades Policiais localizadas nos municípios distantes até 100 km do rDilJlii:f$í8];=Êoa Vista
-
-Praça do Centro Cívico s/n' - CEP: 69.30 1-380 -Boa Vista-RR Brasil Forte/Fax:(95)21217930/ 21217932
 
 Amazõnia: Patrimóniodos Brasileiras
 

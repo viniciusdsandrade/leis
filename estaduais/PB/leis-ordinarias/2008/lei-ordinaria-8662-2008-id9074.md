@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Cartifico, para ca devidos fins, que esta LEL foi f nscle Data 17 09 08
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.662 , DE 16 DE SETEMBRO DE 2008
+LEI Nº 8.662, DE 16 DE SETEMBRO DE 2008.
 
 Disciplina a absorção da gratificação por •serviço peculiar a vencimento básico, cria a gratificação de atividade especial ministerial e cargos no Quadro de Servidores Auxiliares do Ministério Público e dá outras providências.
 

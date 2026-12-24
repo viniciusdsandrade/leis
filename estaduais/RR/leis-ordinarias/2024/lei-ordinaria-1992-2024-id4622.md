@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.992, DE 1º DE JULHO DE 2024.
 
 Institui a Semana Estadual da Acessibilidade no Estado de Roraima.
@@ -54,9 +50,3 @@ Denarium, Governador do Estado de Roraima, em 01/07/2024, às assinatura eletrô
 20:17, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13477995 SEI 13101.0001463/2024.23 / pq. 1
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código f verificador 13371552 e o código CRC 92CCA8F6.
-
-13101.0001463/2024.23 13477995v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13477995 SEI 13101.0001463/2024.23 pg.2

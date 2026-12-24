@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que esta
-
-LEI foi publicada no DOE, nesta Data -071
-
-serencia executiya de Registro de Alos e •dacão da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.721 , DE 06 DE DEZEMBRO DE 2008
+LEI Nº 8.721, DE 06 DE DEZEMBRO DE 2008.
 
 Altera e acresce dispositivos nas Leis n's 6.402/96 e 5.672/92, dando outras providências.
 

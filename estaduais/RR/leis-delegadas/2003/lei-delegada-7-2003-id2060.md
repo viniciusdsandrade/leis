@@ -47,8 +47,6 @@ VI - Departamento de Planejamento Global:
 
 a) Divisão de Acompanhamento e Avaliação Global e Setorial;
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boo Vista - Roraima - Brasil - CEP 69.301-380 Tab.: (095) 623-1663/ 623-1979/ 623-1410- fax: (095) 623-2410 GOVESIO DERONMSA Galada do a„
-
 b) Divisão de Planejamento Regional;
 
 c) Divisão de Estudos e Projetos.
@@ -91,8 +89,6 @@ I - Diretor de Departamento - CNES H - 01;
 
 II-Chefe de Divido - CDS I - 02;
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Veta - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax (095) 623-2410 GOVERNO CE IIIONAINA Cuidando de ouot
-
 11I - Secretária de Departamento - FAI-II - 01;
 
 IV - Secretária de Divisão - - 02.
@@ -108,8 +104,6 @@ IV - Secretária de Divisão - - 02.
 Palácio Senador Hélio Campos - RR, 16 de janeiro de 2003.
 
 FRANCISCO F'LÃ N PORTELA Governador do Espado de Roraima
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tela.: (095) 623-1663/ 623-1979/ 623-1410 — Fax (095) 623-2410 GOVERNO Dl ROMS& Gama° de vont
 
 ## ANEXO I
 

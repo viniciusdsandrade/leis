@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.794, DE 14 DE JUNHO DE 2012.
 
-LEI foi publicada no DO1?,
-
-Gerência Executiva de Registro de <v.i.. à Legislação da Case Civil do Governador
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitécio Pessoa
-
-LEI N° 9.794, DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre a obrigatoriedade das empresas de Potencial Poluidor Degradador Médio ou Alto de contratarem responsável Técnico na área ambiental.
 

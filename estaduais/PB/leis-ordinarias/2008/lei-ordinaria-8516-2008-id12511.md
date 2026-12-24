@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-•. . d Registro de Ator· e~rência ExecutIva-re.. ....' do Goverf\a·". t (., - '-..,..,..,,.......... C a~ -:,: ~·· "
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.516 ,DE 23 DE ABRIL DE 2008
+LEI Nº 8.516, DE 23 DE ABRIL DE 2008.
 
 Dá nova redação ao art. l° da Lei n° 6.378, de 02 de dezembro de 1996.
 

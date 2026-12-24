@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA “Amazónia: Patrimônio dos Brasileiros”
-
 LEI N° 1149 DE 27 DE DEZEMBRO DE 2016
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Fundo Estadual de Saúde, Crédito Suplementar por Excesso de Arrecadação, no valor global de RS 8.295.575,OO(oito milhões, duzentos e noventa e cinco mil, quinhentos e setenta e cinco reais), para os fins que especifica.
@@ -36,8 +34,6 @@ SUELY CAMPOS / Governadora do Estado de Roraim
 Palácio Senador hélio rampas Praça do Centro Cívico suo”- CEP: 69.301-380 -Boa Visia-RR — Brasil E-mail.:gabinete gahgov.rr.gov.hr FoncfFax: (95) 21217930 / 21217932
 
 rAssembéb Legislativo do Estadc de Roraima Protocolo em S?S /7 h /s mm inhcrc
-
-ESTADO DE RORAIMA “Amazónia: Património dos Brasileiros”
 
 ## ANEXO 1
 
@@ -64,8 +60,6 @@ Palácio Senador Ilélio Campos Praça do Centro Cívico s/n°- CEP: 69.301-380 
 kssem’á; Legi&ativo do Ecrdo de Roraima protocolo em £R íjaffin/X
 
 DfQ
-
-ESTADO DE RORAIMA “Amazónia: Património dos Brasileiros”
 
 ## ANEXO II
 

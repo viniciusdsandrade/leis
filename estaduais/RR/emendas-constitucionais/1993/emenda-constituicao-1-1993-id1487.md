@@ -19,8 +19,6 @@ ESTAE:O DE RORAIMA t 1
 
 '
 
-Assembléia Legislativa
-
 UtItINDí) (l::)l 1
 
 1re il;tj jirr dn igI, 'FI Ij HI (

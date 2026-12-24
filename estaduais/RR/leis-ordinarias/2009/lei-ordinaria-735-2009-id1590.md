@@ -423,8 +423,6 @@ b) à custa de anulação de dotações destinadas a projetos em andamento.
 
 **Art. 33.** A criação, a expansão ou o aperfeiçoamento de ação governamental que acarrete( aumento da despesa fica condicionado à:
 
-Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 I - apresentação de declaração do ordenador da despesa de que o aumento tem adequação orçamentária e financeira com a Lei Orçamentária Anual e compatibilidade com a Lei n° 633/2008, que dispõe sobre o PPApara o quadriênio 2008/2011 e coma Lei de Diretrizes Orçamentárias;
 
 II - indicação da origemdos recursos para seu custeio e da estimativa previstano art. 16,inciso I, da Lei Complementar n° 101/2000; e
@@ -520,8 +518,6 @@ III - existe previsão de contrapartida, que será estabelecida de modo compatí
 I - verificar a implementação das condições previstas neste artigo, mediante a apresentação pelo município de declaração que ateste o cumprimento dessas disposições, acompanhada dos balanços contábeis de 2008, da Lei Orçamentária de 2010 e dos correspondentesdocumentos comprobatórios;
 
 II - proceder ao bloqueio das dotações pertinentes, bem como, ao empenho e registros contábeis correspondentes no SIAFEM; e
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa vlsta-RR - Brasil
 
 III - acompanhar e controlar a execução das ações desenvolvidas com os recursos transferidos.
 
@@ -721,10 +717,6 @@ Palácio SenadorHélio Campos, 23 de JAiho de 2009.
 
 JOSÉ DE ANCHlfeTAJUNIOR )EANC Governador do Estfedo de Roraima
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • áoa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO I DA LEI N°7 35 DE2 3 DE JULHO DE 2009
 
 METAS E PRIORIDADES
@@ -822,8 +814,6 @@ METAS FÍSICAS Ações Unidade Tipo 2010 Unidade Produto Medida Executora
 => Automatização dos Serviços da JUCERR JUCERR Sistema Implantado percentual PJ 20
 
 => Modernização dos Serviçosde Arquivo JUCERR Arquivo Modernizado percentual PJ 20
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 PROGRAMA:Gestão da Logística de Transporte
 
@@ -933,8 +923,6 @@ UnidadeAmpliada m2 PJ 50 => Acompanhamento de Processos PROGE Manifestação Pro
 
 Sistema Modernizado percentual PJ 25 \*\*> Segurança de Autoridades CM Autoridade Protegida unidade AT 21
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 =\*> Serviçode Inteligência CM Autoridade Protegida unidade AT 21
 
 =\*> Operacionalização do Fundo Especialda FUNDEPRO Procuradoria Geral do Estado de Roraima - FUNDEPRO/RR Fundo Operacionalizado unidade AT
@@ -982,8 +970,6 @@ Pessoa Atendida pessoa AT 1.500
 Executivo Medida Realizada unidade OA 350
 
 \*\*> Organização do Cerimonial Público RPC
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Evento Realizado unidade AT 230 => Articulação Político Institucional RG
 
@@ -1090,8 +1076,6 @@ Unidade Reformada unidade AT 8
 => Manutenção e Implementação das Unidades SECD Desportivas Unidade Mantida unidade AT 36
 
 PROGRAMA: Produção e Difusão Cultural METAS FÍSICAS
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Ações Unidade Tipo 2010 Unidade Produto Medida Executora
 
@@ -1240,8 +1224,6 @@ Pessoa Atendida pessoa AT 700
 Pessoa Assistida pessoa AT 55.395
 
 => Ampliaçãodas Unidades de Bombeiros CBMRR Militares
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 ♦ Boa Vista-RR - Brasil
 
 Prédio Ampliado unidade PJ
 
@@ -1504,10 +1486,6 @@ Comunitário ReformaEfetuada unidade AT
 => Aparelhamento de Unidades de Atendimento SETRABES
 
 Comunitário
-
-Praça do Centro Cívicos/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Unidade Aparelhada unidade PJ 1
 
@@ -1897,8 +1875,6 @@ Obra Mantida metro AT 0
 
 °> Construção de Estradas Vicinais SEAPA
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 Vicinal Construída km PJ 570 =^> Desenvolvimento da Infra-estrutura de FEIT Transportes Projeto Executado unidade PJ
 
 PROGRAMA:Fortalecimento da Agropecuária Familiar METAS FÍSICAS Ações Unidade Tipo 2010 Unidade Produto Medida Executora
@@ -1982,8 +1958,6 @@ Projeto Implementado unidade PJ 1
 => Implantação e Gestãodos Sistemas de Ciência, SEPLAN
 
 Tecnologiae Meio Ambiente Sistema Implantado percentual AT 25
-
-Praça do Centro Cívicos/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 ANEXOU DA LEIN°735DE 23 DE JULHO DE2009
 
@@ -2081,8 +2055,6 @@ III - SALDO A APLICAR (1-11)
 
 FONTE: Secretaria de Estado da Fazenda?Balanço Geral do Estado OBS:Paraos cálculos de Projeção 2008,2009 e 2010considerou-se: PIBde 1,050e IPCA de 1,045
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO V DA LEI N° 7 3 5 DE2 3 DE JULHO DE 2009
 
 ANEXO DE METAS FISCAIS
@@ -2095,8 +2067,6 @@ QUADRO 5 - Projeção Atuarial Ano Receita Despesas Saldo 2008 94.402.955,55 3.1
 
 Ano Receita Despesas Saldo 2051 0.00 278.347.049.61 -278.347.049.61 2052 0.00 268.806.911.73 -268.806.911.73 2053 0.00 258.667.574.56 -258.667.574.56 2054 0.00 247.951.366.32 -247.951.366.32 2055 0.00 236.684.566.13 -236.684.566.13 2056 0.00 224.910.340.73 -224.910.340.73 2057 0.00 212.679.394.52 -212.679.394.52 2058 0.00 200.055.532.79 -200.055.532.79 2059 0.00 187.112.801.32 -187.112.801.32 2060 0.00 173.934.339.64 -173.934.339.64 2061 0,00 160.617.219,71 -160.617.219.71 2062 0.00 147.264.215.56 -147.264.215.56 2063 0.00 133.986.262.04 -133.986.262.04 2064 0.00 120.897.640.44 -120.897.640.44 2065 0.00 108.115.995.03 -108.115.995,08 2066 0.00 95.758.891.61 -95.758.891.61 2067 0.00 33.936.416.35 -83.936.416.35 2068 0.00 72.753280.02 -72.753.280.02 2069 0.00 62.301.036.07 -62.301.036.07 2070 0.00 52.657.558.15 -52.657.558.15 2071 0.00 43.881.711.07 -43.881.711.07 2072 0.00 36.012.540.03 -36.012.540.03 2073 0.00 29.067.742.94 -29.067.742.94 2074 0.00 23.042.837,04 -23.042.837,04 2075 0.00 17.911.791.31 -17.911.791.31 2076 0.00 13.628.473.41 -13.628.473.41 2077 0.00 10.130.105.69 -10.130.105.69 2078 0.00 7.339.968,03 -7.339.968,03 2079 0.00 5.171.760,76 -5.171.760,76 2080 0.00 3.534.231.75 -3.534.231.75 2081 0.00 2.335.551.36 -2.335.551.36 2082 0.00 1.487.759.52 -1.487.759.52 2083 0.00 910.311.47 -910.311.47
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO DE METAS FISCAIS
 
 Art 4°, § 2o, Inciso IV,a, da Lei Complementar n° 101 de 2000. AVALIAÇÃO DA SITUAÇÃO FINANCEIRA E ATUARIAL DO INSTITUTO DE PREVIDÊNCIA DO ESTADO DE RORAIMA FUNDO PREVIDENCIÁRIO
@@ -2104,8 +2074,6 @@ Art 4°, § 2o, Inciso IV,a, da Lei Complementar n° 101 de 2000. AVALIAÇÃO DA
 PEMC CAI\A
 
 QUADRO 5 • Projeção tMuaríal Ano Receita Despesas Saldo 2008 32.078.884.50 0.00 94.333.830,31 2009 33.865.075.67 367.750.33 133.491.185.46 2010 35.323.202.30 874.962.23 175.948.896.65 2011 36.897.322.73 1.403.090.87 222.000.062.36 2012 33.539.761.63 1.997.763.95 271.862.063.83 2013 40.122.805.49 2.616.678.03 325.679.915.13 2014 41.706.589.37 3.481.815.21 383.445.484.19 2015 43.367.841.92 4.443.973.52 445.376.081.64 2016 45.396.992.48 5.573.676.59 511.921.962.43 2017 47.105.539.17 6.671.515,47 583.071.403,89 2018 48.927.906.08 8.022.384.88 658.961209.32 2019 51.679.429.73 9.774.512.26 740.403.799.35 2020 53.522.765.07 11.305.961.11 827.044.831.27 2021 55.572.586,63 12.957.806,27 919.282.301,56 2022 66.484.164.90 15.243.407.65 1.025.679.996.90 2023 68.501.682.97 17.350286.14 1.138.372.193.54 2024 75.025.650.22 19.633.364.79 1.262.066.810.58 2025 76.493.716.25 30.469.389.95 1.383.815.145.51 2026 73.854.116.79 39.986.195,44 1.505.711.975,60 2027 90.309.905.49 50.944.172.04 1.635.420.427.58 2028 92.865.400.83 53.850.890.41 1.767.560.163.65 2029 95.861216.04 63.130.113.46 1.906.344.876.04 2030 98.018.161.86 70.228282,41 2.048.515.448,04 2031 100.780.390.11 74.916.327,89 2.197.290.437,15 2032 107.057.445.95 83.966.806.12 2.352.218.503,20 2033 109.313.544.59 89.733.115.06 2.512.932.042.92 2034 117.262.471.96 94.672.798.49 2.686297.638.97 2035 119.416.794.67 103.687.149.80 2.858205.142,18 2036 121.873.823.09 117.145.734.47 3.034.425.539,33 2037 123.254.181.04 132.057.657.88 3.207.687.594,86 2038 124.872.169.11 143.389.066.64 3.381.631.953,02 2039 131.398.798.69 152.538.152.20 3.563.390.516.68 2040 132.621.997.24 164.398.996.94 3.745.416.947.98 2041 133.755294.50 185.918.381.80 3.917.978.877.57 2042 133.908.669.00 217.786.638.06 4.069.179.641.16 2043 133.660.356.30 228.108.199.72 4.218.832.57621 2044 134.626.136.68 245.757.648.30 4.360.884.019,16 2045 134.798257.72 257.915.861.73 4.499.419.456,30 2046 135.171.107.21 270.429.355.63 4.634.126.37527 2047 135.436.121.66 273.587.832.86 4.769.022.246.59 2048 135.907.535.44 285.061.141.12 4.906.009.975,71 2049 136.437.784.67 290.194.192.34 5.046.614.166.58 205-0 137.000.856.86 294.834.726.77 5.191.577.146.66
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Ano Receita Despesas Saldo 2051 137.536.146.40 309.222.338.75 5.331.385.583.11 2052 137.443.563.85 333.558.485.71 5.455.153.796,24 2053 136.631.68721 337.549.372.57 5.581.545.338.66 2054 137.105.752.90 343.029.617.84 5.710.514.194,04 2055 137.424.087.87 347.029.976.67 5.843.539.156.88 2056 137.819.690.33 353.143.957.97 5.978.827.233,71 2057 133.023.841.91 357.881.743.12 6.117.698.971.82 2058 133.233.392.54 360.725.101.85 6.262 269.200.82 2059 133.567.477.71 363.415.077.80 6.413.157.752.78 2060 138.859.653.05 365.101.86929 6.571.705.001.72 2061 139.071.638.01 370.014.077.72 6.735.064.862,11 2062 138.746.454.63 378.493.367.94 6.899.421.840,53 2063 133.426.025.86 373.533.628.87 7.073.279.547.96 2064 133.081.185.74 390.856219.86 7.244.901.286.71 2065 137.389.646.46 397.349.384.58 7.419.635.625,80 2066 136.702.123.51 403.029.724.82 7.598.486.162.04 2067 136.250.184.40 404.349.426.31 7.786296.089.85 2068 136.074.739.20 404.765.869.17 7.984.782.725.28 2069 135.931.343.34 403.638.186.84 8.196.162.845.29 2070 136.012.087.90 401.556.603,85 8.422.338.100,06 2071 136.194.776.53 399.104.501.47 8.664.821.661.12 2072 136.302.103.47 396.584.270.43 3.924.428.793.83 2073 136.460.703.15 393.241.142.90 9.203.114.081,71 2074 136.726.575.64 399.494.844,13 9.492.532.653,11 2075 136.083.844.57 399.209.359.20 9.798.959.102.97 2076 136.064230.83 400.745.046.95 10.122.215.833,04 2077 135.486.123.91 399.108.369.16 10.465.926.537.77 2078 135.551.856,75 397.010.025.80 10.832.423.960,99 2079 134.761294.86 393.645.107,59 11223.485.585,92 2080 135.000.154.46 389.049.503.11 11.642.845.372.42 2081 135.232.422.76 385.251.062.67 12.091.397.454.86 2082 135.076.429.36 381.206.603.60 12.570.751.127.91 2083 135.309.894.20 377.308.398,68 13.082.997.691,10
 

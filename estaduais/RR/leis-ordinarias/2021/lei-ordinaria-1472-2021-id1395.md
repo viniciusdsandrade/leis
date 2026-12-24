@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 06/05/2021 SEI/GRR - 1914017 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.472, DE 6 DE MAIO DE 2021.
 
 Institui, no Estado de Roraima, o Dia do Auditor de Controle Externo, a ser celebrado anualmente no dia 27 de abril, e dá outras providências.
@@ -41,8 +37,4 @@ Governador do Estado de Roraima
 
 sei! Jocumento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, cm 06/05/2021, as assinatura 14:52, conforme Art, 5°, XIII, "b", do Decreto N° 27.971-E/2019 eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rt.gov.br/autenticar informando o código verificador 1914017 e o código CRC 350C6CD9.
-
 13101.0001624/2021.36
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2175802&infra\_sistema...

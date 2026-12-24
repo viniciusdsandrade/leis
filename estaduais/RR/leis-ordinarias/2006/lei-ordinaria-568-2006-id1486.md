@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \-\^^-^/L
 
-GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros"
-
 LEI N°568 DE 1Q DE DEZEMBRO DE 2006. 3
 
 "Aprova a prorrogação do prazo de duração da Secretaria de Estado Extraordinária das Relações s Institucionais com Países Fronteiriços." u
@@ -38,5 +36,3 @@ Art. Io Fica aprovada a prorrogação do prazo de duração da Secretaria de Est
 Palácio SenadorHélio Campos/RR, 1© de Dezembro de 206.
 
 OTTOMAR DE SOUSA/PINTO Governador do Estado dé Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95)623-2344/623-9945

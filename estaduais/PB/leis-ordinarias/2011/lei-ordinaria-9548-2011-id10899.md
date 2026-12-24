@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.548, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicacl" no De "-, Nesta Data, Lj.J\_\_"e?::9J1 I :;; ~,/ ,\L) 0 ....,!.2r. ,.-- A./
-
-LEI N° 9,548 ,DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ARNALDO MONTEIRO
+AUTORIA: DEPUTADO ARNALDO MONTEIRO
 
 Dispõe sobre a utilização de madeira apreendida por órgão de defesa ambiental do Estado da Paraíba.
 

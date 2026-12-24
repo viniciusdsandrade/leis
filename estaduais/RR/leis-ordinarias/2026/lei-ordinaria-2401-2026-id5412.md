@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.401, DE 3 DE JULHO DE 2026.
 
 Autoriza o Poder Executivo a contratar operação de crédito externo junto ao Banco Interamericano de Desenvolvimento - BID, com garantia da União, para implantação do Programa de Modernização da Gestão Fiscal do Estado de Roraima - Profisco III RR, e dá outras providências.
@@ -61,16 +57,10 @@ III - amortização ou refinanciamento de outras dívidas públicas.
 
 Palácio Senador Hélio Campos/RR, 3 de julho de 2026.
 
-(assinatura eletrônica)
-
 FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino
 
 sei! Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do
 
 Estado de Roraima, em 03/07/2026, às 21:43, conforme Art. 5º, XIII, "6", ao Decreto N° assinatura eletrónica 27.971-E/2019
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 23154625 e o código CRC 707195E4.
-
-22101.001033/2026.19 23165931v2
 
 hilps:/se.r.gov.or/se/controlador.php acaodocumento imprimir web&acas oricem=arvore visualizar&id documento=25311926&inira sistem... 2/2

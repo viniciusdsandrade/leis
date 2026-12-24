@@ -33,5 +33,3 @@ Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n'. 050
 Art. 2' Este Decreto Legislativo entra em vigor na data de sua publicação.
 
 Palácio Antânio Augusto Martins, 4 de junho de 2024
-
-Praça do Centro Cívico, 202Centro - CEP 6930 1 -3 80 -- Boa Vista -- RoraimaBrasil. Fine (1)5) 4009-5500/550 1 ALE-RR na intemet: httDs://al.rr.leg.br/.

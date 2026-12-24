@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, 4-. ..1o -El foi publicada no DOE, nesta Data 03/10 109 Lona dura sá
-
-ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e i egslacão da Casa Civil do Governado:
-
-LEIN° 8.911 , DE 02 DE OUTUBRO DE 2009.
+LEI Nº 8.911, DE 02 DE OUTUBRO DE 2009.
 
 Inclui a "Festa de João Pedro", no Calendário de Eventos Turísticos da Paraíba, realizada no Município de Pedra Branca, neste Estado.
 

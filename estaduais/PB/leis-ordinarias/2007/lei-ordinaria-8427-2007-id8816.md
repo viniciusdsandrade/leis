@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8816"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8816/8816_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.427, de 10 de dezembro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos tlns. qu~:: t::'>\C"
-
-LEI foi pu ~ada ~o OO.;Í neste Data ,..-
-
-LEI No a . 427
-
-, DE 10 DE DEZEMBRO DE 2007
+LEI Nº 8.427, DE 10 DE DEZEMBRO DE 2007.
 
 Institui o Plano de Cargos, Carreiras e Remuneração - PCCR do Grupo Ocupacional de Servidores Fiscais Tributários - SFT do Estado da Paraíba e dá outras providências.
 

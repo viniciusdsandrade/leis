@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 23/12/2021, 22:31 SEI/GRR - 3718698 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN° 1.588, DE 23 DE DEZEMBRO DE 2021.
 
 Inclui no Calendário Oficial do Estado o "Dia Estadual de Observação de Aves", a ser comemorado, anualmente, no dia 25 de abril
@@ -37,10 +33,4 @@ Palácio Senador Hélio Campos/RR, 23 de dezembro de 2021.
 
 Governador do Estado de Roraima
 
-sei 8 Documento assinado eletronicamente por Antonio Denarium. Governador do Estado de assinatura Roraima, em 23/12/2021, às 22:20, conforme Art. 5°, XIII, ''", do Decreto N° 27.971-E/2@19. eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 3697692 e o código CRC 95F88C7A
-
-13101.0004827/2021.84 3718698v2
-
-https://sei.rr.gov.br/sei/controlador.php? acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171297&infra\_sistema=100000100&infr... 1/
+sei 8 Documento assinado eletronicamente por Antonio Denarium. Governador do Estado de assinatura Roraima, em 23/12/2021, às 22:20, conforme Art. 5°, XIII, ''", do Decreto N° 27.971-E/2@19. eletrônica https://sei.rr.gov.br/sei/controlador.php? acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171297&infra\_sistema=100000100&infr... 1/

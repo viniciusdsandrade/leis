@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins que eSfF.l
+LEI Nº 8.929, DE 27 DE OUTUBRO DE 2009.
 
-LEI foi publicada no DOE, nesta Data
-
-\_\_ a~i~~L.\_ . \*. . GerênClõl Executiva de Registro rJe 1\105 c
-
-• 'Ii . Lt'q,~tacf\~ ria Casa Civil do Govp,rnm10'
-
-LEI N° 8.9 2 9 ,DE 27 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO EXPEDITO PEREIRA
+AUTORIA: DEPUTADO EXPEDITO PEREIRA
 
 Concede o título de Cidadão Paraibano ao Senador Paulo Renato Paim.
 

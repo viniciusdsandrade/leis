@@ -39,8 +39,6 @@ II — contar com profissionais capacitados para realizar o exame.
 
 **Art. 3°** Sem prejuízo do disposto no artigo 2°, os hospitais, maternidades e demais estabelecimentos de atenção à saúde, capacitados para aplicação do exame de que trata esta lei, ficam obrigados a realizá-lo em crianças de qualquer idade, neles nascidas ou não, inclusive as nascidas fora do Estado, sempre que haja:
 
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 rCEP 69.309-380
-
 s.
 
 ASSI NII3LEIA LEGISLATIVA DO ESTADO DE RORAIMA AmAtoni3: P.Itritnónio do, 1,usticir,,' DE RORAIMA
@@ -66,5 +64,3 @@ II — em caso de reincidência, suspensão das atividades por até 30 (trinta) 
 **Art. 8°** Esta lei entra em vigor na data de sua publicação.
 
 Palácio Ant io Au listo Martins, 09 de junho de 2016.
-
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380

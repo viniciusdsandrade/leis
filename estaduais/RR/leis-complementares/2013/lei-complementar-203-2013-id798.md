@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 IR LEGISLATIVO / RORRItifl 2HAN-2813 11:26 000033 2/2
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTARN° 203 DE 23 DE JANEIRO DE 2013.
 
 "Altera a redação do art. 87, caput da Lei Complementar n° 006/94 (Lei Orgânica do Tribunal de Contas do Estado de Roraima - TCE/RR) edá outras providências." I
@@ -34,5 +32,3 @@ Art. Io O art. 87, caput, da Lei Complementar n° 006/94 passa a vigorar com a s
 Palácio Senador Hélio Campos/RR, 23 de j ane iro de 2013.
 
 JOSÉ DE/ANCHIETA JÚNIOR Governador do Estádio de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 leandro.bastos -14/01/2013 09:35:38 DATLVCasa Civil - datl.casacivil.rr@bol.com.br

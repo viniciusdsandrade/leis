@@ -38,7 +38,3 @@ Documento assinado eletronicamente por Antonio sel
 Denarium, Governador do Estado de Roraima, em 30/11/2021, às i255tatopa G elrdinica
 
 22:22, conforme Art. 59, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3460636 e o código CRC 8758381B.
-
-13101.0004360/2021.72 3522649v2

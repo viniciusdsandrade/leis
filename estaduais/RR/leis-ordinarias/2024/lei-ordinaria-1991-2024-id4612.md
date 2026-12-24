@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.991, DE 17 DE JUNHO DE 2024.
 
 Dispõe sobre a transferência de titularidade do imóvel que indica.
@@ -48,9 +44,5 @@ Denarium, Governador do Estado de Roraima, em 17/06/2024, às assinatura eletrô
 11:54, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
 CE ANA00AIAAOAEA: Mn MA
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13122615 e o código CRC BF5A3D17.
-
-15101.004384/2024.54 13275065v2
 
 CE 44453.

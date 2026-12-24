@@ -19,8 +19,6 @@ s -
 
 Sr
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
-
 LEI N° 276 de 16 de Novembro de 2000.
 
 "Dispõe sobre a criação da Ouvidoria- Geral do Estado de Roraima, e dá outras providências."

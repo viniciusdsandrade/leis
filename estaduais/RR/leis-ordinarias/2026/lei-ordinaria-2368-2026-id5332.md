@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.368, DE 1º DE ABRIL DE 2026.
 
 Altera a Lei n° 1.666, de 8 de abril de 2022, dispõe sobre extinção da Companhia Energética de Roraima - CERR.
@@ -35,8 +31,6 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 Palácio Senador Hélio Campos/RR, 1º de abril de 2026.
 
-(assinatura eletrônica)
-
 EDILSON DAMIÃO LIMA
 
 Governador do Estado de Roraima
@@ -48,7 +42,3 @@ E/2019.
 A autenticidade do documento pode ser conferida no
 
 \*endereço https://sei.rr.gov.br/autenticar informando o
-
-código verificador 21863369 e o código CRC A6633E38.
-
-13101.0003235/2024.98 21864116v2

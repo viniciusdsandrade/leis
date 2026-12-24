@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17947"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2025/17947/lc_214.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 214, de 10 de setembro de 2025
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que es,
+LEI COMPLEMENTAR Nº 214, DE 10 DE SETEMBRO DE 2025.
 
-LEI COMPLEMENTAR foi publicada n <J
-
-DOE, Nesta Data ^ / 09 I,$ )$ £ >
-
-ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e Leaislacão da Casa Civil do Governado-
-
-LEI COMPLEMENTAR N° DE AO DE SETEMBRO DE 2025. AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA
+AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA
 
 Modifica dispositivos da Lei Orgânica do Ministério Público da Paraíba.
 

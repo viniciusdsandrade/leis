@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
-
 LEI COMPLEMENTAR N9 353, DE 13 DE MARÇO DE 2025
 
 Altera o art. 46, da Lei Complementarng 259, de 24 de julho de 2017, para incluir o inciso l(IV, e acrescentao
@@ -43,6 +41,4 @@ Pa[ácioSenador Hé[io Campos/RR,].3 de março de 2025
 
 Documento assinado eletronícamente por Antonio Denarium, Governador do Estado de Roraima, em 13/03/2025,às 20:19, conforme Art. 5e, X]]], ''b'', do Decreto NQ27.97].-E/2019.
 
-A autenticidadedo documento pode ser conferida no endereço hU:Ds:usei,rLgov.br/aut9[1tiçât informando o código verificador 16668622 e o código CRC E9CEB5A4.
-
-13101.0002161/2024.72 16671063v2
+A autenticidadedo documento pode ser conferida no endereço hU:Ds:usei,rLgov.br/aut9[1tiçât informando o

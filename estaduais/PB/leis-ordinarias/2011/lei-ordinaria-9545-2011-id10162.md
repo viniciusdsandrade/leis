@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.545, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Nesta Data, ( .J...IJ:(b.L.11.:.. . LfEJ 11 - (, /r-- \ .h" c/\. (." ê/\ '......-Cl,. GerêNcia Executiva de Registro de AtOse Legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.545 , DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Disciplina o dever de transparência por parte de entidades privadas de utilidade pública ou não que recebam recursos públicos a título de subvenções e auxílios ou parcerias com o Governo do Estado da Paraíba, e dá outras providências.
 

@@ -33,11 +33,7 @@ Art. 1" Os dispositivos da Lei Complementar n° 142, de 29 de dezembro de 2008, 
 
 Art. 2" Os dispositivos da Lei Complementar n° 155, dc 30 de dezembro de 2009, abaixo enumerados, passam a vigorar com a seguinte redação:
 
-Art. 5" O Cargo em Comissão de Assessor dc Cerimonial, código TJ/DAS-406 passa a ser denominado de Assessor de Cerimonial, código TJ/DCA-6, e ter como requisito
-
-Palácio Senador Helio Campos Praça do Centro Cívico sln°- Centro - CEP: 69.301-380 • Boa Vista-RR -- Brasil
-
-provimento certificado dc conclusão de nível superior, mantendo-se a descrição das tarefas estabelecidos pela Lei Complementar Estadual n° I47, de 15 dc julho de 2009. (NR)
+Art. 5" O Cargo em Comissão de Assessor dc Cerimonial, código TJ/DAS-406 passa a ser denominado de Assessor de Cerimonial, código TJ/DCA-6, e ter como requisito provimento certificado dc conclusão de nível superior, mantendo-se a descrição das tarefas estabelecidos pela Lei Complementar Estadual n° I47, de 15 dc julho de 2009. (NR)
 
 Art. 3" É parte integrante da presente Lei o Anexo A, que regulamenta as atribuições e requisitos dos cargos criados pelo Art. 6° da Lei Complementar n" 155, dc 30 dc dezembro de 2009.
 
@@ -52,8 +48,6 @@ Art. 7" Revogam-se as disposições cm contrário, em especial os §§ 3° e 5°
 Palácio Senador Hélio Campos, 7 de julho de 2010.
 
 JOSÉ DE . A J1 ROR Governador do Estai de Roraima
-
-Praça do Centro Cívico s/rf- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
 
 LEI COMPLEMENTAR N" 165 DE 7 DE JULHO DE 2010.
 
@@ -73,24 +67,16 @@ TITULO DO CARGO: CHEFE DE GABINETE DE IMIZETOR IA -- TJUDCA-11 DESCRIÇÃO SUMÁ
 
 REQUISITOS: Certificado de conclusão do ensino médio. LOTAÇÃO: Gabinetes da Diretoria Geral e dos Departamentos de Administração, Planejamento e Finanças, Recursos llumanos e Tecnologia da Informa çáo.
 
-Praça do Centro Cívico shr- Centro - CEP: 69.301-:130 - Boa Visto-ER - Brasil Fone / Fax: (95) 2121-7926 / 2121-7920
-
 TÍTULO DO CARGO: CHEFE DE SEGP 'RANÇA E "FRANSPORTE IW GABINETE — TiincA-1 DESCRIÇÃO SUMARIA DE ATI V I DA DES: Coordenar a condução de veiculo automotor, zelando pela integridade Fisica do Desembargador, bem como pela segurança dos documentos e processos administrativos e judiciais sob a responsabilidade do gabinete. DESCRIÇÃO DAS TAREFAS: 1. Coordenar o transporte oficial do Desembargador, 2. Viabilizar a segurança da integridade lisica pessoal do Desembargador: 3. Manter o veiculo sob sua responsabilidade em perfeito estado de conservação e limpeza; 4. Zelar pela a guarda e o transporte de todos os documentos e processos administrativos e judiciais que estejam sob a responsabilidade do Gabinete do Desembargador. 5. Outras atividades correlatas.
 
 REQUISITOS: Certificado de conclusão do ensino médio. LOTAÇÃO: Presidência. Vice-Presidência, Gol- regedoria e Gabinete dos Desembargadores.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR -- Brasil
-
 LEI COMPLEMENTAR N" 165 DE 7 DE JULII0 2010.
 
 ANEXO VI argos em omissao Código Cargo Quantidade Venc. Inicial Sub Total TJ/DCA-1 Diretor Geral 1 1 12.555 01 12.555,001 TJ/DCA-2 Diretor de Departamento 4 11.160,01 44.640,00 TJ/DCA-3 Assessor Jurídico 37 7.549,87 279.345,19 IJ/DCA-4 Presidente de Comissao 3 6.425,41 19.276,23 1J/DCA -4 Secretária de Controle Interno 1 6.425,41 6.425,41' I J/DCA-4 Secretária do I nbunal Pleno 1 6.425,41 6.425,41 TJ/DCA-4 Secretária da Câmara Unica 1 6.425,41 6.425,41 id/DCA-5 Analista Judiciário 40 5.622,24 224.889,60 TJ/DCA-6 Assessor de Cerimonial 1 1 5.300,9. 5.300,96 IJ/IJCA-6 Assessor de Comunicaçao Social 5.300,9 5.300,96 -b ssessor Fstatistice 1 5.300,9 5.300,96 IJ/DCA-6 Assessor Militar 1 6.300,9 5.300,96` TJ/DCA-6 Chefe de Serviços Médicos 1 5.300,9. 5.300,96 TJ/DCA-6 Chefe de Divisão 11 5.300,9 58.310,56 TJ/DCA-7 Assessor Especial da Pir sidencia 2 4.979,71 9.959,401 I Lhe c c Serviços Gerais do Iárurn 1 4.919,r 4.979,76 IJ/DUA 7 Chefe de Gabinete de Desembargador 13 4.919,7 64.136,1 I J/DUA-8 Chefe de tlliecao 31 . 3 , b 0 • :, 1' TJ/DCA-8 Coordenador 4 4 337 16 17.348,64 TJ/DCA-9 Assessor Especial 35 3.533,98 123.689,301 TJ/DCA-10 Chefe da Seção Judiciária 13 2.827,18 36.753,34 1 Chefe e Gabinete c e. Juiz 30 lieem= 2. . I' 1. 'A- Chefe de Gabinete de Diretoria b 2.'09, 6' 2. ■ 1 TJ/DCA-12 Chefe de Segurança o Transporte de Gabinete 13 2.088,2 27.147,25 TOTAL 250 1.183.860,04
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
 
 LEI COMPLEMENTAR N" 165 DE 7 DE JUL110 DE2010.
 
 L Patt.., O
 
 Anexo VII Resumo do Quadro de Pessoal Cargos ()man ;dado Subtotal (R ) Efetivos M 714 2 22 58 ,64 Comissionados 250 1.183.860,04 10IAL 1 564 1 3.3Ô6.441,68
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR -- Brasil

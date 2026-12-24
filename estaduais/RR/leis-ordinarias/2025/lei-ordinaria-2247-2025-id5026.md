@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.247, DE 1º DE SETEMBRO DE 2025.
 
 Dispõe sobre a prorrogação e a convalidação da isenção de ICMS nas operações internas e interestaduais com pirarucu e tambaqui criados em cativeiros.
@@ -42,7 +38,3 @@ Palácio Senador Hélio Campos/RR, 1° de setembro de 2025.
 Governador do Estado de Roraima
 
 sei! 8 Documento assinado eletronicamente por Antonio aceinatia Denarium, Governador do Estado de Roraima, em 01/09/2025, às 1 eletrónica J 19:58, conforme Art. 5º, XIII, "b" '", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18849857 e 0 código CRC 386E5DOE.
-
-22101.000398/2025.45 19059297V2

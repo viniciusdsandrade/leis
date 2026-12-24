@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que tsta
+LEI Nº 9.385, DE 16 DE JUNHO DE 2011.
 
-LEI foi pUblicada no DGÉ, Nesta D~t , J2.&--1.4 , .l . ." ,- )01 OI U::.'::iSiQ,\_~.cL.\_ Gerência Exet~utiva de Regislro de Aio<; (7 LegJslsção da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.385 , DE 16 DE JUNHO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza o Poder Executivo a abrir ao orçamento vigente Crédito especial no valor que especifica e dá outras providências.
 

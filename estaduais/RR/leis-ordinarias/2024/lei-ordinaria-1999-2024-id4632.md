@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.999, DE 2 DE JULHO DE 2024.
 
 Proíbe a fabricação, a comercialização e o uso de coleiras antilatido com impulso eletrônico (coleiras de choque) no estado de Roraima e dá outras providências.
@@ -49,8 +45,6 @@ III - multa entre 15 (quinze) e 30 (trinta) vezes o valor da Unidade Fiscal Esta
 
 **Art. 5°** VETADO.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875123&infra\_sistem.. 1/2
-
 **Art. 6°** VETADO.
 
 **Art. 7°** O Poder Executivo regulamentará a presente lei.
@@ -66,9 +60,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 Roraima, em 02/07/2024, às 22:08, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrônica E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 13454115 e o código CRC 4B0B5947.
-
-13101.0001485/2024.93 13496853v4
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875123&infra\_sistem... 2/2

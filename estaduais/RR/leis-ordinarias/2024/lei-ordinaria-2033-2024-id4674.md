@@ -59,8 +59,6 @@ VI - tratamento visando à redução do peso corporal;
 
 /II - tratamentos complementares de psicologia e acupuntura.
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - 30a Vista - Roraima - Brasil-Site: https://al.rr.lep.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA al Roraima Assemblela Legislativ Porter da p
 
 **§3°** Os serviços oferecidos pelo Centro de Reumatologia e Acompanhamento de Dores Crônicas deverão ser prestados por profissionais contratados via concurso público ou por prestação de serviços por empresas terceirizadas com convênio com o governo.
@@ -102,5 +100,3 @@ Palácio Antônio Martins, 07 de agosto de 2024.
 putado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

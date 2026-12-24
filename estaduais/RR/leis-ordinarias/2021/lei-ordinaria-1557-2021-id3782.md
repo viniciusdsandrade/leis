@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.557, DE 23 DE NOVEMBRO DE 2021 Inclui, no Calendário Oficial do Estado de Roraima, o Dia Estadual de Combate à Intolerância Ideológica e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -27,4 +25,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do E
 
 **Art. 3°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 23 de novembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 23/11/2021, às assinatura 21:13, conforme Art. 5°, XIII, b, do Decreto Nº 27.971-E/2019. eletrônica 2E) 12101 00041
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3429975 e o código CRC DEF3CB30. 13101.0004231/2021.84 3453706v2 CE) 12101 0004231/2021 04 764 9
+13101.0004231/2021.84 3453706v2 CE) 12101 0004231/2021 04 764 9

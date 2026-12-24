@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.566, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Nesta?ata;,rll 1) -LduL1 I 1;0 /><:n~•••cltl.~\_~\_ -" <'" r- GerêncIa Executiva de ROf}istro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAiBA
-
-LEI N° 9 . 5 6 6 , DE 06 DE DEZEMBRO DE 2011 AUTORIA: DO DEPUTADO GENIVAL MATIAS
+AUTORIA: DO DEPUTADO GENIVAL MATIAS
 
 Insere o Baile Verde e Branco, do Campestre Clube de Sousa no Calendário de Eventos Turísticos do Estado da Paraíba.
 

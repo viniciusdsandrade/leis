@@ -33,8 +33,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz
 
 **Art. 5°** Aos consumidores que não forem usuários do sistema de água tratada, em face da existência de poço artesiano ou outra modalidade de cap ação de água, será cobrada taxa ou utilização de rede de esgoto sanitário a razão de 0,2 UF se residencial; 0,3 UFER, se comercial; 0,6 UFER, se institucional e 1 UFER, se industr .al.
 
-Praça do Centro Cívico ng 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.mleg.br
-
 ASSEMBLEIA LEGISLATIVA Do ESTADO DE RORAIMA -.Vmazõnia: Patrimônio dor, Brasileirns VI ASSEMBLEIA FGISLATIVA
 
 **Art. 6°** Para instituições públicas ou privadas de atendimento coletivo será fixada a tarifa de 80% (oitenta por cento) sobre o valor do consumo para:,
@@ -65,8 +63,6 @@ Palácio Ante) ugusto Martins, 19 de maio de 2017.
 
 Deputado Estadual J RENIER Presidente da Assembleia Leg a v- do Estado de Roraima
 
-Praça do Centro Cívico ng 202 — Centro — Fone (95) 3623-1395 —lielefax (95) 3224-7777 — CEP 69.309-380
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA mazónia: Património dos Arasileii-tis V IP ASSEMBLEIA LEGISLATIVA
 
 LEI N° 1.182, DE 19 DE MAIO DE 2017.
@@ -84,8 +80,6 @@ Art. 3" A tarifa de esgoto sanitário tem como origem o consumo de água pelo us
 **Art. 4°** As tarifas de esgoto não poderão exceder a 30% (trinta por cento) sobre o consumo de águas tratadas para residências, 50% (cinquenta por cento) para estabelecimentos comerciais e institucionais e 80% (oitenta por cento) para estabelecimentos industriais, calculadas sobre o consumo de água tratada pelo usuário do sistema.
 
 **Art. 5°** Aos consumidores que não forem usuários do sistema de água tratada, em face da existência de poço artesiano ou outra modalidade de captação de água, será cobrada taxa ou utilização de rede de esgoto sanitário a razão de 0,2 UFRR, se residencial; 0,3 UFER, se comercial; 0,6 UFER, se institucional e 1 UFER, se industrial.
-
-Praça do Centro Cívico n2 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380
 
 ASSEMELHA LEGISLATIVA DO ESTADO I RORAIMA \ !nazi- ua Patrimônio dos Bras iletros V ASSEMBLEIA LEGISLATIVA
 
@@ -116,5 +110,3 @@ VII — hotéis e similares.
 Palácio Ant ruo Augusto Martins, 19 de maio de 2017.
 
 Deputado Estadual ENIER Presidente da Assembleia Le la va do Estado de Roraima
-
-Praça do Centro Cívico n 2 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380

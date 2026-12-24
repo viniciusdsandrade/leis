@@ -51,8 +51,6 @@ IV - recreações.
 
 **§1°** O Exame psicológico de que trata o caput do art. 4°, deverá ser realizado no ato da admissão do funcionário, devendo ser repetido anualmente, contados da sua admissão.
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil-Site: https://al.rr.leg.br
-
 EGISLATIV ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ASSEMBLRIA LEGISLATIVA DO (1-1l ESTADO DE Roraima Roraima Assemblela Legislativ - o matas do too
 
 **§2°** A ficha dos monitores e/ou professores, e demais profissionais que tenham contato direto com os alunos deverá conter o laudo do exame psicológico e poderá ser consultada por pais e responsáveis pelos alunos sempre que solicitado a direção da instituição de ensino.
@@ -66,5 +64,3 @@ Palácio Antônio Martins, 11 de setembro de 2023.
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia L dislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

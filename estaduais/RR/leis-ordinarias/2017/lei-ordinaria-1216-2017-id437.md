@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1216 DE 24 DE NOVEMBRO DE 2017. Autoriza o Poder Executivo a renegociar as Operações de Crédito PEF II e PROINVESTE firmadas com recursos do Banco Nacional de Desenvolvimento Econômico e Social - BNDES.
 
 A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:

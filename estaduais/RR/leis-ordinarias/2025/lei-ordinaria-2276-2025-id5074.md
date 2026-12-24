@@ -194,5 +194,3 @@ sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Es
 Roraima, em 13/11/2025, às 10:54, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrônica E/2019.
 
 A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 19880143 e o código 2 CRC 52182763.
-
-13101.0002974/2025.43 20101492v3

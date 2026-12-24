@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ^>otVc> q^ Cx:^> ^ Lv<^ ^ l^-oí.OI
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN°580 DE 12 DE JANEIRO DE 2007.
 
 "Altera a Lei n° 297, de 11 de setembro de 2001, que instituiu o Fundo Especial do Poder Judiciário do Estado de Roraima - FUNDEJURR.

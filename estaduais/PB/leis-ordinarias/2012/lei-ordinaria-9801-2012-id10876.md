@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEl foi publicada no DE, Nora Daa, 16 1 0612012 . dicia sas
-
-Gerência Exocutiva de Rogistro d5 Aos a Legislação da Citsa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.801, DE 14 DE JUNHO DE 2012
+LEI Nº 9.801, DE 14 DE JUNHO DE 2012.
 
 AUTORIA: DEPUTADO BRANCO MENDES
 

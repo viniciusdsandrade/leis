@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 /•
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN0 338 DE 28 DE Junho DE 2002.
 
 "Dispõe sobre a transformação do Departamento Estadual de Trânsito de Roraima - DETRAN/RR - em Autarquia, e dá outras providências".
@@ -68,10 +66,6 @@ I - planejar o atendimento das necessidades do Sistema Estadual de Trânsito do 
 a) realização de trabalhos de pesquisas e estudos prospectivos sobre a incidência do fluxo de veículos nas vias sob sua jurisdição;
 
 b) elaboração e permanente atualização do Sistema Estadual de Trânsito, de acordo com a sistemáticada Política Nacional de Trânsito e do Programa Nacional de Trânsito;
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Visto - Roraimo - B/as!l - CEP 69.301-380 QOVWWOPtBOUAlMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 .V-.^.~—«iU,A«< mcp . 2/7/2002 08:47:20
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 c) elaboração de propostas para criação, alteração, renovação de normas legais ou regulamentos sobre trânsito condicionadas à aprovação pelo órgão federal competente;
 
@@ -141,8 +135,6 @@ d) Seção de Cadastramento e Fiscalização de Oficinas - SEFO;
 
 PalácioSenador Hélio Campos - Praça do CentroCívico - Centro• BoaVista - Roraima - Brasil - CEP 69.301-380 acNaHOm^^a\*^... Tels.: (095)623-1663/623-1979/ 623-1410-Fax: (095)623-2410 ^--k«\_-^(„J..^ mep - 2/7/2002 08:47:20
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 III- Divisão de Habilitação, Cadastro e Registro de Condutores - DHCC:
 
 a) Seção de Habilitação de Condutores - SEHC;
@@ -180,8 +172,6 @@ b) Seção de Recursos Humanos - SERH;
 c) Seção de Material e Patrimônio - SEMP;
 
 d) Seção de Serviços Gerais - SESG.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 OOWttNOPEBOBUMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ^..í.»—-ü^A.™» mcp . 2/7/2002 08:47:20
 
 III - Divisão de Orçamento e Finanças - DIOF:
 
@@ -245,10 +235,6 @@ V - praticar os atos relativos a pessoal, nos termos da legislação em vigor, o
 
 VI - coordenar a elaboração da proposta orçamentária e as alterações e ajustamentos que se fizerem necessários, submetendo-as à aprovação do Conselho de Administração;
 
-Palácio Senador HélioCampos - Praça do Centro Cívico• Centro • Boa Vista - Roraima - Brasil - CEP69.301 -380 GCNSunot™!\*,?A Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 .W-«..—-«i\*>t»A~\* mcp - 2/7/2002 08:47:20
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 VII - cientificar ao Conselho de Administração as nomeações para provimento de cargos em comissão, até o nível de Divisão, no âmbito do Departamento;
 
 VIII - encaminhar, anualmente, ao Tribunal de Contas do Estado, a prestação de contas de sua gestão, de conformidade com a legislação em vigor;
@@ -276,8 +262,6 @@ XVIII - designar o seu substituto, dentre os demais Diretores, em suas ausência
 XLX - homologar as decisões de adjudicação de serviços, obras e aquisições e autorizar as alterações contratuais delas decorrentes;
 
 XX - desempenhar outras atribuições que lhe forem cometidas pelo regulamento do Departamento e/ou sugeridas pelo Conselho de Administração.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista - Roraima - Brasil ~CEP69.301 -380 OOVlBWOMBOttAiMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ^-w™—„u.,A^. mcp . 2/7/2002 08:47:20
 
 **Parágrafo único.** Em cada um dos casos previstos nos incisos IV e XVIII deste artigo, a delegação de competência se dará por instrumento escrito, do qual conste, especificamente, as atribuições delegadas e o período de sua vigência.
 
@@ -339,11 +323,7 @@ VIU - registro dos valores patrimoniais e levantamento periódico do seu invent�
 
 #### Capítulo VI Do Patrimônio
 
-**Art. 18.** O patrimônio do DETRAN/RR será constituído de todos os bens móveis e imóveis pertencentes ao Estado que, no momento da vigência desta Lei, estejam send
-
-Palácio Senador Hélio Campos - Praça do Centro CMco - Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 oovtBWODI5?\*fUMA Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 .W»»\*\*—~«ü>\*j.«w mcp - 2/7/2002 08:47:20
-
-utilizados pelo atual Departamento, bem como de outros bens que lhe forem destinados e dos que venha adquirir.
+**Art. 18.** O patrimônio do DETRAN/RR será constituído de todos os bens móveis e imóveis pertencentes ao Estado que, no momento da vigência desta Lei, estejam send utilizados pelo atual Departamento, bem como de outros bens que lhe forem destinados e dos que venha adquirir.
 
 **Art. 19.** O patrimônio do Departamento será empregado, exclusivamente, na consecução de suas finalidades.
 
@@ -395,8 +375,6 @@ FRANCISCO FLATOARION PORTELA Governador do Estpdo de Roraima
 
 Palácio Senador Hélio Campos• Praça ao Centro Cívico - Centro - BoaVista - Roraima - Brasil - CEP 69.301-380 COMBINO PB BOBAIMA Tels.: (095) 623-1663/ 623^79/ 623/1410 - Fax: (095) 623-2410 .i^v. .!..«-.,..»;£,A «w mcp - 2/7/2002 08:47:20
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO I
 
 QUADRO DE CARGOS COMISSIONADOS / DETRAN/RR
@@ -437,8 +415,6 @@ Seção de Arquivos de Condutores
 
 Seção de Cadastro e Seção de Fiscalização de Oficinas Serviços Gerais
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 LEI N° 342 de 22 de AGOSTO de 2002.
 
 "Altera dispositivos da Lei n° 338, de 28 de junho de 2002 e dá outras providências".
@@ -462,8 +438,6 @@ c) Seção de Estatística."
 Palácio Senador Hélio Campos - RR, 22 de AGOSTO de 2002.
 
 FRANCISCO FLA PORTELA Governador Roraima
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil- CEP 69.301-380 GOVHMO DE aOSAlMA Tels.: (095) 623-1663/623-1979/623-1410 - Fax (095) 623-2410 .tfimm má» mau» <\*»Jat J\* ene\* Idrv- 8/21/0212:01:25
 
 LEI N° 456 DE 19 DE JULHO DE 2004.
 
@@ -512,8 +486,6 @@ a) Seção de Cadastro da Dívida Ativa (AC)
 b) Seção de Acompanhamento e Controle de Execução". (AC)
 
 £\*^' GABINETE DO GOVERNADOR ^""^ Palácio Senador Hélio Campos -Proçp do Centro Cívico -Centro - Boa Visto - Roraima - Brasil - CEP 69.301^^0 oovKNOOESorwiMA Tels-: l095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 Cttríiiii''» tfr muJar Mcp III - 15/07/2004 14:06:50
-
-"AMAZÔNIA» PATRIMÔNIO DOS BRASILEIROS"
 
 Art 2o O "caput" do artigo 5o da Lei n° 421, de 21 de janeiro de 2004, passa a vigorar com a seguinte redação:
 

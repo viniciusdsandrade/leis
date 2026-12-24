@@ -44,5 +44,3 @@ Art 3o As despesas resultantes da aplicação desta Lei correrão por conta de d
 Palácio Senador Hélio Campos^ RRfv24 de junho de 1999.
 
 stado de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

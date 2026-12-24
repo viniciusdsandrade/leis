@@ -33,8 +33,6 @@ XXII - praticar assédio moral, sexual ou discriminação.
 
 II - assédio sexual a conduta de conotação sexual praticada no exercício profissional ou em razão dele, manifestada fisicamente, ou por palavras, gestos ou outros meios, proposta ou imposta à pessoa contra sua vontade, causando-lhe constrangimento e violando a sua liberdade sexual;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima Assembieia Lenislativa
 
 III - discriminação a conduta comissiva ou omissiva que dispense tratamento constrangedor ou humilhante a pessoa ou grupo de pessoas, em razão da sua pertença determinada raça, cor, sexo, gênero, procedência nacional, procedência regional, origem étnica, etária, religião, gestante, lactante, nutrizes, pessoa com deficiência ou outro fator. (NR)
@@ -48,5 +46,3 @@ FRANCISCO DOS
 11825802000157, CN=FRANCISCO DOS SANTOS SAMPAIO 88371764200
 
 Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

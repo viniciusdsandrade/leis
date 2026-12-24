@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros''
-
 LEICOMPLEMENTARN°114 DE 29 DE DEZEMBRO DE 2006.
 
 "Altera os artigos 1®, 2°, 6° e 15 da Lei g Complementar n® 86, de 1° de agosto de S 2005, que dispõe sobre o Programa de ^ Bolsa de Estudo e dá outras § providências." g
@@ -35,11 +33,7 @@ Art 6° O candidato regularmente matriculado em mais de um curso superior de gra
 
 Art 15. Será concedida Bolsa de Estudo aos candidatos matriculados em cursos de graduação e pós-graduação ofertados deforma pr^/pcial, semi-presencial ou àdistância. (NR)"
 
-Praça do Centro Cívico s/n® • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX; 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 >L.rtJí A»i±!:SÜS3iíÍiLíí3>Í
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 3** ®Esta Lei entra em vigor na data de sua publicação.
 
@@ -48,8 +42,6 @@ Praça do Centro Cívico s/n® • CEP: 69.301-380 • Boa Vista-RR - Brasil PAB
 Palácio Senador Hélio Campos/RR, 29 de dezembro de 2006.
 
 rOMAR DE SOUSA PINTO Governador do Estado de Rpraima
-
-Praça do Centro Cívico s/n® • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 PROJETO DE LEI COMPLEMENTAR N° 029/06.
 
@@ -101,8 +93,6 @@ Palácio Senador Hélio Campos/RR, 11 de Dezembro d&2üü6.
 
 OTTOMAR DE SOUSA Governador do Estado de oraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasi PABX; 0\*\*(95) 623-1410 • Fax: 0\*'(95) 623-2344/623-994c
-
 PUÔl
 
 ••/iros^ônía.- Psfr/rijdnJo dcí
@@ -123,8 +113,6 @@ Art. 2" A Bolsa de Estudo será destinada aos estudantes de baixa renda, cuja fa
 
 ArL 6° O candidato regularmente matriculado em núiis de um curso superior de graduação e pós-graduação, ofertados de forma mesencml, semi-presencial ou a distância, por instituição de ensino superior devidamente/Vredenciada, concorrerá à concessão de Bolsa de Estudo por apenas um deles. (I^)
 
-Praça do Centro Cívico s/n" • CEP; 69.301-380 • Boa Vista-RR—Brasi' PABX;0"(95) 623-1410 • Fax; 0"{95) 623-2344/623-9945
-
 f : í" ^ zh s. \*•
 
 "<mBzônis: Psínmõnio do^
@@ -136,5 +124,3 @@ Ari. 15. Será concedida Bolsa de Estudo aos candidatos matriculados em cursos d
 Palácio Senador HéJio Campos/RR, 11 de Dezemiaro de 2006.
 
 OTTOMAR 0E SOUSA fflNTO Governador do Estado de Rioraima
-
-Praça do Centro Cívico s/n" • CEP: 69.301-380 - Boa Vista-RR - Brasi PABX: 0"(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945

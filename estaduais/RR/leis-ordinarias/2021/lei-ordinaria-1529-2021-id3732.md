@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.529, DE 21 DE OUTUBRO DE 2021. Dispõe sobre a Campanha de Combate aos Golpes Financeiros praticados contra os Idosos.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -45,4 +43,4 @@ b) administração fraudulenta de cartão de benefícios previdenciários.
 
 **Art. 4º** O Poder Executivo poderá, em parceria com a iniciativa privada e entidade civis, realizar ações educativas de conscientização e prevenção, bem como divulgar dados atualizados do atual número de idosos que sofrem golpes de natureza financeira.
 
-**Art. 5º** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 21 de outubro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 21/10/2021, às assinatura 21:58, conforme Art. 59, XIII, b", do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3163992 e o código CRC 54128FCA. 13101.0003939/2021.18ł 3201949v3 CA CRI DATI / ECICI ATIVO 2201010 CE) 12101 0003020/2021 18 / 0N 2
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 21 de outubro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 21/10/2021, às assinatura 21:58, conforme Art. 59, XIII, b", do Decreto Nº 27.971-E/2019. eletrônica 13101.0003939/2021.18ł 3201949v3 CA CRI DATI / ECICI ATIVO 2201010 CE) 12101 0003020/2021 18 / 0N 2

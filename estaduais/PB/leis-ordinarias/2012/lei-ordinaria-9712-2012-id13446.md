@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para 0$ devidos fins, que esta
+LEI Nº 9.712, DE 25 DE MAIO DE 2012.
 
-LEI foi pUblicada no DOE, N .... O,;t,"~L;\_9..~J"' .fJ5!(,;{, , ~\ ~,-- ~:;:,~~0.., \_\_ ",\_0.a"\_","CZl. ... \_, Gerê"cfa EXQC\ltíll~1 f.k~ Hogi~Hru iJi:J ,1"iC.~ B legislação da Can.a Civil do GO\'üiTI,1J(.lI'
-
-ESTADO DA PARAiBA
-
-LEI N° 9.712 ,DE 25 DE MAIO DE 2012 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre a obrigatoriedade da identificação do anunciante em propaganda ao ar livre do tipo outdoor no Estado da Paraíba.
 

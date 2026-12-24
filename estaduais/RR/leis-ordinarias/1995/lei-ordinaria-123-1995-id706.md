@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 1 \
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI N° 123/95 Boa Vista - RR, 22 de dezembro de 1995.
 
 "Institui o Regime de Custas do Estado de Roraima".

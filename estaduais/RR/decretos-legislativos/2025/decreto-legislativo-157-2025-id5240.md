@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 157, de 22 de dezembro de 2025
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 DECRETO LEGISLATIVO N. 157/2025
 
 Dispõe sobre prestação de contas do estado de Roraima, referente ao exercício de 2002.

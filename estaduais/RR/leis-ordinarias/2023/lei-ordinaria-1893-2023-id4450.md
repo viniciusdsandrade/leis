@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI Ne 1.893, DE 12 DE DEZEMBRODE 2023
 
 Cria o Conselho Estadual de Promoção da Igualdade Racial - CONSEPIR, no âmbito do estado de Roraima e dá outras providências.
@@ -168,7 +166,5 @@ l.assinatura eletrânica\ ANTONIO DENARIUM Governador do Estado de Roraima
 Lei Ordlnárin CASA CIVIL/DATL/LEGISLATIVO 1 108] 887 SE123101.008334/2Ü23.93/ Pg, 6
 
 A autenticidade do documento pode ser conferida no endereço informando o código verificador 10828607 e o código CRC84ADEFc9.
-
-23101.008334/2023.93 11081887v2
 
 Lel Ordinária CASA CIVIL/DATL/LEGiSLATivo l ] 08] 887 SEt 23101.008334/2Ü23.93/Pg.7

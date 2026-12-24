@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico , para os devidos finE>. Que esta
+LEI Nº 8.895, DE 23 DE SETEMBRO DE 2009.
 
-LEI foi publica da no DOE nesta O" t" J.'LL I ' (~;}-JT;o. =- cí do
-
-• ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Gerência Executiva de Reg;3Irod~i"N ..- ' l p.ols'ac~o oa Casa Civil do Gn'·'r ;. ...~ Casa de Epitácio Pessoa ~ "
-
-LEI N° 8.895, DE 23 DE SETEMBRO DE 2009. AUTORIA: DO DEPUTADO RANIERY PAULlNO
+AUTORIA: DO DEPUTADO RANIERY PAULlNO
 
 Concede o Titulo de Cidadão Paraibano ao Senhor Juvenal da Roz.
 

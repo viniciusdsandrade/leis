@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 C3) va>^vb n-''
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEI COMPLEMENTAR N"115 DE 12 DE JANEIRO DE 2007.
 
 "Altera o caput, os §§ 3° e 5°, acresce §§ 7® e 8® do
@@ -44,10 +42,6 @@ Art 1" Esta Lei Complementar tem i^r objeto criar cargos no Quadro de Cargos^ Co
 §6°
 
 **§ 7°** O cargo de Assessor de PIanejamento,\ i de livre nomeação e exoneração do Procurador-Geral do Estado, ^en^e detentores de curso superior completo.
-
-Praça do Centro Cívico s/n - CEP: 69.301-380 Boa Vista - RR - Brasil PABX 0-(95) 3623-1410 Fax: 0\*\*(95) 3623-2344/3623-9946
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 **§ 8°** Os cargos de Gerente de Núcleo, Chefe de Divisão, Gerente de Área, Secretária de Gabinete do Procurador-Geral, Secretária do Gabinete do Procurador Adjunto, Secretária do Coordenador, Secretária de Núcleo, Secretária de Divisão, Auxiliar de Gabinete e Encarregado de Gabinete serão de livre nomeação e exoneração do Procurador-Geral do Estado, o primeiro e o segundo entre detentores de nível superior."
 
@@ -130,5 +124,3 @@ Art. 8" Revogam-se as disposições em contrário.
 Palácio Senac r Hélio Cam
 
 OTTOMAR DE SOlJSA PINTO Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n - CEP; 69.301-380 Boa Vista - RR - Brasil PABX: 0\*\*(95) 3623-1410 Fax: 0\*\*(95) 3623-2344/3623-9945

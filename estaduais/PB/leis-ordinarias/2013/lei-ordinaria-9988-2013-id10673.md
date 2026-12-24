@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta L E I fúi rUb!iC ~ no D O E, Nesta~ Oata, L~ I<' 05UjJ ~ r
+LEI Nº 9.988, DE 14 DE MAIO DE 2013.
 
-\_\_ .\_w:L0....\_\_\_ : ç:L0>...2..?L Gerência Executivil d2 ~8gjstro de ,:\105 ESTADO DA PARAÍBA e Legislação dil Ca,," Civii do Governildor
-
-LEI N° 9 \_988 , DE 14 DE MAIO DE 2013. AUTORIA: DEPUTADO DOMICIANO CABRAL
+AUTORIA: DEPUTADO DOMICIANO CABRAL
 
 Obriga as Lojas de Telefonia a fixar em lugar visível, o telefone da Agência Nacional de Telecomunicações - ANATEL, e dá outras providências.
 

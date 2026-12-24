@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para 0& devldO~ fins, que esta
+LEI Nº 9.629, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.ta Date) 1/ m I.. " . i/J.. d% 0\ \_\_ ' .. LiA?(J. 0""--- . \(;\ C7\ ......- cÀ..\_ \_ Gerência Executiva de Registro de Alo,; e Legislaçio da Cala Civil do Gov"rnador
-
-ESTADO DA PARAiBA
-
-LEI N° 9.629 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO CAlO ROBERTO
+AUTORIA: DEPUTADO CAlO ROBERTO
 
 Institui no Estado da Paraíba, o Programa de Recuperação da Cidadania.
 

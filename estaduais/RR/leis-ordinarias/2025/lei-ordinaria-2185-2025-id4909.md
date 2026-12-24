@@ -40,5 +40,3 @@ Art. 6' O PoderExecutivo regulamentaráestaLei no que couber.
 Art. 7' Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Antânio Augusto Martins, 2í! de abril de 2025
-
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraima Brasil. Fone(9:5)4009-5500/5501 .àLE-RR na internet: https://al.rr.lea:!E/.

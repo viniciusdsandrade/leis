@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.476, DE 27 DE OUTUBRO DE 2011.
 
-LEi foi publicada no DOE, Ne.'e h;o11/ {O t,J 1.. (JLQ\ Óy.Áç,lq :: rã \_ Gerência Ex&cutiva de Registro de Atos & leiIlslaçlo da Casa Civil do Governador
-
-LEI N" 9.476 ,DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO ANDRÉ GADELHA
+AUTORIA: DEPUTADO ANDRÉ GADELHA
 
 Institui responsabilidade direta e objetiva por descumprimento contratual, prática abusiva e qualquer dano causado ao consumidor no Estado da Paraíba pelas empresas prestadoras de serviços privados essencIaIs ou contínuos e por concessionárias ou permissionárias de serviços públicos.
 

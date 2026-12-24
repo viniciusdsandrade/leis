@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N°426 DE 25 DE MARÇO DE 2004.
 
 "Autoriza o Poder Executivo a realizar compensação de créditos tributários, nos termos do art. 170 do CTN."

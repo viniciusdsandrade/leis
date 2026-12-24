@@ -73,8 +73,6 @@ o"-
 
 Palácio Senador Hélio Campos •-••
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete (ngabgov.rr.gov.br
-
 -^£-1/
 
 ## ANEXO II
@@ -96,5 +94,3 @@ INTEGRAR POLÍTICAS PÚBLICAS PARA 0 DESENVOLVIMENTO SOCIAL.
 APOIO AO PROGRAMA DE 08.244.085.2347 DESENVOLVIMENTO SOCIAL DESPESAS CORRENTES 101 169.733.78 169.733,78 DESPESAS DE CAPITAL 101
 
 TOTAL 169.733,78 169.733,78
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.-.gabinete (agabgov.rr.gov.br

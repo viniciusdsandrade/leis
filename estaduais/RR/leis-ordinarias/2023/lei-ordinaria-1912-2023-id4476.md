@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.912, de 28 de dezembro de 2023
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.912, DE 28 DE DEZEMBRO DE 2023.
 
 Institui o Regime Jurídico da Carreira de Consultor Legislativo do Quadro de Pessoal Efetivo do Poder Legislativo do Estado de Roraima e dá outras providências.
@@ -45,7 +43,7 @@ III - carreira: agrupamento de cargos do quadro de pessoal efetivo com a mesma c
 
 IV - padrão: posicionamento do servidor dentro de determinada carreira em que se encontra na tabela de vencimentos e progressões, em razão de seu desempenho e do tempo de serviço no respectivo cargo, com escalonamento identificado por números romanos;
 
-V - vencimento básico: retribuição pecuniária mensal devida ao servidor pelo efetivo exercício do cargo, cujo valor será o correspondente ao padrão em que se encontra posicionado na carreira; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_siste… 1/31
+V - vencimento básico: retribuição pecuniária mensal devida ao servidor pelo efetivo exercício do cargo, cujo valor será o correspondente ao padrão em que se encontra posicionado na carreira;
 
 VI - progressão funcional por tempo de serviço: passagem do servidor ocupante de cargo de provimento efetivo de um padrão para outro imediatamente subsequente, dentro da mesma carreira a que pertença o cargo, condicionada ao tempo mínimo de efetivo exercício, ao resultado positivo da avaliação de desempenho e ao atendimento de requisitos legais;
 
@@ -80,8 +78,6 @@ VII - desenvolvimento funcional na carreira em decorrência de mérito, tempo de
 VIII - ingresso nos cargos de provimento efetivo da Carreira de Consultor Legislativo mediante a aprovação e a classificação prévia em concurso público de provas ou de provas e títulos;
 
 IX – nomeação para cargos em comissão da estrutura administrativa e designação para funções comissionadas, de livre nomeação e exoneração, nos termos da Constituição Federal; e
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_siste… 2/31
 
 X - melhoria permanente da qualidade do serviço prestado.
 
@@ -121,7 +117,7 @@ IV - executar outras tarefas de mesma natureza e nível de complexidade associad
 
 ##### Seção I Do Ingresso na Carreira
 
-**Art. 12.** O ingresso na Carreira dar-se-á no cargo efetivo de Consultor Legislativo, no padrão inicial, mediante prévia aprovação em concurso público de provas ou provas e títulos. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_siste… 3/31
+**Art. 12.** O ingresso na Carreira dar-se-á no cargo efetivo de Consultor Legislativo, no padrão inicial, mediante prévia aprovação em concurso público de provas ou provas e títulos.
 
 **Parágrafo único.** O provimento observará a ordem de classificação, sendo que, durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados para assumir o cargo na carreira.
 
@@ -160,8 +156,6 @@ III – eficiência; e
 IV – assiduidade.
 
 **Parágrafo único.** A exigência do estágio probatório alcança a todos os Consultores Legislativos da ALERR, dele não se eximindo nem mesmo os que já tenham cumprido em outro cargo da Administração Pública.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_siste… 4/31
 
 **Art. 18.** Ao Consultor Legislativo aprovado no estágio probatório será assegurada a estabilidade, uma vez completados três anos do efetivo exercício na carreira.
 
@@ -203,7 +197,7 @@ IV - chefia imediata: servidor ocupante de cargo em comissão ou função comiss
 
 **§ 2º** Durante o regime de teletrabalho, o servidor não fará jus ao pagamento de benefício de auxílio-transporte.
 
-**§ 3º** A solicitação a que se refere o caput será avaliada pelo chefe imediato e posteriormente encaminhada ao superintendente. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_siste… 5/31
+**§ 3º** A solicitação a que se refere o caput será avaliada pelo chefe imediato e posteriormente encaminhada ao superintendente.
 
 **Art. 23.** O regime de teletrabalho será concedido pelo período de um ano, permitida a prorrogação.
 
@@ -247,8 +241,6 @@ IV - periodicidade de reuniões com a chefia imediata para avaliação de desemp
 
 **§ 2º** O servidor não se beneficiará da equivalência de jornada a que alude o caput em caso de atraso no cumprimento das metas de desempenho, naqueles dias que excederem o prazo inicialmente fixado para o cumprimento, salvo por motivo devidamente justificado ao gestor da unidade.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_siste… 6/31
-
 **§ 3º** O atraso no cumprimento da meta por prazo superior a cinco dias úteis acarretará ausência de registro de frequência durante todo o período previamente fixado para realização da meta, salvo por motivo devidamente justificado ao gestor da unidade, hipótese na qual será necessária a compensação.
 
 **§ 4º** As hipóteses descritas nos §§ 2º e 3º deste artigo, quando não justificadas, configurarão impontualidade, falta injustificada, inassiduidade habitual ou abandono de cargo, a depender da gravidade.
@@ -290,8 +282,6 @@ e) estejam respondendo a processo ético ou disciplinar ou tenham sofrido penali
 f) tenham retornado ao trabalho presencial pelo descumprimento injustificado do plano de trabalho e respectivas metas nos últimos dois anos.
 
 **Parágrafo único.** A ausência do servidor das dependências da Assembleia Legislativa, para fins de teletrabalho, sem a respectiva autorização de que trata o caput deste artigo, pode configurar falta não justificada e acarretar inassiduidade habitual, abandono de cargo ou impontualidade, nos termos da legislação vigente.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_siste… 7/31
 
 **Art. 30.** Aprovados os participantes do teletrabalho, os respectivos superintendentes comunicarão os nomes à área de gestão de pessoas, para fins de registro nos assentamentos funcionais.
 
@@ -335,8 +325,6 @@ IX - preservar o sigilo dos dados acessados de forma remota, mediante observânc
 
 X - comunicar à chefia imediata, para as providências cabíveis, a ocorrência de afastamentos, licenças ou outros impedimentos para eventual adequação das metas de desempenho e prazos ou possível redistribuição do trabalho.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_siste… 8/31
-
 **Parágrafo único.** Nas hipóteses dos incisos II e VI, o atendimento será feito preferencialmente por videoconferência; caso seja necessária a presença física do servidor na sede do órgão, será concedido prazo razoável para o comparecimento.
 
 **Art. 34.** Compete exclusivamente ao servidor providenciar a estrutura física e tecnológica necessária à realização do teletrabalho, mediante uso de equipamentos adequados, conforme padrão de ergonomia e requisitos mínimos dos equipamentos de informática.
@@ -375,7 +363,7 @@ II - quinze dias, na hipótese do inciso IV do artigo 35.
 
 **Art. 40.** Compete ao setor de tecnologia da informação viabilizar o acesso remoto e controlado dos servidores em regime de teletrabalho aos sistemas dos órgãos do Poder Legislativo estadual, bem como divulgar os requisitos tecnológicos mínimos para o referido acesso.
 
-**Art. 41.** O Termo de Adesão ao Teletrabalho e o Plano de Trabalho devem ser elaborados conforme os modelos constantes nos anexos VII e VIII, respectivamente. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_siste… 9/31
+**Art. 41.** O Termo de Adesão ao Teletrabalho e o Plano de Trabalho devem ser elaborados conforme os modelos constantes nos anexos VII e VIII, respectivamente.
 
 Paragrafo único. Excepcionalmente, esses modelos podem ser submetidos, justificadamente, a ajustes.
 
@@ -415,7 +403,7 @@ Paragrafo único. Excepcionalmente, esses modelos podem ser submetidos, justific
 
 **Art. 49.** Nos casos de indeferimento ou de interrupção, por necessidade do serviço, das férias vencidas e não usufruídas, a contar do terceiro período acumulado, o servidor fará jus à conversão em pecúnia, a título de indenização, paga integralmente em até três meses, a contar do indeferimento.
 
-**§ 1º** A indenização prevista no caput deste artigo é limitada a trinta dias por ano civil. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 10/31
+**§ 1º** A indenização prevista no caput deste artigo é limitada a trinta dias por ano civil.
 
 **§ 2º** Na hipótese de o servidor ter direito a indenização de mais de trinta dias de férias acumuladas naquele ano, caso não seja possível o usufruto ou a indenização nos anos seguintes, o período excedente ao limite previsto no caput será passível de indenização por ocasião de aposentadoria do titular do direito ou de rompimento do vínculo funcional.
 
@@ -461,8 +449,6 @@ III - prazo de duração e horário.
 
 **Art. 56.** Além daqueles instituídos em lei própria, o servidor efetivo fará jus ao auxílio-alimentação, no valor mínimo de doze centésimos do vencimento básico dos cargos de Analista Legislativo, padrão I, da ALERR.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 11/31
-
 ### TÍTULO IV
 
 #### CAPÍTULO I DA COMISSÃO DE AVALIAÇÃO DE DESEMPENHO
@@ -506,8 +492,6 @@ V - constituir um sistema único de informações sobre desempenho funcional, a 
 VI - integrar os níveis hierárquicos através da comunicação entre as chefias e avaliados, com a consequente melhoria do ambiente de trabalho;
 
 VII - controlar e calcular os períodos de avaliação de desempenho;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 12/31
 
 VIII - emitir e remeter os instrumentos de avaliação;
 
@@ -557,8 +541,6 @@ IX - executar outras atribuições correlatas.
 
 **Art. 63.** São atribuições do avaliado:
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 13/31
-
 I - desempenhar corretamente suas funções, objetivando contribuir para o fortalecimento da ALERR por meio da adoção de parâmetros de eficiência e eficácia;
 
 II - corresponsabilizar-se pelo autodesenvolvimento funcional;
@@ -595,7 +577,7 @@ IV- executar outras atribuições correlatas.
 
 #### CAPÍTULO II DA AVALIAÇÃO ESPECIAL DE DESEMPENHO
 
-**Art. 69.** A Avaliação Especial de Desempenho (AED) é o instrumento de aplicação e de implementação destinado à avaliação do desempenho do servidor efetivo no exercício de suas atribuições, para fins de estágio probatório e aquisição de estabilidade no serviço público. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 14/31
+**Art. 69.** A Avaliação Especial de Desempenho (AED) é o instrumento de aplicação e de implementação destinado à avaliação do desempenho do servidor efetivo no exercício de suas atribuições, para fins de estágio probatório e aquisição de estabilidade no serviço público.
 
 **Parágrafo único.** Durante os três anos que compreendem o estágio probatório, o servidor nomeado para cargo de provimento efetivo será submetido a seis AED, que ocorrerão em etapas autônomas entre si a cada seis meses, contadas do mês do efetivo exercício do servidor.
 
@@ -631,7 +613,7 @@ V – responsabilidade.
 
 **Parágrafo único.** As notas das AED constituirão um dos quesitos para as finalidades descritas no caput do art. 69, devendo ser aproveitadas para a concessão de progressão funcional por tempo de serviço nos três primeiros anos de exercício e habilitação para a progressão por qualificação.
 
-**Art. 75.** Será declarado reprovado no estágio probatório o servidor que, ao final das seis AED, obtiver nota inferior à média aritmética mínima de setenta pontos, assegurada a ampla defesa e o contraditório; sendo confirmada a reprovação, decorrerá a exoneração do servidor do cargo público de provimento efetivo. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 15/31
+**Art. 75.** Será declarado reprovado no estágio probatório o servidor que, ao final das seis AED, obtiver nota inferior à média aritmética mínima de setenta pontos, assegurada a ampla defesa e o contraditório; sendo confirmada a reprovação, decorrerá a exoneração do servidor do cargo público de provimento efetivo.
 
 **Art. 76.** É assegurado ao servidor o direito de acompanhar todos os atos que tenham por objetivo a avaliação de seu desempenho, bem como obter cópia integral do processo avaliativo.
 
@@ -675,8 +657,6 @@ V - responsabilidade.
 
 I - sofrer penalidade disciplinar apurada na forma da lei;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 16/31
-
 II - afastar-se do serviço com perda de vencimentos;
 
 III - tiver afastamento em que o tempo de serviço seja contado apenas para aposentadoria, excetuada a licença para tratamento de saúde;
@@ -719,8 +699,6 @@ III - mais um padrão quando concluído um doutorado.
 
 **§ 3º** Para obtenção das progressões constantes nos incisos I a III deste artigo, far-se-á necessário que o servidor tenha sido aprovado na AED ou APD imediatamente anterior à data do protocolo do requerimento.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 17/31
-
 **§ 4º** As progressões por qualificação de que tratam o inciso I a III do caput deste artigo são cumulativas.
 
 **§ 5º** Os efeitos financeiros das progressões de que trata este artigo serão computados a partir da data do protocolo do requerimento, devidamente instruído com a apresentação dos documentos originais ou cópias autenticadas que comprovem o título.
@@ -756,8 +734,6 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 **§ 2º** O tempo de efetivo exercício previsto no caput não impõe cumprimento ininterrupto, devendo ser somados os tempos quando houver hiato de efetivo exercício durante o período aquisitivo, o qual deve ser tratado como causa suspensiva da contagem e não interruptiva.
 
 **§ 3º** Ao término da licença, o servidor deverá apresentar documentação que comprove sua participação, durante o período da licença, em curso ou atividade que contribua para sua capacitação profissional.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 18/31
 
 **§ 4º** O servidor que, preenchendo os requisitos, requerer a licença prevista neste artigo e não puder usufruí-la por necessidade do serviço fará jus à conversão da licença em pecúnia, a título de indenização, paga integralmente em até três meses, a contar do indeferimento.
 
@@ -799,8 +775,6 @@ V - cinco dirigentes, caso a entidade exceda oitocentos filiados.
 
 I - integral: é aquele em que o servidor utiliza a totalidade da carga horária definida em seu regime de trabalho para o exercício das atividades de qualificação, cujo curso se realize em outra unidade da federação ou no exterior;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 19/31
-
 II - parcial: é aquele em que o servidor utiliza cinquenta por cento da carga horária definida em seu regime de trabalho para o exercício das atividades de qualificação, fazendo jus à concessão de horário especial;
 
 III - modular: é aquele em que o servidor desenvolve, de forma concentrada, as atividades de qualificação, solicitando afastamentos pontuais de até noventa dias, consecutivos ou não, por semestre, dentro do prazo previsto para qualificação;
@@ -836,8 +810,6 @@ IV - não estar em período de estágio probatório ou em exercício de cessão,
 **§ 7º** A não apresentação dos documentos exigidos acarretará no indeferimento do pedido e retorno do servidor às atividades.
 
 **Art. 96.** O quantitativo de servidores efetivos em afastamento para qualificação não poderá ser superior a 20% do total do quadro dos servidores efetivos da ALERR.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 20/31
 
 **Parágrafo único.** Em caso de requerimentos de afastamento que somem quantidade superior ao previsto no caput, deverá ser observada a seguinte ordem de desempate para a concessão do afastamento:
 
@@ -881,7 +853,7 @@ IV - relatório final das atividades do curso;
 
 **Art. 102.** O cargo em comissão integra o quadro de pessoal da ALE-RR, de provimento em caráter provisório, sendo de livre nomeação e exoneração pela Mesa Diretora.
 
-### TÍTULO VI DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS https://sei.rr.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=12437157&infra_sist… 21/31
+### TÍTULO VI DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 **Art. 103.** Cabe à Mesa Diretora, por intermédio da SGP, o gerenciamento do quadro de pessoal efetivo da ALERR.
 
@@ -913,8 +885,6 @@ TABELA 2025 CONSULTOR LEGISLATIVO Padrão I R$ 17.003,07 II R$ 19.213,47 III R$ 
 
 TABELA 2026
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 22/31
-
 CONSULTOR LEGISLATIVO Padrão I R$ 17.768,21 II R$ 20.078,07 III R$ 22.688,22 IV R$ 25.637,69 ALE/CL V R$ 28.970,59 VI R$ 32.736,77 VII R$ 36.992,55 VIII R$ 41.801,58
 
 ANEXO II CARGOS E VAGAS DE NÍVEL SUPERIOR DO QUADRO DE PESSOAL EFETIVO DE CONSULTOR LEGISLATIVO
@@ -935,8 +905,6 @@ IDENTIFICAÇÃO DO AVALIADO NOME: CARGO: MATRÍCULA: UNIDADE DE LOTAÇÃO: PERÍ
 
 FATOR QUESITOS NOTA Comparece regularmente ao trabalho, cumprindo a carga horária estabelecida para as suas atividades. Informa tempestivamente imprevistos que impeçam o seu comparecimento ao trabalho ou cumprimento ASSIDUIDADE de horário. É pontual e permanece no local de trabalho durante o expediente. Avisa sempre que precisa se ausentar do setor de trabalho. Cumpre as normas e os regulamentos estabelecidos pela instituição. Observa os níveis hierárquicos nas relações funcionais e tem comportamento respeitoso e profissional no DISCIPLINA trato com as pessoas. Segue as orientações da chefia com relação às atividades e às rotinas do trabalho no setor. Demonstra zelo pelo trabalho, observando atentamente os deveres funcionais. CAPACIDADE Busca novos conhecimentos profissionais visando ao aprimoramento das rotinas de trabalho para DE execução das atividades desenvolvidas.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 23/31
-
 INICIATIVA Apresenta ideias, sugestões e informações com vistas à melhoria das atividades a seu encargo e dos serviços a encargo do setor. Busca orientação para solucionar problemas e dirimir dúvidas, encaminhando adequadamente os assuntos que fogem à sua alçada decisória. Auxilia os colegas de trabalho sempre que necessário, com vistas à consecução dos objetivos do setor, cooperando e participando efetivamente dos trabalhos em equipe. Realiza suas atividades com critério e atenção, primando pela qualidade e evitando o retrabalho. Executa o trabalho em prazo compatível com a natureza e complexidade das atividades realizadas. PRODUTIVIDADE Dedica-se à execução das tarefas, evitando interrupções e interferências alheias. Dentro da sua área de atuação, possui domínio e aplica adequadamente conhecimentos e habilidades técnicas necessárias à execução das atividades que desempenha. Assume a responsabilidade pelo trabalho que executa, não se eximindo das obrigações de seu cargo. Mostra capacidade para distinguir as tarefas, priorizando aquelas de maior urgência. RESPONSABILIDADE Zela pelo patrimônio da instituição e utiliza os recursos à sua disposição com economia e adequação. É cuidadoso com informações sigilosas obtidas no setor de trabalho e com documentos que estejam sob sua responsabilidade. NOTA TOTAL
 
 OBSERVAÇÕES DO AVALIADOR:
@@ -955,7 +923,7 @@ ANEXO V FICHA DE AVALIAÇÃO PERIÓDICA DE DESEMPENHO PARA FINS DE PROGRESSÃO N
 
 OBJETIVO: Avaliar o servidor público da Assembleia Legislativa do Estado de Roraima, nos termos da Lei Complementar 053/2001 e desta lei, a fim de aferir o desempenho para fins de progressão na carreira, observando os seguintes fatores: assiduidade, capacidade de iniciativa, disciplina, produtividade e responsabilidade.
 
-INSTRUÇÕES: 1. Ler atentamente cada fator e respectivos quesitos antes de realizar a avaliação. 2. Após análise criteriosa, atribuir uma nota que mais fielmente traduza o desempenho do servidor. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 24/31
+INSTRUÇÕES: 1. Ler atentamente cada fator e respectivos quesitos antes de realizar a avaliação. 2. Após análise criteriosa, atribuir uma nota que mais fielmente traduza o desempenho do servidor.
 
 3. As notas de cada quesito variam de 1 a 5. 4. Caso necessário, preencha também o quadro Observações do Avaliador.
 
@@ -970,8 +938,6 @@ OBSERVAÇÕES DO AVALIADO:
 DATA \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_ DATA\_\_\_\_/\_\_\_\_/\_\_\_\_\_\_
 
 ( ) CONCORDO ( ) DISCORDO
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 25/31
 
 29/12/2023, 09:29 SEI/GRR - 11254535 - Lei Ordinária
 
@@ -990,8 +956,6 @@ IDENTIFICAÇÃO DO AVALIADO NOME: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 FATOR QUESITOS NOTA Tem pontualidade em relação ao cumprimento dos prazos e das metas estabelecidas ou atividades demandadas. Informa tempestivamente imprevistos que impeçam a realização das atividades e metas estabelecidas. ASSIDUIDADE Mantém contatos institucionais e pessoais atualizados e ativos nos dias úteis e horários acordados no plano de trabalho, respondendo sempre que demandado. Atende às reuniões programadas com a chefia imediata para avaliação e ajuste de metas/atividades. Cumpre as normas e os regulamentos estabelecidos pela instituição. Observa os níveis hierárquicos nas relações funcionais e tem comportamento respeitoso e profissional no trato com as pessoas. DISCIPLINA Segue as orientações da chefia com relação às atividades e metas acordadas, bem como quanto às rotinas do trabalho. Demonstra zelo pelo trabalho, observando atentamente os deveres funcionais. Busca novos conhecimentos profissionais visando ao aprimoramento das rotinas de trabalho para execução das atividades e metas. Apresenta ideias, sugestões e informações com vistas à melhoria das atividades a seu encargo e dos CAPACIDADE serviços a encargo do setor. DE Busca orientação para solucionar problemas e dirimir dúvidas, encaminhando adequadamente os assuntos INICIATIVA que fogem à sua alçada decisória. Procura estar em contato com a equipe para alinhar as atividades que desenvolve no teletrabalho àquelas executadas no regime presencial. Realiza suas atividades com critério e atenção, primando pela qualidade e evitando o retrabalho. Executa o trabalho em tempo compatível com a natureza e complexidade das atividades realizadas. Produz volume de trabalho proporcional às metas estabelecidas (ou demandas encaminhadas) e aos PRODUTIVIDADE recursos disponíveis. Dentro da sua área de atuação, possui domínio e aplica adequadamente conhecimentos e habilidades técnicas necessárias à execução das atividades e metas definidas. Assume a responsabilidade pelo trabalho que executa, não se eximindo das obrigações de seu cargo. Mostra capacidade para distinguir as tarefas, priorizando aquelas de maior urgência. RESPONSABILIDADE Mostra-se envolvido com o alcance das metas de trabalho e dos objetivos institucionais. É cuidadoso com informações sigilosas obtidas em sua unidade de trabalho e com documentos que estejam sob sua responsabilidade. NOTA TOTAL
 
 OBSERVAÇÕES DO AVALIADOR:
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 26/31
 
 29/12/2023, 09:29 SEI/GRR - 11254535 - Lei Ordinária
 
@@ -1016,8 +980,6 @@ Solicito a vossa senhoria autorização para compor a equipe de teletrabalho da 
 Para tanto, declaro:
 
 Conhecer e concordar com o plano de trabalho traçado pela chefia imediata; Dispor dos recursos tecnológicos e de comunicação necessários para realização das atividades pactuadas; Acessar diariamente o e-mail institucional ou outro meio de comunicação definido pela chefia imediata e responder as demandas encaminhadas; Manter sigilo e salvaguardar informações e documentos sob minha responsabilidade; Estar disponível, durante o horário habitual de expediente, para atender ligações e/ou responder mensagens por meio digital; Manter endereço e telefone de contato permanentemente atualizados e disponíveis durante o horário de trabalho da unidade. Estar ciente de que o exercício das atribuições funcionais remotamente é facultativo, em razão da conveniência do serviço, podendo ser revisto a qualquer tempo, a critério da Administração ou a pedido do interessado, não gerando direito adquirido; Possuir aptidão para trabalhar com os sistemas informatizados necessários, buscando sempre aumentar a performance e a produtividade na busca por melhores resultados; Participar das reuniões com a chefia imediata para avaliação e ajuste das metas; Comparecer à sede sempre que convocado em tempo hábil, acompanhando todas as orientações institucionais enviadas por qualquer meio de comunicação adotado como oficial pela Assembleia Legislativa de Roraima;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 27/31
 
 29/12/2023, 09:29 SEI/GRR - 11254535 - Lei Ordinária Estar ciente de que a retirada de processos e demais documentos das dependências da Assembleia Legislativa de Roraima, quando necessário, ocorrerá somente mediante registro, responsabilizando-me pela custódia e devolução ao término do trabalho ou quando solicitado pela chefia imediata ou gestor da unidade; Estar ciente de que a execução das metas definidas equivalerá ao cumprimento da respectiva jornada de trabalho; Estar ciente de que o não cumprimento das tarefas e atividades pactuadas com meu gestor, sem justificativa fundamentada, pode caracterizar impontualidade, inassiduidade habitual ou abandono de cargo, a depender do caso.
 
@@ -1045,7 +1007,7 @@ ANEXO VIII PLANO DE TRABALHO PARA ATIVIDADES REMOTAS
 
 4 – DO ACOMPANHAMENTO DO TELETRABALHO Periodicidade de reuniões remotas para avaliação e ajuste de metas:
 
-SERVIDOR CHEFIA IMEDIATA https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 28/31
+SERVIDOR CHEFIA IMEDIATA
 
 29/12/2023, 09:29 SEI/GRR - 11254535 - Lei Ordinária Cidade e data: Cidade e data:
 
@@ -1067,8 +1029,6 @@ TABELA 2026 Consultor Legislativo Padrão I R$ 17.768,21 II R$ 20.078,07 III R$ 
 
 Total Anual Com Quant Vencimento 13º salário Férias (d) Patronal (e) Total Mensal CARGO Nível/padrão engargos (g)=(f)\*12+ (a) Inicial (b) (c) (f) =(a)\*(b) (c)+(d)+(e) IMPACTO FINANCEIRO UTILIZANDO A ATUAL TABELA
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 29/31
-
 29/12/2023, 09:29 SEI/GRR - 11254535 - Lei Ordinária
 
 R$ R$ R$ B-III 2 R$ 16.115,08 R$ 32.230,15 R$ 490.489,23 32.230,15 10.743,38 60.753,84 R$ R$ R$ R$ 1.077.187,92
@@ -1087,14 +1047,6 @@ Total Anual Com Quant Vencimento 13º salário Férias (d) Patronal (e) Total Me
 
 C-III 3 R$ 25.953,49 R$ 77.860,48 CONSULTOR 77.860,48 25.953,49 146.767,00 LEGISLATIVO R$ R$ R$ R$ 1.724.444,86 TOTAL 5 - R$ 113.313,65 113.313,65 37.771,22 213.596,23 IMPACTO FINANCEIRO UTILIZANDO A TABELA PROPOSTA PELO PL R$ 22.688,23 R$ R$ R$ R$ 690.554,01 III 2 R$ 45.376,45 45.376,45 15.125,48 85.534,62 R$ 36.992,56 R$ R$ R$ R$ 1.688.895,14 CONSULTOR VII 3 R$ 110.977,67 110.977,67 36.992,56 209.192,90 LEGISLATIVO
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 30/31
-
 29/12/2023, 09:29 SEI/GRR - 11254535 - Lei Ordinária R$ R$ R$ R$ R$ 2.379.449,15 TOTAL 5 - 156.354,12 52.118,04 294.727,52 156.354,12 IMPACTO FINANCEIRO ANUAL DO PL R$ 655.004,30
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 28/12/2023, às 18:57, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11253127 e o código CRC 23E0597E.
-
-13101.0003747/2023.73 11254535v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437157&infra\_sist… 31/31

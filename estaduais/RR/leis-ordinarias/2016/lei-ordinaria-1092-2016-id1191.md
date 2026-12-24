@@ -35,8 +35,6 @@ Palácio Senador Hélio Campos/RR, 2 de agosto de 2016.
 
 SUELY CAMPí Governadora do Estado de Roraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n'\*- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabineic (W)gabgov.rr.gov.br •:.••
-
 Fone/Fax: (95) 21217930 / 21217932
 
 ANEXO ÚNICO
@@ -62,5 +60,3 @@ TOTAL - 2.627.900,00 2.627.900,00
 •
 
 IJ Palácio Senador Hélio Campos .-.
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabincie (agabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
-
 LEI N9 1.877, DE 30 DE OUTUBRO DE 2023
 
 Institui a Semana da Mulher Indígena no âmbito do estado de Roraima.

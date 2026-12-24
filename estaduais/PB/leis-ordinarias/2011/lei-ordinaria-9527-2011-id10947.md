@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos trns, que esta
+LEI Nº 9.527, DE 24 DE NOVEMBRO DE 2011.
 
-LEI foi pub!ic3dCl no DOE, N.,ta D"ta,.";~J~L!. \_\_ L~Q1.1 I,' ',~ .- i /"'"'''' "",.~ ;:G::Ce,,,,.bl?cé'iãE~Cü'\;~ã"de k"gi;~eAtó~ Legislação da Casa Civil do Governador
-
-LEI N° 9.527 ,DE 24 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Dispõe sobre a política de tratamento de Doenças Raras no Estado da Paraíba e dá ontras providências.
 

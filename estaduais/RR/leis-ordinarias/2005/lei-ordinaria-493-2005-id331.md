@@ -32,5 +32,3 @@ Art Io Fica instituído o dia 26 de março como o "Dia Estadual do PROERD - Prog
 Palácio Senador Hélio Campos/RR, 13 de abril de 2005.
 
 OTTOMAR DE SOjtfSA PINTO Governador do Estaflo de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

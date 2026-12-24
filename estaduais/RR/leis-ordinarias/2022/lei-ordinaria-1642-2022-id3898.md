@@ -69,8 +69,6 @@ XI - promover a integração da assistência técnica e extensão rural com a pe
 
 Xll - contribuir para a formulação, orientação e coordenação da política agrícola do Estado, bem como programar e desenvolverestudose pesquisasdiretamenteou em parceria com instituições anlns;
 
-Praça do Centro Cívico, 202 -- Centro - CEP 69301-380 Boa Vista Roraima -- Brasil. cone (95) 4009-5500/550] ALE-RR na internet: httDs://al.n.lçg:br/.
-
 O P«icr rdo Povo
 
 Xlll - adotar indicadores que sirvam para apresentar e medir os serviços oferecidos aos seus beneficiários;
@@ -88,8 +86,6 @@ Art. 7' O quadro de pessoal do Instituto de Assistência Técnica e Extensão Ru
 $2' No mínimo 20% (vinte por cento) dos cargos de provimento em comissão do quadro do IATER deverão ser preenchidos por servidores do quadro de provimento efetivo. $ 3' Os cargos de diretor das diretorias das áreas técnicas deverão ser exercidos exclusivamente por proâssionais de nível superior das áreas de Agronomia, Agropecuária, Mledicina Veterinária, zootecnia e áreas aHlns,bem como Engenharia,Administração, Economia, Contabilidade ou Direito.
 
 $ 4' A nomeação do diretor-presidente caberá ao Govemador do Estado de Roraima, observando-se experiência e conhecimento da área,e a nomeação paraprovimentodos demais cargos em comissão, inclusive de diretores, far-se-á por ato do diretor-presidente. $ 5' O quadro de servidores efetivos lotados no atual Departamento de Assistência Técnica e Extensão Rural da Secretaria de Agricultura passará a compor o quadro de pessoal do IATER até que se realize o devido concurso público, podendo, se for o caso, quando possível, ser enquadradocomo servidor efetivo do IATER.
-
-Praça do Centro Cívico, 202 -- Centro - CEP 69301-380 Boa Vista Roraima -- Brasil. Pane (95) 4009-5500/5501 ALE-RR na intemet: httDs://al.rr.lea.br/.
 
 O Poder rdoPa'o
 
@@ -149,8 +145,6 @@ CAPITULOV DASALTERAÇOESLEGISLATIVAS
 
 **Art. 45.** [...] ]V - alteração, mediante transformação, faisão ou desmembramento,dos quantitativose da distribuiçãode cargoscomissionados, observados os respectivos valores de remuneração e desde que não implique aumento de despesa.(N R)
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 Boa Vista Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: httDs://al.rr.leg.br/.
-
 O Poder da Povo
 
 **Art. 46.** As unidadesadministrativas das secretariasde Estado. bem como as dos órgãos da Governadoria, obedecerão ao seguinte desdobramento hierárquico básico: 1 - Secretaria Adjunta; e 11- Coordenações-Gerais ou Departamentos.
@@ -182,8 +176,6 @@ XVll - definir e coordenar políticas, diretrizes e ações da atividade turíst
 XIX - exercer outras atividades correlatas. (NR)
 
 **Art. 56.** [. ..]
-
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Fone(95) 4009-5500/550 1 ALE-RR na internet: https://al.rr.lea:blZ.
 
 O Poderdo Po\ro
 
@@ -221,8 +213,6 @@ b) a Companhia de Desenvolvimento de Roraima S.A- CODESAIMA, vinculada à Secret
 
 c) a Companhia Energética de Roraima S.A. -- CERR, vi:nculada à Secretaria de Estado da Infraestrutura - SEINF; e
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraima Brasil. Pane (9'5) 4009-5500/5501 ALE-RR na intemet: httos://al.rr.lee.br/.
-
 O Poder da Poxío
 
 d) a Companhia de Águas e Esgotos S.A. CAER, vinculada à Secretaria de Estado da Saúde SESAU. (NR)
@@ -244,8 +234,6 @@ Vll -- coordenar a prospecção de oportunidades de captação de recursos para 
 X - controlar, acompanhar e a avaliar o desempenho das secretarias de Estado na consecução dos objetivos consubstanciadosem seus planos, programas e convênios interinstitucionais; X] promover o planeamento institucional, por meio da definição de estruturas organizacionais, da realização de estudos sobre criação, transformação, ampliação, fusão e extinção de entidades, órgãos e unidades da administração direta e indireta do Poder Executivo estadual; Xll definir e controlar indicadores de desempenho da administração pública estadual;
 
 Xlll -- coordenar, realizar, divulgar e publicar estudos e pesquisasde caráter socioeconómico, visandoà difusãode informações e conhecimento e ao aprimoramento das políticas públicas estaduais;
-
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301 -380 -- Boa Vista -- Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: httos://a].rr.]eg.br/.
 
 O P«ier do Pa\fo
 
@@ -281,8 +269,6 @@ Art. 3' A Secretariade Estado da Cultura e Turismo de Roraíma, órgão da admin
 
 Art. 6' A Secretaria de Estado de Cultura e Turismo SECULT compete:
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 Boa Vista Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: 1lQp$1//Bj:!r:jeg:b!/.
-
 O P«]er rdoPaga
 
 XVll - definir e coordenar políticas, diretrizes e ações da atividade turística, objetivando sua expansão, a melhoria da qualidade de vida das comunidades, a geração de emprego e renda e a divulgação do potencial turístico do estado de Roraima; XVlll - formular, promover, apoiar, integrar, coordenar e executar a política estadual de turismo do Estado de Roraima;
@@ -302,8 +288,6 @@ V - dois cargos de Diretor da Secretaria de Estado de Agricultura e Abasteciment
 **Art. 19.** Ficam absorvidas, pelo Instituto de Terras e Colonização do Estado de Roraima -- ITERAIMA, as competências da Secretaria de Planeamento e Desenvolvimento - SEPLAN referentesao mapeamentosistemáticodo tenitório do Estadode Roraimae ao apoio às atividades de planejamento e ordenamento territorial do Estado, nos tentos do art. 5', inciso Vll, da Lei n' 030, de 26 de dezembro de 1992, observado o inciso ll do art. 18 desta lei. $ 1' Em razão do disposto no caput deste artigo, bem como dos cargos extintos na forma do incisa ll do art. 18 desta lei, ficam criados, no Instituto de Terras e Colonização do Estado de Roraima - ITERAIMA, os seguintes cargos: [ - ] (um) cargo de Diretor, remunerado por subsídio; 11- 4 (quatro) Gerentes de Unidade, padrão CNES-ll; 111- 5 (cinco) Chefes de Divisão, padrão CDS-l; e
 
 IV - 8 (oito) Assessores Especiais, padrão CNES-lV; $ 2' O cargo de Diretor, de que trata o inciso l do $ 1' desteartigo, tem atribuiçãode coordenaçãoe liderança técnica superior do processo de implantação e controle de programas e prqetos, coordenação das atividades das gerências, bem como o conjunto de atribuições especíHlcase responsabilidades correspondentes às competências da unidade prevista na respectiva estrutura organizacional da entidade.
-
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista -- Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: !Hos://al.rr.lea.br/
 
 $ 3' O cargo de Gerente de Unidade, de que trata o incisa ll do $ 1' deste artigo, tem atribuição de direção técnica de nível superior das gerências e confere ao seu ocupante o conjunto de atribuições específicas e de responsabilidades correspondentes às competências da unidade prevista na respectiva estrutura organizacional do órgão ou da entidade. $ 4' O cargo de Chefe de Divisão, de que trata o inciso 111do $ 1' deste artigo, tem atribuição de cheHlade nível superior das divisões e confere ao seu ocupante o conjunto de atribuições específicas e de responsabilidades correspondentes às competências da unidade prevista na respectiva estrutura organizacional do órgão ou da entidade. $ 5' Os cargos de Assessor Especial, de que trata o inciso IV do $ 1' deste artigo, destinam-se ao assessoramentotécnico em tomadas de decisão relacionadas às áreas de conhecimento específicas do cargo, nos tempos que dispuser o regulamento. $ 6' Constitui requisito mínimo para a investidura nos cargos dispostosnos incisos 1, 11e IV do $ 1' deste artigo formação de nível superior, cabendo ao regulamento dispor sobre as áreas específicas de conhecimento inerentes a cada cargo. $ 7' Ato do Chefe do Poder Executivo detalharáas alteraçõesestruturais e funcionais necessáriasno Instituto de Terras e Colonização do Estado de Roraima -- ITERAIMA, a íim de garantir a continuidade dos trabalhos mencionados no caput deste artigo.
 
@@ -411,8 +395,6 @@ Secretário da Diretoria: assessoriae apoio imediato à diretoria do instituto o
 
 Assistente de Gabinete: execução de atividades nas unidades locais de assistência técnica e extensão rural, na forma deânida no regulamento; Assessor Técnico: assessoramento técnico em tomadas de decisão. na forma deHlnida em regulamento; Assessor de Comunicação: elaborar e monitorar o planejamento de marketing do instituto (publicidadee propaganda).Interagir com a mídia intema e externa para reforçar a imagem do instituto; e Assessor de Tecnologia e Informação: garantir a segurançada infomiação, programa e desenvolve sistemas para atender o instituto; e Secretária da Coordenação: assessoriae apoio imediato à coordenaçãodo instituto, na forma definida em regulamento.
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: httos://al.rr.leg.br/
-
 O Pcdqr do Favo
 
 ANEXOll CARGOSCOMTSSTONADOS DO INSTITUTO DE AMPARO À CIÊNCIA, TECNOLOGIAE INOVAÇÃO IACTI EXTINTOS
@@ -492,5 +474,3 @@ Praçado Centro Cívico, 202 --Centro CEP 69301-380 Boa Vista Roraima Brasil. Fi
 ANEXOVlll CARGOS COMISSIONADOS DA SECRETARIA DO PLANEJAMENTO E DESENVOLVIMENTO SEPLAN REDISTRIBUÍDOS PARA A SECRETARIA DE ESTADODA CULTURA E TURISMO SECULT
 
 ORIGEM: SEPLAN DESTINO:SECULT CARGO COD QTD CARGO COD QTn Chefe de Chefe de Departamento CNES-ll l CNES-ll l Departamento Chefe da Divisão de Difusão CDS-l Turística (DETUR) Chefe da Divisão de Ecoturismo CDS-l DETUR) Chefe de Divisão 4 Chefe da Divisão de Projetos e CDS-l Programas Especiais (DETUR) Chefe do Núcleo Delegado da CDS-l EMBRATUR (DETUR Secretário do Departamento de Secretário de FAl-l FA[-] Turismo (DETUR) Departamento Secretário da Divisão de Difusão FAl-ll l Turística (DETUR) Secretário da Divisão de FAl-ll Ecoturismo(DETUR) Secretário de Divisão FAl-ll 4 Secretário da Divisão de Projetos e FAl-ll Programas Especiais (DETUR Secretário do Núcleo Delegado da FAl-ll l EMBRATUR (DETUR
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista-- Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: httos://al.rr.leg.br/.

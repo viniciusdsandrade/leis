@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. que esta
+LEI Nº 9.464, DE 11 DE OUTUBRO DE 2011.
 
-LEI foi publicada no De;.:'. Nesta Qat8y,'- (;I. 1'..j \_\_ .L~ i I Cl \*'L> .. \_.~MI ...\_\_l (/;qo cl<-iCIC3 \_;::;-, \... \_ Gerência Executiva de Registro de Ato:! e Legillaçlo da Casa Civil do Governador
-
-ESTADO DA P.ARAÍBA
-
-LEI N° 9.464 , DE 11 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO CAlO ROBERTO
+AUTORIA: DEPUTADO CAlO ROBERTO
 
 Denomina de Paulo Romero Medeiros o trecho da Rodovia PB- 216 que interliga os Municípios de São João do Cariri e São José dos Cordeiros.
 

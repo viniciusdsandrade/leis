@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 331, DE 6 DE ABRIL DE 2023.
 
 Altera o art. 83 da Lei Complementar nº 221, de 9 de janeiro de 2014, que dispõe sobre o Novo Codigo de Organização Judiciária do Estado de Roraima - COJERR.
@@ -46,9 +42,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador
 
 do Estado de Roraima, em 06/04/2023, às 17:35, conforme Art. 5º, XIII, "b", assinatura eletrônica do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8282331 e o código CRC 53CA5189.
-
-13101.0001069/2023.12 8282331v8
 
 loi Comnomanter POCA PODETA COI ATIVO 2929931 CE 12101 0001000/902217:0n d

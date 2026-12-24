@@ -47,8 +47,6 @@ VIII - melhorar os padrões de desempenho, com o objetivo de se obter alocação
 
 **Parágrafo único.** As atividades serão descpn/entradas por meio dos instrumentos definidos na legislação.
 
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX 0\*\*(95)623-1410 • Fax 0W(95)623-2344/623-9945
-
 Art 3o A adoção de providências deste Título ficará a cargo das Secretarias de Estado cujas funções estejam vinculadas às atividades previstas neste Título.
 
 ### TÍTULO II DOS PRINCÍPIOS DE GESTÃO
@@ -147,11 +145,7 @@ II - a adoção de mecanismos, instrumentos e metodologias de trabalho que asseg
 
 III - a implantação, acompanhamento, monitoramento e avaliação dos resultados e impactos da adoção de mecanismos, instrumentos e metodologias de articulação, integração, modernização e otimização da açãogovernamental.
 
-Art 17. Sem prejuízo da posição hierárquica, dos imiculos de subordinação e controle e das relações de orientação técnica, consideram-séentre si articulados todos os Órgãos e entidades daAdministração Pública Estadual, para efeito de atuação conjunta,
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil PABX: 0"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-em consonância com seus fins, visando a eliminar a dispersão de esforços e a duplicidade de ações.
+Art 17. Sem prejuízo da posição hierárquica, dos imiculos de subordinação e controle e das relações de orientação técnica, consideram-séentre si articulados todos os Órgãos e entidades daAdministração Pública Estadual, para efeito de atuação conjunta, em consonância com seus fins, visando a eliminar a dispersão de esforços e a duplicidade de ações.
 
 § Io Noscasos de que trataesteartigo, poderão ser dispensados atos consensuais solenes, cada vez que for possível ajustar-se a conjugação de atividades e de recursos, por meio de comunicações simples ou semelhantes às formativas dos contratos epistolares, desdeque não contrarie a legislação em vigor.
 
@@ -213,8 +207,6 @@ Art 24. Aorientação, coordenação esupervisão das providências deste capít
 
 Art26. São funções da Supervisão na AdrjUnístração Estadual: ,., "'•? Palácio Senador Hélio Campos / -V -,.T s? praça do centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 I - assegurar a observância das normas legais;
 
 II - promover a execução das funções e dos programas do Governo Estadual;
@@ -252,8 +244,6 @@ II - representação do Governo Estadual, pelo titular de Órgão de Supervisão
 III - liberação, pelo Órgão competente; de ^écursos estaduais a serem aplicados pela entidade;
 
 IV - recebimento sistemático de relatí>rios/e informações que permitam acompanhar as atividades da entidade e a execução/do orçamento aprovado pelo Governo Estadual;
-
-Praça do Centro Civtco s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 V - fixação de padrões, em níveis compatíveis com os critérios de operação econômica, das despesas de pessoal, de administração geral e de investimentos, bem como, de limites de endividamento;
 
@@ -379,8 +369,6 @@ b) Depa
 
 c) Divis
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 d) Seção.
 
 § Io Ficam os Órgãos que tenham natureza peculiar deorganização autorizados a adotar outras denominações para suas unidades administrativas.
@@ -435,8 +423,6 @@ b) ser necessária para fins de regulação do mercado de bens e serviços essen
 
 **Art. 55.** A criação de subsidiárias só poderá otorrer^ara Empresas Públicas e Sociedades de Economia Mista, quando houver correlação entre seus fins e os da controladora, e dependerá de prévia autorização em lei específica
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 • Fax: 0\*\*(95)623-2344/623-9945
-
 **Parágrafo único.** As subsidiárias estão sujeitas ao regime da presente Lei, conforme sua modalidade.
 
 **Art. 56.** A participação do Estado ou de suas entidades no capital de empresa privada ou no patrimônio de qualquer associação ou fundação privada dependerá de autorização legislativaespecífica
@@ -468,8 +454,6 @@ II - usar, em proveito próprio, de sociedade em que tenha interesse, ou de terc
 III - tomar por empréstimo recursos ou bens da entidade;
 
 IV - receber de terceiros qualquer modalidade de vantagem pessoal, direta ou indireta, em razão do exercício oaninção;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 V - usar, em beneficio próprio ou de outrem, com ou sem prejuízo para a entidade, as oportunidades comerciais de que tenha conhecimento, em razão do exercício da função;
 
@@ -527,8 +511,6 @@ g) deixar de apurar denúncia que jiWfique fundada suspeita de irregularidade; e
 
 h) utilizar empregado da empresaxem atividades estranhas à sua finalidade. Ir
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 § 2o A pessoajurídica controladora será obrigada a reparar os danos que causar à empresa estatal por atos praticados com infração ao disposto neste artigo.
 
 § 3o A ação, para haver a reparação, cabe aos demais sócios, em proveito próprio; ou a qualquer cidadão, em beneficio da empresa
@@ -584,8 +566,6 @@ VI - Dois outros membros escolhidos e designados pelo Governador do Estado, deve
 **Art. 72.** Os superávits financeiros anuais dos Órgãos da Administração Pública Estadual, inclusive dos demais Poderes, deverão ser recolhidos à conta única do Tesouro Estadual, no prazo máximo de 15 (quinze) dias após o encerramento do exercício financeiro.
 
 TITULO VI DA ADMINISTRAÇÃO POItSISTEMAS
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380• Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 **Art. 73.** Serão organizadas sob a forma de sistema as atividades da mesma natureza, comuns a diversos órgãos ou entidades da Administração Pública Estadual, submetidas à coordenação central.
 

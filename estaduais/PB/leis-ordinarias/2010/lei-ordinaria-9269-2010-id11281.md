@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11281"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11281/11281_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.269, de 17 de dezembro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Cartieo, para os devidos tis. 0ue estr 1.E: loi publicada no DOE, Rosta Data 18 -- 120/0
-
-Gerencie E-acutiva de Registro de Atos o temstocão da Casa Civil do Cavomado'
-
-LEI N° 9.269 DE dezembro DE 2010
+LEI Nº 9.269, DE 17 DE DEZEMBRO DE 2010.
 
 AUTORIA: DO DEPUTADO AGUINALDO RIBEIRO , DE 17
 

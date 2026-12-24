@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Ce rtlfi~o, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 0+ I 04- I 0+ .!M."" Gerência ExetZtlva de Registro de Atoe e l eglslaçã!' da Casa Civil do Govemador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.282 ,DE 06 DE JULHO DE 2007
+LEI Nº 8.282, DE 06 DE JULHO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Associação Comunitária da cidade de Serra da Raiz Professor João Epifânio, localizada na cidade de Serra da Raiz, neste Estado, e dá outras providências.
 

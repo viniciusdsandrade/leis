@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.022, DE 24 DE JULHO DE 2024.
 
 Dispõe sobre a obrigatoriedade do registro do grupo sanguíneo e do fator RH nos documentos funcionais, admissionais, fardas ou crachás dos trabalhadores do estado de Roraima.
@@ -48,7 +44,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 24/07/2024, às assinatura eletronica 16:33, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
 0C/19401 09017101907405 inad
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13732114 e o código CRC 47398F23.
-
-13101.0001710/2024.91 13768664V2

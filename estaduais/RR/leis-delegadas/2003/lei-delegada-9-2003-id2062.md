@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI DELEGADA N° 09 DE 16 DE JANEIRO DE 2003.
 
 Dispõe sobre a criação do Cargo de Secretário de Estado Extraordinário do Esporte e do Lazer, e dá outras providências.

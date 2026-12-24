@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, q. esti
-
-LEI foi publicade no DOE, nesta D0t. 30110 209
-
-Gerência Executiva de Registro de Ato e Legslação da Casa Civi! do Goremador
-
-LEI N° 8.945 , DE 29 DE OUTUBRO DE 2009
+LEI Nº 8.945, DE 29 DE OUTUBRO DE 2009.
 
 AUTORIA: PODER EXECUTIVO
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 341, DE 19 DE DEZEMBRO DE 2023.
 
 Altera a Lei Complementar nº 227, de 4 de agosto de 2014, para conceder a Gratificação de Atividade Judiciária - GAJ aos ocupantes dos cargos efetivos de Auxiliar Judiciário.
@@ -44,11 +40,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 19/12/2023, às assinațura eletrônica 20:36, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 11170636 SEI 13101.0003695/2023.35 / pg. 1
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11062585 e o código CRC 9EEBA045.
-
-13101.0003695/2023.35 11170636v2
-
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 11170636 SEI 13101.0003695/2023.35 pg.2

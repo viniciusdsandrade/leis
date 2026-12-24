@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~ertltlCOI para os dévlaos nos, que eSla
+LEI Nº 9.469, DE 11 DE OUTUBRO DE 2011.
 
-LEI foi publicada no OO~.
-
-Ne.ta L6 Á .,~' .-.l.2\...1 XJ1 ('"A' I ycLf .-.'----'-'.-;: -- G1 C(\ '-' q Gefênela Executiva de Registro de Alos e legialaçAO da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.469 , DE 11 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO GENIVAL MATIAS
+AUTORIA: DEPUTADO GENIVAL MATIAS
 
 Inclui, no Calendário Turístico do Estado, a Festa de São Sebastião na Comunidade do Gurugi, no Município do Conde, neste Estado.
 

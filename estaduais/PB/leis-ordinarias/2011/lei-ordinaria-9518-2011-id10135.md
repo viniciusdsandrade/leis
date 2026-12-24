@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devídos fins, que esta
+LEI Nº 9.518, DE 24 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.ta D~ u S 1 \_.aQ3) /, -<"'" H \_ - C\ 5:J QL..\_ Gerência Executiva de Registro d,. . AIO.'; ., Legislaçao da Casa Civil do GovGrnador
-
-LEI N° 9.518 , DE 24 DE NOVEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza a doação de um imóvel do acervo patrimonial do Estado da Paraíba para a Associação de Assistência à Criança Deficiente - AACD, e adota outras providências.
 

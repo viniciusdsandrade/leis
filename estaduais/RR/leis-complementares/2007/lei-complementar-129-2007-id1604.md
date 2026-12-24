@@ -75,10 +75,6 @@ X - realizar parcerias, convênios e acordos com entidades públicas e privadas.
 
 Art 4® A Fundação será administrada por um Conselho Diretor, composto por 05 (cino^ membros titulares e dois suplentes, nomeados pelo Presidente da Assembléia Legislativa.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
-
-'Amazônia: Patrimônio dos Brasileiros^'
-
 **§ 1°** Os membros do Conselho Diretor exercerão um mandato de dois anos, podendo ser reconduzidos.
 
 **§ 2°** O Presidoite do Conselho Diretor será o Diretor Executivo da Fundação Rio Branco.
@@ -116,8 +112,6 @@ IX - Seção de serviços Gerais.
 Art 8° Constituem patrimônio da Fundação:
 
 PABX; 0\*\*(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 I - a dotação inicial de R$ 500.000,00 (quinhentos mil reais), a ser destinada dentro do orçamento do Poder Legislativo;
 

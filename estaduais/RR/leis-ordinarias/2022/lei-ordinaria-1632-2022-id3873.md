@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.632, DE 18 DE JANEIRO DE 2022 na estrutura da Fundação Cria cargos comissionados Estadual do Meio Ambiente e Recursos Hídricos de Roraima - FEMARH-RR e altera o Anexo I, da Lei n° 1.373, de 27 de janeiro de 2020.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -55,4 +53,4 @@ TOTAL
 
 **Art. 3°** Revogam-se as disposições em contrário.
 
-**Art. 4°** Esta lei entra em vigor em 1° de janeiro de 2022. Palácio Senador Hélio Campos, 18 de janeiro de 2022 . (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 18/01/2022, às assinatura 21:48, conforme Art. 5º, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica \* A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3791812 e o código CRC C2D696D2. 16201.006881/2021.89 3893183v3 SEI 16201 002281/9021 80 7A4 0
+**Art. 4°** Esta lei entra em vigor em 1° de janeiro de 2022. Palácio Senador Hélio Campos, 18 de janeiro de 2022 . (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 18/01/2022, às assinatura 21:48, conforme Art. 5º, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica \* 16201.006881/2021.89 3893183v3 SEI 16201 002281/9021 80 7A4 0

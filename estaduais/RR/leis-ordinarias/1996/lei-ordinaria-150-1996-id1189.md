@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI N° 150 de 20 de Setembro de 1996.
 
 "Dispõe sobre a obrigatoriedade da inserção do tipo sangüíneo e fator RH nas informações contidas na Cédula de Identidade e na Carteira Nacional de Habilitação expedidas pelo Estado de Roraima".

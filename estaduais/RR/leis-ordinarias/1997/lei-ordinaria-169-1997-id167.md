@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 LEI N° 169, de 07 de maio de 1997.
 
 "Dispõe sobre a concessão de benefícios sociais às pessoas doadoras de sangue, e dá outras providências."

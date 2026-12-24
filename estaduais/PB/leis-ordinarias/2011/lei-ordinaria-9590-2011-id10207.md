@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10207"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10207/10207_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.590, de 15 de dezembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os Ilevidos fins, que H$t~;
+LEI Nº 9.590, DE 15 DE DEZEMBRO DE 2011.
 
-LEI foi pUDlicnda no [lO , t.?~LjJ...wt ~(I N••
-
-~ <211 º' .cl.M: C, I r.:G;;:r.t:;~;~:2'~~-~Ç:\~",-.t:a·- :),-- e nela Executiva de Hegistro de Alo::, ~ L.eoislaçAo da Casa Civil do Go.... ernador ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-9.590
-
-LEI N° , DE 15DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO DOUTOR ANÍBAL
+AUTORIA: DEPUTADO DOUTOR ANÍBAL
 
 Dispõe sobre a obrigatoriedade da realização de Triagem Auditiva Neo-Natal nas maternidades e estabelecimentos hospitalares congêneres dos municípios, e dá outras providências.
 

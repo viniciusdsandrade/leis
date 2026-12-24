@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazónia: Património dos Brasileiros"
-
 LEI N° 1269 DE 06 DE JULHO DE 2018.
 
 Institui o Dia do Músico Militar Estadual, considera como Patrimônio Cultural Imaterial do Estado de Roraima a Banda de Música da Polícia Militar e dá outras providências.
@@ -36,5 +34,3 @@ Art. 2" No dia instituído por esta Lei, o Poder xecutivo, por meio das Corpora�
 Palácio Senador Hélio Campos, 06 de julho de 2018.
 
 à -wer'" 411111. SUELY CAMP Governadora do Estado e R s raima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR Brasil E-mail.:gabinete evgabgovar.gov br Fone/Fax: (95) 21217930 / 21217 32

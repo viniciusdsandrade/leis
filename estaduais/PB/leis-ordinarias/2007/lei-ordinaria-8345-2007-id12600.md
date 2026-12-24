@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12600"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/12600/12600_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.345, de 19 de outubro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-t:ertifico, para os devidos iins, C;
-
-LEI foi publicada no DOE, neste Data .)J I /0 I 01 W'- " 0
-
-GerénCi; Executiva de Registro de Ató~ r Legislação da Casa Civil do Governa0':';
-
-ESTADO DA PARAÍBA
-
-.IEI N° 8 345 o ,DE 19 DE OUTUBRO DE 2007
+LEI Nº 8.345, DE 19 DE OUTUBRO DE 2007.
 
 Concede Título de Cidadão Paraibano ao Senhor Ruy Manoel Carneiro Barbosa de Aça Belchior e dá outras providências.
 

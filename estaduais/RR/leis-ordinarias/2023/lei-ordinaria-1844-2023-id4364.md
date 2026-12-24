@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.844, DE 19 DE JULHO DE 2023.
 
 Dispõe sobre a obrigatoriedade das empresas prestadoras de serviços e concessionárias de água, luz, telefone e internet a inserir nas faturas de consumo mensagem de incentivo à doação de sangue.
@@ -50,11 +46,3 @@ sei! 8 Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 19/07/2023, às assinatura eletronica
 
 13:45, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9410396 SEI 13101.0002012/2023.22/ pg. 1
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 9309476 e o código CRC 823885A3.
-
-13101.0002012/2023.22 9410396v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9410396 SEI 13101.0002012/2023.221 pg. 2

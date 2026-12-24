@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. que esta
+LEI Nº 9.720, DE 29 DE MAIO DE 2012.
 
-LEI foi publicada no DOE, Na.ta Data, ' ºL~IS.10l.J G . --"W0,......\_:::Y.if\...s:c;z;:- e~ncla E,,<i<:U~f'.;.: \H f:p[J"ltrn ;.1'': ,'\los (J Leglslacao da Cas .. Civ;! .j0 Gm'cmador
-
-LEI N° 9.720 ,DE 29 DE MAIO DE 2012 AUTORIA: DEPUTADA DANIELLA RIBEIRO
+AUTORIA: DEPUTADA DANIELLA RIBEIRO
 
 Dispõe sobre a inclusão de cláusula nos contratos de adesão aos serviços de telefonia fixa, de telefonia móvel e de banda larga móvel e dá outras providências.
 

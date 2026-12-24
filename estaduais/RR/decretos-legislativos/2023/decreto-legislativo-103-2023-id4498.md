@@ -49,5 +49,3 @@ para entrega da comenda constante do presente instrumento nonnativo.
 Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação.
 
 Palácio Antânio Augusto Mastins, 12 de dezembro de 2023
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista -- Roraima -- Brasil. cone (95) 4009-5500/5501 ALE-RR na intemet: !!gps://al.rr.lea.br/.

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlrico. para os devidos fins; Que esta
-
-LEI foi publicada no DOE. nesta Data
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA ~~\*g Gerência Ey.ecotill8 rl€ Registro de A\o$ e "Casa de Epitácio Pessoa" LDglslaçüo da Caso:! Civjl do Govemadoi
-
-LEI N° 8 .553 , DE 04 DE JUNHO DE 2008
+LEI Nº 8.553, DE 04 DE JUNHO DE 2008.
 
 Dispõe sobre os valores do vencimento e da Gratificação de Risco de Vida devidos aos integrantes da Polícia Civil do Estado da Paraíba.
 

@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Gertlfico, para os devidos ilns, Q'J ~ ","
-
-LEI foi publicada no DOE, nesta Data ~ :J/ O
-
-Gerénc' Executiva de Registro de "Ir ' leglslnçp'" ja Casa Civil do Govern".
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 . 346 ,DE 19 DE OUTUBRO DE 2007
+LEI Nº 8.346, DE 19 DE OUTUBRO DE 2007.
 
 Reconhece de Utilidade Pública a Associação Rural Comunitária do Sítio Belém, no Município de Catingueira.
 

@@ -54,5 +54,3 @@ PalácioSenador Hélio Campos - Praçado Centro Cívico - Centro - Boa Vista - R
 Palácio Senador Hélio Campos RR, 13 de junho de 2002
 
 FRANCISCO FLÃMARION PORTELA Governador do Estado de Roraima
-
-Palácio Senador HélioCampos- Praça do CentroCívico- Centro- Boa Vista - Roraima - Brasil- CEP69301-380 MJMMUt Tcls: (°9J) 623-1663/623-1979/623-1410 - Fax (095) 623-2410

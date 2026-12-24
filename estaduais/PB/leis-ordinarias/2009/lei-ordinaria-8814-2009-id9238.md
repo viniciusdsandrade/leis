@@ -15,16 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, yi i ela
-
-LEI foi publicada no DOE, nesta Dats 14/06109
-
-| ESTADO DA PARAÍBA | tra dússà sá |
-|---|---|
-| ASSEMBLÉIA LEGISLATIVA | Gerência Executiva ce Registro de Atos e |
-| Casa de Epitácio Pessoa | tersaçan da Casa Civi do Goverero: |
-
-LEI N" 8.814 , DE 09 DE JUNHO DE 2009
+LEI Nº 8.814, DE 09 DE JUNHO DE 2009.
 
 Concede redução nas bases de cálculo do ICMS, em relação às operações realizadas por microempresas e empresas de pequeno porte optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições - Simples Nacional, e dá outras providências.
 

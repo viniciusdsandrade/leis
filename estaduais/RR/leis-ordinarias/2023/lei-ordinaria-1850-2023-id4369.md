@@ -407,6 +407,4 @@ FUNCAO COORDENADOR ESTADUAL DE LICITAÇÃO E CONTRATAÇÃO REQUISnOSPARAOCUPACAO
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 27/07/2023, às 17:01, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/201g.
 
-A autenticidadedo documento pode ser conferida no endereço httDsi#sei.rr.aov.br/autenticar informando o código verificador 9345945 e o código CRC B9E379BE.
-
-13108.000145/2023.59 9508939v2
+A autenticidadedo documento pode ser conferida no endereço httDsi#sei.rr.aov.br/autenticar informando o

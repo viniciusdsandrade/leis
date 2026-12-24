@@ -32,5 +32,3 @@ Art. 2" Esta Emenda Constituck í ü pntra em vigor na data de sua publicação.
 Palácio Antônio Martins, 13 de agosto de 2002.
 
 OCHA 3°^e"cretário
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 623-1516 - Telefax: (95) 623-0033 CEP: 69301-380 Boa Vista Roraima Brasil

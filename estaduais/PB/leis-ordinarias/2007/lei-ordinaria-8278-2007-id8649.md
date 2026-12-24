@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-!" r; !~ 'i: ,:\_\_ • para os devidos fins ... ",(: esl& l r:::1 foi publicada no DOE. nesta Data 07- 1 Oi 10+ &v;e> ' eréncia Êlecutiva de Registro de Atos e " \_r'\_ "'~ Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEIN° 8 . 2 78 ,DE 06 DE JULHO DE 2007
+LEI Nº 8.278, DE 06 DE JULHO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Associação de Desenvolvimento Comunitário de Cacimba de Dentro, localizada na cidade de Cacimba de Dentro, neste Estado, e dá outras providências.
 

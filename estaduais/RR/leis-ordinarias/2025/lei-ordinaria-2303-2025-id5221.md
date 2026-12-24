@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 • 30/12/2025, 19:16 SEI/GRR - 20651898 - Lei Ordinária
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2303, DE 31 DE DEZEMBRO DE 2025.
 
 Altera o Anexo II da Lei n° 622, de 20 de dezembro de 2007, da Tabela de Vencimentos dos Cargos em Comissão, específicos da Secretaria de Estado da Educação e Desporto - SEED. que ocupam função gratificada nas Escolas da Rede Pública Estadual de Ensino.

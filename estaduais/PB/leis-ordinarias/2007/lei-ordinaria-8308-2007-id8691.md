@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, par~ os devidos fins . que esta
-
-LEI fo i pub lic a da no DOE, Nesta Deta • .2...~\_\_ L Q1.\_\_\_L ,;ypj -p I Amo... \_ .------ -;::-Ge-re~ · n":7 ciã·rtscUtTva <iéRegistro de Atos e Legi s lação da Casa Civil do GovernaOOr , ESTADO DA PARAffiA
-
-LEI N° 8.30'8 ,DE 22 DE AGOSTO DE 2007
+LEI Nº 8.308, DE 22 DE AGOSTO DE 2007.
 
 Altera dispositivo da Lei n° 8.238, de 31 de maio de 2007, e dá outras providências.
 

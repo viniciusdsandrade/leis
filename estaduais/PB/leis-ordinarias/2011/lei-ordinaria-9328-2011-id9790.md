@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.para os devidos fins, que esta
+LEI Nº 9.328, DE 11 DE JANEIRO DE 2011.
 
-LEI fo, publicada no DOE, N••'a Data, 1-2 / O '1-.J..:!/.Qjf ~ .. O-- -....) (/JÍ.J/ 0(....., ~~ o- Gerência Executiva de Reglslro de Atos til r Legistaçao da Casa Civil do GOI/&rnaaor
-
-LEI N° 9.328 , DE 11 DE JANEIRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera a Lei n° 6.379, de 02 de dezembro de 1996, que trata do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermuuicipal e de Comunicação - ICMS e dá outras providências.
 

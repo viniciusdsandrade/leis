@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos mo, . sla L.El foi publicada no DOE, neste Dela 20103 108
-
-Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.500 , DE 19 DE MARÇO DE 2008
+LEI Nº 8.500, DE 19 DE MARÇO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação Evangélica Beneficente Pastor Antônio Ferreira Lima, localizada no município de Guarabira, neste Estado.
 

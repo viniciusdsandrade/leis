@@ -45,8 +45,6 @@ CAPITULO I DAS METAS E PRIORIDADES DA ADMINISTRAÇÃO PÚBLICA ESTADUAL
 
 I - o desenvolvimento de uma política social voltada à elevação da qualidade de vida da população, com ênfase para:
 
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 Íí-Va\*.
 
 .; \
@@ -89,8 +87,6 @@ f) o desenvolvimento da agro indústria;
 
 g) a reestruturação seletiva da indústria;
 
-Praça do Centro Cívico - Centro - Boa Vista- Roraima - Brasil CEP: 69.301-970
-
 h) a dinamização do comércio;
 
 i) a expansão e diversificação do turismo.
@@ -129,8 +125,6 @@ VI - das receitas dos orçamentos fiscal e da seguridade social, de acordo com a
 
 VII - das despesas dos orçamentos fiscal e da seguridade social, segundo Pqder e órgão, por grupo de despesa e fonte de recursos;
 
-Praça do Centro Cívico - Centro- Boa Vista- Roraima- Brasil CEP: 69.301-970
-
 VIII - das despesas dos orçamentos fiscal e da seguridade social, segundo a função, programa, subprograma e grupo de despesa;
 
 IX - da programação referente à manutenção e ao desenvolvimento do ensino, nos termos do Art. 152 da Constituição Estadual, ao nível de órgão, detalhamento da fonte e valores por categoria de programação.
@@ -163,8 +157,6 @@ CAPITULO III DAS DIRETRIZES GERAIS PARA A ELABORAÇÃO DOSORÇAMENTOS DO ESTADO 
 
 § 2o Para efeito do disposto no parágrafo anterior, a correção dos referidos valores fica limitada à atualização monetária e ao crescimento positivo da receita no mesmo período.
 
-Praça do Centro Chaco - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 § 3o A lei orçamentária para o exercício de 1999 estabelecerá os critérios de ajustamento, nos orçamentos fiscal e da seguridade social, do incremento das receitas e despesas de que trata este artigo.
 
 **Art. 6o** Na programação da despesa não poderão ser:
@@ -189,11 +181,7 @@ b) a custa de anulação de dotações destinadas a projetos em andamento.
 
 **Art. 8o** As receitas vinculadas e as diretamente arrecadadas por órgãos, fundos, autarquias e fundações instituídas e mantidas pelo Poder Público Estadual, empresas públicas e sociedades de economia mista e demais empresas em que o Estado direta ou indiretamente, detenha a maioria do capital com direito a voto, respeitadas as disposições previstas em legislação específica, somente poderão ser programadas para investimentos e inversões financeiras depois de atendidas integralmente as necessidades relativas aos custeios administrativo e operacional, inclusive pessoal e encargos sociais, bem como ao pagamento de amortização, juros e encargos da dívida e à contrapartida de operações de crédito.
 
-Art 9o Os recursos para compor a contrapartida de empréstimos internos e externos e para o pagamento de sinal, amortização, juros e outros encargos, observados os cronogramas financeiros das respectivas operações, não poderão ter destinação diversa da programada,
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
-exceto se comprovado documentalmente, pela Assembléia Legislativa, erro na fixação desses recursos.
+Art 9o Os recursos para compor a contrapartida de empréstimos internos e externos e para o pagamento de sinal, amortização, juros e outros encargos, observados os cronogramas financeiros das respectivas operações, não poderão ter destinação diversa da programada, exceto se comprovado documentalmente, pela Assembléia Legislativa, erro na fixação desses recursos.
 
 **Parágrafo único.** Excetua-se do disposto neste artigo a destinação, mediante a abertura de crédito adicional, de recursos de contrapartida para a cobertura de despesas com pessoal e encargos sociais, sempre que for evidenciado a impossibilidade da sua aplicação original.
 
@@ -215,8 +203,6 @@ III - não se encontra inadimplente com o Estado em relação à prestação de 
 
 § Io Para efeito do disposto no inciso II, ficam ressalvados os impostos a que se refere o Art. 156, incisos II, III e IV, da Constituição Federal, quando comprovada a ausência do fator gerador.
 
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663/623 1979/623 1410 - Fax: (095) 623 2440
-
 § 2o É obrigatório a contrapartida dos municípios, que poderá ser atendida através de recursos financeiros ou bens e serviços economicamente mensuráveis e será estabelecida de modo compatível com a capacidade financeira da respectiva unidade beneficiada, tendo como limitemínimo 10% ( dez por cento) do valor da contribuição do Estado.
 
 Art 14. É vedada a inclusão, na lei orçamentária anual e em seus créditos adicionais, de dotações para atender despesas com pagamento, a qualquer título, a servidor da administração pública estadual, direta ou indireta, por serviços de consultoria ou assistência técnica custeados com recursos provenientes de convênios ou outros instrumentos congêneres, firmados pelos órgãos ou entidades a que pertencer o servidor ou por aquele em que estiver eventualmente em exercício.
@@ -236,8 +222,6 @@ III - transferências tributárias constitucionais.
 Art 17. Será constituída reserva de contingência, oriunda dos orçamentos fiscal e da seguridade social, alocada em dotação global sem destinação específica a órgão, unidade orçamentária, programas, categoria de programação ou grupo de despesa, para ser utilizada como fonte compensatória à abertura de créditos adicionais.
 
 **Parágrafo único.** A reserva de contingência de que trata este artigo será constituída em montante correspondente, a no mínimo, 5% (cinco por cento) do valor global dos referidos orçamentos.
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 
 SEÇÃO n Das Diretrizes dos Orçamentos Fiscal e Da Seguridade Social
 
@@ -269,8 +253,6 @@ seção m Das Diretrizes Específicas do Orçamento de Investimento
 
 **Art. 22.** O orçamento de investimento, previsto no Art. 112 da Constituição Estadual, na forma do Art. 165, § 5o, II, da Constituição Federal, será apresentado para cada empresa em que o Estado, direta ou indiretamente, detenha a maioria do capital social com direito a voto.
 
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 § Io A despesa será discriminada segundo a classificação funcional-Programática, expressa por categoria de programação em seu menor nível, nos termos do Art. 4o, desta Lei.
 
 § 2o As empresas cuja programação conste integralmente no orçamento fiscal ou no orçamento da seguridade social não integrarão o orçamento de investimento das estatais.
@@ -292,8 +274,6 @@ Art 24. No exercício financeiro de 1999, as despesas com pessoal e encargos soc
 § Io A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos ou alteração de estrutura de carreiras somente será admitida se:
 
 I - respeitado o limitede que trata o artigo anterior;
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 
 II - houver prévia dotação orçamentária suficiente para atender às projeções de despesa e aos acréscimos dela decorrente;
 
@@ -325,8 +305,6 @@ VII - o apoio a empreendimentos culturais e turísticos.
 
 Art 27. Emcaso de necessidade, o Poder Executivo encaminhará à Assembléia Legislativa projeto de lei dispondo sobre alterações na legislação tributária estadual e incremento da receita, incluindo:
 
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663/623 1979/623 1410 - Fax: (095) 623 2440
-
 I - adaptação e ajustamento da legislação tributária às alterações na legislação federal e demais recomendações oriundas da União;
 
 II - revisões e simplificações da legislação tributaria e de contribuições sociais;
@@ -350,8 +328,6 @@ Art 30. As propostas parciais dos Poderes Legislativo, Executivo e Judiciário, 
 **§ 1°** Considerar-se á antecipação de crédito à conta da Lei Orçamentária a utilização dos recursos autorizada neste artigo.
 
 **§ 2°** Não se incluem no limite previsto no caput deste artigo as dotações para atendimento de despesas com:
-
-Praça do Centro Cívico - Centro - Boa Vista- Roraima - Brasil CEP: 69.301-970
 
 .'.':•
 
@@ -388,5 +364,3 @@ Art 35. Revogam-se as disposições em contrário.
 Palácio senador Hélio Campos^-RRr"22 de Julho de 1998.
 
 CAMPOS Governador do/Estado de Roraima
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

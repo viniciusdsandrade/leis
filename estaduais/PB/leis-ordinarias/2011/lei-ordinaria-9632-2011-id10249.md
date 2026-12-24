@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidOs finS, que esfa
+LEI Nº 9.632, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, N.... oat.. 28' I (!1. L~'lf r/ . \ - /" \. ..:.v1c3> <&Me"" c'\.;. CA \_::::-::- Gerência Executiva de Registro d J) At os ~ Legia4aç1o da Casa Civil do Governador
-
-LEI N° 9.63 2 ,DE 27 DE OEZEKBRO DE 2011 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre a obrigatoriedade de informar aos consumidores sobre os ingredientes utilizados no preparo dos alimentos fornecidos por restaurantes comerciais, estabelecidos no Estado da Paraíba e dá outras providências.
 

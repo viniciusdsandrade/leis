@@ -35,8 +35,6 @@ X - remuneração de contribuição, parcela da remuneração, do subsídio ou d
 
 a) as diárias de viagem;
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410
-
 Lebb I-14/10/200414:51:06 Coragem de mudar
 
 b) a ajuda de custo em razão de mudança de sede;
@@ -75,8 +73,6 @@ a) pensão por morte; (NR)
 
 **Art. 21.** A aposentadoria por invalidez permanente será devida ao participante que, estando ou não em gozo de auxilio-doença, for considerado incapaz e insuscetível de reabilitação para o exercício de atividade no órgão ou entidade a que se vincule, ensejando o pagamento de proventos a esse Título, calculados conforme o art. 64-A e seus parágrafos, desta Lei Complementar, enquanto o participante permanecer nesse estado. (NR)
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 Lebb I - 14/10/2004 14:51:06 Coragem de mandar
-
 **Art. 26.** O participante será automaticamente aposentado aos setenta anos de idade, com proventos proporcionais ao tempo de contribuição, calculados conforme o art. 64-A e seus parágrafos, desta Lei Complementar. (NR) S$ 1ºe 2°
 
 **Art. 27.** A aposentadoria por tempo de contribuição ou voluntária, desde que cumprido o tempo mínimo de dez anos de efetivo exercício no serviço público e cinco anos no cargo efetivo em que se dará a aposentadoria, será devida ao participante, com proventos calculados
@@ -98,8 +94,6 @@ Art. 44.
 Art. 52.
 
 **Parágrafo único.** A pensão por morte será igual ao valor da totalidade dos proventos percebidos pelo servidor na data anterior à do óbito ou ao valor da totalidade da remuneração de contribuição percebida pelo servidor no cargo efetivo na data anterior à do óbito, caso em atividade; em ambos os casos até o limite máximo estabelecido para os beneficios do Regime Geral de Previdência Social, acrescido de 70% (setenta por cento) da parcela excedente a esse limite. (AC)
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 Coragem de mudar Lebb I-14/10/2004 14:51:06
 
 **Art. 63.** Os beneficios devidos aos participantes e as respectivas pensões serão calculados na forma do art. 64-A, e seus §§, desta Lei Complementar, conforme o caso: (NR) 1 - ....
 
@@ -124,8 +118,6 @@ parágrafo único. (NR)
 **§ 2°** Poderá integrar a remuneração de contribuição a parcela percebida pelo servidor em decorrência do exercício de cargo em comissão ou função de confiança, mediante opção por ele exercida, respeitada, em qualquer hipótese, a limitação estabelecida no § 2° do Art. 40 da Constituição Federal. (AC)
 
 **§ 3°** Na hipótese da não-instituição de contribuição para o Regime Próprio de Previdência Estadual durante o periodo referido no caput, considerar-se-á como base de cálculo dos proventos a remuneração do servidor no cargo efetivo no mesmo periodo. (AC)
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Lebb | - 14/10/2004 14:51:06 Coragem de mudar
 
 **§ 4º** Os valores de remuneração considerados no caput serão devidamente atualizados, na forma da lei. (AC)
 
@@ -161,11 +153,7 @@ II - 11% (onze por cento) sobre a parcela dos proventos de aposentadorias e pens
 
 **Art. 127** C. A alíquota de contribuição do Estado, suas autarquias e fundações, e demais entidades sob seu controle direto ou indireto corresponderá a:
 
-1 - 14 % (catorze por cento) da totalidade da remuneração de contribuição dos participantes admitidos após 90 (noventa) dias da
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/623-1410- Fax: (095) 623-2410 Coragem de mudar Lebb | - 14/10/2004 14:57:29
-
-data de publicação desta Lei Complementar; e (AC)
+1 - 14 % (catorze por cento) da totalidade da remuneração de contribuição dos participantes admitidos após 90 (noventa) dias da data de publicação desta Lei Complementar; e (AC)
 
 II - 14% (catorze por cento), para o exercício de 2004, da totalidade da remuneração de contribuição dos participantes admitidos até 180 (cento e oitenta) dias da data de publicação desta Lei Complementar, e de acordo com anexo único da Lei Complementar n° 54, de 31 de dezembro de 2001. (AC)
 
@@ -187,11 +175,7 @@ III - contribuições ou aportes extraordinários, se apurada a necessidade por 
 
 I - do superávit gerado pela contribuição dos participantes e beneficiários referidos no caput em relação à despesa previdenciária, enquanto a despesa previdenciária for inferior ao montante arrecadado por essas contribuições; (AC)
 
-II - do superávit gerado pela contribuição do Estado, suas autarquias e fundações e demais entidades sob seu controle, direto ou indireto, em relação à contribuição referente aos participantes admitidos até a publicação Lei Complementar, enquanto a despesa previdenciária for inferior às respectivas contribuições dos servidores
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 Coragem de mudar Lebb I - 14/10/2004 14:57:29
-
-ativos, inativos e pensionistas do Estado e seus órgãos; (AC)
+II - do superávit gerado pela contribuição do Estado, suas autarquias e fundações e demais entidades sob seu controle, direto ou indireto, em relação à contribuição referente aos participantes admitidos até a publicação Lei Complementar, enquanto a despesa previdenciária for inferior às respectivas contribuições dos servidores ativos, inativos e pensionistas do Estado e seus órgãos; (AC)
 
 III - de créditos oriundos da compensação previdenciária de que trata a Lei Federal n° 9.796, de 05 de maio de 1999, no tocante aos servidores referidos no caput do presente artigo; (AC)
 
@@ -213,8 +197,6 @@ II - 50% (cinqüenta por cento) da complementação da despesa será oriunda de 
 
 **Art. 129.** Em caso de atraso no recolhimento das contribuições devidas pelos participantes ou órgãos e entidades do Estado ao Regime Próprio de Previdência Estadual, incidirão juros correspondentes à variação, no período de atraso, do Índice Nacional de Preços ao Consumidor - INPC, calculado pela Fundação Instituto Brasileiro de Geografia e Estatística - IBGE, e multa de 0,1% (um décimo por cento) sobre o valor originalmente devido. (NR)
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/623-1410-Fox: (095)623-2410 Lebb | - 14/10/2004 14:57:29 Coragem de mudar
-
 **Art. 129-A.** Se constatado necessário, a qualquer tempo, por avaliação atuarial, deverá o Estado promover o recolhimento de contribuições adicionais necessárias para custear e financiar os benefícios do Regime Próprio de Previdência Estadual de que trata esta Lei Complementar. (AC)
 
 **Art. 129-B.** À exceção do disposto no inciso VI do art. 128-4, é vedada a transferência de recursos entre os Fundos Financeiro e Previdenciário. (AC)
@@ -231,11 +213,7 @@ Das disposições para quem cumpriu os critérios para a concessão dos benefíc
 
 **Parágrafo único.** Os proventos da aposentadoria a ser concedida aos servidores públicos referidos no caput, em termos integrais ou proporcionais ao tempo de contribuição já exercido até a data de publicação da Emenda Constitucional n° 41, de 31 de dezembro de 2003, bem como, as pensões de seus dependentes, serão calculados de acordo com a legislação em vigor à época em que foram atendidas as prescrições nela estabelecidas para a concessão desses benefícios. (NR)
 
-**Art. 130-A.** O servidor de que trata esta Seção que opte por permanecer em atividade, tendo completado as exigências para aposentadoria voluntária e que conte com, no mínimo, 25 (vinte e cinco) anos de contribuição, se mulher; ou 30 (trinta) anos de contribuição, se homem, fará jus a um abono de permanência equivalente ao valor da sua contribuição previdenciária até completar
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 Coragem de mudar Lebb I - 14/10/2004 14:57:29
-
-as exigências para a aposentadoria compulsória. (AC)
+**Art. 130-A.** O servidor de que trata esta Seção que opte por permanecer em atividade, tendo completado as exigências para aposentadoria voluntária e que conte com, no mínimo, 25 (vinte e cinco) anos de contribuição, se mulher; ou 30 (trinta) anos de contribuição, se homem, fará jus a um abono de permanência equivalente ao valor da sua contribuição previdenciária até completar as exigências para a aposentadoria compulsória. (AC)
 
 ##### Seção II
 
@@ -277,8 +255,6 @@ Das disposições para quem ingressou no serviço público como titular de cargo
 
 II - 35 (trinta e cinco) anos de contribuição, se homem; e 30 (trinta)
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410 Lebb | - 14/10/2004 15:01:39 Coragem de mudar anos de contribuição, se mulher; (AC)
-
 III - 20 (vinte) anos de efetivo exercício no serviço público; e (AC)
 
 IV - 10 (dez) anos de carreira e 5 (cinco) anos de efetivo exercicio no cargo em que se der a aposentadoria. (NR)
@@ -299,8 +275,6 @@ Das disposições para os servidores inativos e pensionistas em gozo de benefici
 
 **Art. 136.** O Poder Executivo encaminhará à Assembléia Legislativa do Estado, na forma da Lei Complementar a que se refere o parágrafo 15 do artigo 40 da Constituição Federal, com a redação conferida pela Emenda Constitucional n° 41, de 31 de dezembro de 2003, proposta de
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 Coragem de mudar Lebb 1 - 14/10/2004 14:51:06
-
 Lei Complementar visando instituir o regime de previdência complementar para os servidores da administração direta, autárquica e fundacional, titulares de cargo efetivo, destinado a complementar as parcelas de que trata o art. 6° no que excedam o limite máximo estabelecido para o regime geral de previdência social de que trata o artigo 201 da Constituição Federal. (NR)
 
 **Art. 3°** As concessões do beneficio de pensão por morte ocorridas a partir de 31 de dezembro de 2003, data de vigência e publicação da Emenda Constitucional n° 41, até 31 de fevereiro de 2004, data anterior à vigência e publicação da Medida Provisória n° 167, observarão os critérios da legislação estadual vigentes neste período. (NR)
@@ -318,8 +292,6 @@ Palácio Senador Hélio Campos/RR, 18 de Outubro de 2004.
 FRANCISCO FLAMARION PORTELA
 
 Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410
 
 Lebb | - 14/10/2004 14:51:06 Coragem de andar
 

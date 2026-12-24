@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, neste Data 21/08 Vera súcia Ge Incia Executiva de Registro de Atos e Legislação di Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.629 , DE 31 DE JULHO DE 2008
+LEI Nº 8.629, DE 31 DE JULHO DE 2008.
 
 Inclui no Calendário Estadual o dia 05 de novembro como o Dia do Protético e dá outras providências.
 

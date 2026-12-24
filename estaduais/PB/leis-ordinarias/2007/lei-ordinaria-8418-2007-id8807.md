@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data R2Lд2 -12007 -era mina 50 Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.418 , DE 04 DE DEZEMBRO DE 2007
+LEI Nº 8.418, DE 04 DE DEZEMBRO DE 2007.
 
 Denomina de Alanderson Caio de Medeiros Lúcio (Lancinho) o Prédio do Restaurante Popular da cidade de Patos, neste Estado.
 

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \_s5/0";, 101
 
-GOVERNO DE RORAIMA "AMAZONIA: PATRIMONIO DOS BRASILEIROS"
-
 LEI COMPLEMENTAR N° 75 DE 19 DE JULHO DE 2004.
 
 "Altera dispositivos da Lei Complementar Estadual n° 003, de 07 de janeiro de 1994, que dispoe sobre a Lei Organica do Ministerio Publico do Estado de Roraima e da outras providencias."

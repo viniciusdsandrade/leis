@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 A..-^
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 564 DE 20 DE NOVEMBRO DE 2006.
 
 "Cria o Programa "REVIVA-MULHER", de apoio às Mulheres Mastectomizadas no Estado de Roraima, e fixa outras providências."
@@ -44,8 +42,6 @@ V- estímulo à criação de grupos de auto-ajuda, formados por pacientes volunt
 **Art. 5o** O Poder Executo/regulamentará esta Lei num prazo de 120 (cento e vinte) dias, contados dadata dasua publu&gao.
 
 PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95)623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasifeiros"
 
 **Art. 6o** Esta Lei entra em vigor na data de sua publicação.
 

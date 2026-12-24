@@ -226,6 +226,21 @@ class NoConversor(unittest.TestCase):
         for certas in ([pagina(1, 2), pagina(3, 4)], [pagina(167, 2), pagina(3, 5)], [pagina(19, 49), pagina(5, 6)], [pagina(1, 2)], [{}, pagina(1)]):
             self.assertIs(dupla.em_ordem(certas), certas)
 
+    def test_carimbo_de_publicacao_da_paraiba_sai_da_primeira_pagina(self):
+        def linha(x, y, largura, texto):
+            return [x, y, largura, 0.015, 0, 0.015, texto]
+
+        lei = [linha(0.4143, 0.1206, 0.2122, "ESTADO DA PARAÍBA"), linha(0.1428, 0.1524, 0.1776, "LEI N° 14.760"),
+               linha(0.5939, 0.1569, 0.2918, "DE DEZEMBRO DE 2026."), linha(0.5184, 0.2542, 0.3796, "Concede o Título de Cidadão")]
+        carimbo = [linha(0.6347, 0.0377, 0.2776, "Certifico, para os devaios fins que esta"), linha(0.6347, 0.0538, 0.2102, "LEI foi publicada no DO E"),
+                   linha(0.7049, 0.0665, 0.1947, "02/12/2026"), linha(0.6385, 0.1088, 0.2698, "Gerência Executiva de Registro de Ato"),
+                   linha(0.6449, 0.1234, 0.2612, "ogisisção da Casa Civil do Governado")]
+        pagina = {"t": carimbo[:2] + lei + carimbo[2:], "d": lei + carimbo[:1], "s": [[0.7, 0.08, 0.1, 0.02]]}
+        self.assertEqual(dupla.sem_certidao(pagina), {"t": lei, "d": lei, "s": []})
+        # uma frase parecida no texto da lei não basta, e fora do canto de cima ela não conta
+        for certa in ({"t": lei + [linha(0.6, 0.2, 0.3, "foi publicada no DOE")]}, {"t": [linha(x, 0.7, w, s) for x, _, w, _, _, _, s in carimbo]}, {}):
+            self.assertIs(dupla.sem_certidao(certa), certa)
+
     def test_artigo_que_a_lei_nao_tem(self):
         corpo = "**Art. 1º** Fica denominada.\n\n**Art. 3º** Esta Lei entra em vigor.\n"
         self.assertEqual(leiaute.artigo_ausente(corpo), 2)

@@ -227,10 +227,6 @@ TABELA I CARGOS DE NÍVEL SUPERIOR
 
 PADRÃO DE CARGO REFERENCIA QUANT VALOR UNITÁRIO VALOR TOTAL INICIAL Administrador I-A 02 3.042,67 6.085,34 Analista de Comunicação Social I-A 01 3.042,67 3.042,67 Analista de Recursos Humanos I-A 02 3.042,67 6.085,34 Analista de Sistemas I-A 02 3.042,67 6.085,34 Contador I-A 02 3.042,67 6.085,34 Economista I-A 01 3.042.67 3.042.67 Engenheiro Agrônomo I-A 17 3.847,04 65.399,65 Engenheiro Florestal I-A 02 3.847,04 7.694,08 Farmacêutico Bioquímico I-A 01 3.847,04 3.847,04 Médico Veterinário I-A 12 3.847,04 46.164,48 Fiscal Médico veterinário I-A 33 3.847,04 126.952,32 Zootecnista I-A 04 3.847,04 15.388,16 Pedagogo I-A 01 3.042,67 3.042,67 Secretário Executivo Bilingüe I-A 01 3.042,67 3.042,67 Fiscal Agropecuário Engenheiro Agrônomo I-A 29 3.847,04 111.564,16 TOTAL - 110 - 413.521,93
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos - 09/01/2014 11:30 DATL/Casa Civil - datl.casacivil.rr(õ)bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 TABELA II CARGOS DE NÍVEL TÉCNICO
 
 PADRÃO/ VALOR VALOR CARGO REFERÊNCIA QUANT. UNITÁRIO TOTAL INICIAL Técnico de Laboratório em Análise Clínica I-A 01 1.701,81 1.701,81
@@ -280,8 +276,6 @@ Graduado em Comunicação Social. CURSO ESPECÍFICO
 ATRIBUIÇÃO GENÉRICA DO CARGO Acompanhamento e análise das matérias divulgadas pelos veículos de comunicação social relacionadas às atividades da ADERR; edição e distribuição de informativos de divulgação interna e externa; redação de matérias de interesse da ADERR e sua distribuição aos veículos de comunicação para divulgação; gerenciamento e atualização das bases de informações de interesse da política de comunicação social da ADERR; promoção do relacionamento entre a ADERR e a imprensa, zelando pela imagem institucional da ADERR; assessoramento aos dirigentes da ADERR nos assuntos relacionados a comunicação social, inclusive nas entrevistas individuais e coletivas; coordenar os trabalhos da imprensa nos órgãos e entidades da ADERR; agendar e acompanhar as entrevistas individuais e coletivas dos agentes governamentais aos veículos de comunicação; formular e empreender campanhas educativas e de informação sobre as ações de governo voltadas para a informação e educação da opinião pública; desempenho de outras atividades correlatas. \ )
 
 Fone/Fax: (95)2121-7926 / 2121-7930
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 ANALISTA DE RECURSOS I-A CARGO PADRÃO/REF HUMANOS
 
@@ -349,8 +343,6 @@ ATRIBUIÇÃO GENÉRICA DO CARGO Supervisionar, fiscalizar, planejar, coordenar, 
 
 Leandro.Bastos -09/01/2014 11:30
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 CARGO FARMACÊUTICO-BIOQUÍMICO PADRÃO/REF
 
 NÍVEL SUPERIOR
@@ -373,8 +365,6 @@ ambiente e outras atividades correlatas. r-r '
 
 Leandro.Bastos - 09/01/2014 11:30 DATL/Casa Civil - datl.casaciviI.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 FISCAL AGROPECUÁRIO MEDICO I-A CARGO PADRÃO/REF VETERINÁRIO NÍVEL SUPERIOR
 
 ESCOLARIDADE Curso em nível Superior, com registro profissional.
@@ -392,8 +382,6 @@ ESCOLARIDADE Curso em nível Superior, com registro profissional.
 CURSO ESPECÍFICO Graduado em Medicina Veterinária.
 
 ATRIBUIÇÃO GENÉRICA DO CARGO Supervisionar, fiscalizar, planejar, coordenar, executar, controlar e avaliar ações sanitárias para promoção, preservação e manutenção da saúde animal nas principais doenças transmissíveis; fiscalização da comercialização de produtos de uso veterinário e insumos pecuários; inspeção e fiscalização industrial e sanitária de produtos de origem animal e seus derivados destinados ao comércio intraestadual, com aplicação de medidas para prevenção e manutençãoda saúde animal e humana. r^
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 CARGO PEDAGOGO PADRÃO/REF
 
@@ -424,8 +412,6 @@ NÍVEL SUPERIOR
 ESCOLARIDADE Nível superior com registro profissional CURSO ESPECÍFICO Graduado em zootecnia
 
 ATRIBUIÇÃO GENÉRICA DO CARGO Planejar, executar, acompanhar e controlaras atividades da administração voltadas a ciência, a saúde, ao bem estar social e aprodução na área de zootecnia, respeitada a formação, a Legislação profissional.
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 TABELA II NÍVEL TÉCNICO
 
@@ -469,8 +455,6 @@ CURSO ESPECÍFICO Técnico em Contabilidade.
 
 ATRIBUIÇÃO GENÉRICA DO CARGO Executar e auxiliar a execução de tarefas e trabalhos relacionados com as atividades administrativas voltadas às finanças, contabilidade pública, planejamento e controle interno, respeitados formação, legislação profissional e regulamentos do serviço, assinatura de demonstrativos contábeis, conciliações bancárias, controle e na anulação de empenhos e escrituração contábeis. ..
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 TABELA III NÍVEL MÉDIO
 
 CARGO ALMOXARIFE PADRÃO/REF
@@ -496,8 +480,6 @@ ATRIBUIÇÃO GENÉRICA DO CARGO Realizar atividades de nível médio que envolva
 Fone/Fax: (95)2121-7926 / 2121-7930
 
 w\ ./•
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 CARGO ASSISTENTE DE LABORATÓRIO PADRÃO/REF
 
@@ -532,5 +514,3 @@ CLASSE/PADRÃO I II III IV V A 1.701,81 1.735,85 1.770,56 1.805,97 1.842,09 B 1.
 TABELA DO NÍVEL MÉDIO Almoxarife, Assistente Administrativo, Assistente de Laboratório
 
 CLASSE/PADRÃO I II III IV V A 1.250,00 1.275,00 1.300,50 1.326,51 1.353,04 B 1.380,10 1.407,70 1.435,86 1.464,57 1.493,87 C 1.523,74 1.554,22 1.585,30 1.617,01 1.649,35 k D 1.682,34 1.715,98 1.750,30 1.785,31 1.821,01 A
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil Fone/Fax: (95)2121-7926 / 2121-7930

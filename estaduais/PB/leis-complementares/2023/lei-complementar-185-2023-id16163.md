@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/16163"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2023/16163/16163_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 185, de 26 de maio de 2023
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta /\ ,.í.: r, '75\?' {><1 r.
+LEI COMPLEMENTAR Nº 185, DE 26 DE MAIO DE 2023.
 
-LEI COMPLEMENTAR foi publicada no r , .\_ DOE\_. Ne\_§laData4~1/. . 0...5.J~ ~~ -~ C/wO\ ~cili\_S-Q Geíência E:<e:::i..!liva de Registro de Atos c-
-
-Lecislacão da Casa Civi! d0 Governado·
-
-LEI COMPLEMENTAR Nº 1 5 2 DE f)í,;; DE MAIO DE 2023. AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Transfere o Hospital da Polícia Militar General Edson Ramalho para a estrutura organizacional da Secretaria de Estado da Saúde; revoga a Lei nº 4. 729, de 16 de setembro de 1985, e dispositivos dos arts. 33 e 40 da Lei Complementar nº 87, de 02 de dezembro de 2008 e dá outras providências.
 

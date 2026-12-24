@@ -41,8 +41,6 @@ IV - pequena propriedade ou posse rural familiar: aquela explorada mediante o tr
 
 VI - Projeto de Recuperação de Área Degradada e/ou Alterada: instrumento de planejamento das ações de recomposição e regeneração, contendo metodologias, cronogramas e insumos;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativa
 
 VII - Termo de Compromisso Ambiental: documento formal de adesão ao PRA/RR, contendo no mínimo, os compromissos de manter ou recuperar as Áreas de Preservação Permanente, de Reserva Legal e de Uso Restrito do imóvel rural ou, quando for o caso, de compensar Áreas de Reserva Legal; e
@@ -246,5 +244,3 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA /-] Roraima
 Palácio Antônio Augusto Martins, 04 de novembro de 2024.
 
 Deputado Estadual SOLDADO SAMPAIO Presidente da A mbleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

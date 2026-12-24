@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.785, DE 17 DE JANEIRO DE 2023. Institui, no âmbito do estado de Roraima, a Semana Estadual da Conscientização sobre a Depressão e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -35,6 +33,6 @@ IV - incentivar a criação de grupos de apoio a pessoas diagnosticadas com depr
 
 **Art. 3°** Esta lei entra em vigor na data de sua publicação. SEI 13101 0000020/2023 34 / pg. 1 Lel Ord naria CASA CIVIL/DATL/LEGISLATIVO 7445714
 
-Palácio Senador Hélio Campos/RR, 17 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei. a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 17/01/2023, às 11:04, assinatura conforme Art. 59, XIII, bỗ®, do Decreto N° 27.971-E/2019. eletronica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7380921 e o código CRC 571472A3. 13101.0000020/2023.34 7445714v2
+Palácio Senador Hélio Campos/RR, 17 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei. a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 17/01/2023, às 11:04, assinatura conforme Art. 59, XIII, bỗ®, do Decreto N° 27.971-E/2019. eletronica 13101.0000020/2023.34 7445714v2
 
 Lei Ordinána CASA CIVIL/DATL/LEGISLATIVO 7445714 SEI 13101 0000020/2023 34 / pg 2

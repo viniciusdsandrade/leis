@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.249, DE 5 DE SETEMBRO DE 2025.
 
 Institui o Programa de Recuperação de Créditos não Tributários do Tribunal de Contas do Estado de Roraima (Refis TCERR) e dispõe sobre as condições para a regularização de débitos decorrentes de sanções aplicadas no âmbito do Tribunal de Contas do Estado de Roraima.
@@ -98,7 +94,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 05/09/2025, às : assinatura eletronica
 
 16:42, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19059093 e o código CRC 0333FAEA.
-
-13101.0002313/2025.18 19139792v2

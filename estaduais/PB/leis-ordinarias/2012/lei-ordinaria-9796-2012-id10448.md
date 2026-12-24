@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para ôsdevidos fins, que esta
+LEI Nº 9.796, DE 14 DE JUNHO DE 2012.
 
-LEI foi publicada no DOE, Nesta W\*rjf.&t» O&À &£& . » \* Gerência Executiva de Reo'Stro d«k\c >o Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epltácio Pessoa
-
-LEI N° 9.796, DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre a sinalização visual de advertência para pedestres nas entradas e saídas de veículos nos prédios comerciais, edifícios e condomínios localizados no Estado da Paraíba.
 

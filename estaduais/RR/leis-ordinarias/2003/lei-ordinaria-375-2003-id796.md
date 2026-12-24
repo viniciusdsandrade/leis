@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 -y&m&l'
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N.a 375 DE 28 DE MAIO DE 2003
 
 "Dispõe sobre a obrigatoriedade do registro de racismo pelas Delegacias <k- Polícia c dá outras providências " .

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-t;"rt,tico , para os devidos tln ~ , Qdf: eS!i-,
+LEI Nº 9.156, DE 10 DE JUNHO DE 2010.
 
-LEI foi publicada no DOE, nesta Data '. . }~<k·&,'\_7' ~ aC (..?qIO \_\_ ' W~· ~,.( ,.;. =-. .' r';e rénClô Execullva de Reg istro t:1~ Atos f I p n, ~ I i'H-:;J0, Ofl Casa Civil tio GOVP'r; ;aQ'.~ '
-
-LEI N° 9.156 , DE 10 DE JUNHO DE 2010 AUTORIA: DEPUTADO BRANCO MENDES
+AUTORIA: DEPUTADO BRANCO MENDES
 
 Institui o Registro do Forró como Patrimônio Imaterial do Estado da Paraíba.
 

@@ -37,8 +37,6 @@ Deputado Estadual SOLDADO SAMPAIO
 
 presidente da Assembleia legislativa do listado de Roraima
 
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
 :
 
 mal Roraima Assembleia Legislativa - O poder do poro
@@ -57,5 +55,3 @@ SEGUNDA INSTÂNCIA
 | Promotor de Justiça | 45 | 33.689,11 |
 | Promotor de Justiça Substituto | 10 | 30.320,20 |
 | TOTAL | 55 |  |
-
-Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380

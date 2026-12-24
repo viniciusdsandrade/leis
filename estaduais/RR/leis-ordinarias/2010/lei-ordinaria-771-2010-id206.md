@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 771 DE 7 DEABRILDE2010.
 
 "Aprovação de prorrogação do prazo de duração da Secretaria de Estado Extraordinária da Promoção Humana c Desenvolvimento - SEPHD."

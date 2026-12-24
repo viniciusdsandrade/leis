@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.933, DE 28 DE FEVEREIRO DE 2024.
 
 Dispõe sobre a proibição da disponibilização pelos bares, restaurantes, lanchonetes, hotéis, motéis e estabelecimentos similares que comercializem bebidas, refeições ou lanches, de cardápio ou menu exclusivamente digital, no âmbito do Estado de Roraima.
@@ -51,14 +47,8 @@ Palácio Senador Hélio Campos/RR, 28 de fevereiro de 2024.
 
 Governador do Estado de Roraima
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13120445&infra\_siste. 1/2
-
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de 55 natur
 
 Roraima, em 28/02/2024, às 20:21, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019. letrônie
 
 A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 11705447 e o código 2 CRC 8A1B4144.
-
-13101.0000306/2024.09 11876018v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13120445&infra\_siste.. 2/2

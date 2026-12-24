@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.417, DE 8 DE OUTUBRO DE 2026.
 
 Altera dispositivo da Lei n° 2.415, de 27 de julho de 2026, que dispõe sobre as diretrizes elaboração execução da Lei
@@ -39,8 +35,6 @@ Faço saber que a Assembleia Legislativa aprovou e sanciono a seguinte Lei:
 
 Palácio Senador Hélio Campos/RR, 8 de outubro de 2026.
 
-(assinatura eletrônica)
-
 FRANCISCO DOS SANTOS SAMPAIO
 
 Governador do Estado de Roraima - Interino
@@ -49,6 +43,4 @@ Documento assinado eletronicamente por Francisco dos sei Santos Sampaio, Governa
 
 Decreto Nº 27.971-E/2019.
 
-4A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 24571861 e o código CRC ODC5B665.
-
-13101.0002929/2026.70 24573736v2
+4

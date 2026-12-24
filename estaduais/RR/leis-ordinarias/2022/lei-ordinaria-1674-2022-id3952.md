@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 1ll
 
-Roraima Assembleia Legislativa
-
 O fradur do Pexis
 
 LEI N° 1.674, DE 28 DE ABRIL DE 2022
@@ -38,8 +36,6 @@ Palácio Antônio Martins, 28 de abril de 2022.
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Asseatreia/ Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
 Roraima Assembleia Legislativa
 
@@ -76,5 +72,3 @@ A B D E
 15.406,99 15.869,20 16.345,28 16.835,64 17.340.21 17.860,93 18.396,76 18.948,66 19.517,12| 20.102,63 III 20.705,71 /21.326,88 21.966,69 22.625,69 23.304,46
 
 24.003,59 [24.723,70 25.465,41 | 26.229,37 | 27.016,25 27.826,74 28.661.54 29.521,39 30.407,03 31.319,24
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -58,5 +58,3 @@ Palácio Antõnio Augusto Mastins, 22 de de2=embrode 2025
 &
 
 Deputado. SOLDADO SAMPAIO Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 Centro .i CEP 69301-380 -- Boa Vista Roraima BrasiJ.Fode(95) '{009-5500/5501 ALE-RR na intemet: 1lBDs://al.rr.leg:bd.

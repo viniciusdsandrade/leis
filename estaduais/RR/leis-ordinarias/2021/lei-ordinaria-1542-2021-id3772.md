@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.542, DE 9 NOVEMBRO DE 2021 Inclui, no Calendário Oficial do Estado de Roraima, a campanha Setembro Amarelo, em alusão ao mês de sensibilização e prevenção ao suicídio.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -35,4 +33,4 @@ III - estabelecer diretrizes para ações integradas envolvendo a população, �
 
 **Art. 4°** Durante a Campanha Setembro Amarelo, poderão ser realizadas atividades que tenham caráter educativo e de sensibilização, tais como: conferências, palestras, seminários, audiências públicas, workshop, panfletagens, eventos culturais, blitz e outras iniciativas de promoção da valorização da vida e prevenção ao suicídio.
 
-**Art. 5°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 9 de novembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima seil a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 09/11/2021, às assinatura eletrônica 19:01, conforme Art. 5°, XIII, ibi, do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3312217 e o código CRC F39E7053. 13101.0004184/2021.79 3326291v2 CE) 12101 0004191/2021 70 702 0
+**Art. 5°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 9 de novembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima seil a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 09/11/2021, às assinatura eletrônica 19:01, conforme Art. 5°, XIII, ibi, do Decreto Nº 27.971-E/2019. 13101.0004184/2021.79 3326291v2 CE) 12101 0004191/2021 70 702 0

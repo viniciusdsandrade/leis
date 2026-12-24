@@ -16,8 +16,6 @@ baixado_em: 2026-10-20
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Roraima
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assemblela Legislativa - o soda do Pon
 
 DECRETO LEGISLATIVO N° 065/2023
@@ -37,5 +35,3 @@ Palácio Antônio Augusto Martins, 22 de maio de 2023.
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

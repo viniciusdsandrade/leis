@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.251, DE 17 DE SETEMBRO DE 2025. Dispõe sobre as diretrizes para a elaboração e execução da Lei Orçamentária Anual para o exercício financeiro de 2026 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -62,8 +60,6 @@ II - serão ressalvadas, sempre que possível, as programações associadas ao P
 **Art. 5º** O anexo de riscos fiscais, constantes no Anexo III desta lei, apresenta a avaliação dos passivos contingentes e outros riscos capazes de afetar as contas públicas e as providências a serem tomadas, caso se concretizem.
 
 **§ 1º** Os órgãos e entidades da administração pública estadual deverão manter atualizados registros dos cadastros dos processos administrativos e judiciais passíveis de futuro desembolso financeiro no Sistema Integrado de Planejamento, Contabilidade e Finanças do Estado de
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 1/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária Roraima (Fiplan), bem como dados relativos aos precatórios judiciários existentes na unidade respectiva.
 
@@ -123,8 +119,6 @@ VI - GND 6 - Amortização da Dívida.
 
 **§ 4º** A modalidade de aplicação constitui-se numa informação gerencial, com a finalidade de indicar se os recursos orçamentários que serão aplicados diretamente pelos órgãos e entidades da administração pública estadual ou mediante transferência por órgãos e entidades de
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 2/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária outras esferas de governo ou por instituições privadas, sendo identificada na Lei Orçamentária e em seus créditos adicionais, consoante especifica a Portaria n. 163, de 4 de maio de 2001.
 
 **§ 5º** O elemento de despesa tem por finalidade identificar os objetos de gastos, mediante o desdobramento da despesa com pessoal, material, serviços, obras e outros meios utilizados pela administração pública para consecução dos seus fins.
@@ -176,8 +170,6 @@ III - os recursos alocados deverão ser suficientes para a conclusão de uma ou 
 **§ 1º** Entende-se como projeto em andamento, para fins do previsto neste artigo, aquela ação, inclusive uma das suas unidades de execução ou etapas de investimento programado, cuja realização física prevista até o final do exercício de 2025 seja de, no mínimo, 25% (vinte e cinco por cento) do total programado, independentemente da execução financeira, excluindo-se dessa regra os projetos, inclusive suas ações ou etapas, que sejam atendidos com recursos oriundos de operações de crédito ou convênios.
 
 **§ 2º** Os investimentos em obras públicas serão discriminados por região ou município, observada a regionalização estabelecida no Plano Plurianual.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 3/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
@@ -232,8 +224,6 @@ IV - sentenças judiciais transitadas em julgado constantes de precatórios judi
 **Art. 22.** As despesas orçamentárias deverão, sempre que possível, ser regionalizadas, identificando sua localização, quando da elaboração da Lei Orçamentária Anual 2026, visando tornar transparente a interiorização dos gastos e reduzir as desigualdades.
 
 **Art. 23.** Os Poderes Legislativo e Judiciário, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas terão como parâmetros, para fins de elaboração de suas propostas orçamentárias no exercício de 2026, o montante de créditos estabelecidos na Lei Orçamentária Anual de 2025 - Lei nº 2.107, de 28 de janeiro de 2025, corrigidas pelo Índice Nacional de Preços ao Consumidor Amplo – IPCA, conforme parâmetro adotado nas projeções de Metas Fiscais (Anexo II) desta lei.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 4/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
@@ -291,8 +281,6 @@ b) com os dispositivos de texto do Projeto de Lei.
 
 **Parágrafo único.** Considera-se equitativa a execução das programações de caráter obrigatório que observe critérios objetivos e imparciais e que atenda de forma igualitária e impessoal às emendas apresentadas, independentemente da autoria.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 5/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
 **Art. 32.** As emendas parlamentares impositivas não serão de execução obrigatória nos casos de impedimentos de ordem técnica.
@@ -346,8 +334,6 @@ II - aquisição de mobiliário e equipamento para unidades residenciais de repr
 III - clubes e associações de servidores ou quaisquer outras entidades congêneres, excetuadas creches e escolas para o atendimento pré-escolar, bem como as entidades de utilidade pública estadual com finalidade voltada ao amparo dos trabalhadores da defesa social;
 
 IV - compra de títulos públicos por parte de órgãos da Administração Indireta estadual, exceto para atividades legalmente atribuídas ao órgão;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 6/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
@@ -409,8 +395,6 @@ V - valor do precatório a ser pago.
 
 **§ 1º** Os órgãos e entidades devedores referidos no caput deste artigo comunicarão à Secretaria de Estado de Planejamento e Orçamento, no prazo máximo de 5 (cinco) dias, contados do recebimento da relação dos débitos eventuais, divergências verificadas entre a relação e os processos que originaram os precatórios recebidos.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 7/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
 **§ 2º** A falta de comunicação a que se refere o § 1º pressupõe a inexistência de divergências entre a relação recebida e os processos que originaram os precatórios, sendo a omissão, quando existir divergência, de responsabilidade solidária do órgão ou da entidade devedora e de seu titular ou dirigente.
@@ -457,7 +441,7 @@ I - subvenções sociais: nos termos do art. 16 da Lei n. 4.320, de 1964, atende
 
 II - contribuições: transferências a entidades sem fins lucrativos que não atuem nas áreas de que trata o inciso I do parágrafo único deste artigo, às quais não corresponda contraprestação direta em bens e serviços e não sejam reembolsáveis pelo recebedor, inclusive aquelas destinadas a atender despesas de manutenção de outras entidades de direito público ou privado, observado o disposto na legislação vigente;
 
-III - auxílios: despesas orçamentárias previstas no § 6º do art. 12 da Lei n. 4.320, de 17 de março de 1964, destinadas a atender investimentos e inversões financeiras, somente podendo ser realizada para entidades privadas sem fins lucrativos que prestem atendimento direto ao público. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 8/45
+III - auxílios: despesas orçamentárias previstas no § 6º do art. 12 da Lei n. 4.320, de 17 de março de 1964, destinadas a atender investimentos e inversões financeiras, somente podendo ser realizada para entidades privadas sem fins lucrativos que prestem atendimento direto ao público.
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
@@ -502,8 +486,6 @@ III - integração de recursos financeiros a fundo de investimento gerido por Ag
 **Art. 59.** As empresas integrantes do orçamento de investimento, para fins de prestação de contas, respeitarão, no que couber, as normas gerais estabelecidas na Lei n. 4.320, de 17 de março de 1964, e na Lei n. 6.404, de 15 de dezembro de 1976.
 
 ##### Seção IV Das disposições sobre a Programação e Execução Orçamentária e Financeira e sua Limitação
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 9/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
@@ -553,7 +535,7 @@ V - ajustes na codificação orçamentária, decorrentes da necessidade de adequ
 
 **§ 3º** Os créditos adicionais aprovados pela Assembleia Legislativa serão abertos por decreto governamental.
 
-**Art. 68.** A reabertura de créditos especiais e extraordinários, conforme disposto no art. 167, § 2º, da Constituição da República, será efetivada mediante decreto governamental. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 10/45
+**Art. 68.** A reabertura de créditos especiais e extraordinários, conforme disposto no art. 167, § 2º, da Constituição da República, será efetivada mediante decreto governamental.
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
@@ -600,8 +582,6 @@ II - não sejam inerentes às categorias funcionais abrangidas por plano de carg
 **§ 2º** Para fins do disposto no parágrafo anterior, os órgãos e entidades da Administração Direta e Indireta do Poder Executivo deverão encaminhar mensalmente à Secretaria de Estado da Gestão Estratégica e Administração (Segad) informações relativas à sua despesa de pessoal, destacando especificamente a eventual ocorrência de alterações normativas ou de atos administrativos que impactem a despesa de pessoal no exercício corrente ou nos exercícios subsequentes.
 
 **§ 3º** As minutas de projeto de lei, os atos de gestão e as decisões judiciais, que, de forma coletiva, acarretem aumento da despesa de pessoal, deverão ser analisados pela Secretaria de Estado da Gestão Estratégica e Administração (Segad), para fins de verificação da adequação da matéria e estimativa do seu impacto financeiro.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 11/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
@@ -655,8 +635,6 @@ IV - geração de receita própria pelas entidades da Administração Indireta, 
 
 **Parágrafo único.** Considera-se atendida a compensação a que se refere o caput nas seguintes situações:
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 12/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
 I - quando houver demonstração, pelo proponente, de que a renúncia foi considerada na estimativa de receita da Lei Orçamentária de 2026, na forma do art. 12 da Lei Complementar n. 101, de 4 de maio de 2000, e de que não afetará as metas de resultados fiscais;
@@ -697,8 +675,6 @@ EIXO: DESENVOLVIMENTO SUSTENTÁVEL
 
 O Poder Executivo tem o compromisso estratégico com o Desenvolvimento Sustentável, estruturando suas ações em programas que integram e priorizam a produção agropecuária, regularização fundiária, assistência técnica, inovação e proteção ambiental. No programa Defesa Agropecuária, destaca-se ações com intensa atuação na defesa sanitária, com serviços de inspeção e fiscalização animal e vegetal, assegurando a qualidade e segurança dos produtos de origem agropecuária, com mais de 258 mil Serviços de Inspeção e Fiscalização Vegetal e 10.730 ações de Defesa Sanitária Animal. O programa Abastecimento Agroalimentar é fortalecido por incentivos à aquisição da produção local, com suporte logístico e comercialização, promovendo a agricultura familiar e o desenvolvimento regional. No programa Regularização Fundiária é tratada como base para dar segurança jurídica e uso racional da terra, com ações relevantes em georreferenciamento, titulação de lotes e gestão de áreas públicas. Serão realizados 1.281 Georreferenciamentos e Titulações de Lotes em Áreas Rurais, além da regularização de mais 570 Áreas Públicas e de 1.750 atendimentos na Implementação da Política de Colonização e Assentamento. Paralelamente, no programa Assistência Técnica e Extensão Rural tem papel essencial na disseminação de tecnologias e capacitação de produtores, beneficiando milhares de pessoas.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 13/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária No programa Desenvolvimento Dos Setores Produtivos, há forte estímulo ao empreendedorismo, à inovação (startups e transformação digital) e à industrialização, com destaque para a agroindústria familiar e o turismo sustentável. Já o programa Desenvolvimento e Fortalecimento da Agropecuária se propõe a avançar com incentivos à produção animal e vegetal, projetos de irrigação e fortalecimento do extrativismo sustentável. O compromisso com o meio ambiente é reafirmado no programa Gestão Ambiental, com foco no uso racional dos recursos naturais, na recuperação de áreas degradadas e na promoção da educação ambiental, se fortalece com a Gestão e Controle de 30 mil Hectares de Floresta, o aprimoramento do Licenciamento e Gestão Ambiental (1.398 análise ambiental realizada), e o fortalecimento da Educação Ambiental e das unidades de conservação. São pilares fundamentais para o equilíbrio entre desenvolvimento e preservação dos recursos naturais. Por fim, o programa Gestão das Políticas de Etnodesenvolvimento reafirma o respeito à identidade dos povos indígenas, promovendo ações integradas que associam proteção cultural à geração de renda sustentável. Fomento a 368 Comunidades Indígenas com Atividades Produtivas Autossustentáveis e a 366 Comunidades Indígenas com a Articulação de Programas Sociais e Ambientais, assegurando dignidade e inclusão Este conjunto de ações evidencia o compromisso do Estado com um futuro próspero, equilibrado e inclusivo, fazendo de Roraima uma referência em desenvolvimento sustentável na Amazônia.
 
 EIXO SEGURANÇA
@@ -713,8 +689,6 @@ EIXO: CIÊNCIA, TECNOLOGIA E INOVAÇÃO — BASE INTEGRADORA DO DESENVOLVIMENTO 
 
 O Poder Executivo estadual reafirma o papel fundamental da ciência, da tecnologia e da inovação como pilares de um modelo de desenvolvimento sustentável, competitivo e socialmente inclusivo. Por meio de ações estruturadas e metas mensuráveis, o Estado de Roraima busca fortalecer o ecossistema de inovação, aproximar o conhecimento científico das demandas da sociedade e potencializar os empreendimentos com soluções tecnológicas, especialmente no meio rural. No programa Ciência, Tecnologia, pesquisa e Desenvolvimento, a meta é apoiar 50 novos empreendimentos inovadores, o governo impulsiona a criação de soluções tecnológicas voltadas ao desenvolvimento local, incentivando o empreendedorismo de base tecnológica e contribuindo para a diversificação econômica. A atenção especial aos empreendimentos rurais é evidenciada pelo fomento a 300 iniciativas inovadoras dos empreendimentos rurais e 900 plataformas tecnológicas no meio rural, promovendo modernização, produtividade e inclusão digital nas atividades agrícolas. A consolidação do ambiente de pesquisa e inovação se dá por meio do fomento a 476 Iniciativas à Pesquisas Científicas e Tecnológicas, abrangendo desde a investigação aplicada até o desenvolvimento de soluções para desafios locais. O fortalecimento do Museu Integrado de Roraima (MIRR) é outro marco, promovendo a preservação, disseminação e valorização do conhecimento produzido no estado. As metas estabelecidas no Eixo de Ciência, Tecnologia e Inovação revelam o compromisso do Poder Executivo com um futuro digital, inclusivo e baseado no conhecimento. Ao integrar políticas públicas, inovação tecnológica e desenvolvimento regional, o Estado pavimenta o caminho para um novo ciclo de prosperidade sustentável, que valoriza o capital humano, fortalece a economia e prepara Roraima para os desafios do século XXI.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 14/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
 EIXO: GESTÃO E ECONOMIA
@@ -727,7 +701,7 @@ O Governo Executivo vem buscando uma Educação de qualidade, inclusiva e com eq
 
 EIXO: SAÚDE
 
-A saúde constitui um pilar essencial para o desenvolvimento social e a qualidade de vida da população. O Eixo Saúde estabelece diretrizes estratégicas para assegurar o acesso universal e igualitário aos serviços de saúde, estruturando-se em três programas fundamentais que atuam de forma integrada e complementar. A Vigilância em Saúde representa nossa primeira linha de defesa contra ameaças à saúde pública. Através da implementação de Políticas de Vigilância Sanitária, onde pretende realizar 1.000 procedimentos. E de ações coordenadas das Vigilâncias Epidemiológica e Ambiental, este programa visa identificar precocemente riscos e conter a disseminação de doenças, que alcançará 70 registros no ano, atuando como um sistema de alerta que protege a população e orienta as políticas públicas, constituindo um pilar essencial para a segurança sanitária. O programa de Atenção Integral à Saúde visa assegurar um cuidado contínuo e coordenado em todos os níveis de complexidade do sistema. A ampliação e o aparelhamento das unidades de saúde, sendo 70% de unidades ampliadas e duas unidades aparelhadas, o Fortalecimento da Atenção Primária, com 13.000 procedimentos a realizar e a oferta de Assistência Especializada em Saúde e de Atenção de urgência/emergência, a garantia da Assistência Farmacêutica e Insumos Estratégicos, com 600.000 procedimentos medicamentoso, Construção do Centro de Referência de Diabetes do Estado de Roraima, para atender uma política pública de alta relevância social e sanitária e de grande necessidade para a saúde pública do estado, trazendo melhores condições e mais eficácia, humanização e dignidade no tratamento do diabetes em Roraima, Aquisição e distribuição de contraceptivos de longa duração, como implante hormonal contraceptivo e dispositivo intrauterino (DIU), para prevenção e enfrentamento da gravidez na adolescência, com vistas à redução dos alarmantes índices de gravidez precoce https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 15/45
+A saúde constitui um pilar essencial para o desenvolvimento social e a qualidade de vida da população. O Eixo Saúde estabelece diretrizes estratégicas para assegurar o acesso universal e igualitário aos serviços de saúde, estruturando-se em três programas fundamentais que atuam de forma integrada e complementar. A Vigilância em Saúde representa nossa primeira linha de defesa contra ameaças à saúde pública. Através da implementação de Políticas de Vigilância Sanitária, onde pretende realizar 1.000 procedimentos. E de ações coordenadas das Vigilâncias Epidemiológica e Ambiental, este programa visa identificar precocemente riscos e conter a disseminação de doenças, que alcançará 70 registros no ano, atuando como um sistema de alerta que protege a população e orienta as políticas públicas, constituindo um pilar essencial para a segurança sanitária. O programa de Atenção Integral à Saúde visa assegurar um cuidado contínuo e coordenado em todos os níveis de complexidade do sistema. A ampliação e o aparelhamento das unidades de saúde, sendo 70% de unidades ampliadas e duas unidades aparelhadas, o Fortalecimento da Atenção Primária, com 13.000 procedimentos a realizar e a oferta de Assistência Especializada em Saúde e de Atenção de urgência/emergência, a garantia da Assistência Farmacêutica e Insumos Estratégicos, com 600.000 procedimentos medicamentoso, Construção do Centro de Referência de Diabetes do Estado de Roraima, para atender uma política pública de alta relevância social e sanitária e de grande necessidade para a saúde pública do estado, trazendo melhores condições e mais eficácia, humanização e dignidade no tratamento do diabetes em Roraima, Aquisição e distribuição de contraceptivos de longa duração, como implante hormonal contraceptivo e dispositivo intrauterino (DIU), para prevenção e enfrentamento da gravidez na adolescência, com vistas à redução dos alarmantes índices de gravidez precoce
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária e mortalidade materna e neonatal, e Construção do Centro de Oncologia do Estado de Roraima, para atender uma política pública de alta relevância social e sanitária e de grande necessidade para a saúde pública do estado, trazendo melhores condições e mais eficácia, humanização e dignidade no tratamento de doenças oncológicas; compõem um conjunto articulado de intervenções para responder às necessidades de saúde da população, A Construção e Reforma de Unidades de Saúde, sendo 70 unidades construídas e mais 70 reformadas, ampliam o acesso aos serviços, enquanto a Regulação Integrada aos Serviços do SUS, sendo 14 serviços regulados, que otimiza a utilização dos recursos disponíveis. Estas ações buscam superar a fragmentação da assistência, promovendo um cuidado centrado na pessoa e coordenado ao longo do tempo, com ênfase na promoção da saúde e prevenção de doenças. A Gestão da Política de Saúde concentra-se no aprimoramento da Gestão do Processo de Regionalização e Descentralização da Saúde, assistindo 13 municípios no planejamento estratégico e na governança do sistema. A Formulação e Implementação da Política de Saúde, com também 13 municípios assistidos na gestão da regionalização e descentralização, e a administração eficiente dos recursos, incluindo aqueles provenientes de Emendas Parlamentares, são elementos cruciais para o funcionamento adequado do sistema de saúde. Os três programas do Eixo Saúde funcionam como engrenagens de um mesmo sistema, potencializando mutuamente seus resultados. A Vigilância em Saúde fornece informações essenciais para o planejamento da Atenção Integral, enquanto a Gestão da Política assegura que ambas disponham dos recursos e processos necessários para seu funcionamento eficaz.
 
@@ -739,8 +713,6 @@ EIXO: BEM-ESTAR
 
 O Eixo Bem-Estar representa um conjunto integrado de políticas públicas essenciais para a promoção da dignidade humana e da qualidade de vida da população. Suas ações estruturam-se em torno de nove programas estratégicos que, de forma articulada, buscam garantir direitos fundamentais e promover a inclusão social, reconhecendo a transversalidade do bem-estar e a necessidade de respostas integradas aos complexos desafios sociais. A Proteção, Produção e Difusão Cultural atua como pilar da identidade e diversidade local, fomentando manifestações artísticas, preservando o patrimônio histórico. Por meio do Museu Integrado de Roraima e de ações de proteção ao patrimônio cultural, este programa fortalece o sentimento de pertencimento e valorização da cultura regional. O Programa Estadual de Habitação constitui elemento fundamental para a garantia do direito à moradia digna, condição essencial para o desenvolvimento humano e para a qualidade de vida das famílias, especialmente aquelas em situação de vulnerabilidade socioeconômica. Nas ações de apoio das atividades do Setor Habitacional com 500 mutuários atendidos e a Construção e Melhoria de 1.900 Unidades habitacionais. O programa Mais Emprego enfrenta o desafio da inclusão produtiva por meio do fomento à geração de trabalho, emprego e renda, atendendo 1.700 pessoas, do fortalecimento da política do trabalho, emprego e renda com um total de 11.966 pessoas atendidas e do fortalecimento
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 16/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária da qualificação profissional do trabalhador formal e informal, com 3.210 pessoas atendidas. Estas ações são decisivas para a autonomia econômica dos indivíduos e famílias, reduzindo desigualdades sociais e promovendo desenvolvimento econômico inclusivo. A Proteção Social Especial e o Programa Prestação da Defesa Jurídica e da Cidadania aos Necessitados direciona-se às populações em situação de risco e vulnerabilidade, oferecendo serviços especializados que visam reconstruir vínculos e prevenir agravamentos, principalmente a primeira infância. O programa de Proteção e Segurança ao Consumidor atua na defesa dos direitos consumeristas e na fiscalização da qualidade de produtos e serviços, sendo 5.760 inspeções, além de 8.197 instrumentos aferidos na ação de metrologia legal. Estas ações contribuem para relações de consumo mais equilibradas e seguras, protegendo a população de práticas abusivas e produtos inadequados. A Proteção Social Básica opera preventivamente, fortalecendo vínculos familiares e comunitários mediante programas como o Bolsa Família, Benefício de Prestação Continuada e Criança Feliz, que é um dos pilares da primeira infância, com atendimentos em todos os municípios do Estado. O foco na primeira infância se dá também na ação Desenvolvimento da Primeira Infância e da Infância no SUAS, com 129.031 famílias atendidas e o cofinanciamento de ações descentralizadas ampliam o alcance e a efetividade desta proteção fundamental. O Desenvolvimento Social materializa-se em políticas para grupos específicos – juventude com 15.500 atendimentos, mulheres com 30.502 atendimentos, idosos com 815 atendimentos, pessoas com deficiência – além de iniciativas de segurança alimentar e nutricional, com 65.945 atendimentos. A Casa da Mulher Brasileira, com 4.000 atendimentos e o programa Mais Esporte, com 40.000 atendimentos, exemplificam ações que promovem cidadania e inclusão, atendendo às particularidades de cada segmento populacional. A Estruturação das Unidades do SUAS-RR garante a infraestrutura necessária para a oferta qualificada dos serviços socioassistenciais, por meio do aparelhamento de 23 unidades, construção de 5 unidades e reforma de 6 unidades. O Planejamento e Gestão das Políticas de Assistência Social assegura a governança do sistema, fortalecendo o controle social através dos diversos conselhos setoriais, aprimorando a vigilância socioassistencial e promovendo a educação permanente dos trabalhadores do SUAS.
 
 ANEXO II METAS FISCAIS
@@ -749,15 +721,13 @@ ANEXO II.A METAS ANUAIS - 2026
 
 AMF - Demonstrativo 1 (LRF, art. 4º, § 1º) R$ 1,00 2026 2027 2028 % % % % % % Valor Valor Valor Valor Valor Valor PIB RCL PIB RCL PIB RCL ESPECIFICAÇÃO (a / (a / (b / (b / (c / (c / Corrente Constante Corrente Constante Corrente Constante PIB) RCL) PIB) RCL) PIB) RCL) (a) x 100 x 100 (b) x 100 x 100 (c) x 100 x 100 Receita Total (EXCETO 8.540.136.953 8.172.379.859 36,72 103,16 9.059.377.280 8.335.827.457 38,20 103,16 9.590.782.232 8.502.544.006 39,64 103,16 FONTES RPPS) Receitas Primárias (EXCETO 8.450.587.674 8.086.686.770 36,34 102,08 8.964.383.405 8.248.420.505 37,79 102,08 9.490.216.207 8.413.388.915 39,23 102,08 FONTES RPPS) (I) Receitas Primárias 8.163.314.642 7.811.784.347 35,10 98,61 8.659.644.173 7.968.020.034 36,51 98,61 9.167.601.581 8.127.380.434 37,89 98,61 Correntes Impostos, Taxas e Contribuições de 2.304.591.066 2.205.350.302 9,91 27,84 2.444.710.203 2.249.457.308 10,31 27,84 2.588.112.014 2.294.446.454 10,70 27,84 Melhoria Transferências 5.809.659.511 5.559.482.786 24,98 70,18 6.162.886.809 5.670.672.441 25,98 70,18 6.524.389.424 5.784.085.890 26,97 70,18 Correntes Demais Receitas Primárias 49.064.065 46.951.259 0,21 0,59 52.047.161 47.890.284 0,22 0,59 55.100.143 48.848.090 0,23 0,59 Correntes Receitas Primárias 287.273.032 274.902.423 1,24 3,47 304.739.232 280.400.471 1,28 3,47 322.614.626 286.008.481 1,33 3,47 de Capital Despesa Total (EXCETO 8.540.136.953 8.172.379.859 36,72 103,16 9.059.377.280 8.335.827.457 38,20 103,16 9.590.782.232 8.502.544.006 39,64 103,16 FONTES RPPS) Despesas Primárias (EXCETO 8.336.615.383 7.977.622.376 35,85 100,70 8.843.481.598 8.137.174.823 37,29 100,70 9.362.222.542 8.299.918.320 38,70 100,70 FONTES RPPS) (II) Despesas Primárias 7.679.254.427 7.348.568.829 33,02 92,76 8.146.153.096 7.495.540.206 34,35 92,76 8.623.990.144 7.645.451.010 35,65 92,76 Correntes Pessoal e 4.501.523.790 4.307.678.268 20,09 54,38 4.955.552.437 4.393.831.834 20,89 56,43 5.246.235.232 4.481.708.470 21,68 56,43 Encargos Sociais Outras Despesas 3.177.730.636 3.040.890.561 12,93 38,39 3.190.600.659 3.101.708.372 13,45 36,33 3.377.754.913 3.163.742.540 13,96 36,33 Correntes Despesas Primárias de 551.761.803 528.001.725 2,37 6,67 585.308.920 538.561.760 2,47 6,67 619.641.971 549.332.995 2,56 6,67 Capital
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 17/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária Pagamento de Restos a Pagar de 105.599.153 101.051.821 0,45 1,28 112.019.582 103.072.858 0,47 1,28 118.590.426 105.134.315 0,49 1,28 Despesas Primárias Receita Total (COM FONTES 742.304.438 710.339.175 3,19 8,97 787.436.548 724.545.959 3,32 8,97 833.626.001 739.036.878 3,45 8,97 RPPS) Receitas Primárias (COM FONTES 553.660.043 529.818.223 2,38 6,69 587.322.574 540.414.588 2,48 6,69 621.773.741 551.222.879 2,57 6,69 RPPS) (III) Despesa Total (COM FONTES 742.304.438 710.339.175 3,19 8,97 787.436.548 724.545.959 3,32 8,97 833.626.001 739.036.878 3,45 8,97 RPPS) Despesas Primárias (COM 486.276.504 465.336.368 2,09 5,87 515.842.116 474.643.095 2,17 5,87 546.100.383 484.135.957 2,26 5,87 FONTES RPPS) (IV) Resultado Primário (SEM 113.972.291 109.064.394 0,49 1,38 120.901.807 111.245.682 0,51 1,38 127.993.665 113.470.595 0,53 1,38 RPPS) - Acima da Linha (V) = (I – II) Resultado Primário (COM RPPS) - Acima da 181.355.830 173.546.249 0,78 2,19 192.382.265 177.017.174 0,81 2,19 203.667.023 180.557.517 0,84 2,19 Linha (VI) = (V) + (III – IV) Juros, Encargos e Variações 158.377.637 151.557.548 0,68 1,91 168.006.998 154.588.699 0,71 1,91 177.861.952 157.680.473 0,74 1,91 Monetárias Ativos (Exceto RPPS) Juros, Encargos e Variações Monetárias 86.542.797 82.816.074 0,37 1,05 86.059.259 79.185.921 0,36 0,98 85.565.334 75.856.484 0,35 0,92 Passivos (Exceto RPPS) Dívida Pública 1.423.960.678 1.362.641.797 6,12 17,20 1.214.052.361 1.117.089.033 5,12 13,82 1.021.199.732 905.327.162 4,22 10,98 Consolidada (DC) Dívida Consolidada 1.332.123.739 1.274.759.559 5,73 16,09 1.122.215.422 1.032.586.881 4,73 12,78 929.362.793 823.910.694 3,84 10,00 Líquida (DCL) Resultado Nominal (SEM 80.767.050 77.289.043 0,35 0,98 67.622.717 62.221.859 0,29 0,77 56.880.825 50.426.723 0,24 0,61 RPPS) - Abaixo da linha FONTE: SEFAZ/SEPLAN/RREO/FIPLAN/Parâmetros do PLDO-2026 da União. NOTA: O presente anexo de metas fiscais (Demonstrativo 1 - Metas Anuais) foi elaborado em cumprimento ao que estabelece o §1º do art. 4º da LRF (Lei Complementar nº 101/2000).
 
 ANEXO II.B AVALIAÇÃO DO CUMPRIMENTO DAS METAS FISCAIS DO EXERCÍCIO ANTERIOR - 2026
 
 AMF - Demonstrativo 2 (LRF, art. 4º, §2º, R$ 1,00 inciso I) Metas Metas Previstas Realizadas em Variação em 2024 % 2024\* % % ESPECIFICAÇÃO % PIB RCL PIB RCL Valor % (c/a) x (a) (b) (c) = (b-a)
 
-Receita Total (EXCETO 7.148.393.344,00 30,16 110,81 8.270.082.242 36,85 106,44 1.121.688.898 15,69 FONTES RPPS) Receitas Primárias (EXCETO FONTES 6.295.419.837,00 26,56 97,59 7.876.372.700 35,09 101,37 1.580.952.863 25,11 RPPS) (I) Despesa Total (EXCETO 7.548.618.595 31,85 117,01 8.211.310.949 36,58 105,69 662.692.354 8,78 FONTES RPPS) Despesas Primárias (EXCETO FONTES 6.427.435.705 27,12 99,63 7.902.479.253 35,21 101,71 1.475.043.548 22,95 RPPS) (II) Receita Total (COM 449.467.613 1,90 6,97 676.540.084 3,01 8,71 227.072.471 50,52 FONTES RPPS) Receitas Primárias (COM FONTES RPPS) 446.667.613 1,88 6,92 521.772.779 2,32 6,72 75.105.166 16,81 (III) Despesa Total (COM 449.467.613 1,90 6,97 676.540.084 3,01 8,71 227.072.471 50,52 FONTES RPPS) https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 18/45
+Receita Total (EXCETO 7.148.393.344,00 30,16 110,81 8.270.082.242 36,85 106,44 1.121.688.898 15,69 FONTES RPPS) Receitas Primárias (EXCETO FONTES 6.295.419.837,00 26,56 97,59 7.876.372.700 35,09 101,37 1.580.952.863 25,11 RPPS) (I) Despesa Total (EXCETO 7.548.618.595 31,85 117,01 8.211.310.949 36,58 105,69 662.692.354 8,78 FONTES RPPS) Despesas Primárias (EXCETO FONTES 6.427.435.705 27,12 99,63 7.902.479.253 35,21 101,71 1.475.043.548 22,95 RPPS) (II) Receita Total (COM 449.467.613 1,90 6,97 676.540.084 3,01 8,71 227.072.471 50,52 FONTES RPPS) Receitas Primárias (COM FONTES RPPS) 446.667.613 1,88 6,92 521.772.779 2,32 6,72 75.105.166 16,81 (III) Despesa Total (COM 449.467.613 1,90 6,97 676.540.084 3,01 8,71 227.072.471 50,52 FONTES RPPS)
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária Despesas Primárias (COM FONTES RPPS) 341.476.869 1,44 5,29 270.804.063 1,21 3,49 -70.672.806 -20,70 (IV) Resultado Primário (SEM RPPS) - Acima da -132.015.868 -0,56 -2,05 -26.106.553 -0,12 -0,34 105.909.315 -80,22 Linha (V) = (I – II) Resultado Primário (COM RPPS) - Acima da -26.825.124 -0,11 -0,42 224.862.163 1,00 2,89 251.687.287 -938,25 Linha (VI) = (V) + (III – IV) Dívida Pública 1.360.687.034 5,74 21,09 2.364.527.417 10,53 30,43 1.003.840.383 73,77 Consolidada (DC) Dívida Consolidada - - - 776.399.826 3,46 9,99 776.399.826 - Líquida (DCL) Resultado Nominal (SEM RPPS) - Abaixo da - - - -409.948.670 -1,83 -5,28 -409.948.670 - Linha FONTE: Lei nº 1.49 de 27 de julho de 2023, alterada pela Lei nº 1.913, de 9 de janeiro de 2024 - Publicada no DOE n° 4595; Relatório Resumido da Execução Orçamentária - RREO - 6º bimestre de 2024 - Demonstrativo dos Resultados Primário e Nominal -
 
@@ -767,8 +737,6 @@ ANEXO II.C METAS FISCAIS ATUAIS COMPARADAS COM AS FIXADAS NOS TRÊS EXERCÍCIOS 
 
 R$ AMF – Demonstrativo 3 (LRF, art.4º, §2º, inciso II) 1,00 VALORES A PREÇOS CORRENTES ESPECIFICAÇÃO 2023 2024 % 2025 % 2026 % 2027 % 2028 % Receita Total (EXCETO 7.058.597.859 8.270.082.242 17,16 8.162.161.171 -1,30 8.540.136.953 4,63 9.059.377.280 6,08 9.590.782.232 5,87 FONTES RPPS) Receitas Primárias (EXCETO 6.882.875.296 7.876.372.700 14,43 7.612.327.448 -3,35 8.450.587.674 11,01 8.964.383.405 6,08 9.490.216.207 5,87 FONTES RPPS) (I) Despesa Total (EXCETO 7.091.369.321 8.211.310.949 15,79 8.162.161.171 -0,60 8.540.136.953 4,63 9.059.377.280 6,08 9.590.782.232 5,87 FONTES RPPS) Despesas Primárias (EXCETO 6.902.024.789 7.902.479.253 14,50 7.513.918.373 -4,92 8.336.615.383 10,95 8.843.481.598 6,08 9.362.222.542 5,87 FONTES RPPS) (II) Receita Total (COM FONTES 559.931.300 676.540.084 20,83 648.850.743 -4,09 742.304.438 14,40 787.436.548 6,08 833.626.001 5,87 RPPS) Receitas Primárias (COM FONTES 511.714.425 521.772.779 1,97 596.879.945 14,39 553.660.043 -7,24 587.322.574 6,08 621.773.741 5,87 RPPS) (III) Despesa Total (COM FONTES 559.931.300 676.540.084 20,83 648.850.743 -4,09 742.304.438 14,40 787.436.548 6,08 833.626.001 5,87 RPPS) Despesas Primárias (COM 223.501.031 270.804.063 21,16 407.729.980 50,56 486.276.504 19,26 515.842.116 6,08 546.100.383 5,87 FONTES RPPS) (IV) Resultado Primário (SEM -19.149.493 -26.106.553 36,33 98.409.075 -476,95 113.972.291 15,81 120.901.807 6,08 127.993.665 5,87 RPPS) - Acima da Linha (V) = (I – II) Resultado Primário (COM RPPS) - Acima da 269.063.901 224.862.163 -16,43 287.559.040 27,88 181.355.830 -36,93 192.382.265 6,08 203.667.023 5,87 Linha (VI) = (V) + (III – IV) Dívida Pública 1.906.354.199 2.364.527.417 24,03 1.627.932.099 -31,15 1.423.960.678 -12,53 1.214.052.361 -14,74 1.021.199.732 -15,89 Consolidada (DC) Dívida 366.451.156 776.399.826 111,87 1.493.326.410 92,34 1.332.123.739 -10,79 1.122.215.422 -15,76 929.362.793 -17,18 Consolidada
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 19/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária Líquida (DCL) Resultado Nominal (SEM -103.914.496 -409.948.670 294,51 92.994.338 -122,68 80.767.050 -13,15 67.622.717 -16,27 56.880.825 -15,89 RPPS) - Abaixo da Linha
 
 VALORES A PREÇOS CONSTANTES ESPECIFICAÇÃO 2023 2024 % 2025 % 2026 % 2027 % 2028 % Receita Total (EXCETO 7.817.601.475 8.737.341.889 11,76 8.162.161.171 -6,58 8.172.379.859 0,13 8.335.827.457 2,00 8.502.544.006 2,00 FONTES RPPS) Receitas Primárias (EXCETO 7.622.983.650 8.321.387.757 9,16 7.612.327.448 -8,52 8.086.686.770 6,23 8.248.420.505 2,00 8.413.388.915 2,00 FONTES RPPS) (I) Despesa Total (EXCETO 7.853.896.818 8.675.250.017 10,46 8.162.161.171 -5,91 8.172.379.859 0,13 8.335.827.457 2,00 8.502.544.006 2,00 FONTES RPPS) Despesas Primárias (EXCETO 7.644.192.268 8.348.969.331 9,22 7.513.918.373 -10,00 7.977.622.376 6,17 8.137.174.823 2,00 8.299.918.320 2,00 FONTES RPPS) (III) Receita Total (COM FONTES 620.140.125 714.764.598 15,26 648.850.743 -9,22 710.339.175 9,48 724.545.959 2,00 739.036.878 2,00 RPPS) Receitas Primárias (COM FONTES 566.738.540 551.252.941 -2,73 596.879.945 8,28 529.818.223 -11,24 540.414.588 2,00 551.222.879 2,00 RPPS) (III) Despesa Total (COM FONTES 620.140.125 714.764.598 15,26 648.850.743 -9,22 710.339.175 9,48 724.545.959 2,00 739.036.878 2,00 RPPS) Despesas Primárias (COM 247.533.862 286.104.492 15,58 407.729.980 42,51 465.336.368 14,13 474.643.095 2,00 484.135.957 2,00 FONTES RPPS) (IV) Resultado Primário (SEM -21.208.618 -27.581.573 30,05 98.409.075 -456,79 109.064.394 10,83 111.245.682 2,00 113.470.595 2,00 RPPS) - Acima da Linha (V) = (I – II) Resultado Primário (COM RPPS) - Acima da 297.996.060 237.566.875 -20,28 287.559.040 21,04 173.546.249 -39,65 177.017.174 2,00 180.557.517 2,00 Linha (VI) = (V) + (III – IV) Dívida Pública 2.111.342.464 2.498.123.216 18,32 1.627.932.099 -34,83 1.362.641.797 -16,30 1.117.089.033 -18,02 905.327.162 -18,96 Consolidada (DC) Dívida Consolidada 405.855.264 820.266.416 102,11 1.493.326.410 82,05 1.274.759.559 -14,64 1.032.586.881 -19,00 823.910.694 -20,21 Líquida (DCL) Resultado Nominal (SEM -115.088.312 -433.110.770 276,33 92.994.338 -121,47 77.289.043 -16,89 62.221.859 -19,49 50.426.723 -18,96 RPPS) - Abaixo da Linha FONTE: SEFAZ- FIPLAN/RR emitido em 11/04/2025, validado pelo Demonstrativo da Receita Orçada e Arrecadada (FIP729), FIP 215A - Balancete Mensal de Verificação por Conta Corrente. NOTA: O presente anexo de metas fiscais (Demonstrativo 3 - Metas fiscais atuais comparadas com as fixadas nos três exercícios anteriores) foi elaborado em cumprimento ao que estabelece o inciso II, §2º do art. 4º da LRF (Lei Complementar nº 101/2000).
@@ -776,8 +744,6 @@ VALORES A PREÇOS CONSTANTES ESPECIFICAÇÃO 2023 2024 % 2025 % 2026 % 2027 % 20
 NOTA EXPLICATIVA (Anexos II-A, II-B e II-C) 2026
 
 BASE DA ELABORAÇÃO A elaboração dos demonstrativos Anexo II.A – Metas Anuais, do Anexo II.B – Avaliação do Cumprimento de Metas do Exercício Anterior e do Anexo II.C – Metas Fiscais Atuais comparadas com as fixadas nos Três Exercícios Anteriores obedeceu à metodologia de cálculo disposta na 14ª edição do Manual de Demonstrativos Fiscais (MDF) e foi consolidada, especialmente, a partir de dados e informações da Secretaria de Estado de Planejamento e Orçamento – Seplan, da Secretaria de Estado da Fazenda – Sefaz e Órgãos afins da administração pública estadual. Os dados relativos à receita foram estimados com base nos índices do PIB e IPCA referentes ao mês de abril (11/04/2025), considerando que sua aplicação nas diversas fontes não ocorreu de forma linear, dadas as suas especificidades. Ressalta-se que as receitas referentes ao Regime Próprio de Previdência Social – RPPS foram consolidadas consoante os dados apresentados pela Sefaz. A projeção das despesas, ressalvadas as destinações constitucionais e legais, está orientada para cobrir a funcionalidade da estrutura de programas e ações do Estado, resguardando a capacidade mínima de investimento em infraestrutura produtiva. Além disso, o Resultado Primário projetado está em conformidade com a meta acordada no Programa de Ajuste Fiscal do Estado - PAF.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 20/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária Parâmetros econômicos e sociais utilizados no processo de elaboração da Lei de Diretrizes Orçamentárias para o exercício de 2026:
 
@@ -813,8 +779,6 @@ CONJUNTURA ECONÔMICA, POPULACIONAL E DE DESENVOLVIMENTO DO ESTADO DE RORAIMA (D
 
 2. CONJUNTURA ECONÔMICA DO ESTADO DE RORAIMA 2.1. Evolução da produção do estado de Roraima. De acordo com os dados das Contas Regionais do Instituto Brasileiro de Geografia e Estatística - IBGE, dispostos na Tabela 1, o Produto Interno Bruto (PIB) do estado de Roraima atingiu o valor de R$ 21 bilhões em 2022, o que representa um crescimento real de 11,3% em relação ao ano anterior. Como pode ser visto na Tabela 2, todos os setores da atividade econômica apresentaram crescimento real positivo, com
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 21/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária destaque para a agropecuária e indústria que atingiram uma taxa de crescimento real de 28% e 20,5%, respectivamente. A agropecuária teve um forte crescimento no triênio de 2020 a 2022, tendo acumulado uma taxa real de mais de 77,3%. Além disso, apesar de não terem crescido a taxas tão elevadas em 2020, auge da pandemia do Covid-19, a indústria e os serviços do estado de Roraima cresceram a taxas significativas no biênio 2021/2022, acumulando 33,5% e 14,9%, respectivamente.
 
 Tabela 1 - Composição do PIB de Roraima nos anos de 2020-2022 (em milhões de Reais). Valor Adicionado Bruto (VAB) Composição VAB Impostos PIB Agropecuária Indústria Serviços 2020 1.000,91 1.706,51 11.816,82 14.524,24 1.500,04 16.024,28 2021 1.234,39 1.535,73 13.539,58 16.309,70 1.892,88 18.202,58 2022 1.738,00 1.541,70 15.837,57 19.117,27 1.978,07 21.095,34 Fonte: Contas Regionais, IBGE (2024). Elaboração: Seplan/CGEES/Dieas.
@@ -831,8 +795,6 @@ Quando consideramos o cenário nacional, o PIB per capita de Roraima, em 2022, �
 
 Gráfico 2 – PIB per capita das Unidades da Federação em 2022 (em Reais).
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 22/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
 Fonte: Contas Regionais, IBGE (2024). Elaboração: Seplan /CGEES/Dieas.
@@ -844,8 +806,6 @@ Fonte: Contas Regionais, IBGE (2024). Elaboração: Seplan/CGEES/Dieas.
 Quando observada a participação relativa dos grandes setores da economia no valor adicionado bruto (VAB) da produção, o setor de serviços foi responsável pela maior parcela do VAB do estado de Roraima, chegando a 82,8%. Por outro lado, a indústria contribuiu com 8,1% do VAB e a agropecuária, que foi a atividade com maior taxa de crescimento real, como visto anteriormente, contribuiu com 9,1%, como pode ser observado no Gráfico 4, ultrapassando a indústria pela primeira vez na série histórica. Além disso, podemos visualizar na Figura 1 que a atividade econômica com maior participação no VAB do estado foi a administração pública (47,1%), seguido pelo comércio (14,7%) e pela agropecuária (9,1%). Por fim, no setor industrial, a construção é a atividade mais representativa (4,6%).
 
 Figura 1 – Participação relativa das atividades econômicas no VAB de 2022.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 23/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
@@ -861,15 +821,11 @@ Por fim, para deixar ainda mais claro o dinamismo econômico do estado de Roraim
 
 Figura 3 – Comparativo da taxa de crescimento real de 2022 e acumulada entre 2019 e 2022 das Unidades da Federação do Brasil.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 24/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
 Fonte: Contas Regionais, IBGE (2024). Elaboração: Seplan/CGEES/Dieas.
 
 Figura 4 – Comparativo do crescimento do PIB real de Roraima, Região Norte e Brasil. Gráfico a – Taxa de crescimento real do PIB (2019-2022)
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 25/45
 
 17/09/2025, 16:49 SEI/GRR - 19305587 - Lei Ordinária
 
@@ -887,8 +843,6 @@ A taxa de crescimento apresentada no Gráfico 5, referente ao período 2023-2024
 
 Gráfico 5 - Taxa de crescimento real do PIB de Roraima para os anos 2023 a 2028.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 26/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
 Fonte: Contas Nacionais, IBGE (2025). Boletim Focus, Bacen (2025). Elaboração: Seplan/CGEES/Dieas.
@@ -900,8 +854,6 @@ Gráfico 6 – Exportações do estado de Roraima (em milhões de US$).
 Fonte: Comex Stat, MDIC (2024). Elaboração: Seplan/CGEES/DIECO.
 
 Apesar da retração nas exportações em 2024, em comparação com o ano anterior, a balança comercial de Roraima permaneceu superavitária, registrando um saldo de US$ 281,6 milhões. Esse resultado foi favorecido pelo baixo volume de importações, que totalizou apenas US$ 32,3 milhões no período. Figura 5 – Exportações de soja e derivados de Roraima em 2023 e 2024. Gráfico a – Exportações (em milhões de US$).
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 27/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária Gráfico b – Exportações (em milhões de Kg líquido).
 
@@ -916,8 +868,6 @@ Fonte: Comex Stat, MDIC (2024). Elaboração: SEPLAN/CGEES/DIECO.
 2.3. Utilização da terra e aspectos fundiários. O estado de Roraima possui cerca de 31% de áreas livres agricultáveis, que seria a área total do estado menos as áreas protegidas (contabilizando áreas militares e faixa de fronteira). Entretanto, como ainda temos que excluir as zonas urbanas dessa conta, as áreas agricultáveis tenderiam a ser menores que esse valor. Por outro lado, parte dessas áreas protegidas são constituídas de reservas indígenas, que também são produtoras de alimentos (agricultura familiar), o que faria com que as áreas agricultáveis fossem maiores que o valor considerado. Para adotar uma metodologia consistente, nessa análise serão considerados apenas a área livre, de acordo com o explicitado na Tabela 3. Com isso, pode-se constatar que as áreas livres (não protegidas) de alguns municípios são proporcionalmente bem maiores que a de outros. Existem municípios como São Luiz, Cantá e Boa Vista, que possuem menos de 75% de área protegida, enquanto os municípios de Uiramutã, Pacaraima e Normandia, por exemplo, são compostos por mais de 95% de área protegida. Por esse motivo, esses últimos três municípios possuem o maior percentual de área efetivamente cultivada em relação a sua área livre. Quando nos concentramos nas principais atividades agrícolas desses municípios, fica claro que o estado hoje detém uma forte característica vinculada ao agronegócio, onde a soja é a principal cultura de seis dos quinze municípios do estado e, por esse motivo, é a principal atividade do setor em Roraima, representando mais de 52% da área efetivamente cultivada do estado. Além disso, os dados do Censo Agropecuário (2021) demonstram que os municípios de Alto Alegre, Boa Vista e Bonfim são responsáveis por mais 78% da área efetivamente cultivada do estado e que a soja é responsável por 84,6% dessa área em Alto Alegre, de 64% em Boa Vista e 48,7% em Bonfim.
 
 Tabela 3 – Caracterização produtivo-fundiária do setor agrícola. Municípios Área Total (ha) Áreas Protegidas (ha) Área Livre (%) Área Cultivada (ha) Área Cultivada (% da livre) Principal Atividade Alto Alegre 2.580.048,55 2.106.459,30 18,36 29.556 6,24 Soja Amajari 2.843.271,73 1.809.395,55 36,36 1.920 0,19 Arroz Boa Vista 567.896,10 141.171,94 75,14 10.620 2,49 Soja Bonfim 2.843.271,73 1.809.395,55 36,36 804 0,08 Soja Cantá 766.680,70 55.183,87 92,80 45.199 6,35 Soja Caracaraí 4.737.259,55 3.481.977,04 26,50 3.775 0,30 Mandioca
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 28/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária Caroebe 1.209.809,02 657.900,29 45,62 4.095 0,74 Banana Iracema 1.425.831,24 1.058.171,25 25,79 394 0,11 Soja Mucajaí 1.241.462,53 738.577,83 40,51 1.868 0,37 Soja Normandia 696.846,06 673.154,37 3,40 3.409 14,39 Arroz Pacaraima 803.005,00 789.214,97 1,72 1.665 12,07 Mandioca Rorainópolis 3.359.371,43 2.474.777,31 26,33 2.205 0,25 Laranja São João da Baliza 429.243,39 205.781,24 52,06 1.720 0,77 Dendê São Luiz 153.569,29 0 100,00 1.403 0,91 Banana Uiramutã 814.271,50 812.091,62 0,27 740 33,95 Mandioca Roraima 24.471.837,82 16.813.252,13 31,30 109.373 1,43 Soja Nota: Área cultivada é a soma das áreas destinadas a produção das lavouras permanentes e temporárias. Fonte: ZEE-RR e Censo Agropecuário (2021). Elaboração: Seplan/CGEES/Dieaf.
 
@@ -937,8 +887,6 @@ Figura 6 – Mapa resumo do Zoneamento Ecológico-Econômico (ZEE) de Roraima.
 
 Fonte: ZEE-RR.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 29/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
 O ZEE busca identificar as potencialidades e limitações do território, estabelecendo diretrizes para a ocupação e o desenvolvimento sustentável de uma determinada região. O território foi dividido em três áreas, as zonas urbanas, as zonas de uso especial (terras indígenas, unidades de conservação, áreas militares e áreas inalienáveis) e a zona de uso produtivo, onde foram definidas subzonas com características próximas relativas à fertilidade e vulnerabilidade do solo, aptidão agrícola, características predominantes dos recursos naturais. Essas unidades de planejamento possuem um mapa das principais vocações naturais do local, da atual estrutura de conservação dos ecossistemas, das áreas de proteção dos recursos naturais e das atividades econômicas compatíveis. Um resumo dessa estratégia de organização territorial pode ser visualizado na Figura 6.
@@ -952,8 +900,6 @@ Fonte: SEPLAN/RR
 Por outro lado, a BR-401, que interliga Roraima a Guiana, atualmente só é pavimentada até Bonfim/Lethem, cidades na fronteira entre os dois países. Essa é outra rodovia de extrema importância para o estado, uma vez que, com o avanço das obras de pavimentação entre Lethem e Georgetown, ela se tornará a principal rota do comércio internacional de Roraima, já que dará ao estado uma saída para os oceanos Atlântico e Pacífico (via canal do Panamá) muito mais próxima que o caminho venezuelano. Além disso, a ligação terrestre entre os dois países facilitaria o comércio e o transporte de pessoas e mercadorias entre a capital guianense e o estado de Roraima. No entanto, é importante ressaltar que esse é um cenário futuro, uma vez que parte significativa dessa rodovia ainda não está completamente pavimentada, existindo trechos que são de estrada de terra, o que pode dificultar o tráfego, especialmente durante a estação chuvosa. Portanto, a execução dessa obra de pavimentação é fundamental para melhorar a relação comercial entre os dois países e criar uma nova rota de desenvolvimento para Roraima. O governo do estado de Roraima em parceria com o governo federal tem se esforçado para melhorar a logística e facilitar o transporte de mercadorias e produtos nessas importantes vias, mas as condições climáticas adversas, naturais na região, exigem constantes reparos, fazendo com que, em alguns períodos do ano, a pavimentação seja danificada, o que pode dificultar o tráfego e encarecer o transporte das cargas e de passageiros. Além disso, parte significativa do problema está fora da competência estadual, como é o caso da pavimentação Lethem-Georgetown, de parte da BR-174 de competência do governo amazonense e das rodovias venezuelanas. Os modais aéreo e um trecho hidroviário, também contam como possibilidades para Roraima, permitindo o transporte de cargas e sendo pontos de conexão do estado com outras regiões do Brasil e com os países vizinhos.
 
 2.4.2 Energia O estado de Roraima enfrenta um gargalo significativo no fornecimento de energia elétrica, uma vez que é o único estado brasileiro que não está interligado ao Sistema Integrado Nacional (SIN) de transmissão de energia. Atualmente, o estado dependente de usinas termelétricas movidas a óleo diesel, gás e biomassa, o que resulta em custos elevados de energia. A Linha de Transmissão de Tucuruí, via Manaus-Boa Vista, interligando o estado ao SIN de energia tem avançado com previsão para conclusão em 2026 e terá um impacto transformador na infraestrutura energética de Roraima, proporcionando maior estabilidade e confiabilidade no fornecimento de energia, diversificando nossa matriz energética. Segundo a Aneel – Agência Nacional de Energia Elétrica, Roraima conta hoje com 672 Megawatts de capacidade instalada para produção de energia, com três tipos de geração, UFV – Fotovoltaica (Solar), UHE – Hidroelétrica e UTE – Termoelétrica (Diesel, Gás e Biomassa).
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 30/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária Outro aspecto importante é o aumento da capacidade de transmissão, o que é de suma importância para o desenvolvimento econômico e a atração de investimentos. Empresas de diferentes setores poderão expandir suas operações em Roraima, aumentando as cadeias produtivas, criando empregos e impulsionando o crescimento econômico local.
 
@@ -973,8 +919,6 @@ Em referência à arrecadação de ICMS por atividade, no acumulado do ano de 20
 
 Gráfico 10 – Arrecadação de ICMS por atividade (acumulado em 2024).
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 31/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
 Fonte: Sefaz-RR. Elaboração: Seplan/CGEES/Dieaf.
@@ -988,8 +932,6 @@ Fonte:Fiplan-RR. Elaboração: Seplan/CGEES/Dieaf.
 Gráfico 12 – Transferências constitucionais aos Municípios (acumulado de 2024).
 
 Fonte Fiplan-RR. Elaboração: Seplan/CGEES/Dieaf. Obs.: sem dedução do Fundeb.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 32/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
@@ -1011,8 +953,6 @@ Tabela 7 – Projeção da população de Roraima para os anos de 2022 a 2027. 2
 
 3.2. Processo de desenvolvimento humano. Com relação aos aspectos relacionados ao desenvolvimento econômico e bem-estar da população, Roraima vem avançando consideravelmente. Na Figura 10, são demonstrados os dados do Índice de Desenvolvimento Humano (IDH) do estado de Roraima em comparação
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 33/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária com o IDH médio dos estados da Região Norte, calculados usando informações de pesquisas populacionais amostrais, como a Pesquisa Nacional por Amostra de Domicílios – PNAD - do IBGE. No início da série, podemos perceber que Roraima possuía um IDH significativamente maior que o IDH médio da Região Norte, sendo a curva de crescimento da Região Norte um pouco mais inclinada, o que reduziu marginalmente a diferença do IDH entre as duas localidades entre os anos de 2012 e 2020. Especificamente em 2017, período que o estado passou por uma crise econômico/política, sofrendo intervenção do Governo Federal, o IDH do estado sofre um revés, enquanto o da Região Norte continuou subindo com uma inclinação próxima do período anterior.
 
 Figura 8 – IDH médio da Região Norte e de Roraima entre 2012 e 2021.
@@ -1024,8 +964,6 @@ Em 2018, existiu uma recuperação, possivelmente relacionada as ações do novo
 3.3. Impactos da migração no Estado de Roraima. O aprofundamento do bolivarianismo-chavista, após o início do governo Nicolas Maduro na Venezuela, trouxe à tona uma crise humanitária complexa, com aspectos sociais, econômicos e políticos no país. A partir de 2013, deu-se início a uma diáspora de venezuelanos pelo mundo, chegando a mais de 7,7 milhões de pessoas que fugiram ou desistiram do país até setembro de 2023. Destes, mais de 6,5 milhões tiveram como destino países da América Latina ou Caribe (R4F, 2023). O Brasil, por sua vez, foi o quarto país da região que mais recebeu venezuelanos nesse período, chegando a mais de 449 mil venezuelanos. Entretanto, mesmo que o país possua uma característica continental, existe uma peculiaridade que deve ser considerada. O estado de Roraima é o local de entrada dos migrantes/refugiados e é onde grande parte dessas pessoas passaram a habitar. Entretanto, este é o menor estado do Brasil em relação à economia, o PIB representa apenas 0,2% da produção brasileira (IBGE, Contas Regionais, 2023), além de possuir o menor orçamento público estadual dentre as 27 unidades federativas. O processo migratório foi tão intenso em Roraima que o estado obteve uma taxa de crescimento populacional anual média de 2,9%, no período intercensitário, passando de 450.479, em 2010, para 636.303 em 2022, média muito maior que a do Brasil que foi apenas de 0,5% no mesmo período. O estado de Roraima cresceu 41,25% nesses 12 anos enquanto o Brasil como um todo cresceu apenas 8,92% (IBGE, Censo, 2010, 2022). Para se ter uma estimativa adequada do estoque de migrantes no estado de Roraima no período posterior a 2015, tem-se que considerar que antes de 2018 o controle de entrada dos migrantes venezuelanos no Brasil era muito incipiente. A fronteira não tinha nem de perto o controle que existe nos dias de hoje e o fluxo de entrada e saída era intenso, mas estava vinculado ao comércio entre a população das cidades fronteiriças de Pacaraima (Brasil) e Santa Elena de Uairén (Venezuela). Após 2017, quando o fluxo migratório se intensifica, as autoridades passam a controlar e contabilizar com maior segurança estatística as entradas de venezuelanos no Brasil, que agora não tinham mais planos de voltar, mas sim de estabelecer moradia no nosso país, principalmente no estado de Roraima. Desta forma, para realizar uma estimativa mais confiável do estoque de migrantes venezuelanos no estado de Roraima, foi considerado os registros de migrantes do Sistema de Registro Nacional Migratório – SisMigra - da Polícia Federal do Brasil entre os anos de 2018- 2022 e, para os anos de 2016-2017, foi realizada uma interpolação linear entre os anos de 2018 e 2015, considerando que em 2015 tiveram zero registros de entrada no estado (escolha do menor valor possível por precaução) e considerando que 2018 é o primeiro ano da série com dados mais confiáveis. No Gráfico 13, pode-se visualizar a estimativa do estoque de migrantes no estado de Roraima entre os anos de 2016 e 2022. Durante o período analisado, o percentual de venezuelanos na população do estado de Roraima aumentou de 2,46% em 2016, para 21,63% em 2019 e chegou a impressionantes 29,42% em 2022, considerando uma interpolação linear entre os censos de 2010 e de 2022.
 
 Gráfico 13 – Estoque de migrantes venezuelanos no estado de Roraima
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 34/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária Fonte: SISMIGRA. Elaboração: SEPLAN/CGEES/Dieaf.
 
@@ -1057,8 +995,6 @@ REGIME PREVIDENCIÁRIO PATRIMÔNIO LÍQUIDO 2024 % 2023 % 2022 % Patrimônio 796
 
 ANEXO II.E
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 35/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária ORIGEM E APLICAÇÃO DOS RECURSOS OBTIDOS COM A ALIENAÇÃO DE ATIVOS – 2026 AMF - Demonstrativo 5 (LRF, art.4º, §2º, inciso III) R$ 1,00 2024 2023 2022 RECEITAS REALIZADAS (a) (b) (c) RECEITAS DE CAPITAL - ALIENAÇÃO DE ATIVOS (I) 25.379.290,77 31.073.047,78 44.191.191,39 Alienação de Bens Móveis 1.397.829,00 1.180.390,00 2.224.150,00 Alienação de Bens Imóveis 23.865.708,32 29.892.657,78 41.967.041,39 Alienação de Bens Intangíveis 0,00 0,00 0,00 Rendimentos de Aplicações Financeiras 115.753,45 0,00 0,00
 
 2024 2023 2022 DESPESAS EXECUTADAS (d) (e) (f) APLICAÇÃO DOS RECURSOS DA ALIENAÇÃO DE ATIVOS (II) 2.741.392,43 9.719.578,72 875.406.966,48 DESPESAS DE CAPITAL 2.741.392,43 9.719.578,72 661.266.288,59 Investimentos 2.741.392,43 9.719.578,72 495.191.962,38 Inversões Financeiras 0,00 0,00 47.448.058,35 Amortização da Dívida 0,00 0,00 118.626.267,86 DESPESAS CORRENTES DOS REGIMES DE PREVIDÊNCIA 0,00 0,00 214.140.677,89 Regime Geral de Previdência Social 0,00 0,00 0,00 Regime Próprio de Previdência dos Servidores 0,00 0,00 214.140.677,89
@@ -1070,8 +1006,6 @@ ANEXO II.F AVALIAÇÃO DA SITUAÇÃO FINANCEIRA E ATUARIAL DO REGIME PRÓPRIO DE
 CONSIDERAÇÕES SOBRE O RELATÓRIO DE AVALIAÇÃO ATUARIAL
 
 O Relatório de Avaliação Atuarial aponta os seguintes dados, estabelecendo-se uma divisão, a partir da realidade do Fundo Financeiro e Fundo Previdenciário. No que diz respeito ao Fundo Previdenciário, tomando como referência o Plano de Custeio de Equilíbrio, foi apurado que o valor das Provisões Matemáticas necessárias deste grupo de servidores é de R$ 3.700.586.930,76 e, como o Ativo Financeiro deste Fundo é de R$ 2.780.988.993,84, há um Déficit Atuarial de R$ 919.597.936,92. (p. 23 do RAA):
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 36/45
 
 RELATÓRIO DE AVALIAÇÃO ATUARIAL ANTONIO OLIVERIO Assinado de forma digital por GARCIA DE ANTONIO OLIVERIO GARCIA DE ALMEIDA:30682614149 ALMEIDA:306826141 Dados: 2025.09.17 15:33:17 49 -04'00'
 
@@ -3515,8 +3449,6 @@ O RAA evidencia a necessidade de recomposição do plano de custeio. Relata-se q
 
 I - requisitos para sua extinção e consequente migração para o Regime Geral de Previdência Social;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 37/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
 II - modelo de arrecadação, de aplicação e de utilização dos recursos;
@@ -3591,8 +3523,6 @@ IV - contemplar as alíquotas e valores dos aportes para todo o período do plan
 
 **§ 1º** O ente federativo deverá optar por uma das espécies de planos de amortização, devendo constar, do Relatório da Avaliação Atuarial, em caso de modificação da modelagem adotada, a justificativa técnica para a alteração, com a demonstração dos seus impactos para o nível de solvência e liquidez do plano de benefícios.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 38/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
 **§ 2º** A revisão do plano de amortização implica a implementação, em lei, de novo plano em substituição ao anterior, contemplando a alteração das alíquotas suplementares e valores dos aportes para todo o período.”
@@ -3602,8 +3532,6 @@ Diante disso, a partir de 2021 o RPPS passou a deflagrar processos administrativ
 ANEXO II.F AVALIAÇÃO DA SITUAÇÃO FINANCEIRA E ATUARIAL DO REGIME PRÓPRIO DE PREVIDÊNCIA DOS SERVIDORES E DAS PENSÕES E INATIVOS MILITARES – 2026 AMF - Demonstrativo 6 (LRF, art. 4º, § 2º, inciso IV, alínea "a") R$ 1,00 RECEITAS E DESPESAS PREVIDENCIÁRIAS DO REGIME PRÓPRIO DE PREVIDÊNCIA DOS SERVIDORES - RPPS FUNDO EM CAPITALIZAÇÃO (PLANO PREVIDENCIÁRIO) RECEITAS PREVIDENCIÁRIAS - 2022 2023 2024 RPPS (FUNDO EM CAPITALIZAÇÃO) RECEITAS CORRENTES 384.482.977,77 (I) 232.652.435,05 235.523.274,20 Receita de Contribuições dos 118.050.273,55 Segurados 111.049.334,05 99.408.066,88 Ativo 110.628.870,22 98.891.005,88 117.133.327,65 Inativo 198.582,80 307.067,10 647.488,25 Pensionista 221.881,03 209.993,90 269.457,65 Receita de Contribuições 151.366.914,74 Patronais 121.332.936,34 128.302.627,96 Ativo 121.332.936,34 128.302.627,96 151.366.914,74 Inativo Pensionista Receita Patrimonial 114.705.306,80 270.164,66 7.637.002,91 Receitas Imobiliárias Receitas de Valores Mobiliários 270.164,66 7.637.002,91 114.705.306,80 Outras Receitas Patrimoniais Receita de Serviços Outras Receitas Correntes 175.576,45 360.482,68 Compensação Financeira entre os Regimes 175.576,45 360.482,68 Aportes Periódicos para Amortização de Déficit Atuarial do RPPS (II)1 Demais Receitas Correntes RECEITAS DE CAPITAL (III) Alienação de Bens, Direitos e Ativos Amortização de Empréstimos Outras Receitas de Capital TOTAL DAS RECEITAS DO FUNDO EM 384.482.977,77 CAPITALIZAÇÃO - (IV) = 232.652.435,05 235.523.274,20 (I + III - II)
 
 DESPESAS 2022 2023 2024 PREVIDENCIÁRIAS -
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 39/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária RPPS (FUNDO EM CAPITALIZAÇÃO) Benefícios 25.470.444,46 26.899.800,00 20.927.486,45 Aposentadorias 12.799.900,00 11.345.469,72 15.311.638,89 Pensões por Morte 14.099.900,00 9.582.016,73 10.158.805,57 Outras Despesas 2.337.810,22 Previdenciárias 1.477.669,01 1.174.715,53 Compensação Financeira entre os Regimes Demais Despesas Previdenciárias 1.477.669,01 1.174.715,53 2.337.810,22 TOTAL DAS DESPESAS DO FUNDO EM 27.808.254,68 28.377.469,01 22.102.201,98 CAPITALIZAÇÃO (V)
 
@@ -3619,8 +3547,6 @@ BENS E DIREITOS DO RPPS (FUNDO EM 2022 2023 2024 CAPITALIZAÇÃO) Caixa e Equiva
 
 FUNDO EM REPARTIÇÃO (PLANO FINANCEIRO) RECEITAS PREVIDENCIÁRIAS - 2022 2023 2024 RPPS (FUNDO EM REPARTIÇÃO) RECEITAS CORRENTES 287.333.791,83 (VII) 221.248.293,46 250.292.033,17 Receita de Contribuições dos 111.468.402,91 Segurados 110.916.267,49 97.942.786,14 Ativo 105.670.745,29 89.028.301,87 101.706.928,00 Inativo 4.819.869,53 8.422.803,62 9.261.464,41 Pensionista 425.652,67 491.680,65 500.010,50 Receita de Contribuições 132.902.040,51 Patronais 106.643.245,07 111.159.984,96 Ativo 106.643.245,07 111.159.984,96 132.902.040,51
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 40/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária Inativo Pensionista Receita Patrimonial 40.061.997,81 2.552.144,07 41.189.262,07 Receitas Imobiliárias Receitas de Valores Mobiliários 2.552.144,07 41.189.262,07 39.026.241,24 Outras Receitas Patrimoniais 1.035.756,57 Receita de Serviços Outras Receitas Correntes 2.901.350,60 1.136.636,83 Compensação Financeira entre os Regimes 2.901.288,41 Demais Receitas Correntes 1.136.636,83 RECEITAS DE CAPITAL (VIII) Alienação de Bens, Direitos e Ativos Amortização de Empréstimos Outras Receitas de Capital TOTAL DAS RECEITAS DO FUNDO EM 250.292.033,17 287.333.791,83 REPARTIÇÃO (IX) = (VII 221.248.293,46 + VIII)
 
 DESPESAS PREVIDENCIÁRIAS - 2022 2023 2024 RPPS (FUNDO EM REPARTIÇÃO) Benefícios 215.745.622,51 171.199.998,00 192.332.485,92 Aposentadorias 148.071.999,00 170.512.541,97 193.090.027,19 Pensões por Morte 23.127.999,00 21.819.943,95 22.655.595,32 Outras Despesas 4.393.105,62 Previdenciárias 2.139.737,82 2.365.505,25 Compensação Financeira entre os Regimes 7.065,90 Demais Despesas Previdenciárias 2.139.737,82 2.365.505,25 4.386.039,72 TOTAL DAS DESPESAS DO FUNDO EM 220.138.728,13 173.339.735,82 194.697.991,17 REPARTIÇÃO (X)
@@ -3632,8 +3558,6 @@ APORTES DE RECURSOS PARA O FUNDO EM 2022 2023 2024 REPARTIÇÃO DO RPPS Recursos
 BENS E DIREITOS DO RPPS (FUNDO EM 2022 2023 2024 REPARTIÇÃO) Caixa e Equivalentes de Caixa 24.299.891,85 27.067.235,54 33.603.801,39 Investimentos e Aplicações 2.757.310.127,59 3.109.483.472,42 3.277.409.882,93 Outro Bens e Direitos 187.310.296,13 311.318.287,58 242.619.106,66
 
 ADMINISTRAÇÃO DO REGIME PRÓPRIO DE PREVIDÊNCIA DOS SERVIDORES - RPPS RECEITAS DA 2022 2023 2024 ADMINISTRAÇÃO - RPPS Receitas Correntes 32.000.000,00 18.211.863,30 17.350.000,00 TOTAL DAS RECEITAS DA ADMINISTRAÇÃO
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 41/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária RPPS - (XII)
 
@@ -3651,8 +3575,6 @@ RESULTADO DOS BENEFÍCIOS MANTIDOS PELO TESOURO (XIX) = (XVII - XVIII)2
 
 RECEITAS E DESPESAS ASSOCIADAS ÀS PENSÕES E AOS INATIVOS MILITARES (SISTEMA DE PROTEÇÃO SOCIAL DOS MILITARES) RECEITAS DE CONTRIBUIÇÃO DOS 2022 2023 2024 MILITARES Contribuição sobre a remuneração dos militares 27.813.234,63 34.523.660,32 29.613.546,33 ativos Contribuição sobre a remuneração dos militares 199.383,06 220.799,54 243.533,22 inativos Contribuição sobre a remuneração dos 66.827,38 69.077,89 75.742,22 pensionistas Receita de valores mobiliários 209.093,75 1.495.144,84 2.865.004,03 Outras contribuições 37.938.966,41 37.807.310,12 40.269.072,96 TOTAL DAS 73.066.898,76 CONTRIBUIÇÕES DOS 66.227.505,23 74.115.992,71
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 42/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária MILITARES (XX)
 
 DESPESAS COM INATIVOS E 2022 2023 2024 PENSIONISTAS MILITARES Inatividade 6.405.000,00 8.388.072,36 9.099.602,10 Pensões 5.249.000,00 3.441.353,78 3.502.939,77 Outras Despesas Pessoal e Correntes 769.473,06 461.786,68 252.868,03 TOTAL DAS DESPESAS COM INATIVOS E 12.855.409,90 PENSIONISTAS 12.423.473,06 12.291.212,82 MILITARES (XXI)
@@ -3666,8 +3588,6 @@ FUNDO EM CAPITALIZAÇÃO (PLANO PREVIDENCIÁRIO) Receitas Despesas Resultado Sal
 FUNDO EM REPARTIÇÃO (PLANO FINANCEIRO) Receitas Despesas Resultado Saldo Financeiro EXERCÍCIO Previdenciárias Previdenciárias Previdenciário do Exercício (a) (b) (c) = (a-b) (d) = (d Exercício Anterior) + (c) 2022 295.487.601,00 105.999.547,55 189.488.053,45 2.714.105.978,18 2023 338.328.393,05 148.096.186,94 190.232.206,11 3.097.307.845,26 2024 274.936.802,91 216.113.713,63 58.823.089,28 3.265.697.717,04
 
 SISTEMA DE PROTEÇÃO SOCIAL DOS MILITARES - Inativos e Pensionistas Resultado Despesas Receitas Associado aos de Inativos e Saldo Financeiro de Contribuições Inativos e EXERCÍCIO Pensionistas do Exercício dos Militares Pensionistas Militares Militares (a) (b) (c) = (a-b) (d) = (d Exercício Anterior) + (c) 2022 57.246.311,44 5.228.443,19 52.017.868,25 228.075.979,16 2023 73.216.856,69 9.676.852,08 63.540.004,61 318.919.640,61 2024 73.066.898,76 17.445.721,85 55.621.176,91 423.510.573,54 FONTE: Instituto de Previdência do Estado de Roraima - IPER. NOTA 1: Como a Portaria MPS 746/2011 determina que os recursos provenientes desses aportes devem permanecer aplicados, no mínimo, por 5 (cinco) anos, essa receita não deverá compor o total das receitas previdenciárias do período de apuração. NOTA 2: O resultado previdenciário poderá ser apresentada por meio da diferença entre previsão da receita e a dotação da despesa e entre a receita realizada e a despesa liquidada (do 1º ao 5º bimestre) e a despesa empenhada (no 6º bimestre). NOTA 3: O Demonstrativo 6 do Anexo de Metas Fiscais - Anexo II.F - Avaliação da Situação Financeira e Atuarial do Regime Próprio de Previdência dos Servidores e das Pensões e Inativos Militares foi elaborado sob responsabilidade do IPER, consoante ao que estabelece o art. 4º, §2º, inciso IV, alínea "a" da LRF (Lei Complementar nº 101/2000).
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 43/45
 
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária
 
@@ -3687,16 +3607,8 @@ ANEXO II.H MARGEM DE EXPANSÃO DAS DESPESAS OBRIGATÓRIAS DE CARÁTER CONTINUADO
 
 ANEXO III RISCOS FISCAIS E PROVIDÊNCIAS - 2026
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 44/45
-
 17/09/2025, 13:50 SEI/GRR - 19305587 - Lei Ordinária ARF (LRF, art 4º, § 3º) R$ 1,00 PASSIVOS CONTINGENTES PROVIDÊNCIAS Descrição Valor Descrição Valor Controle das potenciais condenações judiciais, acordos judiciais e extrajudiciais que imponham obrigações pecuniárias ao Poder Executivo. Demandas Judiciais 207.405.013,92 0,00 Abertura de créditos adicionais a partir da Reserva de Contingência e de acordo as execuções judiciais. Dívidas em Processo de Reconhecimento Apesar de este ente possuir operações de crédito com garantia da União, há anos as Avais e Garantias 0,00 honras de avais não são executadas pela Secretaria do Tesouro Nacional (STN), em 0,00 Concedidas virtude do pagamento em dias por esta Sefaz, o que em tese, afasta os riscos fiscais. Assunção de Passivos Assistências Diversas Outros Passivos Contingentes SUBTOTAL 207.405.013,92 SUBTOTAL 0,00
 
 DEMAIS RISCOS FISCAIS PASSIVOS PROVIDÊNCIAS Descrição Valor Descrição Valor Frustração de Arrecadação Restituição de Tributos a Maior Discrepância de Projeções: Outros Riscos Fiscais SUBTOTAL 0,00 SUBTOTAL 0,00 TOTAL 207.405.013,92 TOTAL 0,00 FONTE: Procuradoria-Geral do Estado de Roraima (Ofício n. 738/2025/PGE/GAB - SEI 17209926 e Ofício n. 791/2025/PGE/GAB - SEI 17273633); Secretaria de Estado da Fazenda (Ofício n. 168/2025/SEFAZ/TESOURO/GOF - SEI 17268567); Data da emissão: 09/05/2025; hora de emissão 12h42. NOTA: O presente Anexo de Riscos Fiscais e Providências foi elaborado em cumprimento ao que estabelece o §3º do art. 4º da LRF (Lei Complementar nº 101/2000).
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 17/09/2025, às 13:07, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19264789 e o código CRC 52DE1598.
-
-13101.0002421/2025.91 19305587v4
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21148583&infra\_siste… 45/45

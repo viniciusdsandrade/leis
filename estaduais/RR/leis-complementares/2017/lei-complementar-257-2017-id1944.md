@@ -105,8 +105,6 @@ Cabo BM
 
 **Art. 11** ..
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 28/07/2017 15:46:10jose.lessa
 
 VIII - .•
@@ -182,8 +180,6 @@ V - a Subdiretoria de Expediente.
 Art. 27…
 
 II - .. a) Diretoria de Informática e Estatísticas - DIE; b) Diretoria de Ensino, Instrução e Pesquisa - DEIP; c) d) e) g) Diretoria de Controle Interno - DCI. h)
-
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 28/07/2017 15:46:10jose.lessa
 
@@ -401,8 +397,6 @@ VIII - 02 (dois) Psicólogos.
 
 **Art. 31** O Art. 7° da Lei Complementar n° 219, de 09 de dezembro de 2013, passa a vigorar com a seguinte redação:
 
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 28/07/2017 15:46:10jose.lessa
 
 **Art. 7°** Revogam-se os incisos V e VI da Lei n° 346 de 27 de setembro de 2002; §§ 1º ao 12 do art. 56, da Lei Complementar n° 052, de 28 de dezembro de 2001; e as disposições em contrário.
@@ -619,8 +613,6 @@ VII - Subdiretoria de Gestão do Fundo de Reequipamento e de Saúde do Corpo de 
 
 **Art. 13** Acrescenta o Art. 35-A e os incisos I e II na Lei Complementar n° 052, de 28 de dezembro de 2001, com a seguinte redação:
 
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 21/07/2017 17:48:35elizamary.souza
 
 **Art. 35-A.** A Diretoria de Controle Interno tem a seguinte estrutura:
@@ -814,7 +806,5 @@ Art. 46, todos da Lei Complementar n° 052, de 28 de dezembro de 2001; o Art. 1�
 **Art. 34** VETADO.
 
 **Art. 35** Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 30 de junho de 2017. Palácio Senador Hélio Campos- RR, 24de julho de 2017. ausa SUELY CAMPOS Governadora do Estado de Roraima
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 21/07/2017 17:48:35elizamary.souza

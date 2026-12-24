@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.134, DE 8 DE MARÇO DE 2025.
 
 222 ...
@@ -48,9 +44,3 @@ Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16596369 SEI 13101.0000413/2025.18/ p
 Denarium, Governador do Estado de Roraima, em 08/03/2025, às assinatura eletrônica
 
 00:50, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16582789 e o código CRC 8EF4BOFF.
-
-13101.0000413/2025.18 16596369V2
-
-Lei Ordinária CASA CIVIL/DATU/LEGISLATIVO 16596369 SEI 13101.0000413/2025.18/ pg. 2

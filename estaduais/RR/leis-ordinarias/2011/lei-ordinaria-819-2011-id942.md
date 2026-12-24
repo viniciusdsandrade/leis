@@ -42,5 +42,3 @@ Art. 2" A Semana da Criança e do Adolescente passa a integrar o calendário ofi
 Palácio Senador Hélio Campos/RR, 0 seíe>«&w)de20n
 
 J JOSÉ DE KNCHIEÁTA JÚNIOR Governador do Estaao de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Assombleia Legislativo Fone • Fax: (95)2121-7926 / 2121-7930 do Estado rfe Roraima EL-06/07/2011 20:10:32 DATUCasa Civil Protocolas'j em jQ2 'QRj // A\*Jã >-.I5 "

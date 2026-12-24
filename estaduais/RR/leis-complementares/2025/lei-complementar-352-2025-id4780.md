@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazõnia: património dos brasileiros
-
 LEI COMPLEMENTAR Ne 352, DE 23 DE JANEIRO DE 2025
 
 Instituia Câmara de Conciliação e Mediação. da Administração Pública Estadual no âmbito da Procuradoria Geral do Estado de Roraima. acrescenta e altera dispositivos na Lei Orgânica da Procuradoria Geral do Estado de Roraima, e dá outras providências.

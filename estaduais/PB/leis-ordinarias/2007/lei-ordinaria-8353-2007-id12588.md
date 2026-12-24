@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cert)fico, para os devidos 1Ins, (l I , ........
-
-LEI foi publicada no DOE, nest;;. O ;2/ I /o /foi : %0 \_......-.. . .,--r.
-
-Gerên; l Executiva de ~egl~: Leqlslacão da Casa Clvli de ..::... . , " ,' ~-\_ ...
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.353 ,DE 19 DE OUTUBRO DE 2007
+LEI Nº 8.353, DE 19 DE OUTUBRO DE 2007.
 
 Dispõe sobre a adequação dos balcões de atendimento bancário do Estado da Paraíba às pessoas com deficiência, usuárias de cadeiras de roda, e dá outras providências.
 

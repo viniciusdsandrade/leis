@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 '^^"•-jÚ^
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileims"
-
 LEI N° 618 DE le DE NOVEMBRO DE 2007.
 
 "Dispõe sobre a criação da Semana Estadual da gj Leitura no Estado de Roraima e dá outras g» providências."
@@ -40,8 +38,6 @@ Art. 4oRevogam-se as disposições em contrário.
 Palácio Senador Hélio Campos/RR, 1Q de novembro de 2007.
 
 OTTOMAR DE SOUSA P Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945
 
 .3 H'•"• o'\cv\::iV\je"; •«.-.\u-;r;
 

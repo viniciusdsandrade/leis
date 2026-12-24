@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEi foi publicada no DOE, nesta Data
-
-SEMBLEA LEGISLA 14 11a da ASSEMBLÉIA LEGISLATIVA dica Só "Casa de Epitécio Pesaos" Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-LEI N° 8.382, DE 13 DE NOVEMBRO DE 2007
+LEI Nº 8.382, DE 13 DE NOVEMBRO DE 2007.
 
 Altera o § 1° do art. 15 da Lei n° 8.186, de 16 de março de 2007, e dé outras providências.
 

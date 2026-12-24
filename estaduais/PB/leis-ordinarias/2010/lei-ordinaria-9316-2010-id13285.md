@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Car~dficc., p~rd os devido'.; finE. C]'.Je esm
+LEI Nº 9.316, DE 29 DE DEZEMBRO DE 2010.
 
-U:i k!: p:.,b\icad~; '10 DOE:, ne!",te Data ....:Q.l,.cn):i~tW ~;.1f:.\ - . .\_ ~;.~c-'~;~ ... ,\_\_\_\_ Gcr"ênCI<. [)(8Clltiv~~ dH Rf:qistro de Atos e l f'Q1slaç8o da Casa Civil dü GovermHjO'
-
-LEI N" 9.316 ,DE 29 DE DEZEMBRO DE 2010 AUTORIA: PODER JUDICIÁRIO
+AUTORIA: PODER JUDICIÁRIO
 
 Dispõe sobre a Estrutura Organizacional Administrativa, as atribuições das suas unidades e o quadro de cargos de provimento em comissão do Tribunal de Justiça do Estado da Paraíba e dá outras providências.
 

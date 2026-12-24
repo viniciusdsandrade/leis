@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-Assembléia Legislativa
-
 LEI NO 077 DE 29 DE AGOSTO DE 1994
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA, DEPUTADO AÍRTON ANTÔNIO SOLIGO, faço saber que a Assembléia Legislativa do Estado de Roraima, nos termos do § 89 da Art. 43, Constituição Estadual, c/c o Art. 254, do Regimento Interno deste Poder, promulgo a seguinte Lei.

@@ -40,5 +40,3 @@ Art Io Fica autorizado o pagamento antecipado de até 9.000 (nove mil) pontos pa
 Palácio Senador Hélio Campos/RR,03 de Maio de 2007.
 
 OTTOMAR DE SOUSA PINTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945

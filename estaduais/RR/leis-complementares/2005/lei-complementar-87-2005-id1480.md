@@ -19,10 +19,6 @@ D. O → 172
 
 13/09/05
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 087. DE 08 DE SETEMBRO DE 2005
 
 Aitera a Lei Complementar Estadual n° 003, de 07 de janeiro de 1994, que dispõe sobre a Lei Orgânica do Ministério Público do Estado de Roraima e dá outras providências.
@@ -59,11 +55,7 @@ Deputado MECIAS DE JESUS
 
 Presidente
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 621-4000 - Telefax: (95) 623-0033 / 623-9409 CEP: 69301-380 Boa Vista Roraima Brasil - ALE-RR na Internet: www.al.rr.gov.br
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 LEI COMPLEMENTAR N° 087, DE 08 DE SETEMBRO DE 2005.
 

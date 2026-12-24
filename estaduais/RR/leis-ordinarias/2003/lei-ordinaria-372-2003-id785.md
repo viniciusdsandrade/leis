@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N.e 372 DE 16 DE MAIO DE 2003. i Cria o Instituto de Pesos e Medidas do Estado de Roraima. IPEM/RR, e dá outras providências.
 
 OGOVERNADOR DO ESTADO DE RORAIMA: Sj Faço saber que aAssembléia Legislativa aprovou eeu sanciono aseguinte Lei: g
@@ -73,8 +71,6 @@ V - as subvenções, as doações, os legados;
 
 VI - o resultado da cobrança de juros e de atualização monetária, bem como das aplicações financeiras; ^írh MBk GABINETE DO GOVERNADOR J |0 Palácio Senador Hélio Campos - Praça do Centro Cívico -Centro • Boa Vista • Roraima • Brasil •CEP 69.301-380 W& Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 oovknowwmima Mcp 12AJ5AJ313:41:38 ( unUttuU\* A\* r»»\*\*\*
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 Vil - outras receitas eventuais.
 
 Art. 6a O Instituto de Pesos e Medidas do Estado de Roraima - IPEM /RR tem a seguinte estrutura organizacional:
@@ -115,8 +111,6 @@ Art. 8a O Poder Executivo enviará à Assembléia Legislativa, Projeto de Lei cr
 
 GABINETE DOGOVERNADOR TfJ Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil- CEP 69.301-380 Tels.: (095)623-1683/623-1979/623-1410- Fax: (095) 623-2410 OOVIMW,?L"?JÍ5!\*W Mcp 12/05/0313:41:38 CuúianJo Je r>« í
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 servidores de outros setores da Administração Pública Estadual que serão lotados neste órgão e designados por seu Presidente para o exercício da função.
 
 Art. 9a O ingresso lio Quadro de Pessoal permanente do IPEM/RR dar-se-á mediante concurso público de provas« títulos sob a forma de regime de emprego.
@@ -137,10 +131,6 @@ Art. 9a O ingresso lio Quadro de Pessoal permanente do IPEM/RR dar-se-á mediant
 
 Art. 17A representação judicial do IPEM/RR será promovida pela Procuradoria Geral do Estado.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - BoaVista - Roraima - Brasil - CEP69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 oovHNODt»ot»iMA Mcp 12A)5/0313:41:38
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 **Parágrafo único.** Os créditos apurados pelo IPEM/RR, não quitados, serão inscritos em dívida ativa do Estado.
 
 **Art. 18** Esta Lei entra em vigor na data de sua publicação.
@@ -148,10 +138,6 @@ GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico
 Palácio Senador Hélio Campos - RR, 16 de Maio de 2003.
 
 FRANCISCO FLAMARION PORTELA Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima • Brasil - CEP 69.301-380 Tels.: (095) 623-1663/623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE tOtAIMA Mcp 12/05/0313:41:38 \.tii\*ltmJn At •>.'>
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO I
 
@@ -187,8 +173,6 @@ TOTAL 26 46.926,25
 
 Jf
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do CentroCívico• Centro - Boa Vista - Roraima • Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 OOVHNOD!!,.8?"M Mcp 12/05/03 13:41:38 C itútattJi\* ./«• twí
-
 ANEXÒ1Í OÍIGÁIVOGElAMÁ DÔ INSÍITUTÒ DE PESOS ÉAlEDIDAS M RORAlfoA - tfÊM/RR -L—i l—à- DtòtQR PRESIDENTE \_í\_-i i, 11 / < ASSESSORIA GABINETE JtJRÍÇICA ASèESSOrtlA CONTROLE INTERNO TÉCNICA DIRETORIA DIRETORIA DE QUALIDADE ADMINISTRATIVA E E METROLOGIA FINANCEIRA T ' \ \_r tílvISÂÒOÊ orvíatoôe DIVISÃO DE DIVISÃO oe Divisão de DMSAO OS CONTROLE ORÇAMENTO ARRECADAÇÃO DE QUALIDADE FISCALIZAÇÃO ADMINISTRAÇÃO E FINANÇAS metrologia
 
 "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS" f§
@@ -215,8 +199,6 @@ II - fiscalizar produtos e serviços, na área de sua atuação, tendo em vistaa
 
 III - efetuar a cobrança dos preços decorrentes da prestação de serviços que vier a executar, de acordo com a tabela aprovada ou apropriação de custos diretos e GABINETE DO GOVERNADOR Palácio Senador Hélio Campeã - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Braiil - CEP 69.301 -381 Tels.: (095) Ó23-1ÓÓ3/ 023-1979/ 623-1410 - Fax: (095) 623-2410 oovbnohmmmm Mcp 26/05/03 15:58:11 '
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 indiretos inerentes às atividades de controle metrológico de instrução de medição, nos termos das determinações e orientações emanadas do INMETRO, com base na legislação pertinente;
 
 IV - apurar as faltas cometidas no campo de sua atuação, lavrar os respectivos autos de infração e de aplicação de penalidades, decidindo os procedimentos administrativos correspondentes;
@@ -242,8 +224,6 @@ IV - as transferências feitas pela União, nos termos da delegação;
 V - as subvenções, as doações, os legados;
 
 GABINETE DO GOVERNADOR PalácioSenador HélioCampos - Praça do Centro Cnrico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 , ^ \_ „, „ Tels.: (095) 623-1663/ 623-1979/623-1410- Fax: (095) 623-2410 OOVfgNODOtooAiMA Mcp 26/05/03 15:58:11 CuÜuinAo Ac nvd
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 VI - o resultado da cobrança de juros e de atualização monetária, bem como das aplicações financeiras;
 
@@ -277,8 +257,6 @@ a) Diretoria de Qualidade e Metrologia:
 
 Art. 8a O Poder Executivo enviará à Assembléia Legislativa, Projeto de Lei criando o quadro de pessoal permanente e o plano de cargos e salários do IPEM/RR, no/J prazo de cento eoitenta dias acontar da publicação desta Lei. •^ifb GABINETE DO GOVERNADOR J Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brosil - CEP 69.301 -380 <»"• Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 «ovhmommmm» Mcp 26/05/03 15:58:11 ( viA<,mAo Ac f.\*ní
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Parágrafo único.** Enquanto não for realizado concurso público de que se trata o "caput" deste artigo, a fiscalização e as outras funções deste Instituto serão exercidos por servidores de outros setores da Administração Pública Estadual que serão lotados neste órgão e designados por seu Presidente para o exercício da função.
 
 **Art. 92** O ingresso no Quadro de Pessoal permanente do IPEM/RR dar-se-á mediante concurso público de provase títulossob a forma de regime de emprego.
@@ -298,8 +276,6 @@ Art 15 No caso de dissolução da autarquia, seus bens e direitos passam a integ
 Art 16 O Chefe do Poder Executivo regulamentará a presente Lei, inclusive estabelecendo a organização e competência do IPEM/RR, no prazo 90 (noventa) dias ida data de sua publicação.
 
 GABINETE 00 GOVERNADOR PalácioSenador HélioCampos - Praça do Centro Cívico - Centro - Boo Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVKNO Ot HM Mcp 26/05/03 ,^g., , CulA.tnAtt .£\*r.v«J
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO I
 
@@ -339,8 +315,6 @@ GABINETE OO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico
 
 i í
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N.° 390 DE 14 DE AGOSTO DE 2003.
 
 "Dispõe sobre a remuneração e participação nos Conselhos de deliberação coletiva da Administração Direta e Autárquica e Fundacional do Estado de Roraima".
@@ -367,8 +341,6 @@ Art Io Esta Lei fixa a remuneração e a participação nos Conselhos de Deliber
 
 **Parágrafo único.** Não serão consideradas faltas, as ausências legalmente justificadas. GABINETE DO GOVERNADOR <h Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista- Roraima - BrasilJ- CEP 69.301-380 govkkoosrobaima Tels" ,095> o23-,oo3/ 623-1979/ 623-1410- Fax: (095) 623-2410 \_. ••••• wlss-2- 14/08/0312:35:43 CtàJanJo a\* vaeò
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Art. 6o** As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias das Secretarias de Estado ou entidades a que estiverem diretamente vinculados os respectivos Conselhos de deliberação coletiva.
 
 **Art. 7o** A fiscalização quanto à aplicação desta Lei, ficará sob a responsabilidade do Secretário da pasta a qual o Conselho estiver vinculado.
@@ -380,8 +352,6 @@ Art 9o Revogam-se o art. 20, o § 3o do art. 22, e o § 3odo art. 25, todos da L
 Palácio Senador Hélio Campos - RR, 14 de agosto de 2003.
 
 ^T2> FRANCISCO FLAMAIRIQN PORTELA Governado\*1 do Est Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 eoVEWOMBOBAIMA wlss-2- 14/08/0312:35:43 CuidanJo A\* vud
 
 <%
 

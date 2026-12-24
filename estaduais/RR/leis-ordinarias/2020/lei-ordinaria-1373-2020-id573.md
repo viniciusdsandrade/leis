@@ -93,8 +93,6 @@ Palácio Senador Hélio Campos, 2iÀ de janeiro de 2020
 
 Governador do Estado de Roraima
 
-Praça do Centro Cívico s/n' - CEP: 69.30 1-380 -Boa Vista-RR -- Brasil E-mail.:gabinete@gabgov.rr.gov.br cone/Fax:(95)21217930/21217932
-
 ESTADODE RORAIMA Amazõnia: Patrimóniodos Brasileiros"
 
 ANEXOI
@@ -103,17 +101,11 @@ QUANTITATIVO DOS CARGOS EM COMISSÃO DA FEMARH/RR
 
 Espccinlcação do Cargo í'l BB a n +; rl n rl o Símbolo Presidente l Subsídio-l Diretor 5 Subsídio-l.l Chefe do Controle Interno l CAS-l Assessor Especial de Controle Interno 2 CAA-l Pregoeiro l CAS-ll Assessor Especial Técnico 10 CAS-ll Chefe de Núcleo 2 CAS-ll Membros de Núcleo 3 CAA-l Autoridade julgadora 3 CAA-l Chefe de Gabinete l CAA-l Chefe Centro de Infomlática l CAA-ll Chefe de Setor 5 CA-lV Chefe de Divisão 18 CAA-ll Mlembros da CPL 2 CAA-lll Assessor Técnico 3 CA-l Secretária de Gabinete CA-ll Secretária de Diretor 5 CA-lll Secretária de Divisão 18 CA-lV TOTAL 82
 
-Praça do Centro Cívico s/n' - CEP: 69.30 1-380 -Boa Vista-RR Brasil E-mail.:gabinete@gabgov.rr.gov.br Fine/Fax:(95) 21217930/21217932
-
-ESTADO DE RORAIMA Amazõnia; Património dos Brasileiros
-
 ## ANEXO ll
 
 QUADRODE REMUNERAÇÃO DOSCARGOS EM COMISSÃODE DIREÇÃO, ASSESSORAMENTO E CHEFIA DA FEMARH/RR - SÍMBOLO
 
 Símbolo Denominação Total Subsídio-l Cargo de Natureza Especial R$ 23.175,00 Subsídio-ll Cargo de Direção e Assessoramento R$ 16.222,00 CAS-l Cargo de Assessoramento Superior R$ 8.000,00 CAS-ll Cargo de Assessoramento Superior R$ 4.180,25 CAA-l Cargo de Apoio e Assessoramento R$ 3.255,65 CAA-ll Cargo de Apoio e Assessoramento R$ 2.864,98 CAA-lll Cargo de Apoio e Assessoramento R$ 2.344,06 CA-l Cargo de Apoio R$ 1.953,40 CA-ll Cargo de Apoio R$ 1.500,00 CA-lll Cargode Apoio R$ 1.200,00 CA-lV Cargo de Apoio R$ 1.100,00
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR - Brasil E-mail. :gabinete@gabgov.rr.gov.br Fone/Fax:(95)21217930/ 21217932
 
 ESTADO DE RORAIMA "Amazõnia: Património das Brasileiros"
 
@@ -131,8 +123,6 @@ Chefe do Controle Interno:
 
 Assessorar diretamente o Presidente por meio de Pareceres nas áreas de controle, risco, transparência e integridade da gestão; prestar orientação técnica aos diretores, aos gestores ern conselhos e con-titês;acompanhar os trabalhos das diretorias da Femarh com vistas a subsidiar h elaboração da prestação de contas anual do gestor; prestar orientação técnica na
 
-Praça do Centro Cívico s/n' - CEP: 69.30 1-380-Boa Vista-RR -- Brasil E-mail. :gabinete@gabgov.rr.gov.br Pane/Fax:(95)21217930/ 21217932
-
 ESTADODE RORAIMA Amazõnia: Patrimóniodos Brasileiros
 
 revisão de norlllas internas e de manuais; realizar avaliação dos processos de licenciamento ambiental quando solicitado; e atender outras demandas provenientes dos órgãos de controle interno e extemo.
@@ -148,8 +138,6 @@ Assessor Técnico: Assessorar e assistir o Presidente,Chefe de Gabinete, Chefe d
 de competência; elaborar relatórios abetosàs suas áreas de atuação; exercer outras atividades que lhes forem conferidas ou delegadas.
 
 Chefe de Núcleo: Planear, coordenar, autorizar, acompanhar, natureza ambiental no âmbito da FEMARH.
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR Brasil E-mail. :gabinete@gabgov.rr.gov.br Fone/Fax:(95)21217930/21217932
 
 ESTADO DE RORAIMA "Amazõnia: Patrímânio dos Brasileiras
 
@@ -173,8 +161,6 @@ Secretaria de Gabinete: Assessorar a Chefe de Gabinete em assuntos de suas respe
 
 Pal:leio Senatlor Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR Brasil E-mail. :gabinete@gabgov.rr.gov.br Pane/Fax:(95)2 1217930/21217932
 
-ESTADO DE RORAIMA "Amazõnia: Património dos Brasileiros':
-
 Secretaria de Diretor: Marcar reuniões, receber e orientar pessoas, organizar e controlar a agenda da respectiva cheHla; agendar viagens e reservar passagens e hotéis; transmitir, acompanhar e orientar o cumprimento das instruções enganadasda chefia imediata; executar serviços de digitação e reprodução de documentos; receber e transmitir mensagens; fazer e receber ligações telefónicas; organizar e manter o arquivo de mensagens recebidas e transmitidas; manter controle de material de expediente, elaborando os pedidos necessários para suprir necessidades; exercer outras atividades que lhes forem conferidas ou delegadas.
 
 Seca'etária de Divisão:
@@ -192,8 +178,6 @@ pelas unidades em que estiverem lotados; receber, transmitir, controlar e regist
 Cargo de Apoio ll: Assistir às chefias imediatas ein assui-ttosde natureza técnico-administrativa e exercer
 
 outrasatividades que lhes forem conferidas ou delegadas.
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR Brasil E-mail.:gabinete@gabgov.rr.gov.br Fome/Fax:(95)2 1217930/ 21217932
 
 0 aJ 'u
 

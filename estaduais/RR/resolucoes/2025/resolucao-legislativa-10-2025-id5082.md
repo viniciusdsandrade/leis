@@ -30,5 +30,3 @@ Art. 8' Compete ao Superintendente-Geral autorizar o pagamento das despesas prev
 Art. 2' Esta resolução entra em vigor na data de sua publicação
 
 Palácio Antânio Martins, 30 de setembro cle 2025
-
-Praça do Centro Cívico N9 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-:3623 CEP: 69.300-000 - Boa Vista - Roraíma - Brasil - ALE-RR na internet: }8(38(w:a!:rE:gQv::br

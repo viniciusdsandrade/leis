@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, quo esta • LEI foi PU,~licada no f?E, . .' ~iti : i ... b~ ,. R N"Sl"r;t~;~JiC1~ ~~ -~ Gerência EX.'-., (. llUV3 de Registro da Atos e
+LEI Nº 9.871, DE 14 DE AGOSTO DE 2012.
 
-• \~J' \_.. . '. . . ' • 0' 0 Legislaçào d a Ca sa Civil do Governador
-
-LEI N° 9.871 , DE 14 DE AGOSTO DE 2012 AUTORIA: TRIBUNAL DE CONTAS DO ESTADO
+AUTORIA: TRIBUNAL DE CONTAS DO ESTADO
 
 Corrige redação dos dispositivos da Lei na 9.705/2012, altera e acrescenta artigos da Lei na 8.290/07 e dá outras Pl·ovidências.
 

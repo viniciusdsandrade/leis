@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 r-^ ~~^m-a
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 LEI N° 436 DE 24 DE MAIO DE 2004
 
 "Dispõe sobre a criação de Pólo Agroindustríal de Bananal, nos municípios de Caroebe e Rorainópolis, e dá outras providências".
@@ -41,10 +39,6 @@ Art. Io Fica instituído o Pólo Agroindustríal de Bananal na microrregião pro
 
 **Art. 5o** O ITERAIMA localizará a área necessária ao projeto, bem como, o seu loteamento em glebas para assentamento dos produtores rurais.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 oovamoiKMMAiMA Tek-: I095)623-1663/ 623-1979/623-1410- Fax: (095) 623-2410 \_, y Coragrm de mudar Lebb 2 -24/05/04 16:05:29
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 **Art. 6°** Os recursos financeiros necessários ao desenvolvimento dos projetos serão incluídos nos orçamentos anuais, até sua total instalação.
 
 **Art. 7o** O Poder Executivo regulamentará a presente Lei até 90 (noventa) dias após a sua publicação.
@@ -56,5 +50,3 @@ Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista
 Palácio Senador Hélio Campos - RR, 24 de Maio de 2004.
 
 FRANCISCO FLAMARION (PORTELA Governador ao Estado de Roraima
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 governoumnuuma Teb-: I095)623-1663/ 623-1979/623-1410 - Fax: (095)623-2410 Lebb2 -24/05/04 16:05:29

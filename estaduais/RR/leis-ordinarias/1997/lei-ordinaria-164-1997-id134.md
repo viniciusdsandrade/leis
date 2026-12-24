@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GABINETE DO GOVERNADOR
-
 LEIN0 164 de ia de Março de 1997.
 
 "Dispõe sobre a denominação da Rodovia Estadual, RR-170, e dá outras providências".

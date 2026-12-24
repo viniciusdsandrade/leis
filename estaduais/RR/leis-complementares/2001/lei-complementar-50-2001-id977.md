@@ -37,11 +37,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa apr
 
 III - receber percentagens ou custas processuais em razão de suas atribuições, ressalvadas os honorários de sucumbência, de acordo com a legislação vigente."
 
-GABINETE DO GOVERNADOR Palácio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 RORAIMA Pal: 055) 23-1603 623-0-97 823- C10 - Fax: (095) 623-2410 XOVERNIC RARTICIATIMO
-
 Idr 20/05/02 16:06:30
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 "Art. 59.
 
@@ -61,11 +57,7 @@ FRANCISCO FLAMARION PORTELA
 
 Governador do Estado de Roraima
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
 Idrv 20/05/02 16:06:30
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO V
 
@@ -80,8 +72,6 @@ GABINETE DO GOVERNADOR RORAIMA Palácio Senador Hélio Campos - Praça do Centro
 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 OVERNO MARTICRATMS
 
 Idr 20/05/02 16:06:30
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 LEI COMPLEMENTAR N° 050 de 28 de Dezembro de 2001.
 
@@ -113,8 +103,6 @@ i\*i\* GABINETE DO GOVERNADOR
 
 Pels: 085 62-63 62 1970 623- 40- Fax 0C5) 6 Centro - Boa Vista - Roraima - Brasil CEP 69.301-380 GOVERNO DE RORAIMA O fitiro é aque
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 "Art. 68. O Subdefensor Público-Geral e o Corregedor-Geral da Defensoria Pública têm status de Secretário Adjunto, com prerrogativas e subsídio equivalentes."
 
 **Art. 2°** As despesas decorrentes da aplicação da presente Lei Complementar correrão por conta da dotação orçamentária do Poder Executivo Estadual.
@@ -129,8 +117,6 @@ NEUDO RIBEIRO CAMPOS Governador do Estado de Roraima
 
 GABINETE DO GOVERNADOR iiii Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels: (095) 623-1663/ 623-1979/623-1410-Fax: (095) 623-2410 DE RORAIMA O Feterra 6 aqui
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO V
 
 | CATEGORIA | SUBSIDIO |
@@ -140,5 +126,3 @@ GABINETE DO GOVERNADOR iiii Palácio Senador Hélio Campos - Praça do Centro C�
 | Defensor Público de 2" Categoria | 2.500,00 |
 
 GABINETE DO GOVERNADOR iiii
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds O futuro 6 aqui

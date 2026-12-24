@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos tins, qué está LE to publicada no DOE, nesta Date 15/5102
-
-Sa
-
-Gerência Executiva de Registro de Atos e
-
-ESTADO DA PARAÍBA Legislação de Casa Civil do Governador
-
-LEI N° 8.221 , DE 14 DE MAIO DE 2007
+LEI Nº 8.221, DE 14 DE MAIO DE 2007.
 
 Altera a redação do § 3° do Art. 8°, da Lei n° 8.136, de 26 de dezembro de 2006, e dá outras providências.
 

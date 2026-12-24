@@ -38,10 +38,6 @@ Palácio Antônio Martins, 28 de março de 2005.
 
 Deputado MECIASTUTJESUS Presidente
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 621-4000 -Telefax: (95) 623-0033 / 623-9409 CEP: 69301-380 - Boa Vista - Roraima • Brasil - ALE-RR na Internet: www.al.rr.gov.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 491, DE 28 DE MARÇO DE 2005
 
 QUADRO DE CARGOS COMISSIONADOS DE NATUREZA ESPECIAL DO TRANSPORTE AÉREO

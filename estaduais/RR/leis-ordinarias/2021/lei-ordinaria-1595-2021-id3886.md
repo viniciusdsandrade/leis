@@ -71,8 +71,6 @@ Xlll indenização para o pagamento de defesa técnica.
 
 **Art. 35-A.** A indenização de pagamento de defesa técnica destina-se ao ressarcimentodas despesasdos integrantesda Polícia Militar, Corpo de Bombeiros Militar, Polícia Civil, Departamento do Sistema Penitenciário e DepartamentoEstadualde Trânsito que, em decorrênciada prática de atou funcionais, venham a ocupar o polo passivo em sindicâncias, processos administrativos disciplinares, ações criminais ou qualquer outro feito de nãttirezadisciplinar ou penal, bem como soam indicadosem inquérito civil QU criminal.
 
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. cone (95) 4009-5500/5501 ALE-RR na intemet: bEi2s//al.rr.leg: br/.
-
 0 Poderdo PUVQ
 
 Art. 5' Ficam criados, na estrutura da Polícia Militar, Corpo de Bombeiros Militar, Polícia Civil, Secretaria de Estado da Justiça e Cidadania e do Departamento Estadual de Trânsito, o Núcleo Jurídico do ContenciosoAdministrativo e Criminal.

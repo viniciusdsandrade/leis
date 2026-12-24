@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico , para os devidos fins. que esta
+LEI Nº 8.878, DE 25 DE AGOSTO DE 2009.
 
-LEI foi pubiicad:-~ no DOE, neste Data ~ fJJJ.li.wj~E.i ~ " -- (44º\..~....sa-~.~J;...o.. ..;....\_\_\_
-
-\*. e.;erência Executiva de Registro de Atos e Le<Niacão da Casa C1vil do Governacler
-
-• '
-
-LEI N° 8. 878 , DE 25 DE AGOSTO DE 2009. AUTORIA: DEPUTADO ASSIS QIDNTANS
+AUTORIA: DEPUTADO ASSIS QIDNTANS
 
 Concede o Título de Cidadão Paraibano ao Governador Eduardo Henrique Accioly Campos.
 

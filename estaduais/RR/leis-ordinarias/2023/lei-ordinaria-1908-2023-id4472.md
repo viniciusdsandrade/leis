@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 . "
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.908, DE 27 DE DEZEMBRO DE 2023.
 
 Alteras noite lado Dopadadee dezembro stadia 2016, de cria, Transite extingue di Roraima outras DETRAR taxas DE outras providências
@@ -61,8 +57,6 @@ XI - estadia no pátio do DETRAN/RR para veículos de médio porte;
 
 XII - estadia no pátio do DETRAN/RR para veículos utilitários e peruas;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12417365&infra\_siste... 1/15
-
 XIII - estadia no pátio do DETRAN/RR para veículos pesados;
 
 XIV - credenciamento anual de diretor de C.F.C;
@@ -101,8 +95,6 @@ XVIII- emissão de nada consta de CNH.
 
 **Art. 7º** Fica criada a Taxa de Cadastro ou Renovação de Cadastro Anual de demais empresas de segmentos não elencados na tabela constante do anexo único desta lei.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12417365&infra\_siste... 2/15
-
 **§ 1°** A Taxa de Cadastro ou Renovação de Cadastro Anual de demais empresas de segmentos não elencados na tabela constante do anexo único desta lei é cobrada em razão da utilização do serviço de cadastro ou renovação de cadastro anual de demais empresas de segmentos não elencados na tabela constante do anexo único desta lei no banco de dados do DETRAN/RR.
 
 **§ 2°** O contribuinte da Taxa de Cadastro ou Renovação de Cadastro Anual de demais empresas de segmentos não elencados na tabela constante do anexo único desta lei é o usuário dos serviços do DETRAN/RR que solicitar a prestação do serviço.
@@ -138,8 +130,6 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 **§ 1°** A Taxa de Agendamento Emergencial de Exame de Direção Veicular de 2 e/ou 4 rodas é cobrada em razão da utilização do serviço de solicitação do agendamento emergencial para a realização do exame de direção veicular de 2 e/ou 4 rodas no DETRAN/RR.
 
 **§ 2°** O contribuinte da Taxa de Agendamento Emergencial de Exame de Direção Veicular de 2 e/ou 4 rodas é o usuário dos serviços do DETRAN/RR que solicitar a prestação do serviço.
-
-http://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12417365&infra\_siste... 3/15
 
 **§ 3°** A taxa a que se refere o caput deste artigo tem por base de cálculo o custo efetivo do serviço e será cobrada de acordo com a alíquota constante no anexo único desta Lei.
 
@@ -177,7 +167,7 @@ http://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_ori
 
 **Art. 16.** Fica criada a Taxa de Cópia de Processo de Suspensão e/ou Cassação de CNH.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_ web&acao\_origem=arvore\_visualizar&id\_documento=12417365&infra\_siste... 4/15
+web&acao\_origem=arvore\_visualizar&id\_documento=12417365&infra\_siste... 4/15
 
 **§ 1º** A Taxa de Cópia de Processo de Suspensão e/ou Cassação de CNH é cobrada em razão da utilização do serviço de impressão, valor mensurado por página impressa/digitalizada, quando da solicitação de cópia de processo de suspensão e/ou cassação de CNH no DETRAN/RR.
 
@@ -215,8 +205,6 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_ web&acao\_o
 
 **§ 2°** 0 contribuinte da Taxa de Desmarcação de Exame Teórico-Técnico e/ou de Direção Veicular é o usuário do serviço do DETRAN/RR que solicitar a prestação do serviço.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12417365&infra\_siste... 5/15
-
 **§ 3º** A taxa a que se refere o caput deste artigo tem por base de cálculo o custo efetivo do serviço e será cobrada de acordo com a alíquota constante no anexo único desta Lei.
 
 **Art. 21.** Fica criada a Taxa de Retorno de Categoria Rebaixada.
@@ -253,8 +241,6 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 
 **Art. 25.** Fica criada a Taxa de Utilização do Pátio de Exame de Direção Veicular.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12417365&infra\_siste... 6/15
-
 **§ 1º** A Taxa de Utilização do Pátio de Exame de Direção Veicular é cobrada em razão da utilização do serviço de utilização, por hora, do pátio de exame de direção veicular do DETRAN/RR, para o treinamento e aprendizageni de direção veicular pelos CFC credenciados no DETRAN/RR.
 
 aprendizagem de direção veicular toda Taca dor hora cedida ao seria do serviço do Detra arou ela C, por hora cedida, é o usuário do serviço do DETRAN/RR que solicitar
@@ -289,8 +275,6 @@ II - para a avaliação de direção veicular para CNH categoria B.
 
 **§ 5°** A taxa a que se refere o caput deste artigo tem por base de cálculo o custo efetivo do serviço e será cobrada de acordo com a alíquota constante no anexo único desta Lei.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12417365&infra\_siste... 7/15
-
 **Art. 28.** Fica criada a Taxa de Deslocamento de Viatura para Balizamento de Via com Fornecimento de Material.
 
 § 1ºA Taxa de Deslocamento de Viatura para Balizamento de Via com Fornecimento de Material é cobrada, por quilômetro rodado, em razão da utilização do serviço de solicitação de balizamento de via com a necessidade de deslocamento de equipe de Agentes de Trânsito com o uso da viatura e com fornecimento de material de sinalização do DETRAN/RR.
@@ -322,8 +306,6 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 **Art. 31.** Fica criada a Taxa de Acionamento de Guincho para Recolhimento/Remoção de veículos com peso bruto total superior a 3.500 kg (de 1 a 60 km de distância da base do guincho - por veículo).
 
 **§ 1°** A Taxa de Acionamento de Guincho para Recolhimento/Remoção de veículos com peso bruto total superior a 3.500 kg é cobrada quando da solicitação ao DETRAN/RR do deslocamento do guincho para
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12417365&infra\_siste... 8/15
 
 recolhimento/remoção de veículos com peso bruto total superior a 3.500 kg, por veículo, a uma distância máxima de 60 km da base operacional do guincho.
 
@@ -357,7 +339,7 @@ recolhimento/remoção de veículos com peso bruto total superior a 3.500 kg, po
 
 **§ 3°** A taxa a que se refere o caput deste artigo tem por base de cálculo o custo efetivo do serviço e será cobrada de acordo com a alíquota constante no anexo único desta Lei.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12417365&infra siste... 9/15
+siste... 9/15
 
 **Art. 35.** Fica criada a Taxa de Diária para veículos recolhidos/removidos com peso bruto total até 3.500 kg.
 
@@ -392,8 +374,6 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 **§ 3°** A taxa a que se refere o caput deste artigo tem por base de cálculo o custo efetivo do serviço e será cobrada de acordo com a alíquota constante no anexo único desta Lei.
 
 **Art. 39.** Fica criada a Taxa de Requerimento e Vistoria para reclassificação de monta de veículo sinistrado categoria veículos com peso bruto total superior a 3.500 kg.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12417365&infra\_sist... 10/15
 
 **§ 1º** A Taxa de Requerimento e vistoria para reclassificação de monta de veículo sinistrado com peso bruto total superior a 3.500 kg é cobrada por categoria de veículo, em razão da utilização do serviço de análise de veículo sinistrado para a reclassificação de monta a ser realizada por vistoriador do DETRAN/RR.
 
@@ -441,7 +421,7 @@ TAXA DE SEGURANÇA PÚBLICA
 | 3.1.5. | Baixa de restrição tributária com emissão de CRV | 131,03 |
 | 3.1.6. | Baixa definitiva de registro de veículo | 131,03 |
 | 3.1.7. | Cancelamento de gravame após 30 (trinta) dias | 160,16 |
-|  | https://sei.rr.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=12417365&infra_sist... | 11/15 |
+|  | | 11/15 |
 
 | 27/12/2023, 13:26 | SEI/GRR - 11236329 - Lei Ordinária |  |  |
 |---|---|---|---|
@@ -506,7 +486,7 @@ TAXA DE SEGURANÇA PÚBLICA
 | 3.2.5. | Reabilitação nas categorias AB | Abertura de processo RENACH 46,04 |  |
 |  |  | Exame teórico técnico | 66,82 |
 |  |  | Exame de direção veicular B | 130,47 |
-|  | https://sei.rr.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id documento=12417365&infra sist... |  | 12/15 |
+|  | documento=12417365&infra sist... |  | 12/15 |
 
 | 27/12/2023, 13:26 | SEI/GRR - 11236329 - Lei Ordinária |  |  |
 |---|---|---|---|
@@ -573,8 +553,6 @@ TAXA DE SEGURANÇA PÚBLICA
 |  | Cadastro e renovação de cadastro anual de Centro de Formação de condutores- |  |  |
 | 3.3.3. CFC |  | 833,86 |  |
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12417365&infra\_sist... 13/15
-
 | 27/12/2023, 13:26 | SEI/GRR - 11236329 - Lei Ordinária |  |
 |---|---|---|
 | 3.3.4. | Cadastro e renovação de cadastro anual de clínica/filial | 1467,58 |
@@ -640,7 +618,7 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 |  | Requerimento e vistoria para reclassificação de monta de veículo sinistrado |  |
 |  | 3.4.21. categoria veículos com peso bruto total até 3.500 kg | 152,67 |
 |  | 3.4.22. Requerimento e vistoria para reclassificação de monta de veículo sinistrado | 222,28 |
-|  | https://sei.rr.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id documento=12417365&infra sist... | 14/15 |
+|  | documento=12417365&infra sist... | 14/15 |
 
 | 27/12/2023, 13:26 | SEI/GRR - 11236329 - Lei Ordinária |  |
 |---|---|---|
@@ -658,10 +636,4 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 | sei! | Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em |  |
 | assinatura | 27/12/2023, às 12:43, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019. |  |
 
-eletränica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.ur.gov.br/autenticar informando o código verificador 11167704 e o código CRC AF59F191.
-
-19301.007761/2023.21 11236329v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12417365&infra sist... 15/15
+eletränica sist... 15/15

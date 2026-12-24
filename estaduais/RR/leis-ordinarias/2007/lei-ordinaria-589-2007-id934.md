@@ -29,8 +29,6 @@ CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETTVO CÓDIGO CARGO QUANT. VENCINIENTO
 
 Art. 2' O Anexo I' de outubro de 1996, e alterações posteriores, passa a vago:
 
-Palácio Senador HélioCampos Praça do Centro Cívico s/n' . CEP: 69.301-380 Boa Vista-RR Brasa MRaiM PABX: 0"(95) 3623-1410 ' Fax: 0"(95) 3623-2344/3623-9945
-
 \
 
 @
@@ -49,10 +47,6 @@ Art. 4' O Anexo IV da Lei Estadualn' 153/96, de I' de outubro de 1996, passa a v
 
 N REIS Dl= VENClhtENTn T CARGO 11 111 [\ \' MP/NS l } 4CÜ18t) : 64(1 14 3 822.1S +01326 \lF/NhT-l 733 40 182Ç){)7 1 9] 1 07 2 006.62 2.1D6 9S \l P/NM 2 1502 28 l S7739 L.656.26 739.D7 1 826 02 MP/NB- 9244B 97Ç) 7o C)1924 070.20 [ 12371 \lP/NB 2 69113b 728a3 764.43 T
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' . CEP: 69.301-380 Boa Vista-RR - Brasa MI IM PABX: O"(95) 3623-1410 ' Fax: O"(95) 3623-2344/3623-9945
-
-Amazõnia: Património dos Brasileiros
-
 Art. 5' O Anexo V da Lei Estadualn' 153/96,de I' de outubro de 1996, passa a vigorar com a seguinte redação:
 
 CARGOS COMISSIONADOSDE DmEÇÃO, ClIEFIA E ASSESSORAMENTOE ASSISTENCIA COMIGO CARGO QLANT. VENClbIENTO SUB INICIAL, I'oTAI . MP/DAS l DIRETOR GERAL . l 6.355.8o 6 35S 80 MP/DAS 2 DI NETO R DE DEPARTAMENTO 4 5.778 oo 23112[)o MP/DAS 3 ASSESSOR JURÍDICO 23 5.43 1.32 124.92o36 MP/DAS 4 ASSESSOR DE CONTROLE INTERNO l 4.622.4{) 4 622 4o MP/DAS-4 ASSESSOR CONA'ABll . 2 4 622 4o q 244 8o MP/DAS 5 ASSESSOR DE COMUNICAÇÃO SOC]AI l 3 81348 3.813.48 MP/CCA-l CI IEFE DE GABINETE DO PROCURADOR-GERAL DE 4.044.60 4.044,60
@@ -65,10 +59,6 @@ TABELA DE VENCIMENTO INICIAL DOS CARGOS DE PROVIMENTO EFETIVO
 
 à contade dotação necessária suplementação orçamentária no exercício de 2007
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' CEP: 69.301-380 . Boa Vista-RR Brasil MRaiM PABX: 0"(95) 3623-1410 ' Fax: 0"(95) 3623-2344/3623-9945
-
-'Amazõnia: Património dos Brasileiros
-
 Art. 8' Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de l de janeiro de 2007
 
 Art. 9' Revogam-se as disposições em contrário
@@ -76,5 +66,3 @@ Art. 9' Revogam-se as disposições em contrário
 Palácio Senad ríõ'êãiftPQS/RR, 24 de abril de 2007
 
 OTTOMAR DE SOUSA PIN«O Govemador do Estado de Roi7áma
-
-Palácio Senador HélioCampos Praça do Centro Cívico s/n' . CEP: 69.301-380 . Boa Vista-RR -- Brasil PABX: 0"(95) 3623-141 0 Fax: O"(95) 3623-2344/3623-9945

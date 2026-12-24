@@ -37,8 +37,6 @@ C-I
 
 I - a intersetoralidade no desenvolvimento das ações e as políticas e no atendimento à pessoa com transtorno do espectro autista;
 
-Praça do Centro Cívico sitie - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 H \
 
 II - a participação da comunidade na formulação de políticas públicas voltadas para as pessoas com transtorno do espectro autista e o controle social da sua implantação, acompanhamento e avaliação;
@@ -64,8 +62,6 @@ II - a proteção contra qualquer forma de abuso e exploração;
 III - o acesso a ações e serviços de saúde, com vistas à atenção integral às suas necessidades de saúde, incluindo:
 
 a) o diagnóstico diferencial até os três anos;
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete ggabgov.mgov.br Fone/Fax: (95) 21217930 / 21217932
 
 b) o atendimento multiprofissional;
 
@@ -97,8 +93,6 @@ d) à previdência social e à assistência social.
 
 **Art. 6°** A viabilização de recursos educacionais, médiações e estratégias para o acesso à rotina escolar, dentre outras medidas, capacitação dos professbres e gestores; Instituição do Plano individual de atendimento educacional especializada.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete (Wgabgov.rr.gov.bk Fone/Fax: (95) 21217930 / 212179312
-
 **Art. 7°** O gestor escolar, ou autoridade competente, que recusar a matrícula de aluno com transtorno do espectro autista, ou qualquer outro tipo de deficiência, será punido com multa de 3 (três) a 20 (vinte) salários-mínimos.
 
 **Parágrafo único.** Em caso de reincidência, apurado por processo administrativo, assegurado o contraditório e a ampla defesa, haverá a perda do cargo.
@@ -108,5 +102,3 @@ Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail
 Palácio Senador Hélio Campos, 30 de me le de 2017.
 
 -SOÉLY CAMPOS Governadora do Estado de R. aima
-
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete ggabgovingov.br Fone/Fax: (95) 21217930/ 212179312

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para 08 devidos fins, Que os In
+LEI Nº 9.800, DE 14 DE JUNHO DE 2012.
 
-LEI foi publicada no DOE, Nooto Doto, ---{-!JÁ .J :J!pJJ. tJ.Á\ < , r :;,-:-~ ...~0.\_\_\_ -,,~.<3 .,,;.0 .....\_ .
-
-.. ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa da Epiléclo Pessoa GarOncia E~ocutiVi;J der f( l!~'JI ~ II ·.' :i ' Leg\slaç50 da Cm~!) Chdl d~~ riO .... ~:'; .;:,..!c..í .:
-
-LEI N° 9.800 , DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADO ARNALDO MONTEIRO
+AUTORIA: DEPUTADO ARNALDO MONTEIRO
 
 Altera, acrescenta parágrafo único e modifica artigos da Lei n° 7.776 de 23 de junho de 2005, que dispõe sobre obrigatoriedade do cardápio em linguagem Braille em hotéis, pousadas, restaurantes e similares.
 

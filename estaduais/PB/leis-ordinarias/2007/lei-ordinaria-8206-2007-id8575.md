@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C•rúfi~o, para os devidos fins, que esla r. EI foi publlca~a no DOE, nestá Data
+LEI Nº 8.206, DE 24 DE ABRIL DE 2007.
 
-ESTADO DA PARAÍBA . ·:~~tà u-so' Gerência Executiva de Regístro de Atos o ASSEMBLÉIA LEGISLATIVA legaslaçlo da Casa Civil do GovemadOt "Casa de Epitãcio Pessoa"
-
-LEI Nn 8. 206 DE 24 DE ABRIL DE 2007-·
+-·
 
 Altera a Medida Provisória no 49, de 13 de fevereiro de 2007, que dispõe sobre a remissão de crédito tributário do ICM c do ICMS, e dá outras providências.
 

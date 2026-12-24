@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1175 DE 27 DE ABRIL DE 2017.
 
 "Altera a Lei n° 880 de 14 de dezembro de 2012."
@@ -36,5 +34,3 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos/RR, 27 de abril de 2017. co ,,,, i c. c,co.- . C/Ck-1,.../J5.- ) C:7 \<, co .7 , SUELY CAMPOS Governadora do Estada de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n2 - CEP: 69.301-380 -Boa Vista-RR — Brasil E-ma ii.:ga bi nete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

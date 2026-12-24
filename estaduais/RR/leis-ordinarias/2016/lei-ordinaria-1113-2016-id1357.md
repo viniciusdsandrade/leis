@@ -45,8 +45,6 @@ Assembléia Legislativo do Estado de Roraima Protocolo e/iib/./iO^
 
 Ç>G^ Q^'
 
-ESTADO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros'
-
 ## ANEXO I
 
 26 SECRETARIA DE ESTADO DA JUSTIÇA E CIDADANIA - SEJUC 26101 SECRETARIA DE ESTADO DA JUSTIÇA E CIDADANIA - SEJUC FONTE: 102 - IMPOSTO DE RENDA RETIDO NAS FONTES SOBRE OS RENDIMENTOS DO TRABALHO - IRRF RS 1,00
@@ -71,13 +69,9 @@ DESPESAS CORRENTES 102 4.291.072,59 4.291.072.59
 
 TOTAL 4.291.072,59 4.291.072,59 -
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinctc («igabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 Assen .Cativo doE - ^orama^, Proto íSLllQJÇs. As\_ ./O &R min
 
 9&^OoL
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO II
 
@@ -98,8 +92,6 @@ CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00)
 1112.04.31 Imposto de Renda Retido nas Fontes sobre os Rendimentos do Trabalho 4.291.072.59
 
 Total 4.291.072,59
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- CEP: 69.301-380-Boa Vista-RR - Brasil E-mail.-.gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 Assembléia Legislativo do Estado de Roraima Protocolo em B>/PQ/£ As fO hs. &Q min
 

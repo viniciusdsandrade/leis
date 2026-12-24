@@ -37,8 +37,6 @@ Art. 4' As prestações vincendas serão atualizadas mensalmente pelo Índice de
 
 Preços ao Consumidor Amplo IPCA/IBGE. acrescidas de juros simples de 0,5% (meio por
 
-Praça do Centro Cívico, n' 202 Centro - cone (9S) 3623 139S Telefax: (95) 3623-3623 CEP: 69.300-000 - Boa Vista Roraima-- Brasil -- ALE-RR na internet:www.alar.gov.br
-
 kE::!:.l==:...[?==:U:.-: -''- ASSEMBLEIA LEGisLATivA i)o ESTADO i)E RoR.ALMA fp)
 
 cento) ao mês, acumulados desde a data de consolidação do montante devido no termo de acordo de parcelamento ou reparcelamento até o mês do pagamento.
@@ -56,5 +54,3 @@ Art. 7' Esta Lei entra em vigor na data de sua publicação
 Art. 8' Revogam-se as disposições em contrário
 
 Palácio Antânio Augusto Marfins, 22 de janeiro de 2019
-
-Praça do Centro Cívico, n' 202 Centro - Fone(95) 3623 1395 - Telefax:(95) 3623-3623 CEP: 69.300-000 - Boa Vista Roraima -- Brasil -- ALE-RR na internet: W.WW:j!!:rrwQV.br

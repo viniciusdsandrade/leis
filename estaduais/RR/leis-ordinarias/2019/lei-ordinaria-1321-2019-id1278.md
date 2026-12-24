@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA ;Amazõnia: Património dos Brasileiros
-
 I.EI N' Laa,LDE ?0 DE JULHO DE 2019
 
 Dispõe sobre afixação de informativo, diretrizes e normas referentesà Lei de Proteção aos Animais e dá outras providências.
@@ -36,5 +34,3 @@ Art. 5' Esta lei entra em vigor na data de sua publicação
 Palácio Senador Hélio Campos, ?n de julho de 2019
 
 Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR Bus E-mail.:gabinete@gabgov.rr.gov.br Fine/Fax:(95) 21217930/21217932

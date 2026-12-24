@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Roraima Assembleia Legislativa
-
 LEI N. 1.519, DE 08 DE OUTUBRO DE 2021 Autorizar o Poder Executivo do Estado de Roraima a fornecer gratuitamente fraldas descartáveis às pessoas com deficiência e idosos. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
 **Art. 1°** Deverão ser distribuídas gratuitamente fraldas descartáveis, para uso contínuo ou temporário, para pessoas com deficiência física, mental ou neurológica, com mobilidade reduzida ou idosas que não possuam condições de adquiri-las, nas condições estabelecidas nesta lei.

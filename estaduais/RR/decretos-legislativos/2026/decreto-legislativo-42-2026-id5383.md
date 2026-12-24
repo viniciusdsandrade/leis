@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 42, de 01 de julho de 2026
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 DECRETO LEGISLATIVO N. 042/2026
 
 Autoriza a destinação de áreas públicas estaduais de interesse social à agricultura familiar, nos termos do art. 27-A da Lei Estadual nº 976, de 14 de julho de 2014.
@@ -34,8 +32,6 @@ Palácio Antônio Augusto Martins, 1º de julho de 2026.
 Assinado de forma digital por JORGE JORGE EVERTON BARRETO EVERTON BARRETO GUIMARAES:53450370510 GUIMARAES:53450370510 Dados: 2026.07.01 19:28:01 -04'00'
 
 Deputado Estadual JORGE EVERTON Presidente em exercício da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 – Centro – CEP 69301-380 – Boa Vista – Roraima – Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
 
 ANEXO ÚNICO 1) Vila Central: 151,8209 hectares;
 

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 A^-^-u
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN°597 DE 30 DE MAIO DE 2007.
 
 "Altera a Lei n° 506, de 28 de outubro de 2005, § to
@@ -44,5 +42,3 @@ Art. 3oEsta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos, 30 de maio de 2007.
 
 JOSE DE ÃNCEftETA JÚNIOR Governador, em exercício, do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax 0\*\*(95) 3623-2344/3623-9945 26/5/200709:38:53

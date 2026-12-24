@@ -37,8 +37,6 @@ Art. 2' Para os fins previstos nesta Lei entende-sepor: [ Reposição Florestal:
 
 [ll Crédito de Compensação Florestal CCF: é o va]or monetário a ser reco]hido correspondente a reposição florestal a ser compensada na implantação e efetiva manutenção do plantio florestal que corresponde ao Crédito de Reposição em volume, podendo ser em tara (m3), lenha (st-estéreo), carvão (mdc-metro de carvão), coníbrme estabelecido no artigo ll desta Lei
 
-Praça do Centro Cívico N' 202 - Bairro Centro - Fode (95) 3623 1395 Telefax: (95) 3623-3623 CEP: 69.300-000 -- Boa Vista -- Roraima -- Brasil -- ALE-RR na internet: w)õoõ(:aLr1:99x:bli
-
 ASSEMBLEIA LE(}iSLATTVA r)(') ESTAR)o DE RoRATMA .4 zc) Pilt 3
 
 IV -- Certificado de Reposição Florestal: título emitido pelo órgão ambiental competente que atesta e vincula para a concessão de crédito de reposição florestal.
@@ -58,8 +56,6 @@ Art. 3' A reposição florestal poderá ser efetuada por qualquer das seguintes 
 Recursos Hídricos - FEMARH, vinculando sua aplicação a projetos ambientais que busquem fomentar plantios florestais que proporcionem a geração de crédito de reposição florestal; 111-- Compra de crédito de reposição de pessoa física ou jurídica credenciada pelo órgão ambiental competente e derivado de prometohomologado nos termos da presente e das normativas federais.
 
 9l' O plantio que trata do capuz e seus incisos poderá ser realizado em área de posse
-
-Praça do Centro Cívico N' 202 - Bairro - Centro - Fone (95) 3623 1395- Telef'm: (95) 3623-3623 CEP: 69.300-000 -- Boa Vista -- Roraima -- Brasil -- ALE-RR na internet: W)3(W:a!:rli:Xgy:b.
 
 ASSEMBLEIA T,EGTSI,ATAVA T)(') ESTADO DE RORATMA
 
@@ -113,8 +109,6 @@ c) oriunda da floresta plantada não vinculada à reposição florestal;
 
 d) oriunda de desbarrançamentos naturais(terras caídas) ou outros eventos naturais devidamente comprovados;
 
-Praça do Centro Cívico N' 202 - Bairro - Centro - Fone (95) 3623 1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 -- Boa Vista -- Roraima -- Brasil -- ALE-RR na internet: w.ww:a!.r!:xQv:br
-
 A.SSl=l\4'131 .ETA Ll!('tTSI .ATAVA T)(') ESTAI')(') T)E RORA[MA \HlitzÕH:l: }'iitiimÕiiiü tlt)s l nisileii'\)s'
 
 e) oriunda de resíduos de supressão vegetal regularizada ou autorizada desde que destinadas ao aproveitamento sustentável não madeireiro, preferencialmente por entidades associativas devidamente licenciadas pelo órgão ambiental competente. $1' A isenção da obrigatoriedade da reposição florestal não desobriga o interessado, seja ele o transportador, o armazenadorou o detentorde matéria-prima, da comprovação, junto à autoridade competente, da origem do recurso florestal utilizado
@@ -132,8 +126,6 @@ Art. 9' O valor unitário do crédito de composição florestal será calculado 
 Art. 10' Todas as operações de Reposição Florestal deverão ser disponibilizadas e atualizadas pelo órgão ambiental competente na rede mundial de computadores com facilidade de acesso sociedade e órgãos de controle devendo entre outras informações conter obrigatoriamente em modo de consulta
 
 l - Os dados do empreendimento com nome do interessado, CPF/CNPJ, localização com mapa de localizaçãoe coordenadasgeográficasgeorreferenciadas da área do empreendimento e da área de emissão do CRP;
-
-Praça do Centro Cívico N' 202 - Bairro - Centro Fine (95) 3623 1395- Teleíãx: (95) 3623-3623 CEP: 69.300-000 -- Boa Vista -- Roraima -- Brasil -- ALE-RR na internet: )yWw:a!:rr.g9v:b.
 
 \ ASSEMBI.EiA LE('iTSI,AVIVA T)(') ESTAR)(:) T)E ROR.AtUrA Piittimõnio tios f3r;isi
 
@@ -156,5 +148,3 @@ Art. 14' Esta Lei entra em vigor na data de sua publicação,revogando-seas disp
 Palácio março de 2019
 
 Deputado Presidente da Assembleia
-
-Praça do Centro Cívico N' 202 - Bairro - Centro - Fine (95) 3623 1395- Telefax: (95) 3623-3623 CEP: 69.300-000 -- Boa Vista -- Roraima -- Brasil -- ALE-RR na intemet: w)õ(W:a!:U:Zey:b!:

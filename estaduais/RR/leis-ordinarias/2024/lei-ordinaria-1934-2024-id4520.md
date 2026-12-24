@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "'Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.934, DE 28 DE FEVEREIRO DE 2024.
 
 Dispõe sobre a alteração da Lei Estadual n. 952, de 22 de janeiro de 2014, que institui o Fundo de Modernização e Aparelhamento do Ministério Público de Contas do Estado de Roraima - FMAMPC/RR e dá outras providências.
@@ -62,7 +60,3 @@ Governador do Estado de Roraima
 sei! Benne de de rama em 2802/2024, as ass natura eletrônica
 
 20:21, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código BasE verticador 11764504 e o código CRC FOCD23BB.
-
-13101.0000293/2024.60 11876315v3

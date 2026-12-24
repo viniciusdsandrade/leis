@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI Ne 1.690, DE 21 DE JUNHO DE 2022
 
 Altera o art. 39 da Lel ne 976, de 14 de julho de 2014, que dispõe sobre a Polkica Fundiária Rural e de Regularização Fundiária Rural do Estado de Roraima e dá outras providências, e o Anexo l da Lei ng 1.252. de 19 de fevereiro de 2018.

@@ -61,8 +61,6 @@ IX- Departamento de Homicídios e de Proteção à Pessoa." (AC)
 
 DATLACasa Civil - datI.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros''
-
 VII- Diretordo Departamento de Administração; (AC)
 
 VIII- Departamento de Narcóticos; (AC)
@@ -110,8 +108,6 @@ III- Núcleo de Saúde e Auxílio Psicossocial da Polícia Civil. (AC)
 **Art. 19-E.** O Departamento de Homicídios e de Proteção à Pessoa, órgão diretamente subordinado ao Delegado-Geral de Polícia Civil, dirigido por Delegado de Polícia Civil de Carreira, responsável por dirigir e coordenar as atividades das Delegacias de Polícia Judfàária Civil do Estado de Roraima subordinadas a esse Departamento, tem em sua estrutura básicaúilém das Delegacias, oNúcleo de Investigação de Pessoas Desaparecidas. "(AC) ^\ i \
 
 Fone/Fax: 0\*\*(95) 21217926/21217930
-
-"Amazônia: Patrimônio dos Brasileiros''
 
 **Art. 7o** O art. 32 da Lei Complementar n° 55,de 2001, passaa vigorar coma seguinte redação:
 
@@ -333,8 +329,6 @@ c) Seção de Interceptação. (AC)
 
 **§4°** VETADO.
 
-"Amazônia: Patrimônio dos Brasileiros''
-
 **Art. 26-B.** Ficam criados, na estrutura da Secretaria de Estado da Segurança Pública, os seguintes cargos: 02 (dois) de Diretor de Departamento (CNES-II), 02 (dois) de Chefe deNúcleo (CDS-I), e 03 de Chefe de
 
 Seção (CDI-Ü). (AC)
@@ -367,8 +361,6 @@ CNETS-II CONSULTOR TÉCNICO II 2 3.827,98 7.655,96 CNES-IV CHEFE DE GABINETE 1 2
 
 Fone/Fax: 0\*\*(95) 21217926/21217930 DATL\Casa Civil - datI.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO II FUNÇÕES GRATIFICADAS
 
 VALOR DA CÓDIGO DENOMINAÇÃO DA FUNÇÃO QTD TOTAL (RS) GRATIFICAÇÃO (R$) FGPC-I PERITO-CHEFE 9 900,00 8.100,00 ESCRIVÃO-CHEFE DE CARTÓRIO DE 700,00 3.500,00 FGPC-II 5 DEPARTAMENTO AGENTE-CHEFE DE INVESTIGAÇÕES DE 700,00 3.500,00 FGPC-III 5 DEPARTAMENTO FGPC-IV ESCRIVÃO-CHEFE DE CARTÓRIO DE DELEGACIA 35 600,00 21.000,00 AGENTE-CHEFE DE INVESTIGAÇÕES DE 600,00 21.000,00 FGPC-V 35 DELEGACIA FGPC-VI AGENTE DE INTELIGÊNCIA 15 600,00 9.000,00 FGPC-VII AGENTE DE GRUPO TÁTICO 15 600,00 9.000,00 FGPC-VIII AGENTE DE CORREGEDORIA 10 600,00 6.000,00 FGPC-IX ESCRIVÃO DE CORREGEDORIA 4 600,00 2.400,00 TOTAL 133 83.500,00
@@ -380,8 +372,6 @@ ANEXO III FUNÇÕES GRATIFICADAS
 CÓDIGO DENOMINAÇÃO DA FUNÇÃO QTDE VALOR DA GRATIFICAÇÃO DA FUNÇÃO (%) DIRETOR DE DEPARTAMENTO DE 20% do valordo subsídiodo Delegado de Polícia Classe FDAS-III 03 POLÍCIA Substituta 15%do valordo subsídio do Delegado de Polícia Classe FDAS-II-R DELEGADO REGIONAL DE POLICIA 04 Substituta
 
 DATLACasaCivil - datl.casacivil.rr@boI.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO IV CARGOS EXTINTOS
 
@@ -399,11 +389,7 @@ Código/Padrão Especificação Atribuições/Escolaridade Atribuições: Realiz
 
 Fone/Fax: 0\*\*(95) 21217926/21217930
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 arquivos, cadastros e instrumentos de controle; digitar documentos e textos diversos para atender às rotinas do seu setor; receber, classificar e expedir documentos e materiais diversos; fazer os registros necessários; preencher formulários padronizados de uso rotineiro; zelar pela ordem e conservação do material e local de trabalho; executar outras atividades correlatas ou que lhe venham a ser atribuídas. Escolaridade: Nível Médio Atribuições: Atender ao públicoem geral, por telefone ou pessoalmente; orientar e informar sobre assuntos de seu setor de trabalho ou encaminhamento ao setor competente; arquivar os documentos diversos do setor; manter atualizados os arquivos, cadastros e instrumentos de controle; digitar documentos e textos Secretária de diversos para atender às rotinas do seu setor; receber, classificar e expedir FAI-I Delegado Geral documentos e materiais diversos; fazer os registros necessários; preencher Adjunto formulários padronizados de uso rotineiro; zelar pela ordem e conservação do material e local de trabalho; executar outras atividades correlatas ou que lhe venham a ser atribuídas. Escolaridade: Nível Médio Atribuições: Atender ao público em geral, por telefone ou pessoalmente; orientar e informar sobre assuntos de seu setor de trabalho ou encaminhamento ao setor competente; arquivar os documentos diversos do setor; manter atualizados os arquivos, cadastros e instrumentos de controle; digitar documentos e textos Secretária de diversos para atender às rotinas do seu setor; receber, classificar e expedir FAI-I Diretor de documentos e materiais diversos; fazer os registros necessários; preencher Departamento formulários padronizados de uso rotineiro; zelar pela ordem e conservação do material e local de trabalho; executar outras atividades correlatas ou que lhe venham a ser atribuídas. ^ Escolaridade: Nível Médio ^ \)
-
-Praça do Centro Cívico s/nc • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
 
 TABELA II ATRIBUIÇÕES DAS FUNÇÕES GRATIFICADAS DA POLÍCIA CIVIL DO ESTADO DE RORAIMA
 

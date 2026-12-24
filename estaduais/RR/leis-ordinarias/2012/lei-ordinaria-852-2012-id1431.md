@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 v-
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 852 DE 14 DE JUNHO DE 2012.
 
 "Dispõe sobre a criação de Cargos em Comissão para atender o funcionamento da Estrutura Organizacional da Casa Militar".
@@ -41,13 +39,9 @@ JOSÉ DE ANCHIETA JÚNIOR Governador do Estado de Roraima
 
 Assembléia Legislativo do Estado de Roraima . Protocoladj \*mJj^lJ^4&-
 
-Praça do Centro Cívico s/nc- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasi £tfQ.
-
 DATL/Casa Civil - datl.casacivii.rr@bol.com.br
 
 \^J.
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 LEI N° 852 DE 14 DE JUNHO DE 2012.
 
@@ -60,7 +54,5 @@ ANEXO II DESCRIÇÃO DOS CARGOS
 1 - Coordenador de Segurança - Coordenar e supervisionar as atividades de segurança, orientando a execução do serviço em sua plenitude, visando a detectar anormalidades ou solucionar eventuais problemas, adotando as providências cabíveis que o caso exigir, envolvendo as instalações, equipamentos, entre outros, visando o cumprimento das normas relativas ao serviço de segurança de autoridades.
 
 2 - Agente de Segurança Operacional - Responsável direto pela segurança pessoal de autoridades, visando garantir de modo mais amplo possível a sua integridade física, através do controle de fluxos de pessoas. - Ter atitude pró-ativa, tomar decisões equilibradas, de modo a minimizar os riscos, visando obter os resultados esperados. Inspecionar locais e itinerários diversos, agir com energia e destemor em situações difíceis, adotando postura preventiva, a fim de evitar, impedir ou minimizar a ocorrência deum fato.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

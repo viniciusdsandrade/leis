@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.156, DE 07 DE ABRIL DE 2025.
 
 Institui o Dia Estadual do Policial Penal e da Policial Penal.
@@ -44,9 +40,5 @@ Palácio Senador Hélio Campos/RR, 07 de abril de 2025.
 Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio sei! 8 Denarium, Governador do Estado de Roraima, em 07/04/2025, às assinatura eletrónica 17:20, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16806573 e o código CRC 6E6B081C.
-
-13101.0000860/2025.69 17033019v5
 
 I oi Ardinário PAGA PAI NATIA CICIANO 17020010 CE121050A4088A000r 20 :an

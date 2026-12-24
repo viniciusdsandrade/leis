@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-G&rtiflco, para os devld08 fins, QUO 8s10
+LEI Nº 9.790, DE 14 DE JUNHO DE 2012.
 
-LEI fül put'"cada no 00 :::- , Na.'. "'~, (.{i.LtJ!.: :;ia(,;( -:::--:-",;\_ &1.0 c., 'o, \_S-o( Gerênda t xo cvt!V13 da Ro{}latItJ da I '.h :-:' 11 Leglsloç..-10 da Ca~8 Civil do Governador
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa de Epitâclo PessoB
-
-LEI N° 9.790, DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADO FREI ANASTÁCIO
+AUTORIA: DEPUTADO FREI ANASTÁCIO
 
 Altera a redação do inciso n do art. 10 da Lei nO 8.294, de 16 de agosto de 2007, e dá outras providências.
 

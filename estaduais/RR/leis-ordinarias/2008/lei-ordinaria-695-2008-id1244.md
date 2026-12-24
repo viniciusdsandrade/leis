@@ -119,8 +119,6 @@ XXXI - participar do zoneamento ecológico eeconômico do Estado de Roraima, (AC
 
 **Art. 9o** O Sistema Deliberativo compreende:
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
-
 I - Conselho de Administração; e (NR)
 
 II - Conselho Fiscal.
@@ -170,8 +168,6 @@ Art, 8o O art. 13 passa a vigorar com as seguintes alterações:
 **Art. 13.0** Conselho Fiscal tem por função: (NR)
 
 I - exercer a fiscalização financeira, patrimonial e contábil do ITERAIMA; (AC)
-
-Praça do Centro Cívico s/n° •CEP:69.301-380 • BoaVista-RR - Brasil
 
 II- eleger, dentre osseus membros, o seu Presidente; (AC)
 
@@ -248,5 +244,3 @@ Art 24. Oquadro de pessoal do ITERAIMA será regido pelo Regime Jurídico dos Se
 Palácio Senador Hélio Campos/RR, 31 de ^zembrode 2008.
 
 JOSÉ DE A ÍCHIETA JÚNIOR Governador <Io Estadp de Roraima
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil

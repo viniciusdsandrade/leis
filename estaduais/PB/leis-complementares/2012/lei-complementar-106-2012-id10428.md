@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10428"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10428/10428_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 106, de 08 de junho de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fing, q'JG fJr.ta
+LEI COMPLEMENTAR Nº 106, DE 08 DE JUNHO DE 2012.
 
-LEI COMPLEMENTAR foi pUbi""'l1i.' '''' DOE,
-
-i rJe" e da casa Civil GO'v'arm1{jor
-
-LE.I COMPLEMENTAR N° 106 ,DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO ARNALDO MONTEIRO
+AUTORIA: DEPUTADO ARNALDO MONTEIRO
 
 Dispõe sobre a criação da Região Metropolitana de Esperança - RME e cria o Conselho de Desenvolvimento da RME, modifica dispositivo da Lei complementar n° 92 de dezembro de 2011 e dá ontras providências.
 

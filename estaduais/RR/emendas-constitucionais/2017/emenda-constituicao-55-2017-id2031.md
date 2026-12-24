@@ -74,5 +74,3 @@ Palácio • ntônir'Mar ns, 21 de junho de 2017.
 Deputado Estad CHAGAS 1° Vice-Presidente da Assem do stado a' • oraima
 
 Deputado Estadual CH 0041,1: • T 3° Vice-Presidente da Assembleia at 41111„ a Estado de Roraima
-
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 – 1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 – Boa Vista – Roraima – Brasil – ALE-RR na intemet: www.al.rr.gov.br

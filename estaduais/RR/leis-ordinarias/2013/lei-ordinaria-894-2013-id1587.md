@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ASBttHIA LffilSLflTfl» i RORflIHft 38-JBH-2813 13:68 606098 1/3
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 894 DE 25 DE JANEIRO DE 2013.
 
 "Dispõe sobre a instalação de câmeras de segurança nas Escolas Públicas do Estado de Roraima."

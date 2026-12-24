@@ -41,8 +41,6 @@ I - a responsabilidade compartilhada entre o Poder Público, os geradores e a so
 
 II - a cooperação interinstitucional entre os órgãos da Uniãq, do Estado e dos Municípios;
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 aovtimooEROBAiMA Tels" ,095> 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 ^T , "™ Cuidando ac «ví? LEBB-2- 15/01/04 17:34:47
-
 r-A s^^Ms\
 
 III - a regularidade, continuidade e universalidade dos sistemas de coleta, transporte, tratamento e disposição final dos resíduos sólidos urbanos;
@@ -104,8 +102,6 @@ VII - incentivar a reutilização e a valorização dos resíduos sólidos, por 
 VIII - promover ações direcionadas à criação de mercados locais e regionais para os materiais recicláveis e reciclados e estimular a implantação de indústrias recicladoras de resíduos sólidos;
 
 IX - incentivar a criação e o desenvolvimento de associações e/ou cooperativas de catadores, classificadores e/ou associações de trabalhadores autônomos que realizam a coleta e a separação de resíduos sólidos reutilizáveis ou recicláveis; drth
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 «~«^. ~ Tels-: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 oovrao dsror/uma LEBj^ 2 ,5/0) /04 ,7.34;47 Cuidando tu\*tocé
 
 ,f\\_-^
 
@@ -169,8 +165,6 @@ I - quanto à origem:
 
 a) resíduos urbanos, classificados em: 1 - domiciliares, originários das atividades residenciais; 2 - comerciais e decorrentes de prestação de serviços, originários das atividades dos diversos estabelecimentos comerciais e de prestadoras de serviços; e
 
-Palácio Senador Hélio Campos - Praça do Centro Ctvico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410 GOVtRNOKRORAiMA ^ ^ ]5/Q]/0A , ^ . ^ Cuidando de txtçi
-
 -\\_.--^^\_^-!
 
 3 - provenientes dos serviços de limpeza pública, varrição, poda, capinação, do sistema de drenagem, da limpeza de vias, logradouros públicos, feiras, mercados, monumentos, praias, etc.
@@ -184,8 +178,6 @@ a) resíduos classe I - perigosos, aqueles que, em função de suas característ
 b) resíduos classe II - não-inertes, aqueles que podem apresentar característica de combustibilidade, biodegrabilidade ou solubilidade, com possibilidade de acarretar riscos à saúde ou ao ambiente, não se enquadrando nas classificações de resíduos classe I - perigosos, ou classe III - inertes; e
 
 c) resíduos classe III - inertes, aqueles que, por suas características intrínsecas, não oferecem riscos à saúde e que não apresentam constituintes solúveis em água em concentrações superiores aos padrões de potabilidade.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil- CEP 69.301 -380 governoUDauuu «OK««A Tels" LEBB <095' 623-1663/ 2 j5/0) 623-1979/ 623-1410- Fax: (095) 623-2410 /Q4 j7.34.47 Cuidando de wmk?
 
 **§ 1°** A determinação das classes dos resíduos, segundo a sua natureza, deverá ser feita conforme as Normas Técnicas da ABNT, as deliberações do CONAMA, do Conselho Estadual do Meio Ambiente, Ciência e Tecnologia - CEMACT, e demais normas federais e estaduais pertinentes;
 
@@ -212,8 +204,6 @@ III - a manutenção de áreas para a operação e armazenamento dos resíduos;
 IV - a apresentação dos resíduos à coleta externa, quando cabível, de acordo com as normas pertinentes e na forma exigida pelas autoridades competentes;
 
 V - o transporte externo, tratamento e disposição final dos resíduos, na forma exigida pelas autoridades competentes.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 \_\_\_\_^.' „„. Tels.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410 aromo dcroraima LEBB. 2- 15/01/04 17:34:47 Cuidando de toei
 
 h\\_-"^-v£-
 
@@ -245,8 +235,6 @@ XI - deposição de resíduos industriais em áreas de elevado potencial agríco
 
 § 2o A acumulação temporária de resíduos sólidos, de qualquer natureza, somente será tolerada caso não ofereça risco sanitário e ambiental e mediante autorização do órgão ambiental competente;
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 oovernoderorama oovhnoderoraima Tels": LEBB\_ (095) 623-'663/ 2\_ 15/01/04 623-1979/623-1410-Fax: (095) 623-2410 17:34:47 Cuidando de coca
-
 \^--^>,
 
 **§ 3°** O período de recorrência de que trata o inciso I deste artigo poderá ser aumentado em até 100 anos, sempre que o órgão ambiental competente dispuser de maiores informações sobre as áreas sujeitas a inundações.
@@ -265,8 +253,6 @@ Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista -
 
 **Art. 17.** As unidades receptoras de resíduos industriais deverão realizar, no recebimento dos resíduos, controle das quantidades e características dos mesmos, de^cordo com a sistemática aprovada pelo órgão ambiental competente.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 «WHnvnnwAH» GOVERNO DE RORAIMA LEQB 2 }5/q,/Q4 , 7.34.47 Cuidando de tttcâ
-
 rr\-^^^JL
 
 Art 18. O órgão de controle ambiental competente poderá exigir , das empresas geradoras e receptoras de resíduos, a contratação de seguro ambiental, quando disponível e na forma a ser disciplinada pelo CEMAT, visando garantir a recuperação das áreas degradadas em função de suas atividades por acidentes, ou pela disposição inadequada de resíduos.
@@ -281,11 +267,7 @@ Art 20. O órgão ambiental estadual divulgará, anualmente, o Inventário Estad
 
 #### CAPÍTULO III DOS PLANOS DE GERENCIAMENTO INTEGRADO DE RESÍDUOS SÓLIDOS - PGIRS
 
-Art 22. O Plano de Gerenciamento Integrado de Resíduos Sólidos - PGIRS, deverá conter a estratégia geral dos responsáveis pela geração, acondicionamento, armazenamento, transporte, recuperação, tratamento e disposição final dos resíduos a fim de preservar a saúde humana e o ambiente, especificar medidas que incentivem a conservação de recuperação de recursos e dar condições para sua destinação adequada. § Io O Plano de Gerenciamento Integrado de Resíduos Sólidos definido no capuí deste artigo, cuja elaboração compete aos responsáveis pela gestão dos resíduos a serem definidos pelo CEMACT, deverá ser submetido previamente à apreciação do órgão
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 GOVERNO DC RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410 LEBB-2-15/01/04 17:34:47 Cuidando de você
-
-ambiental competente, de saúde e da agricultura, no âmbito de suas respectivas competências.
+Art 22. O Plano de Gerenciamento Integrado de Resíduos Sólidos - PGIRS, deverá conter a estratégia geral dos responsáveis pela geração, acondicionamento, armazenamento, transporte, recuperação, tratamento e disposição final dos resíduos a fim de preservar a saúde humana e o ambiente, especificar medidas que incentivem a conservação de recuperação de recursos e dar condições para sua destinação adequada. § Io O Plano de Gerenciamento Integrado de Resíduos Sólidos definido no capuí deste artigo, cuja elaboração compete aos responsáveis pela gestão dos resíduos a serem definidos pelo CEMACT, deverá ser submetido previamente à apreciação do órgão ambiental competente, de saúde e da agricultura, no âmbito de suas respectivas competências.
 
 § 2o Os Planos de Gerenciamento Integrado de Resíduos Sólidos deverão ter horizonte temporal compatível com o período de implantação de seus programas e projetos, devendo ainda ser periodicamente revisados e devidamente compatibilizados com o plano anteriormente vigente.
 
@@ -308,8 +290,6 @@ VII - cronograma de implantação das medidas de ações propostas; e
 VIII - designação do responsável técnico e o Plano de Gerenciamento Integrado de Resíduos Sólidos.
 
 § 4o Em casos especiais, a critério do órgão ambiental competente, poderá ser exigido o Plano de Gerenciamento Integrado de Resíduos Sólidos independentemente do licenciamento ambiental ou para atividades que não estejam sujeitas a esse procedimento.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 OOVKNODERORAUM LEBB % ,5/01/04 , 7.34.47 Cuidando de r-ocâ
 
 rV—^i
 
@@ -336,8 +316,6 @@ Art 25. Deverá ainda o Estado estabelecer formas de incentivos fiscais para aqu
 #### CAPÍTULO V DOS RESÍDUOS SÓLIDOS PERIGOSOS
 
 Art 26. Os resíduos que apresentem risco potencial à saúde pública e ao ambiente, devido a sua periculosidade, deverão receber tratamento diferenciado durante as operações de segregação, acondicionamento, coleta, armazenamento, transporte, tratamento e disposição final.
-
-Palácio Senador HélioCampos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 OOVIRNO DE RORAIMA ^ ^ ^ ,^ /Q4 , 7.3^7 Cuidando de coce
 
 \^jL
 
@@ -367,8 +345,6 @@ Art 30. O transporte de resíduos perigosos deverá ser realizado com estrita ob
 
 § 2o Quando houver movimentação de resíduos perigosos para fora da unidade geradora, os geradores, transportadores e as unidades receptoras de resíduos sólidos
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista- Roraima - Brasil - CEP'69;301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 OOVIRNOURORA.MA ^ ^ ,&/Q] ^ ,7.3^7 Cuklando de toei
-
 "AMAZÔNIA: PATRIMÔNIO DOSBRASILEIROS" perigosos deverão, obrigatoriamente, utilizar o Manifesto de Transporte de resíduos, de acordo com critérios estabelecidos em norma técnica brasileira ou pelo CEMACT.
 
 § 3o Aquele que executar o transporte interestadual de resíduos perigosos deverá verificar, junto aos órgãos de transito do Estado e dos Municípios, as rotas preferenciais por onde a carga deverá passar e informar ao órgão ambiental estadual o roteiro de transporte.
@@ -384,8 +360,6 @@ Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista- 
 § 3o No caso de Produto fabricado em outro Estado da Federação, o comerciante será responsável pelo cumprimento da obrigação prevista no caput deste artigo.
 
 **Art. 33.** Os resíduos radioativos serão gerenciados, coletados e estocados de acordo com as normas estabelecidas pela CNEN, Comissão Nacional de Energia Nuclear e de acordo com a legislação própria.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 oovknowroraima LEBB\_ 2. 15/01/04 17:34:47 Cuidando de coce
 
 #### CAPÍTULO VI DA COLETA E DO TRANSPORTE DOS RESÍDUOS SÓLIDOS
 
@@ -419,8 +393,6 @@ II - treinamento específico para as tarefas executadas, com supervisão permane
 
 II - controle periódico das condições de sua saúde.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 '&\* Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 OOVKNO DtROBUMA ^ ^ ^/Q] ^ ,7.3^7 Cuidando de wcâ
-
 r-Y~--^-^H
 
 Art 38. Os resíduos perigosos, quando coletados pela municipalidade, deverão ser transportados por meio de operações específicas e diferenciadas da coleta dos resíduos urbanos e encaminhados para as unidade de tratamento ou disposição final.
@@ -447,8 +419,6 @@ VII - criar mecanismos que facilitem a comercialização dos recicláveis em tod
 
 VIII - incentivar a formação de consórcios entre Municípios, quando viável, para tratamento, processamento e comercialização dos resíduos recicláveis;
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil- CEP 69.301 -380 ^ Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 oovhkodcrormma LEBB\_l2. /5/0,/04 17:34:47 Cuidando de eocâ
-
 IX - fomentar parcerias das indústrias recicladoras com o Poder Público e a iniciativa privada nos programas de coleta seletiva e no apoio à implementação e desenvolvimento de associações ou cooperativas de catadores.
 
 **Art. 41.** Os municípios deverão apresentar Planos de Gerenciamento Integrado de Resíduos Sólidos Urbanos quando da solicitação de licenciamento para unidades de tratamento e de disposição final de resíduos sólidos, bem como quando da solicitação de financiamento a instituições oficiais de crédito estaduais. § Io Os Planos a que se refere este artigo deverão, preferencialmente, incluir as estratégias de redução de resíduos sólidos na fonte geradora, reutilização e reciclagem por meio de coleta seletiva ou da implementação de projetos de segregação dos recicláveis e o reaproveitamento da fração orgânica, após tratamento, na agricultura, utilizando formas de disposição final, preferencialmente, apenas para os rejeitos desses procedimentos;
@@ -460,8 +430,6 @@ IX - fomentar parcerias das indústrias recicladoras com o Poder Público e a in
 **Art. 43.** Os governos municipais, consideradas as suas particularidades, deverão incentivar e promover, com apoio do Estado, ações que visem a reduzir a poluição difusa por resíduos sólidos na zona rural.
 
 **Art. 44.** As soluções locacionais para implantação das obras do sistema de limpeza urbana, bem como as técnicas e tecnológicas específicas para tratamento e disposição final de resíduos deverão ser definidas, observando-se as normas federais, estaduais e municipais aplicáveis, estando sujeitas ao licenciamento do órgão ambiental competente.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista- Roraima - Brasil -' CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 OOVtRNOKRORAMA LEBB. 2. 15/0^04 17:34:47 Cuidando de você
 
 X^^^JL
 
@@ -501,8 +469,6 @@ na forma estabelecida pelo órgão ambiental competente, podendo prever a destin
 
 Art 55. O importador, o fabricante e o distribuidor de remédios, bem como os prestadores de serviços de saúde, são co-responsáveis pela coleta dos resíduos resultantes dos produtos vencidos ou considerados, por decisão das autoridades competentes, J inadequados ao consumo, na forma do disposto na legislação pertinente. ífT
 
-Palácio Senador HélioCampos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 oovirnodsrora.ma LEBB- 2- 15/01 /04 17:34:47 C uidando de você
-
 hV-^,
 
 **Parágrafo único.** O importador e o fabricante dos produtos descritos neste artigo são responsáveis pelo gerenciamento integrado dos respectivos resíduos.
@@ -529,8 +495,6 @@ III - o atendimento aos padrões de qualidade ambiental e de saúde pública;
 
 ft meio ambiente.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 OOVKNOD.RORA.MA ^ ^ ^ ^ , ^.^ Cuidando ite cocô
-
 **Art. 60.** Cabe aos responsáveis pelos estabelecimentos rurais o gerenciamento dos resíduos por eles gerados, obedecidas as normas federais e estaduais sobre os resíduos de agrotóxicos vencidos, proibidos, apreendidos, classificados como perigosos, bem como suas embalagens.
 
 **Art. 61.** São de responsabilidade do fabricante ou do importador o recolhimento e destinação dos insumos agrícolas ou dos agrotóxicos e afins, de acordo com a tipificação estabelecida na legislação própria, vencidos, proibidos, apreendidos, classificados como perigosos, bem como as suas embalagens.
@@ -546,8 +510,6 @@ Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista -
 **Parágrafo único.** As unidades geradoras de resíduos provenientes de portos, aeroportos, terminais ferroviários, bem como postos de fronteira, deverão elaborar e implementar Plano de Gerenciamento Integrado de Resíduos Sólidos, conforme critérios a serem estabelecidos pelo CEMACT.
 
 **Art. 65.** Os resíduos gerados a bordo de unidades e transporte, provenientes de áreas endêmicas definidas pelas autoridades de saúde pública competentes, os resíduos
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEPfc9.3t)l-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 OOVtRNOOCRORAIMA ^ ,, ,5/0,/04 , 7.34.47 Cuidando de coce
 
 r-\\_^^£-
 
@@ -570,8 +532,6 @@ Art 69. Para efeitos desta Lei, o termo lodo de esgoto inclui o lodo primário, 
 #### CAPÍTULO XIII DOS RESÍDUOS DE CONSTRUÇÃO E DEMOLIÇÃO
 
 Art 71. Consideram-se resíduos sólidos de construção e demolição os provenientes de construções, reformas, reparos e demolições de obras de construção civil, e
-
-Palácio Senador Hélio Campos- Praça do Centro Cívico - Centro - BoaVista - Roraima - Brasil - CEPV,69 r301-380 oovshnomroraima Tels" (095) 623-'663/ 623-1979/ 623-1410- Fax: (095) 623-2410 LEBB- 2- 15/01/04 17:34:47 Cuidando de cttci
 
 os resultantes da preparação e da escavação de terrenos, tais como: tijolos, blocos cerâmicos, concreto em geral, solos, rochas, metais, resinas, colas, tintas, madeiras e compensados, forros, argamassa, gesso, telhas, pavimento asfáltico, vidros, plásticos, tubulações, fiação elétrica, etc, comumente chamados de entulhos de obras, caliça, metralha ou resíduos de construção civil.
 
@@ -603,8 +563,6 @@ b) os provenientes da indústria de informática;
 
 c) as baterias, pilhas e outros acumuladores de energia, bem como os produtos que contenham pilhas e baterias integradas à sua estrutura de forma não-removível;
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 oov.rnoderora.ma LEBB.2\_ !5/01/04 17:34:47 Cuidando de coei
-
 X-^-J-
 
 d) as lâmpadas fluorescentes, de vapor de mercúrio, de sólido e de luz mista;
@@ -633,8 +591,6 @@ III - promover no âmbito de suas atividades e em parceria com os municípios, e
 
 IV - promover campanhas educativas e de conscientização pública sobre as práticas de prevenção à poluição e aos impactos ambientais negativos causados pela disposição inadequada de resíduos, bem como os benefícios da reciclagem e da disposição final adequada;
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 oovernodsRoraima OOVWWO Dt RORAIMA Te,s" ^gg (095) 623-1663/623-1979/623-1410- ^ , 5/Q] ^ }^ ^ Fax: (095)623-2410 Cuidando de coei
-
 r-\\_--~-^i
 
 V - informar aos consumidores sobre o procedimento de retorno dos mesmos, por meio de rotulagem nas próprias embalagens.
@@ -659,8 +615,6 @@ Art 78. O emprego ou a implantação de sistemas de incineração para tratament
 
 **Art. 80.** O co-processamento de resíduos deverá obedecer aos preceitos estabelecidos na Legislação Federal, Estadual, Municipal e regulamentação de autoridade competente.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 \i&>- «wc»»»»».^ Tels" l095' 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 oovírnoi» Roraima LEBB. 2. 15/01/04 17:34:47 Cuidando de coei
-
 Art 81. As instalações que realizam atividades de co-processamento deverão dispor de áreas adequadas para recepção, armazenamento temporário e manipulação segura dos resíduos.
 
 **Parágrafo único.** As instalações mencionadas no "caput" deste artigo são consideradas unidades receptoras de resíduos, e, como tal, sujeitas a licenciamento pelas autoridades ambientais competentes.
@@ -681,11 +635,7 @@ Art 81. As instalações que realizam atividades de co-processamento deverão di
 
 **Art. 86.** Após o encerramento da operação de um aterro, o respectivo operador permanecerá responsável por sua conservação, acompanhamento e controle de sua manutenção, bem como monitoramento ambiental.
 
-**Parágrafo único.** O operador notificará as autoridades competentes de quaisquer efeitos negativos significativos sobre o ambiente ou fatos relevantes revelados pelas operações de controle e monitoramento e submeter-se-á à decisão dessas autoridades
-
-Palácio Senador HélioCampos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69".3Ó1 -380 oovhnobirorawia OOVMNO Di RORAIMA Tels.: ^^ (095) 623-1663/623-1979/623-1410 ^ }5/Q) ^ f7.3^7 - Fax: (095)623-2410 Cuidando de coei
-
-quanto à natureza das medidas corretivas a serem tomadas e ao respectivo cronograma de implementação.
+**Parágrafo único.** O operador notificará as autoridades competentes de quaisquer efeitos negativos significativos sobre o ambiente ou fatos relevantes revelados pelas operações de controle e monitoramento e submeter-se-á à decisão dessas autoridades quanto à natureza das medidas corretivas a serem tomadas e ao respectivo cronograma de implementação.
 
 CAPITULO IV DA RECICLAGEM
 
@@ -711,8 +661,6 @@ IV - os custos do processo de reciclagem não sejam desproporcionais em compara�
 
 **Art. 89.** A gestão dos resíduos sólidos é responsabilidade de toda a sociedade deverá ter como meta prioritária a sua não-geração, devendo o sistema de gerenciamento integrado destes resíduos buscar sua minimização, reutilização, reciclagem, tratamento ou disposição final adequada.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 «™™,„„«»«•,..«. Tels-: I095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 GOVERNO DE RORA.MA LEBB. 2. ,5/0,/04 , 7.34.47 Cuidando de coei
-
 A\_^\_/
 
 **Art. 90.** As empresas instaladas ou que venham a se instalar no Estado são responsáveis pelo acondicionamento, armazenamento, coleta, transporte, transferência, tratamento e disposição final de seus resíduos sólidos, respondendo pelos danos que estes causem ao ambiente. § Io A responsabilidade do gerador não exime a do transportador e a do receptor do resíduo, pelos incidentes que causem degradação ambiental, ocorridos, respectivamente, durante o transporte ou em suas instalações.
@@ -734,8 +682,6 @@ Art 91. O gerador poderá encaminhar seu resíduo às unidades receptoras, desde
 **Parágrafo único.** O gerador de resíduos perigosos é solidariamente responsável com o transportador, relativamente ao cumprimento das normas de segurança a serem observadas no transporte de resíduos perigosos.
 
 **Art. 93.** A responsabilidade do receptor de resíduos persiste após a desativação do local como umdade receptora, devendo ser obedecidas, quando couber, as disposições constantes dos artigos 85 e 86 desta Lei.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 OOVERNODERORA»» ^ 2 ^ ^ , ^.^ Cuidando \*te coei
 
 X^~J\*
 
@@ -760,8 +706,6 @@ II - o proprietário, no caso de resíduos sólidos produzidos em imóveis, resi
 I - do gerador, nos incidentes ocorridos em suas instalações;
 
 II - do gerador e do transportador, nos incidentes durante o transporte de resíduos sólidos;
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 OOWRNOD.RORAWA ^ % ^^ ,^^ Cuidando de coei
 
 rÀ\_-^£
 
@@ -803,8 +747,6 @@ Palácio Senador Hélio Campos - RR, 14 de janeiro de 2004.
 
 FRANCISCO FLAMAMON PORTELA Governador do\Estado de Roraima
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 OOVIRHO WRORAWA ^ ^ ,^ ^ }^ ^ Cuidando de coei
-
 ANEXO I DAS DEFINIÇÕES
 
 Aterro Sanitário: a técnica de disposição final de resíduos sólidos urbanos no solo, por meio de confinamento em camadas cobertas com material inerte, segundo normas técnicas específicas, de modo a evitar danos ou riscos à saúde e à segurança, minimizando os impactos ambientais negativos.
@@ -820,8 +762,6 @@ Disposição final: a colocação de resíduos sólidos em aterro sanitário/ind
 Gerenciamento integrado de resíduos sólidos: atividade de ordem técnica, operacional e gerencial com vistas ao planejamento, implantação, operação e monitoramento de ações de segregação, acondicionamento, armazenamento, coleta, transporte, reuso, reciclagem, comercialização e disposição final de resíduos sólidos, que atendam a critérios econômico-financeiros, sociais, legais, ambientais e de saúde e segurança humanas.
 
 Gestão integrada de resíduos sólidos: atividade que visa promover o gerenciamento integrado de resíduos sólidos de forma articulada e integrada às políticas públicas de meio ambiente, recursos hídricos, saneamento ambiental, desenvolvimento econômico-social e de saúde pública, considerando a cooperação interinstitucional entre os setores público e privado, na perspectiva da sustentabilidade econômica, social e ambiental.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 OOVHNOOCRORAWA LEBB\_ % , 5/Q] /Q4 , 7.3^7 Cuidando de coce
 
 V.-^i
 
@@ -843,8 +783,6 @@ Redução de resíduos: a diminuição de quantidade, em volume ou peso, tanto q
 
 Resíduos perigosos: aqueles que, em função de suas propriedades físicas, químicas ou infectantes, possam apresentar riscos à saúde pública ou à qualidade do ambiente.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410 GOVERNO DiRORAJMA ^ 2\_ ,^ ^ , ^.^ Cuidando íwt coei
-
 \
 
 Reuso: o aproveitamento do resíduo sem transformação física ou fisico-química, assegurado, quando necessário, o tratamento destinado ao cumprimento dos padrões de saúde pública e meio ambiente.
@@ -854,5 +792,3 @@ Unidades receptoras de resíduos: instalações licenciadas pelas autoridades am
 Usina de compostagem: a instalação dotada de pátio de compostagem e conjunto de equipamentos destinados a promover e/ou auxiliar o tratamento de frações orgânicas dos resíduos sólidos.
 
 Valorização de resíduos: operação que permite a requalificação de resíduos, notadamente por meio de reuso, reciclagem, valorização energética e tratamento para outras aplicações. /
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil- CEP 69.301 -380 governoihroraima eovtRNomroraima Tels" LEBB\_ (095) 623"'663/ 2. )5/0l/04 623"1979/ 623-1410- Fax: (095) 623-2410 17:34:47 Cuidando de coei

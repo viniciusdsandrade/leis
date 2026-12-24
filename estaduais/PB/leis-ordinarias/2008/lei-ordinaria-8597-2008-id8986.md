@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os dev;cioF fln::; r,~\_,,\_ ::~lc•
-
-•
-
-LEI foi puhiicçda no DOE, nesta Data \_\_§\_fJ\_,Q.J;:..L52f~" < r ~~~·~'?.iel...:?..a.\_\_. ~ Gerênna Execu!iva de R~gistro de Atos e LPr,lsla~•> da C::~s;:; Civil do Goveõmador ESTADO DA PARAÍBA
-
-LEI N° 8.597 ,DE 30 DE JtJNHO DE 2008
+LEI Nº 8.597, DE 30 DE JUNHO DE 2008.
 
 Concede Título de Cidadão Paraibano ao Coronel Francisco Márcio Eugênio Vieira Saraiva e dá outras providências.
 

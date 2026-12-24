@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: património dos brasileiros
-
 LEI NQ 1.859, DE 18 DE SETEMBRO DE 2023
 
 Institui o Programa Estadual de Incentivo ao Esporte - PROESPORTERR, dispõe sobre a concessão de incentivos fiscais para estímulo à realização de projetos esportivos no Estado de Roraima e dá outras providências.
@@ -149,7 +147,7 @@ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 1 4:2; {""'br/ r -$ã";-«l f""''Â<=Â i'''gv{! /Í"'iÂl"! :ÍÍ !=JT':Êq'{ li\'Í'Ív#'''\ ' fqi4Í\nqK«! '} <=.Í=} 'i p2 '1 e"}4 iw\f%Í\'']dq'')<1}/CÇf\'>\*] .4 Q / b«\..\ g
 
-A autenticidadedo documento pode ser conferida no endereço informando o código verificador 9997212 e o código CRC 67C77AB9.
+A autenticidadedo documento pode ser conferida no endereço informando o
 
 13101.0002629/2023.48 10].05512v3
 

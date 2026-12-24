@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ú.o ^
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 534 DE 14 DE MARÇO DE 2006.
 
 "Autoriza o Poder Executivo a firmar acordo de parcelamento ou reparcelamento de dívida para com o Fundo de Garantia do Tempo de Serviço - FGTS e dá outras providências."
@@ -40,5 +38,3 @@ Art 5o Revogam-se as disposições em contrário.
 PaJ£cio Senador Hélio Campos/RR, 14 de março de 2006
 
 OTTOMAR DE SOUSA PINTj '^r Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX 0\*\*(95)623-1410 • Fax: 0\*\*(95)623-2344/623-9945

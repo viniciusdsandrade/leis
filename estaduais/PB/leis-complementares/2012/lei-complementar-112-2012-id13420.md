@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/13420"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/13420/13420_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 112, de 14 de dezembro de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Ce!'tlflco, para os de\lido~ fins, Quê ~sta
+LEI COMPLEMENTAR Nº 112, DE 14 DE DEZEMBRO DE 2012.
 
-LEI COMPLEMENTAR foi r:.rbHcada no OO,E. . Ne!\til Di!'ta , \_ C}4~/f)o/l. ~ " .- r "",d~:::·;',~;;;;-;;,--'-' 9 OJ -' S2\ Gerência Executiva de Hegistro de Atos e Lqislação da Casa Civil dD Gove'roa\lor.
-
-LEI COMPLEMENTAR N° 112 ,DE14 DE DEZEMBRO DE 2012 AUTORIA: PODER JUDICIÁRIO
+AUTORIA: PODER JUDICIÁRIO
 
 Modifica dispositivos da Lei de Organização e Divisão Judiciária do Estado e dá outras providências.
 

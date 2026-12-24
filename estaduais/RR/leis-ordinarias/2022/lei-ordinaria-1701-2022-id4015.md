@@ -38,7 +38,3 @@ Palácio Senador Hélio Campos, 5 de julho de 2022.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 05/07/2022, às 11:23, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.m.gov.br/autenticar informando o código verificador 5405938 e o código CRC 059E364C
-
-13101.0002715/2022.70 5436456v2

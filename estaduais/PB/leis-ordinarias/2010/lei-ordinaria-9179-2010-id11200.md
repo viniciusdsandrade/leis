@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos IIIIS, que e:lk. LE loi publicada no DOE , neste Data J. .. ) )
+LEI Nº 9.179, DE 09 DE JULHO DE 2010.
 
-Ge r!:ncia Executiva dB RegIstro de Ato.s E' I r:nl~lél çjo dt:.! Casrl CiVH no GnvernHt1'"
-
-LEI N° 9 ,179 , DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADA SOCORRO MARQUES
+AUTORIA: DEPUTADA SOCORRO MARQUES
 
 Reconhece de Utilidade Pública a Associação Comunitária Riacho da Catingueira - ACRC, localizada 110 Distrito de Santa Gertrudes, Município de Patos, neste Estado,
 

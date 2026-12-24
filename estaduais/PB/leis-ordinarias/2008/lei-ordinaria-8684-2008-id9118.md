@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-{ ' ~r~jfico , para os devidos fIOS, que €sta neste Data
-
-Ger(onCJa Executiva de Registro de Atos e Lí'f;:Slaçllo da Casa Civil do Govemaria
-
-LEI N" 8.684 ,DE 07 DE NOVEMBRO DE 2008
+LEI Nº 8.684, DE 07 DE NOVEMBRO DE 2008.
 
 Institui o Programa de Parceria Público-Privada, dispondo sobre normas específicas para licitação e contratação, no âmbito do Estado da Paraíba, e dá out ras providências.
 

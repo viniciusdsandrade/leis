@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.267, de 17 de maio de 2018
 
-GOVERNO DE RORAIMA "Amazónia: Património dos BrasIMIros"
-
 LEI N° 1267 DE 17 DE MAIO DE 2018.
 
 Institui o Dia Estadual do Sanfoneiro cm Roraima e dá outras providências.
@@ -30,5 +28,3 @@ Art. 11\* Fica instituído no Estado de Roraima. o Dia do Sanfoneiro, a ser come
 Palácio Senador Hélio Campos, 17 de maio de 2018.
 
 às- SC SUELY CAMPOS Governadora do Estado de Ro Fina
-
-Palácio Senador Hélio Campos Praça do Centro Cívico sin° - CEP: 69.301-380 -Boa Vign-RR — Brasil Foncifax: (95121217930% 21217932

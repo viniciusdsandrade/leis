@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que est~
+LEI Nº 9.378, DE 03 DE JUNHO DE 2011.
 
-LEI foi publicada no DOE. Ne.ta Dat!V-,,-,,+,-",é?...6..\_L%.>1( ( )GJ'1-- '-, ~ .... c'"" Gerência Executiva de Registro de Ato:> Et LegislaçAo da Casa eMI do Governador
-
-LEI N° 9.378 , DE 03 DE JUNHO DE 2011 AUTORIA: DEPUTADO Dr. ANíBAL
+AUTORIA: DEPUTADO Dr. ANíBAL
 
 Dispõe sobre o estabelecimento de critérios de punição através do pagamento de multa aos proprietários de imóveis com criadouros da Aedes Aegypt, o mosquito transmissor da dengue, uos municípios do Estado da Paraíba, e dá outras providências.
 

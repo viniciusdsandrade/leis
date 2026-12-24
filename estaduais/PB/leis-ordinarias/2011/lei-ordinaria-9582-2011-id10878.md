@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cen.i·ko, parll. C~ devidos fins. que esta LE! 1'oi pu.b;lcada no DOE,
+LEI Nº 9.582, DE 12 DE DEZEMBRO DE 2011.
 
-N"'!. ""a. ""l..?~ . . .".\_ .!.l::-Lii. /...- r - - - L. .&:1 O\~ 0 ~0 Gerência ExacuUva de Registro de Atos e -- Legislação da Casa Civil do Governador
-
-LEI N° 9.582 ,DE 12 DE DEZEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a exigência de parcela do ICMS, nas operações interestaduais que destinem mercadorias ou beus a consumidor final, cuja aquisição ocorrer de forma não presencial, e dá outras providências.
 

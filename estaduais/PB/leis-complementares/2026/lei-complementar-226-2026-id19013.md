@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-l-emnco, para os devidos fins que esL
+LEI COMPLEMENTAR Nº 226, DE 26 DE JUNHO DE 2026.
 
-LEI COMPLEMENTJ\R foi pL,blicada nc DOE, Nesta Cat3 ~ ! (X; I ar.Q✓- ~ Jk-;~-~- ESTADO DA PARAÍBA Gerência Excc:Jtiva de Re0:str2 de Atos e Lerns!Jcão da Casa Civil do Governadw
-
-LEI COMPLEMENTAR Nº 226 DE 26 DE JUNHO DE 2026. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Transforma cargos de provimento efetivo de Analista Judiciário, conferindo-lhes especialidades, transforma cargos de provimento efetivo de Técnico Judiciário em Tecnologia da Informação em cargos de Analista Judiciário com novas especialidades e dá outras providências.
 

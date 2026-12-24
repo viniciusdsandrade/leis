@@ -35,8 +35,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa apr
 | MP/NS-1 | PSICOLOGO |  | 1.449,00 | 1.449,00 |
 | MP/NS-1 | MEDICO |  | 1.449,00 | 1.449,00 |
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tols.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410
-
 Id- terça-feira, 18 de junho de 2002
 
 **Art. 2°** - O 'Anexo II' da Lei Estadual n° 153/96, de 1° de outubro de 1996, passa a vigorar com a seguinte redação:
@@ -64,8 +62,6 @@ Id- terça-feira, 18 de junho de 2002
 | MP/NB-1 | MOTORISTA | 6 | 441,00 | 2.646,00 |
 | MP/NB-2 | AUXILIAR DE LIMPEZA | 10 | 336,00 | 3.360,00 |
 |  | E COPA |  |  |  |
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tols: (095) 623-1663/ 623-1979/ 623-1410 -Fax: (095) 623-2410 Leone ela novase caider da mas Idr. terça-feira, 18 de junho de 2002
 
 **Art. 4°** - O 'Anexo IV' da Lei Estadual n° 153/96, de 1° de outubro de 1996, passa a vigorar com a seguinte redação:
 
@@ -95,8 +91,6 @@ GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico
 
 GABINETE DO GOVERNADOR COVIRNO DI RORAIMA Tal: (05) 825-163/ 2319-9/ 6231040-FPar (95) 6232- Boa Vito - Roraimo - Brasil - CEP 69.301-300 como as reis calde da ins Idr- terça-feira, 18 de junho de 2002
 
-"'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Art. 5°** - O 'Anexo V' da Lei Estadual n° 153/96, de 1° de outubro de 1996, passa a vigorar com a seguinte redação:
 
 | MP/DAS-1 DIRETOR GERAL |  | 4.725,00 | 4.725,00 |
@@ -124,8 +118,6 @@ GABINETE DO GOVERNADOR COVIRNO DI RORAIMA Tal: (05) 825-163/ 2319-9/ 6231040-FPa
 | MP/CCA-4 , AUXILIAR ADMINISTRATIVO |  |  | 945,00 18.900,00 |
 | MP/CCA-5 MOTORISTA/AGENTE DE SEGURANÇA |  | 861,00 | 6.027,00 |
 | MP/CCA-5 VIGILANTE | 6 | 861,00 | 5.166,00 |
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410
 
 Idry- terça-feira, 18 de junho de 2002
 

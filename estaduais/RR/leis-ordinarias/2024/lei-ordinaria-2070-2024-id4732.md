@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 19/11/24, 19:21 Secar- 0303053 - 15303050 - Lei Ordinária
 
-Estado de Roraima
-
-'Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.070, DE 19 DE NOVEMBRO DE 2024.
 
 Institui o Selo da Produção da Agricultura Familiar no estado de Roraima, e dá outras providências.
@@ -51,14 +47,8 @@ Palácio Senador Hélio Campos/RR, 19 de novembro de 2024.
 
 Governador do Estado de Roraima
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16829157&infra\_sistem... 1/2
-
 19/11/24, 19:21 SEI/GRR - 15303050 - Lei Ordinária
 
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletronica Roraima, em 19/11/2024, às 19:06, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019.
 
 A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 15153366 e o código 2 CRC 6F9CFBFD.
-
-13101.0002763/2024.20 15303050v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16829157&infra\_sistem.. 2/2

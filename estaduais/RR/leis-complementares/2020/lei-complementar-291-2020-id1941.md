@@ -15,12 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-19/03/2020 SEI/GRR - 0090383 - Lei Complementar
-
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 291 DE 19 DE MARÇO DE 2020.
 
 Altera os §$ 1°, 2°, 3º, 4º e 5°, ao Art. 84-A, da Lei Complementar n° 221, de 9 de janeiro de 2014, que dispoe sobre o Novo Código de Organização Judiciária do Estado de Roraima.
@@ -54,7 +48,3 @@ Palácio Senador Hélio Campos - R$, 19 de março de 2020.
 ANTONIO DENARIUM
 
 Governador do Estado de Roraima
-
-13101.001886/2020.74 0090383v7
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=108149&infra\_sistema=...

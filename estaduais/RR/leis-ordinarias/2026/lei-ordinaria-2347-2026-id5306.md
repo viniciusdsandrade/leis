@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 Institui, no âmbito do estado de Roraima, a Semana Estadual de Educação Midiática: Cidadania Digital e Pensamento Crítico nas Escolas, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA:
@@ -104,7 +100,3 @@ Governador do Estado de Roraima
 sei! a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura
 
 Roraima, em 05/03/2026, às 16:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 21423188 e o código CRC FA4BB335.
-
-13101.0000372/2026.32 21426869v2

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Qp7 l í,Lt 22
 
-ESTADO DE RORAIMA “Amazônia: Património dos Brasileiros”
-
 LEI N° 1141 DE 22 DE DEZEMBRO DE 2016
 
 “Institui a Semana Conscientização sobre pessoas com doenças dermatológicas”

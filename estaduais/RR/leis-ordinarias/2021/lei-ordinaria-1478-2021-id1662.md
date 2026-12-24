@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Roraima Assembleia Legislativa
-
 LEI N. 1.478, DE 31 DE MAIO DE 2021 Altera a Lei n. 1.399, de 7 de maio de 2020, que autoriza o Poder Executivo a proibir o corte dos serviços de energia elétrica e água, no estado de Roraima, durante o período de 180 (cento e oitenta) dias, em virtude da pandemia de COVID-19.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:

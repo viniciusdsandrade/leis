@@ -39,6 +39,4 @@ Palácio Senador Hélio Campos/RR, 26 de j unho de 2008.
 
 \*-\ JOSÉ DE ANCHIETA JÚNIOR Governador do Estaqo de Roraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
-
 .

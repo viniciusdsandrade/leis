@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-devidoS fins, qu" v \_ '" CertifiCO, para os DO'" nesta a~ bl o da no ",-, ~~~pu '?~ :: : ;11r - ; -(énclS Elte cul1va de"<' aglslro de\_\_ a (;\,,<\\do GOV o
-
-At oS à A"'" 6""""" • i;oQI!laç:lodecas
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.451 , DE 04 DE JANEIRO DE 2008
+LEI Nº 8.451, DE 04 DE JANEIRO DE 2008.
 
 Autoriza a alienação onerosa de uma área de terra da Paraíba Previdência - PBPREV, para o Estado da Paraíba, e a doação desta para a Universidade Federal de Campina Grande.
 

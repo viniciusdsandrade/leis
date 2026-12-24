@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 314, DE 1º DE ABRIL DE 2022.
 
 Altera a Lei Complementar n° 259, de 24 de julho de 2017, que "Institui o Plano de Cargos, Carreira e Remuneração dos Agentes Penitenciários do Estado de Roraima, regulamenta o ingresso na carreira e dá outras providências.
@@ -45,7 +43,7 @@ Documento assinado eletronicamente por Antonio sei!
 
 Denarium, Governador do Estado de Roraima, em 01/04/2022, às 23:04, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-E A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4559048 e o código CRC 3CFE7563.
+E
 
 4565561v4
 

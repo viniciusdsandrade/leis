@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 IR LEGISLPTIÜA / RÜRAIHfl ll-JUW-2814 16:51 081258 1/2
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 975 DE 11 DE JUNHO DE 2014.
 
 "Fixa o índice de Revisão Geral, exercício 2014, preceituada no art. 37, inciso X, da CF/88 e
@@ -40,5 +38,3 @@ Art. Io Fixa o índice de Revisão Geral, exercício 2014, prevista no art. 37, 
 Palácio Senador Hélio Campos/RR, 11 de junho de 2014.
 
 FRANCISCO DEASSIS RODRIGUES Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 jose.lessa - 11/06/2014 16:07:42 UM GOVERNO PARA TODOS DATLACasa Civil - datl.casacivil.rr@bol.com.br

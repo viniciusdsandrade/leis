@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1239 DE 22 DE JANEIRO DE 2018.
 
 Altera a Lei Estadual n° 1032, de 8 de janeiro de 2016 e dá outras providências".
@@ -33,10 +31,6 @@ UELY CAMP
 
 EIA LEGISLATR1çvRA Governadora do Estado cfe Roraima
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete ers:gabgovir.gov.br Fone/Fax: (95) 21217930/ 21217932
-
-"Amazônia: Património dos Brasileiros"
-
 ANEXO ÚNICO
 
 ## ANEXO II
@@ -44,5 +38,3 @@ ANEXO ÚNICO
 TABELA II [...]
 
 a. CARGO ARTESA() CLASSE /REF A-1 NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino médio completo. CURSO ESPECÍFICO Artesanato ou Artes Manuais. ATRIBUIÇÕES GENÉRICAS Executar e auxiliar nas técnicas de trabalhos artesanais em madeiras, couro, argila, tecidos, corda e outros produtos correlatos, acompanhar a elaboração de oficinas artesanais, organizar e controlar o consumo de material para oficinas de artesanato, auxiliar na execução de atividades manuais e criativas para fins de recuperação do indivíduo voltado às áreas da saúde e bem-estar social.
-
-Praça do Centro Cívico sin" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete (cirgabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

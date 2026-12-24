@@ -45,8 +45,6 @@ II- pagamento de benefícios previdenciários;
 
 III - transferências constitucionais a municípios;
 
-Praça do Centro Cívico siri° - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 IV - pagamento do serviço da dívida;
 
 V - pagamento de precatórios;
@@ -60,5 +58,3 @@ VII - superávit apurado em balanço". (NR)
 Palácio Senador Hélio Cam 27 de m 018.
 
 AMPOS Governadora do Estado de Rotaima
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil

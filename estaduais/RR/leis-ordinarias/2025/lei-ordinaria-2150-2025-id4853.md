@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.150, DE 13 DE MARÇO DE 2025.
 
 Institui o Programa Uso e Reuso da Água na Escola - Quem Paga a Conta? na rede estadual de ensino no âmbito do estado de Roraima, cria o Selo Escola Amiga da Água e dá outras providências.
@@ -77,11 +73,7 @@ Documento assinado eletronicamente por Antonio sei.
 
 Denarium, Governador do Estado de Roraima, em 13/03/2025, às assinatura eletrónica 20:19, conforme Art. 5°, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16648328 e o código CRC 501E329E.
-
 -
-
-13101.0000483/2025.68 16671035v2
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (fil Roraima
 
@@ -108,5 +100,3 @@ DOS SANTOS SELE DOS SANTOS 11825802000157, CN=FRANCISCO DOS Razão: Eu sou o aut
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

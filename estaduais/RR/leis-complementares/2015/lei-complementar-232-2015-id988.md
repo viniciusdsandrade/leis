@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 232 DE 8 DE JANEIRO DE 2015
 
 "Dispõe sobre a alteração da Lei Complementar n° 006/94, dando nova redação ao caput e o § 11 do artigo 77 e revogando o inciso I do artigo 80 e acrescido do art. 120-A, todos da Lei Complementar n° 006/94."

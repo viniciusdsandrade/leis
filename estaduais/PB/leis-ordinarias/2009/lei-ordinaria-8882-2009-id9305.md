@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-r erlif!CO para os deV•·dot··• h!i!> · aue esta I El foi publicada no DOE. nesta Data - ~ ,.,q ~C!.ff...J ...~.;: ,. ~2L \. u Ç~ -".~\-.-...- . - -- · Gerência Executiva da Registro de At~~re Leqtstacao da Casa Civil do Governa
+LEI Nº 8.882, DE 25 DE AGOSTO DE 2009.
 
-ESTADO DA PARAIBA
-
-LEI No 8 . 882 DE 25 DE AGOSTO DE 2009. AUTORIA': DEPUTADO AGUINALDO RIBEffiO
+AUTORIA': DEPUTADO AGUINALDO RIBEffiO
 
 Reconhece de Utilidade Pública o Instituto Doutor Vandique, INOVA, localizado no \_Município de João Pessoa, neste Estado.
 

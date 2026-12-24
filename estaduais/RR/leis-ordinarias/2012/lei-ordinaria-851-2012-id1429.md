@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 LE1N0 851 DE 25 DE MAIO DE 2012.
 
 "Altera a Lei n° 840, de 18 de janeiro de 2012, cria o auxílio-creche para os Membros e servidores do Ministério Público de Contas, e dá outras providências."
@@ -60,8 +58,6 @@ do Estado da Roraima Fone • Fax: (95) 2121-7926 / 2121-7930 Protocolado em\_2�
 •hs- ~í± -.—\*-\*—•• -Z.X\_rnin
 
 \^.<^^/L\
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO IDA LEI N° 851 DE 25 DE MAIO DE 2012.
 

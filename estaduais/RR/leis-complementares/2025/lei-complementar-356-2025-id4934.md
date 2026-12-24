@@ -35,8 +35,6 @@ Art. 3' O Art. 32 da Lei Complementar n. 259, de 2017, passa a vigorar com a seg
 
 ''Art. 32. O desenvolvimento funcional dar-se-á por progressão funcional, a cada 18 (dezoito) meses, mediante a realização de Avaliação Periódica de Desempenho -- APD." (NR)
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 -- Boa Vista Roraima -- Brasil. Fine (1)5) 4009-5500/5501 ALE-RR na internet: httDS://al.rr.leg.br/.
-
 9X ASSEMBLEIA LXGiSI.ATAVA DOESTADO nERORAiM:A IÍlii'Íil nora ína
 
 Art. 4' Revoga o inciso 111do art. 33, da Lei Complementar n. 259, de 2Cl17,e acrescentao $2' ao Art. 33, que passa a vigorar com a seguinte redução:
@@ -52,8 +50,6 @@ VI - licença para atividade política. $l' O exercício de cargos de provimentc
 Art. 5' O art 35 da Lei Complementar n. 259, de 2017, passa a vigorar com a seguinte redução: "Art. 35. São critérios, cumulativos, veriâcados em Avaliação Periódica de Desempenhopara concessãoda progressãofuncional ao servidor efetivo estável: r - ter completado 18 (dezoito) meses de e6etivo exercício na referência em que se encontrar; 11 - obter média aritmética igual ou superior a 50% (cinquenta por cento) dos pontos possíveis em todos os procedimentos de Avaliação Periódica de} Desempenho, do respectivo período aquisitivo; 111 - estar em efetivo exercício das atribuições do cargo, ressalvadas as situações previstas no /artigo 95, da Lei Complementar Estadualn. 053/2001;
 
 IV - não ter mais do que 5 (cinco) faltas injustificadas nos 18 (dezoito) meses imediatamente anteriores à data da homologação do respectivo resultado da APD;
-
-Praça do Centro Cívico, 202 Centro -- CEP 69301-3 80 -- Boa Vista -- Roraima -- Brasil. Pane (1)5)4009-5500/5501 ALE-RR na internet: llUl2$1//aj:rr.lea.br/.
 
 ASSEMBLEIA i.EGiSI.AVIVA DO ESTADO DE RORAIM:A IÍlllilRom;ma
 
@@ -95,8 +91,6 @@ SeçãoIV - Das Licençase Mastamentosao Capítulo VI - DOS VEN(:IMENTOS, DAS VA
 
 **Art. 55-A.** É assegurado ao servidor eJlétivo e estável o direito à licença, com remuneração, para o desempenho de mandato em confederação, federação, ass;ociação de classe de âmbito nacional, sindicato representati/o de categoria ou entidade fiscalizadora de proHíssão,observado o disposto na alínea "c" do inciso Vll do art. 95 da Lei Complementar Estadual n. 53 de 2001 , conforme disposto em regulamento. gl' O afastamentopara exercício de mandato sindical obedecerá ao limite de: 1 - 01 (um) dirigente em entidades c;om até duzentos associados; 11- 02 (dois) dirigentes para entidades com mais de duzentos e até trezentos associados; 111- 03 (três) dirigentes para entidadescom mais de trezentos e até quatrocentos associados;
 
-Praça do Centro Cívico, 202 Centro- CEP 69301-380-- BoaVista -- Roraima-- Brasil. Fine (95) 4009-5500/550
-
 ALE-RR na internet: httos://al.rr.lea.br/.
 
 !:nh+. @ E ASSEMBI.EiA i,EGiS],ALVAno ESTADO nE RORAua,]:A IÍll11ãlRoraima
@@ -120,5 +114,3 @@ SAM PAIO :6837 1:.R:UwülÊ:: l::l:::i H Localização;
 Hâ 7 420 Data: 202S.05.1609:2323.04'00'
 
 Deputado sta ual S(51.1fyX'H'U"Sh.MPAIO Presidente da Assembleia Legislativa do Estado de Roraim::t
-
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fine (915)4009-5500/5501 ALE-RR na internet: httos://al.rr.lea.br/.

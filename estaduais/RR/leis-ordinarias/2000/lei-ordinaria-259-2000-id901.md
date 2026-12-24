@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Assembléia Legislativo do Estado de Roraima tf Protocolado em OálOé jOO As-/,6.Ji8. $JT min
 
-GOVERNO DE RORAIMA 'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 259 de 14 de abril de 2000.
 
 'Denomina o Hospital Geral de Roraima de 'Hospital Rubens de Sousa Bento' e dá outras providências."

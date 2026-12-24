@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 DE 2011
 
 LEI COMPLEMENTAR N° 174 DL 6 DE JANEIRO "Altera e acresce dispositivos à Lei Complementar n" 003/94, que dispõe sobre a Lei Orgânica do Ministério Público do Estado de Roraima."
@@ -38,5 +36,3 @@ Art. 3" Esta 1 .ei Complementar entra cm vigor na data de sua publicação.
 de 2011. Palácio Senador l lélio •ampos/RR, 6 de Janeiro
 
 FRANCISCO DE ASSIS RODRIGUES Governador, em exercício, do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: 0'195) 2121-7926 / 2121-7930

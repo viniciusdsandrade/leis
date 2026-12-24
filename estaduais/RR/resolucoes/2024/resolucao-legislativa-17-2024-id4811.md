@@ -243,8 +243,6 @@ II - separar o que é memorial e de uso documental permanente ou para arquivamen
 
 III - otimizar espaço com a recolocação de itens e documentos;
 
-Praça do Centro Cívico n° 202 - Centro-CEP 69.309-380
-
 Assembleia Legislativa do Estado de Roraima [-1l Roraima Assembleia Legislativi
 
 IV- organizar, gerir e facilitar o acesso a informações do Instituto de diferentes tipos, saber catalogar e classificar materiais, e produzir representações documentais.
@@ -300,5 +298,3 @@ Assessor técnico especializado
 | Gerência-Geral | Gerência de Memória |
 | de Documentação | Institucional |
 | e Informação | e Biblioteca |
-
-Praça do Centro Cívico nº 202 - Centro -CEP 69.309-380
