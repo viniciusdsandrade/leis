@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12549"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/12549/12549_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.522, de 07 de maio de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-r , rl ifico , para os devidos fins, q u( \_sta OE, nesta Data
-
-8.5 22 \* ESTADO DA P ARAÍBA
-
-, DE 07 DE Uc;rC:r.cia Executiva de Registro de Atc" '.' Leglsl~cão da Casa Civil do Governador
-
-MAI O DE 2008
+LEI Nº 8.522, DE 07 DE MAIO DE 2008.
 
 Concede o Título de Cidadão Pa raibano ao Senhor Márcio Fortes de Almeida, atual Ministro das Cidades, e dá outras providências.
 

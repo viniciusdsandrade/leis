@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8842"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8842/8842_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.466, de 08 de janeiro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos bns que en. LE! foi publicaga no DOE Ne'sta Data --ºr?t~: kt-&-dS2CC GcrenCl(~ b~ rutlVll de Registro de Atas, ~laçao da CJ~a Civil do Governad01 ESTADO DA PARAÍBA
-
-LEI N° 8.46 6 ,DE 08 DE JANEI RO DE 2008
+LEI Nº 8.466, DE 08 DE JANEIRO DE 2008.
 
 Denomina de Izabel Rodrigues de Melo a Escola Estadual de Ensino Fundamental e Médio do Distrito de Galante, no município de Campina Grande, neste Estado, e dá outras providências.
 

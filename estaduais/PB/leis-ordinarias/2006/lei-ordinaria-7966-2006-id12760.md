@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL
-
-., NESTA DATA EM:\_.::1:\_-, .É\_.\_j \_06 C~sa Civil do Gov ernador
-
-ESTADO DA PARAÍBA LEIN' 7 . 966 ,DE 06 DE abril DE 2006
+LEI Nº 7.966, DE 06 DE ABRIL DE 2006.
 
 Denomina de Luis de Sousa Primo a Rodovia PB-374 e dá outras providêneias.
 

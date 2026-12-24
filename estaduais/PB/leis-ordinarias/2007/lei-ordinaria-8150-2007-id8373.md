@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO mARIO OfICIAL NESTA DATA
-
-EM:4\_J.J2 J /QL Cua Civil do Gov e rn~
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.150 ,DE 05 DE JANEIRO DE 2007
+LEI Nº 8.150, DE 05 DE JANEIRO DE 2007.
 
 Denomina de Plácido Fernandes a Rodovia Estadual de acesso à cidade de Curral de Cima, que se inicia no entroncamento com a Rodovia Jacaraú-BR 101, e dá outras providências.
 

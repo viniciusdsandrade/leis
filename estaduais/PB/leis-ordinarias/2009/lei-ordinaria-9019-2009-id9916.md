@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico camos devedal. 01: 151i
-
-3112 219
-
-ESTADO DA PARAÍBA
-
-LEIN. 9.019 DE, 30 DE DEZEMBRO DE 2009
+LEI Nº 9.019, DE 30 DE DEZEMBRO DE 2009.
 
 AUTORIA: DEPUTADO RANIERY PAULINO
 

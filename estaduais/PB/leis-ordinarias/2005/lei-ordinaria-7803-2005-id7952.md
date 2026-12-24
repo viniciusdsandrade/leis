@@ -10,18 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7952"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7952/7952_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.803, de 16 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-r: ·~ : .'··ice. para os devidos fins, 4u\.:. ... .., -• " no . )E, nesta Da~ sfoi1publ e rda1o:s. /} l5!0-€Q:\<;3 •
-
-LEI N8 7.803 \* ESTADO DA PARAÍBA
-
-'DE 16 DE SETEMBRO .. Górência ' -Executivá.cle e ' Registro de Atos o Legislação da Casa Civil do Governador
-
-DE2005
+LEI Nº 7.803, DE 16 DE SETEMBRO DE 2005.
 
 Denomina de "Prefeito Joio Bosco Carneiro" o Conjunto Habitacional no município de Alagoa Grande.
 

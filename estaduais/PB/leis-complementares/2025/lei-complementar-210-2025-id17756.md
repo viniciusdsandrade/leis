@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17756"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2025/17756/lc_210.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 210, de 17 de junho de 2025
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que esu
+LEI COMPLEMENTAR Nº 210, DE 17 DE JUNHO DE 2025.
 
-LEI COMPLEMENTAR foi publicada nc DOE, Nesta Data / t f l & 6 13P&& ESTADO DA PARAÍBA Gerência Executiva de Reaistro de Atos e
-
-LEI COMPLEMENTAR N° ãW DE ^ E'tóG,cJ r â É ó a! l f ií ( é ^ overnad^ AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO
 
 Altera dispositivos da Lei Complementar n° 96, de 3 de dezembro de 2010.
 

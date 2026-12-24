@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/8245"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8245/8245_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 71, de 23 de dezembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIAFilO OFICIAL NESTA DATA ~\_!t.j\_J\_cl\_../ \_\_\_Q~ EM:, \_\_ Casa Civil do Govern~.
-
-, ESTADO DA PARAIBA
-
-LEICOMPLEMENTARNº 71 ,DE 23 DE DEZEMBRO DE2005
+LEI COMPLEMENTAR Nº 71, DE 23 DE DEZEMBRO DE 2005.
 
 Acrescenta e modifica dispositivos à
 

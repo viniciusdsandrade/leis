@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NESTA DATA EM: 1 I\_~ \_\_\_ I \_\_C!.P.\_ Caso Civil do Governador
-
-LEI N° 7.970 ,DE 06 DE abril DE 2006
+LEI Nº 7.970, DE 06 DE ABRIL DE 2006.
 
 Autoriza remanejamento parcial de dotações orçamentárias para suplementaçJo de despesas com Pessoal e Encargos do Tribunal de Justiça e do Ministério Público e dá outras providências.
 

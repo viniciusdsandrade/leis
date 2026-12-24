@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12656"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/12656/12656_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.005, de 29 de maio de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NESTA DATA 9..q. fL. ....I\_º-L EM: •. ..I .... C& sa Civil do Gov erna dor
-
-EST ADO DA PARAÍBA
-
-LEI N° 8.0(\5 ,DE 29 DE I~A IO DE 2006
+LEI Nº 8.005, DE 29 DE MAIO DE 2006.
 
 Concede Titulo de Cidadão Paraibano ao Ator e Diretor José Wilker de Almeida.
 

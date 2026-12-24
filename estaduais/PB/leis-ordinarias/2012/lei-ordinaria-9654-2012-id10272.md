@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, q""'''''''
+LEI Nº 9.654, DE 05 DE JANEIRO DE 2012.
 
-LEI foi publicada no DeF, Nesta Data, ~ t!\...\_.J,,:.~.QL2 I // ~ ~ '.' . )J , :l..:~Q., Gerência Executiva de Registro de Atos. a ESTADO DA PARAÍBA Legislação da Casa Civil do Governador ASSEMBLÉIA LEGISLA TIV A Casa de Epitácio Pessoa
-
-LEI N° 9.654, DE 05 DE JANEIRO DE 2012 AUTORIA: DEPUTADO JANDUHY CARNEIRO
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Dispõe sobre a criação de um programa de assistência psicológica para as vítimas de pedofilia no Estado da Paraíba e dá providências.
 

@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8610"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8610/8610_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.240, de 01 de junho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C.urtltico, para os devidos fins, que esta LEI· for pubticàda·no DOE, nesta.Data 03 .J o6 1 oi l1n6 . .
-
-LEI~ 8.240 ,DE ot DE .i unho DE2007
+LEI Nº 8.240, DE 1º DE JUNHO DE 2007.
 
 Dispõe sobre alterações na Lei n° 8.171, que estima a Receita e ftxa a Despesa do Estado para o exercfcio de 2007 e dA outras providências.
 

@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10303"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10303/10303_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.676, de 18 de abril de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.676, DE 18 DE ABRIL DE 2012.
 
-LEI foi publicada no DOE, Nesta Data, ..,J.fl,L\_ai..L<2QL,;J ~. r ,," :«7 q .' ,o"'
-
-~ vV\ /-
-
-;..., c-,,\ Ger~ncja Executiva de Begistro de Atose Legislação da Casa Civil do Governador ESTAOO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Cair de Eplhklo ~
-
-LEI N° 9.676 ,DE lsDEABRILDE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a dispensa de juros e multa de mora relacionados ao ICMS, nas condições que especifica, e dá outras providências.
 

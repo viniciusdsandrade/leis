@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8647"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8647/8647_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.276, de 06 de julho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-!rtlfiev. para os devidos fins, q'..( : ~;r :
-
-LEI foi publicada no DOE. nesta Data ~O=t I 0-7 I ar % '" . . " rência ÊÍecutlva de Registro de Ato~ ~
-
-LEI N° 8.276 \* ESTADO DA PARAÍBA ,DE 06 DE JULHO .' - ' . ~aCasaCivlldoGovernador
-
-DE 2007
+LEI Nº 8.276, DE 06 DE JULHO DE 2007.
 
 Denomina de José Agostinho de Meireles o Conjunto Habitacional com 60 (sessenta) residências, localizado no Bairro do Mutirão, na cidade de G uarabira, neste Estado, e dá outras providências.
 

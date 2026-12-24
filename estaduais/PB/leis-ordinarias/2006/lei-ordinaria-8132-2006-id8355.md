@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIAqiO OfiCIAL NESTA DATA EM: 1\_1: t- /f 06 Casa Civil -d·o...GÕvern •.d~;·
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.132 ,DE 26 DE DEZEMBRO DE 2006
+LEI Nº 8.132, DE 26 DE DEZEMBRO DE 2006.
 
 Dispõe sobre a obrigatoriedade de publicação da frase "Conheça a Paraíba", nas embalagens dos produtos industrializados no Estado da Paraíba.
 

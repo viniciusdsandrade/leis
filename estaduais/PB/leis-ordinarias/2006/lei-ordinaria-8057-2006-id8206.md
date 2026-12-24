@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8206"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8206/8206_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.057, de 05 de julho de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OACIAL NESTA DATA
-
-á.. . )·--~. . . ./\_CJÓ\_
-
-LEI No s.o57 \* ESTADO DA PARAÍBA
-
-,DE 05 DE JULHO EM:\_.. C&sa Civil do Gov ern ador
-
-DE2006
+LEI Nº 8.057, DE 05 DE JULHO DE 2006.
 
 Denomina de Governador Tarcfsio de Miranda Burity a Escola Estadual de Ensino Fundamental e Médio do Conjunto Cidade Verde, nesta Capital, e dá outras providências.
 

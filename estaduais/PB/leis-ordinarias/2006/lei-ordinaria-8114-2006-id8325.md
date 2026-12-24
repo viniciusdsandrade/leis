@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO Oll~IO OI'ICIAI. NESTA DATA ~.J.Z... .a\_ 6\_ \_. C•aa Clwll do Olnl\*l61f
-
-ESTADO DA PARAÍBA
-
-LEI No 8 .114 ,DE 11 DE DEZEMBRO DE 2006
+LEI Nº 8.114, DE 11 DE DEZEMBRO DE 2006.
 
 Declara de Utilidade Pública Estadual a Missão Nova Esperança e dá outras providências.
 

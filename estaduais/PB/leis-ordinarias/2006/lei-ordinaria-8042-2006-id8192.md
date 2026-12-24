@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO n1Aq'Q OftC,AI. •. NEST,'.\ DATA ~.. EM.~\_E\_/ ...6.... . ..1.. ·· d Casa Civil do Governa or
-
-LEINº 8.042 ,DE 27 DE junho DE 2006
+LEI Nº 8.042, DE 27 DE JUNHO DE 2006.
 
 Dá nova redação a dispositivos da
 

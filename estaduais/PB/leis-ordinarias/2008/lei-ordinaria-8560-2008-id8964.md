@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cerfifico, para os. devidos fins, que esta
-
-LEI foi publicada no DOE nesta Data
-
-~~;· Gerênci~ Execulivél de Registro de Atos e ESTADO DA PARAÍBA l r>n1slaçüo da Casa Civil do Governador ASSEMBLÉIA LEGISLATIVA "Casa de Epitãcio Pessoa"
-
-LEI No 8.560, DE 04 DE JUNHO DE 2008
+LEI Nº 8.560, DE 04 DE JUNHO DE 2008.
 
 Dispõe sobre a abertura de crédito extraordinário para atendimento de situação de emergência e dá outras providências.
 

@@ -10,18 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7546"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7546/7546_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.690, de 22 de dezembro de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARlô OFICiAl NEST/\ DATA Em,~\_/ i\_~ 1fii\_
-
-LEI N° 7. 690 \* ESTADO DA PARAÍBA
-
-'DE 22 DE DEZEMBRO GABINEJE\_ClVJLO.O GOVERNAO~
-
-DE 2004
+LEI Nº 7.690, DE 22 DE DEZEMBRO DE 2004.
 
 Concede Título de Cidadão Paraibano ao Senhor Flávio Rodolfo Pinheiro Lima e dá outras providências.
 

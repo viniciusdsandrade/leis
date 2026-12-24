@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8228"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8228/8228_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.071, de 24 de julho de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OACIAL NESTA DATA. ~J..~...I2S\_' EM:.•• Casa Civil do'""'Gov.d;;
-
-,DE 24 DE JULHO DE2006
+LEI Nº 8.071, DE 24 DE JULHO DE 2006.
 
 Modifica dispositivos das Leis Estaduais n01 5.672, de 17 de novembro de 1992, e 6.682, de 02 de dezembro de 1998.
 

@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8688"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8688/8688_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.305, de 22 de agosto de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-.. . .'ara os devidos fins, que e"lA :., . .-r....\ ~ -. r I sta Data '" 1 foi'publicada no DOE, ne I ·;2}. t fJ. toi .. ",. . ,~
-
-.• ~ . ----. . ....t·..· . ".,:., :"~:=.:... --::t1:-:va:-:d::e~R:eg::;:istr=odd':e;iAllitos;.;"e '~(:IreOCla ,;xecu . "J ," ~~: ~~,~ . .,..-. . • " ,. ~\,,~~C'. da casa C'1\111 do GovernadOr -\_.-" ........ ESTADO DA PARAÍBA
-
-LEIN° 8.306 ,DE 22 DE AG<JSTO DE 2007
+LEI Nº 8.305, DE 22 DE AGOSTO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a AssociaçAo Solidariedade, Oblação e Liberdade SOL, localizada na cidade de Campina Grande, neste Estado, e dá outras providências.
 

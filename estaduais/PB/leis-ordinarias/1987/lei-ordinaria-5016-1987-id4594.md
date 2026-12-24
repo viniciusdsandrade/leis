@@ -10,16 +10,15 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/4594"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1987/4594/4594_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 5.016, de 29 de dezembro de 1987
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAÍBA Certifico, para os devidos fins, que esta
+LEI Nº 5.016, DE 29 DE DEZEMBRO DE 1987.
 
-LEI foi publicada no DOE, Nesta Dopa, \_ Gerência Executiva de Registro de Atos • de cão da Casa Civil do Governador , de 29 de
-
-LEI N. 5.016 dezembro Altera o art. 20 da Lei Estadual n° 3.912, de 8 de setembro de 1977 e dá outras providências
+Altera o art. 20 da Lei Estadual n° 3.912, de 8 de setembro de 1977 e dá outras providências
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

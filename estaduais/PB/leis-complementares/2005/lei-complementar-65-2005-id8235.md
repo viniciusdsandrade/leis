@@ -10,18 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/8235"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8235/8235_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 65, de 31 de maio de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÂ ÀL ANESTA DA.~ EM:\_\_L...J\_E\_\_~/ 0 s\_ C11 1 Clvll do 8overnadtt
-
-LEICOMPLEMENTARN°
-
-ESTADO DA PARAiBA
-
-65 , DE 31 DE MAIO DE 2005
+LEI COMPLEMENTAR Nº 65, DE 31 DE MAIO DE 2005.
 
 Altera dispositivos da Lei Complementar nº 18, de 13 de julho de 1993, e dai outras providências.
 

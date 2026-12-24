@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/7990"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7990/7990_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.842, de 01 de novembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL (\ (i'\NEST1 rTA EM, V;:J I ~ ,\_üSO
-
-LEI Nº 1. 842 \* ESTADO DA PARAÍBA DE lQ DE NOVEMBRO GABINETE CIVIL DO GOVERNADOC ~
-
-DE 2005
+LEI Nº 7.842, DE 1º DE NOVEMBRO DE 2005.
 
 Denomina a Escola Normal Estadual, no Municipio de Alagoa Grande, de Oswaldo Trigueiro de Albuquerque Mello e dá outras providências.
 

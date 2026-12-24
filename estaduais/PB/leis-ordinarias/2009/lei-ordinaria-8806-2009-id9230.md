@@ -10,20 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9230"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9230/9230_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.806, de 11 de maio de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pãra os devido ... r r- .. ' e Aa
-
-- ~- "L.[~'rJ3!noODE . ~/\;- f}q . • Ih. 1 cJ
-
-• .. ·-·-.•• ) /t Jl"""' ~ctO.. E ·- r ..~G\ ...................... -.............,.\_..... . l,H,r~n .la '\ .. XO•,UI \'d 'fi~ R n • .. f 'r ~ ,, • .,,1. ' '
-
-'·' rp:,laçfi, ' ~.'c. Ca . i. CL I .;I h.; o ' ' • , . , .
-
-Lf:l N° A. AOfi , DE 11 DE MArO DE 2009
+LEI Nº 8.806, DE 11 DE MAIO DE 2009.
 
 Obriga as empresas públicas ou privadas a enviarem as faturas de cobrança com no minimo dez dias entre a postagem e o vencimento da fatura e dá outras providências.
 

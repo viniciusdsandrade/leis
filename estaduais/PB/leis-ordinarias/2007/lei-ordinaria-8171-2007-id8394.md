@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OF1 NESTA DATA CIM. EM:--if\_; .n I r~ cJ Casa Civil dJJL..(\_\_;~
+LEI Nº 8.171, DE 17 DE JANEIRO DE 2007.
 
-o Governador
-
-LEI No 8.171
-
-,DE 17 DE JANEIRO DE 2007 1l- Estima a Receita e fixa a Despesa do Estado para o Exercício Financeiro de 2007 e dá outras providências.
+Estima a Receita e fixa a Despesa do Estado para o Exercício Financeiro de 2007 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 

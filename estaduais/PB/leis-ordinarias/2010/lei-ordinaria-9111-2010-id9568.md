@@ -10,18 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9568"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9568/9568_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.111, de 07 de maio de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-• \* Certifico, para oS devldoz fins, que esm
+LEI Nº 9.111, DE 07 DE MAIO DE 2010.
 
-LEI loi publicada no l)GE. nesl6 Data
-
-~~~\_.\_-"-\_.
-
-LEI N° 9.111 I,DE 07 ~lltivada.~~tO!:~?' AUTORIA: DEPUTADO ZENOBIO TOSCANGs!3çMdaca3aC!v"du . ,.ove mac!o
+AUTORIA: DEPUTADO ZENOBIO TOSCANGs
 
 Inclui no Calendário de Eventos Turísticos do Estado da Paraíba "O Auto do Natal Luz" • realizado anualmente na última quinzena de dezembro pelo Colégio da Luz, em Guarabira, neste Estado.
 

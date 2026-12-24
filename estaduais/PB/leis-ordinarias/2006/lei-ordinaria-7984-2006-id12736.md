@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-• PUBLICADO NO mARIo OFICIAL "'P" NESTA DATA . ~:;;r~ " .,,.- ~ •-.:. p:.;' .. ~ ......JII'~. " f. EM:;.Jl....I.o.4. . QQ.- ..t Cosa Civil d~ Goyernador .. ..,- . ::. '
-
-LEI N° 7 . 984 ,DE 18 DE ABRIL DE 2006
+LEI Nº 7.984, DE 18 DE ABRIL DE 2006.
 
 Cria e denomina Escolas Estaduais, no Estado da Paraíba, e dá outras providências.
 

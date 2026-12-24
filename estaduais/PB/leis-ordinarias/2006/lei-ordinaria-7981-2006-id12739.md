@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIAqlO OFlCIAL NESTA DATA
-
-04. . ,; .06.-- .1...A...../ .... EM:.. Casa Civil do Gov ern ador
-
-ESTADO DA PARAÍBA
-
-LEI N° 7 . 981 ,DE 10 DE ABRIL DE 2006
+LEI Nº 7.981, DE 10 DE ABRIL DE 2006.
 
 Denomina de Conjunto Luiz Simão Pessoa o Projeto Mariz - Habitar BrasillOGU 97, no Municipio de Duas Estradas - PB e dá outras providências.
 

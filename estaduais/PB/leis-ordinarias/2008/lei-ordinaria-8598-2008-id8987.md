@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico para os dl'vidos ;ins 1..w.:: ;.~Sté:.
-
-LEI fo: p11bllcada no DOE. nesta Data ...cd..J\_c;;J.\_~ ( ---1'.&.':l.~. . .~~~. ~ C( • Gerência E.(ecuti11a de Hegi:31ro de Atos e LPgis10ção d~ Cas2 Civil do Governador ESTADO DA PARAÍBA
-
-LEI Nº 8.598 ,DE 30 DE JUNHO DE 2008
+LEI Nº 8.598, DE 30 DE JUNHO DE 2008.
 
 Denomina de José Mouzinho Felipe a adutora que abastece os municípios de Sertãozinho, Duas Estradas, Lagoa de Dentro e Serra da Raiz, localizada no Brejo Paraibano.
 

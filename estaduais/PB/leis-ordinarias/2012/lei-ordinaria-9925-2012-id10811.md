@@ -10,14 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10811"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10811/10811_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.925, de 29 de novembro de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-fi"" Ccrlific" , p~r~ ()f. .J"vloos ~II C esta ~\_ l E I I"i publicado "' 0 O O E. • 'losla O,a\.1, 30 ~t/~L 8o(c'). " -x.J7 Q. \_ . \ Ql..,:)(-'\ • . ,..~:-::.r.'::CllJh f.xocuti v" de Regl,.tro de AW< ESTAnO DA i>ARA~"çá0 tia C:"sa Civil do Governador ASSEMBLÉLA LEGISLA TIV A CasEI de Epiu\cio Pessoa
+LEI Nº 9.925, DE 29 DE NOVEMBRO DE 2012.
 
-LEI N° 9, 9.:L5 ,DEag DE NOVEMBRO DE 2012 AUTORIA: !'ODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a criaçiío de cargos de rrovimento eretivo. no âmbito do Poder Executivo Estadual, e dá outras rrovidências.
 

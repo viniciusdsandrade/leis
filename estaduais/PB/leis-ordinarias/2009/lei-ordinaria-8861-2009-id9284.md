@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9284"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9284/9284_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.861, de 15 de julho de 2009
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta Ei foi publicada no DOE, Resta Data 16107/09
+LEI Nº 8.861, DE 15 DE JULHO DE 2009.
 
-LEIN° 8.861 , DE 15 DE JULHO DE 2009379
-
-AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVa de Registro de Atos sa Civil do Governado
+AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVa
 
 Revoga a Lei n° 8.222, de 14 de maio de 2007.
 

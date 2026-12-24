@@ -15,14 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 8.939, DE 27 DE OUTUBRO DE 2009.
 
-LEI foi publicada no DOE, nesta Data 28/10/09 Cura désia Sá Gerência Executiva de Registro de Atos c Legislacão da Casa Civil do Governador
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
-| LEI N°. 8.939 | DE 27 DE OUTUBRO | DE 2009 |
-|---|---|---|
-|  | AUTORIA: DEPUTADO JOÃO GONÇALVES |  |
-|  |  | Institui feriado estadual aos |
+Institui feriado estadual aos
 
 Bancários e aos Economiários.
 

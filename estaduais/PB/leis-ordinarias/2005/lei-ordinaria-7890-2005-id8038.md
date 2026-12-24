@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8038"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8038/8038_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.890, de 07 de dezembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO O/ÀHIO OflCIAl NESTA llAlA
-
-~M:...().Jl..J ....{"'-...! Q.L asa Civil do Govêr~
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA "{'asa t!e 1'./1ilác.:io l'es.wx1 ··
-
-LEI Nº 7 .s9oDE 07 DE DEZEMBRO DE 2005
+LEI Nº 7.890, DE 07 DE DEZEMBRO DE 2005.
 
 Autoriza o Poder Executivo a ceder o uso de um terreno na Avenida Liberdade, no Município de Bayeux, e dá outras providências.
 

@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OACIAl
-
-., ESTADO DA PARAíBA NESTA DATA '=t 4 o~ EM'.\_.\_.\_.--II ................./.\_ Casa CII/II do Sov ernad Q(' .\_k:':.-
-
-LEI N° 7.965 ,DE 06 DE libril DE 2006
+LEI Nº 7.965, DE 06 DE ABRIL DE 2006.
 
 Denomina de Severino Medeiros Ramos a Es(:ola de Ensino Fundamental, na localidade de Malhada de Roça, no Municipio de São João do Cariri, e dá outras providências.
 

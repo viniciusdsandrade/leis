@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-. ' PUBLICADO NO DIARIO OFICIAL NESTA DATA · ,\_;}
-
-··~ c oe ~ ,,' ~ o1r --;~. ~ .-;-· ·a,l, Casa W uO ~,J •·. ESTADO DA PARAÍBA
-
-LEI N° 8.175 ,DE 01 DE FEVEREIRO DE 2007
+LEI Nº 8.175, DE 1º DE FEVEREIRO DE 2007.
 
 Inclui, no Calendário Turístico do Estado, a Festa de Santo Antônio de Mogeiro, neste Estado.
 

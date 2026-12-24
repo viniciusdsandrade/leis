@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIÃRlO OACllL NESTA OAlA
-
-EM·........'1"1&; I <2.i.... ..1.\_f.2L <.:~--·=-,-·.l- Governaíler Casa C1v1 uO
-
-LEI N° 7 .934 ,DE 04 DE JANEIRO DE2006
+LEI Nº 7.934, DE 04 DE JANEIRO DE 2006.
 
 Determina a divulgação em cartazes de pessoas desaparecidas do Estado da Paraíba nos ônibus intermunicipais e dá outras providências.
 

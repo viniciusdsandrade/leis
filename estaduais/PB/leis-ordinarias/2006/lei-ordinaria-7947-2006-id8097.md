@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÃRIO OFICIAL NESTA DATA EM:....~a\_). .o.a. to6...... Casa Civll do Gov~
-
-ESTADO DA PARAÍBA ASSEMBLÉJA LEGISLATIVA "Casa de Epltácio Pusoa
-
-LEI Nº 7. 947 DE 22 DE MARÇO DE 2006
+LEI Nº 7.947, DE 22 DE MARÇO DE 2006.
 
 Concede benefícios para mutuários do Programa BANCO DE PRODUÇÃO, cria Taxa de Serviços em razão 'do processamento da despesa pública e dá outras providências.
 

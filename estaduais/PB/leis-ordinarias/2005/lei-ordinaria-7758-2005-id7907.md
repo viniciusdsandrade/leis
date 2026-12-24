@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OtAAIO OACfA~ NESTA DATA
-
-EM: /j ..J \_oL.1p6°- cara êivil do Governador , ESTADO DA PARAIBA
-
-LEI Nº 7. 758 ,DE 15 DE JUNHO DE2005
+LEI Nº 7.758, DE 15 DE JUNHO DE 2005.
 
 Torna obrigatória a destinação de, pelo menos, 10°/o (dez por cento) das unidades habitacionais construidas através de Programas Habitacionais, com recursos próprios do Estado ou resultado de convênios com o Governo Federal - Sistema Nacional de Habitação, ou por ele subsidiadas, a pessoas com idade igual ou superior a 60 (sessenta) anos.
 

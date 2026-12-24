@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/8554"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8554/8554_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 74, de 16 de março de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO !J!ARIO OFICIAL NESTi\ o.nA
-
-EM: ... Á..1....1 ../).3 . ../t3Jl:.\_\_ Casa Civil do Gove~
-
-LEI COMPLEMENTAR Nº -74 , DE l6 DE -MARço DE 2007
+LEI COMPLEMENTAR Nº 74, DE 16 DE MARÇO DE 2007.
 
 Define as áreas, os meios e as formas de atuação do Poder Executivo e dá outras providências.
 

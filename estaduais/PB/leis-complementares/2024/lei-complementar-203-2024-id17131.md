@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17131"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2024/17131/17131_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 203, de 20 de setembro de 2024
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-u í i i i h u i , [M d us ueviuus iii is que esid
+LEI COMPLEMENTAR Nº 203, DE 20 DE SETEMBRO DE 2024.
 
-LEI COMPLEMENTAR foi publicada nc DOE, Nesta Data âA I &ò 12 & fy fXCTCT fí-Mj&b' -SáeC ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e Leaislacão da Casa Civil do Governado--
-
-LEI COMPLEMENTAR N° â O Ò DE ^ O ü E SETEMBRO DE 2024. AUTORIA: DEFENSORIA PÚBLICA DO ESTADO DA PARAÍBA
+AUTORIA: DEFENSORIA PÚBLICA DO ESTADO DA PARAÍBA
 
 Implementa o Programa de Proteção e Defesa do Consumidor da Defensoria Pública do Estado da Paraíba - PROCON- DPE/PB, estabelece normas gerais do exercício do poder de polícia e de aplicação das sanções administrativas previstas na Lei n° 8.078, de 11 de setembro de 1990, e dá outras providências.
 

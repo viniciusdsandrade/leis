@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8006"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8006/8006_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.858, de 10 de novembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-- PUBLICADO NO DIÁRIO OFICIAL \ \ NESTA DATA ,.. EM, ~ / \l 1~ GABINETE CIVIL DO GOVERN1~
-
-LEI Nº 1. 858
-
-'DE 10 DE NOVEMBRO DE2005
+LEI Nº 7.858, DE 10 DE NOVEMBRO DE 2005.
 
 Dispõe sobre a preferência de ocupação dos apartamentos térreos para os deficientes f'isicos, nos conjuntos habitacionais populares, e dá outras providências.
 

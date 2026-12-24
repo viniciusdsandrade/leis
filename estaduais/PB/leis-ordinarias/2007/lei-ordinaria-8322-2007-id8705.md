@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8705"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8705/8705_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.322, de 10 de setembro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fi~/que esta ~ LEI foi publicada no DOE, :-.\_-.v Nesta:/:?= :~~ U-J ;;·ACI l ~r-1 v;: (~ -- ~'rõ 00 Gerência Executiva de Registro de Atos e • legislação da Casa Civil do Governa dor
-
-LEI N° 8 . 322 ,DE 10 DE SE'f EMBRO DE 2007
+LEI Nº 8.322, DE 10 DE SETEMBRO DE 2007.
 
 Institui o Plano de Cargos, Carreira e Remuneração Cios servidores efetivos do Quadro de Pessoal da FUNDAC, de que trata o Decreto D 0 11.982, de 10 de junho de 1987, e define normas para sua consolidação.
 

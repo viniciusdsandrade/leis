@@ -10,22 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10912"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10912/10912_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.904, de 05 de outubro de 2012
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-vertifico, para os devidos fins, qua esta
+LEI Nº 9.904, DE 05 DE OUTUBRO DE 2012.
 
-LEI foi publicada no DOE. Nascaa Ot1 L0 : 2012
-
-Gerencia Exacutiva ia Registre de Alos • Legislação de Casa Cmil do Govemade
-
-ESTADO DA PARAÍBA
-
-LEI N° AETORIA: DEPUTADO RANIERI PAULIOURUBRO DE 2012
-
-AUTORIA: DEPUTADO RANIER\ PAULINO
+AUTORIA: DEPUTADO RANIERI PAULINO
 
 Regulamenta a oferta de serviços do tipo "couvert artístico" no Estado da Paraiba e dá outras providências.
 

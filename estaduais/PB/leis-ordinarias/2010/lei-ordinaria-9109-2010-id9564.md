@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9564"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9564/9564_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.109, de 07 de maio de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidoS', fim~, qUl;
+LEI Nº 9.109, DE 07 DE MAIO DE 2010.
 
-LEI ),oi publicada no DOE, neste O ti/:; . =\_ ~'~~M~~§.~~"'"'"~' Q'1 J,2i:Ja
-
-LEIN" 9.109 ,DE 07 DE AUTORIA: DEPUTADO DUNGA JÚNIOR
+AUTORIA: DEPUTADO DUNGA JÚNIOR
 
 Inclui no Calendário de Eventos Turísticos da Paraíba a Feira Literária de Boqueirão - FLIBO, realizada no Município de Boqueirão, neste Estado.
 

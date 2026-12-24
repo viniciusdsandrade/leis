@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8352"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8352/8352_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.129, de 26 de dezembro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-pUBLICADO NO OIAqlO OACIAL NESTA DATA EM:...'f:J\_1· \_/...f.. ...0 6 Casa ClvU do Governador
-
-LEI Nº a.129 ,DE 26 DE DEZEMBRO DE 2006
+LEI Nº 8.129, DE 26 DE DEZEMBRO DE 2006.
 
 Altera dispositivo da Lei nº 7.755, de 31 de maio de 2005, que institui o Programa de Subsídios à Educação e à Habitação, financiado via antecipação de ICMS, e dá outras providências.
 

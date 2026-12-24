@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12651"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/12651/12651_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.010, de 29 de maio de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIAtllO OAC1AL NESTA DATA EM: ..B.º\_I. fi . . ..I.Q á C ~ sa Civil do Govern ador
-
-ESTADO DA PARAÍBA
-
-LEI N° 801 0 , DE 29 DE MAI O DE 2006
+LEI Nº 8.010, DE 29 DE MAIO DE 2006.
 
 Denomina de Antônio Augusto Silva o novo Prédio do DETRAN, em Campina Grande.
 

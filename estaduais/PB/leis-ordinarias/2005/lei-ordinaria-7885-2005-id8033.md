@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÃRIO OFICIAL NESTA DATA EM:···ª·····-··; J-R\_.1 .. C11sa Civil elo Governador /?ti
-
-LEI Nº 7. 885 \* ESTADO DA PARAÍBA 'DE 02 DE DEZEMBRO DE2005
+LEI Nº 7.885, DE 02 DE DEZEMBRO DE 2005.
 
 Denomina de Médico Pedro Solidônio Palitot a Policlínica do Instituto de Assistência ao Servidor - IPEP, com sede nesta Capital.
 

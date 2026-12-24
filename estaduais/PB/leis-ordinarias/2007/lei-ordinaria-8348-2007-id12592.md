@@ -10,22 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12592"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/12592/12592_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.348, de 19 de outubro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que e,h
-
-LEI foi publicada no DOE, nesta Data O
-
-Gerên Executlva de Registro de Atos.f)
-
-LEI N° 8.348 \* ESTADO DA PARAIBA ,DE 19 DE ,
-
-OUTUBRO legis lação da Casa Civil do Govemador
-
-DE 2007
+LEI Nº 8.348, DE 19 DE OUTUBRO DE 2007.
 
 Dispõe sobre a adequação dos postos de vistoria, identificação e habilitação do DETRAN pa ra o atendimento das pessoas com deficiência no .Estado da Paraíba e dá outras providências.
 

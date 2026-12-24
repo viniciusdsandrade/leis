@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico: para er e 4.
-
-L.P: 15 01 Vera Lúcia ca Caenae.
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 7.302 DE 07 DE JANEIRO DE 2003
+LEI Nº 7.302, DE 07 DE JANEIRO DE 2003.
 
 Determina a obrigatoriedade do ensino da disciplina Filosofia nas Escolas Públicas do Estado.
 

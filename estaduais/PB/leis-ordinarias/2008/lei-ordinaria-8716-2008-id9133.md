@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9133"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9133/9133_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.716, de 05 de dezembro de 2008
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico para os devidos fins. 12 9513
-
-(L)
-
-ESTADO DA PARAIBA
-
-LEI N" 8.716 , DE 05 DE DEZEMBRO
+LEI Nº 8.716, DE 05 DE DEZEMBRO DE 2008.
 
 Cria e denomina escola da rede pública estadual, no Município de Baia da Traição, neste Estado, e dá outras providências.
 

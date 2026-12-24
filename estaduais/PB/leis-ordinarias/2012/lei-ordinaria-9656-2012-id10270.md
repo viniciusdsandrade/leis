@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 9.656, DE 05 DE JANEIRO DE 2012.
 
-LEI foi pUblicada no DC~" NBs~a Data • ...i..2f .i\_L!. 1\_\_ . '.J. u.l.2 ( ""-1 Ã d (?\ I·" ,;I&ll'l (?) - "",c;( \_\_ Ger~ncla Executiva de Registro de Aiu.; d , legislação da Casa Civil do Governador ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N" 9.656, DE 05 DE JANEIRO DE 2012 AUTORIA: DEPUTADO LUCIANO CARTAXO
+AUTORIA: DEPUTADO LUCIANO CARTAXO
 
 Dispõe sobre a organização e o fnncionamento do Conselho Consnltivo do Estado da Paraíba.
 

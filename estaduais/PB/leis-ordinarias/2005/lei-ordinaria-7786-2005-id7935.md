@@ -10,18 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7935"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7935/7935_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.786, de 31 de agosto de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL ~ ~ESTAOATA ~- EM. JLJ..\_/ 0 q QL I
-
-,,-~~ GABINETE CIVIL 00 GOVE=-
-
-.\~~~~~ .r.'tlí- ·,,~ft- • .\_::,;;.~ "'=r." .~ ESTADO DA PARAiBA ASSEMBLtiA LEGISLATIVA ·casa de Epitácio Pessoa"
-
-LEI N° 1 .'786 DE 31 DE AGOSTO DE 2005
+LEI Nº 7.786, DE 31 DE AGOSTO DE 2005.
 
 Dá nova redaçio ao Inciso li do Art. lo da Lei no 7.757, de 15 de junho de 2005, e dá outras providências.
 

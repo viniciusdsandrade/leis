@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8560"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8560/8560_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.192, de 28 de março de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA E:w<\_Q~ ... ~..5..../~\_3:\_ Casa Civil do Governador
-
-ESTADO DA PARAIBA , qf(
-
-LEI No à . 192 ,DE 28 DE MARÇ O DE 2007
+LEI Nº 8.192, DE 28 DE MARÇO DE 2007.
 
 Concede Título de Cidadão Paraibano ao Professor da Universidade Federal da Paraíba Douglas Zeppelini Filho e dá outras providências.
 

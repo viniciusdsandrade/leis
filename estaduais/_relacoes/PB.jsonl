@@ -129,6 +129,7 @@
 {"norma":"PB/leis-complementares/2004/lei-complementar-60-2004-id8232","altera":{"PB/leis-complementares/1996/lei-complementar-25-1996-id1861":[],"PB/leis-complementares/1998/lei-complementar-33-1998-id2751":[],"PB/leis-complementares/1999/lei-complementar-35-1999-id2957":[],"PB/leis-complementares/2001/lei-complementar-37-2001-id3162":[],"PB/leis-complementares/2002/lei-complementar-38-2002-id3264":[],"PB/leis-complementares/2002/lei-complementar-44-2002-id3900":[],"PB/leis-complementares/2002/lei-complementar-45-2002-id4012":[],"PB/leis-complementares/2002/lei-complementar-46-2002-id4123":[]}}
 {"norma":"PB/leis-complementares/2005/lei-complementar-64-2005-id8234","altera":{"PB/leis-complementares/1996/lei-complementar-25-1996-id1861":[]}}
 {"norma":"PB/leis-complementares/2005/lei-complementar-65-2005-id8235","altera":{"PB/leis-complementares/1993/lei-complementar-18-1993-id1018":[]}}
+{"norma":"PB/leis-complementares/2005/lei-complementar-68-2005-id8244","altera":{"PB/leis-complementares/1996/lei-complementar-25-1996-id1861":[]}}
 {"norma":"PB/leis-complementares/2005/lei-complementar-69-2005-id8240","altera":{"PB/leis-complementares/2005/lei-complementar-67-2005-id8238":["Art. 17","Art. 18","Art. 19","Art. 26","Art. 40"]}}
 {"norma":"PB/leis-complementares/2005/lei-complementar-71-2005-id8245","altera":{"PB/leis-complementares/1996/lei-complementar-25-1996-id1861":["Art. 295"]}}
 {"norma":"PB/leis-complementares/2007/lei-complementar-73-2007-id8553","altera":{"PB/leis-complementares/2003/lei-complementar-58-2003-id10035":["Art. 191, Caput"]},"revoga":{"PB/leis-complementares/2003/lei-complementar-58-2003-id10035":["Art. 191, § 1"]}}
@@ -569,7 +570,7 @@
 {"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7756-2005-id7905","altera":{"PB/leis-ordinarias/2004/lei-ordinaria-7518-2004-id7355":[]}}
 {"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7785-2005-id7934","altera":{"PB/leis-ordinarias/2005/lei-ordinaria-7755-2005-id9870":["Art. 3, § 2"]}}
 {"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7786-2005-id7935","altera":{"PB/leis-ordinarias/2005/lei-ordinaria-7757-2005-id7906":["Art. 1, Inciso II","Art. 1, Inciso LI"]}}
-{"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7817-2005-id7966","altera":{"PB/leis-ordinarias/1991/lei-ordinaria-5360-1991-id4976":["Art. 36"],"PB/leis-ordinarias/2002/lei-ordinaria-7091-2002-id6884":[],"PB/leis-ordinarias/2004/lei-ordinaria-7589-2004-id7433":["Art. 4"]}}
+{"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7817-2005-id7966","altera":{"PB/leis-ordinarias/1991/lei-ordinaria-5360-1991-id4976":["Art. 36"],"PB/leis-ordinarias/2002/lei-ordinaria-7091-2002-id6884":[],"PB/leis-ordinarias/2004/lei-ordinaria-7589-2004-id7433":[]}}
 {"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7818-2005-id10729","altera":{"PB/leis-ordinarias/2004/lei-ordinaria-7518-2004-id7355":[]},"revoga":{"PB/leis-ordinarias/2005/lei-ordinaria-7756-2005-id7905":[""]}}
 {"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7819-2005-id7968","altera":{"PB/leis-ordinarias/2005/lei-ordinaria-7780-2005-id7929":["Art. 31"]}}
 {"norma":"PB/leis-ordinarias/2005/lei-ordinaria-7830-2005-id7978","altera":{"PB/leis-ordinarias/2002/lei-ordinaria-7131-2002-id6928":["Art. 4"]}}
@@ -866,7 +867,7 @@
 {"norma":"PB/leis-ordinarias/2015/lei-ordinaria-10611-2015-id12011","altera":{"PB/leis-ordinarias/2002/lei-ordinaria-7131-2002-id6928":["Art. 4"],"PB/leis-ordinarias/2015/lei-ordinaria-10516-2015-id11774":[]}}
 {"norma":"PB/leis-ordinarias/2015/lei-ordinaria-10614-2015-id12018","altera":{"PB/leis-ordinarias/1977/lei-ordinaria-3909-1977-id3376":[],"PB/leis-ordinarias/1986/lei-ordinaria-4816-1986-id4367":[],"PB/leis-ordinarias/2011/lei-ordinaria-9353-2011-id9853":[],"PB/leis-ordinarias/2007/lei-ordinaria-8355-2007-id12623":[]}}
 {"norma":"PB/leis-ordinarias/2015/lei-ordinaria-10627-2015-id11995","altera":{"PB/leis-ordinarias/2014/lei-ordinaria-10265-2014-id11437":[]}}
-{"norma":"PB/leis-ordinarias/2015/lei-ordinaria-10630-2015-id12822","altera":{"PB/leis-ordinarias/2013/lei-ordinaria-10053-2013-id10766":[]}}
+{"norma":"PB/leis-ordinarias/2015/lei-ordinaria-10630-2015-id12822","altera":{"PB/leis-ordinarias/2013/lei-ordinaria-10053-2013-id10766":["Art. 1"]}}
 {"norma":"PB/leis-ordinarias/2016/lei-ordinaria-10653-2016-id12092","altera":{"PB/leis-ordinarias/2012/lei-ordinaria-9794-2012-id10452":[]}}
 {"norma":"PB/leis-ordinarias/2016/lei-ordinaria-10654-2016-id12088","altera":{"PB/leis-ordinarias/2005/lei-ordinaria-7801-2005-id7950":[]}}
 {"norma":"PB/leis-ordinarias/2016/lei-ordinaria-10658-2016-id12109","altera":{"PB/leis-ordinarias/2011/lei-ordinaria-9508-2011-id10124":[]}}
@@ -880,7 +881,7 @@
 {"norma":"PB/leis-ordinarias/2016/lei-ordinaria-10698-2016-id12144","altera":{"PB/leis-ordinarias/2002/lei-ordinaria-7131-2002-id6928":["Art. 4"]}}
 {"norma":"PB/leis-ordinarias/2016/lei-ordinaria-10701-2016-id12145","altera":{"PB/leis-ordinarias/2015/lei-ordinaria-10495-2015-id11718":[]}}
 {"norma":"PB/leis-ordinarias/2016/lei-ordinaria-10702-2016-id12147","altera":{"PB/leis-ordinarias/2009/lei-ordinaria-9004-2009-id9938":["Art. 5"]}}
-{"norma":"PB/leis-ordinarias/2016/lei-ordinaria-10703-2016-id12148","altera":{"PB/leis-ordinarias/2007/lei-ordinaria-8243-2007-id8613":[]}}
+{"norma":"PB/leis-ordinarias/2016/lei-ordinaria-10703-2016-id12148","altera":{"PB/leis-ordinarias/2007/lei-ordinaria-8243-2007-id8613":["Art. 2, § 3"]}}
 {"norma":"PB/leis-ordinarias/2016/lei-ordinaria-10710-2016-id12155","acrescenta":{"PB/leis-ordinarias/2016/lei-ordinaria-10673-2016-id12120":["Art. 4-A"]}}
 {"norma":"PB/leis-ordinarias/2016/lei-ordinaria-10716-2016-id12180","altera":{"PB/leis-ordinarias/1959/lei-ordinaria-2076-1959-id1365":["Art. 1"]}}
 {"norma":"PB/leis-ordinarias/2016/lei-ordinaria-10720-2016-id12182","revoga":{"PB/leis-ordinarias/2012/lei-ordinaria-9770-2012-id12344":[""]}}
@@ -919,6 +920,7 @@
 {"norma":"PB/leis-ordinarias/2017/lei-ordinaria-10926-2017-id12673","altera":{"PB/leis-ordinarias/1977/lei-ordinaria-3916-1977-id3383":[]}}
 {"norma":"PB/leis-ordinarias/2017/lei-ordinaria-10928-2017-id12675","altera":{"PB/leis-ordinarias/2013/lei-ordinaria-10094-2013-id11074":[]}}
 {"norma":"PB/leis-ordinarias/2017/lei-ordinaria-10943-2017-id12694","altera":{"PB/leis-ordinarias/2012/lei-ordinaria-9858-2012-id10952":["Art. 1"]}}
+{"norma":"PB/leis-ordinarias/2017/lei-ordinaria-10947-2017-id12695","revoga":{"PB/leis-ordinarias/2017/lei-ordinaria-10896-2017-id12465":[""]}}
 {"norma":"PB/leis-ordinarias/2017/lei-ordinaria-10956-2017-id12710","altera":{"PB/leis-ordinarias/2014/lei-ordinaria-10278-2014-id11443":[]}}
 {"norma":"PB/leis-ordinarias/2017/lei-ordinaria-10965-2017-id12745","altera":{"PB/leis-ordinarias/2015/lei-ordinaria-10506-2015-id11738":["Art. 1, Parágrafo Único","Art. 10, Parágrafo Único"]}}
 {"norma":"PB/leis-ordinarias/2017/lei-ordinaria-10967-2017-id12731","altera":{"PB/leis-ordinarias/2008/lei-ordinaria-8567-2008-id8990":["Art. 4, § 3"]}}

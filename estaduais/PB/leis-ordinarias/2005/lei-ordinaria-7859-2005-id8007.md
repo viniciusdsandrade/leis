@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL I \ NESTAfATA \_ EM.~/ \1~ GABINETE CIVIL 00 GOVERNA~
-
-ESTADO DA PARAÍBA
-
-LEINº 7.859 ' DE 10 DE NOVEMBRO DE2005
+LEI Nº 7.859, DE 10 DE NOVEMBRO DE 2005.
 
 Dispõe sobre a inserção do Forró Fest no Calendário Turlstico do Estado da Paraiba e dá outras providências.
 

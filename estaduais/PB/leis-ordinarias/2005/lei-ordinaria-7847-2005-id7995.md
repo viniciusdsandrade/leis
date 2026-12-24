@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/7995"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7995/7995_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.847, de 04 de novembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--PUBLICADO NO DIÁRIO OFICIAL NESTA DATA ,... EM (\JS1 t\ 1~ GABINETE CIVIL DO GOVERNADO~~
-
-LEI Nº 7. 847 \*
-
-' DE o4 DE NOVEMBRO DE2005
+LEI Nº 7.847, DE 04 DE NOVEMBRO DE 2005.
 
 Institui, no âmbito do Estado da Paraíba, o "Dia Estadual de Reflexão pela Paz" e dá outras providências.
 

@@ -10,18 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9889"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9889/9889_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.026, de 30 de dezembro de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. pam os Cl.'::VK!oS fins (~.,~ -"'~;.:
-
-LEI oi p>Jt-.1;,·.:"\_"i:;,. n:, [lOE. Il';!'~\'" D~",!::; ..>ll.;~"-i"~;fj \_ r \_.1-"=52)" \_" ~Q>.. .." •.IJ..\_.\_•... GerênoC', E;,'2'-"2~\'·!" d" j:'.(:qt.::" .:. '\_;(': f-\;':j:;':: leW5\aç.:x; iL' ça:<;~~ C.h'" (l.. C'd~nlaoO(
-
-ESTADO DA PARAíBA
-
-LEI N. 9.02ti DE, 30 DE DEZEMBRO DE ~009
+LEI Nº 9.026, DE 30 DE DEZEMBRO DE 2009.
 
 AUTORIA: DEPUTADO RICARDO MARCELO
 

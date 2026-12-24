@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10132"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10132/10132_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.517, de 22 de novembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.517, DE 22 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE, Nesta Data..-&.: I
-
-(.' l ,11.\_ .....-- ,- 0\ ..., ( Ger~ncia Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N" 9.517, DE 22 NOVEMBRO DE 2011 AUTORIA: DEPUTADO BRANCO MENDES
+AUTORIA: DEPUTADO BRANCO MENDES
 
 Obriga a instalação de banheiros públicos, por gênero, adapta<,los para o uso de deficientes físicos, nas estações de passageiros dos serviços de transportes públicos concedidos no Estado da Paraíba.
 

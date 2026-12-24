@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-- PUBLICADO NO DIARIO OFICIAL NESTA DATA Em, ~.3 ;\_JiL\_ t\_QÍ\_.
-
-\* GABLNEIE\_CIVJU20 GOVff~
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7. 693 'DE 22 DE DEZEMBRO DE2004
+LEI Nº 7.693, DE 22 DE DEZEMBRO DE 2004.
 
 Concede o Título de Cidadão Paraibano ao Prefeito da cidade de Mariana Pimentel/RS, o Senhor Paulo Roberto Ziulkoski.
 

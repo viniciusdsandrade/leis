@@ -10,16 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7960"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7960/7960_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.811, de 16 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-: ,\_~fico, para os devidos fins, que esta L~ I foi publicada no DOE, nesta Data , Si° /09 /OS • Azz:..,, 3 1
-
-Gerêtn6f2 Executiva de Registro de Atos e Lf?f!;s l<ir1t,.., "'A Casa Civil do Governador ESTADO DA PARAÍBA
-
-LEIN° 1.s11 , DE 16 DE SETEMBRO DE 2005
+LEI Nº 7.811, DE 16 DE SETEMBRO DE 2005.
 
 Concede Titulo de Cidadã Paraibana à Jornalista Ruth Avelino Cavalcanti e dá outras providências.
 

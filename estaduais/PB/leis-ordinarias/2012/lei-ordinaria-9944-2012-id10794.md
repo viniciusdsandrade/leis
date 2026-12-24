@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Ce: fien, para es devidos fins, que car
-
-27:12/2012 i70. Матія CL. 11 Ora: Civil do Geremer
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.944 ,DE 27 DE DEZEMBRO DE 2012
+LEI Nº 9.944, DE 27 DE DEZEMBRO DE 2012.
 
 AUTORIA: DEPUTADO RANIERY PAULINO
 

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-pUBLICADO NO OIARIO OflClAL NESTA OAlA
-
-EM· ~o J ...o..3.\_.1 ~-L C~aa C\vll do Gonr~
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA ·casa de Epltácio Pessoa·
-
-LEI N° 8.185 DE 08 DE MARÇO DE 2007
+LEI Nº 8.185, DE 08 DE MARÇO DE 2007.
 
 Dispõe sobre alterações na Lei no 7.517, de 30 de dezembro de 2003, que disciplina o Regime Próprio de Previdência Social dos servidores públicos estaduais e dá outras providências.
 

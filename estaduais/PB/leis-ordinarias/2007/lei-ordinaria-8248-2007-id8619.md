@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8619"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8619/8619_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.248, de 16 de junho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-..-~ ··· rt'ificc , para os d~vidos fi f1S, '1'··· '-EI foi publicada no DOE, nesta Data I} I 0 6 I Ol &A~
-
-\* G erênclafx:cutiva de Registro de Atos c · ~ f>"i·~R~iià Cãsa Civil do GOvernador ·
-
-ESTADO DA PARAíBA
-
-LEI No 8.248 ,DE 16 DE J'UNHo 'DE-'2007"
+LEI Nº 8.248, DE 16 DE JUNHO DE 2007.
 
 Inclui, no Calendário Turístico do Estado da Paraíba, o Programa Momento Junino da Borborema e dá outras providências.
 

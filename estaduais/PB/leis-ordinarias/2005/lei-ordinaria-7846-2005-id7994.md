@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL l\SNESTA DATA . C"" EM U I \\ / t)~ GABINETE CIVIL DO GOVE~
-
-LEI Nº 7. 846 \* ESTADO DA PARAÍBA
-
-'DE 04 DE NOVEMBRO DE2005
+LEI Nº 7.846, DE 04 DE NOVEMBRO DE 2005.
 
 Institui o dia 06 de outubro, como o Dia Estadual da Comunidade Surda.
 

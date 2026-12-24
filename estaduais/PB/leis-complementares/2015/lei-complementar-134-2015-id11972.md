@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11972"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2015/11972/11972_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 134, de 03 de dezembro de 2015
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os deVIQQS II1 I~ ~IU" vo ••
+LEI COMPLEMENTAR Nº 134, DE 03 DE DEZEMBRO DE 2015.
 
-LEi COMPLEMENTf>.R fOI publicada no DOE,N6S\~ Data ~ .........~ ESTADO DA PARAi 9J1 0- I· de Registr o óe AIOS e Gerencl~ E'~il!il G~ Gt'J~nadcr
-
-LEI COMPLEMENTAR N° 1::,4 , DE (jj<i3:aD'lh::n:::;~8MOKl.i uE 2015. AUTORIA: PODER JUDICIÁRIO
+AUTORIA: PODER JUDICIÁRIO
 
 Acrescenta dispositivo à Lei Complementar n° 96, de 10 de dezembro de 2010 e dá outras providências.
 

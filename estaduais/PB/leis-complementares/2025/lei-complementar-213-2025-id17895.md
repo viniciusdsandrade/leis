@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17895"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2025/17895/lc_213.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 213, de 19 de agosto de 2025
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que estò
+LEI COMPLEMENTAR Nº 213, DE 19 DE AGOSTO DE 2025.
 
-LEI COMPLEMENTAR foi publicada no D 0 E
-
-Gerência Executiva de Registro de Atos Legislação da Casa Civil do Governador ESTADO DA PARAÍBA
-
-LEI COMPLEMENTAR N° oW3 DE 43 DE AGOSTO DE 2025. AUTORIA: TRIBUNAL DE JUSTIÇA DA PARAÍBA.
+AUTORIA: TRIBUNAL DE JUSTIÇA DA PARAÍBA.
 
 Altera dispositivos da Lei Complementar n° 96, de 3 de dezembro de 2010.
 

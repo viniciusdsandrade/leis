@@ -15,16 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Cerifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesta Data
-
-|  | 12 | 12/2003 |
-|---|---|---|
-| ESTADO DA PARAÍBA | era | úcasa |
-|  |  | Gerência Executiva de Registro de Atos |
-|  |  | e Legislação da Casa Civil do Governador |
-| LEI N.° 7.502 , DE 11 DE DEZEMBRO DE 2003 |  |  |
+LEI Nº 7.502, DE 11 DE DEZEMBRO DE 2003.
 
 Institui o Programa de Resgate Histórico e Valorização das Comunidades Remanescentes de Quilombos na Paraiba, tendo como base o art. 68 das Disposições Transitórias da Constituição da República, e dá outras providências.
 

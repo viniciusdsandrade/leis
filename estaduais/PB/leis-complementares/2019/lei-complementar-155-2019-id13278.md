@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/13278"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2019/13278/13278_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 155, de 12 de julho de 2019
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlnco, para os devidos fins que c.
+LEI COMPLEMENTAR Nº 155, DE 12 DE JULHO DE 2019.
 
-LEI COMPLEMENTAH foi pu;)!ic:::d:: :r • Data\~..{h1:JJ.J.l~~ DOE, Nesta ESTADO DA PARAÍBA (MQ, ~0,'o.. % Ger~cia Execuiiva Recis!r(l d'~ ~ de f1.tc
-
-LEI COMPLEMENTAR N° 155 DE ~t1JDE ljULaa~~a cm Civi~m~~I'''rn,,' AUTORIA: MINISTÉRIO PÚBLICO DA PARAlBA
+AUTORIA: MINISTÉRIO PÚBLICO DA PARAlBA
 
 Modifica e revoga dispositivos da Lei Orgânica do Ministério Público da Paraíba.
 

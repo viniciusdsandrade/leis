@@ -10,20 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7927"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7927/7927_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.778, de 29 de junho de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO UIARIO OFICIAL NESTA DATA
-
-EM, \_ÊQ\_10 b I .f47oÓ
-
-LEI Nº 7. 778 \* ESTADO DA PARAÍBA
-
-, DE 29 DE JUNHO GABINETE CIVIL DO GOVERNAGílR
-
-DE 2005
+LEI Nº 7.778, DE 29 DE JUNHO DE 2005.
 
 Declara de Utilidade Pública a ÚNICA - União Comunitária Ativa - e dá outras providências.
 

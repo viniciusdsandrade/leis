@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIAqiO OFJCIAL NESTA DATA EM:\_2.1\_,1..g\_\_. () 6 Caaa Civil do Goverudor
-
-ESTADO DA PARAÍBA
-
-LEI~ 8.131 ,DE 26 DE DEZEMBRO DE 2006
+LEI Nº 8.131, DE 26 DE DEZEMBRO DE 2006.
 
 Acrescenta § 3° ao Art. 4° da Lei n° 7.550, alterada pela Lei n° 7.903, e dá outras providências.
 

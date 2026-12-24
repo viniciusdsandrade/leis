@@ -10,16 +10,17 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9570"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9570/9570_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.113, de 07 de maio de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fin~., ql
+LEI Nº 9.113, DE 07 DE MAIO DE 2010.
 
-LEI foi publicada no DOE, nesta
+AUTORIA: DEPUTADO BRANCO MENDES
 
-~~~~L LEIN° 9.113 ,DE 07 DE AUTORIA: DEPUTADO BRANCO MENDES '\* Dispõe sobre a instituição do Dia do Terço dos Homens no Estado da Paraíba.
+Dispõe sobre a instituição do Dia do Terço dos Homens no Estado da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 

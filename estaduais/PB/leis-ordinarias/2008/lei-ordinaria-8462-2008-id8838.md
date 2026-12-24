@@ -10,22 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8838"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8838/8838_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.462, de 08 de janeiro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertlficC), para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta ·Data
-
-.Q [';ef;' lt e 5}oS
-
-LEI N° 8.462 • ESTADO DA PARAíBA
-
-,DE 08 DE Gerência Executiva de Registro de At('~ f' Le'lisl:>r)ln ria Casa Civil do Governador
-
-JANEIRO DE 2008
+LEI Nº 8.462, DE 08 DE JANEIRO DE 2008.
 
 Concede Título de Cidadão Paraibano ao Economista Guilherme Alcoforado Cerq'ueira Lima.
 

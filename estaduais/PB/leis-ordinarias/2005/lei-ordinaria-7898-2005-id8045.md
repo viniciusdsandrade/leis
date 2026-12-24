@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--PUBLICADO NO DIÁRIO OFICIAL Nl:STA OATA EM'\_\_:R..L1 ....J.i. . . .I ..e..5-
-
-c~sa Civil do Governad«
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7. 898 'DE 20 DE DEZEMBRO DE 2005
+LEI Nº 7.898, DE 20 DE DEZEMBRO DE 2005.
 
 Dá preferência de tramitação aos procedimentos judiciais em que figure como parte pessoa física com idade igual ou superior a 60 (sessenta) anos, beneficiária da assistência judiciária gratuita.
 

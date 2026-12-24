@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA
-
-EM: f= I \_a.l..\_; a f Caaa Civil do Govern~
-
-ESTADO DA PARAÍBA
-
-LEI N• 8.144 ' DE 05 DE JANEIRO DE 2007
+LEI Nº 8.144, DE 05 DE JANEIRO DE 2007.
 
 Concede o Titulo de CidadAo Paraibano ao Secretário Executivo de Turismo do Munidpio de Joio Pessoa, Senbor Elizário Pereira da Silva Júnior, e dá outras providências.
 

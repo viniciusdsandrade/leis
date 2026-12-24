@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO mARIO OflCIAl. -. . . ,~"'-~ . .~. ~~ NESTA DATA C. tJ6 ... ',.~ ~ ~~ f . . .. .... "." , ' EM:...(7..V..·..I .............. ..I ....··':..ti·;;r C~sa Civil do Gov erna
-
-ESTADO DA PARAÍBA
-
-LEI N° 7 . 988 ,DE 27 DE ABRIL DE 2006
+LEI Nº 7.988, DE 27 DE ABRIL DE 2006.
 
 Concede Título de Cidadão Paraibano ao Senhor Antônio Andalécio Assunção e dá outras providências.
 

@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8047"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8047/8047_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.900, de 22 de dezembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NESTA DATA 3 .Jl. . 0.5...-
-
-• -9 I EM·.....~c···:···:·, .1 .. ··do Governador Casa 1v1
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7 • ~OJO 'DE 22 DE DEZEMBRO DE2005
+LEI Nº 7.900, DE 22 DE DEZEMBRO DE 2005.
 
 Autoriza a Secretaria de Saúde do Estado a promover uma campanha de combate à Síndrome Metabólica.
 

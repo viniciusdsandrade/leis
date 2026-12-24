@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9391"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9391/9391_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.960, de 30 de outubro de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Ce rtifico, para os de'!idos 1,i"lS, q\.:e t:;,I<:,
+LEI Nº 8.960, DE 30 DE OUTUBRO DE 2009.
 
-LEI foi publicada no DOE, nest6 Data
-
-LEI N.' 8\_960 ,DE 30 DE "-Q!l:jji:'o!:i!f.~.ir~."".,~~-\_. . OUTUB~ré nci lil EQiu~ Hegi!'lrQ de Atos G AUTORIA: PODER EXECUTIVO L~()ls l açã(\ da Cas<:1Civii do Governedar
+AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a nova composição do Conselho Estadual de
 

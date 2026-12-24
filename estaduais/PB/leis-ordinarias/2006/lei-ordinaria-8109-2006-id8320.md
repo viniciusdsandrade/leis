@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'PUBLICADO NO OIÀRIO OFICIAL NESTA DATA lk....\_/A.t.Gov EM:.. C&sa Ci vil do . . ../.'d.nL\· efn~ A
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.109 ,DE 11 DE DEZEMBRO DE 2006
+LEI Nº 8.109, DE 11 DE DEZEMBRO DE 2006.
 
 Declara de Utilidade Pública Estadual a Comunidade Católica "Jesus Pérola Preciosa" da cidade de Sousa/PB.
 

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Carlil,co, para os devidos fins, que esta
+LEI Nº 9.489, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, -~ (1 ' Ne.ta Data,:;!=..",.j..~.U.LLL.L I <u7"- r. \_\_ ~.\_.\_~~ \_:1.k1.P\ . . ." ,"4... Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador ESTADO DA PARAIBA
-
-LEI N° 9.489 , DE 27 DE OUTUBRO DE 2011 AUTORIA: VITURIANO DE ABREU
+AUTORIA: VITURIANO DE ABREU
 
 Dispõe sobre a obrigatoriedade dos estabelecimentos que especifica manterem guichês adequados à altura, e condizentes às necessidades das Pessoas Portadoras de Deficiência.
 

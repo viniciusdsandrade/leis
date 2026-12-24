@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cerfü1C"c. par-a os devido& 11· • t ::.1
-
-1 EJ foi publ!cnda no DOE, nesta Data
-
-.J:f~U~ Gerência Ex..::cutiva de Registro de Atos e
-
-•- ,.,,,.i'i·:) da Casa Civil do Governador ESTADO DA PARAÍBA
-
-LEI Nº 7. 806 , DE 16 DE SETEMBRO DE2005
+LEI Nº 7.806, DE 16 DE SETEMBRO DE 2005.
 
 Concede Titulo de Cidadão Paraibano ao Senhor José Simões de Paiva Netto, Presidente da Legião da Boa Vontade -LBV.
 

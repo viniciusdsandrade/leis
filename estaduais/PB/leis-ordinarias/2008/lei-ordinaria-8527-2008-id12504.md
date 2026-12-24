@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12504"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/12504/12504_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.527, de 07 de maio de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-• ESTADO DA PARAÍBA
-
-DE Gerência Executiva de Registro de At Leglslaç ao ds.Casa CiVil do Govema~~re
-
-DE 2008
-
-LEI N° 8.527 ,DE 07 MAIO
+LEI Nº 8.527, DE 07 DE MAIO DE 2008.
 
 Denomina de Juarí de Sousa Costa J únior, a quadra esportiva da Escola Estadual de Ensino Fundamental e Médio Irmã Joaquina Sampáio, localizada no Município de Campina Grande, neste Estado.
 

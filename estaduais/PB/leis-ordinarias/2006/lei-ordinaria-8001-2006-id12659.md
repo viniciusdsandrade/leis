@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OI~qIO OFICIAL NES'T ti. Op.'T A
-
-'c1'tS EM ......... Casa CIVI lt.-. . .fJ6.- .J .1 -:.. I ' d Go verna dor o
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 .001 ,DE 27 DE ABRIL DE 2006
+LEI Nº 8.001, DE 27 DE ABRIL DE 2006.
 
 Denomina de Agenor Cabral de Lira a barragem estadual da cidade de Natuba e dá outras providências.
 

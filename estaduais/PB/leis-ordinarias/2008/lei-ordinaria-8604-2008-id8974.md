@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8974"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8974/8974_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.604, de 30 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-, t~~rtifico , para os devidos fins, Qt~>J e.:>t<:.. L.~~~ foi,puu~~·ica~a no DOE. nesta Data -- ,. ..... . ,Q;.\_. \_ ..c.:a-~ \_o, ,- '
-
-LEI N° a . 60Ll \* ESTADO DA PARAÍBA
-
-, DE 30 DE JUNHO Ger&nck~ F:iecu't võ de Regtstro áeAtos e L1~o • s!ação da Casa Civil do Govemacior
-
-DE 2008
+LEI Nº 8.604, DE 30 DE JUNHO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação Comunitária de São Miguel de Taipu - ASCOM, localizada no município de São Miguel de Taipu, neste Estado, e dá outras proviriências.
 

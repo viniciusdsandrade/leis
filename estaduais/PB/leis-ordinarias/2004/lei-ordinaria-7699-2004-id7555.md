@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA Em, ~ / \_.Jo2 I Qfl GABlNEJECIVJLJlO GOV~
-
-LEI N° 7. 699 •
-
-'DE 22 DE DEZEMBRO DE2004 d,\_\_
+LEI Nº 7.699, DE 22 DE DEZEMBRO DE 2004.
 
 Disciplina a atuação das Comissões Parlamentares de Inquérito.
 

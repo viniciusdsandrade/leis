@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico. para os devidos lina. ge
-
-LEI foi publicada no DOE, ness Da. 34: 12/02
-
-Geréncia Executi
-
-|  | ESTADO DA PARAÍBA |  | Erosaçao da Casa Civitdo Govera |
-|---|---|---|---|
-| LEI N° 8.730 | , DE 23 DE | DEZEMBRO | DE 2008 |
+LEI Nº 8.730, DE 23 DE DEZEMBRO DE 2008.
 
 Dispõe sobre a obrigatoriedade dos proprietários de bares, restaurantes e similares, afixarem no exterior do estabelecimento e em local visível 20 público o cardápio com seus respectivos valores.
 

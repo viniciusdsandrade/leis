@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DlARIO 0f'Icw. NESTA DATA EM: 1:. '\_.a.J.. ....I ..a.i..•.• Casa Civil dD GoY"n ~~
-
-ESTADO DA PARAíBA
-
-LEI N° 8.154 ,DE 05 DE JANEIRO DE 2007
+LEI Nº 8.154, DE 05 DE JANEIRO DE 2007.
 
 Reconhece de Utilidade Pública a AssociaçAo Carismática Católica Milfcia Celeste e dá outras providências.
 

@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/14839"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2021/14839/14839_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 169, de 27 de dezembro de 2021
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que esm
+LEI COMPLEMENTAR Nº 169, DE 27 DE DEZEMBRO DE 2021.
 
-LEI COMPLEMENTARfoi publicada no
-
-\*j.. !r' \* \* -~\* ·'.f, '.: tt: \* , ~ •• 1 \*fili ..·'"·;,\_. 'f \*~ ·X:Í ~> .· -il --~t· ;fi;."" •\_'j~-~ • • &~ (~
-
-S'Jr Do r.: ~11~1;+~ ri.:i~-~ I ~ i I 10:11 [;Z "~;-~ ; ,. Gerência E;.;i:lc:.:tiva de Reaisiro de Atos € ESTADO DA PARAÍB Á-eaislacão da Casa Civil do Governadc:r
-
-LEI COMPLEMENTAR Nº i<ó9 DE df DE DEZEM BRO DE 2021. AUTORIA: DEFENSORIA PÚBLICA DO ESTADO
+AUTORIA: DEFENSORIA PÚBLICA DO ESTADO
 
 Altera disposi tivos da Lei Compl ementa r nº 104 de 23 de maio de 2012, que dispõe sobre a organiz ação da Defens oria Pública do Estado da Paraíb a, institui o regime jurídic o da carreir a de Defens or Público do Estado e dá outras providê ncias.
 

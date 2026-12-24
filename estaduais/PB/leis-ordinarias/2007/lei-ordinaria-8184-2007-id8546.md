@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OfiCIAL NESTA DATA EM: AlJ /,\_.0..1!.\_\_! ..âafli casa Civil do Gover~
-
-. ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa
-
-LEI N° ·'8.184DE 08 DE MARÇO DE 2007
+LEI Nº 8.184, DE 08 DE MARÇO DE 2007.
 
 Dá nova redaçAo a dispositivos da Lei n° 6.379, de 02 de dezembro de 1996, que trata do ICMS, e dá outras providências.
 

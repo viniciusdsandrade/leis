@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8282"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8282/8282_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.096, de 01 de novembro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-\* . PUBLICADO NO DIARIO OACIAL NESTA DATA
-
-• ESTADO DA PARAÍBA EM:jl\_~ \_\_! .\.\_; . . Q§\_\_ Casa Civ il do Gov erna dor
-
-LEI N° 8.096 ,DE 01 DE NO~MBRO DE 2006
+LEI Nº 8.096, DE 1º DE NOVEMBRO DE 2006.
 
 Denomina Escola Estadual, no Município de Poço de José de Moura, e dá outras providências.
 

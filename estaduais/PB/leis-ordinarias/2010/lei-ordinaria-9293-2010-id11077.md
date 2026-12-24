@@ -10,12 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11077"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11077/11077_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.293, de 22 de dezembro de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os d<lVid05 finG, quo esta m' LEI foi publicad a no DOE, • Nesl" D~to, .2:} ! LR-J.J..'21Q .' Ih- 31 0\ d.-4 . .-- /\_\_\_ .. \_\_ ..\_. ~ Vill~.J.?'~ ~ Gerência Ex~cutivu du Hogislr':l de A!C3 o LEI N" 9.293 ,DE 22 DE DE!i~i.ili~to da t>'1l:"fd'fb dO GGvorr.a~o': AUTORIA: DEPUTADO ROMERO RODRIGUES
+LEI Nº 9.293, DE 22 DE DEZEMBRO DE 2010.
+
+AUTORIA: DEPUTADO ROMERO RODRIGUES
 
 Institui o Programa de Beneficiamento de Associações e Cooperativas dos Catmlores de Materiais Rcciclávcis da Paraíba com li separação dos resíduos recicláveis descartados pelos órgãos e entidades da udntinistração pública cstlldual direta e indireta, na fonte geradora, c a sua destinação as associações c cooperativas dos catadores de materiais recic!áveis, e dá outras providências.
 

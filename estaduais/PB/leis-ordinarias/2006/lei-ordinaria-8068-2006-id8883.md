@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8883"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8883/8883_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.068, de 05 de julho de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NESTA DATA L ..\_J ......~- VÁJ~
-
-• EM: c ....fl\_\_ T..... (I ua Civil do Governa:lot.
-
-LEI No 8.068 ,DE os DE JULHO DE2006
+LEI Nº 8.068, DE 05 DE JULHO DE 2006.
 
 Institui o Dia Estadual Pescador.
 

@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-- PUBLICADO NO DIARIO OFlCl?•1 NEST;\ DATA .... Em,~1--Á.\_\_ i..tl.1\_- no GOVC"'~'"'':.. " GABINETE C!Vi!. ~~"~•V•'
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI Nº 7. 722, DE 27 DE abril DE 2005
+LEI Nº 7.722, DE 27 DE ABRIL DE 2005.
 
 Dispõe sobre abertura de Crédito Extraordinário, destinado à recuperação dos danos causados pela ruptura de parte da estrutura da Barragem Camará, e dá outras providências.
 

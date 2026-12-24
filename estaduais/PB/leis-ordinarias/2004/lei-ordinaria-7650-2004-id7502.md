@@ -10,18 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7502"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7502/7502_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.650, de 06 de setembro de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARiO OFICtAL NESTA DATA Em,12t\_1 \_g LJ} .
-
-LEI Nº 7. 650 • ESTADO DA PARAÍBA
-
-' DE o6 DE SETEMBRO GABINETE CML DO~
-
-DE2004
+LEI Nº 7.650, DE 06 DE SETEMBRO DE 2004.
 
 Declara de Utilidade Pública a Fundação Parque Tecnológico da Paraíba e dá outras providências.
 

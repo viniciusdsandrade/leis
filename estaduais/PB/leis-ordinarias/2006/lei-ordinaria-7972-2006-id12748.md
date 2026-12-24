@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OACIAL NESTA DATA 3... . . ..I... ' .•4.1 f26..\_ E:v7:\_ .• CbSO Civil do Gov orn.c!o r
-
-ESTADO DA PARAÍBA
-
-LEI N° 7 . 972 ,DE 06 DE abril DE 2006
+LEI Nº 7.972, DE 06 DE ABRIL DE 2006.
 
 Autoriza remanejamento total ou parcial de dotações orçamentárias para suplementação de dotações vinculadas a despesas obrigatórias de caráter continuado e dá outras providências
 

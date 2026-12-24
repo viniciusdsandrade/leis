@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11291"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11291/11291_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.241, de 21 de setembro de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, J)lInl os devidos fins, que esla
+LEI Nº 9.241, DE 21 DE SETEMBRO DE 2010.
 
-LEI foi publica d a no D OE. ~'-,-L--",$ \_.L!J:2fC2 ',..,., <. ,. ~ . ..> Gerência Executiva do Roglstro de Atos e Lalllala~o da Casa Civil do Covornador
-
-LT~ '" I N° no \_ 24 1 , DE' 21 UE se t e mb ro D E 2010 AUTORIA: DO PODER EXECUTIVO
+AUTORIA: DO PODER EXECUTIVO
 
 Rl'gulamcnta a aposentadoria dos notúrius, registradores c escreventes que deseIlvolvem suas atividades nu Estado da Paraíba, c dá outras provídências.
 

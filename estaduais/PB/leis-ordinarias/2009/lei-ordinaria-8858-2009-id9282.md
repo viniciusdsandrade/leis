@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9282"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9282/9282_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.858, de 30 de junho de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C ~r\ !lara os d evIdos TIIl., ... j
+LEI Nº 8.858, DE 30 DE JUNHO DE 2009.
 
-LEI pul)l,c,,1a no DOE, neste Data
-
-LEI N° 8.858 ,DE 30 DE JUNHO DE "é"c';·a Executiva de Registro de Atos e AUTORIA: DEPUTADO RANIERY PAULlNO ['-:1''>' ,(::in ri .. CA!'õ8 Civil de Gnvenlador
+AUTORIA: DEPUTADO RANIERY PAULlNO
 
 Dispõe sobre a vedação ao fornecimento de cupom fiscal apenas em papel termossensível para bens duráveis que contenham componentes eletrônicos.
 

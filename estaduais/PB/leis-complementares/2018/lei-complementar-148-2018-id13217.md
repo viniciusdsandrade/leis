@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/13217"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2018/13217/13217_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 148, de 23 de março de 2018
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR iOI publicada no DOE.
+LEI COMPLEMENTAR Nº 148, DE 23 DE MARÇO DE 2018.
 
-~;lc Exe:~hv~ de I • da Casa Civil Governador ESTADO DA PARAIBA
-
-LEI COMPLEMENTAR N° 148 DE 23 DE MARÇO DE 2018. AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre os cargos de Coordenador da Assessoria Jurídica e Assistente Jurídico no âmbito da Procuradoria Geral do Estado; define respectivas atribuições; altera a Lei Complementar nO 86, de l° de dezembro de 2008 e dá outras providências
 

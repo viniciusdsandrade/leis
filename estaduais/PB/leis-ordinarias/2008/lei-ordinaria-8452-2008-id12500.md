@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12500"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/12500/12500_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.452, de 04 de janeiro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-.\- ,',ue IlSI" Certlfico, para os devIdos f, ". ~ nr-:;13 Data LE! ;:'1 publicada n DOE . - 1"\ ' - .......Ia Executiva de Registro de.!~fi G'"~- "~~CM\doGove""""" teg,s,açao da """'"
-
-LEI N" 8.452 ,DE 04 DE JANEI RO DE 2008
+LEI Nº 8.452, DE 04 DE JANEIRO DE 2008.
 
 Transforma os cargos da Escola Normal Estadual Professor Francelino de Alencar Neves - CEPES e dá outras providências.
 

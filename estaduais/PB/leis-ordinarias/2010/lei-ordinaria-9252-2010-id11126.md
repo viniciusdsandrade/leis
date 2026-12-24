@@ -15,14 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para da 0empre2 40s0 Parte Daia
-
-1215.2010.50
-
-|  | Gerência E •ec2: | Alos e |
-|---|---|---|
-|  | Loco:: 31203 |  |
-| LEI N° 9.252 | ,DE 11 DE NOVEMBRO | DE 2010 |
+LEI Nº 9.252, DE 11 DE NOVEMBRO DE 2010.
 
 AUTORIA: DEPUTADO BRANCO MENDES
 

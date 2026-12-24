@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10931"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10931/10931_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.874, de 24 de agosto de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. 'lI!" ., ' .' "
+LEI Nº 9.874, DE 24 DE AGOSTO DE 2012.
 
-LEI foi publicada I'1 n. ' . , NOGla D"I~, ;'! '7'j O 2? . /;7.G/c'l [;;;(0. JZ ~; 01 ~~ ~rênCl8 Executiva d. Registro dÔ·:<,;. " &\jIaJaÇjlo da Ca.a Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9. 8711 ,DE ?11 DE AGOS'rO DE 2012 AUTORIA: DEPUTADO FREI ANASTÁCIO
+AUTORIA: DEPUTADO FREI ANASTÁCIO
 
 Reconhece de Utilidade Pública Estadual a Associação de Deficientes e Familiares ASDEF, localizada no Município de João Pessoa, neste Estado.
 

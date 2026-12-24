@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8258"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8258/8258_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.075, de 17 de outubro de 2006
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA 18. 10.06 EM: Casa Civil do Governador
+LEI Nº 8.075, DE 17 DE OUTUBRO DE 2006.
 
-, DE 17
-
-LEI N° 8.075 DE OUTUBRO DE 2006 Autoriza o Poder Executivo a compensar créditos fiscais inscritos em Dívida Ativa do Estado com precatórios de natureza alimentícia emitidos contra a Fazenda Pública Estadual e dá outras providências.
+Autoriza o Poder Executivo a compensar créditos fiscais inscritos em Dívida Ativa do Estado com precatórios de natureza alimentícia emitidos contra a Fazenda Pública Estadual e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

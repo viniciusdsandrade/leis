@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8392"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8392/8392_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.169, de 05 de janeiro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA
-
-EM:.... Q\_l.) . . JJ.A. ../ ··º·~·-·- C•sa Civil do Gov~r~ador ,. ESTADO DA PARAIBA Vhc,
-
-LEI No 8.169 ,DE os DE JANEIRO DE 2007
+LEI Nº 8.169, DE 05 DE JANEIRO DE 2007.
 
 Dispõe sobre a obrigatoriedade de publicação de editais de concursos públicos em Braile no Estado da Paraíba.
 

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Cortifico, para os devidos fins, que esta LEGISLAÇÃO Alterada
+LEI Nº 3.776, DE 31 DE DEZEMBRO DE 1974.
 
-LEI foi publicada ne DOE, Nesta Data 3.813 11975 Pela Lei n°\_ era ducia do 26/11/1975 D. O. E.\_ Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador GOVÊRNO DA PARAIBA
-
-LEI N.° 3.776 , de 31 de dezembro de 19 74 Dispõe sobre o Estatuto do Ma - gistério Público de 1º e 2º Graus no Estado da Paraiba.
+Dispõe sobre o Estatuto do Ma - gistério Público de 1º e 2º Graus no Estado da Paraiba.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei :
 

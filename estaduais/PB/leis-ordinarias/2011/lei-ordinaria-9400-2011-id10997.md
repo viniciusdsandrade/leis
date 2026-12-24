@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10997"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10997/10997_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.400, de 12 de julho de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pt~m os dGv\~jos fln!1, qUB ~~:.i;
+LEI Nº 9.400, DE 12 DE JULHO DE 2011.
 
-LEI -foi pub!iC::,'ld,:~ r',O D\.j::~ Ne.'" D"'''\_ .A~?,)....tC.7 . ,J,iL, L::::::~,d.Ms:A:",- ,:[.9L",c Il~;:~; ~~;~~~;~;!i.:L~:i!~ ~l ~~:I; (~-~ ~6;·,~'\. '~~:, ;\_~;;;",::!.. ,J
-
-LEI N° 9 .400 , DE 12 DE julho DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Institui o Fundo de Apoio ao Esporte e Lazer do Estado da Paraíba e dá outras providências.
 

@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pa;a os de vidos fins. q!l í' ",'3 LEJ fo i Plib Hc 8d a r~ (i t) C.: E No"", l) "(.l , j2X. L .. 9 'f .! J-oI ~ G·-1L8.n Q\ ..~:0...:;";:; L':~'~;:~~~i~: ~I';:I:;~ ::~ ~ ~'. ~.::r,.;.:i >.:,'::~;' .~',.'~~;:!~;~;:' -'
+LEI Nº 9.825, DE 06 DE JULHO DE 2012.
 
-LEI N" 9.825 . DE 06 DE JULHO DE 2012 AUTORIA: DEPUTADO VITURIANO DE ABREU
+AUTORIA: DEPUTADO VITURIANO DE ABREU
 
 Estadualiza a estrada que liga a Rodovia Estadual J>B-420 à BR-116, passando pelas localidades do Sítio Riacho do Meio, no Município de Cajazeiras, Distritos de Marimbas, Tambor e Sítio Tabocas, localizados no Município de Cachoeira dos Índios, terminando no Distrito de Balanças, também no Município de cachoeira dos Índios e dá outras providências.
 

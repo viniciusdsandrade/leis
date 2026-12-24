@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8651"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8651/8651_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.280, de 06 de julho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-c altHico . para 09 devidos fins. <:\_0 ""la
-
-LEI foi publicada no DOE. nesta Data 0+ I 0+ I ar k Gerênciá{xecutiva de Registro de Atos e Leg lsl ac~o da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.280 ,DE 06 DE J ULHO DE 2007
+LEI Nº 8.280, DE 06 DE JULHO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Associação Comunitária Lagoa dos Currais A.C.L.C, localizada na cidade de Baraúna, neste Estado, e dá outras providências.
 

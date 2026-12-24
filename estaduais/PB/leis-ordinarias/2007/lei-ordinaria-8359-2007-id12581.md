@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~tmlTlCO, para os aellloos IfOs, que esta
-
-LEI foi publicada 110 DOE, • . ;-r-::z.! ~\ --'. ) :. '(;I/ f NBSl~ Dat , ...L-L-:.W----!-~J.-Vi , .. 'nl '\'" ,. .",.--:-I-.w:x.;;;:..t~/,\~JF-~VI~ ..;..~ Gerõncia Ex.ecutiv a de Registre de Atos a Legish:lç.ão da Casa Civil do Governador ESTADO OA PARAIBA ASSEMBLéiA LEGISLATIVA . ·Casa d. EpifQclo Pessoa·
-
-LEI N° 8 .• 359 ,DE 06 DE NOVEMBRO DE 2007
+LEI Nº 8.359, DE 06 DE NOVEMBRO DE 2007.
 
 Inclui e altera dispositivos da Lei nO 7.376, de 11 de agosto de 2003, e dá outras providências.
 

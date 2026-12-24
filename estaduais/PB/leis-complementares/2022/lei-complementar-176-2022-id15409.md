@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/15409"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2022/15409/15409_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 176, de 14 de junho de 2022
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que est2
+LEI COMPLEMENTAR Nº 176, DE 14 DE JUNHO DE 2022.
 
-LEI COMPLEMENTAR foi publicada nc D~E. N~ DattJ ~ / 06 I ~Q\_\_~ Vm°' ~a~ Gerência Executiva de Registro de Aios ,, ESTADO DA PARAÍBA Leaislacão da Casa Civi1do Governad c1·
-
-LEI COMPLEMENTAR Nº ~ :f-(; DE 1~ DE J 01'Hi'Ü DE 2022. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Eleva as Comarcas de Sousa e Guarabira para a 3° Entrância do Poder Judiciário do Estado da Paraíba.
 

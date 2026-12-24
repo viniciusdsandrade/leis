@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NESTA DATA EM~~\_Q....\_,-o6\_ CaIU Civil do Gov ern ador
-
-ESTADO DA PARAÍBA
-
-LEIN° 8009 , DE 29 DE MAIO DE 2006
+LEI Nº 8.009, DE 29 DE MAIO DE 2006.
 
 Concede Título de Cidadão Paraibano ao Senhor Enéas do Nascimento Araújo e dá outras providências.
 

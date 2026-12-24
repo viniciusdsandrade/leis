@@ -10,18 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9569"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9569/9569_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.112, de 07 de maio de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devido~, fins, q'.lt
+LEI Nº 9.112, DE 07 DE MAIO DE 2010.
 
-~L~I ~?i:"~d.no ~OE, """lOl D ,-, r
-
-... ~...~~ ......-,. r' <:"
-
-LEIN° 9.112 ,DE 07 DE MAIO DE 201 Gerênci~~ EXElr::L1tivadf:< He&i;,~~r(1 dtO! ,b.: AUTORIA: DEPUTADO ASSIS QUINT ANS Le["slo""" ,Ia Ca"" C;vii do tiov''''''
+AUTORIA: DEPUTADO ASSIS QUINT ANS
 
 Institui a Semana Estadual de Educação Constitu'cional e dá outras providências.
 

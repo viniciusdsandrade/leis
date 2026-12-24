@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12502"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/12502/12502_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.529, de 07 de maio de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~ê rtifico , para os devidos fins, que esta
-
-LÓ' ~i PU~bIi C<>lSl no OO~' nesta; ta :4 ..~..., ..0g"...\_- :~\_~""'lÃc-I! L Gerência Executiva d~; Registro de Atos e legislação ela Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-8 . 5 29 ,DE 07 DE MA I O DE 2008
+LEI Nº 8.529, DE 07 DE MAIO DE 2008.
 
 Reconhece de Utilidade Pública Eshldual a Associação da Comunidade dos Produtores Rurais dos Sítios Açude e Ipioca de Baixo- Açai, localizada na cidade de Itapo roroca, neste Estado e dá outras providências.
 

@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8611"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8611/8611_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.241, de 01 de junho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-- :.. ert"ifico, para os devidos fins, que esla
-
-LEI tpi publicada no DOE. nesta Data 3 6: o Ser cia Executiva de Registro de Atos e L~O da Casa Civil do Governador ,
-
-ESTADO DA PARAÍBA
-
-LEIN° 8. 241 ,DE 01 DE .lUNMO DE2007
+LEI Nº 8.241, DE 1º DE JUNHO DE 2007.
 
 Denomina de Elpfdio de Almeida o viaduto localizado no Municfpio de Campina Grande, neste Estado, e dá outras providências.
 

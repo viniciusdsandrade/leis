@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os ~evldas fins, que osta
+LEI Nº 9.354, DE 19 DE ABRIL DE 2011.
 
-LEI foi publIcada no DOE' f ti [ .". di 1,•• ,. Dal~LLC
-
-~I \_\_.~~~ ~~R.'~:?~.iüCS"ã- ~ ~-F EQr~nCla E: ecutlvfl da RÕ'Jiiitro de egls,lação a CA~;\ Cjvil do Governador ESTAlJO D ' PARAíBA ASSEI'>IBLKIA .EGISLATlV A Casa de Ep"'icio PuSOtl
-
-LEI N° 9.354 , DE 19 DE ABRIL DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera dispositivo da Lei n° 3.909, de 14 de julho de 1977.
 

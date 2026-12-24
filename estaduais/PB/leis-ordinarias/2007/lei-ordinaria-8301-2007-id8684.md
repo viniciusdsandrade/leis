@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8684"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8684/8684_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.301, de 22 de agosto de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-(. \_... ' :':'~'" pare os devidos fins, que c;s("
-
-LEi f.::i pUbiiC!íd<l no DOE, nesta Data :23 I f. \_..J..e L Ger~~ciQ EX€:cutivE de Rc:g it, ~ ro C~ Atos e t ~'<:!~"''''; :da <;~3 Civii do Ga',/ernador
-
-LEI N° 8.301 • ESTADO DA PARAiBA ,DE 22 DE AGOSTO DE 2007
+LEI Nº 8.301, DE 22 DE AGOSTO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Associação Paraibana de Combate ao Câncer Infant&-Juvenil Donos do Amanhã, localizada na cidade de J oão P essoa, neste Estado, e dá outras providências.
 

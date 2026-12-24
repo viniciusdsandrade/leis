@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA·
-
-EM:....r/...1.:.~-' /f~ CJf; Casa Civil ro c 0 , , , 111 do;-
-
-LEI No 8.135 ,DE 26 DE DEZEMBRO DE 2006
+LEI Nº 8.135, DE 26 DE DEZEMBRO DE 2006.
 
 Dispõe sobre os fundamentos e a política do Agroturismo ou Turismo Rural no Estado da Paraíba e dá outras providências.
 

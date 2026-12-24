@@ -10,18 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9275"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9275/9275_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.851, de 25 de junho de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 8.851, DE 25 DE JUNHO DE 2009.
 
-LEI foi publicada no DOE, neste Data 26 /./ s·e / c'( ,. -~ ( c \:' J\ ! : }..>v\ I.·V', ~\.\.
-
-Gp.réncia Ey.eculiva de Registro de Atos e L 0(l lslação ela Casa Civil do Governador
-
-LEI 1"". 8.85 1 DE 25 JUNHO DE 2009 AUTORIA: DEPUTADO NIVALDO MANOEL
+AUTORIA: DEPUTADO NIVALDO MANOEL
 
 Institui o Dia do Pensionista no âmbito do Estado da Paraíba e dá outras providências.
 

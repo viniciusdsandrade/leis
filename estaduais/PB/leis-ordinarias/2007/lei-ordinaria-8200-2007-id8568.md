@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8568"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8568/8568_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.200, de 28 de março de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OACIAL NESTA DATA EM: ~g 1.~-..10=!-= Cas a Civ il do Governador ESTADO DA PARAÍBA c;1)
-
-LEI No 8.2oo ,DE 28 DE MARÇO DE 2007
+LEI Nº 8.200, DE 28 DE MARÇO DE 2007.
 
 Dispõe sobre a inclusão da Festa da Luz do Município de Guarabira no Calendário de Eventos Turísticos do Estado da Paraíba.
 

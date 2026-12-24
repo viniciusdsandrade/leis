@@ -10,18 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/8240"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8240/8240_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 69, de 11 de novembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÃRIO OFJCJAt NESTA DATA E~ .14.1 j,J I o5\_
-
-• ESTADO DA PARAiBA
-
-LEI COMPLEMENTAR N• 6 9 , DE 11 DE NOVEMBRO Caaa Clvll do "onrni~
-
-DE 2005
+LEI COMPLEMENTAR Nº 69, DE 11 DE NOVEMBRO DE 2005.
 
 Dá nova redação e complementa dispositivos da Lei Complementar nº 67, de 07 de julho de 2005, que d ispie sobre a Estrutura Organizacional Básica do Poder Executivo.
 

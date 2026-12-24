@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8089"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8089/8089_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.939, de 04 de janeiro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NESTA DATA .o.5... QJ..... EM:.... ..t ..... .I ...a.ó\_ ESTADO DA PARAÍBA Casa Civil do Governador
-
-LEI N° 1. 939 ,DE o4 DE JANEIRO DE2006
+LEI Nº 7.939, DE 04 DE JANEIRO DE 2006.
 
 Torna obrigatória a exibição do número "127", destinado a receber denúncias de corrupção, em todos os órgãos públicos do Estado da Paraíba, e dá outras providências.
 

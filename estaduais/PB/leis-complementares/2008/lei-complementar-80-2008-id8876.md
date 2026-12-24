@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/8876"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8876/8876_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 80, de 09 de janeiro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cêtflfico, pãrã ós devidos fins, qtJe ez3' L&I foi publicada no DOE, nesta D~ta ..lo\_...1\_,\_l~\_tQ.....R,..., ~, · ~;,. ;. . ,,,.):nu10~. - '""~~J GerênOO. Executiva de Registro.de (\tos e
-
-LEI COMPLEMENTAR Nº .ao 'DE 09 DE Lc~f:;; zi:· ~ :·ela Casa CMt do Governador
-
-JANEIRO DE2008
+LEI COMPLEMENTAR Nº 80, DE 09 DE JANEIRO DE 2008.
 
 Cria, eleva Comarcas e modifica dispositivos da Lei Complementar nº 25, de 27 de junho de 1996, e suas modificações posteriores.
 

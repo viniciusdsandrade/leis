@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIA!;110 OfiCIAL NESTA DATA EM:Ji..J l.t....\_t./2 (?.\_\_ Caae Çlvtl do Governador
-
-ESTADO DA PARAÍBA
-
-LEI No 8.119 ,DE 18 DE DEZEMBRO DE 2006
+LEI Nº 8.119, DE 18 DE DEZEMBRO DE 2006.
 
 Reconhece de Utilidade Pública a Fundação Canuto Fernandes Barreto.
 

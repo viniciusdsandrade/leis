@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para 05 devidos fins, que esta L E I foi pu bf:caón no 05' ~ /3 Dat, .~ NestCZ" 7 I / . . \_, . - - :0] 0\ Vi C7\ ::í0\ G;rênêiã'i~:wêütTv~~ÍI~fi~iistro di! fi. tos e Legislação da CilSil. Civil do Governador ESTADO DA PARAÍBA
+LEI Nº 9.983, DE 14 DE MAIO DE 2013.
 
-LEI N° 9.983 , DE 14 DE MAIO DE 2013. AUTORIA: DEPUTADA EVA GOUVEIA
+AUTORIA: DEPUTADA EVA GOUVEIA
 
 Denomina de Prefeito Manoel de Araújo Souto a Rodovia PB-157, que liga o Município de Olivedos à BR-230.
 

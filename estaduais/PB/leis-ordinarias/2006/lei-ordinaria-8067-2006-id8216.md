@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIAqiO OACIAL NESTA DATA
-
-ESTADO DA PARAÍBA .(J..b...t ....o.~vernador EM:\_\_ Cas a Civil do ~... . OÓ
-
-LEI No 8.067 ,DE 05 DE JULHO DE 2006
+LEI Nº 8.067, DE 05 DE JULHO DE 2006.
 
 Declara de Utilidade Pública Estadual a entidade ARIMPO - Associação das Religiosas Inseridas no Meio Popular e dá outras providências.
 

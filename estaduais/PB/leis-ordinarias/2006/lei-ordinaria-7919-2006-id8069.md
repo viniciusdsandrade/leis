@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NESTA DATA 6... .. / . . 1. . . . EM: ...... .IQ.fi\_\_\_\_\_ Casa Civil do ·Governador
-
-ESTADO DA PARAÍBA
-
-LEI Nº -7. 919 'DE 04 DE JANEIRO DE2006
+LEI Nº 7.919, DE 04 DE JANEIRO DE 2006.
 
 Declara de Utilidade Pública o Centro de Equoterapia da Paraíba - CENEP e dá outras providências.
 

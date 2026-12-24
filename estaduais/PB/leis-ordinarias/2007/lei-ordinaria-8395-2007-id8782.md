@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-- ~ "'. ·-···· "l.r. \_\_ -·. r-ara os devidos fins, que esta -..;, .....
-
-,\_ci foi pub\lcnda no DOE, nesta Data ~~l\_l.Lli:d:.
-
-ESTADO DA PARAÍBA
-
-LEIN° 8.395 , DE 27 DE NOVEMBRO DE 2007
+LEI Nº 8.395, DE 27 DE NOVEMBRO DE 2007.
 
 Denomina de Ginásio Poli-Esportivo Clodoaldo Brasilino Leite, no Município de Piancó, neste Estado, e dá outras providências.
 

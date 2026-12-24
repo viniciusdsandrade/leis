@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10728"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/10728/10728_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.726, de 28 de abril de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cortrneo, para M dévldoil ftM, que êSt3 L E 1 foi publicada no D O E,
-
-No11t~ ºªt:·~. otú~§
-
-LEI Nº 7. 726
-
-'DE 28 DE ABRIL (,diio tv\01' 9 7lfX Ger~ia Executiva de Regbtro dê toa ~ Legis'\* dõ Casa Civil do Gcwemadof
-
-DE 2005
+LEI Nº 7.726, DE 28 DE ABRIL DE 2005.
 
 Dispõe sobre abertura de Créditos Adicionais e Transferência de Recursos e dá outras providências.
 

@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9042"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9042/9042_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.637, de 18 de agosto de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Ce;fifico, para os devido~ fin~. q1.1e esta
-
-LEI foi publicada no DOE, neste Data
-
-Aqfrg'~ ~ ~ Gerência Executlva de Hog1stm de Atos e LPq1slação da Cas~ Civil do Governador ESTADO DA PARAÍBA
-
-LEI Nº 8 . 637 , DE 1a DE AGOSTO DE 2008
+LEI Nº 8.637, DE 18 DE AGOSTO DE 2008.
 
 Institui o Dia Estadual do DeMolay, inclui no Calendário de Eventos Oficiais do Estado da Paraíba e dá outras providências.
 

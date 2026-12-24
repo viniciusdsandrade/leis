@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9126"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9126/9126_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 87, de 02 de dezembro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-· r.ns que e~•a Certifico. pern os c1ev100~ '' • . . .. .. r-· f'Qª'\Pl EMENTAR foi publlc::\d:~ no
-
-\_\_\_\_\_\_\_\_ L~l '-' '"· . ~ L a\_J..of\_\_ DOE. m~~.tn Data -· .:1111.J......,- ...- ---------~ - (:-:;- .;~~i::i Exer.:11iv3 dee Regi!itro rlef·.tdo~ e ~ovema l)f • '( 'c;lnrào ºªessa .1v•1 (JÚ 0 jl,,; '- • .\_ • 'I • 1 , . ESTADO DA P ARAIBA t e,I·· . v
-
-LEI COMPLEMENTAR Nº 87 , DE 02 DE DEZEMBRO DE 2008
+LEI COMPLEMENTAR Nº 87, DE 02 DE DEZEMBRO DE 2008.
 
 Dispõe sobre a Organização Estrutural e Funcional da Policia Militar do Estado da Paraíba e determina outras providências.
 

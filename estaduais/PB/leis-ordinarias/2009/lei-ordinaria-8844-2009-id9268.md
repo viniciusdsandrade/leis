@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9268"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9268/9268_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.844, de 25 de junho de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 8.844, DE 25 DE JUNHO DE 2009.
 
-LEI ·. . . . . ·: foi publicada no DOE. nesta Data ?k I 0 G I 0 1 (AS (.\ J--Á Cl Si"' ; I.J( Gerênr:ia Executiva de Reg1stro de Atos e Lf~ni~l~cão da Casa Civil do Govemador
-
-LEI No 8. 84-1 , DE ?5 DE .J UNHO DE 2009 AUTORIA: DEPUTADO LINDOLF'O PIRES
+AUTORIA: DEPUTADO LINDOLFO PIRES
 
 Concede o Título de Cidadão Paraibano ao Senhor Domingos Gomes de Aguiar Filho.
 

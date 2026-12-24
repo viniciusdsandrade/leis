@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico pare os dandos tos dota
-
-3112. -1225
-
-LEIN" 9.008 , DE 30 DE DEZEMBRO DE 2009
+LEI Nº 9.008, DE 30 DE DEZEMBRO DE 2009.
 
 AUTORIA: PODER EXECUTIVO
 

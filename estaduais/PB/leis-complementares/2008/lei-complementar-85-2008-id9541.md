@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9541"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9541/9541_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 85, de 12 de agosto de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que estA
-
-LEI COMPLEMENT!i~da~c DOE 1:Z:ªl1 b! ~ Gerência ElCecutiva de Registro de Atos e legislação da Casa Civil do Govemack'r,,
-
-LEI COMPLEMENTAR Nº as , DE 12 DE AGOSTO DE 2008
+LEI COMPLEMENTAR Nº 85, DE 12 DE AGOSTO DE 2008.
 
 Dispõe sobre a Lei Orgânica e o Estatuto da Polícia Civil do Estado da Paraíba, sua organização institucional, suas carreiras, os direitos e as obrigações dos seus integrantes e dá outras providências.
 

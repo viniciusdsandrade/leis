@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17835"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2025/17835/lc_212.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 212, de 22 de julho de 2025
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que esto
+LEI COMPLEMENTAR Nº 212, DE 22 DE JULHO DE 2025.
 
-LEI COMPLEMENTAR foi publicada nc DOE, Nesta Data <33101 l âOSS ( s ín à \ IM A C t ò ‘z> = > r ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e Leaislacão da Casa Civil do Governado-
-
-LEI COMPLEMENTAR N° â 1 â DE â ^ D E JULHO DE 2025. AUTORIA: PODER EXECUTIVO.
+AUTORIA: PODER EXECUTIVO.
 
 Dispõe sobre a Organização Estrutural e Funcional da Polícia Militar do Estado da Paraíba e determina outras providências.
 

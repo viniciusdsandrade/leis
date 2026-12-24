@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9755"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9755/9755_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.294, de 22 de dezembro de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que ejjta
+LEI Nº 9.294, DE 22 DE DEZEMBRO DE 2010.
 
-LEI foi publicada no DOE. Nesta Data. ,23 I (&.. \_U1.Q.lo :::: M P L iii r~ p/r O' [6in '" b ",:,; CC~' Gerência Executiva de RegIstro de Atos a
-
-LEIN' 9.294 ,DE 22 AUTORIA: DEPUTADO BRANCO MENDES DE '\* Legislação da Casa Civil do Governador
-
-DEZEMBRO DE 2010
+AUTORIA: DEPUTADO BRANCO MENDES
 
 Dispõe sobre a instituição de equipe de transição pelo candidato eleito para o cargo de Governador do Estado, e dá outras providências.
 

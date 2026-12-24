@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8091"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8091/8091_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.941, de 05 de janeiro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA Ett....0..6.\_1 ....?.?..l...112b.. ESTADO DA PARAÍBA Cua Civil do Governador
-
-LEI N° 7. 941 ,DE os DE JANEIRO DE2006
+LEI Nº 7.941, DE 05 DE JANEIRO DE 2006.
 
 Institui a Gratificação de Produtividade de Controle Interno - GPCIN, altera a
 

@@ -10,12 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11974"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2015/11974/11974_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 136, de 03 de dezembro de 2015
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-DOE, Ne5ts ata ESTADODAPARAI~B~~~ 6U D~~~~~~ Gerência Executiva de Reg ~tro de Atos e LEr COMPLEMENTAR N° 1 X ,DE O~i5IMt~l~'~ MGcDEa~cÓ1 5. AUTORIA: DEPUTADO RICARDO BARBOSA
+LEI COMPLEMENTAR Nº 136, DE 03 DE DEZEMBRO DE 2015.
+
+AUTORIA: DEPUTADO RICARDO BARBOSA
 
 Autoriza a representação judicial de servidores estaduais que, no exercício de suas funções institucionais, desempenhem atividades pelas quais possam ser responsabilizados judicialmente, inclusive na condição de ordenador de despesas, e dá outras providências.
 

@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9857"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/9857/9857_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.357, de 27 de abril de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, par. os devidos fins, que esta
+LEI Nº 9.357, DE 27 DE ABRIL DE 2011.
 
-LEI foi publicada no DOE, Nesta, Doto, r'D'iJ cC; ./. f.~. /Í. '"I ~\.A ,\ Y 0\ v) '0\ .~- \_M.'\_~\_.\_ Gerência Executiva de Registro dtl i\tos t) Legislação da Casa Civil do GovernadOr
-
-LEIN° 9.357 ,DE 27 DE-ABRIL DE 2011 AUTORIA: DEPUTADO GERVÁSIO MAlA
+AUTORIA: DEPUTADO GERVÁSIO MAlA
 
 Dispõe sobre a obrigatoriedade de empresas prestadoras de serviço de assistência médico-hospitalar (planos de Saúde) informarem direitos e detalhamento do serviço contratado ao consumidor em suas faturas mensais e dá outras providências.
 

@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11199"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11199/11199_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.181, de 09 de julho de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. pélra os devidos fins, qu e eSH'
+LEI Nº 9.181, DE 09 DE JULHO DE 2010.
 
-Gerência Executiva dcl .7 ~ ':l·~w,n · " · \,I ~ ! ; '1,";'" L p(l's la ~üo d~ Ca s8 Civi: (j (: ('iI1\···· ...I:; :; :': 1'
-
-LEI N" 9.181 , DE 09 DE JUU10 DE 2010 AUTORIA: DEPUTADO RODRIGO SOARES
+AUTORIA: DEPUTADO RODRIGO SOARES
 
 Reconhece de Utilidade Pública a Associação Comunitária dos Amigos e Moradores dos Loteamentos do Mário Andreazza - ACALMA, localizada no MUllicípio de Bayeux, neste Estado.
 

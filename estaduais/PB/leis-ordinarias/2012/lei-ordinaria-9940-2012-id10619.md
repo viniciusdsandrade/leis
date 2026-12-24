@@ -10,14 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10619"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10619/10619_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.940, de 27 de dezembro de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para 0.; tir.\lirlC15 fi r\rt, clUê és t<õ
+LEI Nº 9.940, DE 27 DE DEZEMBRO DE 2012.
 
-LEI N° 9.940 , DE 27 DE DF.7.EMARO DE 2012 AUTORIA: DEPUTADO ANDRÉ GADELHA
+AUTORIA: DEPUTADO ANDRÉ GADELHA
 
 Concede o Título de Cidadã Paraibana à Senhora Maysa da Motta Benevides Gadelha.
 

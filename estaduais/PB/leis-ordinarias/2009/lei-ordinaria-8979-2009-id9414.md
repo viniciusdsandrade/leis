@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9414"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9414/9414_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.979, de 26 de novembro de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico ~;3r8 (\~- c,p'v!,1r )~; !I~l~:; que CSIe. neste Dala
+LEI Nº 8.979, DE 26 DE NOVEMBRO DE 2009.
 
-;.,." ':1 !: xecut(va de Reg:svo 4f' AI": e ;<>'j(' '1,\ '::ai";-j '-'UII r:c. ,:',()>(" .,{]o"
-
-ESTADO DA PARAíBA Llél N' 8.979 DE 26 DE NOVEMBRO DE 2009 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza remauejamento total ou parcial de dotações orçamentárias para suplementação até o limite de R$ 587.018.000,00 (Quinhentos e oitenta e sete milhões e dezoito mil rcais) destinado a despesas obrigatórias de caráter continuado e outras despesas correntes e de capital c dá outras providências.
 

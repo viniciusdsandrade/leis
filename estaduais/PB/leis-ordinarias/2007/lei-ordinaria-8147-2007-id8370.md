@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8370"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8370/8370_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.147, de 05 de janeiro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-pUBLICADO NO otARlO OflctAL NESTA DATA
-
-E~~~ã·~ -~hõ-:~aj~ p
-
-ESTADO DA PARAIBA
-
-LEI No 8.147 ,DE os DE JANEIRO DE 2007
+LEI Nº 8.147, DE 05 DE JANEIRO DE 2007.
 
 Denomina de Antônio Pires Correia a PB-044 que liga a estrada de CaaporA à BR 101.
 

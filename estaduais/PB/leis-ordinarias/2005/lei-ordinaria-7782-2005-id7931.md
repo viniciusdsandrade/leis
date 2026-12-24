@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NESTA DATA
+LEI Nº 7.782, DE 07 DE JULHO DE 2005.
 
-LEI Nº 7 . 782 \* ESTADO DA PARAÍBA
-
-, DE 07 DE JULHO DE 2005 eM.SJL, OT , o~ GABINETf t:IVll 00 GOVERNADOR
-
-~ Dispõe sobre a contratação de artistas para comerc1a1s do Governo do Estado.
+Dispõe sobre a contratação de artistas para comerc1a1s do Governo do Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 

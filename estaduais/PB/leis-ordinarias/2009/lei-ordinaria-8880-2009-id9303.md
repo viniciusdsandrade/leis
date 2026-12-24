@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-tertifi co. para os devidos t1ns , Q'..:E! esta
+LEI Nº 8.880, DE 25 DE AGOSTO DE 2009.
 
-LEI foi publicada no DOE, nesta Data ~J...~~u r ~~~~~ . \* Gerênda Executiva de Registro de Atos e LP.QISiação da Casa Civil do Governador .
-
-• ESTADO DA PARAIBA
-
-LEI No 8. 880 DE 25 DE AGOSTO DE 2009. AUTORIA: DEPUTADO JOÃO GONÇALVES
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Reconhece de Utilidade Pública a Fedtiração das Quadrilhas Juninas do Estado da Paraíba (FEQUAJUNEPB), localizada no Município de João Pessoa, neste Estado.
 

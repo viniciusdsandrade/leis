@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11602"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2015/11602/11602_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 125, de 12 de janeiro de 2015
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ortifico, para os devidos fins, que esta
-
-LEI COMPLEMENTAR foi publicada no D0 E Nesta Da 3 10/ 1.29) ¿era иса= Gerencia Executiva de Registro de Atas Legislação da Casa Civil do Govarnador
-
-ESTADO DA PARAÍBA
-
-LEI COMPLEMENTAR N° 125 DE 12 DE DE 2015
+LEI COMPLEMENTAR Nº 125, DE 12 DE JANEIRO DE 2015.
 
 AUTORIA: MINISTÉRIO PÚBLICO
 

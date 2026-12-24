@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os deviEfos fins, quê esta
-
-LEI foi publicada no DOE, nesta Data
-
-;)\_~c:,!;;, s eí \* a . .
-
-. Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador ESTADO DA PARAfBA ASSEMBLtiA LEGISLATIVA "Casa de Epitácio Pessoa"
-
-LEI No 8. 487 , DE 28 DE FEVEREIRO DE 2008
+LEI Nº 8.487, DE 28 DE FEVEREIRO DE 2008.
 
 Altera dispositivo da Lei no 8.236, de 31 de maio de 2007, que dispõe sobre a dispensa ou redução de juros e multas, mediante parcelamento de débitos fiscais relacionados com o ICM e o ICMS, e dá outras providências.
 

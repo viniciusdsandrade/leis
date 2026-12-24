@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OF1CIA1: NESTA DATA E~.L -··-º·~-~ () ~ Casa Civil do ~or
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.191 ,DE 28 DE MARÇO DE 2007
+LEI Nº 8.191, DE 28 DE MARÇO DE 2007.
 
 Concede o Título de Cidadão Paraibano ao Padre José Carlos e dá outras providências.
 

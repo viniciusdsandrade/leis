@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-pUBLICADO NO DIARIO OFJCIAL NESTA DATA EM: ... ~f.1. ..1 ../.?:. 06\_ \_\_\_ Casa Civil do Governador
+LEI Nº 8.133, DE 26 DE DEZEMBRO DE 2006.
 
-LEI No -8.133 , DE 26 DE DEZEMBRO DE2006
-
--Fixa os limites do município de São José da Lagoa Tapada e o município de Sousa e dá outras providências.
+Fixa os limites do município de São José da Lagoa Tapada e o município de Sousa e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 

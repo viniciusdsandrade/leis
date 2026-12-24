@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico , para os devidos fins, que e~ LE foi publicada no DOE, nesta Daté O 0:[ \_\_ r ~l~
-
-ESTADO DA PARAiBA Gerência Executiva de Registro de AIos ASSEMBLÉIA LEGISLATIVA LC'olslacêodi.l Casa Civil do Governador Casa de Epitácio Pessoa
-
-LEI N° 8. 874 ,DE 18 DE AGOSTO DE 2009
+LEI Nº 8.874, DE 18 DE AGOSTO DE 2009.
 
 Dispõe sobre a criação, em Cabedelo-PB, dos cargos de Delegado Titular e de Chefe de Cartório da Delegacia Especiaüzada da Mulher, alterando o anexo II da Lei nO 8.18612007, e dando o.l!tras providências.
 

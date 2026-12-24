@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8372"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8372/8372_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.149, de 05 de janeiro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFlCIAL NESTA DATA
-
-EM: 1 .. --' \_Q.L......! .Q~ C&sa Civil do Governa~
-
-ESTADO DA PARAÍBA
-
-LEI No 8. 149 , DE os. DE JANEIRO DE2007
+LEI Nº 8.149, DE 05 DE JANEIRO DE 2007.
 
 Denomina de Israel Nazário de Oliveira a PB-034 que liga o municfpio de Alhandra à cidade de Caaporl, passando pelo Distrito de Cupissura.
 

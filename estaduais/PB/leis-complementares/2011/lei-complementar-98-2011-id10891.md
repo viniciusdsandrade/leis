@@ -10,6 +10,7 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10891"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10891/10891_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 98, de 26 de abril de 2011
 

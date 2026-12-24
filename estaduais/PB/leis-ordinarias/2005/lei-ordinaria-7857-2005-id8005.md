@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8005"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8005/8005_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.857, de 10 de novembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL EM. \ t N~STAfXA , Ç)r GABINETE CIVIL DO GOVER~
-
-LEI Nº 7. as1
-
-' DE 1o DE NOVEMBRO DE2005
+LEI Nº 7.857, DE 10 DE NOVEMBRO DE 2005.
 
 Determina que se instalem painéis de comando com inscrição em Braile e sinali7.adores sonoros nos elevadores dos prédios públicos e dá outras providências.
 

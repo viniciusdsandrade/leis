@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8613"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8613/8613_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.243, de 01 de junho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-\* • L.EI foi.P'\!~iocpda ,no 3 " "'00 E. nesta Data
-
-AW:. i \_ - Gerên)a ExecutIVa de Registro d!i1 AIos e l~-"3~GdéCasa~
-
-LEI N°s , 243 ,DE <li DE .1unho DE 2007
+LEI Nº 8.243, DE 1º DE JUNHO DE 2007.
 
 Dispõe sobre a concessAo de diárias a que se refere o incfio fi do art. 48 da Lei Com plementar n° 58, de 30 de dezembro de 2003, e dá outras providências.
 

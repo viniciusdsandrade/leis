@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10306"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10306/10306_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.678, de 18 de abril de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os lleY"ldos fins. que esta
+LEI Nº 9.678, DE 18 DE ABRIL DE 2012.
 
-LEI foi publicada no DOE.
-
-. \_JSLL\_Q.i-.J..A<?L.,] Nesta Data. K ib' -'(7\ -6-1 (Í\ / ~ C,o <•..?\ Gerência Executiva de Registro de Alos e 1..~9i81ªyaO da Case Civil do GovernQdor ESTAOODAPARAIBA ASSEMBLÉIA LEGISLATIVA Cua de Epillkio Ptssoa
-
-LEI N" 9.678, DE 18DE ABRIL DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Dispõe sobre a redução de juros e multas de mora e sobre o parcelamento de débitos tributários, relacionados ao IPVA e às Taxas Estaduais, nas condições que específica, e dá outras providências.
 

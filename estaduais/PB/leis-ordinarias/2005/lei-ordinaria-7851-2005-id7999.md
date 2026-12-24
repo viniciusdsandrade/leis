@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/7999"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7999/7999_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.851, de 04 de novembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO ü~ARIC •
-
-LEI N" 1. es1
-
-• DE 04 DE NOVEMBRO DE2005
+LEI Nº 7.851, DE 04 DE NOVEMBRO DE 2005.
 
 Institui a Semana Estadual de Prevenção da Violência com Investimento na Primeira Infinda no Estado da Paraiba e dá outras providências.
 

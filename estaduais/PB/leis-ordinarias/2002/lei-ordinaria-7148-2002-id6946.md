@@ -10,14 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/6946"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2002/6946/6946_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.148, de 16 de julho de 2002
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIÃRIO OFICIAL ,. NESTA DATA ·~ . A~ ,\_±\_\_1 \_d\_ EU· ik~ ê·~ do Goverr11~ ~~
-
-LEI N.º 7 .148 , DE 16DE JULHO DE 2002
+LEI Nº 7.148, DE 16 DE JULHO DE 2002.
 
 Autoriza o Conselho Estadual de Educação a incluir a disciplina "Técnicas Agropecuárias" no curriculo das escolas da Zona Rural, e dá outras providências.
 

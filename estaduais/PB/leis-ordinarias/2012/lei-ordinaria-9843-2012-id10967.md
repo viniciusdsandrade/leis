@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10967"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10967/10967_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.843, de 06 de julho de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pnm os devio oGfin? . '.1C:. ,:: ta LE I f D i p u b h.: ~"r:i ", ,",{l !.. ." .:.,;;~ . Nesta Dota. . \_º.~J" .o..T\_.. ;' .,~~;U \_1~::;;] 0 ..JM&; 0.. ..;;.~. \_ G a rÔlI c :a i:.x\:· .. ::':! : ' :, . .i:;: ;:0 .:•.:. ':'\':.; : ~ ·. · · f1 c: L6{lialoç.;.':v c.J <':11 :'\ :: (. :'.';j l.:': ; Gcl.. 1..:11; .'i~j(I(
+LEI Nº 9.843, DE 06 DE JULHO DE 2012.
 
-ESTADO DA PARAlsA
-
-LEI N° 9. fl43 , DE Of) DE JULHO DE 2012 AUTORIA: DEPUTADA GILMA GERMANO
+AUTORIA: DEPUTADA GILMA GERMANO
 
 Obriga os restaurantes, bares, lanchonetes, quiosques, ambulantes e similares a utilizarem canudos de plásticos individualmente e hermeticamente embalados em todo o Estado da Paraiba.
 

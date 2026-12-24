@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, µaru os d-.::v;dos fin::;, :iue est::1 t. E:! f () i ,.-. ; : ·.::· 1~·:·~,;\_;d ;;ii ,.,,.,, r-.,,:\_"' ,-.
-
-LEI Nº 7. 718 ' DE 06 DE JANEIRO DE2005
+LEI Nº 7.718, DE 06 DE JANEIRO DE 2005.
 
 Dlsplle sobre a Educação Ambiental, Institui a Polltica Estadual de Educação Ambiental, cria o Programa Estadual de Educação Ambiental e complementa a Lei Federal liº 9.795199 no âmbito do Estado da Paralba.
 

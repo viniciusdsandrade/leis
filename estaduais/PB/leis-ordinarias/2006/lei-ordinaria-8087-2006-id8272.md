@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DfA=l!O OFICIAl
-
-JJ. . ../ EcM: ... Q~../ ... j)(? \_\_ \_ asa Civil c.!o Governador
-
-LEI No 8.087 \* ESTADO DA PARAÍBA
-
-DE 01 DE NOVEMBRO DE 2006
+LEI Nº 8.087, DE 1º DE NOVEMBRO DE 2006.
 
 Concede o Título de Cidadã Paraibana à Senhora Mircinéia Ribeiro Leigue e dá outras providências.
 

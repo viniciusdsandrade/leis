@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12671"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/12671/12671_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.999, de 27 de abril de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIt.RIO OFICIAL NESTA OAIA ... .:. ~i:> I "'d"{f .Gov v..Q,-- 1:.,..... 0.6.- ... .'.ernad or Casa CIvil o
-
-ESTADO DA PARAÍ.BA
-
-LEIN" 7 . 9 9 9 ,DE 27 DE ABRI L DE 2006
+LEI Nº 7.999, DE 27 DE ABRIL DE 2006.
 
 Dispõe sobre a criação da Ouvidoria do Ministério P úblico.
 

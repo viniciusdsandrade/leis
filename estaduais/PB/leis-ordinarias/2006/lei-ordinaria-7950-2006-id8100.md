@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8100"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8100/8100_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.950, de 22 de março de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-pUBLICADO NO OIAR10 OACIAL l'JESTA DATA ~?2-1 ".. EM:.... Q.?J. \_1Q6d\_\_ caaa Civil do Gover~
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa
-
-LEI Nº1.isoDE 22 DE MARÇO DE 2006
+LEI Nº 7.950, DE 22 DE MARÇO DE 2006.
 
 Altera dispositivos da Lei nº 6.562, de 28 de novembro de 1997, que autoriza o Poder Executivo a constituir uma sociedade por ações e dá outras providências.
 

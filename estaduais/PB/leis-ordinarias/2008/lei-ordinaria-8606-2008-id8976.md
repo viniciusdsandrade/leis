@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8976"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8976/8976_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.606, de 30 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. paíc: os devu:Jos fin-.. <l!..le esté. ~ 1'~P~I.icr.~da nu DOE, nesta Data \* \_~f.l7f- \_\_ ~~SZL ...."..-·~~r
-
-LEI N° 8.606 • ESTADO DA PARAÍBA
-
-,DE 30 DE Gere lCia Exec'JIIV2 de Hegislro de Atos e . ! PQ":;facão da Casa Civil do Governador
-
-JUNHO DE 2008
+LEI Nº 8.606, DE 30 DE JUNHO DE 2008.
 
 Reconhece de Utilidade Pública a Associação de Apoio ao Trabalho Cultural, Histórico e Ambiental - APÔITCHÁ, localizada na cidade de Lucena, neste Estado.
 

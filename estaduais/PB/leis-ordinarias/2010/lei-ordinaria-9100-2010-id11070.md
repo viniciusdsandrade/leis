@@ -10,14 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/11070"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11070/11070_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.100, de 07 de maio de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, q\* LEl foi publicada no DOE, neste D 11105 12000 Vara disiand Gerência Executiva de Registro de A
-
-LEIN° 9.100 ,DE 07 MAIO Leçislarine 20018 Civil de Governa
+LEI Nº 9.100, DE 07 DE MAIO DE 2010.
 
 AUTORIA: DEPUTADA OLENKA MARANHÃO
 

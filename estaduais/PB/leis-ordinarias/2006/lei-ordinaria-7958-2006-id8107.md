@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8107"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8107/8107_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.958, de 06 de abril de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIÃRIO OFICIAL NESTA DATA EM~. 3: 14 ,!fi\_\_ OtH Clvll do Governador
-
-LEI Nº 1 .958 \* ESTADO DA PARAÍBA ,DE 06 DE abril DE2006
+LEI Nº 7.958, DE 06 DE ABRIL DE 2006.
 
 Concede o Titulo de Cidadão Paraibano ao Senhor Ministro Humberto Gomes de Barros e dá outras providências.
 

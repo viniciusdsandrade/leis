@@ -10,14 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7892"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7892/7892_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.746, de 27 de maio de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA "'ITA tJt9 til ESTADO DA PARAÍBA EM, 1 ÜS-' f1? GABiN~rl."";;~~ . - . "'i\IFRNADOR:
-
-LEINº 1.746 'DE 27 DE MAIO DE2005
+LEI Nº 7.746, DE 27 DE MAIO DE 2005.
 
 Concede Titulo de Cidadania Paraibana ao Juiz - Doutor Alexandre Targino Gomes Falcão e dá outras providências.
 

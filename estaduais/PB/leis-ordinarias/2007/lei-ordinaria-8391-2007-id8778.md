@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cert'ifico, para os devidos fins, que esta ' r.:l -l'.-~j oubli/.da no DOE, nesta Data ·.~d~/\_/ I 0 ~
-
-LEI N° 8.391 ,DE 27 DE NOVEMBRO DE 2007
+LEI Nº 8.391, DE 27 DE NOVEMBRO DE 2007.
 
 Autoriza o Poder Executivo a criar o Programa Especial de Atendimento para fins de Renda e Emprego, as mulheres vítimas de violência doméstica.
 

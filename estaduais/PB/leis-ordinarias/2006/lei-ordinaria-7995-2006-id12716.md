@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO mARIO OACIAL NESTA DATA
-
-.3.1r. ./ ....~ . . 0.6\_ EM:• 'C& s a Civil do Gover nador
-
-ESTADO DA PARAÍBA
-
-LEI N° 7.995 , DE 27 DE ABRIL DE 2006
+LEI Nº 7.995, DE 27 DE ABRIL DE 2006.
 
 Denomina de Deputado Inácio Bento de Morais a PB-2St, que liga o municipio de São Mamede à divisa do Rio Grande do Norte.
 

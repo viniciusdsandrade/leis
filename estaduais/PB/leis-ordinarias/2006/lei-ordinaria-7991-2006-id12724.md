@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OlARia OFIÇIAL NESTA DATA EM:,.~~~\_I .. ç.,. ,. lZQ- .J Cas a Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 7.991 ,DE 27 DE ABRIL DE 2006
+LEI Nº 7.991, DE 27 DE ABRIL DE 2006.
 
 Concede Título de Cidadão Paraibano ao Jornalista Rogério Moreira de Almeida e d~i outras providências.
 

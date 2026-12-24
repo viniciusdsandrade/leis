@@ -10,14 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7526"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7526/7526_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.672, de 13 de outubro de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NESTA DATA Em.M1-1a ,.\_di\_. GABINETE CIVIL DO GOVERNADOR
-
-LEI Nº 1. 672 ' DE 13 DE OUTUBRO DE2004
+LEI Nº 7.672, DE 13 DE OUTUBRO DE 2004.
 
 Altera a redação da Lei oº 7.493, de 05 de dezembro de 2003.
 

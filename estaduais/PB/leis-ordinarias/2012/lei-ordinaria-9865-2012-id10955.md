@@ -10,24 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10955"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10955/10955_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.865, de 13 de julho de 2012
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no /2012
-
-mн0н 1740712012 era dúcia Sai Gerencia Exuculiva de Registo : Legislação da Casa Civil do Governado:
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.865 DE13DE JULHO DE 2012
+LEI Nº 9.865, DE 13 DE JULHO DE 2012.
 
 AUTORIA: DEPUTADO CAIO ROBERTO
 

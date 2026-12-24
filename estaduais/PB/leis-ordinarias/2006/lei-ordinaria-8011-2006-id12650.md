@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12650"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/12650/12650_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.011, de 29 de maio de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIA RIO OFICIAL NESTA DATA
-
-~M:·asa\_·?!?J . Õ /.tZ'V.\_ Civil do G- Lo ovur nador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 .0U ,DE 29 DE MAIO DE 2006
+LEI Nº 8.011, DE 29 DE MAIO DE 2006.
 
 Concede Titulo de Cidadão Paraibano ao Senhor Sérgio da Silva Lourenço Ie dá outras providências.
 

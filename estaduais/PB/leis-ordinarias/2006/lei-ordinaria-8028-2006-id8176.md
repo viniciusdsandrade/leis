@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÃRIO OFICIAb NESTA DATA
-
-E·>tJ.\_~-l---OÓ.. tas:}) !t1r.v.1.J ii.o .06\_r. Vf :$1>,w-·v.<·1J "
-
-LEI Nº 8.028 ,DE 16 DE JUNHO DE2006
+LEI Nº 8.028, DE 16 DE JUNHO DE 2006.
 
 Cria e denomina escolas, no F.stsdo da Paraíba, e dá outras providências.
 

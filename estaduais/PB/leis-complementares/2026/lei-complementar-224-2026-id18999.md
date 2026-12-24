@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-^ rtitico , para os devidos fins, que est\*.
+LEI COMPLEMENTAR Nº 224, DE 19 DE JUNHO DE 2026.
 
-LEI COMPLEMENTAR foi publicada no D 0 E
-
-N esta Data, ./ as / ao&T ifc». SoT Gerência Executiva de Registro de Atos Legislação da Casa Civil do Governador ESTADO DA PARAÍBA 5üPLéM B )JT0
-
-LEI COMPLEMENTAR N° 224 DE 19 DE JUNHO DE 2026. AUTORIA: DEFENSORIA PÚBLICA DO ESTADO DA PARAÍBA PUBLICADA NO DOE EM 20/06/2026.
+AUTORIA: DEFENSORIA PÚBLICA DO ESTADO DA PARAÍBA
 
 Altera a Lei Complementar n° 104, de 23 de maio de 2012, para incluir a Atividade Cumulativa no rol de verbas e indenizações previsto no art. 101, suprimir o inciso XII do
 

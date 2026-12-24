@@ -15,16 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta La foi publicada no DOE, neste Dota 02/000X
+LEI Nº 8.653, DE 08 DE SETEMBRO DE 2008.
 
-Gerencia Executiva de Registro de /na i Legislação da Casa Civil do Goverador
-
-ESTADO DA PARAÍBA
-
-| LEI N° | 8.653 | , DE | 08 DE | SETEMBRO | DE 2008 |
-|---|---|---|---|---|---|
-|  |  |  | Concede | 0 Título de | Cidadão |
-|  |  |  | Paraibano | ao Senhor | Adenias |
+Concede 0 Título de Cidadão Paraibano ao Senhor Adenias
 
 Gonçalves Filho.
 

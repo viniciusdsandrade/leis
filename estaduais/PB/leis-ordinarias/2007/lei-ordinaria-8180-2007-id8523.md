@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL
-
-• NESTA DATA ~-t:!t\_.../\_\_0\_\_\_\_/~ ESTADO DA PARAÍBA t•••.C'•it d~
-
-LEI N° 8.180 ,DE 07 DE FEVEREIRO DE 2007
+LEI Nº 8.180, DE 07 DE FEVEREIRO DE 2007.
 
 Denomina de Arlindo Matias Diniz a nova sede da CAGEPA, em Campina Grande, e dá outras providências.
 

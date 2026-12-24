@@ -10,18 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7548"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7548/7548_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.692, de 22 de dezembro de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DfARro OFICIAL NESTA DATA ~31~ iJ:d!J\_
-
-• Em, GABlNE.TE\_CIVJL.QO GOVERNA~
-
-ESTADO DA PARAÍBA
-
-LEI N° 7. 692 ' DE 2 2 DE DEZEMBRO DE2004
+LEI Nº 7.692, DE 22 DE DEZEMBRO DE 2004.
 
 Concede o Título de Cidadão Paraibano ao Poeta Octávio Caúmo Serrano e dá outras providências.
 

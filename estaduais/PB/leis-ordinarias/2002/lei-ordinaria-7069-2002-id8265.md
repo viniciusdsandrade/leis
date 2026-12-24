@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÃRIO OFICIAL NESTA OJTA
-
-E~ j~ '-~-1 IJ;! Caaa Civil do Governador
-
-LEI N.º 7.069, DE 12 DE ABRIL DE 2002
+LEI Nº 7.069, DE 12 DE ABRIL DE 2002.
 
 Institui o Sistema Est2dual de Vigilância Sanitária da Paraíba - SEVISA- PB, cria a Agência Estadual de Vigilância Sanitária da Paraíba - AGEVISA-PB, e dá outras providências.
 

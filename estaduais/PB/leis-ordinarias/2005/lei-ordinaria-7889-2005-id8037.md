@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIÃAIO OtflOl~l: NESTA OAf A EM' .3 -1 \_}\_~,; ,1lfi-- ç~Ü Çlvll do Governader
-
-LEI Nº 7. 889
-
-'DE 02 DE DEZEMBRO DE2005
+LEI Nº 7.889, DE 02 DE DEZEMBRO DE 2005.
 
 Autori7.a o Poder Executivo a implantar Programa de Utilização de Mão-de-Obra Carcerária e dá outras providências.
 

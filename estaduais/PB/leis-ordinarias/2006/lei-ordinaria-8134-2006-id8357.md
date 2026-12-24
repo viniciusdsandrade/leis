@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICfAl NEST:\ OATA
-
-~ZJ;.u./ Á i . J .t2~- EM: .. Casa C;·~il do Governador
-
-LEI No 8.134 ,DE 26 DE DEZEMBRO DE2006
+LEI Nº 8.134, DE 26 DE DEZEMBRO DE 2006.
 
 Dispõe sobre os estabelecimentos comerciais que colocam a disposições, mediante locação, computadores e máquinas para acesso à Internet e dá outras providências.
 

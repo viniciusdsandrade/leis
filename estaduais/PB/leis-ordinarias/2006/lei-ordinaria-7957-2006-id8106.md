@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8106"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8106/8106_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.957, de 06 de abril de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFÍCIAL NESTA DATA '6 EM:...L~ \_\_,\_o\_
-
-LEI Nº 1 .957 \* ESTADO DA PARAÍBA , DE 06 DE abril Cut Clvll do Governador
-
-DE2006
+LEI Nº 7.957, DE 06 DE ABRIL DE 2006.
 
 Concede o Título de Cidadão Paraibano ao Senhor Ministro Gilson Langaro Dipp e dá outras providências.
 

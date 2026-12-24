@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8638"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8638/8638_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.267, de 05 de julho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CarfifícCl. parã às devidos fl(ls . • , . .,.~I:o
-
-LEI toi publícada no DOE. nesta Date. tJ61 01- I oj AA,16 Gerência JGUtiva de Registro de Atos r ! "f',slacâo da Casa CMI do Govemaclol
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.267 ,DE 05 DE J ULHO DE 2007
+LEI Nº 8.267, DE 05 DE JULHO DE 2007.
 
 Fica instituído, no Estado da Paraíba, o ano de 2008 como o Ano Estadual da Metrologia.
 

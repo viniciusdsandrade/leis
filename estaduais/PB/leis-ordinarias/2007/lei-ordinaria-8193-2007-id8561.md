@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NESTA DATA . ../2:3.. EM:\_\_\_~.fl...J ..1 0 ±:.\_ Casa Civil do Governador ·
-
-ESTADO DA PARAÍBA ~
-
-LEI No 8.193 ,DE 28 DE MARÇO DE 2007
+LEI Nº 8.193, DE 28 DE MARÇO DE 2007.
 
 Concede Título de Cidadã Paraibana à Professora da Universidade Federal da Paraíba Rita de Cássia Siriano Mascarenhas e dá outras providências.
 

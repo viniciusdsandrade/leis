@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11103"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11103/11103_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.227, de 21 de setembro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que vair
-
-LEI foi publicada no DOE, nesta Data 20 102 1201 a sucatá Gerência Executiva de Registro de /tos e
-
-LEI N° 9.227 , DE 21 DE SETEMBRO Legislacägot 261 fivil do Gevernador
+LEI Nº 9.227, DE 21 DE SETEMBRO DE 2010.
 
 AUTORIA: DEPUTADO RANIERY PAULINO
 

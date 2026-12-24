@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'" devIdos ftrlS, que esta certificO, pAra 0'" . \_ , . DOE neste [Ia a U=tri 0i pl~hrâd8o?L~ .\_..' \_ ~ ' \* . -',r' ."va da Registro de f\105 e GerêncIa Ex:ecu~1 ,. eM! do Governador Lp.Qlslaçêoda CtlSa
-
-W -. " c'
-
-LEI N.' 8.998 ,DE 18 DE DEZEMBRO DE 2009.
+LEI Nº 8.998, DE 18 DE DEZEMBRO DE 2009.
 
 Autoriza o Governador do Estado a realizar remanejamento de dotações orçamentárias até o valor de R$ 731.217,00 e dá outras providências.
 

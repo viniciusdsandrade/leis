@@ -10,18 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9283"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9283/9283_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.859, de 30 de junho de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C~rtifico, pma os devidos fIns. que e~,!,;";
-
-LEI fOI ;1ubllcndn no DOE. neste Data
-
-.D1t, (=;:o~o(~ , =71 ;;-0 l
-
-LEI N°. 8.8;9 I>E 30 I>E JUNHO I>E 2009 AIITORIA: DEPIITADO JO,,"O HENRIQUE
+LEI Nº 8.859, DE 30 DE JUNHO DE 2009.
 
 Institui a Semana de Esclarecimento e Incentivo à Doação de Órgãos, na Rede Pública Escolar.
 

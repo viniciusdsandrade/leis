@@ -10,22 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12455"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/12455/12455_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.743, de 02 de abril de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-r::::J\i1i~D , r3:",a os devidos fins. Que esta ~"Ei foi PU':;!i ;rcta no DGe :leste Data
-
-~~~fZ~içf /1:I Ccc5 \_ :;c{ Cf., '}·""t.-::l [ó ~~·!!.:-t:! i""3 1.1 ..,' ;."t1101!;trn d,) :\1, ;. lt>(";'~Jj " :: '; Cr~5;! ~i..,~. ";,,.: :;':,""," .\_'; .
-
-~ ... "
-
-LEI N° 8.743 ,DE 02 DE • ~ .: . ' 1'<1)..
-
-i\mUL .
-
-DE 2009
+LEI Nº 8.743, DE 02 DE ABRIL DE 2009.
 
 Concede o Título de Cidadão Paraibano ao Dep utado José Barroso Pimentel.
 

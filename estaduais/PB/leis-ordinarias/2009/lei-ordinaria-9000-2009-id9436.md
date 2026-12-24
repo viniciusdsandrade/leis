@@ -10,20 +10,15 @@ publicacao: "DIÁRIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/9436"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9436/9436_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.000, de 30 de dezembro de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.000, DE 30 DE DEZEMBRO DE 2009.
 
-LEI foi publicada no DOE, nesta Data
-
-3:~~ ~g; -===~ :> ç,r" Gerência El;;J!cutivo d~ riC'gis1ro deAI,,~.e Leqlslaçf:lo dê! Cas;J Civil J.:. GQvem3dc!
-
-ESTADO DA PARAíBA
-
-LEI N. 9.000 DE, 30 DE DEZEMBRO DE !009 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza o Poder Executivo a contratar, em nome do Estado da Paraíba, Junto ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES, operação de crédito, no valor de R$ 60.000.000,00 (sessenta milhões de reais), destinados a viabilizar a realização de despesas de capital previstas nos orçamentos anuais da Universidade Estadual da Paraíba - UEPB, e dá outras providências.
 

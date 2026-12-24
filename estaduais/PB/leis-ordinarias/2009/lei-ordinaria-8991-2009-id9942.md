@@ -10,16 +10,13 @@ publicacao: "DIÁRIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/9942"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9942/9942_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.991, de 11 de dezembro de 2009
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Cenitco pereos devidos it. cor estel foi publicada no DOE neste Date 3L1LEL
-
-\*rencia Executiva de Registro de Alue:
-
-LEI N" 8.991 DE DEZEMBRO DE 2004.
+LEI Nº 8.991, DE 11 DE DEZEMBRO DE 2009.
 
 AUTORIA: DEPUTADO ARNALDO MONTEIRO
 

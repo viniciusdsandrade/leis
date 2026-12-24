@@ -10,18 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9524"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9524/9524_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.079, de 15 de abril de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.pare os devidos lins, quê ~~ta
-
-LEI fOI publicada "0 De. . ,
-
-•• ESTADO DA PARAisA GovernadOr ASSEMBLEIA LEGISLATIVA Casa de Epilácio Pessoa
-
-LEI N° 9.079 ,DE lsDE ABRIL DE 2010.
+LEI Nº 9.079, DE 15 DE ABRIL DE 2010.
 
 Altera o Artigo 2 0 da Lei na. 8.973, de 23 de novembro de 2009, e dá outras providências.
 

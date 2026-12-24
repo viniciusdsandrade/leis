@@ -10,16 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7958"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7958/7958_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.809, de 16 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C\.; ~&fico , para os devidos fir.s, 4\. ... \....: • LÉI foi publicada no DOE, nesta Data . q 5"
-
-LEIN9 7.809 • ESTADO DA PARAÍBA , DE 16 DE SETEMBRO 1... ~ ~n ,a Executiva de Registro de Atos 1r..-i-;!~~ da Casa CiVll do Governador
-
-DE 2005
+LEI Nº 7.809, DE 16 DE SETEMBRO DE 2005.
 
 Concede Titulo de Cidadão Paraibano ao Padre Edvaldo Alexandre de Brito.
 

@@ -10,16 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7570"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7570/7570_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.711, de 28 de dezembro de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO"' ~RIO OFICIAL NES1A DATfc Em, JS / •L.J / "2(( ,
-
-LEI N" 7, 71J. • ESTADO DA PARAÍBA , DE 28 DE DEZEMBRO IWllNETE..CMl..llO~
-
-DE2004
+LEI Nº 7.711, DE 28 DE DEZEMBRO DE 2004.
 
 Concede o Título de Cidadania Paraibana ao Ministro do Supremo Tribunal Federal, Dr. Marco Aurélio Mendes de Farias Mello.
 

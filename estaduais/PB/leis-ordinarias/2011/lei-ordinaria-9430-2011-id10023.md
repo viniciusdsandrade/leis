@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10023"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10023/10023_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.430, de 14 de julho de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos lins, que esto
+LEI Nº 9.430, DE 14 DE JULHO DE 2011.
 
-LEI foi publicada no DOE, N•• ,. Da~.. . C; O 1- I 9EJ./ ( Rn0'~' I • LA 0\ I ~ CA. ' -~ / V \_ \_ \_\_
-
-Gerência Executiva da Registro da Ato:; f.1 legi1.laçAo da Casa CivU do GO'uilrnador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.430 ,DE 14 DE JUIJIO DE 2011 AUTORIA: DEPUTADO PODER EXECUTIVO
+AUTORIA: DEPUTADO PODER EXECUTIVO
 
 Dispõe sobre a obrigatoriedade das Empresas vencedoras de licitações públicas, no âmbito do Estado da Paraíba, a reservarem até 5% do total de vagas existentes na contratação de obras e de serviços aos sentenciados e dá outras providências.
 

@@ -10,18 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7938"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7938/7938_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.789, de 06 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIÁRlOOFICIAL NESTA..Df.TA
-
-• EM. • -:; I ~ ,,oS GABINETE CIVIl 00 Gv . ERNADOR
-
-ESTADO DA PARAÍBA
-
-LEI N° 1 . 789 , DE O6 DE SETEMBRO DE2005
+LEI Nº 7.789, DE 06 DE SETEMBRO DE 2005.
 
 Concede Titulo de Cidadão Paraibano ao Senhor Empresário Guilherme Paulus e dá outras providências.
 

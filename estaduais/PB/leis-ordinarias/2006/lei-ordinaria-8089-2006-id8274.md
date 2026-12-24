@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OlA~IO OFlCIAL NESTA DATA
-
-EM:J?\_~ •....1~-~-Q~
-
-\* Casa Civil do G~vern a dor
-
-ESTADO DA PARAÍBA
-
-LEI No 8.089 ,DE 01 DE NOVEMBRO DE 2006
+LEI Nº 8.089, DE 1º DE NOVEMBRO DE 2006.
 
 Concede o Título de Cidadão Paraibano ao Senhor Afrânio Jorge Araújo Leigue e dá outras providências.
 

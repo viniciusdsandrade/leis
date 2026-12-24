@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIAAIO Of!ICIAi NESTA DATA Em.. ~~. / .4~ O~ ..
-
-GASJN\_, t. t...., 1;1\_ r, , . ., . ., . .ul-
-
-LEI Nº 7. 695 ' DE 22 DE DEZEMBRO DE2004
+LEI Nº 7.695, DE 22 DE DEZEMBRO DE 2004.
 
 Altera dispositivos da Lei nº 7.337, de 07 maio de 2003, que cria o Programa de Recuperação Fiscal do Estado da Paraíba - REFIS/PB e dá outras providências.
 

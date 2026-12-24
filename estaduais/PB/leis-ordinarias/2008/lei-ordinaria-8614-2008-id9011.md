@@ -10,22 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9011"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9011/9011_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.614, de 30 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertIfico. para os devidos fll1"'. li"E. ,;Sk
-
-LEI foi publicada no DOE, nesta Data
-
-t~ .I.lLJ-f)Jd..J2.2., .-- r ~~\_\_~ça0 stQS
-
-LEI N° 8.614
-
-, DE 30 DE JUNHO GerénGI8 E1.CCllt!Va de Registre de Atns e Lpfll<;lac811 C~ Casa Civil do Governao0!'
-
-DE 2008
+LEI Nº 8.614, DE 30 DE JUNHO DE 2008.
 
 Altera a Lei n° 7.843, de 01 de lJovernb,·o de 2005, e dá outras providências.
 

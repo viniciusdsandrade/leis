@@ -10,24 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10848"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10848/10848_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.878, de 13 de setembro de 2012
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOF,
-
-Nota Data 4109/201
-
-Gerência Exocutiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ASSEMBLÉIA ESTADO LEGISLATIVA PARAÍBA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.878 , DEL3DE SETEMBRO DE 2012
+LEI Nº 9.878, DE 13 DE SETEMBRO DE 2012.
 
 AUTORIA: PODER EXECUTIVO
 

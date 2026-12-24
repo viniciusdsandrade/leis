@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/13218"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2018/13218/13218_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 149, de 13 de abril de 2018
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlnco, para os aevloos nns 4ut:: t~U
-
-LEI COMPLEMENTAR foi publicad3 na DOE, Nes ta 1lf I O I a2.018 ESTADO DA PARAÍBA cd71 ~ Gerência Executiva de Registro de Atos E-
-
-LEI COMPLEMENTAR N° 1. ~ 9 DE 13 D~~mf? fit':M'i1gi.o GO':E'rnildo l
+LEI COMPLEMENTAR Nº 149, DE 13 DE ABRIL DE 2018.
 
 AUTORIA: TRIBUNAL DE CONTAS DO ESTADO
 

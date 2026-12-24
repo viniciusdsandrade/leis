@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta .El foi publicada no DOE, nesta Dat 08102/08 Atadina la Ferência Executiva de Registro de Ai
-
-|  |  | ESTADO DA PARAÍBA |  |  | inela-linda Casa Civil do Governaa.- |
-|---|---|---|---|---|---|
-| LEI N° | 8.521 | , DE 07 | DE | MATO | DE 2008 |
+LEI Nº 8.521, DE 07 DE MAIO DE 2008.
 
 Concede o Título de Cidadão Paraibano ao Excelentíssimo Senhor Embaixador da República Bolivariana da Venezuela na República Federativa do Brasil, Júlio César Garcia Montoya, e dá outras providências.
 

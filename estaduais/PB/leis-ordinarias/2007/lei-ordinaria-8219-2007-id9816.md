@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9816"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/9816/9816_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.219, de 14 de maio de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, iJara oSdeyjdos fins, que esta
-
-LEI foi publicada no DOE ~esto Data
-
-.~~ Fí ':t ' ~ t:I\.~ 3J>:f.w, U
-
-Gerê.nCia Executiva de Raglsl;o de Atos o Loç<s'.1Ç3oda Casa Civil da Governador ESTADO DA PARAíBA
-
-LEI N' 8.219 ,DE 14 DE !(AIO DE 2007
+LEI Nº 8.219, DE 14 DE MAIO DE 2007.
 
 Reconhece de Utilidade Pública a Associação Rural Comunitária, localizada no Município de Catingueira, neste Estado, e dá outras providências.
 

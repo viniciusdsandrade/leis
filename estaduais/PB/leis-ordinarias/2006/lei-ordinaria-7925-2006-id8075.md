@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NESTA DATA • ç::\_ 1 J\_\_J (J 6 EM.~ci"v1l ···do Gtívernador e-asa
-
-ESTADO DA PARAÍBA
-
-LEIN" 7.925 , DE 04 DE JANEIRO DE2006
+LEI Nº 7.925, DE 04 DE JANEIRO DE 2006.
 
 Declara de Utilidade Pública a Fundação de Olhos da Paraíba - FOP e dá outras providências.
 

@@ -15,19 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-. :' . ( ~
-
-.. ,."~...,.~' ... .. ~ '~:. \_ ,:- ' ,. :." ' .... PUBLICADO NO DIÁ7> IO OfICIl\,L
-
-d~ NESTA DATA '- , (J{/ .{
-
-EM.. ... ···.. I · .. ·..·6·....· .. nador •
-
-Casa Civil do over 1 . ..... \_ · -
-
-ESTADO DA PARAÍBA
-
-LEI N° 7.993 ,DE 27 DE ABRIL DE 2006
+LEI Nº 7.993, DE 27 DE ABRIL DE 2006.
 
 Concede o Título de Cidadão Paraibano ao Senhor Márcio Luiz Simões Utsch e dá outras providências.
 

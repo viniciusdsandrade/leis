@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C'~"Hico, parti Os devidos fins, que es1a LU foi publicada no OE, nesta Data -- Gerência Executiva de Registro de Atos o Leglslaçêo da Casa CMI do Governador ESTADO DA PARAÍBA
-
-LEI N° 8 . 525 ,DE 07 DE MAIO DE 2008
+LEI Nº 8.525, DE 07 DE MAIO DE 2008.
 
 Con cede o Título de Cidadão Paraibano ao Doutor Francisco Deusmar de Queirós e dá outras providências.
 

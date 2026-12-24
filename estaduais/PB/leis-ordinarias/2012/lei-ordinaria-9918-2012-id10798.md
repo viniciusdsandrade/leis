@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10798"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10798/10798_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.918, de 21 de novembro de 2012
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Cantica, para os devidos fins. poe esta 1 2: i:boblicade mo 000 22 1 : 11- 12 era lúcia ser c Legislação 000 20 1:0%
-
-ESTADO DA PARAÍBA
-
-LEI N° , DE 21 DE NOVEMBRO DE 2012
+LEI Nº 9.918, DE 21 DE NOVEMBRO DE 2012.
 
 AUTORIA: DEPUTADO FREI ANASTÁCIO
 

@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8179"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8179/8179_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.030, de 19 de junho de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÃRIO OFICIAL NESTA DATA EM:20...1.t2P,. . .10él.. Casa Civil do Gov11rnt:1~§f
-
-ESTADO DA PARAÍBA
-
-LEI Nº a.030 , DE 19 DE JUNHO DE 2006
+LEI Nº 8.030, DE 19 DE JUNHO DE 2006.
 
 Concede o Título de Cidadão Paraibano ao Professor Doutor Eduardo Ramalho Rabenhorst e dá outras providências.
 

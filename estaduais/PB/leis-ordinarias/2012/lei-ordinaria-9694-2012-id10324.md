@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10324"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10324/10324_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.694, de 04 de maio de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para 0$ devidos fins, que esta
+LEI Nº 9.694, DE 04 DE MAIO DE 2012.
 
-LEI foi publicada no DOE. N••t. Data. t2Jf..J....Q.!Í-.1;;LqJ(,2 I ,\.,:".--r " ( ~<;lg ~(.?\.~,,,':-'fc\ \_ - -' o E X'2CUtn/a GeriH1~1G Cf:R -" ,b'.;l'~,\:Cf '" "" ,-' Legislação d.1 Cafn C!vil d,) Goverf\a-:lOr
-
-ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.694, DE 04 DE MAIO DE 1011 AUTORIA: DEPUTADO VITURlANO DE ABREU
+AUTORIA: DEPUTADO VITURIANO DE ABREU
 
 Dispõe sobre o regramento do uso de créditos em precatórios para a compra de bens imóveis.
 

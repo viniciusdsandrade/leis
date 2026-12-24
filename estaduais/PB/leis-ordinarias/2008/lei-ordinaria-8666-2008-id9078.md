@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. certa LE fo publicada ng COE, neste Dali
-
-LС0ДО0о: erência Executiva de Registro de Atos e
-
-|  |  |  | ESTADO DA PARAÍBA | ca slação rio Casa Civil do Governade- |
-|---|---|---|---|---|
-| LEI N° 8.666 | , DE | 25 | DE SETEMBRO | DE 2008 |
+LEI Nº 8.666, DE 25 DE SETEMBRO DE 2008.
 
 Concede o Título de Cidadão Paraibano ao Senhor Juiz de Direito Dr. Horácio Ferreira de Melo Júnior.
 

@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10307"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10307/10307_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.680, de 20 de abril de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que asta
+LEI Nº 9.680, DE 20 DE ABRIL DE 2012.
 
-LEI foi publicada no DOE, ," Nesta Dat9/,\_'\_, . -. 'jj'l I; - .)- () " ,/ \_~"\.;, r , ,') (' .,-,·-1 ..,-::- r )0:1 Q\ W ~.l2...\_ ""G."',,,""n"i-cia-"EJ(&Cutiva de Registro de Alos e Legislação da Casa Civil do Governador ESTADO DA PARAiBA
-
-LEI N° 9, 6BO ,DE 20 DE ABRIL DE 2012 AUTORIA: DEPUTADO JOAO HENRIQUE
+AUTORIA: DEPUTADO JOAO HENRIQUE
 
 Reconhece de Utilidade Pública a Associação de Apoio, Proteção e Educação a Criança e Adolescente - SAPECA, localizada no Município de Sapé, neste Estado.
 

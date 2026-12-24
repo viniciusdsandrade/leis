@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12492"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/12492/12492_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.537, de 07 de maio de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pa ra os devidos fins , que esta
-
-LEI foi publi91da no OE, nesta Data
-
-til EST ADO DA PARAÍBA Gerência Executlva d~ F:el)islrO de Atos ," Leg'slação da Casa CÍVii do Governadc,
-
-LEI N° 8. 537 ,DE 07 DE MAI O DE 2008
+LEI Nº 8.537, DE 07 DE MAIO DE 2008.
 
 Altera a Lei n° 8.402, de 27 de novembro de 2007, que autoriza a utilização de p r êmios de créditos de mílhagem oferecidos pelas companhias de tra nsportes aéreos, quando as passagens fo rem adquiridas com recursos do erário público, e dá out ras providências.
 

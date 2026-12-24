@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11033"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/11033/11033_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.877, de 29 de agosto de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para Oi devidos !Ios, Que~::1
+LEI Nº 9.877, DE 29 DE AGOSTO DE 2012.
 
-LEI foi publicada no De \_ Nesta D~ O ::) IM O:? \_L.~ W) \_\_ .p-"'- .'CZc10 ~~ Ger6l{;;la Executiva d. Roglstro de AIo' o LogIaIaç.to da Cu. Civil do GovernAdor
-
-ESTADO DA PARAIBA ASSEMBléIA LEGISLATIVA Casa de Epltéclo Pessoa
-
-LEI W 9.877 DE.2.9DE AGOSTO DE 2012 AUTORIA: DEPUTADO GERV Ásm MAIA
+AUTORIA: DEPUTADO GERV Ásm MAIA
 
 Altera e inclui dispositivos da
 

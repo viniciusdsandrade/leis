@@ -10,18 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9562"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9562/9562_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.107, de 07 de maio de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.107, DE 07 DE MAIO DE 2010.
 
-LEI foi publicada no DOE, neste Data 29105 12012 -Ara missasa.
-
-LEI N° 9.107 , DE 07 overnado
-
-AUTORIA:DEPUTADO CARLOS BATINGA™
+AUTORIA: DEPUTADO CARLOS BATINGA
 
 Denomina de Enéas Mineiro de Souza, a 7ª CIRETRAN no Município de Monteiro, neste Estado.
 

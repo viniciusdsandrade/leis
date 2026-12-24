@@ -10,22 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8982"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8982/8982_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.593, de 30 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certif icc, para os t18v tuo~ fL ~~. ~P •.: :..;,\;;.
-
-\* LEI fot public::~da no DCt:., nesta Data \_Q ~ ~ ~C6~ c f±::u:;:t5~ra
-
-c:
-
-LEIN° 8 . 593 • ESTADO DA PARAÍBA
-
-, DE 30 DE JUNHO - Gerência "Executiva dé Registro óe Atos e Lf.'q•slação dJ Casa Ctvil do Governador
-
-DE 2008
+LEI Nº 8.593, DE 30 DE JUNHO DE 2008.
 
 Concede Título de Cidadão Paraibano ao Senhor João Dória Júnior.
 

@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11105"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11105/11105_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.202, de 29 de julho de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Ccrtificcl . p<J(;,!j ÓS Ó(!V1<ios flnb . que AS! ,'
+LEI Nº 9.202, DE 29 DE JULHO DE 2010.
 
-= LE;I foi publicada no, DOE, neste 0<1\3
-
-' )C~~' itv;~ó ~ ç( ..=~;: ·~I~r p.nd" Fxecll tlvél de Registro de Atos p ! ,. : : '~" ':~'. 11"\ r:1 ~ C~s ~ C ivil r:1o Grl\'ernAl10'
-
-LEI N° 9.202 ,DE 29 DE JULHO DE 20!O AUTORIA: DEPUTADO ROMERO RODRIGUES
+AUTORIA: DEPUTADO ROMERO RODRIGUES
 
 Concede o Título de Cidadão Paraibano ao Empresário Guilherme Augusto Machado.
 

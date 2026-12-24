@@ -10,14 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/13212"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2017/13212/13212_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 143, de 31 de março de 2017
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-tertifico,poro os devidos fins, que esto ":& LEI COMPLEMENTAR foi publicado no DOE, Nes ' Doto O O tf I ~O 1+ • 'JV7o... ~, y:- ESTADO DA PARAÍBA Gettncia becutivo de ~eglstro de Al o e leg~loçC ~~: r\_, CIV,I <in Go ve r n o \_~ ,
+LEI COMPLEMENTAR Nº 143, DE 31 DE MARÇO DE 2017.
 
-LEI COMPLEMENTAR N° ~L( 3 DE 3'1 DE lli\A--fUro DE 2017. AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA
+AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA
 
 Modifica a redação de dispositivo da
 

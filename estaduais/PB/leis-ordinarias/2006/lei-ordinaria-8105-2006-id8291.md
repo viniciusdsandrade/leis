@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8291"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8291/8291_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.105, de 21 de novembro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO·Of1CW. NESTA DATA 0 EM:JJlt\_l.\_/J.\_t-0- Casa Civil do Gourn ad
-
-" ESTADO DA PARAIBA
-
-LEI~ a.1os , DE 21 DE NOVEMBRO DE2006
+LEI Nº 8.105, DE 21 DE NOVEMBRO DE 2006.
 
 Concede Título de Cidadlo Paraibano ao Radialista Gutemberg Cardoso e d' outras providências.
 

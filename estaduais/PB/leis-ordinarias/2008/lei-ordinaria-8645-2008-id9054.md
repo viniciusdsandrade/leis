@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9054"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9054/9054_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.645, de 01 de setembro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-<..'ertiticc, pará os dovh:.Jos fin;,, qd:'J esta
+LEI Nº 8.645, DE 1º DE SETEMBRO DE 2008.
 
-LEi roi pubhcoda no DOE, nesta Data I .ú~"i~~ s~ . I
-
-LEI N° 8 . 645
-
-,DE Ol DE GerénCtél Executivo cte Registro de Atm• P : n~ ·c::•~~:'\" ,..~., Caf;:> r;;'"' dr' GovP.macr::r
-
-SETEMBRO DE 2008 I I I Cria cargos comissionados na I estrutura administrativa do Tribunal de Justiça do Estado da Paraíba e dá outras providências.
+Cria cargos comissionados na I estrutura administrativa do Tribunal de Justiça do Estado da Paraíba e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 

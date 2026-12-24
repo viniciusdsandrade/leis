@@ -10,18 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7528"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7528/7528_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.674, de 18 de outubro de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DfARro OFíCIAL NES1)4. D/\TA
-
-LEI Nº 7. 674 \* ESTADO DA PARAÍBA
-
-' DE 18 DE OUTUBRO Em,\_)S.1 kO / Ql{ , GABINEJE \_CIVJLUO GOVERNADOR
-
-DE2004
+LEI Nº 7.674, DE 18 DE OUTUBRO DE 2004.
 
 Dispõe sobre o reordenamento do Plano Plurianual do Estado da Paraíba 2004/2007, aprovado pela Lei nº 7.518, de 09 de janeiro de 2004, nos termos dos seus artigos 5º e 7º.
 

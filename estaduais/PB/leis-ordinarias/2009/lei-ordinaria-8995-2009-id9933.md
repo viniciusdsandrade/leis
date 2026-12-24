@@ -10,18 +10,13 @@ publicacao: "DIÁRIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/9933"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9933/9933_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.995, de 17 de dezembro de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pai.:'! os devidos fins que ~Sli:o
-
-LEI foi publicada no DOE, neste Data O
-
-\(~"'fênCia Ex 1",ll"'; o HegiSlrrl de Mo:; e f( lf'ÇlI:;lação d~ CiíI&a Civil do GOVt,;:1 naQo' ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA CaSll de Epitiício Pes.W1a
-
-LEI N° 8.995 ,DE t 7 DE DEZEMBRO DF. 2009
+LEI Nº 8.995, DE 17 DE DEZEMBRO DE 2009.
 
 Autoriza o Poder Executivo a desapropriar, em favor da Universidade Estadual da Paraíba - UEPB, o imóvel que especifica, de propriedade do Município de Campina Grande.
 

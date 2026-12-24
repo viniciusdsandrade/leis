@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8110"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8110/8110_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.961, de 06 de abril de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÃRlO OFtCtAl. NESTA DATA 1L EM: 3 /4 t\_ (Ji\_.\_'V\_
-
-\* Caaa Clvfl do 9onrnador
-
-ESTADO DA PARAÍBA
-
-LEI N• 1. 961- ,DE 06 DE abril DE2006
+LEI Nº 7.961, DE 06 DE ABRIL DE 2006.
 
 Concede o Titulo de Cidadão Paraibano ao Padre Severino Silvestre da Silva e dá outras providências.
 

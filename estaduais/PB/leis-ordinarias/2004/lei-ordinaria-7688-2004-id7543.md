@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DlA.RIO OFICIAL
-
-Em .. ~ I k2\_ I df. GABINEIE...ClV.tL.00 GOVEfilJAO~
-
-LEI Nº 7. 688 ,DE 21 DE dezembro DE 2004.
+LEI Nº 7.688, DE 21 DE DEZEMBRO DE 2004.
 
 Autoriza o Poder Executivo e a Companhia Estadual de Habitação Popular - CEHAP a conceder anistia, a liquidar, sem ônus, antecipadamente, os contratos, bem como a alienação dos Direitos Creditícios junto ao FCVS e dá outras providências.
 

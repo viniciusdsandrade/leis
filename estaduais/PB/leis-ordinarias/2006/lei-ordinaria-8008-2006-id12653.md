@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12653"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/12653/12653_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.008, de 29 de maio de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO mARIO OFICIAL NESTA DATA ~M:asa•.3.P-J . .Q . ...I..r2:6.. CIvil do Gov erna dor
-
-ESTADO DA PARAÍBA
-
-LEIN° 8.00 8 , DE 29 DE ~tAIO DE 2006
+LEI Nº 8.008, DE 29 DE MAIO DE 2006.
 
 Concede Título de Cidadão Paraibano ao Senbor José Rômulo Gondim de Oliveira.
 

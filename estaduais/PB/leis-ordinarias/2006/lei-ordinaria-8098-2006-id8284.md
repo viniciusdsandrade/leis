@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8284"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8284/8284_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.098, de 01 de novembro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NESTA OATA EM:\_.úQL.J ...~A ..t .. . fJ .§...
-
-LEI N° 8.098 \* ESTADO DA PARAÍBA
-
-,DE 01 DE NOVEMBRO Cása Civil do Govern ad'Or
-
-DE 2006
+LEI Nº 8.098, DE 1º DE NOVEMBRO DE 2006.
 
 Denomina de Professora Bernadete Soares o Conjunto PSH e dá outras providências.
 

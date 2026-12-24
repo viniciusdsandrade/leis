@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12642"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/12642/12642_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.014, de 29 de maio de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO mARIO OFICIAL. NESTA DATA EM:\_9 º-I\_º-...I.º~ Casa Civil do Gov erna dor
-
-ESTADO DA PARAÍBA
-
-LE.I N° 8.0 14 , DE 29 DE MAIO DE 2006
+LEI Nº 8.014, DE 29 DE MAIO DE 2006.
 
 Denomina de Professor Edgardo Júlio o Ginásio de Esportes do Colégio Estadual José Soares de Carvalho, da cidade de Guarabira, e dá outras providências.
 

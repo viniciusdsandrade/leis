@@ -10,24 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10953"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10953/10953_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.863, de 13 de julho de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, QlIer~5~a
+LEI Nº 9.863, DE 13 DE JULHO DE 2012.
 
-LEI foi publicada no O,.;':::.. NBsta~. 1:t-.\ I Qf-\_L/ '.?::.o (2..- /'
-
-'~- , ("'"
-
-(2<1 {J\, !}-\J c,,' <2"1 .. '-
-
-.\*, Gerência Executiva de ReglsHO dI:;; .~IC .> e .. "';1 Legislação d a Casa Civil do Governado r .,
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.863 DE.l3DE JULHO DE 2012 AUTORIA: DEPUTADO DOUTOR ANÍBAL
+AUTORIA: DEPUTADO DOUTOR ANÍBAL
 
 Dispõe sobre a obrigatoriedade da exigência de realização de exame médico de aptidão ao esforço físico e sua renovação semestral, por alunos de academias de ginástica, e dá outras providências.
 

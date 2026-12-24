@@ -15,17 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que esta
+LEI Nº 8.542, DE 20 DE MAIO DE 2008.
 
-LEI foi publicada no DOE, nesta Data 21/05 108
-
-Gerência Executiva de Registro de Atos e
-
-|  | ESTADO DA PARAÍBA |  |  | Legislação da Casa Civil de Governador |
-|---|---|---|---|---|
-| LEI N° 8.542 | , DE 20 | DE | MAIO | DE 2008 |
-|  |  |  |  | Reconhece de Utilidade Pública Estadual |
-|  |  | Associação | do | Desenvolvimento |
+Reconhece de Utilidade Pública Estadual Associação do Desenvolvimento
 
 Comunitário de Cuité de Menino Deus, localizada na cidade de Araçagi, neste Estado e dá outras providências.
 

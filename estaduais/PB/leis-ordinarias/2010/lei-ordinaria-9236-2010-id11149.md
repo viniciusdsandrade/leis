@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que • LEl foi publicada no DOR, neste De!
-
-|  | 22 | 12L 12,20 |
-|---|---|---|
-|  |  | Gerência Executiva de Registro de Acr |
-|  |  | Legistação da Casa Civil do Governade |
-| LEI N° 9.236 | , DE 21 DE SETEMBRO | DE 2010 |
+LEI Nº 9.236, DE 21 DE SETEMBRO DE 2010.
 
 AUTORIA:DEPUTADO JOÃO GONÇALVES
 

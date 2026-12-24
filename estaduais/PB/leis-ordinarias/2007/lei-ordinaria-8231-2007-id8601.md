@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-\* C·::-rtl~ico, para os devidos fins, que esta
-
-:ra:/
-
-LEI foi publicad~OE, nesta Data 05" l Gerência Executiva de ~:4 Regi~ • , Leqislação da Casa Civil do Governador ESTADO DA PARAffiA-
-
-LEI No 8.231 ,DE 24 DE MAIO DE 2007
+LEI Nº 8.231, DE 24 DE MAIO DE 2007.
 
 Institui, no Estado da Paraíba, o Dia do Líder Comunitário e dá outras providências.
 

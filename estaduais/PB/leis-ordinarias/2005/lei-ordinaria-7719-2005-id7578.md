@@ -10,14 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7578"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7578/7578_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.719, de 20 de abril de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NESTA DATA Em, fil. f t o ':l 1 o?" . ESTADO DA PARAISA GABINETE CML DO GOVERNADOR ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI Nº ·1. 719 , DE 20 DE abri DE 2005
+LEI Nº 7.719, DE 20 DE ABRIL DE 2005.
 
 Autoriza o Poder Executivo a doar à INFRAERO uma àrea de terra localizada nas imediações do Aeroporto Castro Pinto.
 

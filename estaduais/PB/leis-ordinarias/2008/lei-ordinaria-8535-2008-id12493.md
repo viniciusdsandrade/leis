@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12493"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/12493/12493_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.535, de 07 de maio de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-• ESTADO DA PARAÍBA Gerência Executiva de Reqir.tro de AtOF .? LegIslação da Casa Civil de;, Governador
-
-DE 2008
-
-LEI N° 8.535 , DE 07 DE MAIO
+LEI Nº 8.535, DE 07 DE MAIO DE 2008.
 
 Dispõe sobre a inclusão do Pombal Fest no Calendário Oficial de Eventos T urísticos do Estado da Paraíba.
 

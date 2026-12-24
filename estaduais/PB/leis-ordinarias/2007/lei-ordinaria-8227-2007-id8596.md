@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8596"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8596/8596_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.227, de 24 de maio de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C' iJara os devidos fins, l~,\_:f; esta
-
-\* L .I foi publicada no DOE, nesta Dat>a .Y-s-t Qfít~'f ~.A./. . 0 ~
-
-LEI No a.221 • ESTADO DA PARAÍBA
-
-,DE 24 DE , erência Executiva de Registf(;7At0Se ,...... ,.,, .. ,. ..... '"'?Casa Civil do Governador
-
-MAIO DE 2007
+LEI Nº 8.227, DE 24 DE MAIO DE 2007.
 
 Denomina de Sociólogo Odilon Ribeiro Coutinho a Rodovia PB-025, que liga o município de Santa Rita ao município de Lucena, neste Estado.
 

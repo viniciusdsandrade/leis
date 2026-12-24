@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIÃRIO OFICIAL ,/~ESTA OATA EM~M\_1J2..Ó
-
-\* Caaa Clvll do Governador
-
-ESTADO DA PARAÍBA LEIN° 7.892 , DE 13 DE DEZEMBRO DE2005
+LEI Nº 7.892, DE 13 DE DEZEMBRO DE 2005.
 
 Denomina de Professora Luiza Oliveira Melo a Escola Estadual de Ensino Fundamental do Municfpio de Sossego, neste Estado, e dá outras providências.
 

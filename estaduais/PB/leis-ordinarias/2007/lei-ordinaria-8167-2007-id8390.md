@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARlO OflC\AL NESTA DATA
-
-EM . \0~ Q.~..JI~ d • ··-·-···"';"'-, -:. GovQrJla or Ciaaa ClVÍ uO v~-,, . • ESTADO DA P ARAIBA
-
-LEI No 8.167 ,DE 05 DE JANEIRO DE2007
+LEI Nº 8.167, DE 05 DE JANEIRO DE 2007.
 
 Modifica o artigo lo da Lei no 7.335, de 08 de maio de 2003, e dá outras providências.
 

@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9819"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/9819/9819_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.236, de 31 de maio de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cerfi ficv, para os devido~ rm.s:.., f<l~~
-
-LEI foi publicada no OE, n~~te; lll:Qte!
-
-Gerência Exscutlva de Registrode.Atos e !..:>rJI~Iaç.t-!o d9 Cas~ ClvH do GQ\100\Eld<lt
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pess<?a"
-
-LEI No s. 236 ,DE 31DE MAIO DE 2007
+LEI Nº 8.236, DE 31 DE MAIO DE 2007.
 
 Dispõe sobre a dispensa ou a redução de· juros e multas mediante parcelamento de débitos fiscais relacionados com o ICM e o ICMS e dá outras providências.
 

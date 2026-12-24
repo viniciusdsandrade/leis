@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFlC!At NESTA DATA Em. t/S.\_1.JM.\_ t..DÍL
-
-LEI N" 7. 686 • ESTADO DA PARAÍBA
-
-, DE 21 E DEZEMBRO DE 2004 GABINETE Ct\111..JlO GOVERMAOã\_\_
+LEI Nº 7.686, DE 21 DE DEZEMBRO DE 2004.
 
 Autoriza a abertura de Crédito Especial aos Encargos Gerais do Estado - Recursos sob a Supervisão da Secretaria Estadual de Orçamento e Finanças e dá outras providências.
 

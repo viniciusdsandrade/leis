@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10174"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10174/10174_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.557, de 06 de dezembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.557, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Nesta ~ata) ~ 11 ,0" A'AI "1 7""~.u.\_..A'...ri::S,..i\_J ! /0 f \C '0\ :j f'" ;;Ge:::r'::ên<:~ia-'E':'xecu='I~ivc:'a"i.d';:-:'·Re~IS!rÕdãÃ~ Legislação da Casa Civil do Governador
-
-ESTADO DA PARAIBA
-
-LEI N° 9;557 ,DE 06 DE DEZEMBRO DE 1011 AUTORIA: DEPUTADA OLENKA MARANHÃO
+AUTORIA: DEPUTADA OLENKA MARANHÃO
 
 Institui o Dia da Consciência Jovem do Estado da Paraíba
 

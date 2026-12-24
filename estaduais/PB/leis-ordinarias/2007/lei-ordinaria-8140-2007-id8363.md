@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8363"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8363/8363_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.140, de 05 de janeiro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA .. Z EM:····· ...........I....Q ..J.,A I L:} Casa Civil d G······ .1J ····-- ESTADO DA P ARAIBA o overnador Ve;t\_"-
-
-LEIN° 8.140 ,DE os DE JANEIRO DE2007
+LEI Nº 8.140, DE 05 DE JANEIRO DE 2007.
 
 Concede Titulo de Cidadio Paraibano ao Senhor Mario Antônio Pereira Borba.
 

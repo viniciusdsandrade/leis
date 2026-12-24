@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8841"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8841/8841_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.465, de 08 de janeiro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data
-
-0Zi !,G;J~! s cf Get~ n cia E;xecutiva ci e F<r:~(~ ! ~;!.ro de /l.tc:: o L. l!;: ! !: ! ~1 r:!11) fia C8S G Civil (k Governador ESTADO DA PARAÍBA
-
-LEI N° 8.465 , DE 08 DE J ANEI RO DE 2008
+LEI Nº 8.465, DE 08 DE JANEIRO DE 2008.
 
 Denomina Órgãos Públicos, no Município de Bananeiras, neste Estado, e dá outras providências,
 

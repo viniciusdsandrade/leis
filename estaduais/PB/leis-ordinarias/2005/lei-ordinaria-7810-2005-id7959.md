@@ -10,20 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7959"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7959/7959_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.810, de 16 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-:~ ( ·Lfic~. para os devidos fins, que esta W LEI foi publrcada no DOE, nesta Data
-
-• .J8 M••
-
-r I QC( I C'S
-
-2rén • Execut 1a de Registro de Atos e • ~V'\,.. '~Casa Civil <.lo Governador ESTADO DA PARAÍBA
-
-LEI Nº 7 .s10 ' DE 16 DE SETEMBRO DE 2005
+LEI Nº 7.810, DE 16 DE SETEMBRO DE 2005.
 
 Concede Titulo de Cidadão Paraibano ao Tenente Coronel Klauss Erich Klein e dá outras providências.
 

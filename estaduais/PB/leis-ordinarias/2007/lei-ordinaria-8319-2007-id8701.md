@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8701"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8701/8701_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.319, de 03 de setembro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-, ...,~.~':.:-~---- Gerência-Executiva de Registro de Atos e Leg1slação do Casa Civil do Governador
-
-LEIN° 8.319 ,DE o3 DE SETEMBRO
+LEI Nº 8.319, DE 03 DE SETEMBRO DE 2007.
 
 Cria a função de Juiz Auxilia r da Presidência do Tribunal de Justiça, define atribuições e dá outras providências.
 

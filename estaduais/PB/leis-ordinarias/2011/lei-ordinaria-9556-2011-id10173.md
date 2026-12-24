@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.556, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Na,ta, Data. \_0.3:1. j .2 L~ ~ I ,\_ \ r, ./ r i, / -Q1 CA. ,UA Cj 9\ '-" <3 Gerência Executiva de Registro de Atos e Legislação da Casa CIvil do Governador ESTADO DA PARAíBA
-
-LEI N° 9 . 5 5 6 , DE 06 DE DEZEMBRO DE 2011 AUTORIA: MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA
+AUTORIA: MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA
 
 Reconhece de Utilidade Pública o Instituto de Meio Ambiente e Ações Sociais - IMAAS, localizado no Município de Lncena, neste Estado.
 

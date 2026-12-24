@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-\* ' . Cert'ífico. para os devidos fins, q)Je esta
-
-•
-
-LEI foi pul)licadõ o DOE, nesta Data ~.1 ; ~ c r· ~' ·~- Cáb.a\. ' ' '4-~}.,.•.~...- - - ESTADO DA PARAÍBA Gerência Exeeutiva cL: qeqistro de Atos e ASSEMBLÉIA LEGISLATIVA "('l"'i,"'r.ão L.'C-j '-' .--<'1 da Casa Civi! elo Governador "Casa de Epitácio Pessoa"
-
-LEI No 8.554 , DE 04 DE JUNHO DE 2008
+LEI Nº 8.554, DE 04 DE JUNHO DE 2008.
 
 Dispõe sobre os valores do vencimento e da Gratificação de Risco de Vida dos integrantes do Grupo Ocupacional Apoio Judiciário.
 

@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8359"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8359/8359_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.136, de 26 de dezembro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIAR\0 Of\C\AL NESTA DATA ECasa ~A· t?......~-·":"I1.t: l'fl.,,.k C1v1 ·d····· .Governa 1 o . . .1.0..6do··-,
-
-LEI Nº a ..136 ,DE 26 DE DEZEMBRO DE 2006
+LEI Nº 8.136, DE 26 DE DEZEMBRO DE 2006.
 
 Dispõe sobre a normatização da profissão de Guia de Turismo no Estado da Paraíba e dá outras providências.
 

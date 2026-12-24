@@ -10,14 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7930"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7930/7930_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.781, de 07 de julho de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-1i PUBLICADO NO DIÁRro OFICIAL NESTA DATA ·EM,rfX 1 o:} I 0 ) • , GABiNfflrNII no GOVERNADÕR ESTADO DA PARAmA ~
-
-LEI N- 1. 781 , DE 07 DE JULHO DE 2005
+LEI Nº 7.781, DE 07 DE JULHO DE 2005.
 
 Inclui, no Calendário Turístico do Estado da Paraíba, a Vaquejada do Município de Rio Tinto e dá outras providências.
 

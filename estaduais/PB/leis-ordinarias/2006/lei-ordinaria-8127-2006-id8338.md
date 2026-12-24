@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8338"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8338/8338_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.127, de 26 de dezembro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFIC1AL HESTA DATA EM:.\_t.....t..) . . l.g\_\_. / .J/..6.\_ Cõsa Civ il do Governador
-
-~
-
-ESTADO DA P ARAIBA
-
-LEI No s.121 ,DE 26 DE DEZEMBRO DE 2006
+LEI Nº 8.127, DE 26 DE DEZEMBRO DE 2006.
 
 Denomina de Professor Ronald de Queiroz Fernandes a sede da UEPB- Universidade Estadual da Parafba, na cidade de Patos, neste Estado.
 

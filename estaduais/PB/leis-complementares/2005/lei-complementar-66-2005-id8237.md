@@ -10,14 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/8237"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8237/8237_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 66, de 23 de junho de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO .DIARIÔ OFICIAL NEST~ DAJA EM: ..~/ \_\_\_\_\_fÇ\_\_ \_\_\_\_./ ...Q\_\_ 5\_ Casa Civil do Governador
-
-LEI COMPLEMENTAR Nº 66 , DE 23 DE JUNHO DE 2005
+LEI COMPLEMENTAR Nº 66, DE 23 DE JUNHO DE 2005.
 
 Dispõe sobre a aplicação do valor do salário mínimo.
 

@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8362"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8362/8362_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.139, de 05 de janeiro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA
-
-f.\_\_\_\_ EM: ....... /ºk f \_\_ Q\_\_L\_ \_\_\_ Cua Civil do Govern~
-
-" ESTADO DA PARAIBA
-
-LEI No e .139 ,DE 05 DE JANEIRO DE 2007
+LEI Nº 8.139, DE 05 DE JANEIRO DE 2007.
 
 Concede o Titulo de CidadAo Paraibano ao Senhor José Nobre de Medeiros e dá outras providências.
 

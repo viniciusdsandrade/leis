@@ -10,14 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8519"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8519/8519_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.176, de 07 de fevereiro de 2007
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA EM: 08/2/07 Casa Civil do Goyernador ESTADO DA PARAÍBA
+LEI Nº 8.176, DE 07 DE FEVEREIRO DE 2007.
 
-LEI N° 8.176 , DE 07 DE DE 2007 FEVEREIRO Concede
+Concede
 
 Título de Cidadão Paraibano ao Senhor Albano do Prado Pimentel Franco.
 

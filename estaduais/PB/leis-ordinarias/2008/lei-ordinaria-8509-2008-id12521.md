@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12521"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/12521/12521_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.509, de 03 de abril de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. que esta
-
-• LEf , " " \_ " ""COE. ..... -
-
-\_\_ Gerêr\ClaEli:~tiv o de AlOsfI , Leq!Slaçãotla Casa ESTADO DA PARAIBA
-
-LEI N° 8.509 ,DE 03 DE ABRIL DE208
+LEI Nº 8.509, DE 03 DE ABRIL DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação Comunitária dos Habitantes do Contento e Vinte e Oito, localizada no município de Guarabira, neste Estado, e dá outras providências.
 

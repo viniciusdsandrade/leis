@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta L. El foi publicada no DO E,
-
-|  |  |  | Nest | : 11: 12 |
-|---|---|---|---|---|
-|  |  | 3075. |  |  |
-|  |  |  |  | Cordei trait :0.106 |
-|  |  |  |  | a Legislação da cica |
-|  |  |  | ESTADO DA PARAÍBA |  |
-| LEI N° | 9.919 | , DE 21 | DE NOVEMBRO | DE 2012 |
+LEI Nº 9.919, DE 21 DE NOVEMBRO DE 2012.
 
 AUTORIA: DEPUTADA EVA GOUVEIA
 

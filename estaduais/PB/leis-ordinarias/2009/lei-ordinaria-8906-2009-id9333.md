@@ -10,18 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9333"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9333/9333_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.906, de 24 de setembro de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos f11:s. '.'~IP ost;o. L~l. foi PUblicada no DOE. nesta Data · ;I\ '""2 ,Á r/.., /c'I;\_ . ..---r \...- à-;•Cô'<•:J-s,.,.. ,;O"i
+LEI Nº 8.906, DE 24 DE SETEMBRO DE 2009.
 
-Gerêocia Execüliva de Registro de Aios e Le'l,sl'ocan da Casa C1vil do Gove.rna<;lo~
-
-ESTADO DA PARAIBA
-
-LEI N" 8. 906 DE 24 DE SE'rEMBRO DE 2009. AUTORIA: DEPUTADO QUINTO DE SANTA RITA
+AUTORIA: DEPUTADO QUINTO DE SANTA RITA
 
 Reconhece de Utilidade Pública a Associação Pro Dia Nascer Feliz, localizada no Município de Santa Rita, neste Estado.
 

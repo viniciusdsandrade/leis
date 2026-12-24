@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8381"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8381/8381_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.158, de 05 de janeiro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAl NESTA DATA EM:\_ fl.±:j ...JJ} \_\_; \_\_ 0~--- Cu~ Ci vil do Gon rnador ESTADO DA PARAÍBA - --- v'Ytc:..
-
-LEI No 8.158 ,DE 05 DE JANEI RO DE 2007
+LEI Nº 8.158, DE 05 DE JANEIRO DE 2007.
 
 Declara de Utilidade Pública a AssociaçAo dos Moradores do Rio do Ouro do Municfpio do Conde- PB e dá outras providências.
 

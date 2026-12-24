@@ -15,17 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que ~sta
+LEI Nº 9.380, DE 14 DE JUNHO DE 2011.
 
-LEI foi publicada no r·'····,·c
-
-NestaCi0:dG W$/..1~ \_ ---"3!l ~ à->-! G ia:c" 0,\_
-
-• 1fj~;. , Gerência Executiva de RegIstro de Atus a c::::.., - '''. 1}1 LegislaçAo da Casa Civil do Governador --' • ,.f·~ '-~f'
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.380, DE 14 DE JUNHO DE 2011. AUTORIA: DEPUTADA DANIELLA RIBEIRO
+AUTORIA: DEPUTADA DANIELLA RIBEIRO
 
 Torna obrigat6ria a impressão da frase "Você é inteligente! Não use drogas" na contracapa dos cadernos distribuídos gratuitamente aos alunos das escolas públicas estaduais e dá outras providências.
 

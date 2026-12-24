@@ -10,18 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7531"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7531/7531_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.677, de 19 de outubro de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO D!AR!O OFICIAL
-
-LEI Nº 7. 677 \* ESTADO DA PARAÍBA
-
-' DE 19 DE OUTUBRO Em, r!2o\_ l\_\_\_À& l.\_.5&\_. GABINETE CIVILí20 GOVERNADOR
-
-DE 2004
+LEI Nº 7.677, DE 19 DE OUTUBRO DE 2004.
 
 Declara de Utilidade Pública o Sindicato dos Empregados Vendedores e Viajantes do Comércio, Propagandistas, Propagandistas- Vendedores e Vendedores de Produtos Farmacêuticos do Estado da Paraíba - SINVENPRO.
 

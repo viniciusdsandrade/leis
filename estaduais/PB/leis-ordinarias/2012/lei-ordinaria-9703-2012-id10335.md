@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10335"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10335/10335_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.703, de 14 de maio de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertifIco, para os devidoG fins, que esta
+LEI Nº 9.703, DE 14 DE MAIO DE 2012.
 
-LEI foi publicada n(l. . , ri''''-'':·'' ,
-
-EST AnO DA PARAíBA ASSKMBLÍlA LEGISLA TlVA Casa de Epitádo PUSOII
-
-LEI N° 9.703, DE 14DE MAIO DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Institui a data base, define reajuste para o servidor público estadual e dá outras providências.
 

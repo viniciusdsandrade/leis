@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8211"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8211/8211_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.062, de 05 de julho de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OACIAL NESTA DATA EM:.... ~....../ ....1.:.. . Orf ESTADO DA PARAÍBA Casa C1vll do Gov ern ad or
-
-LEI No a . o62 ,DE 05 DE JULHO DE2006
+LEI Nº 8.062, DE 05 DE JULHO DE 2006.
 
 Reconhece de Utilidade Pública a Pastoral Evangélica para os Presfdios de Joio Pessoa-PB e dá outras providências.
 

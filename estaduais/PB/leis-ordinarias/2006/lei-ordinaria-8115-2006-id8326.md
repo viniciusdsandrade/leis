@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-pUBliCADO NO 011~10 OflCIAL NESTÀ DATA EM: .A 5,\_)\_.2.\_.-'..fJ.iJ... Caarelvll do Govetnador
-
-ESTADO DA PARAÍBA
-
-LEI~ 8.115 ,DE 14 DE DEZEMBRO DE 2006
+LEI Nº 8.115, DE 14 DE DEZEMBRO DE 2006.
 
 Concede Titulo de Cidadão Paraibano ao Professor Paulo de Tarso Teixeira Ferreira e dá outras providências.
 

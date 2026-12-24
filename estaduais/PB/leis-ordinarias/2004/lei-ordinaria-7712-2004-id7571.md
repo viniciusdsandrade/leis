@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL !\lESTA DATA Em,~ I .!Jc). 1:::7C!/LCJ GAs:; -FIE.CIVJJ...00 GOV~
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7. 712 'DE 28 DE DEZEMBRO DE2004
+LEI Nº 7.712, DE 28 DE DEZEMBRO DE 2004.
 
 Declara de Utilidade Pública a Associação Comunitária São Francisco de Assis do Município de Areia - PB e dá outras providências.
 

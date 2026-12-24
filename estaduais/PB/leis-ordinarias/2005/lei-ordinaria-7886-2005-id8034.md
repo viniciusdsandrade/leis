@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO [ iflCIAL NESTA EM' :3. I J..t. @\_\_!i .1 \_\_\_ c~s~ êfiv"i'l ···Cio Governader
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7 .886 'DE 02 DE DEZEMBRO DE2005
+LEI Nº 7.886, DE 02 DE DEZEMBRO DE 2005.
 
 Denomina de Prefeito Jorge de Freitas de Queiroz o trecho da Rodovia PB-361, que liga Itaporanga ao Município de Boa Ventura, neste Estado.
 
