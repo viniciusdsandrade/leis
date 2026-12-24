@@ -494,7 +494,8 @@
 
   // O texto vem do GitHub como a fonte o publicou; as listas e as páginas já chegam assim. Sem (?<!…), que o Safari só lê desde a versão 16.4.
   var CPF = /(^|[^\d.])(\d{3})\.(\d{3})\.(\d{3})(\s?[-–\/]\s?)(\d{2})(?!\d)/g,
-    CPF_DE_OUTRO_JEITO = /(\bC\.?P\.?F\b\D{0,20})(\d{3})([. ]?\d{3}[. ]?\d{3}\s?[-–\/.]?\s?)(\d{2})(?!\d)/gi;
+    CPF_DE_OUTRO_JEITO = /(\bC\.?P\.?F\b\D{0,20})(\d{3})([. ]?\d{3}[. ]?\d{3}\s?[-–\/.]?\s?)(\d{2})(?!\d)/gi,
+    INVISIVEIS = /[\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff\u{e0000}-\u{e007f}]/gu;   // o mesmo de marcacao_site.py: letras que só um agente lê
 
   function cpfValido(numero) {
     return [9, 10].every(function (k) {
@@ -1609,6 +1610,7 @@
       var corpo = ocultarCpf(inteiro);
       return { campos: campos, ordem: ordem, corpo: corpo, ocultouCpf: corpo !== inteiro };
     }
+    texto = texto.replace(INVISIVEIS, '');
     if (texto.slice(0, 3) !== '---') return lido({}, [], texto);
     var re = /\n---[ \t]*\r?(?:\n|$)/g;
     re.lastIndex = 3;

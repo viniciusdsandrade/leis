@@ -24,6 +24,15 @@ class Queda(unittest.TestCase):
                 self.assertEqual(len(conferir_site.queda(novo, no_ar)), quantas)
 
 
+class Espaco(unittest.TestCase):
+    def test_avisa_antes_de_faltar(self):
+        for espaco, aviso in ((None, None), ({"usado": 90, "limite": 100, "sem_pagina": 0}, None), ({"usado": 98e6, "limite": 100e6, "sem_pagina": 0}, "no fim: 98 de 100 MB"),
+                              ({"usado": 100, "limite": 100, "sem_pagina": 7}, "7 normas ficaram sem página")):
+            with self.subTest(espaco):
+                dito = conferir_site.aviso_de_espaco({"espaco": espaco})
+                self.assertIn(aviso, dito) if aviso else self.assertIsNone(dito)
+
+
 @com_o_site
 class SiteInteiro(unittest.TestCase):
     @classmethod
@@ -58,6 +67,7 @@ class SiteInteiro(unittest.TestCase):
         for mexer, problema in ((self.trocar(pagina, "</main>", '<a href="../nao-existe">x</a></main>'), "link quebrado"),
                                 (self.trocar(pagina, "</main>", '<a href="/outro-site/">x</a></main>'), "link quebrado"),
                                 (self.trocar(pagina, "</main>", "<p>CPF 111.444.777-35</p></main>"), "CPF inteiro"),
+                                (self.trocar(pagina, "</main>", "<p>x\U000e0069</p></main>"), "letra invisível, que só um agente lê"),
                                 (self.trocar(pagina, "Content-Security-Policy", "x"), "página sem a CSP"),
                                 (self.trocar(pagina, "</main>", '<p style="color:red">x</p></main>'), "estilo ou evento embutido, que a CSP recusa"),
                                 (self.trocar(pagina, "</main>", "<script>alert(1)</script></main>"), "código embutido fora da CSP"),

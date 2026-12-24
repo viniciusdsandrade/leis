@@ -37,6 +37,11 @@ def cpf_valido(numero):
     return all(sum(n * peso for n, peso in zip(d, range(k + 1, 1, -1))) * 10 % 11 % 10 == d[k] for k in (9, 10))
 
 
+# letras que não aparecem na tela, mas que um agente lê: espaço de largura zero, inversão da direção do texto e as "tags" do Unicode, com as quais dá para
+# escrever uma frase inteira sem ninguém ver. O hífen opcional (U+00AD) fica: só marca onde a palavra pode quebrar
+INVISIVEIS = re.compile("[\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff\U000e0000-\U000e007f]")
+
+
 def ocultar_cpf(s):
     """"•••.456.789-••": a lei de homenagem ou de pensão traz às vezes o CPF de alguém, que o site não precisa espalhar.
 
