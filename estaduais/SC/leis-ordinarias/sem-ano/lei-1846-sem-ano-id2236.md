@@ -4,6 +4,7 @@ uf: "SC"
 tipo: "Lei Ordinária"
 numero: "1.846"
 data: ""
+ementa: "Esta Lei recebeu veto total (mantido) não existe"
 revogada: true
 versao_texto: "texto anotado da ALESC"
 fonte: "https://leis.alesc.sc.gov.br/ato-normativo/2236"

@@ -4,6 +4,7 @@ uf: "SC"
 tipo: "Lei Ordinária"
 numero: "1293"
 data: ""
+ementa: "NÃO EXISTE, VER LP 222/55"
 revogada: true
 versao_texto: "texto anotado da ALESC"
 fonte: "https://leis.alesc.sc.gov.br/ato-normativo/1539"

@@ -4,6 +4,7 @@ uf: "SC"
 tipo: "Lei Ordinária"
 numero: "1.851"
 data: ""
+ementa: "Esta Lei não existe, Veto Total - mantido"
 revogada: true
 versao_texto: "texto anotado da ALESC"
 fonte: "https://leis.alesc.sc.gov.br/ato-normativo/2241"

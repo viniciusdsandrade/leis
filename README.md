@@ -276,7 +276,7 @@ dia, não mostrava mudança nenhuma.
 | RJ | Legislação Estadual da ALERJ (Lotus Notes) | HTML: leis de 1975 a 2026, emendas, resoluções, decretos-lei, decretos legislativos e decretos, quase todos de 1994 a 2004 |
 | RN | Assembleia Legislativa | PDF; leis ordinárias a partir de 1994 e complementares a partir de 1971 |
 | RS | Sistema LEGIS da Assembleia; Constituição no portal do DAL | PDF nas recentes, HTML nas antigas |
-| SC | Legislação SC (ALESC) | texto anotado, com a redação revogada tachada |
+| SC | Legislação SC (ALESC) | texto anotado, com a redação revogada tachada, ou compilado quando a ALESC o publica; a ementa e a data do Diário Oficial vêm da ficha |
 | SE (decretos) | LegisOn, portal de legislação do Governo (PGE-SE) | PDF original de cada decreto; nos escaneados (quase todos até 2013), a camada de OCR que a fonte pôs no PDF, com aviso, e o decreto fica fora do progresso até revisão |
 | SP | ALESP (dados abertos, API e repositório de textos) | texto atualizado quando existe |
 

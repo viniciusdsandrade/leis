@@ -4,6 +4,7 @@ uf: "SC"
 tipo: "Lei Ordinária"
 numero: "1.496"
 data: ""
+ementa: "Declara de utilidade pública a Sociedade Recreativa e Beneficente “Bloco do Chimarrão”, fundada em 23 de maio de 1927 e sociedade na cidade de Joinville."
 revogada: true
 versao_texto: "texto anotado da ALESC"
 ano: "1956"

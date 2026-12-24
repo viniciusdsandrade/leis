@@ -4,6 +4,7 @@ uf: "SC"
 tipo: "Lei Ordinária"
 numero: "1285"
 data: ""
+ementa: "LEI 1.285 NÃO EXISTE, VER LEI LP1.015/53"
 revogada: true
 versao_texto: "texto anotado da ALESC"
 fonte: "https://leis.alesc.sc.gov.br/ato-normativo/1526"

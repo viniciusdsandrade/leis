@@ -4,7 +4,7 @@
   "pendentes": [
     {
       "path": "estaduais/SC/decretos-legislativos/2010/dlg-18287-2010-id35515.md",
-      "sha256_md": "e50d649066cd2c0b1ba5eea84242cfdb368e6e62da2873c85e14db6ab79a985a",
+      "sha256_md": "10dcf8a7f3b767338a8c5be688313b497421ffb7168ee5426e82000caa711f99",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O texto da fonte traz 32 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
       "evidencia": {
@@ -21,7 +21,7 @@
     },
     {
       "path": "estaduais/SC/decretos-legislativos/2010/dlg-18288-2010-id34005.md",
-      "sha256_md": "dfc42cfe520ab1bbae64db0c019ae89d1e8f3f2cf071bd477564bf823e2046b5",
+      "sha256_md": "49b0c8eb74dcaf1ead049a8fcec968cb55f72d33716d1d28d17e27ccf623b228",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O texto da fonte traz 41 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
       "evidencia": {
@@ -21179,7 +21179,7 @@
     },
     {
       "path": "estaduais/SC/decretos/1988/dec-3320-1988-id28333.md",
-      "sha256_md": "4306ccf05b78b49b6a0594d5a9af2adb3520296edf2488f36d7498c2b01421cb",
+      "sha256_md": "19b584da867a508e61b5911b1a41500fa9543d6a64a045c04b729f7d15ca8f5b",
       "estado": "somente_ficha_do_catalogo",
       "motivo": "A Assembleia só publica a ficha do decreto no catálogo (data, publicação e ementa), sem o texto.",
       "evidencia": {
@@ -21188,7 +21188,7 @@
     },
     {
       "path": "estaduais/SC/decretos/1988/dec-3337-1988-id29348.md",
-      "sha256_md": "810f3e8c1ba4216ceded9d6bf1adeb081992d90b774e9847156240443232fb04",
+      "sha256_md": "d73eca3af4f83b872daa38fbab1021de5bc2fe3ab438544dd3c12bad7155175b",
       "estado": "somente_ficha_do_catalogo",
       "motivo": "A Assembleia só publica a ficha do decreto no catálogo (data, publicação e ementa), sem o texto.",
       "evidencia": {
@@ -44336,7 +44336,7 @@
     },
     {
       "path": "estaduais/SC/decretos/1991/dec-3432-1991-id23348.md",
-      "sha256_md": "e29747a1a9fc3a83d94357dda1bc045ff151199b3c2e77786a7215d82bcdc057",
+      "sha256_md": "8882ca5a50440c469246c7070f62f04511c885add066ceb9d6bb3177deaae561",
       "estado": "somente_ficha_do_catalogo",
       "motivo": "A Assembleia só publica a ficha do decreto no catálogo (data, publicação e ementa), sem o texto.",
       "evidencia": {
@@ -59141,7 +59141,7 @@
     },
     {
       "path": "estaduais/SC/decretos/1992/dec-2611-1992-id29206.md",
-      "sha256_md": "4732819550c27d52e375f7283883662512a3e1c894b8c2cd243710cd9d9bdcaf",
+      "sha256_md": "638e72d3669c1c6368e6bd0b49bc54164f04d3304eb33996cab31ca4e69a7981",
       "estado": "somente_ficha_do_catalogo",
       "motivo": "A Assembleia só publica a ficha do decreto no catálogo (data, publicação e ementa), sem o texto.",
       "evidencia": {
@@ -65909,7 +65909,7 @@
     },
     {
       "path": "estaduais/SC/decretos/1993/dec-3586-1993-id26936.md",
-      "sha256_md": "463e84dc0fda249785aa19e25f1eb55c18b8b468d0baf24cd7a26d671f6a4192",
+      "sha256_md": "c90f6c31df6bc23ebf5a64a25c0db756353c37f3242f10fb38d1d57db6460533",
       "estado": "somente_ficha_do_catalogo",
       "motivo": "A Assembleia só publica a ficha do decreto no catálogo (data, publicação e ementa), sem o texto.",
       "evidencia": {
@@ -79706,7 +79706,7 @@
     },
     {
       "path": "estaduais/SC/decretos/1996/dec-643-1996-id39323.md",
-      "sha256_md": "6acab0d7737424e89f0417c6dbcdc57a70eabcc4dc4cf031da122911b4390e0c",
+      "sha256_md": "a9525feecd647f458cdec9da631dc876e3ab5130844ec1cbec8a9236749e2391",
       "estado": "somente_ficha_do_catalogo",
       "motivo": "A Assembleia só publica a ficha do decreto no catálogo (data, publicação e ementa), sem o texto.",
       "evidencia": {
@@ -98327,7 +98327,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2009/dec-2332-2009-id45398.md",
-      "sha256_md": "c4a273cd05a84dbabeeead6c247a75edf0410a246149c7bf25ba24d0c89be24e",
+      "sha256_md": "64a862059347de859f50c1f937a84f51da909afe3f14475ed9ed449263145f0d",
       "estado": "somente_ficha_do_catalogo",
       "motivo": "A Assembleia só publica a ficha do decreto no catálogo (data, publicação e ementa), sem o texto.",
       "evidencia": {
@@ -98345,7 +98345,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-635-2023-id50341.md",
-      "sha256_md": "6ba7c59793d97a1493490f8fbbee01dc74c3e64e55d4f6562d200d7d50558c82",
+      "sha256_md": "9e7736a1e6eb4fe60727ddd521e4bff7c83e5ddd3e4cd5a62bb35ad80d498528",
       "estado": "somente_ficha_do_catalogo",
       "motivo": "A Assembleia só publica a ficha do decreto no catálogo (data, publicação e ementa), sem o texto.",
       "evidencia": {
@@ -98392,7 +98392,7 @@
     },
     {
       "path": "estaduais/SC/decretos/1976/dec-1859-1976-id32320.md",
-      "sha256_md": "ac64d72d82bfb1a1bd831e40dedeaf7c5c37faf02307330e80a3c4d9a55c6987",
+      "sha256_md": "9eb23738c99cdf92cff2a4432e89d26ecb34f5b52d847b43499d2309d0d47230",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98431,7 +98431,7 @@
     },
     {
       "path": "estaduais/SC/decretos/1977/dec-2960-1977-id34579.md",
-      "sha256_md": "f9f48c82af46296c6d073d5e0665bf3d499d72903281fbe939208e9ea02c3953",
+      "sha256_md": "3d3d0e84800e68291853c9ded104b8fdc4b440a54b21a83a1c09b79e3b183b37",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98450,7 +98450,7 @@
     },
     {
       "path": "estaduais/SC/decretos/1978/dec-5392-1978-id39298.md",
-      "sha256_md": "ec132cd2d3e897c6651177d5a9882e1bfd957e98549c4f5fa66822fc2de62b67",
+      "sha256_md": "11629e242c7ff398a1f57a02c353306cbfb573eb0f02b67c105bd713f825ac19",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98469,7 +98469,7 @@
     },
     {
       "path": "estaduais/SC/decretos/1978/dec-5528-1978-id48154.md",
-      "sha256_md": "ccd087bd6e4a9902aaf44465fca2443008bb1828c2abee69d8cb30abf09b32cb",
+      "sha256_md": "091fa8dfbce4fd6862c23658e3caa86f8141df07e70bc045e006754d5753221b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98548,7 +98548,7 @@
     },
     {
       "path": "estaduais/SC/decretos/1997/dec-2134-1997-id42646.md",
-      "sha256_md": "83a85b57aad8cfa3bd33fc080fd21db7c0f47e42a4d65bf258d69b1d16910b2c",
+      "sha256_md": "a68e0105f7abdbfff7aa4b6e4da000367f225fc9d7627174e53ec89093c12826",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98612,7 +98612,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2002/dec-4830-2002-id41125.md",
-      "sha256_md": "5fbac2beabd73d80c61a6dcb646ed2af72ed8567d1e58e2736edf939d0c68d4e",
+      "sha256_md": "d73d729ea10d00da624c24bdd911609dd77cd3254d6a250e88dd9b019b6b3855",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98631,7 +98631,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2002/dec-5831-2002-id35474.md",
-      "sha256_md": "6b8b9b7e4f96be5126c47c4c8f4f305651535ea8f99de60a0a17a06e47cc2480",
+      "sha256_md": "dc9d6d97d93fcb3ddcfc96491a5c6bfcd3c2832b204fecea8870d9c08f3715c8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98650,7 +98650,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2002/dec-5869-2002-id37218.md",
-      "sha256_md": "09877068b4f30ea5fb464f30b6acc8d138646adfaf7b1599a41830bceb7f5da5",
+      "sha256_md": "6d89bb7edbd4319919b93992b339d866d519bed92983d3a1e4e409f2adac25b0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98674,7 +98674,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2003/dec-660-2003-id34394.md",
-      "sha256_md": "0f06464b034c83c88bb23e62526c3ccebbf7a0aa7d5b1d8580ebbe1b787e1623",
+      "sha256_md": "c8920e123ffc87ec1158d69b20716ce9f0b65311c549445ec590ebb2a0dd2f05",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98693,7 +98693,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2004/dec-1678-2004-id43993.md",
-      "sha256_md": "fe1381a0c4a13af888af91312a5ecf09e72150669fda880e2d73ccf1e7f4b5d3",
+      "sha256_md": "2c2fd0e45b8d7e723d60240703811c2f5d0e01cb4ff3788e87b900a34bcd765c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98731,7 +98731,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2004/dec-2635-2004-id45193.md",
-      "sha256_md": "1f1f69952ef6d992aab514c6c32b7a68194ce50810a718962c2cac034338035b",
+      "sha256_md": "6645bbd5710faf4b0bfb8d19f790ef6193ac9f0dd81b5c4563d7dbe56920b1ec",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98750,7 +98750,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2005/dec-3050-2005-id44024.md",
-      "sha256_md": "4b3255be91e91df08c61d08a29926626aa4c29a34d0e4c856f7bb69c331fd837",
+      "sha256_md": "d50e7f996af427594c0a335933d72d3f2d76eb966b502df554bfa89451567dd8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98810,7 +98810,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2005/dec-3623-2005-id41893.md",
-      "sha256_md": "93a21a980e442029d8d5a0907f6564cd5ff231622ac81da837711065a62322a2",
+      "sha256_md": "5079b38897aa02f9d8b73e4778969d956359ef3ca2e63deef4c288d35ca62250",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98848,7 +98848,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2006/dec-3980-2006-id43054.md",
-      "sha256_md": "ed4e43fcb41ca818a4417e24adfd8607d565e5a2005fb8ad5f6b5b7be0a06b1c",
+      "sha256_md": "1b087580578722905d1e3a684b5e931575e2d0f172490791fec136a9abbd641a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98870,7 +98870,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2006/dec-4096-2006-id43641.md",
-      "sha256_md": "1be75525b4e3613468453b05ed5a1ac39260e9f204c0fc0bce9f57a6473a1d3f",
+      "sha256_md": "f00fa9f594d0e894f6102a90a7f82ce318e01a7b7af8604c1c7e6df9fcbe83b1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98889,7 +98889,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2006/dec-4160-2006-id41387.md",
-      "sha256_md": "5aaacf6431b136499d03b3d34ab282a6b96d83ec178bf6ef6de58c7d3b14e2e0",
+      "sha256_md": "3c185794c6604aead1ff0d3dcb70b7bc3681f907cf585f14a3cb4954a6bc78bf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98908,7 +98908,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2006/dec-4161-2006-id44639.md",
-      "sha256_md": "3cc7fb4e67b012d886b729eda9af3b90f0fdb9eb71df29e5bc50b878c1988937",
+      "sha256_md": "afe5f81a37acd649badc56309617a9217b00920cb1009f630872eed4d12e1f5d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98930,7 +98930,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2006/dec-4184-2006-id43692.md",
-      "sha256_md": "c8653273a055f2e4ee7a5ade8178410665ab06e12200168d86d5ae018ed552e1",
+      "sha256_md": "eacdd9894ded5051434e5ba43a4801b2270976737e04bb200ebb05cf83daf05e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98971,7 +98971,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2007/dec-324-2007-id43720.md",
-      "sha256_md": "a872e3c8cfd78a37c8d68c64c5c73fae954f24d614cbd4d94c0c57f266519fad",
+      "sha256_md": "dd7f09fa562a6117ed34bf38989d0860390f4605bec92154011ab1179b9ed40c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -98990,7 +98990,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2007/dec-344-2007-id44098.md",
-      "sha256_md": "6bf72ba8f77ea6f814f6726dd5245aecbbc3956e23f0305518e931891c7296c6",
+      "sha256_md": "1a287cc55caa5ff9851a58feddb119007e3d5eb9d5d178ae613496c212ae9dcf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99015,7 +99015,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2007/dec-633-2007-id43089.md",
-      "sha256_md": "8a432a03c045a2b288d692f72d38f87744616c67ab4408d7f24c3b2f535a6b76",
+      "sha256_md": "10a26183199f37b014ceb2eefa75775bb21e10e0c9dd2d551c99841ee2daba7a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99034,7 +99034,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2007/dec-681-2007-id44576.md",
-      "sha256_md": "a0b8c21378e415490a542a39ecd7446dd2e24eae3de563575f4fbe4de8d49b31",
+      "sha256_md": "ae531f588b5b7039ad1ca3cf3a976593182d3e4468e2795cb44948457ba49240",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99054,7 +99054,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2007/dec-759-2007-id44171.md",
-      "sha256_md": "41bba2d9098fd155b20a68b74fc448600ebaf485727a26dfb239ffcb1eaf3f08",
+      "sha256_md": "069a68d44a75aa111d95b1dfbb474ae6fe9df7ba96c6887f8fc8c04e17de8800",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99074,7 +99074,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2008/dec-1023-2008-id42390.md",
-      "sha256_md": "13e4e3f0294c3571018c8c977b42a3855247f25ee0ee17be8b208c4b64cc11ff",
+      "sha256_md": "ff042e22a7ea4a535508db5cc8c61de5524c64c06da164df66f9a377de81df5b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99093,7 +99093,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2008/dec-1033-2008-id44945.md",
-      "sha256_md": "ad1b7b0c474d5d6f404f716848dd363bd37ed748aeae4630f30a9f8a1ed12a38",
+      "sha256_md": "7e038b5eeef990985413ae6b3bff9692174818b3a8fad46a312bbca93ebb4e6d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99133,7 +99133,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2008/dec-1291-2008-id43098.md",
-      "sha256_md": "e790e8aa4c70b815d7eada6860cb2c5788dce03f8e014e35b41351dd4d4773a2",
+      "sha256_md": "9661c02644519e06ec69faddc26afad222336784ac8691548932224f878936cd",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99152,7 +99152,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2008/dec-1365-2008-id44613.md",
-      "sha256_md": "73dcb0764da4a2b7b6df0a8c3761970a73f59f640ed88a7cd06fed04eee9f78e",
+      "sha256_md": "af801c730eb7b9e3181bde23460a878f6a3629caf93af1ed5e23c3643843efa7",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99172,7 +99172,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2008/dec-1596-2008-id45171.md",
-      "sha256_md": "9b4d9e987f09c2fa6fcd40befab186a495177f9ca3a09cb359a4dd528a97061d",
+      "sha256_md": "a7da16344107be3b5ca36da917ba134d2da970702978a9bb66e50f042c4f1907",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99192,7 +99192,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2008/dec-1710-2008-id45263.md",
-      "sha256_md": "90cfa52fd9b34f5347e88d4296d1f29de2264ad90caf7a4aa98344839c4bbe8b",
+      "sha256_md": "79a891f57ae9acb55664206b115936f68275c72e3d96ee781a602e7f30ab5569",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99241,7 +99241,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2008/dec-1836-2008-id42869.md",
-      "sha256_md": "f12e8efb9b10b60ec90d007dc872eff05f451347459bf6755856d8cf08977bf4",
+      "sha256_md": "900a01280adddd26f1b42275847f4f90ee9a6f7f031d1be74005eb794b170461",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99280,7 +99280,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2009/dec-2048-2009-id44838.md",
-      "sha256_md": "d7e7f7163e8386e0f820ca3185670a620608871ce9e6cd6799bab04f2a5d0a6f",
+      "sha256_md": "095b81f5d73816b8b06e24808fe95ff443e5f819a17e058d9a45a32344bb53d0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99300,7 +99300,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2009/dec-2139-2009-id44820.md",
-      "sha256_md": "6adbd50fcde8222aaf335a2d510b0d35fc9869cfca958df9e242885058f64385",
+      "sha256_md": "07d42506e3277adec15342652f819d8e186e2153d1ba53c40dbc6f29bed91c94",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99340,7 +99340,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2009/dec-2290-2009-id45922.md",
-      "sha256_md": "18d08018ba673808ee81561b75c83f84ecc2cc0085d2fea125efff619b93edfe",
+      "sha256_md": "f649ed3460bf38bbf7a87c044ff666d889c56888497c845439b2e63a018b48c7",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99359,7 +99359,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2009/dec-2487-2009-id44309.md",
-      "sha256_md": "6f9cbbc3226689f2e1f711793de1c0e1b0aeddab2f2dcd436e31dee80a55d3c8",
+      "sha256_md": "1c018468017ed4d9d4f98df6067c8866e1563219e1df6dc0d9f69cec229fbb83",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99432,7 +99432,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2009/dec-2768-2009-id44337.md",
-      "sha256_md": "6350cb42135aad8617d9da6ced5a4ff0235f5a6df7ee2c79d76c76ca7d45f317",
+      "sha256_md": "39135fecc2c1b17d706f542beef5616602db710a14cc45663442d27ff36b2d8a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99471,7 +99471,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2009/dec-2818-2009-id47423.md",
-      "sha256_md": "422a6c7d2b7bd9933b3c160329996de0ddfbfe43a8a6b963e8ca851202242a2e",
+      "sha256_md": "47354eae64f4dbb76f5a92d5d6a95f1e7c16f51bfc3daab398a7db9421440d8b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99492,7 +99492,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2010/dec-2986-2010-id47416.md",
-      "sha256_md": "adb51cad70b609a9dba6bd6dac31ce5caea0aca60d306806c30abb18160dac88",
+      "sha256_md": "48d1dc7b6606f2509570d847871df2a9254878455c5c5d7c8374701a9e160d64",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99511,7 +99511,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2010/dec-3060-2010-id44857.md",
-      "sha256_md": "5bdd787db792a6353d3f82ffc2e4b3a1d20ec4060782ca926f1d17ba0c7ef832",
+      "sha256_md": "4d15465071835326bcbdbc7aa8a6f5ce95d79b2da391da28a29f97ad0d7caace",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99530,7 +99530,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2010/dec-3192-2010-id46373.md",
-      "sha256_md": "177ab26a9a413e8a2ed2f5c0e792f134dbc5ac8136ed095633ebd29bcac10a14",
+      "sha256_md": "abee5e2930fd12b3d3790cfabe1fdde00fd0a599b9d632151d232731cc1cf0bf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99550,7 +99550,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2010/dec-3338-2010-id46017.md",
-      "sha256_md": "943c95e79b45549e943251dd0c698cf2a06a6f1132634f379df6a8e3495c88ba",
+      "sha256_md": "42f24797dffe8c271c60d4e6d382cd15d67e362ef91cbfebb0bb9d475de2c4f8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99604,7 +99604,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2010/dec-3504-2010-id47512.md",
-      "sha256_md": "fdde809823d0055651833d20543906326fff4d29fd425e8cc91ce8a1388df119",
+      "sha256_md": "1df41fb2930e9d2502e39380a496cae86b2091719e17862d09889bcf18a98503",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99623,7 +99623,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2010/dec-3515-2010-id46043.md",
-      "sha256_md": "6c90b6e990d094c32b338051a668ab8ff9ea9e3dbee0467515d470ea9a2d0384",
+      "sha256_md": "14ee702a2b1903c53faa6dd8b74935d6e1310dd58c0e58ee3b9a2aefdd5bb6a0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99642,7 +99642,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2010/dec-3532-2010-id47127.md",
-      "sha256_md": "5f1e80e65f084a8158b84f623ee5343c4b08cd76530729021659792f4d904c31",
+      "sha256_md": "1f44ba4ecec9c66bd0c0544f142d5d7c8d0f662bd3d7b3ab62baaf78b6df9b2b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99681,7 +99681,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2010/dec-3663-2010-id45986.md",
-      "sha256_md": "52836a26fad2c2efab15a0826b04e35dfb65cfa8515cdbc9652ef9fcb37ff4db",
+      "sha256_md": "894f48220cc2aa72734b281e4d28913409397be07d0af778feca71a615522d87",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99700,7 +99700,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2010/dec-3694-2010-id46483.md",
-      "sha256_md": "15d7e75f132f01faf28fa02f4dd860c374e990ac2195dd95547e76d3e4bb38ce",
+      "sha256_md": "9f12b41c4f4e7d84400a1d2de0211fac3e9324646d3a32264b4ffa2d08b3a6d9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99723,7 +99723,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2010/dec-3745-2010-id45967.md",
-      "sha256_md": "81711b075ead207868bf275cd8da2a546c699b220c62334b7731e3c0665a4bea",
+      "sha256_md": "3040f286b7f6f4e685ef0ed7b5b6777f9a602a153cd1ed84caf6cd4de8815ec1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99742,7 +99742,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2011/dec-483-2011-id39334.md",
-      "sha256_md": "e63fd53ca3c7a7d57c9027c24dd7b96b125744d0a036322434e5bf3da993d713",
+      "sha256_md": "2411921bc3f712a9e852743ce93507d2deffd89cb6853b11cbe62522f50806e5",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99782,7 +99782,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2011/dec-658-2011-id45736.md",
-      "sha256_md": "4349116e355e4a2495e6e07d214619d196ec929b34b8401df34c9aa21e114766",
+      "sha256_md": "f2195416d5e6d31c9ed775697d4e8bb930834e9730876671b869a53b1d25dcf9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99801,7 +99801,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2011/dec-688-2011-id46491.md",
-      "sha256_md": "01ca798c32a4e6b8a75b54c40f0654fbd2096589e4c10b3c3aec66ac286425af",
+      "sha256_md": "df1bf2ca8053bebd9fb549e149458e89c4eb53aa688fe4e97b5884d8a395e106",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -99840,7 +99840,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2013/dec-1368-2013-id47690.md",
-      "sha256_md": "5d94f776a00728e54af93cd67cf0cd5ebdb59725bf00bb4e7bc82147b3d29484",
+      "sha256_md": "db2d31030a6ad0d029817823af10ee5c0233111d11b8099bfabc09522f753b66",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100030,7 +100030,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2014/dec-2358-2014-id46749.md",
-      "sha256_md": "779cfd0705ae50bb29175249154bd18969b7f26e1b019955c3f95b9e3c860a26",
+      "sha256_md": "e84312388884c4c0ebc24728e766af4a1e1a4fbb9e888b100b976ea12c237e69",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100049,7 +100049,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2015/dec-121-2015-id45852.md",
-      "sha256_md": "1e7570f0fcfc5759d7f9ea59dd46654ee5e3f2dd743b4dacda7c4f2431c4f5fd",
+      "sha256_md": "ce39c5d16786e27195723a334bbc77600489550e292c685acd29d7810443edc6",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100068,7 +100068,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2015/dec-351-2015-id47348.md",
-      "sha256_md": "e36fc45ff691b3d6327ef756e2f8c79ed33a0b6d5e92556d6f242cb16ec8a4cf",
+      "sha256_md": "d41374d9a3b00e032473c2baeb95bfa32d1a4fd4e28ecfe2591f4de1b875c4a2",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100087,7 +100087,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2015/dec-352-2015-id47842.md",
-      "sha256_md": "dfd3ad8178919a1130253976147c48e516ef0a2b049f129d243ec186c7efe18e",
+      "sha256_md": "d89189aa7d0c2c0bba2f0a3b4a34ddee4da8bae81d90e230c924db8442a5268c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100106,7 +100106,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2015/dec-389-2015-id49529.md",
-      "sha256_md": "6e11c3c57adf89240e58feb22b4b8b83f87c153062284af64f5095962878d4ad",
+      "sha256_md": "49313a5b4862cf950003c87fdc7b43f119921209d8d63fde19631203e53b599c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100125,7 +100125,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2015/dec-390-2015-id50030.md",
-      "sha256_md": "58a47f93efc3cc878c61414727ea24e248682e8e59863fdc03212297eeed383f",
+      "sha256_md": "dbaf1e18d3080d6da0b5862de268b08c3bc6fcb89c6e98e47c14137f99010b8a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100144,7 +100144,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2015/dec-486-2015-id48294.md",
-      "sha256_md": "09d5c290ff110af03e289b766dd8d2167bf777662a376a52ae3585c93b942b86",
+      "sha256_md": "07c1ab808fc1ddbb8277b18c62e5bbc83c6bace7b7e8e1c63b478aa42ef87205",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100166,7 +100166,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2016/dec-619-2016-id48920.md",
-      "sha256_md": "03164cce517ab1a685bb378289d17f1b81eafd8043fce962571f6b456ce0b1ec",
+      "sha256_md": "18cba35300878452db17086f8f71a817aa990708e5f70f4435d863ffc98735fb",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100185,7 +100185,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2016/dec-724-2016-id47879.md",
-      "sha256_md": "7b81b2e69f5b162861107398ac3334094287c87bd1f0dad7421b9a15d6753bf1",
+      "sha256_md": "88b3fd34abbab70faca859c4bd2c18c4f70d8d7c14f7b58f27b26012548eaba4",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100204,7 +100204,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2016/dec-885-2016-id45827.md",
-      "sha256_md": "382b399395d57413b6e2d9e4eb40dc4a2430fd13b1f25062f911c2b2daa9c5f1",
+      "sha256_md": "f152d519a78dcb83797c92dd0e66c0f838443497c41cc9585e8ccc34cd3b3790",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100223,7 +100223,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2016/dec-964-2016-id49236.md",
-      "sha256_md": "04fd7007f69cd8bfc1c9a2b9a757d308010484bcc4a6d783a4dcc0f6d9ea00d1",
+      "sha256_md": "82557824120287a46d57c5c4adf498d1d9bf38ef5ed19b6ea71582571ed7953c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100265,7 +100265,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2017/dec-1168-2017-id49940.md",
-      "sha256_md": "05290c7734217155ace4b4d2d2a965b575a871a64dadc2edaab90acac95c8736",
+      "sha256_md": "46bdb26884bcb421e16ceb9ac6db729893f2e5ee26ebc3503fb4ada95caeae2c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100285,7 +100285,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2017/dec-1187-2017-id48141.md",
-      "sha256_md": "e1fd5e238a8c75c3d13c95cc1f9923a4c783523559ad83f74cf92f3ed4a3ee28",
+      "sha256_md": "eb9f5f68929fb1622b1b8199df55347fe9387daf2e4c0032fd97d4084cd04809",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100306,7 +100306,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2017/dec-1269-2017-id46861.md",
-      "sha256_md": "079dbe456bf185e0e9e73347dfc1d21f57a220ef0092126082213913ba3550e1",
+      "sha256_md": "2dd33916fc8e66eb1132d601c89794a42f9b8f8edd8018de692dadcc60f5660e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100326,7 +100326,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2017/dec-1371-2017-id49716.md",
-      "sha256_md": "f1c8663c193475bd504ae30c8205f3dcc7e445c6c08e0ae796b52cbeda95d6a2",
+      "sha256_md": "eb6eaa41b4a42d66c6a013f9f608745b6206b874ec87d902ad25a8a4251b36c4",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100346,7 +100346,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2017/dec-1381-2017-id50159.md",
-      "sha256_md": "2f437b596337ff4af9733521bd9c9ec7d702b543832ad087bf16a2ff03c89f7d",
+      "sha256_md": "adfcbaa8366890d2f6d8da316ed4889036374d3d2cba1c051708904bf75652c6",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100365,7 +100365,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2017/dec-1415-2017-id49664.md",
-      "sha256_md": "2ec8378bf998998c709e198c260cbc08d8c1c7f5b8cfd504c1b892438f66a411",
+      "sha256_md": "0709e100a1fe9d5b852df97cd155ce2889151767b4c44e2f00ca0b6c70cfeec8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100384,7 +100384,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2018/dec-1485-2018-id48469.md",
-      "sha256_md": "610f61eea7fa4b2caf242afcb9996b86cbadfc55cc4af44926c5c12bf8bf6148",
+      "sha256_md": "aa81f00dcfc995284ead1bcfafee159c957a22a363ad3bbc25ec8a85fc47d135",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100422,7 +100422,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2018/dec-1654-2018-id48646.md",
-      "sha256_md": "d22325580738dc67967121be889511b2a9b0707106b093a72171c98e740fd970",
+      "sha256_md": "99fd5cbd474a6c3015216a91d10f4ccc9bde9c75b2189eb1c2f1496175b06075",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100460,7 +100460,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2018/dec-1784-2018-id49865.md",
-      "sha256_md": "b444acce0c899be53db75dead0fe6140d37445c6c4323d1d4344fd80416dda27",
+      "sha256_md": "694c68aa8ed459ed43267a6261dbcf4215f415e10585af96ccc955e7146bc4f1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100498,7 +100498,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2019/dec-300-2019-id49333.md",
-      "sha256_md": "4f94b54920dbf1e3f91c433f03ac72f0c5863f0f1c2e2099441ec1559c3d0c98",
+      "sha256_md": "ce64f649f98ddbe1334282a1c0bec7f1045bda8a7be5691c952d07d4340b47cd",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100517,7 +100517,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2019/dec-344-2019-id23551.md",
-      "sha256_md": "f02c786541108b24edfcdff1b71f4aa814b03ed9b5e7b50c735e8e6c2de7b522",
+      "sha256_md": "e2f375720db715f33b4ba2a27d1271dd35e7f4ab10f074cd465c6bf694fac82b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100555,7 +100555,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2020/dec-917-2020-id32604.md",
-      "sha256_md": "8e027dd08bf25f32563a9cf3bb65c462f68be079822a2d7afdddc89a252c45e5",
+      "sha256_md": "7f84623b40216bd0c9ad7f609e210a466d8f5a765d45719e07a3c0a4416432a9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100574,7 +100574,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2021/dec-1506-2021-id51502.md",
-      "sha256_md": "547c6075f32662f808d9bf022a5599a72e3dd1639a32f7f5fdba7e03b1ebc2d6",
+      "sha256_md": "fbdac2800e76832ad0528334cf3bee2d0d84602b43e52c289fbe6c46ce019f81",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100593,7 +100593,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2022/dec-1751-2022-id50671.md",
-      "sha256_md": "139b766d29a74879dc884a233a901852bbdc7d7da7ef4c561f0759fc23e7b755",
+      "sha256_md": "0a7ba8b7fc9bad92e5d86e2b65e003e83528303614e4edfdda28c40dd352fa05",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100663,7 +100663,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2022/dec-2104-2022-id52033.md",
-      "sha256_md": "8eb5c151421f9edebae4717d0eeb1488685a67bf038449a497a674c62317e9aa",
+      "sha256_md": "e500eceb8cfa39dbe0331d64dbdf03cc6e94d50b87d0bdae70ec620cb2177f97",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100686,7 +100686,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2022/dec-2198-2022-id52433.md",
-      "sha256_md": "ae20d0619bb90dc0ba7ba6b54562607f8a929f7ab4680b68f619458ce464bf55",
+      "sha256_md": "f105a70339d7f1a3554e6007408ca252d68b0f0a2ebc73bd6d76a29bbe88fe07",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100705,7 +100705,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2022/dec-2236-2022-id51227.md",
-      "sha256_md": "c33b5cbccff8cfdce108820dd95936167f67d527f6b0374f66efa2b34f3d42c6",
+      "sha256_md": "63584823d25b7f423bf929c4fbdbe17b4749e1685571c84093134a0f40fb2ba3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100724,7 +100724,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2022/dec-2262-2022-id34177.md",
-      "sha256_md": "1da2fa9817b2529cdedfab69f448782c8c421269123e00dde742351ebaf5cd16",
+      "sha256_md": "a3abf85364032e9d9e21b2f53c61ecbd233b006408c865a3cbab45ced0d5928e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100769,7 +100769,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2022/dec-2379-2022-id52240.md",
-      "sha256_md": "ce4e1b85d1377ab079549b86035d7195c41510cb9f9ec78ae26281c9fd308239",
+      "sha256_md": "10b535cd8ec7b6a3767f84a87ad0f70593608c4c110f19414c8b8b8e300aaa4d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100788,7 +100788,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2022/dec-2400-2022-id33217.md",
-      "sha256_md": "10c223a3d39a76693c35118bdf23027adf8d288eede9ff129e24f0d711facd56",
+      "sha256_md": "f8d23bb1c3a8352e95e89d76149bca1f214c5ffab8533aeb315fce4883347ebc",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100807,7 +100807,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-219-2023-id51200.md",
-      "sha256_md": "ebac1931c73c526f622fa36b262f7cc9ee21c71b1ede60d739dbb646d53a92cd",
+      "sha256_md": "92774ba00b1d88955da0a305e1b4b3825e307c94f65bcb7735d851fe19aae160",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100827,7 +100827,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-220-2023-id34698.md",
-      "sha256_md": "0941730c944ec5cda44994c77da67002043e078cb65c0fb7010f4db9a3817b2d",
+      "sha256_md": "c2848109f1af00f02a269819a5fc7b301dbd9f82522327cd3955b9548c410440",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100847,7 +100847,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-238-2023-id35449.md",
-      "sha256_md": "a2828162061475d5e8821ccaaf95b7b605c6ad52ac87a689d0166157de934d06",
+      "sha256_md": "3d82f63674a8cca8ee9e76dd4d08e7bf5f2fdf8db02ab443380f67ea1e5fc11f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100866,7 +100866,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-260-2023-id49845.md",
-      "sha256_md": "ccad557e806a20ff17b4382a3a0ce50880782d3094ba3f88ac91a39e13a0ca1f",
+      "sha256_md": "ed64f3499dea90fcf65c96eeeb149b949327a3f9822961ae5295b8bfd4d18a6c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100885,7 +100885,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-271-2023-id51096.md",
-      "sha256_md": "9d1b7576ea81e28b2500fab70d9f57fb98d5844402f50a85809cc9140beee660",
+      "sha256_md": "932b23fd916161b47608976daa8879de3fcfb132cfd8671964fcf6823bc92084",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100904,7 +100904,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-272-2023-id52434.md",
-      "sha256_md": "5b8d99a2b264b91af267fe6c457a4244282b9cbb9b95b56ca6de3024aca911e5",
+      "sha256_md": "32eeb0f6178061e67e513c3148aae17df5c5498d67b1fc404fbdbe2e5f478a23",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100924,7 +100924,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-286-2023-id34458.md",
-      "sha256_md": "de9681d4a0fdf3e4fd9506eb29aa0ba23d942034bf1411c1ea594771b75a1629",
+      "sha256_md": "cfe74a161d4b9bc5a5b4cf401d48b6b6cbe0c0c71bc934bdb438a89dc05e26bc",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100943,7 +100943,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-311-2023-id50795.md",
-      "sha256_md": "a986df99a861b968195f8fb82dd6e7e65948dd6d48dbd2b3c36990deae281cd5",
+      "sha256_md": "28e02338818202a011f28dbe7e07e86b142c47452a29631fd26bf54781929f2b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100962,7 +100962,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-316-2023-id50777.md",
-      "sha256_md": "03a9ad9c1f6a3016d902bcf1af533e673c3fb46e13f1e154b3c5d69013a65148",
+      "sha256_md": "c3c59d6dd2bd76a2f7e1a4d67f1bd79af324a9bb030b6138af6d39d6c30842df",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -100981,7 +100981,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-324-2023-id34730.md",
-      "sha256_md": "a3edcc90d472bc19c769186d5de15f1388824b7237d11b36fc35a5f61c53e0b4",
+      "sha256_md": "286cb1ae3749a151618d8e7ee25cbbcd24b13f3f4223221da1d67017ea61af88",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101000,7 +101000,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-348-2023-id50486.md",
-      "sha256_md": "68de7e308f9a113f6f71bb8767f32241a3df5f2da829009eb266e6e0f4c302a5",
+      "sha256_md": "2aacc7fe0e80aefe0026e0571f6c88fc6657d89055e75f278e194187398057eb",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101019,7 +101019,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-368-2023-id52358.md",
-      "sha256_md": "226fb255a682d62add2f41a9d6b7409a40bb7e5c724a4a8df97a55ce73759b93",
+      "sha256_md": "ac96ba51375674a67466c3f7bb38fc8d7521788287fcd9c95bdee4c8182fd2db",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101039,7 +101039,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-427-2023-id50674.md",
-      "sha256_md": "5251a41b0ac406e7f7e8f2765b7c6ca87267a504e959b23c3707918f1987960c",
+      "sha256_md": "5f34dc8595d9601cfbe5e21027d5a655162f2fda7ca4d10b606fb28ace7214a2",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101059,7 +101059,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-428-2023-id52009.md",
-      "sha256_md": "59160cebceae48fbb7f7b515d35a713754687d9792ae589b9a2da799ecd4da5e",
+      "sha256_md": "6f021fa4496b35c765cda803489760f8b54285c04860160315301d9a4ae07f93",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101078,7 +101078,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2023/dec-429-2023-id51117.md",
-      "sha256_md": "64fe44481b11b8d5c0e5f7bcdcffaa3a7052c4b7631bc46039431722bde2c9f9",
+      "sha256_md": "5f2f0a20aed328335786506f1c8e3105bce09c22d17925984a7a902bf9133512",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101097,7 +101097,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-447-2024-id37032.md",
-      "sha256_md": "d90eba2a043a506bbc54c4a7e0ee8e021ef84b2f1448ad8f95e7620e68d4ecd0",
+      "sha256_md": "61672e1f44fcb653f4a3d4d8bc7b134a01c4600990624ebca63f171a6873077f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101116,7 +101116,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-459-2024-id52427.md",
-      "sha256_md": "89cbec2a2c3e9190bb9ccc1255be31412079ed69500ae78332bfc2a069a840c0",
+      "sha256_md": "5649bb8fd1ceb914b7afb17639fd0aacf178cfef48a74109259c3a1566346886",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101136,7 +101136,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-471-2024-id49837.md",
-      "sha256_md": "14f1acb829080092c5774ccabd5e68c3cc0018b1efb87bbed382dc8d61603be9",
+      "sha256_md": "96fa2658c400a17b268d8cff3f9a1497803559321761ad47675ef498fcca6fe8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101155,7 +101155,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-486-2024-id50542.md",
-      "sha256_md": "c94b43800c05766bb3b2e5451e96496177f8a6662c1fbdbe093f9e77e9f56440",
+      "sha256_md": "139372830e91a65f8fd4c9136e98654d1fcd79a44cdebcb10c82f84f8a2ec804",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101174,7 +101174,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-487-2024-id51876.md",
-      "sha256_md": "98339bf876dd6b01db8e9630e29ef73e31bef1f5beee89b829e6fb03ada63965",
+      "sha256_md": "17a272971f0583f3971c69cc96e45b0adf35cf874c01972e1c93661f2c3d2298",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101193,7 +101193,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-489-2024-id52324.md",
-      "sha256_md": "7dbf95f7eb523cc6d1fef9a02ce81ebd429d0c5a3ef185b1222960fae72eaf1b",
+      "sha256_md": "914d1cc72c20bb7f7fba342b27fd86af0b580ca312c10b7fbfc59456ec1b83cf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101212,7 +101212,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-495-2024-id33599.md",
-      "sha256_md": "6da5c37c3d1c4b62d2344ba24bb9360d26f16f838eb75c263ed806c9e091d400",
+      "sha256_md": "e217903f5771dbfff1a977c5dfc99e6f8a6c135c817242bb32f1bd37984d5088",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101231,7 +101231,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-508-2024-id33097.md",
-      "sha256_md": "f195e4dc38271bb8d55e914537d5739dbe69e1d18a8bde713a0aea0f5694e019",
+      "sha256_md": "1b094712a2ed32387bf89fbab391143520e02fc47f2211e1e32e2029adfd0eed",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101250,7 +101250,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-514-2024-id35106.md",
-      "sha256_md": "6eebc8a18dd41eacc3fbaf26f573a3abb9a53f4b4b7f99a783c2832798459a4a",
+      "sha256_md": "a141e1221d9bd9977584847d6fa5295ec62bc508da77e3373a52f60ed6290726",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101269,7 +101269,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-515-2024-id33098.md",
-      "sha256_md": "403290e1b8eea7865b47abe5fcc00e2c004602072f4379940999baae6347ed28",
+      "sha256_md": "bb33a9fa95b44a4bf217df0250dd6ed1259df78d994bf0f2c7ed146318cf5f4a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101288,7 +101288,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-521-2024-id35107.md",
-      "sha256_md": "86b791be8f0efe6d098875b0812282d25c85d52c20caf4d3861383f77006b727",
+      "sha256_md": "862adbcc0f9cb519afe8e264689a4d5d5fc1dee6d2c40b6226ca0ae34c5aa413",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101307,7 +101307,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-529-2024-id31844.md",
-      "sha256_md": "4d5cace4ce3f8e699a12c6d2639572eaab4c641fd48a72b267e8eaefaee25a3e",
+      "sha256_md": "d83dd50cc6d1a48831bdb520cc8d8b9bd2e8cf3b7508cefd5bc7ec414b5a57d5",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101326,7 +101326,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-534-2024-id50832.md",
-      "sha256_md": "b8c93e5c2a547684876c277e8ab583d44c7683227b3fe161264862b6bb454f6c",
+      "sha256_md": "f3b7e8cd0b9c0026c54f879b79af2b76bf06f7e65f75f8bfad0ae4dcbbd2ad98",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101345,7 +101345,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-552-2024-id32324.md",
-      "sha256_md": "853bc21bf069c7cbe63f0feeb5277fb67614dae6e78c31f45cf7bef930671f98",
+      "sha256_md": "a2e9188a6efa102453f7ca019d351dfd55e369828dd4ee521ff399dcf8532b6e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101364,7 +101364,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-573-2024-id30230.md",
-      "sha256_md": "173b54c9fd2696a7d87cffd5b02388b1f340ba3a299dc8a30f8d73daaa9f01b5",
+      "sha256_md": "1f68b56f452fad9a8f7daec2536e8a4e2db39c728db60dad50543c83abf16757",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101384,7 +101384,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-575-2024-id35702.md",
-      "sha256_md": "5979baaae8f4de898d66419ea499c5e3642a67d1c9a1a22b7d290860d376de2c",
+      "sha256_md": "f66333c3522a20d9c5cdecc46bb30e23dfdf74491df15aec7b1a2749de9b6a9e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101403,7 +101403,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-580-2024-id52390.md",
-      "sha256_md": "5b65ceb005470a0dcf08ffeade51ccbdb063bbead6d77fdf3cb42841fbd3d2ce",
+      "sha256_md": "01c4eb084f176ec8700fae6688e8653052fbe73859520c234aa0aff1dcb0e735",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101424,7 +101424,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-582-2024-id50609.md",
-      "sha256_md": "42d6f01b8f2c41be527098f104884edf7733f36827c78f4483938a4c93c21ab4",
+      "sha256_md": "efe3379e24b5236c437fd243493428293554af58ea7f13a919533db2274b59aa",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101469,7 +101469,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-591-2024-id36578.md",
-      "sha256_md": "726d2b08c559f4fa0b87985ab20bc5e368c9191624f34ba0bf753d818dc5d081",
+      "sha256_md": "538121d1a41290ffab9ecfae01984bfb416577eb66c457ac793dc2d727c80ab9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101488,7 +101488,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-595-2024-id36082.md",
-      "sha256_md": "f689d68ec270627649b204711aef902ac50a48b79a3d45e4b7f014f49ef81149",
+      "sha256_md": "93cda572d743f4833c8371688952819e2b44f4bc2cfa52ff72d94360a6d77f71",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101507,7 +101507,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-631-2024-id48346.md",
-      "sha256_md": "f8dec69c1db19c93d5f7f2fe74f6e01ce8215f20a2522f059754754ed85bd8a3",
+      "sha256_md": "a418572821419b8bc8ccc3ead68d65b5522e4c4f975314d960299e1f5834a636",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101526,7 +101526,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-680-2024-id36699.md",
-      "sha256_md": "dab053b94e1e42da968f4c14a098ec2cfaa3e10cfd0c642785d42add7c9e90e5",
+      "sha256_md": "90dbba45e86413dee88ea6cfceb9fe7e05d96fc0e2d5058c34439c38a4857814",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101545,7 +101545,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-701-2024-id51269.md",
-      "sha256_md": "32d0517792a35cfb4be826731654f693f8fd6f2a7e638910c0517632663a6d04",
+      "sha256_md": "c323459f0ffd2489254ac58faeb9e136edcca31fd5bf91f79d2c20727bf80332",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101564,7 +101564,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-722-2024-id52288.md",
-      "sha256_md": "ec327a9af73a124e655f359887f84fc49e72aec761b085341c9adaae4c27447f",
+      "sha256_md": "77188edf2a16271bae73c7ebbfbadbb6abf70b2a51abec6e6ac2bbe676cbd20c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101583,7 +101583,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-765-2024-id36273.md",
-      "sha256_md": "c99105d37aa984a984b8349c481e06a3cdce5798d05bcf6985cf82c8561ed405",
+      "sha256_md": "258dd12f2cda7ad5b12cd948c4db43c8fe72f683cc6dd9bfc7b4ffb70f0f4a3e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101602,7 +101602,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-772-2024-id51013.md",
-      "sha256_md": "bdd7d66a3711c78e6b1659e91d2984a1cfc65e5a49d52e3a970a2ef3913533cb",
+      "sha256_md": "802c2fc1751ddd35d38a1436c04eabcdc89319736b972698555339b6e6372ac8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101621,7 +101621,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-785-2024-id33593.md",
-      "sha256_md": "102b133f8424fdd07816c3fa4c1ccefc77620006e3a996ed250b33e84f14ba4b",
+      "sha256_md": "752ae0f9b52aa8c18e335035f1ca1b2949c76ce64b892aa95c7d41e6ff262fe8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101640,7 +101640,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-786-2024-id34097.md",
-      "sha256_md": "19e2233b0d6007e1128fbca88020aceb98ded7658660dd8d114128febcd44c7d",
+      "sha256_md": "917faf2fbecb59624e39e12bf82c1c41ed169d1b5a2a80ae0cc8e43ce8472f9c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101659,7 +101659,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2024/dec-787-2024-id34600.md",
-      "sha256_md": "33ca771bcc8c764c09fa3b9a32df965ac193b70f5c71cfaa0bbceea878b0587b",
+      "sha256_md": "36f1efb33a378816bee576a8a6b92758e7a497028b747f5de3888da5deb39563",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101678,7 +101678,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-1003-2025-id52654.md",
-      "sha256_md": "8a0c69a531f7dc4561e4ca80e3f57efa912ee5d512b50144e1e31cffb4a37f64",
+      "sha256_md": "319df2498f327bdb80b29e762dacf44f1cf2e5714920cdea6a20811598d3507f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101697,7 +101697,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-1004-2025-id52655.md",
-      "sha256_md": "ad65018659cc6ed6933c82f7d5c812a7a691268a885faaf80729f7fdab4b5034",
+      "sha256_md": "91b005bea40ca66e0380685d3f237d38125d9c2ef5ca9ac36e8b83f48473ff10",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101716,7 +101716,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-1045-2025-id52800.md",
-      "sha256_md": "dae206ebd7b2cb660286710fd4fcdbf6ae4fcb466ec498d167bd7b62c18e1844",
+      "sha256_md": "3498dda9fbbe40a2046285247c6a341dcebb43b791258de0d2611350195e67dc",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101735,7 +101735,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-1046-2025-id52801.md",
-      "sha256_md": "5e2b0dc0de44b372ff96b3b577f4c5a19119fb8abd76cc3e5d47d231402c642d",
+      "sha256_md": "d89ca984701417da6704d31b7c9e42b8bf3bb4edf80ed30f96170772b6ef946d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101754,7 +101754,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-1061-2025-id52947.md",
-      "sha256_md": "c90aad76c27c042fe119ac03270a78dc9041b3a401aa70b12a243337af98a7c5",
+      "sha256_md": "30463a1b44df37f3f37e16df2a48fff6943e33391ab3d4ec95699829cf16fddb",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101773,7 +101773,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-1062-2025-id52948.md",
-      "sha256_md": "ebb04b172d01c5fe922e14dd49b6308b1e20a7a5ed43df089cd1030927111ecc",
+      "sha256_md": "03f98416ac5579a751983edcd291ad80b391a3bb529fbf3258ad6ad49c040aa4",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101792,7 +101792,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-1121-2025-id53130.md",
-      "sha256_md": "634ea4e9370755f163083c46688b1609fc1643348c6ec090e7221c4eef54e9f8",
+      "sha256_md": "2e616001a71d0ebed1b3d871e34aebcb8f1afd0b98c1eee3ecfbfef86b97f3a0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101811,7 +101811,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-1147-2025-id53203.md",
-      "sha256_md": "b6d4fda1905aa2beff4158db980608e9cc9bc5e02d8178224ddfee6a5817f13d",
+      "sha256_md": "d980c25cc38ecc5d1a432bd431cb142fbe897727bbcbaa86d45a12dbd1da5298",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101830,7 +101830,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-1160-2025-id53233.md",
-      "sha256_md": "a0c00deb2cddcfd63341573a7f98340ff5511ae9e9cbe69964838cf934fa72ff",
+      "sha256_md": "b2ddc3f0a41e0d7e761eba8363a4502dd691539034a6fd6fbb831138e1d929d8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101852,7 +101852,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-1266-2025-id53469.md",
-      "sha256_md": "462f1fe3a27a34eb1169c121f9890f8700154e5548f41ab83db642aea523aad2",
+      "sha256_md": "72d24e066eecaa78851e9b519f13209ca53529ec16231310b479829916ac1080",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101871,7 +101871,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-1286-2025-id53493.md",
-      "sha256_md": "2f3d5cc064b4fee0812396a1db2c7620164729f82461a29b658e19848a07494d",
+      "sha256_md": "9bb39ba633a847df49630be70824aaee839910967b1ae3eedc52ff271abc494b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101890,7 +101890,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-1306-2025-id53564.md",
-      "sha256_md": "6bbd2f96af4c4188e71c2264d96657f2d9e080060ab34ebd88476a99dadafbd7",
+      "sha256_md": "8eb8554285641d73193cd94fdae39f9ffad3cf5c50812b286a8e3628c7a3535a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101909,7 +101909,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-885-2025-id51950.md",
-      "sha256_md": "94a5b2e9b336a348614c3fbc3199041318d9dd2cd8b609c507422e702d715678",
+      "sha256_md": "ada2c8d3a7aff08258143cd488f9fcbf3b780ae40ac87085f3683413ee3294ed",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101928,7 +101928,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-886-2025-id51059.md",
-      "sha256_md": "798df8eb04257304432372054214a35fbd423477c50548b93564a78599d2d4df",
+      "sha256_md": "726ba7454a59bb95e4005115b27fbff1412bd126bd220716f16c8bbac72b2e5e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101947,7 +101947,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-901-2025-id50873.md",
-      "sha256_md": "312db7d906a4020342d16978582915da212020d44e9f9634eed3f358c95e6480",
+      "sha256_md": "7543cef552269153f67cc2b7668727093d27ed749d32dbadf48ce5aaf36ac929",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101966,7 +101966,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-908-2025-id50481.md",
-      "sha256_md": "47408035379aa5118de26a24522811eb052a8233dfbd67c2f5cee79f9cb5eae5",
+      "sha256_md": "f371f46fbd7369d64d48582461cdfcea04ad6a478bbbe49254fd4c855ba963ed",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -101985,7 +101985,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-923-2025-id50765.md",
-      "sha256_md": "3a1aa7c4905101b59d505e7c61541393cd2a25c95755924de34f80fa854de9fa",
+      "sha256_md": "88752cdf81dfacf39ddcbb26bc11c87527611a970fb6e074172190dda6d02dab",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102004,7 +102004,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2025/dec-992-2025-id52631.md",
-      "sha256_md": "bb18cb06036f29186e1ca3b2be34aca3cb11b543a9ea66fb1ada49a6983eda8f",
+      "sha256_md": "7f12a8b07e8480a87ca265929dec2d9a5ed6e54721947ed8fa73d88281e6db4e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102023,7 +102023,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2026/dec-1411-2026-id53849.md",
-      "sha256_md": "dee8f47dd8ed1134e79eaa979bce588a5bf651dfd9742b4433cfef4c793ac380",
+      "sha256_md": "735c801956e744a86dd617917d78500d9fff817362b110f315d860d45d1d8eb4",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102042,7 +102042,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2026/dec-1477-2026-id53996.md",
-      "sha256_md": "e61a2debd89e4825c7acfb535099027c7a0561c11377df039513ab612346814d",
+      "sha256_md": "9662c81f363257b996bec156492eb39f4aed745d8b494923e60b46ba5364a893",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102064,7 +102064,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2026/dec-1570-2026-id54206.md",
-      "sha256_md": "05cb7fe329d52baf9537e1856e5fdcd6028851259681e3e14417234b30330eb9",
+      "sha256_md": "1794c543d10515b50cb4e78eea338142cb8fd1d0e384b957c7fe17e954a0a708",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102083,7 +102083,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2026/dec-1585-2026-id54243.md",
-      "sha256_md": "584aa61c7e1de34de1b1d90453f73ae4d63a8c558d9435e24731164e71eb0474",
+      "sha256_md": "c5db1eb6e65c557ae3c8d815a4396b9d7d85bff726e872f31f8517b3fcbef7cb",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102102,7 +102102,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2026/dec-1604-2026-id54351.md",
-      "sha256_md": "56a1a85ab87a70566030168d1eed025a517701097336f456c8524deba87cfc6a",
+      "sha256_md": "fbf40c9faaf4c666e49b472c1b375fa61eed75124303db7b7dae21c9ca49661f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102121,7 +102121,7 @@
     },
     {
       "path": "estaduais/SC/decretos/2026/dec-1625-2026-id54387.md",
-      "sha256_md": "2c698454268f9c033ee5e5b9e870bc7d1e729605e877b5d0631e51b3b92fbfcc",
+      "sha256_md": "8460d9f8492150a3db03cd2c60099a06af463e3ae4b4e3b5d6c4b0b110ac6852",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102140,7 +102140,7 @@
     },
     {
       "path": "estaduais/SC/leis-complementares/2006/lc-345-2006-id15518.md",
-      "sha256_md": "31525c09acc1965f3c57675229ea8d93a4c861d6f7f652b9393369353a80a90b",
+      "sha256_md": "8d1d0a73874b7b9c3e2a592dd9cd3263b5d837263d53145f584f5e910c670c21",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102163,7 +102163,7 @@
     },
     {
       "path": "estaduais/SC/leis-complementares/2022/lc-795-2022-id21363.md",
-      "sha256_md": "2f3f8baf16e3c04a7f7da1e52116e813510aa326fb9b341eb97c0c9c2b580527",
+      "sha256_md": "b3d6e5d3af6efab91fc4190f54fb597f000ad9093b1af67c16c2b0f37c612b55",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102183,7 +102183,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/1953/lei-975-1953-id1112.md",
-      "sha256_md": "6c6569a07f8453c61752cdf4fc3cdaafa334dac52ce13f3d53608c34c1567fb5",
+      "sha256_md": "4df9ceac941bd3490ac20eba72a1ea5a20f3c90790123ddec766f53b90846e7c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102202,7 +102202,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/1991/lei-8473-1991-id9768.md",
-      "sha256_md": "45f01ce0f2980d14dda46adf3e834766363d756e81f5a41e002b5d5b02b39d54",
+      "sha256_md": "d55e74b27f0a3f58b17b7f07b8ece89b86203caf6781cef30234fd6915188cf8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102221,7 +102221,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/1993/lei-9335-1993-id10749.md",
-      "sha256_md": "cef2c9d3192579b3ddf4665a8322da603f422f32d56ac791a4d6e786e7ef8194",
+      "sha256_md": "a1475bc84a33902c92622bc1f39e0fc2006a87d900d1562429fc22c59c8b8ea5",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102240,7 +102240,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/1994/lei-9483-1994-id10916.md",
-      "sha256_md": "b8aaaaec4fb11595b61bb81f844ab87c8cde5220142175aa733ae4e64300ff71",
+      "sha256_md": "363aede64b91c31f41a9c3c7606efc9ba5548fc0c825f1a5bbede80086997e15",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102259,7 +102259,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/1994/lei-9486-1994-id10919.md",
-      "sha256_md": "c209e0f00d38b2e1c0f8b9be80498be1e251a1b13e55df16eebf86e3ddb3793d",
+      "sha256_md": "b5c3fac5a3c9836bba5abab281b04ba6ff8ca43bc2953d3a74db84538956ccf9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102278,7 +102278,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/1994/lei-9487-1994-id10920.md",
-      "sha256_md": "870f1414f51ef0de3d726fceb4dcec873527df16d53c26b83ece72097dfa47f6",
+      "sha256_md": "96aebf22d65dac9e7fba0d76fe6bc5f9e182e3f5d0e6ba7c96eee6caedc00353",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102297,7 +102297,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/1994/lei-9488-1994-id10921.md",
-      "sha256_md": "75f93d42103eaf2b793356b5570443d9c46685a77b04d44362e3b506ad74cf74",
+      "sha256_md": "3b9edbf8a7383957825e4550a9feabbd36f13123e5682ac1cf80587a7f0ec062",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102316,7 +102316,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/1998/lei-10731-1998-id12256.md",
-      "sha256_md": "7796e76f67551ed6acde0cb81aafcdc4a0ce6ec9c066341536b388e49581bbf0",
+      "sha256_md": "26a61909b89ce7e5e7fab8a420bf4e06ec3239a099ef2517e8c6a93240185cf7",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102335,7 +102335,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/2002/lei-12377-2002-id14012.md",
-      "sha256_md": "90849f28d8bd45d896b579f5632462973f076d3acced54b9ef8fe4b801ed07fe",
+      "sha256_md": "ece7042e4b2fe72590460f00f2bc136450d8b26ff2dd666d8d37c4fed78721eb",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102354,7 +102354,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/2006/lei-13683-2006-id15430.md",
-      "sha256_md": "a7a09592233987b4461b285923280fad75224bddf901ae1340a121357195e6ed",
+      "sha256_md": "6c440021813a911ce7040a67d331e2ba8575ee47fab1e01486ba2c4b5c9ed397",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102373,7 +102373,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/2007/lei-14080-2007-id15940.md",
-      "sha256_md": "5c13ae5b8117db45aa7bb01057c4764004b70c6c414b2d3691de18908c9e51f1",
+      "sha256_md": "2daf6e89555e717222f2bdb3f99a605a50387467e55a0a0b530f601c90bd8c15",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102417,7 +102417,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/2007/lei-14239-2007-id16110.md",
-      "sha256_md": "47f0e06f63b36379523f7c0669143a56bb920d0d083e1ce8bfce0f3dda138023",
+      "sha256_md": "d53d041c863864b4e48ebfdd7dc14074adc90b42bc40cbe085a5ff93ffcf4972",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102436,7 +102436,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/2008/lei-14507-2008-id16416.md",
-      "sha256_md": "1d300350b536d02eadb2b97a488cce410bda1a50fd6d73efbac3d3ad10eaa575",
+      "sha256_md": "80331bc8257b9ef142b2615cf9c979a81dddb6b023a405fff2f155c73a856ea0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102474,7 +102474,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/2009/lei-14962-2009-id16952.md",
-      "sha256_md": "0bbd86f539e1453783a439f19483d2933a9e5a7a31fc1556a46fc01476d081d7",
+      "sha256_md": "a7313a7feac372d608d576470795caecffe2c2446e6d3bed1037bbcfa26d09b0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102493,7 +102493,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/2011/lei-15442-2011-id17518.md",
-      "sha256_md": "ac5e4254662190ad229e2cbecd7984d2e7f5ebd6a66a7c5e69e72a1a9add1d5e",
+      "sha256_md": "aed48a77f92c65a460042305eb935bfe17b40dfa69809e438cb2013079be8759",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102514,7 +102514,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/2017/lei-17308-2017-id19931.md",
-      "sha256_md": "5109e5120db52832c74fb6ac3bb80a272ac31394e1901816dacc6d6069401efb",
+      "sha256_md": "12224169da373466818dcfbd262b6745bec3cf6814f7077bcd1cc45203dc537c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102533,7 +102533,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/2017/lei-17328-2017-id19952.md",
-      "sha256_md": "3367aa8ef72cc16cfd245bf53d3c7e3bb94fb48ff73d1489d9574b35162bd714",
+      "sha256_md": "21096504a65587b943bb3f4c55c8a10b6c190c011f70b6edf07548bf9a941e9f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102556,7 +102556,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/2018/lei-17565-2018-id20236.md",
-      "sha256_md": "3801f09ec4641265f776d2c2b08a1027fd54457aeea9d445c735d84b9cb31e0c",
+      "sha256_md": "8433be4a54f7d0cc2615f7287e6dc823432af76e92f91b0238b761f1e107d70e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102575,7 +102575,7 @@
     },
     {
       "path": "estaduais/SC/leis-ordinarias/2022/lei-18574-2022-id21859.md",
-      "sha256_md": "7b797765d02f3f15e642793f564a5f58677073f392b9c93e310428f79b23990e",
+      "sha256_md": "d2cdc1970205ffd2ab0cf1620b252b9d164000ab6f2cbfa900d7d161495afdfa",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102594,7 +102594,7 @@
     },
     {
       "path": "estaduais/SC/leis-promulgadas/2006/leip-13840-2006-id15643.md",
-      "sha256_md": "232dcd70576ec16d493926d414cf2cf5c6ab1b83a68c9a9d0489b3f09d932ec5",
+      "sha256_md": "cd18db5b0da4177b6b57ad84f661c26590995ef6e8c51785bb112c49174459c0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102613,7 +102613,7 @@
     },
     {
       "path": "estaduais/SC/leis-promulgadas/2008/leip-14460-2008-id16352.md",
-      "sha256_md": "154c102c4cf0d68f950dcaca900432e965128c7d7538de364d2a9bedb2dedce2",
+      "sha256_md": "2b81536adc0286bfe163f798550a1186640173450e1cde729613227d5def7315",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102632,7 +102632,7 @@
     },
     {
       "path": "estaduais/SC/leis-promulgadas/2010/leip-15251-2010-id17299.md",
-      "sha256_md": "5bb39db7877517cd771f8035de2b816df34c4619d666c2f1e66dfdfa9bd3f2d9",
+      "sha256_md": "b908e20da1be094c17c72011299a17b07790fcff1d1c37e37eaf610f296fb008",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102653,7 +102653,7 @@
     },
     {
       "path": "estaduais/SC/resolucoes/2006/res-003-2006-id53026.md",
-      "sha256_md": "e5957174fc6de2690bd80b461afbdc37a2ce080bdad17375bf7fb48c9bbcfc06",
+      "sha256_md": "062ec984440b50f9b20b2083cf2d07a1c8ab05d5d19ab8bdd5b5f61b3fb631c6",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102673,7 +102673,7 @@
     },
     {
       "path": "estaduais/SC/resolucoes/2006/res-1-2006-id21627.md",
-      "sha256_md": "4dd3307fb9c842ba3632382bb64412c8a36c015362521e06c21e89c39c7e55b0",
+      "sha256_md": "9424018d071e1ff181ea5adbacbdbfe2fca07fdbe618af6e3694c305fba2409c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102701,7 +102701,7 @@
     },
     {
       "path": "estaduais/SC/resolucoes/2007/res-1061-2007-id44930.md",
-      "sha256_md": "97f2b1b96390b861b042c95b4d357bd854b8b344b1d4a3e8c92ccd8f49529d22",
+      "sha256_md": "eac89161c4e14502ac8677d88512f23873cbbfb8861ca79de1135b3a22b3147f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -102720,7 +102720,7 @@
     },
     {
       "path": "estaduais/SC/resolucoes/2009/res-013-2009-id53009.md",
-      "sha256_md": "5f653e8dc95c604b565a715b206b76325ebf89a035146d71fd0cd99d8c64fc6a",
+      "sha256_md": "1f79d3fc583c47d79211b0dbe7ff1f64b72f6f6495a1137f4ff2d79388de6d4d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
