@@ -34,6 +34,7 @@ SEM_LEITURA = re.compile("[\x00-\x08\x0b\x0e-\x1f\x7f-\x9f\ue000-\uf8ff\ufffd]")
 LIMITE_SEM_LEITURA = 20
 ILEGIVEL = f"texto ilegível: {LIMITE_SEM_LEITURA} ou mais caracteres de controle, de uso privado ou U+FFFD"
 OUTRA_VERSAO = "o registro de pendências de integralidade traz o hash de outra versão do documento"
+HASH_DE_OUTRO_TEXTO = "o sha256_texto não é o do corpo: quem muda o texto atualiza o campo"
 FORA_DO_LUGAR = "o registro de pendências de integralidade aponta para documento removido ou renomeado"
 
 
@@ -82,6 +83,10 @@ def validar(texto, caminho, hoje):
         erros.append("título H1 ausente")
     elif not "\n".join(linhas[1:]).strip():
         erros.append("corpo vazio")
+    if caminho.startswith("estaduais/") and campos.get("sha256_texto"):
+        sem_titulo = corpo.lstrip("\n").partition("\n\n")[2].lstrip("\n")
+        if campos["sha256_texto"] not in {hashlib.sha256(t.encode("utf-8")).hexdigest() for t in (sem_titulo, sem_titulo.removesuffix("\n"))}:
+            erros.append(HASH_DE_OUTRO_TEXTO)
     if "\x00" in texto:
         erros.append("caractere NUL")
     sem_leitura = len(SEM_LEITURA.findall(texto))
