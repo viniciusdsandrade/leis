@@ -1,0 +1,60 @@
+---
+titulo: "Portaria nº 6, de 04/03/2026"
+uf: "DF"
+tipo: "Portaria"
+numero: "6"
+data: 2026-03-04
+ementa: "[Descentraliza o Crédito Orçamentário na forma especificada]."
+situacao: "Sem Revogação Expressa"
+revogada: null
+versao_texto: "original"
+fonte: "https://www.sinj.df.gov.br/sinj/Norma/cb82c72a4a304895a5bcadc92c1bd48d/confae_sel_poc_06_2026.html"
+baixado_em: 2026-12-23
+---
+# Portaria nº 6, de 04/03/2026
+
+**PORTARIA CONJUNTA Nº 06- (FAE/SEL), DE 04 DE MARÇO DE 2026**
+
+OS TITULARES DOS ÓRGÃOS CEDENTE E FAVORECIDO, no uso das atribuições que lhe conferem o artigo 105, parágrafo único, inciso V, da Lei Orgânica do Distrito Federal no art. 19, e Decreto nº 32.598, de 15 de dezembro de 2010, e no Decreto nº 17.698, de 23 de setembro de 1996, e ainda de acordo com o disposto na Ata da 131ª Reunião Ordinária do CONFAE - Conselho de Administração do Fundo de Apoio ao Esporte, realizada em 19 de fevereiro de 2026, resolvem:
+
+**Art. 1º** Descentralizar o Crédito Orçamentário na forma que especifica:
+
+Unidade Orçamentária Cedente:
+
+DE: UO: 34902 – Fundo de Apoio ao Esporte do Distrito Federal
+
+UG: 340902 – Fundo de Apoio ao Esporte do Distrito Federal
+
+Unidade Orçamentária Favorecida:
+
+PARA: UO: 34101 – Secretaria de Estado de Esporte e Lazer - SEL
+
+UG: 34101 – Secretaria de Estado de Esporte e Lazer - SEL
+
+PROGRAMA DE TRABALHO: 27.126.8206.1471.5890 MODERNIZAÇÃO DE SISTEMA DE INFORMAÇÃO-FUNDO DE APOIO AO ESPORTE- PLANO PILOTO
+
+<table> 	<tbody> 		<tr> 			<td> 			<p>Natureza da Despesa 			</p></td> 			<td> 			<p>Fonte de Recursos 			</p></td> 			<td> 			<p>Valor 			</p></td> 		</tr> 		<tr> 			<td> 			<p>33.90.39 			</p></td> 			<td> 			<p>125/325 			</p></td> 			<td> 			<p>R$ 300.000,00 			</p></td> 		</tr> 	</tbody> </table>
+
+04.122.8206.8517.0011 MANUTENÇÃO DE SERVIÇOS ADMINISTRATIVOS GERAIS - DISTRITO FEDERAL
+
+<table> 	<tbody> 		<tr> 			<td> 			<p>Natureza da Despesa 			</p></td> 			<td> 			<p>Fonte de Recursos 			</p></td> 			<td> 			<p>Valor 			</p></td> 		</tr> 		<tr> 			<td> 			<p>33.90.39 			</p></td> 			<td> 			<p>125/325 			</p></td> 			<td> 			<p>R$ 268.000,00 			</p></td> 		</tr> 	</tbody> </table>
+
+Objeto: Descentralização de recursos orçamentários e financeiros no valor total de R$ 568.000 (quinhentos e sessenta e oito mil reais), para aquisição de Licenças perpétua do Microsoft Office Standard 2024 (PT\_BR), destinados a atender as demandas da Secretaria de Esporte e Lazer.
+
+**Art. 2º** A descentralização dos créditos orçamentários de que trata esta Portaria será efetivada após a publicação no DODF e emissão da Nota de Crédito junto ao SIGGO – Sistema Integrado de Gestão Governamental.
+
+**Art. 3º** Fica a unidade favorecida responsável por apresentar prestação de contas da execução dos recursos junto ao CONFAE - Conselho de Administração do Fundo de Apoio ao Esporte, para apreciação das contas e posterior aprovação.
+
+**Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
+
+**RENATO JUNQUEIRA**
+
+**Presidente do Conselho de Administração do Fundo de Apoio ao Esporte - CONFAE**
+
+**U.O. Cedente**
+
+**Secretário de Estado de Esporte e Lazer – SEL**
+
+**U.O. Favorecida**
+
+**Este texto não substitui o publicado no DODF nº 43, seção 1, 2 e 3 de 06/03/2026 p. 87, col. 2**

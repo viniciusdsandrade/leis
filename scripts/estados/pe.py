@@ -20,6 +20,7 @@ from html.parser import HTMLParser
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from comum import IMAGEM_NAO_TRANSCRITA, RAIZ_ESTADUAIS, UA, Rede, caminhos, decodificar, executar, gravar, html_para_md  # noqa: E402
+from datas import numero_flexivel
 from pe_identidade import NUMERO_ERRADO_NO_TEXTO, identidade_do_texto, numero_indice
 
 UF = "PE"
@@ -264,6 +265,10 @@ def processar(it):
     corpo = html_para_md(trecho)
     if len(re.sub(r"\W", "", corpo)) < 40:
         return "sem_texto", {"id": it["id"], "motivo": "texto vazio"}
+    if it["nome"].endswith("-C") and re.search(r"N[º°o.\s]*" + numero_flexivel(numero) + r"T\b", corpo[:400], re.I):
+        # o índice de dezembro de 2026 cortou o "60-CT" das portarias da Alepe; as "321-C" antigas são assim mesmo
+        it, numero = dict(it, nome=it["nome"] + "T"), numero + "T"
+        num = re.search(r"n[°º]\s*([\d.]+-[A-Za-z]+)", it["nome"])
     data = re.search(r"(\d{2})/(\d{2})/(\d{4})", it["publicacao"])
     data_publicacao = ""
     if data:

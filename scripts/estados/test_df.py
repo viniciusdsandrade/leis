@@ -34,5 +34,15 @@ class LugarTests(unittest.TestCase):
         self.assertEqual(self.nome("eeeeeeeeffff"), "port-10-2020-05-04.md")
 
 
+class ArquivoDeOutraNorma(unittest.TestCase):
+    def test_numero_do_arquivo_e_da_epigrafe_contra_o_da_ficha(self):
+        texto = "**DECRETO N° 21.586, DE 5 DE OUTUBRO DE 2000**\n\nAbre crédito suplementar."
+        self.assertEqual(df.numero_de_outra("21856", "exec_dec_21586_2000.html", texto), "21.586")
+        self.assertIsNone(df.numero_de_outra("21586", "exec_dec_21586_2000.html", texto))
+        # o nome do arquivo errado, sozinho, não prova nada; nem a epígrafe com erro de digitação
+        self.assertIsNone(df.numero_de_outra("21586", "exec_dec_21856_2000.html", texto))
+        self.assertIsNone(df.numero_de_outra("20766", "exec_dec_20766_1999.html", "DECRETO N.° 20.706, DE 29 DE OUTUBRO DE 1999"))
+        self.assertIsNone(df.numero_de_outra("", "exec_prt_sn_1985.html", "PORTARIA DE 23 DE JULHO DE 1985"))
+
 if __name__ == "__main__":
     unittest.main()
