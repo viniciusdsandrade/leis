@@ -203,15 +203,39 @@
    "data": "2017-06-02",
    "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 05/06/2017."
   },
+  "238": {
+   "sha256_fonte": "eca536986db3eec515a1cf448310b28385f30bbc6c4c8fd55c7def0a454f293b",
+   "data": "2018-12-11",
+   "observacao_data": "Data do fecho da promulgação pela Câmara no texto integral; a ficha do SAPL traz 12/12/2018."
+  },
+  "252": {
+   "sha256_fonte": "c1a293b5f0ba0dc408fbf4f41bc6d87db31ef069b0cc1a4ed012d90eb342b209",
+   "data": "2018-09-19",
+   "observacao_data": "Data do fecho da promulgação pela Câmara no texto integral; a ficha do SAPL traz 24/10/2018."
+  },
+  "255": {
+   "sha256_fonte": "9a82d2492576af81d30838ce316946771451beb4aa9dfb45bd59604b2c5346ae",
+   "data": "2018-08-20",
+   "observacao_data": "Data do fecho da promulgação pela Câmara no texto integral; a ficha do SAPL traz 28/08/2018."
+  },
   "271": {
    "sha256_fonte": "88a07e8557afe529d64c7d828c946b9b76b24a43087594b86e6ea7603ed77ab6",
    "data": "2019-04-08",
    "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 16/04/2019."
   },
+  "300": {
+   "sha256_fonte": "c7f7f0ba6b5e4c43f9317c6bc51abc3338a2c56c4eaf5ff43330bc1c637b5c41",
+   "data": "2019-05-15",
+   "observacao_data": "Data do fecho da promulgação pela Câmara no texto integral; a ficha do SAPL traz 16/05/2019."
+  },
   "357": {
    "sha256_fonte": "57c99fd670868a143a970517622277c05da084b123f0904d9fb7fddf6167b6dc",
    "data": "2019-07-15",
    "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 15/06/2019."
+  },
+  "411": {
+   "sha256_fonte": "061a640de0463d75450c625cc66f836e76fdd5999df0d83f23d80b556d2dfa9b",
+   "retida": "o texto anexado é o da Lei Promulgada 543/2018"
   },
   "453": {
    "sha256_fonte": "324c2d4347902791ee4189e7c303e0dfa1a981475714b5b8b48dd0665abefae4",
@@ -221,6 +245,10 @@
    ],
    "observacao_numero": "A ficha e o anexo trazem 9.989; as leis do Município ainda não passaram de 8.300 em 2026, e a 6.989, que não tem ficha, cabe na sequência (6.990, da mesma data e publicada no mesmo dia)."
   },
+  "485": {
+   "sha256_fonte": "cd600b50067719822a8dd021709d55dcc898a93e606ff00fff14888335ff06c7",
+   "retida": "cópia da ficha 508, com o mesmo arquivo"
+  },
   "505": {
    "sha256_fonte": "145a38a5d8b40768185a368ce052401fe398b9ece347f947b41672501455dc9e",
    "ementa": "Dispõe sobre a proibição do acendimento de fogueiras durante o período dos festejos juninos do ano de 2020."
@@ -228,6 +256,12 @@
   "567": {
    "sha256_fonte": "0a1eefb77c2aef7e9ceb346cadf022a1ce953e64bea0379b3476f6988dcccc94",
    "observacao_data": "Data da ficha, que cabe na sequência das leis vizinhas; a epígrafe do texto traz 19/12/2020, depois da publicação, de 21/10/2020."
+  },
+  "571": {
+   "sha256_fonte": "c097e73ed0863093842ced44bea793c2b6a829e26e24a4e40108d8295fbe0a22",
+   "data": "2020-10-22",
+   "observacao_data": "Data do fecho da promulgação pela Câmara no texto integral; a ficha do SAPL traz 23/10/2020.",
+   "situacao": "Declarada inconstitucional na ADI nº 0811325-09.2020.8.20.0000"
   },
   "572": {
    "sha256_fonte": "126a0e2d8cce25854058a3819a20d1da0f46fd995a0dfe7482d8e841e3024c7d",
@@ -254,6 +288,11 @@
    "sha256_fonte": "6ffb3f91e688c8aa7572ec1891c76a6909317da5d82fab81b5ce555ca5eda5ef",
    "retida": "o anexo é o de outra lei, que reconhece como essencial a atividade de restaurantes, bares e similares"
   },
+  "738": {
+   "sha256_fonte": "89924e4914b28d13676426261fbf1da9a1de58da8007fc2f604226cfc4daabdd",
+   "data": "2021-05-12",
+   "observacao_data": "Data do fecho da promulgação pela Câmara no texto integral; a ficha do SAPL traz 01/07/2021."
+  },
   "830": {
    "sha256_fonte": "02d0b4ea3e7336bb501211b44795ed11219ed6ce10ca92c53dc89ffb1ec97ed8",
    "retida": "o anexo é o de outra lei, que institui a Política Municipal de Prevenção ao Abandono e Evasão Escolar"
@@ -265,6 +304,16 @@
   "918": {
    "sha256_fonte": "85e648fa9c5da176047b79bfe2695919900f37b1754c900afb1694dc51fabce9",
    "retida": "o anexo é o de outra lei, que declara patrimônio cultural a festividade de Nossa Senhora da Apresentação"
+  },
+  "920": {
+   "sha256_fonte": "368e148d04f09ae89f8c0b93ff1ebad6cdbe0f927484a45cb9770b2c51123d86",
+   "data": "2021-11-10",
+   "observacao_data": "Data do fecho da promulgação pela Câmara no texto integral; a ficha do SAPL traz 19/11/2021."
+  },
+  "951": {
+   "sha256_fonte": "7ed45048333d4d79ecf46bb19c38749abf3ef10c93b2df5610bad711015e5333",
+   "data": "2021-10-27",
+   "observacao_data": "Data do fecho da promulgação pela Câmara no texto integral; a ficha do SAPL traz 28/10/2021."
   },
   "1024": {
    "sha256_fonte": "e2d159f3497338eb49b3799e88ef686b28dadb76c214ce22703d1ddef1aa8aa1",
@@ -291,10 +340,35 @@
    "sha256_fonte": "771695ec2a28f8a9718b9e878e8f763e71b39bb4b5fba5c959a63974d18b771b",
    "retida": "a ficha repete a Lei 7.386/2022 (norma 1057 do SAPL), com o número errado"
   },
+  "1072": {
+   "sha256_fonte": "37ed79c3d085f4b303a5551d5fde61c23f3bc27ee00d176d2df6dda5659e47d5",
+   "situacao": "Declarada inconstitucional na ADI nº 0811065-58.2022.8.20.0000"
+  },
+  "1095": {
+   "sha256_fonte": "bd98e046624e334d48f46f88624874293811efbbda2ef489078fca2a7f814a24",
+   "epigrafes_conferidas": [
+    "209"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 209, número de outra lei da mesma data; as Leis Complementares 252, 253 e 256/2024 citam esta como a 210."
+  },
   "1100": {
    "sha256_fonte": "7d49f1f1c7ba900a40e3ea56b50d8afe3bfd854561b6232fc6518ff6087d1718",
    "data": "2021-07-10",
    "observacao_data": "Data da ficha, que a fonte não confirma: a ficha traz o ano 2022 e a publicação em 14/03/2022, e as Leis 7.199 e 7.201 são de 02 e 15/09/2021."
+  },
+  "1175": {
+   "sha256_fonte": "230e20f5deb64b2c2e1b0211989e9429f6216bcf80b80783ed4b51a41ec7f38e",
+   "epigrafes_conferidas": [
+    "218"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 218, número de outra lei (14/12/2022); a ficha traz 219."
+  },
+  "1176": {
+   "sha256_fonte": "183ab79759c00af3c687fb4759e58bb6a5dc21a6c83045a54941b842811972fa",
+   "epigrafes_conferidas": [
+    "219"
+   ],
+   "observacao_numero": "A epígrafe do anexo traz 219, número de outra lei da mesma data; a ficha traz 221."
   },
   "1180": {
    "sha256_fonte": "78ab10632b86b779fe3fe740321d9ea0def57ed72569824d0f5800accf08e26f",
@@ -347,6 +421,15 @@
    "sha256_fonte": "726994e10f3e2321e9903e801619fbc9f42cba98fa53776e34d5d50b37ed6cf1",
    "retida": "o anexo é o da Lei 7.314/2022 (norma 940 do SAPL)"
   },
+  "1278": {
+   "sha256_fonte": "4fbcc0be754814ece9125ab537adc5e9eb8015fce9e413126604b693c9307b0f",
+   "data": "2023-03-16",
+   "observacao_data": "Data do fecho da promulgação pela Câmara no texto integral; a ficha do SAPL traz 21/03/2023."
+  },
+  "1527": {
+   "sha256_fonte": "ad0eb1477067fdad17d00177d469fac1d034c52db41db82cb5c4a7ebc39e69ab",
+   "situacao": "Declarada inconstitucional na ADI nº 0802460-55.2024.8.20.0000"
+  },
   "1581": {
    "sha256_fonte": "5349b4d72a7dee0a998ed30e7dc575b5bb83e875ffdc7d9a93ee02a2ee531880",
    "ementa": "Institui o “Dia Giovani Gabriel de combate ao racismo e genocídio contra as crianças e adolescentes negros” a ser realizado no dia 02 de junho."
@@ -356,10 +439,336 @@
    "data": "2024-05-16",
    "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 27/05/2024."
   },
+  "1750": {
+   "sha256_fonte": "c69eb004ba86a8f64bd67b6d68cc509a54240120403e3aa57f011b7e88389d21",
+   "retida": "cópia da Lei 774/1957 com o número errado; a Lei 77 é de 1951"
+  },
   "1767": {
    "sha256_fonte": "fd4f9bda0a6563360cc947dc2128af287d53e9fa38f0e95c2817685c08f883b3",
    "data": "2024-05-27",
    "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 29/05/2024."
+  },
+  "1823": {
+   "sha256_fonte": "b3d6e095c0646846a7ef3b0e77598fe698b15a5e82ea8528b9d567bce3c1a0fc",
+   "observacao_data": "O fecho do texto anexado traz 05/02/1958; a sequência das leis confirma 1953, da ficha."
+  },
+  "1935": {
+   "sha256_fonte": "1fbba99cc8d59825e31e5dc778f6192f48fbf9cf0df26a7f0715cc2992e62301",
+   "data": "1954-08-13",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 13/10/1954."
+  },
+  "2013": {
+   "sha256_fonte": "c54da765b9b71101cf1e02ab1f49a863408499539b5f71868e0a1b2727ca8747",
+   "data": "1955-09-05",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 17/11/1955."
+  },
+  "2014": {
+   "sha256_fonte": "1d244ed6031189d2dff02aefe161619ac70a9c965ad0c4fcabb2659c12bb0c35",
+   "retida": "o texto anexado é o da Lei 398/1955; a ementa da ficha é a de outra lei, que abre crédito especial e anula verba"
+  },
+  "2064": {
+   "sha256_fonte": "c1545bce6dbbbd427f8f649873370c54520fa58a95e76b9c3979f15e0313604d",
+   "retida": "cópia da Lei 1.175/1961 com o número errado; a Lei 117 é de 1951"
+  },
+  "2169": {
+   "sha256_fonte": "24c704d8f097e6badf184602254406c3b74df3675ba19bec59b4f74f57478728",
+   "data": "1956-08-16",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 16/09/1956."
+  },
+  "2247": {
+   "sha256_fonte": "083097914d1c512c9311f0b42d84d26021615d052fb8c47796a7166342cb0de8",
+   "retida": "cópia da Lei 679/1957 com o número errado; a Lei 579 é de 1956"
+  },
+  "2252": {
+   "sha256_fonte": "81fe048d4689eb3d2aed96928dd3585b0f7a4b5261afc07f433932f6c4da4c74",
+   "data": "1957-01-02",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 06/01/1957."
+  },
+  "2268": {
+   "sha256_fonte": "f3f449e0543462c22575384536ef2b7a2c3ea94a0b0db7f58e786f76d2113cff",
+   "retida": "o texto anexado é o da Lei 656/1957, da mesma data; a ementa da ficha é a de outra lei, que cria o cargo de Auxiliar de Tesoureiro"
+  },
+  "2306": {
+   "sha256_fonte": "ccc8f6814cdc7e7bd7c614e1eff2bf1234ee671f2a6d8b17d33b432cf5553f86",
+   "data": "1957-05-20",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 26/05/1957.",
+   "situacao": "Revogada"
+  },
+  "2321": {
+   "sha256_fonte": "055bb234437f1b2bf1d70ccb2ddcef2b9051c93ea5066e5eb26369739674ee29",
+   "data": "1957-06-05",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 17/06/1957."
+  },
+  "2341": {
+   "sha256_fonte": "157c6b8d41621f3062d71898535581d970472fd82bb3296439601e2d1129a310",
+   "data": "1957-07-30",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 30/06/1957."
+  },
+  "2373": {
+   "sha256_fonte": "a0b8724395d1ea06f93ae05b5056c3425d46ae249f5aa6eb6c42c67ee592716e",
+   "data": "1957-09-09",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 11/09/1957."
+  },
+  "2374": {
+   "sha256_fonte": "ea822d9bf39353b5805b9bffa2a437badcc780e31fa85cf5e1e5d27bdbc9ef27",
+   "data": "1957-11-16",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 21/09/1957."
+  },
+  "2377": {
+   "sha256_fonte": "fc11d8f1dbcdeb56b8a110a76dbed5fe0a314be70b6cf854ef528d014a87da91",
+   "data": "1957-11-25",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 21/09/1957."
+  },
+  "2378": {
+   "sha256_fonte": "3c3d1bcaa2def6e5b56c802c060d335e5803f4460b9645def41ab1e09d7889d8",
+   "data": "1957-11-06",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 12/09/1957."
+  },
+  "2379": {
+   "sha256_fonte": "31c621e9ccbb68ba3d2020473bf78026019470d94e511fba429ba058d285ed3f",
+   "data": "1957-11-06",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 12/09/1957."
+  },
+  "2380": {
+   "sha256_fonte": "b6f0b862267f290a6594f5b3addb1334965a7d6eb01056dff6fb1214f52a35c1",
+   "data": "1957-12-12",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 07/12/1957."
+  },
+  "2386": {
+   "sha256_fonte": "120a18062070b4ff364b28c5db564ea33496bb9d9cec2f1f9d73674ec5bcf7fb",
+   "observacao_data": "O fecho do texto anexado traz 12/01/1957; a ficha e a sequência das leis confirmam 12/12/1957."
+  },
+  "2402": {
+   "sha256_fonte": "31fa942e52570e30fe7fc8ccc6e0103a0fe2883f2f0d31e86bc0b7d1bba4ee5d",
+   "retida": "o número 1.776 é de uma lei de 1968, e a fonte não diz qual é o desta, de 1957"
+  },
+  "2403": {
+   "sha256_fonte": "53860d5a8180d1aa05d1e8a538669f668986a5fa9f907b52958e03b7965f7d37",
+   "retida": "o número 2.749 e o fecho de 25/11/1980 são de outra lei, e a fonte não diz qual é o número desta"
+  },
+  "2423": {
+   "sha256_fonte": "4c56ab931f894483e4d98b89498a36e678fbb1e66b25597ff9906179d3e8c47f",
+   "retida": "cópia da Lei 803/1958 com o número errado; a Lei 703 é de 1957"
+  },
+  "2426": {
+   "sha256_fonte": "9b149ebdf989f529b50e83e2931bfc9a069a9c743bda8fae49b7a4ffc89a1074",
+   "data": "1958-01-15",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 12/01/1958."
+  },
+  "2428": {
+   "sha256_fonte": "0d800538169512fd25aa433b4aec7b934c46bba366cf3bb0e01cef04f2105551",
+   "data": "1958-01-21",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 20/01/1958."
+  },
+  "2429": {
+   "sha256_fonte": "849a29079488665cfdcdd69627d153329a160b9a5f136a25fb5e641338094290",
+   "data": "1958-01-23",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 21/01/1958."
+  },
+  "2430": {
+   "sha256_fonte": "d21ad65938ba52fdd5dc83ecf555a2135ee7b7d78c3260b4c27505e1cb8f9a59",
+   "data": "1958-01-23",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 20/01/1958."
+  },
+  "2432": {
+   "sha256_fonte": "015e9b88e3239f2b4c17cbe0726659a382a275efc70dd67e8b27b88c0493fda8",
+   "data": "1958-01-27",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 25/01/1958."
+  },
+  "2452": {
+   "sha256_fonte": "4ad10b04ed1f0f3fe5c1089219c395b23c656b6c6a9bad8b59bc57ced76dc706",
+   "data": "1958-06-06",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 01/06/1958."
+  },
+  "2460": {
+   "sha256_fonte": "42228941bf26a344af4e2b845c7388cdaa323a6e25bb9bcb1ef8b68447a51985",
+   "data": "1958-06-25",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 17/06/1958."
+  },
+  "2461": {
+   "sha256_fonte": "898b66468a88575d25cb9e3e5965e37504cbb70719f9fcb721b1f915ad9efd9e",
+   "data": "1958-06-25",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 17/06/1958."
+  },
+  "2463": {
+   "sha256_fonte": "f7cfece0803a34ee11ebfcd94d4647869c0aa0abf01c4ba0c081f2d79b396100",
+   "data": "1958-06-30",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 01/11/1958."
+  },
+  "2469": {
+   "sha256_fonte": "2bba97341c1dce2daa4e509f629f1e0cece44602539293c59e9ab550cd0bfafc",
+   "situacao": "Revogada"
+  },
+  "2474": {
+   "sha256_fonte": "d667ececc33b5891e5bcbfa3f9e118680695dae174ec9076b47969e3cbe30b71",
+   "data": "1958-08-26",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 23/08/1958."
+  },
+  "2475": {
+   "sha256_fonte": "6524a4d4a4b936dc72b140d3ac9b411fe61f5f18b41312b94a9f8daf16845553",
+   "situacao": "Revogada"
+  },
+  "2503": {
+   "sha256_fonte": "fc91371ec9214a5545f0853d109d93eb61f06a8d29ff28e5c35df176d710fbf0",
+   "data": "1958-09-30",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 23/09/1958."
+  },
+  "2504": {
+   "sha256_fonte": "8f4fec11646f9863b445e4240e531d4ea03001ec5299e05672d0bf7de1725349",
+   "data": "1958-10-13",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 23/09/1958."
+  },
+  "2545": {
+   "sha256_fonte": "1d56246b470de20ceafbb42db7d935681a6f8309c9a89988dad65f1fc262e753",
+   "observacao_data": "O fecho do texto anexado traz 19/02/1958; a sequência das leis confirma 1959, da ficha."
+  },
+  "2584": {
+   "sha256_fonte": "8c1542ad18e52058e5dc9e31d51e83f7d55e9af38e131d5ff5404f1a02fd9f87",
+   "data": "1959-08-27",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 20/08/1959."
+  },
+  "2587": {
+   "sha256_fonte": "73b7b25aa18a99f3361ba7872aa80401dba1430069bca2d90dc69aa88786df7b",
+   "data": "1959-08-27",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 20/08/1959."
+  },
+  "2597": {
+   "sha256_fonte": "406bb9fd0487ea32560527225699cd2f3897584ab497d5fdf124922bc1b9cbf7",
+   "data": "1959-09-10",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 19/09/1959."
+  },
+  "2639": {
+   "sha256_fonte": "84a89485175377f2c1c5961b0ce6521b932e923db7730ad3d529bb3eac6022dc",
+   "situacao": "Revogada pela Lei nº 3.364, de 30 de outubro de 1985"
+  },
+  "2651": {
+   "sha256_fonte": "c59fe4f550b2ce4a39d4f314e86eeae7022e189e1bfd4e5f54009c0cd8a25ca9",
+   "data": "1960-01-28",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 05/06/1960."
+  },
+  "2652": {
+   "sha256_fonte": "c2a0f4db1dc13ae84c0b408712895b41cd4a94a3b435a228e919dfb2c31dc255",
+   "data": "1960-01-28",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 05/06/1960."
+  },
+  "2695": {
+   "sha256_fonte": "35a94691782ba2986a0acecaf8dd0c2ae028fd5715c21dab7b83b6ddde1b4a29",
+   "data": "1960-09-26",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 22/09/1960."
+  },
+  "2703": {
+   "sha256_fonte": "df0e2a26ead10a89d9edb88fe50a08d6886d9bced16beeb092f2958fd2f0fa76",
+   "data": "1960-10-21",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 21/12/1960."
+  },
+  "2710": {
+   "sha256_fonte": "532526a91c412036aa07c0274f62557a5385c13067ffd551f67f9ff14b9489fa",
+   "data": "1960-11-04",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 25/08/1960."
+  },
+  "2711": {
+   "sha256_fonte": "ba9b53b4a95f09ac83ca36965d9a7d22c63f1526a4d0bb57be6230a25d624504",
+   "data": "1960-11-04",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 25/08/1960."
+  },
+  "2712": {
+   "sha256_fonte": "3dd9b90efc2aec3392a26effbd673ae8f918eec43e41d426938c4fad08cb74a9",
+   "data": "1960-11-04",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 25/08/1960."
+  },
+  "2713": {
+   "sha256_fonte": "37eabecdd08416dcae0df2d8d33904c2e5941db495f1ca1c9375e3abbcf7dfbf",
+   "data": "1960-11-04",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 25/08/1960."
+  },
+  "2714": {
+   "sha256_fonte": "e5ef6f6dac159c499b7e6a6f9a06ef8b7f61b8849167880ddedc7ce8ebd293ba",
+   "data": "1960-11-04",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 25/08/1960."
+  },
+  "2715": {
+   "sha256_fonte": "2b69f314fca97057c4e9a3a07d919e5ee42bb59255af49481d982fadf477fa65",
+   "data": "1960-11-04",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 25/08/1960."
+  },
+  "2716": {
+   "sha256_fonte": "a896fbcc838c85f5afb6e9d5052910a6daaf3da54e5c5f931aa564beb6fb1417",
+   "data": "1960-11-04",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 25/08/1960."
+  },
+  "2717": {
+   "sha256_fonte": "c1b411f6d60f9b2d99c90aa5f338977b01cffe77a2309aadeb4d31eb83a85c4c",
+   "data": "1960-11-04",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 25/08/1960."
+  },
+  "2718": {
+   "sha256_fonte": "46be4205fb34c5f1f780ad42729360975874c00bdc731421be628c6f8d589c8a",
+   "data": "1960-11-04",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 25/08/1960."
+  },
+  "2719": {
+   "sha256_fonte": "68e4cf08b70601363a151f8889ac06d703a2b0f850febd99c5fb06a4f0be9f2c",
+   "data": "1960-11-04",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 25/08/1960."
+  },
+  "2720": {
+   "sha256_fonte": "fc57c37539b07e111bc04120cf3f86a7cee564457503e9da86fe3c0bfe55c59c",
+   "data": "1960-11-04",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 25/08/1960."
+  },
+  "2721": {
+   "sha256_fonte": "e146da0d0743099fbbc4e211c1c45d22b21e5bf594b8e5466b2d35b6f95ff3b5",
+   "data": "1960-11-04",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 25/08/1960."
+  },
+  "2760": {
+   "sha256_fonte": "65b0f73788feed1f95f833bf6af1de375c497c9fd458f4554901b893d88ada16",
+   "retida": "cópia da Lei 1.139/1961 com o número errado; a Lei 113 é de 1951"
+  },
+  "2772": {
+   "sha256_fonte": "4877a1b132a898b504f20a1888d3505d7714e2078a0f7a76205378862637b3d3",
+   "data": "1961-04-24",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 17/04/1961."
+  },
+  "2773": {
+   "sha256_fonte": "995d3ad54accea0297d0687fbb67761a6719c0928801b0e8b0c5ee4ad8d2602b",
+   "data": "1961-04-24",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 17/04/1961."
+  },
+  "2785": {
+   "sha256_fonte": "08872b6c88b33359f49622345172abddd6455287ab0bf3c82af6b1232d50735c",
+   "data": "1961-08-09",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 16/06/1961."
+  },
+  "2787": {
+   "sha256_fonte": "80bc81fcf471b2ecdadb0e190c2044c382f127ae8d15b70515714eeed994600b",
+   "data": "1961-08-09",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 16/06/1961."
+  },
+  "2814": {
+   "sha256_fonte": "b2c5f2cd092a873f1c0ed483b943cc2e193949e9822a4157f552fc15e6bff915",
+   "data": "1961-10-05",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 24/10/1961."
+  },
+  "2832": {
+   "sha256_fonte": "3a55b6d7928028c8bb69356c301f815655d0a0713a7b312b451b76d43442705b",
+   "data": "1961-12-28",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 09/01/1961."
+  },
+  "2833": {
+   "sha256_fonte": "efccad66d351330ab74b089cfaa8e00b4859ff0d41ba0e49cb17b7b6cac56e6e",
+   "data": "1961-12-28",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 09/01/1961."
+  },
+  "2859": {
+   "sha256_fonte": "2e1e2ac69bb3f5b115d04e8bf27017f7b30b899c5540bbf47c9035496fa07e61",
+   "data": "1961-12-29",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 28/12/1961."
+  },
+  "2861": {
+   "sha256_fonte": "e98afdd4050accf59d1f22efbff322ccff8346a4c6f67c665575f21d7e5fadc9",
+   "data": "1961-12-29",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 28/12/1961."
   },
   "2862": {
    "sha256_fonte": "3b3530c9a22c037a250f3efc69ffa254c274eca797176d24f6af1b21ba858ecf",
@@ -550,6 +959,53 @@
    "data": "1966-07-25",
    "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 27/06/1966."
   },
+  "3284": {
+   "sha256_fonte": "9cb9fcb9a28f92c92c9045ccfdc8a3d5158135a360dd945d83b030bdcf3369e3",
+   "data": "1950-11-23",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 19/05/1950."
+  },
+  "3295": {
+   "sha256_fonte": "c99c67ce1045dcd3ef7ddc6b707267e3d553f68c9355b1e779ca2d05ebf0d265",
+   "data": "1950-11-23",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 19/05/1950."
+  },
+  "3297": {
+   "sha256_fonte": "7cd3f3afeed0b8e95a5570a91507dd5dbb242ee56a5b1fb58e47d2f804c08b60",
+   "data": "1950-12-01",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 19/05/1950."
+  },
+  "3321": {
+   "sha256_fonte": "a037cf8b02d3b1c44757915ed400ad71773249d2e7f6924620bba171b497755c",
+   "data": "1950-12-01",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 19/05/1950."
+  },
+  "3322": {
+   "sha256_fonte": "6e07d7d6538de64b06a1a12d6d4181c8ad1deda771b6fdf77fd2f17fa28c206f",
+   "observacao_numero": "A ficha da Lei 108/1951 (norma 3323 do SAPL) traz o mesmo texto e a mesma ementa."
+  },
+  "3323": {
+   "sha256_fonte": "92373954484aea517cd24fd5c27998590929d78a189b534841325284fe11cfe2",
+   "retida": "o texto anexado é o da Lei 107/1951, da mesma data, com a mesma ementa; falta o texto próprio da Lei 108, ou a ficha é cópia"
+  },
+  "3330": {
+   "sha256_fonte": "7dc5c98d6796ab6802b2326483a489ec37693f74963c057c58d70317911fee90",
+   "observacao_data": "A data não cabe na sequência: as Leis 26 e 28 são de 01/12 e 06/12/1950. A ficha traz 19/05/1950, e o fecho, 08/05/1950; a fonte não diz qual é a certa."
+  },
+  "3337": {
+   "sha256_fonte": "0551aa52d475eaa27d7d99e5ad51ceae1299de2dfe5b8f384587764f610babcf",
+   "data": "1950-12-06",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 19/05/1950."
+  },
+  "3340": {
+   "sha256_fonte": "0425afe95bc71f12af1b5bbefb5ee5683ae0a0a13f80c58da55489f0068db647",
+   "data": "1950-12-06",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 01/12/1950."
+  },
+  "3346": {
+   "sha256_fonte": "0ebf5e9a5e3cae212c456d3c911a06210fc362fe6b7d2f819ca0996cbb241449",
+   "data": "1950-12-07",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 01/12/1950."
+  },
   "3383": {
    "sha256_fonte": "e5352ab7162e8468d885cc147b1ea1da5524904cb8719626cf257ce0eaff6508",
    "retida": "a ficha repete a Lei 1.622/1967 (norma 3402 do SAPL), com um algarismo do número errado"
@@ -655,6 +1111,10 @@
    "data": "1971-10-29",
    "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 29/11/1971."
   },
+  "3900": {
+   "sha256_fonte": "5bc10057246662bd6ed24b00a0e7e8a2a64e3fa43329ad137e42821fdf8617bc",
+   "situacao": "Revogada pela Lei nº 3.586, de 08 de outubro de 1987"
+  },
   "3904": {
    "sha256_fonte": "32f88d7208b0548e72e2309a0a903a4b731d64d161fafd721c40730f024d4f38",
    "data": "1971-12-07",
@@ -702,6 +1162,10 @@
    "sha256_fonte": "5e2605d0d1d9191e4415125b4f9851b2868aa5ed7405fa350fac0c3c04ebd4ad",
    "data": "1973-10-04",
    "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 27/09/1973."
+  },
+  "4110": {
+   "sha256_fonte": "e2fc44897bfca3aa33d309271ac18497850edaa83abec26aa8667efa11f7f35b",
+   "situacao": "Revogada pela Lei nº 3.586, de 08 de outubro de 1987"
   },
   "4116": {
    "sha256_fonte": "f25b22c6d938e99e9d2a64a0454bb97e70fc2f5431dacadb67657b931e399ad5",
@@ -827,6 +1291,10 @@
    "sha256_fonte": "7ff29c194e9320448587ec1dc6e65826c5dd28d26351dae9ecc3af821cf320a0",
    "retida": "o anexo é o da Lei 2.753/1980 (norma 4658 do SAPL)"
   },
+  "4678": {
+   "sha256_fonte": "b29c35b58dee8f4dc26f5ce66ae07f1f486dcc1e7c8fe774287dd8e908095adf",
+   "situacao": "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
+  },
   "4712": {
    "sha256_fonte": "69d600e7cf89fcb3c62f0912dbeb977ccd3f65e6214edd8fca121daa0a5d51be",
    "data": "1981-06-25",
@@ -844,6 +1312,10 @@
   "4790": {
    "sha256_fonte": "6080bce33cd07e99f5aecfb6667ee335069cc46ba8771d4d0856b5d4687bdd0c",
    "retida": "a ficha repete a Lei 2.991/1982 (norma 4899 do SAPL), com um algarismo do número errado"
+  },
+  "4807": {
+   "sha256_fonte": "57fabf02198c34c6d5b15ddfe23acee8701c5358a2e0dfd23c057a596ed9828f",
+   "situacao": "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
   },
   "4963": {
    "sha256_fonte": "13b41d213c19374e3bcfc4da1e5545bad7a2ee124b067ce34b89464f05aae02c",
@@ -874,10 +1346,18 @@
    "data": "1983-10-14",
    "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 03/10/1983."
   },
+  "5072": {
+   "sha256_fonte": "744fe8aa665aac17d8b1d3718d15da37db9ee96a2ea563d7be24a9e2a2e23cf6",
+   "situacao": "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
+  },
   "5074": {
    "sha256_fonte": "7737568ffd700b4f6c17dc3bfc3738c00a5ccacac0f09c2797ff6b07fc59dc10",
    "data": "1983-12-09",
    "observacao_data": "Data provável: a ficha e o anexo trazem 03/10/1983, antes do fecho na Câmara (09/11/1983); as Leis 3.165 e 3.166, com o mesmo fecho, são de 09/12/1983."
+  },
+  "5076": {
+   "sha256_fonte": "ad1c378079bf0d181eb37250d501ce91bcd4c54faf12b8fe881b29e6bc2a5338",
+   "situacao": "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
   },
   "5085": {
    "sha256_fonte": "3840fe62dca32748ac9102a0d07505f9f18c83be6610eeff300d07b5604a8f94",
@@ -897,9 +1377,21 @@
    "data": "1985-01-05",
    "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 04/01/1985."
   },
+  "5228": {
+   "sha256_fonte": "5d88ec90a63e61627d408cc98cce0c16a60ddb1b76e877bd84876376a6387d02",
+   "situacao": "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
+  },
   "5257": {
    "sha256_fonte": "736ffc310c285f8d4c7db7077d9890bd81b9d9e1c167e7fee916862fd3e468b4",
    "ementa": "Reconhece que e de Utilidade Publica a IGREJA ASSEMBLEIA DE DEUS DO NATAL, Instituição Cristã, com sede e foro nesta Capital."
+  },
+  "5313": {
+   "sha256_fonte": "70df99831240378c026b073f95a995d2699304eb38ce560a8e163e649a62dfa9",
+   "situacao": "Revogada pela Lei nº 4.007, de 22 de julho de 1991"
+  },
+  "5314": {
+   "sha256_fonte": "8186a979aedea8738c003c557f29f26c15d39e994187148e1f74efbee463ecb5",
+   "situacao": "Revogada pela Lei nº 3.888, de 19 de dezembro de 1989"
   },
   "5319": {
    "sha256_fonte": "83e4ec740d9cbcfdda77f44068102fdc9852b23eb16fdae32dd0ba71eda1a064",
@@ -921,11 +1413,35 @@
    "data": "1986-06-25",
    "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 26/06/1986."
   },
+  "5375": {
+   "sha256_fonte": "1d0211de059aa85801b325b0d1f299d895962b8be3af3ecb44366d20ecbfa6c7",
+   "situacao": "Revogada pela Lei nº 3.587, de 08 de outubro de 1987"
+  },
+  "5402": {
+   "sha256_fonte": "6fc8461f747b50d8b7624a92cb814412fa9f5972bb18014f51926708fcb46b40",
+   "situacao": "Revogada pela Lei nº 3.587, de 08 de outubro de 1987"
+  },
+  "5403": {
+   "sha256_fonte": "67106bda7d375fa7bccbb56ed2ce63d2971bf3cb44ad1baee7eda3999d5c9b1a",
+   "situacao": "Revogada pela Lei nº 3.587, de 08 de outubro de 1987"
+  },
+  "5404": {
+   "sha256_fonte": "240f8e3e73f00998598a535b483618e73eccaacc75aac26f0b75fa5e6d94a7c7",
+   "situacao": "Revogada pela Lei nº 3.587, de 08 de outubro de 1987"
+  },
+  "5492": {
+   "sha256_fonte": "af651bff2adc931cbd929765792bff9897086126455d464e6f4400da04dc3984",
+   "situacao": "Revogada pela Lei nº 4.108, de 02 de julho de 1992"
+  },
   "5538": {
    "sha256_fonte": "39d9155140fc98a2730e5a7ab940389a7d19c71a411c6062be2ed772e7a9a022",
    "ementa": "Reconhece de Utilidade Pública a ASSOCIAÇÃO DOS MORADORES DO PARQUE RESIDENCIAL VALE DO PITIMBÚ - AMOVAP, com sede e foro nesta Capital.",
    "data": "1987-12-02",
    "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 03/12/1987."
+  },
+  "5559": {
+   "sha256_fonte": "f85790d321a9e9959df1e9e47eb44aab193224412464910fc013b61e9ad62b17",
+   "situacao": "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
   },
   "5564": {
    "sha256_fonte": "426044ef9febb49d2c87a6f683cc46d6239e39a55df19e3a9ba30517ed4e6fc7",
@@ -941,6 +1457,18 @@
    "numero": "3667",
    "observacao_numero": "Número da epígrafe e do nome do arquivo no SAPL; a ficha traz 3668. A Lei 3.668/1988 tem ficha própria."
   },
+  "5654": {
+   "sha256_fonte": "d57da15f4426bbdfaafdb06b53855c81fdfd7a95fbd74fe810754b8da7a7ecc6",
+   "situacao": "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
+  },
+  "5696": {
+   "sha256_fonte": "f4e0d8eaa919f6a911301153be872c398ffee59af2dbbcab8c4d6729975fe1bd",
+   "situacao": "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
+  },
+  "5707": {
+   "sha256_fonte": "cea6e63396061ccc92315db07f42dbf1a498a96c63eec0a94200378d47353b75",
+   "situacao": "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
+  },
   "5715": {
    "sha256_fonte": "5c243c39204b4014d30f8664458f708523a65d8b30811636eb053c812c259c35",
    "recorte": {
@@ -954,6 +1482,10 @@
    "sha256_fonte": "44f11342ec2d456615c377dd54794092699a968644e4350dfe872fa41fde483e",
    "data": "1989-08-25",
    "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 24/08/1989."
+  },
+  "5742": {
+   "sha256_fonte": "1465623c67d00c0d9b408310ceefdd68c4479627558e2984b80c446beb0daee4",
+   "situacao": "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
   },
   "5764": {
    "sha256_fonte": "a8f81af221d50f68298d5e212fd6fd8b9a63454bbd034e667d97dec49d5cb86f",
@@ -985,6 +1517,10 @@
    "sha256_fonte": "156de7ad8789e6810864bc8ee21146136ac79a34a8956177248c85304b67cf1d",
    "data": "1990-11-12",
    "observacao_data": "Data do fecho no texto integral, que cabe na sequência das leis vizinhas; a ficha do SAPL traz 12/12/1990."
+  },
+  "5930": {
+   "sha256_fonte": "d7b2c7723e4051d34425e0112dd569d5a2040d5ddc8d2130e3c882195b373877",
+   "situacao": "Revogada pela Lei nº 4.603, de 12 de janeiro de 1995"
   },
   "5975": {
    "sha256_fonte": "d363bb814d346ab94935674201cd6ad0a9701e4e948e509636cb5d06a63c3854",
@@ -1080,6 +1616,14 @@
    "data": "1993-11-08",
    "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 16/11/1993, depois da publicação (09/11/1993)."
   },
+  "6446": {
+   "sha256_fonte": "894610b908048e225d1f55680fd1f23b6fba2609ffd8188114706f0f95fc9a82",
+   "situacao": "Revogada pela Lei nº 4.838, de 09 de julho de 1997"
+  },
+  "6489": {
+   "sha256_fonte": "541794ba7c786f3485f380997ca3230f929be722931c4c38716849e807583a0c",
+   "situacao": "Revogada pela Lei nº 4.707, de 19 de dezembro de 1995"
+  },
   "6523": {
    "sha256_fonte": "baa59436a4386841a7d395e7d875f4b295c090229531be92553a3c962f2bfe61",
    "data": "1995-01-10",
@@ -1090,15 +1634,27 @@
    "data": "1995-01-10",
    "observacao_data": "Data provável: a ficha e o anexo trazem 10/12/1994, antes do fecho na Câmara (15/12/1994); as Leis 4.597 e 4.600, publicadas no mesmo dia (11/01/1995), são de 10/01/1995."
   },
+  "6584": {
+   "sha256_fonte": "037837a3d698b9a8a4f1b93eacb4f5efa2f31d7d43b64c9bcfcdb8d77f887172",
+   "situacao": "Revogada pela Lei nº 4.693, de 13 de novembro de 1995"
+  },
   "6633": {
    "sha256_fonte": "e0c1fb095338f933372edb23ba821cc79b16e9521c551b87d4925220a3504b47",
    "data": "1995-12-05",
    "observacao_data": "Data provável: a ficha e o anexo trazem 05/10/1995, antes do fecho na Câmara (14/11/1995); as Leis 4.703 e 4.704, publicadas no mesmo dia (06/12/1995), são de 05/12/1995."
   },
+  "6764": {
+   "sha256_fonte": "533b0770ee476c1804becd70cf4f98c38dba9d3e9aaef0ff417032b6e0377200",
+   "situacao": "Revogada pela Lei nº 4.854, de 17 de julho de 1997"
+  },
   "7070": {
    "sha256_fonte": "3775de51967ee3bf924f0099bcb25feb7c24e44b8a139149690c26af2c01c6ed",
    "data": "1999-10-29",
    "observacao_data": "Data provável: a ficha e o anexo trazem 29/12/1999, depois da publicação, de 30/10/1999; vale o mesmo dia no mês da publicação, que cabe na sequência."
+  },
+  "7085": {
+   "sha256_fonte": "0e6bf832ea4aa8d58409fbc87dd01a883784bc694da2d47c5212f347e56d9ded",
+   "situacao": "Revogada pela Lei nº 5.185, de 11 de maio de 2000"
   },
   "7182": {
    "sha256_fonte": "5e0d6f065161e653bf036aaeeac1496ddcf2d6229d3ece048144d04388db1b2a",
@@ -1125,10 +1681,27 @@
    "data": "2004-03-02",
    "observacao_data": "Data provável: a ficha e o anexo trazem 02/06/2004, depois da publicação, de 04/03/2004; vale o mesmo dia no mês da publicação, que cabe na sequência."
   },
+  "7607": {
+   "sha256_fonte": "3fdfc684ecb30486dd62d906c95304a52974147f8fd3c93943cef56e4a5b4ab9",
+   "situacao": "Revogada pela Lei nº 4.641, de 17 de julho de 1995"
+  },
+  "7608": {
+   "sha256_fonte": "a9d80630fcba493855d6f0415a9c8f34de0ed1ffc93f20fb0791e40cd63c9376",
+   "situacao": "Revogada pela Lei nº 4.641, de 17 de julho de 1995"
+  },
+  "7611": {
+   "sha256_fonte": "d1d77ce544e72326be6268dc6203a12a76f5141fa843581b6fefa3647ff8fca2",
+   "data": "1994-07-05",
+   "observacao_data": "Data do fecho do Prefeito no texto integral; a ficha do SAPL traz 05/08/1994."
+  },
   "7677": {
    "sha256_fonte": "9a04a015bbe2a58fbd4bdba4008bc76dedfee293026618068d646e99920dd80f",
    "data": "2005-07-28",
    "observacao_data": "Data do cabeçalho no texto integral; a ficha do SAPL traz 20/07/2005."
+  },
+  "7736": {
+   "sha256_fonte": "47b802a8f5e8fddc88fd6cb920a279ddf10ea9c8e994dc17b523db4f9c4509d8",
+   "situacao": "Revogada pela Lei Promulgada nº 390/2014"
   },
   "7773": {
    "sha256_fonte": "d72efc7386c2313b167edaac579b1b75124f8ca9af0686855c69ee8ae72094de",
@@ -1246,6 +1819,28 @@
    "sha256_fonte": "279657dea6c863ec4f1a37266ca42a53f5305bbeefe0ba3d27134f375e97a033",
    "retida": "é a Lei Complementar 26/2000, cadastrada como lei ordinária; entra com as leis complementares"
   },
+  "8725": {
+   "sha256_fonte": "f49d0dea8380f93367f647cce288546edf57157af23cd58649d363cf497589b7",
+   "data": "2001-08-20",
+   "observacao_data": "Data do fecho no texto integral, a mesma da Lei Complementar 39; a ficha do SAPL traz 20/01/2001."
+  },
+  "8730": {
+   "sha256_fonte": "f8ce1388f89a6681b75d8c7c0d24d35f1fd175aa4a33287258b248e18a924b52",
+   "retida": "o texto anexado é o da Lei Promulgada 71/1979; a ementa da ficha é a de outra lei, sobre o Centro Lítero Cultural Novo AEON"
+  },
+  "8733": {
+   "sha256_fonte": "a900544e65642cb1a301b70d678675e706de2922408adce12f7aa005a8563630",
+   "data": "1979-10-12",
+   "observacao_data": "Data do fecho da promulgação pela Câmara no texto integral; a ficha do SAPL traz 12/09/1979."
+  },
+  "8736": {
+   "sha256_fonte": "52ef4e7409c4ed3e40221213adaa7cc27ea23be847a46e4ba681a0894c63e60e",
+   "situacao": "Revogada pela Lei Complementar nº 63, de 11 de outubro de 2005"
+  },
+  "8738": {
+   "sha256_fonte": "55198fc1c3a8d3788ace1b1bd967b60228099d1dd4a6c11b23d6225a81c1277a",
+   "observacao_data": "Data da ficha do SAPL; o fecho da Câmara no texto anexado traz 17/12/2002."
+  },
   "8758": {
    "sha256_fonte": "5cbebaca556ac1f140a651a42b6c5016108a65faca051de7c51c414c1f6a5ff7",
    "observacao_data": "Data da ficha, que cabe na sequência das leis vizinhas; a epígrafe do texto traz 25/05/2025, depois da publicação, de 21/05/2025."
@@ -1253,6 +1848,38 @@
   "8759": {
    "sha256_fonte": "cb83978f6190980928d0055ec2cfa21bbccc6d8c701854961b06784a206b078a",
    "observacao_data": "Data da ficha, que cabe na sequência das leis vizinhas; a epígrafe do texto traz 25/05/2025, depois da publicação, de 21/05/2025."
+  },
+  "9030": {
+   "sha256_fonte": "a6fd0c431a8586b489273909313468b3f5f0312de702f331277cceeb00976433",
+   "situacao": "Declarada inconstitucional na ADI nº 0805669-42.2018.8.20.0000"
+  },
+  "9074": {
+   "sha256_fonte": "487c91438c47a2cdb63e8adae63312f42c05f9e2d936e394394a0b2ce9138bdd",
+   "situacao": "Declarada inconstitucional na ADI nº 0000487-78.2016.8.20.0000"
+  },
+  "9075": {
+   "sha256_fonte": "3b09b72b2c74169b94efabe2ed4a36adc0f604cd3f7a4a8ded8afdc0d50caec9",
+   "situacao": "Declarada inconstitucional na ADI nº 0002073-54.2016.8.20.0000"
+  },
+  "9106": {
+   "sha256_fonte": "425da2546da5ec896bb70c0929375dab2f554db44453d7b7030d18e81cc576c2",
+   "retida": "escaneada de cabeça para baixo: a leitura sai com as linhas na ordem inversa"
+  },
+  "9159": {
+   "sha256_fonte": "8258f151079ce6777f4db3e82db821bacf27367d167e15e5a7697b126ef07518",
+   "retida": "escaneada de cabeça para baixo: a leitura sai com as linhas na ordem inversa"
+  },
+  "9183": {
+   "sha256_fonte": "a7bfbd5ede42ea4a602e35eee287b7803537631166677cf050d3e408b6b54ff8",
+   "retida": "cópia escaneada da Lei Promulgada 578/2018, já publicada com o texto digital (norma 238 do SAPL)"
+  },
+  "9195": {
+   "sha256_fonte": "a16201a2038adf74f1fafb560f969a79b074d7f6fa7d75a2e531d6c874e2bd36",
+   "retida": "cópia escaneada da Lei Promulgada 566/2018, já publicada com o texto digital (norma 250 do SAPL)"
+  },
+  "9230": {
+   "sha256_fonte": "1e5bf7df83adc1c8389d5bb420097e784d691ddf46b2d98cfd1c3904ed04bcc0",
+   "retida": "cópia escaneada de cabeça para baixo da Lei Promulgada 543/2018, já publicada com o texto digital (norma 9030 do SAPL)"
   },
   "9264": {
    "sha256_fonte": "51e2c41ef126cf53f21aebc4ffcee934e49bc05a9f47a62f4642a2a9d04d1ad0",
@@ -1280,6 +1907,10 @@
    "sha256_fonte": "667c45d847ec664b9a92cf4bb01883b2d921a99e1bb621e37a7a5cf113440551",
    "data": "2026-05-26",
    "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 22/05/2026."
+  },
+  "9304": {
+   "sha256_fonte": "9d7da6501ab3cac290d5c7c92ca24bd88be36dd737db6e2fa786d9b569d50bec",
+   "situacao": "Declarada inconstitucional na ADI nº 0012534-61.2011.8.20.0000"
   },
   "9309": {
    "sha256_fonte": "08ab8dd78fff5d045815d82f6712045109b50c9961cb6b3eac734b520c8a72f3",
@@ -1326,6 +1957,11 @@
    "sha256_fonte": "ff1be4daee5ee5f55d03ae943568a17efdbd0866026f813a866261a0ed14444c",
    "data": "2026-11-04",
    "observacao_data": "Data da epígrafe no texto integral; a ficha do SAPL traz 03/11/2026."
+  },
+  "9446": {
+   "sha256_fonte": "c3c885fb9fe04af5a2dc8791a7966c1e8dd62363317b7740c074e0bdf09190c6",
+   "data": "2026-11-26",
+   "observacao_data": "Data do fecho da promulgação pela Câmara no texto integral; a ficha do SAPL traz 01/12/2026."
   }
  },
  "sapl.cmm.am.gov.br": {

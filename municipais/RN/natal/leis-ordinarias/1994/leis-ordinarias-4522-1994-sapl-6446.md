@@ -12,8 +12,10 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6446"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1994/6446/lei04522-94.pdf"
 sha256_fonte: "894610b908048e225d1f55680fd1f23b6fba2609ffd8188114706f0f95fc9a82"
-sha256_texto: "6475aab6079fdc10cf8cc823aac6f258b545640fa438aff6efa0de60c2741b32"
+sha256_texto: "0cf0ebb0413cf76f02186dc62bd920d1829df9d7c721c4a316c7dd657c454001"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 4.838, de 09 de julho de 1997"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 4.522, de 05 de janeiro de 1994
@@ -132,9 +134,7 @@ I- 05 (cinco) membros representantes da Prefeitura, de livre escolha e nomeaçã
 
 II - 05 (cinco) membros indicados por entidades representativas do setor cultural, escolhidos e indicados em reuniões entre as entidades constantes no cadastro Municipal da entidades culturais, nomeados pelo Prefeito.
 
-**Art. 8º** - O Conselho reunir-se-á ordinariamente uma vez por mês e extraordinariamente quando convocado
-
-pelo sue Presidente.
+**Art. 8º** - O Conselho reunir-se-á ordinariamente uma vez por mês e extraordinariamente quando convocado pelo sue Presidente.
 
 **§ 1º** - As reuniões do conselho terão caráter deliberativo, cabendo aos conselheiros a apreciação dos projetos apresentados.
 
@@ -182,9 +182,7 @@ Parágrafo Único - Os recursos aplicados no mês anterior serão sempre divulga
 
 #### CAPÍTULO V Da Transmissão dos Projetos
 
-**Art. 16** - Os Projetos de Incentivo à Cultura serão analisados conforme a ordem de chegada para apreciação
-
-pelo Conselho.
+**Art. 16** - Os Projetos de Incentivo à Cultura serão analisados conforme a ordem de chegada para apreciação pelo Conselho.
 
 **Art. 17** - O prazo mínimo para o envio de cada projeto è de 15 dias( quinze) dias, anteriores à realização da reunião ordinária do conselho.
 

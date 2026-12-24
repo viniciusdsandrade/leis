@@ -12,8 +12,10 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4678"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1980/4678/lei02773-80.pdf"
 sha256_fonte: "b29c35b58dee8f4dc26f5ce66ae07f1f486dcc1e7c8fe774287dd8e908095adf"
-sha256_texto: "eed66cf410c7dd0e378d4a6c280a809b2eda85735734e5ce34a17428203a665d"
+sha256_texto: "f799d8feb9c0b64bbfe9691f94bbdb8f9a69228cfac710581af39bf5a5ebec1f"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 2.773, de 26 de dezembro de 1980
@@ -276,9 +278,7 @@ Parágrafo Único - ............................................................
 
 I - ..............................................................................................................................
 
-II - os pequenos artífices, com tais considerados aquelas que, não estabelecidos, sem porta
-
-aberta para a via pública e sem propaganda de qualquer espécie, trabalhando por conta própria e sem empregados, não se considerando como tais os filhos e cônjuge do responsável, além daqueles definidos em regulamento;
+II - os pequenos artífices, com tais considerados aquelas que, não estabelecidos, sem porta aberta para a via pública e sem propaganda de qualquer espécie, trabalhando por conta própria e sem empregados, não se considerando como tais os filhos e cônjuge do responsável, além daqueles definidos em regulamento;
 
 III - ...........................................................................................................................
 

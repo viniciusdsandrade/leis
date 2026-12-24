@@ -12,8 +12,10 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5072"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1983/5072/lei03162-83.pdf"
 sha256_fonte: "744fe8aa665aac17d8b1d3718d15da37db9ee96a2ea563d7be24a9e2a2e23cf6"
-sha256_texto: "b3656ac1181b6d47aff700a170453af4a4c3d964e8f73f20f4bc8007086c4b26"
+sha256_texto: "bc6d744c4ecd36c45cc92f94f80b0883b9913507cbec48c8417bfa42e147359e"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 3.162, de 02 de dezembro de 1983
@@ -106,9 +108,7 @@ d) de sedes ou dependências de entidades sociais, reconhecida de Utilidade Publ
 
 II - A reconstrução, acréscimo, modificação reformo ou concerto:
 
-a) edificação de tipo popular com área máxima de 8m2 (oito metros quadrados), destinada a melhoria de
-
-habitação de proprietário;
+a) edificação de tipo popular com área máxima de 8m2 (oito metros quadrados), destinada a melhoria de habitação de proprietário;
 
 b) de viveiro, telheiro, galinheiro, caramanchão, estufo, caixa d'água e tanque;
 

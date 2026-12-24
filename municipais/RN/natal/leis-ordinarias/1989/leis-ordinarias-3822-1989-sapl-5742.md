@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1989/
 sha256_fonte: "1465623c67d00c0d9b408310ceefdd68c4479627558e2984b80c446beb0daee4"
 sha256_texto: "b87c947c894dbdcbdf864fd39fe9f2266ade8dfb8d7d7e05d1338177d39d7a7d"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 3.822, de 25 de agosto de 1989

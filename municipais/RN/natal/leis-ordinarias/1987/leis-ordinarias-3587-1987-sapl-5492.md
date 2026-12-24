@@ -12,8 +12,10 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5492"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1987/5492/lei03587-87.pdf"
 sha256_fonte: "af651bff2adc931cbd929765792bff9897086126455d464e6f4400da04dc3984"
-sha256_texto: "442c115d38cad37541236db6c94fddc744a6c95957d7be25187c5ed2e3441644"
+sha256_texto: "be07e6c76aa5fc71fe0a996841075d5faf379a640c15253de514677be91d3505"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 4.108, de 02 de julho de 1992"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 3.587, de 08 de outubro de 1987
@@ -50,9 +52,7 @@ IV - Básico; compreendendo as demais categorias profissionais detentoras de qua
 
 **Art. 6º** - Não haverá correspondência entre os padrões, níveis das matrizes dos diversos Ciclos, para nenhum efeito.
 
-**§ 1º** - Padrão é a escala gradual, dentro de um mesmo Ciclo, disposto em faixa vertical
-
-crescente.
+**§ 1º** - Padrão é a escala gradual, dentro de um mesmo Ciclo, disposto em faixa vertical crescente.
 
 **§ 2º** - Nível é a escala gradual, dentro de um mesmo padrão disposto em faixa horizontal crescente.
 

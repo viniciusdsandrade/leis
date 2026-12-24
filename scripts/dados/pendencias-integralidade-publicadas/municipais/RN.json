@@ -1,0 +1,638 @@
+{
+  "data": "2026-12-24",
+  "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
+  "pendentes": [
+    {
+      "path": "municipais/RN/natal/codigos/2024/codigos-258-2024-sapl-4052.md",
+      "sha256_md": "2974b5dec6bbc5a538f03aa74579c36d9c8b7a4b2d91ea1eacf74a5edcc6f801",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, nas páginas 32, 63 e 66 a 83, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/4052/lei_complementar_no_258_2024.pdf",
+        "sha256_fonte": "17d48c389cc4a418592d416e6a67794c283c728a126fcb59e723c7ee389290e0",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            32,
+            63,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2000/leis-complementares-30-2000-sapl-8711.md",
+      "sha256_md": "a6bbccf713ac34be194a7b2d82b379fb2f45b2ca68b015d95fd90096b3f2f08a",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O ato remete a anexo próprio que o arquivo da Câmara não traz (\"**Art. 1º** - Fica substituído o quadro de prescrições urbanísticas, Anexo II da Lei nº 4.547, de 30 de junho de 1994, pelo quadro de prescriçõe\").",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2000/8711/lei00030-00.pdf",
+        "sha256_fonte": "97a977d07c209caecc619b85b57345285d62312bbbbf850f861defea4aaf3acd",
+        "regra": "anexo citado no ato e ausente do arquivo anexado à ficha do SAPL, conferido a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": "**Art. 1º** - Fica substituído o quadro de prescrições urbanísticas, Anexo II da Lei nº 4.547, de 30 de junho de 1994, pelo quadro de prescriçõe"
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2002/leis-complementares-44-2002-sapl-8738.md",
+      "sha256_md": "e6018ed11290887cf4e2c67a0d485e624559844d3ad278e1a69d9ce43435c8a0",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O ato remete a anexo próprio que o arquivo da Câmara não traz (\"aput\" deste artigo encontra-se definida conforme planta delimitadora, Anexo I, desta Lei.\").",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2002/8738/lei00044-02.pdf",
+        "sha256_fonte": "55198fc1c3a8d3788ace1b1bd967b60228099d1dd4a6c11b23d6225a81c1277a",
+        "regra": "anexo citado no ato e ausente do arquivo anexado à ficha do SAPL, conferido a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": "aput\" deste artigo encontra-se definida conforme planta delimitadora, Anexo I, desta Lei."
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2018/leis-complementares-176-2018-sapl-665.md",
+      "sha256_md": "cb6461a568d6fd621513b60e4b81caf9369fd598544b1cf62058f17f4df4dad8",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O ato remete a anexo próprio que o arquivo da Câmara não traz (\"Altera o Anexo I, da Lei Complementar nº 147, de 04 de fevereiro de 2015 e dá outras\").",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2018/665/lei_complementar_176_2018.pdf",
+        "sha256_fonte": "e99f98e96bc88929e90d4f03aa0dcbe19178f436620d4be06a7e51e759485258",
+        "regra": "anexo citado no ato e ausente do arquivo anexado à ficha do SAPL, conferido a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": "Altera o Anexo I, da Lei Complementar nº 147, de 04 de fevereiro de 2015 e dá outras"
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2023/leis-complementares-224-2023-sapl-1197.md",
+      "sha256_md": "facbc20d0a0cbd351d7cb3dd61f6bec03cceb646bf1d7b2402296e2767d39198",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O ato remete a anexo próprio que o arquivo da Câmara não traz (\"xtinção na Secretaria Municipal de Administração – SEMAD, na forma do Anexo I desta Lei Complementar.\").",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2023/1197/plc_20.22_-_chefe_do_executivo.docx",
+        "sha256_fonte": "86ad41f93c6fd1ac6b317ed645c72a022a2576917df1f926c92f180a979c7695",
+        "regra": "anexo citado no ato e ausente do arquivo anexado à ficha do SAPL, conferido a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": "xtinção na Secretaria Municipal de Administração – SEMAD, na forma do Anexo I desta Lei Complementar."
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2023/leis-complementares-225-2023-sapl-1319.md",
+      "sha256_md": "cfb21019230728d07d7c4282c9284875a15de9591a929e82dee5c5e3cdd1aae9",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O ato remete a anexo próprio que o arquivo da Câmara não traz (\"**Art. 1º** Os vencimentos de que trata o anexo único da Lei Complementar nº 35, de 12 de julho de 2001, serão reajus\").",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2023/1319/225_de_2023.pdf",
+        "sha256_fonte": "2e5e1e34b5f61f36432e8865b1c3027c955a4ff001daa2b501e2067682a01a89",
+        "regra": "anexo citado no ato e ausente do arquivo anexado à ficha do SAPL, conferido a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": "**Art. 1º** Os vencimentos de que trata o anexo único da Lei Complementar nº 35, de 12 de julho de 2001, serão reajus"
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2023/leis-complementares-236-2023-sapl-1568.md",
+      "sha256_md": "74501f76255b458440b9ecc81bd3e626cca681d86d0304fcbd154f6048fbeee9",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 10, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2023/1568/236.2023.pdf",
+        "sha256_fonte": "e4bd1aee4b3d8d440a90dac0b3795d02ded563f3d634aec59bf9476188f8a4c8",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            10
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2023/leis-complementares-237-2023-sapl-1570.md",
+      "sha256_md": "df55f688331f27bc7f4a9ad34a1223149e2bd4cd29abbb39ade535b8203cdfb2",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O ato remete a anexo próprio que o arquivo da Câmara não traz (\"**Art. 2º** A implantação da tabela remuneratória prevista no Anexo I desta Lei será gradativa, em etapas, sendo a primeira na competênci\").",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2023/1570/237.2023.pdf",
+        "sha256_fonte": "278e61fabd138f747e9aa04075d482bed51652c7e31b5f76792aa115c6caf3dc",
+        "regra": "anexo citado no ato e ausente do arquivo anexado à ficha do SAPL, conferido a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": "**Art. 2º** A implantação da tabela remuneratória prevista no Anexo I desta Lei será gradativa, em etapas, sendo a primeira na competênci"
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2024/leis-complementares-241-2024-sapl-1623.md",
+      "sha256_md": "9182a86c3d37b69c222f86349ce511f33cff9232a7e7d2d9b2f19f43fcf96694",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, nas páginas 18 a 21, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/1623/lei_complementar_no_241_2024.pdf",
+        "sha256_fonte": "faee69f60d02666678bafa1ccba4191ceaa1d5af218697bf01e70442fb89d990",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            18,
+            19,
+            20,
+            21
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2024/leis-complementares-245-2024-sapl-3671.md",
+      "sha256_md": "f119ecfd49c5c32917f7e68a3cfe1213e76ee44df5cf7d827bde5b58d53d71ad",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, nas páginas 9 e 10, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/3671/lei_complementar_no_245_2024.pdf",
+        "sha256_fonte": "6f3cf5bba015d5a11884914f775408171566b0117bc16a0d56359e94eba54224",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            9,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2024/leis-complementares-250-2024-sapl-4020.md",
+      "sha256_md": "ee89c9f5bdeaf3befc1f96f110ad0dee0d30b928f40de504838d9892895cbed7",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 4, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/4020/lei_complementar_no_250_2024.pdf",
+        "sha256_fonte": "bf1309669a0ea878dd1bf9aea653b887894f869d4a6659deb4db64fb6abd498f",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2024/leis-complementares-251-2024-sapl-4030.md",
+      "sha256_md": "b7e449f151a38e470a3e571f4c485e4ac399818e38f6713be5ab3f2648f728db",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, nas páginas 6 a 8, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/4030/lei_complementar_no_251_2024.pdf",
+        "sha256_fonte": "0bb93a1fa47cd4b518d56e55161ebd7fdaea561da4df81033fd994f14355b709",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            6,
+            7,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2024/leis-complementares-255-2024-sapl-4049.md",
+      "sha256_md": "77424ea60a0ea01574f91bdc89dbdde914e2d44adaec788380bd5f6d2de23cab",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 3, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/4049/lei_complementar_no_255_2024.pdf",
+        "sha256_fonte": "1be5a9e9d27df0cc46b3279c5e6fe7d5cb2005944e21b9b1a042f3518651eb3c",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2025/leis-complementares-259-2025-sapl-7941.md",
+      "sha256_md": "0a9a4a6af49b48c98442f1a9e19f6a8303323b84178d0849e3e887f00354fac7",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 1, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/7941/lei_complementar_no_259_2025.pdf",
+        "sha256_fonte": "226d3edbc885ae281c6c13889abafce4e7be3f8c7caf08fd118453f27bcb6146",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2025/leis-complementares-261-2025-sapl-8823.md",
+      "sha256_md": "b5b06a5e218f2e98ed1ecfe4d8f0851428c44186ea318199310d63c41d8309f3",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, nas páginas 40 a 63 e 321, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8823/lei_complementar_no_261_2025.pdf",
+        "sha256_fonte": "05afadb171050ff16063e9ee707b2d92e53033fd20e52528d3fcb36e210a6251",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            321
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2025/leis-complementares-264-2025-sapl-8856.md",
+      "sha256_md": "04bf6130d4badf25c7a36771f84bdc0005214ab0c93551dda7de7336c94611ff",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, nas páginas 12 e 14, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8856/lei_complementar_no_264_2025.pdf",
+        "sha256_fonte": "ae370f6e541ad0d5b39bd52f56eda6c0217f3057109776c3343b8b688cad4086",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            12,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2025/leis-complementares-265-2025-sapl-8857.md",
+      "sha256_md": "00fe04d288d0b475327d70ffcc90f38a3475752ff324386460b71255cc1af140",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O ato remete a anexo próprio que o arquivo da Câmara não traz (\"do valor atribuído como vencimento básico do nível I, de que trata o Anexo Único desta Lei Complementar.\").",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8857/lei_complementar_no_265_2025.pdf",
+        "sha256_fonte": "1d8ff13f79dfbe35f763a8fb9e11c47085dbbd6c7e3275657451c5374a77fff8",
+        "regra": "anexo citado no ato e ausente do arquivo anexado à ficha do SAPL, conferido a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": "do valor atribuído como vencimento básico do nível I, de que trata o Anexo Único desta Lei Complementar."
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2026/leis-complementares-273-2026-sapl-9048.md",
+      "sha256_md": "e885a81c0ec50c80254c1a7d513cc77ba924d3453706499da02fbc6305a695cc",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 20, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9048/lei_complementar_no_273_2026.pdf",
+        "sha256_fonte": "2d487c2cc823357eb9b5ee0cb61da58d8b925a3106c28f9e0cfe78b3cdbcecc3",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            20
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2026/leis-complementares-277-2026-sapl-9260.md",
+      "sha256_md": "c4d5015cac9ab07fc9b86e9367d7bed129cfb806fb7010be4713de3ab5286e9b",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 2, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9260/lei_complementar_no_277_2026.pdf",
+        "sha256_fonte": "93d29b468bd900bd98e1ca400092a8b82f8071d58b9f1a70208784d31d187301",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2026/leis-complementares-278-2026-sapl-9261.md",
+      "sha256_md": "96c73a60d6243af051c0101a0d8e7788e328463718e0308b10c8b32b8af8d1d0",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 2, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9261/lei_complementar_no_278_2026.pdf",
+        "sha256_fonte": "605ecabd73aaca74ff46f46d70d7d0aad229c83d3d00060f29ae65c22ac69b4e",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-complementares/2026/leis-complementares-280-2026-sapl-9288.md",
+      "sha256_md": "23e747b5a9b70f5e3216d3a49e3b0f0c7a3f1fdc3100464640246930ba26ecd5",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 1, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9288/lei_complementar_no_280_2026.pdf",
+        "sha256_fonte": "21cf63bf8df235e22d9ded3e29da5718024100b3883ece088d94fa43661e8b68",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2018/leis-ordinarias-520-2018-sapl-9225.md",
+      "sha256_md": "aaf85a59b83c8cb8c29f721dbdcab9ab7c34436b60dd9e5751e92494ba797cd0",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O ato remete a anexo próprio que o arquivo da Câmara não traz (\"ficações, quantitativos e valores remuneratórios são estabelecidos no Anexo I desta Lei, da qual é parte integrante indissociável.\").",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2018/9225/520.pdf",
+        "sha256_fonte": "677a1bda80a6882a726aa5b0664486a87416a13117c7b2b32e9da6df7caaafbd",
+        "regra": "anexo citado no ato e ausente do arquivo anexado à ficha do SAPL, conferido a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": "ficações, quantitativos e valores remuneratórios são estabelecidos no Anexo I desta Lei, da qual é parte integrante indissociável."
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2018/leis-ordinarias-522-2018-sapl-9237.md",
+      "sha256_md": "76dc01ee09a5616d379d59d73bc984f43a095aefb7d768c4fb094966517c455b",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O ato remete a anexo próprio que o arquivo da Câmara não traz (\"vel hierárquico no redesenho da estrutura organizacional que compõe o Anexo I desta Lei, que dela é parte integrante indissociável.\").",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2018/9237/5222018.pdf",
+        "sha256_fonte": "b98e359cfdac9ab76629b66baadb1d0118070f86cb2795d3be776cdbbcf969dc",
+        "regra": "anexo citado no ato e ausente do arquivo anexado à ficha do SAPL, conferido a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": "vel hierárquico no redesenho da estrutura organizacional que compõe o Anexo I desta Lei, que dela é parte integrante indissociável."
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2019/leis-ordinarias-6973-2019-sapl-655.md",
+      "sha256_md": "987ca887d591fc1fd25e64cf896c5010a586c8b3b39f672b4c66ac1c78e2ed88",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 1, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2019/655/lei_6.973_de_14_de_novembro_de_2019.pdf",
+        "sha256_fonte": "9abf8cf08cd5f5207f499b9dbb6e70d528b44a3fd6ce7902af28b79f3986291a",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2020/leis-ordinarias-7066-2020-sapl-532.md",
+      "sha256_md": "083f179932978c955ec0b0c9fbb3b01becfc8b0b6b3b3a6901ebcc182581eaeb",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 2, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2020/532/lei_7.066_2020.pdf",
+        "sha256_fonte": "6f788bdee07cb77455f59595f75df6e43fdb89c748abdcd78dfd2563a05c198a",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2021/leis-ordinarias-7254-2021-sapl-882.md",
+      "sha256_md": "e1f6a5d15a77b4d1ab13ffde415fea5dc6b6b2200186c59061d9028627bcfece",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 36, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2021/882/pl_382.21-convertido.pdf",
+        "sha256_fonte": "02ae7ee7633ea7078d51caac4bc1344baf0acd158f457ec2a70475d00670acf2",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            36
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2022/leis-ordinarias-7282-2022-sapl-1599.md",
+      "sha256_md": "900b20256978214dd6ac1d18cc3e17bd372647e40e4704d8681bf03d5d4a8642",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, nas páginas 2 a 4, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2022/1599/lei_ordinaria_no_7282_2022.pdf",
+        "sha256_fonte": "99235fae2bfef1dead0eb63e5aab458063c83b4bdefc538c4591819a8d76e6af",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2024/leis-ordinarias-7649-2024-sapl-1620.md",
+      "sha256_md": "012077410171db71b8e89ee1815d8182617d5a7ab274a77df8131dc7ac296f9f",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, nas páginas 2 e 3, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/1620/lei_ordinaria_no_7649_2024.pdf",
+        "sha256_fonte": "b1ae77530aa776a1273a5b17cf1dd520f5ab571759c6c12ef636d34399be8359",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2024/leis-ordinarias-7741-2024-sapl-3707.md",
+      "sha256_md": "144822d85118d4436fde3695e1cfc0fda4cd0963be328788df9ad81b3ed0a04e",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 4, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/3707/lei_no_7.741_2024.pdf",
+        "sha256_fonte": "c0ff22e41fc63ec951b8960b422fcffe29e7a8169d36ad5e6d7202e239ee316b",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2024/leis-ordinarias-7779-2024-sapl-4019.md",
+      "sha256_md": "6d8c428c919b1cb490b462e81b443c86a3ded9abe6de1a88706bfd1df68a1e37",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 3, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/4019/lei_no_7.779_2024.pdf",
+        "sha256_fonte": "c1792e054cec7914405fc223f39574ce005d8faac5c193b881452b8a9040e17a",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2024/leis-ordinarias-7801-2024-sapl-4032.md",
+      "sha256_md": "37481352332b6fb8d7ed265144f49c5393d8dc1b8194db40dd58bf4b0e2022a5",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, nas páginas 4 a 9, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2024/4032/lei_no_7.801_2024.pdf",
+        "sha256_fonte": "c54b2c6defffd24a6c559dbbd9a93af1a5ff719d5b6c4704c53812a37fca476d",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2025/leis-ordinarias-7819-2025-sapl-4268.md",
+      "sha256_md": "429313b82a6155cce96987ccc9f562c276f3b9c265fcd283762108e3aafcb7da",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, nas páginas 2 e 3, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/4268/lei_no_7.819_2025.pdf",
+        "sha256_fonte": "e9e8acbdbe0381fd74ef1df6aea98cf4f4c13a7ce0d94df48b888b5e487ac7e4",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2025/leis-ordinarias-7953-2025-sapl-8884.md",
+      "sha256_md": "2f9223e2d4c76df127fbf6d5038093e75645938465b39da11d767ef216f43007",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 4, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2025/8884/lei_no_7.953_2025.pdf",
+        "sha256_fonte": "24a480664f172a1d24e883c4274b05374beab41f6e5bf174669f1bedcc9a3a49",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2026/leis-ordinarias-8044-2026-sapl-9034.md",
+      "sha256_md": "36f6df4aee0bd7ac1142aae99a6b138ef9caa694e90654dd3ce43edb1956a6b4",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, na página 3, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9034/lei_no_8.044_2026.pdf",
+        "sha256_fonte": "5e10c9f414f890d41762169420de566d20c0f033b67e1630a403af334cf69d6c",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/leis-ordinarias/2026/leis-ordinarias-8146-2026-sapl-9319.md",
+      "sha256_md": "59c6d4a84b57b636cc998fb6b99f36488a2a3b7ad561284d75c00a32a97088da",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF da Câmara traz como imagem, nas páginas 7 e 8, parte do texto ou do anexo: o arquivo traz só o texto em volta.",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2026/9319/lei_no_8.146_2026.pdf",
+        "sha256_fonte": "e58618bb2532b46171bb9416a54f0c5fe6b788dceab34155b88b78a22dd6d70e",
+        "regra": "imagem que ocupa boa parte da página do PDF (pdfimages -list), conferida a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": {
+          "paginas": [
+            7,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "path": "municipais/RN/natal/plano-diretor/1994/plano-diretor-7-1994-sapl-7611.md",
+      "sha256_md": "32a65c7bac264bc5f3ba8af1c37b5cc9f3794421499c0b7e238bbf992084d49a",
+      "estado": "suplemento_ausente_na_transcricao",
+      "motivo": "O ato remete a anexo próprio que o arquivo da Câmara não traz (\"**Art. 8º** - O Macrozoneamento, constante no Mapa 1 (Anexo 1), parte integrante desta Lei, divide a totalidade do território do\").",
+      "evidencia": {
+        "fonte": "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1994/7611/lei00007-94.pdf",
+        "sha256_fonte": "d1d77ce544e72326be6268dc6203a12a76f5141fa843581b6fefa3647ff8fca2",
+        "regra": "anexo citado no ato e ausente do arquivo anexado à ficha do SAPL, conferido a olho",
+        "detectado_por": "comparação das leis convertidas com o PDF da Câmara, 2026-12-24",
+        "trecho": "**Art. 8º** - O Macrozoneamento, constante no Mapa 1 (Anexo 1), parte integrante desta Lei, divide a totalidade do território do"
+      }
+    }
+  ]
+}

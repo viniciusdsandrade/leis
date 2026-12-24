@@ -12,8 +12,10 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/3900"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1971/3900/lei02056-71.pdf"
 sha256_fonte: "5bc10057246662bd6ed24b00a0e7e8a2a64e3fa43329ad137e42821fdf8617bc"
-sha256_texto: "e2a8cbc1c3bae7c9f765385c237de912e004f573e254d320b45b9abe0e520f75"
+sha256_texto: "deb43918311b0b4b83c0d07503bddb581d62596c04959e646f08a94d6092a428"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.586, de 08 de outubro de 1987"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 2.056, de 30 de novembro de 1971
@@ -98,9 +100,7 @@ parágrafo Único - O prazo de validade do concurso será de 2 (dois) anos, cont
 
 § 2o. - Para os casos especiais, em decorrencia de exigencias curriculares, poderá ser atribuida ao professor uma carga horária superior ou inferior à prevista no "caput" do presente artigo.
 
-**Art. 11** - O pessoal docente de qualquer nível estará ainda sujeito a prestação das horas de trabalho
-
-necessárias ao cumprimento de outras atividades previstas nos regimentos das unidades de ensino.
+**Art. 11** - O pessoal docente de qualquer nível estará ainda sujeito a prestação das horas de trabalho necessárias ao cumprimento de outras atividades previstas nos regimentos das unidades de ensino.
 
 **Art. 12** - No provimento dos cargos de que trata esta Lei, observar-se-ao as seguintes normas, resssalvado o disposto no artigo 7o.:
 
@@ -216,9 +216,7 @@ Dos cargos de direção, Supervisao e Orientação
 
 **Art. 25** - Os cargos de direção de escolas de 2o. grau deverao ser exercidas por portadores de diploma de graduação específica (Art. 33 da Lei no. 5.692/71).
 
-parágrafo Único - Na falta dos diplomados previstos no "caput" do presente artigo, os cargos de direção
-
-poderao ser preenchidos por professores que preencham os seguintes requisitos:
+parágrafo Único - Na falta dos diplomados previstos no "caput" do presente artigo, os cargos de direção poderao ser preenchidos por professores que preencham os seguintes requisitos:
 
 a) sejam licenciados por Faculdades de Filosofia ou de educaçãoo;
 
