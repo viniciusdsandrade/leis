@@ -381,9 +381,7 @@ II - poderá ser delegada, por convênio, a realização de vistoria e lavratura
 
 III - o órgão ambiental licenciador não poderá delegar o julgamentoadministrativo dos autos de infração.
 
-**§2º** São autoridades competentes para lavrar auto de infração ambiental, praticar os atos inerentes à fiscalização, bem como instaurar processo administrativo, os servidores efetivos lotados nos órgãos ambientais, com designação e treinamento específico, conforme previsto no
-
-**§1º** do art. 70 da Lei Federal 9.605, de 12 de fevereiro de 1998.
+**§2º** São autoridades competentes para lavrar auto de infração ambiental, praticar os atos inerentes à fiscalização, bem como instaurar processo administrativo, os servidores efetivos lotados nos órgãos ambientais, com designação e treinamento específico, conforme previsto no §1º do art. 70 da Lei Federal 9.605, de 12 de fevereiro de 1998.
 
 **Art. 67.** No exercício do controle corretivo ou preventivo das situações que alterem ou possam alterar as condições ambientais e recursos naturais de qualquer espécie, compete à fiscalização ambiental:
 

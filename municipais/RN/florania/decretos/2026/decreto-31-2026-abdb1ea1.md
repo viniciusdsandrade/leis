@@ -23,9 +23,7 @@ DECRETO MUNICIPAL Nº 31/2026, DE 14 DE OUTUBRO DE 2026.
 
 “Estabelece Ponto Facultativo nas Repartições Públicas Municipais, e dá outras providências.”
 
-O PREFEITO MUNICIPAL DE FLORÂNIA, Estado do Rio Grande do Norte, no uso de suas atribuições legais que lhe confere o
-
-Art. 65º, inciso VI, da lei Orgânica do Município, e
+O PREFEITO MUNICIPAL DE FLORÂNIA, Estado do Rio Grande do Norte, no uso de suas atribuições legais que lhe confere o Art. 65º, inciso VI, da lei Orgânica do Município, e
 
 CONSIDERANDO que o dia 20 de outubro é feriado municipal em comemoração à Emancipação Política do Município de Florânia/RN;
 

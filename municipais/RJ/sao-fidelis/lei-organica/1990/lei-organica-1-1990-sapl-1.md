@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saofidelis.rj.leg.br/norma/1"
 fonte_texto: "https://sapl.saofidelis.rj.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_do_municipio_de_sao_fidelis.pdf"
 sha256_fonte: "80de05cc4990d34ac85bf8251d4c21f1ab958c336c389c85575b881bb9318d2b"
-sha256_texto: "d4f4ca525e452612498dcc2f7e300b38c7a9cca568976423c631886c91b71b23"
+sha256_texto: "e45aea80d41338a02de3cda8948866ac47adff4274543a372dc4e73768fbbf9c"
 baixado_em: "2026-10-15"
 ---
 
@@ -3419,9 +3419,7 @@ E M E N D A CONSTITUCIONAL MUNICIPAL 025/2010
 
 “Dá nova redação ao artigo 44, “caput”, da Lei Orgânica do Município de São Fidélis.
 
-A Câmara Municipal de São Fidélis aprovou para a Mesa Executiva nos termos do
-
-**§ 2º** do art, 63 da LOM, promulgar a seguinte Emenda ao texto da Lei Orgânica do Município de São Fidélis.
+A Câmara Municipal de São Fidélis aprovou para a Mesa Executiva nos termos do § 2º do art, 63 da LOM, promulgar a seguinte Emenda ao texto da Lei Orgânica do Município de São Fidélis.
 
 **Art. 1º** - O artigo 44 da Lei Orgânica do Município de São Fidélis, passa a vigorar com a seguinte redação:
 

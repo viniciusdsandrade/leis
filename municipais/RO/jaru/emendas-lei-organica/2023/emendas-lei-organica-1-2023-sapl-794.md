@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jaru.ro.leg.br/norma/794"
 fonte_texto: "https://sapl.jaru.ro.leg.br/media/sapl/public/normajuridica/2023/794/emenda_a_lei_organica.pdf"
 sha256_fonte: "3ce7d6c6443d6fa6bda915fb039bf4f53dcba265e4c450aec1943bffa2006d07"
-sha256_texto: "743ba1974f769864e3951b3809396aaf57067571164235dfefc41c04e111e284"
+sha256_texto: "5401c76cd532ffe5860f2d4c4503993622a08311ddf40acc98a26a5e0e8d024b"
 baixado_em: "2026-10-15"
 ---
 
@@ -21,9 +21,7 @@ ESTADO DE RONDÔNIA CÂMARA MUNICIPAL DE JARU
 
 EMENDA À LEI ORGÂNICA Nº 25, DE 20 DE MARÇO 2023
 
-A MESA DIRETORA DA CÂMARA MUNICIPAL DE JARU, Estado de Rondônia, nos termos do
-
-**§ 3º** do art. 59 da Lei Orgânica Municipal, promulga a seguinte emenda à Lei Orgânica:
+A MESA DIRETORA DA CÂMARA MUNICIPAL DE JARU, Estado de Rondônia, nos termos do § 3º do art. 59 da Lei Orgânica Municipal, promulga a seguinte emenda à Lei Orgânica:
 
 Altera a Lei Orgânica do Município para dispor sobre competência priva va do Prefeito.
 

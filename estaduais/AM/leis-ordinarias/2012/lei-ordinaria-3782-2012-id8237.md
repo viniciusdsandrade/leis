@@ -73,9 +73,7 @@ VI - Instituições de Ensino e Pesquisa.
 
 **Art. 7º** O Conselho Estadual de Energia terá sua estrutura interna e forma de funcionamento disciplinadas em ato específico, a ser aprovado pelo Chefe do Poder Executivo Estadual.
 
-**Art. 8º** Em virtude da criação do Conselho Estadual de Energia, a Lei Delegada n. 66, de 09 de maio de 2007, republicada em 18 de maio de 2007, passa a vigorar com inclusão da alínea e no inciso I do artigo 3º, e alteração do
-
-**§1º** do mesmo artigo, que passam a vigorar com as seguintes redações: "Art. 3º .................................................................
+**Art. 8º** Em virtude da criação do Conselho Estadual de Energia, a Lei Delegada n. 66, de 09 de maio de 2007, republicada em 18 de maio de 2007, passa a vigorar com inclusão da alínea e no inciso I do artigo 3º, e alteração do §1º do mesmo artigo, que passam a vigorar com as seguintes redações: "Art. 3º .................................................................
 
 I - ...........................................................................
 

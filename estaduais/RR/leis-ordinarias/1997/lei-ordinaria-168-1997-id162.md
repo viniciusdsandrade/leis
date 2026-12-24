@@ -19,9 +19,7 @@ LEI N° 168/97
 
 "Dispõe sobre a regulamentação da política pesqueira no Estado de Roraima e dá outras providências".
 
-0 PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e eu, nos termos do
-
-§ 4o do Art. 43 da Constituição Estadual promulgo a seguinte Lei:
+0 PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e eu, nos termos do § 4o do Art. 43 da Constituição Estadual promulgo a seguinte Lei:
 
 Art Io. A política pesqueira do Estado de Roraima terá suas diretrizes fixadas em Lei, objetivando pleno desenvolvimento no setor.
 

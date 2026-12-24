@@ -33,9 +33,7 @@ II – expedir normas e instruções complementares disciplinadoras da aplicaç�
 
 **§5º** Os produtos mencionados no caput deste artigo, sujeitos ao recolhimento ao FET, serão elencados em ato expedido pelo Secretário de Estado da Fazenda.
 
-**Art. 8º** Em relação à apuração e ao recolhimento do percentual de que trata o caput do
-
-**Art. 7º** desta Lei ao FET, compete à Secretaria da Fazenda a administração, fiscalização, arrecadação e eventual aplicação de penalidade.
+**Art. 8º** Em relação à apuração e ao recolhimento do percentual de que trata o caput do Art. 7º desta Lei ao FET, compete à Secretaria da Fazenda a administração, fiscalização, arrecadação e eventual aplicação de penalidade.
 
 **§1º** A omissão de recolhimento do percentual de que trata o caput do Art. 7º desta Lei ao FET constitui infração e sujeita o contribuinte ou responsável ao pagamento de multa de 10% e juros de mora, calculados na conformidade da legislação tributária.
 

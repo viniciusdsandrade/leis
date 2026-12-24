@@ -24,9 +24,7 @@ O GOVERNADOR DO ESTADO DO TOCANTINS, Faço saber que a ASSEMBLEIA LEGISLATIVA DO
 
 **Parágrafo único.** Os recursos provenientes da operação de crédito autorizada serão obrigatoriamente aplicados na execução das ações previstas no caput deste artigo, sendo vedada a aplicação de tais recursos em despesas correntes, em consonância com o §1º do art. 35 da Lei Complementar Federal nº 101/2000.
 
-**Art. 2º** Fica o Poder Executivo autorizado a vincular, como contragarantia à garantia da União, à operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo pro solvendo, as receitas a que se referem os arts. 157 e 159, inciso I, alínea “a”, e inciso II, complementadas pelas receitas tributárias estabelecidas no art. 155, nos termos do
-
-**§4º** do art. 167, todos da Constituição Federal, bem como outras garantias admitidas em direito.
+**Art. 2º** Fica o Poder Executivo autorizado a vincular, como contragarantia à garantia da União, à operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo pro solvendo, as receitas a que se referem os arts. 157 e 159, inciso I, alínea “a”, e inciso II, complementadas pelas receitas tributárias estabelecidas no art. 155, nos termos do §4º do art. 167, todos da Constituição Federal, bem como outras garantias admitidas em direito.
 
 **Art. 3º** Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no Orçamento ou em créditos adicionais, nos termos do inciso II do §1º do art. 32 da Lei Complementar no 101/2000.
 

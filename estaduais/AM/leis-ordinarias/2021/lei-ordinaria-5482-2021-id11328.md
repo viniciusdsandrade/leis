@@ -21,9 +21,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1.º** Fica acrescido ao artigo 26 da Lei Ordinária n. 3.226, de 4 de março de 2008, o
-
-§ 4.º, com a seguinte redação:: “Art. 26. .................................................................................................................. .................................................................................................................................
+**Art. 1.º** Fica acrescido ao artigo 26 da Lei Ordinária n. 3.226, de 4 de março de 2008, o § 4.º, com a seguinte redação:: “Art. 26. .................................................................................................................. .................................................................................................................................
 
 **§ 4.º** Ficam transformados 1 (um) cargo PJ-DAS e 6 (seis) unidades da Função Gratificada FG-1, das previstas no inciso II deste artigo e atualmente vagas em: 01 (uma) Função Gratificada FG-SIS, correspondente a 60% (sessenta por cento) do valor do vencimento base do cargo de provimento em comissão PJ-DAI; 02 (dois) Cargos de Provimento em Comissão PJ-DAI, destinando-os à Divisão de Serviços Integrados de Saúde do TJAM.”
 

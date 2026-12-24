@@ -77,9 +77,7 @@ Art. 3º - A Política Municipal de Alfabetização de Itapiúna fundamenta-se e
 
 Parágrafo único. Constituem princípios da Política Municipal de Alfabetização:
 
-I – A promoção do regime de colaboração entre a União, o Estado do Ceará e o Município de Itapiúna, em conformidade com o disposto no
-
-§ 1º do art. 211 da Constituição Federal, fortalecendo a cooperação técnica, pedagógica e financeira entre os entes federativos;
+I – A promoção do regime de colaboração entre a União, o Estado do Ceará e o Município de Itapiúna, em conformidade com o disposto no § 1º do art. 211 da Constituição Federal, fortalecendo a cooperação técnica, pedagógica e financeira entre os entes federativos;
 
 II – A adesão, de forma autônoma e estratégica, aos programas, projetos e ações desenvolvidos pelo Ministério da Educação e por outras instituições públicas voltados ao fortalecimento da alfabetização e da aprendizagem;
 

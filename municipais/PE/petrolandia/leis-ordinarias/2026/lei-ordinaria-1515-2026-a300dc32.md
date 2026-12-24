@@ -255,9 +255,7 @@ II - Projeto de Lei;
 
 III - Anexos.
 
-§1º O texto da lei orçamentária conterá as disposições permitidas pelo
-
-§8º, do art. 165 da Constituição Federal e disposições estabelecidas pela Lei Federal nº 4.320/64.
+§1º O texto da lei orçamentária conterá as disposições permitidas pelo §8º, do art. 165 da Constituição Federal e disposições estabelecidas pela Lei Federal nº 4.320/64.
 
 § 2º A composição dos anexos de que trata o inciso III do caput deste artigo será por meio de quadros orçamentários consolidados, incluindo os anexos definidos pela Lei 4.320/64 e outros estabelecidos para atender disposições legais, conforme discriminação abaixo:I - Quadro de discriminação da legislação da receita;
 
@@ -595,9 +593,7 @@ Art. 73. As alterações na lei orçamentária poderão ser realizadas de acordo
 
 I- as alterações que visem a inclusão de dotações inicialmente não computadas na lei orçamentária, em conformidade com os artigos 41 a 43 da Lei Federal nº 4.320, de 17 de março de 1964, serão autorizadas pelo Poder Legislativo por intermédio de crédito adicional especial aprovado por Lei, que será aberto por decreto;
 
-II- as alterações que visem reforço de dotações para despesas inicialmente computadas de forma insuficiente na lei orçamentária, gerando acréscimo no valor da ação orçamentária, serão realizadas mediante autorização do Poder Legislativo, através de Lei, para abertura de crédito adicional suplementar, em conformidade com os
-
-artigos 7º, inciso I e de 41 a 43 da Lei nº 4.320, de 17 de março de 1964, que será aberto por decreto;
+II- as alterações que visem reforço de dotações para despesas inicialmente computadas de forma insuficiente na lei orçamentária, gerando acréscimo no valor da ação orçamentária, serão realizadas mediante autorização do Poder Legislativo, através de Lei, para abertura de crédito adicional suplementar, em conformidade com os artigos 7º, inciso I e de 41 a 43 da Lei nº 4.320, de 17 de março de 1964, que será aberto por decreto;
 
 III- as alterações e/ou inclusões de fontes de recursos, modalidades de aplicação, categoria econômica e grupo de natureza que não gerem acréscimo no valor das ações orçamentárias, inicialmente contempladas na lei orçamentária ou em créditos adicionais, serão feitas mediante decreto, por não constituir categoria de programação nos termos do inciso VI, do art. 167 da Constituição Federal.
 
@@ -657,9 +653,7 @@ Seção IX
 
 Da Geração e do Contingenciamento de Despesa
 
-Art. 85. O Demonstrativo da Estimativa do Impacto Orçamentário e Financeiro relativo à geração de despesa nova, para atendimento dos
-
-artigos 15 e 16 da Lei Complementar nº 101/2000, deverá ser elaborado e publicado da forma definida na alínea “b” do inciso “I” do
+Art. 85. O Demonstrativo da Estimativa do Impacto Orçamentário e Financeiro relativo à geração de despesa nova, para atendimento dos artigos 15 e 16 da Lei Complementar nº 101/2000, deverá ser elaborado e publicado da forma definida na alínea “b” do inciso “I” do
 
 art. 97 da Constituição do Estado de Pernambuco.
 

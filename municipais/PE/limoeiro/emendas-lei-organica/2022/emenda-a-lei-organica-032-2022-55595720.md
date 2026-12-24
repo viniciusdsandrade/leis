@@ -54,9 +54,7 @@ IV - no caso de o Legislativo Municipal não deliberar sobre oprojeto,o remaneja
 
 §8° Os restos a pagar poderão ser considerados para fins de cumprimento da execução financeira prevista no § 1 deste artigo, até o limite de0,300% (zero virgula trezentos por cento) da receita corrente líquida realizada no exercício anterior.
 
-§9° Caso seja verificado que areestimativada receita e da despesa poderá resultar no não cumprimento da meta de resultado fiscal estabelecida na lei de diretrizes orçamentárias, o montante previsto no
-
-§ 1o deste artigo poderá ser reduzido em até a mesma proporção da limitação incidente sobre o conjunto das despesas discricionárias.
+§9° Caso seja verificado que areestimativada receita e da despesa poderá resultar no não cumprimento da meta de resultado fiscal estabelecida na lei de diretrizes orçamentárias, o montante previsto no § 1o deste artigo poderá ser reduzido em até a mesma proporção da limitação incidente sobre o conjunto das despesas discricionárias.
 
 Art. 2° Esta Emenda entrará em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139273
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139273/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139273"
-sha256_texto: "82dc58851b44ed6108c5f697ab94b443c9008261cde48f90c654934575930b5b"
+sha256_texto: "b7e49ac864daedb992ffc5e7554ba59fbb73e9e30fe21a009e84920553f52d5c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 203, de 5 de julho de 2024
@@ -73,9 +73,7 @@ FUNDAMENTOS
 
 8. Preliminarmente à análise da matéria, cabe informar que o objetivo do processo de consulta de que tratam os arts. 48 e 49 da Lei nº 9.430, de 27 de dezembro de 1996, os arts. 46 a 53 do Decreto nº 70.235, de 6 de março de 1972, e a Instrução Normativa RFB nº 2.058, de 9 de dezembro de 2021, presta-se unicamente a fornecer à consulente a interpretação adotada pela RFB para determinada norma tributária que disciplina situações por ela enfrentadas e cujo sentido não lhe seja claro, tendo como premissa que há conformidade entre os fatos narrados e a realidade. 9. Nesse sentido, a solução não convalida nem invalida quaisquer informações, interpretações, ações ou situações jurídico-tributária informadas pela consulente e não gera qualquer efeito caso se constate, a qualquer tempo, que não foram descritos adequadamente os fatos aos quais, em tese, aplica-se a Solução de Consulta.
 
-10. Ademais, o instituto da consulta não se situa no campo da aplicação do direito, mas da interpretação, o que implica dizer que compete à consulente analisar os elementos fáticos e corretamente enquadrá-los à luz da legislação. 11. Desse modo, a presente Solução de Consulta se limitará a analisar a interpretação do
-
-**§ 4º** do art. 10 do Decreto-lei nº 1.598, de 1977, do § 2º do art. 717 da Instrução Normativa RFB nº 1.911, de 2019, e dos arts. 35 e 36 da Lei nº 12.973, de 2014, citados pela consulente, em confronto com os fatos narrados. 12. Inicialmente, cabe mencionar que a Instrução Normativa RFB nº 1.911, de 2019, encontra-se revogada pela Instrução Normativa RFB nº 2.121, de 15 de dezembro de 2022, que a substituiu na regulamentação da apuração, fiscalização, arrecadação e administração da Contribuição para o PIS/Pasep e da Cofins. No entanto, a redação do dispositivo questionado, art. 717, § 2º, da Instrução Normativa RFB nº 1.911, de 2019, cuja base legal é o art. 7º da Lei nº 9.718, de 1998, foi mantida na forma do § 2º do art. 768 da Instrução Normativa RFB nº 2.121, de 2022. Instrução Normativa RFB nº 2.121, de 2022
+10. Ademais, o instituto da consulta não se situa no campo da aplicação do direito, mas da interpretação, o que implica dizer que compete à consulente analisar os elementos fáticos e corretamente enquadrá-los à luz da legislação. 11. Desse modo, a presente Solução de Consulta se limitará a analisar a interpretação do § 4º do art. 10 do Decreto-lei nº 1.598, de 1977, do § 2º do art. 717 da Instrução Normativa RFB nº 1.911, de 2019, e dos arts. 35 e 36 da Lei nº 12.973, de 2014, citados pela consulente, em confronto com os fatos narrados. 12. Inicialmente, cabe mencionar que a Instrução Normativa RFB nº 1.911, de 2019, encontra-se revogada pela Instrução Normativa RFB nº 2.121, de 15 de dezembro de 2022, que a substituiu na regulamentação da apuração, fiscalização, arrecadação e administração da Contribuição para o PIS/Pasep e da Cofins. No entanto, a redação do dispositivo questionado, art. 717, § 2º, da Instrução Normativa RFB nº 1.911, de 2019, cuja base legal é o art. 7º da Lei nº 9.718, de 1998, foi mantida na forma do § 2º do art. 768 da Instrução Normativa RFB nº 2.121, de 2022. Instrução Normativa RFB nº 2.121, de 2022
 
 **Art. 768.** Na hipótese de construção por empreitada ou de fornecimento a preço
 

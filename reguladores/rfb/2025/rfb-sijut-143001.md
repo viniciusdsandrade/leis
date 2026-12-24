@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143001
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143001/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143001"
-sha256_texto: "dd890d6305e25c347510cf38dd61e25071e1781295ad2a90f6d3965099fe061d"
+sha256_texto: "9303bbf8686f073fd8712e03a05df9b7c5b47159d5b9c3da117783526a80dcba"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 4, de 10 de fevereiro de 2025
@@ -134,9 +134,7 @@ b) de árvores recebidas dos parceiros-outorgantes em fase de formação e, a pa
 
 9. Além disso, é importante que no instrumento de alienação da propriedade rural estejam discriminadas a parcela relativa à terra nua e a parcela destinada às benfeitorias e outros
 
-agregados ao imóvel rural. 10. Isso ocorre, pois o alienante, sendo também produtor rural, quando o valor de aquisição de investimentos por ele realizados houver sido deduzido como custo ou despesa da atividade rural, deve considerar a parcela da venda do imóvel rural que não seja relativa à terra nua, referente a esses investimentos, como sendo receita da atividade rural, conforme se depreende do
-
-**§ 2º** do art. 5º da Instrução Normativa SRF nº 83, de 2001, e do § 2º do art. 19 da Instrução Normativa SRF nº 84, de 11 de outubro de 2001 (destacou-se): Instrução Normativa SRF nº 83, de 11 de outubro de 2001
+agregados ao imóvel rural. 10. Isso ocorre, pois o alienante, sendo também produtor rural, quando o valor de aquisição de investimentos por ele realizados houver sido deduzido como custo ou despesa da atividade rural, deve considerar a parcela da venda do imóvel rural que não seja relativa à terra nua, referente a esses investimentos, como sendo receita da atividade rural, conforme se depreende do § 2º do art. 5º da Instrução Normativa SRF nº 83, de 2001, e do § 2º do art. 19 da Instrução Normativa SRF nº 84, de 11 de outubro de 2001 (destacou-se): Instrução Normativa SRF nº 83, de 11 de outubro de 2001
 
 **Art. 5º** A receita bruta da atividade rural é constituída pelo montante das vendas dos produtos oriundos das atividades definidas no art. 2º exploradas pelo próprio vendedor.
 

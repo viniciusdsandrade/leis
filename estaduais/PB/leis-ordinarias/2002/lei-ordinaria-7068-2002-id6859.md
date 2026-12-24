@@ -17,9 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N.º 7. 068 I DE 02 DE ABRIL DE 2002
 
-Cria o Sistema Unificado de Defesa Agropecuária e dá outras providências, em conformidade com o
-
-Art. 7°, §3º, Inciso VIII da Constituição Estadual.
+Cria o Sistema Unificado de Defesa Agropecuária e dá outras providências, em conformidade com o Art. 7°, §3º, Inciso VIII da Constituição Estadual.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 

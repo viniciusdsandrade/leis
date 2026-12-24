@@ -27,9 +27,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do E
 
 **Art. 2°** Fica a alíquota de 90.25% prevista no caput do art. 31-A da Lei Complementar n° 071/03 alterada pelo correspondente valor nominal, passando o citado artigo a vigorar com a seguinte redação:
 
-**Art. 31-A.** O subsídio dos Integrantes da Categoria Especial da Carreira de Procurador do Estado será de R$ 35.462,22 (trinta e cinco mil quatrocentos e sessenta e dois reaisie vinte e dois centavos), aplicando-se para as demais Categorias a diferença no percentual previsto no
-
-**§1°** deste artigo. (NR)
+**Art. 31-A.** O subsídio dos Integrantes da Categoria Especial da Carreira de Procurador do Estado será de R$ 35.462,22 (trinta e cinco mil quatrocentos e sessenta e dois reaisie vinte e dois centavos), aplicando-se para as demais Categorias a diferença no percentual previsto no §1° deste artigo. (NR)
 
 **Art. 3º** As despesas resultantes da execução desta Lei Complementar correrão à conta das dotações orçamentárias consignadas ao Poder Executivo Estadual.
 

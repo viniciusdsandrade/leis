@@ -21,9 +21,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1º** Observadas as normas do inciso XI do artigo 37, do § 4º do artigo 39, do caput e dos §§ 3º e 4º do artigo 73 e do inciso V do artigo 93 da Constituição Federal, além do caput e do
-
-**§ 3º** do artigo 43, do parágrafo único do artigo 44, do inciso V do artigo 64, do inciso III do artigo 65, da alínea b do inciso IX do artigo 71, do inciso X do artigo 109 e do § 8º do artigo 110, todos da Constituição Estadual, são fixados os subsídios mensais da seguinte forma:
+**Art. 1º** Observadas as normas do inciso XI do artigo 37, do § 4º do artigo 39, do caput e dos §§ 3º e 4º do artigo 73 e do inciso V do artigo 93 da Constituição Federal, além do caput e do § 3º do artigo 43, do parágrafo único do artigo 44, do inciso V do artigo 64, do inciso III do artigo 65, da alínea b do inciso IX do artigo 71, do inciso X do artigo 109 e do § 8º do artigo 110, todos da Constituição Estadual, são fixados os subsídios mensais da seguinte forma:
 
 I – a contar de 1º de abril 2023:
 

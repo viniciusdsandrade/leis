@@ -33,9 +33,7 @@ Art. 4º O valor do Auxílio-alimentação será de R$ 260,65 (duzentos e sessen
 
 ...”
 
-Art. 2º - O caput do Art. 4º, combinado com o disposto no § 3º do
-
-Art. 4º, da Lei Municipal nº 2796/2025, de 29 de agosto de 2025, passa a vigorar com a seguinte redação:
+Art. 2º - O caput do Art. 4º, combinado com o disposto no § 3º do Art. 4º, da Lei Municipal nº 2796/2025, de 29 de agosto de 2025, passa a vigorar com a seguinte redação:
 
 “...
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1017553075/200
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/36373"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2009/36373/lei_complementar_no_631.docx"
 sha256_fonte: "1b37cb638cf6f2fa93716e4d2c995322a1d399a8ed01edc0b69605f9a9c62bb9"
-sha256_texto: "b08322595ae9e4f1abd684242ef2380abaa1721df1b7958f7369d834e1d5b400"
+sha256_texto: "03378ea9e16334ec083fdffa78c4dedd171dcbb250a1d48dd900e45fb34d0176"
 baixado_em: "2026-12-07"
 ---
 
@@ -193,9 +193,7 @@ mínima de 90 (noventa) dias da data fixada para o pleito.
 
 dadas com a participação de, no mínimo, 30% (trinta por cento) dos segurados.
 
-*§ 2º* Em não sendo atingido o percentual de participação de que trata o
-
-**§ 1º** deste artigo, será repetido o processo eleitoral em, no máximo, 30 (trinta)
+*§ 2º* Em não sendo atingido o percentual de participação de que trata o § 1º deste artigo, será repetido o processo eleitoral em, no máximo, 30 (trinta)
 
 dias, contados da data da divulgação dos resultados, onde será observado um
 
@@ -651,9 +649,7 @@ cargo de provimento efetivo em que não haja percepção da remuneração do res
 
 alterações posteriores, conforme segue:
 
-“Art. 116-A. Observadas as condições constitucionalmente estabelecidas, fica facultada ao servidor a opção pela aposentadoria de que tratam os
-
-arts. 2º e 6º da Emenda Constitucional nº 41, de 19 de dezembro de 2003, este
+“Art. 116-A. Observadas as condições constitucionalmente estabelecidas, fica facultada ao servidor a opção pela aposentadoria de que tratam os arts. 2º e 6º da Emenda Constitucional nº 41, de 19 de dezembro de 2003, este
 
 último combinado com os arts. 2º e 5º da Emenda Constitucional nº 47, de 5 de
 

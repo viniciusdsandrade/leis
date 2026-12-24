@@ -23,9 +23,7 @@ LEI N° 922, DE 08 DE AGOSTO DE 2013.
 
 Autoriza o Poder Executivo a criar uma Biblioteca da Assembleia Legislativa de Roraima.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Francisco de Sales Guerra Neto, nos termos do
-
-**§ 4°** do art. 43 da Constituição Estadual, promulga a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Francisco de Sales Guerra Neto, nos termos do § 4° do art. 43 da Constituição Estadual, promulga a seguinte Lei:
 
 **Art. 1°** Fica o Poder Legislativo autorizado a criar a Biblioteca Publica da Assembleia Legislativa de Roraima;
 

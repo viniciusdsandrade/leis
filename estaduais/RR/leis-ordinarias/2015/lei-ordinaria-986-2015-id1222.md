@@ -21,9 +21,7 @@ LEI N° 986, DE 22 DE JANEIRO DE 2015.
 
 Dispõe sobre procedimentos técnicos para elaboração, apresentação, execução e avaliação técnica de Plano de Manejo Florestal Sustentável - PMFS nas florestas nativas e formações sucessoras no Estado de Roraima, e dá outras providências.
 
-OPRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que oPlenário aprovou eele, Deputado Jaiser Renier Padilha, nos termos do
-
-**§8°** do art. 43 da Constituição Estadual, promulga aseguinte Lei:
+OPRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que oPlenário aprovou eele, Deputado Jaiser Renier Padilha, nos termos do §8° do art. 43 da Constituição Estadual, promulga aseguinte Lei:
 
 #### CAPÍTULO I DISPOSIÇÕES PRELIMINARES
 

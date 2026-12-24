@@ -137,15 +137,11 @@ Governo do Estado de Roraima • Palácio Senador Hélio Campos Praçado Centro 
 
 **Art. 17** - Para fins de implantação do Plano de Atendimento integral 'a Saúde, compete ao Secretário Estadual de Saúde:
 
-I- implantar, gerir e executar o PAI/SAÚDE, nos limites do previsto no
-
-**Art. 3** da presente Lei;
+I- implantar, gerir e executar o PAI/SAÚDE, nos limites do previsto no Art. 3 da presente Lei;
 
 II - assinar, representando o Governo do Estado de Roraima, convênios, regulamentos de serviços, acordos, contratos, ajustese demais instrumentos necessários;
 
-III- determinar, quando verificadas as circunstâncias estabelecidas no
-
-**Art. 11** desta Lei, a intervenção no Módulo de Atendimento, com a suspensão do convênio, designando o interventor e seus auxiliares, o prazo da intervenção e os objetivos e limites da medida;
+III- determinar, quando verificadas as circunstâncias estabelecidas no Art. 11 desta Lei, a intervenção no Módulo de Atendimento, com a suspensão do convênio, designando o interventor e seus auxiliares, o prazo da intervenção e os objetivos e limites da medida;
 
 IV - designar os membros do Conselho de Gestão, atendidos os critérios de indicação definidos no Convênio; V - expedir as normas complementares necessárias à plena operacionalização do PAI/SAÚDE.
 

@@ -59,9 +59,7 @@ II - possuir certificação vigente junto à entidade autônoma reconhecida no M
 
 III - possuir reputação ilibada. (AC)
 
-**§2°** Os membros do COINVEST que não tenham o certificação de que trata o inciso II, do
-
-§ 1º, deste artigo, terão 6 (seis) meses, após suas respectivas designações, para adquirirem a referida certificação, sob pena de serem afastados da função. (AC)
+**§2°** Os membros do COINVEST que não tenham o certificação de que trata o inciso II, do § 1º, deste artigo, terão 6 (seis) meses, após suas respectivas designações, para adquirirem a referida certificação, sob pena de serem afastados da função. (AC)
 
 **§3º** Os membros do COINVEST serão designados por ato do Presidente do IPER."
 

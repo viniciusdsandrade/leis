@@ -31,9 +31,7 @@ IV - Atender à convocação do Governo Federal em caso de guerra externa ou par
 
 V - Realizar serviços de prevenção e de extinção de incêndios, simultaneamente com o de proteção e salvamento de vi das e materiais no local do sinistro, bem como o de busca e salvamento, prestando socorros em casos de afogamentos, inundações, desabamentos, acidentes em geral, catástrofes e calamidades públicas.
 
-**Art. 39** - A Polícia Militar subordina-se, direta - mente, ao Governador do Estado, nos termos do parágrafo único do
-
-**Art. 65** da Constituição Estadual e, operacionalmente, ao Secretario da Segurança Pública, nos termos do Art. 49 do Decreto-Lei n° 667, de 02 de julho de 1969 e do n° 8 do Art. 28 do R-200, aprovado pelo Decreto 66.862, de 08 de julho de 1970.
+**Art. 39** - A Polícia Militar subordina-se, direta - mente, ao Governador do Estado, nos termos do parágrafo único do Art. 65 da Constituição Estadual e, operacionalmente, ao Secretario da Segurança Pública, nos termos do Art. 49 do Decreto-Lei n° 667, de 02 de julho de 1969 e do n° 8 do Art. 28 do R-200, aprovado pelo Decreto 66.862, de 08 de julho de 1970.
 
 **Art. 49** - A administração, o comando e o emprego da Corporação são da competência e responsabilidade do Comando-Geral, assessorado e auxiliado pelos órgãos de direção.
 

@@ -38,9 +38,7 @@ art. 3º, da Lei Municipal nº 2.849/2026.
 
 § 1º – Após o término do prazo de que trata o caput deste artigo, a escolha dos novos representantes deverá observar o processo público, transparente e democrático, previsto no § 5º, do art. 3º, da Lei Municipal nº 2.849/2026, conforme critérios definidos no Regimento Interno do COMDEMA.
 
-§ 2º – A eleição da Presidência do COMDEMA dar-se-á na forma do
-
-§ 3º, do art. 3º, da Lei Municipal nº 2.849/2026, mediante eleição entre seus membros ou conforme dispuser o Regimento Interno.
+§ 2º – A eleição da Presidência do COMDEMA dar-se-á na forma do § 3º, do art. 3º, da Lei Municipal nº 2.849/2026, mediante eleição entre seus membros ou conforme dispuser o Regimento Interno.
 
 Art. 4º – Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário, em especial, as Leis Municipais nºs 2.099/2009 e 2.388/2019.
 

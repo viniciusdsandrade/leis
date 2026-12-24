@@ -101,9 +101,7 @@ Paraíba, vinculado à Procuradoria-Geral de Justiça, é presidida pelo 2° Sub
 
 Parágrafo UDlCO. O Centro de Est.udos e Aperfeiçoamento Funcional manterá um cadastro de mediadores e de professores de métodos autocompositivos de resolução de conflitos do Ministério Público, o qual poderá servir de suporte para a designação da composição da Câmara de Mediação e Negociação de Conflitos Coletivos e para a realização de cursos e capacitações."
 
-**Art. 30** O inciso IV do § 4° do art. 14; o capuf do art. 75; o § 1° e o inciso 11 do § 2° do art. 77; o capuf do art. 89; a alínea "c" do inciso II do art. 90; o capul do art. 92; os §§ 10 , 2°, 3 ° e 4° do art. 96; o
-
-**§ 2°** do art. 98; e o parágrafo único do art. 195, todos da Lei Complementar n° 97, de 22 de dezembro de 201 O, passam a vigorar com a seguinte redação:
+**Art. 30** O inciso IV do § 4° do art. 14; o capuf do art. 75; o § 1° e o inciso 11 do § 2° do art. 77; o capuf do art. 89; a alínea "c" do inciso II do art. 90; o capul do art. 92; os §§ 10 , 2°, 3 ° e 4° do art. 96; o § 2° do art. 98; e o parágrafo único do art. 195, todos da Lei Complementar n° 97, de 22 de dezembro de 201 O, passam a vigorar com a seguinte redação:
 
 "Art. 14. omlSSlS
 

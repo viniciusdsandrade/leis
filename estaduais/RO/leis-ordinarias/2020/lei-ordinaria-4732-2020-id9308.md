@@ -25,9 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 ..........................................................................................................................................................
 
-**§ 8°.** O superavit financeiro proveniente de reprogramação do saldo financeiro aberto por Crédito Suplementar e incorporado na execução orçamentária consoante os mandamentos legais dispostos no
-
-§ 1º, inciso I, do artigo 43, da Lei Federal nº 4.320, de 17 de março de 1964, será devidamente identificado pelo seu Grupo de Destinação de Recursos que antecederá o código da Especificação das Destinações de Recursos conforme as normas estabelecidas pelo STN, especificados pelo código 3 - Recursos do Tesouro de Exercícios Anteriores, e pelo código 6 - Recursos de outras Fontes de Exercícios Anteriores.”
+**§ 8°.** O superavit financeiro proveniente de reprogramação do saldo financeiro aberto por Crédito Suplementar e incorporado na execução orçamentária consoante os mandamentos legais dispostos no § 1º, inciso I, do artigo 43, da Lei Federal nº 4.320, de 17 de março de 1964, será devidamente identificado pelo seu Grupo de Destinação de Recursos que antecederá o código da Especificação das Destinações de Recursos conforme as normas estabelecidas pelo STN, especificados pelo código 3 - Recursos do Tesouro de Exercícios Anteriores, e pelo código 6 - Recursos de outras Fontes de Exercícios Anteriores.”
 
 **Art. 2°** Fica acrescentado o artigo 84-A à Lei n° 4.535, de 17 de julho de 2019, com a seguinte redação:
 

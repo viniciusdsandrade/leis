@@ -21,9 +21,7 @@ Reajusta os vencimentos dos membros do Ministério PÚbl^L co do Estado.
 
 O Presidente da Assembléia Legislativa do Es tado de Rondônia
 
-Faço saber que a Assembléia Legislativa do Es; tado de Rondônia decretou, o Governador do Estado sancionou, e eu, Oswaldo Piana, Presidente da Assembléia, nos termos do
-
-**§ 70** do Art. 42 da Constituição Estadual, promulgo a seguin te Lei:
+Faço saber que a Assembléia Legislativa do Es; tado de Rondônia decretou, o Governador do Estado sancionou, e eu, Oswaldo Piana, Presidente da Assembléia, nos termos do § 70 do Art. 42 da Constituição Estadual, promulgo a seguin te Lei:
 
 **Art. 19** - Fica reajustado em 35% (trinta e cinco por cento) a partir de lo de março do corrente ano, o atual valor de referência do cargo de Procurador Geral de Jus tiça, previsto na Lei Complementar nQ 24, de 26 de julho de 1989.
 

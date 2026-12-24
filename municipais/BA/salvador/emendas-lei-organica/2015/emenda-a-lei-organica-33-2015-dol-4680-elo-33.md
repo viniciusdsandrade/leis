@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "48c96c1c7093e53126b4df9d7b7f8a5ca5aca5401200827273b59cdb90f04d97"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "b10993ffcf457a3403f6d5d5f64b0d94eee194bf37bb664d0526368bb009c837"
-sha256_texto: "ffb1f622e4ffaba11bbed8011fdd62958a802e5abadd9adbb8605608b6ca273e"
+sha256_texto: "fdba4acf5bd336d2bc5c8c9ebc8a9f4267a139c96d7f1b43be08de2ff299db9a"
 publicacao: "DOL nº 4680 de 28/01/2016"
 data_publicacao: 2016-01-28
 codigo_identificador: "DOL-4680-ELO-33"
@@ -84,9 +84,7 @@ II - no caso de empate na votação para cargos da Mesa, proceder-se-á a novo e
 
 **§ 10.** A execução do montante destinado a ações e serviços públicos de saúde, previsto no § 9º, inclusive custeio, será computada para fins do cumprimento do inciso III do § 2º do art. 198, da Constituição da República Federativa do Brasil, vedada a destinação para pagamento de pessoal ou encargos sociais.
 
-**§ 11.** É obrigatória a execução orçamentária e financeira das programações a que se refere o
-
-**§ 9º** deste artigo, em montante correspondente a 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida realizada no exercício anterior, conforme os critérios para a execução equitativa da programação definidos na Lei Complementar prevista no § 9º do art. 165 da Constituição da República Federativa do Brasil.
+**§ 11.** É obrigatória a execução orçamentária e financeira das programações a que se refere o § 9º deste artigo, em montante correspondente a 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida realizada no exercício anterior, conforme os critérios para a execução equitativa da programação definidos na Lei Complementar prevista no § 9º do art. 165 da Constituição da República Federativa do Brasil.
 
 **§ 12.** As programações orçamentárias previstas no § 9º deste artigo não serão de execução obrigatória nos casos dos impedimentos de ordem técnica.
 

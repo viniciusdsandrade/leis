@@ -17,9 +17,7 @@ baixado_em: 2026-10-15
 
 R E S O L U ç Ã O N° 071/99
 
-Dá nova redação ao Inciso li, do
-
-**Art. 107** do Regimento Interno.
+Dá nova redação ao Inciso li, do Art. 107 do Regimento Interno.
 
 A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguinte Resolução:
 

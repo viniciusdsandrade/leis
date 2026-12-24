@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "e6a5da575cf51ccb95715df14ee80bd3a32f766f54e25f06dce67e298a2008a2"
-sha256_texto: "045e78059c4d1274084b62a7d9c48b5f161f9c08590c51546ce4ca37b534b005"
+sha256_texto: "be53ef74aba0c3b28bc68a5eaf74ce6435f94f42d24332b093e2a3e36bca14bb"
 publicacao: "DOM nº 6672 de 08/09/2016"
 data_publicacao: 2016-09-08
 codigo_identificador: "DOM-6672-LO-9148"
@@ -948,9 +948,7 @@ I - atendidas pelo projeto as disposições legais, o empreendimento poderá, a 
 
 II - qualquer modificação no projeto ou na execução deverá ser submetida à Prefeitura, a pedido do interessado, observadas as disposições desta Lei;
 
-III - em garantia da perfeita execução das obras constantes do projeto, mencionadas no
-
-**§9º** do art. 45 e no inciso VIII do art. 75 desta Lei, o loteador se obriga a, alternativamente:
+III - em garantia da perfeita execução das obras constantes do projeto, mencionadas no §9º do art. 45 e no inciso VIII do art. 75 desta Lei, o loteador se obriga a, alternativamente:
 
 a) caucionar, no mínimo, 40% (quarenta por cento) da área dos lotes, devendo a garantia ser averbada à margem da inscrição do plano de loteamento no Cartório de Registro de Imóveis, bem como ser caracterizada em memorial descritivo e novas vias das plantas respectivas;
 

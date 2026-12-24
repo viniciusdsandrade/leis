@@ -83,9 +83,7 @@ II-Para Delegados das Delegacias Regionais, Assessores, Convidados e todos os Se
 
 **§ 1º** Os atos de concessão deverão ser encaminhados à Tesouraria com a maior antecedência possível e deverão contemplar as seguintes informações:a) Convite ou motivação;b) Número do projeto;c) Diretor solicitante;d) Nome do participante, cargo e/ou função;e) Contato do participante. Exemplo: e-mail ou telefone;f) Descrição do(s) motivo(s) da viagem;g) Indicação dos locais em que o serviço/representação será realizado, bem como o horário;h) Período de afastamento;i) Trecho da viagem;j) Despesas e respectivas quantidades;k) Assinaturas dos ordenadores;l) Quando o passageiro não for conselheiro, membro de comissão ou câmara técnica, delegado regional ou funcionário dos Conselhos de Medicina o Ato de Concessão deverá ser acompanhado de justificativa.
 
-**§ 2º** Sem o Ato de Concessão a Tesouraria não tomará nenhuma providência em relação à viagem e a inobservância de qualquer item do
-
-**§ 1º** deste artigo resultará na devolução do Ato de Concessão ao setor solicitante.
+**§ 2º** Sem o Ato de Concessão a Tesouraria não tomará nenhuma providência em relação à viagem e a inobservância de qualquer item do § 1º deste artigo resultará na devolução do Ato de Concessão ao setor solicitante.
 
 **§ 3º** A emissão das passagens e a contagem de diárias devem ter como marcos iniciais e finais, no máximo, um dia antes e um dia após os correspondentes eventos.
 

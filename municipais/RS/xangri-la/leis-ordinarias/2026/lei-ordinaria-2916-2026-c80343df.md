@@ -39,9 +39,7 @@ Art. 2º O cargo a ser contratado deverá seguir a ordem de classificação por 
 
 Art. 3º Farão jus os servidores contratados por esta Lei, facultativamente, ao vale-alimentação previsto na Lei 1.373/2010.
 
-Art. 4º A contratação é emergencial com respaldo no inciso IX, do
-
-Art. 37 da Constituição Federal.
+Art. 4º A contratação é emergencial com respaldo no inciso IX, do Art. 37 da Constituição Federal.
 
 Art. 5º As despesas com a contratação serão suportadas por dotações orçamentárias da respectiva secretaria contratante.
 

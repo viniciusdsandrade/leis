@@ -21,9 +21,7 @@ LEI COMPLEMENTAR N° 244, DE 15 DE SETEMBRO DE 2016. Dispõe sobre a alteração
 
 parágrafo único da Constituição de Roraima, e da outras providências.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e o deputado Jalser Renier Padilha, nos termos do
-
-**§8°** do art. 43 da Constituição Estadual, promulga o artigo 3° da presente Lei Complementar, mantidos os demais dispositivos normativos vigentes:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e o deputado Jalser Renier Padilha, nos termos do §8° do art. 43 da Constituição Estadual, promulga o artigo 3° da presente Lei Complementar, mantidos os demais dispositivos normativos vigentes:
 
 **Art. 1°.** Os dispositivos a seguir, elencados da Lei Complementar Estadual n°198, de 3 de agosto de 2012, que dispõem sobre a Reestruturação do Programa Bolsa de Estudo Universitária, de que trata o art. 151, parágrafo único da Constituição do Estado de Roraima, passarão a vigorar com a seguinte redação:
 

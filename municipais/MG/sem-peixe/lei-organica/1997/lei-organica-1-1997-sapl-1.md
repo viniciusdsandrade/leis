@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.sempeixe.mg.leg.br/norma/1"
 fonte_texto: "https://sapl.sempeixe.mg.leg.br/media/sapl/public/normajuridica/2018/1/lei_organica_cmsp.pdf"
 sha256_fonte: "7a485e6ba5286900513c1ba0297fdd03f0be45f1ce6cf5b9565ee515b9a97de3"
-sha256_texto: "e3c2e3a645a5d77e284a5ada85c831178b2ca326b0d8d79bf46101159576fcf1"
+sha256_texto: "fac58223b8b4539b998cd10e48476e3f921ceef021070bd3821f46023a6ad19f"
 baixado_em: "2026-10-15"
 ---
 
@@ -109,9 +109,7 @@ II - iniciativa popular no processo legislativo; participação na administraç�
 
 **§ 3º** - O exercício indireto pelo povo no Município se dá por representantes eleitos pelo sufrágio universal e pelo voto direto e secreto, com igual valor para todos, na forma da legislação federal.
 
-**Art. 3°** - O Município concorrerá, nos limites de sua competência, para a consecução dos objetivos fundamentais da República e dos prioritários do Estado. Parágrafo Unico - São objetivos prioritários do Município, além daqueles previstos no
-
-**Art. 166** da Constituição do Estado: garantir a efetividade dos direitos públicos subjetivos; 1-
+**Art. 3°** - O Município concorrerá, nos limites de sua competência, para a consecução dos objetivos fundamentais da República e dos prioritários do Estado. Parágrafo Unico - São objetivos prioritários do Município, além daqueles previstos no Art. 166 da Constituição do Estado: garantir a efetividade dos direitos públicos subjetivos; 1-
 
 II - assegurar o exercicio, pelo cidadão, dos mecanismos de controle da legalidade e legitimidade dos atos do Poder Público e da eficácia dos serviços publicos; preservar os interesses gerais e coletivos; ' IV - promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, credo religioso, idade, e quaisquer outras formas de discriminação; proporcionar aos seus habitantes condições de vida compatíveis com a dignidade humana, a justiça social e o bem comum; V1 - priorizar o atendimento das demandas sociais de educação, saúde, transporte, moradia, abastecimento, lazer e assistência social;
 

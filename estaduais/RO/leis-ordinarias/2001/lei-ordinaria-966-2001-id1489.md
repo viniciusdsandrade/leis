@@ -71,9 +71,7 @@ n^6S£ ™ \_L5 oJ- IZocA
 
 pela natureza jurídica da norma. Além disso, o dispositivo vetado viola a regra inserta no parágrafo único do Art. 66, da Constituição Estadual, vez que a definição de crimes de responsabilidade somente poderá ser estabelecida em lei específica.
 
-Inciso X do Art. 11 - A matéria tratada neste dispositivo incide em inconstitucionalidade, por contrariar a norma expressa no inciso I, do § Io, do
-
-Art. 39, da Constituição Estadual, pois acrescenta atribuições à Polícia Militar, interferindo, portanto, na sua organização, que é privativa do Poder Executivo.
+Inciso X do Art. 11 - A matéria tratada neste dispositivo incide em inconstitucionalidade, por contrariar a norma expressa no inciso I, do § Io, do Art. 39, da Constituição Estadual, pois acrescenta atribuições à Polícia Militar, interferindo, portanto, na sua organização, que é privativa do Poder Executivo.
 
 Inciso XII do Art. 11 - A matéria contida neste dispositivo não encontra guarida legal, vez que torna prioritária a execução das ações e obras, objeto das Emendas Parlamentares, quando por força da Lei n° 4320/64, em seu Art. 33 e alíneas, e da Constituição Federal, em seu Art. 166, § 3o, incisos I e II, ficam estabelecidas as prioridades que devem ser observadas, em especial a compatibilidade com a Lei de Diretrizes Orçamentárias e Plano Plurianual, dotações para pessoal e seus encargos e serviço da dívida, entre outros.
 

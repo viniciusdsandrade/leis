@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145096
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145096/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145096"
-sha256_texto: "ada612637da3537c1938aab1fd6db2675e829531e9e548982779600d4751902c"
+sha256_texto: "b1c87a054effcdef86846dd44dae0eadbad6c08fc0f7d5b39369d37b8e4aee48"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 115, de 14 de julho de 2025
@@ -126,9 +126,7 @@ empresa contratante, que não sejam as suas próprias e que não pertençam ao M
 
 **§ 4º** Considera-se colocação de trabalhadores, inclusive o MEI, à disposição da empresa contratante a cessão do trabalhador, em caráter não eventual, respeitados os limites do contrato. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 
-8. Em seus dois primeiros questionamentos, a consulente deseja esclarecer se a prestação dos serviços de “medição de ruídos em equipamentos industriais” configura cessão de mão de obra e, caso não configure, se ela pode optar pelo Simples Nacional. 9. Consoante os arts. 15, XXI, e §§ 2º e 3º da Resolução CGSN nº 140, de 2018, é vedada a opção pelo Simples Nacional por empresa que se dedique à atividade de prestação de serviços por meio de cessão ou locação de mão de obra, exceto para as atividades referidas nas alíneas “a” a “c” do inciso XI do art. 5º da Resolução. 10. O conceito de cessão de mão de obra, para fins do Simples Nacional, está definido no
-
-**§ 1º** do art. 112 da Resolução CGSN nº 140, de 2018, cujo fundamento legal encontra-se no § 3º do
+8. Em seus dois primeiros questionamentos, a consulente deseja esclarecer se a prestação dos serviços de “medição de ruídos em equipamentos industriais” configura cessão de mão de obra e, caso não configure, se ela pode optar pelo Simples Nacional. 9. Consoante os arts. 15, XXI, e §§ 2º e 3º da Resolução CGSN nº 140, de 2018, é vedada a opção pelo Simples Nacional por empresa que se dedique à atividade de prestação de serviços por meio de cessão ou locação de mão de obra, exceto para as atividades referidas nas alíneas “a” a “c” do inciso XI do art. 5º da Resolução. 10. O conceito de cessão de mão de obra, para fins do Simples Nacional, está definido no § 1º do art. 112 da Resolução CGSN nº 140, de 2018, cujo fundamento legal encontra-se no § 3º do
 
 art. 31 da Lei nº 8.212, de 24 de julho de 1991.
 

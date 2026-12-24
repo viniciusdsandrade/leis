@@ -727,9 +727,7 @@ III - as despesas fixas e obrigatórias com pessoal e encargos sociais.
 
 **Art. 60.** Na ocorrência de calamidade pública, reconhecida na forma da Lei, serão dispensadas a obtenção dos resultados fiscais programados e a limitação de empenho enquanto perdurar essa situação, nos termos do artigo 65 da Lei Complementar n° 101, de 2000.
 
-**Art. 61.** No caso da limitação de empenhos e movimentação financeira, constatado o disposto no
-
-**§ 4°** do artigo 58, o repasse financeiro de que trata o caput será reduzido na mesma proporção.
+**Art. 61.** No caso da limitação de empenhos e movimentação financeira, constatado o disposto no § 4° do artigo 58, o repasse financeiro de que trata o caput será reduzido na mesma proporção.
 
 ##### Seção III Da Execução do Orçamento
 

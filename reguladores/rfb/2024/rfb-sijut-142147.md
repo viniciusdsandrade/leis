@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142147
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142147/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142147"
-sha256_texto: "5f2ddb24bfb8abbe417f484e960f1b237bd7fa2c00227b722c0f17113ad0cb0a"
+sha256_texto: "52a96d7d6e82d847f9483f5dd5077e8f5d22327c0b5813ee037c7ec5b7c1e7e8"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 292, de 17 de dezembro de 2024
@@ -185,9 +185,7 @@ III - pelas carteiras de valores mobiliários, inclusive vinculadas à emissão,
 
 a) rendimentos: quaisquer valores que constituam remuneração de capital aplicado, inclusive aquela produzida por títulos de renda variável, tais como juros, prêmios, comissões, ágio, deságio e participações nos lucros, bem como os resultados positivos auferidos em aplicações nos fundos e clubes de investimento de que trata o art. 73;
 
-b) ganhos de capital, os resultados positivos auferidos: b.1) nas operações realizadas em bolsas de valores, de mercadorias, de futuros e assemelhadas, com exceção das operações conjugadas de que trata a alínea a do
-
-**§ 4º** do art. 65; b.2) nas operações com ouro, ativo financeiro, fora de bolsa; (grifou-se)
+b) ganhos de capital, os resultados positivos auferidos: b.1) nas operações realizadas em bolsas de valores, de mercadorias, de futuros e assemelhadas, com exceção das operações conjugadas de que trata a alínea a do § 4º do art. 65; b.2) nas operações com ouro, ativo financeiro, fora de bolsa; (grifou-se)
 
 **§ 3º** A base de cálculo do Imposto de Renda sobre os rendimentos auferidos pelas entidades de que trata este artigo será apurada:
 

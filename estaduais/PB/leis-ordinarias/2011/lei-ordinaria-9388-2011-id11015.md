@@ -27,9 +27,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica o Governador do Estado autorizado a abrir Crédito Especial no valor de R$ 12.438.127,26 (doze milhões quatrocentos e trinta e oito mil cento e vinte e sete reais e vinte e seis centavos).
 
-**Art. 2°** O Crédito Especial autorizado na forma do
-
-**Art. 10** desta Lei tem como fonte de recursos o saldo não aplicado da operação de crédito autorizada nos termos da Lei nO 8.860, de 15 de julho de 2009, e destina-se ao custeio do plano de aplicação aprovado pela Medida Provisória nO 174/2011.
+**Art. 2°** O Crédito Especial autorizado na forma do Art. 10 desta Lei tem como fonte de recursos o saldo não aplicado da operação de crédito autorizada nos termos da Lei nO 8.860, de 15 de julho de 2009, e destina-se ao custeio do plano de aplicação aprovado pela Medida Provisória nO 174/2011.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 

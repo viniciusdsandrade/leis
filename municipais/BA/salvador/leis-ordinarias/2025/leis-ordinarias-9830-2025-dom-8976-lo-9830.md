@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "e3f0fdd491c16144b417f8eda93c4ddcb0fe8331baa65055bb10dde5ed4add65"
-sha256_texto: "c9bae94d52616e12364ab1e362d7b16ac5add6aeb5de3df30a975508aac7fa40"
+sha256_texto: "1ce6d6253af49cd51d239402f3852a29985e7a5dbf4db568a98e23986a499196"
 publicacao: "DOM nº 8976 de 19/02/2025"
 data_publicacao: 2025-02-19
 codigo_identificador: "DOM-8976-LO-9830"
@@ -28,9 +28,7 @@ LEI Nº 9.830/2025 Altera a Lei nº 9.828, de 1º de janeiro de 2025, que “dis
 
 **Art.1º** Ficam alterados o caput do art.1º e o seu parágrafo único da Lei nº 9.828, de 1º de janeiro de 2025, que passam a vigorar com a seguinte redação: “Art. 1º A Verba Compensatória de Atividade Parlamentar dos Vereadores da Câmara Municipal de Salvador, cujo valor de suas cotas mensais está fixado no art. 13 da presente Lei, será destinada exclusivamente ao reembolso das despesas relacionadas ao exercício do mandato e da atividade parlamentar.
 
-**Parágrafo único.** Os casos omissos serão remetidos ao estabelecido no
-
-**§ 2º** do art. 95 da Lei no 14.133, de 1º de abril de 2021.” (NR)
+**Parágrafo único.** Os casos omissos serão remetidos ao estabelecido no § 2º do art. 95 da Lei no 14.133, de 1º de abril de 2021.” (NR)
 
 **Art. 2º** Ficam incluídos os §§ 1º, 2º, 3º e 4º e o inciso XV ao art.2º da Lei nº 9.828, de 1º de janeiro de 2025, com a seguinte redação: “Art.2º................................................................................................... ..........................................................................................
 

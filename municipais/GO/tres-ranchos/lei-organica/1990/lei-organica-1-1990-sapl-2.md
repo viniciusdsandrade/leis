@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tresranchos.go.leg.br/norma/2"
 fonte_texto: "https://sapl.tresranchos.go.leg.br/media/sapl/public/normajuridica/1990/2/lei_organica.pdf"
 sha256_fonte: "f6e20e828e4af3b0d07dd8ec45f05d4ed62c11dd0dbd9152166153bbb6411e38"
-sha256_texto: "74915c3c2949888ad6089976a72477e09354506de45116939e2eacbbd15c223f"
+sha256_texto: "04ce7f911f1e629e8563963a50997087cd84260269fb9cbf84d13a476dd8e675"
 baixado_em: "2026-10-15"
 ---
 
@@ -1813,9 +1813,7 @@ Câmara Municipal de Três Ranchos
 
 Câmara Municipal de Três Ranchos
 
-EMENDA MODIFICATIVA A Câmara Municipal de Três Ranchos, no uso de suas atribuições legais e de acordo com o
-
-Art. 47, I, da Lei Orgânica Municipal, RESOLVE:
+EMENDA MODIFICATIVA A Câmara Municipal de Três Ranchos, no uso de suas atribuições legais e de acordo com o Art. 47, I, da Lei Orgânica Municipal, RESOLVE:
 
 **Art. 1°** - Fica modificado o art 66 da Lei Orgânica Municipal, que passa a vigorar com a seguinte redação: "Art. 66 - O mandato de Prefeito é de quatro anos, assegurada a reeleição para um único período subsequente."
 

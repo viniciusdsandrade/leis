@@ -29,9 +29,7 @@ Parágrafo único. O valor estabelecido no caput deste artigo servirá como base
 
 Art. 2º- Ficam criadas 05 (cinco) novas vagas para o cargo de provimento efetivo de Guarda Civil Municipal, as quais serão integradas à estrutura administrativa da Prefeitura do Município de Tamandaré/PE.
 
-§ 1º. O preenchimento das vagas criadas por esta Lei dar-se-á, exclusivamente, mediante aprovação prévia em concurso público de provas ou de provas e títulos, em estrita observância ao disposto no
-
-Art. 37, inciso II, da Constituição Federal.
+§ 1º. O preenchimento das vagas criadas por esta Lei dar-se-á, exclusivamente, mediante aprovação prévia em concurso público de provas ou de provas e títulos, em estrita observância ao disposto no Art. 37, inciso II, da Constituição Federal.
 
 § 2º. Os candidatos aprovados deverão cumprir os requisitos de ingresso estabelecidos no Estatuto dos Servidores Públicos Municipais e na legislação específica da Guarda Civil Municipal.
 

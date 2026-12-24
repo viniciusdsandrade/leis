@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138336
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138336/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138336"
-sha256_texto: "817b9484292a6845735873f251decac5c17a88e981450ef80a70e4c1ddc24b44"
+sha256_texto: "c6cc75bae539318adc419460dc466c1381f6246299d6c812b4f0316449483c33"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 135, de 20 de maio de 2024
@@ -94,9 +94,7 @@ III - liquidação deliberada pela assembléia geral nos termos do art. 31-F, §
 
 **§ 2º** Por ocasião da extinção integral das obrigações do incorporador perante a instituição financiadora do empreendimento e após a averbação da construção, a afetação das unidades não negociadas será cancelada mediante averbação, sem conteúdo financeiro, do respectivo termo de quitação na matrícula matriz do empreendimento ou nas respectivas matrículas das unidades imobiliárias eventualmente abertas. (Incluído pela Lei nº 14.382, de 2022)
 
-**§ 3º** A extinção no patrimônio de afetação nas hipóteses do inciso I do caput e do
-
-**§ 1º** deste artigo não implica a extinção do regime de tributação instituído pelo
+**§ 3º** A extinção no patrimônio de afetação nas hipóteses do inciso I do caput e do § 1º deste artigo não implica a extinção do regime de tributação instituído pelo
 
 art. 1º da Lei nº 10.931, de 2 de agosto de 2004. (Incluído pela Lei nº 14.382, de 2022)
 

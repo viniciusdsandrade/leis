@@ -59,9 +59,7 @@ Fone/Fax: (95) 21217930 / 21217932 adriana.figueredo - 08/01/2016 17:01:35 s
 
 § 3oAo servidor efetivo do IPER e ao cedido de outros órgãos da Administração Direta ou Indireta do Estado de Roraima, designado para o exercício defunção gratificada ou cargo em comissão é assegurada a percepção integral do vencimento ou subsídio do cargo efetivo, acrescido de 90% (noventa por cento) do valor do vencimento ou subsídio do cargo em comissão.
 
-**Art. 3o.** O artigo 11 da Lei n° 832, de 29 de dezembro de 2011, passa a vigorar acrescido do
-
-§4°, com a seguinte redação:
+**Art. 3o.** O artigo 11 da Lei n° 832, de 29 de dezembro de 2011, passa a vigorar acrescido do §4°, com a seguinte redação:
 
 -Art. 11 [...]
 

@@ -17,9 +17,7 @@ baixado_em: 2026-10-15
 
 ESTADO DO ACRE ASSEMBLÉIA LEGISLATIVA RESOLUÇÃO N. 42/2006
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atribuições legais e tendo em vista a letra "c", do item II, do
-
-Art. 12, do Regimento Interno desta Casa. RESOLVE:
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atribuições legais e tendo em vista a letra "c", do item II, do Art. 12, do Regimento Interno desta Casa. RESOLVE:
 
 **Art. 1°** NOMEAR, na forma que preceitua a Lei n° 1.566, de 4 de junho de 2004, a servidora Maria de Fátima Rocha Cavalcante, Técnico Legislativo, CL. "C" CÓD. PL-NM-301, Ref. 13, do Quadro de Pessoal da Assembléia Legislativa do Estado do Acre, para exercer o cargo de FG. 01, do Serviço de Videoconferência, da Coordenadoria de Informática, na Assembléia Legislativa do Estado do Acre.
 

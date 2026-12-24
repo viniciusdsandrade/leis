@@ -171,9 +171,7 @@ II - instituiu e regulamentou todos os tributos de sua competência previstos na
 
 III - não se encontra inadimplente com o Estado em relação à prestação de contas de recursos anteriormente recebidos.
 
-§ l2 Para efeito do disposto no inciso IL ficam ressalvados os impostos a que se refere o
-
-Art. 156, incisos II e III, da Constituição Federal, quando comprovada a ausência do fator gerador.
+§ l2 Para efeito do disposto no inciso IL ficam ressalvados os impostos a que se refere o Art. 156, incisos II e III, da Constituição Federal, quando comprovada a ausência do fator gerador.
 
 **§ 22** É obrigatório a contrapartida dos municípios, que poderá ser atendida através de recursos financeiros ou bens e serviços economicamente mensuráveis e será estabelecida de modo compatível com a capacidade financeira da respectiva unidade beneficiada, tendo como limite mínimo dez por cento do valor da contribuição do Estado.
 

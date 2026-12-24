@@ -358,9 +358,7 @@ III - portar relação de passeriformes atualizada no endereço do plantel, conf
 
 **§ 1º.** O SisPass e SisFauna está disponível na rede mundial de computadores através da página de Serviços on-line do IBAMA no endereço www.ibama.gov.br.
 
-**§ 2º.** As informações constantes no SisPass e SisFauna são de responsabilidade do criador, que responderá por omissão ou declarações falsas, conforme previsto no
-
-**Art. 299** do Código Penal Brasileiro, e pelas infrações administrativas.
+**§ 2º.** As informações constantes no SisPass e SisFauna são de responsabilidade do criador, que responderá por omissão ou declarações falsas, conforme previsto no Art. 299 do Código Penal Brasileiro, e pelas infrações administrativas.
 
 **§ 3º.** A senha de acesso ao SisPass e SisFauna é pessoal e intransferível, sendo de responsabilidade do criador.
 

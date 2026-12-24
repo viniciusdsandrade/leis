@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.itamarandiba.mg.leg.br/norma/18"
 fonte_texto: "https://sapl.itamarandiba.mg.leg.br/media/sapl/public/normajuridica/1990/18/lei_organica_escaneada.pdf"
 sha256_fonte: "3ce8c36ad31cdc1e110f60638026ac57aa4727548a29027bd88def055cdc3905"
-sha256_texto: "39f9b4e7010cf4b2ccc59b8745eb767105c8a4355efcfdef3ccccaa660af49fd"
+sha256_texto: "2f1ebd2f63b1ea70138c406b64adf626f172769924f101a773017da72b77c33c"
 baixado_em: "2026-10-15"
 ---
 
@@ -331,9 +331,7 @@ IV - pela Comissão Representativa da Câmara, conforme previsto no art. 36, V, 
 
 **Art. 18.** A sessão legislativa ordinária não será interrompida sem a deliberação dos projetos de lei de diretrizes orçamentárias, plano plurianual e orçamento anual.
 
-**Art. 19.** As sessões da Câmara realizadas fora do recinto destinado ao seu funcionamento, são consideradas nulas, com exceção das sessões solenes e nos casos previstos no
-
-**§ 1°** deste artigo.
+**Art. 19.** As sessões da Câmara realizadas fora do recinto destinado ao seu funcionamento, são consideradas nulas, com exceção das sessões solenes e nos casos previstos no § 1° deste artigo.
 
 **§ 1°** Comprovada a impossibilidade de acesso àquele recinto ou outra causa que impeça a sua utilização, poderão ser realizadas sessões em outro local, por decisão do Presidente da Câmara.
 
@@ -359,9 +357,7 @@ IV - pela Comissão Representativa da Câmara, conforme previsto no art. 36, V, 
 
 **§ 3°** Logo após a posse, havendo maioria absoluta dos membros da Câmara, os Vereadores elegerão os componentes da Mesa, que serão automaticamente empossados.
 
-**§ 4°** Inexistindo número legal, o Vereador escolhido como Presidente na forma do
-
-**§ 1°** deste artigo, permanecerá na presidência e convocará sessões diárias até que seja eleita a Mesa. • § 5º A eleição de renovação dos cargos da Mesa da Câmara, para o segundo biênio, far-se-á na última reunião ordinária da segunda Sessão Legislativa, considerando-se automaticamente empossados os eleitos, e seus efeitos a partir de primeiro de janeiro do ano subsequente.
+**§ 4°** Inexistindo número legal, o Vereador escolhido como Presidente na forma do § 1° deste artigo, permanecerá na presidência e convocará sessões diárias até que seja eleita a Mesa. • § 5º A eleição de renovação dos cargos da Mesa da Câmara, para o segundo biênio, far-se-á na última reunião ordinária da segunda Sessão Legislativa, considerando-se automaticamente empossados os eleitos, e seus efeitos a partir de primeiro de janeiro do ano subsequente.
 
 **§ 6º** No ato da posse e no término do mandato os Vereadores farão a declaração de seus bens, as quais. ficarão arquivadas na secretaria da Câmara.
 
@@ -767,9 +763,7 @@ Parágrafo Único - Aplicam-se as condições de elegibilidade para Prefeito e V
 
 **§ 2°** O Vice-Prefeito, além de outras atribuições que lhe forem conferidas por lei, auxiliará o Prefeito, sempre que por ele for convocado, inclusive para missões especiais.
 
-**§ 3°** A investidura do. Vice-Prefeito em Secretaria Municipal não impedirá o exercício das funções previstas no
-
-**§ 2°** deste artigo.
+**§ 3°** A investidura do. Vice-Prefeito em Secretaria Municipal não impedirá o exercício das funções previstas no § 2° deste artigo.
 
 **Art. 60.** Em caso de impedimento do Prefeito e do Vice- Prefeito, ou vacância do cargo, assumirá a administração municipal o Presidente da Câmara.
 

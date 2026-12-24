@@ -51,8 +51,6 @@ a) supervisionar e acompanhar os serviços prestados pelos Assessores Jurídicos
 
 V- curso de qualificação profissional e de pós-graduação, de interesse da Procuradoria Geral, mediante prévia deliberação do Conselho de Procuradores e Assessores Jurídicos, deferido pela Mesa Diretora.
 
-**Art. 9º-A** - A gratificação de assessoramento jurídico é parte integrante e permanente dos vencimentos do cargo de Assessor Jurídico do Legislativo Estadual, sendo dispensada aos servidores ativos e inativos desta categoria funcional, em decorrência da natureza do trabalho e do cumprimento das atribuições por eles desenvolvidas no âmbito da Procuradoria Geral da Assembleia Legislativa, condicionando-se o seu pagamento às regras firmadas no
-
-**§ 2º** do artigo 9º desta lei”.
+**Art. 9º-A** - A gratificação de assessoramento jurídico é parte integrante e permanente dos vencimentos do cargo de Assessor Jurídico do Legislativo Estadual, sendo dispensada aos servidores ativos e inativos desta categoria funcional, em decorrência da natureza do trabalho e do cumprimento das atribuições por eles desenvolvidas no âmbito da Procuradoria Geral da Assembleia Legislativa, condicionando-se o seu pagamento às regras firmadas no § 2º do artigo 9º desta lei”.
 
 **Art. 5º** - Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário e a alínea c, do art. 6º, da Lei n. 2.705, de 26 de dezembro de 2001; o § 2º do art. 1º e art. 6º, da Resolução Legislativa n. 443, de 23 de outubro de 2008.

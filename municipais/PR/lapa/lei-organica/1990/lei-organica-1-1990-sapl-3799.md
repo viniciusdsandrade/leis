@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Última atualização: 
 fonte: "https://sapl.lapa.pr.leg.br/norma/3799"
 fonte_texto: "https://sapl.lapa.pr.leg.br/media/sapl/public/normajuridica/1990/3799/lei_organica_abril_2026.pdf"
 sha256_fonte: "a9760aac5322d4ca12668f61372cb8f8c4f0fba92194cb4823c4ba96e6717855"
-sha256_texto: "05b1bc1e44d22624289b1ef52dff10735a34f0ce0c66f409484ef5670bcda5a9"
+sha256_texto: "3f940494a3f668e603b85b24c34bff29954ad07c329d2643002acff15dde8760"
 baixado_em: "2026-10-15"
 data_no_cadastro: "2020-03-17"
 observacao_data: "Data da assinatura no texto integral; cadastro SAPL usa a data da Emenda 01/2020."
@@ -872,9 +872,7 @@ VI - fixar domicílio fora do Município.
 
 Parágrafo Único - o Prefeito não poderá ausentar-se do Município ou afastar-se do cargo por mais de dez dias consecutivos, ou do País, por qualquer tempo, sem licença da Câmara, sob pena de incorrer na perda do mandato, na forma da Lei. (Alt erado pela Emenda nº 03/17, d e 27.0 2.1 8).
 
-**§ 1º** - O Prefeito não poderá ausentar-se do Município ou afastar-se do cargo por mais de dez dias consecutivos, ou do País, por qualquer tempo, sem licença da Câmara, sob pena de incorrer na per da do mandato, na forma da Lei, excetuando-se o disposto no
-
-**§ 2º** deste artigo.
+**§ 1º** - O Prefeito não poderá ausentar-se do Município ou afastar-se do cargo por mais de dez dias consecutivos, ou do País, por qualquer tempo, sem licença da Câmara, sob pena de incorrer na per da do mandato, na forma da Lei, excetuando-se o disposto no § 2º deste artigo.
 
 **§ 2º** - Fica autorizado o Prefeito a ausentar-se em viagens para os Países que integram o Mercosul, sem licença da Câmara, desde que não seja ultrapassado o prazo de dez dias consecutivos.
 

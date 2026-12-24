@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/54246"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54246/lei_complementar_no_448-2024.pdf"
 sha256_fonte: "7a42b65aaeab31f54af18c6c35282d40369f530fa345bd854e251ab5dd1acb55"
-sha256_texto: "52ad39c854b94952243a05627071192b14dbe11756ce45686e7175d4d8851a5d"
+sha256_texto: "6fc114c03e4e47c14992829aac4c9088cc927f06344ce0906cc7b953d6777988"
 baixado_em: "2026-10-21"
 ---
 
@@ -701,9 +701,7 @@ II - julgado total ou parcialmente procedente, a importância depositada será c
 
 **§ 1º** Após as providências previstas nos incisos I e II deste artigo, havendo saldo residual, este será aproveitado em lançamentos futuros ou poderá, a pedido, ser levantado pelo sujeito passivo.
 
-**§ 2º** Não ocorrendo o aproveitamento ou o pedido de levantamento de que trata o
-
-**§ 1º** deste artigo, as providências relativas ao levantamento do saldo residual serão tomadas de ofício.
+**§ 2º** Não ocorrendo o aproveitamento ou o pedido de levantamento de que trata o § 1º deste artigo, as providências relativas ao levantamento do saldo residual serão tomadas de ofício.
 
 **§ 3º** A importância a ser levantada será atualizada monetariamente em UFICs.” (NR)
 

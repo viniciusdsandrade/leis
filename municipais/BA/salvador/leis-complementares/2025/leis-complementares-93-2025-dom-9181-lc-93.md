@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "c56bbc5d1ddc88dad43fc42311a6a0ddb31ce9d6cf1ef1f1a1022293d0b1efcf"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "3fd9b90e01cf784116c8fd82098e88db6a0e687c816b52b842620b7dbd5a23c5"
-sha256_texto: "66730fc3ebef691be454bec1b7ab5d7113563da345a036537edf14c76542459a"
+sha256_texto: "d4776019322c0f8783a8ceca9b731c1a39ca2a5e14df62598ecec42fabeb336c"
 publicacao: "DOM nº 9181 de 30/12/2025"
 data_publicacao: 2025-12-30
 codigo_identificador: "DOM-9181-LC-93"
@@ -54,9 +54,7 @@ II -a condução de motocicleta no atendimento móvel, para fins de resposta rá
 
 **Art. 4º** Fica alterado o art. 28 da Lei Complementar nº 84, de 22 de dezembro de 2022, que passa a vigorar com a seguinte redação: “Art. 28. ...................................................................................................... ...................................................................................................................
 
-**§ 6º** Caberá à equipe de apoio auxiliar o agente de contratação nas etapas do processo licitatório, fazendo jus à percepção de remuneração a título de jeton, estabelecida no art. 2º da Lei nº 4.977, de 16 de janeiro de 1995, nos termos do
-
-**§ 3º** do art. 28 desta Lei.
+**§ 6º** Caberá à equipe de apoio auxiliar o agente de contratação nas etapas do processo licitatório, fazendo jus à percepção de remuneração a título de jeton, estabelecida no art. 2º da Lei nº 4.977, de 16 de janeiro de 1995, nos termos do § 3º do art. 28 desta Lei.
 
 **§ 7º** Para fins do disposto no § 6º deste artigo, deverão ser observados os quantitativos de sessões previstos no art. 2º da Lei nº 4.977, de 1995.” (NR)
 

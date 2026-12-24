@@ -17,9 +17,7 @@ RESOLUÇÃO LEGISLATIVA N. 830, DE 15 DE DEZEMBRO DE 2021.
 
 APROVA a apresentação de Proposta de
 
-Emenda à Constituição Federal, para alterar o
-
-**§ 7º** do art. 195, a fim de conceder imunidade tributária referente à contribuição para a seguridade social, os hospitais públicos, as unidades públicas básicas de saúde e as de
+Emenda à Constituição Federal, para alterar o § 7º do art. 195, a fim de conceder imunidade tributária referente à contribuição para a seguridade social, os hospitais públicos, as unidades públicas básicas de saúde e as de
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma que roga o artigo 17, I, a, da Resolução Legislativa n. 469, de 19 de março de 2010, Regimento Interno, faz saber aos que o presente virem que promulga a seguinte
 

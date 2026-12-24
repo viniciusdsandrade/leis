@@ -21,9 +21,7 @@ LEI N° 9.439, DE 02 DE AGOSTO DE 2011 AUTORIA: DEPUTADO ANÍSIO MAIA
 
 Altera os Arts. 1° e 2°, da Lei n° 7.571/2004, para estender aos pescadores os benefícios que especifica.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faço saber que Assembléia Legislativa decreta, e eu, nos termos do
-
-**§ 7°** c/c o § 3°, do art. 65, da Constituição Estadual, PROMULGO a seguinte Lei, resultante da sanção tácita e, em razão da intempestividade do VETO TOTAL do Governador do Estado, publicado no Diário Oficial do Estado do dia 13 de julho do corrente ano.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faço saber que Assembléia Legislativa decreta, e eu, nos termos do § 7° c/c o § 3°, do art. 65, da Constituição Estadual, PROMULGO a seguinte Lei, resultante da sanção tácita e, em razão da intempestividade do VETO TOTAL do Governador do Estado, publicado no Diário Oficial do Estado do dia 13 de julho do corrente ano.
 
 **Art. 1°** O art. 1°, da Lei nO 7.571, de 17 de maio de 2004, passa a vigorar com a seguinte redação:
 

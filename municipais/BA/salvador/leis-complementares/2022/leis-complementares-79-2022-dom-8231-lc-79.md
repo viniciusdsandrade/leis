@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "c56bbc5d1ddc88dad43fc42311a6a0ddb31ce9d6cf1ef1f1a1022293d0b1efcf"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "d25349407ffc57f12962d909074a1d55facb0cee20b51c6b6c9c76a05aed967c"
-sha256_texto: "102e26cfe25fbf9358177b78ae8799d276760737d9b8320c67b209502212b70f"
+sha256_texto: "21b9a5e20e34bc210cf7c34c4fb8eee62381eea9148d3fd0482fb4327857edeb"
 publicacao: "DOM nº 8231 de 25/02/2022"
 data_publicacao: 2022-02-25
 codigo_identificador: "DOM-8231-LC-79"
@@ -62,6 +62,4 @@ III - a previsão contida no art. 20 desta Lei produzirá efeitos retroativos a 
 
 **Art. 11.** Fica o Chefe do Poder Executivo Municipal, para o cumprimento desta Lei, autorizado a proceder as modificações necessárias no Plano Plurianual e na Lei Orçamentária, incluindo a abertura de créditos adicionais, remanejamentos, transposições e transferências, observada a legislação vigente e os limites das dotações globais.
 
-**Art. 12.** Esta Lei entra em vigor na data de sua publicação, à exceção do disposto no
-
-**§7º** do art. 37 da Lei Complementar no 02, de 15 de março de 1991, inserido na forma do art. 6º desta Lei, que terá efeitos retroativos a 1º de janeiro de 2020. GABINETE DO PREFEITO DO MUNICÍPIO DO SALVADOR, em 24 de fevereiro de 2022 . BRUNO SOARES REIS Prefeito ANA PAULA ANDRADE MATOS MOREIRA Secretária de Governo em exercício LEONARDO SILVA PRATES Secretário Municipal da Saúde
+**Art. 12.** Esta Lei entra em vigor na data de sua publicação, à exceção do disposto no §7º do art. 37 da Lei Complementar no 02, de 15 de março de 1991, inserido na forma do art. 6º desta Lei, que terá efeitos retroativos a 1º de janeiro de 2020. GABINETE DO PREFEITO DO MUNICÍPIO DO SALVADOR, em 24 de fevereiro de 2022 . BRUNO SOARES REIS Prefeito ANA PAULA ANDRADE MATOS MOREIRA Secretária de Governo em exercício LEONARDO SILVA PRATES Secretário Municipal da Saúde

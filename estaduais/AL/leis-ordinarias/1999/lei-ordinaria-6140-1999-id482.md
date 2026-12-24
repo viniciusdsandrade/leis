@@ -29,9 +29,7 @@ III- Loteria de concurso, com indicação pelo apostador, em bilhete próprio e 
 
 IV- Sorteio númerico, com distribuição aos apostadores de prêmios em bens duráveis ou em espécie, tendo como base os resultados da Loteria Convencional;
 
-V - Concurso de prognósticos, nos termos do $ 10, do
-
-Art. 212, do Decreto Federal Nº 3.048, de 06.05.99, com a indicação pelo apostador ou de forma aleatória, de determinados números, simbo-
+V - Concurso de prognósticos, nos termos do $ 10, do Art. 212, do Decreto Federal Nº 3.048, de 06.05.99, com a indicação pelo apostador ou de forma aleatória, de determinados números, simbo-
 
 - (02)-
 

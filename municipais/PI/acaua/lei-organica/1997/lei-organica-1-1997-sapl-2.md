@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.acaua.pi.leg.br/norma/2"
 fonte_texto: "https://sapl.acaua.pi.leg.br/media/sapl/public/normajuridica/1997/2/lei_organica_municipal.pdf"
 sha256_fonte: "2836358f6626d83e09dfaf5cbe674b78b5133248910cc29a1eb8f953fbe8d3aa"
-sha256_texto: "2da4e1deeadc2d924e88beafbf35590d2b14747254a2ab246a7c93ec626a713b"
+sha256_texto: "3f58b69e97ebda3e32105f39e9e53e39830e013fcfac5287e7e6f34eb90e441c"
 baixado_em: "2026-10-15"
 ---
 
@@ -503,9 +503,7 @@ VI - idade mínima do 18 (dezoito) anos;
 
 VII - ser alfabetizado.
 
-**§ 2º** - O número de Vereadores será fixado pela Câmara Municipal, tendo em vista a população do Município e observados os limites estabelecidos no
-
-Art. 29, IV, da Constituição Federal e as seguintes normas:
+**§ 2º** - O número de Vereadores será fixado pela Câmara Municipal, tendo em vista a população do Município e observados os limites estabelecidos no Art. 29, IV, da Constituição Federal e as seguintes normas:
 
 I - para os primeiros 20(vinte) mil habitantes, o número de Vereadores será 09(nove), acrescentando-se uma vaga para cada 20(vinte) mil, até o limite de 100(cem) mil habitantes:
 

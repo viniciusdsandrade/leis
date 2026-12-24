@@ -73,9 +73,7 @@ VI - documento fiscal em que seja indicado estabelecimento destinatário diverso
 
 VI - o caput do art. 35:
 
-“Art. 35. É vedada a transferência de crédito fiscal de um para outro estabelecimento, ainda que do mesmo titular, ressalvados os casos previstos nos §§ 7º e 15 do art. 32 e no
-
-**§ 2º** do art. 31. (...)” (NR)
+“Art. 35. É vedada a transferência de crédito fiscal de um para outro estabelecimento, ainda que do mesmo titular, ressalvados os casos previstos nos §§ 7º e 15 do art. 32 e no § 2º do art. 31. (...)” (NR)
 
 **Art. 2º** Os dispositivos a seguir indicados ficam acrescentados à Lei nº 4.257, de 06 de janeiro de 1989, com as seguintes redações:
 

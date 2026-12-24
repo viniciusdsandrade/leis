@@ -21,9 +21,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1.º** Observadas as normas do inciso XI do artigo 37, do §4.º do artigo 39, do caput e dos §§3.º e 4.º do artigo 73 e do inciso V do artigo 93 da Constituição Federal, além do caput e do
-
-**§3.º** do artigo 43, do parágrafo único do artigo 44, do inciso V do artigo 64, do inciso III do artigo 65, da alínea b do inciso IX do artigo 71, do inciso X do artigo 109 e do §8.º do artigo 110, todos da Constituição Estadual, são fixados, a contar de 27 de novembro de 2018, os subsídios mensais do:
+**Art. 1.º** Observadas as normas do inciso XI do artigo 37, do §4.º do artigo 39, do caput e dos §§3.º e 4.º do artigo 73 e do inciso V do artigo 93 da Constituição Federal, além do caput e do §3.º do artigo 43, do parágrafo único do artigo 44, do inciso V do artigo 64, do inciso III do artigo 65, da alínea b do inciso IX do artigo 71, do inciso X do artigo 109 e do §8.º do artigo 110, todos da Constituição Estadual, são fixados, a contar de 27 de novembro de 2018, os subsídios mensais do:
 
 I - Conselheiro do Tribunal de Contas do Estado do Amazonas em R$35.462,22 (trinta e cinco mil e quatrocentos e sessenta e dois reais e vinte e dois centavos);
 

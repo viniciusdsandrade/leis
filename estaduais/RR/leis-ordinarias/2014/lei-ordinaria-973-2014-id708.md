@@ -51,9 +51,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA,
 
 DEPUTADO FRANCISCO DE SALES GUERRA NETO:
 
-Faço saber que a Assembléia Legislativa do Estado de Roraima aprovou e eu, nos termos do
-
-**§8°** do art. 43 da Constituição Estadual, c/c o §8° do art. 254 do Regimento Interno deste Poder, promulgo as seguintes partes da Lei n° 973, de 09 de junho de 2014, vetadas pelo Governador do Estado e derrubadas pela Assembléia Legislativa.
+Faço saber que a Assembléia Legislativa do Estado de Roraima aprovou e eu, nos termos do §8° do art. 43 da Constituição Estadual, c/c o §8° do art. 254 do Regimento Interno deste Poder, promulgo as seguintes partes da Lei n° 973, de 09 de junho de 2014, vetadas pelo Governador do Estado e derrubadas pela Assembléia Legislativa.
 
 Art 2o Na Semana de Promoção e Prevenção em Saúde do trabalhador, os órgãos competentes do Estado promoverão eventos para conscientização de trabalhadores e empregadores sobre a importância de um ambiente de trabalho saudável e seguro, demonstrando os graus de risco de atividades urbanas e rurais e a correspondente forma de prevenção.
 

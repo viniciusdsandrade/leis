@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.banzae.ba.leg.br/norma/60"
 fonte_texto: "https://sapl.banzae.ba.leg.br/media/sapl/public/normajuridica/2023/60/lei_organica_2024.pdf"
 sha256_fonte: "c2afd288c475e56a2500dc00311990d22876269031535aada7c2df2836053188"
-sha256_texto: "d9a5e5861658dbf8c96016da5b515a781e6653ad8d5d8382db791600ecd19a5c"
+sha256_texto: "ad6d7fa9af4f9f64ccfd477c6b7f41f9cdd7d86dffe0583d400b02c802febc67"
 baixado_em: "2026-10-15"
 ---
 
@@ -21,9 +21,7 @@ LEI ORGÂNICA Nº 1, DE 26 DE DEZEMBRO DE 2023.
 
 Lei Orgânica do Município de Banzaê, Estado da Bahia.
 
-A MESA DA CÂMARA MUNICIPAL DE BANZAÊ, Estado da Bahia, em conformidade ao
-
-Art. 29, da Constituição da República Federativa do Brasil, faz saber que o plenário da Casa aprovou a atualização da Lei Orgânica Municipal para adequar à legislação vigente, e promulga a Lei Orgânica Municipal.
+A MESA DA CÂMARA MUNICIPAL DE BANZAÊ, Estado da Bahia, em conformidade ao Art. 29, da Constituição da República Federativa do Brasil, faz saber que o plenário da Casa aprovou a atualização da Lei Orgânica Municipal para adequar à legislação vigente, e promulga a Lei Orgânica Municipal.
 
 PREÂMBULO Nós, representantes do povo de Banzaê, reunidos para elaborar as diretrizes político- sócio-econômicas do Município, promulgamos a Nova Lei Orgânica adequada à legislação vigente, fundamentada nos princípios da autonomia municipal conferida pela Constituição da República Federativa do Brasil.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.maracas.ba.leg.br/norma/2"
 fonte_texto: "https://sapl.maracas.ba.leg.br/media/sapl/public/normajuridica/1990/2/lei_organica_municipal.pdf"
 sha256_fonte: "1991aa8e248534180211cad6ace6aed6f3c4387ee5479de06c5ffbdba55097d8"
-sha256_texto: "25a004717f5ef762aaee064089956baffdcdbf83f4f42424e1951f76b11c77c2"
+sha256_texto: "c4e6a8a4f1ba24527c6c102e309276a3da84138b25eaf87cdbc06f0af06b5b07"
 baixado_em: "2026-10-15"
 ---
 
@@ -499,9 +499,7 @@ período de funcionamento ordinário da Câmara.
 
 **Art.49** - Os Vereadores são invioláveis, no exercício do mandato e na circunscrição do Município, por suas opiniões, palavras e votos.
 
-**§1º** - Desde a expedição do diploma, os membros da Câmara Municipal não poderão ser presos, salvo em flagrante de crime inafiançável, nem processados criminalmente, sem prévia licença da Casa, observado o disposto no §2º, do
-
-Art.53, da Constituição Federal.
+**§1º** - Desde a expedição do diploma, os membros da Câmara Municipal não poderão ser presos, salvo em flagrante de crime inafiançável, nem processados criminalmente, sem prévia licença da Casa, observado o disposto no §2º, do Art.53, da Constituição Federal.
 
 **§2º** - No caso de flagrante de crime inafiançável, os autos serão remetidos, dentro de vinte e quatro horas, à Câmara Municipal, para que, pelo voto secreto da maioria de seus membros, resolva sobre a prisão e autorize, ou não, a formação de culpa.
 

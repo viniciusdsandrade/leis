@@ -137,9 +137,7 @@ XV - o Estado destinará recursos para atender o fundo a ser gerido pelo Conselh
 
 **§ 2º** Com relação à repartição de receita aos municípios, de que trata o inciso I deste artigo, será observado o disposto nos §§ 7º e 8º do artigo 147 da Constituição Estadual.
 
-**Art. 7º** As despesas de capital serão programadas, de modo a atender aos preceitos estabelecidos no artigo 166 da Constituição do Estado, às prioridades constitucionais, objeto do
-
-**§10** do artigo 157 da Constituição Estadual, e às metas e prioridades de que trata o artigo 2º desta Lei.
+**Art. 7º** As despesas de capital serão programadas, de modo a atender aos preceitos estabelecidos no artigo 166 da Constituição do Estado, às prioridades constitucionais, objeto do §10 do artigo 157 da Constituição Estadual, e às metas e prioridades de que trata o artigo 2º desta Lei.
 
 #### CAPÍTULO V DAS DIRETRIZES RELATIVAS À POLÍTICA DE PESSOAL
 

@@ -498,9 +498,7 @@ Art. 36. O benefício eventual na forma de passagens terrestres será concedido 
 
 § 2º A concessão do benefício observará o limite territorial de até 250 km (duzentos e cinquenta quilômetros) de distância do Município de Pato Branco, podendo ser concedido até duas vezes por indivíduo ou família no período de 12 (doze) meses, salvo situações excepcionais devidamente justificadas por parecer técnico.
 
-§ 3º Nos casos em que o deslocamento ultrapassar o limite previsto no
-
-§ 2º deste artigo, a concessão dependerá de justificativa técnica fundamentada que demonstre a excepcionalidade da situação.
+§ 3º Nos casos em que o deslocamento ultrapassar o limite previsto no § 2º deste artigo, a concessão dependerá de justificativa técnica fundamentada que demonstre a excepcionalidade da situação.
 
 § 4º A verificação do limite de concessões previsto nesta resolução será realizada mediante consulta aos registros da Secretaria Municipal de Assistência Social, sem prejuízo da concessão em situações excepcionais devidamente fundamentadas na avaliação técnica.
 

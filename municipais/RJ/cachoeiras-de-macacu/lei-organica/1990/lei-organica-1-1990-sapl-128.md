@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cachoeirasdemacacu.rj.leg.br/norma/128"
 fonte_texto: "https://sapl.cachoeirasdemacacu.rj.leg.br/media/sapl/public/normajuridica/1990/128/lei_organica_-_atualizada_25-11.pdf"
 sha256_fonte: "7cb7454ace236bf2c36a1829295bc8b7d4e207b8f89911da975d5a75ed2dcbc2"
-sha256_texto: "b3d9a8d4f31fd0ec44066444c92f2af0888a698c9e9993ee1ed07cd5eb511a87"
+sha256_texto: "3b819128f8848418a6860d20640c89139ef09a8fccae9c66eedd2da72af2b065"
 baixado_em: "2026-10-15"
 ---
 
@@ -1091,9 +1091,7 @@ II – Afastamento ou licença do cargo por prazo superior a 60 (sessenta) dias.
 
 **Art. 92** – O vereador é inviolável por suas opiniões, palavras e votos, no exercício do mandato e na circunscrição do Município.
 
-**§1°** - Desde a expedição do diploma, os membros da Câmara Municipal inafiançável, nem processado criminalmente, sem prévia licença da Casa, observado o disposto no Parágrafo 2º do
-
-**Art. 53** da Constituição Federal.
+**§1°** - Desde a expedição do diploma, os membros da Câmara Municipal inafiançável, nem processado criminalmente, sem prévia licença da Casa, observado o disposto no Parágrafo 2º do Art. 53 da Constituição Federal.
 
 **§2º** - No caso do flagrante de crime inafiançável, os autos serão remetidos, dentro de vinte e quatro horas, à Câmara Municipal para que, pelo voto secreto da maioria de seus membros, resolva sobre a prisão e autorize ou não a formação de culpa.
 

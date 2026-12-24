@@ -55,9 +55,7 @@ II - suspensão da participação do aluno em atividades letivas pelo prazo de 0
 
 **§2.º** As atividades ocorrerão na primeira semana do período letivo.
 
-**Art. 4.º** Ao aluno que representar perante a instituição ou aos órgãos públicos reclamação de agressão por trote violento e posteriormente retirar a queixa, ficará passível das penas disciplinadas pelo
-
-**§1.º** do artigo 2.º desta Lei por faltar com a verdade.
+**Art. 4.º** Ao aluno que representar perante a instituição ou aos órgãos públicos reclamação de agressão por trote violento e posteriormente retirar a queixa, ficará passível das penas disciplinadas pelo §1.º do artigo 2.º desta Lei por faltar com a verdade.
 
 **Art. 5.º** As despesas com a execução da presente Lei correrão por conta das verbas próprias consignadas no orçamento.
 

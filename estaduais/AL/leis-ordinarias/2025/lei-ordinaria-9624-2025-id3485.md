@@ -613,9 +613,7 @@ Emendas Individuais Impositivas não poderão ser realizadas em descumprimento a
 
 ##### Seção IX Das Normas Relativas ao Controle de Custos e à Avaliação dos Resultados dos Programas Financiados com Recursos dos Orçamentos
 
-**Art. 53.** Em atendimento ao disposto na alínea e do inciso I do caput do art. 4º e no
-
-**§ 3º** do art. 50, ambos da Lei Complementar Federal nº 101, de 2000, a alocação dos recursos na LOA e em seus créditos adicionais, bem como sua respectiva execução, será feita de forma a propiciar o controle dos custos das ações e a avaliação dos resultados dos Programas de Governo.
+**Art. 53.** Em atendimento ao disposto na alínea e do inciso I do caput do art. 4º e no § 3º do art. 50, ambos da Lei Complementar Federal nº 101, de 2000, a alocação dos recursos na LOA e em seus créditos adicionais, bem como sua respectiva execução, será feita de forma a propiciar o controle dos custos das ações e a avaliação dos resultados dos Programas de Governo.
 
 **Parágrafo único.** O controle de custos de que trata o caput deste artigo será orientado para o estabelecimento da relação entre a despesa pública e o resultado obtido, de forma a priorizar a análise da eficiência na alocação dos recursos, permitindo o acompanhamento das Gestões Orçamentária, Financeira e Patrimonial.
 

@@ -23,9 +23,7 @@ LEI Nº 1.906 DE 25 DE MARÇO DE 2026.
 
 LEI Nº 1.906 DE 25 DE MARÇO DE 2026.
 
-Autoriza o Município de Barros Cassal-RS a reestruturar o quadro de cargos efetivos, e altera o
-
-Art. 20 da Lei Municipal nº 700 de 27 de outubro de 2010.
+Autoriza o Município de Barros Cassal-RS a reestruturar o quadro de cargos efetivos, e altera o Art. 20 da Lei Municipal nº 700 de 27 de outubro de 2010.
 
 Art. 1º - Fica autorizado o Município de Barros Cassal a reestruturar o quadro de cargos efetivos criando o cargo de Analista de Meio Ambiente e Biodiversidade.
 

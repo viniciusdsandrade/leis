@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.banzae.ba.leg.br/norma/2"
 fonte_texto: "https://sapl.banzae.ba.leg.br/media/sapl/public/normajuridica/2006/2/lei_organica_do_municipio_de_banzae.pdf"
 sha256_fonte: "202c74c4322dc4aa06bad905b4b2518721ff7526685d2b262a670c41169e450c"
-sha256_texto: "21a4b8d0de2cbb6f9ad0d622417f61bc767a37fd7fae5e7025314f0eb745e58f"
+sha256_texto: "fb549af1c0401165ba38ad2e396a7c2153f27821b84e4fbe76b3e5de732b1357"
 baixado_em: "2026-10-15"
 ---
 
@@ -863,9 +863,7 @@ IV - verificar a execução dos contratos.
 
 **§ 2º** O Vice-Prefeito, além de outras atribuições que lhe forem conferidas por lei, auxiliará o Prefeito, sempre que por ele for convocado, inclusive para missões especiais.
 
-**§ 3º** A investidura do Vice-Prefeito em Secretaria Municipal não impedirá o exercício das funções previstas no
-
-**§ 2°** deste artigo.
+**§ 3º** A investidura do Vice-Prefeito em Secretaria Municipal não impedirá o exercício das funções previstas no § 2° deste artigo.
 
 **Art. 60.** Em caso de impedimento do Prefeito e do Vice- Prefeito, ou vacância do cargo, assumirá a administração municipal o Presidente da Câmara.
 

@@ -369,9 +369,7 @@ IX – indicadores de monitoramento e avaliação;
 
 X – cronograma de execução.
 
-§ 2º O Plano Municipal de Assistência Social, além do estabelecido no
-
-§ 1º deste artigo, deverá observar:
+§ 2º O Plano Municipal de Assistência Social, além do estabelecido no § 1º deste artigo, deverá observar:
 
 I – as deliberações das conferências de Assistência Social;
 

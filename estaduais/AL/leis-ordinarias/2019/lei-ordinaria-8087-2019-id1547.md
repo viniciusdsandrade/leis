@@ -43,9 +43,7 @@ II – o sigilo das informações fiscais que exponham diretamente a situação 
 
 III – as informações referentes a projetos de pesquisa e desenvolvimento científicos ou tecnológicos cujo sigilo seja imprescindível à segurança da sociedade e do Estado, classificados pelo Governador do Estado ou pela Comissão Mista de Acesso às Informações, observando o § 1º do art. 7º da Lei Federal nº 12.527, de 2011.
 
-**Art. 5º** Quando apenas parte da informação for sigilosa, em todos os incisos do art. 4º ou em qualquer outra norma desta Lei, é assegurado o acesso à parte não sigilosa, nos termos do
-
-**§ 2º** do art. 7º da Lei Federal nº 12.527, de 2011.
+**Art. 5º** Quando apenas parte da informação for sigilosa, em todos os incisos do art. 4º ou em qualquer outra norma desta Lei, é assegurado o acesso à parte não sigilosa, nos termos do § 2º do art. 7º da Lei Federal nº 12.527, de 2011.
 
 **Art. 6º** A busca e o fornecimento da informação são gratuitos, ressalvada a cobrança do valor referente ao custo dos serviços e dos materiais utilizados, tais como reprodução de documentos, mídias digitais e postagem.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ; trechos tachados iden
 fonte: "https://sapl.saomigueldoguapore.ro.leg.br/norma/9"
 fonte_texto: "https://sapl.saomigueldoguapore.ro.leg.br/media/sapl/public/normajuridica/1990/9/lei_organica_atualizada.pdf"
 sha256_fonte: "9a89e5218df164c23c3f3119f3c7e3b72bdee8842ffee38a77d9c1926dc254d2"
-sha256_texto: "f842a8a39169c82b958d1adc27813e425690b9e081f3a89a644bac7b1dee9cc7"
+sha256_texto: "ff38a55d707d56a0885864bca5e5ebd352c5bd8fb86e9a9d27187c0534d455cd"
 baixado_em: "2026-10-16"
 ---
 
@@ -223,9 +223,7 @@ V – sustar os atos normativos do Poder Executivo que exorbitam o poder regulam
 
 VI – mudar temporariamente sua sede;
 
-VII – fixar o subsídio dos Vereadores, Prefeito, Vice- Prefeito e Secretários, em cada legislatura, para a subseqüente, até três meses antes do final do mandato, observando-se o disposto no
-
-Art. 37, IX, 39, § 4º, 150,II, 153, III e 153, § 2.º da Constituição Federal.
+VII – fixar o subsídio dos Vereadores, Prefeito, Vice- Prefeito e Secretários, em cada legislatura, para a subseqüente, até três meses antes do final do mandato, observando-se o disposto no Art. 37, IX, 39, § 4º, 150,II, 153, III e 153, § 2.º da Constituição Federal.
 
 VIII – aprovar, previamente, por voto secreto após argüição pública, a escolha de titulares de cargos que a Lei determinar.
 

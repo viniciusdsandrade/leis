@@ -10,7 +10,7 @@ versao_texto: "compilação oficial da Câmara Municipal de Porto Alegre (Direto
 fonte: "https://legislacao.camarapoa.rs.gov.br/lei-organica/"
 fonte_texto: "https://legislacao.camarapoa.rs.gov.br/wp-content/uploads/documents/lei_organica/Lei%20Org%C3%A2nica%20do%20Munic%C3%ADpio%20de%20Porto%20Alegre%20atualizada%20at%C3%A9%20emenda%20n%C2%BA%2049.pdf"
 sha256_fonte: "3001b4a4711abc8222f1ffd680cf0a1b72a9800ae5a3ed5bfd3b06e5d9d1c713"
-sha256_texto: "22de13cd674bcffcf2c9913b74cb6413d0aaed2e3c7d0a9849ddd6eca59e6bb4"
+sha256_texto: "be57072a1b598d5d4fb0aa68d68dbdcd3b06719081d14c61d59aec13d98e18ce"
 baixado_em: "2026-10-28"
 revogada: null
 ---
@@ -375,9 +375,7 @@ II – 25 (vinte e cinco) anos de contribuição, se mulher, e 30 (trinta) anos 
 
 III – 52 (cinquenta e dois) anos de idade, se mulher, e 57 (cinquenta e sete) anos de idade, se homem, a partir de 1º de janeiro de 2022.
 
-**§ 6º** O somatório da idade e do tempo de contribuição de que trata o inc. V do caput deste artigo para as pessoas a que se refere seu § 5º, incluídas as frações, será de 81 (oitenta e um) pontos, se mulher, e 91 (noventa e um) pontos, se homem, aos quais serão acrescidos, a partir de 1º de janeiro de 2022, 1 (um) ponto a cada ano, até atingir o limite de 92 (noventa e dois) pontos, se mulher, e de 100 (cem) pontos, se homem, observado o disposto no
-
-**§ 7º** deste artigo.
+**§ 6º** O somatório da idade e do tempo de contribuição de que trata o inc. V do caput deste artigo para as pessoas a que se refere seu § 5º, incluídas as frações, será de 81 (oitenta e um) pontos, se mulher, e 91 (noventa e um) pontos, se homem, aos quais serão acrescidos, a partir de 1º de janeiro de 2022, 1 (um) ponto a cada ano, até atingir o limite de 92 (noventa e dois) pontos, se mulher, e de 100 (cem) pontos, se homem, observado o disposto no § 7º deste artigo.
 
 **§ 7º** Ao servidor a que se refere o § 5º deste artigo que tenha ingressado no serviço público até 31 de dezembro de 2003 e que possua, no mínimo, 15 (quinze) anos na carreira municipal de professor, a pontuação de que trata o § 6º deste artigo é limitada em 87 (oitenta e sete) pontos, se mulher, e 95 (noventa e cinco) pontos, se homem.
 

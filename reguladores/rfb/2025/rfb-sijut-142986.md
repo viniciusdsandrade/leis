@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142986
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142986/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142986"
-sha256_texto: "e4575b5c65cafae67ad4373052a6033f910f14f5c0f10a1f729cf5239537cada"
+sha256_texto: "c38c739e41876cb8a03bffd0d369058c5bf9c873a422210775f1ce550d2ee23d"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 17, de 20 de fevereiro de 2025
@@ -227,9 +227,7 @@ segregação das referidas receitas e resultados para fins de aplicação do men
 
 empresa subscritora de 50% (cinquenta por cento) do capital social da consulente - em nada interfere na possibilidade de fruição do benefício fiscal previsto no art. 4º da Lei nº 14.148, de 2021, pela consulente, uma vez que os critérios subjetivos de identificação de elegibilidade a esse benefício fiscal dizem respeito ao efetivo beneficiário da mencionada redução de alíquotas a zero, e não a terceiros. 35. Ademais, esclarece-se que, conforme posto nas Soluções de Consulta Cosit nº 245 e 246, ambas de 20 de agosto de 2024, cujas ementas foram publicadas no DOU de 22 de agosto de 2024, no regime inaugurado pela Lei nº 14.859, de 22 de maio de 2024, que remodelou significativamente o benefício fiscal do Perse e possui eficácia imediata e prospectiva, sendo aplicável desde a competência de maio de 2024 para todos que procederem à habilitação, notadamente com a publicação da Instrução Normativa RFB nº 2.195, de 23 de maio de 2024:
 
-a) foi mantida a exigência de exercício regular das atividades em 18 de março de 2022 para fins de elegibilidade da pessoa jurídica ao benefício fiscal, conforme disposto no
-
-**§4º** do art. 4º da Lei nº 14.148, de 2021; e
+a) foi mantida a exigência de exercício regular das atividades em 18 de março de 2022 para fins de elegibilidade da pessoa jurídica ao benefício fiscal, conforme disposto no §4º do art. 4º da Lei nº 14.148, de 2021; e
 
 b) o lapso de regularização da inscrição no Cadastur foi fixado de 18 de março de
 

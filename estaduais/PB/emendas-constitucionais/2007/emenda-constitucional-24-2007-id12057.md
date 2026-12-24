@@ -27,9 +27,7 @@ A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, nos termos do § 3° do
 
 "Art. 54 . ... ..... .... ... ... .... ...... ............... ......................................................... .
 
-XIV - fixar os subsídios dos Deputados Estaduais por lei, de iniciativa da Assembléia Legislativa, na razão de, no máximo, setenta e cinco por cento daqueles estabelecidos em espécie para os Deputados Federais, nos termos do
-
-**§ 2°** do art. 27 da Constituição da República Federativa do Brasil.
+XIV - fixar os subsídios dos Deputados Estaduais por lei, de iniciativa da Assembléia Legislativa, na razão de, no máximo, setenta e cinco por cento daqueles estabelecidos em espécie para os Deputados Federais, nos termos do § 2° do art. 27 da Constituição da República Federativa do Brasil.
 
 **Art. 2º.** Esta Emenda Constitucional entra em vigor na data da sua publicação.
 

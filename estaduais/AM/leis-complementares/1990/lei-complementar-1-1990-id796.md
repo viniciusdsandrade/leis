@@ -1303,9 +1303,7 @@ IV 72 cargos de Defensor Público de 4.ª Classe.
 
 **Art. 7.º** - Os cargos que compõem o Quadro Único da Defensoria Pública são os constantes do Anexo I desta lei, mantidos os cargos em comissão, funções gratificadas e cargos de provimento efetivo, constantes dos Anexos II e III da Lei Complementar n.º 01, de 30 de março de 1990. (6)
 
-**Art. 8.º** - Os vencimentos dos membros da Defensoria Pública, nos mesmos níveis das categorias previstas no
-
-Art. 100, VI e 103 da Constituição Estadual, passam a vigorar a partir da promulgação desta lei, na conformidade do Anexo IV.
+**Art. 8.º** - Os vencimentos dos membros da Defensoria Pública, nos mesmos níveis das categorias previstas no Art. 100, VI e 103 da Constituição Estadual, passam a vigorar a partir da promulgação desta lei, na conformidade do Anexo IV.
 
 **Art. 9.º** - Os vencimentos de que trata o Anexo IV, previsto no artigo anterior, ficam automaticamente reajustados, por força dos artigos 83, 100, VI, 103 e 109, X da Constituição Estadual e parágrafo único do artigo 9.º da Lei n.º 1.946, de 14 de março de 1990.
 

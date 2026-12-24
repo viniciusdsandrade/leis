@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei1916-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/1916/1970"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7688b9664f0188da7e9553043e"
 sha256_fonte: "bac6ab698283d8a538b8a5e306e04186e848cc000254cb2e43cb60afb0f63f27"
-sha256_texto: "610848d52f436943bfa440eb7ec858ab844c248a31316f6a09d109cc3cdbf357"
+sha256_texto: "b631d908d0d4084e5568f262b9c813932151cb31a4167b6d0070bce941eb74cc"
 baixado_em: "2026-12-09"
 situacao: "Revogada pela Lei nº 11.520, de 16/6/2023, a partir de 15/9/2023 (anexo III, CCXCI c/c art. 2º)"
 revogada: true
@@ -480,9 +480,7 @@ Mário José Fernandes 190,64
 
 TOTAL Cr$38.791,94
 
-**Art. 2º** - Constituem recursos para atender à despesa decorrente da execução desta lei na forma do
-
-**§ 1º** do artigo 43, da Lei Federal nº 4.320, de 17 de março de 1964, as seguintes fontes:
+**Art. 2º** - Constituem recursos para atender à despesa decorrente da execução desta lei na forma do § 1º do artigo 43, da Lei Federal nº 4.320, de 17 de março de 1964, as seguintes fontes:
 
 I - o Superavit Financeiro apurado em balanço patrimonial do exercício anterior, total ou parcialmente;
 

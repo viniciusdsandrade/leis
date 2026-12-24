@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138985
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138985/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138985"
-sha256_texto: "de34653ceb3966fdf62f28f38d355ab7e90b15ccd329ebced7315c7b5dfa8652"
+sha256_texto: "295f77953e27c2adeae5f37dd51f539c92de67b9f6519568a3d6573a3795302d"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 185, de 24 de junho de 2024
@@ -196,9 +196,7 @@ III - as contribuições para a Previdência Social da União, dos estados, do D
 
 IV - as contribuições para as entidades de previdência complementar domiciliadas no Brasil, destinadas a custear benefícios complementares assemelhados aos da Previdência Social e para os Fundos de Aposentadoria Programada Individual (Fapi), cujo ônus tenha sido do próprio contribuinte e desde que destinadas a seu próprio benefício, observadas as condições e limite estabelecidos no art. 11 da Lei nº 9.532, de 10 de dezembro de 1997;
 
-V – as contribuições para as entidades de previdência complementar de que trata o
-
-**§ 15** do art. 40 da Constituição Federal, cujo ônus tenha sido do contribuinte,
+V – as contribuições para as entidades de previdência complementar de que trata o § 15 do art. 40 da Constituição Federal, cujo ônus tenha sido do contribuinte,
 
 destinadas a custear benefícios complementares assemelhados aos da Previdência Social, observadas as condições e limites estabelecidos no art. 11, caput e §§ 6º e 7º, da Lei nº 9.532, de 10 de dezembro de 1997;
 

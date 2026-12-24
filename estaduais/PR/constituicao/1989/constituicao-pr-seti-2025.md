@@ -1096,9 +1096,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **§ 15.** A Polícia Militar e o Corpo de Bombeiros do Estado do Paraná, passam a perceber como remuneração, o subsídio, em parcela única, em observância ao contido no § 4º do artigo 39, em face do que dispõe o § 9º do artigo 144, ambos da Constituição Federal. (Incluído pela Emenda Constitucional 29 de 20/10/2010)
 
-**§ 15.** A Polícia Militar e o Corpo de Bombeiros do Estado do Paraná passam a perceber remuneração sob a forma de subsídio, em parcela única, em observância ao contido no § 4º do artigo 39, em face do que dispõe o
-
-**§ 9º** do artigo 44, ambos da Constituição Federal. (Redação dada pela Emenda Constitucional 30 de 22/05/2012)
+**§ 15.** A Polícia Militar e o Corpo de Bombeiros do Estado do Paraná passam a perceber remuneração sob a forma de subsídio, em parcela única, em observância ao contido no § 4º do artigo 39, em face do que dispõe o § 9º do artigo 44, ambos da Constituição Federal. (Redação dada pela Emenda Constitucional 30 de 22/05/2012)
 
 **§ 16.** A partir da implantação da remuneração dos militares estaduais na forma do § 15 deste artigo, exigir-se-á, para o preenchimento do cargo, na Polícia Militar do Paraná, além de outras condições definidas em lei, curso de nível superior para ingresso como Soldado de Segunda Classe e curso de Direito para ingresso na carreira de Oficial do Quadro de Oficiais Policiais-Militares e curso de Engenharia para ingresso no Quadro de Oficiais Bombeiros-Militares. (Incluído pela Emenda Constitucional 29 de 20/10/2010) (Revogado pela Emenda Constitucional 30 de 22/05/2012)
 
@@ -3574,9 +3572,7 @@ VI - na prestação dos serviços de água potável e saneamento, a prevalência
 
 **§ 3º** Os serviços públicos de saneamento e de abastecimento de água serão prestados preferencialmente por pessoas jurídicas de direito público ou por sociedade de economia mista sob controle acionário e administrativo do Poder Público Estadual ou Municipal. (Incluído pela Emenda Constitucional 22 de 12/11/2007)
 
-**§ 3º** Os serviços públicos de saneamento e de abastecimento de água serão prestados por pessoas jurídicas de direito público ou por sociedade de economia mista sob controle acionário e administrativo, do Poder Público Estadual ou Municipal. (Redação dada pela Emenda Constitucional 24 de 08/07/2008) (vide ADI 4454/PR) (Decisão judicial do Supremo Tribunal Federal que julgou procedente a Ação Direta de Inconstitucionalidade – ADI nº 4454/PR e declarou, por consequência, a inconstitucionalidade do
-
-**§3º** do artigo 210-A da Constitucional Estadual, incluído pela Emenda Constitucional nº 24/2008)
+**§ 3º** Os serviços públicos de saneamento e de abastecimento de água serão prestados por pessoas jurídicas de direito público ou por sociedade de economia mista sob controle acionário e administrativo, do Poder Público Estadual ou Municipal. (Redação dada pela Emenda Constitucional 24 de 08/07/2008) (vide ADI 4454/PR) (Decisão judicial do Supremo Tribunal Federal que julgou procedente a Ação Direta de Inconstitucionalidade – ADI nº 4454/PR e declarou, por consequência, a inconstitucionalidade do §3º do artigo 210-A da Constitucional Estadual, incluído pela Emenda Constitucional nº 24/2008)
 
 **§ 4º** Eventual reparação decorrente do disposto neste artigo, não gerará indenização por lucro cessante, reembolsando-se unicamente os investimentos não amortizados. (Incluído pela Emenda Constitucional 22 de 12/11/2007)
 

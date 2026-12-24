@@ -1097,9 +1097,7 @@ II - dois dias, para as matérias em regime de prioridade;
 
 III - três dias, para as matérias em tramitação ordinária.
 
-**Art. 51.** O parecer deverá ser apresentado na primeira reunião subseqüente ao término do prazo referido no
-
-**§ 2º** do art. 49.
+**Art. 51.** O parecer deverá ser apresentado na primeira reunião subseqüente ao término do prazo referido no § 2º do art. 49.
 
 **Parágrafo único.** Para as matérias em regime de urgência, o Presidente convocará reunião extraordinária, objetivando o cumprimento dos prazos fixados neste Regimento.
 

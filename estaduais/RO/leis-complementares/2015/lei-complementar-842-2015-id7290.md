@@ -45,9 +45,7 @@ d) ações, projetos ou programas de combate à pobreza definidos no Plano Pluri
 
 **§ 2º.** Os recursos do FECOEP/RO não poderão ser objeto de remanejamento, transposição ou transferência de finalidade diversa daquela prevista nesta Lei, sendo vedada, inclusive, a utilização dos mencionados recursos para remuneração de pessoal e encargos sociais.
 
-**§ 3º.** Não se aplica sobre o adicional do ICMS de que trata este artigo o disposto nos artigos 158, IV, e 167, IV, da Constituição Federal, bem como qualquer desvinculação orçamentária, conforme previsto no
-
-§ 1°, do artigo 82, combinado com o § 1°, do artigo 80, ambos do ADCT da Constituição Federal.
+**§ 3º.** Não se aplica sobre o adicional do ICMS de que trata este artigo o disposto nos artigos 158, IV, e 167, IV, da Constituição Federal, bem como qualquer desvinculação orçamentária, conforme previsto no § 1°, do artigo 82, combinado com o § 1°, do artigo 80, ambos do ADCT da Constituição Federal.
 
 **§ 4º.** O recolhimento do imposto com o adicional a que se refere o inciso I, do caput, deste artigo deve ser efetuado em conta especifica e baseado em procedimentos definidos em Decreto do Poder Executivo.
 

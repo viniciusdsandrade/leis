@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 21.0.000080574
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/44102"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2022/44102/lei_complementar_no_946.pdf"
 sha256_fonte: "e14512166cbe3bc8f16d1230a2513f309b2edf9fb242d676408f2a806fe1abf8"
-sha256_texto: "00cc24b5c47b332c8503794c23f9c1030dc27afeca53f9ce1f2201367e8093c2"
+sha256_texto: "da76af91878f14e95f64f2628bf5a3acb9e3df1ba1b26d6f6185b99a62d85c13"
 baixado_em: "2026-10-28"
 ---
 
@@ -21,9 +21,7 @@ LEI COMPLEMENTAR Nº 946, DE 18 DE JULHO DE 2022.
 
 Dispõe sobre a outorga onerosa do direito de construir no Município de Porto Alegre, cria o Fundo Municipal de Gestão de Território (FMGT), altera o inc. VII do art. 2º e inc. XII do
 
-art. 6º da Lei Complementar nº 612, de 19 de fevereiro de 2009, altera o inc. III do art. 53-A e o
-
-**§ 5º** do art. 111 da Lei Complementar nº 434, de 1º de dezembro de 1999, e revoga a Lei Complementar nº 850, de 17 de abril de 2019.
+art. 6º da Lei Complementar nº 612, de 19 de fevereiro de 2009, altera o inc. III do art. 53-A e o § 5º do art. 111 da Lei Complementar nº 434, de 1º de dezembro de 1999, e revoga a Lei Complementar nº 850, de 17 de abril de 2019.
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 

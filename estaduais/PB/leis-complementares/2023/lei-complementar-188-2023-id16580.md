@@ -36,9 +36,7 @@ Art. Io Fica o Poder Executivo do Estado da Paraíba autorizado a criar Fundaç�
 
 **Parágrafo único.** A FPTHI terá prazo de duração indeterminado, com sede e foro no Estado da Paraíba.
 
-**Art. 2o** A FPTHI adquirirá personalidade jurídica com a inscrição dos seus atos constitutivos no Registro Civil de Pessoas Jurídicas, nos termos do
-
-§ 3o, do art. 5o, do Decreto Lei n° 200, de 25 de fevereiro de 1967, não se aplicando as demais disposições do Código Civil referentes às Fundações.
+**Art. 2o** A FPTHI adquirirá personalidade jurídica com a inscrição dos seus atos constitutivos no Registro Civil de Pessoas Jurídicas, nos termos do § 3o, do art. 5o, do Decreto Lei n° 200, de 25 de fevereiro de 1967, não se aplicando as demais disposições do Código Civil referentes às Fundações.
 
 **Art. 3o** A FPTFII integrará a Administração Pública Indireta do Poder Executivo Estadual, vinculada à Secretaria de Estado da Ciência, Tecnologia, Inovação e Ensino Superior.
 

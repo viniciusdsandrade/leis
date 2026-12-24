@@ -33,8 +33,6 @@ VII - convocar, após aprovação do Plenário, Juízes de Direito para substitu
 
 **Art. 4°** As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias do Poder Judiciário e sua implantação fica condicionada ao atendimento dos requisitos previstos na Lei de Responsabilidade Fiscal - Lei Complementar n° 101, de 04 de maio de 2000.
 
-**Art. 5°** Revogam-se as disposições em contrário, em especial o § 3° do art. 30 e o
-
-**§ 2º** do art. 41 da Lei n° 3.716, de 1979 - Lei de Organização Judiciária do Estado do Piauí.
+**Art. 5°** Revogam-se as disposições em contrário, em especial o § 3° do art. 30 e o § 2º do art. 41 da Lei n° 3.716, de 1979 - Lei de Organização Judiciária do Estado do Piauí.
 
 **Art. 6°** Esta Lei entra em vigor na data de sua publicação. PALÁCIO DE KARNAK, em Teresina (PI), 7 de de 2 01e de 2010. Jao GOVERNADOR DO ESTADO

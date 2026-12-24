@@ -149,9 +149,7 @@ VIII – possibilidade de rescisão do ajuste, pelo credenciado, a qualquer temp
 
 IX – previsão de os usuários denunciarem irregularidade na prestação dos serviços e/ou no faturamento.
 
-**§ 1.º** A convocação dos interessados deverá ser feita mediante publicação na forma do
-
-**§3.º** deste artigo.
+**§ 1.º** A convocação dos interessados deverá ser feita mediante publicação na forma do §3.º deste artigo.
 
 **§ 2.º** O pagamento dos credenciados será realizado de acordo com a demanda, tendo por base o valor pré-definido pela Administração, a qual pode utilizar-se de tabelas de referência.
 

@@ -579,9 +579,7 @@ III - mediante procedimento de avaliação periódica de desempenho, na forma de
 
 **§6º** Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis previstos na Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta do RPPS-TO, aplicando-se, no que couber, outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no RGPS. (§6 acrescentado pela Emenda Constitucional n° 52 de 12/12/2023).
 
-**§7º** Quando se tratar da única fonte de renda formal auferida pelo dependente, o benefício de pensão por morte será concedido nos termos de lei complementar, a qual tratará de forma diferenciada a hipótese de morte dos servidores de que trata o §2º, do art. 13-B desta Constituição, em decorrência de agressão sofrida no exercício ou em razão da função, observado o disposto nos §§4º-B e 7º do art. 40, e no
-
-§2º, do art. 201, da Constituição Federal. (§7 acrescentado pela Emenda Constitucional n° 52 de 12/12/2023).
+**§7º** Quando se tratar da única fonte de renda formal auferida pelo dependente, o benefício de pensão por morte será concedido nos termos de lei complementar, a qual tratará de forma diferenciada a hipótese de morte dos servidores de que trata o §2º, do art. 13-B desta Constituição, em decorrência de agressão sofrida no exercício ou em razão da função, observado o disposto nos §§4º-B e 7º do art. 40, e no §2º, do art. 201, da Constituição Federal. (§7 acrescentado pela Emenda Constitucional n° 52 de 12/12/2023).
 
 **§8º** Fica assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei complementar. (§8 acrescentado pela Emenda Constitucional n° 52 de 12/12/2023).
 
@@ -5297,9 +5295,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS, no uso de atribuição prevista
 
 **Art. 1º** O inciso XI do art. 9º da Constituição Estadual passa a vigorar com a seguinte redação: “Art. 9º ............................................................................................................................................ .........................................................................................................................................................
 
-XI – a adoção do subsídio dos Desembargadores do Tribunal de Justiça do Estado, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal dos Ministros do Supremo Tribunal Federal, como limite remuneratório único dos servidores públicos do Estado do Tocantins, de quaisquer dos Poderes, inclusive do Ministério Público e da Defensoria Pública, assim como para funções e empregos públicos da administração direta, autárquica e fundacional, proventos, pensões ou outra espécie remuneratória, percebidas cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não se aplicando o disposto neste inciso aos subsídios dos deputados estaduais e dos vereadores, nos termos do
-
-**§12** do art. 37 da Constituição Federal de 1988; ...............................................................................................................................................” (NR)
+XI – a adoção do subsídio dos Desembargadores do Tribunal de Justiça do Estado, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal dos Ministros do Supremo Tribunal Federal, como limite remuneratório único dos servidores públicos do Estado do Tocantins, de quaisquer dos Poderes, inclusive do Ministério Público e da Defensoria Pública, assim como para funções e empregos públicos da administração direta, autárquica e fundacional, proventos, pensões ou outra espécie remuneratória, percebidas cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não se aplicando o disposto neste inciso aos subsídios dos deputados estaduais e dos vereadores, nos termos do §12 do art. 37 da Constituição Federal de 1988; ...............................................................................................................................................” (NR)
 
 **Art. 2º** A aplicação e os efeitos financeiros do limite de que trata esta Emenda Constitucional se dará a partir de 1º de abril de 2026.
 

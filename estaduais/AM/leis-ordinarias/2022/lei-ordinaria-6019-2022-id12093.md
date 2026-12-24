@@ -1225,9 +1225,7 @@ a) 50% (cinquenta por cento) da arrecadação do Imposto sobre a Propriedade de 
 
 b) 25% (vinte e cinco por cento) do produto da arrecadação do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre a Prestação de Serviços de Transportes Interestadual e Intermunicipal e de Comunicação, a serem transferidos aos municípios obedecendo ao disposto no inciso IV, § 2º, do art. 147 da Constituição Estadual;
 
-c) 25% (vinte e cinco por cento) dos recursos recebidos pelo Estado, relativos à arrecadação com Exportação de Produtos Industrializados, a serem transferidos aos municípios nos termos do
-
-**§ 3º** do art. 159 da Constituição Federal e inciso VII, § 2º, do art. 147 da Constituição Estadual;
+c) 25% (vinte e cinco por cento) dos recursos recebidos pelo Estado, relativos à arrecadação com Exportação de Produtos Industrializados, a serem transferidos aos municípios nos termos do § 3º do art. 159 da Constituição Federal e inciso VII, § 2º, do art. 147 da Constituição Estadual;
 
 d) 25% (vinte e cinco por cento) da parcela recebida pelo Estado, relativa à cota-parte estadual do Fundo Especial do Petróleo e à compensação financeira sobre o valor do óleo bruto, do xisto betuminoso e do gás, a serem transferidos aos municípios, nos termos do inciso VIII, § 2º, do art. 147 da Constituição Estadual, nos termos das Leis nº 9.478, de 06 de agosto de 1997,e nº 7.990, de 28 de dezembro de 1989;
 

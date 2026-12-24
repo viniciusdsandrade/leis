@@ -17,9 +17,7 @@ baixado_em: 2026-10-13
 
 Lei no 265, de 02 de abril de 1990. Define os Crimes de Responsabi respectivo lidade e regula o Processo de Julgamento.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTA DO DE RONDÔNIA: Faço saber a Assembléia Legislativa do de Rondônia decretou, o Governador do Estado sancionou, e eu, Os waldo Piana, Presidente da Assembléia, nos termos do $ 79 do
-
-**Art. 42** da Constituição Estadual, promulgo a seguinte Lei: 10 - São definidos crimes de responsabili Art. dade, além dos especificados no Art. 66 de nossa Constituição Es tadual, com aplicação do disposto na Lei Federal n° 1079, de 10/ 04/50, os previstos na presente Lei.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTA DO DE RONDÔNIA: Faço saber a Assembléia Legislativa do de Rondônia decretou, o Governador do Estado sancionou, e eu, Os waldo Piana, Presidente da Assembléia, nos termos do $ 79 do Art. 42 da Constituição Estadual, promulgo a seguinte Lei: 10 - São definidos crimes de responsabili Art. dade, além dos especificados no Art. 66 de nossa Constituição Es tadual, com aplicação do disposto na Lei Federal n° 1079, de 10/ 04/50, os previstos na presente Lei.
 
 **Art. 20** - E caracterizado crime de responsabili infrinja dade todo e qualquer ato, que direta ou indiretamente, Titu a Constituição Federal, mormente às normas contidas em seu lo II, ou atentarem contra a Constituição do Estado de Rondônia.
 

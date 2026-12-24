@@ -27,9 +27,7 @@ II - Zona 5 dos municípios de Costa Marques, Seringueiras, São Francisco do Gu
 
 § Io - Serão excluídas de qualquer processo de regularização de ocupação rural ou projeto de assentamento agrícola, as áreas que estejam definidas e de marcadas como Unidades de Conservação, mesmo que inseridas nas localidades discrimina das nos incisos I e II deste Art. Io.
 
-§ 2o - Excluídas as Unidades de Conservação, a legitimação de ocupação e de regularização fundiária poderão ser promovidos através do Instituto Nacional de Colonização e Reforma Agrária - INCRA, com a anuência do Instituto de Ter ras e Colonização de Rondônia - ITERON, em terras de domínio público, nos termos do
-
-Art. 29, incisos I, II e III e parágrafos Io, 2o e 3o da Lei Federal n° 6.383, de 07 de dezem bro de 1976.
+§ 2o - Excluídas as Unidades de Conservação, a legitimação de ocupação e de regularização fundiária poderão ser promovidos através do Instituto Nacional de Colonização e Reforma Agrária - INCRA, com a anuência do Instituto de Ter ras e Colonização de Rondônia - ITERON, em terras de domínio público, nos termos do Art. 29, incisos I, II e III e parágrafos Io, 2o e 3o da Lei Federal n° 6.383, de 07 de dezem bro de 1976.
 
 § 3o - As ações relativas à exploração florestal, em áreas abai xo de 100,00 ha., ficam condicionadas à legislação ambiental em vigor, e as áreas acima de 100,00 ha, legalmente reconhecidas pelo Instituto Nacional de Colonização e Reforma Agrária - INCRA, de domínio privado, dependerão do cumprimento da legislação em vigor.
 

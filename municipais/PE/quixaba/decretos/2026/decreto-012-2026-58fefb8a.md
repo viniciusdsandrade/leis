@@ -24,9 +24,7 @@ DECRETO Nº 012/2026.
 
 EMENTA: DECRETA FERIADO NO DIA 24 DE JUNHO DE 2026.
 
-O PREFEITO DO MUNICÍPIO DE QUIXABA, ESTADO DE PERNAMBUCO, no uso regular das atribuições que lhe confere o
-
-Artigo 53, incisos IV, VII da Lei Orgânica Municipal:
+O PREFEITO DO MUNICÍPIO DE QUIXABA, ESTADO DE PERNAMBUCO, no uso regular das atribuições que lhe confere o Artigo 53, incisos IV, VII da Lei Orgânica Municipal:
 
 DECRETA:
 

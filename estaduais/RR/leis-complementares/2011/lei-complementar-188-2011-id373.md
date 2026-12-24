@@ -25,9 +25,7 @@ providências.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais,
 
-faz saber que o Plenário aprovou e ele, Deputado Francisco de Sales Guerra Neto, nos termos do
-
-**§4°** do art. 43 da Constituição Estadual, promulga a seguinte Lei Complementar:
+faz saber que o Plenário aprovou e ele, Deputado Francisco de Sales Guerra Neto, nos termos do §4° do art. 43 da Constituição Estadual, promulga a seguinte Lei Complementar:
 
 **Art. 1°** O art. 65 da Lei Complementar n° 003, de 07 de janeiro de 1994, e suas alterações,
 

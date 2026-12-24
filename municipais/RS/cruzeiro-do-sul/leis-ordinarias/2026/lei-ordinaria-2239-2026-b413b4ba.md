@@ -30,9 +30,7 @@ Altera dispositivos da Lei 395/2003.
 
 CARLOS SPIEKERMANN, Prefeito Municipal em Exercício de Cruzeiro do Sul/RS, no uso das atribuições que lhe são conferidas pela legislação vigente, faz saber que a Câmara de Vereadores aprovou, de acordo com o Autógrafo n° 02/2026 e sanciona e promulga a seguinte LEI:
 
-Art. 1° Altera-se a redação dos parágrafos 1° e 2°, do inciso II, do
-
-Art. 24, da Lei Municipal 395/2003, o qual passa a vigorar com a seguinte redação:
+Art. 1° Altera-se a redação dos parágrafos 1° e 2°, do inciso II, do Art. 24, da Lei Municipal 395/2003, o qual passa a vigorar com a seguinte redação:
 
 (...)
 

@@ -23,9 +23,7 @@ I
 
 O GOVERNADOR DO ESTADO DE RORAIMA K õò Faço saber que a Assembléia Legislativa de Roraima aprovou e eu sanciono a presente Lei:03
 
-Art. Io Fica aprovada a prorrogação do prazo de duração da Secretaria de Estado Extraordinária de Articulação Institucional e Promoção de Investimentos - SEAPl, prevista nos termos do
-
-§1°, do art. 2o, da Lei n° 499, de 19 de julho de 2005, e regulamentada por força do Decreto n° 12.122-E, de 6 de dezembro de 2010.
+Art. Io Fica aprovada a prorrogação do prazo de duração da Secretaria de Estado Extraordinária de Articulação Institucional e Promoção de Investimentos - SEAPl, prevista nos termos do §1°, do art. 2o, da Lei n° 499, de 19 de julho de 2005, e regulamentada por força do Decreto n° 12.122-E, de 6 de dezembro de 2010.
 
 **Parágrafo único.** A prorrogação de que trata este artigo terá duração de 1 (um) ano, contado do termo final de duração da Secretaria.
 

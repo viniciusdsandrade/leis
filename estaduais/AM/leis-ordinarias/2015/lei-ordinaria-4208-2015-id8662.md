@@ -485,9 +485,7 @@ II - do Secretário de Estado de Planejamento, Desenvolvimento, Ciência, Tecnol
 
 **§3.º** Para fins do disposto no §8.º, do artigo 157 da Constituição Estadual e no §2.º deste artigo, considera-se crédito suplementar aquele destinado ao reforço de dotação orçamentária, bem como à criação de grupo de natureza de despesa em categoria de programação ou subtítulos existentes.
 
-**§4.º** Nos casos de crédito à conta de recursos de excesso de arrecadação, as exposições de motivos de que trata o
-
-**§1.º** deste artigo, conterão a atualização das estimativas de receitas para o exercício, apresentadas de acordo com a classificação de que trata o inciso I do §1.º do artigo 20 desta Lei.
+**§4.º** Nos casos de crédito à conta de recursos de excesso de arrecadação, as exposições de motivos de que trata o §1.º deste artigo, conterão a atualização das estimativas de receitas para o exercício, apresentadas de acordo com a classificação de que trata o inciso I do §1.º do artigo 20 desta Lei.
 
 **§5.º** Os créditos adicionais aprovados pela Assembleia Legislativa serão considerados automaticamente abertos com a sanção da respectiva lei.
 

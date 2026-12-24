@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137162
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137162/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137162"
-sha256_texto: "c1c082165b61ec224f356321178eede8059ad67a7f6114839eaa2177a31639a4"
+sha256_texto: "ace944e19fb93f73ab182fee8d0ac1cb7ca64ac37d928fafee2b253494d65a23"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 73, de 3 de abril de 2024
@@ -136,9 +136,7 @@ II - o total pago a título de remuneração para dirigentes, pelo exercício da
 
 15. Nesse ponto, ressalta-se que apesar de o art. 15 da Lei nº 9.532, de 1997, que dispõe sobre os requisitos a serem cumpridos pelas instituições isentas não fazer referência direta aos §§ 4º a 6º do art. 12 da referida lei, a RFB, por meio de suas Soluções de Consulta Cosit nº 50, de 22 de fevereiro de 2019, e nº 322, de 27 de dezembro de 2018, esclareceu que tais parágrafos também se aplicam às pessoas jurídicas sujeitas à isenção do IRPJ e da CSLL conforme trechos citados a seguir: SC Cosit nº 50, de 2019 16. O art. 15 da Lei nº 9.532, de 1997, não se refere expressamente aos §§ 4º a 6º do art. 12, mas eles se aplicam também às instituições de caráter filantrópico, recreativo, cultural e científico e às associações civis que prestem os serviços para os quais houverem sido instituídas e os coloquem à disposição do grupo de pessoas a que se destinem, sem fins lucrativos. Isso porque não é possível aplicar o requisito constante do art. 12, § 2º, a, da Lei
 
-nº 9.532, de 1997, sem considerar os §§ 4º a 6º, que são os dispositivos legais que estabelecem os contornos daquele dispositivo. SC Cosit nº 322, de 2018 7. É expresso que as alíneas “a” a “e” do §2º do art. 12 dessa mesma lei aplicam-se às condições para o gozo da isenção prevista no art. 15 em função de seu §3º. Também é o caso dos §§ 4º, 5º e 6º, que expressamente regulam o sentido das normas assentadas no
-
-**§2º** do art. 12 em questão. Assim dispõem: (...)
+nº 9.532, de 1997, sem considerar os §§ 4º a 6º, que são os dispositivos legais que estabelecem os contornos daquele dispositivo. SC Cosit nº 322, de 2018 7. É expresso que as alíneas “a” a “e” do §2º do art. 12 dessa mesma lei aplicam-se às condições para o gozo da isenção prevista no art. 15 em função de seu §3º. Também é o caso dos §§ 4º, 5º e 6º, que expressamente regulam o sentido das normas assentadas no §2º do art. 12 em questão. Assim dispõem: (...)
 
 16. Assim, com a entrada em vigor das modificações legais promovidas pelo art. 19 da 12.868, de 2013, que incluiu os §§ 4º a 6º no art. 12 da Lei nº 9.532, de 1997, criou-se a possibilidade de remunerar dirigentes de entidades isentas sem a necessidade de que a entidade fosse reconhecida como OSCIP nas seguintes situações, a saber:
 

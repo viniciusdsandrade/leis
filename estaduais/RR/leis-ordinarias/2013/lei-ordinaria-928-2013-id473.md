@@ -23,9 +23,7 @@ LEI N° 928, DE 18 DE SETEMBRO DE 2013.
 
 Altera dispositivos normativos da Lei n° 220, de 12 de abril de 1999, que dispõe sobre o Gabinete Militar da Assembléia Legislativa do Estado de Roraima, e dá outras providências.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Francisco de Sales Guerra Neto, nos termos do
-
-§ 4o do art. 43 da Constituição Estadual, promulga a seguinte Lei:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Francisco de Sales Guerra Neto, nos termos do § 4o do art. 43 da Constituição Estadual, promulga a seguinte Lei:
 
 Art. Io Os arts. 4oe 5oda Lei n° 220/99 passam a vigorar com a seguinte redação:
 

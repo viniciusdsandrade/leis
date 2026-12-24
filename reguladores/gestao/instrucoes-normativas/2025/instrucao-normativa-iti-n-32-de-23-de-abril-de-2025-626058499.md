@@ -337,9 +337,7 @@ da publicação deste Regulamento, para adequação aos seus requisitos.
 
 **Art. 34.** A partir de noventa dias da data de publicação deste regulamento, somente serão admitidos
 
-pedidos de credenciamento de AR cujos relatórios de auditoria pré-operacional obedeçam ao disposto no
-
-**§ 3º** do art. 16.
+pedidos de credenciamento de AR cujos relatórios de auditoria pré-operacional obedeçam ao disposto no § 3º do art. 16.
 
 **Art. 35.** Fica revogada a Instrução Normativa ITI nº 06, de 20 de maio de 2021. Art. 36. Esta Instrução Normativa entra em vigor na data de sua publicação.
 

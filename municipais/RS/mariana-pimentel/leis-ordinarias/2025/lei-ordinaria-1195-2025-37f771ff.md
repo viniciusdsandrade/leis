@@ -255,9 +255,7 @@ exercício
 
 Art. 11, § 1º, alínea c   Matrícula do imóvel rural   5%
 
-Comprovante de inscrição no
-
-Art. 11, § 1º, alínea d   Cadastro Ambiental Rural – 5%
+Comprovante de inscrição no Art. 11, § 1º, alínea d   Cadastro Ambiental Rural – 5%
 
 CAR
 

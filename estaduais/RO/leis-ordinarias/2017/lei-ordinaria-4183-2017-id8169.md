@@ -24,9 +24,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO,
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** O inciso lI, do artigo 1° da Lei n" 3.500, de 19 de janeiro de 2015, que "Fixa o subsídio do Governador, do Vice-Governador e de Secretário de Estado nos termos do
-
-**§ 2°** do artigo 28 da Constituição Federal", passa a vigorar com a seguinte redação:
+**Art. 1°.** O inciso lI, do artigo 1° da Lei n" 3.500, de 19 de janeiro de 2015, que "Fixa o subsídio do Governador, do Vice-Governador e de Secretário de Estado nos termos do § 2° do artigo 28 da Constituição Federal", passa a vigorar com a seguinte redação:
 
 "Art. 10 •••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
 

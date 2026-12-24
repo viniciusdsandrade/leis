@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ; trechos tachados iden
 fonte: "https://sapl.campinaverde.mg.leg.br/norma/1"
 fonte_texto: "https://sapl.campinaverde.mg.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica.pdf"
 sha256_fonte: "c418b3405c1f6adec83a3e77876a3d44addbd483bb4e0bb60a05cdc73ecec1a3"
-sha256_texto: "1ed71af66ba00414560ebe66e338f01f7beca16d5d97e1b6f367a1b86156bb1c"
+sha256_texto: "e9d4ab8f957649bc801bf5f37211765127f8b0b925722be47dbfa43fabdb7375"
 baixado_em: "2026-10-16"
 ---
 
@@ -907,9 +907,7 @@ c) rejeitadas as contas, serão estas, imediatamente, remetidas ao Ministério P
 
 IX – julgar o Prefeito, o Vice-Prefeito e os Vereadores, nos casos previstos em Lei;
 
-X – decretar a perda do mandato do Prefeito, Vice-Prefeito e dos Vereadores nos casos indicados na Constituição, nesta Lei e na Legislação Federal aplicável, nas hipóteses previstas no
-
-**Art. 55** desta Lei Orgânica;
+X – decretar a perda do mandato do Prefeito, Vice-Prefeito e dos Vereadores nos casos indicados na Constituição, nesta Lei e na Legislação Federal aplicável, nas hipóteses previstas no Art. 55 desta Lei Orgânica;
 
 XI – autorizar a realização de empréstimos, operação ou acordo externo de qualquer natureza, de interesse do município;
 

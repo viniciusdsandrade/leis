@@ -291,9 +291,7 @@ IX - os créditos e ações;
 
 X - os recursos voluntários recebidos em razão de convênios, contrato de repasse, ajustes, Termos de Cooperação ou outros instrumentos congêneres;
 
-XI - outros rendimentos que lhe caibam por disposição legal ou contratual ou por decisão judicial. CLÁUSULA 31. O Consórcio pode realizar licitação cujo edital preveja contratos a serem celebrados pela administração direta ou indireta dos entes da Federação associados, nos termos do
-
-**§1.º** do art. 112 da Lei n. 8.666, de 21 de junho de 1993.
+XI - outros rendimentos que lhe caibam por disposição legal ou contratual ou por decisão judicial. CLÁUSULA 31. O Consórcio pode realizar licitação cujo edital preveja contratos a serem celebrados pela administração direta ou indireta dos entes da Federação associados, nos termos do §1.º do art. 112 da Lei n. 8.666, de 21 de junho de 1993.
 
 CAPITULO II CONTRATO DE RATEIO
 

@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.antas.ba.leg.br/norma/25"
 fonte_texto: "https://sapl.antas.ba.leg.br/media/sapl/public/normajuridica/2011/25/lei_organica_antas.pdf"
 sha256_fonte: "3eb4faf310f6f93ee284e2c5757877bc4694a4ab8198d8e42f2a60e77cf8d698"
-sha256_texto: "115469a2a768b572181698349e3010581b6f8c16420a9f9f19ff97b30cff3667"
+sha256_texto: "0de2412e045cc3984b776237b17fa7fd942e12f26e5c0cd5f9129fe8622a0872"
 baixado_em: "2026-10-15"
 ---
 
@@ -434,9 +434,7 @@ XXVI — julgar o Prefeito, o vice-Prefeito e os Vereadores nos casos previstos 
 
 § 2: — A sessão legislativa não será interrompida sem a aprovação do projeto de lei de diretrizes orçamentárias.
 
-**Art. 27** — Os períodos de sessões ordinárias são improrrogáveis, ressalvadas as hipóteses de convocação extraordinária ou, ainda, na forma do
-
-**§ 2º** do art. anterior.
+**Art. 27** — Os períodos de sessões ordinárias são improrrogáveis, ressalvadas as hipóteses de convocação extraordinária ou, ainda, na forma do § 2º do art. anterior.
 
 **Art. 28** — As sessões da Câmara serão realizadas em recinto destinado ao seu funcionamento, considerando-se nulas as que forem realizadas fora dele.
 

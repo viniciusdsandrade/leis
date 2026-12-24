@@ -18,9 +18,7 @@ LEI COMPLEMENTAR N° 171, DE 23 DE MAIO DE 1997.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei Complementar que "Altera e acrescenta dispositivos à Lei Complementar n° 52, de 20 de dezem bro de 1991, alterada pela Lei Complementar n° 152, de 24 de junho de 1996".
 
-A Assembléia Legislativa do Estado de Rondônia manteve e eu, Marcos Donadon, Presidente da AssembléiaLegislativa, nos termos do
-
-§ 7o do art. 42 da Constituição Estadual, promulgo a seguinte Lei Comple mentar:
+A Assembléia Legislativa do Estado de Rondônia manteve e eu, Marcos Donadon, Presidente da AssembléiaLegislativa, nos termos do § 7o do art. 42 da Constituição Estadual, promulgo a seguinte Lei Comple mentar:
 
 Art. Io - Excetuam-se das vedações contidas no art. 2o, inciso VI, da Lei Complementar n° 52, de 20 de dezembro de 1991, alterada pela Lei Complementar n° 152, de 24 de junlio de 1996, as áreas inseridas na zona 6, do Zoneamento Sócio-Econômico-Ecológico do Estado de Rondônia, localizadas no Município de Cerejeiras e a área da Gleba Capitão Sílvio, compreendida nos limites partindo da Linha 105, com os limites das zonas 2 e 4, seguindo no sentido Sul, numa distância de 15.400 m, até a confluência da coordenada UTM 328 e 8.948, desta, seguindo no sentido Leste na distância de 13.500m até as margens do Rio São Francisco; seguindo-se ao Norte no sentido da jusante até os limites das zonas\2 e 4; seguindo-se nesses limites, numa distância de 13.200m até o ponto, iniciaKdo perímetro. \
 

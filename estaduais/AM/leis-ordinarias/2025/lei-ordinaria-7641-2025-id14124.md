@@ -135,9 +135,7 @@ XVI – ao Fundo de Manutenção e Desenvolvimento da Educação Básica e de Va
 
 XVII – à repartição de receita aos municípios, de que trata o inciso I deste artigo, será observado o disposto nos §§ 7º e 8º do artigo 147 da Constituição Estadual.
 
-**Art. 7º** As despesas de capital serão programadas, de modo a atender aos preceitos estabelecidos no artigo 166 da Constituição do Estado, às prioridades constitucionais, objeto do
-
-**§10** do artigo 157 da Constituição Estadual, e às metas e prioridades de que trata o artigo 2º desta Lei.
+**Art. 7º** As despesas de capital serão programadas, de modo a atender aos preceitos estabelecidos no artigo 166 da Constituição do Estado, às prioridades constitucionais, objeto do §10 do artigo 157 da Constituição Estadual, e às metas e prioridades de que trata o artigo 2º desta Lei.
 
 #### CAPÍTULO V DAS DIRETRIZES RELATIVAS À POLÍTICA DE PESSOAL
 
@@ -985,9 +983,7 @@ Estado a serem transferidos ao município onde ocorreu a licença, conforme esta
 
 b) 25% (vinte e cinco por cento) do produto da arrecadação do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre a Prestação de Serviços de Transportes Interestadual e Intermunicipal e de Comunicação, a serem transferidos aos municípios obedecendo ao disposto no inciso IV, § 2º, do art. 147 da Constituição Estadual;
 
-c) 25% (vinte e cinco por cento) dos recursos recebidos pelo Estado, relativos à arrecadação com Exportação de Produtos Industrializados, a serem transferidos aos municípios nos termos do
-
-**§ 3º** do art. 159 da Constituição Federal e inciso VII, § 2º, do art. 147 da Constituição Estadual;
+c) 25% (vinte e cinco por cento) dos recursos recebidos pelo Estado, relativos à arrecadação com Exportação de Produtos Industrializados, a serem transferidos aos municípios nos termos do § 3º do art. 159 da Constituição Federal e inciso VII, § 2º, do art. 147 da Constituição Estadual;
 
 d) 25% (vinte e cinco por cento) da parcela recebida pelo Estado, relativa à cota-parte estadual do Fundo Especial do Petróleo e à compensação financeira sobre o valor do óleo bruto, do xisto betuminoso e do gás, a serem transferidos aos municípios, nos termos do inciso VIII, § 2º, do art. 147 da Constituição Estadual, nos termos das Leis n.º 9.478, de 06 de agosto de 1997, e n.º 7.990, de 28 de dezembro de 1989, respectivamente; e
 

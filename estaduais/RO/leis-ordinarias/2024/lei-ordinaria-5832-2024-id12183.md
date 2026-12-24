@@ -223,9 +223,7 @@ III - contrapartida de empréstimos - (IU 2).
 
 **§ 8°** A Reserva do Regime Próprio de Previdência Social será alocada na unidade orçamentária fundo previdenciário, capitalizada do Instituto de Previdência dos Servidores Públicos do Estado de Rondônia - Iperon, e será classificada no Grupo de Natureza de Despesa 9.
 
-**§ 9°** O superávit financeiro proveniente de reprogramação do saldo financeiro aberto por Crédito Adicional e incorporado na execução orçamentária, consoante aos mandamentos legais dispostos no
-
-**§ 1°** do inciso I do art. 43 da Lei Federal n° 4.320, de 1964, será devidamente identificado no seu Grupo de Destinação de Recursos que antecede o código da especificação das Destinações de Recursos, conforme as normas estabelecidas pela Secretaria do Tesouro Nacional - STN.
+**§ 9°** O superávit financeiro proveniente de reprogramação do saldo financeiro aberto por Crédito Adicional e incorporado na execução orçamentária, consoante aos mandamentos legais dispostos no § 1° do inciso I do art. 43 da Lei Federal n° 4.320, de 1964, será devidamente identificado no seu Grupo de Destinação de Recursos que antecede o código da especificação das Destinações de Recursos, conforme as normas estabelecidas pela Secretaria do Tesouro Nacional - STN.
 
 **Art. 10.** A Lei Orçamentária conterá reserva de contingência, em programação específica, constituída, exclusivamente, com recursos do Orçamento Fiscal, em montante de, no mínimo, 0,5% (cinco décimos) e, no máximo, 2% (dois por cento) da receita corrente líquida prevista para o exercício de 2025 e será destinada a atender passivos contingentes, outros riscos e eventos fiscais imprevistos.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Promulgada em 5 de abri
 fonte: "https://sapl.piresdorio.go.leg.br/norma/671"
 fonte_texto: "https://sapl.piresdorio.go.leg.br/media/sapl/public/normajuridica/1990/671/lei_organica_municipal_05_de_abril_1990.pdf"
 sha256_fonte: "41cb212b33b5e9cf858b96ea7cfee120cefed0cb0d35822499af73400a21e077"
-sha256_texto: "1fbea819339ad59c678508c4d0695efb545299b6f86526bae101a97b54fba5a5"
+sha256_texto: "fabb941cc5356bb457f08d822167b9fa949e6c4a7b49444b04a8f7dff0f851bd"
 baixado_em: "2026-10-15"
 ---
 
@@ -2053,9 +2053,7 @@ II - cinquenta por cento do produto da arrecadação do imposto da União sobre 
 
 III - cinquenta por cento do produto da arrecadação do imposto estadual sobre a propriedade de veículos automotores licenciados em seu território:
 
-IV - vinte e cinco por cento do produto da arrecadação do imposto do Estado sobre as operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual intermunicipal e de comunicações, conforme critérios estabelecidos no
-
-Art. 107, § 1º, incisos I e II, da Constituição Estadual:
+IV - vinte e cinco por cento do produto da arrecadação do imposto do Estado sobre as operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual intermunicipal e de comunicações, conforme critérios estabelecidos no Art. 107, § 1º, incisos I e II, da Constituição Estadual:
 
 V - setenta por cento do imposto a que se refere o incisc V do art. 152 da Constituição Federal, arrecadado pela União, inci- - 60 -
 

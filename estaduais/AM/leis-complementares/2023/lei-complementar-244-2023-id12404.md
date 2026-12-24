@@ -93,9 +93,7 @@ XV – na hipótese do inciso XIX do caput do artigo 7º, o preço do serviço, 
 
 VI – o § 3º ao artigo 19: “Art. 19. .......................................................................................................................
 
-**§ 3º** São contribuintes do ICMS nas operações com os combustíveis de que trata o
-
-**§ 3º** do artigo 6º:
+**§ 3º** São contribuintes do ICMS nas operações com os combustíveis de que trata o § 3º do artigo 6º:
 
 I – o produtor e aqueles que lhe sejam equiparados;
 

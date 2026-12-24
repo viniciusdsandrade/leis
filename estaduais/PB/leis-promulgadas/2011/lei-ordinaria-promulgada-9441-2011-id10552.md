@@ -21,9 +21,7 @@ LEI N° 9.441, DE 02 DE AGOSTO DE 2011 AUTORIA: DEPUTADO DOMICIANO CABRAL
 
 Estabelece a cobrança da Bandeira 1 para os portadores de necessidades especiais e seus acompanhantes nos táxis do Estado da Paraíba, independentemente do horário da corrida.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faço saber que Assembléia Legislativa decreta, e eu, nos termos do
-
-**§ 7°** c/c o § 3°. do art. 65, da Constituição Estadual, PROMULGO a seguinte Lei, resultante da sanção tácita e, em razão da intempestividade do VETO TOTAL do Governador do Estado, publicado no Diário Oficial do Estado do dia 13 de julho do corrente ano.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faço saber que Assembléia Legislativa decreta, e eu, nos termos do § 7° c/c o § 3°. do art. 65, da Constituição Estadual, PROMULGO a seguinte Lei, resultante da sanção tácita e, em razão da intempestividade do VETO TOTAL do Governador do Estado, publicado no Diário Oficial do Estado do dia 13 de julho do corrente ano.
 
 **Art. 1°** Fica estabelecido que, no âmbito do Estado da Paraíba, a cobrança das corridas de táxi para todos os portadores de necessidades especiais e seus respectivos acompanhantes, será feita sempre de acordo com as taxas da Bandeira 1, não importando o horário.
 

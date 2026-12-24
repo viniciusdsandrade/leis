@@ -5006,9 +5006,7 @@ Militar, passam a integrar o acervo patrimonial do Corpo de Bombeiros Militar do
 
 **Art. 57.** Os incentivos extrafiscais e sociais a que se refere o § 1º do artigo 151 da Constituição Estadual poderão também, excepcionalmente, no período de dezembro de 1998 a janeiro de ser aplicado especificamente para pagamento de pessoal dos Poderes Executivo, Legislativo, Judiciário e do Ministério Público Estadual. (Acrescentado pela EC nº 34, de 22.12.1998)
 
-**Art. 58.** É assegurado o prazo de dois anos de efetivo exercício para aquisição da estabilidade aos atuais servidores em estágio probatório, sem prejuízo da avaliação a que se refere o
-
-**§ 4º** do artigo 112 da parte permanente desta Constituição. (Acrescentado pela EC nº 36, de 13.12.1999)
+**Art. 58.** É assegurado o prazo de dois anos de efetivo exercício para aquisição da estabilidade aos atuais servidores em estágio probatório, sem prejuízo da avaliação a que se refere o § 4º do artigo 112 da parte permanente desta Constituição. (Acrescentado pela EC nº 36, de 13.12.1999)
 
 **Art. 59.** Até que lei federal discipline o acesso ao salário-família e ao auxílio-reclusão para os servidores, segurados e seus dependentes, esses benefícios serão concedidos apenas àqueles que tenham renda bruta mensal igual ou inferior a R$ 360,00 (trezentos e sessenta reais), que, até a publicação da lei, serão corrigidos pelos mesmos índices aplicados aos benefícios do regime geral de previdência social. (Acrescentado pela EC nº 36, de 13.12.1999)
 

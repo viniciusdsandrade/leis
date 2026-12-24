@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153764
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153764/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153764"
-sha256_texto: "e4e4c2bccc293fa91610918fcf6e5a48d6b1915f14559775668318c7deeff365"
+sha256_texto: "a9a2e370646e4e3cd3490239ec64e96a89deb7dce39d932237ff6c69816b5d76"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -152,9 +152,7 @@ meio de cessão ou locação de mão-de-obra, sem prejuízo para a opção pelo 
 
 Disponível em: https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62849 . Acesso em: 10 set. 2026.
 
-de-obra, não obsta a opção pelo Simples Nacional, desde que não seja exercida em conjunto com outra atividade vedada. 12. A ressalva destacada ao final reforça a ideia de que as permissões do
-
-**§ 1º** do art. 17 afastam apenas as respectivas vedações do caput. 13. Em resumo, existe uma regra geral que veda a opção pelo Simples Nacional às empresas que atuam na cessão e locação de mão de obra (art. 17, inciso XII). E existe uma regra específica, que excepciona dessa vedação a cessão e locação de mão de obra de vigilância, limpeza e conservação (art. 18, § 5º-C, inciso VI, c/c § 5º-H). (Grifou-se) 17. O conceito de cessão de mão de obra é a colocação à disposição da empresa contratante, em suas dependências ou nas de terceiros, de trabalhadores para a realização de serviços contínuos, relacionados ou não com sua atividade fim, independentemente da natureza e da forma de contratação, nos termos do inciso I do § 3º do art. 15 em conjunto com o § 1º do art. 112 da Resolução CGSN nº 140, de 22 de maio de 2018:
+de-obra, não obsta a opção pelo Simples Nacional, desde que não seja exercida em conjunto com outra atividade vedada. 12. A ressalva destacada ao final reforça a ideia de que as permissões do § 1º do art. 17 afastam apenas as respectivas vedações do caput. 13. Em resumo, existe uma regra geral que veda a opção pelo Simples Nacional às empresas que atuam na cessão e locação de mão de obra (art. 17, inciso XII). E existe uma regra específica, que excepciona dessa vedação a cessão e locação de mão de obra de vigilância, limpeza e conservação (art. 18, § 5º-C, inciso VI, c/c § 5º-H). (Grifou-se) 17. O conceito de cessão de mão de obra é a colocação à disposição da empresa contratante, em suas dependências ou nas de terceiros, de trabalhadores para a realização de serviços contínuos, relacionados ou não com sua atividade fim, independentemente da natureza e da forma de contratação, nos termos do inciso I do § 3º do art. 15 em conjunto com o § 1º do art. 112 da Resolução CGSN nº 140, de 22 de maio de 2018:
 
 **Art. 112.** O MEI não poderá realizar cessão ou locação de mão de obra, sob pena de
 
@@ -264,9 +262,7 @@ CONCLUSÃO
 
 atividades, a manutenção da responsabilidade técnica pela prestadora e a ausência de transferência do poder de direção à contratante não afastam a colocação de mão de obra à disposição; e
 
-35.3. caracterizada a cessão de mão de obra na forma descrita, a microempresa ou a empresa de pequeno porte prestadora de serviços contábeis não pode optar pelo Simples Nacional nem nele permanecer, por não estar abrangida pela exceção prevista no § 5º-H, combinado com o
-
-§ 5º-C, do art. 18 da Lei Complementar nº 123, de 14 de dezembro de 2006.
+35.3. caracterizada a cessão de mão de obra na forma descrita, a microempresa ou a empresa de pequeno porte prestadora de serviços contábeis não pode optar pelo Simples Nacional nem nele permanecer, por não estar abrangida pela exceção prevista no § 5º-H, combinado com o § 5º-C, do art. 18 da Lei Complementar nº 123, de 14 de dezembro de 2006.
 
 Assinatura digital MIRELLA FIGUEIRA CANGUÇU PACHECO Auditora-Fiscal da Receita Federal do Brasil
 

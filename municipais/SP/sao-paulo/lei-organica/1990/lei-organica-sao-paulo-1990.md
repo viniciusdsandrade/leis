@@ -10,7 +10,7 @@ versao_texto: "compilação oficial, edição 2026 atualizada até a Emenda 44/2
 fonte: "https://www.saopaulo.sp.leg.br/lei-organica/"
 fonte_texto: "https://www.saopaulo.sp.leg.br/wp-content/uploads/2022/09/LOMC.pdf"
 sha256_fonte: "3f84b63285b3ca9498870611ad57372d87ea0e922d623c7a1b350fac89854fd4"
-sha256_texto: "6d2d4a96333f1726217f10c9a4240944e17906d7b500b84503b702d45d54a78e"
+sha256_texto: "a56e96ede3eb9a24cf48b1af8582944e737082c8b5493611fc9789cf82b8f6ff"
 baixado_em: "2026-10-20"
 revogada: null
 ---
@@ -439,9 +439,7 @@ V - enviar ao Tribunal de Contas do Município, até o dia 31 de março, as cont
 
 V - nomear, promover, comissionar, conceder gratificações e licenças, pôr em disponibilidade, exonerar, demitir, aposentar e punir servidores da Câmara Municipal, nos termos da lei (Alterado pela Emenda 41/21 e posteriormente pela Emenda 42/22)
 
-VII - declarar a perda do mandato de Vereador na forma do
-
-**§ 3º** do art. 18 desta Lei;
+VII - declarar a perda do mandato de Vereador na forma do § 3º do art. 18 desta Lei;
 
 VIII - instalar na forma do Regimento Interno, Tribuna Popular, onde representantes de entidades e movimentos da sociedade civil, inscritos previamente, debaterão com os Vereadores questões de interesse do Município.
 
@@ -1189,9 +1187,7 @@ LEI ORGÂNICA DO MUNICÍPIO DE SÃO PAULO 35
 
 **§ 3º** - Para fins de preservação da probidade pública e moralidade administrativa, é vedada a admissão e nomeação, para cargo, função ou emprego público, de pessoas que incidam nas hipóteses de inelegibilidade, previstas na legislação federal.
 
-**§ 4º** - Para fins da aplicação das disposições contidas no
-
-**§ 3º** deste artigo, serão observadas as peculiaridades e a forma constitutiva dos órgãos da administração pública indireta.
+**§ 4º** - Para fins da aplicação das disposições contidas no § 3º deste artigo, serão observadas as peculiaridades e a forma constitutiva dos órgãos da administração pública indireta.
 
 **§ 5º** - Os servidores ocupantes de cargos em comissão deverão comprovar, por ocasião da nomeação, que estão em condições de exercício do cargo ou função, nos termos do § 3º, bem como ratificar esta condição anualmente, até 31 de janeiro.
 

@@ -19,9 +19,7 @@ LEI N° 169, de 07 de maio de 1997.
 
 "Dispõe sobre a concessão de benefícios sociais às pessoas doadoras de sangue, e dá outras providências."
 
-A PRESIDENTE EM EXERCÍCIO DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e eu, Deputada Rosa de Almeida Rodrigues, nos termos do § 8o do
-
-**Art. 43** da Constituição Estadual, promulgo a seguinte Lei:
+A PRESIDENTE EM EXERCÍCIO DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e eu, Deputada Rosa de Almeida Rodrigues, nos termos do § 8o do Art. 43 da Constituição Estadual, promulgo a seguinte Lei:
 
 Art 1o. Às pessoas doadoras de sangue serão concedidos, mensalmente, os seguintes benefícios sociais:
 

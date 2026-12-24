@@ -236,9 +236,7 @@ DAS DIRETRIZES PARA ELABORAÇÃO E EXECUÇÃO DO ORÇAMENTO MUNICIPAL
 
 Seção I Diretrizes Gerais
 
-Art. 12 - A proposta orçamentária do Poder Legislativo para o exercício de 2027 será elaborada de acordo com os parâmetros e diretrizes estabelecidas nesta lei e em consonância com os limites fixados no art. 29-A da Constituição Federal, observado o disposto no
-
-Art. 7º da Emenda Constitucional nº 109/2021, e deverá ser encaminhada ao Poder Executivo, para consolidação do Projeto de Lei Orçamentária Anual até 05 de agosto de 2026, observadas as disposições do inciso V do art. 124 da Constituição Estadual, acrescido pelo art. 1º da Emenda Constitucional nº. 16, de 04 de junho de 1999.
+Art. 12 - A proposta orçamentária do Poder Legislativo para o exercício de 2027 será elaborada de acordo com os parâmetros e diretrizes estabelecidas nesta lei e em consonância com os limites fixados no art. 29-A da Constituição Federal, observado o disposto no Art. 7º da Emenda Constitucional nº 109/2021, e deverá ser encaminhada ao Poder Executivo, para consolidação do Projeto de Lei Orçamentária Anual até 05 de agosto de 2026, observadas as disposições do inciso V do art. 124 da Constituição Estadual, acrescido pelo art. 1º da Emenda Constitucional nº. 16, de 04 de junho de 1999.
 
 Parágrafo único - A despesa autorizada para o Poder Legislativo no Projeto de Lei Orçamentária de 2027 terá a sua execução condicionada ao valor da receita efetivamente arrecadada até o final do exercício de 2026, conforme limite determinado pelo caput do
 

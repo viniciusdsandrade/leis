@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.mambore.pr.leg.br/norma/2"
 fonte_texto: "https://sapl.mambore.pr.leg.br/media/sapl/public/normajuridica/2025/2/resolucao_no__07.25_reembolso.pdf"
 sha256_fonte: "117998e7c24feecaea5d8db1e9de77124addf641df8a51ce6d0102c8498420ea"
-sha256_texto: "550586d57cb5bd0224b377462e0d0e35ccadf29e285888885c8c4c9c213cc104"
+sha256_texto: "0a2040f467f5a787ce1517aa91c57cd8b72f35b361a3c20a10818fa09f97f84b"
 baixado_em: "2026-10-16"
 ---
 
@@ -21,9 +21,7 @@ RESOLUÇÃO Nº 07/2025 (Autoria: Vereador Maurício Jotta Massano)
 
 SÚMULA: INSTITUI “REGIME DE REEMBOLSO” NO ÂMBITO DO PODER LEGISLATIVO DE MAMBORÊ/PR.
 
-A CÂMARA MUNICIPAL DE MAMBORÊ, Estado do Paraná, aprovou e eu, Vereador MAURÍCIO JOTTA MASSANO, na condição de seu Presidente, considerando o disposto no
-
-Art. 37, da Lei Orgânica e Art. 16, inciso VII, alínea “g”, do Regimento Interno, promulgo a seguinte Resolução:
+A CÂMARA MUNICIPAL DE MAMBORÊ, Estado do Paraná, aprovou e eu, Vereador MAURÍCIO JOTTA MASSANO, na condição de seu Presidente, considerando o disposto no Art. 37, da Lei Orgânica e Art. 16, inciso VII, alínea “g”, do Regimento Interno, promulgo a seguinte Resolução:
 
 #### Capítulo I
 

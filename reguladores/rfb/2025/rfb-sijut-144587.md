@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144587
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144587/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144587"
-sha256_texto: "46f077ab4f0dbc35d8552331ac80a46ac6d692867d035b64054fb6b2a915d9d3"
+sha256_texto: "e8591f3a86ca85584ca64a1a964112119b64be417965f256767118218c55aba7"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 83, de 6 de junho de 2025
@@ -142,9 +142,7 @@ realizado de ofício ou mediante comunicação do MEI.
 
 I - por opção, que deverá ser efetuada no início do ano-calendário, na forma disciplinada pelo Comitê Gestor, produzindo efeitos a partir de 1º de janeiro do ano-calendário da comunicação;
 
-II - obrigatoriamente, quando o MEI incorrer em alguma das situações previstas no
-
-**§ 4º** deste artigo, devendo a comunicação ser efetuada até o último dia útil do mês subseqüente àquele em que ocorrida a situação de vedação, produzindo efeitos a partir do mês subseqüente ao da ocorrência da situação impeditiva;
+II - obrigatoriamente, quando o MEI incorrer em alguma das situações previstas no § 4º deste artigo, devendo a comunicação ser efetuada até o último dia útil do mês subseqüente àquele em que ocorrida a situação de vedação, produzindo efeitos a partir do mês subseqüente ao da ocorrência da situação impeditiva;
 
 III - obrigatoriamente, quando o MEI exceder, no ano-calendário, o limite de receita bruta previsto no § 1º deste artigo, devendo a comunicação ser efetuada até o último dia útil do mês subseqüente àquele em que ocorrido o excesso, produzindo efeitos:
 

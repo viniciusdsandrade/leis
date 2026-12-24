@@ -19,9 +19,7 @@ ALTERA, na forma que especifica, a Lei nº 2.903, de 25 de junho 2004 que “REF
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS DECRETA:
 
-**Art. 1º** O artigo 2º da Lei nº 2.903, de 25 de junho 2004, passa a vigorar com a inclusão do
-
-§ 2º, com a redação a seguir, e a consequente renumeração do parágrafo único para § 1º, mantida a sua redação atual: “Art. 2º ...................................................................................................................
+**Art. 1º** O artigo 2º da Lei nº 2.903, de 25 de junho 2004, passa a vigorar com a inclusão do § 2º, com a redação a seguir, e a consequente renumeração do parágrafo único para § 1º, mantida a sua redação atual: “Art. 2º ...................................................................................................................
 
 **§ 1º** O produtor beneficiado com o incentivo do Governo receberá uma subvenção econômica como bônus de adimplência, desde que apresente assiduidade no pagamento do financiamento, sobre o valor do crédito concedido, em proporção a ser fixada em Decreto específico.
 

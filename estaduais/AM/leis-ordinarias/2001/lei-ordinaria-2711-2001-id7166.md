@@ -319,9 +319,7 @@ registro da ocorrência e, se necessário, imediato isolamento provisório por p
 
 **§ 5.º** - Nas comarcas onde não existir Conselho Disciplinar, suas atribuições passarão à Comissão Técnica de Classificação, nomeada na forma do art. 11 e parágrafo único, desta lei. 86 No caso de recolhimento provisório, encaminhar-se-á a comunicação do fato ao juiz competente, no prazo de vinte e quatro horas. 87 O secretário do Conselho Disciplinar autuará a comunicação, efetuando a juntada dos dados gerais do preso e, em dois dias úteis, realizará as diligências necessárias para a elucidação do fato, cabendo-lhe: LXIX requisitar o prontuário individual; LXX intimar o preso para constituir defensor, o qual poderá requerer diligências no prazo de quarenta e oito horas; LXXI ouvir, tomando o depoimento por termo, o ofendido, as testemunhas e o preso, nesta ordem, assegurada a participação de defensor constituído ou dativo.
 
-**Parágrafo único** - Havendo requerimento de diligências por parte da defesa, estas se realizarão no prazo improrrogável de três dias úteis. 88 Instruído o processo com relatório circunstanciado do secretário, o Conselho Disciplinar intimará o defensor para apresentar defesa, no prazo de dois dias úteis, e observará, na aplicação das sanções, o estatuído no
-
-**Art. 54** da Lei de Execução Penal.
+**Parágrafo único** - Havendo requerimento de diligências por parte da defesa, estas se realizarão no prazo improrrogável de três dias úteis. 88 Instruído o processo com relatório circunstanciado do secretário, o Conselho Disciplinar intimará o defensor para apresentar defesa, no prazo de dois dias úteis, e observará, na aplicação das sanções, o estatuído no Art. 54 da Lei de Execução Penal.
 
 **Parágrafo único** - As decisões do Conselho Disciplinar, assim como as que couberem ao diretor do estabelecimento, serão proferidas no prazo de dois dias úteis, fundamentadamente. 89 Poderá o Conselho Disciplinar realizar uma única audiência de instrução e julgamento que contará, obrigatoriamente, com a presença de defensor constituído ou dativo que, ao final, poderá apresentar defesa oral que será tomada a termo nos autos.
 

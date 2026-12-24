@@ -67,9 +67,7 @@ Art. 3e - O Ministério Público é organizado em car reira, constituída, na pr
 
 **§ 1º** - A nomeação em caráter efetivo dar-se-á para o cargo inicial de carreira, após aprovação em concurso público de
 
-títulos e provas, homologado pelo Conselho Superior do Ministério Público, e por ato do Governador do Estado, a quem será encaminhada a lista tríplice para cada vaga, observando-se o disposto n o
-
-Art. 96, § 2º, da Constituição Estadual, em relação a Juizes, ca - bendo ao Conselho Superior do Ministério Público promover novo con curso se solicitado pelo Governador do Estado.
+títulos e provas, homologado pelo Conselho Superior do Ministério Público, e por ato do Governador do Estado, a quem será encaminhada a lista tríplice para cada vaga, observando-se o disposto n o Art. 96, § 2º, da Constituição Estadual, em relação a Juizes, ca - bendo ao Conselho Superior do Ministério Público promover novo con curso se solicitado pelo Governador do Estado.
 
 **§ 2º** - São nomeados em comissão:
 

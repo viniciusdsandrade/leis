@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.angicos.rn.leg.br/norma/1"
 fonte_texto: "https://sapl.angicos.rn.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_digitalizada.pdf"
 sha256_fonte: "139092126c042f28fc32a4387405684170a797b61c4a98ee54d64ce2086e01b9"
-sha256_texto: "6fa23d22aec44ca8ff74beeb38abd92904e36226664ea5e7982b082b9809edf1"
+sha256_texto: "46890a57df94c1d0f4532443b7562c9758170817e3718ea129589d28c6438ffa"
 baixado_em: "2026-10-15"
 ---
 
@@ -885,9 +885,7 @@ CAPITULO II Do Poder Executivo
 
 ##### SEÇÃO I Do Prefeito e do Vice-Prefeito
 
-**Art. 62** - O Poder Executivo Municipal é exercido pelo Prefeito, auxiliado pelos Secretários Municipais ou Diretores equivalentes. Parágrafo Unico - As condições de elegibilidade para Prefeito e Vice-Prefeito atendem às exigências do disposto no
-
-**§ 29** do Artigo 16 deste Lei Orgânica e a idade mínima de vinte e um anos.
+**Art. 62** - O Poder Executivo Municipal é exercido pelo Prefeito, auxiliado pelos Secretários Municipais ou Diretores equivalentes. Parágrafo Unico - As condições de elegibilidade para Prefeito e Vice-Prefeito atendem às exigências do disposto no § 29 do Artigo 16 deste Lei Orgânica e a idade mínima de vinte e um anos.
 
 **Art. 63** - A eleição do Prefeito e do Vice-Prefeito realiza-se simultaneamente, nos termos estabelecidos no Art. 29, incisos I e Il da Constituição Federal. Parágrafo Unico - A eleição do Prefeito importa a do Vice-Prefeito com ele registrado.
 
@@ -1371,9 +1369,7 @@ lativa e concorrência pública, dispensada esta nos casos de doação e permuta
 
 **§ 10** - A concessão de uso dos bens públicos de uso especial e dominicais depende de lei e concorrência e é feita mediante
 
-contrato, sob pena de nulidade do ato, ressalvada a hipótese do
-
-**§ 1º** do Artigo 107, desta Lei Orgânica.
+contrato, sob pena de nulidade do ato, ressalvada a hipótese do § 1º do Artigo 107, desta Lei Orgânica.
 
 **§ 29** - A concessão administrativa de bens públicos de uso comum somente deve ser outorgada para finalidades escolares, de assistência social ou turística, mediante autorização legislativa.
 

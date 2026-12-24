@@ -131,9 +131,7 @@ II - Recursos do Fundo Estadual de Saúde de que trata o Artigo 184, § 2º, da 
 
 III - Recursos diretamente arrecadados pelos órgãos da gestão descentralizada, vinculados a área da seguridade social;
 
-IV - Recursos de 10% (dez por cento) da receita tributária para aplicação em Saúde Pública, consoante estabelece o
-
-Art. 184, § 1º da Constituição do Estado; e
+IV - Recursos de 10% (dez por cento) da receita tributária para aplicação em Saúde Pública, consoante estabelece o Art. 184, § 1º da Constituição do Estado; e
 
 V - Outras fontes internas e externas.
 

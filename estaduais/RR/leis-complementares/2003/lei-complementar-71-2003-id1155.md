@@ -21,9 +21,7 @@ Parte vetada pelo Governador do Estado e derrubada pela Assembleia Legislativa d
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, DEPUTADO FRANCISCO DE SALES GUERRA NETO:
 
-Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu, nos termos do
-
-**§8°** do art. 43 da Constituição Estadual, c/c o §8° do art. 254 do Regimento Interno deste Poder, promulgo a seguinte parte da Lei Complementar n° 071, de 18 de dezembro de 2003, vetada pelo
+Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu, nos termos do §8° do art. 43 da Constituição Estadual, c/c o §8° do art. 254 do Regimento Interno deste Poder, promulgo a seguinte parte da Lei Complementar n° 071, de 18 de dezembro de 2003, vetada pelo
 
 Governador do Estado e derrubada pela Assembleia Legislativa.
 

@@ -1161,9 +1161,7 @@ I - a possibilidade de utilização de mão de obra, materiais, tecnologias e ma
 
 II - a necessidade de ser exigido, em edital ou em aviso de contratação direta, que os serviços de manutenção e assistência técnica sejam prestados mediante deslocamento de técnico ou disponibilizados em unidade de prestação de serviços localizada em distância compatível com suas necessidades, conforme dispõe o § 4º, do art. 40, da Lei nº 14.133/2021;
 
-III - as contratações anteriores voltadas ao atendimento de necessidade idêntica ou semelhante à atual, como forma de melhorar a performance contratual, em especial nas contratações de execução continuada ou de fornecimento contínuo de bens e serviços, com base, inclusive, no relatório final de que trata a alínea "d", do inciso VI, do
-
-§ 3º, do art. 174, da Lei nº 14.133/2021.
+III - as contratações anteriores voltadas ao atendimento de necessidade idêntica ou semelhante à atual, como forma de melhorar a performance contratual, em especial nas contratações de execução continuada ou de fornecimento contínuo de bens e serviços, com base, inclusive, no relatório final de que trata a alínea "d", do inciso VI, do § 3º, do art. 174, da Lei nº 14.133/2021.
 
 Art. 8º. Quando o ETP demonstrar que a avaliação e a ponderação da qualidade técnica das propostas que superarem os requisitos mínimos estabelecidos no edital são relevantes aos fins pretendidos pela Administração, deverá ser escolhido o critério de julgamento de técnica e preço, conforme o disposto no § 1º, do art. 36, da Lei nº 14.133/2021.
 
@@ -1191,9 +1189,7 @@ VII - de fornecimento e prestação de serviço associado, nos termos do inciso 
 
 § 1º Novas contratações poderão ser incluídas no rol mencionado no caput mediante publicação de portaria da Secretaria de Administração e Finanças.
 
-§ 2º A obrigatoriedade da elaboração dos ETP tratada neste artigo será dispensada nas contratações diretas dos arts. 74 e 75, e na hipótese do
-
-§ 7º do art. 90, da Lei nº 14.133, de 1º de abril de 2021.
+§ 2º A obrigatoriedade da elaboração dos ETP tratada neste artigo será dispensada nas contratações diretas dos arts. 74 e 75, e na hipótese do § 7º do art. 90, da Lei nº 14.133, de 1º de abril de 2021.
 
 § 3º Os estudos técnicos preliminares para serviços de mesma natureza, semelhança ou afinidade, podem ser elaborados em um único documento, desde que fique demonstrada a correlação entre os objetos abrangidos.
 
@@ -1327,9 +1323,7 @@ III - Indicação justificada de necessidade de apresentação de amostras.
 
 § 2º. No campo relativo à capacidade técnica do fornecedor, quando cabível, deverá ser informada qual a documentação exigida das empresas interessadas em se habilitar ao certame, observado o disposto no art. 67 da Lei nº 14.133/2021, com vistas a comprovação de experiência anterior no fornecimento do objeto ou de execução de serviço similar ao objeto a ser contratado.
 
-§ 3º. Para fins de comprovação de experiência anterior, nos termos do
-
-§ 2º, deste artigo, as exigências estarão restritas às parcelas de maior relevância ou valor significativo do objeto da licitação, devendo ser indicados os requisitos objetivos para sua aferição, consideradas as dimensões quantitativa, qualitativa e temporal de similaridade;
+§ 3º. Para fins de comprovação de experiência anterior, nos termos do § 2º, deste artigo, as exigências estarão restritas às parcelas de maior relevância ou valor significativo do objeto da licitação, devendo ser indicados os requisitos objetivos para sua aferição, consideradas as dimensões quantitativa, qualitativa e temporal de similaridade;
 
 § 4º. Quando as atividades concernentes ao objeto da contratação se referirem a atos privativos de profissões regulamentadas em lei, para definição da capacidade técnica profissional, cabe ao Órgão demandante indicar a área de formação do responsável técnico e do respectivo conselho de fiscalização profissional;
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jaru.ro.leg.br/norma/795"
 fonte_texto: "https://sapl.jaru.ro.leg.br/media/sapl/public/normajuridica/2023/795/emenda_lo.pdf"
 sha256_fonte: "c35a2654ae8a4f4323562bf0f2dac6b94d6cf8d37816964036c7dbb570e03e8a"
-sha256_texto: "66de147652a9cd1df71b58664efcce80d3d0a6502b82e01c1daf92229edd661d"
+sha256_texto: "deb1170d5b7d9a9e5c735b895cf479cbde611b18757deee09f07c11b82f2ebff"
 baixado_em: "2026-10-15"
 ---
 
@@ -21,9 +21,7 @@ ESTADO DE RONDÔNIA CÂMARA MUNICIPAL DE JARU
 
 EMENDA À LEI ORGÂNICA Nº 26, DE 20 DE MARÇO 2023
 
-A MESA DIRETORA DA CÂMARA MUNICIPAL DE JARU, Estado de Rondônia, nos termos do
-
-**§ 3º** do art. 59 da Lei Orgânica Municipal, promulga a seguinte emenda à Lei Orgânica:
+A MESA DIRETORA DA CÂMARA MUNICIPAL DE JARU, Estado de Rondônia, nos termos do § 3º do art. 59 da Lei Orgânica Municipal, promulga a seguinte emenda à Lei Orgânica:
 
 Altera os artigos 69 e 72 da Lei Orgânica do Município de Jaru/RO.
 

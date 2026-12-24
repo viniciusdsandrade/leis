@@ -1478,9 +1478,7 @@ I- Orçamento fiscal do Executivo e do Legislativo, seus fundos, órgãos e de e
 
 II- O orçamento de investimento das empresas em que o Município, direta e indiretamente, detenha a maioria do capital social com direito a voto.
 
-§6º. A Lei de Diretrizes Orçamentárias – LDO, atenderá o disposto no
-
-§ 2º do art. 165 da Constituição Federal e disporá sobre:
+§6º. A Lei de Diretrizes Orçamentárias – LDO, atenderá o disposto no § 2º do art. 165 da Constituição Federal e disporá sobre:
 
 I- Equilíbrio entre receitas e despesas;
 
@@ -1638,9 +1636,7 @@ II- O limite legal de comprometimento aplicado às despesas com pessoal inativo.
 
 §5º. Também é nulo de pleno direito o ato de que resulte aumento de despesa com pessoal expedido nos cento e oitenta dias anteriores ao final do mandato do titular do respectivo Poder;
 
-§6º. A verificação do cumprimento dos limites estabelecidos nos
-
-artigos 19 e 20, da Lei Complementar nº 101/2000, será realizada ao final de cada quadrimestre;
+§6º. A verificação do cumprimento dos limites estabelecidos nos artigos 19 e 20, da Lei Complementar nº 101/2000, será realizada ao final de cada quadrimestre;
 
 §7º. Se a despesa total com pessoal exceder a noventa e cinco por cento do limite são vedados ao Poder ou órgão referido no caput deste artigo, que houver incorrido no excesso:
 

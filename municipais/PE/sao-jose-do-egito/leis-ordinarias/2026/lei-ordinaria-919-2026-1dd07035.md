@@ -25,9 +25,7 @@ Ementa: Dispõe sobre a concessão de Premiação – FUNDEB aos Profissionais E
 
 O EXMO. SENHOR FREDSON HENRIQUE DE OLIVEIRA BRITO, Prefeito do Município de São José do Egito, Estado de Pernambuco, no uso das atribuições, e em conformidade com o artigo 84, IV, da Constituição Federal, assim como o artigo 53 c/c art. 73, III, da Nova Lei Orgânica Municipal, FAZ SABER que a Câmara Municipal aprovou e assim, este sanciona a seguinte Lei:
 
-Art. 1º O Poder Executivo Municipal fica autorizado, em caráter excepcional e transitório, a conceder aos profissionais do quadro efetivo da Educação Básica vinculados à Secretaria Municipal de Educação, no efetivo exercício em 2025, a Premiação-FUNDEB para fins de cumprimento do Índice constitucional de 70%, disposto no
-
-Art. 212-A da CF.
+Art. 1º O Poder Executivo Municipal fica autorizado, em caráter excepcional e transitório, a conceder aos profissionais do quadro efetivo da Educação Básica vinculados à Secretaria Municipal de Educação, no efetivo exercício em 2025, a Premiação-FUNDEB para fins de cumprimento do Índice constitucional de 70%, disposto no Art. 212-A da CF.
 
 Art. 2° O valor global destinado ao pagamento do Abono será de R$ 230.000,00 (duzentos e trinta mil reais), levando-se em consideração o saldo existente na fonte do FUNDEB 2025.
 

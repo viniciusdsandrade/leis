@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.doresdoindaia.mg.leg.br/norma/326"
 fonte_texto: "https://sapl.doresdoindaia.mg.leg.br/media/sapl/public/normajuridica/1990/326/lei_organica.pdf"
 sha256_fonte: "b11ad9130c9107757b54426790ecedf281ae6d82630120bd039dbedd044c159a"
-sha256_texto: "1dc8d065ff4cfdf521fcbfff54f49255e83a399f75490bfbb165bd3ff4de9cdf"
+sha256_texto: "5ed7e4e3e6806e3a4beb32c005116697d63959c815ed865e14d01c453e3195cb"
 baixado_em: "2026-10-15"
 ---
 
@@ -1523,9 +1523,7 @@ III - nas sociedades de economia mista, empresas públicas e demais entidades de
 
 **§ 2º** Lei complementar disporá sobre as condições para o provimento de cargos e empregos de direção nas autarquias, fundações, empresas públicas e sociedades de economia mista municipais, vedada a nomeação ou a designação daqueles inelegíveis em razão de atos ilícitos, nos termos da legislação federal. (NR dada pela Emenda nº 03/2013)
 
-**Art. 104.** A remuneração dos servidores públicos e o subsídio de que trata o
-
-**§ 7º** deste artigo somente poderão ser fixados ou alterados por lei específica, observada a iniciativa privativa em cada caso, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices. (NR dada pela Emenda nº 03/2013)
+**Art. 104.** A remuneração dos servidores públicos e o subsídio de que trata o § 7º deste artigo somente poderão ser fixados ou alterados por lei específica, observada a iniciativa privativa em cada caso, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices. (NR dada pela Emenda nº 03/2013)
 
 **§ 1º** A remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional dos Poderes do Legislativo e do Executivo e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais, não poderão exceder o subsídio mensal Prefeito, nos termos do § 12 do
 

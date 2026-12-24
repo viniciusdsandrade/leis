@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152980
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152980/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152980"
-sha256_texto: "1007ad8e8dfe13c81d07e8a9dac94155de5bf68490c7146554ed640a8864cc55"
+sha256_texto: "598d0598ff508b530efd3aeb18d446dae24a3cdf020d772b6f41fc3d0b3269ee"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -102,9 +102,7 @@ Instrução Normativa possa necessitar de atualização face à Lei nº 14.973, 
 
 4. Em seguida, formulou o seguinte questionamento, literalmente:
 
-Está correto o entendimento da Consulente de que, na condição de optante pela Contribuição Previdenciária sobre a Receita Bruta (CPRB) nos termos da Lei nº 12.546/2011, com as alterações promovidas pela Lei nº 14.973/2024, ao prestar serviços classificados no código 7.02 da Lista de Serviços anexa à Lei Complementar nº 116/2003, mediante cessão de mão de obra ou empreitada, a partir de 1º de janeiro de 2025 e durante o período de transição previsto na referida lei, a alíquota para fins de retenção da contribuição previdenciária na fonte sobre as notas fiscais/faturas emitidas é a de 3,5% (três e meio por cento), conforme previsto no
-
-**§ 6º** do Art. 7º da Lei nº 12.546/2011?
+Está correto o entendimento da Consulente de que, na condição de optante pela Contribuição Previdenciária sobre a Receita Bruta (CPRB) nos termos da Lei nº 12.546/2011, com as alterações promovidas pela Lei nº 14.973/2024, ao prestar serviços classificados no código 7.02 da Lista de Serviços anexa à Lei Complementar nº 116/2003, mediante cessão de mão de obra ou empreitada, a partir de 1º de janeiro de 2025 e durante o período de transição previsto na referida lei, a alíquota para fins de retenção da contribuição previdenciária na fonte sobre as notas fiscais/faturas emitidas é a de 3,5% (três e meio por cento), conforme previsto no § 6º do Art. 7º da Lei nº 12.546/2011?
 
 5 Ao final, fez as declarações de que trata o art. 14 da Instrução Normativa nº 2.058, de 9 de dezembro de 2021.
 

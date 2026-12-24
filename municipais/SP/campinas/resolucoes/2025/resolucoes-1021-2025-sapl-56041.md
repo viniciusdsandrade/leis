@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/56041"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56041/resolucao_no_1021-2025.pdf"
 sha256_fonte: "20bfc2c362838cb7844ebc73108e4664c219478e621317c45f1d360468840270"
-sha256_texto: "5f50782ffd67c2858449a5320b7ca3a41b5ee7566ac2c2684c3141b64586ed73"
+sha256_texto: "c267626bf6341919c5f350209bdc1288ab3567fbaa7d5b7d7eca954f18a01ec6"
 baixado_em: "2026-10-30"
 ---
 
@@ -105,9 +105,7 @@ DAS NORMAS DE APLICAÇÃO DO ADIANTAMENTO
 
 **Art. 12.** A realização da despesa nas modalidades previstas no art. 3º, incisos I, II e III, deverá ser precedida de pesquisa de preços, inclusive por meio de sítios eletrônicos na internet, devendo constar ao menos três cotações de preço por item, a fim de comprovar que o valor contratado condiz com o usualmente praticado no mercado.
 
-**§ 1º** Deverá ser apresentada justificativa pertinente sempre que não for possível realizar a pesquisa de preços, seja pela natureza da despesa, seja por circunstâncias excepcionais de urgência ou pela inviabilidade de efetivar a pesquisa sem que haja danos à Administração Pública. § 2º A apresentação de justificativa nos termos do
-
-**§ 1º** deste artigo não eximirá de responsabilidade o servidor que efetivar contratação nitidamente em desacordo com as condições praticadas no mercado.
+**§ 1º** Deverá ser apresentada justificativa pertinente sempre que não for possível realizar a pesquisa de preços, seja pela natureza da despesa, seja por circunstâncias excepcionais de urgência ou pela inviabilidade de efetivar a pesquisa sem que haja danos à Administração Pública. § 2º A apresentação de justificativa nos termos do § 1º deste artigo não eximirá de responsabilidade o servidor que efetivar contratação nitidamente em desacordo com as condições praticadas no mercado.
 
 **Art. 13.** A cada pagamento efetuado, o servidor responsável exigirá o comprovante correspondente, o qual poderá ser nota fiscal, nota simplificada, cupom fiscal ou recibo.
 

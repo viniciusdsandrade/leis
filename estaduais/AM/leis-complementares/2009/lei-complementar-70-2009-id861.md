@@ -1919,9 +1919,7 @@ VIII - manter a população informada sobre o Estado de Emergência de Saúde P�
 
 **Art. 210.** Declarado o Estado de Emergência de Saúde Pública, as pessoas físicas e jurídicas, de direito público e privado, deverão sujeitar-se às medidas determinadas pelo Decreto e, posteriormente, pelos órgãos da saúde competentes, admitindo-se a utilização de todos os instrumentos previstos nesta Lei e na legislação federal pertinente.
 
-**Art. 211.** A Declaração de Emergência de Saúde Pública caracteriza perigo público, aplicando-se o disposto no
-
-Art. 5º, XXV da Constituição da República, sem prejuízo de outras medidas sanitárias que vierem a ser adotadas pelo Poder Público para o controle do risco.
+**Art. 211.** A Declaração de Emergência de Saúde Pública caracteriza perigo público, aplicando-se o disposto no Art. 5º, XXV da Constituição da República, sem prejuízo de outras medidas sanitárias que vierem a ser adotadas pelo Poder Público para o controle do risco.
 
 ### TÍTULO VI
 

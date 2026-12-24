@@ -103,9 +103,7 @@ a) os pagamentos de prêmios;
 
 b) os pagamentos do imposto de renda, quando retidos na fonte;
 
-c) o percentual de 12% (doze por cento) sobre a diferença entre o produto da arrecadação e as importâncias de que tratam as alíneas “a” e “b” deste inciso, que possui destinação obrigatória estabelecida pelo
-
-§ 1º-A do art. 30 da Lei nº 13.756/2018, com redação dada pela Lei Complementar Federal nº 224/2025;
+c) o percentual de 12% (doze por cento) sobre a diferença entre o produto da arrecadação e as importâncias de que tratam as alíneas “a” e “b” deste inciso, que possui destinação obrigatória estabelecida pelo § 1º-A do art. 30 da Lei nº 13.756/2018, com redação dada pela Lei Complementar Federal nº 224/2025;
 
 d) o percentual de 3% (três por cento) sobre a diferença entre o produto da arrecadação e as importâncias de que tratam as alíneas “a” e “b” deste inciso, que deve ser destinado à seguridade social, nos termos do § 1º-A do art. 30 da Lei nº 13.756/2018, com redação dada pela Lei Complementar Federal nº 224/2025, conforme a seguir:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.itaguai.rj.leg.br/norma/111"
 fonte_texto: "https://sapl.itaguai.rj.leg.br/media/sapl/public/normajuridica/2022/111/cmi-rj_lei_organica-2022.pdf"
 sha256_fonte: "614ab117012d424ddca4e10dd8190b5befc64c6eba469e8435dfe5cabc701246"
-sha256_texto: "3a4b05d94a144b790406ad640b3b98da2db4c216a25d1b1f343ba7425444c86c"
+sha256_texto: "01f9f705e944e299eb341b324083cef60f6fd8ed2b23db8295d418cb04f51205"
 baixado_em: "2026-10-15"
 ---
 
@@ -1239,9 +1239,7 @@ governamental responsável que, no prazo de 05 (cinco) dias, preste os esclareci
 
 **Art. 90.** O Poder Executivo Municipal é exercido pelo Prefeito auxiliado pelos secretários municipais ou diretores com atribuições equivalentes ou assemelhados.
 
-**Parágrafo único.** Aplica-se à elegibilidade para Prefeito e Vice-Prefeito o disposto no
-
-**§1º** do Art. 44 desta Lei Orgânica, no que couber, e a idade mínima de 21 (vinte e um) anos.
+**Parágrafo único.** Aplica-se à elegibilidade para Prefeito e Vice-Prefeito o disposto no §1º do Art. 44 desta Lei Orgânica, no que couber, e a idade mínima de 21 (vinte e um) anos.
 
 **Art. 91.** A eleição do Prefeito e do Vice-Prefeito realizar-se-á simultaneamente com a dos vereadores, nos termos estabelecidos no Art. 29, incisos I e II da Constituição Federal.
 
@@ -1831,9 +1829,7 @@ II- quando a variação de custos for superior àqueles índices, a atualizaçã
 
 **Parágrafo único.** A autoridade municipal qualquer que seja seu cargo, emprego ou função e independentemente do vínculo que possui com o Município, responderá civil, criminal e administrativamente pela prescrição ou decadência ocorrida sob sua responsabilidade, cumprindo-lhe indenizar o Município do valor dos créditos prescritos ou não lançados.
 
-**Art. 156.** A contribuição de melhoria poderá ser instituída e cobrada em decorrência de obras públicas nos termos e limites definidos na Lei Complementar a que se refere ao
-
-**Art. 146** da Constituição Federal.
+**Art. 156.** A contribuição de melhoria poderá ser instituída e cobrada em decorrência de obras públicas nos termos e limites definidos na Lei Complementar a que se refere ao Art. 146 da Constituição Federal.
 
 **Art. 157.** Os tributos municipais nunca terão caráter pessoal, podendo, entretanto, o imposto predial e territorial urbano e industrial, serem progressivos de forma a assegurar o cumprimento da função social da propriedade.
 

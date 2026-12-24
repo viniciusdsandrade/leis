@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cruzmaltina.pr.leg.br/norma/54"
 fonte_texto: "https://sapl.cruzmaltina.pr.leg.br/media/sapl/public/normajuridica/1997/54/54_texto_integral.pdf"
 sha256_fonte: "e3ddc68260a36b45159fea8c1e0bbd4ebb4dca9d9ffc347c6b74b136d06e7faf"
-sha256_texto: "3b55c7b33dd9c58515df2a437664ca4c980e650c67f334eacf06c3aecc3e0ebb"
+sha256_texto: "460d8e1bfb066c22b9b965c92b9c2c0495be1742ab57af8e33234fe4f689ae0d"
 baixado_em: "2026-10-16"
 ---
 
@@ -1307,9 +1307,7 @@ c) – patrimônio, renda se serviço dos partidos políticos, inclusive sua fun
 
 d) - livros, jornais, periódicos e o papel destinados à sua impressão;
 
-**Art. 105** – O Imposto Predial e Territorial Urbano pode ser progressivo, na forma da lei, para garantir o cumprimento da função social da propriedade, como dispõe o
-
-**Art. 182** da Constituição Federal.
+**Art. 105** – O Imposto Predial e Territorial Urbano pode ser progressivo, na forma da lei, para garantir o cumprimento da função social da propriedade, como dispõe o Art. 182 da Constituição Federal.
 
 **Art. 106.** – Lei Municipal estabelecerá medidas para que os contribuintes sejam esclarecidos sobre os tributos municipais.
 
@@ -1415,9 +1413,7 @@ II – a realização de despesas ou a assunção de obrigações diretas que ex
 
 III – a realização de operações de crédito que excedam o montante das despesas de capital, exceto as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo por maioria absoluta;
 
-IV – a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvada a destinação de recursos para manutenção e desenvolvimento do ensino, como determinado pelo artigo 212, e a prestação de garantias às operações de crédito por antecipação de receita, previstas no artigo 165, § 8º, bem assim como o disposto no
-
-**§ 4º** do art. 167, todos da Constituição Federal;
+IV – a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvada a destinação de recursos para manutenção e desenvolvimento do ensino, como determinado pelo artigo 212, e a prestação de garantias às operações de crédito por antecipação de receita, previstas no artigo 165, § 8º, bem assim como o disposto no § 4º do art. 167, todos da Constituição Federal;
 
 V – a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes;
 

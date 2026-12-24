@@ -219,9 +219,7 @@ III - sobre a consideração dos riscos ambientais e climáticos como parte inte
 
 **§ 2º** Ato do Poder Executivo poderá determinar que:
 
-I - as sociedades de economia mista e as empresas públicas atualmente existentes, apresentem plano de viabilidade para tornarem-se não dependentes do Tesouro Estadual em período não superior a dois exercícios financeiros, prorrogável por igual período, ou justificarem a exceção constante do
-
-**§ 1º** deste artigo;
+I - as sociedades de economia mista e as empresas públicas atualmente existentes, apresentem plano de viabilidade para tornarem-se não dependentes do Tesouro Estadual em período não superior a dois exercícios financeiros, prorrogável por igual período, ou justificarem a exceção constante do § 1º deste artigo;
 
 II - as sociedades de economia mista e empresas públicas não dependentes existentes que tenham recebido recursos por meio de aporte de capital apresentem à Secretaria de Fazenda informações sobre a utilização, no exercício social anterior, dos recursos financeiros recebidos do seu ente controlador ou do Tesouro Estadual.
 

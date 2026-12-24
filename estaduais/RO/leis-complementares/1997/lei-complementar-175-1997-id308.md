@@ -35,9 +35,7 @@ IV - haver exercido efetivamente, por pelo menos dois anos, a advogacia, cargo o
 
 **Art. 115** - .
 
-**§ 3º** - Na Comarca de Porto Velho, consoante previsão do
-
-Art. 5°, inciso VII, c/c parágrafo único do Art. 11 da Lei Federal n° 8.935/94, haverá um (1) Cartório Distribuidor de Protestos constituindo-se anexo do Segundo Ofício do Registro Civil da Capital, com funcionamento em caráter privado.
+**§ 3º** - Na Comarca de Porto Velho, consoante previsão do Art. 5°, inciso VII, c/c parágrafo único do Art. 11 da Lei Federal n° 8.935/94, haverá um (1) Cartório Distribuidor de Protestos constituindo-se anexo do Segundo Ofício do Registro Civil da Capital, com funcionamento em caráter privado.
 
 **Art. 117** - .
 

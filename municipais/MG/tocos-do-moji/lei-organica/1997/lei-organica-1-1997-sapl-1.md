@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tocosdomoji.mg.leg.br/norma/1"
 fonte_texto: "https://sapl.tocosdomoji.mg.leg.br/media/sapl/public/normajuridica/1997/1/lei-organica-atualizada-ate-emenda-014-2022-completa.pdf"
 sha256_fonte: "f5e46875b1efa21f1654404cf6069b3349342e1ec3ccd2ee3791fab1a5a92c4b"
-sha256_texto: "0f373905c8bd79fd455efd015c64143c412fa2b5ec0779b39053cf370cfc04bb"
+sha256_texto: "7c4b69659fa9cc6c64fc9780742bfe454cd6bd1992ff4b715c9cef5fb9272c34"
 baixado_em: "2026-10-15"
 ---
 
@@ -2651,9 +2651,7 @@ DAS DISPOSIÇÕES TRANSITÓRIAIS
 
 **Art. 2º** Até 180 (cento e oitenta) dias após a promulgação desta Lei Orgânica, o Poder Executivo remeterá à Câmara Municipal, planos de carreira e de vencimento dos servidores públicos municipais, bem como em igual prazo, seu estatuto.
 
-**Art. 3º** Lei Municipal disciplinará a situação dos servidores públicos a que se refere o
-
-**Art. 28** da Lei Complementar n.º 37, de 18 de janeiro de 1995.
+**Art. 3º** Lei Municipal disciplinará a situação dos servidores públicos a que se refere o Art. 28 da Lei Complementar n.º 37, de 18 de janeiro de 1995.
 
 **Parágrafo único.** Fica assegurado aos servidores de que trata este artigo a inclusão nos instrumentos dispostos no Art. 2º, conforme cada caso.
 
@@ -3073,9 +3071,7 @@ VI – definição de infrações político administrativas.
 
 **§ 2º** – O Poder Público Municipal fiscalizará a execução das obras de que trata o § 1º deste artigo, objetivando a garantir o respeito ao projeto original.”
 
-**Art. 3º.** O parágrafo único do art. 40 fica renumerado para § 1º e fica criado o § 2º do
-
-Art. 40, da Lei Orgânica Municipal, com a seguinte redação: “Art. 40 – (...): §º 1º – (...)
+**Art. 3º.** O parágrafo único do art. 40 fica renumerado para § 1º e fica criado o § 2º do Art. 40, da Lei Orgânica Municipal, com a seguinte redação: “Art. 40 – (...): §º 1º – (...)
 
 **§ 2º** – em qualquer caso de acumulação que trata este artigo deverá ser o observado o seguinte o limite máximo para a soma da remuneração dos dois cargos:
 
@@ -3093,17 +3089,13 @@ c) no âmbito do Poder Judiciário, o subsídio dos Desembargadores do Tribunal 
 
 IV – se um dos cargos for da Administração Pública Federal, o subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal.”
 
-**Art. 4º** - O parágrafo único do art. 64 fica renumerado para § 1º e fica criado o § 2º do
-
-Art. 64, da Lei Orgânica Municipal, com a seguinte redação: “Art. 64 – (...):
+**Art. 4º** - O parágrafo único do art. 64 fica renumerado para § 1º e fica criado o § 2º do Art. 64, da Lei Orgânica Municipal, com a seguinte redação: “Art. 64 – (...):
 
 **§ 1º** – (...):
 
 **§ 2º** – Cada comissão, permanente ou temporária, será composta por 3 (três) membros.”
 
-**Art. 5º** - O parágrafo único do art. 67 fica renumerado para § 1º e fica criado o § 2º do
-
-Art. 67, da Lei Orgânica Municipal, com a seguinte redação: “Art. 67 – (...):
+**Art. 5º** - O parágrafo único do art. 67 fica renumerado para § 1º e fica criado o § 2º do Art. 67, da Lei Orgânica Municipal, com a seguinte redação: “Art. 67 – (...):
 
 **§ 1º** – (...): (...)
 
@@ -3275,9 +3267,7 @@ EMENDA A LEI ORGÂNICA Nº 013/2021
 
 Acrescenta, dá nova redação e revoga dispositivos da Lei Orgânica do Município de Tocos do Moji, MG, para adequá-la à Constituição Federal, no que trata, da possibilidade do Assessor Jurídico participar das reuniões do Conselho do Município, da convocação extraordinária da Câmara em caso de urgência e de interesse público relevante depender da aprovação da maioria absoluta dos membros Câmara, da estrutura administrativa da Prefeitura ser instituída por lei ordinária, da alteração da denominação de Proposição de Lei para Autógrafo de Lei ou de Lei Complementar decorrente da aprovação do respectivo projeto, da votação nominal do Veto, da competência exclusiva do Prefeito para propor projeto de lei sobre créditos adicionais, dentre outras providências.
 
-A MESA DA CÂMARA MUNICPAL DE TOCOS DO MOJI, MG, nos termos do
-
-**§ 4º** do art. 68 da Lei Orgânica do Município, PROMULGA a seguinte Emenda ao texto da
+A MESA DA CÂMARA MUNICPAL DE TOCOS DO MOJI, MG, nos termos do § 4º do art. 68 da Lei Orgânica do Município, PROMULGA a seguinte Emenda ao texto da
 
 Lei Orgânica Municipal:
 
@@ -3353,9 +3343,7 @@ EMENDA A LEI ORGÂNICA Nº 014/2022
 
 Acrescenta, dá nova redação e revoga dispositivos da Lei Orgânica do Município de Tocos do Moji, MG, para definir a resolução e o decreto legislativo, a competência para sua iniciativa e quórum para sua aprovação, incluir a previsão de firmar parceria com as organizações da sociedade civil, bem como, a desnecessidade de autorização legislativa especifica para sua celebração, e dá outras providências.
 
-A MESA DA CÂMARA MUNICPAL DE TOCOS DO MOJI, MG, nos termos do
-
-**§ 4º** do art. 68 da Lei Orgânica do Município, PROMULGA a seguinte Emenda ao texto da
+A MESA DA CÂMARA MUNICPAL DE TOCOS DO MOJI, MG, nos termos do § 4º do art. 68 da Lei Orgânica do Município, PROMULGA a seguinte Emenda ao texto da
 
 Lei Orgânica Municipal:
 

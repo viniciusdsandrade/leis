@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.novoitacolomi.pr.leg.br/norma/47"
 fonte_texto: "https://sapl.novoitacolomi.pr.leg.br/media/sapl/public/normajuridica/1993/47/lei_organica_1993.pdf"
 sha256_fonte: "719299a448b2b158e6005817449c4bd1bcfcfe8a99f9a50cacae5f70c6065a06"
-sha256_texto: "92031b15ff302f8aa6088a4b846d1ae02578df5cd16e54de204457278332ed75"
+sha256_texto: "c989d4d56a76fdbbbd81abae367c10d126ffc5871066510018130b1d4f745d26"
 baixado_em: "2026-10-15"
 ---
 
@@ -677,9 +677,7 @@ Parágrafo Único - A realização do Referendo será autorizada pela Câmara, p
 
 § 1o - Considera-se definitiva a decisão que obtenha a maioria dos votos, tendo comparecido
 
-pelo menos a metade mais um dos Eleitores do Município, ressalvando o disposto no
-
-§ 2o do Artigo 37 desta Lei Orgânica.
+pelo menos a metade mais um dos Eleitores do Município, ressalvando o disposto no § 2o do Artigo 37 desta Lei Orgânica.
 
 § 2o - A realização de Plebiscito ou Referendo, tanto quanto possível, coincidirá com as eleições com as eleições do Município.
 

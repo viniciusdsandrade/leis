@@ -198,9 +198,7 @@ Art. 15 Antes da celebração do contrato de parceria público-privada, o licita
 
 § 1º A transferência do controle da sociedade de propósito específico e constituição de garantias ou oneração estarão condicionadas à autorização expressa da Administração Pública, nos termos do edital e do contrato, observando o disposto no artigo 27, §1º, da Lei Federal nº 8.987, de 13 de fevereiro de 1995.
 
-§ 2º A sociedade de propósito específico poderá assumir a forma de companhia aberta, com ações negociadas em bolsa de valores do país ou do exterior, respeitado, quanto ao controle acionário, o disposto no
-
-§1º deste artigo e na Lei Federal nº 6.404, de 15 de dezembro de 1976.
+§ 2º A sociedade de propósito específico poderá assumir a forma de companhia aberta, com ações negociadas em bolsa de valores do país ou do exterior, respeitado, quanto ao controle acionário, o disposto no §1º deste artigo e na Lei Federal nº 6.404, de 15 de dezembro de 1976.
 
 §3º A sociedade de propósito específico poderá, na forma do contrato, dar, em garantia aos financiamentos contraídos para a consecução dos objetivos da Parceria Público-Privada, os direitos emergentes do contrato de parceria, até o limite que não comprometa a operacionalização e a continuidade das obras e serviços.
 

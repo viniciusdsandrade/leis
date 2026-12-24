@@ -33,9 +33,7 @@ Parágrafo Único - Em caso de variação negativa ocorrida no trimestre anterio
 
 **Art. 3°** • Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 4°** · Revogam-se as disposições em contrário, especialmente o
-
-**§ 1°** do art. 37, da Lei nº 5.360, de 17 de janeiro de 1991.
+**Art. 4°** · Revogam-se as disposições em contrário, especialmente o § 1° do art. 37, da Lei nº 5.360, de 17 de janeiro de 1991.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de julho de 1996; 107º da Proclamação da República.
 

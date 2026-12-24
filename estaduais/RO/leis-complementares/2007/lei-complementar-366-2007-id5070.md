@@ -1067,9 +1067,7 @@ VII - condenação, transitada em julgado, de qualquer dos seus diretores, sóci
 
 **§ 13.** Declarada a caducidade, não resultará para o Poder Concedente qualquer espécie de responsabilidade em relação aos encargos, ônus, obrigações ou compromissos com terceiros ou com empregados da concessionária.
 
-**§ 14.** Além dos casos previstos neste artigo, a concessão extinguir-se-á por caducidade se violado o
-
-**§ 1°** do art. 47 desta Lei Complementar por parte do concessionário, sem direito a qualquer indenização.
+**§ 14.** Além dos casos previstos neste artigo, a concessão extinguir-se-á por caducidade se violado o § 1° do art. 47 desta Lei Complementar por parte do concessionário, sem direito a qualquer indenização.
 
 **Art. 69.** A reversão no advento do termo contratual far-se-á com a indenização das parcelas dos investimentos vinculados a bens reversíveis, ainda não amortizados ou depreciados, que tenham sido realizados com o objetivo de garantir a continuidade e atualidade do serviço concedido. CAPITULO XIII DA INTERVENÇÃO NAS CONCESSÕES
 

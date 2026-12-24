@@ -53,9 +53,7 @@ III - Vetado.
 
 ##### Seção III Da Autorização para a Abertura de Créditos Suplementares
 
-**Art. 4.º** Fica o Poder Executivo autorizado a abrir créditos suplementares, observado o disposto no parágrafo único do artigo 8.º da Lei de Responsabilidade Fiscal e no
-
-**§1.º** do artigo 46 da Lei de Diretrizes Orçamentárias de 2017, até o limite de 40% (quarenta por cento) do valor total do orçamento, mediante anulação parcial de dotações orçamentárias consignadas nos orçamentos fiscal e da seguridade social.
+**Art. 4.º** Fica o Poder Executivo autorizado a abrir créditos suplementares, observado o disposto no parágrafo único do artigo 8.º da Lei de Responsabilidade Fiscal e no §1.º do artigo 46 da Lei de Diretrizes Orçamentárias de 2017, até o limite de 40% (quarenta por cento) do valor total do orçamento, mediante anulação parcial de dotações orçamentárias consignadas nos orçamentos fiscal e da seguridade social.
 
 **Art. 5.º** Fica o Poder Executivo autorizado a abrir créditos suplementares, nos termos do art. 43, §1.º, incisos I, II e IV, §§ 2.º, 3.º e 4.º, da Lei n. 4.320, de 1964, à conta de:
 

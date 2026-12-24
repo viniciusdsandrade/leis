@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.marcelinoramos.rs.leg.br/norma/1"
 fonte_texto: "https://sapl.marcelinoramos.rs.leg.br/media/sapl/public/normajuridica/1999/1/lei_organica_municipal.pdf"
 sha256_fonte: "eb49dff0be86f2fe5567bf45a80986fa08d45cdbdb32fbcf304d3e949261c625"
-sha256_texto: "e06f2f761459a5e5317f4b229fb1bba2e642188a001bb9f68404a69ad6a13f84"
+sha256_texto: "169d6da21c5319b8889229717676ee0e627db8ff2d50faf482a153892cac26ff"
 baixado_em: "2026-10-16"
 ---
 
@@ -373,9 +373,7 @@ Art 19. As sessões da Câmara realizadas fora do recinto destinado ao seu funci
 
 **§ 3°** Logo após a posse, havendo maioria absoluta dos membros da Câmara, os Vereadores elegerão os componentes da Mesa, que serão automaticamente empossados.
 
-**§ 4°** Inexistïndo número legal, o Vereador escolhido como Presidente na forma do
-
-**§ 1°** deste artigo, permanecerá na presidência e convocará sessões diárias até que seja eleita a Mesa.
+**§ 4°** Inexistïndo número legal, o Vereador escolhido como Presidente na forma do § 1° deste artigo, permanecerá na presidência e convocará sessões diárias até que seja eleita a Mesa.
 
 **§ 5°** A eleição da Mesa da Câmara, far-se-á na última reunião ordinária de cada Sessão Legislativa, considerando-se automaticamente empossados os eleitos, a partir de primeiro de janeiro do ano subsequente,
 

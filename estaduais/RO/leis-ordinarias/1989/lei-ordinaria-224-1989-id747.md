@@ -23,9 +23,7 @@ Abre Crédito Adicional Suple mentar no Orçamento - Programa referente ao exerc
 
 Art. 1- - Fica o Poder Executivo autori
 
-zado a abrir Crédito Adicional Suplementar no valor de NCz$ 202.648.224,00 (duzentos e dois milhões, seiscentos e quarenta e oito mil duzentos e vinte e quatro cruzados novos), que integrará para todos os efejl tos o Orçamento-Programa aprovado pela Lei n- 212, de 19 de dezembro de 1988, referente ao Exercício Financeiro de 1989, nos termos do
-
-**§ 32** do artigo 43, da Lei Federal n^ 4.320, de 17 de março de 1964. Art. 22 - Os recursos de que trata o artigo anterior terão sua programação na conformidade dos projetos e atividades a seguir:
+zado a abrir Crédito Adicional Suplementar no valor de NCz$ 202.648.224,00 (duzentos e dois milhões, seiscentos e quarenta e oito mil duzentos e vinte e quatro cruzados novos), que integrará para todos os efejl tos o Orçamento-Programa aprovado pela Lei n- 212, de 19 de dezembro de 1988, referente ao Exercício Financeiro de 1989, nos termos do § 32 do artigo 43, da Lei Federal n^ 4.320, de 17 de março de 1964. Art. 22 - Os recursos de que trata o artigo anterior terão sua programação na conformidade dos projetos e atividades a seguir:
 
 1. PODER LEGISLATIVO - Assembléia Legislativa
 

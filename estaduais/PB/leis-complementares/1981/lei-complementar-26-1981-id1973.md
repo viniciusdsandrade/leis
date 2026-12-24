@@ -75,9 +75,7 @@ IV - os Distritos, com as respectivas divisas; difícios para instalação da Pr
 
 **§ 1º** - O processo de criação de Município terã início mediante representação dirigida à Assembléia Legislativa, assinada, no mínimo, por cem eleitores, residentes e domici liados na área que se deseja desmembrar. 5 29 - 8aemśš
 
-**§ 2º** - Recebida a representação de que trata o
-
-**§ 19** deste artigo, a Assembléia Legislativa decidirã, no prazo de trinta dias, pela realização do plebiscito junto às populações dos Municípios interessados, nos termos do $ 28 do art. 39 .
+**§ 2º** - Recebida a representação de que trata o § 19 deste artigo, a Assembléia Legislativa decidirã, no prazo de trinta dias, pela realização do plebiscito junto às populações dos Municípios interessados, nos termos do $ 28 do art. 39 .
 
 **Art. 11** - São condições para que um território se constitua em Distrito:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santalucia.pr.leg.br/norma/1254"
 fonte_texto: "https://sapl.santalucia.pr.leg.br/media/sapl/public/normajuridica/2024/1254/lei_complementar_31_2024_dispoe_sobre_o_codigo_posturas_do_municipio_de_santa_lucia_pdf.pdf"
 sha256_fonte: "68820e2a22bdcab1fd3515aae19c99dbfae520683b0b8a540fb078b2c2c2d890"
-sha256_texto: "464159f537ddd02f8d9b6b810ec0d1cb6ecaa5323e750c557102cc89b86fa78a"
+sha256_texto: "4e1f1abb2f3c3e4ac06d2a86e575a52aca8b3a8f28e929a15a2413646173d9a2"
 baixado_em: "2026-10-16"
 ---
 
@@ -1341,9 +1341,7 @@ V - A assinatura de quem os lavrou, do infrator e de duas testemunhas capazes, s
 
 **Art. 261.** Recusando-se o infrator a assinar o auto, será tal recusa averbada no documento pela autoridade que o lavrar, podendo ser substituída pela assinatura de 2 (duas) testemunhas.
 
-**Art. 262.** O auto de infração poderá ser lavrado cumulativamente com a apreensão de bens, de que trata o
-
-**Art. 276** desta lei, e neste caso conterá também os seus elementos.
+**Art. 262.** O auto de infração poderá ser lavrado cumulativamente com a apreensão de bens, de que trata o Art. 276 desta lei, e neste caso conterá também os seus elementos.
 
 **Art. 263.** O infrator terá o prazo de 15 (quinze) dias úteis para apresentar defesa, devendo fazê-lo em requerimento dirigido à autoridade que tiver lavrado o Auto de Infração, sob pena de intempestividade.
 

@@ -21,9 +21,7 @@ Modifica partes do texto da Lei Complementar 006/94 e de outras providências.
 
 O DEPUTADO ALBOR MORAIS SÁ, Presidente da Assembléia
 
-Legislativa do Estado de Roraima, de conformidade com § ft°, do
-
-**Art. 43** da Constituição do Estado. promulga a seguinte Lei.
+Legislativa do Estado de Roraima, de conformidade com § ft°, do Art. 43 da Constituição do Estado. promulga a seguinte Lei.
 
 Art. P - Os dispositivos constantes dos Arts. 1°, II, 6°, 8° § r, 32
 

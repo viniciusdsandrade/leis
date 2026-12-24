@@ -113,9 +113,7 @@ X - Curso de Formação de Soldado Bombeiro Militar Temporário - CFSDBMT, para 
 
 **Art. 3°** Ficam revogados os dispositivos da Lei n° 5.229, 23 de dezembro de 2021:
 
-I - as tabelas constantes nas alíneas “a” e “b” do inciso I e na alínea “a” do inciso II, todos do
-
-**§ 1°** do art. 1°;
+I - as tabelas constantes nas alíneas “a” e “b” do inciso I e na alínea “a” do inciso II, todos do § 1° do art. 1°;
 
 II - as alíneas “a” a “f” dos incisos I, II e III do § 3° do art. 3°;
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136942
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136942/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136942"
-sha256_texto: "787723d6e5900e70319a5b11f80eb9f5aac32b199c3eefeb6c4e30bdb45f18b1"
+sha256_texto: "b344f128b3e0f66e90e0484d4a3210522bf56dc4cb71a7d5328eea1d144f7531"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 61, de 26 de março de 2024
@@ -98,9 +98,7 @@ Contribuição para o PIS/Pasep e da Cofins decorrentes de gastos com a aquisiç
 
 a) até 30 de abril de 2023, pode não excluir o ICMS incidente na venda de bens e serviços pelos fornecedores da base de cálculo desses créditos;
 
-b) a partir de 1º de maio de 2023, deve excluir o ICMS incidente na venda de bens e serviços pelos fornecedores da base de cálculo desses créditos. Dispositivos legais: Lei nº 10.833, de 2003, art. 3º, inciso II; Medida Provisória nº 1.159, de 2023; Lei nº 14.592, de 2023, 7º; Instrução Normativa RFB nº 2.121, de 2022, art. 171; e Parecer SEI nº 14.483/2021/ME, de 2021, item 60, alínea "c" . Assunto: Contribuição para o PIS/Pasep (...) (...) Fundamentos (...) 15. De início cumpre mencionar que o Plenário do Supremo Tribunal Federal (STF), no julgamento do Recurso Extraordinário (RE) nº 574.706/PR, finalizado em 15 de março de 2017, e submetido ao rito de repercussão geral, conforme definido no
-
-**Art. 543-B** da Lei nº 5.869, de 11 de janeiro de 1973 (antigo Código de Processo Civil), sob a relatoria da ministra Cármen Lúcia, definiu que o ICMS não compõe a base de cálculo para a incidência da Contribuição para o PIS/Pasep e da Cofins. 16. Assim, em nenhuma hipótese o ICMS poderá integrar a base de cálculo da Contribuição para o PIS/Pasep e da Cofins.
+b) a partir de 1º de maio de 2023, deve excluir o ICMS incidente na venda de bens e serviços pelos fornecedores da base de cálculo desses créditos. Dispositivos legais: Lei nº 10.833, de 2003, art. 3º, inciso II; Medida Provisória nº 1.159, de 2023; Lei nº 14.592, de 2023, 7º; Instrução Normativa RFB nº 2.121, de 2022, art. 171; e Parecer SEI nº 14.483/2021/ME, de 2021, item 60, alínea "c" . Assunto: Contribuição para o PIS/Pasep (...) (...) Fundamentos (...) 15. De início cumpre mencionar que o Plenário do Supremo Tribunal Federal (STF), no julgamento do Recurso Extraordinário (RE) nº 574.706/PR, finalizado em 15 de março de 2017, e submetido ao rito de repercussão geral, conforme definido no Art. 543-B da Lei nº 5.869, de 11 de janeiro de 1973 (antigo Código de Processo Civil), sob a relatoria da ministra Cármen Lúcia, definiu que o ICMS não compõe a base de cálculo para a incidência da Contribuição para o PIS/Pasep e da Cofins. 16. Assim, em nenhuma hipótese o ICMS poderá integrar a base de cálculo da Contribuição para o PIS/Pasep e da Cofins.
 
 Disponível na íntegra em http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=134612. Acesso em 19 dez. 2023.
 

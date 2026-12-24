@@ -1139,9 +1139,7 @@ XI - de outras hipóteses definidas em Lei.
 
 **Art. 90** - Computar-se-á, para efeito de aposentadoria, disponibilidade e gratificação por tempo de serviço o tempo de exercício da advocacia, até o máximo de quinze anos.
 
-Parágrafo Único - Computar-se-á, somente para efeito de aposentadoria, o tempo de contribuição do membro do Ministério Público na administração pública e na atividade privada, rural ou urbana, nos termos do
-
-**§ 22** do art. 202, da Constituição Federal.
+Parágrafo Único - Computar-se-á, somente para efeito de aposentadoria, o tempo de contribuição do membro do Ministério Público na administração pública e na atividade privada, rural ou urbana, nos termos do § 22 do art. 202, da Constituição Federal.
 
 **Art. 91** - O tempo de serviço será provado por certidão expedida pelo órgão competente, computando-se, em dobro, para efeito de aposentadoria, o tempo de participação em operação de guerra, tal como definido em Lei Federal.
 

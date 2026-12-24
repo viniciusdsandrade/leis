@@ -31,9 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **§ 1º.** Os Advogados do quadro efetivo da Assembleia Legislativa, mediante expressa designação do Advogado Geral, representarão judicialmente:
 
-I - a autoridade ou órgão que integre a Assembleia Legislativa, mediante solicitação expressa de qualquer destes, quando figurarem na qualidade de autoridade coatora, inclusive para os fins previstos no
-
-**§ 2°** do artigo 14 da Lei Federal n° 12.016, 7 de agosto de 2009.
+I - a autoridade ou órgão que integre a Assembleia Legislativa, mediante solicitação expressa de qualquer destes, quando figurarem na qualidade de autoridade coatora, inclusive para os fins previstos no § 2° do artigo 14 da Lei Federal n° 12.016, 7 de agosto de 2009.
 
 II - qualquer Deputado Estadual, mediante solicitação expressa deste, quando sofra atentado ou ameaça às suas prerrogativas, garantias e imunidades, podendo para tanto propor ação penal privada, habeas corpus, habeas data, mandado de segurança, fazer as representações pertinentes ao caso e intervir em nome da Assembleia Legislativa, na qualidade de terceiro interessado, quando Deputado figurar em
 

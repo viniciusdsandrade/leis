@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146583
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146583/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146583"
-sha256_texto: "71e5e7bfea7b42b6544725d057fc948c4fc9a1daf4f9da12b591f10c929c7d34"
+sha256_texto: "a9e7e103b561f250ff52da4fc78518474721571ef935a70eec9e8417c8085f63"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 187, de 19 de setembro de 2025
@@ -56,11 +56,7 @@ A pessoa jurídica acima identificada, sociedade de economia mista do Município
 
 6. Continua no sentido de que: [...] há fundada dúvida por parte da consulente, em decorrência dos serviços prestados e faturados à tomadora ora indicada, e, em face das alegações da Secretaria Municipal YYYY de que não efetua a retenção e recolhimento dos tributos mencionados, se existe a possibilidade da consulente ser dispensada do destaque das retenções em suas notas fiscais, relativas ao faturamento de serviços prestados a Secretaria Municipal YYYY, indicados nos contratos em anexo, e que sejam objeto comprovação de que este órgão público municipal não possui convênio em vigência com a Secretaria da Receita Federal do Brasil.
 
-7. Transcreve o art. 64 da Lei nº 9.430, de 27 de dezembro de 1996; o art. 33 da Lei nº 10.833, de 2003; o § 10 do art. 1º da Instrução Normativa SRF nº 459, de 17 de outubro de 2004; o
-
-**§ 6º** do art. 2º da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012; e o art. 113 da Lei nº 5.172, de 25 de outubro de 1966 – Código Tributário Nacional (CTN), e argumenta que: [...] ainda que se considere a inaplicabilidade do regime de retenção à Secretaria Municipal YYYY, é fato que, para o Direito Tributário, a obrigação acessória independe da existência de obrigação principal, conforme princípio veiculado pelo
-
-**§2º** do artigo 113 do Código Tributário Nacional.
+7. Transcreve o art. 64 da Lei nº 9.430, de 27 de dezembro de 1996; o art. 33 da Lei nº 10.833, de 2003; o § 10 do art. 1º da Instrução Normativa SRF nº 459, de 17 de outubro de 2004; o § 6º do art. 2º da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012; e o art. 113 da Lei nº 5.172, de 25 de outubro de 1966 – Código Tributário Nacional (CTN), e argumenta que: [...] ainda que se considere a inaplicabilidade do regime de retenção à Secretaria Municipal YYYY, é fato que, para o Direito Tributário, a obrigação acessória independe da existência de obrigação principal, conforme princípio veiculado pelo §2º do artigo 113 do Código Tributário Nacional.
 
 8. Ante o exposto, apresenta as seguintes questões: 1) Não se aplicando o regime de retenção à Secretaria Municipal YYYY, por ausência de convênio vigente com a Secretaria da Receita Federal, a consulente estaria dispensada de efetuar o destaque dos tributos incidentes em suas notas fiscais de prestação de serviços a esses órgãos? 2) Quais os documentos necessários a serem fornecidos pela Secretaria Municipal YYYY que dispensariam a consulente de emitir suas notas fiscais sem o destaque dos tributos que teriam de ser retidos?
 

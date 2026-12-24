@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.pelotas.rs.leg.br/norma/3135"
 fonte_texto: "https://sapl.pelotas.rs.leg.br/media/sapl/public/normajuridica/2021/3135/emenda_94.pdf"
 sha256_fonte: "c2fe782681e73ff373f342fc516c5ca262fee455a8de2ceb731e2d56c21675b1"
-sha256_texto: "2e4f71fd30baf4882dfb9dac1dba3e5d621d1454aaeb8d836beb8b551d95040d"
+sha256_texto: "cfd24413428c6013710b9d7efe8ac9cf85e164d59f9ab555d389df6fc18a8553"
 baixado_em: "2026-10-16"
 ---
 
@@ -41,9 +41,7 @@ Lei Orçamentária Anual será aprovada no limite de 0,60% (zero vírgula sessen
 
 **§ 2º** A execução do montante destinado a ações de serviços públicos de saúde previstos no parágrafo anterior, inclusive custeio, será computada para os fins do inciso III, do § 2º, do artigo 198, da Constituição Federal, vedada a destinação para pagamento de pessoal ou encargos sociais.
 
-**§ 3º** Fica obrigatória a execução orçamentária e financeira das programações a que se refere o § 1º deste artigo em montante equivalente a 0,60% (zero vírgula sessenta por cento) da receita corrente líquida realizada no exercício anterior, conforme disposto no
-
-§ 9º, do artigo 165, da Constituição Federal.
+**§ 3º** Fica obrigatória a execução orçamentária e financeira das programações a que se refere o § 1º deste artigo em montante equivalente a 0,60% (zero vírgula sessenta por cento) da receita corrente líquida realizada no exercício anterior, conforme disposto no § 9º, do artigo 165, da Constituição Federal.
 
 **§ 4º** As emendas impositivas previstas no § 1º deste artigo deverão ter frações igualitárias entre os parlamentares.
 

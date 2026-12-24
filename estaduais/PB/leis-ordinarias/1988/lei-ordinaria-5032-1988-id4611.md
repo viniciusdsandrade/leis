@@ -25,9 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Os imóveis ora doados, destinam-se à instalação e funcionamento da sede e armazéns da Cooperativa Agro Pecuária do Estado da Paraiba Ltda.
 
-**Art. 39** - A cessão dos imóveis ora doados, com a transfe rência definitiva do domínio, uso e posse, efetivar-se-á mediante escritura pública e registro da doação, tornando-se nula de pleno direito se o objetivo a que se reserva vier a ser desvirtuado, conforme preceitua o
-
-**Art. 29** desta Lei.
+**Art. 39** - A cessão dos imóveis ora doados, com a transfe rência definitiva do domínio, uso e posse, efetivar-se-á mediante escritura pública e registro da doação, tornando-se nula de pleno direito se o objetivo a que se reserva vier a ser desvirtuado, conforme preceitua o Art. 29 desta Lei.
 
 **Art. 49** - Fica a Procuradoria Geral do Estado, através da Procuradoria do Domínio, autorizada a promover todos os atos necessários à efetivação da doação de que trata a presente Lei.
 

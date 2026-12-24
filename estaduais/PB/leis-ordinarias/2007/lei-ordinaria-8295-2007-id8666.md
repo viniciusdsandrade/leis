@@ -318,9 +318,7 @@ d) Classe E- para os portadores de Curso de Doutorado em Educação.
 
 **§ 3°** Aos componentes do Quadro Completnentar, são asseguradas as progressões previstas no Capitulo N desta Lei.,.
 
-**Art. 3°** Aos profissionais que têm contrato temporário ou excepcional, nos termos do Art. 37, inciso JX, da Constituição Federal, e do
-
-Art. 30, inciso Xlll, da Constituição Estadual, e prestam serviço em sala de aula· de escola . da rede pública estadual, fica concedida a Gratificação Temporária à Docência, no valor de R$ 100,00 (cem reais), referente a 20 horas/aulas por mês.
+**Art. 3°** Aos profissionais que têm contrato temporário ou excepcional, nos termos do Art. 37, inciso JX, da Constituição Federal, e do Art. 30, inciso Xlll, da Constituição Estadual, e prestam serviço em sala de aula· de escola . da rede pública estadual, fica concedida a Gratificação Temporária à Docência, no valor de R$ 100,00 (cem reais), referente a 20 horas/aulas por mês.
 
 t>arágrafo único. Aos profissionais que lecionam, em sala de aula, 1nais que o limite de horas/aulas a que se refere o caput, fica concedido o complemento da GTD, calculado da seguinte forma: 15 X NHSE, em que NHSE =Número de horas se1nanais que excedam a 20 horas/aulas por mês.
 

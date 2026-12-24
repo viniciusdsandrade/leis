@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137188
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137188/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137188"
-sha256_texto: "185ea0eb7cbed9253b007806514f06e72a028add6d1ebbbc4c4e26241ca3d29c"
+sha256_texto: "9079a46f11255f0e49f13dfb0271858fb17b7cc0a477912c52c2729325b6c22a"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 71, de 3 de abril de 2024
@@ -108,9 +108,7 @@ Lei nº 12.865, de 2013)
 
 II - pessoa jurídica que exerça cumulativamente as atividades de transporte, resfriamento e venda a granel de leite in natura; e III - pessoa jurídica que exerça atividade agropecuária e cooperativa de produção agropecuária. (Redação dada pela Lei nº 11.051, de 2004)
 
-**§ 2º** O direito ao crédito presumido de que tratam o caput e o § 1º deste artigo só se aplica aos bens adquiridos ou recebidos, no mesmo período de apuração, de pessoa física ou jurídica residente ou domiciliada no País, observado o disposto no
-
-**§ 4º** do art. 3º das Leis nºs 10.637, de 30 de dezembro de 2002, e 10.833, de 29 de dezembro de 2003.
+**§ 2º** O direito ao crédito presumido de que tratam o caput e o § 1º deste artigo só se aplica aos bens adquiridos ou recebidos, no mesmo período de apuração, de pessoa física ou jurídica residente ou domiciliada no País, observado o disposto no § 4º do art. 3º das Leis nºs 10.637, de 30 de dezembro de 2002, e 10.833, de 29 de dezembro de 2003.
 
 **§ 3º** O montante do crédito a que se referem o caput e o § 1º deste artigo será determinado mediante aplicação, sobre o valor das mencionadas aquisições, de alíquota correspondente a: (Vide Medida Provisória nº 582, de 2012) (Vide Medida Provisória nº 609, de 2013) (Vide Lei nº 12.839, de 2013)
 

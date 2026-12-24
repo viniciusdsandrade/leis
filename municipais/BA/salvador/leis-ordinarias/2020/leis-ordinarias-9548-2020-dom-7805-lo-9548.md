@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "4615d4ef5033ea99a5cc6f03e8ab8f86c526162b13fe714caeb306dd95ffea11"
-sha256_texto: "9c35633f93358a003b8d11431c08174f7857d7eaf64c7c620f59746a72de448c"
+sha256_texto: "9a48a18b6cb428f7074d1c25a24763f22d718bd4ad6fedb2a23ed76bd629c79c"
 publicacao: "DOM nº 7805 de 02/10/2020"
 data_publicacao: 2020-10-02
 codigo_identificador: "DOM-7805-LO-9548"
@@ -76,9 +76,7 @@ I -em parcela única;
 
 II -em até 12 (doze) parcelas mensais, iguais e sucessivas;
 
-III -em até 48 (quarenta e oito) parcelas mensais, observado o disposto no
-
-**§ 2º** do art. 6º desta Lei.
+III -em até 48 (quarenta e oito) parcelas mensais, observado o disposto no § 2º do art. 6º desta Lei.
 
 **Parágrafo único.** A parcela mínima para pagamento será definida em regulamento.
 

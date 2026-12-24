@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Não substitui o texto 
 fonte: "https://sapl.corbelia.pr.leg.br/norma/420"
 fonte_texto: "https://sapl.corbelia.pr.leg.br/media/sapl/public/normajuridica/2000/420/elom_005_-_2000_06_28_-_revisao.pdf"
 sha256_fonte: "eb8844ccfeb6df0bbb92b9b55aa4782940eeb6867723c8489b37e9cff8203465"
-sha256_texto: "903cab4fdfd2dd04af56c85e6830f43d8d3d88c28adda6c648a4fa535c052f7f"
+sha256_texto: "f0e8936e0805cd37ee1f20bb9e74688dff5855e22dcebda8afc4be601bc5f313"
 baixado_em: "2026-10-16"
 ---
 
@@ -47,9 +47,7 @@ II - garantir o desenvolvimento em todo território, sem privilégios de Distrit
 
 #### CAPÍTULO II Da Divisão Administrativas do Município
 
-**Art. 5º** O Município poderá dividir-se, para fins administrativos, em Distritos, criados, organizados, suprimidos ou fundidos por lei, após consulta plebiscitária a população diretamente interessada, observando o atendimento aos requisitos do
-
-Art. 6º, desta Lei Orgânica.
+**Art. 5º** O Município poderá dividir-se, para fins administrativos, em Distritos, criados, organizados, suprimidos ou fundidos por lei, após consulta plebiscitária a população diretamente interessada, observando o atendimento aos requisitos do Art. 6º, desta Lei Orgânica.
 
 **§ 1º** A criação de Distrito poderá efetuar-se mediante fusão de dois ou mais Distritos dispensada, nessa hipótese, a verificação dos requisitos do Art.6º, desta
 

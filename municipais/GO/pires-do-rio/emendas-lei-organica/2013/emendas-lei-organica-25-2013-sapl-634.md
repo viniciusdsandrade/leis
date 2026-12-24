@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.piresdorio.go.leg.br/norma/634"
 fonte_texto: "https://sapl.piresdorio.go.leg.br/media/sapl/public/normajuridica/2013/634/emenda_n_025.pdf"
 sha256_fonte: "073d4578f76f5d82206af6630fea93609f7fe4d4c6031da4a13b735396ba413e"
-sha256_texto: "419cb88d59bb2f8defb9d2241c9fd5c5338408982aed89f2969c6cca5e4ec0c8"
+sha256_texto: "58805fe6887013782281e21809e8c4aa51250549b59faf6710a76028764a948c"
 baixado_em: "2026-10-15"
 ---
 
@@ -29,9 +29,7 @@ EMENDA À LEI ORGÂNICA MUNICIPAL N° 025, de 17 de abril de 2013 Acrescenta dis
 
 A MESA DIRETORA DA CÂMARA MUNICIPAL DE PIRES DO RIO, ESTADO DE GOIÁS, NOS TERMOS DO ART. 67-VI COMBINADO COM O ART. 90, AMBOS DA LEI ORGÂNICA DO MUNICIPIO, PROMULGA A SEGUINTE EMENDA AO TEXTO DA LEI ORGÂNICA DO MUNICÍPIO DE PIRES DO RIO:
 
-**Art. 1°** - O Art. 27 da Lei Orgânica Municipal passa a vigorar acrescido do
-
-§ 4°, com a seguinte redação:
+**Art. 1°** - O Art. 27 da Lei Orgânica Municipal passa a vigorar acrescido do § 4°, com a seguinte redação:
 
 **Art. 27** -
 

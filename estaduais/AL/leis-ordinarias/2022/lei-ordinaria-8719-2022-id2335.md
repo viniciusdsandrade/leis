@@ -419,9 +419,7 @@ III – transferências tributárias constitucionais para Municípios.
 
 ###### Subseção II Do Regime de Elaboração e Execução das Emendas Individuais Impositivas
 
-**Art. 40.** As Emendas Individuais Impositivas ao PLOA/2023 serão aprovadas no limite de 1% (um por cento) da receita corrente líquida prevista no projeto encaminhado pelo Poder Executivo, sendo metade destinado a ações e serviços públicos de saúde, nos termos do
-
-**§ 12º** do art. 177 da Constituição Estadual.
+**Art. 40.** As Emendas Individuais Impositivas ao PLOA/2023 serão aprovadas no limite de 1% (um por cento) da receita corrente líquida prevista no projeto encaminhado pelo Poder Executivo, sendo metade destinado a ações e serviços públicos de saúde, nos termos do § 12º do art. 177 da Constituição Estadual.
 
 **§ 1º** O valor mínimo de destinação às ações e serviços públicos de saúde deverá ser observado individualmente por Parlamentar.
 

@@ -94,9 +94,7 @@ ESTADO DA PARAÍBA
 
 VETO PARCIAL
 
-Senhor Presidente da Assembléia Legislativa da Paraíba, Comunico a Vossa Excelência que, nos termos do § Io do
-
-**Art. 65** da Constituição Estadual, decidi vetar parcialmente, por apresentar vícios de inconstitucionalidade, o Projeto de Lei de n° 547/2011, de autoria deste Poder Executivo, com as emendas apresentadas e aprovadas pela Casa de Epitácio Pessoa, que estima a receita e fixa a despesa do Estado para o Exercício Financeiro de 2012 e dá outras providências, recaindo o veto no artigo abaixo especificado e
+Senhor Presidente da Assembléia Legislativa da Paraíba, Comunico a Vossa Excelência que, nos termos do § Io do Art. 65 da Constituição Estadual, decidi vetar parcialmente, por apresentar vícios de inconstitucionalidade, o Projeto de Lei de n° 547/2011, de autoria deste Poder Executivo, com as emendas apresentadas e aprovadas pela Casa de Epitácio Pessoa, que estima a receita e fixa a despesa do Estado para o Exercício Financeiro de 2012 e dá outras providências, recaindo o veto no artigo abaixo especificado e
 
 emendas adiante discriminadas:
 

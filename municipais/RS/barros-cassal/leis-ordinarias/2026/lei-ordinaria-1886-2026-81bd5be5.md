@@ -37,9 +37,7 @@ Art. 1º - Fica autorizada a abertura de crédito especial no orçamento corrent
 
 TOTAL CRÉDITO ESPECIAL ..........................R$286.000,00
 
-Art. 2º - Servirá de recurso para a abertura do crédito previsto no
-
-Artigo 1º desta Lei, conforme o número da proposta 050432/25 através do Ministério da Agricultura e Pecuária.
+Art. 2º - Servirá de recurso para a abertura do crédito previsto no Artigo 1º desta Lei, conforme o número da proposta 050432/25 através do Ministério da Agricultura e Pecuária.
 
 Art. 3º - Ficam alteradas as leis relacionadas no Art. 1º desta Lei, respectivamente, no seguinte:
 

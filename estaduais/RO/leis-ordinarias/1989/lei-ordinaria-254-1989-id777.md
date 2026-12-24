@@ -17,9 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA , DE 14 DE DEZEMBRO DE 1989.
 
-LEI N° 254 Concede Remissão de Créditos Tri butários prevista no § 6º do
-
-**Art. 150** da Constituição Federal. O VICE-GOVERNADOR DO ESTADO, no exercí cio do cargo de Governador do Estado de Rondônia, faço saber que a As sembléia Legislativa decreta e eu sanciono a seguinte Lei: Art. lº - Ficam remidos os créditos tri butários oriundos dos 1.869 ( hum mil oitocentos e sessenta e nove ) pro cessos relacionados em anexo com 138 ( cento e trinta e oito ) folhas, considerando os seus valores diminutos.
+LEI N° 254 Concede Remissão de Créditos Tri butários prevista no § 6º do Art. 150 da Constituição Federal. O VICE-GOVERNADOR DO ESTADO, no exercí cio do cargo de Governador do Estado de Rondônia, faço saber que a As sembléia Legislativa decreta e eu sanciono a seguinte Lei: Art. lº - Ficam remidos os créditos tri butários oriundos dos 1.869 ( hum mil oitocentos e sessenta e nove ) pro cessos relacionados em anexo com 138 ( cento e trinta e oito ) folhas, considerando os seus valores diminutos.
 
 **Art. 2º** - Esta Lei entra em vigor na da ta de sua publicação.
 

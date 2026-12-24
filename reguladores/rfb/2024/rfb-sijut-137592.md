@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137592
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137592/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137592"
-sha256_texto: "d6a149bd55abd94daf4f6b17df15b6989b5234822da66419f355a67e50e48e93"
+sha256_texto: "39dc30ebb8d97d6e73f8571afb1c1ee04d48984b33cfbddaad940b87645dfb93"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 105, de 23 de abril de 2024
@@ -242,9 +242,7 @@ I - habilitação específica no Sistema Integrado de Comércio Exterior - Sisco
 
 ##### Seção II Da Inclusão
 
-**Art. 8º** O conjunto de pleitos de inclusão deverá utilizar o formulário de que trata o
-
-**§ 1º** do art. 6º.
+**Art. 8º** O conjunto de pleitos de inclusão deverá utilizar o formulário de que trata o § 1º do art. 6º.
 
 **§ 1º** Cada um dos pleitos deverá apresentar:
 

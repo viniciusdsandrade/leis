@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1036569089/200
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/35934"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2008/35934/lei_complementar_no_607.docx"
 sha256_fonte: "9eab19b6e6fd97bf7d5a42d78a86ea56aaf9217c0b2b9313e7653e475f380cb3"
-sha256_texto: "f5d9e28630bf4114d3adbc5d12f4de4e4e3182a96d7b0aa9b82eaa02ed98546d"
+sha256_texto: "b506d8e7eff8b5d2c21191a967e635b36aba0e3f505b966daeaf5aed46d35518"
 baixado_em: "2026-12-07"
 ---
 
@@ -255,9 +255,7 @@ estiver sendo efetuado será de 1% (um por cento).
 
 **§ 3º** Em nenhuma hipótese, os juros de mora previstos no “caput” deste
 
-artigo poderão ser inferiores a 1% (um por cento) ao mês, conforme o disposto no
-
-**§ 1º** do art. 161 da Lei Federal nº 5.172, de 25 de outubro de 1966 (Código Tribu
+artigo poderão ser inferiores a 1% (um por cento) ao mês, conforme o disposto no § 1º do art. 161 da Lei Federal nº 5.172, de 25 de outubro de 1966 (Código Tribu
 
 tário Nacional), e alterações posteriores.
 

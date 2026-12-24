@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.manfrinopolis.pr.leg.br/norma/58"
 fonte_texto: "https://sapl.manfrinopolis.pr.leg.br/media/sapl/public/normajuridica/1997/58/lei_organica.pdf"
 sha256_fonte: "9219f8fea74a7e60fad49efa4bd369c5f645a9fb31793d041d3cdf5e3c80416b"
-sha256_texto: "0cd5b10708c7734e0bcaf0780c7fc72763c54a29d4f032023b38664bc4a7881e"
+sha256_texto: "10b91bd3f21880e0e733fe52e5e18d93bcd2ada0271cc22f18785f17be25c76b"
 baixado_em: "2026-10-16"
 ---
 
@@ -685,9 +685,7 @@ XII - Alienar bens públicos mediante prévia e expressa autorização legislati
 
 XIII - Instituir servidões administrativas;
 
-XIV - Permitir ou autorizar o uso de bens municipais a terceiros, na forma do
-
-**Art. 10** da Constituição Estadual;
+XIV - Permitir ou autorizar o uso de bens municipais a terceiros, na forma do Art. 10 da Constituição Estadual;
 
 XV - Permitir ou autorizar a execução de serviços públicos por terceiros;
 

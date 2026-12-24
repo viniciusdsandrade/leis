@@ -4034,9 +4034,7 @@ EMENDA CONSTITUCIONAL No 035/2002 (Publicada no Diário Oficial de 20/12/2002)
 
 Modifica o dispositivo da Constituição do Estado do Maranhão.
 
-**Art. 1º** Os incisos XIII e XIV, do art. 31, da Constituição do Estado do Maranhão, alterado pela Emenda Constitucional nº 009 de 14 de dezembro de 1993, o
-
-§ 2º, do art. 36, o § 2º, do art. 38, o § 3º, do art. 47 e o § 1º, do art. 61, da Constituição do Estado do Maranhão, passam a vigorar com a seguinte redação:
+**Art. 1º** Os incisos XIII e XIV, do art. 31, da Constituição do Estado do Maranhão, alterado pela Emenda Constitucional nº 009 de 14 de dezembro de 1993, o § 2º, do art. 36, o § 2º, do art. 38, o § 3º, do art. 47 e o § 1º, do art. 61, da Constituição do Estado do Maranhão, passam a vigorar com a seguinte redação:
 
 “Art.31 .................................................................................................................
 
@@ -4486,9 +4484,7 @@ Emenda Constitucional nº 14 de 27 de junho de 1995 e seu § 6º passam a vigora
 
 “Art. 29 – A Assembleia Legislativa reunir-se-á, anualmente na Capital do Estado, de 02 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro”.
 
-**§ 6º** - Na sessão legislativa extraordinária, a Assembleia Legislativa somente deliberará sobre a matéria para qual foi convocada, ressalvada a hipótese do
-
-**§ 7º** deste artigo, vedado o pagamento de parcela indenizatória em razão da convocação”. (NR)
+**§ 6º** - Na sessão legislativa extraordinária, a Assembleia Legislativa somente deliberará sobre a matéria para qual foi convocada, ressalvada a hipótese do § 7º deste artigo, vedado o pagamento de parcela indenizatória em razão da convocação”. (NR)
 
 **Art. 2º** - Esta Emenda Constitucional entra em vigor na data de sua publicação.
 
@@ -5356,9 +5352,7 @@ Deputado ARNALDO MELO Presidente. Deputado ROGÉRIO CAFETEIRA Primeiro Secretár
 
 EMENDA CONSTITUCIONAL Nº 068/2013
 
-Altera a redação do inciso III e acrescenta parágrafo único ao
-
-**Art.43** da Constituição Estadual.
+Altera a redação do inciso III e acrescenta parágrafo único ao Art.43 da Constituição Estadual.
 
 **Art.1º** O inciso III do Art.43 da Constituição Estadual passa a vigorar com a seguinte redação:
 

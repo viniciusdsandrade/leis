@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.alfenas.mg.leg.br/norma/131"
 fonte_texto: "https://sapl.alfenas.mg.leg.br/media/sapl/public/normajuridica/2023/131/elom_no_028.2023_04.12.2023_-_assinado.pdf"
 sha256_fonte: "5964f3bcdfbd9ac2b68e4bab2d0515551ac600ca37d986490e98dd301978dd39"
-sha256_texto: "c2f8099cbb39dba127697906427b7f61da8c7bd22a26d9a2332b955a88ff8317"
+sha256_texto: "5f17747590792f78ed400e734f478729ae89921cf323752e374eb9ee6e8d50bb"
 baixado_em: "2026-10-15"
 ---
 
@@ -51,9 +51,7 @@ IV - se, até 30 (trinta) dias após o término do prazo previsto no inciso III,
 
 **§7º** Após o prazo previsto no inciso IV do §6º, as programações previstas no §5º não serão de execução obrigatória nos casos de impedimentos justificados na notificação prevista no inciso I do §6º.
 
-**§8º** Os restos a pagar provenientes das programações orçamentárias previstas no
-
-**§3º** deste artigo poderão ser considerados para fins de cumprimento da execução Página 2 de 5
+**§8º** Os restos a pagar provenientes das programações orçamentárias previstas no §3º deste artigo poderão ser considerados para fins de cumprimento da execução Página 2 de 5
 
 financeira até o limite de 1% (um por cento) da receita corrente líquida realizada no exercício anterior ao do encaminhamento do projeto de lei orçamentária. (NR)
 

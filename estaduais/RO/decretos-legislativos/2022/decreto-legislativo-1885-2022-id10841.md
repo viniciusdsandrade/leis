@@ -29,9 +29,7 @@ DO-e-ALE/RO ANO XI - N° 114 29/06/2022 Deputado JEAN OLIVEIRA Deputado MARCELO 
 
 EMENDA CONSTITUCIONAL N° 154, DE 30 DE JUNHO DE 2022. Revoga o parágrafo único do artigo 20-A da Constituição Estadual.
 
-A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do
-
-**§ 3°** do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:
+A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:
 
 **Art. 1°** Fica revogado o parágrafo único do artigo 20-A da Constituição Estadual.
 

@@ -21,9 +21,7 @@ art. 154 da Lei Complementar n° 620, de 20 de julho de 2011.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** Fica reajustado o subsídio mensal da carreira de Procurador do Estado de que trata o
-
-**§ 1°** do art. 154 da Lei Complementar n° 620, de 20 de julho de 2011, a ser implantado em parcelas sucessivas, não cumulativas, nos seguintes percentuais:
+**Art. 1°** Fica reajustado o subsídio mensal da carreira de Procurador do Estado de que trata o § 1° do art. 154 da Lei Complementar n° 620, de 20 de julho de 2011, a ser implantado em parcelas sucessivas, não cumulativas, nos seguintes percentuais:
 
 I - 6% (seis por centos), a partir de 1° de abril de 2023;
 

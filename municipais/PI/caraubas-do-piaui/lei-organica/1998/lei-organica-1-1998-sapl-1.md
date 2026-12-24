@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.caraubasdopiaui.pi.leg.br/norma/1"
 fonte_texto: "https://sapl.caraubasdopiaui.pi.leg.br/media/sapl/public/normajuridica/1998/1/lei_organica.pdf"
 sha256_fonte: "b6cf54d8e6a377204c0490a38ac173f2994b807bb7ac0ee06ccb8663a3a28368"
-sha256_texto: "828897ff39a12b32311eba9d20662d56bdd4f988e0b83e7a600f2002144f143c"
+sha256_texto: "1608014ba6f96d093faea5e1222f42bea57faa1839c4eb29e6b8ebb845da99cf"
 baixado_em: "2026-10-15"
 ---
 
@@ -911,9 +911,7 @@ IV - verificar a execução dos contratos.
 
 **Art. 55.** O Poder Executivo Municipal é exercido pelo prefeito, auxiliado pelos secretários municipais e diretores equivalentes.
 
-Parágrafo Único. Aplica-se à elegibilidade para o prefeito e vice-prefeito o disposto no § 3º, do
-
-**Art. 14** da Constituição Federal.
+Parágrafo Único. Aplica-se à elegibilidade para o prefeito e vice-prefeito o disposto no § 3º, do Art. 14 da Constituição Federal.
 
 **Art. 56.** A eleição do prefeito e do vice-prefeito realizar-se-á simultaneamente até 90 (noventa) dias, antes do término do mandato dos que devem suceder.
 
@@ -965,9 +963,7 @@ III - a serviço ou missão de representação do Município.
 
 **§ 3º.** A remuneração do prefeito e do vice-prefeito será estipulada na forma do inciso XVIII, § 2º, do Art. 29, desta Lei Orgânica. (correção da redação)
 
-**§ 3º.** O subsídio do prefeito e do vice-prefeito será estipulada na forma do inciso XVIII, § 2º, do
-
-Art. 29, desta Lei Orgânica.
+**§ 3º.** O subsídio do prefeito e do vice-prefeito será estipulada na forma do inciso XVIII, § 2º, do Art. 29, desta Lei Orgânica.
 
 **Art. 63.** Na ocasião da posse e ao término do mandato, o prefeito fará declaração de seus bens, a qual ficarão arquivados na Câmara, constando das respectivas atas o seu resumo.
 
@@ -1351,13 +1347,9 @@ II - quando móveis dependerá apenas da concorrência pública, dispensada esta
 
 **Art. 99.** O uso de bens municipais, por terceiros, só poderá ser feito mediante concessão, ou permissão a título precário e por tempo determinado, conforme o interesse público exigir.
 
-**§ 1º.** A concessão de uso dos bens públicos de uso especial e dominicais dependerá de lei de concorrência e será feita mediante contrato, sob pena de nulidade do ato, salvo na hipótese do § 1º, do
+**§ 1º.** A concessão de uso dos bens públicos de uso especial e dominicais dependerá de lei de concorrência e será feita mediante contrato, sob pena de nulidade do ato, salvo na hipótese do § 1º, do Art.96 desta Lei Orgânica. (correção da redação)
 
-**Art.96** desta Lei Orgânica. (correção da redação)
-
-**§ 1º.** A concessão de uso dos bens públicos de uso especial e dominicais dependerá de concorrência e será feita mediante contrato, sob pena de nulidade do ato, salvo na hipótese do § 1º, do
-
-**Art.96** desta Lei Orgânica.
+**§ 1º.** A concessão de uso dos bens públicos de uso especial e dominicais dependerá de concorrência e será feita mediante contrato, sob pena de nulidade do ato, salvo na hipótese do § 1º, do Art.96 desta Lei Orgânica.
 
 **§ 2º.** A concessão administrativa de bens públicos de uso comum somente poderá ser outorgada para finalidades escolares, de assistência social ou turística, mediante autorização legislativa.
 
@@ -1477,9 +1469,7 @@ I - não incide sobre transmissão de bens ou direitos incorporados ao patrimôn
 
 II - compete ao Município se nele estiver situado o bem.
 
-**§ 3º.** O imposto previsto no inciso III não exclui a incidência de impostos estadual previsto no
-
-Art. 155, I, “b”, Constituição Federal, sobre a mesma operação. (não existe mais esta possibilidade, porque não existe mais tal imposto)
+**§ 3º.** O imposto previsto no inciso III não exclui a incidência de impostos estadual previsto no Art. 155, I, “b”, Constituição Federal, sobre a mesma operação. (não existe mais esta possibilidade, porque não existe mais tal imposto)
 
 **§ 4º.** O Município não poderá fixar alíquotas superiores às máximas fixadas em lei complementar federal para os impostos previstos nos incisos III e IV sem fazer incidir o imposto previsto
 
@@ -1983,9 +1973,7 @@ emendas que aumentem a despesa prevista, ressalvado o disposto na parte final do
 
 I - impossibilitado a exercer o cargo por motivo de doença devidamente comprovada; .........................................
 
-**§ 3º.** O subsídio do prefeito e do vice-prefeito será estipulada na forma do inciso XVIII, § 2º, do
-
-Art. 29, desta Lei Orgânica.”
+**§ 3º.** O subsídio do prefeito e do vice-prefeito será estipulada na forma do inciso XVIII, § 2º, do Art. 29, desta Lei Orgânica.”
 
 **Art. 23.** O parágrafo único do art. 63, passa a ter a seguinte redação: “Art. 63............................
 
@@ -2037,9 +2025,7 @@ II - quando móveis dependerá apenas da concorrência pública, dispensada esta
 
 **Art. 34.** O § 1º do art. 99 passa a ter a seguinte redação: “Art. 99. .................................
 
-**§ 1º.** A concessão de uso dos bens públicos de uso especial e dominicais dependerá de concorrência e será feita mediante contrato, sob pena de nulidade do ato, salvo na hipótese do § 1º, do
-
-**Art.96** desta Lei Orgânica.”
+**§ 1º.** A concessão de uso dos bens públicos de uso especial e dominicais dependerá de concorrência e será feita mediante contrato, sob pena de nulidade do ato, salvo na hipótese do § 1º, do Art.96 desta Lei Orgânica.”
 
 **Art. 35.** O art. 109 passa a ter a seguinte redação: “Art. 109. Lei complementar estabelecerá normas gerais sobre os tributos municipais, bem como sobre competência e obrigação, crédito e administração tributária.”
 

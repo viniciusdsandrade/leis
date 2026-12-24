@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 2063, DE 14 DE ABRIL DE 2009. Dispõe sobre o subsídio do Governador do Vice- Governador e de Secretário de Estado, nos termos do
-
-**§ 2°** do artigo 28 da Constituição Federal.
+LEI N° 2063, DE 14 DE ABRIL DE 2009. Dispõe sobre o subsídio do Governador do Vice- Governador e de Secretário de Estado, nos termos do § 2° do artigo 28 da Constituição Federal.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

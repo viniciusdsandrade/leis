@@ -28,9 +28,7 @@ O PREFEITO CONSTITUCIONAL DO MUNICÍPIO DA VITÓRIA DE SANTO ANTÃO - PERNAMBUCO
 
 Art. 1º - O Art. 1º da Lei Complementar Municipal nº 035, de 30 de agosto de 2024, passa a vigorar com a seguinte redação:
 
-“Art. 1º – Os Projetos de Lei Orçamentária conterão dotação específica para o atendimento de programações decorrentes de Emendas Parlamentares Individuais, cujo montante, nos termos do
-
-Art. 65-A da Lei Orgânica do Município, será equivalente a 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida realizada no exercício anterior.” (NR)
+“Art. 1º – Os Projetos de Lei Orçamentária conterão dotação específica para o atendimento de programações decorrentes de Emendas Parlamentares Individuais, cujo montante, nos termos do Art. 65-A da Lei Orgânica do Município, será equivalente a 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida realizada no exercício anterior.” (NR)
 
 Art. 2º - Esta Lei Complementar entra em vigor na data da sua publicação.
 

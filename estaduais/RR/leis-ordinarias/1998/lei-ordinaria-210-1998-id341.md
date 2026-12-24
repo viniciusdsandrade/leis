@@ -245,9 +245,7 @@ III - do orçamento fiscal.
 
 Art 20. Somente poderão ser programados recursos para atender despesasde capital, após atendidas as despesas correntes, com pessoal e encargos sociais, e outras despesas de custeio administrativas, serviços da dívida e contrapartida de financiamentos.
 
-Art 21. A proposta orçamentária destinará recursos específicos para os Poderes Judiciário e Legislativo, e ao Ministério Público, mediante propostas por estes encaminhadas à Secretaria de Estado do Planejamento , Indústria e Comércio, considerado o disposto no
-
-**Art. 31** da Lei n° 4.320 de 17 de março de 1964.
+Art 21. A proposta orçamentária destinará recursos específicos para os Poderes Judiciário e Legislativo, e ao Ministério Público, mediante propostas por estes encaminhadas à Secretaria de Estado do Planejamento , Indústria e Comércio, considerado o disposto no Art. 31 da Lei n° 4.320 de 17 de março de 1964.
 
 seção m Das Diretrizes Específicas do Orçamento de Investimento
 
