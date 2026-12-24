@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.219, de 28 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.219, DE 28 DE NOVEMBRO DE 2024.
 
 RECONHECE a música Cristã e os eventos a ela relacionados como manifestação cultural.
@@ -40,5 +38,3 @@ DECRETA:
 **Art. 8º** As instituições de ensino do Estado do Amazonas poderão ser incentivadas a incluir o estudo da cultura cristã em seus currículos, buscando disseminar o conhecimento sobre a vida cristã e suas expressões culturais entre os estudantes.
 
 **Art. 9º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

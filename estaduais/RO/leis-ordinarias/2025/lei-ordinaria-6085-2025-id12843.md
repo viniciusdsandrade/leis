@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 135 Disponibilização: 22/07/2025 Publicação: 21/07/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.085, DE 21 DE JULHO DE 2025.
 
 Altera o caput dos artigos 2°, 6°, 9° e 10 e acrescenta os artigos 1°-A, § 1°, I, II, III, §§ 2°, 3°, 4°, 5°, incisos I, II e III, artigo 3°-A, incisos I ao XV, artigo 5°-A, § 1°, § 2°, I, II, III, § 3°, artigo 5°-B, parágrafo único ao artigo 6°, incisos I e II ao artigo 9°, parágrafo único ao artigo 10, e os artigos 15-A e 15-B, todos à
@@ -39,11 +37,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 2°** Ficam acrescentados os artigos 1°-A, § 1°, I, II, III, §§ 2°, 3°, 4°, 5°, incisos I, II e III, artigo 3°-A, incisos I ao XV, artigo 5°-A, § 1°, § 2°, I, II, III, § 3°, artigo 5°-B, parágrafo único ao artigo 6°, incisos I e II ao artigo 9°, parágrafo único ao artigo 10, e os artigos 15-A e 15-B, todos à Lei n° 749, de 1997, com a seguinte redação:
 
-“Art. 1°-A. O concurso público tem por objetivo a seleção isonômica de candidatos
-
-Lei N° 6.085, DE 21 DE JULHO DE 2025. (0062247140) SEI 0005.004217/2025-13 / pg. 1
-
-fundamentalmente por meio de avaliação dos conhecimentos, das habilidades e, nos casos em que couber, das competências necessárias ao desempenho das atribuições do cargo ou emprego público, assegurada, nos termos do edital do concurso público e da legislação, a promoção da diversidade no setor público.
+“Art. 1°-A. O concurso público tem por objetivo a seleção isonômica de candidatos fundamentalmente por meio de avaliação dos conhecimentos, das habilidades e, nos casos em que couber, das competências necessárias ao desempenho das atribuições do cargo ou emprego público, assegurada, nos termos do edital do concurso público e da legislação, a promoção da diversidade no setor público.
 
 **§ 1°** Para fins desta lei, considera-se:
 
@@ -78,8 +72,6 @@ II - a identificação do ato que autorizou o certame, as leis de criação e os
 III - os procedimentos para inscrição;
 
 IV - o valor da taxa de inscrição, bem como as hipóteses e os procedimentos para sua isenção ou redução;
-
-Lei N° 6.085, DE 21 DE JULHO DE 2025. (0062247140) SEI 0005.004217/2025-13 / pg. 2
 
 V - as etapas do concurso público;
 
@@ -117,8 +109,6 @@ III - de competências: avaliação psicológica, exame de higidez mental ou tes
 
 **§ 3°** O edital indicará de modo claro, para cada tipo de prova, se a avaliação será de conhecimentos, habilidades ou competências, facultada a combinação de tais avaliações em uma mesma prova ou etapa.
 
-Lei N° 6.085, DE 21 DE JULHO DE 2025. (0062247140) SEI 0005.004217/2025-13 / pg. 3
-
 **Art. 5°-B.** A avaliação por títulos terá por base os conhecimentos, as habilidades e as competências necessários ao desempenho das atribuições do cargo ou emprego público e terá caráter classificatório.
 
 **Art. 6°** ..................................................................................................................................
@@ -146,11 +136,3 @@ Rondônia, 21 de julho de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 21/07/2025, às 16:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.085, DE 21 DE JULHO DE 2025. (0062247140) SEI 0005.004217/2025-13 / pg. 4
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0062247140 e o código CRC B433ADFB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.004217/2025-13 SEI nº 0062247140
-
-Lei N° 6.085, DE 21 DE JULHO DE 2025. (0062247140) SEI 0005.004217/2025-13 / pg. 5

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.249, de 17 de abril de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3249 de 17/04/2008
 
 DISPÕE sobre o Programa “ADOTE UMA ESCOLA” no âmbito do Estado do Amazonas.
@@ -30,5 +28,3 @@ DISPÕE sobre o Programa “ADOTE UMA ESCOLA” no âmbito do Estado do Amazonas
 **Art. 4°** - Fica vedada a participação no Programa de empresas que comercializem ou divulguem bebidas alcoólicas e cigarros.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

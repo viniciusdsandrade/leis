@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.830, de 03 de dezembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3830 de 03/12/2012
 
 CONCEDE incentivos fiscais à atividade comercial no Estado do Amazonas.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.115, de 12 de janeiro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3115 de 12/01/2007
 
 AUTORIZA a instalação de Delegacias de Proteção aos Idosos em todos os Municípios com mais de 10 (dez) mil habitantes.
@@ -24,5 +22,3 @@ AUTORIZA a instalação de Delegacias de Proteção aos Idosos em todos os Munic
 **Art. 2°** - As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias própria, suplementadas se necessário.
 
 **Art. 3°** - Esta Lei entrará em vigor na data de sua publicaçã, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

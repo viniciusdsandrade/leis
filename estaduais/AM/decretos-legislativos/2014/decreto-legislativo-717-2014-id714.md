@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 717, de 06 de maio de 2014
 
-PODER LEGISLATIVO
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 717 de 06/05/2014 Ementa:
 
 APROVA os nomes para compor o Conselho Fiscal da Fundação de Amparo à Pesquisa do Estado do Amazonas/FAPEAM, no biênio 2014-2016.
@@ -32,5 +28,3 @@ DECRETO LEGISLATIVO:
 CONSELHO FISCAL Rosineide de Melo Roldão Sílvio Jardim de Oliveira Silva Presidente - Titular Suplente Silas Guedes de Oliveira Maria de Nazaré Pereira da Silva Titular Suplente
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

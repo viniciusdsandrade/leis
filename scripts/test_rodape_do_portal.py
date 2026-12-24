@@ -75,5 +75,47 @@ class Rodape(unittest.TestCase):
             self.assertEqual(prova.read_text(encoding="utf-8"), texto)
 
 
+class Assembleias(unittest.TestCase):
+    def test_piaui_sem_o_que_o_sei_acrescenta_e_com_quem_assinou(self):
+        corpo = ("# Lei nº 9.156\n\nLEI Nº 9156, DE 14 DE DEZEMBRO DE 2026\n\n**Art. 1º** Fica reconhecida a utilidade\n\n"
+                 "LEI 9156 (0027971116) SEI 00010.012059/2026-79 / pg. 1\n\npública da entidade.\n\n"
+                 "Documento assinado eletronicamente por FULANO DE TAL, Governador do Estado do Piauí, em 15/12/2026, às 18:15.\n\n"
+                 "A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\\_externo.php? acao=documento\\_conferir"
+                 "&id\\_orgao\\_acesso\\_externo=0, informando o código verificador 0027971116 e o código CRC 369E3CDC.\n\n"
+                 "Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0027971116 00010.012059/2026-79\n\n"
+                 "LEI 9156 (0027971116) SEI 00010.012059/2026-79 / pg. 2\n")
+        self.assertEqual(r.limpar("PI", corpo), "# Lei nº 9.156\n\nLEI Nº 9156, DE 14 DE DEZEMBRO DE 2026\n\n**Art. 1º** Fica reconhecida a utilidade "
+                         "pública da entidade.\n\nDocumento assinado eletronicamente por FULANO DE TAL, Governador do Estado do Piauí, em 15/12/2026, às 18:15.\n")
+
+    def test_piaui_sem_o_oficio_do_protocolo_antes_da_epigrafe(self):
+        corpo = ("# Decreto\n\nGOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Telefone: - "
+                 "http://www.pi.gov.br\n\nPROPOSIÇÃO 2026/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 27 de outubro de 2026.\n\nDECRETO LEGISLATIVO Nº 1129\n")
+        self.assertEqual(r.limpar("PI", corpo), "# Decreto\n\nDECRETO LEGISLATIVO Nº 1129\n")
+
+    def test_amazonas_tira_o_timbre_e_o_endereco_de_cada_folha_e_junta_a_frase(self):
+        sede = "Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030"
+        timbre = "PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS"
+        corpo = f"# Lei\n\n{timbre}\n\nLEI Nº 1\n\n**Art. 1º** Fica o Poder Executivo autorizado a abrir crédito\n\n{sede}\n\n{timbre}\n\nsuplementar.\n\n{sede}\n"
+        self.assertEqual(r.limpar("AM", corpo), "# Lei\n\nLEI Nº 1\n\n**Art. 1º** Fica o Poder Executivo autorizado a abrir crédito suplementar.\n")
+
+    def test_o_endereco_e_o_orgao_citados_na_norma_ficam(self):
+        corpo = ("# Lei\n\nLEI Nº 1\n\n**Art. 2º** A premiação será na Assembleia, situada na Avenida Mário Ypiranga Monteiro, n. 3.950, Parque Dez.\n\n"
+                 "ASSEMBLEIA LEGISLATIVA\n\nPODER LEGISLATIVO\n")
+        self.assertEqual(r.limpar("AM", corpo), corpo)
+
+    def test_rondonia_guarda_o_primeiro_carimbo_do_diario(self):
+        diario = "Diário Oficial do Estado de Rondônia nº 231 Disponibilização: 03/12/2026 Publicação: 03/12/2026"
+        corpo = (f"# Lei\n\n{diario}\n\nGOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL\n\nLEI N° 6.586\n\n**Art. 1°** Texto.\n\n{diario}\n\n"
+                 "**Art. 2°** Texto.\n\nhttps://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\\_imprimir\\_web&id\\_documento=4812197&infr… 2/3\n\n"
+                 "A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 4192592 e o código CRC 6CF777CE.\n")
+        self.assertEqual(r.limpar("RO", corpo), f"# Lei\n\n{diario}\n\nLEI N° 6.586\n\n**Art. 1°** Texto.\n\n**Art. 2°** Texto.\n")
+
+    def test_alagoas_e_processo_sei_citado_na_norma(self):
+        self.assertEqual(r.limpar("AL", "# Lei\n\nESTADO DE ALAGOAS GABINETE DO GOVERNADOR\n\nLEI Nº 9\n\nGABINETE DO GOVERNADOR\n"),
+                         "# Lei\n\nLEI Nº 9\n\nGABINETE DO GOVERNADOR\n")
+        corpo = "# Lei\n\nLEI Nº 9\n\nIsenção de QAV (Processo SEI n. 0041.001710/2023-75) e outras.\n"
+        self.assertEqual(r.limpar("RO", corpo), corpo)
+
+
 if __name__ == "__main__":
     unittest.main()

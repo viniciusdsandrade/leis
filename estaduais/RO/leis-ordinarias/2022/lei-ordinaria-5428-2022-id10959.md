@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 184 Disponibilização: 26/09/2022 Publicação: 26/09/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.428, DE 26 DE SETEMBRO DE 2022. Transforma cargo da estrutura da Carreira do Grupo Ocupacional Polícia Civil, altera e revoga dispositivos da Lei n° 1.041, de 28 de janeiro de 2002, e altera dispositivos da Lei n° 1.044, de 29 de janeiro de 2002.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -44,8 +42,6 @@ IV - 16 (dezesseis) cargos na Primeira Classe.
 “Art. 1° .................................................................................................................................
 
 ................................................................................................................................................
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32731024&in… 1/6
 
 XII - Agente de Tecnologia da Informação; e
 
@@ -89,8 +85,6 @@ XII - atuar de forma a permitir a resolução imediata de problemas que impeçam
 
 XIII - implantar e manter os bancos de dados nos ambientes operacionais da PC-RO, objetivando obter a melhor estrutura de armazenamento das informações;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32731024&in… 2/6
-
 XIV - definir e implantar procedimentos operacionais e de utilização dos sistemas gerenciadores de bancos de dados (SGBD), visando à integral disponibilidade das diversas bases de dados;
 
 XV - realizar atividades de planejamento, controle e administração, visando à implementação de políticas de segurança da informação e ao acesso e à integridade das bases de dados;
@@ -123,7 +117,7 @@ TABELA DE VENCIMENTO Cargo Classe Vencimento 1ª R$ 15.500,00 Médico Legista Od
 
 QUADRO 2
 
-TABELA DE VENCIMENTO DOS CARGOS EM EXTINÇÃO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32731024&in… 3/6
+TABELA DE VENCIMENTO DOS CARGOS EM EXTINÇÃO
 
 Cargo em Extinção Classe Vencimento 1ª R$ 15.500,00 Perito Criminal 2ª R$ 18.700,00 3ª R$ 20.900,00 Especial R$ 25.000,00
 
@@ -143,11 +137,9 @@ TABELA DE VENCIMENTO DO CARGO TRANSFORMADO Cargo em transformação Classe Venci
 
 “ANEXO ÚNICO
 
-QUADRO 1 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32731024&in… 4/6
+QUADRO 1
 
 GRUPO OCUPACIONAL POLÍCIA CIVIL CARGO CÓDIGO CLASSE QUANTIDADE DE VAGAS Especial 46 3a Classe 92 Delegado de Polícia PC 305 a 2 Classe 138 a 1 Classe Remanescente TOTAL 460 Especial 14 3a Classe 28 Médico Legista PC 306 2a Classe 44 1a Classe Remanescente TOTAL 140 Especial 02 3a Classe 04 Psiquiatra Legal PC 312 2a Classe 06 1a Classe Remanescente TOTAL 20 Especial 02 3a Classe 04 Odontólogo Legal PC 313 2a Classe 06 1a Classe Remanescente TOTAL 20 Especial 138 3a Classe 276 Escrivão de Polícia Civil PC 306 2a Classe 414 1a Classe Remanescente TOTAL 1.380 Especial 350 3a Classe 700 Agente de Polícia Civil PC 301 2a Classe 1.050 1a Classe Remanescente TOTAL 3.500 Especial 50 3a Classe 100 Datiloscopista Policial PC 304 2a Classe 150 1a Classe Remanescente TOTAL 500 Especial 06 3a Classe 12 Técnico em Necropsia PC 310 2a Classe 18 1a Classe Remanescente TOTAL 60 Especial 06 3a Classe 12 Auxiliar em Necropsia PC 316 2a Classe 19 1a Classe Remanescente TOTAL 60 Agente de Tecnologia da Informação PC 319 Especial 03 3a Classe 08
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32731024&in… 5/6
 
 2a Classe 12
 
@@ -162,9 +154,3 @@ QUADRO 3
 CARGO EM TRANSFORMAÇÃO GRUPO OCUPACIONAL POLÍCIA CIVIL CARGO CÓDIGO CLASSE QUANTIDADE DE VAGAS Agente de Telecomunicações PC 317 Especial 1 TOTAL 1 ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 26/09/2022, às 11:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0032380780 e o código CRC 4F44EED0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0019.291319/2021-78 SEI nº 0032380780
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32731024&in… 6/6

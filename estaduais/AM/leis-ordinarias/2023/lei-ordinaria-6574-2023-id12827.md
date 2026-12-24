@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.574, de 23 de novembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.574, DE 23 DE NOVEMBRO DE 2023.
 
 INSTITUI a Semana Estadual do Sistema Braille nas Escolas Pública do Estado do Amazonas.
@@ -44,5 +42,3 @@ V – incentivem a produção de textos em Braille;
 VI – promovam a capacitação de profissionais para atuarem na educação, habilitação e reabilitação da pessoa cega, bem como na editoração de textos em Braille.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.299, de 15 de junho de 2018
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.299 . DE 15 DE JUNHO DE 2018.
 
 Dispõe sobre a desacumulação da Serventia Única do Município e Comarca de Alta Floresta D'Oeste.

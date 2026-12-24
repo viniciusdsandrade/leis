@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.001, DE 23 DE MARÇO DE 2017. Dá nova redação ao artigo 1°, da Lei n° 3.683, de 8 de dezembro de 2015, que "Autoriza o Poder Executivo a transferir, mediante doação, edificações de Rondônia para o pertencentes ao Estado Município de Nova União.". O VICE-GOVERNADOR DO ESTADO DE RONDÔNIA, no exercício do cargo de Governador do Estado de Rondônia: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°.** O artigo 1°, da Lei n° 3.683, de 8 de dezembro de 2015, que "Autoriza o Poder Executivo a transferir, mediante doação, edificações pertencentes ao Estado de Rondônia para o Município de Nova União.", passa a vigorar conforme segue: "Art. 1º. Fica o Poder Executivo autorizado a transferir, mediante doação, as edificações pertencentes ao Estado de Rondônia, para o Município de Nova União, localizadas na Rua Duque de Caxias, n° 1225, Setor 2, Quadra 3, Lote 448.i Artigo 2°. Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 23 de março de 2017, 129° da República. JANIEL PEREIRA Goyernador em Exercício

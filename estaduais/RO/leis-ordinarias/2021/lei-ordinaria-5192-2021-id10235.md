@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 247 Disponibilização: 16/12/2021 Publicação: 16/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.192, DE 16 DE DEZEMBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 1.059,12, em favor da Unidade Orçamentária Fundo Estadual de Prevenção, Fiscalização e Repressão de Entorpecentes - FESPREN.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -48,7 +46,3 @@ Código Especificação Tipo de Valor
 RECEITAS RECONHECIDAS POR FORÇA DE 19300511 A 0240 1.059,12 DECISÕES JUDICIAIS
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/12/2021, às 12:50, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022894977 e o código CRC 2C99C493.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.485753/2021-19 SEI nº 0022894977

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 351, de 21 de dezembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 351, DE 21 DE DEZEMBRO DE 2016.
 
 DISPÕE sobre o tempo máximo de espera para atendimento nas lojas de operadoras de telefonia fixa, celular e prestadora de internet e TV paga.
@@ -49,5 +47,3 @@ IV - suspensão da Licença de Funcionamento por 15 (quinze) dias; V - cassaçã
 **Art. 6.º** As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias.
 
 **Art. 7.º** Esta Lei entra em vigor após 120 (cento e vinte) dias, a contar da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

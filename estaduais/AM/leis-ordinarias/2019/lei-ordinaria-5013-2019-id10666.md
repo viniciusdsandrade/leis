@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.013, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.013, DE 11 DE NOVEMBRO DE 2019.
 
 INSTITUI o Selo Empresa Sustentável no âmbito do Estado do Amazonas.
@@ -57,5 +55,3 @@ IX – a educação ambiental aos colaboradores da empresa.
 **Art. 7.º** O Poder Executivo regulamentará esta Lei no que couber.
 
 **Art. 8.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

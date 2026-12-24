@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.119, de 18 de março de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.119, DE 18 DE MARÇO DE 2026.
 
 DISPÕE sobre o reconhecimento da Bandeira do Estado do Amazonas como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas.
@@ -32,5 +30,3 @@ LEI:
 **Art. 4º** As instituições públicas estaduais poderão promover ações de educação patrimonial, seminários, campanhas de divulgação e demais atividades que reforcem o simbolismo da Bandeira do Estado do Amazonas como expressão da identidade coletiva do povo.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

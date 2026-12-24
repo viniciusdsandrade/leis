@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.262, de 05 de dezembro de 2003
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1262, DE 5 DE DEZEMBRO DE 2003.
 
 Institui a Gratificação de Incentivo Laborai para os servidores do Departamento Estadual de Trânsito do Estado de Rondônia - DETRAN/RO.

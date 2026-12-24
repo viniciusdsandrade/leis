@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.761, de 30 de outubro de 1986
 
-PODER LEGISLATIVO
-
 LEI Nº 1761 de 30/10/1986
 
 REAJUSTA os vencimentos, salários, soldos e proventos dos servidores públicos civis e militares e dá outras providências.. (ERRATA D.Of. nº 26.110 de 04.10.86).

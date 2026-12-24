@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 Autor Dep. Cirone Deiró . de 17 1 24 DO-e-ALE n° 68
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 2.500, DE 17 DE ABRIL DE 2024. Concede o Título Honorífico de Honra ao Mérito à Senhora Solange Aciole da Silva Guimarães.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:

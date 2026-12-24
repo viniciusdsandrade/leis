@@ -19,8 +19,6 @@ VIA DA ALEPI Assembleia Legislativa AL-P-(SGM) N° 316/2022 Teresina (PI), 21 de
 
 Responsáve Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco, 201 CEP.: 64.000-810 - Fone: (86) 3221-7214
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 675 DE 21 DE SETEMBRO DE 2022 Dispõe sobre a aprovação do nome de OSÓRIO BARBOSA TEIXEIRA NETO, para compor o Colendo Conselho Estadual de Educação.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, na conformidade do disposto no art. 39, da

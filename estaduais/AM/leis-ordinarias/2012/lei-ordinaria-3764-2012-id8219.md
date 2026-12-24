@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.764, de 12 de junho de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3764 de 12/06/2012
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor JÓRIO ALBUQUERQUE VEIGA FILHO.
@@ -24,5 +22,3 @@ CONCEDE o Título de Cidadão do Amazonas ao Senhor JÓRIO ALBUQUERQUE VEIGA FIL
 **Parágrafo único.** A entrega do Título será realizada em reunião especial da Assembleia Legislativa, que ocorrerá em dia e hora definidos pela Mesa Diretora deste Poder.
 
 **Art. 2º** - Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

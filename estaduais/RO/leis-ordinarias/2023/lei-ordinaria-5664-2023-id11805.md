@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 225 Disponibilização: 30/11/2023 Publicação: 30/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.664, DE 30 DE NOVEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 3.700.000,00, em favor da unidade orçamentária Superintendência Estadual da Juventude, Cultura, Esporte e Lazer - SEJUCEL.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -48,7 +46,3 @@ SUPERINTENDÊNCIA ESTADUAL DA JUVENTUDE,
 CULTURA, ESPORTE E LAZER - SEJUCEL APOIAR MANIFESTAÇÕES 16.004.13.392.2093.1049 CULTURAIS TRADICIONAIS E 339092 1.501.0 3.700.000,00 FESTAS POPULARES
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 30/11/2023, às 12:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044008322 e o código CRC F1833F4A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003336/2023-21 SEI nº 0044008322

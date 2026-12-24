@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.935, de 20 de dezembro de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1935 de 20/12/1989
 
 AUTORIZA o Poder Executivo a Instituir a Fundação Centro de Controle de Oncologia.

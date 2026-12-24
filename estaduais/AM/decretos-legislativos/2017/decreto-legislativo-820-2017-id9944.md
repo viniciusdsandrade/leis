@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 820, de 27 de setembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 820, DE 27 DE SETEMBRO DE 2017.
 
 SUSTA os efeitos da C. I. CIRCULAR n. 586/2017-COORDEPAC do DETRAN/AM, de 19 de setembro de 2017, da Portaria n. 4.937/2017-DETRAN-AM/DA/DP, de 29 de agosto de 2017 e da Portaria n. 4.938/2017- DETRAN-AM/DA/DP, de 29 de agosto de 2017.
@@ -34,5 +32,3 @@ III - da Portaria n. 4.938/2017-DETRAN-AM/DA/DP, de 29 de agosto de 2017, que re
 IV - da Portaria n. 2.067/2017-DETRAN-AM/DP, que estabelece a obrigatoriedade dos veículos classificados na categoria aluguel e registrados no Estado do Amazonas, a serem submetidos a uma inspeção técnica veicular para emissão do Certificado de Inspeção - CI, antes do pagamento do licenciamento anual.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

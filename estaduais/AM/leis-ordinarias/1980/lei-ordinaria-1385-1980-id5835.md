@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.385, de 30 de junho de 1980
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1385 de 30/06/1980
 
 AUTORIZA o Chefe do Poder Executivo e o Diretor-Geral do Departamento de Estradas de Rodagem do Amazonas a prestarem garantias para a realização de empréstimo externo destinado à construção de rodovias que partam da BR-319 - Manaus Porto Velho para as sedes dos Municípios de Autazes e Nova Olinda do Norte; Manicoré, e Tapuá e dá outras providências.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1405, DE 16 DE SETEMBRO DE 2004. Altera o capur do artigo 5°, da Lei n° 1289, de 23 de dezembro de 2003.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado decretou, o Governador do Estado sancionou, e eu, Carlão de Oliveira, Presidente da Assembléia, nos termos dos §§ 3° e 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:

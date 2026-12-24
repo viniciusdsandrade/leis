@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.105, de 11 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4105 de 11/12/2014
 
 MODIFICA dispositivos da Lei n. 2.826, de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado, e dá outras providências.

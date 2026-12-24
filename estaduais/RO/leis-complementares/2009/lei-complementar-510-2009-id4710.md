@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 510, DE 7 DE JULHO DE 2009. Altera e acresce dispositivos à Lei Complementar n° 292, de 29 de dezembro de 2003, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

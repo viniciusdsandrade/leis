@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.000 , DE 23 DE MARÇO DE 2017. Autoriza o Poder Executivo a transferir ao Município de Nova União, mediante doação, imóvel pertencente ao Estado de Rondônia. O VICE-GOVERNADOR DO ESTADO DE RONDÔNIA, no exercício do cargo de Governador do Estado de Rondônia: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º.** Fica o Poder Executivo autorizado a transferir, ao Município de Nova União, mediante doação, a edificação afetada como sede da Prefeitura Municipal de Nova União, pertencente ao Estado de Rondônia, localizada na Rua Duque de Caxias, esquina com a Rua Dom Pedro I e Rua Marechal Deodoro da Fonseca, Lote Urbano 306, Quadra 7, Setor 2, construção em alvenaria, medindo 1.900m2.

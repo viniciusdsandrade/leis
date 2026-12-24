@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 192 Disponibilização: 14/10/2024 Publicação: 11/10/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.888, DE 11 DE OUTUBRO DE 2024. Altera o caput do artigo 5° e os incisos I e II do § 2° do artigo 6°, revoga parágrafo único do artigo 5° e os §§ 2° e 3° do artigo 7°, todos da
 
 Lei n° 5.809, de 1° de julho de 2024, que “Estabelece normas de operacionalização das transferências especiais previstas nos artigos 135-A e 136-A da Constituição do Estado de Rondónia.” e dá outras providências.
@@ -56,7 +54,3 @@ Palácio do Governo do Estado de Rondônia, em 11 de outubro de 2024, 136° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/10/2024, às 15:45, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0053424659 e o código CRC BB677AEA.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.005054/2024-05 SEI nº 0053424659

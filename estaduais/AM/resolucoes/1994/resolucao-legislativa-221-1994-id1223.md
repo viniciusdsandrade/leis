@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 221, de 19 de agosto de 1994
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 221/1994 de 19/08/1994
 
 Ementa: DISPÕE sobre o Quadro de Pessoal da Assembléia Legislativa do Estado do Amazonas e dá outras providências.

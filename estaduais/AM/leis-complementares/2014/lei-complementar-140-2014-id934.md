@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 140, de 25 de março de 2014
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 140/2014 de 25/03/2014
 
 Ementa: ALTERA, na forma que especifica a Lei Complementar n. 01, de 30 de março de 1990, que "DISPÕE sobre a organização da Defensoria Pública do Estado do Amazonas, estabelece o regime dos seus membros, cria o quadro funcional e dá outras providências", e estabelece outras providências.

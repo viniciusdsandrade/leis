@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 140 Disponibilização: 14/07/2021 Publicação: 13/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.059, DE 13 DE JULHO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ R$ 755.539,57, em favor da Unidade Orçamentária Centro de Educação Técnico- Profissional na Área de Saúde - CETAS.
@@ -37,7 +35,7 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
-Fonte de Código Especificação Despesa Valor Recurso CENTRO DE EDUCAÇÃO TÉCNICO- PROFISSIONAL NA ÁREA DE SAÚDE 755.539,57 - CETAS ASSEGURAR A MANUTENÇÃO 17.033.10.122.1015.2087 339039 310 22.107,09 ADMINISTRATIVA DA UNIDADE ASSEGURAR A REMUNERAÇÃO DE 17.033.10.122.1015.2234 PESSOAL ATIVO E ENCARGOS 319011 310 50.672,36 SOCIAIS FORMAR, QUALIFICAR E CAPACITAR 17.033.10.128.2109.2096 319004 609 90.000,00 RECURSOS HUMANOS 90.000,00 319011 609 https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21355974&infra\_… 1/2
+Fonte de Código Especificação Despesa Valor Recurso CENTRO DE EDUCAÇÃO TÉCNICO- PROFISSIONAL NA ÁREA DE SAÚDE 755.539,57 - CETAS ASSEGURAR A MANUTENÇÃO 17.033.10.122.1015.2087 339039 310 22.107,09 ADMINISTRATIVA DA UNIDADE ASSEGURAR A REMUNERAÇÃO DE 17.033.10.122.1015.2234 PESSOAL ATIVO E ENCARGOS 319011 310 50.672,36 SOCIAIS FORMAR, QUALIFICAR E CAPACITAR 17.033.10.128.2109.2096 319004 609 90.000,00 RECURSOS HUMANOS 90.000,00 319011 609
 
 319013 609 30.000,00
 
@@ -52,9 +50,3 @@ Fonte de Código Especificação Despesa Valor Recurso CENTRO DE EDUCAÇÃO TÉC
 449052 609 235.172,00 TOTAL R$ 755.539,57
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/07/2021, às 17:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019193439 e o código CRC AA9C0E2A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.180002/2021-17 SEI nº 0019193439
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21355974&infra\_… 2/2

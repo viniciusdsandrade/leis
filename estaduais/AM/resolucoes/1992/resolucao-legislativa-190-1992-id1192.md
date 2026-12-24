@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA
 **Art. 1º** - Fica doado à Casa da Criança um (01) automóvel, marca Chevrolet, tipo Diplomata , 05 lugares, 06 cilindros, motor à alcool, 135 cx, modelo 1989, ano de fabricação 1988, serie 9BGVR 69FKJB1O6079, cor preta - Proc. 993/92-DG.
 
 **Art. 2º** - Revogadas as disposições em contra rio, esta Resolução Legislativa entrará em vigor na data de. sua aprovação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

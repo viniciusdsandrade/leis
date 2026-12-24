@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.422, de 19 de novembro de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2422 de 19/11/1996
 
 DISPÕE sobre a Política Estadual do idoso, cria o Conselho Estadual e dá outras providências.

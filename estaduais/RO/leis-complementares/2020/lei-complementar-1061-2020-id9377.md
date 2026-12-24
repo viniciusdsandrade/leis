@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 100 Disponibilização: 27/05/2020 Publicação: 27/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.061 , DE 27 DE MAIO DE 2020.
 
 Altera Tabela de Vencimentos dos Policiais Penais do Estado de Rondônia, assim como no valor do Auxílio Alimentação dos servidores lotados e em efetivo exercício na Secretaria de Estado da Justiça de Rondônia - SEJUS; desmembra o Anexo II e cria o Anexo II-A na
@@ -45,8 +43,6 @@ Lei Complementar n° 413, de 28 de dezembro de 2007.”, em relação ao Cargo d
 
 ........................................................................................................................................... ”
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=131801… 1/2
-
 **Art. 6°.** Esta Lei Complementar entra em vigor na data de sua publicação, produzindo efeitos financeiros após o encerramento do estado de Calamidade Pública, desde que respeitada a capacidade financeira e orçamentária do Estado, aferida por meio da realização trimestral acumulada da Receita Corrente Líquida em, no mínimo, 6% (seis por cento) acima do previsto na estimativa inicial da Lei n° 4.709, de 30 de dezembro de 2019 - Lei Orçamentária Anual - LOA ou Lei correspondente que vier a substituí-la.
 
 Palácio do Governo do Estado de Rondônia, em 27 de maio de 2020, 132° da República.
@@ -65,12 +61,6 @@ Código Cargo Grupos Classe Vencimento
 
 918 SEJUS - POLICIAL PENAL ATIPEN ESP 3.062,80
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/05/2020, às 12:20, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011725179 e o código CRC DAB2DADD.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0033.439528/2019-14 SEI nº 0011725179
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/05/2020, às 12:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 Criado por 02253373206, versão 17 por 49755811249 em 27/05/2020 10:51:06.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=131801… 2/2

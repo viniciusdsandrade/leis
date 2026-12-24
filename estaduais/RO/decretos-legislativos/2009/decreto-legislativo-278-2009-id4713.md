@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 278, de 30 de junho de 2009
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 278, DE 30 DE JUNHO DE 2009.
 
 Concede Título Honorífico de Cidadão do Estado' de Rondônia ao Bispo Flávio Ferreira da Silva, da Igreja Mundial do Poder de Deus.

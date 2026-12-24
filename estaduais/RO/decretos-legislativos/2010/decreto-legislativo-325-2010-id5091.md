@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autorl~' ~~~c::L,Ji&.L~~~~::::::I,- D. . n° 056
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 325, DE 29 DE JUNHO DE 2010.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Tenente-Coronel PM Evilásio Silva Sena Junior, Secretário de Estado da Segurança, Defesa e Cidadania - SESDEC.

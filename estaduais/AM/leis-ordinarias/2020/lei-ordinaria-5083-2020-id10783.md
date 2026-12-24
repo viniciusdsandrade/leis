@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.083, de 09 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.083, DE 9 DE JANEIRO DE 2020.
 
 INSTITUI o Dia de Doar no Estado do Amazonas.
@@ -36,5 +34,3 @@ III – incentivar a promoção de atividades relacionadas ao Dia de Doar nos ó
 IV – divulgar as ações do Dia de Doar nos canais oficiais de imprensa e meios eletrônicos do Estado.
 
 **Art. 5.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

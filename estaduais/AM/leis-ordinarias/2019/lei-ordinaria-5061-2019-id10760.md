@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.061, de 27 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.061, DE 27 DE DEZEMBRO DE 2019.
 
 INSTITUI a Campanha Estadual de Conscientização sobre o Consumo de Medicamentos Anorexígenos.
@@ -38,5 +36,3 @@ II – distribuição de folhetos informativos e explicativos no Programa Estadu
 **Art. 4.º** As despesas decorrentes da implantação desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

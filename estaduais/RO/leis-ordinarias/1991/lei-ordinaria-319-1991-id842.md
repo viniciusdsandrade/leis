@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 >
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NQ 319 DE 04 DE JULHO DE 1991.
 
 Dispõe sobre a criação de unidades orçamentárias e abre crédito adicional, e dá outras providências.
@@ -44,8 +42,6 @@ VpuAh swaÍdo piawa ^tleo Governador
 \*\*V -
 
 0-^ Cp > &•
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 CRÉDITO SUPLEMENTAR ANEXO SUPLEMENTAÇÃO Cr$ 1,00
 

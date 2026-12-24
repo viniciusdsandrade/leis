@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 79, de 20 de agosto de 2010
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 79/2010 de 20/08/2010
 
 Ementa: ALTERA, na forma que especifica, a Lei Complementar n.º 01, de 30 de março de 1990, que “DISPÕE sobre a organização da Defensoria Pública do Estado do Amazonas, estabelece o regime dos seus membros, cria o quadro funcional e dá outras providências.”

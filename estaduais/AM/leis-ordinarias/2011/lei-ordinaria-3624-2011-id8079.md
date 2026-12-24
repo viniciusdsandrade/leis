@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.624, de 01 de junho de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3624 de 01/06/2011
 
 ALTERA, na forma que especifica, a remuneração dos servidores da Secretaria de Estado de Educação e Qualidade do Ensino, constante do Anexo II da

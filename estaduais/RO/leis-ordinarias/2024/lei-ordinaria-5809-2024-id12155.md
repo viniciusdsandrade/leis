@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 119 Disponibilização: 02/07/2024 Publicação: 01/07/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.809, DE 1° DE JULHO DE 2024. Estabelece normas de operacionalização das transferências especiais previstas nos artigos 135-A e 136-A da Constituição do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -47,7 +45,7 @@ II - encargos referentes ao serviço da dívida.
 
 #### CAPÍTULO II DO PROCEDIMENTO
 
-**Art. 5°** O Presidente da Assembleia Legislativa deverá indicar ao Poder Executivo, por meio de ofício via Sistema Eletrônico de Informações - SEI, os códigos individuais de cada deputado, os beneficiários, os respectivos números de inscrição do Cadastro Nacional de Pessoas Jurídicas - CNPJ principal dos Municípios e o valor de cada emenda. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51517021&in… 1/6
+**Art. 5°** O Presidente da Assembleia Legislativa deverá indicar ao Poder Executivo, por meio de ofício via Sistema Eletrônico de Informações - SEI, os códigos individuais de cada deputado, os beneficiários, os respectivos números de inscrição do Cadastro Nacional de Pessoas Jurídicas - CNPJ principal dos Municípios e o valor de cada emenda.
 
 **Parágrafo único.** VETADO.
 
@@ -91,8 +89,6 @@ III - 24 (vinte e quatro) meses, para transferências acima de R$ 500.000,00 (qu
 
 I - atraso na liberação dos recursos, caso em que a prorrogação será equivalente ao período de atraso; ou
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51517021&in… 2/6
-
 II - paralisação da execução do objeto, por determinação judicial ou de órgãos de controle ou em razão de caso fortuito ou força maior, devidamente fundamentadas, pelo período correspondente à paralisação.
 
 **Art. 7°** A relação de transferências especiais aprovadas será publicada no site da Sepog e deverá indicar o código de cada Deputado, o número da emenda parlamentar, o Município beneficiário, a modalidade da despesa e o valor.
@@ -133,8 +129,6 @@ N° DO TERMO: TERMO DE ACEITE MUNICIPAL DATA DE EMISSÃO: X/XX/20XX TRANSFERÊNC
 
 Assunto: PAGAMENTO REFERENTE À EMENDA N° POR TRANSFERÊNCIA ESPECIAL DO MUNICÍPIO XXX
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51517021&in… 3/6
-
 FUNDAMENTAÇÃO Município CNPJ Município Valor Ano da LOA N° Emenda Código Subação Parlamentar Nome do Parlamentar Área da Política Pública contemplada (Opcional) Dados Prefeito (a) Nome Completo Endereço Telefones (indicar um fixo e um celular) CPF Email Dados Bancários Banco Agência Conta Declaração
 
 Declaro para os devidos fins que estou ciente e aceito receber os recursos recebidos via Transferência Especial Estadual no valor R$ XXXX, da emenda n° XX do Deputado Estadual XXXX, de acordo com o disposto no Lei Estadual n° XXX, ficando assim responsável pela execução e prestação de contas diretamente com o Tribunal de Contas do Estado.
@@ -148,8 +142,6 @@ PLANO DE APLICAÇÃO
 1 - DADOS CADASTRAIS PROPONENTE ÓRGÃO/ENTIDADE CNPJ
 
 ENDEREÇO (RUA, AVENIDA, PRAÇA) NÚMERO COMPLEMENTO
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51517021&in… 4/6
 
 CEP BAIRRO MUNICÍPIO UF
 
@@ -179,8 +171,6 @@ JUSTIFICATIVA DA PROPOSIÇÃO
 
 TOTAL GERAL 4 - CRONOGRAMA DE EXECUÇÃO
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51517021&in… 5/6
-
 INDICADOR ETAPA/ DURAÇÃO FÍSICO META FASE ESPECIFICAÇÃO LOCALIZAÇÃO UNID. QUANT. INÍCIO TÉRMINO
 
 5 - ASSINATURA DO PROPONENTE
@@ -194,9 +184,3 @@ INDICADOR ETAPA/ DURAÇÃO FÍSICO META FASE ESPECIFICAÇÃO LOCALIZAÇÃO UNID.
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ LOCAL E DATA CONCEDENTE (assinatura e carimbo)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2024, às 16:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050022129 e o código CRC EEF1C5BB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003286/2024-11 SEI nº 0050022129
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51517021&in… 6/6

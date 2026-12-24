@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.261, de 17 de novembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4261 de 17/11/2015
 
 INSTITUI a Semana Estadual da Paralisia Cerebral, na forma que menciona.
@@ -24,5 +22,3 @@ INSTITUI a Semana Estadual da Paralisia Cerebral, na forma que menciona.
 **Parágrafo único.** Fica autorizada a promoção de seminários, debates e eventos cuja temática será a Paralisia Cerebral em todos os seus aspectos, de saúde pública, inclusão social dos portadores e políticas públicas voltadas para a área.
 
 **Art. 2.º** Esta Lei entra em vigor 60 (sessenta) dias após sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

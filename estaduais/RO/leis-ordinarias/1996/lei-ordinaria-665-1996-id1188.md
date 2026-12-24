@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 665, de 08 de julho de 1996
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N° 665, DE 08 DE JULHO- DE 1996.
 
 Altera o parágrafo único do art. 152, da

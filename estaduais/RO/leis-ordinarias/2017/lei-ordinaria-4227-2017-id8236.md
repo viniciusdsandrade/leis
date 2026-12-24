@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 AutOK.:."~~~~~~-l D.O. nO M.o, deg,J-'d:&/~~,-.--
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.227, DE 18 DE DEZEMBRO DE 2017.
 
 Dispõe sobre a obrigatoriedade de apresentar a caderneta de vacinação no ato da matrícula nas escolas públicas e privadas do Estado de Rondônia aos alunos de 6 meses a 14 anos da creche ao ensino fundamental.

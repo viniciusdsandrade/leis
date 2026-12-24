@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 557, de 30 de agosto de 2013
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 557/2013 de 30/08/2013
 
 Ementa: AUTORIZA a doação de bens móveis inservíveis do patrimônio da Assembleia Legislativa nos termos que especifica e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 575, de 16 de setembro de 2014
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 575/2014 de 16/09/2014
 
 Ementa: CRIA a Frente Parlamentar em Defesa dos Direitos da Pessoa com Deficiência.

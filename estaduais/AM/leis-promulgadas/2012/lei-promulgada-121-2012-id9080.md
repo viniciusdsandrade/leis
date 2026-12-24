@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 121, de 28 de setembro de 2012
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 121 de 28/09/2012
 
 VEDA o assédio moral no trabalho, no âmbito dos órgãos, repartições ou entidades da administração centralizada, autarquias, fundações empresas públicas e sociedades de economia mista, do Poder Legislativo, Executivo ou Judiciário do Estado do Amazonas, e concessionárias e permissionárias de serviços estaduais de utilidade ou interesse público inclusive, e dá outras providências.

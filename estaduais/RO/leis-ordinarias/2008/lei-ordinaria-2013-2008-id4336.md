@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.013, de 30 de dezembro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2013 DE 30 DE DEZEMBRO DE 2008.
 
 Dá nova redação ao §§ Io, 3oe 4o do art. 7oda Lei n° 918. de 20 de setembro de 2000.

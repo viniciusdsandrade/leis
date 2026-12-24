@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.678, de 16 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.678, DE 16 DE JULHO DE 2025.
 
 DISPÕE sobre as diretrizes para utilização de apitos de emergência para sinalização de afogamentos nas praias e qualquer outro ambiente aquático no âmbito do Estado do Amazonas.
@@ -46,5 +44,3 @@ V – outros locais com espaço para banho abertos para o público.
 **Art. 5º** O Poder Executivo regulamentará esta Lei estabelecendo os critérios técnicos e operacionais para a implementação e fiscalização das disposições aqui previstas.
 
 **Art. 6º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

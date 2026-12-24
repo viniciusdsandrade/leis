@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 722, de 27 de setembro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 722, 27 DE SETEMBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Ivo Lopes Ferreira Neto.

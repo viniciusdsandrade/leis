@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NQ 63 6 , DE 22 DE NOVEMBRO DE 1995
 
 Autoriza o Poder Executivo a contrair empréstimo junto ao mercado financeiro interno e externo, e dá outras provi, dências.

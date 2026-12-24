@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.174, de 08 de novembro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.174, DE 8 DE NOVEMBRODE 2017.
 
 Altera a redação do art. 1° da Lei n° 1.631, de 18 de maio de 2006 e dá outras providências.

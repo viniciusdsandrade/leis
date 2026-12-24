@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDONIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 865, DE 22 DE DEZEMBRO DE 1999. Dispõe sobre a concessão de folga a servidor público estadual que efetuar doações de sangue.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu Silvernani Santos, Presidente da Assembléia, nos termos dos §§ 3° e 7º, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:

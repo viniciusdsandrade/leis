@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.907, de 08 de julho de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2907 de 08/07/2004
 
 DISCIPLINA a representação do Governador e do Vice-Governador do Estado, para os efeitos do artigo 287 da Constituição Estadual.
@@ -30,5 +28,3 @@ DISCIPLINA a representação do Governador e do Vice-Governador do Estado, para 
 ## ANEXO I
 
 GOVERNADOR VICE-GOVERNADOR VENCIMENTO R$ 7.993,44 R$ 7.195,56 REPRESENTAÇÃO R$ 9.135,36 R$ 8.220,19 SUBSÍDIOS TOTAIS R$ 17.128,80 R$ 15.415,75
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

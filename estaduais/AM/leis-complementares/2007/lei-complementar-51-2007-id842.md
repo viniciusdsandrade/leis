@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 51, de 03 de maio de 2007
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 51/2007 de 03/05/2007
 
 Ementa: ALTERA na forma que especifica, a Lei Complementar nº. 30, de 27 de dezembro de 2001. (Lei que Dispõe sobre o regime próprio de previdência do Estado do Amazonas).

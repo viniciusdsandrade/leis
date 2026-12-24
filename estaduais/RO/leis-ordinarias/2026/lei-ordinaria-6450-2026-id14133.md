@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 121 Disponibilização: 26/06/2026 Publicação: 25/06/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.450, DE 25 DE JUNHO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 9.171.735,93, em favor da unidade orçamentária Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - Emater/RO.
@@ -37,14 +35,6 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso
 
-Lei N° 6.450, DE 25 DE JUNHO DE 2026. (73734328) SEI 0035.001657/2026-34 / pg. 1
-
 ENTIDADE AUTÁRQUICA DE ASSISTÊNCIA TÉCNICA E EXTENSÃO RURAL DO 9.171.735,93 ESTADO DE RONDÔNIA - EMATER/RO ASSEGURAR A MANUTENÇÃO 19.025.20.122.1015.2087 449052 2.756.0 5.772,03 ADMINISTRATIVA DA UNIDADE PROMOVER ASSISTÊNCIA TÉCNICA E EXTENSÃO 339093 2.700.0 36.582,76 19.025.20.606.2024.2019 RURAL 339032 2.799.0 224.348,78 449052 2.899.0 8.100.000,00 339030 2.899.0 298.578,73 339039 2.899.0 200.000,00 339014 2.899.0 300.000,00 339093 2.899.1 6.453,63 TOTAL R$ 9.171.735,93
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 25/06/2026, às 20:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 73734328 e o código CRC 25AB2D64.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001657/2026-34 SEI nº 73734328
-
-Lei N° 6.450, DE 25 DE JUNHO DE 2026. (73734328) SEI 0035.001657/2026-34 / pg. 2

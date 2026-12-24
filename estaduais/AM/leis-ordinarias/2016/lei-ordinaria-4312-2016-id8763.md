@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.312, de 11 de março de 2016
 
-PODER LEGISLATIVO
-
 LEI Nº 4312 de 11/03/2016
 
 INSTITUI o Programa Primeira Infância Amazonense - PIA e dá outras providências.

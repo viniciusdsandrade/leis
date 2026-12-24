@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 307, de 17 de dezembro de 2009
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 307, DE 17 DE DEZEMBRO DE 2009.
 
 Concede Título Honorífico de Cidadã do Estado de Rondônia a Desembargadora Zelite Andrade Carneiro.

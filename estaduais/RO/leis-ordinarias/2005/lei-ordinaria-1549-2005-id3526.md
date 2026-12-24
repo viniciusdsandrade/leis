@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.549, de 26 de dezembro de 2005
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1549, DE 26 DE DEZEMBRO DE 2005.
 
 Declara de utilidade pública a Associação de Voluntárias de Ji-Paraná - AVJ, na cidade de Ji-Paraná.

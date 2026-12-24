@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.646, de 20 de outubro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.646, DE 20 DE OUTUBRO DE 2021.
 
 ESTABELECE penalidades administrativas aos agentes públicos que cometerem atos de corrupção e improbidade envolvendo recursos e bens destinados ao enfrentamento de pandemias e/ou calamidade pública.
@@ -37,5 +35,3 @@ LEI:
 **Art. 3º** O Poder Executivo regulamentará esta Lei no que couber, indicando o órgão responsável pela instauração e acompanhamento do procedimento administrativo próprio e, na forma da Constituição Federal, assegurando o contraditório e a ampla defesa.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

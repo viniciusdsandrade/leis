@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 737, de 19 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 737, DE 18 DE DEZEMBRO DE 2019.
 
 DISPÕE sobre a utilização de linguagem não sexista no âmbito da Assembleia Legislativa do Estado do Amazonas.
@@ -44,5 +42,3 @@ V – a inclusão dos gêneros feminino e masculino, com as respectivas concord�
 **Parágrafo único.** Para os fins do disposto no caput deste artigo, quando da referência a cargo, emprego ou função pública, far-se-á a devida flexão do respectivo gênero de acordo com o sexo ou identificação de gênero do ocupante ou da ocupante, utilizando recursos de flexão e concordância da Língua Portuguesa.
 
 **Art. 4.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 %t\
 
-GOVERNADORIA
-
 LEI N. 4.231, DE 28 DE DEZEMBRO DE 2017.
 
 Estima a receita e fixa a despesa do Estado de Rondônia para o exercício financeiro de 2018.
@@ -56,8 +54,6 @@ Transferências correntes 3.725.148.569
 Outras receitas correntes 229.265.100
 
 (2.188.936.590) Deduções da Receita Corrente
-
-GOVERNADORIA
 
 RECEITA DE CAPITAL 413.314.288
 
@@ -98,8 +94,6 @@ PODER LEGISLATIVO 383.825.779,00
 Assembléia Legislativa 231.309.203,00
 
 Tribunal de Contas do Estado 149.329.576,00
-
-GOVERNADORIA
 
 Fundo de Desenvolvimento Institucional do Tribunal de Contas do Estado de 3.187.000,00 Rondônia
 
@@ -149,8 +143,6 @@ Secretaria de Estado de Finanças 197.294.947,00
 
 •
 
-GOVERNADORIA
-
 Recursos Sob a Supervisão da SEFIN 281.903.628.00
 
 Secretaria de Estado de Segurança, Defesa e Cidadania 820.427.868,00
@@ -199,8 +191,6 @@ Fundo Previdenciário Capitalizado do IPERON 179.327.936,00
 
 •77777-
 
-GOVERNADORIA
-
 Fundo para Infraestrutura de Transporte e Habitação 135.749.587,00
 
 Fundo de Desenvolvimento e Aperfeiçoamento da Administração Tributária 4.510.615,00
@@ -247,8 +237,6 @@ Departamento Estadual de Trânsito 229.054.343,00
 
 Instituto Estadual de Desenvolvimento da Educação Profissional - IDEP 2.365.208,00
 
-GOVERNADORIA
-
 Fundação Palácio das Artes de Rondônia 4.672.044,00
 
 Centro de Medicina Tropical do Estado de Rondônia 413.500,00 Fundação Rondônia de Amparo ao Desenvolvimento das Ações Cientificas, Tecnológicas e a Pesquisa do Estado de Rondônia 4.874.863,00
@@ -281,8 +269,6 @@ TOTAL 7.852.271.289,00
 
 T
 
-GOVERNADORIA
-
 § Io. Considerando o artigo 6o da Portaria Interministerial n°163, de4 de maio de 2001 e o artigo 5o da Lei Estadual n° 4.112, de 17 de julho de 2017 - LDO 2018, a qual dispõe sobre a discriminação mínima da despesa na Lei Orçamentária até a modalidade de aplicação, a SEPOG, no âmbito do Poder Executivo, bem como os demais Poderes e unidades orçamentárias autônomas, por ato próprio, durante a execução orçamentária, promoverão os ajustes necessários ao Quadro de Detalhamento da Despesa, em nível de elemento, para atender as necessidades supervenientes.
 
 § 2". Inclui-se no disposto do §1° deste artigo os ajustes entre as fontes de recursos próprios e de contrapartida.
@@ -308,8 +294,6 @@ Lei Federal n° 4.320, de 1964.
 **Parágrafo único.** Se verificado, em 1" de dezembro de 2018, que os recursos orçamentários para pagamento dqs precatórios expedido pelo Tribunal de Justiça são superiores ao total dos depósitos a /
 
 T
-
-GOVERNADORIA
 
 serem efetuados até o final do exercício financeiro, na forma do artigo 2o, §§1° e 2o da emenda à Constituição Federal n° 62, de 9 de dezembro de 2009, fica o Poder Executivo autorizado a remanejar os recursos orçamentários alocados no Tribunal de Justiça para cobertura de possíveis défícits orçamentários para pagamentos de despesa com pessoal do Poder Executivo até o limite da diferença apurada.
 

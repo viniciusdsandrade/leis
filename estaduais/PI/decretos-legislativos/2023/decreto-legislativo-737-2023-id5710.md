@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 737, de 04 de julho de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 05 de
-
 DECRETO LEGISLATIVO Nº 737 DE 04 DE JULHO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Sr. Marcio Kyldare Pequeno Saraiva.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -26,14 +24,6 @@ DECRETO LEGISLATIVO
 **Art. 2º** A entrega da honraria será feita em Sessão Solene na Assembleia Legislativa do Piauí.
 
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 04 de julho de 2023.
-
-código verificador 8265987 e o código CRC 4F538400.
-
-SEI nº 8265987
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8265987 SEI 00010.006374/2023-14 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 05 de
 
 OFÍCIO PRES. SGM Nº 155/2023
 
@@ -50,11 +40,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 (Assinado eletronicamente)
-
-código verificador 8268079 e o código CRC 411E7097.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8268079 SEI 00010.006374/2023-14 / pg. 2
-
-SEI nº 8268079
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8268079 SEI 00010.006374/2023-14 / pg. 3

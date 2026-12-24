@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.455, de 22 de dezembro de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3455 de 22/12/2009
 
 AUTORIZA o Poder Executivo a contratar financiamento junto ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES, através da CAIXA ECONÔMICA FEDERAL, na qualidade de Agente Financeiro, a oferecer garantias e dá outras providências correlatas.
@@ -36,5 +34,3 @@ AUTORIZA o Poder Executivo a contratar financiamento junto ao Banco Nacional de 
 **Art. 5.º** O orçamento do Estado do Amazonas consignará, anualmente, os recursos necessários ao atendimento das despesas relativas à amortização do principal, juros e demais encargos decorrentes da operação de crédito autorizada por esta Lei.
 
 **Art. 6.º** Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

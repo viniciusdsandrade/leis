@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.817, de 25 de setembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3817 de 25/09/2012
 
 ALTERA, na forma que especifica, a Lei n. 3.510, de 21 de maio de 2010, que instituiu o PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores da Administração Direta, Fundações e Autarquias do Estado do Amazonas, e dá outras providências.

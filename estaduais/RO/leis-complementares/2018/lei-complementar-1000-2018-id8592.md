@@ -42,8 +42,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 I - Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4081764&infr… 1/4
-
 II - Departamento Estadual de Estradas de Rodagem, Infraestrutura e Serviços Públicos de Rondônia - DER;
 
 III - Departamento Estadual de Trânsito de Rondônia - DETRAN; e
@@ -80,8 +78,6 @@ IV - Procurador Autárquico da Junta Comercial do Estado de Rondônia - JUCER.
 
 **Parágrafo único.** O terço constitucional de férias dos Procuradores de Autarquia incidirá somente sobre a remuneração correspondente a um período de trinta dias.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4081764&infr… 2/4
-
 **Art. 6º.** O total do produto dos honorários advocatícios e de sucumbência percebidos nas ações e acordos judiciais em que atuarem os Procuradores de Autarquia pertencem-lhes originariamente, nos termos do artigo 85, § 19 do Código de Processo Civil, sendo integralmente recolhido em conta exclusiva a essa finalidade e rateado em partes iguais.
 
 **Parágrafo único.** Os valores recebidos a título dos honorários referidos no caput deste artigo têm natureza alimentar, não podendo ser retidos pelas autarquias a qualquer título, devendo estas efetivarem o pagamento do rateio disposto no caput até o último dia útil do mês imediatamente subsequente ao recebimento.
@@ -114,8 +110,6 @@ I - o artigo 57 da Lei Complementar nº 20, de 2 de julho de 1987, com a redaç�
 
 II - os §§ 1º e 2º do artigo 1º e o artigo 2º da Lei Complementar nº 964, de 19 de dezembro de 2017.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4081764&infr… 3/4
-
 **Art. 11.** Integram o Quadro Permanente da Procuradoria-Geral do Estado os atuais Assistentes Jurídicos, nos termos do Parágrafo único do artigo 13 das Disposições Transitórias da Constituição do Estado de Rondônia, compondo o grupo de Consultoria Jurídica em Quadro Especial Complementar em extinção.
 
 **Art. 12.** Esta Lei Complementar entra em vigor na data de sua publicação.
@@ -125,9 +119,3 @@ Palácio do Governo do Estado de Rondônia, em 31 de outubro de 2018, 130º da R
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 01/11/2018, às 08:48, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3551528 e o código CRC 9AFD1693.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.406176/2018-69 SEI nº 3551528
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4081764&infr… 4/4

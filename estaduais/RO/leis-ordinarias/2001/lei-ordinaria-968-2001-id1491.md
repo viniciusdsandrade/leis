@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 968, de 15 de janeiro de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 968 , DE 15 DE JANEIRO DE 2001.
 
 Autoriza o Poder Executivo a celebrar convênios com entidades religiosas.

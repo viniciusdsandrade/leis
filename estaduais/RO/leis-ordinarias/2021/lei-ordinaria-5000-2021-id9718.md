@@ -17,8 +17,6 @@ Diário Oficial do Estado de Rondônia nº
 
 Disponibilização: 21/05/2021 Publicação: 20/05/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.000, DE 20 DE MAIO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 358.754,18, e cria Ação, em favor da Unidade Orçamentária Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM.
@@ -38,8 +36,6 @@ Palácio do Governo do Estado de Rondônia, em 20 de maio de 2021, 133° da Rep�
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
-
-Lei N° 5.000, DE 20 DE MAIO DE 2021. (0018077769) SEI 0035.146387/2021-85 / pg. 1
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
@@ -63,8 +59,6 @@ Cria Ação na Lei Orçamentária Anual - Lei n° 4.938, de 30 de dezembro de 20
 
 AÇÃO 2490 - REALIZAR PAGAMENTOS DE PROFISSIONAIS TEMPORÁRIOS
 
-Lei N° 5.000, DE 20 DE MAIO DE 2021. (0018077769) SEI 0035.146387/2021-85 / pg. 2
-
 PROGRAMA 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
 Finalidade: Habilitar os profissionais com o recebimento de um valor previsto em Lei para a sua remuneração, auxílios e proteção social.
@@ -86,9 +80,3 @@ Unidade de Medida: Unidade.
 Meta Física: Não Acumulativa.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018077769 e o código CRC 2EF5EF48.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº SEI nº 0018077769 0035.146387/2021-85
-
-Lei N° 5.000, DE 20 DE MAIO DE 2021. (0018077769) SEI 0035.146387/2021-85 / pg. 3

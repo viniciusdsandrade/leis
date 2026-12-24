@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.899, de 11 de maio de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1899 de 11/05/1989
 
 REAJUSTA os vencimentos, salários, soldos e proventos dos servidores públicos civis e militares.

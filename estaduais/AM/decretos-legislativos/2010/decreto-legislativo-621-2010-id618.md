@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 621, de 09 de dezembro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 621 de 09/12/2010
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica aprovado o nome do Senhor MAURÍCIO MIRANDA REIS, indicado pelo Diretor-Presidente do MANAUSTRANS, para compor o Conselho Estadual de Trânsito do Amazonas, como representante da Prefeitura Municipal de Manaus, na qualidade de membro titular, em substituição à Senhora KATY ANNE DA SILVA FERREIRA.
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.058, de 15 de maio de 2013
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.058 , DE 15 DE MAIO DE 2013.
 
 Declara de utilidade pública a Associação dos Produtores Rurais da Linha Onze - ASPROONZE, com sede no Município de Cabixi.

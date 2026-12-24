@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.162, de 06 de abril de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.162, DE 6 DE ABRIL DE 2020.
 
 DISPÕE sobre a obrigatoriedade da realização de exame de ecocardiograma nos recém-nascidos com Síndrome de Down no Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Parágrafo único.** Estes exames não farão parte da cota-única já preexistente de realização do SUS, deverão receber novo aporte financeiro, autorizado, se necessário, crédito suplementar.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

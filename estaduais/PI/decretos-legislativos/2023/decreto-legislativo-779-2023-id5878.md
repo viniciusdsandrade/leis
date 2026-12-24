@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 779, de 24 de outubro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 27 de
-
 DECRETO LEGISLATIVO Nº 779 DE 24 DE OUTUBRO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Sr. Washington Luís Machado dos Reis.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 24 de outubro de 2023.
 
 01/11/2023, às 09:29, conforme horário oficial de Brasília, com fundamento
-
-código verificador 9752428 e o código CRC B2D03C13.
-
-SEI nº 9752428
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9752428 SEI 00010.010043/2023-89 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 31 de
 
 OFÍCIO PRES. SGM Nº 254/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Assinado eletronicamente)
 
 01/11/2023, às 09:30, conforme horário oficial de Brasília, com fundamento
-
-código verificador 9793249 e o código CRC D1EE5474.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9793249 SEI 00010.010043/2023-89 / pg. 2
-
-SEI nº 9793249
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9793249 SEI 00010.010043/2023-89 / pg. 3

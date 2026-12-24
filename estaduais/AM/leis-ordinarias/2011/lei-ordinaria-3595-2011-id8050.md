@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.595, de 11 de abril de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3595 de 11/04/2011
 
 ALTERA, na forma que especifica, a Lei Delegada n° 114, de 18 de maio de 2007, que “DISPÕE sobre a Universidade do Estado do Amazonas - UEA, definindo sua estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.”

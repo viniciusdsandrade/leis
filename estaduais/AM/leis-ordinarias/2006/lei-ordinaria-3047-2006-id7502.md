@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.047, de 06 de abril de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3047 de 06/04/2006
 
 DISPÕE sobre a criação de cargos de provimento em comissão que especifica, no Quadro de Pessoal da Superintendência Estadual de Habitação - SUHAB.
@@ -30,5 +28,3 @@ DISPÕE sobre a criação de cargos de provimento em comissão que especifica, n
 ANEXO ÚNICO CARGOS DE PROVIMENTO EM COMISSÃO DA SUPERINTENDÊNCIA ESTADUAL DE HABITAÇÃO – SUHAB
 
 QUANT. CARGO SIMBOLOGIA 50 Assessor II AD-2 32 Assessor III AD-3 15 Assessor IV AD-4
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

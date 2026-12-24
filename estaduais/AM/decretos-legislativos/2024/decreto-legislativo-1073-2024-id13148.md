@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.073, de 10 de abril de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1073, DE 10 DE ABRIL DE 2024.
 
 APROVA a indicação do nome que especifica para composição do Conselho Estadual de Trânsito do Amazonas - CETRAN/AM.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 **Parágrafo único.** As indicações de que trata o caput visam ao cumprimento de mandato de dois anos correspondentes ao período de 1º de janeiro de 2024 a 31 de dezembro de 2025.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

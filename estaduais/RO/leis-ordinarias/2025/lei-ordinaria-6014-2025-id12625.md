@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 78 Disponibilização: 25/04/2025 Publicação: 25/04/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.014, DE 25 DE ABRIL DE 2025. Institui, no âmbito do estado de Rondônia, a Campanha “Maio Laranja”, dedicada ao enfrentamento do abuso e da exploração sexual contra crianças e adolescentes, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -68,7 +66,3 @@ Rondônia, 25 de abril de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/04/2025, às 12:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059234751 e o código CRC AD42BA17.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.001446/2025-78 SEI nº 0059234751

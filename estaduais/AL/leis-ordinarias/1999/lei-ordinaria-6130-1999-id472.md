@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI N° 6.130 DE 17 DE DEZEMBRO DE 1999 COMO ENTIDADE DE RECONHECE UTILIDADE PÚBLICA A ASSOCIAÇÃO DO MOVIMENTO DE AÇÃO POPULAR - AMAP.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:

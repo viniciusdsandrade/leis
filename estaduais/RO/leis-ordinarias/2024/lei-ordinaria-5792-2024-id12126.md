@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 108 Disponibilização: 14/06/2024 Publicação: 14/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.792, DE 14 DE JUNHO DE 2024. Altera e revoga dispositivos da Lei n° 3.959, de 21 de dezembro de 2016, que “Dispõe sobre as Feiras e Exposições Agropecuárias no Estado de Rondônia e dá outras providências”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA:
@@ -56,7 +54,3 @@ Palácio do Governo do Estado de Rondônia, em 14 de junho de 2024, 136° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/06/2024, às 14:48, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049774407 e o código CRC E3806719.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.002467/2024-20 SEI nº 0049774407

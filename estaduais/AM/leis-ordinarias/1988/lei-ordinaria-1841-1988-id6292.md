@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.841, de 20 de maio de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1841 de 20/05/1988
 
 INTRODUZ alterações à Lei nº 1791, de 21.08.87.

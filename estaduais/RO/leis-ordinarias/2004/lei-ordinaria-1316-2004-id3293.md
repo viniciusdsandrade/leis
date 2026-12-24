@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.316, de 01 de abril de 2004
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1316, DE 01 DE ABRIL 2004.
 
 Matéria vetada pelo Governadordo Estado e mantido o texto pela Assembléia Legislativa, do Pro jeto de Lei que "Dispõe sobre a reserva de cargos em concursos públicos e contratações emergenciais, no âmbito da Administração Direta e Indireta, destinada às áreas de Saúde e Educação e dá outras providên cias".

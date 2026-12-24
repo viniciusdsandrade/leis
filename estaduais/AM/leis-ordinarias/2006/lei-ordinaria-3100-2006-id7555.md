@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.100, de 15 de dezembro de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3100 de 15/12/2006
 
 ALTERA, na forma que especifica, a Lei n° 2.826, de 29 de setembro de 2003, que “REGULAMENTA a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado e dá outras providências”.

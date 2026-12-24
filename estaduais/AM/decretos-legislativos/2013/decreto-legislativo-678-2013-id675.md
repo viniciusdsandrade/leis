@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 678, de 28 de fevereiro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 678 de 28/02/2013 Ementa:
 
 APROVA o nome do Senhor. RAIMUNDO SÉRVULO LOURIDO BARRETO, indicado pelo Secretário de Estado de Justiça e Direitos Humanos, em substituição à Senhora ILMAIR FARIA SIQUEIRA, para representar a Defensoria Pública do Estado do Amazonas - DPE/AM, no Conselho Estadual de Defesa dos Direitos da Pessoa Humana - CEDDPH.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Fica aprovado o nome do Senhor RAIMUNDO SÉRVULO LOURIDO BARRETO, indicado pelo Secretário de Estado de Justiça e Direitos Humanos, em substituição à Senhora ILMAIR FARIA SIQUEIRA, para representar a Defensoria Pública do Estado do Amazonas - DPE/AM, no Conselho Estadual de Defesa dos Direitos da Pessoa Humana - CEDDPH.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

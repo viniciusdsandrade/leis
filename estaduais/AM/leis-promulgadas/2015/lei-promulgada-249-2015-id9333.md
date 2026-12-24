@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 249, de 31 de março de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 249 de 31/03/2015
 
 DISPÕE sobre a separação dos resíduos recicláveis descartados pelos órgãos que especifica e a sua destinação às associações e cooperativas dos catadores de materiais recicláveis, no âmbito do Estado do Amazonas, e dá outras providências.

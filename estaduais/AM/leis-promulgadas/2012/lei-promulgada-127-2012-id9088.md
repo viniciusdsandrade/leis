@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 127, de 28 de setembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 127 de 28/09/2012
 
 DISPÕE que todas as maternidades no Estado do Amazonas disponibilizem pulseiras antissequestro, para os recém-nascidos, e fixa outras providências.
@@ -38,5 +36,3 @@ LEI PROMULGADA:
 lei e a aplicação da penalidade de multa prevista no artigo 5º.
 
 **Art. 7º** - O Poder Executivo regulamentará esta lei no prazo de 180 (cento e oitenta) dias, para as devidas adequações, contados a partir da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

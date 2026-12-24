@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 67, de 07 de setembro de 1997
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 67/97
 
 Aprova o Relatório Final da Comissão Parlamentar de Inquérito que menciona.

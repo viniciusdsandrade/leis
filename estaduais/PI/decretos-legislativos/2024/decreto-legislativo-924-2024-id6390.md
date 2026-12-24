@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 924, de 05 de novembro de 2024
 
-PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 13 de novembro de 2024.
-
 DECRETO LEGISLATIVO Nº 924 DE 05 DE NOVEMBRO DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo ao estudante Manoel José Nunes Neto, por ter ganho o Prêmio Nobel da Ciência Jovem.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos tyermos da Resolução nº 175, de 04 de dezembro de 1991, aprovou e eu, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 05 de novembro de 2024.
 
 19/11/2024, às 10:37, conforme horário oficial de Brasília, com fundamento
-
-código verificador 015401720 e o código CRC 3F0EB1A5.
-
-SEI nº 015401720
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 015401720 SEI 00010.011972/2024-96 / pg. 1
-
-EXPEDIENTE 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 13 de novembro de 2024.
 
 OFÍCIO PRES. SGM Nº 253/2024
 
@@ -52,11 +42,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 19/11/2024, às 10:38, conforme horário oficial de Brasília, com fundamento
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 015409522 SEI 00010.011972/2024-96 / pg. 2
-
-código verificador 015409522 e o código CRC 9BADE292.
-
-SEI nº 015409522
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 015409522 SEI 00010.011972/2024-96 / pg. 3

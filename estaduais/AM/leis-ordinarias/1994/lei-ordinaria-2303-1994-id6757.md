@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.303, de 15 de dezembro de 1994
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2303 de 15/12/1994
 
 AUTORIZA o Chefe do Poder Executivo alienar aos Srs. SEIICHI SAKAI e TERUKO SAKAI, um lote de terras do patrimônio estadual, situado a Rua 01 - Pedro Teixeira nº 222 L. 24 - Quadra J - Bairro D.Pedro.
@@ -24,5 +22,3 @@ AUTORIZA o Chefe do Poder Executivo alienar aos Srs. SEIICHI SAKAI e TERUKO SAKA
 **Art. 2º** - O preço do imóvel objeto da alienação de que trata esta Lei obedecerá à tabela em vigor.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

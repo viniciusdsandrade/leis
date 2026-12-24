@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 220 Disponibilização: 09/11/2021 Publicação: 08/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.137, DE 8 DE NOVEMBRO DE 2021. Dispõe sobre a criação da Carteira de Identificação da Pessoa com Fibromialgia no âmbito do Estado de Rondônia. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica criada a Carteira de Identificação da Pessoa com Fibromialgia no âmbito do Estado de Rondônia.
@@ -34,9 +32,5 @@ LEI N° 5.137, DE 8 DE NOVEMBRO DE 2021. Dispõe sobre a criação da Carteira d
 Palácio do Governo do Estado de Rondônia, em 8 de novembro de 2021, 133° da República.
 
 JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 08/11/2021, às 18:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0021875522 e o código CRC 7489C97C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.479875/2021-23 SEI nº 0021875522
 
 Criado por 87812681220, versão 5 por 52866831268 em 08/11/2021 16:58:56.

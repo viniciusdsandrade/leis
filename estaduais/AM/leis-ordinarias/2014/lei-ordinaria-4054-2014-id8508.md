@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.054, de 23 de junho de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4054 de 23/06/2014
 
 ALTERA, na forma que especifica, a remuneração dos Agentes Jurídicos, Portuários e Aquaviários, integrantes do Quadro de Pessoal da Superintendência Estadual de Navegação, Portos e Hidrovias, e dá outras providências.
@@ -34,5 +32,3 @@ TABELA DE VENCIMENTOS
 SUPERINTENDÊNCIA ESTADUAL DE NAVEGAÇÃO, PORTOS E HIDROVIAS - SNPH
 
 CARGO VENCIMENTO (R$) Agente Jurídico 3.298,57 Agente Portuário I 2.473,94 Agente Portuário II 1.349,42 Agente Portuário III 899,62 Agente Aquaviário I 916,97 Agente Aquaviário II 747,40 Agente Aquaviário III 747,40 Agente Aquaviário IV 667,03
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

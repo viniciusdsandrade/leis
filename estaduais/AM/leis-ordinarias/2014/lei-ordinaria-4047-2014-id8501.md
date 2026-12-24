@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.047, de 23 de junho de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4047 de 23/06/2014
 
 ALTERA, na forma que especifica, a remuneração dos Servidores da Secretaria de Estado de Produção Rural - SEPROR, do Instituto de Desenvolvimento Agropecuário e Florestal Sustentável - IDAM, e da Agência de Defesa Agropecuária e Florestal do Estado do Amazonas - ADAF, e dá outras providências.

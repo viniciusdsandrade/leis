@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.152, de 14 de julho de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2152 de 14/07/1992
 
 CONCEDE pensão especial às das viúvas dos Índios Tikunas
@@ -26,5 +24,3 @@ Parágrafo Único - Para percepção do benefício de que trata o “caput” de
 **Art. 2º** - Esta Lei entrará em vigor na data da sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

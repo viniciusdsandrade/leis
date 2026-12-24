@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.446, de 09 de julho de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2446 de 09/07/1997
 
 AUTORIZA o Poder Executivo a realizar operação de crédito interna que específica e dá outras providências.
@@ -26,5 +24,3 @@ AUTORIZA o Poder Executivo a realizar operação de crédito interna que especí
 **Art. 3º** - O Poder Executivo consignará nos orçamentos anual e plurianual do Estado, durante o prazo que vier a ser estabelecido para o empréstimo, dotações suficientes à amortização do principal e acessório resultantes do cumprimento desta Lei.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

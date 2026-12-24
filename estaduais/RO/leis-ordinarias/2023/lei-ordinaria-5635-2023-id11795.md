@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 207 Disponibilização: 01/11/2023 Publicação: 01/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.635, DE 1° DE NOVEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor do Departamento Estadual de Trânsito - DETRAN, desvincular receita e abrir crédito adicional suplementar por anulação, em favor do Departamento Estadual de Estradas de Rodagem e Transportes - DER, até o valor de R$ 85.502.791,59.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -64,7 +62,3 @@ DEPARTAMENTO ESTADUAL DE ESTRADAS 85.502.791,59 DE RODAGEM E TRANSPORTES - DER D
 449051 2.501.0 61.197.300,90 INFRAESTRUTURA E SERVIÇOS DE PONTES EM 11.025.26.782.2106.1515 449051 2.501.0 3.505.490,69 VIAS PAVIMENTADAS E NÃO PAVIMENTADAS
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/11/2023, às 15:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0043191027 e o código CRC 549B20D8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003062/2023-71 SEI nº 0043191027

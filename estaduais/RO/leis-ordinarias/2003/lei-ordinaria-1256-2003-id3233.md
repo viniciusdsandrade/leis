@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1256 , DE 24 DE NOVEMBRO DE 2003. Reduz, temporariamente, os valores da Tabela de Preços dos Serviços pertinentes a autenticação de
 
 livros mercantis de empresários e sociedades empresariais, constituição e alteração de Micro Empresas da Junta Comercial do Estado de Rondônia, e dá outras providências.

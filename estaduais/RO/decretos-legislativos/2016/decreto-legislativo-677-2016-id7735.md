@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ;::::,~:i!@;;~-~-'i I D. O. b-.\,I"""''' tI C \_\_ t20Jt •.•••••. ~ cle\_JJLI j~loJOJp •. . i
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 677, DE 30 DE NOVEMBRO DE 2016.
 
 Concede a Medalha do Mérito Legislativo à Cabo PM Elizabeth de Oliveira Teixeira.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 32, de 28 de dezembro de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 32/2001 de 28/12/2001
 
 Ementa: CRIA e EXTINGUE os cargos que especifica, pertencentes ao Quadro Funcional do Ministério Público do Estado do Amazonas e dá outras providências.
@@ -44,5 +42,3 @@ III - a definição das atribuições das respectivas Promotorias far-se-á no p
 **Art. 5º** - Fica extinto o cargo de Assessor de Informática do Quadro Funcional do Ministério Público do Estado do Amazonas, transferindo-se suas atribuições para o cargo equivalente do Quadro Administrativo do Ministério Público do Estado do Amazonas.
 
 **Art. 6º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

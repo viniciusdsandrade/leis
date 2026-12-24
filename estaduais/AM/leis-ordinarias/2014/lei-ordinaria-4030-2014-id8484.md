@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.030, de 06 de maio de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4030 de 06/05/2014
 
 ALTERA os artigos 9.º, 21 e 26 da Lei n. 3.309, de 12 de novembro de 2008, que “INSTITUI, no âmbito do Estado do Amazonas, o Programa Estadual de Proteção a Vítimas e Testemunhas Ameaçadas e estabelece normas para a sua organização e manutenção e dá outras providências”.

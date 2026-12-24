@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.995, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.995, DE 11 DE NOVEMBRO DE 2019.
 
 DECLARA a Festa do Rodeio do Município de Apuí como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** Para fins do disposto nesta Lei, o Poder Executivo do Estado do Amazonas procederá aos registros necessários nos livros próprios do órgão competente, nos termos da legislação pertinente.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

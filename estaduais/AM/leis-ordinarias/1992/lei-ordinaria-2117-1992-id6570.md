@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.117, de 23 de abril de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2117 de 23/04/1992
 
 AUTORIZA o Governo do Estado do Amazonas a vincular parte da receita do Fundo de Participação dos Estados, ou outros recursos que vierem a substituí-los, como garantia, junto ao BNDES da complementação do financiamento, objeto da Lei nº 1926, de 10.11.89, e dá outras providências.
@@ -26,5 +24,3 @@ Parágrafo Único - Os recursos decorrentes do financiamento complementar a que 
 **Art. 2º** - Fica o Chefe do Poder Executivo autorizado a vincular parte da receita do Fundo de Participação dos Estados (FPE), ou outros recursos que vierem a substituí-lo até o montante de 126.302 URs (Cento e Vinte e Seis Mil, Trezentos e Duas Unidades de Referência) , equivalentes aos preços de dezembro de 1991, a Cr$ 846.958.400,00 (oito centos e quarenta e seis milhões, novecentos e cinqüenta e oito mil e quatrocentos cruzeiros), como garantia da operação de que trata esta lei.
 
 **Art. 3º** - Revogadas as disposições em contrário esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

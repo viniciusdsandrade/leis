@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.968, de 10 de dezembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.968, DE 10 DE DEZEMBRO DE 2025.
 
 ALTERA, na forma que especifica, a Lei nº 7.189, de 28 de novembro de 2024, que DISPÕE sobre afixação de QR CODE em Estabelecimentos Públicos e Privados, que direcione para Sites Eletrônicos de recebimentos de denúncias no âmbito do Estado do Amazonas.
@@ -30,5 +28,3 @@ XIII – unidades hospitalares e estabelecimentos de saúde em geral.
 **Parágrafo único.** Configura-se como violência hospitalar, qualquer conduta de ação ou omissão, discriminação, agressão ou coerção, que cause dano, morte, constrangimento, limitação, sofrimento físico, sexual, moral, psicológico ou patrimonial, ocasionada pelo fato de a vítima ser mulher, sendo o cenário de ocorrência o hospital, ou estabelecimento clínico e de saúde, tanto público quanto privado.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 336, de 25 de agosto de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 336 de 25/08/1987
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica aprovado o nome do Senhor Dr. ARISTOCLES PLATÃO BEZERRA DE ARAÚJO, para exercer o cargo de Conselheiro do Tribunal de Contas dos Municípios, de acordo com a indicação do Sr. Governador do Estado.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor a partir de sua Promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

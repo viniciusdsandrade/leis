@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 37, de 13 de dezembro de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 37 de 13/12/2000
 
 DÁ nova redação ao § 4.º do artigo 29 e aos §§ 1.º e 2.º, do art. 52, da Constituição do Estado do Amazonas.
@@ -42,5 +40,3 @@ III - na primeira quinzena de fevereiro, atendendo a convocação do Presidente,
 **§ 2º.** Em qualquer dos casos, os sucessores deverão completar o período do mandato dos antecessores.”
 
 **Art. 2º.** Esta Emenda Constitucional entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

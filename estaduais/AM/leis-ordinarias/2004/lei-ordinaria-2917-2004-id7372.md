@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.917, de 01 de outubro de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2917 de 01/10/2004
 
 DISPÕE sobre a transformação e a extinção dos cargos de provimento efetivo do Quadro Permanente de Pessoal da Polícia Civil, que especifica, e dá outras providências.
@@ -32,5 +30,3 @@ DISPÕE sobre a transformação e a extinção dos cargos de provimento efetivo 
 **Art. 4°** - O Chefe da Casa Civil do Governo do Estado providenciará a republicação da Lei n° 2.875, de 25 de março de 2004, com texto consolidado em face das alterações promovidas por esta Lei.
 
 **Art. 5°** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

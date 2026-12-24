@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 Autor Dep. Ribeiro do Sinpol DO-e-ALE n° 63 de 10/04/
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 2.487, DE 10 DE ABRIL DE 2024. Concede o Título Honorífico de Cidadão Honorário do Estado de Rondônia ao Senhor Joelso Tavares de Andrade.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:

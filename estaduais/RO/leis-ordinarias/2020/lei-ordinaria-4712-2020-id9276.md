@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 10 Disponibilização: 16/01/2020 Publicação: 15/01/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI Nº 4.712, DE 15 DE JANEIRO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 28.000.000,00, em favor da Unidade Orçamentária Secretaria de Estado de Segurança, Defesa e Cidadania - SESDEC.
@@ -50,8 +48,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 Fonte Código Especificação Despesa de Valor Recurso
 
 SECRETARIA DE ESTADO DO PLANEJAMENTO, ORÇAMENTO E 21.000.000,00 GESTÃO - SEPOG
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11004285&inf… 1/5
 
 13.001.04.122.1015.2087 ASSEGURAR A MANUTENÇÃO 3.3.90 0100 21.000.000,00 ADMINISTRATIVA DA UNIDADE
 
@@ -87,8 +83,6 @@ Cria Programa e Ações na Lei n° 4.709, de 30 de dezembro de 2019 e na Lei n°
 
 1 - PROGRAMA ATIVIDADE 1025 - ATENDER AO SISTEMA DE PROTEÇÃO SOCIAL DOS MILITARES;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11004285&inf… 2/5
-
 Descrição: O Programa visa atender às alterações promovidas pelo Decreto-Lei Federal n° 667, modificado pela Lei Federal nº 13.954, de 16 de dezembro de 2019, efetuar o pagamento dos Militares Inativos e Pensionistas;
 
 Justificativa: Efetuar o pagamento dos Militares Estaduais Inativos e Pensionistas
@@ -119,7 +113,7 @@ Descrição do Produto: Militares Inativos, reformados e pensionistas atendidos;
 
 Finalidade: Realizar o pagamento de Auxílios e indenizações previstos no sistema de proteção social da Polícia Militar do Estado de Rondônia;
 
-Modo de Execução: A ação será executada através do pagamento de Auxílios e Indenizações aos militares inativos, reformados e pensionistas, de acordo com o previsto em Lei; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11004285&inf… 3/5
+Modo de Execução: A ação será executada através do pagamento de Auxílios e Indenizações aos militares inativos, reformados e pensionistas, de acordo com o previsto em Lei;
 
 Forma de implementação: Direta;
 
@@ -147,14 +141,8 @@ Modo de Execução: A ação será executada através do pagamento de Auxílios 
 
 Forma de implementação: Direta;
 
-Função: Segurança Pública; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11004285&inf… 4/5
+Função: Segurança Pública;
 
 Descrição do Produto: Beneficiados por Auxílios e Indenizações pagos;
 
-Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 15/01/2020, às 13:17, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 9741071 e o código CRC CF80C73C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.012670/2020-23 SEI nº 9741071
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11004285&inf… 5/5
+Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 15/01/2020, às 13:17, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

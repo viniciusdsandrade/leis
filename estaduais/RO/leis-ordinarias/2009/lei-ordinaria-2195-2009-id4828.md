@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2195, DE 30 DE NOVEMBRO DE 2009. Dispõe sobre a obrigatoriedade da contratação de nutricionista por parte de restaurantes, lanchonetes e afins, que possuam mais de 30 (trinta) mesas para atendimento ao público no âmbito do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

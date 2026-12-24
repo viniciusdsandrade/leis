@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.249, de 03 de novembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4249 de 03/11/2015
 
 DISPÕE sobre a redução de remuneração dos ocupantes dos cargos de confiança do Poder Executivo Estadual que especifica.
@@ -26,5 +24,3 @@ DISPÕE sobre a redução de remuneração dos ocupantes dos cargos de confianç
 **Art. 2.º** Em função do disposto no artigo anterior, os Anexos Únicos da Lei n. 2.859, de 12 de dezembro de 2003 e da Lei Delegada n. 01, de 19 de dezembro de 2003, passam, a vigorar com a redução fixada no artigo 1.º desta Lei.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

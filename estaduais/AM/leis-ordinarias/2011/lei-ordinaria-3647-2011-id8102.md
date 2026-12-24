@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.647, de 22 de agosto de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3647 de 22/08/2011
 
 ALTERA, na forma que especifica, a remuneração dos Servidores da Administração Direta, Fundações e Autarquias do Governo do Estado do Amazonas, integrantes do Plano de Cargos, Carreiras e Remuneração objeto da Lei n. 3.510, de 21 de maio de 2010, e dá outras providências.

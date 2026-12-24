@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.497, de 15 de junho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.497, DE 15 DE JUNHO DE 2021.
 
 INSTITUI, no âmbito do Estado do Amazonas, a Semana de Orientação sobre Vírus HTLV-1.
@@ -36,5 +34,3 @@ III – abrir espaço para os profissionais ligados à área da saúde, apresent
 **Art. 3.º** As despesas decorrentes da implantação desta Lei correrão por conta de dotações orçamentárias próprias.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

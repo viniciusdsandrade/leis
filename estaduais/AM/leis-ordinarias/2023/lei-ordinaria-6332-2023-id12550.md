@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.332, de 28 de julho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.332, DE 28 DE JULHO DE 2023.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor JOEL AFONSO.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A entrega do Título de que trata o caput do art. 1º será realizada em Reunião Especial, no Plenário da Assembleia Legislativa do Estado do Amazonas, em dia e hora a serem definidos pela Mesa Diretora deste Poder.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

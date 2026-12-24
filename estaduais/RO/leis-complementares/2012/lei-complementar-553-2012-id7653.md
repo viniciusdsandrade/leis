@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 553-A, DE 06 DE JANEIRO DE 2010. Cria cargos de Desembargador para atender às necessidades do Tribunal de Justiça.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

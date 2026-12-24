@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 69, de 16 de julho de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 69 de 16/07/2010
 
 ALTERA o § 8º do artigo 105 da Constituição do Estado do Amazonas para estabelecer e conferir efeitos legais regulares às publicações dos órgãos estaduais e prefeituras municipais do interior do Estado, nos Diários Eletrônicos.
@@ -28,5 +26,3 @@ EMENDA CONSTITUCIONAL:
 **§ 8º** As leis e atos administrativos serão publicados no órgão oficial do Estado ou do Município, ou, ainda, nos diários eletrônicos dos Poderes Legislativo e Judiciário e do Tribunal de Contas do Estado, e, no caso dos Municípios, no diário oficial eletrônico municipal, e, havendo previsão em lei municipal, no diário eletrônico da Associação Amazonense dos Municípios, para que produzam os efeitos regulares, podendo a publicação de atos não-normativos ser resumida, importando a não publicação na nulidade do ato e a punição da autoridade responsável pelo fato.”
 
 **Art. 2º** - Revogadas as disposições em contrário, esta Emenda Constitucional entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

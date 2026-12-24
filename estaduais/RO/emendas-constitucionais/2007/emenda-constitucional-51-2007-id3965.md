@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 51, de 12 de janeiro de 2007
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 051/2007
 
 Dá nova redação ao § I° do artigo 136 da Constituição Estadual.

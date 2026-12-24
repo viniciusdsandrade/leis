@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 1.024, de 06 de junho de 2019
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N. 1.024, DE 6 DE JUNHO DE 2019.
 
 Dispõe sobre a Estrutura Organizacional do Tribunal de Contas do Estado de Rondônia e dá outras providências.
@@ -2295,8 +2293,4 @@ Secretarias Gerais
 
 ## ANEXO II
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/06/2019, às 13:40, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6234544 e o código CRC C862C307.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.237511/2019-53 SEI nº 6234544
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/06/2019, às 13:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

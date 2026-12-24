@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 118 Disponibilização: 11/06/2021 Publicação: 11/06/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.016, DE 10 DE JUNHO DE 2021. Dispõe sobre o Programa de Estágio no âmbito da Assembleia Legislativa do Estado de Rondônia e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -43,7 +41,7 @@ VI - Professor Orientador: docente indicado e com vínculo com a Instituição d
 
 VII - Termo de Compromisso de Estágio - TCE: é o contrato celebrado entre o estagiário e a ALE/RO, com a interveniência obrigatória da Instituição de Ensino a que o estudante estiver vinculado; e
 
-VIII - Agente de Integração: entidade, pública ou privada, que faz a interlocução entre a Instituição de Ensino, o estudante e a ALE/RO, mediando o processo de execução, acompanhamento e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055&i… 1/22
+VIII - Agente de Integração: entidade, pública ou privada, que faz a interlocução entre a Instituição de Ensino, o estudante e a ALE/RO, mediando o processo de execução, acompanhamento e
 
 operacionalização do Programa de Estágio.
 
@@ -82,8 +80,6 @@ II - ofertar instalações que tenham condições de proporcionar ao educando at
 III - indicar servidor da sua força de trabalho, com formação ou experiência profissional na área de conhecimento desenvolvida no curso do estagiário, para orientar e supervisionar até 10 (dez) estagiários simultaneamente;
 
 IV - contratar em favor do estagiário seguro contra acidentes pessoais, cuja apólice seja compatível com os valores de mercado, conforme fique estabelecido no Termo de Compromisso;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055&i… 2/22
 
 V - por ocasião do desligamento do estagiário, entregar Termo de Realização do Estágio (Anexo III) com indicação resumida das atividades desenvolvidas, dos períodos e da avaliação de desempenho;
 
@@ -125,8 +121,6 @@ XIV - quantificar e distribuir as vagas de estágio entre as unidades setoriais 
 
 XV - recepcionar os estudantes contratados, prestando informações sobre as normas internas da ALE/RO e legislações pertinentes ao estágio;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055&i… 3/22
-
 XVI - manter relatórios de monitoramento e controle de dados do Programa de Estágio para fins de gestão e fiscalização das ações executadas;
 
 XVII - solicitar o fornecimento de crachá institucional para identificação do estagiário;
@@ -167,8 +161,6 @@ VI - celebrar TCE.
 
 ##### Seção II Das Vagas
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055&i… 4/22
-
 **Art. 10.** O número de vagas ofertadas pelo Programa de Estágio da ALE/RO não poderá ser superior a 10% (dez por cento) da força de trabalho da ALE/RO, observada a dotação orçamentária disponível.
 
 **§ 1°** Para fins do disposto no caput, considera-se força de trabalho o quantitativo de cargos efetivos e cargos comissionados da ALE/RO regidos pela legislação vigente.
@@ -203,7 +195,7 @@ II - 10% (dez por cento) das vagas a estudantes com deficiência, observando-se 
 
 **Art. 13.** A distribuição das vagas de estágio entre as unidades da ALE/RO dar-se-á conforme necessidade de cada área, resguardando a proporcionalidade da força de trabalho das unidades, bem como a discricionariedade para definição da lotação interna em cada setor.
 
-##### Seção III https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=20505055&i… 5/22
+##### Seção III
 
 Bolsa-Estágio e do Auxílio-Transporte
 
@@ -241,7 +233,7 @@ III - ser reduzida pelo menos à metade, nos períodos de avaliação de aprendi
 
 **§ 3°** A comprovação de que trata o inciso III do caput deverá ser apresentada ao supervisor do estágio e enviada à 1ª Secretaria da Mesa Diretora juntamente com o registro de frequência relativo ao mês de realização da avaliação.
 
-É https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055&i… 6/22
+É
 
 **Art. 20.** É permitida a realização de estágio obrigatório concomitantemente com um estágio não obrigatório, desde que haja compatibilidade de horário e que a carga horária semanal não ultrapasse 40 (quarenta) horas.
 
@@ -274,8 +266,6 @@ III - ser reduzida pelo menos à metade, nos períodos de avaliação de aprendi
 **Art. 27.** É assegurado ao estagiário período de recesso de 15 (quinze) dias consecutivos a cada 6 (seis) meses estagiados, nas seguintes condições:
 
 I - ser usufruído durante a vigência do TCE;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055&i… 7/22
 
 II - período de fruição ser definido em comum acordo entre o estagiário e o supervisor, devendo o afastamento ocorrer preferencialmente durante as férias escolares;
 
@@ -319,7 +309,7 @@ XI - assinatura do representante, ou assistente legal do estagiário, e do Agent
 
 XII - condições de desligamento do estágio;
 
-XIII - menção do contrato a que se vincula o estudante e do convênio ou acordo de cooperação, se for o caso, ao qual se vincula a parte concedente e a Instituição de Ensino; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055&i… 8/22
+XIII - menção do contrato a que se vincula o estudante e do convênio ou acordo de cooperação, se for o caso, ao qual se vincula a parte concedente e a Instituição de Ensino;
 
 XIV - indicação nominal do professor orientador da área objeto de desenvolvimento, a quem caberá avaliar o desempenho do estudante no estágio;
 
@@ -361,8 +351,6 @@ I - automaticamente, ao término do estágio;
 
 II - a pedido;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055&i… 9/22
-
 III - decorrida a terça parte do tempo previsto para a duração do estágio, se comprovada a insuficiência na avaliação de desempenho na ALE/RO ou na Instituição de Ensino;
 
 IV - a qualquer tempo, no interesse da Administração, inclusive por contingenciamento orçamentário;
@@ -403,7 +391,7 @@ IV - banco de dados de estagiários.
 
 **Art. 39.** Quando houver Agente de Integração, o processo seletivo será realizado pela empresa contratada, respeitando-se as condições estabelecidas nesta Lei e outras orientações da 1ª Secretaria da Mesa Diretora.
 
-CAPITULO IV Á https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055… 10/22
+CAPITULO IV Á
 
 DOS DIREITOS, DEVERES E VEDAÇÕES AO ESTAGIÁRIO
 
@@ -445,7 +433,7 @@ XII - fazer uso do crachá de identificação nas dependências da ALE/RO, respo
 
 XIII - manter atualizada a comprovação de matrícula e frequência regular em Instituição de Ensino, encaminhando ao Programa de Estágio, a cada início de período letivo, a declaração de matricula expedida pela Instituição de Ensino;
 
-XIV - encaminhar o Termo de Realização de Estágio à Instituição de Ensino, em caso de prorrogação de TCE ou de rescisão contratual; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055&… 11/22
+XIV - encaminhar o Termo de Realização de Estágio à Instituição de Ensino, em caso de prorrogação de TCE ou de rescisão contratual;
 
 XV - zelar pela economia e conservação do material permanente e de consumo a que tiver acesso, fazendo uso ético e consciente dos recursos materiais e tecnológicos que lhe forem disponibilizados;
 
@@ -483,7 +471,7 @@ II - solicitar acesso ao login, e-mail, e demais sistemas e ferramentas necessá
 
 III - dar conhecimento sobre a temática pertinente à unidade de estágio e normativos internos da ALE/RO, de modo a auxiliar o estagiário no bom desempenho de suas atribuições;
 
-IV - orientar o estagiário sobre aspectos de conduta profissional e normas de funcionamento da ALE/RO, inclusive no que se refere à postura e vestuário adequados; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055… 12/22
+IV - orientar o estagiário sobre aspectos de conduta profissional e normas de funcionamento da ALE/RO, inclusive no que se refere à postura e vestuário adequados;
 
 V - acompanhar profissionalmente o estagiário, garantindo a existência de correlação entre as atividades desenvolvidas pelo estudante e as especificadas no Plano de Atividades aprovado pela Instituição de Ensino;
 
@@ -515,7 +503,7 @@ I - celebrar TCE com o estudante, ou com seu representante ou assistente legal, 
 
 II - avaliar as instalações da parte concedente do estágio e sua adequação à formação cultural e profissional do estudante;
 
-III - indicar professor orientador da área a ser desenvolvida no estágio, como responsável pelo acompanhamento e avaliação das atividades do estudante, informando os dados do referido profissional, conforme especificação do Plano de Atividades; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055… 13/22
+III - indicar professor orientador da área a ser desenvolvida no estágio, como responsável pelo acompanhamento e avaliação das atividades do estudante, informando os dados do referido profissional, conforme especificação do Plano de Atividades;
 
 IV - receber e validar a Avaliação de Desempenho apresentada pelo estudante;
 
@@ -551,7 +539,7 @@ II - a matricula em instituição de ensino superior.
 
 **§ 4°** O servidor poderá realizar o estágio na mesma unidade em que está lotado, observando-se o disposto no caput e o atendimento dos artigos 56, 57 e 58 desta Lei.
 
-#### CAPÍTULO VIII DO AGENTE DE INTEGRAÇÃO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=20505055… 14/22
+#### CAPÍTULO VIII DO AGENTE DE INTEGRAÇÃO
 
 **Art. 51.** A ALE/RO poderá recorrer aos serviços de agentes de integração públicos ou privados para atuarem como auxiliares no processo de aperfeiçoamento do instituto do estágio, mediante condições acordadas em instrumento jurídico apropriado.
 
@@ -586,8 +574,6 @@ XII - prestar apoio administrativo permanente à 1ª Secretaria da Mesa Diretora
 XIII - garantir a observância dos aspectos legais e jurídicos relacionados ao estágio, em especial os que tratem de cotas e reservas de vagas para estudantes com deficiência, mantendo a 1ª Secretaria da Mesa Diretora informada e atualizada acerca das ocorrências;
 
 XIV - realizar ações de integração e capacitação que estimulem a reflexão e aprimorem o desempenho das atividades pessoais e profissionais do estudante no âmbito do estágio; e
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055… 15/22
 
 XV - assumir as demais obrigações e atribuições operacionais da 1ª Secretaria da Mesa Diretora constantes nesta Lei, bem como outras que lhe forem atribuídas em cláusulas de Contrato.
 
@@ -627,8 +613,6 @@ CAPITULO X DAS DISPOSIÇÕES GERAIS
 
 **Art. 59.** As despesas para concessão da bolsa-estágio e do auxilio-transporte, bem como para contratação do seguro contra acidentes pessoais e do Agente de Integração somente poderão ser autorizadas se houver prévia e suficiente dotação orçamentária, constante do orçamento da ALE/RO.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055… 16/22
-
 **Art. 60.** Poderá o estagiário inscrever-se e contribuir como segurado facultativo do Regime Geral da Previdência Social, observando a Lei n° 8.213, de 24 de julho de 1991.
 
 **Art. 61.** O estagiário de nível superior deve observar a legislação que regulamenta o exercício da profissão para a qual está se formando, as normas exaradas pelos respectivos conselhos profissionais, bem como as normas de ética, hierarquia, disciplina e sigilo dos órgãos em que esteja atuando, além das disposições da Lei Federal n° 11.788, de 25 de setembro de 2008.
@@ -667,7 +651,7 @@ Telefone:
 
 Instituição de Ensino:
 
-Curso: Série/Semestre: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055… 17/22
+Curso: Série/Semestre:
 
 Unidade de Estágio:
 
@@ -715,8 +699,6 @@ Capacidade de incorporar e utilizar os ensinamentos e orientações técnicas
 
 Efetividade das atividades realizadas (qualidade)
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055… 18/22
-
 Informe os profissionais envolvidos na supervisão do seu estágio:
 
 Com que frequência você recebe orientação do seu supervisor? ( ) diariamente ( ) semanalmente ( ) mensalmente ( ) outros, qual?
@@ -761,9 +743,7 @@ ASPECTOS TÉCNICOS 1234 5 1. Assimilação das rotinas de trabalho
 
 Observações:
 
-Importante! O preenchimento desta avaliação deverá ser realizado juntamente com o (a) estudante, de https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055… 19/22
-
-modo que proporcione um momento de feedback e de alinhamentos que se fizerem necessários à execução das atividades e desenvolvimento do (a) estagiário(a).
+Importante! O preenchimento desta avaliação deverá ser realizado juntamente com o (a) estudante, de modo que proporcione um momento de feedback e de alinhamentos que se fizerem necessários à execução das atividades e desenvolvimento do (a) estagiário(a).
 
 Para fins de atendimento ao disposto na legislação vigente, neste período o desempenho do(a) estudante foi:
 
@@ -807,7 +787,7 @@ Unidade de Estágio:
 
 Nome do Supervisor:
 
-E-mail do Supervisor: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055… 20/22
+E-mail do Supervisor:
 
 Telefone do supervisor:
 
@@ -855,7 +835,7 @@ Sugestões e observações gerais:
 
 Último dia de Estágio \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_\_
 
-Em caso de FINALIZAÇÃO, justifique o motivo: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055… 21/22
+Em caso de FINALIZAÇÃO, justifique o motivo:
 
 \_\_\_/\_\_\_/\_\_\_ Assinatura do Estagiário
 
@@ -864,9 +844,3 @@ Em caso de FINALIZAÇÃO, justifique o motivo: https://sei.sistemas.ro.gov.br/se
 Assinatura do 1ª Secretaria da Mesa Diretora
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 10/06/2021, às 18:29, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018411435 e o código CRC A3D41818.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.216419/2021-74 SEI nº 0018411435
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20505055… 22/22

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ..-«^.I
 
-GOVERNADORIA
-
 LEI NQ 4 30 DE 21 DE JULHO DE 1992.
 
 Dispõe sobre a criação ,a organiza ção e as atribuições do Conselho Estadual de Saúde, e dá outras providências.
@@ -192,8 +190,6 @@ VI - ciência e tecnologia.
 **Art. 11** - Esta Lei entra em vigor na
 
 data de sua publicação.
-
-GOVERNADORIA
 
 **Art. 12** - Revogam-se as disposições em contrario.
 

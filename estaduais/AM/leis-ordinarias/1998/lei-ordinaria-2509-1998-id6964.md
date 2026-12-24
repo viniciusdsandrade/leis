@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.509, de 03 de dezembro de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2509 de 03/12/1998
 
 AUTORIZA o Poder Executivo a privatizar ou federalizar a Companhia Energética do Amazonas S.A. - CEAM, ou a terceirizar as suas atividades de geração e distribuição de energia, e dá outras providências.
@@ -26,5 +24,3 @@ Art. 1º- Fica o Poder Executivo autorizado a privatizar ou federalizar a Compan
 **Art. 2º** - Os recursos provenientes da privatização da CEAM serão utilizados em investimentos em projetos de infra-estrutura e social e econômica.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

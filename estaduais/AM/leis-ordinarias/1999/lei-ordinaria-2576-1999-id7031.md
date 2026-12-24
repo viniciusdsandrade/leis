@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.576, de 20 de dezembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2576 de 20/12/1999
 
 DISPÕE sobre medidas educativas para jovens flagrados em atos de vandalismo contra o patrimônio público ou privado.
@@ -30,5 +28,3 @@ DISPÕE sobre medidas educativas para jovens flagrados em atos de vandalismo con
 **Art. 5º** - Esta lei entra em vigor na data de sua publicação.
 
 **Art. 6º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

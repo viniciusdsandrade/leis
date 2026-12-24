@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 167, de 30 de agosto de 2013
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 167 de 30/08/2013
 
 INSTITUI a Política de Direitos Humanos de Assistência aos filhos de mulheres encarceradas no Estado do Amazonas e dá outras providências.

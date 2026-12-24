@@ -37,12 +37,4 @@ PALÁCIO DE KARNAK, em Teresina (PI), 02 de abril de 2025.
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 08/04/2025, às 16:50, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto
 
-LEI COMPLEMENTAR 312 (017485280) SEI 00115.000275/2024-31 / pg. 1
-
 Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 017485280 e o código CRC 787861E6.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 017485280 00115.000275/2024-31
-
-LEI COMPLEMENTAR 312 (017485280) SEI 00115.000275/2024-31 / pg. 2

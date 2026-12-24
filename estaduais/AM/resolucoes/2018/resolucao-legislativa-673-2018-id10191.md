@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 673, de 11 de outubro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA 673, DE 10 DE OUTUBRO DE 2018.
 
 DISPÕE sobre a veiculação, na página oficial na internet da Assembleia Legislativa do Estado do Amazonas - ALEAM, de fotos e informações sobre pessoas desaparecidas.
@@ -30,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2.º** A veiculação da imagem e dos dados dos desaparecidos, acima transcritos, se dará com base em informações prestadas pela Polícia Civil do Estado do Amazonas, responsável pelos dados do site www.policiacivil.am.gov.br, alimentado por meio das delegacias especializadas como a DEOPS e DEPCA.
 
 **Art. 3.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

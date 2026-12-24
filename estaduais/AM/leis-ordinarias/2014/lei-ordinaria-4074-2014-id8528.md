@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.074, de 04 de agosto de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4074 de 04/08/2014
 
 DISPÕE sobre a proibição do uso de fogos de artifício, sinalizadores e a realização de shows pirotécnicos com produtos inflamáveis ou similares nos locais que especifica, no âmbito do Estado do Amazonas. Reproduzida integralmente por haver sido publicada com incorreção no D.O.E. n. 32.868 de 20.08.14
@@ -44,5 +42,3 @@ V - cassação da Licença de Funcionamento.
 **Art. 5.º** O Poder Executivo regulamentará a presente lei.
 
 **Art. 6.º** Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

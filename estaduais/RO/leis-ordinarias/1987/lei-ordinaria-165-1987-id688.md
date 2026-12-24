@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 s GOVERNO^DO ESTADO DE RONDÔNIA
 
-GOVERNADORIA
-
 LEI N2 165 DE 30 DE SETEMBRO DE 1987
 
 Autoriza o Poder Executivo a constituir a Empresa de Navegação de Rondônia - ENARO, e dá outras providencias.

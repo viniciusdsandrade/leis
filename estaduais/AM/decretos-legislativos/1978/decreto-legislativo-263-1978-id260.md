@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 263, de 27 de março de 1978
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 263 de 27/03/1978
 
 Ementa:
@@ -22,5 +20,3 @@ Ementa:
 FICA aprovado o nome do economista JOSÉ DE OLIVEIRA FERNANDES, para a Função do cargo de Prefeito Municipal de Manaus.
 
 Texto:
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

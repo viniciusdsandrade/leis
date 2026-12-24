@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2025, DE19 DE JANEIRO DE 2009. Assegura preferência absoluta a crianças e adolescentes encaminhados pelos Conselhos Tutelares para fins de atendimento nos órgãos da Administração Pública Direta, Autárquica e Fundacional do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

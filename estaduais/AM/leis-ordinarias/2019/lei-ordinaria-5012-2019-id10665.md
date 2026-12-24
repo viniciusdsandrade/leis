@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.012, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.012, DE 11 DE NOVEMBRO DE 2019.
 
 DISPÕE sobre a proibição da cobrança de valores adicionais para matrícula ou mensalidade de estudantes com Síndrome de Down, autismo, transtorno invasivo do desenvolvimento ou outras síndromes.
@@ -33,5 +31,3 @@ DECRETA:
 **Art. 4.º** As instituições de ensino afixarão, em local visível e dentro do recinto em que se realizam as matrículas, cartaz com os seguintes dizeres: “DISCRIMINAÇÃO É CRIME. Caso este estabelecimento se recuse a realizar matrícula de aluno com deficiência, DENUNCIE ao Ministério Público do Estado do Amazonas”.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

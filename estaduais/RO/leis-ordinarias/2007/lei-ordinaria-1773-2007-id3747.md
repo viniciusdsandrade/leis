@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.773, de 08 de agosto de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1773 ,DE8 DE AGOSTO DE 2007.
 
 Declara de utilidade pública o Centro de Tradições Gaúchas Tio Marquinhos, com sede no município de Ariquemes.

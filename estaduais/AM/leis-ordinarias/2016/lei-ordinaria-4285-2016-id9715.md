@@ -14,10 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.285, de 12 de janeiro de 2016
 
-PODER LEGISLATIVO
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4285 de 12/01/2016
 
 DECLARA de utilidade pública a associação comunitária Provisão de Deus-TVPD.

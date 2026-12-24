@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.190, de 25 de maio de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.190, DE 25 DE MAIO DE 2020.
 
 DECLARA de utilidade pública o INSTITUTO AMAZÔNIA SUSTENTÁVEL.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** A Utilidade Pública, nos termos do artigo supra, aplica-se no que couber, no âmbito do Estado do Amazonas, cabendo ao Poder Executivo Estadual estabelecer os procedimentos pertinentes para o cumprimento da presente Lei.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

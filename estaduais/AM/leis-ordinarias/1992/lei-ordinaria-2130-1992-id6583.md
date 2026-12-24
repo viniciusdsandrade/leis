@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.130, de 23 de junho de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2130 de 23/06/1992
 
 AUTORIZA o Poder Executivo a refinanciar junto a União, suas dívidas internas inclusive as de responsabilidade da Administração Indireta.

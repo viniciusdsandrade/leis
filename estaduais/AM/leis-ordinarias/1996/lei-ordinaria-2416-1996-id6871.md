@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.416, de 22 de agosto de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2416 de 22/08/1996
 
 DISPÕE sobre as exigências para concessão da licença para exploração, beneficiamento e industrialização de produtos e subprodutos florestais com fins madeireiros e dá outras providências.

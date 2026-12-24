@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 410, de 02 de agosto de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 410, DE 12 DE JULHO DE 2017.
 
 PROÍBE os estabelecimentos e organizações comerciais do Estado do Amazonas de estabelecerem restrições para fins de troca de mercadorias.
@@ -38,5 +36,3 @@ LEI PROMULGADA:
 **§4.º** Este artigo não se aplica a gêneros alimentícios e produtos de pronto consumo de qualquer tipo.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

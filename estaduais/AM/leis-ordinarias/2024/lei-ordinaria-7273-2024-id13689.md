@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.273, de 23 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.273, DE 23 DE DEZEMBRO DE 2024. ALTERA os incisos III, V e VI e acrescenta o inciso IX ao § 2º do artigo 1º, INCLUI o § 3º ao artigo 1º da Lei nº 6.194, de 3 de janeiro de 2023, que “DISPÕE sobre a obrigatoriedade da publicação, em sítio eletrônico oficial, de informações detalhadas a respeito das renúncias fiscais no âmbito do Estado do Amazonas”, e dá outras providências.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -37,5 +35,3 @@ I – o inciso IX ao § 2º do artigo 1º: “IX – a apuração da renúncia f
 II – o § 3º ao artigo 1º: “§ 3º Quando a isenção fiscal beneficiar toda a cadeia do produto ou não for possível especificar o CNAE do beneficiário, os valores de renúncia serão informados sem detalhamento.”
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

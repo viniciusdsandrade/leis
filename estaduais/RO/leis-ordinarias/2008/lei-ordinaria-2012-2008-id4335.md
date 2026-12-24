@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.012, de 30 de dezembro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N°201Z DE 30 DE DEZEMBRO DE 2008.
 
 Denomina a RO-133. trecho de Theobroma a Vale do Anari. de Rodovia Francisco das Chagas França Guedes.

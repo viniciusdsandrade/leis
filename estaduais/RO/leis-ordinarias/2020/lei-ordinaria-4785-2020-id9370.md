@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 106 Disponibilização: 04/06/2020 Publicação: 04/06/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.785, DE 3 DE JUNHO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 1.628,77, em favor da Unidade Orçamentária Fundo Penitenciário - FUPEN.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -35,12 +33,4 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte de Código Especificação Despesa Valor Recurso FUNDO PENITENCIÁRIO - FUPEN 1.628,77 PROMOVER A PROFISSIONALIZAÇÃO E 21.011.14.421.2102.1143 DESENVOLVIMENTO DO APENADO 3390 0643 1.628,77 NO SISTEMA PENITENCIÁRIO DO ESTADO TOTAL R$ 1.628,77
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13300852&in… 1/2
-
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011834732 e o código CRC AD521C56.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.170511/2020-42 SEI nº 0011834732
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13300852&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 206, DE 03 DE JULHO DE 1998. Estende benefícios da Lei Complementar n° 67, de 09 de dezembro de 1992, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

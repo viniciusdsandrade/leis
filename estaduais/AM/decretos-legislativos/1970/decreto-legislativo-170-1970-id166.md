@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 170, de 22 de outubro de 1970
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 170 de 22/10/1970
 
 Ementa:
@@ -22,5 +20,3 @@ Ementa:
 DISPÕE sobre a fixação dos subsídios e Ajuda de Custo do Governador do Estado, Vice-Governador e dos Deputados para o período legislativo de 1971 a 1975.
 
 Texto:
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 791, de 14 de novembro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 22 de
-
 DECRETO LEGISLATIVO Nº 791 DE 14 DE NOVEMBRO DE 2023 Dispõe sobre a atribuição do Título de Cidadão Honorário Piauiense ao Senhor Pierre Lisboa de Moraes.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -26,14 +24,6 @@ DECRETO LEGISLATIVO
 **Art. 2º** A entrega da honraria será feita em Sessão Solene na Assembleia Legislativa do Piauí.
 
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 14 de
-
-código verificador 10100816 e o código CRC F7960F65.
-
-SEI nº 10100816
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 10100816 SEI 00010.010918/2023-42 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 23 de
 
 OFÍCIO PRES. SGM Nº 278/2023
 
@@ -48,11 +38,3 @@ Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-lo de que, aco
 Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
-
-código verificador 10118284 e o código CRC 3ABDC787.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 10118284 SEI 00010.010918/2023-42 / pg. 2
-
-SEI nº 10118284
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 10118284 SEI 00010.010918/2023-42 / pg. 3

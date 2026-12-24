@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.162, de 19 de fevereiro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4162 de 19/02/2015
 
 FIXA os subsídios dos membros do Ministério Público do Estado do Amazonas. (Reproduzida por ter sido incorretamente publicada com epígrafe de Lei Complementar n. 151, no D.O.E. Edição n. 32.982 de 12.02.15)
@@ -30,5 +28,3 @@ FIXA os subsídios dos membros do Ministério Público do Estado do Amazonas. (R
 ANEXO I TABELA DE SUBSÍDIOS
 
 CARGOS VALOR Procurador-Geral de Justiça e Procurador de Justiça R$ 30.471,10 Promotor de Justiça de Entrância Final R$ 28.947,55 Promotor de Justiça de Entrância Inicial e Promotor de Justiça Substituto R$ 27.500,17
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

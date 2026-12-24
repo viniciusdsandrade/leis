@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N° 666, DE 08 DE JULHO DE 1996. Autoriza o Poder Executivo a transferir, mediante doação, bem imóvel do Estado de Rondônia, situado na Zona Urbana de Porto Velho, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

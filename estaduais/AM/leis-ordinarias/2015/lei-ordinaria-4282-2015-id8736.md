@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.282, de 28 de dezembro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4282 de 28/12/2015
 
 AUTORIZA o Chefe do Poder Executivo a alterar vinculações de programas e ações constantes do Plano Plurianual - PPA 2016/2019 em órgãos diversos em virtude das disposições contidas na Lei n. 4.213, de 08/10/2015 e a abrir crédito adicional especial no Orçamento Fiscal para o exercício de 2016 da Administração Direta e Indireta, que especifica, e dá outras providências.

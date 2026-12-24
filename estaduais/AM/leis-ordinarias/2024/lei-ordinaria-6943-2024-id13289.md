@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.943, de 26 de junho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.943, DE 26 DE JUNHO DE 2024.
 
 INSTITUI o Dia Estadual do Pesquisador Científico.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3º** O Poder Executivo poderá promover atividades alusivas à data, tais como: palestras, seminários, exposições, premiações, divulgação de pesquisas e projetos, entre outras, visando valorizar e incentivar os pesquisadores científicos manauaras.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

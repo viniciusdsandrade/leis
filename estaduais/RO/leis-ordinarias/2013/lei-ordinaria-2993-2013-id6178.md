@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.993, DE 12 DE MARÇO DE 2013. Obriga os Bancos e demais Instituições Financeiras localizados no Estado de Rondônia a disponibilizarem em local acessível e visível aos consumidores, tabela dos produtos e serviços gratuitos.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

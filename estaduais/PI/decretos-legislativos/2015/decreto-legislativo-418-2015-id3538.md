@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 ESTADON ESTADO DO PIAUÍ
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 418 DE 09 DE JULHO DE 2015 Dispõe sobre a atribuição de Título de Cidadão Honorário Piauiense ao Senhor José Ocelo Rocha Campos Junior.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ Faço saber que o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "¡" do mesmo Regimento, promulgo o seguinte

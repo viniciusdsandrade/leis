@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.320, de 19 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3320 de 19/12/2008
 
 ALTERA, na forma que especifica a Lei Delegada n° 78, de 18 de maio de 2007.
@@ -32,5 +30,3 @@ ANEXO ÚNICO
 (ALTERAÇÃO DA PARTE II DO ANEXO II DA LEI DELEGADA Nº 78, DE 18 DE MAIO DE 2007)
 
 ## PARTE II - INTERIOR QUANT. CARGO SIMBOLOGIA VALOR 09 Coordenador Regional de Educação FGC-1 4.000,00 09 FGC- 2 2.000,00 13 FGC- 3 1.500,00 30 FGC- 4 1.240,00
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

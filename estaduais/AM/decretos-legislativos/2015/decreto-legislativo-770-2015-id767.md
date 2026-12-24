@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 770, de 25 de junho de 2015
 
-PODER LEGISLATIVO
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 770 de 25/06/2015 Ementa:
 
 APROVA os nomes indicados para a composição do Conselho de Alimentação Escolar - CAE, pelos Órgãos e Entidades com representação no Colegiado.
@@ -34,5 +30,3 @@ Representação dos Pais e Alunos Sidney Barata de Aguiar Samanda Magalhães de 
 Signe Deyse Santos Freitas D'Avila Suely Cabral Mendes Representação dos indicados por entidade civil organizada Associação dos Moradores do Bairro da Redenção Sued dos Santos Mestrinho Ricardo Braga de Souza
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

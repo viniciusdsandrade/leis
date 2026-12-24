@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 LEI N° 4.734 DE 15 DE ABRIL DE 2020 Institui a Lei do Plantão Médico no âmbito Estadual, que trata da afixação de forma ostensiva e visível os nomes de todos os servidores e a escala de plantão nos Hospitais do Estado de Rondônia. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 3º do artigo 42 da Constituição do Estadual, promulgo a seguinte Lei.
 
 **Art. 1°** Ficam obrigados, os Hospitais da rede pública estadual, afixação em local visível ostensivo e acessível ao público em geral a lista de médicos, enfermeiros e qualquer funcionário envolvido no atendimento à saúde.

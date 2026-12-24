@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 115, de 18 de março de 2013
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 115/2013 de 18/03/2013
 
 Ementa: ALTERA a Lei n. 1.639, de 30 de dezembro de 1983, Lei Orgânica da Procuradoria-Geral do Estado, e dá outras providências.

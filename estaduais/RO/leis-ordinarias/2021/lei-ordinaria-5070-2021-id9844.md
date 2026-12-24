@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 147 Disponibilização: 23/07/2021 Publicação: 22/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.070, DE 22 DE JULHO DE 2021.
 
 Estabelece parâmetros para a publicação de atos ou ações de órgãos ou entidades da administração pública, e dá outras providências.
@@ -43,10 +41,4 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/07/2021, às 17:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019479697 e o código CRC 174A5011.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21666322&infra\_sistem… 1/2
-
 Referência: Ca s o res ponda es ta Lei , i ndi ca r expres s a mente o Proces s o nº 0005.292599/2021-91 SEI nº 0019479697
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21666322&infra\_sistem… 2/2

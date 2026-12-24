@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 719, de 17 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 719, DE 15 DE OUTUBRO DE 2019.
 
 CONCEDE a Medalha do Mérito Legislativo Ruy Araújo ao Professor KLEIST PRAIA MENDONÇA.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** A outorga da Medalha supramencionada ocorrerá em Sessão Solene, a ser realizada no dia 22 de outubro do corrente, às 13 horas, no Plenário Ruy Araújo, convocada pela Presidência da Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 2.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

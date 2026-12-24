@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI COMPLEMENTAR N° 122, DE 28 DE NOVEMBRO DE 1994. Matéria vetada pelo Governador do Estado e man Complemen tida pela Assembleia Legislativa, do Projeto de Lei artigo 123, da Lei Complemen "Acrescenta paragrafo ao tar que tar nº 68, de 09 de dezembro de 1992 e dá outras providências". A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assembléia Le gislativa, nos termos do $ 7º, do art. 42 da Constituição ES tadual, promulgo a seguinte Lei:
 
 **Art. 1º** - O parágrafo único do Art. 123 da Lei Complementar n° 68, de 09 de dezembro de 1992, passa a ser

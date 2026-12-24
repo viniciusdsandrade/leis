@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.469, de 28 de abril de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.469, DE 28 DE ABRIL DE 2025.
 
 DEFINE a Síndrome de Klippel Trenaunay como doença incapacitante e estabelece medidas de apoio e proteção aos portadores desta síndrome.
@@ -42,5 +40,3 @@ IV – acesso a programas de reabilitação e acompanhamento multidisciplinar.
 **Art. 5º** As despesas decorrentes da aplicação desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 6º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

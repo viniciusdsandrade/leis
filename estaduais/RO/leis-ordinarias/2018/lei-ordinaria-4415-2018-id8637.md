@@ -42,8 +42,6 @@ IV - Categoria Internacional: destinada aos atletas de 18 (dezoito) a 28 (vinte 
 
 **§ 3º.** Não serão beneficiados com a Bolsa-Atleta os atletas pertencentes à categoria máster ou similar.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4283087&infr… 1/4
-
 **§ 4º.** A Bolsa-Técnico destina-se aos Profissionais de Educação Física, exclusivamente, das modalidades individuais, cujos atletas estejam incluídos nos incisos do § 2º.
 
 **§ 5º.** As indicações serão feitas:
@@ -80,7 +78,7 @@ e) participar com assiduidade dos Centros de Iniciação Esportivas das Prefeitu
 
 II - Categoria Estadual:
 
-a) possuir idade mínima de 16 (dezesseis) e máxima 19 (dezenove) anos, completados até 31 de dezembro do ano da inscrição, exceto para a modalidade de Ginastica Rítmica que poderá ser idade mínima de 12 (doze) anos; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4283087&infr… 2/4
+a) possuir idade mínima de 16 (dezesseis) e máxima 19 (dezenove) anos, completados até 31 de dezembro do ano da inscrição, exceto para a modalidade de Ginastica Rítmica que poderá ser idade mínima de 12 (doze) anos;
 
 b) estar vinculado à Federação Esportiva da modalidade;
 
@@ -126,8 +124,6 @@ V - estar em plena atividade esportiva; e
 
 VI - apresentar plano esportivo anual, contendo plano de treinamento, objetivos e metas esportivas para o ano de recebimento do benefício.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4283087&infr… 3/4
-
 **Art. 6º.** Para receber o benefício previsto no § 2º do artigo 2º desta Lei, o técnico deverá:
 
 I - possuir formação de nível superior em Educação Física, com diploma expedido por instituição de ensino reconhecida pelo Ministério da Educação;
@@ -147,9 +143,3 @@ Palácio do Governo do Estado de Rondônia, em 19 de novembro de 2018, 131º da 
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/11/2018, às 10:38, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3722155 e o código CRC 91B9FD6D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0032.333927/2018-93 SEI nº 3722155
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4283087&infr… 4/4

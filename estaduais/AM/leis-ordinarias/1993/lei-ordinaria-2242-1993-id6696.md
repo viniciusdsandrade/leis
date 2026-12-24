@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.242, de 15 de setembro de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2242 de 15/09/1993
 
 RECONHECE como de Utilidade Pública a Associação Comunitária dos Moradores do Bairro de Petropolis de Manaus, Capital do Estado do Amazonas .
@@ -24,5 +22,3 @@ RECONHECE como de Utilidade Pública a Associação Comunitária dos Moradores d
 Parágrafo Único - Incumbe à Secretaria de Estado da Justiça, MLMF:. Segurança Pública e Cidadania, o exame da regularidade da documentação a que se refere a Lei nº 86, de 04 de dezembro de 1963, alterada pela Lei nº 15, de 1º de agosto de 1966, por ocasião do respectivo registro.
 
 **Art. 2º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

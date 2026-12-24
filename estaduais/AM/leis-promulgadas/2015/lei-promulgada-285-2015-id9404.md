@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 285, de 21 de setembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 285 de 21/09/2015
 
 INSTITUI o Dia do Missionário nas religiões que possuam este ministério, em todo Estado do Amazonas.
@@ -30,5 +28,3 @@ LEI PROMULGADA:
 **Parágrafo único.** As atividades de celebração do Dia do Missionário a que se refere o artigo 1.º serão definidas pelas suas respectivas religiões.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

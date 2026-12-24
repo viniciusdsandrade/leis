@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 110, de 25 de setembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 110/2012 de 25/09/2012
 
 Ementa: ALTERA, na forma que especifica, a remuneração dos Defensores Públicos de 1ª, 2ª, 3ª e 4ª Classes, e dá outras providências.
@@ -34,5 +32,3 @@ Texto:
 ANEXO ÚNICO (ALTERAÇÃO DO ANEXO IV DA LEI COMPLEMENTAR N. 01/1990)
 
 Classe Vencimento Gratificação Defensório Total 1ª 788,59 15.700,10 16.488,69 2ª 764,69 14.529,06 15.293,75 3ª 740,79 13.358,23 14.099,02 4ª 716,90 12.187,30 12.904,20
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

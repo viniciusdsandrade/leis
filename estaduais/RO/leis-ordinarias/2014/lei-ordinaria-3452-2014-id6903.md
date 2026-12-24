@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.452, de 04 de novembro de 2014
 
-Assembléia Legislativa do Estado de Rondônia
-
 LEI N° 3.452, DE 4 DE NOVEMBRO DE 2014.
 
 Revoga a Lei n° 2.531, de 25 de julho de 2011.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 777, de 17 de outubro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 23 de
-
 DECRETO LEGISLATIVO Nº 777 DE 17 DE OUTUBRO DE 2023 Dispõe sobre a atribuição do Título de Cidadã Honorária Piauiense a Rubneide Barreto Silva Gallo.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -26,14 +24,6 @@ DECRETO LEGISLATIVO
 **Art. 2º** A entrega da honraria será feita em sessão solene na Assembleia Legislativa do Piauí no dia 11 de dezembro de 2023 (segunda-feira).
 
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 17 de outubro de 2023.
-
-código verificador 9672884 e o código CRC F11C81F1.
-
-SEI nº 9672884
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9672884 SEI 00010.009891/2023-45 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 23 de
 
 OFÍCIO PRES. SGM Nº 242/2023
 
@@ -50,11 +40,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 (Assinado eletronicamente)
-
-código verificador 9677315 e o código CRC C87B465D.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9677315 SEI 00010.009891/2023-45 / pg. 2
-
-SEI nº 9677315
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9677315 SEI 00010.009891/2023-45 / pg. 3

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.869, de 11 de outubro de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1869 de 11/10/1988
 
 REAJUSTA os vencimentos, salários, soldos e proventos dos servidores públicos civis e militares e dá outras providências. (ERRATA , D.Of. nº 26.585 de 14.10.88)

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 31, de 12 de junho de 2003
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 031nOO3
 
 Altera a redação do inciso II do artigo 28 da Constituição Estadual.

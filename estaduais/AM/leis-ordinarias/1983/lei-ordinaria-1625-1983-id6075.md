@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.625, de 23 de novembro de 1983
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI No 1625 de 18/11/1983
 
 AUTORIZA o Poder Executivo a promover a doação de imóvel que menciona, para fins que especifica e dá outras providências.

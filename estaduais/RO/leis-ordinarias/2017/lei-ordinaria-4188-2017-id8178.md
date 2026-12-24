@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.188 , DE 27 DE NOVEMBRO DE 2017. Dá nova redação ao parágrafo único do artigo 5° da
 
 Lei n° 4.071, de 22 de maio de 2017, que "Autoriza a compensação de créditos devidos ao Poder Executivo - fonte 0100, com créditos tributários do Instituto de Previdência dos Servidores do Estado de Rondônia - IPERON, em razão do pagamento de remuneração de servidores aposentados que permanecem integrados à Folha de Pagamento da Administração Direta.".

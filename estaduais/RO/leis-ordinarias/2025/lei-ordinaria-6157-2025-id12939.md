@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 174 Disponibilização: 12/09/2025 Publicação: 12/09/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.157, DE 12 DE SETEMBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Fundo Estadual de Saúde - Fes, até o valor de R$ 12.677.200,08.
@@ -36,8 +34,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Rondônia, 12 de setembro de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
-
-Lei N° 6.157, DE 12 DE SETEMBRO DE 2025 (0064277318) SEI 0035.003317/2025-67 / pg. 1
 
 ## ANEXO I
 
@@ -61,16 +57,8 @@ SECRETARIA DE ESTADO DE FINANÇAS - 12.677.200,08 SEFIN ASSEGURAR A MANUTENÇÃO
 
 ## ANEXO IV
 
-Lei N° 6.157, DE 12 DE SETEMBRO DE 2025 (0064277318) SEI 0035.003317/2025-67 / pg. 2
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 FUNDO ESTADUAL DE 12.677.200,08 SAÚDE - FES CONSTRUIR, AMPLIAR E 17.012.10.122.2070.1614 REFORMAR UNIDADES 449051 1.500.0 12.677.200,08 DE SAÚDE
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 12/09/2025, às 14:04, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0064277318 e o código CRC B00F1202.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003317/2025-67 SEI nº 0064277318
-
-Lei N° 6.157, DE 12 DE SETEMBRO DE 2025 (0064277318) SEI 0035.003317/2025-67 / pg. 3

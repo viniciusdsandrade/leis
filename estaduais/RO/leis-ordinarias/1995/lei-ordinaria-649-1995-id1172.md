@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N° 649, DE 27 DE DEZEMBRO DE 1995.
 
 Cria o Município de Buritis.

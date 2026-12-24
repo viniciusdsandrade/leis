@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.137, de 06 de julho de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2137 de 06/07/1992
 
 AUTORIZA o Chefe do Poder Executivo a abrir crédito especial a suplementar no valor de Cr$ 6.605.265.100,00 e Cr$ 29.600.000.000,00 respectivamente.

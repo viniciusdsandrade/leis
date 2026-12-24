@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.630, de 13 de outubro de 2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.630, DE 13 DE OUTUBRO DE 2023. Altera o Anexo I - Anexo de Metas Fiscais - Estimativa e Compensação da Renúncia de Receita da Lei n° 5.403, de 18 de julho de 2022.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -28,10 +26,6 @@ Palácio do Governo do Estado de Rondônia, em 13 de outubro de 2023, 135° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/10/2023, às 10:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0042628986 e o código CRC EA0BBA1F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.068182/2022-32 SEI nº 0042628986
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
@@ -78,7 +72,3 @@ SEFIN: 1. A estimativa da renúncia de receita foi realizada pelo Núcleo de Est
 4. Conforme Ofício 4983/2023/SEFIN-GAB, Processo SEI n. 0030.007203/2023-74, a Secretaria de Finanças aponta a necessidade de remanejar a Renúncia de Receita, prevista na Lei de Diretrizes Orçamentárias – LDO/2023 (Lei n. 5.403, de 18 de julho de 2022 e alterações), retirando as Renúncias de ICMS Crédito Presumido - Agropecuária (Manutenção de créditos para os casos de exportação e saídas de aves para ZONA FRANCA e ÁREA LIVRE COMÉRCIO – previsto no regulamento, mas vedado pela legislação do CONDER, nos valores de R$ 31.287.657 para 2023, R$ 32.902.726 para 2024 e R$ 34.567.604 para 2025; e também ICMS Redução de Alíquota - Combustíveis (Redução em 1% da alíquota incidente nas operações internas com os combustíveis gasolina, álcool e GLP, nos valores de R$ 113.711.781 para 2023. R$ 119.468.610 para 2024 e R$ 125.516.888 para 2025). Incluindo as renúncias de ICMS Crédito Presumido - Atacadista, nos valores de R$ 23.020.776 para 2023, R$ 24.232.590 para 2024 e R$ 25.458.759 para 2025; e também conforme Processo SEI n. 0005.070266/2022-93, ICMS Crédito Presumido - Combustíveis, nos valores de R$ 14.722.206 para 2023, R$ 15.497.183 para 2024 e R$ 16.281.341 para 2025, conforme Processo SEI n. 0030.004617/2023-41. ......................................................................................................................................................................................................” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/10/2023, às 10:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0042629080 e o código CRC B73A46C3.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.068182/2022-32 SEI nº 0042629080

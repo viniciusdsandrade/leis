@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 986, de 07 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 \*DECRETO LEGISLATIVO N. 986, DE 7 DE DEZEMBRO DE 2021.
 
 APROVA os nomes indicados para composição dos 1º, 2º, 4º e 5º Conselhos Permanentes de Disciplina da Polícia Militar do Estado do Amazonas.
@@ -35,5 +33,3 @@ Anexo I deste Decreto.
 DESIGNAR A contar de 19 4º Conselho Permanente Cap. QOPM Renata da Fontoura Libório 1º Membro de fevereiro de Disciplina (PMAM) de 2021 1º Conselho Permanente Cap. QOPM Jorge Ferreira Góes Presidente de Disciplina (PMAM) A contar de 29 2º Conselho Permanente Cap. QOAPM Renata da Fontoura Libório 1º Membro de março de de Disciplina (PMAM) Ten. QOAPM Cristovão Mota de Carvalho 2º Membro 2021 5º Conselho Permanente Ten. QOAPM Mileide Cunha dos Santos Presidente de Disciplina (PMAM)
 
 \* Republicado por haver sido publicado com incorreções no e-DOALEAM, Edição n. 1.799, de 2.12.2021.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

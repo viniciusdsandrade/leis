@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 608, DE 10 DE JANEIRO DE 2011. Cria subsídio de Secretário de Estado Adjunto no
 
 Anexo 1 da Lei Complementar n° 224, de 4 de janeiro de 2000.

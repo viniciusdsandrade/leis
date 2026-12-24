@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.358, de 02 de agosto de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.358, DE 2 DE AGOSTO DE 2023.
 
 DISPÕE sobre medidas de enfrentamento e empoderamento de mulheres vítimas de violência doméstica e familiar no Estado do Amazonas.
@@ -42,5 +40,3 @@ III – criar mecanismos para garantir a autonomia econômica, buscando parceria
 **Art. 5º** Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.
 
 **Art. 6º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

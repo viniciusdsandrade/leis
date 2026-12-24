@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.285, de 18 de maio de 2018
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 4.285 , DE 18 DE MAIO DE 2018.
 
 Transfere a Sede do Governo do Estado de Rondônia, no período de 23 a 26 de maio de 2018, para o Município de Ji-Paraná.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS
-
 LEI COMPLEMENTAR N° 08/91 DISPÕE SOBRE O DIFERIMENTO DO ICMS NAS OPERAÇÕES INTERNAS COM ÁLCOOIS E DA OUTRAS PRO VIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu promulgo a 'seguinte Lei Complementar

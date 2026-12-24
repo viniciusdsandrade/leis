@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.228, de 13 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.228, DE 13 DE DEZEMBRO DE 2024.
 
 INSTITUI a obrigatoriedade de inclusão de atrações artísticas do segmento religioso em suas variadas expressões nos eventos constantes do Calendário Oficial de Eventos do Estado.
@@ -27,5 +25,3 @@ LEI:
 **Art. 1º** Fica instituída, no Estado do Amazonas, a obrigatoriedade de inclusão de atrações artísticas de segmento religioso em suas variadas expressões nas comemorações constantes do Calendário Oficial de Eventos do Estado.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

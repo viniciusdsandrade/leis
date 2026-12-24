@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.055, de 23 de junho de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4055 de 23/06/2014
 
 ALTERA, na forma que especifica, a remuneração dos Servidores Médicos do Sistema Estadual de Saúde, e dá outras providências.

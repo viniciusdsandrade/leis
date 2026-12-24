@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 205, de 31 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR N. 205, DE 31 DE MARÇO DE 2020.
 
 DISPÕE sobre a adoção de medidas de caráter emergencial de gestão financeira, orçamentária e fiscal para combater os impactos econômicos da pandemia do novo coronavírus, no âmbito do Poder Executivo Estadual.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** O saldo da conta única do Tesouro Estadual, existente em 31 de dezembro de 2019, será destinado à cobertura dos déficits financeiros da fonte de Recursos Ordinários.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

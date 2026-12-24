@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 438, DE 20 DE JUNHO DE 2012. Concede Título Honorífico de Cidadão do Estado de Rondônia ao Professor Padre Zenildo Gomes da Silva.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:

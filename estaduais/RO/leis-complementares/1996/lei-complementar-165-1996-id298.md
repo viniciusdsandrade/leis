@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 165, de 27 de dezembro de 1996
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 165 , DE 27 DE DEZEMBRO DE 1996.
 
 Dispõe sobre os valores da remuneração dos cargos de Direção Superior-DIS-4 e DÍS-5, do Departamento de Estrada Rodagem de Rondônia - DER/RO.

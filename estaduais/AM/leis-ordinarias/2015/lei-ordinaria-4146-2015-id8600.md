@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.146, de 16 de janeiro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4146 de 16/01/2015
 
 DISPÕE sobre a obrigatoriedade de apresentação de Projetos de Arborização Urbana nos novos conjuntos habitacionais financiados com recursos públicos ou privados, no âmbito do Estado do Amazonas e dá outras providências.
@@ -48,5 +46,3 @@ DISPÕE sobre a obrigatoriedade de apresentação de Projetos de Arborização U
 **Art. 11.** O Poder Executivo regulamentará a presente lei.
 
 **Art. 12.** Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

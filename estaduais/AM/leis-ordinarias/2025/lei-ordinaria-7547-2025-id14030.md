@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.547, de 10 de junho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.547, DE 10 DE JUNHO DE 2025.
 
 DISPÕE sobre a criação do Selo 17 ODS a ser outorgado aos municípios do Estado do Amazonas que cumprirem as metas estipuladas pela Organização das Nações Unidas - ONU.
@@ -64,5 +62,3 @@ XVII – parcerias e meios de implementação.
 **Art. 3º** O Poder Executivo regulamentará esta Lei no que couber.
 
 **Art. 4º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

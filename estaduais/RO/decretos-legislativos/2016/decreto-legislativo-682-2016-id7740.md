@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 --- ••.••••••.•.•.• \_ r .•• ,. ••..••• \_~ \_ .••.•• \_ ~ \_\_ '0 \_\_ •
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 682, DE 30 DE NOVEMBRO DE 2016.
 
 Concede a Medalha do Mérito Legislativo ao Cabo PM Francisco Eurico Costa Gonçalves.

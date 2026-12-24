@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 28, de 22 de junho de 1984
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N? £ g DE ZZ DE jv/üHO DE 1984
 
 Autoriza o Poder Execut\_i\_ vo a conceder pensão espe cial aos ex-combatentes e dá outras providências.

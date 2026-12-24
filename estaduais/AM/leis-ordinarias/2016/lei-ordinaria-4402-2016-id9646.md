@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.402, de 30 de novembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.402, DE 14/12/2016
 
 CONCEDE o Título de Cidadão do Amazonas ao parlamentar e médico Deputado Vicente Lopes de Sousa que especifica e dá outras providências.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A entrega do Título a que se refere este artigo será feita em Sessão Solene da qual participem do ato os familiares e convidados do mundo oficial, em local, dia e hora a serem estabelecidos pela Mesa Diretora.
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

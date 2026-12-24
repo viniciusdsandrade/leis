@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 254, de 05 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 254, DE 5 DE DEZEMBRO DE 2023.
 
 ALTERA o inciso I do artigo 280 e acrescenta o § 4º ao artigo 283, todos da Lei Complementar nº 011, de 17 de dezembro e 1993.
@@ -32,5 +30,3 @@ I – gratificação pelo exercício cumulativo de atribuições.”
 **§ 4º** A gratificação prevista no artigo 280, inciso I, desta Lei, nos moldes previstos no caput deste artigo, ainda será devida pela atuação em atividades para as quais exista a necessidade de serviço, mas não exista demanda que justifique a criação de Promotoria de Justiça.” (NR)
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.499, de 15 de julho de 1998
 
-PODER LEGISLATIVO
-
 LEI Nº 2499 de 15/07/1998
 
 DISPÕE sobre as Diretrizes Orçamentárias para o exercício de 1999, e dá outras providências.

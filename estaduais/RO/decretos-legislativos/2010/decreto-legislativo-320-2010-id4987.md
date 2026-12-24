@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 320, de 4 de maio de 2010
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 320, DE 4 DE MAIO DE 2010.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Desembargador Cássio Rodolfo Sbarzi Guedes.

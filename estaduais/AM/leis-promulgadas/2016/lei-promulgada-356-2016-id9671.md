@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 356, de 21 de dezembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 356, DE 21 DE DEZEMBRO DE 2016.
 
 TORNA sem efeito todos os atos, sindicâncias e processos administrativos ou iniciativas que tenham gerado ou que possam gerar punição a Policiais Militares e Bombeiros Militares do Estado do Amazonas em razão de participação em movimentos reivindicatórios e/ou de manifestações de pensamento.
@@ -31,5 +29,3 @@ LEI PROMULGADA:
 **Art. 2.º** A autoridade civil ou militar que deixar de cumprir o disposto nesta Lei incorrerá em infração administrativa, sem prejuízo das demais sanções aplicáveis.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

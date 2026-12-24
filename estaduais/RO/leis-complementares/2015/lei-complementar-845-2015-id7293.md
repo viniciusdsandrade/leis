@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 845 , DE 3 DE DEZEMBRO DE 2015. Dispõe sobre as regras de contagem de tempo de serviço para fins de progressão funcional e reposicionamento na carreira dos servidores ativos do Quadro de Pessoal do Ministério Público do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

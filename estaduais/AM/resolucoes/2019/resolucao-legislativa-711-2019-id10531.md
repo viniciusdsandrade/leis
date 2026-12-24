@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 711, de 21 de agosto de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 711, DE 14 DE AGOSTO DE 2019.
 
 CONCEDE a Medalha do Mérito Legislativo Ruy Araújo ao Senhor ARLINDO JÚNIOR.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** A Comenda será entregue em Sessão Solene, a ser realizada no Plenário da Assembleia Legislativa do Estado, em dia e hora a serem estabelecidos pela Mesa Diretora deste Poder.
 
 **Art. 2.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

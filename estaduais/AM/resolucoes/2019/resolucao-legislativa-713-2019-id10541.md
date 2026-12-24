@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 713, de 10 de setembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 713, DE 28 DE AGOSTO DE 2019.
 
 ALTERA a Resolução Legislativa n. 469, de 19 de março 2010, Regimento Interno desta Casa, na forma que especifica.
@@ -30,5 +28,3 @@ XIX - ..........................................................................
 a) pesquisar, acompanhar, debater, defender, orientar, apoiar, fiscalizar e expedir auto de constatação, de forma intersetorial, programas e ou projetos relativos aos interesses das crianças, adolescentes e jovens.” (NR)
 
 **Art. 2.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.598, de 03 de maio de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3598 de 03/05/2011
 
 INSTITUI o CONSELHO ESTADUAL DE CIÊNCIA, TECNOLOGIA E INOVAÇÃO - CONECTI, e estabelece sua organização, competência e diretrizes de funcionamento.

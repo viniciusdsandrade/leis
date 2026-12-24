@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.251, de 16 de novembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4251 de 16/11/2015
 
 ALTERA, na forma que especifica, a Lei n. 2.903, de 25 de junho de 2004.
@@ -32,5 +30,3 @@ ALTERA, na forma que especifica, a Lei n. 2.903, de 25 de junho de 2004.
 **Parágrafo único.** Presente a necessidade de novo atendimento aos produtores ou Municípios selecionados, fica o Poder Executivo autorizado a proceder novas aberturas de crédito, até o limite de 50% (cinquenta por cento) do valor definido na regulamentação.”
 
 **Art. 2.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

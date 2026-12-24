@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.259, de 21 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.259, DE 21 DE SETEMBRO DE 2020.
 
 DISPÕE sobre a obrigatoriedade dos municípios que receberem recursos financeiros para enfrentamento da pandemia de Covid-19 prestarem contas na forma que especifica.
@@ -46,5 +44,3 @@ V – comprovantes de como foram empregados os recursos financeiros recebidos.
 **Art. 5.º** O controle externo da Assembleia Legislativa, de comissão permanente, será exercido com auxílio do Tribunal de Contas do Estado, ao qual compete inspeções e auditoria de natureza contábil, financeira, orçamentária, operacional e patrimonial nos municípios que receberam recursos financeiros para enfrentamento da pandemia.
 
 **Art. 6.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

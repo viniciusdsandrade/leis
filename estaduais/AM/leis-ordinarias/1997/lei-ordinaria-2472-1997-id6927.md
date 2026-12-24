@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.472, de 10 de dezembro de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2472 de 10/12/1997
 
 AUTORIZA o Poder Executivo a doar parte do imóvel que menciona para fins que especifica e dá outras providências.:
@@ -26,5 +24,3 @@ Livro nº 2, Registro Geral, do Cartório do 1º Ofício de Itacoatiara - AM, ao
 **Art. 2º** - Fica estabelecido o prazo de 5 (cinco) anos para que o Município de Itacoatiara promova na área em questão a implantação de Atividades Industriais, sob pena de reversão da área ao patrimônio estadual.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

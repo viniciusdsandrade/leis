@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 673 , DE 22 DE AGOSTO DE 2012. Dispõe sobre a revogação dos artigos 104, 105, § 1° do artigo 79, § 4° do artigo 124 e o inciso II, do § 2°, do artigo 10 da Lei Complementar n° 93 de 3 de novembro de 1993.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 rÃ~~HeAfll{~:~€lho e í~f~ ~ D. O. nO~3ff de 13 / oç; /~oI3 ~ ~~ - --'~r 1ft..-..•••..... ..,."i\o~W·Ibof,~k.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.080, DE 11 DE JUNHO DE 2013.
 
 Altera e acrescenta dispositivo à Lei n" 1.307, de 15 de janeiro de 2004.

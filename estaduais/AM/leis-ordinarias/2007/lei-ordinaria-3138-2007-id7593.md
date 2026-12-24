@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.138, de 28 de junho de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3138 de 28/06/2007
 
 ALTERA o Quadro de Pessoal e Estrutura Organizacional do Tribunal de Contas do Estado do Amazonas e dá outras providências.

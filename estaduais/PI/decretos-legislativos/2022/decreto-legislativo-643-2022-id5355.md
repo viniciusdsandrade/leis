@@ -19,8 +19,6 @@ ESTADO DO PIAUI VIA DA ALEPI Assembleia Legislativa AL-P-(SGM) N° 181/2022 Tere
 
 Rabi 05.0 Sulami Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco, 201 CEP.: 64.000-810 - Fone: (86) 3221-7214
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 643 DE 31 DE MAIO DE 2022 Concede Título de Cidadania Piauiense ao Senhor Anderson Aorivan da Cunha Possa.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que, o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "'" do mesmo Regimento, promulgo o seguinte:

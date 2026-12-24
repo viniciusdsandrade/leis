@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.452, de 05 de maio de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.452, DE 5 DE MAIO DE 2021.
 
 DISPÕE sobre a instalação de placas de advertência, nas rodovias estaduais, orientando quanto à atenção com os ciclistas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** A responsabilidade pela implantação estabelecida no art. 1.º ficará a cargo das respectivas concessionárias das rodovias do Estado do Amazonas, conforme normas e especificações do Conselho Nacional de Trânsito - CONTRAN.
 
 **Art. 3.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

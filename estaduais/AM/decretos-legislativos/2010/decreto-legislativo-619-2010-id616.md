@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 619, de 03 de dezembro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 619 de 03/12/2010
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 Representação – Conselhos e Associações dos Profissionais da Área de Saúde Membro Titular: Dr. Jânio da Silva Silveira 1º Suplente: Antônio de Pádua Quirino Ramalho Representação – Sindicato dos Trabalhadores Públicos da Área de Saúde do Estado do Amazonas Membro Titular: Cleidinir Francisca do Socorro 1º Suplente: Maria Lúcia Ferreira Marcião 2º Suplente: Laércio Inocêncio Costa
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

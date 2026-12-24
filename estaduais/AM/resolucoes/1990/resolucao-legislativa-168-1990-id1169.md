@@ -32,5 +32,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 4º** - Revoga-se a Resolução Legislativa nº 162, de 09.06.89, publicada no Diário Oficial de 21.09.89.
 
 **Art. 5º** - Esta Resolução Legislativa entrará em vigor a partir de 1º de janeiro de 1990.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

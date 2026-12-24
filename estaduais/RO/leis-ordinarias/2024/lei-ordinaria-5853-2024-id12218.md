@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 163 Disponibilização: 30/08/2024 Publicação: 30/08/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.853, DE 30 DE AGOSTO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 7.168.310,96, crédito adicional especial por superávit financeiro, até o valor de R$ 10.000,00, e cria ação em favor da unidade orçamentária Fundo Especial de Regularização Fundiária Urbana e Rural do Estado de Rondônia - FRFUR.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -52,7 +50,3 @@ Cria Ação na Lei n° 5.733, de 9 de janeiro de 2024 e no Plano Plurianual do E
 Ação 1490 - REALIZAR PAGAMENTOS DE PROFISSIONAIS TEMPORÁRIOS Tipo de Ação Atividade Viabilizar remuneração de profissionais temporários e pagamento de outros Finalidade benefícios/auxílios e encargos sociais. Modo de Execução Pagar mensalmente os servidores registrados na unidade conforme seus cargos. Função 04 - Administração Subfunção 122 - Administração Geral Forma de Direta Implementação Esfera Fiscal Descrição do Profissional remunerado. Produto Unidade de Medida Unidade Tipo de Meta Física Acumulativo
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/08/2024, às 14:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052357531 e o código CRC 09C5EB1B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000767/2024-17 SEI nº 0052357531

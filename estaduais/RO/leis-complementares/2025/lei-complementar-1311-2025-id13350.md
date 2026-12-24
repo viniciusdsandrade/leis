@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 230 Disponibilização: 05/12/2025 Publicação: 05/12/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.311, DE 5 DE DEZEMBRO DE 2025.
 
 Dispõe sobre alterações nas Leis Complementares n° 93, de 3 de novembro de 1993, e n° 303, de 26 de julho de 2004.
@@ -41,11 +39,7 @@ II - para o cargo de Técnico do Ministério Público, será exigido certificado
 
 **§ 6°** O Ministério Público do Estado de Rondônia poderá incluir, como etapa do concurso público, prova prática e programa de formação de caráter eliminatório, classificatório ou eliminatório e classificatório, na forma prevista em regulamento e no edital do concurso público.
 
-**§ 7°** Os exames médico e psicotécnico, que compõem uma das fases do certame, poderão servir de critério para a aprovação ou reprovação do candidato, devendo tal requisito constar expressamente
-
-Lei Complementar N° 1.311, DE 5 DE DEZEMBRO DE 2025. (0066933787) SEI 0005.007532/2025-94 / pg. 1
-
-no edital de concurso público.
+**§ 7°** Os exames médico e psicotécnico, que compõem uma das fases do certame, poderão servir de critério para a aprovação ou reprovação do candidato, devendo tal requisito constar expressamente no edital de concurso público.
 
 **§ 8°** Os ônus do concurso público para provimento dos cargos do Ministério Público serão repassados aos candidatos mediante a cobrança de taxa de inscrição, fixada em regulamento próprio.
 
@@ -76,8 +70,6 @@ X - executar outras atividades de mesma natureza, complexidade e grau de respons
 **Art. 3°** O Procurador-Geral de Justiça fica autorizado a, mediante juízo de oportunidade e conveniência, instituir Programas de Aposentadoria Incentivada (PAIs), destinados a membros e servidores do quadro efetivo que preencham os requisitos para a aposentadoria voluntária.
 
 **§ 1°** O PAI será regulamentado por ato do Procurador-Geral de Justiça, devidamente aprovado pelo Colégio de Procuradores, que estabelecerá, a cada edição, os cargos contemplados, o período de adesão e as demais condições, considerando as necessidades institucionais e a disponibilidade orçamentário-financeira.
-
-Lei Complementar N° 1.311, DE 5 DE DEZEMBRO DE 2025. (0066933787) SEI 0005.007532/2025-94 / pg. 2
 
 **§ 2°** O membro ou servidor cujo cargo tenha sido definido na forma do parágrafo anterior fará jus a incentivo financeiro, de caráter indenizatório, cujo valor e critérios de concessão serão disciplinados no respectivo ato normativo, observado o disposto nos parágrafos seguintes.
 
@@ -111,8 +103,6 @@ III - a impossibilidade de investidura em cargo de provimento em comissão no Mi
 
 **Art. 10.** Ficam revogados na Lei Complementar n° 303, de 26 de julho de 2004:
 
-Lei Complementar N° 1.311, DE 5 DE DEZEMBRO DE 2025. (0066933787) SEI 0005.007532/2025-94 / pg. 3
-
 I - o inciso XIII do artigo 3°;
 
 II - a parte I do Anexo VI; e
@@ -145,12 +135,4 @@ GRUPO OCUPACIONAL: ATIVIDADES DE NÍVEL SUPERIOR CÓDIGO: MP-NS Cargo Escolarida
 
 .............. …………………………………………….................................................................................…” (NR)
 
-Lei Complementar N° 1.311, DE 5 DE DEZEMBRO DE 2025. (0066933787) SEI 0005.007532/2025-94 / pg. 4
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 05/12/2025, às 11:38, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066933787 e o código CRC DC3763B6.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.007532/2025-94 SEI nº 0066933787
-
-Lei Complementar N° 1.311, DE 5 DE DEZEMBRO DE 2025. (0066933787) SEI 0005.007532/2025-94 / pg. 5

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 696, de 27 de dezembro de 2022
 
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 13 de
-
 OFÍCIO PRES. SGM Nº 031/2023
 
 Ilustríssimo Senhor Carlos Alberto Rodrigues Setubal
@@ -30,12 +28,6 @@ Decreto Legislativo nº 696, de 27 de dezembro de 2022, desta Casa Legislativa, 
 Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
-
-SEI nº 6626515
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6626515 SEI 00010.000973/2023-24 / pg. 1
-
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 14 de
 
 DECRETO LEGISLATIVO Nº 696 DE 27 DE DEZEMBRO DE 2022
 
@@ -56,9 +48,3 @@ PALÁCIO PETRÔNIO PORTELA, em Teresina (PI), 27 de dezembro de 2022.
 Documento assinado eletronicamente por Francisco José Alves da Silva - RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em 15/02/2023, às 11:43, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6639144 SEI 00010.000973/2023-24 / pg. 2
 
 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 6639144 e o código CRC CEE14AE0.
-
-SEI nº 6639144
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6639144 SEI 00010.000973/2023-24 / pg. 3

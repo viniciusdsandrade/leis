@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 246 Disponibilização: 05/01/2026 Publicação: 30/12/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.314, DE 30 DE DEZEMBRO DE 2025.
 
 Dispõe sobre a recomposição salarial dos servidores públicos efetivos da Defensoria Pública do Estado de Rondônia, altera a Lei Complementar n° 703, de 8 de março de 2013, e a Lei Complementar n° 1.264, de 8 de janeiro de 2025.
@@ -49,8 +47,6 @@ VII - Gratificação de Instrutoria, devida aos membros e servidores da Defensor
 
 **§ 1°** Fica estabelecido que, no mínimo, 20% (vinte por cento) do total dos cargos em comissão criados na estrutura da DPE-RO deverão ser ocupados por servidores efetivos, admitida a variação para mais ou para menos do percentual previsto, conforme o caso, em atendimento aos princípios da razoabilidade e proporcionalidade, bem como em consonância ao art. 37, V da Constituição Federal.
 
-Lei Complementar N° 1.314, DE 30 DE DEZEMBRO DE 2025. (67882246) SEI 0005.008184/2025-72 / pg. 1
-
 ...................................................................................................................
 
 **§ 3°** Durante os afastamentos ou impedimentos regulamentares do titular, o substituto do cargo em comissão destinado às funções de direção e chefia fará jus ao vencimento a ele inerente, desde que a substituição se dê por períodos iguais ou superiores a 10 (dez) dias consecutivos.” (NR)
@@ -73,8 +69,6 @@ ANEXO I TABELA DE VENCIMENTO BÁSICO DOS CARGOS DE PROVIMENTO EFETIVO
 
 ANEXO II CARGOS DE PROVIMENTO EFETIVO PARTE I - TABELA DE NÍVEL SUPERIOR
 
-Lei Complementar N° 1.314, DE 30 DE DEZEMBRO DE 2025. (67882246) SEI 0005.008184/2025-72 / pg. 2
-
 Categoria Funcional Escolaridade Analista em Serviço Social Bacharel em Serviço Social ................................................................................... ...................................................................................... Analista em Redação Licenciatura/Bacharel em Letras Analista em Pedagogia Licenciatura/Bacharel em Pedagogia
 
 ATRIBUIÇÕES GERAIS DOS CARGOS DE PROVIMENTO EFETIVO PARTE I ATIVIDADES DE NÍVEL SUPERIOR
@@ -93,12 +87,4 @@ Técnico em Artes Gráficas - Elaborar leiaute; analisar o trabalho a ser execut
 
 CARGO ATRIBUIÇÕES Chefiar, coordenar, supervisionar e planejar atividades no âmbito de Comissões Presidente de Comissão Permanentes da Defensoria Pública, sob orientação da Administração Superior, bem Permanente como desempenhar outras atividades que lhe forem atribuídas. Prestar assessoria de complexidade relativa, nas matérias finalísticas, jurídicas, administrativas, financeiras, orçamentárias, ou em áreas de conhecimento técnico Assistente da Defensoria especializado, para a elaboração de minutas de petições, informações, relatórios, Pública ofícios, memorandos e outros documentos correlatos, em apoio à respectiva chefia imediata, realizar atendimentos, bem como desempenhar outras atividades que lhe forem atribuídas.
 
-Lei Complementar N° 1.314, DE 30 DE DEZEMBRO DE 2025. (67882246) SEI 0005.008184/2025-72 / pg. 3
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 30/12/2025, às 21:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 67882246 e o código CRC 25E9276C.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.008184/2025-72 SEI nº 67882246
-
-Lei Complementar N° 1.314, DE 30 DE DEZEMBRO DE 2025. (67882246) SEI 0005.008184/2025-72 / pg. 4

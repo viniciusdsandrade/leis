@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 210 Disponibilização: 07/11/2024 Publicação: 07/11/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.906, DE 7 DE NOVEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 2.200.000,00, em favor da unidade orçamentária Fundo de Desenvolvimento e Aperfeiçoamento da Administração Tributária - Fundat.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -46,7 +44,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 ASSEGURAR 14.012.04.122.2139.2488 CONTRATAÇÕES 339040 1.759.0 2.200.000,00 ESTRATÉGICAS TOTAL R$ 2.200.000,00
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 07/11/2024, às 15:46, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054518589 e o código CRC 36022083.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003776/2024-60 SEI nº 0054518589

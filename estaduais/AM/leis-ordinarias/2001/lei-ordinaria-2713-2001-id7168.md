@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.713, de 28 de dezembro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2713 de 28/12/2001
 
 DISPÕE sobre a política de proteção à fauna aquática e de desenvolvimento e aqüicultura sustentável no Estado do Amazonas.

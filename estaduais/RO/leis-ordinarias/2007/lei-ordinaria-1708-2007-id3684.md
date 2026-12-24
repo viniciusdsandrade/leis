@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1708, DE 15 DE JANEIRO DE 2007. Autoriza o Instituto de Previdência dos Servidores Públicos do Estado de Rondônia - IPERON a contratar parcelamento de dívida com o Poder Legislativo, oriundo de dívida deste com aquele e, dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

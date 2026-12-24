@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1778, DE 6 DE SETEMBRO DE 2007. Autoriza o Poder Executivo a parcelar dívidas junto a Procuradoria Geral da Fazenda Nacional bem como oferecer em garantia as quotas do Fundo de Participação do Estado, na forma do § 1° do art. 11 da Lei n° 10.552/02 e do § 3° do art. 22 da Portaria Conjunta PGFN/SRF n° 2, de 31 de outubro de 2002.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -36,5 +36,3 @@ II - setembro: dias 11,12,13,14 e 15.
 **Art. 3o** - É suspensa a vigência dos dispositivos regimentais que contrariem o disposto nesta Resolução, até o cabal cumprimento do calendário e da programação citados nos artigos 1o e 2o deste diploma.
 
 **Art. 4o** - Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

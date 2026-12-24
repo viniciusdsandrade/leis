@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 ..
 
-Assembleia Legislativa do Estado de Rondônia.
-
 EMENDA CONSTITUCIONAL N° 08712013
 
 Acrescenta os § § 5° e 6° ao artigo 137 da Constituição do Estado de Rondônia.

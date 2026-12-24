@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.096, de 21 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.096, DE 21 DE DEZEMBRO DE 2022.
 
 RECONHECE o peixe Tucunaré Açu (cichla temensis) como Patrimônio Cultural de Natureza Imaterial do Amazonas.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** Fica reconhecido o peixe Tucunaré Açu (cichla temensis) como Patrimônio Cultural de Natureza Imaterial, nos termos do artigo 206 da Constituição do Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

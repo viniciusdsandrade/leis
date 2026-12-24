@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 935, de 28 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 935, DE 28 DE OUTUBRO DE 2020.
 
 APROVA a indicação de nomes para a composição dos Conselhos de Administração e Fiscal da Fundação Fundo Previdenciário do Estado do Amazonas - AMAZONPREV.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Ficam aprovados os nomes para a composição dos Conselhos de Administração e Fiscal da Fundação Fundo Previdenciário do Estado do Amazonas - AMAZONPREV, na forma a seguir: CONSELHO DE ADMINISTRAÇÃO REPRESENTAÇÃO MEMBROS FUNÇÃO Ten Cel QOBM Alan Barreiros de Andrade Titular Corpo de Bombeiros Militar do (Matrícula n. 187.598-1A) Amazonas 2.º SGT QPBM Lissandro de Jesus dos Santos Suplente (Matrícula n. 185.982-0A) CONSELHO FISCAL REPRESENTAÇÃO MEMBROS FUNÇÃO Ten Cel QOBM Alexandre Gama de Freitas Titular Corpo de Bombeiros Militar do (Matrícula n. 181.311-0A) Amazonas CB QPBM Robson Cordeiro Souza Suplente (Matrícula n. 227.375-6A)
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

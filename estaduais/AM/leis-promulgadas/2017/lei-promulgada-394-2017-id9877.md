@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 394, de 28 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 394, DE 28 DE JUNHO DE 2017.
 
 DISPÕE sobre a Campanha Anual do Uso Racional de Copos Plásticos no âmbito dos órgãos públicos estaduais.
@@ -47,5 +45,3 @@ IV - incentivar o cidadão do Estado para aderir à Campanha, com foco à nova �
 **Art. 7.º** Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.
 
 **Art. 8.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

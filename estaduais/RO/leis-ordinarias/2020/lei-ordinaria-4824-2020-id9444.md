@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 156 Disponibilização: 13/08/2020 Publicação: 12/08/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.824, DE 12 DE AGOSTO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação até o valor de R$ 72.815.556,25, em favor da Unidade Orçamentária Recursos Sob a Supervisão da Sefin - RS - SEFIN.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -35,16 +33,8 @@ ANEXO I CRÉDITO POR ANULAÇÃO REDUZ
 
 14.002.28.846.0000.0221 DE SENTENÇAS 3390 0147 72.815.556,25
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14514657&inf… 1/2
-
 ANEXO II CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 14.002.28.846.0000.0221 DE SENTENÇAS 3190 0147 72.815.556,25
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Chefe de Unidade, em 12/08/2020, às 13:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012950867 e o código CRC 40C17BDE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.053019/2020-11 SEI nº 0012950867
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14514657&inf… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Chefe de Unidade, em 12/08/2020, às 13:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

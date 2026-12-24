@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Autor1!l~ t..V.~~ D. o. n·,J~9b deJ..LI.2.L!~
 
-Assembléia Legislativa do Estado de Rondônia
-
 LEI N° 3405, DE 9 DE JULHO DE "2014
 
 Dispõe sobre a revisao geral anual da remuneração dos servidores estatutários da Assembleia Legislativa do Estado de Rondônia.

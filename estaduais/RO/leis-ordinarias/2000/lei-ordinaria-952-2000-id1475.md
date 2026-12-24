@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 952, de 22 de dezembro de 2000
 
-GOVERNADORIA
-
 LEIN° 952 , DE 22 DE DEZEMBRO DE 2000.
 
 Introduz alterações na Lei n° 688, de 27 de dezembro de 1996, que instituiu o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS.
@@ -41,8 +39,6 @@ Publk ' o r • • Oflctal
 
 J
 
-GOVERNADORIA
-
 IV - adquira lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização.
 
 Art. 24.
@@ -60,8 +56,6 @@ I - a apropriação será feita à razão de um quarenta e oito avós por mês, 
 II - em cada período de apuração do imposto, não será admitido o creditamento de que trata o inciso I, em relação à proporção das operações de saídas ou prestações isentas ou não tributadas sobre o total das operações de saídas ou prestações efetuadas no mesmo período;
 
 III - para aplicação do disposto nos incisos I e II, o montante do crédito a ser apropriado será o obtido multiplicando-se o valor total do respectivo crédito pelo fator igual a um quarenta e oito avós da relação entre o valor das operações de saídas e prestações tributadas e o total das operações de saídas e prestações do período, equiparando-se às tributadas, para fins deste inciso, as saídas e prestações com destino ao ext~'
-
-GOVERNADORIA
 
 IV - o quociente de um quarenta e oito avós será proporcionalmente aumentado ou diminuído, pro rata die, caso o período de apuração seja superior ou inferior a um mês;
 
@@ -81,8 +75,6 @@ II - em relação à aquisição de mercadorias destinadas ao ativo permanente, 
 
 § Io. Saldos credores acumulados a partir da data de publicação desta Lei, por estabelecimentos que realizem operações e prestações de que tratam o inciso II do artigo 3o e seu § Io, podem ser, nos limites e condições estabelecidos em Resolução Conjunta da Secretaria de Estado de Finanças e da Coordenadoria da Receita Estadual, na proporção que estas saídas representem do total das saídas realizadas pelo estabelecimento:
 
-GOVERNADORIA
-
 **Art. 46.** O valor do débito fiscal, para efeito de atualização monetária, será convertido em quantidade de Unidades Padrão Fiscal do Estado de Rondônia - UPF/RO, na data do vencimento do imposto, fazendo-se a reconversão em moeda corrente pelo valor daquele indexador na data do efetivo pagamento.
 
 Art. 79.
@@ -99,8 +91,6 @@ XXXVII - não colocar em local visível ao público cartaz ou outro meio em que 
 
 **Art. 124.** Após a providência prevista no artigo anterior, será o feito distribuído ao autuante ou, no seu^ínpèahnento, a outro Auditor Fiscal, para oferecimento de contra-razões no prazo de 15(qui|ize) dias,) prorrogável por igual período, mediante despacho fundamentado do Chefe imediato.
 
-GOVERNADORIA
-
 **Parágrafo único.** Produzidas as contra-razões, o Auditor Fiscal deverá imediatamente encaminhar o feito ao Tribunal Administrativo de Tributos Estaduais - TATE, para julgamento de primeira instância.
 
 **Art. 129.** Recebido e registrado o Processo Administrativo Tributário - PAT pelo Tribunal Administrativo de Tributos Estaduais - TATE, o mesmo deverá ser distribuído à autoridade julgadora competente, para julgamento em Primeira Instância.
@@ -116,8 +106,6 @@ III - o representante fiscal, conforme dispor o Regimento Interno do Tribunal Ad
 § 6o - Quando o recurso de revisão for interposto pelo contribuinte, manifestar-se-á previamente, no prazo de 15 (quinze) dias, o Representante Fiscal, conforme dispor o Regimento Interno do Tribunal Administrativo de Tributos Estaduais - TATE.
 
 **Art. 147.** Não havendo manifestação do Sujeito Passivo, torna-se definitiva a decisão, devendo o Processo Administrativo Tributário - PAT ser remetido à Gerência de Arrecadação da Coordenadoria da Receita Estadual, para saneamento, e posterior inscrição na Dívida Ativa do Estado.
-
-GOVERNADORIA
 
 Art. 149.
 
@@ -147,8 +135,6 @@ LVI - artigos de caça e pesca;
 
 LVII - artigos de relojoaria\*^ )
 
-GOVERNADORIA
-
 Art. 29.
 
 c.l) o do estabelecimento ou domicílio do tomador do serviço, quando prestado por meio de satélite;
@@ -175,8 +161,6 @@ b) quando sua utilização resultar em operação de saída ou prestação para 
 
 c) a partir de 01 de janeiro de 2003,(nas demais hipóteses
 
-GOVERNADORIA
-
 **Art. 34-A.** O disposto nos §§ Io e 4o a 9o do artigo 34 aplica-se somente aos créditos por entrada de mercadorias ou bens para compor o ativo permanente ocorrida até 31 de dezembro de 2000.
 
 Art. 79.
@@ -193,11 +177,7 @@ XLII - deixar de comunicar ao Fisco alteração ou desistência de uso do sistem
 
 XLIII - deixar de efetuar os registros exigidos na legislação relativa ao sistema eletrônico no Livro Registro de Utilização de Documentos Fiscais e Termos de Ocorrências - RUDFTO, ou deixar de efetuar outras comunicações ao Fisco, relativas ao sistema, exigidas pela legislação - multa de 50 (cinqüenta) UPF por registro não efetuado ou comunicação não efetuada;
 
-XLIV - deixar de fornecer, quando; solicitado, documentação minuciosa, completa e atualizada do sistema de processamento de d/dos, contendo descrição
-
-GOVERNADORIA
-
-gabarito de registro ("lay-out") dos arquivos, listagem dos programas e as alterações ocorridas no período, e outros documentos relativos ao sistema, solicitados pelo Fisco - multa de 50 (cinqüenta) UPF por documento não fornecido.
+XLIV - deixar de fornecer, quando; solicitado, documentação minuciosa, completa e atualizada do sistema de processamento de d/dos, contendo descrição gabarito de registro ("lay-out") dos arquivos, listagem dos programas e as alterações ocorridas no período, e outros documentos relativos ao sistema, solicitados pelo Fisco - multa de 50 (cinqüenta) UPF por documento não fornecido.
 
 Art. 132
 
@@ -224,8 +204,6 @@ e) em grau de recurso especial."
 **Art. 3o.** Ficam revogados:
 
 .'•':
-
-GOVERNADORIA
 
 I - o inciso II, do artigo 4o, da Lei n° 869, de 23 de dezembro de 1999:
 

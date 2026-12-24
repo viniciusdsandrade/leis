@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 100 Disponibilização: 27/05/2020 Publicação: 27/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.781, DE 27 DE MAIO DE 2020.
 
 Altera Anexos da Lei n° 1.041, de 28 de janeiro de 2002 e da Lei n° 1.063, de 10 de abril de 2002.
@@ -38,8 +36,6 @@ ANEXO II TABELA DE VENCIMENTO
 1ª R$ 15.409,22 Perito Criminal Médico Legista 2ª R$ 16.736,86 Odontólogo Legal 3ª R$ 18.730,43 Psiquiatra Legal Especial R$ 21.740,93
 
 ANEXO III TABELA DE VENCIMENTO
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=131807… 1/3
 
 Agente de Polícia 1ª R$ 5.083,08 Agente de Telecomunicações Escrivão de Polícia 2ª R$ 5.591,44 Perito Papiloscopista Técnico em Necrópsia 3ª R$ 6.149,46 Técnico em Laboratório Agente de Criminalística Especial R$ 6.765,55
 
@@ -77,8 +73,6 @@ Subtenente 6.258,42 6.759,09
 
 Primeiro-Sargento 5.349,14 5.777,07
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=131807… 2/3
-
 Segundo-Sargento 4.743,44 5.122,92
 
 Terceiro-Sargento 4.289,53 4.632,69
@@ -93,12 +87,6 @@ Soldado 3.237,21 3.496,19
 
 Palácio do Governo do Estado de Rondônia, em 27 de maio de 2020, 132° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/05/2020, às 12:20, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011725706 e o código CRC F6D10DD1.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0037.195860/2020-57 SEI nº 0011725706
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/05/2020, às 12:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 Criado por 51806088215, versão 8 por 49755811249 em 27/05/2020 10:48:17.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=131807… 3/3

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 1.123, de 29 de outubro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 1.123, DE 21 DE OUTUBRO DE 2025.
 
 CONCEDE a Medalha de Mérito Jurídico Ministro José Bernardo Cabral ao Senhor NICOLAU LIBÓRIO DOS SANTOS FILHO.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** A outorga da Medalha será realizada no Plenário Ruy Araújo em Sessão Especial na Assembleia Legislativa, preferencialmente no dia 11 de agosto, como referência ao dia do Jurista e do Advogado de acordo art. 2º da Resolução Legislativa nº 751, de 19 de fevereiro de 2020, ou de acordo com a data e horário a serem definidos pela Mesa Diretora.
 
 **Art. 2º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

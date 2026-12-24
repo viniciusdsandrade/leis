@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.755, de 17 de maio de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3755 de 17/05/2012
 
 CONCEDE o Título de Cidadão do Amazonas, ao Senhor ROMÁRIO DE SOUZA FARIA e dá outras providências.
@@ -24,5 +22,3 @@ CONCEDE o Título de Cidadão do Amazonas, ao Senhor ROMÁRIO DE SOUZA FARIA e d
 **Parágrafo único.** A entrega do Título será realizada em Sessão Especial da Assembleia Legislativa que ocorrerá em dia e hora a serem definidas em consenso com o homenageado e a Mesa Diretora deste Poder.
 
 **Art. 2º** - Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

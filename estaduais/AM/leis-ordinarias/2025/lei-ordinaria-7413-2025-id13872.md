@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.413, de 11 de março de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.413, DE 11 DE MARÇO DE 2025. ALTERA a Lei nº 5.780, de 10 de janeiro de 2022, que VEDA aos órgãos públicos estaduais prestarem qualquer tipo de homenagem às pessoas que especifica.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -32,5 +30,3 @@ l) crime tentado ou consumado contra a criança e ao adolescente; e
 m) crime, tentado ou consumado, cometido contra a vida, liberdade ou de lesão corporal, quando cometido contra os agentes responsáveis pela aplicação da lei, descrito nos artigos 142 e 144 da Constituição Federal e nos artigos 114 da Constituição do Estado do Amazonas, quando no exercício da função ou em decorrência dela.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

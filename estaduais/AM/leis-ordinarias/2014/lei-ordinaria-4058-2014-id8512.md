@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.058, de 24 de junho de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4058 de 24/06/2014
 
 ALTERA a Lei n. 4.039, de 26 de maio de 2014, e dá outras providências.
@@ -32,5 +30,3 @@ III - o inciso I do art. 2.º: “I - será reconhecida pela Secretaria de Estad
 Lei n. 4.039, de 26 de maio de 2014, com texto consolidado em face das alterações promovidas por esta Lei.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 26 de maio de 2014, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

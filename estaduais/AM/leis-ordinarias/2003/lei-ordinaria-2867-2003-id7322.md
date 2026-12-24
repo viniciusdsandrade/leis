@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.867, de 19 de dezembro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2867 de 19/12/2003
 
 DISPÕE sobre o Plano Plurianual para o período 2.004/2.007.

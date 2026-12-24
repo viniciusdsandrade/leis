@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.165, de 22 de setembro de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2165 de 22/09/1992
 
 REAJUSTA os vencimento e proventos dos funcionários do Tribunal de Contas do Estado.

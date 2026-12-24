@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.067, de 04 de agosto de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4067 de 04/08/2014
 
 DISPÕE sobre a obrigação de as concessionárias fornecedoras de serviços de TV ou internet compensarem o assinante que tiver o serviço interrompido e dá outras providências.
@@ -36,5 +34,3 @@ DISPÕE sobre a obrigação de as concessionárias fornecedoras de serviços de 
 **Art. 4.º** As concessionárias terão o prazo de 90 (noventa) dias, a partir da vigência da presente norma, para adequarem-se aos preceitos contidos nesta Lei.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

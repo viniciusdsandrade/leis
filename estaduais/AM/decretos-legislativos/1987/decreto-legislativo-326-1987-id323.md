@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 326, de 12 de junho de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 326 de 12/06/1987
 
 Ementa:
@@ -22,5 +20,3 @@ Ementa:
 CRIA ( 3 ) três empregos de Procurador, regidos pela CLT, no Quadro de Pessoal Variável da Assembléia do Estado.
 
 Texto:
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 473, de 16 de julho de 2010
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 473/2010 de 16/07/2010
 
 Ementa: APROVA o Regulamento para a concessão da Medalha do Mérito Legislativo Educacional “Professora Ignês de Vasconcelos Dias” e dá outras providências.

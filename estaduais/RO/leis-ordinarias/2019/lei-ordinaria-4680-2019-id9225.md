@@ -41,4 +41,4 @@ ANEXO II CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Especificação Código F
 
 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS DA 17181091 UNIÃO - PRINCIPAL A
 
-sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/12/2019, às 17:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de assinatura eletrônica 5 Abril de 2017. , A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 9283366 e o código CRC 5D1130B3. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.511329/2019-12 SEI n° 9283366 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10504531&in... 2/2
+sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/12/2019, às 17:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de assinatura eletrônica 5 Abril de 2017. ,

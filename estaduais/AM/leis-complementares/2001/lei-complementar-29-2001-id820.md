@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 29, de 21 de dezembro de 2001
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 29/2001 de 21/12/2001
 
 Ementa: ALTERA dispositivos da Lei n.º 1.639, de 30 de dezembro de 1.983 – Lei Orgânica da Procuradoria Geral do Estado – e dá outras providências.

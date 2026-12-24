@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 9.771, de 19 de dezembro de 2025
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 9.771, DE 19 DE DEZEMBRO DE 2025. ALTERA A LEI ESTADUAL Nº 9.387, DE 22 DE OUTUBRO DE 2024.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:

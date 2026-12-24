@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.720, de 17 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.720, DE 17 DE JULHO DE 2025.
 
 ALTERA dispositivos da Lei nº 5.489, de 9 de junho de 2021, que DISPÕE sobre a instalação de placas de sinalização vertical, nas rodovias e portos de entrada dos municípios, dispondo sobre suas respectivas raízes culturais e /ou potencialidades econômicas.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** O art. 7º da Lei nº 5.489, de 9 de junho de 2021, que dispõe sobre a instalação de placas de sinalização vertical, nas rodovias e portos de entrada dos municípios, dispondo sobre suas respectivas raízes culturais e /ou potencialidades econômicas, passa a vigorar com a seguinte redação: “Art. 7º O Poder Executivo poderá regulamentar a presente Lei, indicando os aspectos necessários à sua aplicação, inclusive, afixando QR Code às placas de sinalização vertical, indicando os pontos turísticos do município contendo as suas respectivas rotas.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

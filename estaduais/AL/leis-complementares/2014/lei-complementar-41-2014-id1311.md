@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI COMPLEMENTAR nº 41, de 30 de dezembro de 2014
 
-ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL
-
 LEI COMPLEMENTAR Nº41, DE 30 DE DEZEMBRO DE 2014.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o § 6º do art. 89 da Constituição Estadual, promulga a seguinte Lei:

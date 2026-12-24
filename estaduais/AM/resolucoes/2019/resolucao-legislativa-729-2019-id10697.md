@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 729, de 05 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 729, DE 4 DE DEZEMBRO DE 2019.
 
 ALTERA o art. 2.º da Resolução Legislativa n. 716, de 3 de outubro de 2019.
@@ -26,5 +24,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1.º** O art. 2.º da Resolução Legislativa n. 716, de 3 de outubro de 2019, passa a vigorar com a seguinte redação: “Art. 2.º O prazo do exercício da delegação será de 150 (cento e cinquenta) dias.”
 
 **Art. 2.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

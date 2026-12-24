@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 171 Disponibilização: 11/09/2024 Publicação: 11/09/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.866, DE 11 DE SETEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 759.496,50, em favor da unidade orçamentária Fundação Rondônia de Amparo ao Desenvolvimento das Ações Científicas e Tecnológicas e à Pesquisa do Estado de Rondônia - Fapero.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -41,8 +39,6 @@ Código Especificação Despesa de Valor
 
 FUNDAÇÃO RONDÔNIA DE AMPARO AO DESENVOLVIMENTO DAS AÇÕES CIENTÍFICAS E 759.496,50 TECNOLÓGICAS E À PESQUISA DO ESTADO DE RONDÔNIA - FAPERO FOMENTAR AO DESENVOLVIMENTO E AO 11.033.19.571.2086.2567 FORTALECIMENTO DO 339018 1.703.0 260.000,00 ECOSSISTEMA DE INOVAÇÃO 339014 1.700.0 24.349,50 339033 1.700.0 60.000,00 339036 1.700.0 59.400,00 339039 1.700.0 220.050,50 449052 1.700.0 135.696,50
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54391815&inf… 1/2
-
 ## ANEXO II
 
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
@@ -52,9 +48,3 @@ Código Especificação Tipo de Valor
 OUTRAS TRANSFERÊNCIAS DE 17419901 INSTITUIÇÕES PRIVADAS - A 1.703.0 260.000,00 PRINCIPAL OUTRAS TRANSFERÊNCIAS DE 17179901 CONVÊNIOS DA UNIÃO E DE A 1.700.0 499.496,50 SUAS ENTIDADES - PRINCIPAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/09/2024, às 14:21, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052740852 e o código CRC DF977A8A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002865/2024-99 SEI nº 0052740852
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54391815&inf… 2/2

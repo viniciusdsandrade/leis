@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.412, de 11 de março de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.412, DE 11 DE MARÇO DE 2025. ALTERA e ACRESCENTA dispositivos à Lei nº 5.010, de 11 de novembro de 2019, que “Obriga os hospitais públicos e privados a comunicarem às delegacias de polícia, quando do atendimento em suas unidades de pronto atendimento, os casos de idosos, mulheres, crianças e adolescentes vítimas de agressões físicas e sexuais no Estado do Amazonas.”
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 3º** A Lei nº 5.010, de 11 de novembro de 2019, fica acrescida do art. 1º-A, com a seguinte redação: “Art. 1º-A Fica estabelecido que os hospitais públicos e privados do Estado do Amazonas poderão oferecer, dentro de suas unidades de pronto atendimento, serviços de apoio psicológico e jurídico as vítimas de agressões físicas e sexuais. ”
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

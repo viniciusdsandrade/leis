@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 513, de 07 de julho de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 513 de 07/07/2005
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Ficam aprovadas as Contas do Estado do Amazonas relativas ao exercício de 2004.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 4 Disponibilização: 09/01/2023 Publicação: 06/01/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.526, DE 6 DE JANEIRO DE 2023. Altera dispositivos da Lei n° 4.929, de 17 de dezembro de 2020, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -43,12 +41,4 @@ Palácio do Governo do Estado de Rondônia, em 6 de janeiro de 2023, 135° da Re
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35333302&in… 1/2
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/01/2023, às 15:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034823847 e o código CRC 5A20A241.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.080317/2021-05 SEI nº 0034823847
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35333302&in… 2/2

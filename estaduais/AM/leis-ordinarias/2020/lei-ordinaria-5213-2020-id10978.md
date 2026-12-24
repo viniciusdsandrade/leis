@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.213, de 26 de agosto de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.213, DE 26 DE AGOSTO DE 2020.
 
 REVOGA a Lei n. 4.877, de 16 de julho de 2019, que “dispõe sobre o armazenamento de imagens em dispositivos de monitoramento e gravação eletrônica por meio de circuito fechado de câmeras em estabelecimentos do Estado do Amazonas”.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica revogada a Lei n. 4.877, de 16 de julho de 2019, que “dispõe sobre o armazenamento de imagens em dispositivos de monitoramento e gravação eletrônica por meio de circuito fechado de câmeras em estabelecimentos do Estado do Amazonas”.
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.300, de 08 de outubro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3300 de 08/10/2008
 
 DISPÕE sobre o vencimento e disciplina a concessão da Gratificação de Atividades Técnico-Administrativas - GATA dos servidores do Poder Executivo Estadual, ocupantes de cargos de provimento efetivo que especifica, e dá outras providências.

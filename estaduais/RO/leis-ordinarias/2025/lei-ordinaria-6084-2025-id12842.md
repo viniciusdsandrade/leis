@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 135 Disponibilização: 22/07/2025 Publicação: 21/07/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.084, DE 21 DE JULHO DE 2025.
 
 Dispõe sobre as Diretrizes para a elaboração da Lei Orçamentária de 2026.
@@ -50,8 +48,6 @@ X - da transparência e participação popular;
 XI - das diretrizes para limitação, controle, execução e alterações ao orçamento do Estado; e
 
 XII - das disposições finais.
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 1
 
 **Parágrafo único.** Integra esta Lei o Anexo I - Metas Fiscais e Anexo II - Riscos Fiscais,
 
@@ -88,8 +84,6 @@ VI - saúde com atuação em rede; e
 VII - segurança pública voltada ao combate da criminalidade, com prioridade para o uso de novas tecnologias.
 
 #### CAPÍTULO IV DA ESTRUTURA E ORGANIZAÇÃO DOS ORÇAMENTOS
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 2
 
 Seção Única Composição da Lei Orçamentária para o Exercício Financeiro
 
@@ -130,8 +124,6 @@ II - demonstrativo da receita e da despesa, segundo as categorias econômicas;
 III - demonstrativo da despesa por fonte de recursos;
 
 IV - demonstrativo da despesa por função;
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 3
 
 V - demonstrativo da despesa por grupo de natureza da despesa;
 
@@ -177,11 +169,7 @@ V - para o Tribunal de Contas: 2,54% (dois inteiros e cinquenta e quatro centés
 
 VI - VETADO.
 
-**§ 3°** Para efeito de apuração dos repasses previstos no § 1°, o Poder Executivo informará,
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 4
-
-até o dia 8 (oito) do mês subsequente, o montante da Receita Realizada, especificado pela Fonte/Destinação 500 - Recursos ordinários realizados e 501 - Outros Recursos não Vinculados, acompanhado dos documentos comprobatórios, ao Tribunal de Contas do Estado, o qual se pronunciará a Secretaria de Finanças - Sefin, a Contabilidade Geral do Estado - Coges e à Secretaria de Planejamento, Orçamento e Gestão - Sepog, nos termos da Instrução Normativa n° 48/2016/ do TCE-RO, 18 de fevereiro de 2016.
+**§ 3°** Para efeito de apuração dos repasses previstos no § 1°, o Poder Executivo informará, até o dia 8 (oito) do mês subsequente, o montante da Receita Realizada, especificado pela Fonte/Destinação 500 - Recursos ordinários realizados e 501 - Outros Recursos não Vinculados, acompanhado dos documentos comprobatórios, ao Tribunal de Contas do Estado, o qual se pronunciará a Secretaria de Finanças - Sefin, a Contabilidade Geral do Estado - Coges e à Secretaria de Planejamento, Orçamento e Gestão - Sepog, nos termos da Instrução Normativa n° 48/2016/ do TCE-RO, 18 de fevereiro de 2016.
 
 **§ 4°** Não havendo o cumprimento do § 3° por parte do Poder Executivo, fica o Tribunal de Contas do Estado autorizado a informar os valores dos respectivos repasses, podendo optar por estes, tendo como referência o cronograma de desembolso, neste caso, eventual diferença no repasse deve ser processada no mês subsequente.
 
@@ -221,8 +209,6 @@ II - Recursos de Exercícios Anteriores - código 2; e
 
 III - Recursos Condicionados - código 9.
 
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 5
-
 **§ 2°** A especificação das fontes/destinações de recursos e seus códigos constam no Anexo IV desta Lei.
 
 **§ 3°** O Identificador de Uso - Iduso destina-se a indicar se os recursos compõem contrapartida estadual de empréstimos, de doações ou dirigem-se a outras aplicações, constando da Lei Orçamentária de 2026 e dos Créditos Adicionais pelos seguintes dígitos, que irão suceder o código das fontes de recursos:
@@ -251,11 +237,7 @@ III- contrapartida de empréstimos - (IU 2).
 
 **§ 2°** Os recursos da Reserva de Contingência serão destinados ao atendimento de passivos contingentes, de eventos fiscais imprevistos, consoante ao art. 5°, caput, inciso III, alínea “b”, da Lei Complementar Federal n° 101, de 2000, e de abertura de Créditos Adicionais, nos termos do Decreto-Lei Federal n° 1.763, de 16 de janeiro de 1980, e do art. 8°, da Portaria Interministerial STN/ SOF n° 163, de 4 de maio de 2001.
 
-**§ 3°** A Reserva de Contingência somente poderá ser utilizada mediante autorização
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 6
-
-legislativa, exceto em caso de abertura de crédito extraordinário, nos termos do art. 44 da Lei Federal n° 4.320, de 1964.
+**§ 3°** A Reserva de Contingência somente poderá ser utilizada mediante autorização legislativa, exceto em caso de abertura de crédito extraordinário, nos termos do art. 44 da Lei Federal n° 4.320, de 1964.
 
 **§ 4°** Caso a Reserva de Contingência não seja utilizada até o final do 2° (segundo) quadrimestre, seu saldo poderá ser utilizado para cobertura de outras despesas, mediante créditos adicionais ao orçamento.
 
@@ -284,8 +266,6 @@ II - demais Poderes e Órgãos Autônomos, no período de 1° a 29 de agosto de 
 **Parágrafo único.** Caso se verifique a não obtenção das metas fiscais de que trata o Demonstrativo 1 do Anexo I - Metas Fiscais desta Lei, o Poder Executivo poderá efetuar revisões no cronograma de desembolso e na programação financeira.
 
 **Art. 14.** Os recursos correspondentes às dotações orçamentárias destinadas aos órgãos dos Poderes Executivo, Legislativo e Judiciário, do MP, do TCE e da DPE serão entregues até o dia 20 de cada mês, em duodécimos.
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 7
 
 **§ 1°** É vedada a transferência a fundos de recursos financeiros oriundos de repasses duodecimais, conforme dispõe o art. 168, caput, § 1°, da Constituição Federal.
 
@@ -321,8 +301,6 @@ I - fixar despesas sem que estejam definidas as respectivas fontes de recursos e
 
 II - incluir projetos com a mesma finalidade em mais de uma unidade orçamentária, exceto para os casos em que exista competência concorrente estabelecida em lei, em relação ao objeto do projeto, no âmbito do Poder Executivo.
 
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 8
-
 ##### Seção IV Das Vedações
 
 **Art. 19.** Na LOA de 2026 ou nos Créditos Adicionais que a modificam, ficam vedados:
@@ -352,8 +330,6 @@ V - entidades que desempenham ações voltadas à ressocialização do apenado e
 VI - de Órgãos representativos dos Tribunais e Órgãos autônomos, conforme legislação específica.
 
 **Art. 22.** Fica vedada a criação de fundos públicos quando seus objetivos puderem ser alcançados mediante a vinculação de receitas orçamentárias específicas ou mediante a execução direta, por programação orçamentária e financeira de órgão ou entidade da Administração Pública, conforme dispõe o
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 9
 
 art. 167, caput, inciso XIV, da Constituição Federal.
 
@@ -391,8 +367,6 @@ IV - aportes ao Regime Próprio Previdência Social do Estado de Rondônia.
 
 ##### Seção VII
 
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 10
-
 Das Diretrizes Específicas do Orçamento Investimento
 
 **Art. 28.** O orçamento de investimento previsto no art. 165, caput, § 5°, inciso II, da Constituição Federal será apresentado por cada empresa pública e por sociedade de economia mista em que o Estado detenha direta ou indiretamente a maioria do capital social com direito a voto.
@@ -423,11 +397,7 @@ II - não liberação das cotas subsequentes do cronograma de desembolso.
 
 **§ 2°** As medidas poderão ser dispensadas nos casos em que a ausência das informações for justificada pelo gestor da unidade orçamentária.
 
-**Art. 33.** A avaliação dos programas do PPA deverá ser realizada por todos os órgãos e entidades da Administração Direta e Indireta do Poder Executivo, dentro do Sistema Siplag ou outro que
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 11
-
-venha a substituí-lo, com validação dos dados pelo Comitê Gestor de Programa, informando sobre o cumprimento dos objetivos e metas previstas no PPA e das metas e prioridades estabelecidas na Lei de Diretrizes Orçamentárias - LDO.
+**Art. 33.** A avaliação dos programas do PPA deverá ser realizada por todos os órgãos e entidades da Administração Direta e Indireta do Poder Executivo, dentro do Sistema Siplag ou outro que venha a substituí-lo, com validação dos dados pelo Comitê Gestor de Programa, informando sobre o cumprimento dos objetivos e metas previstas no PPA e das metas e prioridades estabelecidas na Lei de Diretrizes Orçamentárias - LDO.
 
 **§ 1°** A avaliação de que trata o caput deverá apresentar informações sobre:
 
@@ -460,8 +430,6 @@ V - outros requisitos que venham a ser estabelecidos por legislação específic
 **Parágrafo único.** A transferência de recursos a Entidades Privadas, respeitado o disposto nesta Lei, terá a sua execução orçamentária classificada em projetos e atividades dos programas relacionados com o objetivo da transferência a ser efetuada.
 
 **Art. 36.** As transferências voluntárias de recursos do Estado, a serem consignadas na Lei Orçamentária e em seus Créditos Adicionais para os municípios, a título de cooperação, auxílio ou assistência financeira, dependerão da comprovação, por parte da unidade beneficiada, no ato da assinatura do instrumento original, de que:
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 12
 
 I - institui, regulamenta e arrecada todos os impostos previstos no art. 156 da Constituição Federal; e
 
@@ -497,8 +465,6 @@ III - beneficiarem os municípios acima de 25.000 (vinte e cinco mil) habitantes
 
 **Art. 37.** As transferências de recursos destinados ao aporte de capital para aumento de participação acionária às empresas em que o Estado detenha a maioria do capital social deverão constar, obrigatoriamente, nas unidades a que estão vinculadas, com codificação específica para cada unidade recebedora.
 
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 13
-
 #### CAPÍTULO VI DAS DISPOSIÇÕES RELATIVAS À ADMINISTRAÇÃO DA DÍVIDA PÚBLICA ESTADUAL E AS OPERAÇÕES DE CRÉDITO
 
 **Art. 38.** A administração da dívida pública estadual, interna e externa, terá como finalidade assegurar fontes complementares de financiamento ao Tesouro Estadual, bem como gerir os respectivos encargos financeiros, incluindo amortizações, juros e demais encargos.
@@ -529,8 +495,6 @@ IV - às situações de emergência, reconhecidas por ato próprio dos Chefes do
 
 V - às Unidades Prisionais.
 
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 14
-
 **Art. 44.** O Projeto de Lei que trate de acréscimos nas despesas de pessoal não pode conter dispositivo com efeitos financeiros anteriores ao mês da entrada em vigor da Lei ou da sua plena eficácia.
 
 **Art. 45.** O Poder Executivo, por intermédio da Superintendência Estadual de Gestão de Pessoas - Segep, publicará, até 31 de dezembro de 2025, tabela com os totais, por níveis de cargos de provimento efetivo, de provimento em comissão, funções gratificadas e funções de confiança, demonstrando o quantitativo de cargos de provimento efetivo, vagos e ocupados e o valor total da despesa com pessoal.
@@ -557,11 +521,7 @@ I - envolvam a tomada de decisão ou posicionamento institucional nas áreas de 
 
 II - que sejam consideradas estratégicas, ou seja, inerentes às competências institucionais finalísticas atribuídas legalmente ao órgão ou entidade contratante.
 
-**§ 2°** As despesas relativas à contratação de pessoal por tempo determinado, quando
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 15
-
-caracterizarem substituição de servidores e empregados públicos, na forma do § 1°, deverão ser classificadas no GND “1 - Pessoal e Encargos Sociais”, elemento de despesa “04 - Contratações Temporárias”.
+**§ 2°** As despesas relativas à contratação de pessoal por tempo determinado, quando caracterizarem substituição de servidores e empregados públicos, na forma do § 1°, deverão ser classificadas no GND “1 - Pessoal e Encargos Sociais”, elemento de despesa “04 - Contratações Temporárias”.
 
 **§ 3°** As despesas de contratação de pessoal por tempo determinado não abrangidas no § 2° serão classificadas no GND “3” - Outras Despesas Correntes”, elemento de despesa “04 - Contratações Temporárias”.
 
@@ -593,8 +553,6 @@ I - revisão das taxas, objetivando sua adequação ao custo dos serviços prest
 
 II - modificação nas legislações do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, Imposto sobre a Transmissão “Causa Mortis” e Doação de Bens e Direitos - ITCD e Imposto sobre Veículos Automotores - IPVA, com o fulcro de tornar a tributação mais eficiente e equânime, preservar a economia e estimular a geração de empregos e a livre concorrência;
 
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 16
-
 III - aperfeiçoamento do sistema de fiscalização, cobrança e arrecadação dos tributos estaduais, objetivando a simplificação do cumprimento das obrigações tributárias, além da racionalização de custos e recursos em favor do Estado e dos contribuintes; e
 
 IV - acompanhamento e fiscalização, pelo estado de Rondônia, das compensações e das participações financeiras previstas na Constituição Federal, oriundas da exploração de recursos hídricos e minerais, inclusive petróleo e gás natural, analisadas as disposições da Lei Federal n° 7.990, de 28 de dezembro de 1989, que “Institui, para os Estados, Distrito Federal e Municípios, compensação financeira pelo resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica, de recursos minerais em seus respectivos territórios, plataformas continental, mar territorial ou zona econômica exclusiva, e dá outras providências. (Art. 21, XIX da CF).”, e da legislação estadual complementar vigente sobre o tema.
@@ -620,8 +578,6 @@ II - projeto e a Lei Orçamentária Anual - LOA;
 III - relatório quadrimestral das metas físicas do Plano Plurianual - PPA e da execução orçamentária com o detalhamento por função, subfunção, programa e ações, de forma acumulada, assim como as demais informações determinadas pela Lei Complementar Federal n° 131, de 27 de maio de 2009; e
 
 IV - comparativo mensal e acumulado, por unidade orçamentária e fonte de recurso, da receita realizada com a prevista na LOA de 2026.
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 17
 
 ##### Seção II Da Participação Popular
 
@@ -659,8 +615,6 @@ VII - despesas relativas às áreas essenciais de atuação das Secretarias de E
 
 **Art. 56.** Se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o cumprimento das metas de resultado primário ou nominal estabelecidas no Anexo de Metas
 
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 18
-
 Fiscais, na forma do art. 9° da Lei Complementar Federal n° 101, de 2000, os Poderes, o MP, o TCE e a DPE promoverão, por ato próprio e nos montantes necessários, nos 30 (trinta) dias subsequentes, limitação de empenho e movimentação financeira, de forma proporcional à queda de arrecadação estimada nas fontes de recursos específicas que suportam as dotações orçamentárias do respectivo Poder ou órgão.
 
 **§ 1°** O Poder Executivo de forma proporcional às suas dotações adotará medidas necessárias para o cumprimento do caput, observadas as respectivas fontes de recursos, em especial, nas seguintes despesas:
@@ -697,8 +651,6 @@ I - despesas relacionadas às vinculações constitucionais e legais, nos termos
 
 II - as despesas com o pagamento de precatórios e requisições de pequenos valores;
 
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 19
-
 III - as obrigações tributárias e contributivas, principal e acessória;
 
 IV - as despesas com pagamento dos aportes ao Regime Próprio Previdência Social do Estado de Rondônia;
@@ -731,11 +683,7 @@ VI - as despesas com serviço da dívida.
 
 **Art. 62.** O Projeto de Lei Orçamentária Anual de 2026 poderá conter dispositivo que autorize o Poder Executivo a transpor, remanejar, transferir, total ou parcialmente, as dotações aprovadas na
 
-Lei Orçamentária Anual de 2026, referente a seus Créditos Adicionais, mediante Decreto, em decorrência
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 20
-
-de extinção, transformação, transferências, incorporação ou desmembramento de Órgãos e Entidades, bem como de alterações de suas competências ou atribuições, mantida a estrutura programática, expressa por categoria de programação, inclusive os títulos, descritores, metas e objetivos, assim como o respectivo detalhamento por esfera orçamentária, grupo de natureza da despesa, fonte de recursos, modalidade de aplicação e Iduso.
+Lei Orçamentária Anual de 2026, referente a seus Créditos Adicionais, mediante Decreto, em decorrência de extinção, transformação, transferências, incorporação ou desmembramento de Órgãos e Entidades, bem como de alterações de suas competências ou atribuições, mantida a estrutura programática, expressa por categoria de programação, inclusive os títulos, descritores, metas e objetivos, assim como o respectivo detalhamento por esfera orçamentária, grupo de natureza da despesa, fonte de recursos, modalidade de aplicação e Iduso.
 
 **§ 1°** A transposição, a transferência e remanejamento não poderão resultar em alteração dos valores das programações aprovadas na Lei Orçamentária de 2026 ou em Créditos Adicionais.
 
@@ -762,8 +710,6 @@ anexo com o detalhamento dos atributos qualitativos e quantitativos, especificad
 **§ 3°** O controle sobre a execução orçamentária e financeira das programações do § 1° será realizado pela Sepog e Sefin.
 
 **Art. 65.** As Emendas Parlamentares individuais constarão de Anexo específico da Lei Orçamentária Anual, onde constará no mínimo:
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 21
 
 I - número da Emenda;
 
@@ -811,8 +757,6 @@ III - serão aplicadas em programações finalísticas das áreas de competênci
 
 § 1°.
 
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 22
-
 ##### Seção VI Das Emendas de Bancadas e de Comissão
 
 **Art. 68.** As Emendas de bancada serão aprovadas no limite de 1% (um por cento) da receita corrente líquida e as Emendas de Comissão serão aprovadas no limite de 0,5% (um por cento) da receita corrente líquida, ambas previstas no Projeto de Lei Orçamentária Anual encaminhado pelo Poder Executivo.
@@ -851,8 +795,6 @@ Emendas de bancada e de Comissão aprovadas, constantes no Anexo da LOA.
 
 **Art. 73.** Para fins de apreciação da proposta orçamentária, do acompanhamento e da fiscalização orçamentária a que se refere o art. 135, caput, § 1°, da Constituição do Estado de Rondônia, será assegurado à Comissão responsável o acesso para consulta ao Sigef.
 
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 23
-
 **Parágrafo único.** Para efeito de lançamento das Emendas Parlamentares durante o processo de apreciação da proposta orçamentária, o Poder Executivo também disponibilizará à Comissão de que trata o caput, o acesso para consulta ao Sistema de Planejamento Governamental - Siplag ou outro que venha a substituí-lo, para fins de consulta e edição, inclusive com o fornecimento de apoio técnico à sua operacionalização.
 
 **Art. 74.** O Projeto da Lei Orçamentária para o exercício financeiro de 2026 poderá conter dispositivos autorizando os Poderes Executivo, Legislativo e Judiciário, o MP, o TCE e a DPE a abrir crédito adicional suplementar por anulação parcial ou total de despesa, até o limite de 20% (vinte por cento) da Dotação Orçamentária do Órgão na forma do art. 43 da Lei Federal n° 4.320, de 1964.
@@ -883,8 +825,6 @@ Lei Federal n° 4.320, de 1964;
 
 II - destinem recursos do Tesouro Estadual para Empresas Estatais não dependentes; e
 
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 24
-
 III - alterem o orçamento financeiramente, assim como o valor dos projetos ou das atividades previstas no PPA, em observância ao art. 165, da Constituição Federal e compatíveis à Instrução Normativa n° 09/TCER/03, de 8 de maio de 2003.
 
 **§ 1°** As proposições legislativas e respectivas emendas que, direta ou indiretamente, importem ou autorizem diminuição de receita ou aumento de despesa do Estado, deverão estar acompanhadas de estimativas desses impactos no exercício em que entrarem em vigor e nos dois subsequentes, conforme dispõem os arts. 14 e 16 da Lei Complementar Federal n° 101, de 2000.
@@ -911,16 +851,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 21/07/2025, às 16:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 25
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0062129375 e o código CRC FA1A5CD1.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001035/2025-25 SEI nº 0062129375
-
-Lei N° 6.084, DE 21 DE JULHO DE 2025. (0062129375) SEI 0035.001035/2025-25 / pg. 26
-
-Diário Oficial do Estado de Rondônia nº 135 Disponibilização: 22/07/2025 Publicação: 21/07/2025
-
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL Diretoria Técnica Legislativa - CASACIVIL-DITELGAB
 
 ADENDO
@@ -944,8 +874,6 @@ LEI DE DIRETRIZES ORÇAMENTÁRIAS 2026
 ANEXO DE METAS FISCAIS
 
 AVALIAÇÃO DO CUMPRIMENTO DAS METAS FISCAIS DO EXERCÍCIO ANTERIOR 2024 AMF – Demonstrativo II (LRF, art. 4º, § 2º, inciso I) R$ 1,00 Variação Especificação Metas Previstas em 2024 (a) % PIB % RCL Metas Realizadas em 2024 (b) % PIB % RCL Valor (c) = (b-a) % (c/a) x 100 Receita Total (EXCETO FONTES RPPS) 14.232.974.676,00 19,03 100,13 14.445.993.484,00 19,31 101,63 213.018.808,00 1,50 Receitas Primárias (EXCETO FONTES RPPS) (I) 13.728.474.136,00 18,35 96,58 13.951.190.767,00 18,65 98,15 222.716.631,00 1,62 Despesa Total (EXCETO FONTES RPPS) 14.232.974.676,00 19,03 100,13 13.909.427.571,00 18,59 97,85 -323.547.105,00 -2,27 Despesas Primárias (EXCETO FONTES RPPS) (II) 13.676.790.236,00 18,28 96,22 13.663.704.112,00 18,27 96,12 -13.086.124,00 -0,10 Receita Total (COM FONTES RPPS) 16.077.435.997,00 21,49 113,10 16.195.347.782,00 21,49 113,10 117.911.785,00 0,73 Receitas Primárias (COM FONTES RPPS) (III) 15.359.884.705,00 20,53 108,06 15.621.807.250,00 20,88 109,90 261.922.545,00 1,71 Despesa Total (COM FONTES RPPS) 16.077.435.997,00 21,49 113,10 15.355.648.763,00 20,53 108,03 -721.787.234,00 -4,49 Despesas Primárias (COM FONTES RPPS) (IV) 15.521.251.557,00 20,75 109,19 15.109.925.304,00 20,20 106,30 -411.326.253,00 -2,65 Resultado Primário (SEM RPPS) (V) = (I - II) 51.683.900,00 0,07 0,36 287.486.655,00 0,38 2,02 235.802.755,00 456,24 Resultado Primário (COM RPPS) (VI) = (V) + (III - IV) -161.366.852,00 -0,22 -1,14 511.881.946,00 0,68 3,60 673.248.798,00 -417,22
-
-Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 27
 
 Variação Especificação Metas Previstas em 2024 (a) % PIB % RCL Metas Realizadas em 2024 (b) % PIB % RCL Valor (c) = (b-a) % (c/a) x 100 Dívida Pública Consolidada (DC) 5.247.866.035,00 7,02 36,92 4.742.249.935,00 6,34 33,36 -505.616.100,00 -9,63 Dívida Consolidada Líquida (DCL) 703.202.647,00 0,94 4,95 -190.484.106,00 -0,25 -1,34 -893.686.753,00 -127,09 Resultado Nominal (SEM RPPS) - Abaixo da linha -32.982.651,00 -0,04 -0,23 860.704.102,00 1,15 6,06 893.686.753,00 -2.709,57 FONTE: CPG/GPG/SEPOG; SEFIN.
 
@@ -973,8 +901,6 @@ ORIGEM E APLICAÇÃO DOS RECURSOS OBTIDOS COM A ALIENAÇÃO DE ATIVOS
 
 AMF – Demonstrativo V (LRF, art.4º, § 2º, inciso III) 2024 2023 2022 RECEITAS REALIZADAS (a) (b) (c) RECEITAS DE CAPITAL - ALIENAÇÃO DE ATIVOS (I) 1.670.725,00 9.024.200,00 4.837.590,00 Alienação de Bens Móveis 1.058.000,00 4.412.163,00 4.137.663,00 Alienação de Bens Imóveis 305.076,00 4.261.972,00 503.716,00 Alienação de Bens Intangíveis 0,00 0,00 0,00 Rendimentos de Aplicações Financeiras 307.649,00 350.065,00 196.211,00 2024 2023 2022 DESPESAS EXECUTADAS (d) (e) (f) APLICAÇÃO DOS RECURSOS DA ALIENAÇÃO DE ATIVOS (II) 1.640.764,00 3.210.584,00 1.592.173,00 DESPESAS DE CAPITAL 1.640.764,00 3.210.584,00 1.592.173,00 Investimentos 1.640.764,00 3.210.584,00 1.592.173,00 Inversões Financeiras 0,00 0,00 0,00
 
-Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 28
-
 Amortização da Dívida 0,00 0,00 0,00 DESPESAS CORRENTES DOS REGIMES DE PREVIDÊNCIA 0,00 0,00 0,00 Regime Geral de Previdência Social 0,00 0,00 0,00 Regime Próprio de Previdência dos Servidores 0,00 0,00 0,00 2024 2023 2022 SALDO FINANCEIRO (g) = ((Ia - IId) + IIIh) (h) = ((Ib - IIe) + IIIi) (i) = (Ic - IIf) VALOR (III) 9.088.994,00 9.059.033,00 3.245.417,00 Fonte: COGES - Planilha LDO 2026 (SEI 0058244632)
 
 LEI DE DIRETRIZES ORÇAMENTÁRIAS 2026
@@ -998,8 +924,6 @@ APORTES DE RECURSOS PARA O FUNDO EM CAPITALIZAÇÃO DO RPPS 2022 2023 2024 Plano
 BENS E DIREITOS DO RPPS (FUNDO EM CAPITALIZAÇÃO) 2022 2023 2024 Caixa e Equivalentes de Caixa 483.093.177,88 120.438.248,16 260.617.196,98 Investimentos e Aplicações 2.968.507.490,78 1.867.979.100,70 1.805.922.259,58 Outro Bens e Direitos 11.578.432.108,55 13.366.339.225,11 13.291.499.377,52
 
 FUNDO EM REPARTIÇÃO (PLANO FINANCEIRO) RECEITAS PREVIDENCIÁRIAS - RPPS (FUNDO EM REPARTIÇÃO) 2022 2023 2024 RECEITAS CORRENTES (VII) - - - Receita de Contribuições dos Segurados - - - Ativo - - - Inativo - - - Pensionista - - - Receita de Contribuições Patronais - - - Ativo - - - Inativo - - - Pensionista - - - Receita Patrimonial - - - Receitas Imobiliárias - - - Receitas de Valores Mobiliários - - - Outras Receitas Patrimoniais - - -
-
-Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 29
 
 Receita de Serviços - - - Outras Receitas Correntes - - - Compensação Financeira entre os Regimes - - - Demais Receitas Correntes - - - RECEITAS DE CAPITAL (VIII) - - - Alienação de Bens, Direitos e Ativos - - - Amortização de Empréstimos - - - Outras Receitas de Capital - - - TOTAL DAS RECEITAS DO FUNDO EM REPARTIÇÃO (IX) = (VII + VIII) - - -
 
@@ -1035,11 +959,7 @@ LEI DE DIRETRIZES ORÇAMENTÁRIAS 2026
 
 ANEXO DE METAS FISCAIS
 
-Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 30
-
 PROJEÇÃO ATUARIAL DO REGIME PRÓPRIO DE PREVIDÊNCIA DOS SERVIDORES Demonstrativo A R$ 1,00 PLANO PREVIDENCIÁRIO Receitas Despesas Resultado Previdenciário (c) Saldo Financeiro do Exercício (d) = (d Exercício Previdenciárias (a) Previdenciárias (b) = (a - b) Exercicio Anterior) + (c) 2024 1.682.187.277,81 1.345.761.407,87 336.425.869,94 5.837.305.342,70 2025 2.132.056.419,75 1.590.210.413,12 541.846.006,63 6.379.151.349,33 2026 2.150.943.167,72 1.583.835.611,31 567.107.556,41 6.946.258.905,74 2027 2.168.692.205,43 1.578.082.370,26 590.609.835,17 7.536.868.740,91 2028 2.188.008.125,70 1.581.773.064,62 606.235.061,08 8.143.103.801,99 2029 2.226.390.129,23 1.596.988.641,81 629.401.487,42 8.772.505.289,41 2030 2.263.732.967,19 1.625.928.679,68 637.804.287,51 9.410.309.576,92 2031 2.301.863.255,64 1.658.710.042,00 643.153.213,64 10.053.462.790,56 2032 2.339.858.995,45 1.699.611.157,17 640.247.838,28 10.693.710.628,84 2033 2.377.338.913,37 1.741.754.096,85 635.584.816,52 11.329.295.445,36 2034 2.414.509.209,57 1.782.224.434,18 632.284.775,39 11.961.580.220,75 2035 2.450.150.780,06 1.809.254.668,08 640.896.111,98 12.602.476.332,73 2036 2.485.740.280,31 1.829.343.257,62 656.397.022,69 13.258.873.355,42 2037 2.522.074.015,35 1.850.896.439,03 671.177.576,32 13.930.050.931,74 2038 2.558.769.874,31 1.865.547.706,04 693.222.168,27 14.623.273.100,01 2039 2.595.848.253,06 1.874.505.822,86 721.342.430,20 15.344.615.530,21 2040 2.633.949.501,78 1.878.798.881,92 755.150.619,86 16.099.766.150,07 2041 2.673.104.412,25 1.880.416.410,58 792.688.001,67 16.892.454.151,74 2042 2.712.664.596,94 1.875.755.432,34 836.909.164,60 17.729.363.316,34 2043 2.754.496.179,28 1.875.795.580,42 878.700.598,86 18.608.063.915,20 2044 2.797.684.585,80 1.874.488.640,11 923.195.945,69 19.531.259.860,89 2045 2.842.808.960,24 1.872.287.019,10 970.521.941,14 20.501.781.802,03 2046 2.889.972.460,87 1.871.410.714,47 1.018.561.746,40 21.520.343.548,43 2047 2.939.902.274,11 1.866.691.909,46 1.073.210.364,65 22.593.553.913,08 2048 2.991.254.300,92 1.855.540.133,87 1.135.714.167,05 23.729.268.080,13 2049 3.046.511.248,25 1.844.619.898,80 1.201.891.349,45 24.931.159.429,58 2050 3.105.116.222,05 1.830.284.026,59 1.274.832.195,46 26.205.991.625,04 2051 3.167.526.410,12 1.816.139.903,31 1.351.386.506,81 27.557.378.131,85 2052 3.232.724.388,49 1.797.871.428,62 1.434.852.959,87 28.992.231.091,72 2053 3.303.057.062,42 1.780.619.042,27 1.522.438.020,15 30.514.669.111,87 2054 3.379.460.916,49 1.761.113.718,83 1.618.347.197,66 32.133.016.309,53 2055 3.461.514.021,12 1.733.431.225,76 1.728.082.795,36 33.861.099.104,89 2056 3.548.844.973,29 1.696.543.994,93 1.852.300.978,36 35.713.400.083,25 2057 3.644.245.308,23 1.662.395.363,00 1.981.849.945,23 37.695.250.028,48 2058 3.746.446.040,27 1.631.369.892,91 2.115.076.147,36 39.810.326.175,84 2059 3.856.988.937,22 1.614.333.285,50 2.242.655.651,72 42.052.981.827,56 2060 3.973.011.573,96 1.595.119.350,01 2.377.892.223,95 44.430.874.051,51 2061 4.094.782.706,50 1.561.551.390,39 2.533.231.316,11 46.964.105.367,62 2062 4.226.324.549,09 1.533.304.334,62 2.693.020.214,47 49.657.125.582,09 2063 4.366.893.385,22 1.509.050.730,72 2.857.842.654,50 52.514.968.236,59 2064 4.514.584.140,90 1.485.649.642,74 3.028.934.498,16 55.543.902.734,75 2065 4.672.490.429,68 1.469.434.533,15 3.203.055.896,53 58.746.958.631,28 2066 4.047.806.729,90 1.459.498.652,58 2.588.308.077,32 61.335.266.708,60 2067 4.181.970.790,14 1.454.392.168,90 2.727.578.621,24 64.062.845.329,84 2068 4.322.561.526,06 1.445.584.202,17 2.876.977.323,89 66.939.822.653,73 2069 4.472.000.722,86 1.443.059.483,30 3.028.941.239,56 69.968.763.893,29 2070 4.628.264.168,04 1.434.668.420,52 3.193.595.747,52 73.162.359.640,81 2071 4.794.185.621,18 1.431.072.236,70 3.363.113.384,48 76.525.473.025,29 2072 4.968.803.516,95 1.428.641.738,09 3.540.161.778,86 80.065.634.804,15 2073 5.152.561.709,58 1.427.201.468,55 3.725.360.241,03 83.790.995.045,18 2074 5.346.262.789,43 1.427.434.228,37 3.918.828.561,06 87.709.823.606,24 2075 5.549.906.526,10 1.427.813.327,33 4.122.093.198,77 91.831.916.805,01 2076 5.764.164.270,61 1.428.492.230,41 4.335.672.040,20 96.167.588.845,21 2077 5.990.018.793,83 1.432.700.733,26 4.557.318.060,57 100.724.906.905,78 2078 6.226.875.855,53 1.434.660.386,64 4.792.215.468,89 105.517.122.374,67 2079 6.475.760.044,64 1.437.071.854,20 5.038.688.190,44 110.555.810.565,11 2080 6.737.587.211,52 1.437.603.374,23 5.299.983.837,29 115.855.794.402,40 2081 7.012.843.480,78 1.438.999.877,00 5.573.843.603,78 121.429.638.006,18 2082 7.302.897.622,06 1.442.972.553,68 5.859.925.068,38 127.289.563.074,56 2083 7.604.485.934,97 1.423.235.590,58 6.181.250.344,39 133.470.813.418,95 2084 7.925.176.410,33 1.421.477.143,47 6.503.699.266,86 139.974.512.685,81 2085 8.262.728.789,84 1.420.419.707,05 6.842.309.082,79 146.816.821.768,60 2086 8.617.473.194,87 1.416.656.876,08 7.200.816.318,79 154.017.638.087,39 2087 8.991.066.321,47 1.414.344.255,51 7.576.722.065,96 161.594.360.153,35 2088 9.384.063.718,66 1.411.929.679,03 7.972.134.039,63 169.566.494.192,98 2089 9.797.232.717,73 1.408.067.180,94 8.389.165.536,79 177.955.659.729,77 2090 10.232.067.808,29 1.403.590.677,20 8.828.477.131,09 186.784.136.860,86 2091 10.689.076.988,16 1.396.318.891,49 9.292.758.096,67 196.076.894.957,53 2092 11.170.914.940,69 1.390.164.080,99 9.780.750.859,70 205.857.645.817,23 2093 11.677.076.507,17 1.381.370.001,62 10.295.706.505,55 216.153.352.322,78 2094 12.210.531.551,61 1.372.283.791,59 10.838.247.760,02 226.991.600.082,80 2095 12.770.893.411,22 1.360.998.835,72 11.409.894.575,50 238.401.494.658,30 2096 13.362.044.717,03 1.349.415.465,15 12.012.629.251,88 250.414.123.910,18 2097 13.982.973.412,23 1.335.576.847,10 12.647.396.565,13 263.061.520.475,31 2098 14.637.969.573,25 1.319.990.235,24 13.317.979.338,01 276.379.499.813,32 2099 15.327.839.178,40 1.304.546.408,84 14.023.292.769,56 290.402.792.582,88 Incluir nota Rodape
-
-Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 31
 
 LEI DE DIRETRIZES ORÇAMENTÁRIAS 2026
 
@@ -1050,8 +970,6 @@ PROTEÇÃO SOCIAL DOS MILITARES Demonstrativo B R$ 1,00 PROTEÇÃO SOCIAL DOS MI
 LEI DE DIRETRIZES ORÇAMENTÁRIAS 2026
 
 ANEXO DE METAS FISCAIS
-
-Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 32
 
 Parecer Atuarial 7. Parecer Atuarial O Instituto de Previdência dos Servidores Públicos do Estado de Rondônia/RO - IPERON, buscando verificar a adequação do atual plano de custeio previdenciário de seu Regime Próprio de Previdência Social, contratou a RTM Consultores Associados a fim de elaborar a avaliação atuarial do plano previdenciário para o exercício de 2025. Procedeu-se a Avaliação Atuarial posicionada em 31/12/2024, contemplando as normas vigentes e a Nota Técnica Atuarial do Plano, bem como os dados individualizados dos servidores ativos, aposentados e pensionistas posicionados na data-base de 31/10/2024 e as informações contábeis e patrimoniais, levantados e informados pelo RPPS na data-base de 31/12/2024.
 
@@ -1069,8 +987,6 @@ Parecer Atuarial 7. Parecer Atuarial O Instituto de Previdência dos Servidores 
 
 7.7.Resultado da Avaliação Atuarial e situação financeira e atuarial do RPPS As Provisões Matemáticas de Benefícios Concedidos – RMBC, fixadas, com base nas informações individuais dos servidores aposentados e pensionistas, são determinadas atuarialmente pelo valor presente dos benefícios futuros líquidos de eventuais contribuições de aposentados e pensionistas. Assim, as RMBC perfaziam, na data-base da Avaliação Atuarial, o montante de R$ 11.972.355.544,85. Já as Provisões Matemáticas de Benefícios a Conceder – RMBaC foram avaliadas em R$ 6.256.757.696,27, na data de 31 de dezembro de 2024. Considerando que o Ativo Financeiro atribuído aos órgãos e poderes corresponde a R$ 4.787.082.279,60 e o Valor Presente dos valores a receber dos Recursos Hídricos corresponde a R$ 73.125.162,94, atestamos que o plano de benefícios previdenciários do IPERON apresentou um Déficit Técnico Atuarial no valor de R$ 13.368.905.798,58, que deverá ser equacionado até o ano de 2065, prazo restante ao plano de equacionamento em vigor.
 
-Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 33
-
 7.8.Plano de Custeio a ser implementado e medidas para a manutenção do Equilíbrio Financeiro e Atuarial As contribuições normais atualmente vertidas ao IPERON somam 32,00% (14,00% para o servidor e 18,00% para o Estado). A avaliação atuarial demonstrou que as contribuições normais de servidores e do Governo Estadual, para a formação equilibrada das Provisões para pagamento de benefícios, devem somar 18,51% sobre a remuneração de contribuição dos servidores ativos. Assim o patamar desta contribuição excedente ao Custo Normal apurado (13,49%) foi destinado à composição do Valor Atual das Contribuições Futuras – VACF, e consequentemente, dedução do Déficit Atuarial, conforme previsto no §4º. Art. 55 da Portaria MTP 1.467/2022. O Estado de Rondônia, através da Lei Estadual nº 5.111, de 01/10/2021, instituiu um Plano de Amortização por aportes para o equacionamento do Déficit Técnico do Plano, sendo este alterado pela Resolução nº 1/2024/IPERON-CSP. Como o montante correspondente ao Valor Presente dos aportes futuros deste Plano de Amortização é superior às Provisões a Amortizar, recomenda-se a sua manutenção, conforme a tabela a seguir:
 
 Financiamento do Déficit Técnico Atuarial por aporte suplementar DÉFICIT APORTE DÉFICIT ATUARIAL SUPLEMENTAR ATUARIAL ANO INICIAL (R$) (R$) FINAL (R$) 2025 13.368.905.798,58 827.025.538,60 13.235.726.470,93 2026 13.235.726.470,93 813.698.986,89 13.108.961.687,88 2027 13.108.961.687,88 798.231.038,77 12.991.085.760,71 2028 12.991.085.760,71 782.956.150,74 12.882.366.960,95 2029 12.882.366.960,95 785.752.704,15 12.765.209.102,08 2030 12.765.209.102,08 786.571.779,19 12.641.151.675,29
@@ -1080,8 +996,6 @@ Financiamento do Déficit Técnico Atuarial por aporte suplementar DÉFICIT APOR
 7.9.Identificação dos principais riscos do Plano de Benefícios Os riscos atuariais aos quais o Plano de Benefícios está submetido decorrem principalmente da inadequação das hipóteses e premissas atuariais, as quais apresentam volatilidade ao longo do período de contribuição e percepção de benefícios, sendo que para o RPPS, caracterizam-se, basicamente, como Demográficas, Biométricas e Econômico-financeiras. Contudo, cabe ressaltar que as hipóteses, regimes financeiros e métodos de financiamento utilizados estão em acordo com as práticas atuariais aceitas, bem como em consonância com a legislação em vigor que parametriza às Avaliações e Reavaliações Atuariais dos RPPS. Ademais, reafirmamos, de modo especial, a importância da regularidade e pontualidade das receitas de contribuição a serem auferidas pelo RPPS. Quaisquer receitas lançadas e não efetivadas pelo Ente ou Segurados deverão ser atualizadas monetariamente e acrescidas de juros, a partir da data em que foram devidas. Isto decorre do fato de que sendo as contribuições partes integrantes do plano de custeio, a falta de repasse ou atraso e sua consequente não incorporação às Provisões Técnicas, além de inviabilizar o RPPS em médio prazo, resulta em déficit futuro, certo e previsível. Ressaltamos que as contribuições referentes aos servidores ativos deverão ser repassadas integralmente, conforme determina a legislação vigente e pertinente.
 
 7.10. Considerações Finais
-
-Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 34
 
 Ante todo o exposto, conclui-se que a situação econômico-atuarial do Plano de Benefício Previdenciário do Instituto de Previdência dos Servidores Públicos do Estado de Rondônia/RO - IPERON, em 31 de dezembro de 2024, apresenta-se de forma desequilibrada no seu aspecto atuarial, conforme comprova a existência do Déficit Técnico Atuarial, sendo que a manutenção do Plano de Custeio atual será suficiente para a amortização do Déficit Técnico. Este é o nosso parecer.
 
@@ -1097,21 +1011,15 @@ ANEXO DE METAS FISCAIS Estimativa e Compensação da Renúncia de Receita
 
 RENÚNCIA DE RECEITA PREVISTA TRIBUTOMODALIDADESETORES/PROGRAMAS/BENEFICIÁRIO DESCRIÇÃO COMPENSAÇÃO 2026 2027 2028 No fornecimento de Crédito G - Comércio de mercadorias (bens alimentação e R$ R$ R$ 39.282.720 Presumido tangíveis, em geral) bebidas em bares 34.992.886 37.120.454 e restaurantes
 
-Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 35
-
 Às empresas concessionárias, permissionárias ou autorizadas de serviço de transporte rodoviário intermunicipal, correspondente ao valor do imposto devido nas prestações beneficiadas pela gratuidade concedida aos Crédito maiores de 65 H - Transportes, armazenagem e correio R$ 521.363 R$ 553.062 R$ 585.278 Presumido (sessenta e cinco) anos e às pessoas portadoras de deficiência, comprovadamente carentes, nos termos do artigo 3º da Lei n. 1.307, de 15 de janeiro de 2004, na forma estabelecida em ato do Coordenador Geral da Receita Estadual Crédito Presumido referente à atividade industrial incentiva - implantação (CONDER/PIT) Crédito R$ R$ R$ Programa de Incentivo Tributário Crédito Presumido Presumido 810.286.552 859.551.975 909.620.877 referente à atividade industrial incentiva - ampliação ou modernização (CONDER/PIT) De 7% (sete por cento) sobre o valor do imposto efetivamente ICMS recolhido por substituição tributária referente a medicamentos e A renúncia foi outros produtos considerada na farmacêuticos para estimativa da Crédito uso humano, na R$ R$ receita, conforme Q - Saúde humana e serviços sociais R$ 15.454.610 art. 14, inciso I, da Presumido forma prevista no 13.766.903 14.603.931
 
 parágrafo único do LRF artigo 56 do Anexo VI deste Regulamento, a ser creditado em conta corrente para Vigentes compensação com o imposto apurado no período subsequente As operações internas com veículos automotores adquiridos por Associação de Pais O - Administração pública, defesa e e Amigos dos Isenção R$ 16.593 R$ 17.601 R$ 18.627 seguridade social Excepcionais - APAE e destinados à utilização em sua atividade específica. (Convênio ICMS 91/98)
-
-Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 36
 
 Nas operações internas e de importação do exterior com os veículos automotores novos classificados na posição 8711 da NCM/SH (motocicletas e Redução de G - Comércio de mercadorias (bens ciclomotores) (Nota R$ R$ Base de R$ 6.397.078 tangíveis, em geral) 8) 5.698.490 6.044.959 Cálculo Nas operações internas e de importação do exterior com os veículos automotores novos relacionados na Tabela 1 da Parte 4 (automóveis) (Nota 9) Nas operações internas com Redução de Querosene de R$ R$ Base de H - Transportes, armazenagem e correio Aviação - QAV e R$ 4.465.845 3.978.156 4.220.028 Cálculo Gasolina de Aviação - GAV (Nota 3) Propriedade de Veículo de Aluguel (táxi). Decreto Nº 9.963/02 Propriedade de Isenção de Imposto sobre a Propriedade de Veículos IPVA Veículo Adquirido R$ 273.134 R$ 289.741 R$ 306.618 IPVA Automotores - IPVA por Pesssoa Portadora de Deficiência.
 
 Decreto Nº 9.963/02 DETRAN: Redução de Taxas de Serviços (Lei nº Redução de 5.714/2023), R$ R$ Recomposição da Base de Outros R$ 27.738.272 conforme processo 23.659.555 25.617.868 arrecadação da Cálculo 0010.054690/2023- receita mediante 01 e relatório ID intensificação da Taxas 0044170524. atividade finalista DETRAN: CNH (educação e Social (Lei nº fiscalização) e 5947/2025) redução de R$ R$ Isenção Outros conforme processo R$ 1.136.126 despesas 1.035.190 1.084.484 0010.062305/2023- 91 e relatório ID 0045088488. R$ R$ R$ Subtotal Renúncias Vigentes 894.228.823 949.104.103 1.005.006.051 IDARON: Redução na aliquota e base Aumento de cálculo das permanente da Redução de Setor Pecuário- Pequeno e Médio taxas de Serviços receita de outras Alíquota Produtor Rural de Inspeção de R$ 225.935 R$ 257.229 R$ 292.858 taxas, proveniente Produtos e do aumento da Subprodutos de Unidade de Padrão Origem Animal Fiscal - UPF.
 
 FUJU: Anistia de 95% no valor das Incremento de 45% multas e Juros de na arrecadação do Anistia Jurisdicionados R$ 398.168 R$ - R$ - Mora sobre a valor principal da Divida Ativa junto dívida. ao FUJU
-
-Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 37
 
 AGERO: Elevação Elevação e criação Potenciais Taxas e criação de taxas de taxas no Projeto no Projeto da Lei da Lei Complementar n.º Complementar n.º 366/2007, 366/2007, conforme Processo conforme Processo n.º n.º Redução de 0001.247991/2020- 0001.247991/2020- Transportes Intermunicipais R$ 104.640 R$ 104.640 R$ 104.640 Alíquota 34 - ID: 34 - ID: 0043810141. 0043810141. Previsão de Previsão de aumento de receita aumento de receita a título de a título de compensação na compensação na ordem de R$ ordem de R$ 713.979,09. 713.979,09. DETRAN: Registro Recomposição da Nacional Positivo arrecadação da de Condutores receita desta (Resolução Redução de Autarquia, CONTRAN R$ R$ Base de Outros R$ 2.060.480 mediante 975/2022) 2.335.575 2.197.066 Cálculo intensificação da conforme processo atividade finalista 0010.096768/2022- (educação e 75 e relatório ID fiscalização) e 0048739919. redução de DETRAN: despesas Concessão de garantindo outras isenções R$ R$ recursos para Isenção Outros que possam R$ 8.491.016 6.259.855 7.342.526 execução do ocorrer no orçamento do ano interesse da corrente. administração. R$ R$ Subtotal Renúncias Potenciais R$ 10.948.994 9.324.173 9.901.462 R$ R$ R$ TOTAL 903.552.996959.005.5651.015.955.045 Nota 1. A estimativa da renúncia de receita foi realizada pelo Núcleo de Estudos Econômicos da Coordenadoria da Receita Estadual -CRE, da Secretaria de Finanças - SEFIN, com base em informações disponíveis nos bancos de dados de Notas Fiscais Eletrônicas (NF-e), Notas Fiscais de Consumidor Eletrônicas (NFC-e), Escrituração Fiscal Digital (EFD ICMS IPI) e Sistema Integrado de Tributação e Administração para Estados (SITAFE)atualizados até dezembro/2024. Nota 2. Para a previsão da receita informada no presente estudo, foi utilizado os dados apurados e divulgados pelo Banco Central do Brasil, por meio do Relatório Focus, para o período da projeção (consultado em 07/03/2025). Nota 3. Nas operações internas com Querosene de Aviação - QAV e Gasolina de Aviação - GAV, por ocasião do abastecimento de aeronave, para empresa de serviço de transporte aéreo regional de passageiros ou de táxi aéreo regional, de forma que a carga tributária resulte em percentual equivalente a 4% (quatro por cento) do valor da operação. (Convênio ICMS 73/16) Nota 1. O benefício de que trata este item: I - alcançará apenas a sociedade empresária ou a empresa individual que exercer atividade econômica de prestação de serviço de transporte aéreo de passageiros; e II - fica condicionado à celebração de Termo de Acordo de Regime Especial, mediante requerimento do interessado dirigido ao Coordenador Geral da Receita Estadual, no qual serão estabelecidos os requisitos, condições e prazo para a fruição do benefício. Nota 2. O fornecedor do combustível, que deverá aplicar o benefício previsto neste item nas operações com destinatário amparado pelo Regime Especial, deverá estar enquadrado na categoria de distribuidor de combustíveis, conforme definido na legislação específica. Nota 3. O documento fiscal de venda do combustível deverá conter as seguintes indicações: I - a identificação da empresa beneficiária; II - o número do voo; III - a matrícula e o modelo da aeronave; e IV - o número do Regime Especial concedido. Nota 4. Para a fruição do benefício de que trata este item, os interessados deverão atender os seguintes requisitos: I - estar regularmente inscrito no CAD/ICMS-RO; II - não possuir débito vencido e não pago relativo a tributos administrados pela CRE; III - não possuir pendências na entrega da EFD ICMS/IPI; IV - possuir contrato de concessão de serviços de transporte aéreo público regular de passageiros ou cargas, emitido pela ANAC, contendo o plano de linhas aéreas a serem operadas; V - possuir ETA emitido pela ANAC; e VI - possuir voos regulares destinados a pelo menos 2 (dois) municípios rondonienses. Nota 5. A comprovação do atendimento do inciso VI da Nota 4 far-se-á pela autorização de voo aprovada pela ANAC (HOTRAN). Nota 6. Os requisitos estabelecidos nos incisos I, IV e VI da Nota 4 não se aplicam às empresas de táxi aéreo, cuja fruição do benefício está condicionada também à apresentação de Autorização para Operar, válida e emitida pela ANAC. Nota 7. O descumprimento de qualquer um dos requisitos citados na Nota 4 implicará a suspensão do Regime Especial concedido e do respectivo benefício. Nota 8. A suspensão prevista na Nota 7 será convertida em cancelamento, após 30 (trinta) dias contados da ciência da notificação desta suspensão pelo contribuinte, quando este não regularizar a situação que a motivou.
 
@@ -1121,8 +1029,6 @@ ANEXO DE METAS FISCAIS
 
 Margem de Expansão das Despesas Obrigatórias de Caráter Continuado AMF - Demonstrativo 8 (LRF, art. 4°, § 2°, inciso V) Valor Previsto para EVENTOS 2026 Aumento Permanente da Receita (fonte 500) 115.714.621,00 (-) Transferências Constitucionais 28.928.655,00 (-) Transferências ao FUNDEB 17.357.193,00 Após Deduções - Aumento Permanente da Receita 69.428.773,00 Poderes - Art. 7° da LDO 2024 17.391.907,00 Assembleia Legislativa 4,77% 3.311.752,00 Tribunal de Contas 2,54% 1.763.491,00 Tribunal de Justiça 11,29% 7.838.508,00 Ministério Público 4,98% 3.457.553,00 Defensoria Pública 1,47% 1.020.603,00 Saúde - 12% - inciso II do Art. 77 da C.F. 8.331.453,00 Educação (complemento) - 5% - Art. 212 da C.F. 3.471.439,00 Assistência Social - 0,5% da Rec. Tributária Líquida/ LDO 2024/ P. Único do Art. 204 da C.F. 34.714,00 Cultura - 0,05% da Rec. Tributária Líquida - §6° do Art. 216 da C.F 34.714,00 Saldo Final do Aumento Permanente de Receita (I) 40.164.546,00 Redução Permanente de Despesa (II) 0,00 Margem Bruta (III) = (I+II) 40.164.546,00 Saldo Utilizado da Margem Bruta (IV) 40.164.546,00 Novas DOCC 40.164.546,00 40.164.546,00
 
-Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 38
-
 0,00
 
 0,00 Novas DOCC geradas por PPP - Margem Líquida de Expansão de DOCC (V) = (III-IV) 0,00
@@ -1130,14 +1036,6 @@ Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 38
 Notas: 1. Aumento Permanente de Receita informada pela Secretaria de Finanças (SEFIN), Informação 6/2025/SEFIN-NEEC (0058614287), processo 0035.000867/2025-24. 2. Para o cálculo das Novas Despesas Obrigatórias de Caráter Continuado considerou-se o crescimento das despesas de pessoal em função de progressões e promoções.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 21/07/2025, às 16:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0062322037 e o código CRC F4679F9A.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.001035/2025-25 SEI nº 0062322037
-
-Adendo Anexo I - Metas Fiscais (0062322037) SEI 0035.001035/2025-25 / pg. 39
-
-Diário Oficial do Estado de Rondônia nº 135 Disponibilização: 22/07/2025 Publicação: 21/07/2025
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL Diretoria Técnica Legislativa - CASACIVIL-DITELGAB
 
@@ -1153,17 +1051,7 @@ PASSIVOS CONTINGENTES PROVIDÊNCIAS Descrição Valor Descrição Valor Abertura
 
 DEMAIS RISCOS FISCAIS PASSIVOS PROVIDÊNCIAS Descrição Valor Descrição Valor Outros Riscos Fiscais R$ 63.014.926,35 Limitação de empenho R$ 63.014.926,35 SUBTOTAL R$ 63.014.926,35 SUBTOTAL R$ 63.014.926,35 TOTAL R$ 190.241.906,23 TOTAL R$ 190.241.906,23 Nota explicativa: O anexo de ricos fiscais foi elaborado tendo como base as informações apresentadas pelas unidades orçamentárias em processos devidamente instruídos no Sistema Eletrônico de Informação - SEI.
 
-Adendo Anexo II - Riscos Fiscais (0062322935) SEI 0035.001035/2025-25 / pg. 40
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 21/07/2025, às 16:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0062322935 e o código CRC 4195FCD7.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.001035/2025-25 SEI nº 0062322935
-
-Adendo Anexo II - Riscos Fiscais (0062322935) SEI 0035.001035/2025-25 / pg. 41
-
-Diário Oficial do Estado de Rondônia nº 135 Disponibilização: 22/07/2025 Publicação: 21/07/2025
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL Diretoria Técnica Legislativa - CASACIVIL-DITELGAB
 
@@ -1177,11 +1065,7 @@ DEMONSTRATIVO DE METAS E PRIORIDADES 2026 - AÇÕES PRIORITÁRIAS
 
 Quantidade Programa Descrição Produto Unidade Região Valor (R$) 2026 Unidade: 11.007 - Superintendência Estadual de Tecnologia da Informação e Comunicação Programa: 2074 - GESTÃO INTEGRADA DAS ATIVIDADES DE GESTÃO GOVERNAMENTAL E TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO Ação: 1000 - EXPANSÃO DA INFOVIA Fornecer acesso à INFOVIA, preferencialmente, para os municípios do 3,00 Un Região I eixo da BR-364. Unidade: 15.001 - Secretaria de Estado de Segurança, Defesa e Cidadania Programa: 2166 - SEGURANÇA PÚBLICA, INTEGRAÇÃO E PROTEÇÃO Ação: 2237 - TECNOLOGIA E INOVAÇÃO PARA A SEGURANÇA Equipamentos e serviços de TIC 23,00 Un Região I adquiridos/contratados e mantidos. 13,00 Un Região II 15,00 Un Região III 10,00 Un Região IV 21,00 Un Região V 19,00 Un Região VI 25,00 Un Região VII 20,00 Un Região VIII 11,00 Un Região IX 10,00 Un Região X Unidade: 15.017 - Fundo Estadual de Segurança Pública Programa: 2166 - SEGURANÇA PÚBLICA, INTEGRAÇÃO E PROTEÇÃO Ação: 1381 - REALIZAR OBRAS E MELHORIAS À INFRAESTRUTURA Obras e reformas de unidades que compõe a Secretaria, tais como CIOP, Centro de 100,00 % Região I Treinamento em Vilhena, Ariquemes e Porto Velho e Quarteis 25,00 % Região II 50,00 % Região III 0,00 % Região VII Unidade: 16.001 - Secretaria de Estado da Educação
 
-Adendo Anexo III - Metas e Prioridades (0062323094) SEI 0035.001035/2025-25 / pg. 42
-
 Programa: 2156 - ENSINO FUNDAMENTAL + : AVANÇANDO NA PROFICIÊNCIA Ação: 1578 - MODERNIZAR A INFRAESTRUTURA FÍSICA DAS UNIDADES ESCOLARES DO ENSINO FUNDAMENTAL Infraestrutura Física Modernizada 12,00 Un Região I 4,00 Un Região II 2,00 Un Região III 1,00 Un Região IV 4,00 Un Região V 3,00 Un Região VI 1,00 Un Região VII 2,00 Un Região VIII 1,00 Un Região IX 1,00 Un Região X Unidade: 16.001 - Secretaria de Estado da Educação Programa: 2157 - PROFICIÊNCIA 360: FORTALECENDO O ENSINO MÉDIO Ação: 1580 - MODERNIZAR A INFRAESTRUTURA FÍSICA DAS UNIDADES ESCOLARES DO ENSINO MÉDIO 1 Infraestrutura Física Modernizada 12,00 Un Região I 4,00 Un Região II 2,00 Un Região III 1,00 Un Região IV 4,00 Un Região V 3,00 Un Região VI 1,00 Un Região VII 2,00 Un Região VIII 1,00 Un Região IX 1,00 Un Região X Unidade: 16.020 - Instituto Estadual de Desenvolvimento da Educação Profissional Programa: 2134 - EXPANSÃO DA EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA Ação: 2354 - PROMOVER OS CURSOS TÉCNICOS Matrículas ofertadas 965,00 Un Região I 105,00 Un Região II 140,00 Un Região III 105,00 Un Região IV 105,00 Un Região V 840,00 Un Região VI 120,00 Un Região VII 70,00 Un Região VIII 70,00 Un Região IX 70,00 Un Região X Unidade: 17.012 - Fundo Estadual de Saúde Programa: 2070 - INVESTIMENTOS EM SAÚDE Ação: 1614 - CONSTRUIR, AMPLIAR E REFORMAR UNIDADES DE SAÚDE Quantidade de obras realizadas 1,00 Un Região I 1,00 Un Região II 1,00 Un Região III 1,00 Un Região IV 0,00 Un Região V 1,00 Un Região VI 1,00 Un Região VII 0,00 Un Região IX 0,00 Un Região X Unidade: 18.001 - Secretaria de Estado de Desenvolvimento Ambiental Programa: 2153 - DESENVOLVIMENTO AMBIENTAL SUSTENTÁVEL Ação: 2578 - IMPLEMENTAR A POLÍTICA DE RESÍDUOS SÓLIDOS Municípios com a Política de Resíduos 3,00 Un Região I Sólidos implementada.
-
-Adendo Anexo III - Metas e Prioridades (0062323094) SEI 0035.001035/2025-25 / pg. 43
 
 8,00 Un Região II 5,00 Un Região III 4,00 Un Região IV 5,00 Un Região V 7,00 Un Região VI 7,00 Un Região VII 7,00 Un Região VIII 4,00 Un Região IX 2,00 Un Região X Unidade: 21.001 - Secretaria de Estado de Justiça Programa: 2165 - FOMENTAR POLÍTICAS DE EXECUÇÃO PENAL (REPASSES DA UNIÃO)
 
@@ -1189,19 +1073,9 @@ Ação: 1626 - ASSEGURAR MEDIDAS ALTERNATIVAS AO ENCARCERAMENTO
 
 Reeducandos atendidos. 100,00 Un Região I Unidade: 23.001 - Secretaria de Estado da Mulher, da Família, da Assistência e do Desenvolvimento Social Programa: 2162 - PROGRAMA DE DESENVOLVIMENTO SOCIOECONÔMICO Ação: 4068 - FORTALECER O DESENVOLVIMENTO SOCIECONÔMICO Pessoas atendidas. 1.260,00 Un Região I 300,00 Un Região II 180,00 Un Região III 150,00 Un Região IV 240,00 Un Região V 240,00 Un Região VI 150,00 Un Região VII 150,00 Un Região VIII 150,00 Un Região IX 180,00 Un Região X Unidade: 23.001 - Secretaria de Estado da Mulher, da Família, da Assistência e do Desenvolvimento Social Programa: 2163 - PROMOVER A POLÍTICA ESTADUAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL Ação: 2663 - APOIAR A POLÍTICA DE SEGURANÇA ALIMENTAR E NUTRICIONAL Número de ações que promovam a Política 929,00 Un Região I de Segurança Alimentar e Nutricional. 40,00 Un Região II 27,00 Un Região III 0,00 Un Região IV 27,00 Un Região V 34,00 Un Região VI 27,00 Un Região VII 34,00 Un Região VIII 0,00 Un Região IX 40,00 Un Região X Unidade: 23.011 - Fundo Estadual de Combate e Erradicação da Pobreza de Rondônia Programa: 2087 - PROGRAMA DE ENFRENTAMENTO À POBREZA Ação: 1494 - FORNECIMENTO DE REFEIÇÕES À POPULAÇÃO EM VULNERABILIDADE SOCIAL Refeições fornecidas 1.451.124,00 Un Região I 161.676,00 Un Região II 86.832,00 Un Região III 184.032,00 Un Região V 145.476,00 Un Região VI 136.728,00 Un Região VII 72.252,00 Un Região VIII 119.880,00 Un Região X Unidade: 31.001 - Secretaria de Estado de Patrimônio e Regularização Fundiária Programa: 2119 - MEU IMÓVEL LEGAL Ação: 2288 - PROMOVER O PROCESSO DE REGULARIZAÇÃO FUNDIÁRIA URBANA Lotes regularizados e imóveis titulados 1.000,00 Un Região I
 
-Adendo Anexo III - Metas e Prioridades (0062323094) SEI 0035.001035/2025-25 / pg. 44
-
 327,00 Un Região II 110,00 Un Região VI 200,00 Un Região VII 350,00 Un Região VIII Unidade: 31.001 - Secretaria de Estado de Patrimônio e Regularização Fundiária Programa: 2119 - MEU IMÓVEL LEGAL Ação: 2421 - PROMOVER O PROCESSO DE REGULARIZAÇÃO FUNDIÁRIA RURAL Glebas federais após liberação para o estado, e áreas rurais no estado de 0,00 Un Região I Rondônia.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 21/07/2025, às 16:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0062323094 e o código CRC 3BC00EF9.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.001035/2025-25 SEI nº 0062323094
-
-Adendo Anexo III - Metas e Prioridades (0062323094) SEI 0035.001035/2025-25 / pg. 45
-
-Diário Oficial do Estado de Rondônia nº 135 Disponibilização: 22/07/2025 Publicação: 21/07/2025
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL Diretoria Técnica Legislativa - CASACIVIL-DITELGAB
 
@@ -1229,15 +1103,11 @@ RECURSOS LIVRES (NÃO VINCULADOS) Recursos de impostos e transferências de impo
 
 Impostos fonte de recursos deverá ser associada ao marcador que identifica as despesas que podem ser consideradas para esse limite. A mesma lógica será utilizada para a identificação do percentual mínimo de aplicação em MDE. Outros recursos não vinculados que não se enquadram na 501 Outros Recursos não Vinculados especificação acima. Controle dos recursos não vinculados provenientes da compensação de impostos. Essa fonte de recursos deverá ser Recursos não vinculados da 502 associada ao marcador que identifica as despesas que podem compensação de impostos ser consideradas para cumprimento dos limites mínimos de aplicação em ASPS e em MDE.
 
-Adendo Anexo IV - Especificação das Fontes (0062323202) SEI 0035.001035/2025-25 / pg. 46
-
 Controle dos recursos transferidos pela União a título de Apoio financeiro da União em apoio financeiro com o objetivo de enfrentar situações de decorrência de estado de 503 calamidade pública e suas consequências sociais e calamidade pública. (Incluído pela econômicas, como o apoio financeiro decorrente da Medida Portaria nº 855, de 24/5/2024) Provisória n° 1.222, de 21 de maio de 2024 RECURSOS VINCULADOS À EDUCAÇÃO Controle dos recursos recebidos do Fundeb referente à repartição dentro de cada Estado, com base no art. 212-A, incisos I, II e III da Constituição Federal. Na fase da despesa, Transferências do FUNDEB - quando for o caso, será necessário associar esta fonte ao 540 Impostos e Transferências de marcador do percentual de aplicação no pagamento da Impostos remuneração dos profissionais da educação básica em efetivo exercício para identificar o cumprimento do percentual mínimo de 70% estabelecido no art. 212-A, inciso XI , da CF. Controle dos recursos de complementação da União ao FUNDEB - VAAF, com base na alínea a do art. 212-A, inciso V, da Constituição Federal. Na fase da despesa, Transferências do FUNDEB - quando for o caso, será necessário associar esta fonte ao 541 Complementação da União - marcador do percentual de aplicação no pagamento da VAAF remuneração dos profissionais da educação básica em efetivo exercício para identificar o cumprimento do percentual mínimo de 70% estabelecido no art. 212-A, inciso XI , da CF. Controle dos recursos de complementação da União ao Fundeb - Vaat, com base no art. 212-A, inciso V, alínea “b”, da Constituição Federal. Na fase da despesa, quando for o Transferências do FUNDEB - caso, será necessário associar esta fonte ao marcador do 542 Complementação da União - percentual de aplicação no pagamento da remuneração dos VAAT profissionais da educação básica em efetivo exercício para identificar o cumprimento do percentual mínimo de 70% estabelecido no art. 212-A, inciso XI, da CF. Transferências do FUNDEB - Controle dos recursos de complementação da União ao 543 Complementação da União - FUNDEB - VAAR, com base no art. 212-A, inciso V, alínea VAAR “c”, da Constituição Federal. Controle dos recursos decorrentes do recebimento de precatórios derivados de ações judiciais associadas à Recursos de Precatórios do complementação devida pela União ao Fundo de
 
 FUNDEF Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério dos demais entes federados (Precatórios Fundef). Controle dos recursos decorrentes do recebimento de precatórios derivados de ações judiciais associadas aos Recursos de Precatórios do repasses ao Fundo de Manutenção e Desenvolvimento da FUNDEB (2007- 2020) (Incluído 545 Educação Básica e de Valorização dos Profissionais da pela Portaria nº 1.181, de Educação (Fundeb) 2007-2020, para atendimento ao previsto 18/7/2024). no art. 47- A da Lei n° 14.113, de 25 de dezembro de 2020.
 
 Controle dos recursos originários de transferências recebidas 550 Transferência do Salário- Educação do Fundo Nacional do Desenvolvimento da Educação – FNDE, relativos aos repasses referentes ao salário-educação.
-
-Adendo Anexo IV - Especificação das Fontes (0062323202) SEI 0035.001035/2025-25 / pg. 47
 
 Transferências de Recursos do Controle dos recursos originários de transferências do Fundo 551 FNDE referentes ao Programa Nacional do Desenvolvimento da Educação – FNDE, Dinheiro Direto na Escola (PDDE) destinados ao Programa Dinheiro Direto na Escola (PDDE). Transferências de Recursos do Controle dos recursos originários de transferências do Fundo FNDE referentes ao Programa Nacional do Desenvolvimento da Educação - FNDE,
 
@@ -1253,8 +1123,6 @@ Educação enquadrados nas especificações anteriores.
 
 RECURSOS VINCULADOS À SAUDE Transferências Fundo a Fundo de Controle dos recursos originários de transferências do Fundo Recursos do SUS provenientes do Nacional de Saúde, referentes ao Sistema Único de Saúde 600 Governo Federal - Bloco de (SUS) e relacionados ao Bloco de Manutenção das Ações e Manutenção das Ações e Serviços Serviços Públicos de Saúde. Públicos de Saúde
 
-Adendo Anexo IV - Especificação das Fontes (0062323202) SEI 0035.001035/2025-25 / pg. 48
-
 Transferências Fundo a Fundo de Controle dos recursos originários de transferências do Fundo Recursos do SUS provenientes do Nacional de Saúde, referentes ao Sistema Único de Saúde 601 Governo Federal - Bloco de (SUS) e relacionados ao Bloco de Estruturação na Rede de Estruturação da Rede de Serviços Serviços Públicos de Saúde. Públicos de Saúde Transferências Fundo a Fundo de Recursos do SUS provenientes do Controle dos recursos originários de transferências do Fundo Governo Federal - Bloco de Nacional de Saúde, referentes ao Sistema Único de Saúde 602 Manutenção das Ações e Serviços (SUS), relacionados ao Bloco de Manutenção das Ações e Públicos de Saúde - Recursos Serviços Públicos de Saúde, e destinados ao enfrentamento destinados ao enfrentamento da da Covid-19 no bojo da ação 21C0 do orçamento da União. Covid-19 no bojo da ação 21C0. Transferências Fundo a Fundo de Recursos do SUS provenientes do Controle dos recursos originários de transferências do Fundo Governo Federal - Bloco de Nacional de Saúde, referentes ao Sistema Único de Saúde 603 Estruturação da Rede de Serviços (SUS), relacionados ao Bloco de Estruturação na Rede de Públicos de Saúde - Recursos Serviços Públicos de Saúde e destinados ao enfrentamento da destinados ao enfrentamento da Covid-19 no bojo da ação 21C0 do orçamento da União. Covid-19 no bojo da ação 21C0. Transferências provenientes do Controle dos recursos originários do Governo Federal, Governo Federal destinadas ao referentes ao Sistema Único de Saúde (SUS), relacionados 604 vencimento dos agentes ao vencimento dos agentes comunitários de saúde e dos comunitários de saúde e dos agentes de combate às endemias, nos termos do art. 198, § 7° agentes de combate às endemias da Constituição Federal. Controle dos recursos transferidos pela União, a título de Assistência financeira da União assistência financeira complementar, para o cumprimento destinada à complementação ao dos pisos salariais profissionais nacionais para o enfermeiro,
 
 pagamento dos pisos salariais para o técnico de enfermagem, o auxiliar de enfermagem e a profissionais da enfermagem parteira, conforme estabelecido pela CF/88, art. 198, §§ 12 a 15. Transferências Fundo a Fundo de Controle dos recursos originários de transferências do Fundo 621 Recursos do SUS provenientes do Estadual de Saúde, referentes ao Sistema Único de Saúde Governo Estadual (SUS). Transferências Fundo a Fundo de Controle dos recursos originários de transferências dos 622 Recursos do SUS provenientes dos Fundos de Saúde de outros municípios, referentes ao Sistema Governos Municipais Único de Saúde (SUS). Transferências do Governo Federal Controle dos recursos originários de transferências em referentes a Convênios e decorrência da celebração de convênios e instrumentos
@@ -1265,8 +1133,6 @@ Instrumentos Congêneres congêneres com outros Municípios, cuja destinação e
 
 Saúde cuja destinação encontra-se vinculada a programas da saúde.
 
-Adendo Anexo IV - Especificação das Fontes (0062323202) SEI 0035.001035/2025-25 / pg. 49
-
 Royalties e Participação Especial Controle dos recursos vinculados à Saúde, originários de de Petróleo e Gás Natural 635 transferências recebidas pelos entes, relativos a Royalties e vinculados à Saúde - Lei nº Participação Especial - art. 2° da Lei nº 12.858/2013. 12.858/2013 Controle dos recursos originários de transferências de Outras Transferências de entidades privadas, estrangeiras ou multigovernamentais em 636 Convênios e Instrumentos virtude de assinatura de convênios e instrumentos Congêneres vinculados à Saúde congêneres, cuja destinação encontra-se vinculada a programas de saúde. Outros Recursos Vinculados à Controle dos demais recursos vinculados à Saúde, não
 
 Saúde enquadrados nas especificações anteriores. RECURSOS VINCULADOS À ASSISTÊNCIA SOCIAL Transferência de Recursos do Controle os recursos originários de transferências do Fundo 660 Fundo Nacional de Assistência Nacional de Assistência Social - Lei Federal n° 8.742, Social - FNAS 07/12/1993. Transferência de Recursos dos Controle dos recursos originários de transferências dos 661 Fundos Estaduais de Assistência fundos estaduais de assistência social. Social Transferências de Recursos dos Controle os recursos originários de transferência dos fundos 662 Fundos Municipais de Assistência municipais de assistência social. Social Controle dos recursos originários de transferências em Transferências de Convênios e decorrência da celebração de convênios e instrumentos 665 Instrumentos Congêneres congêneres cuja destinação encontra-se vinculada a vinculados à Assistência Social programas da assistência social. Outros Recursos Vinculados à Controle dos demais recursos vinculados à Assistência
@@ -1275,13 +1141,9 @@ Assistência Social Social, não enquadrados nas especificações anteriores.
 
 DEMAIS VINCULAÇÕES DECORRENTES DE TRANSFERÊNCIAS Controle dos recursos originários de transferências federais em decorrência da celebração de convênios e instrumentos Outras Transferências de congêneres cuja destinação encontra-se vinculada aos seus 700 Convênios ou Instrumentos objetos. Não serão controlados por esta fonte os recursos de Congêneres da União convênios vinculados a programas da educação, da saúde e da assistência social. Controle dos recursos originários de transferências estaduais em decorrência da celebração de convênios e instrumentos Outras Transferências de congêneres, cuja destinação encontra-se vinculada aos seus 701 Convênios ou Instrumentos objetos. Não serão controlados por esta fonte os recursos de Congêneres dos Estados convênios ou contratos de repasse vinculados a programas da educação, da saúde e da assistência social. Controle dos recursos originários de transferências de municípios em decorrência da celebração de convênios e Outras Transferências de instrumentos congêneres, cuja destinação encontra-se 702 Convênios ou Instrumentos vinculada aos seus objetos. Não serão controlados por esta Congêneres dos Municípios fonte os recursos de convênios ou contratos de repasse vinculados a programas da educação, da saúde e da assistência social.
 
-Adendo Anexo IV - Especificação das Fontes (0062323202) SEI 0035.001035/2025-25 / pg. 50
-
 Controle dos recursos originários de transferências de entidades privadas, estrangeiras ou multigovernamentais em Outras Transferências de virtude de assinatura de convênios e instrumentos 703 Convênios ou Instrumentos congêneres, cuja destinação encontra-se vinculada aos seus Congêneres de outras Entidades objetos. Não serão controlados por esta fonte os recursos de convênios ou contratos de repasse vinculados a programas da educação, da saúde e da assistência social. Controle dos recursos transferidos pela União, originários da Transferências da União Referentes arrecadação de royalties do petróleo, do gás natural, da cota- 704 a Compensações Financeiras pela parte do bônus de assinatura de contrato de partilha de Exploração de Recursos Naturais produção, exceto os recursos provenientes da Lei n° 12.858/2013, destinados às áreas da saúde ou da educação. Transferências dos Estados Controle dos recursos transferidos pelos Estados, originários Referentes a Compensações da arrecadação de royalties do petróleo, do gás natural, da
 
 Financeiras pela Exploração de cota-parte do bônus de assinatura de contrato de partilha de Recursos Naturais produção. Controle dos recursos transferidos pela União provenientes de emendas individuais impositivas ao orçamento da União, 706 Transferência Especial da União por meio de transferências especiais, nos termos do art. 166- A da Constituição Federal. Transferências da União -art. 5°, Controle dos recursos provenientes de transferência da União 707 inciso I, da Lei Complementar com base no disposto no art. 5° , inciso I da Lei 173/2020 Complementar 173, de 27 de maio de 2020. Controle dos recursos transferidos pela União, referentes à Transferência da União Referente à compensação financeira pela exploração de recursos 708 Compensação Financeira de minerais em atendimento às destinações e vedações previstas Recursos Minerais na legislação. Transferência da União referente à Controle dos recursos transferidos pela União, referentes à 709 Compensação Financeira de compensação financeira de recursos hídricos em atendimento Recursos Hídricos às destinações e vedações previstas na legislação. Controle dos recursos transferidos pelos Estados provenientes de emendas individuais impositivas ao 710 Transferência Especial dos Estados orçamento desses entes, por meio de transferências especiais, nos termos das constituições estaduais que reproduziram o disposto no art. 166-A da Constituição Federal. Controla os recursos originários de transferências Demais Transferências obrigatórias da União que não decorram de repartição de 711 Obrigatórias não Decorrentes de receitas, como as transferências a titulo de auxílio ou apoio Repartições de Receitas. financeiro, e para os quais não tenha sido criada fonte ou destinação de receitas específica. Transferências Fundo a Fundo de Controla as transferências obrigatórias de recursos do Fundo 712 Recursos do Fundo Penitenciário - Penitenciário Nacional - FUNPEN. FUNPEN Transferências Fundo a Fundo de Controla as transferências obrigatórias de recursos do Fundo 713 Recursos do Fundo de Segurança de Segurança Pública - FSP Pública - FSP Transferências Fundo a Fundo de Controla as transferências obrigatórias de recursos do Fundo 714 Recursos do Fundo de Amparo ao de Amparo ao Trabalhador - FAT Trabalhador - FAT
-
-Adendo Anexo IV - Especificação das Fontes (0062323202) SEI 0035.001035/2025-25 / pg. 51
 
 Controla a parcela dos recursos provenientes das transferências efetuadas pela União destinadas ao setor Transferências Destinadas ao Setor cultural, especificamente ao setor audiovisual, como ação 715 Cultural – LC nº 195/2022 – Art. 5º emergencial adotada em decorrência dos efeitos econômicos - Audiovisual e sociais da pandemia da covid-19, em cumprimento ao art. 5° da Lei Complementar n° 195, de 8 de julho de 2022. Controla a parcela dos recursos provenientes das transferências efetuadas pela União destinadas ao setor Transferências Destinadas ao Setor cultural, como ação emergencial adotada em decorrência dos 716 cultural - LC nº 195/2022 - Art. 8° efeitos econômicos e sociais da pandemia da covid-19, em - Demais Setores da Cultura cumprimento ao art. 8° da Lei Complementar nº 195, de 8 de julho de 2022. Controla os recursos provenientes das transferências da União a titulo de assistência financeira a serem utilizados no Assistência Financeira Transporte custeio da garantia prevista no § 2° do art. 230 da CF, de 717 Coletivo - Art. 5º, Inciso IV, EC nº gratuidade dos transportes coletivos urbanos aos maiores de 123/2022 65 anos, conforme prevê o art. 5°, caput, inciso IV da
 
@@ -1299,8 +1161,6 @@ pela Portaria nº 1.181, de União, não enquadrados nas especificações anteri
 
 (Incluído pela Portaria nº 1.181, de dos Estados, não enquadrados nas especificações anteriores. 18/7/2024).
 
-Adendo Anexo IV - Especificação das Fontes (0062323202) SEI 0035.001035/2025-25 / pg. 52
-
 Outras vinculações de Controle dos recursos de outras transferências vinculadas,
 
 transferências não enquadrados nas especificações anteriores. DEMAIS VINCULAÇÕES LEGAIS Controle dos recursos recebidos pelos Estados, Distrito Recursos da Contribuição de Federal e Municípios, decorrentes da distribuição da 750 Intervenção no Domínio arrecadação da União com a CIDE - Combustíveis, com base Econômico - CIDE no disposto na Lei n° 10.336/2001. Recursos da Contribuição para o Controle dos recursos da Cosip, nos termos do artigo 149-A Custeio do Serviço de Iluminação 751 da Constituição Federal. Pública - COSIP
@@ -1310,8 +1170,6 @@ Controle dos recursos com a cobrança das multas de trânsito 752 Recursos Vincu
 Contribuições e Preços Públicos públicos vinculados conforme legislações específicas. Controle dos recursos originários de operações de crédito, 754 Recursos de Operações de Crédito exceto as operações cuja aplicação esteja destinada a programas de educação e saúde. Recursos de Alienação de Controle dos recursos decorrentes da alienação de bens da 755 Bens/Ativos - Administração Administração Direta, nos termos do art. 44 da Lei Direta Complementar nº 101/2000. Recursos de Alienação de Controle dos recursos decorrentes da alienação de bens da 756 Bens/Ativos - Administração Administração Indireta, nos termos do art. 44 da Lei Indireta Complementar nº 101/2000. Controle dos recursos de depósitos judiciais apropriados pelo Recursos de Depósitos Judiciais – ente de lides das quais o ente faz parte, com base na Lei
 
 Lides das quais o Ente faz parte Complementar nº 151/2015, no art. 101 do ADCT da Constituição Federal. Controle dos recursos de depósitos judiciais apropriados pelo Recursos de Depósitos Judiciais – 758 ente de lides das quais o ente não faz parte, com base no art. Lides das quais o Ente não faz parte 101 do ADCT da Constituição Federal. Controle dos recursos vinculados a fundos, com exceção dos 759 Recursos Vinculados a Fundos fundos relacionados à saúde, à educação, à assistência social e aos regimes de previdência. Controle dos recursos de emolumentos, taxas e outros Recursos de Emolumentos, Taxas e 760 recursos arrecadados, judiciais ou extrajudiciais, observado o Custas disposto em legislações específicas. Controle dos recursos vinculados ao Fundo de Combate e Recursos vinculados ao Fundo de 761 Erradicação da Pobreza, na forma prevista nos art. 82 do Combate e Erradicação da Pobreza ADCT e da Lei Complementar n° 111, de 6 de julho de 2001 Controle de outros recursos vinculados por lei, não 799 Outras Vinculações Legais enquadrados nas especificações anteriores. RECURSOS VINCULADOS À PREVIDÊNCIA SOCIAL
-
-Adendo Anexo IV - Especificação das Fontes (0062323202) SEI 0035.001035/2025-25 / pg. 53
 
 Controle dos recursos vinculados ao fundo em capitalização do RPPS. Esse plano existe tanto nos entes que segregaram Recursos Vinculados ao RPPS - quanto nos que não segregaram a massa dos segurados, 800 Fundo em Capitalização (Plano observando-se o disposto na Portaria MF nº 464/2018. Na Previdenciário) fase das despesas, será necessário associar esta fonte ao marcador que identifica a qual Poder ou Órgão se refere a despesa quando ela é executada no PO RPPS. Controle dos recursos vinculados ao fundo em repartição do RPPS. Esse plano deve existir somente nos entes que Recursos Vinculados ao RPPS - segregaram a massa dos segurados, observando-se o disposto 801 Fundo em Repartição (Plano na Portaria MF n° 464/2018. Na fase da despesa, será Financeiro) necessário associar esta fonte ao marcador que identifica a qual Poder ou Órgão se refere a despesa quando ela é executada no PO RPPS. Controle dos recursos destinados ao custeio das despesas necessárias à organização e ao funcionamento da unidade Recursos Vinculados ao RPPS - 802 gestora do RPPS, observando-se o disposto na Portaria MPS Taxa de Administração nº 402/2008 e na Portaria MF n° 464/2018, ambas alteradas pela Portaria ME n° 19.451/2020. Recursos Vinculados ao Sistema de Controle dos recursos vinculados ao Sistema de Proteção 803 Proteção Social dos Militares Social dos Militares (SPSM), com base na Lei n° 6.880/1980 (SPSM) (Estatuto dos Militares), alterada pela Lei n° 13.954/2019. Controle de demais recursos vinculados a benefícios Demais Recursos Previdenciários previdenciários, como os benefícios mantidos sob 804 (Incluído pela Portaria nº 1.181, de responsabilidade financeira direta do Tesouro do ente 18/7/2024). Federativo, concedidos em atendimento a legislações específicas e que não foram incorporados ao RPPS. RECURSOS EXTRAORÇAMENTÁRIOS
 
@@ -1327,8 +1185,6 @@ Identificador de Uso
 
 Código Nomenclatura
 
-Adendo Anexo IV - Especificação das Fontes (0062323202) SEI 0035.001035/2025-25 / pg. 54
-
 0 Recursos não destinados à contrapartida
 
 1 Recursos destinados à contrapartida
@@ -1336,9 +1192,3 @@ Adendo Anexo IV - Especificação das Fontes (0062323202) SEI 0035.001035/2025-2
 2 Contrapartida de empréstimo
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 21/07/2025, às 16:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0062323202 e o código CRC F59E4EF9.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.001035/2025-25 SEI nº 0062323202
-
-Adendo Anexo IV - Especificação das Fontes (0062323202) SEI 0035.001035/2025-25 / pg. 55

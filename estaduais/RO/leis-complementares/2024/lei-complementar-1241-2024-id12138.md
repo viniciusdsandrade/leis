@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 115 Disponibilização: 25/06/2024 Publicação: 25/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.241, DE 24 DE JUNHO DE 2024.
 
 Altera o § 2° do artigo 19 da Lei Complementar n° 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia”.
@@ -36,9 +34,3 @@ O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: 
 Palácio do Governo do Estado de Rondônia, em 24 de junho de 2024, 136° da República.
 
 SÉRGIO GONÇALVES DA SILVA Governador em exercício Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 24/06/2024, às 17:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049942842 e o código CRC AA0986BC.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.003276/2024-85 SEI nº 0049942842
-
-Lei Complementar Nº 1.241, DE 24 DE JUNHO DE 2024. (0049942842) SEI 0005.003276/2024-85 / pg. 1

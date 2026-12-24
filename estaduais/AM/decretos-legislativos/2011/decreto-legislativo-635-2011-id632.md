@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 635, de 05 de agosto de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 635 de 05/08/2011
 
 Ementa:
@@ -34,5 +32,3 @@ CONSELHO DE ADMINISTRAÇÃO MEMBROS PERÍODO Maria da Paz Nunes Nazaré Torres d
 CONSELHO FISCAL Paulo Roberto da Silva Carlos Fábio de Souza Titular Suplente A contar de 01/01/11 Francisco Almeida Rodrigues Eden Albuquerque da Silva Titular Suplente A contar de 01/01/11 Paula Gabriele Monteiro Nogueira Deusdedit de Brito Ramos Titular Suplente A contar de 01/01/11
 
 **Art. 2º** - Este Decreto entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

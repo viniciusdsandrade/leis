@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.931, de 19 de dezembro de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N.2.931, DE 19 DE DEZEMBRO DE 2012.
 
 Assegura a criança portadora de necessidade especial, matrícula na escola mais próxima de sua residência.

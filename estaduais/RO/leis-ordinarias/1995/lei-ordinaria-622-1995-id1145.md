@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NO 622 ; DE 10 OUTUBRO DE 1995. DE Declara de utilidade pública o Instituto Laura Vicuña.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sanciono a se saber que a Assembléia Legislativa decreta e eu guinte Lei:

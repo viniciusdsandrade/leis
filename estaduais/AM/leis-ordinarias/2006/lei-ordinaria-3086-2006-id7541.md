@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.086, de 26 de outubro de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3086 de 26/10/2006
 
 FIXA os subsídios dos membros do Ministério Público do Estado do Amazonas.

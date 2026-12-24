@@ -23,8 +23,6 @@ ESTADO DE RONDÔNIA •
 
 - ~
 
-ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 283, DE 27 DE AGOSTO DE 2009.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor João Gonçalves Filho.

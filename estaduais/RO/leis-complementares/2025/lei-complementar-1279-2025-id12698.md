@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 89 Disponibilização: 15/05/2025 Publicação: 14/05/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.279, DE 9 DE MAIO DE 2025. Acresce dispositivos e altera o Anexo Único da
 
 Lei Complementar n° 1.064, de 21 de agosto de 2020.
@@ -58,7 +56,3 @@ TABELA DE ARRECADAÇÃO ONEROSA DE IMÓVEIS URBANOS METRAGEM VALOR DA METRAGEM I
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/05/2025, às 20:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059918908 e o código CRC E33D08E2.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0064.475966/2021-95 SEI nº 0059918908

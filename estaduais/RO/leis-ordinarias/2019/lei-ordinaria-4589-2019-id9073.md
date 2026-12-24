@@ -45,7 +45,7 @@ VII - da Coordenação-Geral do PROFAZ.
 
 **§ 3º.** O PROFAZ conta com o apoio setorial do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas de Rondônia - SEBRAE/RO, da Federação da Indústria do Estado de Rondônia - FIERO, da Federação do Comércio do Estado de Rondônia - FECOMERCIO, e do Sistema S (SENAI, SESC, SESI, SENAC, SENAR, SESCOOP e SEST).
 
-**§ 4º.** O PROFAZ conta com o apoio científico, tecnológico e de inovação da Fundação Universidade Federal de Rondônia - UNIR, da Fundação Rondônia de Amparo ao Desenvolvimento das Ações Científicas e Tecnológicas e à Pesquisa do Estado de Rondônia - FAPERO, do Instituto Federal de https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9004752&infr.…. 1/4
+**§ 4º.** O PROFAZ conta com o apoio científico, tecnológico e de inovação da Fundação Universidade Federal de Rondônia - UNIR, da Fundação Rondônia de Amparo ao Desenvolvimento das Ações Científicas e Tecnológicas e à Pesquisa do Estado de Rondônia - FAPERO, do Instituto Federal de
 
 Rondônia - IFRO, do Centro Gestor e Operacional do Sistema de Proteção da Amazônia - CENSIPAM, da Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA, da Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER/RO, da Secretaria Estratégica de Tecnologia da Informação e Comunicação do Tribunal de Contas de Rondônia - SETIC, da Diretoria Executiva de Tecnologia da Informação e Comunicação do Governo do Estado de Rondônia - DETIC/RO e demais instituições públicas e privadas voltadas para o ensino, pesquisa e extensão, mediante termo de cooperação.
 
@@ -73,7 +73,7 @@ VII - Comitê de Empreendedorismo;
 
 **§ 2º.** Os integrantes dos Comitês previstos nesta Lei serão nomeados pelo Coordenador Geral do PROFAZ, e os das Câmaras Temáticas e dos Grupos Técnicos pelo Coordenador Executivo do PROFAZ.
 
-**Art. 6º.** Cabe aos parceiros públicos ou privados, diretamente ou por meio de seus órgãos, no âmbito de sua competência legal e autonomia administrativo-financeira, expedir os atos regulamentares necessários à execução do instituído na presente Lei, em conformidade com a legislação vigente e seus respectivos Planejamentos Estratégicos." https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9004752&infr... 2i4
+**Art. 6º.** Cabe aos parceiros públicos ou privados, diretamente ou por meio de seus órgãos, no âmbito de sua competência legal e autonomia administrativo-financeira, expedir os atos regulamentares necessários à execução do instituído na presente Lei, em conformidade com a legislação vigente e seus respectivos Planejamentos Estratégicos." 2i4
 
 . Ficam acrescidos os incisos I, II, III, IV, V, VI, VII, VIII e IX, e o parágrafo único ao
 
@@ -121,12 +121,10 @@ IX - Comitê de Relações Político-Institucionais; e
 
 X - Comitê de Capacitação.
 
-**§ 3º.** Compete ao Coordenador Geral do PROFAZ firmar os termos de cooperação, adesão, convênio ou congênere com Municípios, outros entes e órgãos parceiros para implementação de todas as https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9004752&infr... 3/4
-
-ações atinentes ao Programa e ao Coordenador Executivo assinar todos os atos de expediente, necessários à efetivação dos objetivos do PROFAZ.
+**§ 3º.** Compete ao Coordenador Geral do PROFAZ firmar os termos de cooperação, adesão, convênio ou congênere com Municípios, outros entes e órgãos parceiros para implementação de todas as ações atinentes ao Programa e ao Coordenador Executivo assinar todos os atos de expediente, necessários à efetivação dos objetivos do PROFAZ.
 
 **§ 4º.** As Coordenações a que se referem os incisos II e III e os Comitês previstos nesta Lei têm sua estrutura e funcionamento disciplinados no Regimento Interno."
 
 **Art. 3°.** Ficam convalidados todos os atos praticados na implementação das ações atinentes ao PROFAZ.
 
-**Art. 4°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 18 de setembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 8 18/09/2019, às 13:17, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7927179 e o código CRC 9381F3BD. SEl n° 7927179 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.259604/2019-39 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9004752&infr... 4/4
+**Art. 4°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 18 de setembro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 8 18/09/2019, às 13:17, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica  SEl n° 7927179 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.259604/2019-39

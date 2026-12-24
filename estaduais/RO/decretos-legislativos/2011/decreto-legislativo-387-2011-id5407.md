@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 387, de 08 de junho de 2011
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 387, DE 8 DE JUNHO DE 2011.
 
 Concede a Medalha do Mérito Legislativo para Pastores.

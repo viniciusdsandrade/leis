@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.309, de 09 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.309, DE 9 DE JANEIRO DE 2025.
 
 DISPÕE sobre a criação do Dia da Motivação da Leitura nas escolas do Estado do Amazonas.
@@ -38,5 +36,3 @@ DECRETA:
 **Art. 7º** Visando à boa organização na hora da troca, o aluno receberá livros na mesma quantidade que ofertar.
 
 **Art. 8º** Esta Lei entra em vigor na data de publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

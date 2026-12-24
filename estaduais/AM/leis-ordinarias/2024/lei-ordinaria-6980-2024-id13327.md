@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.980, de 09 de julho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.980, DE 9 DE JULHO DE 2024.
 
 ALTERA, na forma que especifica, a Lei Ordinária nº 5.544, de 22 de julho de 2021, que: “Dispõe sobre a quitação de faturas em atraso no ato de interrupção de serviços essenciais”.
@@ -28,5 +26,3 @@ DECRETA:
 **§ 3º** O consumidor poderá realizar o pagamento das faturas em atraso por meio de transferência monetária instantânea – PIX.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

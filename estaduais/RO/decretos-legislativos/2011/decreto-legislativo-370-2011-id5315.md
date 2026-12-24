@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autor~ ç~ i0~ D. ~~q de...2.3 103 JUol(
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 370, DE 16 DE MARÇO DE 2011.
 
 Concede a Medalha do Mérito Legislativo ao Senhor 1° Sargento PM RE 05281-9 JOSÉ ROBERTO DOS SANTOS.

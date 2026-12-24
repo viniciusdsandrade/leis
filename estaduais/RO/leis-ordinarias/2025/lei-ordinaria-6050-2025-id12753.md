@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 109 Disponibilização: 12/06/2025 Publicação: 11/06/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.050, DE 11 DE JUNHO DE 2025.
 
 Altera, acresce e revoga dispositivos da Lei n° 688, de 27 de dezembro de 1996, e revoga dispositivo da Lei n° 5.364, de 30 de junho de 2022.
@@ -45,8 +43,6 @@ VI - a entrada, no território de Rondônia, de mercadoria oriunda de outro Esta
 
 a) à comercialização, produção rural ou utilização em processo de industrialização como produto intermediário, material de embalagem e material secundário; e
 
-Lei N° 6.050, DE 11 DE JUNHO DE 2025. (0060959969) SEI 0030.013081/2023-55 / pg. 1
-
 b) ao uso ou consumo ou ao ativo imobilizado.
 
 **Art. 5°** .....................................................................................................................
@@ -74,8 +70,6 @@ II - nas operações interestaduais, as alíquotas fixadas nos termos do art. 15
 XI - na hipótese do art. 17, inciso XXII, o valor da operação, que compreende:
 
 a) o valor da mercadoria ou bem constante do documento fiscal;
-
-Lei N° 6.050, DE 11 DE JUNHO DE 2025. (0060959969) SEI 0030.013081/2023-55 / pg. 2
 
 b) seguros, juros e demais importâncias pagas, recebidas ou debitadas, bem como descontos concedidos sob condição; e
 
@@ -115,8 +109,6 @@ I - o § 4° do art. 18 da Lei n° 688, de 27 de dezembro de 1996; e
 
 II - o parágrafo único do art. 1° da Lei n° 5.364, de 30 de junho de 2022.
 
-Lei N° 6.050, DE 11 DE JUNHO DE 2025. (0060959969) SEI 0030.013081/2023-55 / pg. 3
-
 **Art. 6°** Esta Lei entra em vigor na data de sua publicação.
 
 Rondônia, 11 de junho de 2025; 204° da Independência e 137° da República.
@@ -124,9 +116,3 @@ Rondônia, 11 de junho de 2025; 204° da Independência e 137° da República.
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 11/06/2025, às 15:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0060959969 e o código CRC FFCB3D0D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.013081/2023-55 SEI nº 0060959969
-
-Lei N° 6.050, DE 11 DE JUNHO DE 2025. (0060959969) SEI 0030.013081/2023-55 / pg. 4

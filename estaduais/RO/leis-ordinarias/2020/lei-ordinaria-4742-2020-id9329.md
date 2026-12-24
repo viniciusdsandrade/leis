@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 84 Disponibilização: 06/05/2020 Publicação: 05/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.742, DE 5 DE MAIO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Superavit Financeiro, até o valor de R$ 13.397.393,88, e cria Ação em favor da Unidade Orçamentária Secretaria de Estado da Agricultura - SEAGRI.
@@ -37,7 +35,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
 
-CRÉDITO ADICIONAL ESPECIAL POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte de Código Especificação Despesa Valor Recurso SECRETARIA DE ESTADO DA 13.397.393,88 AGRICULTURA - SEAGRI 19.001.20.608.2011.2021 APOIAR O 4490 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12807411&inf… 1/2
+CRÉDITO ADICIONAL ESPECIAL POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte de Código Especificação Despesa Valor Recurso SECRETARIA DE ESTADO DA 13.397.393,88 AGRICULTURA - SEAGRI 19.001.20.608.2011.2021 APOIAR O 4490
 
 DESENVOLVIMENTO DA 0616 13.097.695,51 AGRICULTURA FAMILIAR APOIAR O 19.001.20.608.2011.2021 DESENVOLVIMENTO DA 4490 1300 299.698,37 AGRICULTURA FAMILIAR TOTAL R$ 13.397.393,88
 
@@ -63,10 +61,4 @@ Descrição do Produto: produtor atendido.
 
 Unidade de Medida: Unidade.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011382370 e o código CRC 6F41CA2B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.130668/2020-35 SEI nº 0011382370
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12807411&inf… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

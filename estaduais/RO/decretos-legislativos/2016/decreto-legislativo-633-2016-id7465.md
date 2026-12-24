@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autor \1ru WB D.eís 1n<!Jf/.4RO I ~ D. O. nv\_.~q de 2.S '-0'1 1-20/6 ~ .f"' ';. .6 ".~--.r.....-\_.... ,- ~\_ •..•,•••• '.. ~""'··1·--· .•... I
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 633, DE 20 DE ABRIL DE 2016.
 
 Concede Título Honorífico de Cidadã do Estado de Rondônia in memoriam, a Senhora Rosilda Shockness.

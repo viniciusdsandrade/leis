@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2474, DE 25 DE MAIO DE 2011. Autoriza o Poder Executivo a abrir crédito suplementar, no valor de R$ 2.000.000,00 (dois milhões de reais), para serem aplicados em ações de saúde, através de convênio com o Município de Vilhena.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

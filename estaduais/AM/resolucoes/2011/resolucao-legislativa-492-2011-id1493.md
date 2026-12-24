@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 492, de 18 de julho de 2011
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 492/2011 de 18/07/2011
 
 Ementa: AUTORIZA a Mesa Diretora da Assembleia Legislativa do Estado do Amazonas a leiloar veículos que se encontram desgastados pelo uso e de recuperação antieconômica, pertencentes a este Poder, e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1397, DE 16 DE SETEMBRO DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Autoriza o Poder Executivo a firmar convênios para implementação do Programa de Suplementação Alimentar nos termos que define e estabeleceồẠạ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Fica o Poder Executivo autorizado a firmar convênios para fins de implementação do Programa de Suplementação Alimentar com as seguintes Instituições e Unidades Políticas: 1 - Fundação de Ação Social do Estado de Rondônia - FASER;

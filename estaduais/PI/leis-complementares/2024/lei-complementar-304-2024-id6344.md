@@ -31,11 +31,7 @@ Art. 77………………………………………………………………�
 
 #### CAPÍTULO II DO FUNDO ESTADUAL DA ADVOCACIA DATIVA – FEAD E DO PROCEDIMENTO PARA PAGAMENTO ADMINISTRATIVO DOS ADVOGADOS DATIVOS
 
-**Art. 77-A.** O procedimento para pagamento administrativo dos serviços jurídicos prestados pelos advogados designados para atuarem perante a Justiça Estadual, em defesa
-
-LEI COMPLEMENTAR 304 (014257488) SEI 00010.000382/2024-38 / pg. 1
-
-das partes que façam jus ao benefício da gratuidade da justiça, em comarcas não assistidas pela Defensoria Pública do Estado de Piauí ou onde ocorra a insuficiência da prestação de serviços jurídicos por esse órgão, observará o disposto neste Capítulo.
+**Art. 77-A.** O procedimento para pagamento administrativo dos serviços jurídicos prestados pelos advogados designados para atuarem perante a Justiça Estadual, em defesa das partes que façam jus ao benefício da gratuidade da justiça, em comarcas não assistidas pela Defensoria Pública do Estado de Piauí ou onde ocorra a insuficiência da prestação de serviços jurídicos por esse órgão, observará o disposto neste Capítulo.
 
 **§ 1º** Os honorários advocatícios dos dativos, quando fixados de acordo com os parâmetros de valor previstos nesta Lei Complementar, poderão ser pagos administrativamente pelo Fundo Estadual da Advocacia Dativa - FEAD, vinculado à Procuradoria-Geral do Estado do Piauí - PGE-PI, instituído e disciplinado na forma dos arts. 77-E a 77-H, desta Lei Complementar.
 
@@ -65,11 +61,7 @@ IV - for comprovado, indubitavelmente, que o advogado foi negligente, agiu com i
 
 **§ 2º** VETADO
 
-**Art. 77-C.** O disposto neste Capítulo não se aplica à designação de advogados dativos
-
-LEI COMPLEMENTAR 304 (014257488) SEI 00010.000382/2024-38 / pg. 2
-
-para atuarem em:
+**Art. 77-C.** O disposto neste Capítulo não se aplica à designação de advogados dativos para atuarem em:
 
 I - causas sujeitas às Justiças Eleitoral, Trabalhista e Federal, inclusive nos casos de competência delegada à Justiça Estadual, onde não houver Justiça Federal instalada;
 
@@ -107,11 +99,7 @@ VIII - inquéritos policiais e procedimentos administrativos de qualquer naturez
 
 **§ 9º** VETADO
 
-**Art. 77-E.** Fica instituído o Fundo Estadual da Advocacia Dativa - FEAD, vinculado à Procuradoria-Geral do Estado do Piauí, de natureza contábil e destinado a custear os
-
-LEI COMPLEMENTAR 304 (014257488) SEI 00010.000382/2024-38 / pg. 3
-
-honorários advocatícios pelos serviços profissionais prestados pelos advogados dativos nomeados pelos magistrados do Tribunal de Justiça do Estado do Piauí para assistir os hipossuficientes, assim considerados na forma do inciso LXXIV do art. 5º da Constituição Federal, observado o disposto no art. 77-C.
+**Art. 77-E.** Fica instituído o Fundo Estadual da Advocacia Dativa - FEAD, vinculado à Procuradoria-Geral do Estado do Piauí, de natureza contábil e destinado a custear os honorários advocatícios pelos serviços profissionais prestados pelos advogados dativos nomeados pelos magistrados do Tribunal de Justiça do Estado do Piauí para assistir os hipossuficientes, assim considerados na forma do inciso LXXIV do art. 5º da Constituição Federal, observado o disposto no art. 77-C.
 
 **§ 1º** Os honorários para fins de pagamento dos advogados dativos serão fixados por ato normativo do Procurador-Geral do Estado, tendo como limite máximo os valores dispostos na Tabela de Honorários da Ordem dos Advogados do Brasil – Seccional Piauí.
 
@@ -142,8 +130,6 @@ IV - o presidente da Ordem dos Advogados do Brasil – Seccional Piauí ou repre
 **§ 3º** Todos os procedimentos do pagamento pautar-se-ão pelos princípios constitucionais regentes da Administração Pública, principalmente os constantes no art. 37 da Constituição Federal.
 
 **§ 4º** A execução do Fundo deverá ter nomenclatura de contas próprias e obedecer à
-
-LEI COMPLEMENTAR 304 (014257488) SEI 00010.000382/2024-38 / pg. 4
 
 legislação federal específica e às normas estaduais de pagamento e movimentação de contas.
 
@@ -177,11 +163,7 @@ VI - VETADO
 
 § 5º………………………………………………………………………………....... ……………………………………………………………………………….............
 
-II - 1% (um por cento) sobre os valores dos emolumentos dos serviços notariais e de registro, a ser pago por todos os usuários dos respectivos serviços, destinado ao custeio dos serviços profissionais prestados pelos advogados dativos designados para atuarem perante a Justiça Estadual em defesa dos hipossuficientes, assim considerados na
-
-LEI COMPLEMENTAR 304 (014257488) SEI 00010.000382/2024-38 / pg. 5
-
-forma do inciso LXXIV do art. 5º da Constituição Federal, em comarcas não assistidas ou insuficientemente assistidas pela Defensoria Pública do Estado de Piauí, a ser repassado, na forma do art. 19 da Lei nº 6.920, de 23 de dezembro de 2016, ao Fundo Estadual da Advocacia Dativa - FEAD.” (NR)
+II - 1% (um por cento) sobre os valores dos emolumentos dos serviços notariais e de registro, a ser pago por todos os usuários dos respectivos serviços, destinado ao custeio dos serviços profissionais prestados pelos advogados dativos designados para atuarem perante a Justiça Estadual em defesa dos hipossuficientes, assim considerados na forma do inciso LXXIV do art. 5º da Constituição Federal, em comarcas não assistidas ou insuficientemente assistidas pela Defensoria Pública do Estado de Piauí, a ser repassado, na forma do art. 19 da Lei nº 6.920, de 23 de dezembro de 2016, ao Fundo Estadual da Advocacia Dativa - FEAD.” (NR)
 
 **Art. 3º** O Procurador-Geral do Estado fica autorizado a editar normas complementares necessárias à efetiva aplicação desta Lei Complementar.
 
@@ -194,9 +176,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 30 de agosto de 2024.
 (assinado eletronicamente) RAFAEL TAJRA FONTELES Governador do Estado do Piauí
 
 (assinado eletronicamente) MARCELO NUNES NOLLETO Secretário de Governo Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 02/09/2024, às 15:18, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 02/09/2024, às 15:18, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 014257488 e o código CRC 78DD72BC.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 014257488 00010.000382/2024-38
-
-LEI COMPLEMENTAR 304 (014257488) SEI 00010.000382/2024-38 / pg. 6

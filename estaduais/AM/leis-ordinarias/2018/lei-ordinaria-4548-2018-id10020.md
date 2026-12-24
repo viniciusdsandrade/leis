@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.548, de 08 de fevereiro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.548, DE 8 DE FEVEREIRO DE 2018.
 
 REAJUSTA o valor do auxílio instituído pela Lei n. 1.735, de 14 de novembro de 1985, e dá outras providências.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** As despesas decorrentes da execução desta Lei correrão à conta das dotações específicas consignadas no Orçamento do Poder Executivo para a Secretaria de Estado de Administração e Gestão - SEAD.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor a contar de 1.º de janeiro de 2018.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

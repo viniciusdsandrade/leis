@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2097, DE 2 DE JULHO DE 2009. Dispõe sobre a separação dos quadros federal e estadual das organizações militares do Estado de Rondônia, em consonância com a Emenda Constitucional Federal n° 38, de 13 de junho de 2002.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 7 Disponibilização: 13/01/2022 Publicação: 12/01/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.280, DE 12 DE JANEIRO DE 2022.
 
 Dispõe sobre a Política Estadual de Sustentabilidade da Aquicultura, revoga a Lei n° 3.437, de 9 setembro 2014, e dá outras providências.
@@ -46,8 +44,6 @@ I - aquicultura: atividade de cultivo de organismos cujo ciclo de vida em condi�
 II - área aquícola: espaço físico contínuo em meio aquático, delimitado, destinado a projetos de aquicultura, individuais ou coletivos;
 
 III - aquicultor: pessoa física ou jurídica que, registrada e licenciada pelas autoridades competentes, dedica-se, profissionalmente, à aquicultura, com finalidade econômica, social ou científica;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805&i… 1/12
 
 IV - Unidade Geográfica Referencial - UGR: a área abrangida por uma região hidrográfica, ou, no caso de águas marinhas e estuarinas, faixas de águas litorâneas compreendidas entre dois pontos da costa brasileira, conforme definido na legislação nacional de regência;
 
@@ -79,7 +75,7 @@ XVII - sistema de cultivo semi-intensivo: sistema de produção em que os espéc
 
 XVIII - sistema de cultivo fechado: método de produção em que a água do sistema de criação de espécimes é continuamente tratada e reutilizada, não havendo retorno de água para qualquer corpo hídrico, também descrito como Aquicultura em Sistema de Recirculação - RAS;
 
-XIX - canais de derivação: valetas ou tubulações que levam a água do curso d’água para o viveiro ou tanque, em conformidade com a vazão autorizada pelo órgão ambiental após análise; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805&i… 2/12
+XIX - canais de derivação: valetas ou tubulações que levam a água do curso d’água para o viveiro ou tanque, em conformidade com a vazão autorizada pelo órgão ambiental após análise;
 
 XX - tanque: estrutura de contenção escavada para acúmulo de água, revestida de alvenaria, concreto ou outros materiais;
 
@@ -113,9 +109,7 @@ I - Licença Prévia: concedida na fase preliminar do planejamento do empreendim
 
 II - Licença de Instalação: autoriza a instalação do empreendimento ou atividade de acordo com as especificações constantes dos planos, programas e projetos aprovados, incluindo as medidas de controle ambiental e demais condicionantes, da qual constituem motivo determinante; e
 
-III - Licença de Operação: autoriza a operação da atividade ou empreendimento, após a verificação do efetivo cumprimento do que consta das licenças anteriores, com as medidas de controle https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805&i… 3/12
-
-ambiental e condicionantes determinados para a operação.
+III - Licença de Operação: autoriza a operação da atividade ou empreendimento, após a verificação do efetivo cumprimento do que consta das licenças anteriores, com as medidas de controle ambiental e condicionantes determinados para a operação.
 
 **Art. 5°** O órgão ambiental licenciador deverá exigir, no âmbito do processo de licenciamento ambiental, os seguintes documentos expedidos pelo órgão gestor de recursos hídricos, quando couber:
 
@@ -151,8 +145,6 @@ II - não seja ultrapassada a capacidade de suporte dos ambientes aquáticos dul
 
 III - não demandem a construção de novos barramentos ou represamentos de curso d’água;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805&i… 4/12
-
 IV - não se encontrem em trecho de corpo d’água que apresente floração recorrente de cianobactérias acima dos limites previstos na legislação de regência e que possa influenciar a qualidade da água bruta destinada ao abastecimento público;
 
 V - não estejam localizados em área de preservação permanente, área de reserva legal ou área de uso restrito; e
@@ -182,8 +174,6 @@ VI - sua implantação não implique supressão de vegetação nativa.
 I - quando fornecidas por laboratórios registrados junto ao órgão competente de defesa agropecuária e devidamente licenciados pelo órgão ambiental competente;
 
 II - quando extraídas de ambiente natural e autorizado na forma estabelecida na legislação pertinente;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805&i… 5/12
 
 III - quando se tratar de moluscos bivalves obtidos por meio de fixação natural em coletores artificiais, devidamente autorizados pelos órgãos competentes.
 
@@ -217,8 +207,6 @@ I - estejam situados num raio inferior a 50 metros de nascentes ou olhos d’ág
 
 II - demandem novos barramentos ou represamentos de curso d’água;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805&i… 6/12
-
 III - impeçam a regeneração natural ou necessitem suprimir vegetação de área de preservação permanente e/ou demais áreas legalmente protegidas, ressalvadas as hipóteses previstas na legislação de regência; e
 
 IV - encontrem-se em trecho de corpo d’água que apresente floração recorrente de cianobactérias acima dos limites previstos na legislação de regência e que possa influenciar a qualidade da água bruta destinada ao abastecimento público.
@@ -249,7 +237,7 @@ III - os instrumentos gerenciais existentes ou previstos para assegurar a implem
 
 **§ 4°** Na hipótese de indeferimento do pedido de Licença de Operação para empreendimento aquícola pré-existente, o empreendedor terá o prazo de 6 (seis) meses para efetivar o completo encerramento da atividade, desde que apresente ao órgão ambiental licenciador um Plano de Desativação.
 
-#### CAPÍTULO IV https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=25817805&i… 7/12
+#### CAPÍTULO IV
 
 DAS TAXAS
 
@@ -289,7 +277,7 @@ II - as atividades aquícolas exercidas por agricultor familiar e empreendedor f
 
 a) não detenha, a qualquer título, área maior do que 4 (quatro) módulos fiscais;
 
-b) utilize predominantemente mão-de-obra da própria família nas atividades econômicas do seu estabelecimento ou empreendimento; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805&i… 8/12
+b) utilize predominantemente mão-de-obra da própria família nas atividades econômicas do seu estabelecimento ou empreendimento;
 
 c) tenha percentual mínimo da renda familiar originada de atividades econômicas do seu estabelecimento ou empreendimento, na forma definida pelo Poder Executivo; e
 
@@ -317,7 +305,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ANEXO I CRITÉRIOS DE PORTE E DE POTENCIAL DE SEVERIDADE DAS ESPÉCIES PARA CLASSIFICAÇÃO DOS EMPREENDIMENTOS AQUÍCOLAS
 
-Tabela 1 - Porte do empreendimento aquícola Porte Unidade de Item Atividade Pequeno Médio Grande Taxa Medida (P) (M) (G) Carcinicultura de água doce ePiscicultura em Área 5a Anexo 1 <5,00 > 10,0 viveiros escavados (ha) 10,00 I Carcinicultura de água doce ePiscicultura em Volume 1.000 a Anexo 2 <1.000 > 5.000 tanques-rede ou tanque- revestido (m3) 5.000 I 3 Ranicultura e formas jovens Área(m2) <400 400 a >1.200 Anexo https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805&i… 9/12
+Tabela 1 - Porte do empreendimento aquícola Porte Unidade de Item Atividade Pequeno Médio Grande Taxa Medida (P) (M) (G) Carcinicultura de água doce ePiscicultura em Área 5a Anexo 1 <5,00 > 10,0 viveiros escavados (ha) 10,00 I Carcinicultura de água doce ePiscicultura em Volume 1.000 a Anexo 2 <1.000 > 5.000 tanques-rede ou tanque- revestido (m3) 5.000 I 3 Ranicultura e formas jovens Área(m2) <400 400 a >1.200 Anexo
 
 1.200 II
 
@@ -354,8 +342,6 @@ Grande (G) GB GM GA
 Legenda:
 
 PB=pequeno porte com baixo potencial de severidade da espécie; PM=pequeno porte com médio potencial de severidade da espécie; PA=pequeno porte com alto potencial de severidade da espécie; MB=médio porte com baixo potencial de severidade da espécie; MM=médio porte com médio potencial de severidade da espécie; MA=médio porte com alto potencial de severidade da espécie; GB=grande porte com baixo potencial de severidade da espécie; GM=grande porte com médio potencial de severidade da espécie; GA=grande porte com alto potencial de severidade da espécie.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805… 10/12
 
 Anexo II Tabela de valores da TLP, TLI e TLO das atividades e empreendidos descritos nos itens 1 e 2 da Tabela 1 do Anexo I
 
@@ -395,8 +381,6 @@ Análise de EIA/RIMA de atividade ou
 
 empreendimento de porte pequeno
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805&… 11/12
-
 Análise de EIA/RIMA de atividade ou 35 empreendimento de porte médio
 
 Análise de EIA/RIMA de atividade ou
@@ -410,9 +394,3 @@ Descrição da atividade Taxa (em UPFs)
 Análise de Relatório de Monitoramento Ambiental de empreendimento ou atividade de 0,5 porte pequeno Análise de Relatório de Monitoramento Ambiental de empreendimento ou atividade de 1 porte médio Análise de Relatório de Monitoramento Ambiental de empreendimento ou atividade de 2 porte grande
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/01/2022, às 23:37, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023282671 e o código CRC 2854E9ED.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.604998/2021-17 SEI nº 0023282671
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805… 12/12

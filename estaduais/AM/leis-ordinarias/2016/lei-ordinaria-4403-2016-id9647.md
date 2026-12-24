@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.403, de 30 de novembro de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.403, DE 14 DE DEZEMBRO DE 2016.
 
 INSTITUI o Dia e a Semana Estadual dos Povos Indígenas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 4.º** A Semana de que trata esta Lei deverá ser incluída no Calendário Oficial de Eventos do Estado.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

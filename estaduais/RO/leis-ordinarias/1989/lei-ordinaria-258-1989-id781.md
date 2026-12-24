@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N2 258 , DE 22 DE DEZEMBRO DE 1989.
 
 Dispõe sobre a introdução da disciplina Direitos Humanos nos cursos de formação de pol\_i ciais civis e militares.

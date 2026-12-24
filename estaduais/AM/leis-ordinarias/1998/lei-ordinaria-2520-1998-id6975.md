@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.520, de 23 de dezembro de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2520 de 23/12/1998
 
 ACRESCENTA artigo nas Disposições Finais da
@@ -30,5 +28,3 @@ Lei nº 2.390, de 8 de maio de 1996, e dá outras providências.
 **Parágrafo único** - Para o cumprimento deste artigo, os órgãos dos Poderes Executivo, Legislativo, Judiciário e do Ministério Público, no prazo de até 90 dias, adequar-se-ão seus gastos às disponibilidades dos respectivos orçamentos, de modo e não ultrapassarem os limites previstos.
 
 **Art. 4º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

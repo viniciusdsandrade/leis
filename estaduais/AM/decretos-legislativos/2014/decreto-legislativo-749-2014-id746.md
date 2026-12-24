@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 749, de 12 de dezembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 749 de 12/12/2014 Ementa:
 
 APROVA a indicação do nome do Senhor ALEXANDRE TARGINO DA SOLEDADE, como membro titular do Conselho Estadual de Políticas sobre Drogas - CONEN, em substituição ao Senhor JONES DA COSTA FONSECA.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Fica aprovado o nome do Senhor ALEXANDRE TARGINO DA SOLEDADE, na ocupação de vaga de membro titular do Conselho Estadual de Políticas sobre Drogas - CONEN, como representante do Conselho Regional de Farmácia do Estado do Amazonas - CRF/AM, em substituição ao Senhor JONES DA COSTA FONSECA.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

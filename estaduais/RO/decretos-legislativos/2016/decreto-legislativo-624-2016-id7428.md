@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 r Au or jQQ~. Q!b1'ún.e 8QQdQoa 1 ID. O. n° 56 ~~~ ..-... de 01. I oit I ~!E:i •• -; W/r"''''''.-; ...,-;,-:- -~-4i V"'IWU-:- -.,..."
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 624, DE 30 DE MARÇO DE 2016
 
 Concede Medalha do Mérito Legislativo a Senhora Maria Iris Dias de Lima Diniz.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 908, de 04 de julho de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N°908 , DE 04 DE JULHO DE 2000. Declara de Utilidade Pública a Instituição Maçônica Grande Oriente Estadual de Rondônia - GOER. • ' O GOVERNADOR DO ESTADO DE RONDÔNIA, ' :"] faço saber que aAssembléia Legislativa decreta eeu sanciono aseguinte Lei: l Art. Io- Fica declarada de Utilidade Pública a \*$ Instituição Maçônica Grande Oriente Estadual de Rondônia - GOER, com sede no Município de Porto Velho/RO. \*
 
 **Art. 2o** - Esta Lei entra em vigor na data de sua publicação.

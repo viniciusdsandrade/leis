@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.090, de 24 de julho de 2002
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1090, DE 24 DE JULHO DE 2002.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro jeto de Lei que "Fixa pra/.o para despacho resolutório cm processos de interesse de portadores de Síndrome IIIV".

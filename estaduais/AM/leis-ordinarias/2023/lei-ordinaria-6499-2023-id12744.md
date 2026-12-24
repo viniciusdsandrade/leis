@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.499, de 11 de outubro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.499, DE 11 DE OUTUBRO DE 2023.
 
 INSTITUI e inclui no Calendário Oficial de Eventos o Festival de Talentos para pessoas com Transtorno do Espectro Autista - TEA.
@@ -30,5 +28,3 @@ DECRETA:
 **§ 2º** O Festival de Talentos para pessoas com Transtorno do Espectro Autista - TEA faz parte do reconhecimento relacionado ao dia 2 de abril que se celebra o Dia Mundial de Conscientização sobre o Autismo.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

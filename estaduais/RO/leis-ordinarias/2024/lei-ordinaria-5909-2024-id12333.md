@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 210 Disponibilização: 07/11/2024 Publicação: 07/11/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.909, DE 7 DE NOVEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 4.500.000,00, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -48,7 +46,3 @@ Código Especificação Tipo de Valor
 TRANSFERÊNCIA OBRIGATÓRIA DECORRENTE 17195801 A 1.711.0 4.500.000,00 DA LEI COMPLEMENTAR N° 176/2020 - PRINCIPAL
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 07/11/2024, às 15:46, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054520144 e o código CRC DA09EE7C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.006124/2024-87 SEI nº 0054520144

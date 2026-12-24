@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1781, DE 26 DE SETEMBRO DE 2007. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei queạDá nova redação ao § 2° do artigo 101, do Decreto-Lei 09-A, e adequa nomenclatura do Militar do Estado, nos termos da Constituição Federal". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Neodi Carlos, Presidente da Assembléia Legislativa, nos termos do § 7º do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** O § 2° do artigo 101 do Decreto-Lei 09-A, passa a vigorar com a seguinte redação: \*Art.101

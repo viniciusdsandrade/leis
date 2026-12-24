@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.642, de 13 de dezembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.642 .DE 13 DE DEZEMBRO DE 2011.
 
 Concede abono pecuniário excepcional no mês de dezembro de 2011 paraservidores ativos do quadro de pessoal efetivo da Assembléia Legislativa do Estado.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.898, de 02 de fevereiro de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1898 de 02/02/1989
 
 INTRODUZ alterações na área de pessoal da Secretaria da Fazenda.

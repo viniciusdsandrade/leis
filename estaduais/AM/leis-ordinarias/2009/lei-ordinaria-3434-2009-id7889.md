@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.434, de 15 de setembro de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3434 de 15/09/2009
 
 DISPÕE sobre a criação do Batalhão de Resposta Rápida, Intervenção e Apoio Operacional (RAIO), na estrutura da Polícia Militar do Estado do Amazonas, ALTERA a Lei Delegada n.º 88, de 18 de maio de 2007, e dá outras providências.

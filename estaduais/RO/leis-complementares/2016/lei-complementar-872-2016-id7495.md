@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI COMPLEMENTAR N° 872, DE 9 DE MAIO DE 2016. Revoga a Lei Complementar n° 784, de 20 de junho de 2014.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:

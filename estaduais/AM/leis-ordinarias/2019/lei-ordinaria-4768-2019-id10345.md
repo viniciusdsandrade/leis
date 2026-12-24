@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.768, de 11 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.768, DE 11 DE JANEIRO DE 2019.
 
 INSTITUI a campanha de prevenção do câncer de colo de útero denominada “Março Lilás” no âmbito do Estado do Amazonas, e dá outras providências.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4.º** Fica revogada a Lei n. 3.438, de 17 de setembro de 2009.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

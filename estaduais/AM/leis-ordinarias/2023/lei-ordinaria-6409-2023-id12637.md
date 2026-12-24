@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.409, de 18 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.409, DE 18 DE SETEMBRO DE 2023.
 
 INSTITUI o Dia Estadual de Conscientização, Prevenção e Combate à Retinopatia Diabética.
@@ -34,5 +32,3 @@ II – difundir informações por meio de palestras, oficinas e seminários sobr
 **Art. 2º** O Poder Executivo regulamentará a presente Lei no que couber para garantir a sua execução.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

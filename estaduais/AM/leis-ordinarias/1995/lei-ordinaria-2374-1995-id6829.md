@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.374, de 27 de dezembro de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2374 de 27/12/1995
 
 AUTORIZA o Poder executivo a contratar empréstimos com a Caixa Econômica Federal, mediante garantias, e dá outras providências.
@@ -34,5 +32,3 @@ Art. 4º- O Poder Executivo baixará os atos próprios para a regulamentação d
 Art. 5º- Esta Lei entra em vigor na data de sua publicação.
 
 Art. 6º- Revogam-se as disposições em contrário
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

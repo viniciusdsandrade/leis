@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 873, de 28 de dezembro de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 873, DE 28 DE DEZEMBRO DE 1999.
 
 Declara de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais - APAE, de Presidente Mediei - RO.

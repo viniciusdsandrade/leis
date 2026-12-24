@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.506, de 17 de maio de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3506 de 17/05/2010
 
 ACRESCENTA parágrafo único ao art. 2º da Lei nº 3.045, de 27 de março de 2006. (De autoria do Poder Judiciário)
@@ -24,5 +22,3 @@ ACRESCENTA parágrafo único ao art. 2º da Lei nº 3.045, de 27 de março de 20
 **Art. 2º** - As despesas decorrentes da presente lei correrão por conta das dotações orçamentárias consignadas ao Poder Judiciário do Estado do Amazonas e, se houver necessidade, serão suplementadas.
 
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

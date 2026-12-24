@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 252 Disponibilização: 27/12/2021 Publicação: 23/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.226, DE 22 DEZEMBRO DE 2021.
 
 Altera dispositivos da Lei n° 4.619, de 22 de outubro de 2019.
@@ -51,16 +49,8 @@ IV - nos casos das alíneas “a”, “b”, “c”, “d” e “e” do inci
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526978&in… 1/2
-
 Palácio do Governo do Estado de Rondônia, em 22 de dezembro de 2021, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2021, às 16:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023021370 e o código CRC A1A445E0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0015.012639/2021-10 SEI nº 0023021370
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25526978&in… 2/2

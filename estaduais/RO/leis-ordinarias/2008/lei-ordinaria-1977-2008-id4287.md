@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.977, de 11 de novembro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1977 ,DE 11 DE NOVEMBRO DE 2008.
 
 Retifica nomenclatura de cargo descrito no inciso I, artigo Io da Lei n° 1.253, de 14 de novembro de 2003.

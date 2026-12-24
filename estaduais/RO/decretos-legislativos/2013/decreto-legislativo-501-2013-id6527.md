@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 ••.!.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 501, DE 11 DE NOVEMBRO DE 2013.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Dr. Abner Cássio Ferreira.

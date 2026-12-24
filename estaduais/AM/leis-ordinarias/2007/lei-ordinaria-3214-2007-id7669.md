@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.214, de 28 de dezembro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3214 de 28/12/2007
 
 DISPÕE sobre a obrigatoriedade de apresentação de documento de identidade na realização de pagamentos com cartões de crédito e de débito, e dá outras providências.
@@ -30,5 +28,3 @@ DISPÕE sobre a obrigatoriedade de apresentação de documento de identidade na 
 **Parágrafo único.** No caso de recusa da apresentação do documento de identidade, as empresas e estabelecimentos comerciais e financeiros poderão negar ou desfazer a venda do produto ou a prestação do serviço anteriormente acordado, ou exigir outra forma de pagamento.
 
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

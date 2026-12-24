@@ -45,7 +45,7 @@ VI - rendimentos, acréscimos, juros e correções monetárias provenientes de a
 
 VII - os recursos resultantes da alienação de bens doados ao FUN-HEURO, na forma prevista em Lei; e
 
-VIII - outras receitas. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8497526&infr... 1/5
+VIII - outras receitas.
 
 ##### Seção II Da Aplicação das Receitas do Fundo
 
@@ -91,7 +91,7 @@ IV - 1 (um) representante do Conselho Regional de Medicina - CRM;
 
 V - 1 (um) representante da Comissão de Saúde da Assembleia Legislativa do Estado de Rondônia; e
 
-VI - 1 (um) representante do Departamento Estadual de Estradas de Rodagem, Infraestrutura e Serviços Públicos - DER. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8497526&infr... 2/5
+VI - 1 (um) representante do Departamento Estadual de Estradas de Rodagem, Infraestrutura e Serviços Públicos - DER.
 
 **Parágrafo único.** Os membros e suplentes do Conselho Deliberativo serão nomeados pelo Governador do Estado, mediante indicação dos respectivos titulares das entidades ou órgãos.
 
@@ -131,7 +131,7 @@ X - desenvolver outras atividades indispensáveis à consecução das finalidade
 
 **§ 1º.** As ocorrências relevantes relacionadas a alterações substanciais dos projetos, procedimentos licitatórios, alterações dos contratos e do valor, bem como interrupção das execuções da obra, deverão ser comunicadas pelo Secretário de Estado da Saúde e pelo técnico representante do DER, imediatamente, ao Conselho Deliberativo e ao TCE.
 
-**§ 2º.** Os servidores no Núcleo Administrativo serão nomeados pelo Governador do Estado, indicados pela Superintendência Estadual de Gestão de Pessoas como base nas competências técnicas e comportamentais necessárias para a consecução das atividades administrativas. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8497526&infr... 3/5
+**§ 2º.** Os servidores no Núcleo Administrativo serão nomeados pelo Governador do Estado, indicados pela Superintendência Estadual de Gestão de Pessoas como base nas competências técnicas e comportamentais necessárias para a consecução das atividades administrativas.
 
 **§ 3º.** A participação dos membros do Núcleo Administrativo será considerada prestação de serviço público relevante, não remunerada, e os membros exercerão suas atividades, cumulativamente, com as funções de seus respectivos cargos.
 
@@ -169,7 +169,7 @@ VI - requisitar documentos, determinar prazos e adoção de medidas junto a quai
 
 **Parágrafo único.** Além das competências constantes neste artigo, o Governador do Estado poderá por ato próprio, no que couber, implementar medidas necessárias.
 
-#### CAPÍTULO IV https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=8497526&infr... 4/5
+#### CAPÍTULO IV
 
 DAS DISPOSIÇOES FINAIS
 
@@ -181,4 +181,4 @@ DAS DISPOSIÇOES FINAIS
 
 **Art. 13.** Ficam autorizadas alterações no Plano Plurianual - PPA para fins de inclusão de programas de investimentos do Fundo, bem como na Lei Orçamentária Anual - LOA, tendo a vista a necessidade de estimar receitas e fixar despesas à rubrica própria do FUN-HEURO.
 
-**Art. 14.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de agosto de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador sei! assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em Documento 22/08/2019, às 14:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e eletrónica seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7473607 e o código CRC 02AE8A34. Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0014.238600/2019-16 SEl n° 7473607 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8497526&infr... 5/5
+**Art. 14.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de agosto de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador sei! assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em Documento 22/08/2019, às 14:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e eletrónica seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0014.238600/2019-16 SEl n° 7473607

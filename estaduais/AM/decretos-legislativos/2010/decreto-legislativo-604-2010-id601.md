@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 604, de 02 de junho de 2010
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 604 de 02/06/2010
 
 Ementa:

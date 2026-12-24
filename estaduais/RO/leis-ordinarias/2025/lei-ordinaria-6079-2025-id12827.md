@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 123 Disponibilização: 04/07/2025 Publicação: 03/07/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.079, DE 3 DE JULHO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 1.884.678,17, em favor da unidade orçamentária Fundo Penitenciário do Estado de Rondônia - Fupen.
@@ -37,16 +35,8 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso FUNDO PENITENCIÁRIO DO ESTADO DE RONDÔNIA 1.884.678,17 - FUPEN
 
-Lei N° 6.079, DE 3 DE JULHO DE 2025. (0061782378) SEI 0035.002341/2025-89 / pg. 1
-
 ASSEGURAR O FUNCIONAMENTO, 21.011.14.421.2102.2953 DESENVOLVIMENTO E A 339030 2.712.0 1.822.796,97 MODERNIZAÇÃO DO SISTEMA PRISIONAL
 
 449052 2.712.0 61.779,80 339030 2.500.1 101,40 TOTAL R$ 1.884.678,17
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 03/07/2025, às 19:45, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0061782378 e o código CRC CFF2ECD4.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002341/2025-89 SEI nº 0061782378
-
-Lei N° 6.079, DE 3 DE JULHO DE 2025. (0061782378) SEI 0035.002341/2025-89 / pg. 2

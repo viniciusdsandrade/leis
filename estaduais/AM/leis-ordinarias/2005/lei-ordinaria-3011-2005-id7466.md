@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.011, de 09 de dezembro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 3011 de 09/12/2005
 
 DISPÕE sobre a criação de cargos de provimento em comissão que especifica, no Quadro de Pessoal da Ouvidoria Geral do Estado.

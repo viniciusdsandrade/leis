@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 835, de 10 de outubro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 835, DE 10 DE OUTUBRO DE 2018.
 
 APROVA os nomes indicados, em substituição, para cumprimento de restante de mandato junto ao Conselho Penitenciário do Estado do Amazonas - COPEN.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 MEMBROS MEMBROS DATA DE REPRESENTAÇÃO TITULARES SUPLENTES VALIDADE Profissional atuante na área de Victor Negrão Reis - 25/07/2018 Direito Constitucional Profissional atuante na área de Charles Gomes da - 01/08/2018 Direito Processual Penal Costa Junior Ministério Público do Estado do - Hilton Serra Viana 16/07/2018 Amazonas - MPE
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

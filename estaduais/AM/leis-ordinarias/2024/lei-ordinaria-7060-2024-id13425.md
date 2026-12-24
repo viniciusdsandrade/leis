@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.060, de 20 de setembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.060, DE 20 DE SETEMBRO DE 2024.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor HENRIQUE MONTES NETO.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A entrega do Título será realizada em Reunião Especial da Assembleia Legislativa, que ocorrerá em dia e hora definidos pela Mesa Diretora deste Poder.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

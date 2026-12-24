@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.261, de 28 de novembro de 2013
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 3.261 , DE 28 DE NOVEMBRO DE 2013.
 
 Trata da obrigatoriedade da exibição em todas as salas de cinema do Estado de Rondônia, de informe publicitário com campanha de esclarecimento sobre as conseqüências do uso de drogas ilícitas, antes do início de cada sessão.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.560, de 11 de junho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.560, DE 11 DE JUNHO DE 2025. ESTABELECE a Semana Sem Telas para promover a conscientização acerca da exposição excessiva de crianças e adolescentes a equipamentos eletrônicos, no âmbito do Estado do Amazonas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -38,5 +36,3 @@ III – desafios e concursos: Criar desafios e concursos nas escolas e comunidad
 **Art. 5º** O Poder Executivo, regulamentará a matéria por meio das secretarias competentes, podendo firmar parcerias com entidades não governamentais, escolas, empresas, ONGs e outros parceiros com o objetivo de viabilizar a realização de atividades da Semana Sem Telas.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

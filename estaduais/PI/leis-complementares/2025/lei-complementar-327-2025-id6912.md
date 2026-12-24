@@ -45,8 +45,6 @@ VI - na extinção do usufruto.” (NR)
 
 I - .........................................................................................................
 
-LEI COMPLEMENTAR 327 (0021691014) SEI 00009.012092/2025-57 / pg. 1
-
 .............................................................................................................
 
 c) cuja soma dos valores venais da totalidade da herança seja igual ou inferior a 15.000 (quinze mil) UFR-PI, observado o disposto nas alíneas “a” e “b”, do inciso I do caput; .............................................................................................................
@@ -81,8 +79,6 @@ b) acima de 10.000 (dez mil) UFR-PI, 4% (quatro por cento). ....................
 
 **Art. 3º** Os dispositivos a seguir indicados da Lei nº 4.548, de 29 de dezembro de 1992, passam a vigorar com as seguintes redações:
 
-LEI COMPLEMENTAR 327 (0021691014) SEI 00009.012092/2025-57 / pg. 2
-
 “Art. 16. ............................................................................................... .............................................................................................................
 
 II - até o 30º (trigésimo) dia, integralmente, contado da data da ocorrência do fato gerador, nas hipóteses previstas nos incisos III a V do art. 3º;
@@ -115,11 +111,7 @@ I - será exigida como condição para a fruição, nas hipóteses definidas em 
 
 a) benefício ou incentivo fiscal; e
 
-b) regime especial que vise o controle das saídas de produtos destinados ao
-
-LEI COMPLEMENTAR 327 (0021691014) SEI 00009.012092/2025-57 / pg. 3
-
-exterior ou com o fim específico de exportação.
+b) regime especial que vise o controle das saídas de produtos destinados ao exterior ou com o fim específico de exportação.
 
 II - pode ser cobrada:
 
@@ -177,8 +169,6 @@ III - o Secretário de Planejamento.
 
 **Art. 11.** Os recursos do FDI/PI serão obrigatoriamente depositados e movimentados na conta única do Governo do Estado do Piauí.
 
-LEI COMPLEMENTAR 327 (0021691014) SEI 00009.012092/2025-57 / pg. 4
-
 **Art. 12.** Os saldos financeiros do FDI/PI apurados ao final de cada exercício fiscal e não comprometidos para o pagamento de restos a pagar, bem como de despesas liquidadas e não pagas do exercício corrente, serão transferidos para o exercício seguinte, a crédito do Fundo.
 
 **Art. 13.** Esta Lei Complementar entra em vigor na data de sua publicação.
@@ -192,9 +182,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 17 dezembro de 2025.
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 19/12/2025, às 10:44, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
 
 Documento assinado eletronicamente por IVANOVICK FEITOSA DIAS PINHEIRO - Matr.0380907-2, Secretário de Estado, em 19/12/2025, às 14:10, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0021691014 e o código CRC 6C259B98.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0021691014 00009.012092/2025-57
-
-LEI COMPLEMENTAR 327 (0021691014) SEI 00009.012092/2025-57 / pg. 5

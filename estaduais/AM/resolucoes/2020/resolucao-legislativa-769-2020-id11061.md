@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 769, de 23 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 769, DE 21 DE OUTUBRO DE 2020.
 
 CONCEDE a Medalha Ruy Araújo à Senhora LEDA MARA NASCIMENTO ALBUQUERQUE.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2.º** A outorga da Medalha ocorrerá em Sessão Solene, a ser convocada pela Presidência da Assembleia Legislativa do Estado do Amazonas e realizada no Plenário Ruy Araújo.
 
 **Art. 3.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

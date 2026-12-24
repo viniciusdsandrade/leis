@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.216, de 28 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.216, DE 28 DE NOVEMBRO DE 2024.
 
 DISPÕE sobre a prioridade na matrícula de filhos e/ou dependentes legais de Agentes de Segurança Pública em estabelecimentos da Rede Pública Estadual de Ensino, quando registradas ocorrências de ameaça ou morte contra o Agente ou a algum de seus familiares.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 2º** A prioridade de matrícula e transferência de que trata esta Lei tem como objetivo zelar pela dignidade da criança e do adolescente conforme previsto na Lei Federal nº 8.069, de 13 de julho de 1990, que dispõe sobre o Estatuto da Criança e do Adolescente, pondo-os a salvo de qualquer tratamento desumano, violento, aterrorizante, vexatório ou constrangedor.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

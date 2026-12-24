@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.661, de 20 de dezembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.661 ,DE 20 DE DEZEMBRO DE 2011.
 
 Declara de utilidade pública a Associação Evangélica Videira - ASVIDE - Associação assistencial recreativa de cultura e a arte, com sede no Município de Caçoai.

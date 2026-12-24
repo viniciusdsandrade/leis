@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 80, de 31 de dezembro de 1962
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N.º 80, DE 31 DE DEZEMBRO DE 1962
 
 “TORNA gratuito o registro de nascimento, a celebração do casamento e a expedição de certidões de nascimentos e casamentos a pessoas pobres no sentido da lei e dá outras providências”
@@ -42,5 +40,3 @@ c) Cartório de séde de Têrmo do Interior - Cr$ 50.000,00.
 **Art. 5.º** - A presente Lei entrará em vigor a partir de 1.º de janeiro de 1963, revogadas as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO AMAZONAS, em Manaus, 31 de dezembro de 1962.
 
 GILBERTO MESTRINHO DE MEDEIROS RAPOSO Governador do Estado
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

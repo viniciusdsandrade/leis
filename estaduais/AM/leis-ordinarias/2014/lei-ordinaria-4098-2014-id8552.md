@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.098, de 28 de novembro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4098 de 28/11/2014
 
 AUTORIZA o Chefe do Poder Executivo a incluir no Plano Plurianual - PPA 2012/2015, programa e ações para o Fundo Estadual de Recursos Hídricos e a abrir crédito adicional especial no Orçamento Fiscal vigente da Administração Indireta, que especifica.

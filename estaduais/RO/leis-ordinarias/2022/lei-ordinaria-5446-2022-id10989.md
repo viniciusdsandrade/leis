@@ -27,7 +27,7 @@ Institui a Lei de Incentivo, Proteção e Respeito aos Ciclistas e inclui no Cal
 
 **Parágrafo único.** VETADO.
 
-**Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 16 de novembro de 2022, 135° da República. JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em sei! 16/11/2022, às 17:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0033440442 e o código CRC 6A7F0256. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.071689/2022-21 SEl n° 0033440442 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=33863339&in... 1/1
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 16 de novembro de 2022, 135° da República. JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em sei! 16/11/2022, às 17:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.071689/2022-21 SEl n° 0033440442
 
 Autor DEP. JESUINO BOARAID DOCALEn° 227 de 20 / 12/2022 Assembleia Legislativa do Estado de Rondônia.
 

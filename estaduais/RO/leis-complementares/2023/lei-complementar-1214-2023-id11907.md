@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 241 Disponibilização: 22/12/2023 Publicação: 22/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.214, DE 21 DE DEZEMBRO DE 2023. Institui o Programa de Educação Integral - PEI, no âmbito do estado de Rondônia, vinculado à Secretaria de Estado da Educação - SEDUC, revoga a Lei n° 4.202, de 12 de dezembro de 2017, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -39,7 +37,7 @@ III - garantir o desenvolvimento de crianças e jovens da rede de Ensino Fundame
 
 IV - expandir a educação básica em tempo integral para a rede estadual do Ensino Fundamental - Anos Finais e Ensino Médio;
 
-V - consolidar o modelo de gestão para resultados nas escolas da rede pública estadual de ensino em tempo integral, progressivamente implantadas em todo o Estado, com o aprimoramento dos instrumentos gerenciais de planejamento, acompanhamento e avaliação; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45782149&i… 1/11
+V - consolidar o modelo de gestão para resultados nas escolas da rede pública estadual de ensino em tempo integral, progressivamente implantadas em todo o Estado, com o aprimoramento dos instrumentos gerenciais de planejamento, acompanhamento e avaliação; e
 
 VI - integrar as ações desenvolvidas nas escolas estaduais de Ensino Fundamental - Anos Finais e de Ensino Médio em tempo integral em todo o Estado, oferecendo atividades que influenciem no processo de aprendizagem, protagonismo e enriquecimento cultural.
 
@@ -73,8 +71,6 @@ XI - proporcionar aos docentes todo apoio didático e pedagógico para o efetivo
 
 #### CAPÍTULO II DOS RECURSOS HUMANOS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45782149&i… 2/11
-
 **Art. 6°** Ficam criadas na estrutura da SEDUC, na Coordenação de Educação Básica - CEB, na Gerência de Educação Integral - GEI, a Equipe de Coordenação do Ensino Fundamental II (Anos Finais) e Equipe de Coordenação do Ensino Médio do PEI, a quem compete planejar, coordenar e executar as ações do aludido Programa, sendo composta das seguintes funções:
 
 I - 2 (dois) Coordenadores Gerais, a saber, 1 (um) do Ensino Fundamental - Anos Finais e 1 (um) do Ensino Médio;
@@ -105,9 +101,7 @@ V - Secretário Escolar, técnico educacional, responsável pela expedição, em
 
 I - Professor, profissional do magistério, responsável por ministrar aulas em áreas específicas, planejando, acompanhando e avaliando a participação do aluno no processo ensino aprendizagem;
 
-II - Professor Coordenador de Área, profissional do magistério, responsável pelo apoio ao coordenador pedagógico/supervisor, devendo atuar diretamente com os professores nas suas respectivas https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45782149&i… 3/11
-
-áreas de conhecimento e ter como foco a prática pedagógica, articulando ações dentro da área, entre as áreas e com a parte diversificada;
+II - Professor Coordenador de Área, profissional do magistério, responsável pelo apoio ao coordenador pedagógico/supervisor, devendo atuar diretamente com os professores nas suas respectivas áreas de conhecimento e ter como foco a prática pedagógica, articulando ações dentro da área, entre as áreas e com a parte diversificada;
 
 III - Responsável pela Biblioteca, profissional habilitado na área ou na falta, profissional do magistério, responsável pela organização do espaço, com o objetivo de acompanhar as atividades desenvolvidas, de acordo com as legislações vigentes;
 
@@ -129,7 +123,7 @@ IX - Técnico Educacional - zelador, profissional responsável por manter a cons
 
 **§ 2°** Considerando que as escolas que funcionam em Tempo Integral e atendem ao Programa de Educação Integral incluem em sua rotina metodologias pedagógicas específicas, deve-se cumprir 28 (vinte e oito) aulas, para que seja implementado na carga horária do docente o seguinte procedimento pedagógico:
 
-I - alinhamento semanal por Área de Conhecimento dedicado à Formação Geral Básica e sua parte diversificada; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45782149&i… 4/11
+I - alinhamento semanal por Área de Conhecimento dedicado à Formação Geral Básica e sua parte diversificada;
 
 II - alinhamento semanal pedagógico destinado aos Componentes Integradores e alinhamento com a gestão escolar sobre os instrumentais de rotinas pedagógicas e de gestão que norteiam o modelo do Programa;
 
@@ -163,8 +157,6 @@ II - Equipe Gestora, grupo de servidores do quadro efetivo, com composição dif
 
 III - Matriz Curricular Diferenciada, documento que promoverá a integração da Base Nacional Comum Curricular e Parte Diversificada/Componentes Integradores, estabelecidas pelo Currículo Básico do Ensino Fundamental - Anos Finais e Base Nacional Comum Curricular (Formação Geral Básica), Parte Diversificada e Itinerários Formativos estabelecidas pelo Currículo Básico do Ensino Médio e sua articulação com ações curriculares, na forma prevista no Projeto Pedagógico específico destas unidades escolares;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45782149&i… 5/11
-
 IV - carga horária de trabalho da equipe gestora, conjunto de horas em atividade de gestão, suporte e eventual atuação pedagógica, cumpridas por Gestor Escolar/Diretor, Coordenador Pedagógico/Supervisor, Coordenador Administrativo-Financeiro/Vice-Diretor, Orientador e Secretário Escolar, nas escolas estaduais de ensino fundamental e médio em tempo integral;
 
 V - carga horária de trabalho do professor, conjunto de atividades distribuídas em horas de regência e horas de trabalho pedagógico multidisciplinar cumpridas, preferencialmente e integralmente, nas escolas estaduais de Ensino Fundamental - Anos Finais e de Ensino Médio em tempo integral, no período diurno, conforme matriz curricular instituída para o desenvolvimento nas unidades participantes; e
@@ -195,8 +187,6 @@ IV - seleção da equipe gestora, dos profissionais da educação básica das es
 
 #### CAPÍTULO V
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45782149&i… 6/11
-
 DO PROCESSO SELETIVO
 
 **Art. 17.** Os gestores das escolas do PEI serão selecionados, após o primeiro ano de implantação, entre os servidores efetivos do Quadro dos Profissionais do Magistério da SEDUC, que não estejam no cumprimento de estágio probatório, mediante Processo Seletivo Simplificado Interno, publicado em Edital de livre concorrência, com critérios gerais, objetivos e impessoais de seleção, conforme segue:
@@ -225,9 +215,7 @@ IV - entrevista que considerará a desenvoltura com que se posiciona em relaçã
 
 **Art. 21.** Os profissionais do magistério lotados nas unidades escolares contempladas com o PEI e Coordenador Pedagógico do Programa lotado na CRE, além da sua remuneração e demais gratificações e auxílios instituídos nas legislações vigentes, inclusive as gratificações previstas na Lei Complementar Estadual n° 680, de 7 de setembro de 2012, para os cargos de Diretor/Gestor, Vice- Diretor/Coordenador Administrativo Financeiro, Secretário Escolar, Supervisor Escolar e Orientador Educacional farão jus ao recebimento da GIEI pelo exercício de suas funções nessas escolas, a serem pagas com recursos oriundos do Governo do Estado, conforme os Anexos II e III:
 
-I - o professor lotado com 28 (vinte e oito), complementadas com 5 (cinco) horas para planejamento, desenvolvidos nas escolas que ofertam o PEI, e 9 (nove) horas destinadas à formação continuada e/ou atividades independentes, além da sua remuneração e demais gratificações e auxílios https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45782149&i… 7/11
-
-instituídos pela Lei Complementar Estadual n° 680, de 2012, e nas legislações vigentes, percebidas pelo cargo e função docente desempenhados, farão jus ao recebimento da GIEI, conforme o Anexo IV; e
+I - o professor lotado com 28 (vinte e oito), complementadas com 5 (cinco) horas para planejamento, desenvolvidos nas escolas que ofertam o PEI, e 9 (nove) horas destinadas à formação continuada e/ou atividades independentes, além da sua remuneração e demais gratificações e auxílios instituídos pela Lei Complementar Estadual n° 680, de 2012, e nas legislações vigentes, percebidas pelo cargo e função docente desempenhados, farão jus ao recebimento da GIEI, conforme o Anexo IV; e
 
 II - os técnicos educacionais e profissionais do magistério readaptados lotados na biblioteca, laboratório de informática e laboratório de secos e molhados nas escolas que ofertam o PEI receberão GIEI mensal conforme o Anexo V.
 
@@ -265,8 +253,6 @@ II - cumprimento de normas legais estabelecidas pelo Programa;
 
 III - apresentar redução da média de abandono e reprovação cumulativamente, conforme dados oficiais do Censo Escolar; e
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45782149&i… 8/11
-
 IV - elevação dos índices de rendimento dos estudantes nas avaliações internas e externas, conforme dados oficiais disponibilizados pelo Diário Eletrônico/SEDUC e divulgados no Sistema de Avaliação Educacional do Estado de Rondônia - SAERO e Sistema de Avaliação da Educação Básica - SAEB.
 
 #### CAPÍTULO IX DAS DISPOSIÇÕES FINAIS
@@ -295,7 +281,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 GRATIFICAÇÃO DE INCENTIVO EDUCACIONAL INTEGRAL DAS EQUIPES DE COORDENAÇÃO DO PROGRAMA DE EDUCAÇÃO INTEGRAL - PEI
 
-FUNÇÃO VALOR Coordenador Geral do ensino R$ 3.500,00 (três mil e fundamental II quinhentos reais) R$ 3.500,00 (três mil e Coordenador Geral do ensino médio quinhentos reais) Especialista em Infraestrutura do ensino R$ 3.500,00 (três mil e fundamental II quinhentos reais) Especialista em Infraestrutura do ensino R$ 3.500,00 (três mil e médio quinhentos reais) https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45782149&i… 9/11
+FUNÇÃO VALOR Coordenador Geral do ensino R$ 3.500,00 (três mil e fundamental II quinhentos reais) R$ 3.500,00 (três mil e Coordenador Geral do ensino médio quinhentos reais) Especialista em Infraestrutura do ensino R$ 3.500,00 (três mil e fundamental II quinhentos reais) Especialista em Infraestrutura do ensino R$ 3.500,00 (três mil e médio quinhentos reais)
 
 Especialista em Gestão do ensino R$ 2.500,00 (dois mil e fundamental II quinhentos reais) R$ 2.500,00 (dois mil e Especialista em Gestão do ensino médio quinhentos reais) Especialista Pedagógico do ensino R$ 2.500,00 (dois mil e fundamental II quinhentos reais) R$ 2.500,00 (dois mil e Especialista Pedagógico do ensino médio quinhentos reais)
 
@@ -319,8 +305,6 @@ FUNÇÃO VALOR R$ 900,00 (novecentos Professor Docente em Regência em sala de r
 
 ## ANEXO V
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45782149&… 10/11
-
 TÉCNICOS EDUCACIONAIS E PROFESSORES READAPTADOS LOTADOS NAS ESCOLAS DO PROGRAMA DE EDUCAÇÃO INTEGRAL - PEI
 
 FUNÇÃO VALOR
@@ -334,9 +318,3 @@ ESCOLAS CONTEMPLADAS COM O PROGRAMA DE EDUCAÇÃO INTEGRAL - PEI
 N. ESCOLAS MUNICÍPIOS 1 EEEMTI Marechal Rondon Buritis 2 EEEEFM Carlos Drummond de Andrade Cacoal 3 EEEFM Honorina Lucas de Brito Cacoal 4 EEEFM Prof. Valdir Monfredinho Pimenta Bueno 5 EEEFM Bela Vista Porto Velho 6 EEEFM Juscelino Kubitschek de Oliveira Porto Velho 7 EEEF Alexandre de Gusmão Nova Brasilândia 8 EEEF Monteiro Lobato Rolim de Moura 9 EEEF Deputado Genival Nunes da Costa Vilhena
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/12/2023, às 14:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044641553 e o código CRC 0D539E9F.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0029.021039/2023-47 SEI nº 0044641553
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45782149&… 11/11

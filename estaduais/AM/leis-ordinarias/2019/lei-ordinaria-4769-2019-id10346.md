@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.769, de 11 de janeiro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.769, DE 11 DE JANEIRO DE 2019.
 
 DISPÕE sobre a obrigatoriedade de disponibilizar fraldários em estabelecimentos comerciais no Estado do Amazonas, e dá outras providências.
@@ -44,5 +42,3 @@ II - multa por infração, dobrada no caso de reincidência, a qual será reajus
 **Art. 5.º** O Poder Executivo regulamentará, via decreto, o valor e a aplicação da multa mencionada no inciso II do artigo 4.º desta Lei.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

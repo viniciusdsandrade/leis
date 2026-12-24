@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.938, de 27 de dezembro de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1938 de 27/12/1989
 
 REORGANIZA o Quadro de Pessoal da Secretaria de Estado de Saúde, institui seu plano de cargos e salários.

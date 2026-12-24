@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 193 Disponibilização: 10/10/2025 Publicação: 10/10/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.197, DE 10 DE OUTUBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 27.821.892,80, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, até o valor de R$ 34.000.000,00, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - Seosp.
@@ -39,8 +37,6 @@ Rondônia, 10 de outubro de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
-
-Lei N° 6.197, DE 10 DE OUTUBRO DE 2025. (0065266613) SEI 0035.004676/2025-31 / pg. 1
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA
 
@@ -66,8 +62,6 @@ DO PLANEJAMENTO, 6.178.107,20 ORÇAMENTO E GESTÃO - SEPOG RESERVA DE 13.001.99.
 
 27.821.892,80 DE FINANÇAS - SEFIN
 
-Lei N° 6.197, DE 10 DE OUTUBRO DE 2025. (0065266613) SEI 0035.004676/2025-31 / pg. 2
-
 14.001.04.122.1015.2087 339039 1.899.0 16.821.892,80
 
 339039 1.709.0 11.000.000,00 TOTAL R$ 34.000.000,00
@@ -79,9 +73,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 DE OBRAS E SERVIÇOS 34.000.000,00 PÚBLICOS - SEOSP EFETUAR TRANSFERÊNCIAS 27.001.15.451.2183.2428 444042 1.500.0 4.000.000,00 VOLUNTÁRIAS PROMOVER O 27.001.17.512.2130.1497 DESENVOLVIMENTO DO 449051 1.899.0 6.821.892,80 PAC 1 E 2 449051 1.899.1 10.000.000,00 449051 1.709.0 11.000.000,00 449051 1.500.0 2.178.107,20 TOTAL R$ 34.000.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 10/10/2025, às 13:55, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0065266613 e o código CRC 9714FC29.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004676/2025-31 SEI nº 0065266613
-
-Lei N° 6.197, DE 10 DE OUTUBRO DE 2025. (0065266613) SEI 0035.004676/2025-31 / pg. 3

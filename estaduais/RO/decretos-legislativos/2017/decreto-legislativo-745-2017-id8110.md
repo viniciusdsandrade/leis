@@ -18,8 +18,6 @@ Auto"""I:::..::...f~=-:"''::'':'";''---:';:::'-'''':=;':'''
 
 D. O. n° ..J=J
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 745, DE 23 DE OUTUBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo a Excelentíssima Juíza Dr3 Euma Mendonça Tourinho.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.109, de 15 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.109, DE 15 DE JANEIRO DE 2020.
 
 DISPÕE sobre a obrigatoriedade da presença de médico socorrista, enfermeiros e equipe devidamente capacitada, nos eventos de Corridas de Rua, no Estado do Amazonas, e dá outras providências.
@@ -34,5 +32,3 @@ DECRETA:
 **Parágrafo único.** Em caso de danos a terceiros, será o organizador suspenso de promover novos eventos de Corridas de Rua por um período de 03 (três) anos, sem prejuízo das demais sanções previstas em Lei.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

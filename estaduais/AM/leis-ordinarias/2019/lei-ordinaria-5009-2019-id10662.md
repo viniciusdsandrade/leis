@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.009, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.009, DE 11 DE NOVEMBRO DE 2019.
 
 INSTITUI a Semana contra Desperdício de Alimentos nas escolas públicas do Estado Amazonas.
@@ -29,5 +27,3 @@ DECRETA:
 **Parágrafo único.** A Semana referida no caput contará com palestras sobre técnicas de compostagem, dicas de reciclagem e várias alternativas para consumir os alimentos que sobram do almoço/jantar.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.477, de 23 de dezembro de 1997
 
-PODER LEGISLATIVO
-
 LEI Nº 2477 de 23/12/1997
 
 INTRODUZ alterações na Lei nº 2.429, de 16 de dezembro de 1996 e na Lei Promulgada nº 43/97 de 04 de março de 1997, e dá outras providências.

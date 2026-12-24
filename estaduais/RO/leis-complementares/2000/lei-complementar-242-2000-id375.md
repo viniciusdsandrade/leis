@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 242, de 28 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 2^2 , DE 28 DE DEZEMBRO DE 2000.
 
 Acrescenta dispositivo à Lei Complementar n° 224, de 04 de janeiro de 2000.

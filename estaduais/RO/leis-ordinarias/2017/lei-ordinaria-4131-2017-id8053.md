@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Autor-.:m~~~~~'-W D. O. nO j 1-0
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.131, DE 5 DE SETEMBRO DE 2017.
 
 Altera dispositivo da Lei n? 3.686, de 8 de dezembro de 2015, que "Dispõe sobre o Licenciamento Ambiental do Estado de Rondônia e dá outras providências."

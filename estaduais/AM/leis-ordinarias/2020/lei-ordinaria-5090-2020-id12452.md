@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária-DD nº 5.090, de 09 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 5.090, DE 9 DE JANEIRO DE 2020.
 
 CONCEDE o Título de Cidadão do Amazonas ao Ministro do STJ, Senhor REYNALDO SOARES DA FONSECA.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A entrega do Titulo será realizada em Reunião Especial da Assembleia Legislativa, que ocorrerá em dia e hora agendados pela Mesa Diretora.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

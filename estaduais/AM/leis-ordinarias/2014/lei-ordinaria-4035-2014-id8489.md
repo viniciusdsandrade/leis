@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.035, de 26 de maio de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4035 de 26/05/2014
 
 ALTERA, na forma que especifica, a Lei n. 3.725, de 19 de março de 2012, que “DISPÕE sobre a remuneração dos Policiais Militares e Bombeiros Militares do Estado do Amazonas, e dá outras providências.”

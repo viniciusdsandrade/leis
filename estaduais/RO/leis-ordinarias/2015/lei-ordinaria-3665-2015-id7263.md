@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.665, de 13 de novembro de 2015
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 3.665. DE13 DE NOVEMBRO DE 2015.
 
 Institui os Jogos Intermunicipais de Rondônia - JIR.

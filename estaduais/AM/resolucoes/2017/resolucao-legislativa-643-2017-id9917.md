@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 643, de 31 de agosto de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 643, DE 30 DE AGOSTO DE 2017.
 
 CONCEDE a Medalha Ruy Araújo ao benemérito ex-deputado, contador, administrador e dirigente da Rádio Difusora e CBN Itacoatiara, Senhor JURANDIR CLEUTER BARROS DE MENDONÇA JUNIOR.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2.º** A outorga da Medalha deve ocorrer em Sessão Solene, realizada no Plenário Ruy Araújo, convocada pela Presidência da Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 3.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

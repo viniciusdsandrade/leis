@@ -21,7 +21,7 @@ Delega ao Gerente de Tratamento de Solicitações de Consumidores a competência
 
 O SUPERINTENDENTE DE CONTROLE DE OBRIGAÇÕES DA AGÊNCIA NACIONAL DE TELECOMUNICAÇÕES, no uso das atribuições que lhe foram conferidas pelo art. 242, II do Regimento Interno da Anatel, aprovado pela Resolução nº 612, de 29 de abril de 2013, e
 
-CONSIDERANDO que compete à Superintendência de Controle de Obrigações, acompanhar e controlar as obrigações das detentoras de concessão, permissão e autorização para exploração de serviços de telecomunicações, de autorização de uso de radiofrequência, de autorização de uso de numeração e de direito de exploração de satélite definidas nos instrumentos regulatórios pertinentes e nos respectivos contratos, termos e atos, inclusive as relativas a direito do consumidor nos termos do ar go 158, I, do Regimento Interno da Anatel, aprovado pela Resolução nº 612, de 29 de abril de 2013;
+CONSIDERANDO que compete à Superintendência de Controle de Obrigações, acompanhar e controlar as obrigações das detentoras de concessão, permissão e autorização para exploração de serviços de telecomunicações, de autorização de uso de radiofrequência, de autorização de uso de numeração e de direito de exploração de satélite definidas nos instrumentos regulatórios pertinentes e nos respectivos contratos, termos e atos, inclusive as relativas a direito do consumidor nos termos do artigo 158, I, do Regimento Interno da Anatel, aprovado pela Resolução nº 612, de 29 de abril de 2013;
 
 CONSIDERANDO as competências da Gerência de Controle de Obrigações de Direitos dos Consumidores (CODI), especialmente as descritas no artigo 206, I do Regimento Interno da Anatel, aprovado pela Resolução nº 612, de 29 de abril de 2013;
 
@@ -29,7 +29,7 @@ CONSIDERANDO que Gerência de Controle de Obrigações de Direitos dos Consumido
 
 CONSIDERANDO as competências da Superintendência de Relações com Consumidores (SRC), especialmente as atribuídas à Gerência de Tratamento de Solicitações de Consumidores (RCTS), nos artigos 221 e 222 do Regimento Interno da Anatel, aprovado pela Resolução nº 612, de 29 de abril de 2013;
 
-CONSIDERANDO a possibilidade de delegação de competências entre órgãos, ainda que não haja subordinação hierárquica entre eles, nos termos do disposto nos ar gos 12, 13, e 14, da Lei nº 9.784, de 29 de janeiro de 1999, que regula o processo administrativo no âmbito da Administração Pública Federal;
+CONSIDERANDO a possibilidade de delegação de competências entre órgãos, ainda que não haja subordinação hierárquica entre eles, nos termos do disposto nos artigos 12, 13, e 14, da Lei nº 9.784, de 29 de janeiro de 1999, que regula o processo administrativo no âmbito da Administração Pública Federal;
 
 CONSIDERANDO a necessidade de eliminação de sobreposição de competências entre as diversas áreas da Agência Nacional de Telecomunicações e a busca pela melhoria no tratamento e acompanhamento de questões afetas aos direitos dos consumidores;
 
@@ -41,7 +41,7 @@ CONSIDERANDO o constante dos autos do processo nº 53500.055992/2018-75; resolve
 
 **§ 2º** A presente delegação não se aplica ao tema "ressarcimento aos consumidores", que permanecerá sob a responsabilidade da Gerência de Controle de Obrigações de Direitos dos Consumidores (CODI).
 
-**Art. 2º** O prazo da delegação, conferida nos termos do ar go anterior, é indeterminado.
+**Art. 2º** O prazo da delegação, conferida nos termos do artigo anterior, é indeterminado.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

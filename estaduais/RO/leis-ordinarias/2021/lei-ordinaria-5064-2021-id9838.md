@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 140 Disponibilização: 14/07/2021 Publicação: 13/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.064, DE 13 DE JULHO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 12.956.623,19.
@@ -37,7 +35,7 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
-Fonte de Código Especificação Despesa Valor Recurso FUNDO ESPECIAL DO CORPO DE BOMBEIROS 5.755.303,91 MILITAR DO ESTADO DE RONDÔNIA - FUNESBOM 15.014.06.122.2103.2087 ASSEGURAR A 300.000,00 339015 0626 https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21356072&infra\_… 1/2
+Fonte de Código Especificação Despesa Valor Recurso FUNDO ESPECIAL DO CORPO DE BOMBEIROS 5.755.303,91 MILITAR DO ESTADO DE RONDÔNIA - FUNESBOM 15.014.06.122.2103.2087 ASSEGURAR A 300.000,00 339015 0626
 
 MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 339030 0626 1.300.000,00
 
@@ -46,9 +44,3 @@ MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 339030 0626 1.300.000,00
 449052 0640 5.530.726,68 TOTAL R$ 12.956.623,19
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/07/2021, às 17:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019193528 e o código CRC BAA24912.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.272941/2021-89 SEI nº 0019193528
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21356072&infra\_… 2/2

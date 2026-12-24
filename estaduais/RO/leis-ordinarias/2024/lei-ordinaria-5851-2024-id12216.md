@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 163 Disponibilização: 30/08/2024 Publicação: 30/08/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.851, DE 30 DE AGOSTO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado de Patrimônio e Regularização Fundiária - Sepat, até o valor de R$ 3.644.860,00.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -56,7 +54,3 @@ SECRETARIA DE ESTADO DE PATRIMÔNIO E 3.644.860,00 REGULARIZAÇÃO FUNDIÁRIA - 
 PROMOVER O 31.001.16.482.2160.4065 GEORREFERENCIAMENTO 339030 2.711.0 265.000,00 DE IMÓVEIS URBANOS 339035 2.711.0 150.000,00 339040 2.711.0 70.000,00 339039 2.711.0 99.630,00 449052 2.711.0 100.000,00 PROMOVER O PROCESSO DE 31.001.16.482.2119.2288 REGULARIZAÇÃO 339014 2.711.0 300.000,00 FUNDIÁRIA URBANA 339030 2.711.0 250.000,00 339039 2.711.0 362.130,00 339047 2.711.0 60.000,00 339040 2.711.0 100.000,00 339032 2.711.0 100.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/08/2024, às 14:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052358064 e o código CRC 5D0EABB6.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001781/2024-38 SEI nº 0052358064

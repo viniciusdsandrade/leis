@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 47, de 03 de março de 2006
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 47/2006 de 03/03/2006
 
 Ementa: ALTERA dispositivos da Lei Complementar Estadual nº 17, de 23 de janeiro de 1997, e dá outras providências.

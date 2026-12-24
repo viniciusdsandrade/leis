@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 2.425, DE 3 DE MARÇO DE 2011 Dispõe sobre a obrigatoriedade de instalação do sistema de captação e uso da água de chuva em prédios públicos novos.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do artigo 42 da Constituição do Estadual, promulgo a seguinte Lei:

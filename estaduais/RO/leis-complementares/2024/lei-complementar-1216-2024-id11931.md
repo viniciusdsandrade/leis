@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 3 Disponibilização: 08/01/2024 Publicação: 05/01/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.216, DE 5 DE JANEIRO DE 2024. Dispõe sobre a recomposição salarial dos servidores públicos da Defensoria Pública do Estado de Rondônia e altera as Leis Complementares n° 703, de 8 de março de 2013, n° 370, de 8 de março de 2007, e n° 358, de 13 de setembro de 2006.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -94,7 +92,3 @@ PARTE II - TABELA DE NÍVEL INTERMEDIÁRIO Categoria Funcional Escolaridade Clas
 área de técnica em segurança do C 01 A 10 trabalho. TOTAL 461
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 05/01/2024, às 16:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044625326 e o código CRC F6B5064E.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.006215/2023-99 SEI nº 0044625326

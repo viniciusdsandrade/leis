@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 113, de 14 de junho de 2012
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 113 de 22/06/2012
 
 DISPÕE sobre a obrigatoriedade das empresas potencialmente poluidoras contratarem responsável técnico em meio ambiente e dá outras providências.

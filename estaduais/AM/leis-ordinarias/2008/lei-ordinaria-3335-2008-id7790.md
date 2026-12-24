@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.335, de 26 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3335 de 26/12/2008
 
 ABRE no Orçamento Fiscal do Estado, em favor do Fundo Especial da Defensoria Pública do Estado do Amazonas - FUNDPAM, crédito especial no valor de R$ 750.000,00.

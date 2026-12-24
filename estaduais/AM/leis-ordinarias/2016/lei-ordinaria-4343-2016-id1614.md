@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.343, de 05 de maio de 2016
 
-PODER LEGISLATIVO
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4343 de 10/06/2016
 
 CONCEDE o Título de Cidadão do Amazonas ao Reitor da Universidade do Estado do Amazonas - UEA, Doutor CLEINALDO DE ALMEIDA COSTA.

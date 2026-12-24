@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.521, de 22 de junho de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3521 de 22/06/2010
 
 ALTERA, na forma que especifica a remuneração dos Servidores do Quadro de Pessoal Permanente do Sistema Estadual de Saúde, constante do Anexo II da Lei nº 3.469, de 24 de dezembro de 2009, que “INSTITUI o PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos Servidores do Quadro de Pessoal Permanente do Sistema Estadual de Saúde e dá outras providências”

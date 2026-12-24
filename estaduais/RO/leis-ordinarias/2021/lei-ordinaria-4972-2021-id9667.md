@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 78 Disponibilização: 16/04/2021 Publicação: 15/04/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.972, DE 15 DE ABRIL DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 1.495.800,00, em favor da Unidade Orçamentária Fundo Especial de Modernização Procuradoria-Geral do Estado de Rondônia - FUMORPGE.
@@ -37,12 +35,4 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso FUNDO ESPECIAL DE MODERNIZAÇÃO PROCURADORIA-GERAL DO 1.495.800,00 ESTADO DE RONDÔNIA - FUMORPGE PROMOVER MELHORIA DOS 11.010.03.092.2085.4027 SERVIÇOS PRESTADOS PELA PGE- 339035 0634 1.495.800,00 RO TOTAL R$ 1.495.800,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19388978&in… 1/2
-
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017377988 e o código CRC 2F301D56.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.145259/2021-14 SEI nº 0017377988
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19388978&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.823, de 22 de março de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.823, DE 22 DE MARÇO DE 2022.
 
 DISPÕE sobre a Política Estadual de Prevenção a Lesão por Esforços Repetitivos (LER) e Distúrbios Osteomoleculares Relacionados ao Trabalho (DORT).

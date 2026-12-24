@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.089, de 15 de junho de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 208a DE 15 DE JUNHO DE 2009.
 
 Dispõe sobre a criação da Guarda Mirim no âmbito do Estado de Rondônia.

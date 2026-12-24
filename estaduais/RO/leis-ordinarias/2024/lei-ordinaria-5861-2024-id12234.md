@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 171 Disponibilização: 11/09/2024 Publicação: 11/09/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.861, DE 11 DE SETEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 6.000.000,00, em favor da unidade orçamentária Defensoria Pública do Estado de Rondônia - DPE.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,12 +37,4 @@ CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Rec
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso DEFENSORIA PÚBLICA DO ESTADO DE RONDONIA - 6.000.000,00 DPE GERIR O QUADRO DE 30.001.03.122.1007.2517 339093 1.500.0 6.000.000,00 MEMBROS DA DPE/RO TOTAL R$ 6.000.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54392358&inf… 1/2
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/09/2024, às 14:21, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052741371 e o código CRC F98E43B9.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004115/2024-51 SEI nº 0052741371
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54392358&inf… 2/2

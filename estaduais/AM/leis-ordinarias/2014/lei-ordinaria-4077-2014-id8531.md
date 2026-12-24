@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.077, de 11 de setembro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4077 de 11/09/2014
 
 INSTITUI o Quadro de Servidores Auxiliares da Defensoria Pública do Estado do Amazonas e o respectivo Plano de Cargos, Carreiras e Remunerações e dá outras providências.

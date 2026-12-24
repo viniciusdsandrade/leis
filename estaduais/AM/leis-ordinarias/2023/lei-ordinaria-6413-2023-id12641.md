@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.413, de 18 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.413, DE 18 DE SETEMBRO DE 2023.
 
 ALTERA, na forma que especifica, a Lei nº 5.118 de 15 de janeiro de 2020 que “Estabelece diretrizes gerais para políticas públicas de diagnóstico e tratamento de doenças raras, no âmbito do Estado do Amazonas”.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** Para fins desta Lei, considera-se doença rara a patologia cuja prevalência em cada 100 mil habitantes corresponda até 65 casos, conforme recomendação da Organização Mundial de Saúde”. (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

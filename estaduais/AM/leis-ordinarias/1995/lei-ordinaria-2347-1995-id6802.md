@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.347, de 20 de setembro de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2347 de 20/09/1995
 
 ALTERA os artigos 8º e 9º da Lei nº 2.216, de 9 de junho de 1993.
@@ -32,5 +30,3 @@ Parágrafo Único - A Diretoria Executiva terá, ainda, 5 (cinco) Consultores, d
 **Art. 2º** - Fica alterada a redação do art. 8º da Lei nº 2.216, de 9 de junho de 1993, com a exclusão do § 4º.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

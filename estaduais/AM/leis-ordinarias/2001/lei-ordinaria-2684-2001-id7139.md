@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.684, de 09 de outubro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2684 de 09/10/2001
 
 ESTIPULA restrições a celebração de Convênios, entre o Estado do Amazonas e Municípios em atraso com o pagamento do funcionalismo público, e dá outras disposições.

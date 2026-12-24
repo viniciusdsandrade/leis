@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 76 Disponibilização: 23/04/2025 Publicação: 23/04/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.003, DE 23 DE ABRIL DE 2025. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 583.070,59, crédito adicional especial por superávit financeiro, até o valor de R$ 6.417.820,76, e cria programa e ação em favor da unidade orçamentária Fundo Especial de Regularização Fundiária Urbana e Rural do Estado de Rondônia - FRFUR.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -56,7 +54,3 @@ Programa: 2129 - PROGRAMA ESTADUAL DE REGULARIZAÇÃO FUNDIÁRIA Estruturar a re
 2427 - PROMOVER A REGULARIZAÇÃO FUNDIÁRIA NO ESTADO DE Ação: RONDÔNIA Tipo de Ação: Atividade Promover a regularização fundiária rural em todo o Estado de Rondônia, Finalidade da Ação: cadastrar os ocupantes das áreas a serem tituladas. Modo de Execução: Regularizar e titular áreas rurais no Estado de Rondônia. Função: Habitação Sub-função: Habitação Rural Esfera: Fiscal Descrição do Áreas tituladas produto: Unidade de medida: Unidade Forma de Direta Implementação:
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/04/2025, às 11:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059449993 e o código CRC C78610A9.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001001/2025-31 SEI nº 0059449993

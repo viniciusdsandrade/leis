@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 145, de 26 de fevereiro de 1987
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 lei sra^s, be iib m mNiasL i9°7
 
 roga o Ari. 6Ê e seus incisos e o Art. 72,,da Lei n^ 144 , de 05 de janeiro de 1987.

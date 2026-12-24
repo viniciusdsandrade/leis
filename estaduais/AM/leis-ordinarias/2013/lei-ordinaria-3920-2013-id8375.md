@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.920, de 01 de agosto de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3920 de 01/08/2013
 
 DISPÕE sobre o Dia Estadual de Pentecostes.
@@ -28,5 +26,3 @@ DISPÕE sobre o Dia Estadual de Pentecostes.
 **Art. 3º** - O Poder Executivo regulamentará a presente lei, para todos os efeitos legais.
 
 **Art. 4º** - Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

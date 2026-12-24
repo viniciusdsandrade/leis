@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1752, DE 31 DE JULHO DE 2007. Revoga dispositivos da Lei n° 1.659, de 8 de agosto de 2006.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: °, o inciso XXI do § 1° do artigo 9°, o § 2° do artigo 15, o

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 427, de 28 de agosto de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 427, DE 27 DE SETEMBRO DE 2017.
 
 OFICIALIZA o Festival do Pescador no Município de Novo Airão, e dá outras providências.
@@ -34,5 +32,3 @@ LEI PROMULGADA:
 **Parágrafo único.** No que concerne a comemoração referida no caput deste artigo, o Poder Executivo poderá realizar eventos que tenham como finalidade maior, a valorização da cultura de Novo Airão e a importância da atividade pesqueira para a sociedade.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

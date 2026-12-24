@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.812, de 27 de novembro de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1812 de 27/11/1987
 
 ATUALIZA o Quadro único do Ministério Público do Estado do Amazonas.

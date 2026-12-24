@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 682, de 02 de dezembro de 1996
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 682, DE 02 DE DEZEMBRO DE 1996.
 
 Autoriza a contratação de pessoal em cará ter excepcional, por tempo determinado, e dá outras providências.

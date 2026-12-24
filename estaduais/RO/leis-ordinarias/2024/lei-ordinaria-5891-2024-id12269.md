@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 196 Disponibilização: 17/10/2024 Publicação: 17/10/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.891, DE 17 DE OUTUBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 129.380,00, e cria ação em favor das unidades orçamentárias Secretaria de Estado do Desenvolvimento Econômico - Sedec e Secretaria de Estado de Patrimônio e Regularização Fundiária - Sepat.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -66,7 +64,3 @@ do Estado de Rondônia
 Subfunção 122 - Administração Geral Forma de Direta Implementação Esfera Fiscal Descrição do Produto Pagamentos realizados para reeducandos Unidade de Medida Unidade Tipo de Meta Física Acumulativo
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/10/2024, às 15:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0053851473 e o código CRC AD1A3B8E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000608/2024-12 SEI nº 0053851473

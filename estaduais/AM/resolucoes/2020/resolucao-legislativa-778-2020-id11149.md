@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 778, de 21 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 778, DE 16 DE DEZEMBRO DE 2020.
 
 CONCEDE os valores de benefício de vale-alimentação aos servidores efetivos e comissionados e do vale-medicamento aos servidores aposentados da Assembleia Legislativa do Estado do Amazonas.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2.º** As despesas decorrentes da execução desta Resolução correrão à conta do orçamento da Assembleia Legislativa do Estado do Amazonas dos exercícios de 2020 e 2021.
 
 **Art. 3.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

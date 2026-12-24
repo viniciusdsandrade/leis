@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.571, de 13 de dezembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2571 de 13/12/1999
 
 DISCIPLINA a oferta preferencial de ações aos empregados e ex-empregados aposentados da Companhia de Saneamento do Amazonas e das sociedades criadas a partir de sua reestruturação e dá outras providências.
@@ -34,5 +32,3 @@ DISCIPLINA a oferta preferencial de ações aos empregados e ex-empregados apose
 **§ 2º** - O Ministério Público, em tomando conhecimento dessa ação judicial ou instado por representação, adotará as providências necessárias à identificação da responsabilidade criminal, sem prejuízo de inspeções por órgãos estaduais e municipais, no âmbito de suas competências, com vistas à identificação dos efeitos produzidos pela mesma operação.
 
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

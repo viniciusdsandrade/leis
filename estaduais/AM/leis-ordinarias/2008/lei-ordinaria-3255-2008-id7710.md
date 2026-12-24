@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.255, de 30 de maio de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3255 de 30/05/2008
 
 MODIFICA o artigo 1.º da Lei n.° 2.986, de 25 de outubro de 2005, que “FIXA a remuneração dos policiais militares e bombeiros militares do Estado do Amazonas e dá outras providências”.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.856, de 20 de julho de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1856 de 20/07/1988
 
 CRIA funções gratificadas de Diretor de Unidade Educacional e de Diretor de Estabelecimento de Ensino.
@@ -34,5 +32,3 @@ CRIA funções gratificadas de Diretor de Unidade Educacional e de Diretor de Es
 ## ANEXO
 
 QUANTIDADE DENOMINAÇÃO VALOR (Cz$ 1,00) 520 044 Diretor de Unidade Educacional Diretor de Estabelecimento de Ensino 8.000,00 20.000,00
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

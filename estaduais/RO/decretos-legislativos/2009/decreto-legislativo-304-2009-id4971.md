@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 304, de 10 de dezembro de 2009
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLA TIVO N° 304, DE 10 DE DEZEMBRO DE 2009.
 
 Concede Título Honorífico de Honra ao Mérito ao Senhor Deraldo Scatolon.

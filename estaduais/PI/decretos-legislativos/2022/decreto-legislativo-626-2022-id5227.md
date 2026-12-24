@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 626 DE 04 DE MAIO DE 2022 Dispõe sobre a concessão de Título de Cidadã Piauiense à Ministra do Superior Tribunal de Justiça - STJ, Dra. Assusete Dumont Reis Magalhães.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que, em obediência ao disposto no art. 102, XIII, da Constituição do estado do Piauí, o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, iii do mesmo Regimento, promulgo o seguinte:

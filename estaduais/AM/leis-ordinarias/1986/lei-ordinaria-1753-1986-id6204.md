@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.753, de 13 de junho de 1986
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1753 de 13/06/1986
 
 CRIA cargos comissionados que especifica no Quadro de Pessoal da Secretária de Estado da Saúde.
@@ -26,5 +24,3 @@ Parágrafo Único - Os cargos comissionados criados por este artigo destinam-se 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.480, de 11 de fevereiro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3480 de 11/02/2010
 
 DENOMINA de Centro Cultural “Governador Gilberto Mestrinho” o Centro de Convenções de Manaus e dá outras providências. (De autoria do Deputado Sebastião Reis)
@@ -26,5 +24,3 @@ DENOMINA de Centro Cultural “Governador Gilberto Mestrinho” o Centro de Conv
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação.
 
 **Art. 4º** - Revogam as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 74 Disponibilização: 23/04/2024 Publicação: 23/04/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.766, DE 23 DE ABRIL DE 2024. Altera a redação dos artigos 1° e 3° e revoga os §§ 1°, 2° e 3° do artigo 5° da Lei n° 5.734, de 9 de janeiro de 2024, que “Estabelece e regulamenta auxílios para servidores e membros da Assembleia Legislativa de Rondônia e dá outras providências”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -40,7 +38,3 @@ Palácio do Governo do Estado de Rondônia, em 23 de abril de 2024, 136° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/04/2024, às 14:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0047593632 e o código CRC C278B730.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.001633/2024-71 SEI nº 0047593632

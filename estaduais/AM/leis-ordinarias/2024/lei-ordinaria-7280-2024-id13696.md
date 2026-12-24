@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.280, de 30 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.280, DE 30 DE DEZEMBRO DE 2024.
 
 ESTIMA a receita e fixa a despesa do Estado para o exercício financeiro de 2025.
@@ -43,10 +41,6 @@ III – o Orçamento de Investimento das Empresas em que o Estado, direta ou ind
 
 **Art. 2º** A receita líquida estimada nos Orçamentos Fiscal e da Seguridade Social é de R$31.018.543.000,00 (Trinta e um bilhões, dezoito milhões e quinhentos e quarenta e três mil reais), discriminada na forma do Anexo I desta Lei.
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 ##### Seção II Da Fixação da Despesa
 
 **Art. 3º** A despesa fixada nos Orçamentos Fiscal e da Seguridade Social é de R$31.018.543.000,00 (Trinta e um bilhões, dezoito milhões e quinhentos e quarenta e três mil reais), distribuída entre os órgãos orçamentários, conforme Anexo II desta Lei, sendo especificadas, nos incisos deste artigo, a despesa de cada Orçamento:
@@ -71,10 +65,6 @@ IV – superávit financeiro, até o limite apurado no balanço patrimonial do e
 
 **§ 1º** Para cumprimento dos montantes integrais de execução obrigatória, previstos nos §§ 10 e 11 do art. 158 da Constituição Estadual, o Poder Executivo, durante a execução orçamentária, usando da autorização prevista neste artigo ou daquela de que trata o art. 4º, abrirá crédito(s) suplementar(es) no montante correspondente a 2,2% (dois inteiros e dois décimos por cento) da diferença apurada entre a receita corrente líquida estimada nesta Lei e a receita corrente líquida realizada no exercício de 2024, para reforço da dotação orçamentária destinada ao atendimento das emendas individuais e de bancadas.
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 **§ 2º** O prazo para a apresentação de novas emendas individuais coletivas no sistema próprio, até o limite da suplementação prevista no § 1º, bem como o prazo para a abertura do(s) respectivo(s) crédito(s) orçamentário(s), serão definidos em Portaria da Secretaria de Estado da Fazenda, observados os percentuais concernentes a cada espécie de emenda, descritos nos §§ 10 e 11 do art. 158 da Constituição Estadual.
 
 #### CAPÍTULO III DO ORÇAMENTO DE INVESTIMENTO DAS ESTATAIS
@@ -92,10 +82,6 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 **Art. 8º** Fica o Poder Executivo autorizado a abrir créditos suplementares até o limite de 40% (quarenta por cento) do valor constante no artigo 7º, mediante a geração adicional de recursos ou a anulação parcial de dotações orçamentárias consignadas no orçamento de investimento das empresas.
 
 #### CAPÍTULO IV DAS DISPOSIÇÕES FINAIS
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 **Art. 9º** Em cumprimento ao disposto no artigo 32, § 1º, inciso I, da Lei Complementar Federal nº 101, de 04 de maio de 2000 – Lei de Responsabilidade Fiscal, fica autorizada a contratação das operações de créditos incluídas nesta Lei, sem prejuízo do que estabelece o artigo 52, inciso V, da Constituição da República, no que se refere às operações de créditos externas.
 
@@ -131,10 +117,6 @@ II – alterações das previsões de receita sem decorrência de previsões adi
 
 **Art. 15.** Ficam autorizados os Poderes Legislativo e Judiciário, o Ministério Público e a Defensoria Pública a procederem ajustes nos seus Orçamentos, nos termos desta Lei.
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 **Art. 16.** É vedada a criação de fundo público, quando seus objetivos puderem ser alcançados mediante a vinculação de receitas orçamentárias específicas ou mediante a execução direta por programação orçamentária e financeira de órgão ou entidade da administração pública, conforme, inciso XIV, artigo 167 da Constituição da República, incluído pela Emenda Constitucional nº 109, de 15 de março de 2021.
 
 **Art. 17.** Todos os valores recebidos pelas unidades da Administração Direta, Autarquias, Fundações instituídas pelo Poder Público, Empresas Públicas e Fundos Especiais, deverão, para sua movimentação, ser registrados nos respectivos orçamentos.
@@ -148,8 +130,6 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 Emenda Constitucional nº 45, de 30 de dezembro de 2004, e, no que for pertinente, o disposto na Constituição da República e Lei Federal ou Estadual que dispuser sobre a gestão orçamentária e financeira complementarmente.
 
 **Art. 20.** Esta Lei entra em vigor a partir de 1º de janeiro de 2025.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
 
 VOLUME I
 

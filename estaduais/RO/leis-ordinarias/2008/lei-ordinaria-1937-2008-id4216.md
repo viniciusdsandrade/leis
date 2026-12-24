@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.937, de 29 de julho de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1937 . DE 29 DE JULHO E 2008.
 
 Dispõe sobre a proibição de propagandas eleitorais em muros e fachadas de prédios particulares em território estadual

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.374, de 04 de junho de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3374 de 04/06/2009
 
 ALTERA a Lei n.º 3.278, de 21 de julho de 2008 e dá outras providências.

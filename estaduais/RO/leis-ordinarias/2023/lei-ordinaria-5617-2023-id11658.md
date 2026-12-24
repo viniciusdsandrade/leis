@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 174 Disponibilização: 13/09/2023 Publicação: 13/09/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.617, DE 13 DE SETEMBRO DE 2023.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 3.251.351,56, em favor da unidade orçamentária Instituto Estadual de Desenvolvimento da Educação Profissional - IDEP.
@@ -43,8 +41,6 @@ ORÇAMENTO E GESTÃO - SEPOG
 
 REMUNERAÇÃO DE 13.001.04.122.1015.2234 319011 1.500.0 3.251.351,56 PESSOAL ATIVO E ENCARGOS SOCIAIS
 
-Lei Nº 5.617, DE 13 DE SETEMBRO DE 2023. (0041730210) SEI 0035.002468/2023-36 / pg. 1
-
 R$ TOTAL
 
 ## ANEXO II
@@ -58,9 +54,3 @@ EDUCAÇÃO PROFISSIONAL - IDEP REALIZAR PAGAMENTOS DE 16.020.12.122.1015.1490 PR
 16.020.12.122.1015.2234 REMUNERAÇÃO DE PESSOAL 319011 1.500.0 1.051.351,56 ATIVO E ENCARGOS SOCIAIS 319113 1.500.0 65.000,00 339008 1.500.0 60.000,00 R$ TOTAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 13/09/2023, às 13:25, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0041730210 e o código CRC 67AD9775.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002468/2023-36 SEI nº 0041730210
-
-Lei Nº 5.617, DE 13 DE SETEMBRO DE 2023. (0041730210) SEI 0035.002468/2023-36 / pg. 2

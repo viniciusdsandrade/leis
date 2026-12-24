@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.069, de 06 de janeiro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.069, DE 6 DE JANEIRO DE 2026.
 
 INSTITUI diretrizes para a Política Estadual de Refaunação.
@@ -54,5 +52,3 @@ V – estimular a criação de centros de triagem, reabilitação e soltura de a
 **Art. 4º** O Poder Executivo regulamentará esta Lei.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

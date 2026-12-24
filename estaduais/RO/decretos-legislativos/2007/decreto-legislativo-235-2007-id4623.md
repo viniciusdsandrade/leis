@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 ,IÁ~ W T
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 235, DE 5 DE DEZEMBRO DE 2007.
 
 Concede Título de Honra ao Mérito, ao Major PM Darcy Hrycyna.

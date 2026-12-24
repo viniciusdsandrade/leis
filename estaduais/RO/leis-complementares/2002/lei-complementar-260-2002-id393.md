@@ -37,8 +37,6 @@ Palácio do Governo do Estado de Rondônia, em 18 de atmll de 2002, 114° da Rep
 
 0SFBE ABREU BIANCO ^Governador
 
-GOVERNADORIA
-
 ANEXO ÚNICO
 
 JUNTA COMERCIAL DO ESTADO DE RONDÔNIA JUCER

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.841, de 29 de outubro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2841 de 29/10/2003
 
 AUTORIZA o Poder Executivo a transferir à AMAZONPREV os bens imóveis que especifica, com o fim de aliená-los, nos termos do artigo 134, § 7.º, da Constituição do Estado do Amazonas, e dá outras providências.

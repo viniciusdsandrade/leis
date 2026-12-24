@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.210, de 14 de maio de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2210 de 14/05/1993
 
 AUTORIZA o Poder Executivo a alienar o imóvel que menciona para fins que especifica ao Sr. GILMAR RIBEIRO DA COSTA.
@@ -32,5 +30,3 @@ OESTE: Com Madalena Duarte de Souza, entre os Marcos M4/M1, no Azimute de 333º 
 **Art. 2º** - O preço do imóvel objeto da alienação de que trata esta Lei obedecerá à tabela.
 
 **Art. 3º** - Ressalvadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

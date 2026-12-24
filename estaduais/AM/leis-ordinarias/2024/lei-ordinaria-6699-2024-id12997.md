@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.699, de 04 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.699, DE 4 DE JANEIRO DE 2024.
 
 INSTITUI o Dia Estadual da Saúde Ocular.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** Nesta data, poderão ser desenvolvidas atividades por órgãos e intuições de saúde, públicos e privados, visando esclarecer a população sobre cuidados, prevenção e combate às doenças oftalmológicas, contando, se possível, com o apoio de outras instituições ligadas a essa especialidade médica, a fim de propiciar divulgação ampla sobre o tema.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

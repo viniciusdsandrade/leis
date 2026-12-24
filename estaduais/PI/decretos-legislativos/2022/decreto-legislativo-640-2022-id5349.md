@@ -19,8 +19,6 @@ VIA DA ALEPI Assembleia Legisiativa AL-P-(SGM) N° 183/2022 Teresina (PI), 08 de
 
 Retitido 05/07/2022 Assembleia Legislativa do Estado do Piaui Av. Marechal Castelo Branco. 201 CEM: 64.000-810 - Fone: (86) 3221-7214
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 640 DE 31 DE MAIO DE 2022 Dispõe sobre a concessão do Título de Cidadão Piauiense ao Sr. José Roberto Tadros.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que, o Poder Legislativo, nos termos dos artigos 27, V "¿" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "'" do mesmo Regimento, promulgo o seguinte:

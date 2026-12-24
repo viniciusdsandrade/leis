@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.752, de 04 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.752, DE 4 DE JANEIRO DE 2019.
 
 DISPÕE sobre a divulgação do Disque 100 e do aplicativo Proteja Brasil nos prédios públicos, no âmbito do Estado do Amazonas.
@@ -32,5 +30,3 @@ D E C R E T A:
 **Art. 2.º** Os cartazes deverão ter o tamanho A3, serem divulgados em locais de grande circulação de pessoas e conter os seguintes dizeres: “DENUNCIE A VIOLAÇÃO DOS DIREITOS DE CRIANÇAS E DOLESCENTES ATRAVÉS DO DISQUE 100. FAÇA O DOWNLOAD GRATUITO EM SEU CELULAR OU TABLET DO APLICATIVO PROTEJA BRASIL DA UNICEF, E AJUDE A COMBATER ESTES CRIMES. ”
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

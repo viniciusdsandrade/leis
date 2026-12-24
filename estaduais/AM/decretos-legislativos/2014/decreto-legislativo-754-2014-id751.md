@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 754, de 03 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 754 de 03/12/2014 Ementa:
 
 APROVA as indicações dos nomes para serem reconduzidos na 1.ª Comissão Permanente de Disciplina, dos 1.º, 3.º e 5.º Conselhos Permanentes de Disciplina da PMAM e do Conselho Permanente de Justificação da PMAM da Corregedoria- Geral do Sistema de Segurança Pública do Estado do Amazonas, e comporem a 3.ª e a 5.ª Comissão Permanente de Disciplina, os membros do Conselho Permanente de Disciplina do CBMAM e os membros do 5.º Conselho Permanente de Disciplina da PMAM da Corregedoria do Sistema de Segurança Pública do Estado do Amazonas e para comporem o 6.º e o 7.º Conselhos Permanentes de Disciplina da PMAM.

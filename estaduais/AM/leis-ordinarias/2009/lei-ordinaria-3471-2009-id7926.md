@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.471, de 24 de dezembro de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3471 de 24/12/2009
 
 ESTABELECE alterações na tabela de vencimentos dos Servidores Administrativos do Ministério Público do Estado do Amazonas, e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 171 Disponibilização: 11/09/2024 Publicação: 11/09/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.868, DE 11 DE SETEMBRO DE 2024. Altera, acresce e revoga dispositivos da Lei n° 4.437, de 17 de dezembro de 2018.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -43,7 +41,7 @@ II - percentual das receitas obtidas junto aos mercados de carbono e outros serv
 
 **§ 3°** As URs alocadas a programas e projetos de redução de emissões ou à reserva do sistema poderão ser usadas pelo Estado para obter recursos financeiros de fontes nacionais ou internacionais, ressalvada a destinação de percentual dessa receita ao Fundo Estadual de Governança Climática e Serviços Ambientais, visando viabilizar a implementação desta Lei.
 
-**§ 4°** As URs não alocadas a programas e projetos de redução de emissões ou à reserva do sistema poderão ser usadas pelo Estado para obter recursos financeiros de fontes nacionais ou internacionais, ressalvada a destinação de percentual dessa receita ao Fundo Estadual de Governança Climática e Serviços Ambientais, visando viabilizar a implementação desta Lei. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54395316&inf… 1/3
+**§ 4°** As URs não alocadas a programas e projetos de redução de emissões ou à reserva do sistema poderão ser usadas pelo Estado para obter recursos financeiros de fontes nacionais ou internacionais, ressalvada a destinação de percentual dessa receita ao Fundo Estadual de Governança Climática e Serviços Ambientais, visando viabilizar a implementação desta Lei.
 
 **Art. 29.** .................................................................................................................
 
@@ -79,8 +77,6 @@ XIII - apoio para que o Estado acesse recursos financeiros no âmbito do mercado
 
 **§ 5°** A titularidade originária do crédito de carbono jurisdicional pertence ao estado de Rondônia e decorre das atribuições deste para a adoção de esforços de comando, controle, conservação, fiscalização e monitoramento de ações voltadas à preservação, proteção e recuperação do meio ambiente.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54395316&inf… 2/3
-
 **§ 6°** Ficam excluídos da repartição de benefícios jurisdicionais os projetos e áreas já contempladas em projetos voluntários no estado de Rondônia.
 
 **Art. 54.** .................................................................................................................
@@ -110,9 +106,3 @@ Palácio do Governo do Estado de Rondônia, em 11 de setembro de 2024, 136° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/09/2024, às 14:21, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052744175 e o código CRC CECA1852.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0028.003460/2024-67 SEI nº 0052744175
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54395316&inf… 3/3

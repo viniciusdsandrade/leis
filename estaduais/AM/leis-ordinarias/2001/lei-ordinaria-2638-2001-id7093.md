@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.638, de 12 de janeiro de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2638 de 12/01/2001
 
 ALTERA a redação dos artigos 3º e 5º da Lei nº 2.389, de 02 de maio de 1996, acrescenta parágrafo único ao artigo 2º da Lei nº 2.610, de 06 de julho de 2.000, e dá outras providências.
@@ -38,5 +36,3 @@ VIII – assumir a condição de agente arrecadador, na forma de Convênios firm
 **Art. 4º** - Revogam-se as disposições em contrário.
 
 **Art. 5º** - Respeitado o disposto no artigo 2º, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

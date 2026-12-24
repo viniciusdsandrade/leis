@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 142 Disponibilização: 24/07/2020 Publicação: 23/07/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.809, DE 23 DE JULHO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 6.450.942,62, em favor da Unidade Orçamentária Secretaria de Estado da Agricultura - SEAGRI.
@@ -37,12 +35,6 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DA 6.450.942,62 AGRICULTURA - SEAGRI APOIAR O 19.001.20.608.2011.2021 DESENVOLVIMENTO DA 4490 0616 6.450.942,62 AGRICULTURA FAMILIAR TOTAL R$ 6.450.942,62
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2020, às 17:48, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2020, às 17:48, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14150064&in… 1/2
-
-verificador 0012615623 e o código CRC 25D2890B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.198314/2020-98 SEI nº 0012615623
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14150064&in… 2/2
+código

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.614, de 02 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.614, DE 2 DE JULHO DE 2025.
 
 DISPÕE o Dia Estadual do Cirurgião Pediátrico.
@@ -44,5 +42,3 @@ II – campanhas de conscientização sobre a saúde infantil e a importância d
 III – atividades públicas para divulgação do trabalho realizado pelos cirurgiões pediátricos e seu impacto na qualidade de vida das crianças.
 
 **Art. 4º** Esta Lei entra em na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

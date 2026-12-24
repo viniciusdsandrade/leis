@@ -18,5 +18,3 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS RESOLUÇÃO LEGIS
 Ementa: INSERE no art. 12, inciso I, alínea “ i “ da Resolução Legislativa nº 103 de 10.12.80, os incisos IV e V, alterado pelo art. 17, parágrafo 1º da Constituição do Estado do Amazonas e dá outras providências.
 
 Texto:
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

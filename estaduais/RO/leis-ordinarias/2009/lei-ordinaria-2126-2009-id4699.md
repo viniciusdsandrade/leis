@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2126, DE 13 DE JULHO DE 2009. Dá nova redação, altera e acrescenta dispositivos à
 
 Lei n° 1.918, de 10 de julho de 2008.

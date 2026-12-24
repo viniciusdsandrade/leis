@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 184 Disponibilização: 26/09/2022 Publicação: 26/09/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.425, DE 26 DE SETEMBRO DE 2022. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 163.604,56, em favor da unidade orçamentária Superintendência Estadual de Turismo - SETUR.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,16 +37,8 @@ SECRETARIA DE ESTADO DA AGRICULTURA - 163.604,56 SEAGRI APOIAR O 19.001.20.608.2
 
 ## ANEXO II
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32732052&in… 1/2
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 SUPERINTENDÊNCIA ESTADUAL DE TURISMO - 163.604,56 SETUR PROMOVER A OFERTA DE 11.004.23.695.2108.1215 449093 0216 163.604,56 TURISMO
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 26/09/2022, às 11:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0032381746 e o código CRC D267CFBD.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.069459/2022-44 SEI nº 0032381746
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32732052&in… 2/2

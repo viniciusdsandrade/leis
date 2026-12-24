@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.083, de 02 de outubro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4083 de 02/10/2014
 
 INSTITUI a Semana Estadual de Conscientização do Vírus do Papiloma Humano - HPV no Estado do Amazonas.
@@ -30,5 +28,3 @@ INSTITUI a Semana Estadual de Conscientização do Vírus do Papiloma Humano - H
 **Art. 4.º** A Semana Estadual de Conscientização do Vírus Papiloma Humano - HPV deverá ser incluída no calendário oficial do Estado e realizada anualmente.
 
 **Art. 5.º** Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

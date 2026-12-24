@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1261, 4 DE DEZEMBRO DE 2003. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Regulamenta o pagamento das empresas prestadoras de serviços e fornecedoras do Estado e dá outras providênciasồại A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7º de art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** As empresas que participarem de processos licitatórios para o Governo do Estado de Rondônia deverão, obrigatoriamente, informar junto com a sua proposta, o banco, agência e conta corrente onde serão realizados os pagamentos caso seja vencedora do referido processo.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.660, de 22 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.660, DE 22 DE DEZEMBRO DE 2023.
 
 DISPÕE sobre a permanência de acompanhantes nas salas de exames e consultas das unidades hospitalares e de clínicas médicas quando houver procedimentos sedativos e de anestesia geral para os usuários.
@@ -40,5 +38,3 @@ DECRETA:
 **Art. 5º** O direito contido nesta Lei não desobriga o acompanhante de realizar todos os procedimentos necessários à permanência de pessoas em ambientes hospitalares e clínicas médicas.
 
 **Art. 6º** Esta Lei entra em vigor após decorridos 90 (noventa) dias da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

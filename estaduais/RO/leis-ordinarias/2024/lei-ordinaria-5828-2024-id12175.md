@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 125 Disponibilização: 09/07/2024 Publicação: 09/07/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.828, DE 9 DE JULHO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 230.565.360,00, em favor da unidade orçamentária Fundo Estadual de Saúde - FES.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -44,7 +42,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especific
 CONVÊNIOS E CONTRATO COM A REDE PRIVADA 339033 1.500.0 7.000.000,00 339039 1.500.0 89.152.154,00 335041 1.500.0 1.800.000,00 ATENDER USUÁRIOS DO 17.012.10.302.2034.4005 SUS EM SITUAÇÕES 339091 1.500.0 10.000.000,00 EXCEPCIONAIS ASSEGURAR ATENDIMENTO EM 17.012.10.302.2034.4009 339039 1.500.0 34.000.000,00 SAÚDE NAS UNIDADES HOSPITALARES 339039 1.501.0 1.260.362,00 339030 1.500.0 8.000.000,00 339034 1.500.0 10.000.000,00 339034 1.501.0 2.100.603,00 339014 1.500.0 130.000,00 MANTER SERVIÇOS DE 17.012.10.302.2034.4011 SAÚDE 339039 1.500.0 4.000.000,00 ESPECIALIZADOS 339039 1.501.0 840.241,00 339030 1.500.0 105.000,00 339014 1.500.0 130.000,00 APOIAR PREFEITURAS E ENTIDADES COM 17.012.10.302.2084.4007 335041 1.500.0 604.000,00 ATUAÇÃO NA ÁREA DE SAÚDE 334141 1.500.0 21.000.000,00 INCENTIVAR A 17.012.10.303.2069.2764 FARMÁCIA BÁSICA DOS 334141 1.500.0 110.000,00 MUNICÍPIOS TOTAL R$ 230.565.360,00
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 09/07/2024, às 14:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050608194 e o código CRC 1663ECB0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003532/2024-87 SEI nº 0050608194

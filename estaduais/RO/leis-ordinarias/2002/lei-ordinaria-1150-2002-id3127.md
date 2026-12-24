@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.150, de 16 de dezembro de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1150 ,DE 16 DE DEZEMBRO DE 2002.
 
 Declara de Utilidade Pública a Associação de Proteção à Maternidade e à Infância Nosso Lar, em Ji-Paraná.

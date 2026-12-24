@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.245, de 08 de abril de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3245 de 08/04/2008
 
 ESTABELECE normas para a elaboração, sob a forma artesanal, de produtos comestíveis de origem animal e sua comercialização no Estado do Amazonas e dá outras providências.

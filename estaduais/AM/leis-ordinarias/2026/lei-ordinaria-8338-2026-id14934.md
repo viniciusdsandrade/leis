@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.338, de 27 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.338, DE 27 DE MAIO DE 2026.
 
 ALTERA, na forma que especifica, a Lei nº 8.158, de 1º de abril de 2026, que: “AUTORIZA o Poder Executivo Estadual a doar o imóvel que especifica à Igreja Evangélica Assembleia de Deus do Brasil no Amazonas, e dá outras providências.”
@@ -32,5 +30,3 @@ II – o artigo 1º da Lei nº 8.158, de 1º de abril de 2026, passa a vigorar c
 **Parágrafo único.** Fica a Procuradoria-Geral do Estado do Amazonas autorizada a promover as tratativas necessárias à celebração da transação judicial, observado o interesse público e a vantajosidade para a Administração.”
 
 **Art. 2º** Ratificadas as demais disposições, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

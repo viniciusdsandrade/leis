@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.338, de 11 de julho de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2338 de 11/07/1995
 
 AUTORIZA o Poder Executivo a conceder Direito Real de Uso do imóvel que especifica, ao Tribunal de Contas da União-TCU e dá outras providências.
@@ -34,5 +32,3 @@ Decreto Estadual nº 11.196 de 14.06.88, ficando autorizada, entretanto, a promo
 **Art. 4º** - Fica a Procuradoria Geral do Estado autorizada a adotar as providências necessárias à efetivação da concessão.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

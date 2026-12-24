@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.575, de 10 de outubro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN.2.575 , DE 10 DE OUTUBRO DE2011.
 
 Estabelece a obrigatoriedade de exibição de planilhas de custo pelas escolas públicas do Estado de Rondônia.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 170 Disponibilização: 24/08/2021 Publicação: 24/08/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.090, DE 24 DE AGOSTO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ R$ 6.187,69, em favor da Unidade Orçamentária Fundo Estadual de Prevenção, Fiscalização e Repressão de Entorpecentes - FESPREN.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,12 +37,6 @@ Fonte Código Especificação Despesa de Valor Recurso FUNDO ESTADUAL DE PREVEN�
 
 449052 0640 1.686,01
 
-TOTAL R$ 6.187,69 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22374144&in… 1/2
+TOTAL R$ 6.187,69
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/08/2021, às 11:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0020124483 e o código CRC 596B03D3.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.307960/2021-33 SEI nº 0020124483
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22374144&in… 2/2

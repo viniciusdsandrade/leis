@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.139, de 06 de julho de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2139 de 06/07/1992
 
 AUTORIZA o Tribunal de Contas do Estado do Amazonas a corrigir a tabela de salários para compatibiliza-la com os valores do salário mínimo nacional.
@@ -24,5 +22,3 @@ AUTORIZA o Tribunal de Contas do Estado do Amazonas a corrigir a tabela de salá
 **Art. 2º** - Revogam-se as disposições em contrário. MLMF:.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, os seus efeitos financeiros a 1º de junho de 1992.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

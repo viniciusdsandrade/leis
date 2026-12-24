@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 990, de 09 de agosto de 2018
 
-10/08/2018 SEI/ABC - 2599708 - Lei
-
 CASA CIVIL - CASA CIVIL
 
 LEI COMPLEMENTAR N. 990, DE 9 DE AGOSTO DE 2018.
@@ -35,9 +33,3 @@ Palácio do Governo do Estado de Rondônia, em 9 de agosto de 2018, 130º da Rep
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/08/2018, às 11:27, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2599708 e o código CRC C4751313.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0001.173714/2018-63 SEI nº 2599708
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3003114&infr… 1/1

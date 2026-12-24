@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 42, de 18 de janeiro de 2006
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 042/2006
 
 Dá nova redação ao artigo 86 da Constituição do Estado.

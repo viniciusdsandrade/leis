@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.972, de 18 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.972, DE 13 DE NOVEMBRO DE 2019.
 
 ALTERA a Lei Promulgada n. 94, de 26 de outubro de 2010, na forma que especifica.
@@ -36,5 +34,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Art. 4.º** O art. 4.º da Lei Promulgada n. 94, de 26 de outubro de 2010, passa a vigorar com a seguinte redação: “Art. 4.º As despesas decorrentes desta Lei onerarão dotação própria da Secretaria de Educação do Estado do Amazonas, suplementadas se necessário.” (NR)
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

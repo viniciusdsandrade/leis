@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.978, de 16 de dezembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.978 DE 16 DE DEZEMBRO DE 2025.
 
 ALTERA o Plano Plurianual para o período de 2026-2027.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3º** O Anexo III – Agenda Transversal – Marcadores Gerenciais inclui marcadores com seus objetivos e metas que permitem enxergar como diferentes órgãos setoriais e níveis de governo agem sobre um mesmo público ou um mesmo tema, identificando as políticas públicas voltadas para os povos originários, pessoa idosa, pessoa com deficiência, mulher, meio ambiente e sustentabilidade, e minoria social e vulnerável.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

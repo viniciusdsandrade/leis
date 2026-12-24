@@ -40,5 +40,3 @@ Parágrafo Único - A partir de 1º de fevereiro, ficam excluídos os coordenado
 FUNÇÃO GRATIFICADA (GPL)
 
 SÍMBOLO VALOR GPL-1 GPL-2 GPL-3 GPL-4 900.000 800.000 700.000 600.000
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.660, de 27 de setembro de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3660 de 27/09/2011
 
 MODIFICA a denominação da SECRETARIA DE ESTADO DE INFRA-ESTRUTURA - SEINF e ALTERA, na forma que especifica, a Lei Delegada n. 82, de 18 de maio de 2007, que “DISPÕE sobre a SECRETARIA DE ESTADO DE INFRA-ESTRUTURA - SEINF, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos

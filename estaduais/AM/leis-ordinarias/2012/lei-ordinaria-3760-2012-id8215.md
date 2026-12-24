@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.760, de 30 de maio de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3760 de 30/05/2012
 
 DISPÕE sobre a instituição da "Campanha Permanente de Esclarecimento e Prevenção do Contágio de Hepatite de Todos os Tipos", voltada para os profissionais de salões de beleza e estabelecimentos congêneres.
@@ -52,5 +50,3 @@ VI - procedimentos de higiene pessoal e do ambiente de trabalho.
 **Art. 3º** - O Poder Executivo regulamentará a presente lei.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

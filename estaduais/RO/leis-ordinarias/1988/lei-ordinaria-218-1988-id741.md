@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 218, de 30 de dezembro de 1988
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N^ 218 , DE 30 DE DEZEMBRO DE 19\*
 
 Autoriza o Poder Executivo a con trair empréstimo junto à Caixa Econômica Federal-C.E.F., e dá outras providências.

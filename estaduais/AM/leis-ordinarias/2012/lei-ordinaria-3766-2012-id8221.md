@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.766, de 12 de junho de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3766 de 12/06/2012
 
 OBRIGA estabelecimentos públicos de ensino do Estado do Amazonas, a fixar, junto à entrada principal de cada escola, em lugar visível ao público, os respectivos indicadores do Índice de Desenvolvimento da Educação Básica - IDEB, do Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira - INEP.
@@ -34,5 +32,3 @@ III - a média obtida pelos estabelecimentos de ensino do Estado do Amazonas no 
 **Art. 4º** - As despesas decorrentes da execução desta lei correrão por conta de dotação orçamentária própria, suplementada se necessário.
 
 **Art. 5º** - Esta lei entrará em vigor 120 (cento e vinte) dias da data de publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

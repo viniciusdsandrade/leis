@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.308, de 17 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4308 de 18/01/2016
 
 DECLARA como Patrimônio Cultural Imaterial do Estado do Amazonas os bares tradicionais que menciona.
@@ -30,5 +28,3 @@ III - Bar da Carmosa, Av. Leopoldo Peres, esquina com a Travessa São Pedro, n. 
 **Art. 2.º** Cabe ao Poder Executivo a adoção das medidas cabíveis para o registro do bem imaterial, nos termos da legislação pertinente.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

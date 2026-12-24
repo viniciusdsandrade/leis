@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.692, de 16 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.692, DE 16 DE JULHO DE 2025.
 
 DISPÕE sobre a prioridade no fornecimento de medicamentos e tratamento contínuo para pessoas com hemofilia.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 3º** O Poder Executivo poderá firmar parcerias ou convênios com entidades e organizações, públicas ou privadas, visando assegurar a regularidade no fornecimento de medicamentos para hemofilia, sem gerar ônus adicional ao Estado.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 184 Disponibilização: 29/09/2025 Publicação: 26/09/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.169, DE 26 DE SETEMBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito suplementar por excesso de arrecadação, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado da Juventude, Cultura, Esporte e Lazer - Sejucel, até o valor de R$ 5.160.000,00.
@@ -36,8 +34,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Rondônia, 26 de setembro de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
-
-Lei N° 6.169, DE 26 DE SETEMBRO DE 2025. (0064792176) SEI 0035.004507/2025-00 / pg. 1
 
 ## ANEXO I
 
@@ -67,8 +63,6 @@ DE FINANÇAS - SEFIN
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
-Lei N° 6.169, DE 26 DE SETEMBRO DE 2025. (0064792176) SEI 0035.004507/2025-00 / pg. 2
-
 DA JUVENTUDE, CULTURA,
 
 ESPORTE E LAZER - SEJUCEL
@@ -78,9 +72,3 @@ ESPORTE E LAZER - SEJUCEL
 339039 1.899.0 100.000,00 APOIAR MANIFESTAÇÕES 32.001.13.392.2093.1049 CULTURAIS TRADICIONAIS 339033 1.899.0 180.000,00 E FESTAS POPULARES 334041 1.899.0 1.544.344,00 PRESERVAR AÇÕES DE 32.001.13.392.2143.2512 DESENVOLVIMENTO 339039 1.899.0 1.000.000,00 HISTÓRICO E CULTURAL 339033 1.899.0 200.000,00 IMPLEMENTAR O DESENVOLVIMENTO DO 32.001.27.811.2094.1064 334041 1.899.0 1.100.000,00 DESPORTO DE RENDIMENTO - PRODER 339033 1.899.0 450.000,00 APOIAR ENTIDADES 32.001.27.812.2094.1149 339039 1.899.0 60.000,00 DESPORTIVAS - PRODESP 334041 1.899.0 100.000,00 CAPACITAR OS AGENTES 32.001.27.812.2094.1154 334041 1.899.0 100.000,00 DO ESPORTE - PROCAP PROJETO DE 32.001.27.813.2094.1008 DESENVOLVIMENTO DO 334041 1.899.0 225.656,00 LAZER - PRODEL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 26/09/2025, às 21:50, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0064792176 e o código CRC 4F5181AD.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004507/2025-00 SEI nº 0064792176
-
-Lei N° 6.169, DE 26 DE SETEMBRO DE 2025. (0064792176) SEI 0035.004507/2025-00 / pg. 3

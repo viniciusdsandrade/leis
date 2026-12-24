@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.007, de 30 de novembro de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3007 de 30/11/2005
 
 AUTORIZA o Chefe do Poder Executivo a doar à Agência de Fomento e Desenvolvimento do Estado do Amazonas – AFEAM, o imóvel e edificações integrantes do patrimônio imobiliário do Estado que especifica e dá outras providências.
@@ -28,5 +26,3 @@ AUTORIZA o Chefe do Poder Executivo a doar à Agência de Fomento e Desenvolvime
 **Parágrafo único** - É vedada a donatária à possibilidade de alienar o imóvel recebido em doação.
 
 **Art. 4º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

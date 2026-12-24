@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.512, de 11 de outubro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.512, DE 11 DE OUTUBRO DE 2023.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor MÁRCIO ANDRÉ LOPES CAVALCANTE, Juiz Federal do Tribunal Regional Federal da 1ª Região e fundador do site “Dizer o Direito”.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A entrega do Título será realizada em Reunião Especial da Assembleia Legislativa, que ocorrerá em dia e hora agendados pela Mesa Diretora.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 98, de 05 de maio de 2004
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 098/04
 
 Denomina Sala Coronel Roney, o espaço destinado a abrigar a Assessoria Militar.

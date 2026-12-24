@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 789, de 22 de abril de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 789, DE 20 DE ABRIL DE 2021.
 
 ALTERA a Resolução n. 469, de 19 de março de 2010, Regimento Interno, na forma que especifica.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 I - Deputado e ou Deputados em conjunto, sendo considerados autores todos os seus signatários. ..........................................................................................................................”(NR)
 
 **Art. 2.º** Esta Resolução Legislativa entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

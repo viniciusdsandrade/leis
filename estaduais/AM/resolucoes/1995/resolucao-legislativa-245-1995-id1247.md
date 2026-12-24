@@ -24,5 +24,3 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do qu
 RESOLUÇÃO LEGISLATIVA :
 
 **Art. 1º** - Fica doado à Inspetoria Salesiana Missionária da Amazônia PRÓ MENOR DOM BOSCO, um automóvel, marca Chevrolet Tipo Opala Comodoro SL/E motor à alcool, modelo 1988, ano de fabricação 1987, cor Preta, Placa ZO-4482, Chassi 9BGVP69DJHB107524, Proc. Nº 458/95-DG.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

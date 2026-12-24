@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.807, de 23 de novembro de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1807 de 23/11/1987
 
 ALTERA a redação dos dispositivos que especifica da Lei nº 1320, de 28 de dezembro de 1978, e dá outras providências.

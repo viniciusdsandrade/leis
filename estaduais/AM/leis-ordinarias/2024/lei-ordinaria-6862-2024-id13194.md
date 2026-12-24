@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.862, de 06 de maio de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.862, DE 6 DE MAIO DE 2024.
 
 REAJUSTA o valor do vencimento dos servidores ativos e inativos da Assembleia Legislativa do Estado do Amazonas, em cumprimento à data base dos servidores do Poder Legislativo.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** As despesas decorrentes do reajuste concedido por esta Lei correrão à conta do orçamento anual deste Poder Legislativo.
 
 **Art. 3º** Esta Lei entra em vigor na data da sua publicação, com efeitos financeiros retroativos a 1º de março de 2024, em cumprimento à data base fixada para os servidores do Poder Legislativo estadual.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

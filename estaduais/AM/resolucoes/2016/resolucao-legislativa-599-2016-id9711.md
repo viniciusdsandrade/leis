@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 599, de 13 de abril de 2016
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 599 de 13/04/2016
 
 MODIFICA a Resolução Legislativa n. 469, de 19 de março de 2010, Regimento Interno, na forma que especifica.

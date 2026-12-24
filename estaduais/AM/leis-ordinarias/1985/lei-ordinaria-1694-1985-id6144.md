@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.694, de 16 de julho de 1985
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1694 de 16/07/1985
 
 MODIFICA a denominação dos estabelecimentos penais do Estado, institui a Casa do Albergado de Manaus. (\*) REPRODUZIDO D.Of. de 16.07.87
@@ -46,5 +44,3 @@ CC-3 constantes do anexo da Lei nº 1478, de 03 de dezembro de 1981, passam a de
 QUANT. DENOMINAÇÃO SÍMBOLO 01 01 01 01 DIRETOR VICE DIRETOR CHEFE DE DIVISÃO CHEFE DE SEGURANÇA CC-2 CC-3 CC-4
 
 CC-9
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

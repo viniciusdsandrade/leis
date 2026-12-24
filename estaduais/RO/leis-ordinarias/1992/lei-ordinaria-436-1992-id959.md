@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 436 ; DE 29 DE DE 1992. SETEMBRO Declara de Utilidade Pública o Núcleo de Assistência do Menor Carente-NAMEC, com sede na ci dade de Presidente Medici.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

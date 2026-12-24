@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 17/12/2024 Publicação: 17/12/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.936, DE 17 DE DEZEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 3.660.000,00, e crédito adicional suplementar por anulação, até o valor de R$ 135.000,00, em favor da unidade orçamentária Fundo Especial de Modernização Procuradoria-Geral do Estado de Rondônia - Fumorpge.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -54,7 +52,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 FUNDO ESPECIAL DE MODERNIZAÇÃO PROCURADORIA- 135.000,00 GERAL DO ESTADO DE RONDÔNIA - FUMORPGE PROMOVER MELHORIA DOS SERVIÇOS 11.010.04.122.2085.4027 449052 1.759.0 135.000,00 PRESTADOS PELA PGE/RO TOTAL R$ 135.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2024, às 15:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0055733552 e o código CRC 0F932FD8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.006981/2024-87 SEI nº 0055733552

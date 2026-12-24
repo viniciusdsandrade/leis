@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.474, de 14 de janeiro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3474 de 14/01/2010
 
 DISPÕE sobre a concessão de anistia, remissão e renegociação de dívidas de operações de crédito realizadas pela Agência de Fomento do Estado do Amazonas S.A. - AFEAM, no âmbito do Fundo de Apoio as Micro e Pequenas Empresas e ao Desenvolvimento Social do Estado do Amazonas - FMPES, aos produtores rurais, micro e pequenos empresários e profissionais autônomos de baixa

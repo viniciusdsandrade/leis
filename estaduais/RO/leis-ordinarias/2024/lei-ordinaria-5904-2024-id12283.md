@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.904, de 04 de novembro de 2024
 
-05/11/2024 07:39 SEI/RO - 0054231175 - Lei
-
 Diário Oficial do Estado de Rondônia nº 207 Disponibilização: 05/11/2024 Publicação: 04/11/2024
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.904, DE 4 DE NOVEMBRO DE 2024. Altera a ementa e dispositivos da Lei n° 5.886, de 1° de outubro de 2024, que “Permite às pessoas com Transtorno do Espectro Autista - TEA e às crianças com alergia alimentar o ingresso e a permanência, em qualquer local transportando, alimentos, para consumo próprio e utensílios de uso pessoal”.
 
@@ -42,9 +38,3 @@ Palácio do Governo do Estado de Rondônia, em 4 de novembro de 2024, 136° da R
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 04/11/2024, às 18:09, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054231175 e o código CRC 2D7A44D5.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.005351/2024-42 SEI nº 0054231175
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=55961608&inf… 1/1

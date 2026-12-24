@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.879, de 31 de março de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2879 de 31/03/2004
 
 MODIFICA dispositivos da Lei n.º 2.826, de 29 de setembro de 2.003, “que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais”, e dá outras providências.

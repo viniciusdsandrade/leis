@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.904, de 29 de junho de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2904 de 29/06/2004
 
 AUTORIZA o Poder Executivo a criar o Conselho Estadual de Prevenção aos Acidentes de Trabalhos e Doenças Ocupacionais - CEPAT e dá outras providências.

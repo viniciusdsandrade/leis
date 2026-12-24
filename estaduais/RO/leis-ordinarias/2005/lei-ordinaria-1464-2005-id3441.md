@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1464, DE 11 DE ABRIL DE 2005. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Dispõe sobre a obrigatoriedade dos motoristas e ajudantes de viagem de empresas de transporte intermunicipal de passageiros no Estado portarem crachá de identificação pessoal, contendo o grupo sangüíneo e o fator RHằ\_ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Ficam os motoristas e ajudantes de viagem de empresas de transporte intermunicipal de passageiros no Estado obrigados a portarem crachá de identificação pessoal, contendo o grupo sanguíneo e o fator RH.

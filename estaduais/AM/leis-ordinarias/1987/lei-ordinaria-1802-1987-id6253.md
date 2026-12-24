@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.802, de 30 de outubro de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1802 de 30/10/1987
 
 CRIA na estrutura do Gabinete do Governador a Secretaria de estado para Promoção do Desenvolvimento das Áreas de Fronteiras.
@@ -32,5 +30,3 @@ CRIA na estrutura do Gabinete do Governador a Secretaria de estado para Promoç�
 **Art. 6º** Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 7º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 951, de 08 de abril de 2025
 
-PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 10 de abril de
-
 DECRETO LEGISLATIVO Nº 951 DE 8 DE ABRIL DE 2025 Dispõe sobre a atribuição do Título de Cidadão Honorário Piauiense ao Sr. Ossian Mendes Palácio.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos do artigo 27, inciso V, alínea “g” do Regimento Interno, aprovou e eu, em obediência ao contido no art. 19, do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 8 de abril de 2025.
 
 - Matr.0000000-0, Presidente da ALEPI, em 14/04/2025, às 09:20,
-
-código verificador 017616352 e o código CRC 575C381E.
-
-SEI nº 017616352
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 017616352 SEI 00010.004613/2025-63 / pg. 1
-
-EXPEDIENTE 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 11 de abril de
 
 OFÍCIO PRES. SGM Nº 085/2025
 
@@ -52,11 +42,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente,
 
 - Matr.0000000-0, Presidente da ALEPI, em 14/04/2025, às 09:21,
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 017649876 SEI 00010.004613/2025-63 / pg. 2
-
-código verificador 017649876 e o código CRC 37125952.
-
-SEI nº 017649876
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 017649876 SEI 00010.004613/2025-63 / pg. 3

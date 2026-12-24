@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.318, de 19 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3318 de 19/12/2008
 
 ALTERA, na forma que especifica, a Lei n.º 2.271, de 10 de janeiro de 1994, que “DISPÕE sobre o regime jurídico peculiar dos funcionários da Polícia Civil do Estado do Amazonas - ESTATUTO DO POLICIAL CIVIL - e dá outras providências."

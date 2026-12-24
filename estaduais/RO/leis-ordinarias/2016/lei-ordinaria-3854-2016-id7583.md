@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.854, de 05 de julho de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 3.854, DE 5 DE JULHO DE 2016.
 
 Declara de utilidade pública à Associação dos Jovens Estudantes de Rondônia-AJERO, com sede no Município de Porto Velho.

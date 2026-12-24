@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.387, de 22 de junho de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3387 de 22/06/2009
 
 DISPÕE sobre a "fixação nas entradas dos estabelecimentos de que trata de advertência quanto à exploração sexual de crianças e adolescentes" e dá outras providências.
@@ -34,5 +32,3 @@ DISPÕE sobre a "fixação nas entradas dos estabelecimentos de que trata de adv
 **Art. 5º** - Esta lei entra cm vigor na data de sua publicação.
 
 **Art. 6º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

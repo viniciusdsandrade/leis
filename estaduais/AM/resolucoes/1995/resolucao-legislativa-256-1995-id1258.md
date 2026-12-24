@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 256, de 26 de dezembro de 1995
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 256/1995 de 26/12/1995
 
 Ementa: MODIFICA o parágrafo único e seu inciso II, do artigo 2º da Resolução Legislativa nº 240, de 26.06.95, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.699, de 16 de setembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1699 de 16/09/1985
 
 ALTERA dispositivo da Lei nº 1605, de 25 julho de 1983, que institui a Politica de Incentivos Fiscais do Estado. (ERRATA - D.Of. nº 25.840 de 30.09.85).

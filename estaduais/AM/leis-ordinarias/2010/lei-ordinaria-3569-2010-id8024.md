@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.569, de 22 de dezembro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3569 de 22/12/2010
 
 FIXA os subsídios dos membros do Ministério Público do Estado do Amazonas.
@@ -32,5 +30,3 @@ FIXA os subsídios dos membros do Ministério Público do Estado do Amazonas.
 TABELA DE SUBSÍDIOS
 
 CARGOS VALOR PROCURADOR GERAL DE JUSTIÇA e PROCURADOR DE JUSTIÇA R$ 24.117,62 PROMOTOR DE JUSTIÇA DE ENTRÂNCIA FINAL R$ 21.705,86 PROMOTOR DE JUSTIÇA DE ENTRÂNCIA INICIAL R$ 19.535,26 PROMOTOR DE JUSTIÇA SUBSTITUTO R$ 17.581,75
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

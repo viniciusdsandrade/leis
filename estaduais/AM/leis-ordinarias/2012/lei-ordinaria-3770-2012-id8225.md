@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.770, de 12 de junho de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3770 de 12/06/2012
 
 OBRIGA a fixação de placas em local visível ao público, contendo nome e número de inscrição no Conselho Regional de Farmácia - CRF, em farmácias e drogarias com a identificação e horário de atendimento do técnico responsável (farmacêutico).
@@ -40,5 +38,3 @@ V - cassação da Licença de Funcionamento.
 **Art. 4º** - O Poder Executivo poderá regulamentar esta lei.
 
 **Art. 5º** - Esta lei entrará em vigor 60 (sessenta) dias a contar da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

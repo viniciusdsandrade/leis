@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 235 Disponibilização: 15/12/2023 Publicação: 14/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.684, DE 14 DE DEZEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro e crédito adicional suplementar por anulação, até o valor de R$ 100.000,00.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -56,7 +54,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 FUNDAÇÃO RONDÔNIA DE AMPARO AO DESENVOLVIMENTO DAS AÇÕES CIENTÍFICAS E 100.000,00 TECNOLÓGICAS E A PESQUISA DO ESTADO DE RONDÔNIA - FAPERO FOMENTAR AÇÕES DE DESENVOLVIMENTO 11.033.19.571.2086.2086 339020 2.500.0 100.000,00 CIENTÍFICO, TECNOLÓGICO E DE INOVAÇÃO
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/12/2023, às 18:25, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044472029 e o código CRC 7A6796C0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002832/2023-68 SEI nº 0044472029

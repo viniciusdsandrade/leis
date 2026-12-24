@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.404, de 28 de junho de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2404 de 28/06/1996
 
 AUTORIZA o Poder Executivo a alienar os imóveis que menciona para fins que especifica e dá outras providências.

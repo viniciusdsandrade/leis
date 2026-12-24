@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 28, de 04 de agosto de 1989
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N9 ?S , DE 04 DE AGD5TG DE 1989.
 
 Dispõe sobre a reestruturação e r\_e muneraçao do plano de carreira de Procurador do Estado, e da outras
@@ -50,8 +48,6 @@ irt. 49 - 0 exercício do cargo de Procurador do Estada, é de/témc/o integral 
 X^ •:•'.
 
 ^
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 do inciso \l do artigo 85 da Lei n9 4.215, de 27.04.63. Art. 59 - A remuneração dos cargos de que trata esta Lei Complementar, compreendendo os vencimentos e as vanta gens pessoais, inclusive a gratificação adicional por tempo de serv\_i ço, nao poderá ultrapassar a de Secretário de Estado, por força do artigo 37, inciso XI da Constituição Federal nos termos do artigo 17 do Ato das Disposições Constitucionais Transitórias. Art. 69 - Os proventos dos inativos serão reajustados nas mesmas bases e condições dos correspondentes cargos dos servidores em atividade.
 

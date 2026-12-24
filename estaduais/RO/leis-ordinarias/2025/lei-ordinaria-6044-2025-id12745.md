@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 98 Disponibilização: 27/05/2025 Publicação: 27/05/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.044, DE 27 DE MAIO DE 2025.
 
 Institui, no âmbito do estado de Rondônia, o Serviço Voluntário de Capelania Escolar nas unidades da rede pública estadual de ensino e dá outras providências.
@@ -47,8 +45,6 @@ II - ter conduta ilibada e excelente reputação; e
 
 III - ser voluntário.
 
-Lei N° 6.044, DE 27 DE MAIO DE 2025. (0060277823) SEI 0005.002375/2025-21 / pg. 1
-
 **§ 2°** O Serviço Voluntário de Capelania Escolar não poderá estar vinculado a nenhuma religião específica.
 
 **Art. 3°** O Serviço Voluntário de Capelania Escolar será exercido mediante a celebração de termo de adesão assinado entre a instituição da rede pública de ensino e os prestadores de serviços voluntários, conforme o disposto na Lei Federal n° 9.608, de 18 de fevereiro de 1998, e alterações posteriores.
@@ -76,9 +72,3 @@ Rondônia, 27 de maio de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 27/05/2025, às 11:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0060277823 e o código CRC 8FCFF40C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.002375/2025-21 SEI nº 0060277823
-
-Lei N° 6.044, DE 27 DE MAIO DE 2025. (0060277823) SEI 0005.002375/2025-21 / pg. 2

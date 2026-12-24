@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 87 Disponibilização: 13/05/2025 Publicação: 12/05/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.020, DE 9 DE MAIO DE 2025. Altera, acrescenta e revoga dispositivos na Lei n° 5.788, de 5 de junho de 2024, que “Dispõe sobre a proibição da participação de crianças e adolescentes em eventos, manifestações e movimentos cujo tema seja sexualidade.”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,16 +37,8 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=61708203&inf… 1/2
-
 Rondônia, 9 de maio de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/05/2025, às 18:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059677965 e o código CRC EAAC340F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.001775/2025-19 SEI nº 0059677965
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=61708203&inf… 2/2

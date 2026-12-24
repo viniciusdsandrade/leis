@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N2 662 , DE 25 DE JUNHO DE 1996 <
 
 Declara de utilidade pública a Associação de Meninos e Meni nas Trabalhadores de Cerejei ras-AMMTC.

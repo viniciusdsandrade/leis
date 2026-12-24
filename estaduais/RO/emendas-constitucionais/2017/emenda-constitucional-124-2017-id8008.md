@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 124, de 28 de junho de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 124/2017
 
 Altera dispositivo da Emenda Constitucional n° 120/2017.

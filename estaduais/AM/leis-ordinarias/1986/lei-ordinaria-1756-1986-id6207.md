@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.756, de 25 de julho de 1986
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1756 de 25/07/1986
 
 ALTERA o artigo 118, da Lei nº 1374, de 23 de janeiro de 1980 e dá outras providências
@@ -54,5 +52,3 @@ III - no gozo de licença especial desde que, no momento da concessão, esteja p
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 6º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 804, de 12 de maio de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 804 ,DE 12 DE MAIO DE 1999.
 
 Autoriza o Poder Executivo a doar à Fundação de Serviços da Igreja Evangélica Assembléia de Deus - FUNDADE, bem inservível que menciona.

@@ -45,8 +45,6 @@ VIII - transferências voluntárias de recursos financeiros a pessoas jurídicas
 
 **Parágrafo único.** Os bens adquiridos pelo Fundo serão destinados e incorporados ao seu patrimônio.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3650038&infr… 1/7
-
 **Art. 2º.** O Fundo de Amparo e Proteção a Vítimas e Testemunhas Ameaçadas será dotado de personalidade jurídica e escrituração contábil própria, sendo seu Presidente o ordenador das despesas e o seu representante legal.
 
 ### TÍTULO II DAS RECEITAS
@@ -89,7 +87,7 @@ XVII - os recursos provenientes da venda de assinatura ou volumes avulsos de rev
 
 XVIII - outras receitas eventuais, mediante aprovação do Conselho Diretor.
 
-**Parágrafo único.** As receitas do Fundo de Amparo e Proteção a Vítimas e Testemunhas Ameaçadas não integram o percentual da receita líquida destinada ao Ministério Público do Estado de https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3650038&infr… 2/7
+**Parágrafo único.** As receitas do Fundo de Amparo e Proteção a Vítimas e Testemunhas Ameaçadas não integram o percentual da receita líquida destinada ao Ministério Público do Estado de
 
 Rondônia, previsto na Constituição Federal da República e na Lei de Diretrizes Orçamentárias do Estado de Rondônia.
 
@@ -129,7 +127,7 @@ IV - elaborar a proposta orçamentária, para o exercício seguinte, até o dia 
 
 V - acompanhar e avaliar a execução orçamentária, desempenho e resultados financeiros;
 
-VI - examinar e aprovar o relatório anual das atividades e a prestação de contas do Fundo; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3650038&infr… 3/7
+VI - examinar e aprovar o relatório anual das atividades e a prestação de contas do Fundo;
 
 VII - solicitar, a qualquer tempo e a seu critério, as informações necessárias ao acompanhamento, ao controle e à avaliação das atividades a cargo do Fundo;
 
@@ -171,7 +169,7 @@ II - requerer urgência para discussão e votação de processos não incluídos
 
 III - votar a matéria em discussão, podendo ter vista dos processos por prazo determinado;
 
-IV - desempenhar os encargos para os quais tenham sido incumbidos pelo Conselho Diretor; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3650038&infr… 4/7
+IV - desempenhar os encargos para os quais tenham sido incumbidos pelo Conselho Diretor; e
 
 V - examinar livremente os processos do Fundo, requisitar documentos e informações, podendo ainda copiar peças e tomar apontamentos.
 
@@ -209,7 +207,7 @@ VI - assinar cheques, ordens de pagamento e movimentar as contas de depósitos d
 
 VII - realizar outras tarefas que lhe forem atribuídas.
 
-Í https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3650038&infr… 5/7
+Í
 
 #### CAPÍTULO VI DO AUDITOR
 
@@ -246,11 +244,3 @@ Palácio do Governo do Estado de Rondônia, em 27 de setembro de 2018, 130º da 
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 27/09/2018, às 14:06, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3169837 e o código CRC ABDE8BC7.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3650038&infr… 6/7
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0037.065907/2018-34 SEI nº 3169837
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3650038&infr… 7/7

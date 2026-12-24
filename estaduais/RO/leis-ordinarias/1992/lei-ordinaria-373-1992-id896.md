@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NQ 373, DE 13 DE FEVEREIRO DE 1992.
 
 Cria o município de Governador Jorge Teixeira, desmembrado da área territorial do município de Jaru.

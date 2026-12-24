@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 63 Disponibilização: 25/03/2021 Publicação: 24/03/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI Nº 4.961, DE 24 DE MARÇO DE 2021. Cria a verba indenizatória temporária para cargos de difícil provimento ou de difícil lotação nas unidades hospitalares, referência no tratamento da covid-19 ou que disponham de leitos para tratamento exclusivo da doença e revoga a Lei n° 4.954, de 19 de janeiro de 2021.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -51,8 +49,6 @@ c) Médicos Generalistas lotados exclusivamente em alas clínicas covid-19, no v
 
 **Art. 3°** Fica criada a ajuda de custo para cobrir despesas com hospedagem, a título provisório, no valor de R$ 250,00 (duzentos e cinquenta reais), exclusivamente para profissionais médicos provenientes de outros Estados, em serviço nas UTI’s e leitos clínicos das unidades hospitalares atuantes no combate à covid-19, independente dos níveis de dificuldade estabelecidos no artigo anterior, sendo limitada a concessões ao máximo em até 50 (cinquenta) por dia.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18935123&infra\_si… 1/2
-
 **Parágrafo único.** Não terá direito a ajuda de custo mencionada no caput os médicos que estiverem alojados em algum estabelecimento ofertado pelo Estado, ou por outro órgão ou entidade que ofereça hospedagem.
 
 **Art. 4°** Os demais profissionais da saúde, de nível superior, médio e fundamental que estejam lotados nas unidades de saúde em atuação exclusiva na linha de frente de combate à covid-19, perceberão verba indenizatória temporária no valor de R$ 800,00 (oitocentos reais).
@@ -79,10 +75,4 @@ Palácio do Governo do Estado de Rondônia, em 24 de março de 2021, 133° da Re
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/03/2021, às 18:12, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0016958266 e o código CRC 1555BDBE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0036.010096/2021-40 SEI nº 0016958266
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18935123&infra\_si… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/03/2021, às 18:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

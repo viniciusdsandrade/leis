@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 67, de 14 de novembro de 1985
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI N? 67 DE 14 DE NOVEMBRO DE 1.98 5.
 
 Dispõe sobre a criação de Delegacias Regionais de Ensino.

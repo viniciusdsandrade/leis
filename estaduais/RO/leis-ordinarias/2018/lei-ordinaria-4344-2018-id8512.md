@@ -31,8 +31,6 @@ Palácio do Governo do Estado de Rondônia, em 6 de agosto de 2018, 130º da Rep
 
 DANIEL PEREIRA Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2934571&infr… 1/3
-
 ## ANEXO I
 
 CRÉDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA
@@ -61,12 +59,4 @@ CONTRIBUIÇÃO PATRONAL DO 72180211 A 0240 17.000.000,00 MILITAR - PRINCIPAL
 
 TOTAL R$ 193.000.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2934571&infr… 2/3
-
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 06/08/2018, às 12:00, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2539388 e o código CRC 2F0EDAA6.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.253718/2018-37 SEI nº 2539388
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2934571&infr… 3/3

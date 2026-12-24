@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.101, de 03 de outubro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.101, DE 3 DE OUTUBRO DE 2024.
 
 INSTITUI a Semana Estadual de Conscientização sobre o Lipedema.
@@ -40,5 +38,3 @@ III – incentivar a produção de estudos científicos sobre o lipedema.
 **Art. 4º** Fica o Poder Executivo autorizado a promover palestras, seminários, encontros e debates tendo como alvo prioritário os profissionais de saúde e o público feminino, a afixar cartazes em espaços públicos e a fomentar campanhas informativas no âmbito dos estabelecimentos de saúde.
 
 **Art. 5º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

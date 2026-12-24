@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.935, de 18 de julho de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1935 , DE 18 DE JULHO DE 2008.
 
 Denomina a Rodovia RO 463 de Rodovia Estadual Sidney Rodrigues Guerra.

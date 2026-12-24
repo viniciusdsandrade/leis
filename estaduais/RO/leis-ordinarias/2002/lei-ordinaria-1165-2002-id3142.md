@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.165, de 30 de dezembro de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 lein° 1165 ,de30de DEZEMBRO de 2002.
 
 Autoriza a utilização de Gás Natural em veículos automotores no Estado de Rondônia, nos municípios onde haja disponibilidade do uso deste energético.

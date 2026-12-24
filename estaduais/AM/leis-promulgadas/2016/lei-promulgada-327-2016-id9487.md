@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 327, de 30 de março de 2016
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 327 de 30/03/2016
 
 DISPÕE sobre normas de segurança e manutenção em brinquedos e equipamentos lúdicos, dos parques infantis (playgrounds), localizados em logradouros públicos e estabelecimentos de educação infantil e de ensino fundamental, públicos ou privados.

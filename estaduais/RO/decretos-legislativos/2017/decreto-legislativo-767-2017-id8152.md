@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autor I ., il,. b. O. nO ~g+ de~/..J.i1
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 767, DE 8 DE NOVEMBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Ademir MeIo Souza.

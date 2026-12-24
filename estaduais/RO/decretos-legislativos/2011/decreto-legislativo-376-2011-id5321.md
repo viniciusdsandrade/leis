@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 376, de 25 de abril de 2011
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 376, DE 25 DE ABRIL DE 2011.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Doutor Ismael Cury.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 (~t;illlf· Hii-;;;~mJó &ã1t(; - l D. O. n°023.11 de---- ~ . j ~1 Ao 1..:2013
 
-Assembleia Legislativa do Estado de Rondônia.
-
 LEI N° 3.179, DE 30 SETEMBRO DE 2013
 
 Dispõe sobre o incentivo ao desenvolvimento regional através da utilização do Pregão Presencial nas Licitações no Estado de Rondônia.

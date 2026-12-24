@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 159, de 27 de dezembro de 1996
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 159 , DE 27 DE DEZEMBRO DE 1996.
 
 Acrescenta dispositivos à Lei Comple mentar n° 97, de 08 de dezembro de 1993, revoga o Art. 34 da Lei Comple mentar n° 88, de 26 de agosto de 1993, e dá outras providências.

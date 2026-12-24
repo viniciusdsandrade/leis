@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.148, de 27 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.148, DE 27 DE DEZEMBRO DE 2022.
 
 ALTERA, na forma que especifica, a redação da Lei Ordinária nº 6.015, de 28 de julho de 2022, que “INSTITUI o Dia da Família Maçônica, composta pela Grande Loja Maçônica do Amazonas – GLOMAM, a Ordem DeMolay, a Ordem da Estrela do Oriente, a Ordem Internacional das Filhas de Jó e os Bodes do Asfalto.” (Inclusão do Grande Oriente do Brasil – GOB e da Confederação Maçônica do Brasil – COMAB).
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** O art. 1º da Lei Ordinária nº 6.015, de 28 de julho de 2022, passa a vigorar com a seguinte redação: “Art. 1º Fica instituído, no âmbito do Estado do Amazonas, o “Dia da Família Maçônica”, composta pela Grande Loja Maçônica do Amazonas – GLOMAM, a Ordem DeMolay, a Ordem da Estrela do Oriente, a Ordem Internacional das Filhas de Jó, os Bodes do Asfalto, o Grande Oriente do Brasil – GOB e a Confederação Maçônica do Brasil – COMAB, a ser comemorado, anualmente, em 19 de agosto.” (NR).
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

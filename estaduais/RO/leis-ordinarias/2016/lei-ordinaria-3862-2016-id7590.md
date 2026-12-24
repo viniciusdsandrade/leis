@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.862 , DE 19 DE JULHO DE 2016. Dispõe sobre a aplicação de multas para os praticantes de trotes nos serviços essenciais 190 - Centro de Operações da Polícia Militar, 192 - Serviço de Assistência Médica de Urgência - SAMU e 193 - Corpo de Bombeiros e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

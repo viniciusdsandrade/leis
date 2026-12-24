@@ -21,8 +21,6 @@ Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco, 201 CEP.
 
 SADO co PA ESTADO DO PIAUÍ
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 588 DE 15 DE DEZEMBRO DE 2020 Dispõe sobre a atribuição do Título de Cidadão Honorário Piauiense ao Senhor José Mário Tomazini.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V ag" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "j" do mesmo Regimento, promulgo o seguinte:

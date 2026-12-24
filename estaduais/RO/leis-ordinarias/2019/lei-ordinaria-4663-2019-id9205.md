@@ -51,7 +51,7 @@ V - prova de Rédeas;
 
 VI - prova de Três Tambores, Team Penning e Work Penning;
 
-VII - paleteada; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=10241….. 1/11
+VII - paleteada; e
 
 VIII - outras provas típicas, tais como Queima do Alho e Concurso do Berrante, bem como apresentações folclóricas e de músicas de raiz.
 
@@ -85,9 +85,7 @@ VIII - minimizar situações de estresse, medo e ansiedade.
 
 #### CAPÍTULO II DAS RESPONSABILIDADES
 
-**Art. 7°** Para a consecução dos objetivos desta Lei, os criadores, proprietários, tratadores, treinadores, competidores, a promotora ou o administrador do evento, os médicos-veterinários, https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=10241... 2/11
-
-competidores, contratantes de gado, juízes das provas, inspetores de bem-estar, dentre outros profissionais envolvidos, devem assegurar o bem-estar dos animais participantes das provas.
+**Art. 7°** Para a consecução dos objetivos desta Lei, os criadores, proprietários, tratadores, treinadores, competidores, a promotora ou o administrador do evento, os médicos-veterinários, competidores, contratantes de gado, juízes das provas, inspetores de bem-estar, dentre outros profissionais envolvidos, devem assegurar o bem-estar dos animais participantes das provas.
 
 ##### Seção I Das Responsabilidades da Promotora ou Administrador de Eventos
 
@@ -123,7 +121,7 @@ III - lidar com as eventuais emergências.
 
 **Art. 12.** Ao médico-veterinário habilitado incumbe a tomada de decisão sobre qualquer situação de desclassificação do animal da prova e dos demais procedimentos a serem tomados.
 
-##### Seção III https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_visualizar&acao_origem=protocolo_pesquisa_rapida&id_documento=10241….. 3/11
+##### Seção III
 
 Das Responsabilidades dos Juízes das Provas
 
@@ -161,7 +159,7 @@ III - transportar em veículos devidamente aparelhados para a espécie; e
 
 IV - zelar pelo bem-estar animal durante a realização da prova ou evento, coibindo qualquer eventual conduta inapropriada.
 
-**§ 1º** A proteção e a integridade física dos animais compreendem todas as etapas, desde o transporte dos locais de origem ao destino, o ingresso, o recebimento, as acomodações, o trato, o manejo, a montaria e o egresso. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=10241... 4/11
+**§ 1º** A proteção e a integridade física dos animais compreendem todas as etapas, desde o transporte dos locais de origem ao destino, o ingresso, o recebimento, as acomodações, o trato, o manejo, a montaria e o egresso.
 
 **§ 2º** Em todas as etapas de preparação e apresentação dos animais para competição, o bem-estar do animal será prioridade.
 
@@ -201,7 +199,7 @@ V - esporas com rosetas pontiagudas;
 
 VI - chicotes/tacas;
 
-VII - choque elétrico ou mecânico; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=10241... 5/11
+VII - choque elétrico ou mecânico;
 
 VIII - terebintina, pimenta e outras substâncias abrasivas;
 
@@ -237,7 +235,7 @@ Seção !!!I Do Controle Antidoping
 
 **Art. 29.** Deve ser vedada a participação do animal que receber qualquer tipo de medicação durante a realização de eventos, exceto por recomendação do médico-veterinário, respeitados os regulamentos vigentes das associações de cada raça.
 
-**Art. 30.** Deverão ser regulamentados, pela respectiva Associação de Criadores registrada no Ministério da Agricultura, Pecuária e Abastecimento - MAPA, os critérios para a escolha dos animais à realização dos exames antidoping, coleta de material e definição de penalidades nos casos em que o exame encontre qualquer substância banida ou controlada. CAPITULO IV DO BEM-ESTAR DOS ANIMAIS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=10241... 6/11
+**Art. 30.** Deverão ser regulamentados, pela respectiva Associação de Criadores registrada no Ministério da Agricultura, Pecuária e Abastecimento - MAPA, os critérios para a escolha dos animais à realização dos exames antidoping, coleta de material e definição de penalidades nos casos em que o exame encontre qualquer substância banida ou controlada. CAPITULO IV DO BEM-ESTAR DOS ANIMAIS
 
 ##### Seção I Dos Equinos
 
@@ -277,7 +275,7 @@ IV - permitir que o mesmo equino compita em mais de 3 (três) categorias.
 
 **Art. 35.** As seguintes restrições e ou condições deverão ser observadas:
 
-I - pelos promotores e contratantes de gado: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=10241... 7/11
+I - pelos promotores e contratantes de gado:
 
 a) o gado com chifres inapropriados;
 
@@ -313,7 +311,7 @@ d) na modalidade de Prova de Laço em dupla, ambos os competidores ficam obrigad
 
 Seção 1 Das Disposições Gerais
 
-**Art. 37.** Nenhum animal em trânsito poderá permanecer embarcado por período superior a 8 (oito) horas sem receber alimentação e mais de 12 (doze) horas sem descanso (desembarque). https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=10241... 8/11
+**Art. 37.** Nenhum animal em trânsito poderá permanecer embarcado por período superior a 8 (oito) horas sem receber alimentação e mais de 12 (doze) horas sem descanso (desembarque).
 
 **Art. 38.** Na realização dos eventos de que trata esta Lei deverão ser atendidas as seguintes determinações e diretrizes básicas:
 
@@ -353,7 +351,7 @@ VI - uso de aparelhos que provoquem choques elétricos.
 
 #### CAPÍTULO VI DAS INSTALAÇÕES
 
-##### Seção I Das Disposições Gerais https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_visualizar&acao_origem=protocolo_pesquisa_rapida&id_documento=10241... 9/11
+##### Seção I Das Disposições Gerais
 
 **Art. 40.** Os estabelecimentos deverão conter instalações mínimas para a espécie que se destina, seguindo a norma técnica específica vigente relativa às condições de funcionamento, bem como as condições expressas nesta Lei.
 
@@ -385,7 +383,7 @@ IV - as pessoas em treinamento ou com pouca experiência devem estar sob direta 
 
 V - as pessoas envolvidas no treinamento e na montaria de animais devem estar cientes de que o bom desempenho dos animais resulta de combinação de fatores físicos, como equilíbrio e técnica do cavaleiro e capacidade dos animais em responder a comandos complexos, de forma que o uso de rédeas e embocaduras deixa de ser o principal instrumento de comunicação, passando a ser instrumento assessório da comunicação entre animal e cavaleiro;
 
-VI - o programa de treinamento deve considerar as aptidões físicas e psicológicas do animal; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=1024... 10/11
+VI - o programa de treinamento deve considerar as aptidões físicas e psicológicas do animal;
 
 VII - o animal deverá ser avaliado de forma periódica por um médico-veterinário para prevenir lesões e sobrecarga de trabalho;
 
@@ -405,4 +403,4 @@ II - o uso de equipamentos que provoquem choque.
 
 **Parágrafo único.** A organização do evento poderá adotar o Regulamento de Competições e Provas de uma associação legalmente constituída e em operação.
 
-**Art. 48.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 28 de novembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 28/11/2019, às 16:02, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus 99 1° e 2-, do Decreto n° 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 9043961 e o código CRC FCD8280B. SEl n° 9043961 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.491564/2019-18 Criado por 64252485215, versão 11 por 83524053220 em 28/11/2019 13:41:35. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=1024... 11/11
+**Art. 48.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 28 de novembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 28/11/2019, às 16:02, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus 99 1° e 2-, do Decreto n° 21.794, de 5 Abril de 2017. eletronica  SEl n° 9043961 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.491564/2019-18 Criado por 64252485215, versão 11 por 83524053220 em 28/11/2019 13:41:35.

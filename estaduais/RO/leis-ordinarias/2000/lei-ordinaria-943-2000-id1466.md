@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 943, de 20 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 943 , DE 20 DE DEZEMBRO DE 2000.
 
 Dá nova redação ao § 2o do artigo 6o, da Lei n° 878, de 31 de dezembro de 1999 e dá outras providências.

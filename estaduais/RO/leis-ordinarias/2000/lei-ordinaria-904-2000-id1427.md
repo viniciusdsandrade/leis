@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 904, de 29 de junho de 2000
 
-GOVERNADORIA
-
 LEIN° 904 ,DE 29 DE JUNHO DE 2000.
 
 Autoriza a contratação de Agentes Penitenciários, por tempo determinado, para atender a necessidades temporárias de excepcional interesse público e dá outras providências.
@@ -50,8 +48,6 @@ Art. T - As despesas com a execução desta Lei correrão à conta das dotaçõe
 Palácio do Governo do Estado de Rondônia, em 29 de j unho de 2000, 112° da República. r
 
 IHSIÂNCO \*\* Governador
-
-GOVERNADORIA
 
 ANEXO ÚNICO
 

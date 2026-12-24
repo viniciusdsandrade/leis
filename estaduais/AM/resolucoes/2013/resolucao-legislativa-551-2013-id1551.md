@@ -28,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 XI - publicidade das decisões, atas das reuniões do Plenário e das Comissões Técnicas e demais documentos de relevante interesse público produzidos pela Assembleia por meio do Diário Eletrônico do Poder Legislativo e outras mídias disponíveis.”
 
 **Art. 2º.** Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1136, DE 10 DE DEZEMBRO DE 2002 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Assegura aos portadores de doenças crônicas e degenerativas assistência medicamentosa por parte do Governo Estadualại A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, nos termos do § 7º do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** Fica assegurado às pessoas portadoras de doenças crônicas e degenerativas (hipertensão, diabetes mellitus etc) a assistência medicamentosa por parte do Governo Estadual através da Secretaria de Estado da Saúde - SESAU.

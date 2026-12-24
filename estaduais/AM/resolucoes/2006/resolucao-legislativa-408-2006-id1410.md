@@ -34,5 +34,3 @@ c) proceder à realocação de atividades e programas no âmbito do Poder Execut
 **Art. 2º** - O prazo do exercício da delegação será de 02 de janeiro a 29 de junho de 2007.
 
 **Art. 3º** - Esta Resolução Legislativa entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.878, de 30 de março de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2878 de 30/03/2004
 
 ESTABELECE normas para aplicação de tatuagens e adornos em pessoas menores de dezoito anos no âmbito do Estado do Amazonas e dá outras providências.
@@ -40,5 +38,3 @@ II - pagamento de multa no valor de 200 (duzentos) UFIRs, o fechamento definitiv
 **Art. 5°** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 6°** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

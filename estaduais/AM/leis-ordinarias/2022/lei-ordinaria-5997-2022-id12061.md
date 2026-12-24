@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.997, de 28 de julho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.997, DE 28 DE JULHO DE 2022.
 
 ASSEGURA a criação, organização e atuação do grêmio estudantil nos estabelecimentos de ensino fundamental e médio, públicos e privados.
@@ -40,5 +38,3 @@ IV – conhecimento do projeto pedagógico e da metodologia de avaliação.
 **Parágrafo único.** A aprovação do estatuto e a escolha dos dirigentes e dos representantes do grêmio estudantil devem ser pelo voto direto e secreto de cada estudante observando-se no que couber, as normas da legislação eleitoral, lavrando-se a respectiva ata.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

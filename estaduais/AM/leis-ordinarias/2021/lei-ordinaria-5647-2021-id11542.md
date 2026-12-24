@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.647, de 20 de outubro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.647, DE 20 DE OUTUBRO DE 2021.
 
 DISPÕE sobre a obrigatoriedade da detecção do teste de COVID-19 em todas as amostras de sangue de doadores no âmbito do Estado do Amazonas.
@@ -35,5 +33,3 @@ LEI:
 **§ 4º** A bolsa de hemoderivado deverá ser descartada por medidas de segurança conforme normatização do Ministério da Saúde.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

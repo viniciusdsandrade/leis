@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 956, de 22 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 956 , DE 22 DE DEZEMBRO DE 2000.
 
 Declara de Utilidade Pública a Associação de Mulheres de Vilhena.

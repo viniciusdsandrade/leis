@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 910, de 04 de julho de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 910, DE 04 DE JULHO DE 2000.
 
 Declara de Utilidade Pública a Associação dos Produtores Rurais de Cachoeirinha, no Município de Costa Marques/RO.

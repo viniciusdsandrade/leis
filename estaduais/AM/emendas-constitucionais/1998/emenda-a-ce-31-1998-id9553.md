@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 31, de 01 de dezembro de 1998
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 31 de 01/12/1998
 
 ALTERA dispositivos da Constituição do Estado do Amazonas, que especifica.

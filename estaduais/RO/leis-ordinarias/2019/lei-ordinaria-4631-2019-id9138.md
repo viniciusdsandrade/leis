@@ -49,9 +49,7 @@ X - atuação em investigações ou outras situações, conforme determinação 
 
 XI - operações de risco em área de fronteira;
 
-XII - atividades de repressão ao tráfico ilícito de drogas, tráfico e comércio ilegal de armas, munições e explosivos, contrabando e descaminho e o tráfico de seres humanos, somado aos crimes https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9677870&infr... 1/5
-
-ambientais e demais infrações em situações onde as peculiaridades de cada caso importem condições de risco e/ou perigo além da média já enfrentada pelas outras unidades, atuando à CORE tanto em perímetro urbano, rural como nas regiões de fronteira;
+XII - atividades de repressão ao tráfico ilícito de drogas, tráfico e comércio ilegal de armas, munições e explosivos, contrabando e descaminho e o tráfico de seres humanos, somado aos crimes ambientais e demais infrações em situações onde as peculiaridades de cada caso importem condições de risco e/ou perigo além da média já enfrentada pelas outras unidades, atuando à CORE tanto em perímetro urbano, rural como nas regiões de fronteira;
 
 XIII - executar atividades de apoio operacional, em local de risco sempre que solicitada pelas Unidades Policiais em todo o Estado;
 
@@ -77,7 +75,7 @@ I - Curso de Operações Policiais - COP, para atuação no Serviço de Apoio e 
 
 II - Cursos de Piloto de helicóptero ou avião, ou Curso de Tripulante Operacional, para atuação no Serviço Aeropolicial - SAER;
 
-**§ 4º.** O policial convocado pela Administração Pública e aprovado nos cursos dispostos no § 3°, deverá permanecer no prazo mínimo de 3 (três) anos lotado na CORE e, caso solicite sua relotação antes do prazo estabelecido, de forma injustificada, ou eliminado da CORE por motivos de justa causa, deverá ressarcir aos cofres públicos os valores a título de investimentos aplicados em sua formação e capacitação. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9677870&infr... 2/5
+**§ 4º.** O policial convocado pela Administração Pública e aprovado nos cursos dispostos no § 3°, deverá permanecer no prazo mínimo de 3 (três) anos lotado na CORE e, caso solicite sua relotação antes do prazo estabelecido, de forma injustificada, ou eliminado da CORE por motivos de justa causa, deverá ressarcir aos cofres públicos os valores a título de investimentos aplicados em sua formação e capacitação.
 
 **Art. 5º.** A CORE será coordenada por um Delegado de Polícia, preferencialmente de última classe, com formação técnica nos cursos mencionados no § 3º do artigo anterior, ou cursos correlatos a eles, sendo designado pelo Delegado-Geral, com a seguinte estrutura:
 
@@ -101,9 +99,7 @@ d) Seção de Operações Fluviais - SEOF, com atribuição de realizar policiam
 
 e) Seção de Operações em Região de Selva - SORS, com atribuição de atuar em região de selva para resgate de pessoas desaparecidas, combate a crimes ambientais e tráfico de drogas;
 
-f) Seção de Proteção de Dignatários - SPD, com atribuição para realizar segurança para altas autoridades brasileiras ou internacionais, que se encontrem, ou não, em situação de risco no País, conforme https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9677870&infr... 3/5
-
-a hodierna security vip, utilizada contra atentados, com o nível dos serviços de inteligência mais avançados do mundo;
+f) Seção de Proteção de Dignatários - SPD, com atribuição para realizar segurança para altas autoridades brasileiras ou internacionais, que se encontrem, ou não, em situação de risco no País, conforme a hodierna security vip, utilizada contra atentados, com o nível dos serviços de inteligência mais avançados do mundo;
 
 g) Seção de Operações com Cães - SOC, com atribuição para atuar com cães especialmente treinados para busca de entorpecentes, de pessoas desaparecidas, bem como a perquirição de artefatos explosivos;
 
@@ -135,7 +131,7 @@ II - manter intercâmbio de informações e técnicas operacionais com os demais
 
 **Art. 8º.** Compete ao Chefe do SAER executar atividades de apoio operacional aeropolicial, dentro da área de sua competência, sempre que determinado pelo Coordenador da CORE.
 
-**Art. 9º.** Os órgãos de execução receberão constantemente instrução especializada para operarem nas áreas de atuação descritas no artigo 3º. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9677870&infr... 4/5
+**Art. 9º.** Os órgãos de execução receberão constantemente instrução especializada para operarem nas áreas de atuação descritas no artigo 3º.
 
 **Art. 10.** A CORE poderá ainda firmar parceria com unidades de operações e/ou missões especiais de outros estados da federação, bem como, com instituições para a realização de treinamentos, cursos de aperfeiçoamento, de formação técnico-profissional e cursos de atualização e formação em operações táticas especiais e aeropoliciais.
 
@@ -145,4 +141,4 @@ II - manter intercâmbio de informações e técnicas operacionais com os demais
 
 **Art. 13.** Ficam revogados os Decretos n° 22.544, de 23 de janeiro de 2018 e n° 23.278, de 16 de outubro de 2018.
 
-**Art. 14.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 31 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 31/10/2019, às 17:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8529597 e o código CRC 795FCCDF. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0019.092964/2019-95 SEl n° 8529597 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9677870&infr... 5/5
+**Art. 14.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 31 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 31/10/2019, às 17:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0019.092964/2019-95 SEl n° 8529597

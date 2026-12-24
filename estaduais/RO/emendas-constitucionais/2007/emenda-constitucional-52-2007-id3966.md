@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 52, de 12 de janeiro de 2007
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 052/2007
 
 Dá nova redação ao § 1° do artigo 104 e ao § 2° do artigo 252 da Constituição Estadual.

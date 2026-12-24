@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.062, de 21 de julho de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4062 de 21/07/2014
 
 DISPÕE sobre a criação da Secretaria da Central de Precatórios do Tribunal de Justiça do Estado do Amazonas.

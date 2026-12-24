@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 247 Disponibilização: 16/12/2021 Publicação: 16/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.200, DE 16 DE DEZEMBRO DE 2021. Autoriza o Poder Executivo a transferir, mediante doação, imóvel pertencente ao estado de Rondônia para o Departamento Estadual de Estradas de Rodagem e Transportes - DER.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -34,7 +32,3 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Palácio do Governo do Estado de Rondônia, em 16 de dezembro de 2021, 134º da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/12/2021, às 12:50, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022895219 e o código CRC 1C237194.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0009.377816/2020-09 SEI nº 0022895219

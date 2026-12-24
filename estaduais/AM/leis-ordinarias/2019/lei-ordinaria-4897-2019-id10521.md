@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.897, de 26 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.897, DE 26 DE JULHO DE 2019.
 
 INSTITUI o Dia Estadual de Esterilização de Animais Domésticos no Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** O Poder Público poderá realizar atividades alusivas à importância da esterilização de animais domésticos como mecanismo do controle populacional de cães e gatos.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

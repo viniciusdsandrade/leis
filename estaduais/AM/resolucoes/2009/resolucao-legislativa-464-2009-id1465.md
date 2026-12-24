@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 464, de 21 de dezembro de 2009
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 464/2009 de 21/12/2009
 
 Ementa: DISPÕE sobre a Frente Estadual Parlamentar em Defesa da Amazônia - FEPADAM e dá outras providências.

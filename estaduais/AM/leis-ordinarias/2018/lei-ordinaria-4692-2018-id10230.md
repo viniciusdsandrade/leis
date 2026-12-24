@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.692, de 09 de novembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.692, DE 9 DE NOVEMBRO DE 2018.
 
 TORNA obrigatória a disponibilização, por supermercados e estabelecimentos congêneres, de embalagens para produtos adquiridos nos mesmos, no âmbito do Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4.º** O Poder Executivo regulamentará a presente Lei dentro do prazo de 90 (noventa) dias, a contar de sua publicação.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

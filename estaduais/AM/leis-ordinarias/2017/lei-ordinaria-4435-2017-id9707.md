@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.435, de 12 de janeiro de 2017
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.435, DE 12 DE JANEIRO DE 2017.
 
 DISPÕE sobre o Mês da Bicicleta no âmbito do Estado do Amazonas.
@@ -60,5 +58,3 @@ V - estimular o desenvolvimento de ações que incentivem ampliar o quantitativo
 **Art. 4.º** O Poder Executivo regulamentará a presente lei no que couber.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

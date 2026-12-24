@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 1, de 17 de dezembro de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 1 de 17/12/1990
 
 Republicada no Diário Oficial do Estado de 15/01/1991
@@ -42,5 +40,3 @@ II - Quatro vagas destinadas à escolha da Assembléia Legislativa mediante prop
 **Parágrafo único.** Se o beneficiado vier a exercer cargo de Senador, Deputado Federal, Governador, Vice-Governador, Secretário de Estado, Prefeito Municipal, ficará suspenso pagamento da representação, restabelecendo-se quando cessar a função”.
 
 **Art. 3º.** Esta Emenda Constitucional entrará em vigor na data de sua promulgação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

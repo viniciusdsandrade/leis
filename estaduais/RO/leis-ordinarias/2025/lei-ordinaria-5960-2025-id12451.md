@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 5 Disponibilização: 09/01/2025 Publicação: 08/01/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.960, DE 8 DE JANEIRO DE 2025. Altera e acresce dispositivos ao art. 1° da Lei n° 1.131, de 26 de novembro de 2002, que “Dispõe sobre a obrigatoriedade da realização de exames diagnósticos por meio do Teste do Pezinho em recém-nascidos no Estado de Rondônia e dá outras providências.”. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** O art. 1° da Lei n° 1.131, de 26 de novembro de 2002, passa a vigorar com a seguinte redação:
@@ -65,12 +63,6 @@ a) atrofia muscular espinhal.” (NR)
 
 Palácio do Governo do Estado de Rondônia, em 8 de janeiro de 2025, 137° da República.
 
-SÉRGIO GONÇALVES DA SILVA Governador em exercício https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=57621140&inf… 1/2
+SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 08/01/2025, às 14:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0055810433 e o código CRC 486C7A97.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.006456/2024-19 SEI nº 0055810433
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=57621140&inf… 2/2

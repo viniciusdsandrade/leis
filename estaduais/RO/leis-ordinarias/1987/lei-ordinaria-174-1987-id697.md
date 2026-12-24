@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA GOVERNADORIA
-
 LEI N° DE DEZEMBRO DE 1987.
 
 DE Declara de utilidade pública a Federação Espírita de Rondônia e dá outras providências.

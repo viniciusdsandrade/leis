@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 309, de 26 de novembro de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 309, DE 26 DE NOVEMBRO DE 2004.
 
 Dispõe sobre alteração dos artigos 14, 26 e § Io, do artigo 30 da Lei Complementar n° 93, de 3 de no vembro de 1993, e dá outras providências.

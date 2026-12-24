@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.543, de 19 de agosto de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3543 de 19/08/2010
 
 REGULAMENTA o Estágio Supervisionado Obrigatório nas Instituições de Ensino no Estado do Amazonas e dá outras providências. (De autoria da Deputada Therezinha Ruiz)

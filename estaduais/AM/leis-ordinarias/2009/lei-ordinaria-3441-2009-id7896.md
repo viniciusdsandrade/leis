@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.441, de 29 de setembro de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3441 de 29/09/2009
 
 DISPÕE sobre a proibição do consumo de cigarrilhas, cigarro, cigarro eletrônico, cachimbos, charutos ou de qualquer outro produto fumígeno, derivado ou não do tabaco, na forma que especifica, e cria ambientes de uso coletivo livres de tabaco, para aplicação dentro do Estado do Amazonas.

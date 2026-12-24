@@ -135,8 +135,6 @@ Manutenção do Ensin gundo Grau. 3120.00 230 .000,00 3132.00 109.780,00 SUB-TOT
 
 v^ J
 
-GOVERNADORIA
-
 Capacitação de Recursos Humanos. 3120.00 10.000,00
 
 3131.00 48.000,00
@@ -196,8 +194,6 @@ Assistência ao Ru
 ral. 4130.00 200.000,00
 
 ^. SUB-TOTAL 200.000,00 .J
-
-GOVERNADORIA
 
 Comercialização de Insumos Agri colas. 4230.00 300.000,00
 

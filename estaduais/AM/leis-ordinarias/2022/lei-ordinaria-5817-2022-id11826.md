@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.817, de 31 de março de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.817, DE 31 DE MARÇO DE 2022.
 
 DISPÕE sobre a obrigatoriedade da realização de exame de conização para a prevenção e o tratamento do câncer de colo uterino, mediante diagnóstico precoce, no âmbito do Estado do Amazonas.

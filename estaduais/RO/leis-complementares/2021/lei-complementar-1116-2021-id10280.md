@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 252 Disponibilização: 27/12/2021 Publicação: 23/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.116, DE 22 DE DEZEMBRO DE 2021.
 
 Altera e acresce dispositivos às Leis Complementares n° 746, de 16 de dezembro de 2013 e n° 874, de 14 de julho de 2016 e cria e extingue cargos na estrutura do Instituto de Previdência dos Servidores Públicos do Estado de Rondônia - IPERON.
@@ -46,8 +44,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 “Art. 2° ..........................................................................................................................
 
 .........................................................................................................................................
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25522984&in… 1/8
 
 VII - promoção, a elevação do servidor pertencente à ultima referência de uma classe para a primeira referência salarial da classe imediatamente superior.
 
@@ -91,8 +87,6 @@ I - promoção para a Classe II:
 
 a) 72 (setenta e dois) meses de efetivo exercício na Classe I;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25522984&in… 2/8
-
 b) participação em cursos ou eventos de capacitação e/ou aperfeiçoamento, em área de interesse do IPERON, com somatório de, no mínimo, 120 (cento e vinte) horas, no período de permanência na Classe I;
 
 c) pontuação média no último triênio de avaliação igual ou superior a 80 (oitenta) pontos nos fatores de promoção, como ocupante da Classe I, conforme regulamento; e
@@ -131,8 +125,6 @@ I - promoção para a Classe II:
 
 a) 72 (setenta e dois) meses de efetivo exercício na Classe I;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25522984&in… 3/8
-
 b) participação em cursos ou eventos de capacitação e/ou aperfeiçoamento, em área de interesse do IPERON, com somatório de, no mínimo, 80 (oitenta) horas, no período de permanência na Classe I;
 
 c) pontuação média no último triênio de avaliação igual ou superior a 80 (oitenta) pontos nos fatores de promoção, como ocupante da Classe I, conforme regulamento; e
@@ -170,8 +162,6 @@ I - promoção para a Classe II:
 a) 72 (setenta e dois) meses de efetivo exercício na Classe I;
 
 b) participação em cursos ou eventos de capacitação e/ou aperfeiçoamento, em área de interesse do IPERON, com somatório de, no mínimo, 60 (sessenta) horas, no período de permanência na Classe I; e
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25522984&in… 4/8
 
 c) pontuação média no último triênio de avaliação igual ou superior a 80 (oitenta) pontos nos fatores de promoção, como ocupante da Classe I, conforme regulamento;
 
@@ -215,8 +205,6 @@ a) 72 (setenta e dois meses) de efetivo exercício na Classe III;
 
 b) participação em cursos ou eventos de capacitação e/ou aperfeiçoamento, em área de interesse do IPERON, com somatório de, no mínimo, 60 (sessenta) horas, no período de permanência na Classe III; e
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25522984&in… 5/8
-
 c) pontuação média no último triênio de avaliação igual ou superior a 80 (oitenta) pontos nos fatores de promoção, como ocupante da Classe III, conforme regulamento.” (NR)
 
 **Art. 3°** O inciso II do art. 2° da Lei Complementar n° 874, de 14 de junho de 2016, que “Dá nova redação ao artigo 8° da Lei Complementar n° 746, de 16 dezembro de 2013, e dá outras providências.”, passa a vigorar com a seguinte alteração:
@@ -251,8 +239,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ANEXO I “ANEXO II COMPOSIÇÃO E QUANTITATIVOS DE VAGAS DOS CARGOS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25522984&in… 6/8
-
 NÍVEL SUPERIOR
 
 CARGO ESPECIALIZAÇÃO QUANT. ADMINISTRADOR 3 ANALISTA DE SISTEMAS 6 ASSISTENTE SOCIAL 3 ATUÁRIO 1 AUDITOR 12 CONTADOR 4 ANALISTA EM PREVIDÊNCIA ECONOMISTA 4 ESTATÍSTICO 2 JORNALISTA 1 MATEMÁTICO 3 MÉDICO-PERITO 4 PSICÓLOGO 3 TOTAL 46
@@ -271,14 +257,6 @@ I 3.504,11 3.644,27 3.790,04 3.941,64 II 4.099,32 4.263,28 4.433,81 4.611,17 Mé
 
 Superior I 6.229,52 6.478,70 6.737,84 7.007,36
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25522984&in… 7/8
-
 II 7.287,65 7.579,17 7.882,33 8.197,62 III 8.525,53 8.866,55 9.221,21 9.590,05 Especial 9.973,66 10.372,60 10.771,55 11.310,13 ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2021, às 16:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023017626 e o código CRC 73A5CA10.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0016.489301/2021-34 SEI nº 0023017626
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25522984&in… 8/8

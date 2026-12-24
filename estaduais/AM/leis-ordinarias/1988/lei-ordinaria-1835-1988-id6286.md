@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.835, de 07 de janeiro de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1835 de 07/01/1988
 
 DISPÕE sobre o Quadro de Pessoal Estatutário da Secretaria de Estado para Promoção e Desenvolvimento do Setor Primário.

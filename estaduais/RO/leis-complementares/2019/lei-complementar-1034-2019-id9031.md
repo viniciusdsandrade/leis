@@ -85,4 +85,4 @@ PJ-DAS 1
 
 Total de cargos comissionados
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 09/09/2019, às 12:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica • A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7705419 e o código CRC 40431EC1. SEl n° 7705419 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.363080/2019-80
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 09/09/2019, às 12:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica •  SEl n° 7705419 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.363080/2019-80

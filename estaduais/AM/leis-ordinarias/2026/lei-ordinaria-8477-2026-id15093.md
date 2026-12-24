@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.477, de 14 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 8.477, DE 14 DE JULHO DE 2026.
 
 DISPÕE sobre a proibição do acesso ao benefício do auxílio-aluguel para pessoas condenadas por crimes hediondos.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 5º** O Poder Executivo regulamentará esta Lei para a sua fiel execução.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -33,7 +33,7 @@ V - Quarta Câmara de Julgamento suplementar;
 
 **Art. 9º.** A Unidade de Julgamento de Primeira Instância será constituída de 12 (doze) Julgadores, sendo Auditores Fiscais de Tributos Estaduais - AFTEs ativos, nomeados pelo Chefe do Poder Executivo, escolhidos mediante indicação do Presidente - TATE e aprovados pelo Secretário de Estado de Finanças, incumbindo-lhes o cumprimento de atividades, conforme dispuser o Regimento Interno do TATE e a legislação pertinente.
 
-**Art. 10.** Os julgadores e suplentes das Câmaras de Julgamento terão seu mandato de 2 (dois) anos, todos designados e nomeados por Decreto do Poder Executivo, podendo ser reconduzido apenas mais um vez por 2 (dois) anos. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4812197&infr… 1/3
+**Art. 10.** Os julgadores e suplentes das Câmaras de Julgamento terão seu mandato de 2 (dois) anos, todos designados e nomeados por Decreto do Poder Executivo, podendo ser reconduzido apenas mais um vez por 2 (dois) anos.
 
 **Art. 11.** Os Julgadores atuarão no TATE com dedicação exclusiva, ficando-lhes assegurados todos os direitos, vantagens e garantias inerentes ao cargo de Auditor Fiscal de Tributos Estaduais e os jetons percebidos nos termos dos incisos I e II do artigo 19.
 
@@ -74,11 +74,3 @@ Palácio do Governo do Estado de Rondônia, em 27 de dezembro de 2018, 131º da 
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 27/12/2018, às 12:14, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4812197&infr… 2/3
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4192592 e o código CRC 6CF777CE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0014.248558/2018-52 SEI nº 4192592
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4812197&infr… 3/3

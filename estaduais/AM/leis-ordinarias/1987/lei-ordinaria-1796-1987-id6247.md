@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.796, de 27 de agosto de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1796 de 27/08/1987
 
 DISPÕE sobre vantagem especiais aos servidores estaduais matriculados em cursos de nível superior.

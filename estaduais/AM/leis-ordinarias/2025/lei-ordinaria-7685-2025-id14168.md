@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.685, de 16 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.685, DE 16 DE JULHO DE 2025.
 
 ALTERA a Lei Ordinária nº 4.679, de 5 de novembro de 2018 que, INSTITUI o Estatuto da Pessoa com Câncer no Estado do Amazonas.
@@ -34,5 +32,3 @@ X – garantia de embarque e desembarque prioritário ao paciente oncológico.�
 **§ 3º** No que diz respeito à efetivação do art. 5º, incisos IX e X, o paciente deverá estar munido de declaração médica que ateste a sua condição.” (NR)
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

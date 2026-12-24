@@ -89,4 +89,4 @@ DPE-02 DPE-04 Defensor Público do Estado de Nível 1
 
 DPE-05 Defensor Público Substituto
 
-TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 28/11/2019, às 16:02, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código \* verificador 9126312 e o código CRC 2BBEOFAO. SEl n° 9126312 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.491444/2019-11 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10331945&in... 3/3
+TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 28/11/2019, às 16:02, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. código \* SEl n° 9126312 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.491444/2019-11

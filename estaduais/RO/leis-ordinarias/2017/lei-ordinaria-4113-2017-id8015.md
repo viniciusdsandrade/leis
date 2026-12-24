@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.113, DE 18 DE JULHO DE 2017. Dá nova redação ao artigo 30 da Lei n° 3.018, de 17 de abril de 2013, alterada pela Lei n° 3.972, de 10 de janeiro de 2017, que "Dispõe sobre a Gestão Democrática na Rede Pública Estadual de Ensino de Rondônia e dá outras providênciasiẠạ
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

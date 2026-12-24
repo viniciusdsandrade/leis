@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 318, de 02 de março de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 318 de 02/03/2016
 
 RECONHECE a Marcha para Jesus como Patrimônio Cultural de Natureza Imaterial para o Estado do Amazonas.
@@ -26,5 +24,3 @@ LEI PROMULGADA:
 **Art. 1.º** Fica reconhecida a Marcha para Jesus como Patrimônio Cultural de Natureza Imaterial, nos termos do artigo 206 da Constituição do Estado do Amazonas.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

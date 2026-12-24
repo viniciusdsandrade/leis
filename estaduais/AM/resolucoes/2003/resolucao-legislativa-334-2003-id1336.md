@@ -30,5 +30,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 3º** - Fica revogada a Resolução Legislativa nº 291, de 19 de novembro de 1998, restabelecendo-se a vigência das Resoluções Legislativas anteriores.
 
 **Art. 4º** - Esta Resolução entrará em vigor na data de sua publicação, com efeitos financeiros a contar de 01 de março de 2003.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

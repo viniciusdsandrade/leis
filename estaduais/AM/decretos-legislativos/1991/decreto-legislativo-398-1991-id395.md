@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 398, de 08 de abril de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 398 de 08/04/1991
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 **Art. 2º** - Para efeito de vencimento dos servidores do magistério fica prevalecendo o que dispõe a Constituição Estadual.
 
 **Art. 3º** - Este Decreto Legislativo entrará em vigor a partir de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

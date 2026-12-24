@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 207, de 03 de setembro de 1993
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 207/1993 de 03/09/1993
 
 Ementa: REAJUSTA vencimentos e proventos dos servidores ativos e inativos do Poder Legislativo e dá outras providências.

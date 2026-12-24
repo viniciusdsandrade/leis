@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 6 Disponibilização: 12/01/2021 Publicação: 12/01/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.940, DE 11 DE JANEIRO DE 2021. Dispõe sobre a criação do Banco de Talentos da Melhor Idade, no âmbito do Estado de Rondônia. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
 
 **Art. 1°** Fica criado o Banco de Talentos da Melhor Idade, no âmbito do estado de Rondônia.
@@ -49,8 +47,6 @@ IX - disponibilidade de tempo para participar de palestras, treinamentos, progra
 
 **§ 3°.** As despesas decorrentes da locomoção, alimentação e eventual hospedagem do participante poderão ser pagas pelo ente público responsável pela atividade.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17289630&infra\_s… 1/2
-
 **Art. 3º** O órgão e a entidade do poder público convidarão as pessoas cadastradas no Banco de Talentos da Melhor Idade para participar ativamente das atividades a serem desenvolvidas.
 
 **Parágrafo único.** Não há limite de quantitativo de atividades que cada inscrito no Banco de Talentos da Melhor Idade pode participar.
@@ -63,10 +59,4 @@ Palácio do Governo do Estado de Rondônia, em 11 de janeiro de 2021, 133° da R
 
 JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício
 
-Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 11/01/2021, às 18:08, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015454732 e o código CRC F8DAC8F9.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.510303/2020-48 SEI nº 0015454732
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17289630&infra\_s… 2/2
+Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 11/01/2021, às 18:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

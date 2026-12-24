@@ -30,5 +30,3 @@ RESOLUÇÃO LEGISLATIVA :
 "Art. 316 - A posse do Governador e do Vice-Governador, ocorrerá no dia primeiro de janeiro do ano subsequente ao da eleição, em local e horário previamente fixados pela Presidência da Assembléia, em reunião solene, salvo motivo de força maior ou hipótese de vacância".
 
 **Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, devendo ser referendada pelo Plenário da Assembléia Legislativa.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

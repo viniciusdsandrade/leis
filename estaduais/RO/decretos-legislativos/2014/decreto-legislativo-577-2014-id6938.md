@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 '..---
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 577, DE 3 DE DEZEMBRO DE 2014.
 
 Concede a Medalha do Mérito Legislativo ao Cabo PM Cláudio Motta.

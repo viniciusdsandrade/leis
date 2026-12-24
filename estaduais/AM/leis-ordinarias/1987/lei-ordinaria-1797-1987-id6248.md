@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.797, de 27 de agosto de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1797 de 27/08/1987
 
 AUTORIZA o Poder Executivo Estadual a Contrair financiamento junto ao Fundo do Apoio ao Desenvolvimento Social – FAS, organismo da Caixa Econômica Federal. 2º Edição
@@ -24,5 +22,3 @@ AUTORIZA o Poder Executivo Estadual a Contrair financiamento junto ao Fundo do A
 **Art. 2°** - Autoriza o Governo do Estado a vincular até 15% (Quinze por Cento) da receita do Fundo de Participação dos Estados - FPE, para garantia da referida operação.
 
 **Art. 3º** - Revogam-se as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

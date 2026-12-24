@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.656, de 22 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.656, DE 22 DE DEZEMBRO DE 2023.
 
 DISPÕE sobre a Política Estadual de Prevenção, Diagnóstico e Tratamento da Hipertermia Maligna – HM, no Estado do Amazonas.
@@ -48,5 +46,3 @@ c) Contribuir para o aprimoramento das pesquisas científicas sobre a Hipertermi
 **Art. 3º** As Unidades de Saúde do Estado do Amazonas deverão dispor, em estoque, os medicamentos necessários para o tratamento da Hipertermia Maligna, atendendo a demanda quando houver a ocorrência da síndrome nos hospitais.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

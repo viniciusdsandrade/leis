@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.962, de 29 de julho de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2962 de 29/07/2005
 
 DISPÕE sobre as diretrizes para a elaboração da Lei Orçamentária de 2006 e dá outras providências (LDO).

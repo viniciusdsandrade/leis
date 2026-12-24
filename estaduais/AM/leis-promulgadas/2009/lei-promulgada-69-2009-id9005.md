@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 69, de 16 de julho de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 69 de 16/07/2009
 
 DISPÕE sobre a obrigatoriedade dos postos de combustíveis do Estado do Amazonas de fixarem placa ou cartaz com informação sobre a existência de proveta para teste de teor de álcool na gasolina (teste de qualidade do combustível) e de aferidor para teste de vazão de bomba (teste de quantidade) e dá outras providências.
@@ -42,5 +40,3 @@ Lei n° 2.228, de 29 de junho de 1994.
 **Art. 3º** - Compete ao PROCON/AM (Programa de Proteção e Orientação ao Consumidor do Estado do Amazonas) a fiscalização para cumprimento das disposições e a aplicação das sanções previstas nesta lei.
 
 **Art. 4º** - Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

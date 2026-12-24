@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.058, de 27 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.058, DE 27 DE DEZEMBRO DE 2019.
 
 INSTITUI, nas redes pública e privada de ensino do Estado do Amazonas, a Semana de Conscientização, Prevenção e Combate à Violência e ao Abuso Infantil.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 4.º** A Semana de Conscientização, Prevenção e Combate à Violência e ao Abuso Infantil constará no calendário anual das escolas públicas e privadas, desde a Educação Infantil ao Ensino Médio.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

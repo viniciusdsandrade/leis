@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.163, de 10 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.163, DE 10 DE ABRIL DE 2026.
 
 INSTITUI, no Calendário Oficial de Eventos do Estado do Amazonas, o Festival do Jaraqui realizado no Distrito de Canumã, no município de Borba.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** Revoga-se a Lei nº 3.464, de 23 de dezembro de 2009.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 56, de 12 de maio de 1994
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO Nº 056
 
 Altera o Art. 109, da Resolução nº 32, de 21 de agosto de 1990.

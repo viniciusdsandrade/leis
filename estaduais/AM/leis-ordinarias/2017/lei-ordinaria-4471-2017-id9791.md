@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.471, de 08 de maio de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.471, DE 8/5/2017
 
 INSTITUI no âmbito do Estado do Amazonas a Semana de Conscientização da Microcefalia.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** Fica autorizada a promoção de seminários, debates e eventos, cuja temática será a Conscientização da Microcefalia em todos os seus aspectos de saúde pública, inclusão social dos portadores e políticas públicas voltadas para a área.
 
 **Art. 2.º** Esta Lei entra em vigor 120 (cento e vinte) dias após sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

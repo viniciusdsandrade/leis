@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 880, de 04 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 880, DE 4 DE DEZEMBRO DE 2019.
 
 APROVA a indicação dos nomes para a composição do Conselho de Alimentação Escolar - CAE/AM.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 Ordem Representação Nome Função 01 Secretaria de Estado de Educação e Desporto Raimundo Correa de Oliveira Suplente Adele Luiza da Matta Costa 02 Representantes da Sociedade Civil Suplente Wanildo de Lima Bezerra
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

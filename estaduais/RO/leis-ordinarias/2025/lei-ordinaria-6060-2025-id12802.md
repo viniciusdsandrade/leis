@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 116 Disponibilização: 24/06/2025 Publicação: 24/06/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.060, DE 24 DE JUNHO DE 2025.
 
 Altera, acresce e revoga dispositivos da Lei n° 3.265, de 5 de dezembro de 2013.
@@ -41,11 +39,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 ..................................................................................................................
 
-**Art. 3°** O Progesfi, constitui-se num programa de apoio financeiro, a ser executado por meio
-
-Lei N° 6.060, DE 24 DE JUNHO DE 2025. (0061457518) SEI 0033.357172/2021-16 / pg. 1
-
-de transferências de recursos financeiros às unidades executoras, objetivando a execução descentralizada das ações constantes nos incisos do art. 10, sendo efetivadas mediante apresentação e aprovação do Plano de Aplicação, sem necessidade de convênio, acordo ou contrato, mediante depósito em conta corrente específica ou cartão corporativo.
+**Art. 3°** O Progesfi, constitui-se num programa de apoio financeiro, a ser executado por meio de transferências de recursos financeiros às unidades executoras, objetivando a execução descentralizada das ações constantes nos incisos do art. 10, sendo efetivadas mediante apresentação e aprovação do Plano de Aplicação, sem necessidade de convênio, acordo ou contrato, mediante depósito em conta corrente específica ou cartão corporativo.
 
 ..................................................................................................................
 
@@ -84,8 +78,6 @@ art. 7° todos da Lei n° 3.265, de 2013, com a seguinte redação:
 V - até o dia 20 de junho, para o primeiro semestre; e
 
 VI - até o dia 20 de dezembro, para o segundo semestre.
-
-Lei N° 6.060, DE 24 DE JUNHO DE 2025. (0061457518) SEI 0033.357172/2021-16 / pg. 2
 
 ............................................................................................................................
 
@@ -127,8 +119,6 @@ I - incisos I ao LII do § 1° e os incisos I ao IV, VII ao IX, XII e XIV ao XVI
 
 II - parágrafo único do art. 4°.
 
-Lei N° 6.060, DE 24 DE JUNHO DE 2025. (0061457518) SEI 0033.357172/2021-16 / pg. 3
-
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
 Rondônia, 24 de junho de 2025; 204° da Independência e 137° da República.
@@ -136,9 +126,3 @@ Rondônia, 24 de junho de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 24/06/2025, às 20:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0061457518 e o código CRC ED816785.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0033.357172/2021-16 SEI nº 0061457518
-
-Lei N° 6.060, DE 24 DE JUNHO DE 2025. (0061457518) SEI 0033.357172/2021-16 / pg. 4

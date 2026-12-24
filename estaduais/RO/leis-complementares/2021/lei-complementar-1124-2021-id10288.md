@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 252 Disponibilização: 27/12/2021 Publicação: 23/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.124 DE 23 DE DEZEMBRO DE 2021.
 
 Institui o Plano de Cargos, Carreiras e Remuneração dos Servidores da Fundação Estadual de Atendimento Socioeducativo de Rondônia - FEASE e dá outras providências.
@@ -42,8 +40,6 @@ III - classe: é a posição do servidor na tabela de remuneração, escalonado 
 IV - nível: é a posição do servidor na Tabela de Vencimento, escalonado na vertical, consoante os critérios temporais.
 
 **§ 1°** O ingresso na carreira profissional de servidor abrangido por esta Lei Complementar dar-se-á por meio de Concurso Público de provas e títulos.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296&i… 1/22
 
 **§ 2°** Os agentes de segurança socioeducativos serão submetidos a prévio curso de formação e qualificação funcional com carga horária a ser definida em regulamento próprio.
 
@@ -81,8 +77,6 @@ a) Auxiliar de Dentista; e
 
 b) Auxiliar de Serviços Gerais.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296&i… 2/22
-
 #### CAPÍTULO III DOS PRINCÍPIOS E DIRETRIZES
 
 **Art. 4°** Nos termos desta Lei Complementar, são princípios e diretrizes que norteiam e regulamentam o Plano de Cargos, Carreiras e Remuneração dos Servidores da Fundação Estadual de Atendimento Socioeducativo:
@@ -110,8 +104,6 @@ I - valorização da carreira, dotando-se de estrutura eficaz e compatível com 
 II - adoção do princípio do mérito para desenvolvimento na carreira, mediante a valoração do conhecimento adquirido pelas titulações acadêmicas e corporativas; e manutenção de corpo profissional de alto nível, dotado de conhecimentos, valores e habilidades compatíveis com a responsabilidade.
 
 #### CAPÍTULO V DOS CARGOS E SUAS ATRIBUIÇÕES
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296&i… 3/22
 
 **Art. 6°** A carreira dos profissionais do sistema socioeducativo será abrangente aos Grupos Ocupacionais, contemplando vários cargos, atividades ou funções, segundo a natureza dos trabalhos, dos níveis de conhecimentos aplicados na forma estabelecida multiprofissional, e desenvolver-se-á dentro dos padrões que integram todas as áreas de atuação necessárias ao sistema socioeducativo, na descrição e especificação do cargo constante no inciso II do art. 3° desta Lei Complementar, bem como o disposto no Estatuto desta Fundação.
 
@@ -147,7 +139,7 @@ V - uso adequado dos equipamentos e instalações de serviço.
 
 **Art. 12.** Para candidatar-se à promoção, deve o servidor preencher os seguintes requisitos:
 
-I - encontrar-se no quadro de pessoal efetivo; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296&i… 4/22
+I - encontrar-se no quadro de pessoal efetivo;
 
 II - ter cumprido o tempo mínimo da classe a qual pertença; e
 
@@ -179,9 +171,7 @@ III - da terceira para a classe especial: Capacitação continuada totalizando n
 
 **Art. 17.** Remuneração é o vencimento do cargo acrescido das vantagens permanentes ou temporárias estabelecidas em lei.
 
-**§ 1°** É assegurada a isonomia de vencimentos para cargos de atribuições iguais ou assemelhadas do mesmo poder ou entre servidores de todos os Poderes, ressalvadas as vantagens de caráter https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296&i… 5/22
-
-individual e as relativas à natureza ou local de trabalho.
+**§ 1°** É assegurada a isonomia de vencimentos para cargos de atribuições iguais ou assemelhadas do mesmo poder ou entre servidores de todos os Poderes, ressalvadas as vantagens de caráter individual e as relativas à natureza ou local de trabalho.
 
 **§ 2°** A remuneração de que trata este artigo não está sujeita à penhora, sequestro ou arresto, exceto nos casos especificamente previstos em lei.
 
@@ -223,8 +213,6 @@ II - diárias.
 
 **§ 5°** Quando se tratar de viagem para fora do País, compete ao Presidente da Fundação Estadual do Atendimento Socioeducativo, o arbitramento de ajuda de custo, independentemente de limite previsto no parágrafo anterior, até o teto de uma remuneração correspondente ao limite desse Poder, devendo o servidor:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296&i… 6/22
-
 I - no prazo máximo de 30 (trinta) dias do regresso, apresentar Relatório circunstanciado, comprovando a realização da viagem para o fim estabelecido; e
 
 II - caso não cumpra o disposto no inciso anterior, o que acarretará a nulidade da ajuda de custo, fica obrigado a devolver imediatamente a importância recebida, sem prejuízo da sanção disciplinar cabível.
@@ -260,8 +248,6 @@ II - antes de terminar a missão, regressar voluntariamente, pedir exoneração 
 ##### Seção II Dos Auxílios
 
 **Art. 30.** Constituem auxílios ao servidor:
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296&i… 7/22
 
 I - Auxílio Alimentação;
 
@@ -301,8 +287,6 @@ V - titulação.
 
 **Art. 35.** O serviço noturno, prestado em horário compreendido entre 22 (vinte e duas) horas às 5 (cinco) horas do dia seguinte terá o valor hora acrescido de 25% (vinte e cinco por cento) do vencimento básico, computando-se cada hora com 52m30 (cinquenta e dois minutos e trinta segundos).
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296&i… 8/22
-
 **§ 1°** Serão consideradas para efeito do caput deste artigo, as horas que se estenderem à jornada do servidor.
 
 **§ 2°** O disposto neste artigo aplica-se ao servidor ocupante de função gratificada.
@@ -337,7 +321,7 @@ IV - 20% (vinte por cento), pela apresentação de título de doutor.
 
 ##### Seção IV Das Gratificações
 
-**Art. 40.** São concedidas aos servidores as seguintes gratificações: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296&i… 9/22
+**Art. 40.** São concedidas aos servidores as seguintes gratificações:
 
 I - pelo exercício de Função de Direção, Chefia, Assessoramento e Assistência;
 
@@ -383,7 +367,7 @@ III - as condições exigidas de sanidade física e mental, nos termos da legisl
 
 IV - os conteúdos sobre os quais versarão as provas e os respectivos programas;
 
-V - o desempenho mínimo exigido para aprovação nas provas, inclusive as de capacidade física; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296… 10/22
+V - o desempenho mínimo exigido para aprovação nas provas, inclusive as de capacidade física;
 
 VI - as técnicas psicológicas a serem aplicadas;
 
@@ -433,7 +417,7 @@ b) ter no mínimo 18 (dezoito) anos de idade completos à data posse.
 
 **Art. 46.** O ocupante dos cargos Analista, Técnico e Operacional Socioeducativo de provimento efetivo fica sujeito a 40 (quarenta) horas semanais de trabalho.
 
-CAPÍTULO XII DO PROGRAMA DE QUALIFICAÇÃO E FORMAÇÃO CONTINUADA https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296&… 11/22
+CAPÍTULO XII DO PROGRAMA DE QUALIFICAÇÃO E FORMAÇÃO CONTINUADA
 
 **Art. 47.** O Programa de Qualificação e Formação Continuada será ofertado aos servidores efetivos em exercício no Sistema Socioeducativo.
 
@@ -463,9 +447,7 @@ Seção Única Do Enquadramento
 
 **Art. 49.** O enquadramento dos servidores que integram os quadros da Fundação Estadual de Atendimento Socioeducativo de Rondônia, para o Plano instituído por esta Lei Complementar, dar-se-á em níveis, em consonância com o tempo de serviço no cargo efetivo de cada servidor, não sendo permitido regredir de nível.
 
-**Art. 50.** Os servidores que, na data da publicação desta Lei Complementar estiverem em licença para o trato de interesses particulares, serão enquadrados por ocasião de seu retorno ao serviço, no https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296… 12/22
-
-nível de acordo com o tempo efetivo de serviço.
+**Art. 50.** Os servidores que, na data da publicação desta Lei Complementar estiverem em licença para o trato de interesses particulares, serão enquadrados por ocasião de seu retorno ao serviço, no nível de acordo com o tempo efetivo de serviço.
 
 **Art. 51.** Os servidores que laborarem efetivamente em condições, cujas atividades sejam exercidas sob condições especiais que prejudiquem a saúde, a integridade física e/ou que exerçam atividades de risco, farão jus à aposentadoria especial, nos termos do § 4° do art. 40 da Constituição Federal.
 
@@ -495,7 +477,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 QUANTITATIVOS DE CARGOS E DO PERFIL PROFISSIONAL ATUAL
 
-GRUPOS OCUPACIONAIS CARGOS QUANTITATIVO Nível Superior Analista Assistente Social 10 Socioeducativo Enfermeiro 8 Médico 1 Odontólogo 2 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296… 13/22
+GRUPOS OCUPACIONAIS CARGOS QUANTITATIVO Nível Superior Analista Assistente Social 10 Socioeducativo Enfermeiro 8 Médico 1 Odontólogo 2
 
 Psicólogo 11 Nutricionista 1 Nível Superior Grupo Ocupacional Agente de Segurança Socioeducativo Operacional Socioeducativo 409 Técnico em Enfermagem 11 Auxiliar de Dentista 1 Nível Médio Apoio Técnico Socioeducativo Agente de atividade Administrativa Socioeducativa 1
 
@@ -507,7 +489,7 @@ DAS ATRIBUIÇÕES DOS CARGOS
 
 DESCRIÇÃO DO CARGO CARGO: Agente de Segurança Socioeducativo Atividade Socioeducativo Operacional (Nível superior) ESPECIALIDADE: conforme perfil no Edital. PRINCIPAIS ATRIBUIÇÕES: Executar as atividades socioeducativas de acordo com o especificado pela Instituição; Auxiliar no acompanhamento e fiscalização para garantir aplicação dos preceitos contidos no Estatuto da Criança e do Adolescente; Auxiliar e exercer assistência pedagógica e material ao adolescente de acordo com o programa ao qual estiver vinculado; Auxiliar nos programas e projetos socioeducativos; Auxiliar e atuar diretamente na execução dos programas de formação e qualificação profissional; Auxiliar na elaboração de relatórios e pesquisas levantando dados, aplicando questionários, preenchendo fichas, coletando informações de acordo com especificação do programa/projeto; Auxiliar no primeiro atendimento, recebendo os adolescentes que procurem pelo serviço ao qual estiver vinculado; Auxiliar nas atividades educativas, visando à inserção profissional e social das famílias em situação de risco; Auxiliar no acompanhamento e avaliação das ações e da situação dos beneficiários, executando atividades especificadas no programa/projeto; Participar em reuniões, encontros, comissões e debates conforme especificação no programa/projeto; Participar no atendimento e na integração do adolescente em conflito com a lei, em cumprimento da medida socioeducativa, junto à família e à sociedade; Participar na construção do projeto de vida do adolescente, executando proposta pedagógica definida pela Instituição de forma a permitir redimensionar hábitos, valores com a perspectiva de formação para o exercício da cidadania; Realizar visitas a familiares e à comunidade de procedência do beneficiário para envolvimento da família no atendimento socioeducativo; Auxiliar no acompanhamento sistemático registrando dados observados a partir de encontros individuais e/ou em grupos durante o atendimento socioeducativo; Em meio Operacional: Zelar pelo patrimônio da Instituição e pela qualidade do ambiente de trabalho; Manter a vigilância para assegurar a proteção pessoal dos custodiados e servidores; Fiscalizar o cumprimento das atividades Socioeducativas pelos custodiados; Observar, advertir e orientar os beneficiários, tendo em vista a aplicação das regras de disciplina adotadas pela Instituição como meio para a realização da ação socioeducativa; Comunicar aos superiores informações relevantes sobre o acompanhamento dos custodiados. Atuar com base na Disciplina; Vigilância; Segurança Interna; Guarda; Custódia; Escoltas em geral; Operar sistema de Comunicação e monitoramento; Conduzir veículos; Realizar revista nos internos, nos alojamentos, nos pátios, dependências afins e nos respectivos visitantes, conforme Portaria n° 252/2018/FEASE-ASJUR; Prestar segurança aos diversos profissionais que fazem atendimentos especializados às pessoas custodiadas.
 
-GRAU DE INSTRUÇÃO: Nível Superior em qualquer área de formação e CNH A/B, com jornada de trabalho de 40 (quarenta) horas semanais e idade mínima de 18 anos. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296… 14/22
+GRAU DE INSTRUÇÃO: Nível Superior em qualquer área de formação e CNH A/B, com jornada de trabalho de 40 (quarenta) horas semanais e idade mínima de 18 anos.
 
 Grupo Ocupacional de Apoio Técnico Socioeducativo e Apoio Auxiliar Socioeducativo
 
@@ -523,8 +505,6 @@ DESCRIÇÃO DO CARGO CARGO: Auxiliar Serviços Gerais (Área Limpeza Grupo Ocupa
 
 GRAU DE INSTRUÇÃO: Certificado de Conclusão do Ensino Fundamental, devidamente registrado no órgão competente. Com jornada de trabalho de 40 (quarenta) horas semanais e idade mínima de 18 anos.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296… 15/22
-
 DESCRIÇÃO DO CARGO Grupo Ocupacional de Apoio Auxiliar Socioeducativa CARGO: Auxiliar de Dentista (Área Saúde) (Nível Médio) ESPECIALIDADE: Auxiliar de Dentista PRINCIPAIS ATRIBUIÇÕES: Auxiliar o cirurgião dentista na execução dos serviços odontológicos com conhecimentos adquiridos em curso ou exames que atendam, integralmente ao disposto nas normas vigentes do Órgão competente do Ministério da Educação e, na ausência destas, em ato normativo específico do Conselho Federal de Odontologia.
 
 GRAU DE INSTRUÇÃO: Certificado de Conclusão do Ensino Médio juntamente com Certificação de Curso de Formação Específica. Com jornada de trabalho de 40 (quarenta) horas semanais e idade mínima de 18 anos.
@@ -537,7 +517,7 @@ GRAU DE INSTRUÇÃO: Nível Superior em Serviço Social, com habilitação legal
 
 DESCRIÇÃO DO CARGO
 
-CARGO: Enfermeiro (Área Saúde) Grupo Ocupacional Analista Socioeducativo (Nível Superior) ESPECIALIDADE: Enfermagem https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296… 16/22
+CARGO: Enfermeiro (Área Saúde) Grupo Ocupacional Analista Socioeducativo (Nível Superior) ESPECIALIDADE: Enfermagem
 
 PRINCIPAIS ATRIBUIÇÕES: Planejar, organizar, coordenar supervisionar, avaliar e executar atividades e ações de enfermagem; Participar de processos educativos, de formação e de ações coletivas e de vigilância em saúde; Participar no planejamento, execução e avaliação dos programas de prevenção de acidentes em serviço, de doenças ocupacionais e não ocupacionais, do estudo das causas de absenteísmo, de estudos epidemiológicos, de programas de imunização de interesse ocupacional e do Programa de Reabilitação. Profissional; Organizar, administrar e controlar o Setor de Enfermagem no Trabalho e de suas atividades técnicas e auxiliares; Treinar e reciclar pessoal de enfermagem do trabalho; Realizar consulta de enfermagem e prescrever a assistência de Enfermagem do Trabalho e participar de atividades de ensino e pesquisa; Colaborar na investigação epidemiológica e sanitária; Planejar, implantar, coordenar, dirigir e avaliar setores de enfermagem nas unidades de saúde dos presídios e/ou outras que desenvolvam atividades de enfermagem; Planejar, organizar, coordenar, executar e avaliar planos de assistência e cuidados de enfermagem; Prestar assessoria, consultoria, auditoria e emitir parecer sobre assuntos, temas e/ou documentos técnicos e científicos de enfermagem e/ou de saúde; Prestar cuidados de enfermagem de maior complexidade técnica, como aqueles diretos a pacientes graves, com risco de vida, e/ou aqueles que exijam capacidade para tomar decisões imediatas; Fazer prescrição de medicamentos, de acordo com esquemas terapêuticos padronizados pela Instituição de saúde; Participar do planejamento, execução e avaliação de planos, projetos e ações de prevenção e controle sistemático da infecção hospitalar, para diminuição dos agravos a saúde; Participar de projetos de higiene e segurança do trabalho e doenças profissionais do trabalho, fazendo análise da fadiga, dos fatores de insalubridade, dos riscos e das condições de trabalho, para assegurar a preservação da integridade física e mental no trabalho; Participar dos programas e atividades de assistência integral a saúde individual e de grupos específicos, particularmente aqueles prioritários e de alto risco; Coordenar e supervisionar o trabalho da equipe de enfermagem, observando e realizando reuniões de orientação e avaliação, para manter os padrões desejáveis de assistência em enfermagem; Participar do planejamento, execução e avaliação de planos, projetos e programas de saúde pública e educação em saúde, nas instituições e comunidades em geral, estabelecendo necessidades, definindo prioridades e desenvolvendo ações, para promover, proteger e recuperar a saúde da coletividade; Desenvolver atividades de recursos humanos, participando do planejamento, coordenação, execução e avaliação das atividades de capacitação e treinamento nos níveis superior, médio e elementar de eventos, jornadas, oficinas, Integração Docente-Assistencial (IDA), pesquisa e outros, observando técnicas e métodos de ensino-aprendizagem, para contribuir na organização da Instituição e melhoria técnica da assistência; Cadastrar, licenciar e inspecionar empresas destinadas a prestação de assistência e/ou cuidados de enfermagem, através do órgão competente, para assegurar o cumprimento das disposições que regulam o funcionamento dessas empresas; Participar em projetos de construção e/ou reforma de unidades de saúde, propondo modificações nas instituições e nos equipamentos em operação, para assegurar a construção ou reforma adentro dos padrões técnicos exigidos; Fazer registros e anotações de enfermagem e/ ou outros, em prontuários e fichas em geral, para controle da evolução do caso e possibilitar o acompanhamento de medidas de prevenção e controle das doenças transmissíveis em geral; Participar do planejamento, coordenação, execução e avaliação de campanhas de vacinação e/ou programas e atividades sanitárias de atendimento a situações de emergência e calamidade pública; Executar ações de prevenção e controle do câncer ginecológico e de planejamento familiar, participando da equipe de saúde pública envolvida com trabalhos nessas áreas; Executar outras tarefas correlatas.
 
@@ -545,13 +525,11 @@ GRAU DE INSTRUÇÃO: Diploma de Conclusão de Curso de terceiro grau em Enfermag
 
 DESCRIÇÃO DO CARGO
 
-CARGO: Psicólogo Grupo Ocupacional Analista Socioeducativo (Nível Superior) ESPECIALIDADE: Psicologia PRINCIPAIS ATRIBUIÇÕES: Exercer atividades no campo da Psicologia Aplicada Criminal, como orientação, aconselhamento, realizando a identificação e análise de funções e tarefas típicas de ocupações, https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296… 17/22
-
-organizando e aplicando testes e provas, realizando entrevistas, sondagens de aptidões e de capacidade profissional da comunidade carcerária Estadual. Integrar equipes multidisciplinares de avaliação disciplinar vinculada à execução penal, bem como auxiliar nos exames de individualização de cumprimento de pena. Atuar em consonância com o Estatuto da Criança e do Adolescente baseando o seu trabalho nos princípios fundamentais do Código. Oferecer uma reflexão mais ampla das potencialidades do adolescente, enquanto pessoa em desenvolvimento, inserido em um contexto social, familiar e institucional; Participar do processo de recepção, realizando entrevista inicial, a fim de imprimir um caráter mais humano à entrada do adolescente no Sistema de internação; Realizar atendimento em grupo, utilizando recursos teóricos e técnicos que propiciem a reflexão e discussão dos adolescentes sobre temas pertinentes a fase vivida, promovendo o crescimento pessoal e grupal; Prestar assistência psicológica a família, através do atendimento familiar e/ou da formação de grupos de famílias, visando fornecer suporte e buscar ações mais abrangentes que promovam a melhoria das relações entre o adolescente e seus familiares, o fortalecimento dos vínculos afetivos e a reintegração daquele que esteja afastado do seu meio sócio familiar; Realizar visita domiciliar; Realizar avaliação psicológica, apontando as condições vividas pelo adolescente e sinalizando as necessidades do mesmo para completar o seu desenvolvimento; Participar, junto à equipe multidisciplinar de reuniões de estudo de caso, para fins de acompanhamento, encaminhamento e elaboração de relatório de estudo de caso que forneçam elementos ao processo judicial de avaliação e reavaliação da medida socioeducativa, sinalizando, se esta se mostrar adequada ou não à condição do adolescente de pessoa em desenvolvimento; Participar de audiências de avaliação e reavaliação, quando solicitado a prestar esclarecimentos; Realizar entrevistas para devolução dos resultados ao adolescente e aos seus responsáveis, fornecendo informações concernentes ao trabalho realizado; Participar de grupos ou centros de estudos, levantando temas pertinentes à atuação do Psicólogo e temas de interesse geral ao desenvolvimento das ações socioeducativas; Planejar, desenvolver, executar e avaliar projetos e pesquisas relacionadas às possibilidades de ação da psicologia no universo do adolescente em conflito com a lei, de forma a subsidiar ações profissionais; Participar de eventos, atividades recreativas, sociais e culturais promovidas pelas Unidades; Buscar contato junto à comunidade, objetivando a promoção a reinserção social do adolescente. Executar outras atividades compatíveis com a função do cargo.
+CARGO: Psicólogo Grupo Ocupacional Analista Socioeducativo (Nível Superior) ESPECIALIDADE: Psicologia PRINCIPAIS ATRIBUIÇÕES: Exercer atividades no campo da Psicologia Aplicada Criminal, como orientação, aconselhamento, realizando a identificação e análise de funções e tarefas típicas de ocupações, organizando e aplicando testes e provas, realizando entrevistas, sondagens de aptidões e de capacidade profissional da comunidade carcerária Estadual. Integrar equipes multidisciplinares de avaliação disciplinar vinculada à execução penal, bem como auxiliar nos exames de individualização de cumprimento de pena. Atuar em consonância com o Estatuto da Criança e do Adolescente baseando o seu trabalho nos princípios fundamentais do Código. Oferecer uma reflexão mais ampla das potencialidades do adolescente, enquanto pessoa em desenvolvimento, inserido em um contexto social, familiar e institucional; Participar do processo de recepção, realizando entrevista inicial, a fim de imprimir um caráter mais humano à entrada do adolescente no Sistema de internação; Realizar atendimento em grupo, utilizando recursos teóricos e técnicos que propiciem a reflexão e discussão dos adolescentes sobre temas pertinentes a fase vivida, promovendo o crescimento pessoal e grupal; Prestar assistência psicológica a família, através do atendimento familiar e/ou da formação de grupos de famílias, visando fornecer suporte e buscar ações mais abrangentes que promovam a melhoria das relações entre o adolescente e seus familiares, o fortalecimento dos vínculos afetivos e a reintegração daquele que esteja afastado do seu meio sócio familiar; Realizar visita domiciliar; Realizar avaliação psicológica, apontando as condições vividas pelo adolescente e sinalizando as necessidades do mesmo para completar o seu desenvolvimento; Participar, junto à equipe multidisciplinar de reuniões de estudo de caso, para fins de acompanhamento, encaminhamento e elaboração de relatório de estudo de caso que forneçam elementos ao processo judicial de avaliação e reavaliação da medida socioeducativa, sinalizando, se esta se mostrar adequada ou não à condição do adolescente de pessoa em desenvolvimento; Participar de audiências de avaliação e reavaliação, quando solicitado a prestar esclarecimentos; Realizar entrevistas para devolução dos resultados ao adolescente e aos seus responsáveis, fornecendo informações concernentes ao trabalho realizado; Participar de grupos ou centros de estudos, levantando temas pertinentes à atuação do Psicólogo e temas de interesse geral ao desenvolvimento das ações socioeducativas; Planejar, desenvolver, executar e avaliar projetos e pesquisas relacionadas às possibilidades de ação da psicologia no universo do adolescente em conflito com a lei, de forma a subsidiar ações profissionais; Participar de eventos, atividades recreativas, sociais e culturais promovidas pelas Unidades; Buscar contato junto à comunidade, objetivando a promoção a reinserção social do adolescente. Executar outras atividades compatíveis com a função do cargo.
 
 GRAU DE INSTRUÇÃO: Nível Superior em Psicologia, com habilitação legal para o exercício profissional, com jornada de trabalho de 40 (quarenta) horas semanais e idade mínima de 18 anos.
 
-DESCRIÇÃO DO CARGO CARGO: Médico (Área Saúde) Grupo Ocupacional Analista Socioeducativo (Nível Superior) ESPECIALIDADE: Clínica Geral PRINCIPAIS ATRIBUIÇÕES: No âmbito das Unidades Prisionais e Unidades de Internação, executar atividades que envolvam estudo para diagnóstico e tratamento de doenças, promover e assegurar o bem-estar físico mental e social na área da saúde, como também promover palestras visando à educação, prevenção e tratamento da saúde, acompanhar os casos patológicos no ambiente das Unidades referidas e se necessário o encaminhamento às emergências e aos casos mais graves aos setores públicos mais indicados, interagir com outros profissionais da área de saúde, objetivando a defesa, a preservação e a recuperação da saúde, coordenar, orientar, executar em caráter especializado ou sob supervisão superior, diagnóstico, tratamento de doenças, visando à defesa, preservação e a recuperação da saúde, executar programas destinados à preservação da saúde dos presos e menores infratores internos, proceder a levantamentos e pesquisas com a finalidade de aperfeiçoar os serviços de saúde e o atendimento aos presos e menores em cumprimento de Medidas Socioeducativas oriundos das delegacias, Rede Pública do Estado e Município, bem como todas as Unidades Prisionais e de Internação com seus respectivos ambulatórios, de acordo com suas patologias, zelar pelo patrimônio sob a sua guarda direta. Realizar exames médicos, compreendendo análise, exame físico, solicitando exames complementares quando for necessário, emitir diagnósticos, acompanhar pacientes internados, prescrever e ministrar tratamento para as diversas doenças, perturbações e lesões do organismo humano, aplicar os métodos de medicina preventiva, definir instruções, praticar atos cirúrgicos e correlatos, emitir laudos, pareceres e guias de internação hospitalar/ambulatoriais; Aplicar as leis e regulamentos da saúde pública, desenvolver ações de saúde coletiva participar de processos educativos, de ensino, pesquisa e de vigilância em saúde; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296… 18/22
+DESCRIÇÃO DO CARGO CARGO: Médico (Área Saúde) Grupo Ocupacional Analista Socioeducativo (Nível Superior) ESPECIALIDADE: Clínica Geral PRINCIPAIS ATRIBUIÇÕES: No âmbito das Unidades Prisionais e Unidades de Internação, executar atividades que envolvam estudo para diagnóstico e tratamento de doenças, promover e assegurar o bem-estar físico mental e social na área da saúde, como também promover palestras visando à educação, prevenção e tratamento da saúde, acompanhar os casos patológicos no ambiente das Unidades referidas e se necessário o encaminhamento às emergências e aos casos mais graves aos setores públicos mais indicados, interagir com outros profissionais da área de saúde, objetivando a defesa, a preservação e a recuperação da saúde, coordenar, orientar, executar em caráter especializado ou sob supervisão superior, diagnóstico, tratamento de doenças, visando à defesa, preservação e a recuperação da saúde, executar programas destinados à preservação da saúde dos presos e menores infratores internos, proceder a levantamentos e pesquisas com a finalidade de aperfeiçoar os serviços de saúde e o atendimento aos presos e menores em cumprimento de Medidas Socioeducativas oriundos das delegacias, Rede Pública do Estado e Município, bem como todas as Unidades Prisionais e de Internação com seus respectivos ambulatórios, de acordo com suas patologias, zelar pelo patrimônio sob a sua guarda direta. Realizar exames médicos, compreendendo análise, exame físico, solicitando exames complementares quando for necessário, emitir diagnósticos, acompanhar pacientes internados, prescrever e ministrar tratamento para as diversas doenças, perturbações e lesões do organismo humano, aplicar os métodos de medicina preventiva, definir instruções, praticar atos cirúrgicos e correlatos, emitir laudos, pareceres e guias de internação hospitalar/ambulatoriais; Aplicar as leis e regulamentos da saúde pública, desenvolver ações de saúde coletiva participar de processos educativos, de ensino, pesquisa e de vigilância em saúde;
 
 Investigar casos de doenças de notificação compulsória, fazendo exames clínicos, laboratoriais e epidemiológicos de paciente, avaliando-o com a equipe, para estabelecer o diagnóstico definitivo da doença; Participar da investigação epidemiológica de agravos inusitados, levantando esclarecimentos sobre a doença, diagnosticando a sua natureza, a fonte de proliferação e os meios de transmissão, para orientar sobre as medidas de prevenção e controle adequados; Analisar o comportamento das doenças, a partir da observação de dados clínicos, laboratoriais e epidemiológicos, analisando registros, dados complementares, investigações em campo e fazendo relatórios, para adoção de medidas de prevenção e controle; Participar do planejamento, execução e avaliação dos planos, projetos e programas do setor de saúde; Participar dos programas de capacitação e reciclagem do pessoal envolvido nos assuntos ligado a área de saúde; Participar do planejamento, execução e avaliação de campanhas de vacinação, segundo as necessidades e a divisão de trabalho da coordenação local; Desenvolver atividades de educação em saúde no serviço e na comunidade, através de grupos e/ou movimentos da sociedade civil organizada, sobre temas e assuntos de interesses da população e considerados importantes para a saúde; Elaborar projetos e participar da execução, análise e avaliação de pesquisa e elaboração de trabalhos científicos na área de saúde; Orientar servidores da classe anterior, quando for o caso, sobre as atividades que deverão ser desenvolvidas; Supervisionar, avaliar e emitir Parecer sobre o credenciamento de clínicas, hospitais e laboratórios; Assessorar superiores para autorização de prorrogação de internações; Realizar visitas hospitalares diariamente, emitindo Relatórios pertinentes; Revisar e liberar o ressarcimento de despesas médico hospitalares, de acordo com as tabelas vigentes; Revisar os procedimentos médicos nos processos de internação; Executar outras tarefas correlatas.
 
@@ -559,7 +537,7 @@ GRAU DE INSTRUÇÃO: Diploma de Conclusão de Curso de terceiro grau em Medicina
 
 DESCRIÇÃO DO CARGO CARGO: Odontólogo (Área Saúde) Grupo Ocupacional Analista Socioeducativo (Nível Superior) ESPECIALIDADE: Odontologia PRINCIPAIS ATRIBUIÇÕES: No âmbito das Unidades Prisionais e Unidades de Internação, planejar, coordenar, executar, supervisionar e avaliar atividades e ações de Odontologia no âmbito da assistência, pesquisa e docência, nos diferentes níveis de complexidade das ações de saúde e participar de processos educativos, de formação e de ações coletivas e de vigilância em saúde; Diagnosticar e tratar afecções da boca, dentes e região maxilofacial, utilizando processo clínico ou cirúrgico, para promover e recuperar a saúde bucal em geral; Efetuar restaurações, extrações, limpeza dentária, aplicação de flúor, pulpectomia e demais procedimentos necessários ao tratamento, devolvendo ao dente sua vitalidade, função e estética; Atender pacientes de urgência odontológica, prescrevendo medicamentos de acordo com as necessidades e tipo de problema detectado; Realizar pequenas cirurgias de lesões benignas, remoção de focos, extração de dentes inclusos, semi-inclusos, suturas e hemostasias; Efetuar as limpezas profiláticas dos dentes e gengivas, extração de tártaro, para eliminar a instalação de focos de infecção; Substituir ou restaurar partes da coroa dentária, colocando incrustações ou coroas protéticas, para completar ou substituir o dente, a fim de facilitar a mastigação e restabelecer a estética; Produzir e analisar radiografias dentárias; Tratar de afecções da boca, usando procedimentos clínicos, cirúrgicos e/ou protéticos, para promover a conservação de dentes e gengivas; Retirar material para biópsia, quando houver suspeita de lesões cancerígenas; Realizar sessões educativas, proferindo palestras, enfatizando a importância da saúde oral e orientando sobre cuidados necessários com a higiene bucal; Participar de equipes multiprofissionais, orientando e treinando pessoal, desenvolvendo programas de saúde, visando contribuir para a melhoria da saúde do preso e do menor interno; Relacionar, para fins de pedidos ao setor competente, o material odontológico e outros produtos utilizados no serviço, supervisionando-os para que haja racionalização no uso dos mesmos; Supervisionar tratamento odontológico, orientando quanto a execução do serviço; Participar de reuniões com os profissionais da área, analisando e avaliando problemas surgidos no serviço, procurando os meios adequados para solucioná-los; Executar outras tarefas correlatas
 
-GRAU DE INSTRUÇÃO: Diploma de Conclusão de Curso de terceiro grau em Odontologia, devidamente registrado no Ministério da Educação do Brasil e registro no órgão de Classe competente. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296… 19/22
+GRAU DE INSTRUÇÃO: Diploma de Conclusão de Curso de terceiro grau em Odontologia, devidamente registrado no Ministério da Educação do Brasil e registro no órgão de Classe competente.
 
 Com jornada de trabalho de 40 (quarenta) horas semanais e idade mínima de 18 anos.
 
@@ -575,8 +553,6 @@ AGENTE DE SEGURANÇA SOCIOEDUCATIVO ESPECIAL R$ 3.744,31 R$ 3.819,19 R$ 3.895,58
 
 ENFERMEIRO/PSICOLOGO/ASSISTENTE SOCIAL/NUTRICIONISTA ESPECIAL R$ 5.892,26 R$ 6.010,11 R$ 6.130,31 10% III R$ 5.148,60 R$ 5.251,57 R$ 5.356,60 10% II R$ 4.498,79 R$ 4.588,77 R$ 4.680,54 CLASSE I R$ 3.931,00 R$ 4.009,62 R$ 4.089,81 I II III 2% 2% NÍVEL
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296… 20/22
-
 AG. DE ATIV. ADM. SOCIOEDUCATIVA / TÉC. EM ENFERMAGEM ESPECIAL R$ 2.801,64 R$ 2.857,67 R$ 2.914,82 10% III R$ 2.448,04 R$ 2.497,00 R$ 2.546,94 10% II R$ 2.139,07 R$ 2.181,85 R$ 2.225,49 CLASSE I R$ 1.869,10 R$ 1.906,48 R$ 1.944,61 I II III 2% 2% NÍVEL
 
 AUXILIAR DE ENFERMAGEM ESPECIAL R$ 1.970,50 R$ 2.009,91 R$ 2.050,11 10% III R$ 1.721,80 R$ 1.756,24 R$ 1.791,36 10% II R$ 1.504,49 R$ 1.534,58 R$ 1.565,27 CLASSE I R$ 1.314,61 R$ 1.340,90 R$ 1.367,72 I II III 2% 2% NÍVEL
@@ -587,8 +563,6 @@ AUXILIAR DE SERVIÇOS GERAIS ESPECIAL R$ 1.095,16 R$ 1.117,06 R$ 1.139,40 10% II
 
 MÉDICO ESPECIAL R$ 13.679,91 R$ 13.953,51 R$ 14.232,58 10% III R$ 11.953,37 R$ 12.192,44 R$ 12.436,28 10% II R$ 10.444,73 R$ 10.653,63 R$ 10.866,70 CLASSE I R$ 9.126,50 R$ 9.309,03 R$ 9.495,21 I II III 2% 2% NÍVEL
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296… 21/22
-
 ODONTÓLOGO ESPECIAL R$ 5.892,26 R$ 6.010,11 R$ 6.130,31 10% III R$ 5.148,60 R$ 5.251,57 R$ 5.356,60 10% II R$ 4.498,79 R$ 4.588,77 R$ 4.680,54 CLASSE I R$ 3.931,00 R$ 4.009,62 R$ 4.089,81 I II III 2% 2% NÍVEL
 
 ANEXO IV AJUDA DE CUSTO
@@ -596,9 +570,3 @@ ANEXO IV AJUDA DE CUSTO
 DISTÂNCIA VALOR ATÉ 100 KM R$ 1.000,00 DE 101 ATÉ 250 KM R$ 2.000,00 DE 251 ATÉ 400 KM R$ 3.000,00 ACIMA DE 401 KM R$ 4.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2021, às 16:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023037759 e o código CRC D9DC16DF.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0065.384337/2018-41 SEI nº 0023037759
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25544296… 22/22

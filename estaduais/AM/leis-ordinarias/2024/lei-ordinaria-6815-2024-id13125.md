@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.815, de 27 de março de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.815, DE 27 DE MARÇO DE 2024.
 
 DISPÕE sobre diretrizes de apoio à geração de emprego para jovens.
@@ -44,5 +42,3 @@ V – incentivar as empresas estabelecidas no Estado do Amazonas, a oferecer vag
 **Art. 4º** O Poder Executivo poderá criar um selo de identificação às empresas participantes do Programa de que trata esta Lei e dar ampla divulgação das parcerias realizadas, para conhecimento da população e estímulo a adesões.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

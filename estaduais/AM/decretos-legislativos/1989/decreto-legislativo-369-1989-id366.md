@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 369, de 02 de fevereiro de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 369 de 02/02/1989
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 **Art. 2º** - Revogam-se as disposições em contrário.
 
 **Art. 3º** - Este Decreto Legislativo entrará em vigor na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

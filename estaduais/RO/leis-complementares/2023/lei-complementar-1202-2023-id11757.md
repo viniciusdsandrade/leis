@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 207 Disponibilização: 02/11/2023 Publicação: 01/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.202, DE 1° DE NOVEMBRO DE 2023. Altera a Lei Complementar n° 94, de 3 de novembro de 1993, que dispõe sobre o Código de Organização e Divisão Judiciária do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -84,7 +82,3 @@ de Protesto de
 Títulos Tabelionato e
 
 Contratos Marítimos do Estado de Rondônia Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/11/2023, às 18:11, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0042881932 e o código CRC 5C975163.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.005122/2023-47 SEI nº 0042881932

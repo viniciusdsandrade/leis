@@ -37,8 +37,6 @@ s na S FERREIRA Governadora (em exercício)
 
 •Sz» A
 
-GOVERNADORIA
-
 ANEXO ÚNICO
 
 CÓDIGO ESPECIFICAÇÃO NATUREZA FNT VALOR DA DESPESA Fundo Especial do Corpo de Bombeiros Militar

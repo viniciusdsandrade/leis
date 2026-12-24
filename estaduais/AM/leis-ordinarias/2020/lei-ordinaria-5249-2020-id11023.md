@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.249, de 15 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.249, DE 15 DE SETEMBRO DE 2020.
 
 REVOGA o parágrafo único do art. 2.º da Lei Promulgada n. 170, de 30 de agosto de 2013 e dá outras providências.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica revogado o parágrafo único do art. 2.º da Lei Promulgada n. 170, de 30 de agosto de 2013, que dispõe sobre a regulamentação da reprodução e eliminação da vida de cães e gatos e dá outras providências.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

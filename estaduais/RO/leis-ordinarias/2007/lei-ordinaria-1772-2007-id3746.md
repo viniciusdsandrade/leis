@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.772, de 08 de agosto de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1772 , DE 8 DE AGOSTO DE 2007.
 
 Declara de utilidade pública o Centro de Referência Agrosilvopastoril de Ouro Preto do Oeste - AGRI- SHOW.

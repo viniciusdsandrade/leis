@@ -17,10 +17,6 @@ ESTADO DO PIAUÍ PODER LEGISLATIVO
 
 ANO XVII - N° 238 - Teresina(PI), 16 de dezembro de 2025. Diário da Assembleia 9
 
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Antonino Freire, 1450 Palácio de Karnak - Bairro Centro, Teresina/PI, CEP 64001-140 Telefone: - http://www.pi.gov.br
-
-PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 16 de dezembro de 2025.
-
 EMENDA CONSTITUCIONAL Nº 71 DE 16 DE DEZEMBRO DE 2025 Altera os arts. 37 e 38-A do Ato das Disposições Constitucionais Transitórias da Constituição do Estado do Piauí.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , nos termos do art. 74, § 2º, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
@@ -38,8 +34,6 @@ b) nos exercícios posteriores a 2026, equivalerá ao valor do limite referente 
 II - para o Poder Judiciário e órgãos autônomos referidos nos incisos II, IV, V e VI do caput:
 
 a) no exercício de 2027, equivalerá às dotaçõe s orçamentárias relativas às despesas primárias correntes constantes da Lei Orçamentária Anual - LOA para o exercício de 2026, consideradas as alterações decorrentes de créditos suplementares e especiais vigentes até 1º de dezembro de 2026, relativas ao respectivo Poder ou órgãos referidos, corrigidas nos termos do § 2º deste artigo, excluídas as dotações correspondentes às despesas deque trata o § 3º;
-
-SEGOV\_Proposição 0021670237 SEI 00017.003580/2025-74 / pg. 1
 
 ESTADO DO PIAUÍ
 
@@ -59,12 +53,6 @@ II - a variação nominal resultante constituirá o limite máximo de despesa pa
 
 Documento assinado eletronicamente por SEVERO MARIA EULALIO NETO - Matr.0000000- 0, Presidente da ALEPI, em 16/12/2025, às 16:57, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
 
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0021670237 e o código CRC E096102E.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0021670237 00017.003580/2025-74
-
-SEGOV\_Proposição 0021670237 SEI 00017.003580/2025-74 / pg. 2
-
 Disponibilizado: 16/12/2025 21:59:14 Publicado: 17/12/2025 00:00:00
 
 **§ 1º** ....................................................
@@ -74,8 +62,6 @@ Disponibilizado: 16/12/2025 21:59:14 Publicado: 17/12/2025 00:00:00
 **Art. 2º** Esta Emenda Constitucional entra em vigor na data de sua publicação, produzindo efeitos a partir do exercício financeiro subsequente.
 
 MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA, em Teresina. (PI), 16 de dezembro de 2025.
-
-SEI nº 0021667958
 
 (Transcrição da nota EMENDA CONSTITUCIONAL de Nº 31438, datada de 16 de dezembro de 2025.)
 
@@ -129,8 +115,6 @@ Diário nº 243/2025, 16 de dezembro de 2025. \*\*\* Iniciado: 16/12/2025 08:32:
 
 Disponibilizado: 16/12/2025 21:59:14 Publicado: 17/12/2025 00:00:00
 
-SEI nº 0021670237
-
 (Transcrição da nota EMENDA CONSTITUCIONAL de Nº 31439, datada de 16 de dezembro de 2025.)
 
 \_NOMEAÇÕES E/OU EXONERAÇÕES\_
@@ -163,10 +147,6 @@ PORTARIA PESSOAL PGE-PI Nº 348, de 15 de dezembro de 2025 Processo n° 00003.00
 
 Diário nº 243/2025, 16 de dezembro de 2025. \*\*\* Iniciado: 16/12/2025 08:32:04 \*\*\* Página 15/322 contPageBreak
 
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Antonino Freire, 1450 Palácio de Karnak - Bairro Centro, Teresina/PI, CEP 64001-140 Telefone: - http://www.pi.gov.br
-
-PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 16 de dezembro de 2025.
-
 EMENDA CONSTITUCIONAL Nº 71 DE 16 DE DEZEMBRO DE 2025 Altera os arts. 37 e 38-A do Ato das Disposições Constitucionais Transitórias da Constituição do Estado do Piauí.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , nos termos do art. 74, § 2º, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
@@ -185,8 +165,6 @@ II - para o Poder Judiciário e órgãos autônomos referidos nos incisos II, IV
 
 a) no exercício de 2027, equivalerá às dotações orçamentárias relativas às despesas primárias correntes constantes da Lei Orçamentária Anual - LOA para o exercício de 2026, consideradas as alterações decorrentes de créditos suplementares e especiais vigentes até 1º de dezembro de 2026, relativas ao respectivo Poder ou órgãos referidos, corrigidas nos termos do § 2º deste artigo, excluídas as dotações correspondentes às despesas deque trata o § 3º;
 
-SEGOV\_Proposição 0021670237 SEI 00017.003580/2025-74 / pg. 1
-
 b) nos exercícios posteriores a 2027, equivalerá ao valor do limite referente ao exercício imediatamente anterior, corrigido nos termos do § 2º deste artigo.
 
 **§ 2º** Os limites individualizados de que trata este artigo serão corrigidos, a cada exercício, pela variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou por outro índice que vier a substituí-lo, considerados os valores apurados no período de doze meses encerrado em junho do exercício anterior àquele a que se referir a lei orçamentária anual, acrescidos de 70% (setenta por cento) da variação real da Receita Corrente Líquida (RCL), observados os seguintes parâmetros:
@@ -198,9 +176,3 @@ II - a variação nominal resultante constituirá o limite máximo de despesa pa
 **Art. 2º** Esta Emenda Constitucional entra em vigor na data de sua publicação. MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA, em Teresina. (PI), 16 de dezembro de 2025.
 
 Documento assinado eletronicamente por SEVERO MARIA EULALIO NETO - Matr.0000000- 0, Presidente da ALEPI, em 16/12/2025, às 16:57, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0021670237 e o código CRC E096102E.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0021670237 00017.003580/2025-74
-
-SEGOV\_Proposição 0021670237 SEI 00017.003580/2025-74 / pg. 2

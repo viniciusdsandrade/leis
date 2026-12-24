@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.530, de 30 de março de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2530 de 30/03/1999
 
 ALTERA dispositivos da Lei nº 2.500, de 1º de setembro de 1998, e dá outras providências.
@@ -24,5 +22,3 @@ ALTERA dispositivos da Lei nº 2.500, de 1º de setembro de 1998, e dá outras p
 **Art. 2º** - É excluída do texto da emenda e do artigo 1º da Lei nº 2.500, de 1º de setembro de 1998, a expressão “e vegetal ”. .
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

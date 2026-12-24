@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 289, de 03 de dezembro de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 289 de 03/12/2015
 
 PROÍBE a utilização de animais para desenvolvimento, experimentos e testes de produtos cosméticos, de higiene pessoal, perfumes e seus componentes no Estado do Amazonas, e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2176, DE 18 DE NOVEMBRO DE 2009. Autoriza o Poder Executivo a abrir crédito adicional suplementar para o atendimento de despesas com pessoal e encargos, transferências aos municípios e pagamento da amortização da dívida fundada interna, com recursos orçamentários e financeiros dos órgãos da administração indireta do Poder Executivo.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

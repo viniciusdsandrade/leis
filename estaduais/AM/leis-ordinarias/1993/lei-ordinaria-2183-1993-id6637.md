@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.183, de 02 de abril de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2183 de 02/04/1993
 
 DISPÕE sobre os vencimentos dos cargos de Médico e de Sanitarista da Secretaria de Estado da Saúde
@@ -34,5 +32,3 @@ Anexo desta Lei.
 ## ANEXO
 
 CARGO CLASSE REFERÊNCIA SALARIAL I II III IV V Médico A Piso Salarial P.S. + 1% P.S. + 2% P.S. + 3% P.S. + 4% Médico B P.S. + 5% P.S. + 6% P.S.+ 7% P.S. + 8% P.S. + 9% Médico C P.S. + 10% P.S. + 11% P.S. + 12% P.S. + 13% P.S. + 14% Médico Especialista A P.S. + 15% P.S. + 16% P.S. + 17% P.S. + 18% P.S. + 19% Médico Especialista B P.S. + 20% P.S. + 21% P.S. + 22% P.S. + 23% P.S. + 24% Médico Especialista C P.S. + 25% P.S. + 26% P.S. + 27% P.S. + 28% P.S. + 29% Sanitarista A P.S. + 15% P.S. + 16% P.S. + 17% P.S. + 18% P.S. + 19% Sanitarista B P.S. + 20% P.S. + 21% P.S. + 22% P.S. + 23% P.S. + 24% Sanitarista C P.S. + 25% P.S. + 26% P.S. + 27% P.S. + 28% P.S. + 29%
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

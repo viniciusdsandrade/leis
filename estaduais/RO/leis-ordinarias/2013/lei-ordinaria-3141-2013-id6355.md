@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.141, de 18 de julho de 2013
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.141 , DE 18 DE JULHO DE 2013.
 
 Dispõe sobre campanhas de divulgação de tarifa social de Energia Elétrica no Estado de Rondônia.

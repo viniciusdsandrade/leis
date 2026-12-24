@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 584, de 25 de março de 2015
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 584, DE 25 DE MARÇO DE 2015.
 
 Suspende a execução da Lei n° 2.530, de 25 de julho de 2011.

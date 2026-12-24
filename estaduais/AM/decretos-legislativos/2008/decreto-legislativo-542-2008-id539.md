@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 542, de 13 de junho de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 542 de 13/06/2008
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 Representação Titulares Suplentes Assembléia Legislativa Deputada Therezinha Ruiz de Oliveira Deputado David Antônio Abisai Pereira de Almeida Conselhos Escolares/ Associação de Pais e Mestres Máximo Costa da Silva Maria Antonete de Souza Sabóia Maria da Glória Farias de Azevedo Zilda Jucá Rodrigues
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

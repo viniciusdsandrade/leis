@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 211, de 15 de março de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR N. 211, DE 15 DE MARÇO DE 2021.
 
 ALTERA o § 1.º, do artigo 3.º da Lei Complementar n. 68, de 3 de novembro de 2009, que DISPÕE sobre a criação da Secretaria de Controle Interno da Gestão Administrativa e Financeira do Tribunal de Justiça do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **§ 1.º** É reservado o provimento de ao menos um profissional com formação superior em Direito ou Tecnologia da Informação nos cargos de I a III. .............................................................................................................................. .”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

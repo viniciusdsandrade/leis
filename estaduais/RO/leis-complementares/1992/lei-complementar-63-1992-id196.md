@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 63, de 10 de agosto de 1992
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR NQ 63 DE 10 DE AGOSTO DE 1992.
 
 Dispõe sobre a remuneração dos Pro curadores do Estado de Rondônia, e dá outras providências.

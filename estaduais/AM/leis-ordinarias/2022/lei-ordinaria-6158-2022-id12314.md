@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.158, de 28 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.158, DE 28 DE DEZEMBRO DE 2022.
 
 ESTABELECE a inclusão da Língua Brasileira de Sinais - LIBRAS, nas transmissões dos telejornais locais nas emissoras televisivas.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** O Poder Executivo poderá regulamentar esta Lei para sua fiel execução.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

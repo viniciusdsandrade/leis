@@ -35,10 +35,10 @@ APARELHAR AS UNIDADES 30.001.03.122.2043.1026 DA DEFENSORIA PUBLICA 449052
 
 DO ESTADO
 
-ANEXO II CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Código Fonte Especificação Tipo de Valor Recurso https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=31650769&inf... 1/2
+ANEXO II CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Código Fonte Especificação Tipo de Valor Recurso
 
 24149901 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS DA UNIÃO E DE SUAS
 
 ENTIDADES
 
-sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/08/2022, às 15:09, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto n° 21.794, de 5 assinatura eletrónica Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEl, informando o código verificador 0031365968 e o código CRC DDFAD38F. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.068783/2022-45 SEl n° 0031365968 - o na https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=31650769&inf... 2/2
+sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/08/2022, às 15:09, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto n° 21.794, de 5 assinatura eletrónica Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.068783/2022-45 SEl n° 0031365968 - o na

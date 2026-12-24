@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.815, de 17 de abril de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.815, DE 17 DE ABRIL DE 2019.
 
 DECLARA a Festa do Trabalhador Rural da Comunidade de São Sebastião do Purupuru como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica declarada a Festa do Trabalhador Rural da Comunidade de São Sebastião do Purupuru como Patrimônio Cultural de Natureza Imaterial, nos termos do artigo 206, da Constituição do Estado do Amazonas.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

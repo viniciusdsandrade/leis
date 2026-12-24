@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 124, de 12 de julho de 1995
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 Autoriza o Governador do Estado a ausentar-se do País.
 
 A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, decreta:

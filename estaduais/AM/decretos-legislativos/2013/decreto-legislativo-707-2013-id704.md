@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 707, de 11 de outubro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 707 de 11/10/2013 Ementa:
 
 APROVA o nome do Senhor RAIMUNDO PONTES FILHO, indicado pela Secretaria de Estado de Justiça e Direitos Humanos, para compor o Conselho Penitenciário do Estado do Amazonas, em substituição à conselheira Lúcia Maria Corrêa Viana.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Fica aprovada a indicação do nome do Senhor RAIMUNDO PONTES FILHO, indicado pela Secretaria de Estado de Justiça e Direitos Humanos, para compor o Conselho Penitenciário do Estado do Amazonas, em substituição à conselheira Lúcia Maria Corrêa Viana.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

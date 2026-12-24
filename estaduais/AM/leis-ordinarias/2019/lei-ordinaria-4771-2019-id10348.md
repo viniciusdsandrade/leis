@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.771, de 11 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.771, DE 11 DE JANEIRO DE 2019.
 
 ESTABELECE a obrigatoriedade de exibir placa de advertência sobre as consequências do uso inadequado de anabolizantes, nos locais que especifica, no âmbito do Estado do Amazonas.
@@ -36,5 +34,3 @@ II - multa fixada entre 100 e 3.000 UFIRs/AM (Unidades Fiscais de Referência), 
 **Art. 3.º** O Poder Público, por meio de seus órgãos competentes, realizará a devida fiscalização, bem como a aplicação das penalidades previstas.
 
 **Art. 4.º** Esta Lei entra em vigor 60 (sessenta) dias após a data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

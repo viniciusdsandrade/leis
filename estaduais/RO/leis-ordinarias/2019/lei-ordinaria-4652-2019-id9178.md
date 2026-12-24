@@ -35,7 +35,7 @@ Anexo II e adicionando no Anexo III, para dar cobertura orçamentária às despe
 
 **Art. 5º.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 18 de novembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-ANEXO I https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10120732&in... 1/5
+ANEXO I
 
 CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte de
 
@@ -141,8 +141,8 @@ FUNDO ESTADUAL DE 60.000.000,0ąź SAÚDE - FES ASSEGURAR ATENDIMENTO EM SAÚDE 
 
 37.500.000,00 CONVÊNIOS E CONTRATO COM A REDE PRIVADA 3350 0148 1.100.000,00 ASSEGURAR ATENDIMENTO EM SAÚDE NAS UNIDADES 17.012.10.302.2034.4009
 
-0148 21.400.000,00 HOSPITALARES TOTAL R$ 60.000.000,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 18/11/2019, às 16:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 8933036 e o código CRC 9EDC1D40.
+0148 21.400.000,00 HOSPITALARES TOTAL R$ 60.000.000,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 18/11/2019, às 16:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica
 
 4/5
 
-Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.489428/2019-19 SEl n° 8933036 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10120732&in... 5/5
+Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.489428/2019-19 SEl n° 8933036

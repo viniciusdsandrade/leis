@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 45 Disponibilização: 10/03/2025 Publicação: 10/03/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.989, DE 6 DE MARÇO DE 2025. Reestrutura o Programa Estadual Crescendo Bem, no âmbito da Secretaria de Estado de Assistência e do Desenvolvimento Social - Seas, altera e revoga dispositivos da Lei n° 4.700, de 12 de dezembro de 2019.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -46,8 +44,6 @@ VIII - fortalecer e estimular a integração da rede de políticas públicas par
 **Art. 4°** O auxílio financeiro temporário será no valor fixo de R$ 100,00 (cem reais) mensais, a ser concedido pelo Poder Executivo Estadual à família beneficiária do Programa Crescendo Bem.
 
 **§ 1°** O valor estabelecido poderá, por ato do Poder Executivo, ser atualizado monetariamente e sofrer o acréscimo de até 3 (três) vezes o seu valor.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=59751920&inf… 1/3
 
 **§ 2°** A concessão do benefício observará as metas, os critérios de elegibilidade e priorização de concessão, bem como as condicionalidades a serem definidas em ato do Poder Executivo.
 
@@ -88,11 +84,3 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/03/2025, às 19:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=59751920&inf… 2/3
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0057824630 e o código CRC 44690975.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0026.002044/2024-61 SEI nº 0057824630
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=59751920&inf… 3/3

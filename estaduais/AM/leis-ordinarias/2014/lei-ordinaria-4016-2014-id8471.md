@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.016, de 24 de março de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4016 de 24/03/2014
 
 ALTERA, na forma que especifica, a Lei Delegada n. 112, de 18 de maio de 2007, que DISPÕE sobre a FUNDAÇÃO TELEVISÃO E RÁDIO CULTURA DO AMAZONAS, definindo sua estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.

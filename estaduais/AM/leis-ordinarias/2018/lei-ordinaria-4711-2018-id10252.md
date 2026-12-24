@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.711, de 04 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.711, DE 4 DE DEZEMBRO DE 2018.
 
 DISPÕE sobre a realização de exame laboratorial gratuito em criança para diagnóstico precoce inequívoco da Atrofia Muscular Espinhal - AME no Estado do Amazonas, e dá outras providências.
@@ -40,5 +38,3 @@ DECRETA:
 **Art. 5.º** A inobservância das normas desta Lei acarreta a suspensão do funcionamento do estabelecimento hospitalar referido no caput de seu artigo 1.º por um período de 30 (trinta) dias e, no caso de reincidência, o cancelamento da autorização de funcionamento do mesmo.
 
 **Art. 6.º** Esta Lei entra em vigor após decorridos 90 (noventa) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

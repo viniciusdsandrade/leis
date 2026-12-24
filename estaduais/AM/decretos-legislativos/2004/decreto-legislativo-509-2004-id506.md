@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 509, de 21 de junho de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 509 de 21/06/2004
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
 
 NOMES REPRESENTATIVIDADE 1. JEROCÍLIO ROBERTO SIMÕES ALVES DA SILVA Secretaria de Estado de Infra-Estrutura - SEINF 2. FLORIANO MAIA VIGA Prefeitura Municipal de Itacoatiara 3. MARIA DO PERPÉTUO SOCORRO DA SILVA GONÇALVES Prefeitura Municipal de Manaus 4. JOSÉ MILITÃO RODRIGUES DA SILVA Polícia Militar do Amazonas 5. RUY SEIXAS Departamento Estadual de Trânsito
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

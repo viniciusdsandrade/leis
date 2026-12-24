@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 158 Disponibilização: 18/08/2022 Publicação: 18/08/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.411, DE 17 DE AGOSTO DE 2022. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 698.314,14, em favor da unidade orçamentária Superintendência da Juventude, Cultura, Esporte e Lazer - SEJUCEL.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,14 +37,8 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA Fonte Có
 
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Fonte Código Especificação Tipo de Valor Recurso
 
-Ê Ê https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=31651254&inf… 1/2
+Ê Ê
 
 24149901 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS DA A 0216 698.314,14 UNIÃO E DE SUAS ENTIDADES
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/08/2022, às 16:21, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0031366433 e o código CRC C3FA2B20.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.068541/2022-51 SEI nº 0031366433
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=31651254&inf… 2/2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.037, de 02 de março de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3037 de 02/03/2006
 
 INSTITUI o Programa de Recuperação de Crédito Ampliado - PRCA, com execução a cargo da Agência de Fomento do Estado do Amazonas S.A. - AFEAM, constitui o Comitê de Administração do Fundo de Fomento ao Turismo, Infra-Estrutura, Serviço e Interiorização do Desenvolvimento do Estado do Amazonas - FTI, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.071, de 02 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.071, DE 2 DE JANEIRO DE 2020.
 
 DISPÕE sobre a obrigatoriedade da afixação dos direitos dos idosos hospitalizados, em estabelecimentos hospitalares do Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** O não cumprimento do disposto na presente Lei acarretará multa no valor de 1000 UFIRs, que será aplicada em dobro em caso de reincidência.
 
 **Art. 3.º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

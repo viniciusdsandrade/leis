@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 86 Disponibilização: 09/05/2025 Publicação: 09/05/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.277, DE 9 DE MAIO DE 2025. Altera o caput do artigo 11, o caput do artigo 16, o § 10 do artigo 19, o § 9° do artigo 27, o § 1° do artigo 28, a Tabela 02 do Anexo I-A, as Tabelas 10 e 12 do
 
 Anexo II-A, a Tabela 04 do Anexo IV, a Tabela do
@@ -180,7 +178,3 @@ Rondônia, 9 de maio de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/05/2025, às 15:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059703301 e o código CRC F4305D74.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.001769/2025-61 SEI nº 0059703301

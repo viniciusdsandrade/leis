@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.954, de 04 de novembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3954 de 04/11/2013
 
 ALTERA, na forma que especifica, a Lei n. 2.371, de 26 de dezembro de 1995, que “DISPÕE sobre a reorganização e atribuições do CONSELHO ESTADUAL DE SAÚDE - CES, e dá outras providências.”, e dá outras providências.
@@ -36,5 +34,3 @@ III - 50% (cinquenta por cento) de representantes de usuários do Sistema Único
 **§2.º** As funções de membros do Conselho não serão remuneradas sob qualquer forma ou pretexto, sendo o seu exercício considerado serviço público relevante, razão pela qual fica garantida a dispensa do trabalho sem prejuízo ao conselheiro, para participação de reuniões, capacitações e demais atividades do Conselho, conforme regulado em Regimento Interno próprio.”
 
 **Art. 5.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

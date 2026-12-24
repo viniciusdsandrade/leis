@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 sj3í T
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 2.420, DE 3 DE MARÇO DE 2011
 
 Dispõe sobre a instalação de equipamento eliminador de ar na tubulação do sistema de abastecimento de água.

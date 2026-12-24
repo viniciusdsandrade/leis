@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 4.235, DE 12 DE MARÇO DE 2018. Institui o mês de "Março Roxo" como mês de conscientização sobre a epilepsia, no Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei: Art. I°. Fica instituído o mês "Março Roxo", mês dedicado a conscientização sobre a epilepsia.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.827, de 28 de novembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3827 de 28/11/2012
 
 ALTERA, na forma que especifica, a Lei Promulgada n. 70, de 14 de julho de 2009, que “INSTITUI o PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores Médicos do Sistema Estadual de Saúde do Estado do Amazonas, e dá outras providências.”

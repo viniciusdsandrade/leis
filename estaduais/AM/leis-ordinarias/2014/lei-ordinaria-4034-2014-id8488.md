@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.034, de 26 de maio de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4034 de 26/05/2014
 
 ALTERA, na forma que especifica, a tabela de remuneração dos servidores da Polícia Civil do Estado do Amazonas, constante do Anexo II da Lei n. 2.875, de 25 de março de 2004, e dá outras providências.

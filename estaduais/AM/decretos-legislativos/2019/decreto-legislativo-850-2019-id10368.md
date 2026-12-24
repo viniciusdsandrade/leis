@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 850, de 27 de fevereiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 850, DE 27 DE FEVEREIRO DE 2019.
 
 APROVA o nome indicado para compor o Conselho Estadual de Trânsito do Amazonas - CETRAN/AM.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Fica aprovado o nome indicado para compor o Conselho Estadual de Trânsito do Amazonas - CETRAN/AM na qualidade de membro, a fim de cumprir o mandato referente ao biênio 2018/2020. REPRESENTAÇÃO RECONDUZIR Representante com notório saber na área de ANA AMÉLIA DE MENEZES BARBOSA trânsito - MEDICINA
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

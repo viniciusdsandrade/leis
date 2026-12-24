@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.786, de 15 de julho de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1786 de 15/07/1987
 
 APLICA aos servidores da CODEAMA dispositivos da Lei nº 1666, de 09 de novembro de 1984 e dá outras providências. (VETO PARCIAL – Vetado o art. 4º e Parágrafo único desta Lei).
@@ -32,5 +30,3 @@ Parágrafo Único - VETADO
 **Art. 5º** - Revogam-se as disposições em contra rio.
 
 **Art. 6º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

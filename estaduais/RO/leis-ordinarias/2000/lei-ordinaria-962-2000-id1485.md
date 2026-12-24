@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 962, de 28 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 962 ,DE 28 DE DEZEMBRO DE 2000.
 
 Autoriza o Poder Executivo a contratar operações de crédito junto ao Japan Bank for International Corporation para o gerenciamento da malha rodoviária do Estado de Rondônia, e dá outras providências.

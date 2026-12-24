@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL GABINETE DA PRESIDÊNCIA
-
 LEI COMPLEMENTAR N° 48, DE 11 DE JUNHO DE 2019. DISPÕE SOBRE A EXCLUSÃO GEOGRÁFICA DE MUNICÍPIO DA REGIÃO METROPOLITANA DE CAETÉS - RMC DO ESTADO DE ALAGOAS.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o art. 89 § 6° da Constituição Estadual, promulga a seguinte lei:

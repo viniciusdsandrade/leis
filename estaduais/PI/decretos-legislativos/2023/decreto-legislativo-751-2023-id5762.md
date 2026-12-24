@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 751, de 22 de agosto de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 25 de
-
 DECRETO LEGISLATIVO Nº 751 DE 22 DE AGOSTO DE 2023 Dispõe sobre a concessão de Título de Cidadania Piauiense ao Senhor Cleber Casemiro da Silva.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 22 de agosto de 2023.
 
 28/08/2023, às 10:13, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8928626 e o código CRC F775D45A.
-
-SEI nº 8928626
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8928626 SEI 00010.008234/2023-81 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 28 de
 
 OFÍCIO PRES. SGM Nº 181/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Documento assinado eletronicamente)
 
 28/08/2023, às 10:14, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8950537 e o código CRC AE8E7668.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8950537 SEI 00010.008234/2023-81 / pg. 2
-
-SEI nº 8950537
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8950537 SEI 00010.008234/2023-81 / pg. 3

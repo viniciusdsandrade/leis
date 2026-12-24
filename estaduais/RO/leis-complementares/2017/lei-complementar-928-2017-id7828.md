@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 928 , DE 3 DE MARÇO DE 2017. Acrescenta e altera dispositivos à Lei Complementar n" 908, de 6 de dezembro de 2016, que "Dispõe sobre a Política de Educação Profissional do Subsistema Público de Educação Profissional do Estado de Rondônia, cria o Instituto Estadual de Desenvolvimento da Educação Profissional - IDEP, e dá outras providênciasịằ\_ ', e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

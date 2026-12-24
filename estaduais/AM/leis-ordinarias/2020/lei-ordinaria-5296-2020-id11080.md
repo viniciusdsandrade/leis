@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.296, de 03 de novembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.296, DE 3 DE NOVEMBRO DE 2020.
 
 ALTERA a Lei promulgada n. 241, de 31 de março de 2015, que “CONSOLIDA a legislação relativa à pessoa com deficiência no Estado do Amazonas, e dá outras providências”.
@@ -28,5 +26,3 @@ DECRETA:
 **§ 1.º** Será reservado, 20% (vinte por cento) de vagas do total, a serem preenchidas por pessoas com deficiência. ” (NR)
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

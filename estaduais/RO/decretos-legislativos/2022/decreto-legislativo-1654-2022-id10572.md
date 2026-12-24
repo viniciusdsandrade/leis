@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO Nº 1.654, DE 20 DE ABRIL DE 2022. Concede a Medalha do Mérito Legislativo ao CB PM Sandro dos Santos Ferreira.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno e do Decreto Legislativo nº 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos nº 627, de 30 de março de 2016, nº 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ---
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 499, DE 07 DE NOVEMBRO DE 2013.
 
 Concede Título Honorífico de Cidadã do Estado de Rondônia a Senhora Iris Goebel.

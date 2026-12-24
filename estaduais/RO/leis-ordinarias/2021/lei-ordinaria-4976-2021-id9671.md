@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 78 Disponibilização: 16/04/2021 Publicação: 15/04/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.976, DE 15 DE ABRIL DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 10.180.539,64, em favor da Unidade Orçamentária Fundo Especial de Proteção Ambiental - FEPRAM.
@@ -41,7 +39,7 @@ Fonte Código Especificação Despesa de Valor Recurso FUNDO ESPECIAL DE PROTEÇ
 
 18.011.18.542.2098.2164 SOCIOAMBIENTAL 449051 0605 691.464,09 SUSTENTÁVEL 449052 0605 560.000,00
 
-18.011.18.542.2098.2583 REALIZAR EDUCAÇÃO E 352.000,00 339030 0658 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19390761&in… 1/2
+18.011.18.542.2098.2583 REALIZAR EDUCAÇÃO E 352.000,00 339030 0658
 
 DIFUSÃO DA PRESERVAÇÃO AMBIENTAL 449052 0658 148.000,00 PROTEGER, MONITORAR E 18.011.18.542.2098.2709 CONTROLAR OS 339014 0605 600.000,00 RECURSOS NATURAIS 339015 0605 500.000,00
 
@@ -61,10 +59,4 @@ DIFUSÃO DA PRESERVAÇÃO AMBIENTAL 449052 0658 148.000,00 PROTEGER, MONITORAR E
 
 339030 0658 650.000,00 TOTAL R$ 10.180.539,64
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017379648 e o código CRC C3810E4C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.127033/2021-31 SEI nº 0017379648
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19390761&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

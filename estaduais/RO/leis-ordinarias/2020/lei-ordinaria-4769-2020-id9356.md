@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 96 Disponibilização: 22/05/2020 Publicação: 21/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.769, DE 21 DE MAIO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 29.882.050,74, em favor das Unidades Orçamentárias: Ministério Público - MP, Fundo de Desenvolvimento Institucional do Ministério Público de Rondônia - FUNDIMPER e Fundo de Reconstituição de Bens Lesados - FRBL.
@@ -39,8 +37,6 @@ Fonte Código Especificação Despesa de Valor Recurso MINISTÉRIO PÚBLICO - 21
 
 29.001.03.122.1280.1196 REFORMAR AS 3390 0300 790.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13085003&in… 1/3
-
 4490 0300 17.800.000,00
 
 GERENCIAR E MANTER AS AÇÕES 29.001.03.122.1280.2002 3390 0300 734.146,92 ADMINISTRATIVAS DO MPRO ADQUIRIR BENS MÓVEIS 29.001.03.122.1280.2994 4490 0300 1.750.000,00 E IMÓVEIS
@@ -61,12 +57,4 @@ FUNDO DE RECONSTITUIÇÃO DE 1.208.336,87 BENS LESADOS - FRBL RECONSTITUIR BENS 
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13085003&in… 2/3
-
-21/05/2020, às 19:36, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011637498 e o código CRC BC996AED.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.097317/2020-13 SEI nº 0011637498
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13085003&in… 3/3
+21/05/2020, às 19:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

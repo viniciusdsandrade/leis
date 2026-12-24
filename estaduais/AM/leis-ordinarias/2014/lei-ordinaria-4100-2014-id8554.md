@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.100, de 03 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4100 de 03/12/2014
 
 AUTORIZA o Poder Executivo Estadual a alienar, mediante permuta com a Prefeitura Municipal de Manaus, os imóveis que especifica.

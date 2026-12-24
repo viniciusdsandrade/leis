@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 35, de 26 de dezembro de 2003
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 035/2003
 
 Altera o artigo 12, do Ato das Disposições Constitucionais Transitórias, da Constituição do Estado. t , A

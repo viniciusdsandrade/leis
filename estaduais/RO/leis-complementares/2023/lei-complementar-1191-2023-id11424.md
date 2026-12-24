@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 92 Disponibilização: 18/05/2023 Publicação: 17/05/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.191, DE 17 DE MAIO DE 2023.
 
 Dispõe sobre a concessão de reajuste de vencimento básico aos Técnicos Educacionais e Analistas Educacionais e altera Anexos da Lei Complementar n° 680, de 7 de setembro de 2012.
@@ -50,7 +48,3 @@ Analista 3.754,32 3.829,41 3.905,99 3.984,11 4.063,80 4.145,07 4.227,97 4.312,53
 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/05/2023, às 15:42, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0038300377 e o código CRC B2029905.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0029.023382/2023-26 SEI nº 0038300377

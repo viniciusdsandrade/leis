@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.417, de 31 de julho de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3417 de 31/07/2009
 
 INSTITUI o Macrozoneamento Ecológico - Econômico do Estado do Amazonas - MZEE.

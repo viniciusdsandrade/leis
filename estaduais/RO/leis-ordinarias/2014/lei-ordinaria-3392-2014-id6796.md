@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.392 , DE 16 DE JUNHO DE 2014. Declara de utilidade pública a Associação Recreativa e Esportiva dos Servidores Municipais do Vale do Paraíso, com sede no Município do Vale do Paraíso.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

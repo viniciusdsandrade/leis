@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 fc
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1368, DE 26 DE JULHO DE 2004.
 
 Acrescenta Parágrafo único ao artigo 6o, da Lei n° 1068. de 19 de abril de 2002.

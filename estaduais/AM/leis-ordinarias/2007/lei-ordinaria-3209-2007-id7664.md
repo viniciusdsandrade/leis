@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.209, de 28 de dezembro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3209 de 28/12/2007
 
 INSTITUI no âmbito do Estado do Amazonas o programa de ação interdisciplinar e de participação comunitária, denominado “ESCOLAS SEM DROGAS”.
@@ -44,5 +42,3 @@ IV - garantir a qualificação e o treinamento de todos os integrantes das equip
 **Art. 8º** - O Poder Executivo editará os atos necessários para a aplicação desta lei.
 
 **Art. 9º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

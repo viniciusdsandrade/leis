@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.968, de 11 de julho de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 1968 de 11/07/1990
 
 DISPÕE sobre as diretrizes orçamentárias para o ano de 1991.

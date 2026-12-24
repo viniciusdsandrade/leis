@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 1992. JULHO DE
 
 LEI N° 423 DE 07 DE Cria cargos efetivos, cargos em comissão e funções gratificadas com os vencimentos mensais correspondentes da Superintendên cia de Desportos e Lazer-SUDER, e dá ou tras providencias.

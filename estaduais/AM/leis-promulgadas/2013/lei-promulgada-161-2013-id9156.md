@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 161, de 12 de julho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 161 de 12/07/2013
 
 TORNA obrigatório caixa eletrônico em Braille e áudio para deficientes visuais em todas as agências bancárias do Estado do Amazonas.
@@ -38,5 +36,3 @@ LEI PROMULGADA:
 **Art. 5.º** O descumprimento desta Lei ficará o infrator sujeito à advertência e em caso de reincidência será aplicada multa estipulada pelo órgão fiscalizador.
 
 **Art. 6.º** Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 242 Disponibilização: 10/12/2021 Publicação: 09/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.179, DE 9 DE DEZEMBRO DE 2021. Proíbe, em todo o território do estado de Rondônia, tratamento diferenciado, constrangedor ou discriminatório de qualquer espécie a qualquer pessoa que recusar vacina contra a Covid-19, na forma que menciona e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -60,7 +58,3 @@ similares.
 Palácio do Governo do Estado de Rondônia, em 9 de dezembro de 2021, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/12/2021, às 16:47, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022723745 e o código CRC 628EE5AA.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.562946/2021-58 SEI nº 0022723745

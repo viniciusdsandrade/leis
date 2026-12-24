@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.837, de 25 de abril de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1837 de 25/04/1988
 
 AUTORIZA o Poder Executivo a doar o imóvel que menciona, para fins que especifica.

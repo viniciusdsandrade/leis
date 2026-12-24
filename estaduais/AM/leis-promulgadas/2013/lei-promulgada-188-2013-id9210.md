@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 188, de 26 de dezembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 188 de 26/12/2013
 
 DISPÕE, no âmbito do Estado do Amazonas, a obrigatoriedade de os estabelecimentos comerciais, hotéis, motéis, bares, restaurante, casas de shows e eventos, divulgarem nos impressos a frase “SE BEBER, NÃO DIRIJA” e dá outras providências.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 4.º** O Poder Executivo Estadual baixará os atos que se fizerem indispensáveis e necessários para a regulamentação desta Lei.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

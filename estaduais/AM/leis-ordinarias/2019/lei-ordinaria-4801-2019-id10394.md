@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.801, de 03 de abril de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.801, DE 3 DE ABRIL DE 2019.
 
 INSTITUI a Semana de Orientação sobre Uso Responsável da Internet por Crianças e Adolescentes no Estado do Amazonas.
@@ -45,5 +43,3 @@ VII - incentivar a busca por ingresso desses jovens em programas de estágio.
 **Art. 3.º** A Semana de Orientação sobre Uso Responsável da Internet por Crianças e Adolescentes, no Estado do Amazonas, compreenderá a realização de seminários, ciclos de palestras e ações educativas nos estabelecimentos da rede pública de ensino.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

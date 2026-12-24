@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 142 Disponibilização: 24/07/2020 Publicação: 23/07/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.812, DE 23 DE JULHO DE 2020.
 
 Fica autorizado o Poder Executivo a abrir Crédito Adicional Especial por Excesso de Arrecadação, até o valor de R$ 3.136.076,43, e cria Ação em favor da Unidade Orçamentária Fundo Penitenciário - FUPEN.
@@ -43,7 +41,7 @@ Código Especificação Despesa Valor
 
 FUNDO PENITENCIÁRIO - 3.136.076,43 FUPEN
 
-21.011.14.421.2102.2953 ASSEGURAR O 3390 0216 823.180,99 FUNCIONAMENTO DAS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14150090&in… 1/3
+21.011.14.421.2102.2953 ASSEGURAR O 3390 0216 823.180,99 FUNCIONAMENTO DAS
 
 UNIDADES PRISIONAIS
 
@@ -85,12 +83,4 @@ Unidade de Medida: Unidade.
 
 Meta Física: Não acumulativa.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14150090&in… 2/3
-
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2020, às 17:48, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012615649 e o código CRC 78E088C0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.220064/2020-80 SEI nº 0012615649
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14150090&in… 3/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2020, às 17:48, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

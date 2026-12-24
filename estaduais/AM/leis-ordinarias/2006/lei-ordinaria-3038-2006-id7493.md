@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.038, de 02 de março de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3038 de 02/03/2006
 
 ALTERA o Anexo I da Lei n° 2.956, de 25 de maio de 2005 e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.103, de 07 de janeiro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.103, DE 7 DE JANEIRO DE 2026.
 
 DISPÕE sobre a renovação da sinalização de trânsito a fim de indicar nos acessos às rodovias estaduais o endereço e o telefone dos locais de atendimento de saúde mais próximos.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 2º** As informações nas placas poderão ser atualizadas em caso de mudança de endereço ou número de telefone do hospital de referência ou unidade de saúde da cidade.
 
 **Art. 3º** Esta Lei entra em vigor em até 60 (sessenta) dias após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.934, de 30 de setembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.934, DE 30 DE SETEMBRO DE 2019.
 
 DISPÕE sobre a criação da Semana Estadual de Conscientização sobre a Dislexia, e dá outras providências.
@@ -38,5 +36,3 @@ III – diagnosticados os casos, realizar encaminhamentos para acompanhamento es
 **Art. 4.º** As unidades escolares, públicas e privadas, poderão celebrar parcerias com Unidades Básicas de Saúde, hospitais, organizações não governamentais, associações e entidades para implementação dos objetivos pretendidos pela Semana de Conscientização sobre Dislexia.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

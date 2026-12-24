@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.472, de 08 de maio de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.472, DE 8/5/2017
 
 DISPÕE sobre a obrigatoriedade de instalação de sala de leitura nas escolas da rede pública regular de ensino e nas instituições públicas de ensino superior no âmbito do Estado do Amazonas.
@@ -38,5 +36,3 @@ II - funcionamento durante o expediente escolar.
 **Art. 4.º** As despesas decorrentes da execução desta Lei correrão à conta de dotação própria alocada no orçamento do Poder Executivo.
 
 **Art. 5.º** Esta Lei entra em vigor após decorridos 180 (cento e oitenta) dias de sua publicação oficial.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

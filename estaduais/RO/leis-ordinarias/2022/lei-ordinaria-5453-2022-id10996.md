@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 218 Disponibilização: 17/11/2022 Publicação: 16/11/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.453, DE 16 DE NOVEMBRO DE 2022. Dispõe sobre a obrigatoriedade do fornecimento ao consumidor de informações e documentos por parte de operadoras de plano ou seguro privado de assistência à saúde no caso de negativa de cobertura, e dá outras providências. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Ficam as operadoras de planos e seguros privados de assistência à saúde obrigadas a fornecer ao consumidor informações e documentos, nos termos desta Lei, em caso de negativa de cobertura parcial ou total de procedimento médico, cirúrgico ou de diagnóstico, bem como de tratamento e internação.
@@ -45,9 +43,7 @@ II - documento contendo a data e a hora do recebimento da negativa de cobertura;
 
 III - o laudo ou relatório do médico responsável, atestando a necessidade da intervenção médica e, se for o caso, sua urgência, ou documento reprográfico que o replique de forma fidedigna, sob responsabilidade do hospital.
 
-**Art. 4°** As informações de que trata esta Lei serão prestadas por meio de documento escrito, com identificação do fornecedor, o qual poderá ser encaminhado por e-mail ou qualquer outro meio que https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34122449&in… 1/2
-
-assegure ao consumidor o seu recebimento, vedada a utilização exclusiva de comunicação verbal.
+**Art. 4°** As informações de que trata esta Lei serão prestadas por meio de documento escrito, com identificação do fornecedor, o qual poderá ser encaminhado por e-mail ou qualquer outro meio que assegure ao consumidor o seu recebimento, vedada a utilização exclusiva de comunicação verbal.
 
 **Art. 5°** Na hipótese de o consumidor estar impossibilitado ou com dificuldade para solicitar ou receber os documentos e as informações, poderá fazê-lo, independentemente de procuração ou autorização:
 
@@ -72,9 +68,3 @@ Palácio do Governo do Estado de Rondônia, em 16 de novembro de 2022, 135° da 
 JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício
 
 Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 16/11/2022, às 17:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0033683477 e o código CRC DE3A6B40.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.071682/2022-17 SEI nº 0033683477
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34122449&in… 2/2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.108, de 19 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4108 de 19/12/2014
 
 MODIFICA o Fundo Especial do Tribunal de Justiça do Estado do Amazonas - FUNETJ, objeto da Lei n. 2.620, de 4 de dezembro de 2000, conferindo-lhe a denominação de FUNDO DE MODERNIZAÇÃO E REAPARELHAMENTO DO PODER JUDICIÁRIO ESTADUAL - FUNJEAM, dispondo sobre suas receitas, disciplinando o uso dos seus recursos e

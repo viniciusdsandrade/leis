@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.289, de 06 de julho de 1994
 
-PODER LEGISLATIVO
-
 LEI Nº 2289 de 06/07/1994
 
 DISPÕE sobre o plano de cargos e salários dos serventuários e servidores administrativos do Poder Judiciário, estabelece diretrizes básicas para a administração e Pessoal introduz modificações nas normas vigentes e dá outras providências.

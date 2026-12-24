@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 246 Disponibilização: 18/12/2020 Publicação: 17/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.920, DE 17 DE DEZEMBRO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação e Crédito Adicional Suplementar por Anulação, no Orçamento-Programa do Estado de Rondônia, para o exercício de 2020 e revoga a Lei n° 4.899, de 4 de dezembro de 2020.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -39,7 +37,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
 
-CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116995&infra\_si… 1/3
+CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA
 
 Fonte de Código Especificação Despesa Valor Recurso SECRETARIA DE ESTADO DE 1.513.167,60 FINANÇAS - SEFIN ASSEGURAR A MANUTENÇÃO 14.001.04.122.1015.2087 3390 0260 1.513.167,60 ADMINISTRATIVA DA UNIDADE
 
@@ -53,16 +51,10 @@ CRÉDITO POR ANULAÇÃO REDUZ Fonte de Código Especificação Despesa Valor Rec
 
 ## ANEXO IV
 
-CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso RECURSOS SOB A SUPERVISÃO DA SEFIN - RS- 1.513.167,60 SEFIN https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116995&infra\_si… 2/3
+CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso RECURSOS SOB A SUPERVISÃO DA SEFIN - RS- 1.513.167,60 SEFIN
 
 14.002.28.846.0000.0130 ASSEGURAR RECURSOS 3390 0260 1.513.167,60 PARA PAGAMENTO DO PASEP
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015293453 e o código CRC 14CB0C55.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.471874/2020-01 SEI nº 0015293453
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116995&infra\_si… 3/3

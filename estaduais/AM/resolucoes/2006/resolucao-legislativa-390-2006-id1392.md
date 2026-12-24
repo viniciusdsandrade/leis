@@ -46,5 +46,3 @@ IV - a Diretoria de Recursos Humanos produzirá relatório mensal, contendo a li
 **Art. 4°** - As despesas decorrentes da execução do programa instituído por esta Resolução correrão à conta de rubrica própria do orçamento da Assembléia Legislativa.
 
 **Art. 5°** - Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.550, de 06 de novembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.550, DE 6 DE NOVEMBRO DE 2023.
 
 INSTITUI o Dia Estadual de Combate à violência contra os Trabalhadores da Saúde.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A data passa a integrar o Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 LEI N° 862, DE 20 DE DEZEMBRO DE 1999. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Institui incentivo fiscal a projetos culturais no Estado de Rondônia. A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** - Fica instituído às pessoas jurídicas o incentivo fiscal de estímulo ao apoio à produção cultural no Estado de Rondônia, através de patrocínio e investimento.

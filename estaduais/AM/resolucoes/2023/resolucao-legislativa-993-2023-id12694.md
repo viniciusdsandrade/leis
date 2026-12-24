@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 993, de 21 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 993, DE 21 DE SETEMBRO DE 2023.
 
 CONCEDE a Medalha Ruy Araújo à Senhora REBECA DE MENDONÇA LIMA.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** A entrega da Medalha a que se refere o artigo 1º será realizada em Reunião Especial no Plenário Ruy Araújo da Assembleia Legislativa, que ocorrerá em dia e hora definidos pela Mesa Diretora deste Poder.
 
 **Art. 2º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

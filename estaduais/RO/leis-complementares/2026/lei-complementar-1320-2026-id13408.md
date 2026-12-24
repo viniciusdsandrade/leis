@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 33 Disponibilização: 20/02/2026 Publicação: 19/02/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.320, DE 19 DE FEVEREIRO DE 2026.
 
 Altera e acresce dispositivos à Lei Complementar n° 728, de 27 de agosto de 2013.
@@ -44,8 +42,6 @@ III - à existência de vaga na classe superior.
 **§ 2°** O empate na contagem do tempo de serviço para progressão por antiguidade será resolvido, sucessivamente, em favor do servidor que:
 
 **§ 3°** Não será concedida progressão por antiguidade ao servidor da Sejus que:
-
-Lei Complementar N° 1.320, DE 19 DE FEVEREIRO DE 2026. (69141038) SEI 0005.003748/2025-81 / pg. 1
 
 .........................................................................................................................
 
@@ -89,11 +85,7 @@ III - VETADO.
 
 ...........................................................................................................................
 
-**§ 3°** Serão observados os critérios de antiguidade e merecimento para as progressões funcionais, iniciadas, aduzindo como valoração o período de confirmação do servidor na carreira, por
-
-Lei Complementar N° 1.320, DE 19 DE FEVEREIRO DE 2026. (69141038) SEI 0005.003748/2025-81 / pg. 2
-
-intermédio de apuração do Estágio Probatório por um período de 3 (três) anos.
+**§ 3°** Serão observados os critérios de antiguidade e merecimento para as progressões funcionais, iniciadas, aduzindo como valoração o período de confirmação do servidor na carreira, por intermédio de apuração do Estágio Probatório por um período de 3 (três) anos.
 
 **§ 4°** Do total de vagas existentes em cada classe, 3/4 (três quartos) serão preenchidos por merecimento e 1/4 (um quarto) por antiguidade, respectiva e alternadamente.
 
@@ -138,8 +130,6 @@ art. 21 desta Lei Complementar; e
 II - obtiver progressão por merecimento, no respectivo exercício.
 
 ............................................................................................................................
-
-Lei Complementar N° 1.320, DE 19 DE FEVEREIRO DE 2026. (69141038) SEI 0005.003748/2025-81 / pg. 3
 
 ##### Seção II Da Progressão por Merecimento - Valorização Funcional
 
@@ -191,11 +181,7 @@ XII - ausência de sanção disciplinar no exercício correspondente.
 
 ...........................................................................................................................
 
-**§ 1°** Na avaliação de desempenho serão considerados os seguintes aspectos do exercício
-
-Lei Complementar N° 1.320, DE 19 DE FEVEREIRO DE 2026. (69141038) SEI 0005.003748/2025-81 / pg. 4
-
-profissional:
+**§ 1°** Na avaliação de desempenho serão considerados os seguintes aspectos do exercício profissional:
 
 I - capacidade de trabalho - produtividade ou quantidade de serviços executados, de acordo com a natureza, complexidade e condições das atribuições;
 
@@ -235,8 +221,6 @@ III - pelo chefe imediato do servidor, com referendo de seu superior hierárquic
 
 ..........................................................................................................................
 
-Lei Complementar N° 1.320, DE 19 DE FEVEREIRO DE 2026. (69141038) SEI 0005.003748/2025-81 / pg. 5
-
 **§ 1°** A penalidade de suspensão convertida em multa impedirá a progressão funcional do servidor, enquanto perdurarem os efeitos da sanção, observados os prazos estabelecidos no caput, incisos I, II e III, desta Lei Complementar.
 
 **§ 2°** O tempo de efetivo exercício já cumprido até a aplicação da sanção disciplinar será preservado, não podendo ser anulado para fins de contagem do interstício.
@@ -272,8 +256,6 @@ III - o Corregedor-Geral da Sejus;
 IV - um representante da Procuradoria-Geral do Estado; e
 
 V - um representante da entidade sindical representativa da categoria, policial penal, com direito à voz e voto.
-
-Lei Complementar N° 1.320, DE 19 DE FEVEREIRO DE 2026. (69141038) SEI 0005.003748/2025-81 / pg. 6
 
 **§ 2°** O ato de bravura deverá estar documentado em procedimento administrativo próprio, com relatório circunstanciado e comprovação do mérito excepcional da conduta.
 
@@ -311,8 +293,6 @@ VI - os incisos I, II e III do art. 19; e
 
 VII - as alíneas “a”, “b”, “c” e “d” do inciso III do art. 21.
 
-Lei Complementar N° 1.320, DE 19 DE FEVEREIRO DE 2026. (69141038) SEI 0005.003748/2025-81 / pg. 7
-
 **Art. 5°** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 Rondônia, 19 de fevereiro de 2026; 205° da Independência e 138° da República.
@@ -320,9 +300,3 @@ Rondônia, 19 de fevereiro de 2026; 205° da Independência e 138° da Repúblic
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 19/02/2026, às 22:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 69141038 e o código CRC 5EEDC447.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.003748/2025-81 SEI nº 69141038
-
-Lei Complementar N° 1.320, DE 19 DE FEVEREIRO DE 2026. (69141038) SEI 0005.003748/2025-81 / pg. 8

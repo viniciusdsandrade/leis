@@ -39,7 +39,7 @@ Despesa
 
 SECRETARIA DE ESTADO DA 912.361,96 AGRICULTURA - SEAGRI REVITALIZAR COMUNIDADES E 19.001.20.606.1241.2102 FORTALECER O PROGRAMA 3390
 
-10216 TERRITÓRIO DA CIDADANIA https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7701170&infr... 1/2
+10216 TERRITÓRIO DA CIDADANIA
 
 12/07/201ął
 
@@ -53,4 +53,4 @@ Tipo
 
 OUTRAS TRANSFERÊNCIAS DE 17181091
 
-0216 CONVÊNIOS DA UNIÃO - PRINCIPAL OUTRAS TRANSFERÊNCIAS DE 24181091 758.759,96 0216 CONVÊNIOS DA UNIÃO - PRINCIPAL TOTAL R$ 912.361,96 Documento sei! assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/07/2019, às 16:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e eletrônica seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6750214 e o código CRC 16893D42. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.229344/2019-10 SEl n° 6750214 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7701170&infr….. 212
+0216 CONVÊNIOS DA UNIÃO - PRINCIPAL OUTRAS TRANSFERÊNCIAS DE 24181091 758.759,96 0216 CONVÊNIOS DA UNIÃO - PRINCIPAL TOTAL R$ 912.361,96 Documento sei! assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/07/2019, às 16:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e eletrônica seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.229344/2019-10 SEl n° 6750214 212

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.272, de 14 de março de 1994
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2272 de 14/03/1994
 
 AUTORIZA o Chefe do Poder Executivo a alienar ao Sr. Yoshimitsu Ikuno, o imóvel que menciona para fins que especifica e dá outras providências.
@@ -24,5 +22,3 @@ AUTORIZA o Chefe do Poder Executivo a alienar ao Sr. Yoshimitsu Ikuno, o imóvel
 **Art.2º** - O preço do imóvel objeto da alienação de que trata esta Lei obedecerá à tabela em vigor.
 
 **Art. 3º** - Ressalvadas as disposições em contrário esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.110, de 06 de agosto de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° ÍHO , DE 6 DE AGOSTO DE 2002. Dispõe sobre o atendimento às vítimas de violência sexual e torna obrigatório o atendimento hospitalar diferenciado, multidisciplinar às crianças e mulheres vítimas de violência.
 
 0 GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: Art. Io As unidades hospitalares públicas, filantrópicas e privadas conveniadas ao Sistema Único de Saúde - SUS, existentes no Estado de Rondônia, deverão oferecer às vítimas de violência sexual, atendi mento multidisciplinar para controle e tratamento das seqüelas decorrentes da violência do ponto de vista físico e emocional.

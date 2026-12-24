@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.948, de 09 de outubro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3948 de 09/10/2013
 
 AUTORIZA o Poder Executivo a contratar operação de crédito externo junto ao Banco Internacional para a Reconstrução e Desenvolvimento - BIRD e dá outras providências.
@@ -32,5 +30,3 @@ AUTORIZA o Poder Executivo a contratar operação de crédito externo junto ao B
 **Art. 4.º** O orçamento do Estado consignará, anualmente, os recursos necessários ao atendimento das despesas relativas à amortização do principal, juros e demais encargos decorrentes da operação de crédito autorizada por esta Lei.
 
 **Art. 5.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

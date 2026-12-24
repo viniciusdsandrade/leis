@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 226, de 12 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 226 de 12/12/2014
 
 DISPÕE sobre normas de proteção e segurança dos consumidores nos estacionamentos públicos e privados.

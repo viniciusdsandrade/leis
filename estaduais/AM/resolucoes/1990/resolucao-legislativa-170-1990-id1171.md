@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 170, de 26 de outubro de 1990
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 170/1990 de 26/10/1990
 
 Ementa: CORRIGE valores dos cargos comissionados do Quadro de Pessoal do Poder Legal e dá outras providências. (Errata no D.Of. de 26.11.90) - (Errata no D.Of. de 18.01.91)

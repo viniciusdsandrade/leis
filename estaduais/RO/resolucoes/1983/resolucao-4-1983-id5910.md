@@ -15,11 +15,7 @@ baixado_em: 2026-10-15
 
 . J -- 1(0~~' };;~}~.~ " .. n,)
 
-T ESTADO DE RONOONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
-c Y' .1 a C o J1t j s s .J o r o r ] LI m\' 1 I t <l 1 de lllquérilo P'lY',l ,1}):II'.ll
+T ESTADO DE RONOONIA c Y' .1 a C o J1t j s s .J o r o r ] LI m\' 1 I t <l 1 de lllquérilo P'lY',l ,1}):II'.ll
 
 a s c a usa s d ,1 oe j J cJ c ,~ (1 \ !' a b a s t e c i.mc n to e ciél (l!(I\.'\·;
 

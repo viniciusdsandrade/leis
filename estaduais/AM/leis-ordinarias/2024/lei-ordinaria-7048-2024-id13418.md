@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.048, de 03 de setembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.048, DE 3 DE SETEMBRO DE 2024.
 
 DISPÕE sobre a implementação de Campanha de Prevenção e Tratamento sobre o vírus linfotrópico da célula T humana HTLV-I e HTLV-II no Estado do Amazonas.
@@ -46,5 +44,3 @@ V – dar visibilidade ao problema e conseguir avanços nas políticas públicas
 **Art. 6º** - Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.
 
 **Art. 7º** - Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

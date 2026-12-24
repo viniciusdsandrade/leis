@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.356, de 09 de junho de 2016
 
-PODER LEGISLATIVO
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4356 de 05/07/2016 OBRIGA restaurantes, bares, lanchonetes e demais estabelecimentos congêneres em funcionamento no Estado do Amazonas a informarem nos cardápios a existência de ingredientes potencialmente alérgenos ou de traços de ingredientes alérgenos na composição e preparo dos alimentos para pronto- consumo, de maneira destacada e com linguagem simplificada.
 
 **Art. 1.º** Ficam obrigados os restaurantes, bares, lanchonetes e demais estabelecimentos congêneres em funcionamento no Estado do Amazonas a informarem nos cardápios a existência de ingredientes potencialmente alérgenos ou de traços de ingredientes alérgenos na composição e preparo dos alimentos para pronto-consumo.

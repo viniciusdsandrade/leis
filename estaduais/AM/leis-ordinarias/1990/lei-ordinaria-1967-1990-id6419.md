@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.967, de 11 de julho de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 1967 de 11/07/1990
 
 AUTORIZA o Poder Executivo a abrir crédito especial.

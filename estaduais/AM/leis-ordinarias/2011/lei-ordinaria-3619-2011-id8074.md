@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.619, de 01 de junho de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3619 de 01/06/2011
 
 AUTORIZA o Chefe do Poder Executivo a incluir no Plano Plurianual - PPA 2008/2011 ações para a Secretaria de Estado de Mineração, Geodiversidade e Recursos Hídricos - SEMGRH e, a abrir crédito adicional especial no Orçamento Fiscal vigente da Administração Direta, e dá outras providências.

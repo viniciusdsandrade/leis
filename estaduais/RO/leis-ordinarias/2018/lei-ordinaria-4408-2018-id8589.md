@@ -31,8 +31,6 @@ Palácio do Governo do Estado de Rondônia, em 1° de novembro de 2018, 130º da
 
 DANIEL PEREIRA Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4083944&infr… 1/3
-
 ## ANEXO I
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO REDUZ
@@ -63,16 +61,8 @@ ASSEGURAR MANUTENÇÃO DO 11.009.04.122.1015.2174 PALÁCIO RIO MADEIRA E 4490 01
 
 ## ANEXOS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4083944&infr… 2/3
-
 11.009.17.512.2050.1193 APLICAR RECURSOS 3390 1100 500.000,00 PROVENIENTES DE CONVÊNIOS
 
 4490 1100 3.500.000,00
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 01/11/2018, às 09:08, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3553455 e o código CRC F80E20E8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.362630/2018-13 SEI nº 3553455
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4083944&infr… 3/3

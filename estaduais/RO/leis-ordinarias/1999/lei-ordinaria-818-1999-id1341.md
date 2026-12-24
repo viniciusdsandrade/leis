@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 818, de 25 de junho de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 818 , DE 25DEjunhO DE 1999.
 
 Denomina POLICIAL JOÃO BOSCO DE ALMEIDA, o prédio da Segunda Delegacia de Polícia em Ji-Paraná.

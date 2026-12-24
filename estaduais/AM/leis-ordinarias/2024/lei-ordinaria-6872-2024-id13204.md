@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.872, de 09 de maio de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.872, DE 9 DE MAIO DE 2024.
 
 INSTITUI o Dia Estadual do Psicopedagogo.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** O Dia Estadual do Psicopedagogo passa a integrar o Calendário Oficial de Eventos no Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

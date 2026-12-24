@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.905, de 14 de junho de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1905 de 14/06/1989
 
 DISPÕE sobre a criação do Imposto de Desenvolvimento dos Recursos Naturais e Proteção Ambiental do Estado do Amazonas.

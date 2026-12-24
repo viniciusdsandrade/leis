@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA
-
 LEI N° 847, DE 12 DE NOVEMBRO DE 1999. Dispõe sobre a identificação dos Militares Estaduais da Polícia Militar do Estado de Rondônia e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia

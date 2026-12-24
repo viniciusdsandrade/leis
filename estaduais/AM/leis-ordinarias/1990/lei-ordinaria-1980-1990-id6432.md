@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.980, de 01 de outubro de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 1980 de 01/10/1990
 
 DISPÕE sobre a remuneração dos servidores públicos estaduais. (\*) REPRODUZIDO D.Of. nº 27.062, de 01.10.90.

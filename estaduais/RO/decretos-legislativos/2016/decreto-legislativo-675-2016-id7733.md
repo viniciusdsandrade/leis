@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 j;:::;;D&f:];;mzn;;rr~l 1 G. c. l-j':\_á2D~ J8.\_QLJ~/~ÇJ \...,\ \t....... ,. "-••.~-~~ - ...,•.,- ...~ "' .... ;-
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 675, DE 30 DE NOVEMBRO DE 2016.
 
 Concede a Medalha do Mérito Legislativo ao 2° Tenente PM Ronaldo Amoras dos Santos.

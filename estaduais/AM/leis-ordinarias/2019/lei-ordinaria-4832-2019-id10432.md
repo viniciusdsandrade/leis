@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.832, de 20 de maio de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.832, DE 20 DE MAIO DE 2019.
 
 ALTERA, na forma que especifica, o artigo 1.º da Lei n. 3.393, de 23 de junho de 2009, que cria a Semana Estadual para Conscientização e Prevenção das Hepatites Virais no Estado do Amazonas, e dá outras providências.
@@ -28,5 +26,3 @@ DECRETA:
 “Art. 1.º Fica instituída a Semana Estadual para Conscientização e Prevenção das Hepatites Virais, anualmente, na semana do dia 28 de julho. ”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

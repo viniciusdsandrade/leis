@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 63, de 15 de julho de 2008
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 63/2008 de 15/07/2008
 
 Ementa: ALTERA, na forma que especifica, a Lei n.º 1.762, de 14 de novembro de 1986, que “DISPÕE sobre o Estatuto dos Funcionários Públicos Civis do Estado do Amazonas.”

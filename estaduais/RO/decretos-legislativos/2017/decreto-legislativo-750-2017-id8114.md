@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 750, de 23 de outubro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 750, DE 23 DE OUTUBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo a Senhora Maria Cristina Ayres.

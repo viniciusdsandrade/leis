@@ -18,5 +18,3 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS RESOLUÇÃO LEGIS
 Ementa: AUTORIZA a Mesa Diretora a dispensar multa peculiárias em contrato entre a Assembléia Legislativa e terceiros e dá outras providências. Republicada em 7/5/1980
 
 Texto:
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

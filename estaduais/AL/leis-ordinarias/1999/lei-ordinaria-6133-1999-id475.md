@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI N® DE 24 DE DEZEMBRO DE 1999 6.13ął DISPÕE SOBRE A CRIAÇÃO E A ESTRUTURA DA SECRETARIA DE ESTADO DE EMPREGO, RENDA E RELAÇÕES DE TRABALHO E DÁ PROVIDÊNCIAS CORRELATAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:

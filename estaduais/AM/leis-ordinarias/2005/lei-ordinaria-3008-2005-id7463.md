@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.008, de 01 de dezembro de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3008 de 01/12/2005
 
 AUTORIZO a Superintendência Estadual de Habitação – SUHAB a doar aos beneficiados pelos programas sociais MÃE 2000, MÃE DO MILÊNIO e DEFICIENTE CARENTE as unidades habitacionais que especifica.
@@ -30,5 +28,3 @@ III - NAUZIRA SANTOS DOS SANTOS, beneficiada pelo programa social DEFICIENTE CAR
 **Art. 2º** - As doações autorizadas nesta Lei serão formalizadas por instrumentos públicos ou particulares, a serem levados a registro no competente cartório imobiliário da Comarca de Manaus.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

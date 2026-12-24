@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.863, de 17 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.863 DE 17 DE NOVEMBRO DE 2025.
 
 INCLUI no Calendário Oficial de Eventos do Estado do Amazonas, o aniversário da cidade de Manacapuru, comemorado no dia 16 de julho.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** Fica incluído, no Calendário Oficial de Eventos do Estado do Amazonas, o aniversário da cidade de Manacapuru, comemorado no dia 16 de julho.
 
 **Art. 2º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

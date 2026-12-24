@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.725, de 19 de março de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3725 de 19/03/2012
 
 DISPÕE sobre a remuneração dos Policiais Militares e Bombeiros Militares do Estado do Amazonas, e dá outras providências.

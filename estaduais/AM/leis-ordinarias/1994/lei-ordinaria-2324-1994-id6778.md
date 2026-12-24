@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.324, de 29 de dezembro de 1994
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2324 de 29/12/1994
 
 AUTORIZA o Poder Executivo a contratar refinanciamento, com a União, para liquidação de dívidas contraídas por entidades da Administração indireta do Estado, junto a credores estrangeiros.
@@ -26,5 +24,3 @@ Parágrafo Único - Os refinanciamentos de que trata o "caput" deste artigo são
 **Art. 2º** - As operações de refinanciamento autoriza-das por esta lei poderão ser garantida pela cessão de créditos relativos às quotas próprias do Estado, na forma do art. 159, incisos I, alínea "a", e II da Constituição Federal, bem como por outros bens ou direitos legalmente admitidos e, complementarmente, pelas receitas próprias das entidades referidas no artigo anterior.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 49 Disponibilização: 15/03/2023 Publicação: 15/03/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.181, DE 14 DE MARÇO DE 2023. Altera, acresce e revoga dispositivos das Leis Complementares n° 369, de 22 de fevereiro de 2007, n° 680, de 7 de setembro de 2012, n° 767, de 4 de abril de 2014 e n° 1.100, de 18 de outubro de 2021 e altera dispositivos das Leis n° 435, de 29 de setembro de 1992, n° 972, de 15 de maio de 2001 e n° 5.324, de 1° de abril de 2022.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -176,7 +174,3 @@ Presidente 1 SUBSÍDIO II Diretor de Administração e 1 CDS-16 Finanças Direto
 ANEXO V “ANEXO II QUADRO DEMONSTRATIVO DE CARGOS COMISSIONADOS, DENOMINAÇÃO, QUANTIDADE E SIMBOLOGIA Cargo Quant. Simbologia Secretária Executiva 1 CDS-08 Gerência Técnico-Administrativa 1 CDS-07 Gerência Técnico-Educacional 1 CDS-07 Assessor V 2 CDS-05 Coordenador de Câmaras 2 CDS-05 Coordenador da Comissão Técnica de 1 CDS-05 Legislação e Normas Coordenador da Comissão Técnica de Avaliação 1 CDS-05 da Qualidade do Ensino Assessor I 1 CDS-01 TOTAL 10 ” (NR)
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 15/03/2023, às 00:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0036565013 e o código CRC 1DF7D190.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.000816/2023-98 SEI nº 0036565013

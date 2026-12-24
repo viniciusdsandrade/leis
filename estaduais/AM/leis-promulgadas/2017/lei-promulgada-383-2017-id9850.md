@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 383, de 22 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 383, DE 22 DE JUNHO DE 2017.
 
 DISPÕE sobre a obrigatoriedade da publicidade dos convênios firmados entre o Governo do Estado, Prefeituras e ONG’s, no Estado do Amazonas, em seu Portal da Transparência, e dá outras providências.
@@ -47,5 +45,3 @@ VIII - valor a ser liberado.
 **Art. 2.º** Sem prejuízo de outras informações contidas no Portal da Transparência do Governo do Estado Amazonas, os dados deverão ficar armazenados pelo período máximo que o programa de informática utilizado para esse fim permitir, com atualização mensal de modo que o cidadão possa acompanhar a evolução dos gastos e das despesas referentes aos convênios.
 
 **Art. 3.º** Esta Lei entra em vigor 30 (trinta) dias após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

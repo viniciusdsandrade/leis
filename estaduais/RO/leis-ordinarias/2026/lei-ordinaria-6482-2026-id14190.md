@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 132 Disponibilização: 13/07/2026 Publicação: 10/07/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.482, DE 10 DE JULHO DE 2026.
 
 Institui o Fundo Estadual de Créditos Inadimplidos e Dívida Ativa do Estado de Rondônia - Fecidat/RO, autoriza a cessão onerosa de direitos creditórios do estado de Rondônia, autoriza a constituição de Sociedade de Economia Mista para sua operacionalização e dá outras providências.
@@ -44,8 +42,6 @@ VI - indenizações e restituições devidas ao Estado; e
 VII - demais créditos líquidos, certos e exigíveis.
 
 #### CAPÍTULO II
-
-Lei N° 6.482, DE 10 DE JULHO DE 2026. (74303666) SEI 0005.003512/2026-25 / pg. 1
 
 DA CESSÃO DOS DIREITOS CREDITÓRIOS
 
@@ -93,8 +89,6 @@ IV - segurança pública;
 
 V - inovação tecnológica;
 
-Lei N° 6.482, DE 10 DE JULHO DE 2026. (74303666) SEI 0005.003512/2026-25 / pg. 2
-
 VI - regularização fundiária;
 
 VII - amortização da dívida do Poder Executivo com o regime próprio de previdência social;
@@ -137,8 +131,6 @@ Paragrafo único. Parte dos membros integrantes do Conselho Gestor referidos no 
 
 **Art. 12.** A criação da referida Sociedade observará, integralmente, as disposições da Lei
 
-Lei N° 6.482, DE 10 DE JULHO DE 2026. (74303666) SEI 0005.003512/2026-25 / pg. 3
-
 Federal n° 13.303, de 30 junho de 2016, que “Dispõe sobre o estatuto jurídico da empresa pública, da sociedade de economia mista e de suas subsidiárias, no âmbito da União, dos Estados, do Distrito Federal e dos Municípios.”.
 
 **Art. 13.** É vedado à Sociedade de Economia Mista:
@@ -179,16 +171,8 @@ V - gerar obrigações financeiras futuras ao Tesouro Estadual.
 
 **Art. 23.** Esta Lei entra em vigor na data de sua publicação.
 
-Lei N° 6.482, DE 10 DE JULHO DE 2026. (74303666) SEI 0005.003512/2026-25 / pg. 4
-
 Rondônia, 10 de julho de 2026; 205° da Independência e 138° da República.
 
 ALEXANDRE MIGUEL Governador em exercício
 
 Documento assinado eletronicamente por ALEXANDRE MIGUEL, Governador em Exercício, em 10/07/2026, às 18:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 74303666 e o código CRC 67E3D894.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003512/2026-25 SEI nº 74303666
-
-Lei N° 6.482, DE 10 DE JULHO DE 2026. (74303666) SEI 0005.003512/2026-25 / pg. 5

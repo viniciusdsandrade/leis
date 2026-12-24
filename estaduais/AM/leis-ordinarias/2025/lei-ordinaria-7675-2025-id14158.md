@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.675, de 16 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.675, DE 16 DE JULHO DE 2025.
 
 DISPÕE sobre a arborização de logradouros públicos.
@@ -44,5 +42,3 @@ V – envolvimento da comunidade local nas iniciativas de arborização, incenti
 **Art. 5º** O descumprimento do disposto nesta Lei poderá acarretar a aplicação de sanções previstas na legislação ambiental vigente.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

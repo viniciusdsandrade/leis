@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.865, de 18 de dezembro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2865 de 18/12/2003
 
 MODIFICA os artigos 7.º, 11, 20, 23, 24,26 e 27 e os Anexos I, II, III e IV da Lei n.º 2.750, de 23 de setembro de 2.002, e dá outras providências.(Plano de Cargos, Carreiras e Remuneração da SEFAZ).

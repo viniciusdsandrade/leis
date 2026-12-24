@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.166, de 09 de março de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4166 de 09/03/2015
 
 ALTERA a Lei n. 2.826, de 29 de setembro de 2003, que “REGULAMENTA a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado e dá outras providências.”
@@ -28,5 +26,3 @@ ALTERA a Lei n. 2.826, de 29 de setembro de 2003, que “REGULAMENTA a Política
 Lei n. 2.826, de 29 de setembro de 2003, com texto consolidado em face das alterações promovidas por esta Lei.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

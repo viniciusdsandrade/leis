@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.783, de 18 de setembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.783, DE 18 DE SETEMBRO DE 2025.
 
 INSTITUI o Selo de Reconhecimento de Projetos Sociais de Alto Impacto.
@@ -46,5 +44,3 @@ IV – tenha caráter inclusivo, não fazendo discriminação de crença, religi
 **Art. 4º** Caberá ao Poder Executivo regulamentar a presente lei em todos os aspectos necessários para a sua efetiva aplicação.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

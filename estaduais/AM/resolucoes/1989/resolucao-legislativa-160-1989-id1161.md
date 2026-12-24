@@ -32,5 +32,3 @@ RESOLUÇÃO LEGISLATIVA:
 ## ANEXO
 
 CARGOS Qte SÍMBOLO Chefe de Gabinete do Presidente Assessor Técnico Diretor de Divulgação Chefe de Gabinete das Vice-Presidências e Secretarias Secretário de Gabinete da 1ª Secretaria e da Relatoria 01 05 01 05 04 P L C - 6 PLC-5 PLC-4 PLC-4 PLC-3
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

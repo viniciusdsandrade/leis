@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.808, de 24 de setembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3808 de 24/09/2012
 
 ALTERA, na forma que especifica, a remuneração dos docentes, procuradores e técnicos e administrativos da Universidade do Estado do Amazonas, constantes dos Anexos VI e VII da Lei n. 3.656, de 1º de setembro de 2011.

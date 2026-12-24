@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 331, de 29 de janeiro de 2003
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 331/2003 de 29/01/2003
 
 Ementa: AUTORIZA a Mesa Diretora da Assembléia Legislativa do Estado do Amazonas a doar lotes de terras na forma que especifica e dá outras providências.

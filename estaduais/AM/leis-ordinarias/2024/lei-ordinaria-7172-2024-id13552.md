@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.172, de 12 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.172, DE 12 DE NOVEMBRO DE 2024.
 
 DISPÕE sobre diretrizes para a Política Estadual de Apoio à Parentalidade Atípica - PEAPA na rede pública estadual de saúde, no âmbito do Estado do Amazonas.
@@ -42,5 +40,3 @@ IV – facilitar o conhecimento parental acerca dos transtornos ou deficiências
 **Art. 5º** As despesas decorrentes da aplicação desta Lei correrão por conta de dotações orçamentárias próprias, devidamente previstas no orçamento do órgão responsável pela sua execução, e suplementadas se necessário.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

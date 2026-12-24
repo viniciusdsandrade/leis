@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 619, de 25 de setembro de 1995
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 619, DE 25 DE SETEMBRO DE 1995.
 
 Acrescenta dispositivo ao artigo Io, da

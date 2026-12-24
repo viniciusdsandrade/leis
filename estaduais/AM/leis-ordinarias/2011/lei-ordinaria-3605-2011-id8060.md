@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.605, de 19 de maio de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3605 de 19/05/2011
 
 AUTORIZA o Chefe do Poder Executivo a abrir crédito adicional especial que especifica, no Orçamento Fiscal vigente da Administração Direta, e dá outras providências.
@@ -36,5 +34,3 @@ ANEXO ÚNICO (Artigo 1º) – SUPLEMENTAÇÃO \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 TOTAL 445.289,35
 
 TOTAL POR SECRETARIA 445.289,35
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

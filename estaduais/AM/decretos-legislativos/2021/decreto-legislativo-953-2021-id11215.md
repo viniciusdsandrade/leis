@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 953, de 24 de fevereiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 953, DE 24 DE FEVEREIRO DE 2021.
 
 RECONHECE, para os fins do art. 65 da Lei Complementar n. 101, de 4 de maio de 2000, a ocorrência do estado de calamidade pública, no Município de GUAJARÁ, pelo prazo de 180 (cento e oitenta) dias, a contar de 8 de janeiro de 2021, em razão da continuidade e agravamento da pandemia da COVID-19, nos termos da solicitação do Prefeito do Município de GUAJARÁ, por meio do Ofício n. 08/2021/PMG, de 28 de janeiro de 2021, que encaminha o Decreto Municipal n. 051/2021-PMG, de 28 de janeiro de 2021.
@@ -33,5 +31,3 @@ DECRETO LEGISLATIVO:
 **Art. 3.º** A Comissão de Assuntos Econômicos e a Comissão de Saúde, técnicas e permanentes desta Casa, ficam responsáveis por, conjuntamente, acompanhar e fiscalizar o reconhecimento da calamidade pública no Município de GUAJARÁ.
 
 **Art. 4.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

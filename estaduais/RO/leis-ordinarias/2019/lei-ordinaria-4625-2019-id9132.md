@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 5°.** Os recursos necessários ao Crédito Adicional Suplementar por Anulação, decorrerão de anulação parcial de dotações orçamentárias, indicados no Anexo IV desta Lei e no valor especificado.
 
-**Art. 6°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 30 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9762239&infr... 1/6
+**Art. 6°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 30 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS
 
 31/10/201ął Governador
 
@@ -43,7 +43,7 @@ DAS UNIDADES DE 1.382.295,15 CONSERVAÇÃO FUNDO ESTADUAL DE SANIDADE ANIMAL - 2
 
 R$ 21.866.659,91
 
-ANEXO II CRÉDITO POR DESVINCULAÇÃO DESVINCULA Fontes Despesa Código Especificação Valor de Recursos FUNDO DE INVESTIMENTO E DESENV. INDUSTRIAL 3.135.802,80 DO ESTADO DE RONDÔNIA - FIDER CONCEDER INCENTIVOS 11.013.23.694.2051.2716 0240 3350 3.000.000,00 FINANCEIROS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9762239&infr... 2/6
+ANEXO II CRÉDITO POR DESVINCULAÇÃO DESVINCULA Fontes Despesa Código Especificação Valor de Recursos FUNDO DE INVESTIMENTO E DESENV. INDUSTRIAL 3.135.802,80 DO ESTADO DE RONDÔNIA - FIDER CONCEDER INCENTIVOS 11.013.23.694.2051.2716 0240 3350 3.000.000,00 FINANCEIROS
 
 135.802,80 0240 4550 FUNDO ESPECIAL DE 354.609,2ął REEQUIPAMENTO POLICIAL - FUNRESPOL ASSEGURAR A MANUTENÇÃO 100.000,00 0202
 
@@ -59,8 +59,6 @@ UNIDADES PROMOVER A EDUCAÇÃO EM SAÚDE 19.014.20.609.1223.2467
 
 R$ 29.618.537,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9762239&infr.. 3/6
-
 ANEXO III CRÉDITO ADICIONAL SUPLEMENTAR POR DESVINCULAÇÃO ADICIONA Fonte de Despesa Especificação Valor Código Recurso SUPERINTENDÊNCIA ESTADUAL DE TURISMO - 500.000,00 SETUR PROMOVER ATIVIDADES 0148 11.004.23.695.1263.2194 500.000,00 DE APOIO E DIVULGAÇÃO
 
 DO TURISMO DE RO ESTADO para 3.000.000,00 RESULTÁDOS - EPR PROMOVER A GESTÃO DE 11.007.04.126.2041.2752 4490 3.000.000,00 0148 T.I. E INCLUSÃO DIGITAL SUPERINTENDÊNCIA DE GESTÃO DOS GASTOS 60.000,0ął PÚBLICOS ADMINISTRATIVOS - SUGESP PROMOVER A 60.000,00
@@ -70,8 +68,6 @@ DO TURISMO DE RO ESTADO para 3.000.000,00 RESULTÁDOS - EPR PROMOVER A GESTÃO D
 OPERACIONAL DA UNIDADE POLÍCIA MILITAR - PM 1.000.000,00 ASSEGURAR A MANUTENÇÃO 15.005.06.181.2236.2154 0148 1.000.000,00
 
 OPERACIONAL DA UNIDADE R$ 29.618.537,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9762239&infr... 4/6
 
 ANEXO IV CRÉDITO POR ANULAÇÃO REDUZ Fonte Especificação Código Valor de Despesa Recurso DEPARTAMENTO ESTADUAL DE ESTRADAS DE 50.000,00 RODAGEM, INFRAESTRUTURA E SERVIÇOS PÚBLICOS - DER REALIZAR INFRAESTRUTURA 11.025.26.782.1249.1386 0639 50.000,00
 
@@ -87,6 +83,6 @@ ANEXO V CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Especific
 
 0639 50.000,00 R$ 58.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/10/2019, às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9762239&infr... 5/6
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/10/2019, às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e
 
-seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. sei! assinatura eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8606503 e o código CRC 7269D307. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.453435/2019-74 SEI n° 8606503 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9762239&infr... 6/6
+seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. sei! assinatura eletrônica

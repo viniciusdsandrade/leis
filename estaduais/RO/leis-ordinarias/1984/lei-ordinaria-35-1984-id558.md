@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA
-
 LEI NO 35 DE 03 DE DEZEMBRO DE 1984. Proíbe aos titulares das Secretarias de Estado o exercício da Presidência e de membro dos Conselhos de suas respec tivas Secretarias, e dá outras provi dências.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTA DO DE RONDÔNIA: Faço saber que a Assembléia Legislativa do Esta do decreta e eu promulgo, nos termos do $ 20 do Artigo 48, da Constituição Estadual, a seguinte Lei:

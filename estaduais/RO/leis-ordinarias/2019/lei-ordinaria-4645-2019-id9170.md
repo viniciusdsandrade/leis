@@ -37,7 +37,7 @@ Recurso SUPERINTENDÊNCIA DA JUVENTUDE, CULTURA, 1.254.730,79 ESPORTE E LAZER - 
 
 4490 328.680,00 DESPORTIVOS - PROGESI
 
-ANEXO II CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=100583...
+ANEXO II CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Fonte de Recurso Tipo
 
@@ -45,4 +45,4 @@ OUTRAS TRANSFERÊNCIAS DA UNIÃO
 
 1.254.730,79šęź 24189911 - PRINCIPAL
 
-sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/11/2019, às 14:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017. assinatua eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8876161 e o código CRC 029A86EA. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.490946/2019-77 SEl n° 8876161 Criado por 83524053220, versão 10 por 49755811249 em 13/11/2019 13:49:08. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=100583... 2/2
+sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/11/2019, às 14:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017. assinatua eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.490946/2019-77 SEl n° 8876161 Criado por 83524053220, versão 10 por 49755811249 em 13/11/2019 13:49:08.

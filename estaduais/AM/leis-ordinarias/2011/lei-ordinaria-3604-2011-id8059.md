@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.604, de 11 de maio de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3604 de 11/05/2011
 
 ESTABELECE alterações na tabela de vencimentos dos Servidores Administrativos do Ministério Público do Estado do Amazonas e dá outras providências.

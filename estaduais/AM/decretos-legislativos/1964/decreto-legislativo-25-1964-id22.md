@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 25, de 13 de junho de 1964
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 25 de 13/06/1964
 
 Ementa:
@@ -22,5 +20,3 @@ Ementa:
 AUTORIZA a Prefeitura Municipal de Itacoatiara a contrair empréstimo de Cr$= 6.000.000,00 com o Banco do Estado do Amazonas. S.A.
 
 Texto:
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

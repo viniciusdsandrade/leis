@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 195, de 27 de março de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 195 de 27/03/2014
 
 DISPÕE sobre a instalação de sinalização especial no solo, o chamado “piso tátil”, visando à acessibilidade das pessoas com deficiência visual e dá outras providências.
@@ -30,5 +28,3 @@ LEI PROMULGADA:
 **Art. 3.º** As despesas decorrentes da aplicação desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

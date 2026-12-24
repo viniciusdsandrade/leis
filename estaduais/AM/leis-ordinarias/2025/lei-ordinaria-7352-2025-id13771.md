@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.352, de 14 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.352, DE 14 DE JANEIRO DE 2025.
 
 INSTITUI diretrizes para Conscientização sobre os Riscos e Consequências do Excesso de Procedimentos Estéticos no âmbito do Estado do Amazonas.
@@ -44,5 +42,3 @@ VI – reforçar acerca da importância da realização de procedimentos estéti
 **Art. 3º** Caberá ao Poder Executivo, em parceria com as Secretarias competentes, a promoção e coordenação das atividades da campanha bem como a avaliação de seus resultados.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

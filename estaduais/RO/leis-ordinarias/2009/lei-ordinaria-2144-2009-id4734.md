@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.144, de 31 de agosto de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2144, DE 31 DE AGOSTO DE 2009.
 
 Altera o artigo Io da Lei n° 2.118, de 13 de julho de 2009.

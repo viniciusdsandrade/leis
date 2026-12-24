@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 749, de 14 de fevereiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 749, DE 12 DE FEVEREIRO DE 2020.
 
 CRIA a Frente Parlamentar em Defesa da Zona Franca de Manaus.
@@ -48,5 +46,3 @@ IV – promover reuniões, debates, audiências e outros eventos pertinentes à 
 **Art. 6.º** As despesas decorrentes da execução desta Resolução correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 7.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

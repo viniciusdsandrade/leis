@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 965, de 12 de maio de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 965, DE 12 DE MAIO DE 2021.
 
 APROVA as indicações dos nomes para compor o Conselho Permanente de Disciplina da Polícia Militar do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 ÓRGÃO TITULAR FUNÇÃO Cel. QOPM Edinilton Presidente Coutinho 2.º Conselho Permanente de Capitão QOPM Jorge Ferreira l.º Membro Disciplina (PMAM) Góes Tenente PM Mileide Cunha 2.º Membro dos Santos Major PM Ozier Ferreira Presidente 3.º Conselho Permanente de Coelho Disciplina (PMAM) Capitão PM Aldo Seixas de l.º Membro Souza
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

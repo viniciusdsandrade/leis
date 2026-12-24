@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA
-
 Lei nQ 285 de 30 de maio de 1990.
 
 Matéria vetada pelo Governador do Estado e man tida pela Assembléia Legislativa, do Projeto de Lei que "Disci plina o funcionamento e a fiscalização de academias, clubes e de mais locais onde se ensine ou se pratique quaisquer modalidades de luta corporal, genericamente denominadas, 'Artes Marciais .

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.568, de 25 de novembro de 1999
 
-PODER LEGISLATIVO
-
 LEI Nº 2568 de 25/11/1999
 
 CRIA a Agência Reguladora dos Serviços Públicos Concedidos do Estado do Amazonas e dá outras providências.

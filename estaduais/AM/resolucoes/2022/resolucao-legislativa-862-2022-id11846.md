@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 862, de 08 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 862, DE 6 DE ABRIL DE 2022.
 
 CONCEDE a Medalha Ruy Araújo ao Senhor JOSÉ CIDENEI LOBO DO NASCIMENTO (Dedei Lobo) - Prefeito de Humaitá.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** A outorga da Medalha ocorrerá em Reunião Especial, a ser realizada no Plenário Ruy Araújo, em data e horário a serem definidos pela Mesa Diretora.
 
 **Art. 2º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

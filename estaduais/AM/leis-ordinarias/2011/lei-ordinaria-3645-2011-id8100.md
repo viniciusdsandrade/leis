@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.645, de 08 de agosto de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3645 de 08/08/2011
 
 INSTITUI o Zoneamento Ecológico-Econômico - ZEE da Sub-Região do Purus no Estado do Amazonas, estabelece diretrizes de uso e ocupação do solo e dá outras providências.

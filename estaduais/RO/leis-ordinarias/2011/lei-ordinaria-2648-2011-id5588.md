@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.648, de 19 de dezembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.648 DE 19 DE DEZEMBRO DE 2011.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 20.000.000,00 em favor da unidade orçamentária Fundo Previdenciário do Estado de Rondônia - FUNPRERO.

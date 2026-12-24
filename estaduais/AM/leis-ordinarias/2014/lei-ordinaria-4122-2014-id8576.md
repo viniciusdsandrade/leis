@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.122, de 30 de dezembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4122 de 30/12/2014
 
 INSTITUI a semana da Rede de Proteção Infanto-Juvenil do Amazonas, a ser comemorada, anualmente, na Assembleia Legislativa, na qual se inclui o dia 18 de maio, Dia Nacional de Combate ao Abuso e à Exploração Sexual de Crianças e Adolescentes.
@@ -26,5 +24,3 @@ INSTITUI a semana da Rede de Proteção Infanto-Juvenil do Amazonas, a ser comem
 **Art. 2º.** A Assembleia Legislativa do Estado do Amazonas fixará a programação a ser desenvolvida durante a semana instituída por esta lei, sendo livre para a criação de Audiência Pública, Conferências e outros, em parceira com Representantes da Sociedade Civil, Delegacia de Proteção a Criança e Adolescente (DEPCA), Secretarias, Conselhos, Instituições públicas ou privadas que desenvolvam atividades de proteção à criança e adolescente.
 
 **Art. 3º.** Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

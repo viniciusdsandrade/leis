@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 247 Disponibilização: 16/12/2021 Publicação: 16/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.194, DE 16 DE DEZEMBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 150.000,00, em favor da Unidade Orçamentária Recursos Sob a Supervisão da Sefin - RS-SEFIN.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -46,7 +44,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 RECURSOS SOB A SUPERVISÃO DA SEFIN - 150.000,00 RS-SEFIN ASSEGURAR RECURSOS 14.002.28.846.0000.0130 PARA PAGAMENTO DO 339047 0232 60.000,00 PASEP 339047 0239 90.000,00 TOTAL R$ 150.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/12/2021, às 12:50, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022895870 e o código CRC DC2F2849.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.537810/2021-52 SEI nº 0022895870

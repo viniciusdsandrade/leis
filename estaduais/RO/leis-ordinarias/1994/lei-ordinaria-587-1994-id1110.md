@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 587, DE 06 DE SETEMBRO DE 1994. pelo Governador do Estado Matéria vetada e Assembléia Legislativa, do Projeto de Lei que pela mantida repasse de consignações a entidades sindicais "Dispõe sobre e dá outras pro- de servidores públicos, e associaçoes vidências". A Assembléia Legislativa do Estado de Rondônia eu, Silvernani Santos, Presidente da Assembléia manteve e do art. 42 da Constituição termos do S 7º, Legislativa, nos Estadual, promulgo a seguinte Lei:
 
 **Art. 1º** - As consignações devidas à Sindica- Associações de servidores públicos, serão repassadas tos e horas após às Entidades, no prazo o pagamento de 48 dos servidores.

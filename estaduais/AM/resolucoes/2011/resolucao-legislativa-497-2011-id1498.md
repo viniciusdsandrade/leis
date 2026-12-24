@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 497, de 29 de setembro de 2011
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 497/2011 de 29/09/2011
 
 Ementa: INSTITUI a Frente Parlamentar Estadual de Apoio à Cultura - PRÓ-CULTURA.

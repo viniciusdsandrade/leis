@@ -37,8 +37,6 @@ II - Técnico Judiciário: execução de atividades técnicas de apoio à tramit
 
 **§ 3º** O ingresso no cargo de Técnico Judiciário dependerá de aprovação em concurso público e da comprovação de conclusão de curso superior reconhecido pelo Ministério da Educação, observados os requisitos previstos no edital. (AC)
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 1
-
 **Art. 4º** Fica revogado o inciso I do art. 70 da Lei Complementar Estadual nº 230, de 29 de novembro de 2017.
 
 **Art. 5º** Em decorrência da revogação prevista no art. 4º desta Lei Complementar, os incisos II e III do art. 70 passam a vigorar como incisos I e II, respectivamente.
@@ -71,8 +69,6 @@ OFICIAL JUDICIÁRIA DE 1A a JUSTIÇA I, II, III 428 7A E AVALIADOR
 
 ANALISTA 1A a I, II, III 15 DE 7A BANCO DE DADOS
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 2
-
 ANALISTA 1A a DE I, II, III 71 7A DESENVOLVIMENTO
 
 ANALISTA 1A a DE I, II, III 32 7A INFRAESTRUTURA
@@ -103,8 +99,6 @@ ENGENHEIRO 1A a I, II, III 2 ELETRICISTA 7A
 
 1A a FONOAUDIÓLOGO I, II, III 2 7A
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 3
-
 ANALISTA 1A a I, II, III 230 ADMINISTRATIVO 7A
 
 1A a ARQUIVOLOGISTA I, II, III 1 7A
@@ -131,8 +125,6 @@ Quadro de Atribuições dos Cargos de Provimento Efetivo do Poder Judiciário
 
 CARGO EFETIVO ATRIBUIÇÕES
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 4
-
 a) confeccionar minutas, atos ordinatórios, emitir informações e manifestações;
 
 b) verificar a regularidade formal e legal de petições e processos;
@@ -151,8 +143,6 @@ h) atender ao público interno e externo;
 
 i) redigir, digitar e conferir expedientes diversos, dar fiel cumprimento às determinações judiciais e executar outras atividades de mesma natureza e grau de complexidade.
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 5
-
 a) realizar tarefas relacionadas à administração de recursos humanos, materiais, patrimoniais, orçamentários e financeiros, de desenvolvimento organizacional, licitações e contratos, contadoria e auditoria;
 
 b) emitir informações e pareceres; elaborar, analisar e interpretar dados e demonstrativos, implementar, acompanhar e avaliar projetos pertinentes à área de atuação;
@@ -164,8 +154,6 @@ d) atender ao público interno e externo;
 e) redigir, digitar e conferir expedientes diversos;
 
 f) realizar outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 6
 
 a) cumprir, pessoalmente e na forma da lei, as ordens e os atos judiciais;
 
@@ -187,11 +175,7 @@ a) realizar atividades de nível superior que envolvam a elaboração de projeto
 
 b) instalar, configurar, gerenciar, monitorar e adequar o funcionamento de sistemas gerenciadores de bancos de dados;
 
-c) criar estratégias de auditoria e melhoria da performance do banco de dados, realizando a instalação de upgrades, downgrades, patches
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 7
-
-e releases, incluindo a realização de atividades de backup e restore;
+c) criar estratégias de auditoria e melhoria da performance do banco de dados, realizando a instalação de upgrades, downgrades, patches e releases, incluindo a realização de atividades de backup e restore;
 
 d) planejar, coordenar e executar as migrações de dados de sistemas, bem como efetuar replicação e atualização de bases de dados em produção para desenvolvimento por meio de importações/exportações de bancos de dados;
 
@@ -212,8 +196,6 @@ k) gerir contratos com fornecedores de bens e serviços de tecnologia da informa
 l) realizar atividades que exijam conhecimentos específicos e aprofundados em informática.
 
 a) realizar atividades de nível superior que envolvam a gestão de informação, análise e diagnóstico das necessidades dos usuários;
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 8
 
 b) coordenar e gerir processos de desenvolvimento de sistemas;
 
@@ -238,8 +220,6 @@ k) realizar alterações, manutenções DESENVOLVIMENTO e adequações necessár
 l) acompanhar e avaliar o desempenho dos sistemas implantados, identificando e providenciando as medidas corretivas competentes;
 
 m) planejar estrategicamente e analisar os sistemas de informações;
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 9
 
 n) administrar os componentes reutilizáveis e repositórios;
 
@@ -267,8 +247,6 @@ d) planejar a evolução da rede, visando à melhoria na qualidade dos serviços
 
 e) prestar o suporte técnico e consultoria relativamente à
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 10
-
 aquisição, à implantação e ao uso adequados dos recursos de rede;
 
 f) avaliar e especificar as necessidades de hardware e software básico e de apoio;
@@ -289,11 +267,7 @@ n) desenvolver sistemáticas, estudos, normas, procedimentos e padronização da
 
 o) elaborar especificações técnicas de bens e serviços de tecnologia da informação relacionados a sua área de atuação e termo de referência para contratações de T.I.C.;
 
-p) gerir contratos com fornecedores de bens e de serviços de
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 11
-
-tecnologia da informação;
+p) gerir contratos com fornecedores de bens e de serviços de tecnologia da informação;
 
 q) realizar atividades que exijam conhecimentos específicos e aprofundados de tecnologia da informação, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
@@ -312,8 +286,6 @@ f) propor a elaboração e a aplicação de normas e de procedimentos técnicos 
 g) exercer outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
 a) avaliar os casos, elaborando estudo ou perícia social, com a finalidade de subsidiar ou assessorar a autoridade judiciária no conhecimento dos aspectos socioeconômicos, culturais, interpessoais, familiares, institucionais, comunitários e
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 12
 
 outros;
 
@@ -335,8 +307,6 @@ i) realizar trabalhos junto à equipe multiprofissional com objetivo de atender 
 
 j) elaborar mensal e anualmente relatório estatístico, quantitativo e qualitativo sobre as atividades desenvolvidas, bem como pesquisas e estudos, com vistas a
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 13
-
 manter e melhorar a qualidade do trabalho;
 
 k) supervisionar estágio de alunos do curso de serviço social, mediante prévia autorização do Tribunal de Justiça;
@@ -352,8 +322,6 @@ o) assessorar a alta Administração, sempre que necessário, nas questões rela
 p) atender a todas as determinações judiciais relativas à prática do serviço social.
 
 a) realizar auditorias internas (avaliações e consultorias) e outros trabalhos correlatos nas diversas unidades, órgãos, secretarias, superintendências, coordenadorias, departamentos e seções do Poder Judiciário, observados os limites para manutenção da independência, sendo vedada a emissão de parecer - salvo disposição em contrário do Tribunal de Contas do Estado desde que não conflite com as determinações do Conselho Nacional de Justiça - no curso regular de processos administrativos ou que possa comprometer processo de auditoria futura;
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 14
 
 b) realizar em sede de auditoria a fiscalização contábil, financeira, orçamentária, operacional, patrimonial e de pessoal do Tribunal e avaliar os resultados obtidos pela Administração quanto à economicidade e eficiência;
 
@@ -371,8 +339,6 @@ e.3) da arrecadação e gestão de receitas do Poder Judiciário;
 
 e.4) necessárias à apuração dos atos ou fatos inquinados de ilegalidade ou irregulares, praticados por agentes públicos ou privados, na utilização de recursos públicos do Poder Judiciário;
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 15
-
 f) observar as diretrizes técnicas em matéria de auditoria estabelecidas por Órgãos Técnicos reguladores da matéria;
 
 g) desempenhar outras atividades relativas à sua área de atuação, típicas da unidade de lotação ou consultorias e auditorias que venham a ser determinadas pela autoridade superior.
@@ -387,8 +353,6 @@ CONTADOR d) realizar escrituração, demonstrações e análises contábeis conf
 
 e) realizar atividades que exijam conhecimentos específicos e aprofundados de contabilidade, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 16
-
 a) realizar atividades a fim de promover e de preservar a saúde de magistrados, servidores e seus dependentes;
 
 b) planejar, organizar, supervisionar e/ou executar serviços de enfermagem, tais como a realização de serviços emergenciais, o acompanhamento a pacientes, a manutenção dos prontuários atualizados, o controle do estoque e das condições de uso dos materiais, equipamentos, ENFERMEIRO medicamentos, soluções, aparelhos e instrumentos utilizados no atendimento;
@@ -396,8 +360,6 @@ b) planejar, organizar, supervisionar e/ou executar serviços de enfermagem, tai
 c) planejar e/ou participar de programas de saúde e da elaboração de relatórios;
 
 d) realizar atividades que exijam conhecimentos específicos e aprofundados de enfermagem, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 17
 
 a) realizar atividades de nível superior a fim de garantir os padrões de qualidade técnica e de segurança das obras e reparos de edificações, bem como a adequada manutenção de instalações;
 
@@ -410,8 +372,6 @@ d) realizar a avaliação de imóveis para fins de aquisição, alienação e lo
 e) assessorar a comissão de licitação na contratação de obras e serviços de engenharia, bem como acompanhar e fiscalizar a execução dos serviços contratados;
 
 f) realizar atividades que exijam conhecimentos específicos e aprofundados de engenharia, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 18
 
 a) realizar atividades a fim de garantir os padrões de qualidade técnica na geração, transmissão, distribuição e utilização de energia elétrica, bem como a adequada manutenção e reparo das instalações;
 
@@ -428,8 +388,6 @@ b) realizar atividades destinadas à promoção, ao tratamento e à recuperaçã
 FISIOTERAPEUTA c) realizar atividades que exijam conhecimentos específicos e aprofundados de fisioterapia;
 
 d) redigir, digitar e conferir expedientes diversos e executar outras atividades de mesma natureza e grau de complexidade que venham a ser determinadas pela autoridade superior.
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 19
 
 a) Efetuar exames médicos;
 
@@ -461,11 +419,7 @@ a) prestar assistência médica aos magistrados, servidores e seus dependentes;
 
 b) coordenar campanhas preventivas de saúde pública;
 
-c) elaborar laudos, pareceres técnicos, executar perícias em
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 20
-
-juntas médicas, em especial para fim de aposentadoria e licença;
+c) elaborar laudos, pareceres técnicos, executar perícias em juntas médicas, em especial para fim de aposentadoria e licença;
 
 d) controlar as condições de uso dos equipamentos e aparelhos utilizados no atendimento médico;
 
@@ -489,8 +443,6 @@ h) Efetuar o controle de estoque e das condições de uso de equipamentos, mater
 
 i) Colaborar na fiscalização das condições de higiene e segurança dos locais de trabalho;
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 21
-
 j) Atuar na realização os exames para admissão, retorno ao trabalho, periódicos, em especial daqueles expostos a maior risco de acidentes de trabalho ou de doenças profissionais, bem como efetuar perícias, auditorias e sindicâncias médicas e auxiliar na elaboração do planejamento das referidas ações;
 
 l) Emitir manifestações técnicas a fim de subsidiar a implementação de medidas de segurança e proteção à saúde dos magistrados, servidores e demais colaboradores, ou quando for requisito para concessão de direito, conforme solicitado pela autoridade competente;
@@ -509,8 +461,6 @@ c) realizar atividades que exijam conhecimentos específicos e NUTRICIONISTA apr
 
 d) acompanhar e fiscalizar a execução dos serviços contratados relacionados a sua área de atuação.
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 22
-
 a) realizar atividades com o fim de promover e preservar a saúde bucal de magistrados, servidores e dependentes;
 
 b) diagnosticar e tratar afecções da cavidade oral;
@@ -527,8 +477,6 @@ b) exercer atividades no campo da psicologia jurídica, numa abordagem clínica,
 
 c) aplicar técnicas psicométricas e projetivas, observação lúdica de crianças, crianças/pais, para compreender e analisar a problemática apresentada elaborando um prognóstico;
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 23
-
 d) propor procedimentos a serem aplicados;
 
 e) realizar estudos de campo, através de visitas domiciliares, em abrigos, internatos, escolas e outras instituições, buscando uma discussão multiprofissional, intraequipe e extraequipe, para realizar o diagnóstico situacional e a compreensão da psicodinâmica das pessoas implicadas na problemática judicial em estudo;
@@ -543,11 +491,7 @@ i) fornecer subsídios por escrito (em processo judicial) ou verbalmente (em aud
 
 j) executar o cadastramento de casais interessados em adoção, de crianças adotáveis, crianças e adolescentes acolhidos, de recursos e programas comunitários psicossociais e de áreas afins (educação, saúde, cultura e lazer), além de treinamento de famílias de apoio, visando a reinserção à família biológica ou substituta;
 
-k) promover a prevenção e controle da violência intrafamiliar e extrafamiliar, institucional contra
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 24
-
-crianças e adolescentes e de condutas infracionais e violência doméstica e familiar contra a mulher e contra o idoso;
+k) promover a prevenção e controle da violência intrafamiliar e extrafamiliar, institucional contra crianças e adolescentes e de condutas infracionais e violência doméstica e familiar contra a mulher e contra o idoso;
 
 l) ministrar supervisão de estagiários de psicologia;
 
@@ -556,8 +500,6 @@ m) elaborar pesquisas e estudos, ampliando o conhecimento psicológico na área 
 n) fornecer indicadores para formulação de programas de atendimento, relacionados a medidas de proteção socioeducativas, na área da Justiça da Infância e Juventude, auxiliando na elaboração de políticas públicas, relativas à família, à infância e à juventude;
 
 o) realizar atividades que exijam conhecimentos específicos e aprofundados de psicologia, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 25
 
 a) participar de equipe multidisciplinar e executar atividades relativas ao planejamento operacional e execução, acompanhamento e avaliação de projetos, planos, programas, campanhas, estudos, encontros, cursos e eventos em geral;
 
@@ -570,8 +512,6 @@ d) preencher e visar mapas de atendimento, com fins de elaborar relatórios mens
 e) realizar exames criminológicos, bem como desempenhar outras atividades correlatas ou outras atribuições que possam vir a surgir, da mesma natureza e nível de complexidade, conforme as necessidades da área;
 
 f) realizar atividades que exijam conhecimentos específicos e aprofundados de psiquiatria, além de outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 26
 
 a) organizar arquivos de documentos, livros, fotografias e tudo o que diz respeito à memória do Poder Judiciário;
 
@@ -591,8 +531,6 @@ c) treinar pessoal para catalogação BIBLIOTECÁRIO e elaborar estudos e projet
 
 d) realizar outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 27
-
 a) planejar e desenvolver investigações estatísticas;
 
 b) coordenar os trabalhos de coleta, análise e interpretação de dados; elaborar parecer, instrumentais técnicos, pesquisas organizacionais, pesquisas de satisfação, laudos e relatórios;
@@ -611,11 +549,7 @@ b) prestar atendimento ao público interno e externo, fornecendo informações, 
 
 c) elaborar, redigir, revisar, conferir, registrar, digitalizar e expedir documentos, certidões, ofícios, relatórios, informações, minutas e demais atos administrativos ou processuais compatíveis com as atribuições do cargo;
 
-d) executar atividades de apoio ao processamento judicial e administrativo, incluindo juntadas de documentos em sistemas judiciários e/ou administrativos,
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 28
-
-movimentações, publicações, cumprimento de expedientes, controle de prazos, alimentação de sistemas informatizados e atualização de bancos de dados;
+d) executar atividades de apoio ao processamento judicial e administrativo, incluindo juntadas de documentos em sistemas judiciários e/ou administrativos, movimentações, publicações, cumprimento de expedientes, controle de prazos, alimentação de sistemas informatizados e atualização de bancos de dados;
 
 e) auxiliar na execução, acompanhamento e controle de procedimentos administrativos, contratações, gestão documental, gestão patrimonial, gestão de materiais, orçamento, finanças, tecnologia da informação, comunicação institucional e demais atividades de suporte à gestão;
 
@@ -629,11 +563,7 @@ i) colaborar na execução de programas, projetos, ações estratégicas, metas 
 
 j) prestar apoio técnico às audiências, sessões, eventos institucionais, mutirões, forças-tarefa e demais atividades desenvolvidas pelas unidades do Poder Judiciário;
 
-k) executar outras atividades de natureza técnica, administrativa, operacional ou processual compatíveis com o grau de
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 29
-
-complexidade do cargo e determinadas pela autoridade competente.
+k) executar outras atividades de natureza técnica, administrativa, operacional ou processual compatíveis com o grau de complexidade do cargo e determinadas pela autoridade competente.
 
 a) efetuar serviços preventivos e corretivos no sistema hidráulico dos prédios do Poder Judiciário;
 
@@ -652,8 +582,6 @@ a) executar reparos e trabalhos de alvenaria, concreto e outros materiais de con
 b) colocar telhas, azulejos e ladrilhos e executar outras tarefas, PEDREIRO seguindo instruções de superiores;
 
 c) realizar outras atribuições de natureza e grau de complexidade correlatos que venham a ser determinadas pela autoridade superior.
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 30
 
 **Art. 10.** O Anexo IV da Lei Complementar Estadual nº 230, de 2017, passa a prever como requisito de ingresso para o cargo de Técnico Judiciário a conclusão de curso superior completo reconhecido pelo Ministério da Educação, passando a viger com a seguinte redação:
 
@@ -678,8 +606,6 @@ Administração, Ciências Atuariais, Ciências Contábeis, Direito, Auditor Eco
 Ciências Contador Contábeis
 
 Enfermagem Enfermeiro
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 31
 
 NÍVEL Engenharia Engenheiro SUPERIOR Civil Civil
 
@@ -713,8 +639,6 @@ Bombeiro Hidráulico (quadro em extinção)
 
 Curso de Marceneiro NÍVEL (quadro em ensino FUNDAMENTAL fundamental extinção)
 
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 32
-
 Pedreiro (quadro em extinção)
 
 **Art. 11.** Esta Lei Complementar entra em vigor na data de sua publicação.
@@ -724,9 +648,3 @@ PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 04 de Agosto de 2026.
 (assinado digitalmente) Dep. SEVERO MARIA EULÁLIO NETO Presidente da Assembleia Legislativa
 
 Documento assinado eletronicamente por SEVERO MARIA EULALIO NETO - Matr.0000000- 0, Presidente da ALEPI, em 05/08/2026, às 10:53, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0025687887 e o código CRC F1361885.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0025687887 00010.008205/2026-61
-
-LEI COMPLEMENTAR 338 (0025687887) SEI 00010.008205/2026-61 / pg. 33

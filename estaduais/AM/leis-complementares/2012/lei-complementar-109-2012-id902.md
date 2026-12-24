@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 109, de 25 de setembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 109/2012 de 25/09/2012
 
 Ementa: ALTERA, na forma que especifica, a remuneração dos Procuradores do Estado, e dá outras providências.
@@ -38,5 +36,3 @@ ANEXO ÚNICO (ALTERAÇÃO DO ANEXO ÚNICO DA LEI COMPLEMENTAR N. 87/2011)
 TABELA DE REMUNERAÇÃO DOS PROCURADORES DO ESTADO
 
 Classe Vencimento (R$) Gratificação do Procuratório do Estado (R$) Total (R$) 1ª 908,10 14.995,23 15.903,33 2ª 851,34 14.511,00 15.362,34 3ª 794,59 14.031,47 14.826,05
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

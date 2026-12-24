@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 82 Disponibilização: 04/05/2026 Publicação: 30/04/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.392, DE 30 DE ABRIL DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 8.222.186,00, em favor da unidade orçamentária Corpo de Bombeiros Militar de Rondônia - CBMRO.
@@ -39,8 +37,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA
 
 Código Especificação Despesa de Valor
 
-Lei N° 6.392, DE 30 DE ABRIL DE 2026. (71729605) SEI 0035.000709/2026-55 / pg. 1
-
 CORPO DE BOMBEIROS MILITAR DE RONDÔNIA - 8.222.186,00 CBMRO
 
 MODERNIZAR O APARATO 15.004.06.122.2103.1276 449052 1.703.0 8.222.186,00 DE SEGURANÇA PÚBLICA TOTAL R$ 8.222.186,00
@@ -54,9 +50,3 @@ Código Especificação Tipo de Valor
 TRANSFERÊNCIAS DE OUTRAS 24510101 INSTITUIÇÕES PÚBLICAS - A 1.703.0 8.222.186,00 PRINCIPAL TOTAL R$ 8.222.186,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 30/04/2026, às 22:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71729605 e o código CRC 1A462201.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000709/2026-55 SEI nº 71729605
-
-Lei N° 6.392, DE 30 DE ABRIL DE 2026. (71729605) SEI 0035.000709/2026-55 / pg. 2

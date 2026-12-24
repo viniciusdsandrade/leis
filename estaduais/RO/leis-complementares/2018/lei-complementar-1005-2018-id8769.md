@@ -42,8 +42,6 @@ II - não ter sofrido condenação administrativa ou judicial por crime comum ou
 
 **Art. 3º.** O processo de seleção para lista tríplice deverá ser deflagrado no mês de outubro do último ano do mandato do respectivo Delegado-Geral de Polícia Civil, devendo ser encerrado até o dia 15 de dezembro, data em que deve ser protocolada na Governadoria a lista composta pelos 3 (três) Delegados que obtiverem maior votação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4708019&infr… 1/3
-
 **Art. 4º.** O Delegado-Geral de Polícia Civil será nomeado e empossado pelo Governador do Estado, em sessão solene, sempre no dia 2 de janeiro, e prestará juramento de lealdade à Constituição da República, à Constituição do Estado e às leis vigentes, bem como de fielmente defender os interesses da Instituição e da sociedade.
 
 **§ 1º.** Decorridos 15 (quinze) dias do prazo legal para nomeação, será investido automaticamente no cargo o Delegado de Polícia mais votado.
@@ -74,14 +72,6 @@ Palácio do Governo do Estado de Rondônia, em 6 de dezembro de 2018, 131º da R
 
 DANIEL PEREIRA
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4708019&infr… 2/3
-
 Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 19/12/2018, às 14:05, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4105630 e o código CRC 6533C021.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0019.411174/2018-32 SEI nº 4105630
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4708019&infr… 3/3

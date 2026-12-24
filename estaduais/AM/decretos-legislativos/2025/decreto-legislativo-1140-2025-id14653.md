@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.140, de 11 de dezembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1.140, DE 11 DE DEZEMBRO DE 2025.
 
 APROVA a designação dos nomes que especifica para composição do 3º e 6º Conselhos Permanentes de Disciplina da Polícia Militar do Estado do Amazonas.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Fica aprovada a designação do Coronel QOPM R/R Frank Pacheco da Silva e do Major QOPM Aldo Seixas de Souza, para exercerem, respectivamente, as funções de Presidentes do 3º e 6º Conselhos Permanentes de Disciplina da Polícia Militar do Estado do Amazonas.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação, com efeitos retroativos a 1º de outubro de 2025.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

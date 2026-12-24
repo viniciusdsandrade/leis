@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.168, de 10 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.168, DE 10 DE ABRIL DE 2026.
 
 ALTERA a ementa e acrescenta o art. 5-A à
@@ -40,5 +38,3 @@ Lei nas escolas da rede privada.
 **§ 4º** As instituições da rede privada de ensino que aderirem ao Plano poderão receber incentivos do Poder Executivo Estadual, conforme regulamentação específica, visando fomentar a efetiva implementação das diretrizes previstas nesta Lei.” (NR)
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

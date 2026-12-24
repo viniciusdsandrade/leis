@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 EMENDA CONSTITUCIONAL N° 162, DE 1° DE AGOSTO DE 2023. das Disposições Revoga o artigo 49 Constitucionais Transitórias acrescentado pela
 
 Emenda Constitucional n° 160, de 4 de julho de 2023 e dá outras providências.

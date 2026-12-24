@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.068, de 04 de agosto de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4068 de 04/08/2014
 
 INSTITUI no Calendário Oficial do Estado, a Semana de Prevenção a Endometriose e Infertilidade e dá outras providências.
@@ -34,5 +32,3 @@ IV - sensibilizar todos os setores da sociedade para que compreendam e apóiem a
 **Art. 3º** - Fica o Poder Executivo autorizado a divulgar nos meios de comunicação social, através da Secretaria de Estado de Saúde, esclarecimentos a população sobre o atendimento a endometriose e à infertilidade, bem corno sobre a Semana de Prevenção.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

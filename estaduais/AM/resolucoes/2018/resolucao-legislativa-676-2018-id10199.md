@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 676, de 25 de outubro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 676, DE 23 DE OUTUBRO DE 2018.
 
 ALTERA os dispositivos que especifica da Resolução Legislativa n. 469, de 19 de março de 2010, Regimento Interno da Assembleia Legislativa do Estado do Amazonas, e dá outras providências.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** As atribuições dos cargos ajustados em função desta Resolução, quais sejam o de 3.º Secretário e os de Ouvidor e de Corregedor, serão definidas por Ato da Mesa Diretora. ”
 
 **Art. 2.º** Revogadas as disposições em contrário, esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

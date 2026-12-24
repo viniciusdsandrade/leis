@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 330, de 03 de outubro de 1991
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 330 , DE 03 DE OUTUBRO DE 1991.
 
 Dispõe sobre a Tabela de Venci mentos dos Cargos de Direção e Assessoramento Superiores-CDS, do Poder Executivo, e dá ou trás providências.

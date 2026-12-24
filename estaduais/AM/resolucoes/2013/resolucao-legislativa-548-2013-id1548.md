@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 548, de 03 de setembro de 2013
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 548/2013 de 03/09/2013
 
 Ementa: INSTITUI concurso público visando à criação de Selo Especial sobre o tema: “Copa na Amazônia”. Republicada no e-DOALEAM, Edição n. 369 de 03.12.2013.

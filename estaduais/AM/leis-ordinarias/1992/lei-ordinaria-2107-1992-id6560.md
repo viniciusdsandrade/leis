@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.107, de 09 de janeiro de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2107 de 09/01/1992
 
 AUTORIZA o Chefe do Poder Executivo a doar a União, para uso do Ministério da Marinha, e ao município de Novo Airão, as áreas de terras que específica.

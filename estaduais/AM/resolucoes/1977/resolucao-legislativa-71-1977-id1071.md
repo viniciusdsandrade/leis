@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 71, de 15 de dezembro de 1977
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA Nº 71, DE 10 DE DEZEMBRO DE 1977.
 
 ADOTA normas para concessão de

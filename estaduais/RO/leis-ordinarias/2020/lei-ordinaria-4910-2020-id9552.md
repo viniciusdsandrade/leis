@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 239 Disponibilização: 09/12/2020 Publicação: 08/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.910, DE 8 DE DEZEMBRO DE 2020. Autoriza o Poder Judiciário do Estado de Rondônia a realizar contratações de pessoal em regime especial por prazo determinado para atender às necessidades temporárias de excepcional interesse público, nos termos do inciso IX do artigo 37 da Constituição Federal, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -39,7 +37,7 @@ III - atividades desenvolvidas nas Centrais de Processos Eletrônicos do 1° e 2
 
 **Art. 5°** As contratações somente poderão ser feitas com observância da dotação orçamentária específica, mediante parecer da unidade responsável pelo orçamento do Tribunal de Justiça de Estado de Rondônia e prévia autorização do Ordenador de Despesas.
 
-É https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16838583&infra\_s… 1/3
+É
 
 **Art. 6°** É proibida a contratação, nos termos desta Lei, de servidores da Administração direta ou indireta da União, dos Estados, do Distrito Federal e dos Municípios, bem como de empregados ou servidores de suas subsidiárias e controladas.
 
@@ -79,7 +77,7 @@ IV - quando o contrato for considerado nulo; e
 
 V - quando o contratado for reprovado na avaliação de desempenho.
 
-**§ 1°** A extinção do contrato, no caso do inciso II, será comunicada com antecedência mínima de 30 (trinta) dias, sob pena de multa equivalente a 1 (um) mês de vencimento. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16838583&infra\_s… 2/3
+**§ 1°** A extinção do contrato, no caso do inciso II, será comunicada com antecedência mínima de 30 (trinta) dias, sob pena de multa equivalente a 1 (um) mês de vencimento.
 
 **§ 2°** A extinção do contrato, por iniciativa do PJRO, decorrente de conveniência administrativa, importará no pagamento ao contratado de uma indenização correspondente a 1 (um) mês de vencimento.
 
@@ -93,12 +91,6 @@ Palácio do Governo do Estado de Rondônia, em 8 de dezembro de 2020, 133° da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015035101 e o código CRC 7F725A1E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.486929/2020-26 SEI nº 0015035101
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16838583&infra\_s… 3/3

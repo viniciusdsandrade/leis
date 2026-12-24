@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.126, de 26 de abril de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3126 de 26/04/2007
 
 CORRIGE, na forma que especifica, a Lei n° 3.106, de 21 de dezembro de 2006, que “ESTIMA a receita e fixa a despesa do Estado para o exercício financeiro de 2007”.
@@ -26,5 +24,3 @@ I - Orçamento Fiscal: R$ 4.696.736.244,00 (quatro bilhões, seiscentos e novent
 II - Orçamento da Seguridade Social: R$ 1.407.711.756,00 (um bilhão, quatrocentos e sete milhões, setecentos e onze mil e setecentos e cinqüenta e seis reais)”.
 
 **Art. 2º** - Revogadas as disposições em contrário, esta lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1° de janeiro de 2007.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

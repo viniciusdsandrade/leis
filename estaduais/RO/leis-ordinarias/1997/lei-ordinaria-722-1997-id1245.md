@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 722, de 09 de julho de 1997
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 722 , DE 09 DE JULHO DE 1997.
 
 Regulamenta procedimento de cessão de uso de bens móveis do Estado.

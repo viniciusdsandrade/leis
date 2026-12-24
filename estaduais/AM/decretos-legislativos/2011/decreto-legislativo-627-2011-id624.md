@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 627, de 04 de março de 2011
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 627 de 04/03/2011
 
 Ementa:

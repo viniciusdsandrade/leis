@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 178, de 26 de dezembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 178 de 26/12/2013
 
 OBRIGA a divulgação, nas embalagens, do tempo natural de degradação e das formas de descarte final dos produtos potencialmente nocivos ao ambiente e dá outras providências.
@@ -40,5 +38,3 @@ LEI PROMULGADA:
 **Art. 3.º** O Poder Executivo regulamentará esta lei indicando os órgãos responsáveis pela fiscalização.
 
 **Art. 4.º** O prazo para adequações ao cumprimento desta lei é de até 180 (cento e oitenta) dias a contar da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

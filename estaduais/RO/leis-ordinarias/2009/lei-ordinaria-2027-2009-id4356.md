@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.027, de 19 de janeiro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2027, DE 19 DE JANEIRO DE 2009.
 
 Regulamenta o regime de compensação da reserva florestal no âmbito do Estado de Rondônia, nos termos do que permite o Código Florestal - Lei Federal n° 4.771. de 15 de setembro de 1965.

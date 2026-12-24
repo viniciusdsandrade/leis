@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 167 Disponibilização: 31/08/2026 Publicação: 28/08/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.516, DE 27 DE AGOSTO DE 2026.
 
 Dispõe sobre o regramento do Conselho Estadual das Cidades de Rondônia - ConCidades/RO e revoga a Lei n° 3.447, de 15 de setembro de 2014.
@@ -41,11 +39,7 @@ IV - realizar a Conferência Estadual das Cidades;
 
 V - analisar e propor a celebração de convênios com organismos municipais, estaduais, nacionais e internacionais públicos ou privados, na área de desenvolvimento urbano sustentável e da propriedade urbana;
 
-VI - aprovar e emitir orientações e recomendações sobre a aplicação da Lei Federal n° 10.257, de 10 de julho de 2001, que “Regulamenta os arts. 182 e 183 da Constituição Federal, estabelece
-
-Lei N° 6.516, DE 27 DE AGOSTO DE 2026. (75962296) SEI 0026.006412/2025-21 / pg. 1
-
-diretrizes gerais da política urbana e dá outras providências.”, e dos demais atos normativos relacionados ao desenvolvimento urbano;
+VI - aprovar e emitir orientações e recomendações sobre a aplicação da Lei Federal n° 10.257, de 10 de julho de 2001, que “Regulamenta os arts. 182 e 183 da Constituição Federal, estabelece diretrizes gerais da política urbana e dá outras providências.”, e dos demais atos normativos relacionados ao desenvolvimento urbano;
 
 VII - estimular a criação dos Conselhos Municipais das Cidades e a realização das respectivas conferências;
 
@@ -85,8 +79,6 @@ b) 2 (dois) representantes escolhidos entre entidades do setor empresarial, enti
 
 **Art. 6°** O ConCidades/RO poderá, mediante deliberação, instituir Comissões Técnicas
 
-Lei N° 6.516, DE 27 DE AGOSTO DE 2026. (75962296) SEI 0026.006412/2025-21 / pg. 2
-
 Especiais, de caráter não permanente.
 
 **Art. 7°** Fica o Poder Executivo autorizado a fazer as adequações orçamentárias no Plano Plurianual - PPA e na Lei Orçamentária.
@@ -98,9 +90,3 @@ Especiais, de caráter não permanente.
 Rondônia, 27 de agosto de 2026; 205° da Independência e 138° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 28/08/2026, às 15:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 75962296 e o código CRC 76E90F95.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0026.006412/2025-21 SEI nº 75962296
-
-Lei N° 6.516, DE 27 DE AGOSTO DE 2026. (75962296) SEI 0026.006412/2025-21 / pg. 3

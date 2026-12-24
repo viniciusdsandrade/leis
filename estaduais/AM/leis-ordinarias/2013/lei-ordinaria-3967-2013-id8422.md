@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.967, de 13 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3967 de 13/12/2013
 
 DISPÕE sobre o Cadastro Informativo dos Créditos não Quitados de Órgãos e Entidades Estaduais - CADIN ESTADUAL, e dá outras providências.

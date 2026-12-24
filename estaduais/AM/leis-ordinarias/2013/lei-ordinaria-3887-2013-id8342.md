@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.887, de 05 de junho de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3887 de 05/06/2013
 
 ALTERA, na forma que especifica, a remuneração dos servidores públicos do Poder Executivo Estadual que específica, e dá outras providências.

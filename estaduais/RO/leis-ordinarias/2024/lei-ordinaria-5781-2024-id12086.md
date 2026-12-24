@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 100 Disponibilização: 04/06/2024 Publicação: 04/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.781, DE 4 DE JUNHO DE 2024.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 699.949,00, em favor da unidade orçamentária Fundo Estadual de Saúde - FES.
@@ -43,8 +41,6 @@ FUNDO ESTADUAL DE 699.949,00 SAÚDE - FES EQUIPAR AS UNIDADES DE 17.012.10.122.2
 
 ## ANEXO II
 
-Lei N° 5.781, DE 4 DE JUNHO DE 2024. (0049328352) SEI 0035.001411/2024-09 / pg. 1
-
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Código Especificação Tipo de Valor
@@ -52,9 +48,3 @@ Código Especificação Tipo de Valor
 TRANSFERÊNCIAS DE RECURSOS DO BLOCO DE ESTRUTURAÇÃO DA REDE DE 24115111 A 1.601.0 699.949,00 SERVIÇOS PÚBLICOS DE SAÚDE - ATENÇÃO PRIMÁRIA - PRINCIPAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 04/06/2024, às 14:56, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049328352 e o código CRC B23DE9E9.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001411/2024-09 SEI nº 0049328352
-
-Lei N° 5.781, DE 4 DE JUNHO DE 2024. (0049328352) SEI 0035.001411/2024-09 / pg. 2

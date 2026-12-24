@@ -20,8 +20,6 @@ Autot ~~'!..11f2~~~ l
 
 D~O. nO ~a"1
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.226, DE 18 DE DEZEMBRO DE 2017.
 
 Institui a Semana de Incentivo à Participação da Mulher no Processo Eleitoral, a ser realizada, anualmente, na primeira semana do mês de junho.

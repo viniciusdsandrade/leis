@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.752, de 14 de outubro de 2002
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2752 de 14/10/2002
 
 CONSIDERA de Utilidade Pública a ASSOCIAÇÂO DOM JORGE MARSKELL.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3.º** Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

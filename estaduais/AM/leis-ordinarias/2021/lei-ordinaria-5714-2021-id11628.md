@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.714, de 02 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.714, DE 2 DE DEZEMBRO DE 2021.
 
 INSTITUI a Campanha Permanente de Sensibilização, Informação e Incentivo à Vacinação.
@@ -36,5 +34,3 @@ III – formalizar parcerias a níveis municipais e estadual com a iniciativa pr
 **Art. 3º** Fica o Poder Executivo incumbido, através da Secretaria de Estado de Saúde, de adotar as providências necessárias visando o fiel cumprimento da presente Lei.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

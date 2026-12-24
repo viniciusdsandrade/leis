@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.276, de 25 de abril de 1994
 
-PODER LEGISLATIVO
-
 LEI Nº 2276 de 25/04/1994
 
 DISPÕE sobre o Quadro de Pessoal da Secretaria de Estado para Assuntos Especiais da Ação Social – SEAS.

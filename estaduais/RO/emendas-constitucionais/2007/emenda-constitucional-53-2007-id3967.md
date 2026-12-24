@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 '- .
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 053/2007
 
 Dá nova redação ao § lOdo artigo 104 da Constituição Estadual.

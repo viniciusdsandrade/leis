@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.363, de 30 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3363 de 30/12/2008
 
 DISPÕE sobre o Programa Estadual de Parcerias Público-Privadas, e dá outras providências.

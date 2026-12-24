@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 639, de 05 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 639, DE 31 DE MAIO DE 2017.
 
 ESTABELECE ponto facultativo ao servidor da Assembleia Legislativa do Estado do Amazonas no dia do seu aniversário.
@@ -34,5 +32,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** Quando houver mais de um aniversariante na mesma data, em uma mesma diretoria ou setor da Casa, será estabelecido, de comum acordo com a chefia imediata, que apenas um servidor gozará no respectivo dia do aniversário natalício, ficando os demais com direito a gozar do benefício em uma data acordada previamente.
 
 **Art. 3.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N°1732 , DE 14 DE MAIO DE 2007. Autoriza o Poder Executivo a doar o imóvel que especifica ao Departamento Estadual de Trânsito do Estado de Rondônia - DETRAN/RO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

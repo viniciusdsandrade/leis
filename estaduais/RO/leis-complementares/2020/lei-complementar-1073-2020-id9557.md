@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 239 Disponibilização: 09/12/2020 Publicação: 08/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.073, DE 8 DE DEZEMBRO DE 2020. Altera o Código de Organização e Divisão Judiciária do Estado de Rondônia, Lei Complementar n° 94/1993.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei Complementar:
@@ -37,14 +35,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Palácio do Governo do Estado de Rondônia, em 8 de dezembro de 2020, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015127977 e o código CRC DD4501A2.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16939045&infra\_s… 1/2
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.476380/2020-61 SEI nº 0015127977
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16939045&infra\_s… 2/2

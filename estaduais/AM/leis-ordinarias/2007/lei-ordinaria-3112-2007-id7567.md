@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.112, de 04 de janeiro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3112 de 04/01/2007
 
 ALTERA, na forma que especifica, as áreas de atuação e as competências das Secretarias de Estado da FAZENDA e de PLANEJAMENTO E DESENVOLVIMENTO ECONÔMICO, e dá outras providências.

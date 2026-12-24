@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.827, de 29 de setembro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2827 de 29/09/2003
 
 DISCIPLINA o tratamento diferenciado às microempresas e empresas de pequeno porte, de que trata o Capítulo II, do Título V, da Constituição do Estado do Amazonas, e dá outras providências. (Decreto nº 24.765 - D. Of. 30.522 de 20.12.04 - Regulamenta o tratamento tributário diferenciado nesta Lei). (Texto consolidado D.Of. nº 30.734 de 07.11.05)

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.547, de 11 de janeiro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.547, DE 11 DE JANEIRO DE 2018.
 
 DISPÕE sobre a obrigatoriedade de açougues e supermercados fornecerem informações sobre seus produtos e respectivos fornecedores aos consumidores.
@@ -32,5 +30,3 @@ Lei Federal n. 8.078, de 11 de setembro de 1990, nos casos de descumprimento ao 
 **Art. 3.º** O Poder Executivo designará o órgão competente de sua administração direta para fiscalizar o cumprimento da presente Lei, sem prejuízo das atribuições dos demais órgãos e instituições do Sistema Nacional de Defesa do Consumidor.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

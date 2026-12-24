@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.087, de 25 de outubro de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3087 de 25/10/2006
 
 DISPÕE sobre a divulgação em estabelecimentos públicos dos crimes e das penas relativas a prostituição e a exploração sexual de crianças e adolescentes no âmbito do Estado do Amazonas e dá outras providências.

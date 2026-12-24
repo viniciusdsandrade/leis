@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.731, de 27 de maio de 2002
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2731 de 27/05/2002
 
 AUTORIZA o Diretor-Presidente do Instituto de Desenvolvimento Agropecuário do Estado do Amazonas - IDAM a promover a concessão de uso de bem imóvel do patrimônio da Autarquia, na forma que especifica.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 5º** - O contrato de concessão de uso será rescindido de pleno direito, sem qualquer indenização, inclusive por benfeitorias, se no período de dois anos, o concessionário não houver dado ao imóvel a destinação legal específica ou no caso de inadimplemento de qualquer cláusula contratual.
 
 **Art. 6º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

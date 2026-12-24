@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.395, de 22 de maio de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2395 de 22/05/1996
 
 DISPÕE sobre a Superintendência Estadual da Habitação- SUHAB e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 19/12/2023 Publicação: 18/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.691, DE 18 DE DEZEMBRO DE 2023. Altera os Anexos I e II da Lei n° 5.639, de 6 de novembro de 2023.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -46,7 +44,3 @@ REMUNERAÇÃO DE DEPÓSITOS 13210101 A 1.700.0 785,31 BANCÁRIOS - PRINCIPAL OUT
 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/12/2023, às 16:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044554132 e o código CRC D315024D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003593/2023-63 SEI nº 0044554132

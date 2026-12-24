@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.250, de 15 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.250, DE 15 DE SETEMBRO DE 2020.
 
 DISPÕE sobre a utilização de linguagem não sexista no âmbito da Administração Pública do Estado do Amazonas.
@@ -44,5 +42,3 @@ V – a inclusão dos gêneros feminino e masculino, com as respectivas concord�
 **Art. 4.º** Os órgãos da Administração Pública Estadual deverão utilizar a linguagem não sexista na elaboração das normas que regulamentam as carreiras profissionais e na elaboração de tabelas e de quadros de pessoal e suas respectivas descrições de atribuições.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

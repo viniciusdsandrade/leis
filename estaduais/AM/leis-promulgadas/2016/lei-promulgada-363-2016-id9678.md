@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 363, de 21 de dezembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 363, DE 21 DE DEZEMBRO DE 2016.
 
 INSTITUI Campanha Educativa de Tratamento aos Idosos na rede pública de ensino, a ser comemorada na última semana de setembro que antecede a Semana Estadual de Esporte para a Pessoa Idosa.
@@ -45,5 +43,3 @@ V - dificuldades enfrentadas por um idoso.
 **Art. 5.º** A Campanha referida no artigo 1.º desta Lei será coordenada pela Secretaria Estadual de Educação, sem prejuízo de outras campanhas idealizadas e/ou já implementadas.
 
 **Art. 6.º** A presente Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

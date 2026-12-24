@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 302, de 07 de dezembro de 2000
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 302/2000 de 07/12/2000
 
 Ementa: ALTERA os dispositivos que disciplinam os programas de apoio às atividades parlamentares, e dá outras providências.

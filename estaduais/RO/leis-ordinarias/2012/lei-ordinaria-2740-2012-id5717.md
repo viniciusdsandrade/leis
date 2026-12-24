@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.740, de 07 de maio de 2012
 
-Assembléia Legislativa do Estado de Rondônia.
-
 LEI N° 2.740, DE 7 DE MAIO DE 2012.
 
 Institui como matéria curricular nas escolas estaduais o ensino do jogo de xadrez, como suporte pedagógico para outras disciplinas.

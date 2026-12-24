@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.298 , DE 15 DE JUNHO DE 2018. Institui o Abril Verde, em prol da Saúde do Trabalhador e da Trabalhadora a ser dedicado a ações de Prevenção de Acidentes e Doenças do Trabalho no Estado de Rondônia e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

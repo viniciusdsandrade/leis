@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 109 Disponibilização: 17/06/2024 Publicação: 17/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.799, DE 17 DE JUNHO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - Seosp, até o valor de R$ 23.000.000,00. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 23.000.000,00 (vinte e três milhões de reais), em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, para dar cobertura orçamentária à despesa corrente, no presente exercício, indicada no Anexo I.
@@ -52,7 +50,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 SECRETARIA DE ESTADO DE OBRAS E 23.000.000,00 SERVIÇOS PÚBLICOS - SEOSP EXECUTAR SERVIÇOS 27.001.15.451.2183.2465 339030 2.711.0 10.000.000,00 PÚBLICOS 339039 2.711.0 10.000.000,00 DESENVOLVIMENTO DO 27.001.17.512.2130.1497 449051 2.711.0 3.000.000,00 PAC 1 E 2 TOTAL R$ 23.000.000,00
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 17/06/2024, às 14:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049784450 e o código CRC C309D26F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001481/2024-59 SEI nº 0049784450

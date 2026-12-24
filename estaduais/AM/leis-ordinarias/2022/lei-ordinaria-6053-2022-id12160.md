@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.053, de 24 de novembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.053, DE 24 DE NOVEMBRO DE 2022.
 
 INSTITUI o mês de março como o Mês de Conscientização e Prevenção do Câncer Colorretal, denominado Março Azul Marinho, no âmbito do Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3º** O Mês de Conscientização e Prevenção do Câncer Colorretal passa a integrar o Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

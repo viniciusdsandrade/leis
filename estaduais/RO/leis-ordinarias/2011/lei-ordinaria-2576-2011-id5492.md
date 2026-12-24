@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.576, de 10 de outubro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN.2.576 , DE 10 DE OUTUBRO DE2011.
 
 Determina que os órgãos estaduais e as autarquias não podem contratar funcionários para os cargos abertos em concurso, enquanto não se esgotar a lista dos classificados, dentro do seu período de validade.

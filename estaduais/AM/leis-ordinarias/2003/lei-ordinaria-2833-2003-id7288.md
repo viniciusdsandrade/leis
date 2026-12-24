@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.833, de 07 de outubro de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2833 de 07/10/2003
 
 AUTORIZA o Poder Executivo a doar bens imóveis de sua propriedade, para os fins que especifica e dá outras providências.
@@ -32,5 +30,3 @@ IV - Imóvel situado na Rua Presidente Médici, s/nº, quadra 20, lote 48, Bairr
 **Art. 2°** - A doação autorizada nesta Lei será formalizada por instrumento público a ser levado o registro no competente cartório imobiliário da Comarca de Manaus.
 
 **Art. 3°** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

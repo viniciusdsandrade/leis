@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.120, de 03 de outubro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.120, DE 3 DE OUTUBRO DE 2024.
 
 ACRESCENTA os artigos 11-A e 11-B à
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 11-B.** As notificações mencionadas no artigo 1º farão parte do banco de dados da Secretaria de Estado de Saúde do Amazonas, constituindo uma importante ferramenta para o mapeamento dos casos de cardiopatia congênita no Estado, a fim de desenvolver políticas públicas aptas a dimensionar o atendimento a esse público.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

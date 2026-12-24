@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 792, de 15 de julho de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 792, DE 15/7/2016
 
 APROVA os nomes indicados para comporem o Conselho Estadual de Trânsito do Amazonas - CETRAN, a contar de 1.º de maio de 2016.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 Decreto n. 34.398, de 15 de janeiro de 2014. DESIGNAR ÓRGÃO MEMBROS TITULARES PRESIDENTE DO CONSELHO Maria do Perpétuo Socorro Aparício de Souza ESTADUAL DE TRÂNSITO SINETRAN Adelino da Silva PARINTINS Francisco Moisés de Souza Olímpio SEINFRA Jerocilio Roberto Simões Alves da Silva ITACOATIARA Floriano Maia Viga PRFEITURA MUNICIPAL DE Maurício Miranda Reis MANAUS SINDICARGAS Geraldo Albano de Souza Junior MEIO AMBIENTE Carla Adriana Batista da Silva DETRAN/AM Sérgio Augusto Graça Cavalcante SINDICATO DOS TRABALHADORES EM Elane Cristina de Oliveira Karam TRANSPORTES RODOVIÁRIOS DE MANAUS SINDICATO DOS CENTROS DE FORMAÇÃO DE CONDUTORES DO Getúlio de Jesus Lopes Junior AMAZONAS AGÊNCIA REGULADORA DOS SERVIÇOS PÚBLICOS Nilmar dos Santos Costa CONCEDIDOS DO ESTADO DO AMAZONAS MEDICINA Ana Amélia de Menezes Barboza PSICOLOGIA Ana Paula Magalhães de Mello Silva
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

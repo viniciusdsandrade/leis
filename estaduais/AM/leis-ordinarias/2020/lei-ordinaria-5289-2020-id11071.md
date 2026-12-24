@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.289, de 26 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.289, DE 26 DE OUTUBRO DE 2020.
 
 DETERMINA a proibição de venda dos produtos de higiene e alimentícios na forma que menciona, em razão da situação de calamidade decorrente da pandemia do coronavírus (COVID-19).
@@ -40,5 +38,3 @@ II – máscaras descartáveis.
 **Art. 6.º** Esta Lei terá o prazo de vigência em consonância com o período de aplicação de medidas e restrição de deslocamento decorrente do coronavírus (COVID-19), estabelecidas pelo Governo do Estado do Amazonas.
 
 **Art. 7.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

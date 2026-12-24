@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.368, de 10 de junho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.368, DE 10 DE JUNHO DE 2026.
 
 INSTITUI o Dia Estadual da Pessoa com Altas Habilidades/Superdotação.
@@ -40,5 +38,3 @@ III – produzir e oferecer informações sobre os direitos das crianças e das 
 **Art. 4º** Fica o Poder Executivo autorizado a firmar convênio com instituições para que seja elaborada campanha publicitária de divulgação e esclarecimento à população sobre as pessoas com altas habilidades/ superdotação.
 
 **Art. 5º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.207, de 28 de dezembro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3207 de 28/12/2007
 
 CRIA o Dia Estadual de Reflexão Sobre as Mudanças Climáticas.
@@ -26,5 +24,3 @@ CRIA o Dia Estadual de Reflexão Sobre as Mudanças Climáticas.
 **Art. 3º** - Fica o Poder Executivo Estadual autorizado a incluir o Dia Estadual de Reflexão Sobre as Mudanças Climáticas no calendário oficial de eventos do Estado do Amazonas e disponibilizar os recursos necessários a viabilizar o disposto no artigo anterior.
 
 **Art. 4°** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

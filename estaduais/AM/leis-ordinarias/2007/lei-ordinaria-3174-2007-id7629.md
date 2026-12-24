@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.174, de 20 de setembro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3174 de 20/09/2007
 
 INSTITUI a "Semana de Prevenção Contra o Aborto".
@@ -28,5 +26,3 @@ INSTITUI a "Semana de Prevenção Contra o Aborto".
 **Art. 3°** - Considerar-se-á a semana que contenha o dia 12 de outubro de cada ano, como a “Semana de Prevenção Contra o Aborto” de que trata o caput desta lei.
 
 **Art. 4°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

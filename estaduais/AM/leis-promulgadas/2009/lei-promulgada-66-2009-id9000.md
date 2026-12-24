@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 66, de 16 de julho de 2009
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 66 de 16/07/2009
 
 Dá nova redação aos artigos que menciona, todos da

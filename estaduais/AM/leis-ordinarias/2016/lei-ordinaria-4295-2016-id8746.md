@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.295, de 17 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4295 de 18/01/2016
 
 CONCEDE o Título de Cidadão do Amazonas aos Irmãos Maristas Sebastião Antônio Ferrarini e Demétrio Herman.
@@ -24,5 +22,3 @@ CONCEDE o Título de Cidadão do Amazonas aos Irmãos Maristas Sebastião Antôn
 **Parágrafo único.** O Título referido no caput deste artigo será entregue em reunião especial da Assembleia Legislativa, que ocorrerá em dia e hora a serem definidos pela Mesa Diretora.
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 82, de 16 de agosto de 2001
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 082/01
 
 Transfere, eventualmente, a sede do Poder Legislativo para o fim que menciona.

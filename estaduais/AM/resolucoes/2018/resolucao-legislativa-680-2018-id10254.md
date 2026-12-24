@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 680, de 11 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 680, DE 6 DE DEZEMBRO DE 2018.
 
 DISPÕE sobre o cartão de acesso do servidor inativo da Assembleia Legislativa do Estado do Amazonas.
@@ -38,5 +36,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 5.º** A Assembleia Legislativa adotará estratégias para realizar o levantamento das informações necessárias para dar efetividade a esta Resolução.
 
 **Art. 6.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

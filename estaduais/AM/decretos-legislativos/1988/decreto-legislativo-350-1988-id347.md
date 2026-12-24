@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 350, de 26 de maio de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 350 de 26/05/1988
 
 Ementa:
@@ -42,5 +40,3 @@ Parágrafo Único - Os valores fixados na Tabela Anexa, terão validade a partir
 TABELA ANEXA
 
 MANDATÁRIO (Cz$) SUBSÍDIO (Cz$) REPRESENTAÇÕES (Cz$) DIÁRIA (Cz$) GOVERNADOR DO ESTADO 29.746,66 29.746,66 15.893,11 VICE-GOVERNADOR 167.822,12 167.822,12 11.188,14
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

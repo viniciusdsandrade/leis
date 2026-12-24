@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 126 Disponibilização: 24/06/2021 Publicação: 23/06/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.027, DE 23 DE JUNHO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 15.449.626,97, sendo Crédito Adicional Suplementar por Anulação, até o valor de R$ 11.373.210,97, Crédito Adicional Especial por Anulação, até o valor de R$ 4.076.416,00, e cria Programa e Ações.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -38,8 +36,6 @@ Anexo III.
 **Art. 6°** Fica criada no Orçamento Anual do exercício de 2021, Lei n° 4.938, de 30 de dezembro de 2020, bem como no Plano Plurianual do Estado de Rondônia, para o período de 2020-2023,
 
 Lei n° 4.647, de 18 de novembro de 2019, o Programa 0002 - REALIZAÇÃO DE CONCURSOS PÚBLICOS E PROCESSOS SELETIVOS e a Ação 0008 - REALIZAR CONCURSOS PÚBLICOS E
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20922329&in… 1/5
 
 PROCESSOS SELETIVOS, na Unidade Orçamentária Fundo Estadual de Segurança Pública - FUNESP, com detalhamento indicado no Anexo V.
 
@@ -67,8 +63,6 @@ Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO 15.4
 
 ## ANEXO III
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20922329&in… 2/5
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DO PLANEJAMENTO, 9.373.210,97 ORÇAMENTO E GESTÃO - SEPOG IMPLANTAR O NÚCLEO DE 13.001.04.122.2137.2470 PLANEJAMENTO DO 339039 0346 9.373.210,97 ESTADO FUNDAÇÃO DE HEMATOLOGIA E 2.000.000,00 HEMOTERAPIA DE RONDÔNIA - FHEMERON ASSEGURAR A MANUTENÇÃO 17.032.10.122.1015.2087 339039 0346 1.000.000,00 ADMINISTRATIVA DA UNIDADE ASSISTÊNCIA 17.032.10.302.2105.2145 HEMOTERÁPICA E 339030 0346 1.000.000,00 HEMATOLÓGICA TOTAL R$ 11.373.210,97
 
 ## ANEXO IV
@@ -77,7 +71,7 @@ CRÉDITO ADICIONAL ESPECIAL POR ANULAÇÃO SUPLEMENTA
 
 Fonte Código Especificação Despesa de Valor Recurso FUNDO ESTADUAL DE SEGURANÇA PÚBLICA - 3.004.000,00 FUNESP REALIZAR CONCURSOS 15.017.06.122.0002.0008 PÚBLICOS E PROCESSOS 339039 0346 3.004.000,00 SELETIVOS SECRETARIA DE ESTADO DA ASSISTÊNCIA E DO 1.072.416,00 DESENVOLVIMENTO SOCIAL - SEAS REALIZAR PAGAMENTOS 23.001.08.122.1015.1490 DE PROFISSIONAIS 319004 0346 1.072.416,00 TEMPORÁRIOS TOTAL R$ 4.076.416,00
 
-ANEXO V https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20922329&in… 3/5
+ANEXO V
 
 Cria Programa e Ação na Lei Orçamentária Anual - Lei n° 4.938, de 30 de dezembro de 2020, e no Plano Plurianual do Estado de Rondônia, para o período de 2020-2023 - Lei n° 4.647, de 18 de novembro de 2019.
 
@@ -123,7 +117,7 @@ Subfunção: 122 - Administração Geral
 
 Forma de Implementação: Direta.
 
-Esfera: Seguridade. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20922329&in… 4/5
+Esfera: Seguridade.
 
 Descrição do Produto: Servidores remunerados contratados por tempo determinado.
 
@@ -132,9 +126,3 @@ Unidade de Medida: Unidade.
 Meta física: Não cumulativo.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/06/2021, às 19:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018796960 e o código CRC 8C3173DE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.261896/2021-37 SEI nº 0018796960
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20922329&in… 5/5

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.811, de 14 de julho de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2811 de 14/07/2003
 
 DISPÕE sobre a criação, junto à Secretaria de Estado de Educação e Qualidade do Ensino, dos cargos de provimento efetivo que especifica, e dá outras providências.
@@ -42,5 +40,3 @@ II - não se encontre em litígio judicial com o Estado, com relação ao objeto
 II - por diferencial de alíquota interestadual, na aquisição de material de uso e consumo e/ou ativo imobilizado;”
 
 **Art. 5.o** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

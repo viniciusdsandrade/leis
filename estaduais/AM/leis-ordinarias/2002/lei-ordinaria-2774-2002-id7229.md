@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.774, de 27 de dezembro de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2774 de 27/12/2002
 
 INCORPORA ao patrimônio da Universidade do Amazonas os bens que especifica e dá outras providências.

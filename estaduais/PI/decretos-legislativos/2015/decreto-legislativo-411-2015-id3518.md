@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 411 DE 13 DE MAIO DE 2015 Dispõe sobre a atribuição do Título de Cidadã Honorária Piauiense a delegada de Policia Civil Dra. Daniela Barros Tavares de Melo.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ Faço saber que o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 10, VI, 'j" do mesmo Regimento, promulgo o seguinte

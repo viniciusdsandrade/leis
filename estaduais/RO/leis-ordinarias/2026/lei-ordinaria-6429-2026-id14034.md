@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 106 Disponibilização: 08/06/2026 Publicação: 03/06/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.429, DE 3 DE JUNHO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 136.199,22, em favor da unidade orçamentária Fundação Estadual de Atendimento Socioeducativo - Fease.
@@ -37,14 +35,6 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso FUNDAÇÃO ESTADUAL DE ATENDIMENTO 136.199,22 SOCIOEDUCATIVO - FEASE
 
-Lei Nº 6.429, DE 3 DE JUNHO DE 2026 (72996612) SEI 0035.001558/2026-52 / pg. 1
-
 ASSEGURAR A MANUTENÇÃO 23.030.08.122.1015.2087 449052 2.749.0 21.439,22 ADMINISTRATIVA DA UNIDADE DESENVOLVER O ATENDIMENTO 23.030.08.122.2006.4072 339030 2.702.0 26.440,00 SOCIOEDUCATIVO DO ESTADO RONDÔNIA 339039 2.702.0 88.320,00 TOTAL R$ 136.199,22
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 03/06/2026, às 20:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 72996612 e o código CRC FE5CB153.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001558/2026-52 SEI nº 72996612
-
-Lei Nº 6.429, DE 3 DE JUNHO DE 2026 (72996612) SEI 0035.001558/2026-52 / pg. 2

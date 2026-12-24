@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 28, de 10 de dezembro de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 28 de 10/12/1997
 
 DÁ nova redação ao § 1º, do artigo 217, da Constituição do Estado do Amazonas.
@@ -30,5 +28,3 @@ EMENDA CONSTITUCIONAL
 **§ 1º.** O Estado destinará nunca menos de zero vírgula dois por cento de sua receita tributária para a formação de um fundo de apoio à pesquisa a cargo das instituições do ramo, preferencialmente àquelas integrantes do Sistema Estadual de Ciência e Tecnologia.”
 
 **Art. 2º.** Esta Emenda Constitucional entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

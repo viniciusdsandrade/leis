@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.009, de 20 de março de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4009 de 20/03/2014
 
 ESTABELECE alterações na tabela de vencimentos dos Servidores Administrativos do Ministério Público do Estado do Amazonas, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 169, de 30 de agosto de 2013
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 169 de 30/08/2013
 
 DISPÕE sobre a criação da Política Estadual de Saúde do Adolescente no Estado do Amazonas e dá outras providências.

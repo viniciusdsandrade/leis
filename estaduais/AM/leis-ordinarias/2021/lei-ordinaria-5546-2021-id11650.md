@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.546, de 22 de julho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.546, DE 22 DE JULHO DE 2021.
 
 INSTITUI o Selo Empresa Amiga do Ciclista.
@@ -42,5 +40,3 @@ II – vestiários com capacidade proporcional ao fluxo de funcionários e clien
 **Art. 6º** O Poder Executivo regulamentará esta Lei no que couber e, a seu critério e conveniência, poderá conceder incentivos fiscais às empresas portadoras do Selo de que trata esta Lei. (Art. Vetado - Rejeitado em 1.º.12.21, publicação no e-DOALEAM. n. 1.799, de 2.12.21 e D.O.E. n. 34.640 de 10.12.21)
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 96 Disponibilização: 22/05/2020 Publicação: 21/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.772, DE 21 DE MAIO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 670.408,25, em favor da Unidade Orçamentária Secretaria de Estado da Assistência e do Desenvolvimento Social - SEAS.
@@ -43,16 +41,8 @@ SECRETARIA DE ESTADO DA ASSISTÊNCIA E DO 670.408,25 DESENVOLVIMENTO SOCIAL - SE
 
 23.001.08.482.2113.2293 PROMOVER O ACESSO 4420 0615 670.408,25 E/OU MELHORIA DA
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13084971&in… 1/2
-
 HABITAÇÃO DE INTERESSE SOCIAL
 
 TOTAL R$ 670.408,25
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 19:36, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011637467 e o código CRC 1CF6E1C8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.147673/2020-87 SEI nº 0011637467
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13084971&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 19:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

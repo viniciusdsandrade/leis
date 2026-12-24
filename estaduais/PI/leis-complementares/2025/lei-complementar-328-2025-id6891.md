@@ -41,8 +41,6 @@ III - totalidade dos valores dos benefícios de pensão previdenciária pagos ao
 
 **Art. 4º** Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos a partir de agosto de 2025.
 
-LEI COMPLEMENTAR 328 (0021691058) SEI 00009.011800/2025-32 / pg. 1
-
 PALÁCIO DE KARNAK, em Teresina (PI), 17 dezembro de 2025.
 
 (assinado eletronicamente) RAFAEL TAJRA FONTELES Governador do Estado do Piauí
@@ -50,9 +48,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 17 dezembro de 2025.
 (assinado eletronicamente) IVANOVICK FEITOSA DIAS PINHEIRO Secretário de Governo
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 17/12/2025, às 21:04, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0021691058 e o código CRC 7C2080BE.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº 00009.011800/2025-32 SEI nº 0021691058
-
-LEI COMPLEMENTAR 328 (0021691058) SEI 00009.011800/2025-32 / pg. 2

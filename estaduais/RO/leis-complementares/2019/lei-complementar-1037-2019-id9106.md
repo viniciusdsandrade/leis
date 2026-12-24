@@ -31,7 +31,7 @@ AST 01-30 Chefe de Divisão de Jornalismo DGS-3
 
 AT 01-30 Assessor Técnico SUPERINTENDÊNCIA DE COMUNICAÇÃO SOCIAL
 
-Assistente Técnico AST 01-30 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=922124... 1/4
+Assistente Técnico AST 01-30
 
 Chefe de Divisão de Publicidade e DGS-3 Propaganda AT 01-30
 
@@ -53,7 +53,7 @@ Assessor Técnico AT 01-30
 
 Assistente Técnico AST 01-30
 
-**Art. 2°.** Fica alterado o item X.5 do Anexo VII da Lei Complementar n° 967, de 2018, que passa a vigorar com a seguinte redação: "ANEXO VII X.5. SUPERINTENDÊNCIA DE COMUNICAÇÃO SOCIAL 1. Gabinete do Superintendente 2. Divisão de Jornalismo 3. Divisão de Publicidade e Propaganda 4. Divisão de Fotografia 5. Divisão de Mídia Eletrônica 6. Divisão de Redes Sociais" https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=922124... 214
+**Art. 2°.** Fica alterado o item X.5 do Anexo VII da Lei Complementar n° 967, de 2018, que passa a vigorar com a seguinte redação: "ANEXO VII X.5. SUPERINTENDÊNCIA DE COMUNICAÇÃO SOCIAL 1. Gabinete do Superintendente 2. Divisão de Jornalismo 3. Divisão de Publicidade e Propaganda 4. Divisão de Fotografia 5. Divisão de Mídia Eletrônica 6. Divisão de Redes Sociais" 214
 
 **Art. 3º.** O item X.5 do Anexo VII, que trata da competência dos órgãos e atribuições dos cargos, da Lei Complementar n° 967, de 2018, que passa a vigorar com a seguinte redação: "ANEXO VII X.5. SUPERINTENDÊNCIA DE COMUNICAÇÃO SOCIAL A Superintendência de Comunicação Social, órgão vinculado e subordinado à Secretaria Geral, tem como competência:
 
@@ -79,7 +79,7 @@ III - atender aos jornalistas providenciando o necessário para a realização d
 
 IV - acompanhar o processo de credenciamento de jornalistas para a cobertura de matérias jornalísticas da Assembleia Legislativa e fornecer-lhes apoio no desenvolvimento das atividades;
 
-V - agendar e acompanhar as entrevistas coletivas realizadas na Assembleia Legislativa; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=922124…. 3/4
+V - agendar e acompanhar as entrevistas coletivas realizadas na Assembleia Legislativa;
 
 07/10/201ął
 
@@ -89,4 +89,4 @@ VII - desenvolver outras atividades relacionadas à área de comunicação e div
 
 VIII - outras atribuições inerentes ao cargo ou que lhe forem designados pelo superior.
 
-**Art. 4°.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 7 de outubro de 2019, 131º da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 07/10/2019, às 11:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código E verificador 8123896 e o código CRC 6B87939D. SEl n° 8123896 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.417817/2019-91 Criado por 00883761254, versão 10 por 49755811249 em 07/10/2019 06:02:56. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=922124….. 4/4
+**Art. 4°.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 7 de outubro de 2019, 131º da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 07/10/2019, às 11:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica código E SEl n° 8123896 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.417817/2019-91 Criado por 00883761254, versão 10 por 49755811249 em 07/10/2019 06:02:56.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.483, de 30 de maio de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2483, DE 30 DE MAIO DE 2011.
 
 Autoriza o Poder Executivo a contratar operação de crédito até o montante de R$ 31.872.392,23 (trinta e um milhões, oitocentos e setenta e dois mil, trezentos e noventa e dois reais e vinte três centavos).

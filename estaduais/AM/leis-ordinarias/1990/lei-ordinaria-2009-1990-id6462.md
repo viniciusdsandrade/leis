@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.009, de 18 de dezembro de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2009 de 18/12/1990
 
 AUTORIZA o Poder Executivo a abrir crédito adicional no valor de Cr$ 20.000.000.000,00 (Vinte Bilhões de Cruzeiros).
@@ -26,5 +24,3 @@ AUTORIZA o Poder Executivo a abrir crédito adicional no valor de Cr$ 20.000.000
 **Art. 3°** - A abertura de crédito a que se refere esta Lei fica excluída da aplicação do disposto no inciso I, do artigo 4°, da Lei n° 1.940, de 28 de dezembro de 1989.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

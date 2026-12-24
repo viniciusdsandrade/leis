@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 100 Disponibilização: 27/05/2020 Publicação: 27/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.782, DE 27 DE MAIO DE 2020.
 
 Cria a indenização por exposição obrigatória ao novo Coronavírus - COVID-19, aos servidores dos serviços essenciais que estejam em exercício na área da Saúde e Segurança Pública do Estado de Rondônia, pelo prazo que perdurar o estado de Calamidade Pública.
@@ -39,12 +37,6 @@ Palácio do Governo do Estado de Rondônia, em 27 de maio de 2020, 132º da Rep�
 
 MARCOS JOSÉ ROCHA DO SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/05/2020, às 12:20, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=131802… 1/2
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011725291 e o código CRC DA0334D0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0037.195885/2020-51 SEI nº 0011725291
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/05/2020, às 12:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 Criado por 83524053220, versão 9 por 93769067215 em 27/05/2020 10:45:00.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=131802… 2/2

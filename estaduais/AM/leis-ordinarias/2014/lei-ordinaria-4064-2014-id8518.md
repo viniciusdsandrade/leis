@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.064, de 29 de julho de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4064 de 29/07/2014
 
 DISPÕE sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2015, e dá outras providências.

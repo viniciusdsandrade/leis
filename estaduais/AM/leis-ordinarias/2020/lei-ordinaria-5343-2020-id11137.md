@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.343, de 14 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.343, DE 14 DE DEZEMBRO DE 2020.
 
 DETERMINA a comunicação, por parte dos condomínios residenciais, conjuntos habitacionais e congêneres, sobre os casos de agressões domésticas contra mulheres, na forma que especifica, no âmbito do Estado do Amazonas.
@@ -46,5 +44,3 @@ II – multa no valor de R$ 5.000,00 (cinco mil reais) por ocorrência.
 **Parágrafo único.** Em caso de reincidência, será duplicado o valor da multa aplicada neste artigo.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

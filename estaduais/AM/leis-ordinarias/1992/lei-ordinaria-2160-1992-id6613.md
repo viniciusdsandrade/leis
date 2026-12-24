@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.160, de 14 de setembro de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2160 de 14/09/1992
 
 REAJUSTA os valores dos vencimentos dos servidores administrativos da Procuradoria Geral de Justiça.
@@ -32,5 +30,3 @@ REAJUSTA os valores dos vencimentos dos servidores administrativos da Procurador
 CARGO DE PROVIMENTO EFETIVO
 
 NÍVEIS VENCIMENTO (Cr$ 1,00) DEFGHIJLMNO 550.000 620.000 650.000 700.000 720.000 750.000 800.000 850.000 980.000 1.050.000 1.200.000
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

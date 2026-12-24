@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 42 Disponibilização: 06/03/2024 Publicação: 06/03/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.743, DE 6 DE MARÇO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 2.869.009,16, em favor da unidade orçamentária Superintendência Estadual de Gestão de Pessoas - SEGEP.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -44,7 +42,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 SUPERINTENDÊNCIA ESTADUAL DE GESTÃO DE 2.869.009,16 PESSOAS - SEGEP REALIZAR PAGAMENTO DE 13.006.28.061.0000.0015 319003 1.500.0 2.766.053,16 PENSÕES ESPECIAIS 319092 1.500.0 102.956,00
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 06/03/2024, às 15:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0046570865 e o código CRC B5D5C6CA.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000328/2024-12 SEI nº 0046570865

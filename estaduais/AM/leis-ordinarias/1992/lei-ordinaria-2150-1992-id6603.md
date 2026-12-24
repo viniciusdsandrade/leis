@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.150, de 13 de julho de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2150 de 13/07/1992
 
 DISPÕE sobre o depósito ou guarda de veículos removidos, retirados ou apreendidos, por infração do trânsito.

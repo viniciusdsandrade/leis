@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 210 Disponibilização: 02/11/2022 Publicação: 01/11/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.169, DE 1° DE NOVEMBRO DE 2022. Institui, no âmbito do Ministério Público do Estado de Rondônia, o Programa de Aposentadoria Incentivada - PAI, destinado aos servidores de seu quadro efetivo que preencham os requisitos para a aposentadoria voluntária, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -55,8 +53,6 @@ II - em parcelas mensais, segundo cronograma de desembolso definido na regulamen
 
 **§ 3°** Para os efeitos deste artigo, as frações de ano são contadas por cálculo duodecimal, considerando-se por inteiro a fração de mês de igual ou superior a quinze dias.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=33655689&inf… 1/2
-
 **Art. 5°** A indenização instituída nesta Lei Complementar não interfere no cálculo dos proventos de aposentadoria a que tiver direito o aderente na forma da legislação.
 
 **Art. 6°** Os pedidos de adesão ao PAI serão classificados pelo recebimento cronológico, observada a apresentação da documentação pertinente e segundo listagem formada a partir de análise do órgão gerenciador, e nesta ordem decididos pelo Procurador-Geral de Justiça.
@@ -70,9 +66,3 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 Palácio do Governo do Estado de Rondônia, em 1° de novembro de 2022, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/11/2022, às 15:33, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0033245533 e o código CRC 594A5536.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.071673/2022-18 SEI nº 0033245533
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=33655689&inf… 2/2

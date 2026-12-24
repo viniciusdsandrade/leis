@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.276, de 16 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.276, DE 16 DE OUTUBRO DE 2020.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor TARCÍSIO GOMES DE FREITAS, Ministro da Infraestrutura.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A entrega do Título de que trata o caput será realizada em Sessão Especial da Assembleia Legislativa do Amazonas, que ocorrerá em dia e hora definidos pela Mesa Diretora deste Poder.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

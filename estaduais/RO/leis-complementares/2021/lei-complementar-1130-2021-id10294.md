@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 256 Disponibilização: 30/12/2021 Publicação: 30/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.130, DE 30 DE DEZEMBRO DE 2021. Dispõe sobre alterações na Lei Complementar n° 93, de 3 de novembro de 1993, e na Lei Complementar n° 902, de 13 de setembro de 2016.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -49,11 +47,7 @@ IV - coordenar as Procuradorias Cíveis, Criminais e Especiais. ” (NR)
 
 **Art. 2°** Ficam inseridos os artigos 167-A e 167-6 na Lei Complementar n° 93, de 1993, com a seguinte redação:
 
-“Art. 167-A. A Corregedoria-Geral, observado o disposto no art. 166 desta Lei Complementar, poderá, no que couber, propor termo de ajustamento de conduta disciplinar, a ser
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25698004&infra\_… 1/2
-
-regulamentado por meio de resolução do Colégio de Procuradores de Justiça.
+“Art. 167-A. A Corregedoria-Geral, observado o disposto no art. 166 desta Lei Complementar, poderá, no que couber, propor termo de ajustamento de conduta disciplinar, a ser regulamentado por meio de resolução do Colégio de Procuradores de Justiça.
 
 **Art. 167-B.** A sindicância ou o processo administrativo disciplinar poderão ser suspensos, quando ocorrer o ajustamento disciplinar, ou extintos, quando ocorrer o seu integral cumprimento, na forma disciplinada por resolução do Colégio de Procuradores de Justiça.
 
@@ -76,9 +70,3 @@ regulamentado por meio de resolução do Colégio de Procuradores de Justiça.
 Palácio do Governo do Estado de Rondônia, em 30 de dezembro de 2021, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/12/2021, às 11:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023172854 e o código CRC BABB899E.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.596393/2021-37 SEI nº 0023172854
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25698004&infra\_… 2/2

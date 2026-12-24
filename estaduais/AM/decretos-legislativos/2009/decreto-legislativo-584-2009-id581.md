@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 584, de 15 de setembro de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 584 de 15/09/2009
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica aprovada a indicação dos nomes da Senhora KEYTH FABÍOLA BENTES DE LIMA, como membro titular e como suplente a Senhora MAIRA MENDES DOS SANTOS, para comporem o Conselho Estadual de Políticas sobre Drogas – CONEN, em substituição a Senhora MARIA ROSALINA MORAES MAUÉS, indicadas pelo Secretário de Estado de Justiça e Direitos Humanos.
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

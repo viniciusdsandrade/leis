@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 437, de 05 de abril de 1994
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 437 de 05/04/1994
 
 Ementa:
@@ -38,5 +36,3 @@ Parágrafo Único - O setor competente, deverá providenciar a preparação dos 
 TABELA
 
 CARGO SUBSÍDIO URV REPRESENTAÇÃO URV GOVERNADOR 1.501,15 2.219,41 VICE-GOVERNADOR 1.351,06 2.026,59
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

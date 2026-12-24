@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.922, de 09 de setembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.922, DE 9 DE SETEMBRO DE 2019.
 
 INSTITUI a Semana de Prevenção e Combate ao Preconceito da Hanseníase.
@@ -47,5 +45,3 @@ III – contribuição ao debate sobre a conscientização e combate ao preconce
 **Art. 4.º** Com vistas a envolver todas as classes sociais, o programa da referida Semana conterá palestras informativas, seminários, distribuição de folhetos, exames preventivos com consultas gratuitas aos cidadãos, dentre outros.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

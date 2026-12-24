@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.157, de 17 de outubro de 2017
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.157 .DE 17 DE OUTUBRO DE 2017.
 
 Dá nova redação ao artigo Io da Lei n° 2.254, de 3 de março de 2010.

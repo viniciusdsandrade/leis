@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.644, de 14 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.644, DE 14 DE DEZEMBRO DE 2023.
 
 AUTORIZA o Poder Executivo Estadual a alienar o imóvel público estadual que especifica, localizado à Rua Maria Azevedo Ramos, Qd. 53, Lote 298, nº 1195, bairro Redenção, Manaus, Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3º** Compete à Secretaria de Estado das Cidades e Territórios – SECT a titulação do imóvel e o acompanhamento e promoção do registro do título translativo junto ao competente Cartório de Registro de Imóveis, garantindo o regular destaque da área pública em favor do particular.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 759, de 23 de outubro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 759, DE 23 DE OUTUBRO DE 2017.
 
 Concede o Título de Cidadão do Estado de Rondônia ao Pr. Manoel Cardoso da Cruz.

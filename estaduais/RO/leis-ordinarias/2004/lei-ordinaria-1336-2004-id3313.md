@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.336, de 10 de maio de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1336 , DE 10 DE MAIO DE 2004.
 
 Declara de utilidade pública a Associação Cristã de Abrigo e Evangelização de Criança e Adolescente - BETEL, na cidade de Ariquemes.

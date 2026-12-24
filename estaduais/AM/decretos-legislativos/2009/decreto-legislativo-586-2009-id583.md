@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 586, de 21 de outubro de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 586 de 21/10/2009
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 Representação Titulares Suplentes Poder Executivo Estadual OTONIS DIÓGENES MARTINS LOPES ----- Poder Executivo Municipal VILMA PESSOA PAIVA MARCUS LIBÓRIO DE LIMA DIRCÉLIA ORTIZ ALMEIDA ANA MARIA ARAÚJO DE FREITAS Representantes dos Alunos da Educação Básica Pública e Estudantes Secundaristas WENDELL CARVALHO DA SILVA NATANAEL GOMES DOS SANTOS PAULO FERNANDO DA COSTA DIAS MARCELO GOMES MAGALHÃES
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

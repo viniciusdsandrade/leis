@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.009 , DE 10 DE ABRIL DE 2013. Declara de utilidade pública a Colônia de Pescadores Artesanais Z - 08, de Ariquemes - CPAARZ - 8/RO, com sede no Município de Ariquemes.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

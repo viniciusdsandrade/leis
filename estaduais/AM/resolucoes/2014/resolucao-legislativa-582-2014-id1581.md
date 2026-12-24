@@ -28,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1.º** Fica transferida, para o Centro de Convenções do Amazonas Vasco Vasques, a sede da Assembleia Legislativa do Estado do Amazonas, durante a realização, no dia 1.º de janeiro de 2015, da Reunião Solene de posse do Governador e Vice-Governador do Estado do Amazonas, eleitos no pleito de 26 de outubro de 2014.
 
 **Art. 2.º** Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

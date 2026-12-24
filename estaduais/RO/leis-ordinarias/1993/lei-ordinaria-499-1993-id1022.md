@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 •
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI NQ 499 , DE 20 DE JULHO DE 1993.
 
 Autoriza a Centrais Elétricas de Rondônia S/A-CERON, a contratar operação de crédito, na forma que especifica.

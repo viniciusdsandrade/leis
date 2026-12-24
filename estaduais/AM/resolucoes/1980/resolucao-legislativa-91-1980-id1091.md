@@ -20,5 +20,3 @@ Ementa: Republicada em 17/4/1980
 DISPÕE sobre a constituição e funcionamento de blocos parlamentares instituídos pela Lei nº 6.767 de 20.12.79 e dá outras providências.
 
 Texto:
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

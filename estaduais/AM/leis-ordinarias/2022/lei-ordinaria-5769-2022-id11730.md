@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.769, de 07 de janeiro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei n. 5.769, DE 7 DE JANEIRO DE 2022.
 
 INSTITUI o Dia Estadual de Combate às Violências Sexuais contra Crianças e Adolescentes.

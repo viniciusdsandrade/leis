@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 106 Disponibilização: 04/06/2020 Publicação: 04/06/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.062, DE 4 DE JUNHO DE 2020.
 
 Altera e acrescenta dispositivos à Lei Complementar n° 965, de 20 de dezembro de 2017.
@@ -47,8 +45,6 @@ XII - elaborar estudos em conjunto ao Comitê de Soluções para melhoria e alca
 
 ...........................................................................................................................................”
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13329873&in… 1/4
-
 **Art. 3°.** Ficam alterados § 2° e o inciso II do art. 21, o § 2° do art. 81, o inciso IX do art. 88, a alínea “d” do inciso II do art. 89, a alínea “b” do inciso I do art. 169, o inciso III do art. 172, o Título da
 
 Seção IX e o Anexo II, todos da Lei Complementar n° 965, de 2017; a Lei Complementar n° 748, de 16 de dezembro de 2013, alterada pela Lei Complementar n° 868, de 12 de abril de 2016, de modo que onde se lê: “Estado para Resultados - EpR”, leia-se: “Superintendência Estadual de Tecnologia da Informação e Comunicação - SETIC”.
@@ -77,11 +73,7 @@ VI - definir, padronizar e promover a auditoria dos sistemas de informação, pr
 
 VII - estabelecer políticas, padronizar, recomendar e emitir parecer prévio quanto à viabilidade e às especificações técnicas nos processos para aquisição ou contratação de bens e serviços relacionados à tecnologia da informação e comunicação no âmbito da Administração Pública Estadual Direta e Indireta;
 
-VIII - propor investimentos em tecnologia da informação e comunicação visando atualização tecnológica e modernização de todo o parque computacional dos Órgãos do Poder Executivo Estadual,
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13329873&in… 2/4
-
-como também a melhoria da hospedagem e disponibilização de serviços de tecnologia do Governo do Estado de Rondônia;
+VIII - propor investimentos em tecnologia da informação e comunicação visando atualização tecnológica e modernização de todo o parque computacional dos Órgãos do Poder Executivo Estadual, como também a melhoria da hospedagem e disponibilização de serviços de tecnologia do Governo do Estado de Rondônia;
 
 IX - concentrar, orientar e aprovar o planejamento estratégico e orçamentário nos assuntos relacionados à tecnologia da informação e comunicação, incluindo os projetos de Plano Plurianual - PPA,
 
@@ -115,8 +107,6 @@ XXII - atender a demandas especiais do Governador do Estado em matérias relacio
 
 **Art. 6°.** Fica criado, no âmbito da Administração Pública Estadual, o Sistema Operacional de Governança Digital - SISDIG, tendo como Órgão central a Superintendência Estadual de Tecnologia da Informação e Comunicação - SETIC, e sendo composto por todos os Órgãos da Administração Pública Direta e Indireta do Poder Executivo Estadual.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13329873&in… 3/4
-
 **Art. 7°.** Extingue o Comitê Estadual de Tecnologia da Informação e Comunicação - COETIC, suas atribuições e competências transferidas para a Superintendência Estadual de Tecnologia da Informação e Comunicação - SETIC.
 
 **Parágrafo único.** Nos casos de atos normativos em vigência, em que o COETIC faça parte, será considerado excluído em respeito ao disposto no caput.
@@ -131,10 +121,4 @@ Palácio do Governo do Estado de Rondônia, em 4 de junho de 2020, 132º da Rep�
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/06/2020, às 12:34, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011861355 e o código CRC DD8283D7.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0024.156869/2020-91 SEI nº 0011861355
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13329873&in… 4/4
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/06/2020, às 12:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 2.509, DE 6 DE JULHO DE 2011. Torna sem efeito todos os atos, sindicâncias e processos administrativos no âmbito da Administração Pública Estadual ou iniciativas que tenham gerado ou que possam gerar punição a Policiais Militares e Bombeiros Militares do Estado de Rondônia, em razão de participação em movimentos reivindicatórios e/ou de manifestações de pensamento.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do artigo 42 da Constituição do Estadual, promulgo a seguinte Lei:

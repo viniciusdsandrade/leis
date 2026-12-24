@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 .-AutorUp. JJfG· nb"(J;6iiiC D. O. nO ~8 de~üQ\_'-02l1+
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 751, DE 23 DE OUTUBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Dom Gérard Jean Paul Roger Verdier.

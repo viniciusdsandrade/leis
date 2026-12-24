@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.067, de 23 de abril de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2067 , DE 23 DE ABRIL DE 2009.
 
 Acrescenta dispositivo à Lei n° 950. de 22 de dezembro de 2000.

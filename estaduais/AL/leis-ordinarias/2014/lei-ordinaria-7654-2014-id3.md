@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 7.654, de 05 de setembro de 2014
 
-ESTADO DE ALAGOAS
-
 SECRETARIA DE ESTADO DA FAZENDA
 
 (Este texto não substitui o publicado no DOE)

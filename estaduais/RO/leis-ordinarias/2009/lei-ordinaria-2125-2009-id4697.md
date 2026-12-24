@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2125, DE 13 DE JULHO DE 2009. Denomina de Rodovia Alquilino Teixeira de Souza a RO-480 que dá acesso ao Aeroporto José Coleto, localizada no Município de Ji-Paraná.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

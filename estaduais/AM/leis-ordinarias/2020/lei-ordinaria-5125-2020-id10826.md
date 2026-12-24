@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.125, de 20 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.125, DE 20 DE JANEIRO DE 2020.
 
 INSTITUI, no Estado do Amazonas, a Campanha Permanente de Informação, Prevenção e Combate à Depressão.
@@ -46,5 +44,3 @@ V – combater o preconceito social que cerca a depressão.
 **Art. 6.º** Compete ao Poder Executivo do Estado do Estado do Amazonas, regulamentar a presente Lei no prazo de 120 (cento e vinte) dias, a contar da publicação.
 
 **Art. 7.º** Esta Lei entra em vigor após decorridos 120 (cento e vinte) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

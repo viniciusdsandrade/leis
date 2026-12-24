@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.396, de 01 de novembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.396, DE 1.º/12/2016
 
 DISPÕE sobre o atendimento preferencial para portadores de Diabetes Mellitus (tipo I, tipo II, insulinodependentes e demais variações) na rede de saúde do Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3.º** Cabe aos hospitais públicos e particulares, clínicas e postos de saúde, credenciados à rede de saúde do Estado do Amazonas, o encargo de identificar na ocasião do atendimento, as pessoas diabéticas, a fim de ser dada a prioridade devida à realização dos exames em caráter de jejum total, considerando o longo período que esse público permanece sem ingerir alimentos para fins de exames, podendo resultar em hipoglicemia e prejuízos à saúde, inclusive o óbito.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

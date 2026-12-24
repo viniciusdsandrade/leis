@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 618, de 31 de agosto de 1995
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N° 618 , DE 31 DE AGOSTO DE 1995
 
 Dispõe sobre a abertura de crédito adicional especial, e dá outras providências.

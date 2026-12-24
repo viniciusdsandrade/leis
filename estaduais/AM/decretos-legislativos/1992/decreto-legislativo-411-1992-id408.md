@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 411, de 25 de maio de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 411 de 25/05/1992
 
 Ementa:
@@ -42,5 +40,3 @@ II - A representação percebida pelo Governador do Estado e pelo Vice-Governado
 Decreto Legislativo nº 408, de 13 de dezembro de 1991.
 
 **Art. 5º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, operando efeitos financeiros a partir de 1º de junho de 1992.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

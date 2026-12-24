@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 264, de 25 de junho de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 264 de 25/06/2015
 
 TORNA obrigatória a divulgação do serviço Viva Voz 132, do Governo Federal, que orienta e informa sobre a prevenção e o uso de drogas no âmbito do Estado do Amazonas.

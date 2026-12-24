@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 72 Disponibilização: 16/04/2026 Publicação: 15/04/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.363, DE 15 DE ABRIL DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - Seosp, até o valor de R$ 900.000,00.
@@ -39,8 +37,6 @@ ALEXANDRE MIGUEL Governador em exercício
 
 ## ANEXO I
 
-Lei N° 6.363, DE 15 DE ABRIL DE 2026. (71220535) SEI 0035.000987/2026-11 / pg. 1
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DE 900.000,00 FINANÇAS - SEFIN ASSEGURAR A MANUTENÇÃO 14.001.04.122.1015.2087 ADMINISTRATIVA DA 339039 2.899.0 900.000,00 UNIDADE TOTAL R$ 900.000,00
 
 ## ANEXO II
@@ -52,11 +48,3 @@ CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Rec
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DE OBRAS E SERVIÇOS 900.000,00 PÚBLICOS - SEOSP EFETUAR TRANSFERÊNCIAS 27.001.15.451.2183.2428 444042 2.899.0 900.000,00 VOLUNTÁRIAS TOTAL R$ 900.000,00
 
 Documento assinado eletronicamente por ALEXANDRE MIGUEL, Governador em Exercício, em 15/04/2026, às 17:13, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.363, DE 15 DE ABRIL DE 2026. (71220535) SEI 0035.000987/2026-11 / pg. 2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71220535 e o código CRC 051CCBAA.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000987/2026-11 SEI nº 71220535
-
-Lei N° 6.363, DE 15 DE ABRIL DE 2026. (71220535) SEI 0035.000987/2026-11 / pg. 3

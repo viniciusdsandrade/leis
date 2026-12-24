@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.897 , DE 29 DE AGOSTO DE 2016. Altera a redação da ementa e dos artigos 1°, 4° e 5° da Lei n° 2.482, de 26 de maio de 2011, alterada pela
 
 Lei n° 3.791, de 25 de abril de 2016, e dá outras providências. O VICE-GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

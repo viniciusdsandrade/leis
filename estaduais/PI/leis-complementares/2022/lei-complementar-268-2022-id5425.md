@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 268, de 05 de dezembro de 2022
 
-ESTADO DO PIAUÍ
-
 Diário Oficial ANO XCII - 133º DA REPÚBLICA Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229
 
 LEIS E DECRETOS

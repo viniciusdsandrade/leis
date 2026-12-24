@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 939 DE DEZEMBRO DE 2000. › DE
 
 Declara de Utilidade Pública a Sociedade Beneficente Honório Mendonça - SOBHOM, de Pimenta Bueno.

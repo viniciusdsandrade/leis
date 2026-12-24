@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.732, de 27 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.732, DE 27 DE DEZEMBRO DE 2018.
 
 MODIFICA as Leis n. 4.375, de 19 de agosto de 2016, e n. 4.437, de 13 de janeiro de 2017, e dá outras providências.
@@ -36,5 +34,3 @@ II - os enunciados dos artigos 3.º e 5.º da Lei n. 4.437, de 13 de janeiro de 
 **Art. 5.º** A gestão do Fundo de Fomento à Atividade Legislativa cabe ao Presidente da Assembleia Legislativa, competindo-lhe, precipuamente: [...]”
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

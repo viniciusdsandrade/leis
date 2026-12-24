@@ -20,8 +20,6 @@ I -~:y.o.} ~~. ' .. .. o, •••• rI~\_~
 
 Aulor j/.€~.!..H§EIg.K ..0.?§T.A ESTADO DE ROND ONIA D.n. na ........... de /19 I ..... .\_" .......
 
-ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO, 128, DE 08 DE MAIO DE 1996. ••
 
 Suspende a execução das Leis nOs437, de 07/10/92 e 529, de 13/12/93.

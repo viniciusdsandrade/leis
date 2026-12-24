@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.435, de 17 de março de 1997
 
-PODER LEGISLATIVO
-
 LEI Nº 2435 de 17/03/1997
 
 CONSOLIDA a organização administrativa do Poder Executivo do Estado do Amazonas, e dá outras providências.

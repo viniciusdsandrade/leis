@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.892, de 30 de dezembro de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1892 de 30/12/1988
 
 INSTITUI o Adicional ao Imposto sobre a Renda e Proventos de qualquer Natureza, previsto no art. 155, II da Constituição Federal.

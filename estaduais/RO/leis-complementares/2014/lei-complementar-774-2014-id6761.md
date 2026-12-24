@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 774 , DE 29 DE MAIO DE 2014. Veda a realização de perícia pelos servidores do Tribunal de Contas do Estado de Rondônia pertencentes à Carreira de Auditoria, Inspeção e Controle.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar: . É vedado aos servidores do Tribunal de Contas do Estado de Rondônia pertencentes à

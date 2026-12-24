@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.975, de 23 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3975 de 23/12/2013
 
 DISPÕE sobre a extinção da Secretaria de Governo - SEGOV e sua absorção pela Casa Civil, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.233, de 05 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.233, DE 5 DE MAIO DE 2026.
 
 DECLARA a Utilidade Pública do Instituto Amazonense de Inclusão, Saúde, Educação, Desenvolvimento, e Defesa dos Direitos Sociais - IADDS.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A utilidade pública prevista no caput aplica-se, no que couber, no âmbito do Estado do Amazonas, ficando o Poder executivo responsável pelas providencias necessárias ao cumprimento da presente Lei.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

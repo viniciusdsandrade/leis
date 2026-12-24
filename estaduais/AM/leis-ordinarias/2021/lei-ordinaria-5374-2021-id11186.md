@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.374, de 05 de janeiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.374, DE 5 DE JANEIRO DE 2021.
 
 DISPÕE sobre a afixação obrigatória de cartazes em dependências de todos os órgãos jurisdicionais, carcerários e policiais, no âmbito do Estado do Amazonas, exibindo o disposto no
@@ -42,5 +40,3 @@ IV – outros órgãos jurisdicionais de grande circulação de pessoas.
 **Parágrafo único.** A critério do estabelecimento, o cartaz poderá ser substituído por tecnologia, mídias digitais ou audíveis, desde que assegurado, nos dispositivos utilizados para consulta, exibição ou audição do mesmo teor informativo.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

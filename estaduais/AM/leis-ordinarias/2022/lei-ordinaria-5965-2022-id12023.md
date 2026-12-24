@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.965, de 08 de julho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5965, DE 8 DE JULHO DE 2022.
 
 INSTITUI o Selo Escola de Excelência no Estado do Amazonas.
@@ -46,5 +44,3 @@ IV – realização de projetos de gestão educacional com envolvimento comunit�
 **Art. 6º** As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

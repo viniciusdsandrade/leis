@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 528, de 17 de agosto de 2012
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 528/2012 de 17/08/2012
 
 Ementa: DISPÕE sobre o acompanhamento e a avaliação de desempenho dos servidores admitidos pelo concurso público, conforme Edital n. 001/2011, de 20 de junho de 2011, e futuros ingressantes em estágio probatório, no âmbito da Assembleia Legislativa do Estado do Amazonas, e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 1.185, DE 19 DE AGOSTO DE 2020. Revoga o Decreto Legislativo n° 1.123, de 23 de outubro de 2019, que "Susta os efeitos da Portaria n° 2.171/2019/DETRAN-CTEC, de 9 de outubro de 2019, que "Dispõe sobre a implantação da nova Placa de Identificação Veicular - PIV e regulamenta o credenciamento e o cadastramento no âmbito do Estado de Rondônia das Empresas Estampadoras de Placas de Identificação Veicular, e dá outras providênciasằpublicada no Diário Oficial do Estado de Rondônia, edição n° 190, de 10 de outubro de 201ằ
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno, promulga o seguinte Decreto Legislativo:

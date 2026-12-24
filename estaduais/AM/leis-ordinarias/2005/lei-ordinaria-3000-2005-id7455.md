@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.000, de 17 de novembro de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3000 de 17/11/2005
 
 INSTITUI no Estado do Amazonas o Dia Estadual da Cultura Amazônica.
@@ -30,5 +28,3 @@ INSTITUI no Estado do Amazonas o Dia Estadual da Cultura Amazônica.
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
 P
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

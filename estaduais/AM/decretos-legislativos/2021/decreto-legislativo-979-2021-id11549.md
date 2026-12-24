@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 979, de 20 de outubro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 979, DE 20 DE OUTUBRO DE 2021.
 
 APROVA a indicação do Coronel PM EDNILTON RIBEIRO COUTINHO, para exercer a função de 1º Membro do Conselho Permanente de Justificação da PMAM, da Corregedoria-Geral do Sistema de Segurança Pública do Estado do Amazonas.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Fica aprovada a indicação do Coronel PM EDNILTON RIBEIRO COUTINHO, para exercer a função de 1º Membro do Conselho Permanente de Justificação da Polícia Militar do Amazonas, da Corregedoria-Geral do Sistema de Segurança Pública do Estado do Amazonas.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

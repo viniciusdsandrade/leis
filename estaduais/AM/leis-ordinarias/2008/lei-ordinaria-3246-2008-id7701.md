@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.246, de 16 de abril de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3246 de 16/04/2008
 
 DISPÕE sobre a obrigatoriedade de todos os estabelecimentos que comercializam produtos alimentícios no Estado do Amazonas, que utilizam sistema informatizado, a incluírem nos seus sistemas de Informação, por meio do Código de Barras, a data de validade de seus produtos e dá outras providências. (Reproduzida no D.Of. nº 31.328 de 22.04.08)
@@ -32,5 +30,3 @@ I - multa, graduada de acordo com a gravidade da infração, a vantagem auferida
 **Art. 4º** - VETADO
 
 **Art. 5º** - Esta Lei entrará em vigor 60 (sessenta) dias após sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.110, de 22 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4110 de 22/12/2014
 
 MODIFICA dispositivos da Lei n. 2.826, de 29 de setembro de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado, e dá outras providências. Reproduzida no D.O.E. n. 32.951 de 23.12.14

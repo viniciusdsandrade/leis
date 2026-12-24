@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.098, de 21 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.098, DE 21 DE DEZEMBRO DE 2022.
 
 ASSEGURA sobre o direito à continuidade no fornecimento de energia elétrica à unidade consumidora habitada por pessoa com deficiência ou doença crônica que necessita de tratamento ou procedimento médico, requeira o uso continuado de aparelhos e dá outras providências.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 5º** A concessionária de energia elétrica deverá afixar uma cópia desta Lei em local visível ao público em todas as suas unidades de atendimento no Estado do Amazonas.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

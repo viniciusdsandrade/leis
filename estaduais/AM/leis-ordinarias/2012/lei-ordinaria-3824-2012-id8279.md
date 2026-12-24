@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.824, de 22 de outubro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3824 de 22/10/2012
 
 CONCEDE isenção do ICMS nas saídas de energia elétrica destinadas a instituições sem fins lucrativos que desenvolvam programas e projetos na área social e da saúde, na forma e condições que especifica.
@@ -42,5 +40,3 @@ IV - à indicação, no respectivo documento fiscal, do valor do desconto.
 **Art. 2.º** Fica o Poder Executivo autorizado a expedir normas regulamentares para a execução do disposto nesta Lei.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.081, de 10 de agosto de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3081 de 10/08/2006
 
 AUTORIZA o Poder Executivo a conceder remissão parcial de débitos fiscais decorrentes das prestações dos serviços de comunicações, na forma e condições que especifica, e dá outras providências.

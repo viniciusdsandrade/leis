@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.163, de 02 de agosto de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3163 de 02/08/2007
 
 INSTITUI no calendário oficial do Estado do Amazonas, o dia 17 de julho como o Dia da Prevenção da Síndrome Alcoólica Fetal - SAF.
@@ -22,5 +20,3 @@ INSTITUI no calendário oficial do Estado do Amazonas, o dia 17 de julho como o 
 **Art. 1º** - Institui no calendário do Estado do Amazonas o Dia da Prevenção da Síndrome Alcoólica Fetal - SAF, a ser comemorado anualmente no dia 17 de julho.
 
 **Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

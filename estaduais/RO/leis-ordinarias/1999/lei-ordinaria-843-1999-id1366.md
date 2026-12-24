@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° , DE 08
 
 NOVEMBRO DE DE 1999. Proíbe o uso e consumo de fumo e bebidas alcoólicas por alunos, professores, servidores e visitantes, nas escolas públicas e privadas de 1° e 2° Graus nos limites do Estado de Rondônia e dá outras providências.

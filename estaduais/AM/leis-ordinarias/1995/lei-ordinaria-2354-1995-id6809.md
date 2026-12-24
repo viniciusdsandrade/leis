@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.354, de 08 de novembro de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2354 de 08/11/1995
 
 AMPLIA o limite para abertura de créditos adicionais suplementares no corrente exercício financeiro.
@@ -26,5 +24,3 @@ AMPLIA o limite para abertura de créditos adicionais suplementares no corrente 
 **Art. 3º** - Fica o Poder Executivo autorizado a proceder, com efeito a partir do início do corrente exercício financeiro, tendo em vista o que consta do artigo 167, VI, da Constituição Federal, transposição remanejamento ou transferência de recursos de uma categoria de programação para outra ou de um órgão para outro.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

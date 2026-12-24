@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.906, de 19 de julho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3906 de 19/07/2013
 
 CONCEDE o Título de Cidadão do Amazonas ao Sr. MAURO GIOVANNI LIPPI FILHO.
@@ -24,5 +22,3 @@ CONCEDE o Título de Cidadão do Amazonas ao Sr. MAURO GIOVANNI LIPPI FILHO.
 **Parágrafo único.** O Título a que se refere o caput deste artigo será entregue em reunião especial da Assembleia Legislativa do Estado do Amazonas, em dia e hora a serem definidos pela Mesa Diretora deste Poder.
 
 **Art. 2.º** Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 809, de 01 de junho de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 809 , DE 01 DE JUNHO DE 1999.
 
 Denomina Policial Flávio César dos Santos, o prédio da Quarta Delegacia de Polícia, em Porto Velho.

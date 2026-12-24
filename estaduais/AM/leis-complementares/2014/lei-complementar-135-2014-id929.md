@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 135, de 19 de fevereiro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 135/2014 de 19/02/2014
 
 Ementa: INTRODUZ as alterações que especifica na Lei Complementar n. 11, de 21 de dezembro de 1993.
@@ -40,5 +38,3 @@ Texto:
 **Art. 9.º** Ficam revogados o §5.º do artigo 99 e os artigos 292 e 320.
 
 **Art. 10.** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

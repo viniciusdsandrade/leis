@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 126, de 28 de setembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 126 de 28/09/2012
 
 DISPÕE sobre a obrigatoriedade de inclusão de cláusula nos contratos de adesão dos serviços de telefonia fixa, de telefonia móvel e de banda larga móvel, informando que o contratante poderá rescindi-lo, sem ônus, por má qualidade do serviço prestado, independente dos prazos de fidelização.
@@ -38,5 +36,3 @@ LEI PROMULGADA:
 **Art. 5º** - O valor da multa prevista nesta lei será revertida ao Fundo Estadual de Defesa do Consumidor do Estado do Amazonas, criado pela Lei n. 2.228, de 29 de junho de 1994.
 
 **Art. 6º** - Esta lei entrará em vigor no prazo de 60 (sessenta) dias após a data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

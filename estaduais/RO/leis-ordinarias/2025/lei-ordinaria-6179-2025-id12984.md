@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 184 Disponibilização: 29/09/2025 Publicação: 26/09/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.179, DE 26 DE SETEMBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado de Justiça - Sejus, até o valor de R$ 60.000.000,00.
@@ -36,8 +34,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Rondônia, 26 de setembro de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
-
-Lei N° 6.179, DE 26 DE SETEMBRO DE 2025. (0064790078) SEI 0035.004095/2025-08 / pg. 1
 
 ## ANEXO I
 
@@ -67,16 +63,8 @@ MANUTENÇÃO 14.001.04.122.1015.2087 339039 1.500.0 60.000.000,00 ADMINISTRATIVA
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
-Lei N° 6.179, DE 26 DE SETEMBRO DE 2025. (0064790078) SEI 0035.004095/2025-08 / pg. 2
-
 DE JUSTIÇA - SEJUS
 
 REMUNERAÇÃO DE 21.001.14.122.1015.2234 319011 1.500.0 30.000.000,00 PESSOAL ATIVO E ENCARGOS SOCIAIS FORNECER ALIMENTAÇÃO 21.001.14.421.2102.2893 PARA POPULAÇÃO 339030 1.500.0 30.000.000,00 CARCERÁRIA
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 26/09/2025, às 21:50, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0064790078 e o código CRC 63A22BC7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004095/2025-08 SEI nº 0064790078
-
-Lei N° 6.179, DE 26 DE SETEMBRO DE 2025. (0064790078) SEI 0035.004095/2025-08 / pg. 3

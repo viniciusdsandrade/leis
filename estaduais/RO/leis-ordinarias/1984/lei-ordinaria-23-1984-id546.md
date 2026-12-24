@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA
-
 Ôm ASSEMBLÉIA LEGISLATIVA
 
 LE i nç25 de i^mAÇOSTV DE 1.3$ Regula a substituição de livros didáticos em Escolas Estaduais e dá outras providencias.

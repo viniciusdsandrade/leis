@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 892 , DE 4 DE JULHO DE 2016. Acrescenta o artigo 31-A a Lei Complementar n° 233, de 6 de junho de 2000, que "Dispõe sobre o Zoneamento Socioeconômico - Ecológico do Estado de Rondônia - ZSEE e dá outras providências."
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar: Art. I°. A Lei Complementar n° 233, de 6 de junho de 2000, passa a vigorar acrescida do artigo 31- A a seguir: "Art. 31-A. Para fins exclusivamente de regularização da Reserva Legal de imóveis rurais que, em 22 de julho de 2008, possuíam percentuais inferiores aos previstos no artigo 12, da Lei n° 12.651, de 25 de maio de 2012, a Reserva Legal deverá ser constituída pelos seguintes percentuais mínimos consolidados: 1 - 10% (dez por cento) da área total do imóvel, para imóveis rurais com área de até 2 (dois) módulos fiscais;

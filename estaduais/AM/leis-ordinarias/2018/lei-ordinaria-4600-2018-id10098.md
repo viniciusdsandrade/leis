@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.600, de 22 de maio de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.600, DE 22 DE MAIO DE 2018.
 
 DISPÕE sobre a regulamentação do uso de uniforme escolar alternativo na Rede Pública de Ensino do Amazonas, e dá outras providências.
@@ -36,5 +34,3 @@ LEI:
 **Art. 4.º** O Poder Executivo regulamentará a presente Lei.
 
 **Art. 5.º** Esta Lei entra em vigor no ano letivo posteriormente à data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

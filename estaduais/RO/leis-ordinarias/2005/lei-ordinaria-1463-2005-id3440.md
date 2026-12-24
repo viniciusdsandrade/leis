@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1463, DE 11 DE ABRIL DE 2005. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Estabelece política de acompanhamento trimestral de estatística sobre a criminalidade no Estado de Rondônia e dá outras providências". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** O Governo do Estado de Rondônia, por meio do setor competente e mediante os instrumentos cabíveis divulgará, trimestralmente, relatório sobre o índice de criminalidade em todo o Estado.

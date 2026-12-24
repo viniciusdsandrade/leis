@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.524, de 30 de dezembro de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2524 de 30/12/1998
 
 AUTORIZA o Poder Executivo Estadual a reestruturar societariamente a Companhia de Saneamento do Amazonas - COSAMA, e dá outras providências.
@@ -24,5 +22,3 @@ AUTORIZA o Poder Executivo Estadual a reestruturar societariamente a Companhia d
 **Art. 2º** - A autorização para o Executivo privatizar a COSAMA de que trata a Lei nº 2.466, de 15 de outubro de 1997, fica estendida também às empresas de sua reestruturação societária e patrimonial de que trata o artigo anterior.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

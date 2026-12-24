@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 233 Disponibilização: 26/11/2021 Publicação: 26/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.159, DE 25 DE NOVEMBRO DE 2021. Altera e revoga dispositivos da Lei n° 3.674, de 27 de novembro de 2015.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -42,8 +40,6 @@ Lei n° 2.687, de 15 de março de 2012.
 **Art. 6°** É vedado aos Oficiais do QAOBM a transferência para outro Quadro do Corpo de Bombeiros Militar do Estado de Rondônia.
 
 **Art. 7°** O ingresso no Quadro Auxiliar de Oficiais BM - QAOBM, far-se-á mediante aprovação em Curso de Habilitação.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24786744&in… 1/3
 
 **§ 1°** Compete ao Comandante-Geral do Corpo de Bombeiros Militar do Estado de Rondônia, baixar as instruções para o funcionamento e condições quanto à aprovação do curso, bem como fixar o número de vagas a serem oferecidas em cada certame, em consonância com a Lei de Fixação do Efetivo.
 
@@ -85,14 +81,6 @@ IV - ter, no máximo, 52 (cinquenta e dois) anos de idade até o último dia de 
 
 Palácio do Governo do Estado de Rondônia, em 25 de novembro de 2021, 134° da República.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24786744&in… 2/3
-
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/11/2021, às 14:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022345340 e o código CRC C9CF748B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0004.289327/2021-13 SEI nº 0022345340
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24786744&in… 3/3

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.602, de 08 de maio de 2000
 
-PODER LEGISLATIVO
-
 LEI Nº 2602 de 08/05/2000
 
 AUTORIZA o Chefe do Poder Executivo a abrir crédito adicional especial que especifica, no Orçamento Fiscal vigente da Assembléia Legislativa.

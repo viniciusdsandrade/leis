@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.399, de 29 de novembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.399, DE 7/12/2016
 
 ALTERA, na forma que especifica, a Lei n. 2.894, de 31 de maio de 2004, que “DISPÕE sobre as vagas oferecidas em concursos vestibulares pela Universidade do Estado do Amazonas, e dá outras providências.”
@@ -30,5 +28,3 @@ D E C R E T A:
 **§6.º** Caso a aplicação do percentual de que trata o §5.º deste artigo resulte em número fracionado, este deverá ser elevado até o primeiro número inteiro subsequente.”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

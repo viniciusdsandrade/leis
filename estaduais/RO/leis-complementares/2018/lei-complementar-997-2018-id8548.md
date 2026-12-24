@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 997, de 27 de setembro de 2018
 
-27/09/2018 SEI/ABC - 3169690 - Lei
-
 CASA CIVIL - CASA CIVIL
 
 LEI COMPLEMENTAR N. 997, DE 27 DE SETEMBRO DE 2018.
@@ -33,9 +31,3 @@ Palácio do Governo do Estado de Rondônia, em 27 de setembro de 2018, 130º da 
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 27/09/2018, às 14:06, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3169690 e o código CRC 95A39C77.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.234269/2018-85 SEI nº 3169690
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3649868&infr… 1/1

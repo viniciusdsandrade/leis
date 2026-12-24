@@ -19,8 +19,6 @@ www.protocolo.pi.gov.br AP.010.1.004693/20 Assembleia Legislativa Senha: 95C2975
 
 RECEBI em 22/ Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco. 201 CEP.: 64.000-810 - Fone: (86) 3221-7214
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 584 DE 15 DE DEZEMBRO DE 2020 Dispõe sobre a aprovação dos nomes de ACÁCIO SALVADOR VERAS E SILVA, DANÍLIO CÉSAR MORAIS DA SILVA, CARLOS ALBERTO PEREIRA DA SILVA, CLEBE GONÇALVES DE SOUSA, VIVIANE FERNANDES FARIAS, ADRIANA DE MOURA SILVA, RITA DE CASSIA M. MENDONÇA SANTOS, FRANCISCO GUEDES ALCOFORADO FILHO, JANAINA MAPURUNGA B. DE MIRANDA e ANA REJANE DA COSTA BARROS, para comporem o Colendo Conselho Estadual de Educação.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, saber que o Poder Legislativo, na conformidade do disposto no art. 39, da Lei n° 3.273, de 10 de maio de 1974, com a redação que lhe foi dada pelo art. 1° da Lei n° 4.600, de 30 de junho de 1993, com o § 2° do art. 8° da Lei n° 5.101, de 23 de novembro de 1999, e nos termos do art. 220 da Constituição Estadual, combinado com o art. 27, V e art. 221, do Regimento Interno da Assembleia Legislativa do Estado do Piauí aprovou e eu, promulgo o seguinte:

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI COMPLEMENTAR Nº 136 , DE 11 JULHO DE DE 1995. Altera o Artigo 5º da Lei Comple mentar n° 125, de 15 de dezembro providên de 1994, e dá outras cias.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a guinte Lei Complementar:

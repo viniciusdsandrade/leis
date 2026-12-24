@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.560, de 06 de novembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.560, DE 6 DE NOVEMBRO DE 2023.
 
 ALTERA a Lei Promulgada nº 241 de 2015, de 31 de março de 2015, que consolida a legislação relativa à pessoa com deficiência no Estado do Amazonas, para fins de instituir o dia estadual de combate à violência contra pessoa com deficiência.
@@ -28,5 +26,3 @@ DECRETA:
 X – dia estadual de combate à violência contra pessoa com deficiência, a ser comemorado, anualmente, no dia 29 de julho, no Estado do Amazonas.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

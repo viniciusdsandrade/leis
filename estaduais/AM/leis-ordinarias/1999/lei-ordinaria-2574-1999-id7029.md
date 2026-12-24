@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.574, de 20 de dezembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2574 de 20/12/1999
 
 DISPÕE sobre a obrigatoriedade da Empresa esclarecer Verbalmente ao Consumidor, antes da assinatura, todas as cláusulas constantes em contratos de compra e venda e prestação de serviços, bem como sobre os acréscimos que irão incorporar o valor final do produto a ser financiado.
@@ -28,5 +26,3 @@ DISPÕE sobre a obrigatoriedade da Empresa esclarecer Verbalmente ao Consumidor,
 **Art. 4º** - A empresa ou prestadora de serviço fica obrigada ainda, a informar ao consumidor antes da assinatura de um contrato de financiamento, se o referido financiamento está sendo feito pelo crediário próprio da empresa ou por alguma financiadora de crédito.
 
 **Art. 5º** - Revogadas as disposições em contrário, a presente lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

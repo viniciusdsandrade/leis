@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.174, de 08 de maio de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.174, DE 8 DE MAIO DE 2020.
 
 DISPÕE sobre a transparência nos contratos emergenciais firmados pela Administração Pública Estadual, em razão da situação de calamidade pública, decorrentes da pandemia do coronavírus (COVID-19), no âmbito do Estado do Amazonas.
@@ -40,5 +38,3 @@ IV – tempo de vigência do contrato.
 **Art. 3.º** A divulgação mencionada no art. 1.º desta Lei deverá ser feita mensalmente.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

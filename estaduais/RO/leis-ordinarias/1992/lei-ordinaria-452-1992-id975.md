@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 <"\*• <\*.
 
-GOVERNADORIA
-
 LEI NQ 452 , DE 23 DE DEZEMBRO DE 1992
 
 Dá nova redação à Lei n° 215, de 30 de dezembro de 1988, que instituiu a cobrança do Imposto sobre a Proprie dade de Veículos Automotores - IPVA, e dá outras providências.
@@ -266,8 +264,6 @@ DA DESTINAÇÃO DO IMPOSTO
 **§ 2º** - Ocorrendo restituição total ou par ciai do imposto pago indevidamente, o Estado deduzirá do crédito a efetuar, a parcela correspondente anteriormente creditada.
 
 **Art. 18** - É vedado aos Municípios, sob pena das sanções previstas no artigo 89 e seu parágrafo único da Lei Complementar nQ 24, de 07 de janeiro de 1975, conceder quaisquer benefícios, incentivos ou favores fiscais referentes a sua parce Ia do imposto.
-
-GOVERNADORIA
 
 #### CAPÍTULO IX
 

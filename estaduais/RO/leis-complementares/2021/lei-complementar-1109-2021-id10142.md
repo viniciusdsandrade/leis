@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 224 Disponibilização: 12/11/2021 Publicação: 12/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.109, DE 12 DE NOVEMBRO DE 2021. Dispõe sobre a transformação da Superintendência Estadual de Contabilidade - SUPER em Contabilidade Geral do Estado - COGES, altera e revoga dispositivos da Lei Complementar n° 965, de 19 de dezembro de 2017 e revoga dispositivos da Lei Complementar n° 697, de 26 de dezembro de 2012 e Lei Complementar n° 911, de 12 de dezembro de 2016.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -48,8 +46,6 @@ II - do Poder Legislativo, do Poder Judiciário, da Defensoria Pública, do Mini
 **§ 2°** A instituição do conselho referido no parágrafo anterior será realizada mediante Decreto, precedido da deliberação dos subsistemas então criados, nos termos do parágrafo precedente.
 
 **Art. 3°** São objetivos do Sistema de Contabilidade do Estado de Rondônia:
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24434148&in… 1/7
 
 I - a atuação convergente aos padrões internacionais de contabilidade, observados os aspectos conceituais e formais estabelecidos na legislação;
 
@@ -93,8 +89,6 @@ I - expedir normas pertinentes à sua área de atuação;
 
 II - planejar, coordenar, supervisionar e controlar as atividades contábeis, bem como acompanhar, centralizar e divulgar os resultados da gestão contábil e fiscal do Estado;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24434148&in… 2/7
-
 III - elaborar e disponibilizar informações contábeis, fiscais e gerenciais, incluídos os indicadores constitucionais e legais que subsidiem a tomada de decisão e permitam eficácia e efetividade à Administração Pública Estadual;
 
 IV - manter e aprimorar o Plano de Contas aplicado ao setor público e aos processos contábeis;
@@ -133,7 +127,7 @@ V - dos cargos de Contador referidos no art. 23 da Lei Complementar n° 911, de 
 
 VI - os 100 (cem) cargos já criados no § 2° do artigo 1° da Lei n° 3.178, de 2013, os quais ficam reunidos em Quadro Especial Transitório, mantidas a remuneração e demais vantagens atuais, até a edição da Lei referida no inciso I deste artigo, na qual serão integrados.
 
-**Art. 8°** Mediante ato específico do Chefe do Poder Executivo, servidores públicos civis da Administração Direta ou Indireta, e militares estaduais, poderão ser convocados para lotação e exercício na COGES, sem prejuízo da remuneração e vantagens de origem. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24434148&in… 3/7
+**Art. 8°** Mediante ato específico do Chefe do Poder Executivo, servidores públicos civis da Administração Direta ou Indireta, e militares estaduais, poderão ser convocados para lotação e exercício na COGES, sem prejuízo da remuneração e vantagens de origem.
 
 #### CAPÍTULO III DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
@@ -181,7 +175,7 @@ I - na Lei Complementar n° 911, de 12 de dezembro de 2016, os artigos 1º à 15
 
 II - na Lei Complementar n° 697, de 26 de dezembro de 2012, os artigos 1º à 8º, 10, 11 e respectivos
 
-anexos, à exceção do Anexo IV, com a redação dada pela Lei Complementar n° 911, de 2016, cujas gratificações ficam transferidas para o âmbito da COGES; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24434148&in… 4/7
+anexos, à exceção do Anexo IV, com a redação dada pela Lei Complementar n° 911, de 2016, cujas gratificações ficam transferidas para o âmbito da COGES; e
 
 III - na Lei Complementar n° 965, de 19 de dezembro de 2017, o inciso IV do art. 123 e o art. 126.
 
@@ -231,7 +225,7 @@ Anexo II da Lei Complementar n° 965, de 2017 passam a vigorar conforme o Anexo 
 
 **Art. 18.** Os efeitos financeiros desta Lei Complementar ficarão a cargo das dotações orçamentárias consignadas à COGES, ficando o Poder Executivo autorizado a promover os ajustes que se fizerem necessários na
 
-Lei de Diretrizes Orçamentárias, Lei Orçamentária Anual e Plano Plurianual. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24434148&in… 5/7
+Lei de Diretrizes Orçamentárias, Lei Orçamentária Anual e Plano Plurianual.
 
 **Art. 19.** A criação dos cargos de direção superior decorrentes desta Lei Complementar está condicionada a sua implementação com a aprovação do projeto de lei orçamentária anual.
 
@@ -249,8 +243,6 @@ Cargos de Direção Superior Secretaria de Estado de Finanças - SEFIN CARGO QUA
 
 ## ANEXO II
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24434148&in… 6/7
-
 “ANEXO II
 
 CARGOS DE DIREÇÃO SUPERIOR - ADMINISTRAÇÃO PÚBLICA ESTADUAL DIRETA E INDIRETA Contabilidade Geral do Estado
@@ -260,9 +252,3 @@ CARGO QUANTITATIVO SÍMBOLO Contador Geral 1 CDS-16 Assessor Especial XIII 1 CDS
 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/11/2021, às 12:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022018334 e o código CRC C3B38173.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0020.306861/2021-01 SEI nº 0022018334
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24434148&in… 7/7

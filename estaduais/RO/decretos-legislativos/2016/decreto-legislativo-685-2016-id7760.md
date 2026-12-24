@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 685, de 15 de dezembro de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 685, DE 15 DE DEZEMBRO DE 2016.
 
 Susta os efeitos do Plano de Policiamento do Estado de Rondônia, aprovado pelo Conselho Deliberativo de Estratégia e Gestão - CONDEG, em 21 de dezembro de 2007, bem como suas alterações aprovadas pela Deliberação Ol/CONDEG - 2016.

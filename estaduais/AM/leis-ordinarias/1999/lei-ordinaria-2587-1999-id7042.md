@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.587, de 30 de dezembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2587 de 30/12/1999
 
 DISPÕE sobre o Serviço Civil Obrigatório, pelos Profissionais de Nível Superior em Saúde e dá outras providências.
@@ -30,5 +28,3 @@ DISPÕE sobre o Serviço Civil Obrigatório, pelos Profissionais de Nível Super
 **Art. 5º** - Revogam-se as disposições em contrário.
 
 **Art. 6º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

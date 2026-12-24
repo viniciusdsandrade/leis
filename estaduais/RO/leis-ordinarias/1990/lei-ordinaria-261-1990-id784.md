@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 261, de 11 de janeiro de 1990
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N2 261 , DE 11 DE JANEIRO DE 1990.
 
 Autoriza o Poder Executivo a criar estímulos fiscais, e dá outras providências.

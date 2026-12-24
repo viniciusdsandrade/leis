@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.730, de 10 de maio de 2002
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2730 de 10/05/2002
 
 DISCIPLINA o funcionamento dos estabelecimentos que ministram atividades desportivas, artes marciais e demais atividades físico-desportivo--recreativas e dá outras providências.
@@ -54,5 +52,3 @@ b) vedação ao patrocínio oficial.
 **Art. 6º** - O Poder Executivo através do Conselho Regional de Desportos, ouvido o Conselho Regional de Educação Física dos Estados do Amazonas, Rondônia, Roraima, Acre e Pará - CREF/8, regulamentará a presente Lei no prazo de sessenta dias.
 
 **Art. 7º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

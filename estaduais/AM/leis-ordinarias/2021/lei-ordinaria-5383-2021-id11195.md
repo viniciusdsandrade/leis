@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.383, de 07 de janeiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.383, DE 7 DE JANEIRO DE 2021.
 
 INSTITUI o Dia Estadual da Conservação e Restauração do Patrimônio Cultural.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica instituído o Dia Estadual da Conservação e Restauração do Patrimônio Cultural no Estado do Amazonas, a ser comemorado, anualmente, no dia 17 de agosto.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

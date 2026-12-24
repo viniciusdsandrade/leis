@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.895, de 19 de maio de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.895, DE 19 DE MAIO DE 2022.
 
 DISPÕE sobre a Campanha de Conscientização contra Conteúdo Misógino, Sexista ou Estimulador de Agressão ou Violência Sexual no Ambiente Virtual, no âmbito escolar e universitário do Estado do Amazonas.

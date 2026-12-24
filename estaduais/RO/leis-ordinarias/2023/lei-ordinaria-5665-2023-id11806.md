@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 225 Disponibilização: 01/12/2023 Publicação: 30/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.665, DE 30 DE NOVEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 4.942.300,00, em favor da unidade orçamentária Departamento Estadual de Trânsito - DETRAN.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -54,7 +52,3 @@ FISCALIZAR E VISTORIAR OS CENTROS DE 15.020.06.181.2002.2274 339014 1.752.0 40.0
 PROMOVER A GESTÃO DE 15.020.06.181.2110.2064 449040 1.753.0 1.552.300,00 T.I. REALIZAR PAGAMENTO DE 15.020.28.846.0000.0112 SENTENÇA JUDICIAL E 339091 1.753.0 1.480.000,00 ADMINISTRATIVA
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 30/11/2023, às 14:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044009217 e o código CRC 36F04E3F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003309/2023-59 SEI nº 0044009217

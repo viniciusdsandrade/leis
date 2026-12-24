@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 237, de 17 de dezembro de 2007
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 237, DE 17 DE DEZEMBRO DE 2007.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Ivo Narciso Cassol.

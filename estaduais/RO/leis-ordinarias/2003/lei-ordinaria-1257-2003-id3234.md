@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.257, de 24 de novembro de 2003
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1257 ,DE 24 DE NOVEMBRO DE 2003.
 
 Altera o artigo 5o da Lei n° 74, de 3 de dezembro de 1985.

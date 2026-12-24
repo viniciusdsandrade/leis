@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.040, de 26 de maio de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4040 de 26/05/2014
 
 DISPÕE sobre a informatização do processo administrativo no âmbito do Poder Executivo Estadual.

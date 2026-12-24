@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.741, de 26 de abril de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3741 de 26/04/2012
 
 DISPÕE sobre os limites do PARQUE ESTADUAL SUMAÚMA (PAREST Sumaúma), criado pelo Decreto n. 23.172, de 05 de setembro de 2003, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 849, de 12 de novembro de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 849 , DE 12 DE NOVEMBRO DE 1999.
 
 Determina que a Empresa prestadora de Serviços Urbanitários no âmbito do Estado de Rondônia forneça extrato consolidado dos pagamentos das contas efetuadas.

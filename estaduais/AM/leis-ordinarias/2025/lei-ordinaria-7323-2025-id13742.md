@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.323, de 13 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.323, DE 13 DE JANEIRO DE 2025.
 
 INSTITUI diretrizes para a criação do Programa Estadual de Alfabetização Digital da Terceira Idade no âmbito do Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4º** As despesas com a execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

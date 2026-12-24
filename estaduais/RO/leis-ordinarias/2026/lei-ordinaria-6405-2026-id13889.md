@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 88 Disponibilização: 08/05/2026 Publicação: 08/05/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.405, DE 7 DE MAIO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 51.337.941,17, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, até o valor de R$ 94.254.688,77, em favor da unidade orçamentária Recursos sob a Supervisão da Secretaria de Finanças - RS- Sefin.
@@ -37,8 +35,6 @@ Rondônia, 7 de maio de 2026; 205° da Independência e 138° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Lei N° 6.405, DE 7 DE MAIO DE 2026. (71977250) SEI 0035.000997/2026-48 / pg. 1
-
 ## ANEXO I
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO 51.337.941,17 DE FINANÇAS - SEFIN ASSEGURAR A MANUTENÇÃO 14.001.04.122.1015.2087 339039 2.500.0 8.421.193,62 ADMINISTRATIVA DA UNIDADE 339039 2.720.0 42.916.747,55 TOTAL R$ 51.337.941,17
@@ -55,8 +51,6 @@ CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Rec
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso
 
-Lei N° 6.405, DE 7 DE MAIO DE 2026. (71977250) SEI 0035.000997/2026-48 / pg. 2
-
 SECRETARIA DE 94.254.688,72
 
 14.002.28.843.0000.0012 329021 2.720.0 42.916.747,55
@@ -64,9 +58,3 @@ SECRETARIA DE 94.254.688,72
 PARA OS APORTES 14.002.28.846.0000.0018 339197 2.500.0 8.421.193,62 PERIÓDICOS AO RPPS ESTADUAL 339197 1.500.0 42.916.747,55
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 07/05/2026, às 17:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71977250 e o código CRC AA88C6B4.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000997/2026-48 SEI nº 71977250
-
-Lei N° 6.405, DE 7 DE MAIO DE 2026. (71977250) SEI 0035.000997/2026-48 / pg. 3

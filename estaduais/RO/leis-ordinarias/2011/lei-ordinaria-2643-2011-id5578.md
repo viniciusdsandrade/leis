@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.643, de 13 de dezembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.643 , DE 13 DE DEZEMBRO DE 2011.
 
 Declara de utilidade pública a Associação dos Agentes de Eco Turismo, Pescadores e Agricultores do Rio Jamari e Adjacência do Baixo Rio Madeira no Município de Porto Velho.

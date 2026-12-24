@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.915, de 22 de julho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3915 de 22/07/2013
 
 AUTORIZA o Poder Executivo a criar Fundo Rotativo em Estabelecimentos de Ensino, Coordenadorias Regionais e Distritais de Educação e nas Unidades Descentralizadas da Secretaria de Estado de Educação e Qualidade do Ensino e dá outras providências.
@@ -44,5 +42,3 @@ AUTORIZA o Poder Executivo a criar Fundo Rotativo em Estabelecimentos de Ensino,
 **Art. 5.º** O Poder Executivo regulamentará a presente Lei, mediante Decreto, em até 90 (noventa) dias, a contar da data de sua publicação.
 
 **Art. 6.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

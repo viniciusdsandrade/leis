@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 625, de 30 de março de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 625, DE 30 DE MARÇO DE 2016
 
 Concede Medalha do Mérito Legislativo ao Cabo da Polícia Militar do Estado de Rondônia, Senhor Reginaldo Mendes.

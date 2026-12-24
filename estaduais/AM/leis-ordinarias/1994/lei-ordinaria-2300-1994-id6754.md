@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.300, de 05 de dezembro de 1994
 
-PODER LEGISLATIVO
-
 LEI Nº 2300 de 05/12/1994
 
 DISPÕE sobre a Logomarca e a forma da Bandeira do Conselho Estadual de Defesa dos Direitos da Criança e do Adolescente do Amazonas. (CEDCA).

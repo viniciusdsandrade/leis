@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.161, de 14 de setembro de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2161 de 14/09/1992
 
 REAJUSTA os vencimentos e proventos dos funcionários do Poder Judiciário.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.816, de 11 de dezembro de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1816 de 11/12/1987
 
 ALTERA dispositivos da Lei nº 1639 de 30 de dezembro de 1983, (Lei Orgânica da Procuradoria Geral do Estado), e dá outras providências.

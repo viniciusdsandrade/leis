@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.824, de 04 de julho de 2024
 
-05/07/2024 12:34 SEI/RO - 0049897497 - Lei
-
 Diário Oficial do Estado de Rondônia nº 122 Disponibilização: 05/07/2024 Publicação: 04/07/2024
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.824, DE 4 DE JULHO DE 2024. Institui, no calendário oficial do Estado de Rondônia, o Dia do Fonoaudiólogo, a ser celebrado, anualmente, no dia 9 de dezembro, e dá outras providências.
 
@@ -36,9 +32,3 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Palácio do Governo do Estado de Rondônia, em 4 de julho de 2024, 136° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/07/2024, às 15:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049897497 e o código CRC 39F87158.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003254/2024-15 SEI nº 0049897497
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51384863&in… 1/1

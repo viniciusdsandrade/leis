@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.006, de 29 de novembro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 3006 de 29/11/2005
 
 DISPÕE sobre o Serviço Público de Transporte Rodoviário Intermunicipal Coletivo de Passageiros, e dá outras providências.

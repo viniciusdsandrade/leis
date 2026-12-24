@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 140 Disponibilização: 14/07/2021 Publicação: 13/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.060, DE 13 DE JULHO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 27.238.474,77.
@@ -41,7 +39,7 @@ DO ESTADO DE 14.486.170,96 RONDONIA - DPE
 
 30.001.03.122.2043.1026 449052 0300 8.344.149,31
 
-449052 0616 336.480,05 ASSEGURAR O 1.000.000,00 https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21355136&infra\_… 1/3
+449052 0616 336.480,05 ASSEGURAR O 1.000.000,00
 
 30.001.03.122.2043.2109 PAGAMENTO DE 319011 0300 REMUNERAÇÃO, BENEFÍCIOS E ENCARGOS SOCIAIS DE MEMBROS 319016 0300 50.000,00 MANTER O FUNCIONAMENTO DA 30.001.03.122.2043.2182 339030 0300 1.000.000,00
 
@@ -69,16 +67,10 @@ IMPLANTAR NÚCLEOS DE 30.011.03.122.2046.1098 339039 0630 850.000,00 ATENDIMENTO
 
 459161 0630 2.021.715,39 MANTER O FUNCIONAMENTO DA 30.011.03.122.2046.2182 339030 0630 1.000.000,00
 
-339039 0630 500.000,00 10.000,00 https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21355136&infra\_… 2/3
+339039 0630 500.000,00 10.000,00
 
 339092 0630
 
 449052 0630 500.000,00 MODERNIZAR A GESTÃO E 30.011.03.126.2046.1096 SISTEMAS DE 339040 0630 300.000,00 INFORMAÇÃO 449052 0630 1.000.000,00 TOTAL R$ 27.238.474,77
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/07/2021, às 17:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019192641 e o código CRC 1A9BC09C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.181207/2021-10 SEI nº 0019192641
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21355136&infra\_… 3/3

@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1º** - Fica concedida a Medalha do Mérito Legislativo RUY ARAÚJO, instituída através da Resolução Legislativa nº 105, de 13.05.81 ao Jornalista UMBERTO CALDERARO FILHO, Presidente da Rede Calderaro de Comunicações, em reconhecimento aos relevantes serviços que presta ao Amazonas no campo da comunicação de massa. A outorga da comenda e também, pelos 40 anos do Jornal A CRÍTICA, comemorado no dia 19 de abril.
 
 **Art. 2º** - Esta Resolução Legislativa entrará em vigor na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

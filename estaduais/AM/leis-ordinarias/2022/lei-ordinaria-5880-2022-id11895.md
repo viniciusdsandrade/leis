@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.880, de 13 de maio de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.880, DE 13 DE MAIO DE 2022.
 
 CONCEDE Título de Cidadão do Amazonas ao Senhor EDUARDO COSTA TAVEIRA.

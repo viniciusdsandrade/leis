@@ -18,5 +18,3 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS RESOLUÇÃO LEGIS
 Ementa: CONSIDERANDO que, Emenda Constitucional nº 1, promulgada em 17.10.69, determina, em seu art. 29, que o Congresso Nacional reunir-se-á, anualmente, de 31 de março a 30 de novembro.
 
 Texto:
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

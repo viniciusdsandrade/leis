@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.021, de 28 de dezembro de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3021 de 28/12/2005
 
 AUTORIZA o Poder Executivo a doar à UNIÃO/ TRIBUNAL REGIONAL FEDERAL DA 1ª REGIÃO, SEÇÃO JUDICIÁRIA DO ESTADO DO AMAZONAS, o imóvel que especifica.
@@ -29,4 +27,4 @@ I - imóvel constituído por terreno, benfeitorias e acessões, localizado na Av
 
 **Art. 3º** A doação deverá ser formalizada por escritura de doação que deverá ser registrada no respectivo Cartório de Registro de Imóveis de Manaus.
 
-**Art. 4º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente as Leis 1.158, de 24 de dezembro de 1975, 1.202, de 26 de outubro de 1976 e 2.510 de 04 de dezembro de 1998. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente as Leis 1.158, de 24 de dezembro de 1975, 1.202, de 26 de outubro de 1976 e 2.510 de 04 de dezembro de 1998.

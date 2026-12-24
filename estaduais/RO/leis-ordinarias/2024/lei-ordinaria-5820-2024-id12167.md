@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 122 Disponibilização: 05/07/2024 Publicação: 04/07/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.820, DE 4 DE JULHO DE 2024. Altera a Lei Estadual n° 5.329, de 4 de abril de 2022, que “Dispõe sobre a doação de bicicletas apreendidas por ato administrativo ou de polícia para instituições beneficentes que a transformem em cadeiras de rodas e outros objetos.”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -45,7 +43,7 @@ III - não ter sido condenado pela prática de crime de furto ou roubo, com sent
 
 IV - não ter sido contemplado anteriormente pelo benefício desta Lei”.
 
-**Art. 3°** Fica acrescentado o artigo 2°-B, com a seguinte redação: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51894581&in… 1/2
+**Art. 3°** Fica acrescentado o artigo 2°-B, com a seguinte redação:
 
 “Art. 2°-B O processo de doação de que trata esta Lei obedecerá à ordem de inscrição dos candidatos, devendo contemplar equitativamente pessoas de todas as regiões de desenvolvimento do estado de Rondônia”.
 
@@ -60,9 +58,3 @@ Palácio do Governo do Estado de Rondônia, em 4 de julho de 2024, 136° da Rep�
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/07/2024, às 15:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050378438 e o código CRC 50F19283.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003252/2024-26 SEI nº 0050378438
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51894581&in… 2/2

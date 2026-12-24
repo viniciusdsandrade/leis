@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.222, de 02 de janeiro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3222 de 02/01/2008
 
 DISPÕE sobre a POLÍTICA DE EDUCAÇÃO AMBIENTAL DO ESTADO DO AMAZONAS e dá outras providências.

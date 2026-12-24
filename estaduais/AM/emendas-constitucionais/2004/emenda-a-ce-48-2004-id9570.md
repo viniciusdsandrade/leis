@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 48, de 16 de junho de 2004
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 48 de 16/06/2004
 
 MODIFICA o § 2º do art. 46, o inciso X do art. 71 e dá nova redação à Seção III do Capítulo VI do

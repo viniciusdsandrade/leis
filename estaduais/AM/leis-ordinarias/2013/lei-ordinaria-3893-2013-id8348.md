@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.893, de 20 de junho de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3893 de 20/06/2013
 
 AUTORIZA o Poder Executivo Estadual a doar áreas de terras de sua propriedade ao Fundo de Arrendamento Residencial - FAR, representado pela Caixa Econômica Federal.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.528, de 11 de setembro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.528, DE 11 DE SETEMBRO DE 2026.
 
 ALTERA, na forma que especifica, a Lei Ordinária nº 7.037, de 3 de setembro de 2024, que: “INSTITUI o plano Veículo Legal Amazonense.”
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3º** Fica acrescido o art. 3-A à Lei Ordinária n. 7.037, de 03 de setembro de 2024, com a seguinte redação. “Art. 3º-A. apresentação de comprovante de pagamento falso, adulterado ou qualquer tentativa de burlar o sistema, como o cancelamento do pagamento após a liberação do veículo, será considerada infração grave, sujeitando o infrator à aplicação das penalidades previstas na legislação vigente, incluindo as sanções do Código Penal referentes à falsidade ideológica (art. 299 do Código Penal) e estelionato (art. 171 do Código Penal), sem prejuízo da imposição de multas administrativas e da apreensão imediata do veículo.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

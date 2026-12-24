@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.261, de 30 de maio de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3261 de 30/05/2008
 
 AUTORIZA o Chefe do Poder Executivo abrir crédito adicional especial no Orçamento Fiscal e da Seguridade Social, que especifica.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.748, de 09 de maio de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3748 de 09/05/2012
 
 CONCEDE isenção do ICMS nas operações com carne de pirarucu criado em cativeiro, na forma e condições que especifica.
@@ -24,5 +22,3 @@ CONCEDE isenção do ICMS nas operações com carne de pirarucu criado em cative
 **Art. 2º** - Fica o Poder Executivo autorizado a expedir normas regulamentares para a obtenção dos benefícios de que trata esta Lei.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

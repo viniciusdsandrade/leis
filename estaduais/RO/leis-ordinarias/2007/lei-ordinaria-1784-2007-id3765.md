@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.784, de 08 de outubro de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1784, DE 8 DE OUTUBRO DE 2007.
 
 Denomina de Rodovia Ataíde José da Silva, a Rodo via RO-391, que liga a BR-364 ao Município de Chupinguaia.

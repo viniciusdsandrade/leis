@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 110 Disponibilização: 31/05/2021 Publicação: 31/05/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.011, DE 28 DE MAIO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 3.434.601,80 em favor da Unidade Orçamentária Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -41,7 +39,7 @@ Fonte de Código Especificação Despesa Valor Recurso ENTIDADE AUTÁRQUICA DE A
 
 339033 0643 23.000,00
 
-339036 0643 3.200,00 118.468,00 339039 0643 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20282761&inf… 1/2
+339036 0643 3.200,00 118.468,00 339039 0643
 
 339093 0643 147.792,00
 
@@ -55,10 +53,4 @@ Fonte de Código Especificação Despesa Valor Recurso ENTIDADE AUTÁRQUICA DE A
 
 339030 1640 7.071,00 TOTAL R$ 3.434.601,80
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 31/05/2021, às 11:58, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018207954 e o código CRC 399220A8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.151876/2021-59 SEI nº 0018207954
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20282761&inf… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 31/05/2021, às 11:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 556, de 30 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 556 de 30/12/2008
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica concedida ao Excelentíssimo Sr. Governador EDUARDO BRAGA, licença para ausentar-se do País no período de 26 de dezembro de 2008 a 11 de janeiro de 2009, a fim de empreender viagem aos Estados Unidos da América.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

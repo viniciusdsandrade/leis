@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.413, de 16 de agosto de 1996
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2413 de 16/08/1996
 
 AUTORIZA o Chefe do Poder executivo a abrir, no Orçamento vigente, Crédito Adicional Especial no valor de R$ 1.000.000,00 no Programa de Trabalho do TRIBUNAL DE JUSTIÇA DO ESTADO DO AMAZONAS.
@@ -28,5 +26,3 @@ AUTORIZA o Chefe do Poder executivo a abrir, no Orçamento vigente, Crédito Adi
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
 
 Deputado DARCY HUMBERTO MICHILES Presidente
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 87 Disponibilização: 13/05/2024 Publicação: 13/05/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.772, DE 13 DE MAIO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 788.072,00, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - Seosp.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -43,16 +41,8 @@ SECRETARIA DE ESTADO DE OBRAS E SERVIÇOS 788.072,00 PÚBLICOS - SEOSP REALIZAR 
 
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=50048764&in… 1/2
-
 Código Especificação Tipo de Valor
 
 OUTRAS TRANSFERÊNCIAS 24149901 DE CONVÊNIOS DA UNIÃO A 1.700.0 788.072,00 E DE SUAS ENTIDADES
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/05/2024, às 12:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0048642684 e o código CRC 32D38B0B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000910/2024-71 SEI nº 0048642684
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=50048764&in… 2/2

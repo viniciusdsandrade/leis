@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.561, de 21 de outubro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2561 de 21/10/1999
 
 ESTABELECE a realização de concursos para o provimento de cargos públicos por instituições fundacionais e dá outras providências.
@@ -24,5 +22,3 @@ ESTABELECE a realização de concursos para o provimento de cargos públicos por
 **Art. 2º** - O disposto no parágrafo anterior aplica-se aos agentes políticos, cujos cargos, por determinação constitucional, são providos através de concursos público.
 
 **Art. 3º** - Revogadas as disposições em contrário, a presente Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

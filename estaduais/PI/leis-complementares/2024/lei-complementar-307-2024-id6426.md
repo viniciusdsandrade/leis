@@ -48,11 +48,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 18 de dezembro de 2024.
 (assinado eletronicamente) MARCELO NUNES NOLLETO Secretário de Governo
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 19/12/2024, às 16:41, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 19/12/2024, às 16:41, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 015919669 e o código CRC AA0E81E5.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 015919669 00010.001479/2023-87
-
-LEI COMPLEMENTAR 307 (015919669) SEI 00010.001479/2023-87 / pg. 1
-
-LEI COMPLEMENTAR 307 (015919669) SEI 00010.001479/2023-87 / pg. 2

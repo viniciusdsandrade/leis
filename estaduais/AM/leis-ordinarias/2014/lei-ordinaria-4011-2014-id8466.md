@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.011, de 20 de março de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4011 de 20/03/2014
 
 ESTABELECE alterações no regime jurídico dos servidores da Procuradoria-Geral de Justiça do Estado do Amazonas, com modificação da Lei Estadual n. 3.861, de 28 de fevereiro de 2013, da

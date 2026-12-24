@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.163, de 22 de setembro de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2163 de 22/09/1992
 
 ESTENDE os efeitos da Lei nº 2106 de 08.01.92 até 31 de dezembro de 1991.
@@ -24,5 +22,3 @@ ESTENDE os efeitos da Lei nº 2106 de 08.01.92 até 31 de dezembro de 1991.
 **Art. 2º** - Revogam-se as disposições em contrário.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação MLMF:.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

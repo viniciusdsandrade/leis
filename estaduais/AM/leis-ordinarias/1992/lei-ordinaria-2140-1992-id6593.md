@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.140, de 06 de julho de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2140 de 06/07/1992
 
 REAJUSTA vencimento e vantagens dos membros do Ministério Público Estadual e dá outras providências
@@ -30,5 +28,3 @@ REAJUSTA vencimento e vantagens dos membros do Ministério Público Estadual e d
 TABELA ANEXA
 
 CARGO VENCIMENTO (Cr$ 1,00) REPRESENTAÇÃO (Cr$ 1,00) Procurador Geral de Justiça 5.000.000,00 3.000.000,00
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

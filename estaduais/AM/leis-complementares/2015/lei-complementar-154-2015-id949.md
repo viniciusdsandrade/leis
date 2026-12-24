@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 154, de 03 de junho de 2015
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 154/2015 de 03/06/2015
 
 Ementa: ALTERA, na forma que especifica a Lei Complementar n. 01, de 30 de março de 1990, e dá outras providências.

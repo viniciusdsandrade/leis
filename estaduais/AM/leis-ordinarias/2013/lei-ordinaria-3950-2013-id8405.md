@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.950, de 01 de novembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3950 de 01/11/2013
 
 ALTERA, na forma que especifica, o Anexo I da
@@ -32,5 +30,3 @@ CARGO QUANTIDADE NÍVEL Assessor I 35 AD-1 Assessor II 18 AD-2 Assessor IV 06 AD
 **Art. 3.º** O Poder Executivo promoverá, por meio da Casa Civil, no prazo de 30 (trinta) dias, a republicação da Lei n. 3.514, de 08 de junho de 2010, com texto consolidado, em face das alterações promovidas por esta Lei.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.607, de 29 de junho de 2000
 
-PODER LEGISLATIVO
-
 LEI Nº 2607 de 29/06/2000
 
 DISPÕE sobre a contratação de pessoal por tempo determinado para atender a necessidade temporária de excepcional interesse público, sob regime de Direito Administrativo, nos termos do artigo 37, IX, da Constituição Federal e do artigo 108, § 1º, da Constituição do Estado. (Republicada no D.Of. nº 29.442 de 30.06.00). (Decreto nº 21.065, D.Of. nº 29.462 de 28.07.00 –

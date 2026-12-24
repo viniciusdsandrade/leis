@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.577, de 11 de junho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.577, DE 11 DE JUNHO DE 2025. INSTITUI Diretrizes de Fortalecimento das Cadeias Produtivas Locais no Estado do Amazonas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -46,5 +44,3 @@ VII – fomentar parcerias público-privadas e buscando recursos em programas na
 **Art. 5º** Esta Lei poderá ser regulamentada pelo Poder Executivo.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.963, de 15 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.963, DE 15 DE OUTUBRO DE 2019.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor RAYMUNDO NONATO BOTELHO DE NORONHA.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A entrega do Título será realizada em Reunião Especial da Assembleia Legislativa, que ocorrerá em dia e hora definidos pela Mesa Diretora deste Poder.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

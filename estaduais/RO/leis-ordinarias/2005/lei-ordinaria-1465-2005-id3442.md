@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1465, DE 11 DE ABRIL DE 2005. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Acrescenta parágrafo ao artigo 5° da Lei n° 995, de 27 de julho de 2001". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7º, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art.1°.** Fica acrescentado o § 2º ao artigo 5° da Lei n° 995, de 27 de julho de 2001, com a redação abaixo, renumerando o Parágrafo único do citado artigo para § 1°: "Art. 5°

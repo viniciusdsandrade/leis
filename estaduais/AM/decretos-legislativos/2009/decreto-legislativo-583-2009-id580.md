@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 583, de 15 de setembro de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 583 de 15/09/2009
 
 Ementa:
@@ -36,5 +34,3 @@ Secretaria de Estado de Saúde Carlos Renato Colares de Carvalho José Diniz Fil
 ORGANIZAÇÕES NÃO GOVERNAMENTAIS REPRESENTAÇÃO TITULAR SUPLENTE Associação dos Cronistas e Locutores Esportivos do Amazonas Nelson Brilhante Paulo Roberto Pereira Federações de Esporte do Amazonas Luiz de Souza Borges Reinaldo Charles Thompson Conselho Regional de Educação Física do Amazonas Jean Carlo Azevedo da Silva Joniferson Vieira da Silva Entidades de Defesa dos Portadores de Deficiência Ronaldo André Bacry Brasil Eliete Leite dos Santos Entidades de Defesa dos Idosos Jorge Wagner Gomes Rego Lopes Adalberto Moreira da Silva
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.947, de 27 de março de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1947 de 27/03/1990
 
 AUTORIZA o Chefe do Poder Executivo a dar em Comodato, ao Serviço social da Industria, o imóvel que especifica
@@ -28,5 +26,3 @@ Parágrafo Único - O imóvel será utilizado para a ampliação MLMF:. do Proje
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 4º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

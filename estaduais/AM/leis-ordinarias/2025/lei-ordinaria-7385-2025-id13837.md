@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.385, de 13 de fevereiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.385, DE 13 DE FEVEREIRO DE 2025.
 
 DISPÕE sobre a obrigatoriedade de kit de primeiros socorros nas escolas da rede pública e privada de ensino do Amazonas.
@@ -31,5 +29,3 @@ LEI:
 **Art. 2º** Os kits de primeiros socorros deverão ser mantidos em local apropriado, devidamente sinalizado, de fácil acesso e claramente visíveis.
 
 **Art. 3º** Esta Lei entra em vigor decorridos 90 (noventa) dias da data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

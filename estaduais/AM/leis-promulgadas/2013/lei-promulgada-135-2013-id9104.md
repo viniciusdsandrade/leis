@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 135, de 28 de fevereiro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 135 de 28/02/2013
 
 DISPÕE sobre a criação do Programa “Esporte para Todos” e dá outras providências.
@@ -34,5 +32,3 @@ LEI PROMULGADA:
 **Art. 5.º** As competições serão para ambos os sexos e todos os Municípios do Amazonas deverão participar e apresentar o maior número de participantes.
 
 **Art. 6.º** Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

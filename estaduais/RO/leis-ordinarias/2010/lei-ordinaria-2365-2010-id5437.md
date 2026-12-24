@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N°2365 , DE 06 DE DEZEMBRO DE 2010. Dispõe sobre alocação de recursos oriundos da economia com a transposição de servidores estaduais para o Governo Federal, para suprir defasagem salarial.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

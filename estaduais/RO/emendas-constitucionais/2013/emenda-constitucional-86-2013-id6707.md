@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 86, de 10 de outubro de 2013
 
-Assembleia Legislativa do Estado de Rondônia.
-
 EMENDA CONSTITUCIONAL N° 086/2013
 
 Dá nova redação ao caput do artigo 146 da Constituição Estadual, ,que trata da nomeação do Diretor Geral de Polícia Civil.

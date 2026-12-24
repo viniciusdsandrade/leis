@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 472, de 26 de junho de 2013
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 472, DE 26 DE JUNHO DE 2013.
 
 Concede Medalha do Mérito Legislativo ao Coronel PM Fernando Luís Brum Prettz.

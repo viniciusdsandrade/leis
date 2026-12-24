@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.116, de 07 de julho de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2116. DE 7 DE JULHO DE 2009.
 
 Dispõe sobre a Defesa Sanitária Vegetal no Estado de Rondônia, revoga a Lei n° 887. de 21 de março de 2000.

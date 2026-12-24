@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.873, de 20 de março de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3873 de 20/03/2013
 
 DISPÕE sobre a criação da SECRETARIA EXECUTIVA DE POLÍTICAS PARA AS MULHERES, na estrutura da Secretaria de Governo, e dá outras providências.

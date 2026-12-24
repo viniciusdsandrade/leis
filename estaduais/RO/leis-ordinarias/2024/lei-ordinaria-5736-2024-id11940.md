@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 14 Disponibilização: 22/01/2024 Publicação: 22/01/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.736, DE 22 DE JANEIRO DE 2024. Dispõe sobre a criação do Programa Estadual de Escolas Cívico-Militares - PEECIM, no âmbito da Secretaria de Estado da Educação - SEDUC, para ser implantado nas escolas selecionadas da rede pública estadual, revoga a Lei n° 5.668, de 5 de dezembro de 2023, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -37,7 +35,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 #### CAPÍTULO II DOS PRINCÍPIOS, OBJETIVOS E VALORES
 
-**Art. 3°** São princípios do PEECIM: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45936250&i… 1/12
+**Art. 3°** São princípios do PEECIM:
 
 I - os princípios comuns a todas as instituições de ensino da rede pública estadual;
 
@@ -77,7 +75,7 @@ VII - estabelecer parceria com a SESDEC quanto às regras/critérios de investig
 
 VIII - elaborar e disponibilizar guia de comunicação visual das escolas cívico-militares;
 
-IX - elaborar o Projeto Político Pedagógico - PPP das ECIMS em consonância com às diretrizes estaduais para as escolas cívico-militares; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45936250&i… 2/12
+IX - elaborar o Projeto Político Pedagógico - PPP das ECIMS em consonância com às diretrizes estaduais para as escolas cívico-militares;
 
 X - estabelecer padrão de monitoramento e acompanhamento do PEECIM;
 
@@ -123,7 +121,7 @@ III - escola que oferta o ensino fundamental e o ensino médio;
 
 IV - escola que precisa ser revitalizada;
 
-V - realização e aprovação do modelo de escola via consulta pública à comunidade; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45936250&i… 3/12
+V - realização e aprovação do modelo de escola via consulta pública à comunidade; e
 
 VI - disponibilidade orçamentária e financeira da SEDUC e de quadro de Policiais e Bombeiros da reserva remunerada no município ofertante das forças de segurança auxiliares.
 
@@ -160,8 +158,6 @@ k) definir as necessidades de contratação de militares, por posto ou graduaç�
 II - à SESDEC, por meio da Polícia Militar e do Bombeiro Militar:
 
 a) elaborar em conjunto com a SEDUC o Termo de Cooperação Técnica do programa e zelar pelo seu fiel cumprimento;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45936250&i… 4/12
 
 b) garantir que os deveres dos militares lotados pela SEDUC na ECIM atuantes no programa sejam cumpridos integralmente;
 
@@ -201,7 +197,7 @@ VIII - interagir com setores e demais interessados para o desenvolvimento de mec
 
 IX - dirimir e esclarecer possíveis dúvidas relativas ao PEECIM;
 
-X - participar de fórum e grupos de estudos educacionais relativos a ECIM; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45936250&i… 5/12
+X - participar de fórum e grupos de estudos educacionais relativos a ECIM;
 
 XI - elaborar relatórios, fichas, instrumentais, portfólios entre outros; e
 
@@ -232,8 +228,6 @@ III - atuar, monitorar, avaliar, implementar, coordenar e supervisionar às ativ
 IV - orientar, permanentemente, as ações dos monitores, no que diz respeito ao trato e ao relacionamento com os estudantes, respeitando o Estatuto da Criança e do Adolescente e as demais legislações que garantem a proteção integral às crianças e adolescentes;
 
 V - assessorar o Diretor Escolar na gestão Administrativa e Didático-Pedagógica, nos assuntos referentes às especificidades da ECIM;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45936250&i… 6/12
 
 VI - participar da formação continuada ofertada aos profissionais da Escola, bem como as disponibilizadas pelo Comando Geral da Corporação a que pertença;
 
@@ -271,9 +265,7 @@ I - assistir ao Oficial de Gestão Educacional no planejamento, na execução, n
 
 II - atuar na área educacional, zelando pela disciplina escolar, pelo desenvolvimento de competências, habilidades, atitudes e valores dos estudantes da ECIM, em conformidade com as normas de conduta e atitudes da escola;
 
-III - contribuir para a formação integral e o desenvolvimento humano global do estudante, para que sejam capazes de construir uma sociedade mais justa, ética, democrática, responsável, inclusiva, https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45936250&i… 7/12
-
-sustentável e solidária;
+III - contribuir para a formação integral e o desenvolvimento humano global do estudante, para que sejam capazes de construir uma sociedade mais justa, ética, democrática, responsável, inclusiva, sustentável e solidária;
 
 IV - contribuir para a promoção do desenvolvimento do estudante em todas as suas dimensões, tais como, intelectual, física, emocional, social e cultural;
 
@@ -315,8 +307,6 @@ XXII - orientar, acompanhar e incentivar as atividades do grêmio estudantil e d
 
 XXIII - elogiar os estudantes por atitudes positivas, preocupando-se em não desmerecer os demais;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45936250&i… 8/12
-
 XXIV - conferir a presença do estudante após receber a apresentação da turma pelo líder de classe;
 
 XXV - acompanhar as turmas durante os deslocamentos para as salas de aula e outras atividades escolares;
@@ -347,8 +337,6 @@ XXXI - executar as atribuições demandadas pelo Oficial de Gestão Educacional 
 
 **Parágrafo único.** A prestação de serviços educacionais tem caráter precário e não gera qualquer direito indenizatório ao militar afastado antes do prazo inicialmente previsto.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45936250&i… 9/12
-
 **Art. 22.** A SEDUC promoverá o desligamento por interesse ou conveniência da administração a qualquer tempo, consoante o disposto no art. 9° da Lei n° 1.053, de 2002, ou ao fim do contrato de trabalho do militar atuante no PEECIM.
 
 #### CAPÍTULO VI DO MONITORAMENTO, DA AVALIAÇÃO E CERTIFICAÇÃO
@@ -376,8 +364,6 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 **Parágrafo único.** A certificação será atribuída em três níveis, sendo o básico, o intermediário e o avançado, de acordo com as regras e definições elaboradas pela SEDUC.
 
 **Art. 27.** São objetivos da certificação do PEECIM:
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45936250… 10/12
 
 I - demonstrar, com base em evidências educacionais, que a gestão do PEECIM é efetivamente aplicada na escola;
 
@@ -417,8 +403,6 @@ VIII - revitalização e fortalecimento da infraestrutura escolar.
 
 **Art. 33.** Os militares atuantes no PEECIM não serão considerados, para todos os fins, como profissionais da educação básica, conforme preconiza a Lei n° 9.394, de 20 de dezembro de 1996.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45936250&… 11/12
-
 **Art. 34.** Não serão exercidas atividades policiais pelos militares contratados para o exercício das atribuições previstas nesta Lei.
 
 **Art. 35.** As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias do Poder Executivo Estadual.
@@ -434,9 +418,3 @@ Palácio do Governo do Estado de Rondônia, em 22 de janeiro de 2024, 136° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/01/2024, às 14:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044788878 e o código CRC DA66A220.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0029.066782/2023-26 SEI nº 0044788878
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45936250… 12/12

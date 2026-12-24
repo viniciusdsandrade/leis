@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.057, de 15 de maio de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3057 de 15/05/2006
 
 ESTABELECE a obrigatoriedade de constar placa de advertência sobre o uso inadequado de anabolizantes para a saúde dos humanos nas dependências de academias de ginástica, sports centers, fitness, clubes esportivos ou similares no âmbito do Estado do Amazonas.
@@ -30,5 +28,3 @@ II - no caso de reincidência: suspensão temporária das atividades do infrator
 III - descumprimento após terceira constatação: cassação do alvará de funcionamento.
 
 **Art. 3°** - A fiscalização desta lei será regulamentada pelo Poder Executivo por ato próprio.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

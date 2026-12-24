@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 598, de 15 de março de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 598 de 15/03/2010
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 REPRESENTAÇÃO TITULARES Presidente Djalma Dutra Filho Secretaria de Estado de Infra-Estrutura - SEINF Jerocílio Roberto Simões Alves da Silva Medicina Fernanda Piva de Aguiar Prefeitura Municipal de Parintins Francisco Moisés de Souza Olímpio Prefeitura Municipal de Presidente Figueiredo Floriano Maia Viga SINETRAN Adelino Silva Departamento Estadual de Trânsito do Amazonas - DETRAN/AM Hellen Socorro Sena de Carvalho Telles SDS Carla Adriana Batista da Silva
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.656, de 09 de julho de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2656 de 09/07/2001
 
 AUTORIZA o Chefe do Poder Executivo a abrir créditos adicionais especiais que especifica, nos Orçamentos Fiscal e da Seguridade vigentes da Administração Direta e Indireta.

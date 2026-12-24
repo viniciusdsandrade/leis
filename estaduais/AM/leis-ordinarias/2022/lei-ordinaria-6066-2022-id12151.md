@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.066, de 24 de novembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.066, DE 24 DE NOVEMBRO DE 2022.
 
 DISPÕE sobre o direito a atendimento, no pavimento térreo de prédios públicos ou privados, de idosos, gestantes, pessoas com deficiência física, dificuldade ou restrição de locomoção, quando inexistente equipamento interno para acesso a pavimentos superiores.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3º** Poderão ser estabelecidas, mediante senha ou outro sistema de controle, as preferências decorrentes desta Lei.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

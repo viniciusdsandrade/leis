@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 LEI N° 5.765, DE 19 DE ABRIL DE 2024. Dispõe sobre a adesão do Estado de Rondônia a Atas de Registro de Preços e dá outras providências. O 1º VICE-PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1º** O Estado de Rondônia poderá aderir a Atas de Registro de Preços - ARP dos órgãos e das entidades da União, dos Estados, do Distrito Federal e dos Consórcios Públicos Intermunicipais.

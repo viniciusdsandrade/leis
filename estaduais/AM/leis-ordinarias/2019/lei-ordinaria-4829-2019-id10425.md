@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.829, de 10 de maio de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.829, DE 10 DE MAIO DE 2019.
 
 DISPÕE sobre o “FUNDEB Transparente”, portal de transparência da aplicação dos recursos do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB, no âmbito do Estado do Amazonas.
@@ -44,5 +42,3 @@ V - levantamentos estatísticos, estudos e pesquisas visando prioritariamente ao
 **Art. 4.º** As despesas decorrentes desta Lei correrão por conta de dotações próprias, consignadas no orçamento vigente.
 
 **Art. 5.º** Esta Lei entra em vigor após 180 (cento e oitenta) dias de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

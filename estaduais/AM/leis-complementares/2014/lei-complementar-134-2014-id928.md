@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 134, de 19 de fevereiro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 134/2014 de 19/02/2014
 
 Ementa: INTRODUZ as alterações que especifica na Lei Complementar n. 11, de 21 de dezembro de 1993, e dá outras providências.
@@ -28,5 +26,3 @@ Texto:
 **Art. 48.** O Corregedor-Geral do Ministério Público será escolhido pelo Procurador-Geral de Justiça, dentre os integrantes de lista tríplice, elaborada pelo Colégio de Procuradores, mediante voto secreto, em eleição a ser realizada no período de 30 (trinta) a 60 (sessenta) dias antes do término do mandato vigente, para mandato de 02 (dois) anos, permitida uma recondução, obedecido ao mesmo procedimento.”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

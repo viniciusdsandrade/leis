@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.824, de 28 de dezembro de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1824 de 28/12/1987
 
 AUTORIZA o Poder Executivo a abrir créditos adicionais no orçamento vigente.
@@ -26,5 +24,3 @@ AUTORIZA o Poder Executivo a abrir créditos adicionais no orçamento vigente.
 **Art. 3º** - A abertura de créditos a que se refere esta Lei fica excluída da aplicação do disposto no inciso III, do artigo 5º, da Lei nº 1.773, de 17 de dezembro de 1986.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

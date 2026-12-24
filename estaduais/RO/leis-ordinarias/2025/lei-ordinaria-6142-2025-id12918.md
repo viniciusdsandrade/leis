@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 162 Disponibilização: 27/08/2025 Publicação: 27/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.142, DE 27 DE AGOSTO DE 2025.
 
 Institui a Semana Estadual do Seguro.
@@ -44,11 +42,3 @@ Rondônia, 27 de agosto de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 27/08/2025, às 15:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.142, DE 27 DE AGOSTO DE 2025. (0063264902) SEI 0005.005121/2025-64 / pg. 1
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063264902 e o código CRC 42148B51.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.005121/2025-64 SEI nº 0063264902
-
-Lei N° 6.142, DE 27 DE AGOSTO DE 2025. (0063264902) SEI 0005.005121/2025-64 / pg. 2

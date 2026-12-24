@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1.879, DE 14 DE ABRIL DE 2008. Disciplina a instalação de medidores diversos, na forma que menciona.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO: Faço saber que a Assembléia Legislativa decretou, e eu, nos termos do § 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:

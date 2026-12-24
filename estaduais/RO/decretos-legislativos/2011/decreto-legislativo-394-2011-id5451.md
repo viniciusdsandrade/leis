@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autor]) . D.~o -U.;).
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 394, DE 31 DE AGOSTO DE 2011.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor CEZAR JOÃO MIGLIORANZA.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 200 Disponibilização: 21/10/2025 Publicação: 21/10/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.207, DE 20 DE OUTUBRO DE 2025.
 
 Altera e acresce dispositivos às Leis n° 1.041, de 28 de janeiro de 2002, e n° 1.063, de 10 de abril de 2002.
@@ -45,8 +43,6 @@ II - R$ 100,00 (cem reais) por hora-aula efetivamente ministrada aos demais curs
 
 ................................................................................................................” (NR)
 
-Lei N° 6.207, DE 20 DE OUTUBRO DE 2025. (0065264870) SEI 0021.015722/2025-87 / pg. 1
-
 **Art. 4°** Fica acrescido ao art. 14 o § 4° da Lei n° 1.063, de 2002, que passa a vigorar com as
 
 **Art. 14.** ..................................................................................................
@@ -60,9 +56,3 @@ Rondônia, 20 de outubro de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 21/10/2025, às 10:28, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0065264870 e o código CRC 03FDB712.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0021.015722/2025-87 SEI nº 0065264870
-
-Lei N° 6.207, DE 20 DE OUTUBRO DE 2025. (0065264870) SEI 0021.015722/2025-87 / pg. 2

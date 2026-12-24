@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 182 Disponibilização: 23/09/2022 Publicação: 22/09/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.418, DE 22 DE SETEMBRO DE 2022. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 15.173.260,20, em favor da unidade orçamentária Secretaria de Estado de Segurança, Defesa e Cidadania - SESDEC.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,14 +37,6 @@ CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Rec
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DE 15.173.260,20 SEGURANÇA, DEFESA E CIDADANIA - SESDEC 15.001.06.181.2075.2154 ASSEGURAR A 339092 0100 15.173.260,20 MANUTENÇÃO
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32688671&inf… 1/2
-
 OPERACIONAL DA UNIDADE
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/09/2022, às 15:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0032340984 e o código CRC A3A3F16F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.069616/2022-11 SEI nº 0032340984
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32688671&inf… 2/2

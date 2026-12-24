@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.234, de 09 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.234, DE 9 DE SETEMBRO DE 2020.
 
 REAJUSTA o valor do vencimento dos servidores ativos e inativos da Assembleia Legislativa do Estado do Amazonas, em cumprimento à data base dos servidores do Poder Legislativo.
@@ -28,5 +26,3 @@ LEI:
 **Art. 2.º** As despesas decorrentes do reajuste concedido por esta Lei correrão à conta do orçamento anual deste Poder Legislativo.
 
 **Art. 3.º** Esta Lei entra em vigor na data da sua publicação, com efeitos financeiros retroativos a 1.º de março de 2020, em cumprimento à data base fixada para os servidores efetivos do Poder Legislativo Estadual.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

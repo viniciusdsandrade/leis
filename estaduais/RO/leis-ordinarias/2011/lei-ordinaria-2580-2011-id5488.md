@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.580, de 18 de outubro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.580 ,DE 18 DE OUTUBRO DE2011.
 
 Acrescenta dispositivos à Lei n° 688, de 27 de dezembro de 1996.

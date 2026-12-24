@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA
-
 LEI COMPLEMENTAR N° 31 , DE 10 DE JANEIRO DE 1990. Estabelece requisitos para cria ção, desmembramento, fusão, incor poração e extinção de municípios.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte

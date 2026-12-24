@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 323, de 16 de março de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 323 de 16/03/2016
 
 DISPÕE sobre a proibição do uso de recursos públicos para a contratação de shows artísticos que desvalorizem, ofendam, incentivem a violência ou exponham as mulheres à situação de constrangimento, bem como estimulem a homofobia e a discriminação racial.
@@ -34,5 +32,3 @@ LEI PROMULGADA:
 **Art. 2.º** O Poder Executivo regulamentará a presente Lei, estabelecendo o órgão diretamente responsável por sua aplicação e fiscalização, bem como a destinação do valor resultante da aplicação das multas previstas nos §2.º, §3.º do artigo 1.º, que deve, prioritariamente, ser destinado para execução de políticas públicas para as mulheres.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.406, de 15 de julho de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3406 de 15/07/2009
 
 ALTERA, na forma que especifica, a Lei Delegada nº 79, de 18 de maio de 2007 e a Lei nº 3.281, de 25 de julho de 2008, e dá outras providências.

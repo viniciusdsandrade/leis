@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.904, de 18 de julho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3904 de 18/07/2013
 
 AUTORIZA o Poder Executivo a conceder remissão e isenção do IPVA para os veículos empregados na prestação de serviço de transporte coletivo urbano convencional de passageiros no Município de Manaus.
@@ -34,5 +32,3 @@ II - isenção do IPVA relativo ao exercício de 2014.
 **Art. 4.º** Fica o Poder Executivo autorizado a expedir normas regulamentares para a obtenção do benefício de que trata esta Lei.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1.º de julho de 2013.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

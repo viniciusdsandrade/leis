@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.427, de 31 de agosto de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3427 de 31/08/2009
 
 ALTERA, na forma que especifica, a Lei Delegada n.o 112, de 18 de maio de 2007, e estabelece outras providências.

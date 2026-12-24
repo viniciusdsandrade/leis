@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 084 , DE 20 DE JULHO DE 1993. Cria Cargos de Direção e Assesso ramento Superiores, na Junta Co mercial do Estado.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte

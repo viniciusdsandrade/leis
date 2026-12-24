@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 103 Disponibilização: 04/06/2025 Publicação: 03/06/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.285, DE 3 DE JUNHO DE 2025. Altera a Tabela VI do Anexo III da Lei Complementar n° 731, de 30 de setembro de 2013, que “Reestrutura o Plano de Carreira, Cargos e Remuneração do Quadro de Pessoal da Assembleia Legislativa do Estado de Rondônia.”, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -38,8 +36,6 @@ II - 10,585% (dez vírgula quinhentos e oitenta e cinco por cento), a partir de 
 **Art. 5°** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 Rondônia, 3 de junho de 2025; 204° da Independência e 137° da República.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=62287979&inf… 1/4
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
@@ -67,8 +63,6 @@ TABELA VI
 
 (vigente a partir de 1° de outubro de 2025)
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=62287979&inf… 2/4
-
 ” (NR)
 
 ## ANEXO III
@@ -86,11 +80,3 @@ TABELA VI
 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2025, às 18:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=62287979&inf… 3/4
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0060227651 e o código CRC 6F9FC623.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.002736/2025-39 SEI nº 0060227651
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=62287979&inf… 4/4

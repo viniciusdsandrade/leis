@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 963, de 17 de fevereiro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 963, DE 15 DE FEVEREIRO DE 2023.
 
 ALTERA, na forma que especifica, a redação da Resolução nº 469, de 19 de março de 2010, Regimento Interno.
@@ -30,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2º** Ficam revogados o parágrafo único do art. 17, o art. 28 e o art. 106 da Resolução Legislativa nº 469/2010.
 
 **Art. 3º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

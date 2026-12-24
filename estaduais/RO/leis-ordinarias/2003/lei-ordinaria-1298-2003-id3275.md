@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.298, de 29 de dezembro de 2003
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1298 ,DE 29 de DEZEMBRO de 2003.
 
 Declara de utilidade pública a Associação Rural Alvoradense para Ajuda Mútua-ARAPAM, na cida de de Alvorada D'Oeste.

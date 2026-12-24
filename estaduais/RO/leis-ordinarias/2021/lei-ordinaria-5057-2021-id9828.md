@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 140 Disponibilização: 14/07/2021 Publicação: 13/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.057, DE 13 DE JULHO DE 2021.
 
 Autoriza o Poder Executivo a transferir, mediante doação, os imóveis constituídos por terrenos e edificações pertencentes ao Estado de Rondônia ao município de Vilhena.
@@ -36,11 +34,3 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Palácio do Governo do Estado de Rondônia, em 13 de julho de 2021, 133° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/07/2021, às 17:29, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019192330 e o código CRC 70E439C6.
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21354808&infra\_… 1/2
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0029.276611/2019-27 SEI nº 0019192330
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21354808&infra\_… 2/2

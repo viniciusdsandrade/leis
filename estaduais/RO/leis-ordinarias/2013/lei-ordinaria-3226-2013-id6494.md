@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.226, DE 14 DE OUTUBRO DE 2013. Institui de 6 a 12 de outubro como Semana Estadual de Combate a Violência, ao Abuso e à Exploração Sexual de Crianças e Adolescentes.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

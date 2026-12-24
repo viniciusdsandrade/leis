@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 147 Disponibilização: 23/07/2021 Publicação: 22/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.071, DE 22 DE JULHO DE 2021.
 
 Institui, no Estado de Rondônia, a política estadual de incentivo à permanência de jovens e adultos no meio rural por meio da qualificação da oferta educacional, e dá outras providências.
@@ -40,8 +38,6 @@ III - a melhoria da qualidade de vida dos agricultores, por meio da aplicação 
 IV - o desenvolvimento de práticas capazes de organizar as ações de extensão rural, de agricultura familiar, de produção de alimentos, de saúde, de nutrição e de âmbito cultural das comunidades.
 
 **Art. 3°** A política estadual de incentivo à permanência de jovens e adultos no meio rural por meio da qualificação da oferta educacional orienta-se pelos seguintes objetivos:
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21587786&infra\_sistem… 1/3
 
 I - oferecer educação de qualidade aos filhos dos agricultores familiares, de modo que eles desenvolvam projetos experimentais em suas propriedades, aprendendo a trabalhar com saúde e segurança;
 
@@ -73,16 +69,10 @@ III - a colaboração entre diferentes entes públicos, privados e níveis de po
 
 **Art. 8°** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21587786&infra\_sistem… 2/3
-
 Palácio do Governo do Estado de Rondônia, em 22 de julho de 2021, 133° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/07/2021, às 17:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019406858 e o código CRC 13D868D2.
-
 Referência: Ca s o res ponda es ta Lei , i ndi ca r expres s a mente o Proces s o nº 0005.292360/2021-11 SEI nº 0019406858
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21587786&infra\_sistem… 3/3

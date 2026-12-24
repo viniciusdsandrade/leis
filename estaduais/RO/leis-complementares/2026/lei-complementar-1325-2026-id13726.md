@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 63 Disponibilização: 06/04/2026 Publicação: 02/04/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.325, DE 1° DE ABRIL DE 2026.
 
 Altera a Tabela 09 do Anexo I-A e a Tabela 16 do Anexo II-A da Lei Complementar n° 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político- Administrativa da Assembleia Legislativa do Estado de Rondônia.”.
@@ -45,8 +43,6 @@ TABELA 16 SUPERINTENDÊNCIA DE TECNOLOGIA DA INFORMAÇÃO
 
 Unidade Administrativa Cargo Código Quant.
 
-Lei Complementar N° 1.325, DE 1° DE ABRIL DE 2026. (70444656) SEI 0005.001358/2026-57 / pg. 1
-
 Superintendente de Tecnologia DAS-02 1 da Informação
 
 GABINETE DO SUPERINTENDENTE DE Superintendente de Tecnologia da DAS-03 2 TECNOLOGIA DA INFORMAÇÃO Informação Adjunto Assessor de Direção AS 01-07 1 Assessor Especial AE 01-05 9
@@ -64,9 +60,3 @@ Rondônia, 1° de abril de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 02/04/2026, às 12:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 70444656 e o código CRC CE63886E.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.001358/2026-57 SEI nº 70444656
-
-Lei Complementar N° 1.325, DE 1° DE ABRIL DE 2026. (70444656) SEI 0005.001358/2026-57 / pg. 2

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA
-
 LEI COMPLEMENTAR N° 272, DE 11 DE DEZEMBRO DE 2002. Regulamenta os artigos 210 e seguintes da Seção IV - do Desporto e do Lazer - da Constituição do Estado de Rondônia e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu, Natanael Silva, Presidente da Assembléia, nos termos dos §§ 3° e 7º, do

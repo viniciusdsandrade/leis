@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.624, de 13 de julho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.624, DE 13 DE JULHO DE 2018.
 
 DISPÕE sobre a criação do Departamento Integrado de Operações Aéreas - DIOA, no âmbito da Secretaria de Estado de Segurança Pública - SSP, e dá outras providências.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 4.º** Em cumprimento às legislações aeronáuticas vigentes, os servidores do Departamento Integrado de Operações Aéreas - DIOA exercerão atribuições de pilotos de aeronaves, mecânicos de aeronaves, tripulantes operacionais e apoio de solo.
 
 **Art. 5.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

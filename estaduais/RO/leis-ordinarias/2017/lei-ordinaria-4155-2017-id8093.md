@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.155, de 16 de outubro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.155, DE 16 DE OUTUBRO DE 2017.
 
 Declara de utilidade publica a Associação de Ensino Musical e Artístico - PreparARTE, com sede no Município de Rolim de Moura.

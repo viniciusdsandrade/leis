@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.111, de 01 de abril de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2111 de 01/04/1992
 
 REAJUSTA os vencimentos e vantagens dos servidores administrativos da Procuradoria Geral da Justiça. Tabela a página 305, do Livro 17.

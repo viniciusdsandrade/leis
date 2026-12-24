@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.570, de 09 de dezembro de 1999
 
-PODER LEGISLATIVO
-
 LEI Nº 2570 de 09/12/1999
 
 ALTERA a Carreira de Delegado de Polícia do Quadro Permanente da Polícia Civil do Estado do Amazonas e dá outras providências.

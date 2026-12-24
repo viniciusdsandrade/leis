@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.894, de 30 de dezembro de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1894 de 30/12/1988
 
 REAJUSTA os vencimentos, salários, soldos e proventos dos servidores públicos civis e militares e dá outras providências. ( 2º Edição )

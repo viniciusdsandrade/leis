@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 187 Disponibilização: 17/09/2021 Publicação: 17/09/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.105, DE 14 DE SETEMBRO DE 2021. Cria o Auxílio-Alimentação aos empregados públicos e servidores públicos lotados na Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER/RO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -40,9 +38,5 @@ Palácio do Governo do Estado de Rondônia, em 14 de setembro de 2021, 133° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/09/2021, às 15:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0020674047 e o código CRC F577B44E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0011.215739/2021-28 SEI nº 0020674047
 
 Criado por 87812681220, versão 4 por 49755811249 em 14/09/2021 17:39:21.

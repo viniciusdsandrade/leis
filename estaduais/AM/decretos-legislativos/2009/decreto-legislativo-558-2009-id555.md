@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 558, de 13 de março de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 558 de 13/03/2009
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica aprovada a indicação dos nomes constantes da relação abaixo, pelos Órgãos e Entidades para comporem o Conselho Estadual de Defesa dos Direitos da Pessoa Humana – CEDDPH, no Biênio 2008/2010. REPRESENTAÇÃO TITULAR Katiró – Núcleo Diversidade Katiró Francisco Nery Vasconcelos Furtado CDH – Arquidiocese de Manaus Guilermo Antônio Cardona Grisales Associação dos Travestis do Amazonas - ATRAAM Weydman Lopes Henriques
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.103, de 06 de agosto de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1103 , DE 6 DE AGOSTO DE 2002.
 
 Institui no âmbito da rede pública estadual de ensino fundamental e médio o Certificado de Honra ao Mérito Escolar.

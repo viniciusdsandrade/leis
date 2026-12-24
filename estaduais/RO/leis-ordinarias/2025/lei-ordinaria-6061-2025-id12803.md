@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 116 Disponibilização: 24/06/2025 Publicação: 24/06/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.061, DE 24 DE JUNHO DE 2025.
 
 Altera dispositivo da Lei n° 4.016, de 31 de março de 2017.
@@ -38,9 +36,3 @@ Rondônia, 24 de junho de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 24/06/2025, às 20:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0061464810 e o código CRC 8A049606.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0037.001111/2025-82 SEI nº 0061464810
-
-Lei N° 6.061, DE 24 DE JUNHO DE 2025. (0061464810) SEI 0037.001111/2025-82 / pg. 1

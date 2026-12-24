@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.121, de 18 de março de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.121, DE 18 DE MARÇO DE 2026.
 
 RECONHECE a Banda Carrapicho como Patrimônio Cultural de natureza material e imaterial do Estado do Amazonas, em razão de sua relevante contribuição para a difusão da cultura popular e da identidade amazônica no Brasil e no exterior.
@@ -32,5 +30,3 @@ I – natureza material: a discografia completa da banda, seus prêmios, com des
 II – natureza imaterial: o conjunto da obra musical da banda, sua fusão rítmica que popularizou a toada de boi-bumbá, e seu valor simbólico como expressão da identidade amazônica que conquistou o mundo.
 
 **Art. 3º** Esta Lei entra em vigor na sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

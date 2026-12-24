@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 42, de 07 de março de 1997
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 42 de 07/03/1997
 
 RESTAURA o artigo 1º da Lei Nº 2.425, de 10 de dezembro de 1996, que ALTERA o limite do comprometimento da receita tributária, previsto na

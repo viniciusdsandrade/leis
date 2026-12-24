@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 217 Disponibilização: 17/11/2025 Publicação: 14/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.224, DE 13 DE NOVEMBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 3.000.000,00, e cria ação em favor da unidade orçamentária Secretaria de Estado da Educação - Seduc.
@@ -39,8 +37,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
-Lei N° 6.224 , DE 13 DE NOVEMBRO DE 2025. (0066391092) SEI 0035.004821/2025-84 / pg. 1
-
 SECRETARIA DE ESTADO DA EDUCAÇÃO - SEDUC 3.000.000,00
 
 COMBATER O ABANDONO 16.001.12.361.2156.4037 ESCOLAR NO ENSINO 339030 1.500.0 3.000.000,00 FUNDAMENTAL TOTAL R$ 3.000.000,00
@@ -55,12 +51,4 @@ SECRETARIA DE ESTADO 3.000.000,00 DA EDUCAÇÃO - SEDUC REALIZAÇÃO DE 16.001.1
 
 Cria Ação na Lei Orçamentária Anual - Lei n° 5.982, de 29 de janeiro de 2025, bem como no Plano Plurianual do estado de Rondônia, para o período de 2024-2027, Lei n° 5.718, de 3 de janeiro de 2024. Unidade orçamentária 16001 - Secretaria de Estado da Educação - Seduc PROGRAMA 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO 1519 - REALIZAÇÃO DE CONCURSO PÚBLICO E PROCESSO AÇÃO SELETIVO Tipo de Ação Projeto. Realizar concurso público processo seletivo para provimento de cargos Finalidade da Ação públicos do quadro de pessoal da Instituição. Contratação de empresa para realização de concurso público processo Modo de Execução seletivo. Função Educação (12). Subfunção Administração Geral (122). Esfera Fiscal. Descrição do produto Concurso realizado / Processo seletivo realizado. Unidade de medida Unidade. Forma de Implementação Direta.
 
-Lei N° 6.224 , DE 13 DE NOVEMBRO DE 2025. (0066391092) SEI 0035.004821/2025-84 / pg. 2
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 14/11/2025, às 20:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066391092 e o código CRC C4531C00.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004821/2025-84 SEI nº 0066391092
-
-Lei N° 6.224 , DE 13 DE NOVEMBRO DE 2025. (0066391092) SEI 0035.004821/2025-84 / pg. 3

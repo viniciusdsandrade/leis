@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.257, de 30 de maio de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3257 de 30/05/2008
 
 CRIA o Fundo Especial da Defensoria Pública do Estado do Amazonas - FUNDPAM, e dá outras providências.
@@ -54,5 +52,3 @@ VII - eventuais recursos que lhe forem expressamente atribuídos.
 **Art. 7º** - As despesas decorrentes da execução desta lei correrão à conta das dotações próprias consignadas no orçamento do Poder Executivo para a Defensoria Pública do Estado.
 
 **Art. 8º** - Revogadas as disposições em contrário, esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

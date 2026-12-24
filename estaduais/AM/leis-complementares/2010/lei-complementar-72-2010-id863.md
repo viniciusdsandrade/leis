@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 72, de 26 de março de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 72/2010 de 26/03/2010
 
 Ementa: ALTERA a redação do § 2º do artigo 8º, o artigo 43 e parágrafo único da Lei nº 3.226, de 4 de março de 2008, que dispõe sobre o Plano de Cargos, Carreira e Salários dos Servidores e Serventuários dos Órgãos do Poder Judiciário do Estado do Amazonas.
@@ -28,5 +26,3 @@ Texto:
 **Parágrafo único.** Os assessores serão avaliados e indicados diretamente pelo Juiz da Vara Comum ou Juizado Especial respectivo, cabendo a designação à Presidência do Tribunal de Justiça do Amazonas, desde que atendidos os requisitos legais”.
 
 **Art. 2º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

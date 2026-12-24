@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.560, de 23 de setembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.560, DE 23 DE SETEMBRO DE 2011.
 
 Autoriza o Estado de Rondônia receber em doação a área de domínio federal da União onde está localizado o Complexo Penitenciário do Município de Porto Velho.

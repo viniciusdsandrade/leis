@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 122 Disponibilização: 01/07/2022 Publicação: 30/06/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.372, DE 30 DE JUNHO DE 2022. Acresce dispositivos à Lei n° 5.245, de 7 de janeiro de 2022.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -55,14 +53,8 @@ b) for julgado incapaz definitivamente para o serviço ativo do CBM/RO, quando f
 
 Palácio do Governo do Estado de Rondônia, em 30 de junho de 2022, 134° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30268098&inf… 1/2
+MARCOS JOSÉ ROCHA DOS SANTOS
 
 Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/06/2022, às 21:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0030072023 e o código CRC 5AEB444A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0004.069148/2022-42 SEI nº 0030072023
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30268098&inf… 2/2

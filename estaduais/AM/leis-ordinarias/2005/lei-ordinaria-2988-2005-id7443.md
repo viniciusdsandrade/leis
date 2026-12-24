@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.988, de 26 de outubro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2988 de 26/10/2005
 
 CRIA Programa para Recuperação de Débitos Fiscais do Estado do Amazonas e dá outras providências. (Decreto nº 25.402, D.Of. nº 30.731 de 01.11.05 – Regulamenta esta Lei)

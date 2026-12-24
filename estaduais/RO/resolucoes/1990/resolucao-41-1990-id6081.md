@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 41, de 25 de setembro de 1991
 
-ESTADO DE RONDÔNIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO Nº 41
 
 Institui Programa Emergencial de Contenção de Despesas do Poder Legislativo, e dá outras providências.

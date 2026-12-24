@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 426, de 28 de agosto de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 426, DE 27 DE SETEMBRO DE 2017.
 
 ESTABELECE a obrigatoriedade de políticas públicas, no âmbito do Estado do Amazonas, de prevenção e combate ao câncer de próstata, e dá outras providências.
@@ -58,5 +56,3 @@ b) acompanhamento nos casos indicados.
 **Parágrafo único.** Deverá ser incentivada a pesquisa, na área de prevenção dos distúrbios do câncer de próstata junto às agências de fomento ao ensino de pós-graduação e pesquisa.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

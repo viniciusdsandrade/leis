@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 350, de 21 de dezembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 350, DE 21 DE DEZEMBRO DE 2016.
 
 DISPÕE sobre a adaptação de uma sala reservada e equipada no IML para atendimento e realização de exames necessários em crianças e adolescentes vítimas de violência no âmbito do Estado do Amazonas.
@@ -27,5 +25,3 @@ LEI PROMULGADA:
 **Art. 1.º** Dispõe sobre a adaptação de uma sala reservada e equipada no IML para atendimento e realização de exames necessários em crianças e adolescentes vítimas de violência no âmbito do Estado do Amazonas.
 
 **Art. 2.º** Essa Lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

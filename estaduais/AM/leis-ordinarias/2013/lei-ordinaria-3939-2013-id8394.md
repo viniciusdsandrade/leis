@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.939, de 09 de outubro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3939 de 09/10/2013
 
 DISPÕE sobre a disciplina da prestação do serviço público de gás, sob o regime de concessão, no Estado do Amazonas e dá outras providências.

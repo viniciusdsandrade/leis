@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.281, de 22 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.281, DE 22 DE OUTUBRO DE 2020.
 
 DISPÕE sobre a necessidade de os prestadores de serviço informarem antecipadamente ao consumidor o fim dos prazos ou vigência dos descontos, promoções ou vantagens temporárias.
@@ -36,5 +34,3 @@ II – evitar que os consumidores sejam surpreendidos com o fim de prazos ou vig
 **Art. 4.º** O Poder Executivo poderá regulamentar esta Lei estabelecendo as normas necessárias ao seu fiel cumprimento.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

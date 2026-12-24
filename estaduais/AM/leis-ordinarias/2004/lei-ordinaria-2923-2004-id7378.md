@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.923, de 27 de outubro de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2923 de 27/10/2004
 
 REESTRUTURA o Sistema Estadual de Defesa Sanitária Animal e dá outras providências.

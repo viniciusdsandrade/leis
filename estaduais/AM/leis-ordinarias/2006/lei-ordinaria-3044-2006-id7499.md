@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.044, de 21 de março de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3044 de 21/03/2006
 
 INSTITUI, no âmbito do Estado do Amazonas, o “Dia do Mestiço”, reconhecendo como grupo étnico-racial, na forma que especifica e dá outras providências. (Reproduzida no D.Of. nº 30.843 de 17.04.06)
@@ -34,5 +32,3 @@ INSTITUI, no âmbito do Estado do Amazonas, o “Dia do Mestiço”, reconhecend
 **Art. 4°** - Ficam eleitos, como patronos cívicos dos mestiços, os antropólogos Gilberto Freyre e Darcy Ribeiro, defensores do mestiço como identidade étnica nacional brasileira.
 
 **Art. 5º** - Revogam-se as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.971, de 18 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.971, DE 13 DE NOVEMBRO DE 2019.
 
 DECLARA de utilidade pública a Associação dos Empregados da Eletronorte - ASEEL.
@@ -26,5 +24,3 @@ LEI:
 **Art. 1.º** Fica declarada de Utilidade Pública Estadual a Associação dos Empregados da Eletronorte - ASEEL, inscrita no Cadastro Nacional de Contribuintes de Pessoal Jurídica - CNPJ n. 00.527.317/0002-61, com sede e foro na Avenida do Turismo KM 06, associação civil de direito privado, sem fins lucrativos, com atividades nas áreas de natureza cultural, social e esportiva, que visa ao bem-estar e congraçamento dos seus sócios, a promoção à educação, à cultura, à arte, à defesa e à conservação do meio ambiente e desenvolvimento sustentável.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

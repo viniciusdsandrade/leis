@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI N° 2076, DE 23 DE ABRIL DE 2009. Autoriza o Poder Executivo a proceder a ajustes, no Programa n° 1283-PROJETOS ESTRUTURANTES, constante da Lei n° 2.010, de 29 de dezembro de 2008 - Plano Plurianual 2008-2011.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

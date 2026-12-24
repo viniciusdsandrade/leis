@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.559, de 23 de setembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.559 , DE 23 DE SETEMBRO DE 2011.
 
 Autoriza o Poder Executivo Estadual proceder à cessão de uso gratuito à Empresa Técnica de Extensão Rural - EMATER/RO, de imóvel de propriedade do Estado de Rondônia.

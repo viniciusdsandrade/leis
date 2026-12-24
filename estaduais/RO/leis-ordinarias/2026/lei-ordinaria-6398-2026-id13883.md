@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 85 Disponibilização: 05/05/2026 Publicação: 05/05/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.398, DE 5 DE MAIO DE 2026.
 
 Institui Política Estadual de Busca Ativa escolar no âmbito do estado de Rondônia - Lei Marta Isabelle.
@@ -42,8 +40,6 @@ I - atuação intersetorial: cooperação técnica e administrativa entre o Esta
 II - eficiência operacional: adoção de fluxos e procedimentos administrativos simplificados, no âmbito interno e externo, para a célere identificação, localização e busca ativa de crianças e adolescentes que estejam fora do âmbito escolar;
 
 III - desburocratização e intercâmbio de dados: facilitação do compartilhamento de informações entre entes públicos e instituições privadas para a localização imediata de estudantes em situação de abandono ou evasão escolar; e
-
-Lei N° 6.398, DE 5 DE MAIO DE 2026. (71426352) SEI 0005.001960/2026-94 / pg. 1
 
 IV - busca ativa humanizada e protetiva: priorização do acolhimento e da escuta qualificada da família ou responsáveis para a superação das causas da exclusão escolar, com o acionamento imediato e prioritário dos órgãos de segurança pública e do sistema de garantia de direitos sempre que for detectada qualquer ameaça à vida, à integridade física ou situação de risco severo à criança ou ao adolescente.
 
@@ -79,8 +75,6 @@ II - comunicar ao Conselho Tutelar e às autoridades policiais a ausência de ma
 
 **§ 3°** Compete às Instituições Religiosas, Centros Esportivos e Equipamentos Culturais:
 
-Lei N° 6.398, DE 5 DE MAIO DE 2026. (71426352) SEI 0005.001960/2026-94 / pg. 2
-
 I - requerer a declaração de matrícula escolar atualizada para a inscrição em atividades sociais, recreativas, esportivas, culturais ou para o recebimento de doações e benefícios de programas sociais próprios; e
 
 II - reportar suspeitas de exclusão escolar aos órgãos de proteção integral e segurança pública, detalhando, sempre que possível, os motivos que ensejaram a suspeita.
@@ -114,11 +108,3 @@ Rondônia, 5 de maio de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 05/05/2026, às 17:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.398, DE 5 DE MAIO DE 2026. (71426352) SEI 0005.001960/2026-94 / pg. 3
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71426352 e o código CRC 60650512.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.001960/2026-94 SEI nº 71426352
-
-Lei N° 6.398, DE 5 DE MAIO DE 2026. (71426352) SEI 0005.001960/2026-94 / pg. 4

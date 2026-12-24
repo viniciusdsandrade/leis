@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 239 Disponibilização: 09/12/2020 Publicação: 08/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.912, DE 8 DE DEZEMBRO DE 2020.
 
 Dispõe sobre a obrigação das empresas públicas e privadas a manter cadastro no Sistema de Processo Judicial Eletrônico do Poder Judiciário do Estado de Rondônia, para efeito de recebimento de citações e intimações, e altera Lei n° 3.896, de 24 de agosto de 2016, que dispõe sobre a cobrança de custas dos serviços forenses no âmbito do Poder Judiciário do Estado de Rondônia e dá outras providências.
@@ -41,7 +39,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 4°** Fica incluído na Tabela I - Custas em Procedimentos de Natureza Cível, da Lei n° 3.896/2016, que dispõe sobre a cobrança de custas dos serviços forenses no âmbito do Poder Judiciário do Estado de Rondônia, as despesas relativas ao disposto no § 2°-A do art. 2°, conforme a seguir:
 
-TABELA I CUSTAS EM PROCEDIMENTOS DE NATUREZA CÍVEL https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16772289&infra\_s… 1/2
+TABELA I CUSTAS EM PROCEDIMENTOS DE NATUREZA CÍVEL
 
 CÓDIGO ATO PERCENTUAL/VALOR FUNDAMENTO Citação ou intimação por Valor equivalente ao pago pelo TJRO à época do ato, com fundamento meio de 1022 no inciso II do art. 19, art. 22 e art. 24, todos da LC n° 568, de Art. 2°, § 2°-A diligência de 29/03/2010 Oficial de Justiça Citação ou 1023 intimação via R$ 30,00 Art. 2°, § 2°-A postal Citação ou Valor equivalente ao pago pelo TJRO à época do ato, com fundamento intimação por na Lei n° 2.936, de 26 de dezembro de 2012, que “Dispõe sobre a meio dos 1024 fixação de emolumentos relativos relativos aos atos praticados pelos Art. 2°, § 2°-A serviços serviços notariais e de registro, em face das disposições da Lei Federal notariais e de n° 10.169, de 29 de dezembro de 2000.” registro
 
@@ -51,10 +49,4 @@ Palácio do Governo do Estado de Rondônia, em 8 de dezembro de 2020, 133° da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014974278 e o código CRC A9F48043.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.476174/2020-51 SEI nº 0014974278
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16772289&infra\_s… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

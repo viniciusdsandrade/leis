@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.360, de 14 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.360, DE 14 DE JANEIRO DE 2025.
 
 ESTABELECE condicionalidade para a manutenção de família como beneficiária de programas sociais do Governo do Estado do Amazonas.
@@ -44,5 +42,3 @@ DECRETA:
 **Art. 6º** Ato do Poder Executivo Estadual regulamentará esta Lei.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

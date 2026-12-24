@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.937, de 29 de dezembro de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2937 de 29/12/2004
 
 DISPÕE sobre a criação, junto à FUNDAÇÃO DE DERMATOLOGIA TROPICAL E VENEREOLOGIA “ALFREDO DA MATTA”, dos cargos de provimento efetivo que especifica, e dá outras providências.

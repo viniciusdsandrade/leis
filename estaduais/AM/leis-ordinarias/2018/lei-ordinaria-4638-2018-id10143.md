@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.638, de 23 de julho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.638, DE 23 DE JULHO DE 2018.
 
 DISPÕE sobre a criação do mês de Consciência da Defesa e Proteção Animal, no Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** Essa Campanha servirá para conscientizar as pessoas sobre a necessidade de defender e proteger os animais, que como seres vivos dividem conosco o privilégio de habitar o mesmo planeta.
 
 **Art. 4.º** Esta Lei entra em vigor na dada de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

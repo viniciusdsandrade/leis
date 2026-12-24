@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2187, DE 25 DE NOVEMBRO DE 2009. Autoriza o Poder Executivo proceder a cessão de uso gratuito de edificações de imóveis, bens e equipamentos, das Escolas Estaduais Euzébio de Queiroz, Humberto de Campos, João Ferreira Martins, Marechal Castelo Branco e Monteiro Lobato.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

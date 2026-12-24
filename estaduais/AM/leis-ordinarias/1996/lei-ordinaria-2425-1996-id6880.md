@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.425, de 13 de dezembro de 1996
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2425 de 13/12/1996
 
 ALTERA, limite de comprometimento da receita tributária previsto na Lei nº 2.412, de 16 de julho de 1996 e dá outras providências.
@@ -30,5 +28,3 @@ ALTERA, limite de comprometimento da receita tributária previsto na Lei nº 2.4
 **Art. 42** - Na execução orçamentária observa-se-á o disposto no Art. 21, Art. 67 e Art. 159 da Constituição do Estado do Amazonas, no que for pertinente, o disposto na Constituição da República e Lei Federal ou Estadual que dispuser sobre a gestão orçamentária e financeira complementarmente.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação revogando-se as disposições contrarias.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

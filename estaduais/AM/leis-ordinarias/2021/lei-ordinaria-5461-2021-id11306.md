@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.461, de 13 de maio de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.461, DE 13 DE MAIO DE 2021.
 
 INSTITUI o Dia da Campanha Quebrando o Silêncio no Estado do Amazonas.
@@ -38,5 +36,3 @@ IV – fomentar a realização de atividades como passeatas, fóruns, escola de 
 **Art. 3.º** O Poder Executivo fica autorizado a firmar convênios e parcerias com as entidades da sociedade civil objetivando dar o maior alcance possível ao presente projeto.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

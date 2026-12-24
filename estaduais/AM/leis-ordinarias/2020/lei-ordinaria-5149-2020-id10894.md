@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.149, de 02 de abril de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.149, DE 2 DE ABRIL DE 2020.
 
 DISPÕE sobre a afixação de placas informativas sobre auxílio preventivo ao suicídio na Ponte Jornalista Phelippe Daou (Ponte Rio Negro).
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4.º** As despesas decorrentes com execução da presente Lei ocorrerão à conta da dotação orçamentária própria, suplementadas se necessário.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

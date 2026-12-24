@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.840, de 30 de março de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.840, DE 30 DE MARÇO DE 2022.
 
 ALTERA a Lei n. 4.694, de 9 de novembro de 2018, que “Dispõe sobre a Semana Estadual de Prevenção ao Suicídio”.

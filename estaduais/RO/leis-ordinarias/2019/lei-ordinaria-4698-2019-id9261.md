@@ -35,8 +35,6 @@ ORÇAMENTO E GESTÃO - SEPOG 13.001.99.999.1015.9999 RESERVA DE CONTINGÊNCIA
 
 9999
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10569247&in... 1/2
-
 13/12/2019/ TOTAL
 
 ANEXO II CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte de Despesa Recurso
@@ -47,4 +45,4 @@ IPERON - FUNPRERO 13.011.09.272.1019.2854 REALIZAR PAGAMENTOS DE
 
 3190 APOSENTADORIA E PENSÕES
 
-TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e SI assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código \* verificador 9342640 e o código CRC 518144A8. SEl n° 9342640 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.539796/2019-15 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10569247&in... 2/2
+TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e SI assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletronica código \* SEl n° 9342640 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.539796/2019-15

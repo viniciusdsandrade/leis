@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-19/11/2019 SEI/ABC - 8897833 - Lei Diário Oficial do Estado de Rondônia n° 215 Disponibilização: 19/11/2019 Publicação: 18/11/2019 Governo do Estado de RONDÔNIA GOVERNADORIA - CASA CIVIL
+Diário Oficial do Estado de Rondônia n° 215 Disponibilização: 19/11/2019 Publicação: 18/11/2019 Governo do Estado de RONDÔNIA GOVERNADORIA - CASA CIVIL
 
 LEI N° 4.649, DE 18 DE NOVEMBRO DE 2019. Garante aos alunos das instituições públicas e privadas de ensino do Estado de Rondônia o acesso à água potável e filtrada e dá outras providências.
 
@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 5°** °. VETADO.
 
-**Art. 6°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 18 de novembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 18/11/2019, às 14:10, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 8897833 e o código CRC 768C4950. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.471505/2019-23 SEl n° 8897833 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10082019&in... 1/1
+**Art. 6°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 18 de novembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 18/11/2019, às 14:10, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.471505/2019-23 SEl n° 8897833
 
 AUtOr ANDERSON PEREIRA D. O. n°\_ \_de 2/12/19
 

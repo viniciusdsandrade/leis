@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 696, de 26 de abril de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 696, DE 26 DE ABRIL DE 2017.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Prof. Dr. Hélder Risler de Oliveira.

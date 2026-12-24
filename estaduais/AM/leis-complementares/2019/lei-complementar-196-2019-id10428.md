@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 196, de 13 de maio de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR N. 196, DE 13 DE MAIO DE 2019.
 
 ALTERA a Lei Complementar n. 01, de 30 de março de 1990, e dá outras providências.
@@ -46,5 +44,3 @@ VII – interpor os recursos cabíveis para qualquer instância ou tribunal e pr
 **Art. 4.º** As despesas decorrentes desta Lei correrão por conta da dotação orçamentária da Defensoria Pública do Estado do Amazonas.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

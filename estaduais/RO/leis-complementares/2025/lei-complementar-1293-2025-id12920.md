@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 164 Disponibilização: 29/08/2025 Publicação: 29/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.293, DE 29 DE AGOSTO DE 2025.
 
 Dispõe sobre a defesa de agentes públicos pela Procuradoria Geral do Estado de Rondônia, altera e acresce dispositivos à Lei Complementar n° 620, de 20 de junho de 2011.
@@ -46,8 +44,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 ......................................................................................................................…...
 
 **Art. 11.** ...............................................................................................................
-
-Lei Complementar N° 1.293, DE 29 DE AGOSTO DE 2025. (0063556896) SEI 0020.003447/2025-69 / pg. 1
 
 ......................................................................................................................…...
 
@@ -95,8 +91,6 @@ XXII - deliberar sobre a administração e gerenciamento de honorários advocat�
 
 ......................................................................................................................….
 
-Lei Complementar N° 1.293, DE 29 DE AGOSTO DE 2025. (0063556896) SEI 0020.003447/2025-69 / pg. 2
-
 **Art. 66.** .............................................................................................................
 
 **§ 1°** ..................................................................................................................
@@ -133,12 +127,4 @@ Rondônia, 29 de agosto de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Lei Complementar N° 1.293, DE 29 DE AGOSTO DE 2025. (0063556896) SEI 0020.003447/2025-69 / pg. 3
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 29/08/2025, às 14:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063556896 e o código CRC 20A91A4C.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0020.003447/2025-69 SEI nº 0063556896
-
-Lei Complementar N° 1.293, DE 29 DE AGOSTO DE 2025. (0063556896) SEI 0020.003447/2025-69 / pg. 4

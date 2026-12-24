@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.705, de 09 de maio de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.705 DE 09 DE ABRIL DE 2012.
 
 Declara de utilidade pública a Associação dos Produtos Rurais do Setor Serra Grande - ASPROSEG do Município de Costa Marques.

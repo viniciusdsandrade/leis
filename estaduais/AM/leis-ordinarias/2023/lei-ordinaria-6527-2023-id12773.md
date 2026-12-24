@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.527, de 20 de outubro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.527, DE 20 DE OUTUBRO DE 2023.
 
 DISPÕE sobre a implementação de estratégias para a saúde mental nas instituições de ensino público e privada.
@@ -44,5 +42,3 @@ V – acesso a serviços de saúde mental de qualidade, incluindo a possibilidad
 **Art. 4º** A escola realizará avaliações periódicas para medir a eficácia das políticas de saúde mental implementadas e implementar alterações caso seja necessário.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 25, de 21 de dezembro de 2000
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 25/2000 de 21/12/2000
 
 Ementa: Dá nova redação aos incisos IV e V, do art. 3.º, inciso XVII do art. 4.º, inciso IV, com acréscimo dos §§ 1.º ao 10, do art. 17, inciso XL e acréscimo do inciso XLI, do art. 29, § 3.º do art. 31, inciso IX do art. 51, “caput” do art. 55, com inclusão do parágrafo único, art. 94 e parágrafo único, art. 95, arts. 97, 219, 243, “caput” e parágrafo único,

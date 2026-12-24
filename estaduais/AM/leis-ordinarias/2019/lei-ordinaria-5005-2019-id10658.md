@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.005, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.005, DE 11 DE NOVEMBRO DE 2019.
 
 ALTERA a Lei n. 4.605, de 28 de maio de 2018, que “Estabelece normas gerais para a realização de concurso público pela administração direta, autárquica e fundacional no Estado do Amazonas”.
@@ -34,5 +32,3 @@ VI – serão reservadas vagas a serem preenchidas por pessoa com deficiência n
 **Art. 3.º** Inclui o art. 75-B na Lei n. 4.605, de 28 de maio de 2018, com a seguinte redação: “Art. 75-B. Quando a reserva de vagas for de 20% (vinte por cento), o primeiro candidato com deficiência classificado será nomeado para ocupar a 3.ª vaga, enquanto os demais serão nomeados para a 8.ª, 13.ª, 18.ª, 23.ª vagas e assim sucessivamente, respeitada a ordem de classificação.” (N.R)
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

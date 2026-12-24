@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.737, de 22 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.737, DE 22 DE DEZEMBRO DE 2021.
 
 DISPÕE sobre a obrigatoriedade de os estabelecimentos comerciais promoverem o acolhimento e destinação ambiental correta dos pneus inservíveis no âmbito do Estado do Amazonas.
@@ -42,5 +40,3 @@ III – ser sinalizados corretamente alertando para os riscos do material ali ar
 **Art. 4º** Os estabelecimentos mencionados no caput do artigo 1º que não cumprirem o estabelecido nesta Lei ficam sujeitos à fiscalização ambiental, podendo ser multados em caso de sua inobservância.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

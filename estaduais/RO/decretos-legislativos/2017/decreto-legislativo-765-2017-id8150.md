@@ -17,8 +17,6 @@ Autor'Jl~L.Jl!Lfl..J.l.~~(...t1 ./
 
 D. O. nO
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 765, DE 8 DE NOVEMBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Adonias Gonçalves da Cruz.

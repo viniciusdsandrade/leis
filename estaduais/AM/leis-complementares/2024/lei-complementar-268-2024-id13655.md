@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 268, de 23 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 268, DE 23 DE DEZEMBRO DE 2024.
 
 MODIFICA os efeitos da tabela de Taxa de Segurança Pública - DETRAN, constante do
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único.** As taxas correspondentes aos códigos C13 e C90, somente deixarão de ser exigidas quando estiverem na composição dos serviços de cursos especializados de trânsito, da tabela das Taxas de Segurança Pública - DETRAN, constante do art. 178 do Código Tributário do Estado do Amazonas, sendo, entretanto, exigíveis, a qualquer tempo, nos demais serviços de trânsito.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

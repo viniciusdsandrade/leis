@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.418, de 22 de dezembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.418, DE 29/12/2016
 
 ALTERA, na forma que especifica, a Lei n. 4.278, de 28 de dezembro de 2015 que “INSTITUI o Fundo Estadual de Segurança Pública - FESP-AM, e dá outras providências.”
@@ -36,5 +34,3 @@ VIII - multas contratuais aplicadas no âmbito administrativo dos órgãos integ
 **Art. 3.º** Vetado
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

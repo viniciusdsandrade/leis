@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.507, de 20 de maio de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3507 de 20/05/2010
 
 ALTERA a remuneração dos servidores da Polícia Civil do Estado do Amazonas, constante do Anexo II da Lei n.º 2.875, de 25 de março de 2004, que “INSTITUI o PLANO DE CLASSIFICAÇÃO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores da Polícia Civil do Estado do Amazonas.” (De autoria do Poder Executivo)

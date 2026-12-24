@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 197, de 29 de dezembro de 1997
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 197, DE 29 DE dezembro DE 1997 .
 
 Autoriza a contratação de pessoal em caráter excepcional por tempo determinado, e dá outras providências.

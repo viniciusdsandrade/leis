@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.150, de 20 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1.150, DE 20 DE MAIO DE 2026.
 
 APROVA a indicação dos nomes que especifica para composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos Concedidos do Estado do Amazonas - CERCON.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 **Parágrafo único.** As indicações de que trata o caput visam ao cumprimento de mandato de 02 (dois) anos do biênio 2026/2028, correspondente ao período de 22 de janeiro de 2026 a 21 de janeiro de 2028.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 5°.** Fica o Poder Executivo autorizado a criar a Ação 0240 - Realizar Aporte de Capital à CAERD, no programa 1015- GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO, na Unidade Orçamentária Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI.
 
-**Art. 6°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 9 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10505155&in... 1/9
+**Art. 6°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 9 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador.
 
 ANEXO I CRÉDITO ADICIONAL ESPECIAL POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA Fonte Código Especificação Valor de Despesa Recurso SUPERINTENDÊNCIA ESTADUAL DE DESENVOLVIMENTO 334.078,00 ECONÔMICO E INFRAESTRUTURA - SEDI REALIZAR APORTE DE 11.006.28.845.1015.0240
 
@@ -123,7 +123,7 @@ DE TRANSPORTE INTERESTADUAL E INTERMUNICIPAL E DE COMUNICAÇÃO - PRINCIPAL IMPO
 
 DE TRANSPORTE INTERESTADUAL E INTERMUNICIPAL E DE COMUNICAÇÃO - MULTAS E JUROS 11180213/ IMPOSTO SOBRE - 452.773,00
 
-OPERAÇÕES RELATIVAS À CIRCULAÇÃO DE MERCADORIAS E SOBRE PRESTAÇÕES DE SERVIÇOS DE TRANSPORTE INTERESTADUAL E INTERMUNICIPAL E DE COMUNICAÇÃO - DÍVIDA ATIVA https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=105051558in... 5/9
+OPERAÇÕES RELATIVAS À CIRCULAÇÃO DE MERCADORIAS E SOBRE PRESTAÇÕES DE SERVIÇOS DE TRANSPORTE INTERESTADUAL E INTERMUNICIPAL E DE COMUNICAÇÃO - DÍVIDA ATIVA
 
 11/12/201šęšŚ
 
@@ -193,6 +193,6 @@ DESONERAÇÃO - L.C. N° 87/96 - FUNDEB TRANSFERÊNCIAS DE RECURSOS DO FUNDO DE 
 
 VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO - FUNDEB - PRINCIPAL TOTAL R$ 109.109.806,29
 
-ANEXO IV CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Especificação Código Despesa Valor de Recurso SECRETARIA DE ESTADO DE PLANEJAMENTO, 4.678.624,30 ORÇAMENTO E GESTÃO - SEPOG FORTALECER A 13.001.04.126.1128.1592 TECNOLOGIA DA 4490 0615 2.938.624,30 INFORMAÇÃO GERENCIAR E 13.001.04.122.1128.1598 MONITORAR O 0615 4490 1.740.000,00 PROGRAMA TOTAL RS 4.678.624,30 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore visualizar&id\_documento=10505155&in... 8/9
+ANEXO IV CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Especificação Código Despesa Valor de Recurso SECRETARIA DE ESTADO DE PLANEJAMENTO, 4.678.624,30 ORÇAMENTO E GESTÃO - SEPOG FORTALECER A 13.001.04.126.1128.1592 TECNOLOGIA DA 4490 0615 2.938.624,30 INFORMAÇÃO GERENCIAR E 13.001.04.122.1128.1598 MONITORAR O 0615 4490 1.740.000,00 PROGRAMA TOTAL RS 4.678.624,30 visualizar&id\_documento=10505155&in... 8/9
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 09/12/2019, às 17:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 9283949 e o código CRC ACB92680. Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.498918/2019-06 SEl n° 9283949 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10505155&in... 9/9
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 09/12/2019, às 17:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.498918/2019-06 SEl n° 9283949

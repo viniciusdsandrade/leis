@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.815, de 22 de julho de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2815 de 22/07/2003
 
 MODIFICA dispositivos da Lei n.° 1.939, de 27 de dezembro de 1.989, que regulamenta a política de incentivos fiscais e extrafiscais e institui o Fundo de Fomento às Micro e Pequenas Empresas, e dá outras providências.

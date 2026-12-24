@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 349, de 08 de março de 2004
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 349/2004 de 08/03/2004
 
 Ementa: INSTITUI o Certificado de Responsabilidade Social, a ser conferido às empresas que publicarem anualmente seu Balanço Social e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.451, de 05 de maio de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.451, DE 5 DE MAIO DE 2021.
 
 DISPÕE sobre a proibição de incentivos fiscais a empresas que tenham envolvimento em corrupção de qualquer espécie ou ato de improbidade administrativa por agente público no Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** As empresas que celebrarem acordo de leniência após o cumprimento das sanções previstas na Lei Federal n. 12.846, de l.º de agosto de 2013, especialmente o pagamento de multa pelos atos ilícitos praticados, terão suspensa a vedação prevista no art. 1.º desta Lei.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

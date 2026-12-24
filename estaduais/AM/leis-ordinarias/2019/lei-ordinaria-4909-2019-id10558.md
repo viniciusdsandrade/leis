@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.909, de 28 de agosto de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.909, DE 28 DE AGOSTO DE 2019.
 
 INSTITUI o Dia Estadual do Geólogo.

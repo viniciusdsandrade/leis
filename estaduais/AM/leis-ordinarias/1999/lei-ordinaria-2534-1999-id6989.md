@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.534, de 29 de abril de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2534 de 29/04/1999
 
 RECONHECE como de UTILIDADE PÚBLICA a Associação dos Deficientes Físicos de Itacoatiara (AM) ADEFITA.
@@ -26,5 +24,3 @@ Art. 1º- Fica considerada como de UTILIDADE PÚBLICA a Associação dos Deficie
 **Art. 2º** - Ficam revogadas as disposições em contrário.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 86 Disponibilização: 08/05/2020 Publicação: 07/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.752, DE 7 DE MAIO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 756.558,52, em favor da Unidade Orçamentária Secretaria de Estado da Justiça - SEJUS.
@@ -47,12 +45,4 @@ CONSTRUIR, REFORMAR E 21.001.14.421.2102.1001 AMPLIAR AS UNIDADES 4490 0616 699.
 
 TOTAL R$ 756.558,52
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/05/2020, às 17:27, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011424948 e o código CRC C5D98B25.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12853782&inf… 1/2
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.143081/2020-96 SEI nº 0011424948
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12853782&inf… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/05/2020, às 17:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

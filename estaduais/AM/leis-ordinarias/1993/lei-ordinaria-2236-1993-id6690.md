@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.236, de 03 de agosto de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2236 de 03/08/1993
 
 MODIFICA dispositivos da Lei nº 1154, de 09 de dezembro de 1975, e dá outras providências.
@@ -34,5 +32,3 @@ IV – A percepção da remuneração correspondente ao seu Posto ou Graduação
 **Art. 2º** - Fica revogado o artigo 60 da Lei nº 1154, de 09 de dezembro de 1975 e as demais disposições em contrário.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, beneficiando também os Militares que já se encontram na inatividade.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

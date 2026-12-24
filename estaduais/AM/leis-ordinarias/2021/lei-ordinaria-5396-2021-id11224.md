@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.396, de 24 de fevereiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.396, DE 24 DE FEVEREIRO DE 2021.
 
 OBRIGA os fornecedores do Estado a anexar as notas fiscais de entrada, emitidas na aquisição de produtos repassados a órgãos da Administração Pública Direta e Indireta.
@@ -31,5 +29,3 @@ LEI:
 **Art. 2.º** A presente Lei não exclui a incidência e a exigibilidade do cumprimento das demais obrigações previstas em lei.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

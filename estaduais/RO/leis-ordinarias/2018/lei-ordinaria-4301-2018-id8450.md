@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.301, de 20 de junho de 2018
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 4.301, DE 20 DE JUNHO DE 2018.
 
 Dispõe sobre vedação à concessão de isenções fiscais, inclusão cm programa de recuperação fiscal, ou concessão de financiamento pelo Poder Público às empresas e pessoas físicas que, direta ou indiretamente, utilizem trabalho escravo ou explorem mão de obra infantil.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.151, de 17 de julho de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3151 de 17/07/2007
 
 DISPÕE sobre a aplicação do Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte, de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006.

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.622, de 11 de julho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.622, DE 11 DE JULHO DE 2018.
 
 INSTITUI, no Calendário Oficial de Eventos do Estado do Amazonas, o Festival Canta Tarumã e dá outras providências.
@@ -31,5 +29,3 @@ LEI:
 **Art. 3.º** Na semana do Festival Canta Tarumã, além de apresentações dessa manifestação cultural serão realizadas exposições, debates e afins.
 
 **Art. 4.º** Esta Lei entra em vigor a partir da data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 673, de 26 de novembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 673 de 26/11/2012 Ementa:
 
 APROVA a indicação do nome da Senhora MANUELA DE QUEIROZ CRUZ, indicada pelo Presidente, em exercício, do Conselho Estadual de Trânsito - CETRAN, JEROCÍLIO ROBERTO SIMÕES.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica aprovado o nome da Senhora MANUELA DE QUEIROZ CRUZ, indicada pelo Presidente, em exercício, do Conselho Estadual de Trânsito - CETRAN, JEROCÍLIO ROBERTO SIMÕES, para a vaga destinada à Psicologia.
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

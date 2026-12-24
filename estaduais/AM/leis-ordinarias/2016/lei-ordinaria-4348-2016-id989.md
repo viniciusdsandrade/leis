@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.348, de 24 de maio de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.348 DE 15/06/2016
 
 INSTITUI a “Campanha Permanente de Esclarecimento e Incentivo à Doação de Órgãos” no âmbito do Estado do Amazonas, e dá outras providências.
@@ -34,5 +32,3 @@ IV - parcerias com municípios ou outros entes públicos ou privados para inform
 **Art. 3.º** As despesas decorrentes desta Lei correrão à conta de dotações consignadas no orçamento vigente, suplementadas se necessário.
 
 **Art. 4.º** Esta Lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

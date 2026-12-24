@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1996, DE 15 DE DEZEMBRO DE 2008. Altera redação do caput do artigo 6° da Lei n° 435, de 29 de setembro de 1992.
 
 O GOVERNADOR DO ESTADO DE RONDONIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

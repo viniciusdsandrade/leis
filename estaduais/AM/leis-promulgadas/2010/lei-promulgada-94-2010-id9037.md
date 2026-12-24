@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 94, de 26 de outubro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 94 de 26/10/2010
 
 AUTORIZA o Governo do Estado a assegurar aos portadores de necessidades especiais, prioridade de vaga em escolas e creches públicas próximas de suas residências.
@@ -40,5 +38,3 @@ LEI PROMULGADA:
 **Parágrafo único.** Ficam excluídas da prioridade de que trata esta lei as creches que não possuam as condições necessárias para o atendimento de portadores de deficiência física, mental e sensorial.
 
 **Art. 5º** - Esta Lei entra em vigor na da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

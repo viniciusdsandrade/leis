@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.868, de 11 de outubro de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1868 de 11/10/1988
 
 CRIA varas na estrutura do Poder Judiciário do Estado do Amazonas.
@@ -28,5 +26,3 @@ CRIA varas na estrutura do Poder Judiciário do Estado do Amazonas.
 **Art. 4º** - Revogam-se as disposições em contrário.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

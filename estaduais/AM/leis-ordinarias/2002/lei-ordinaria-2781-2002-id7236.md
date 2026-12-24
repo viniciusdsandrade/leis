@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.781, de 31 de dezembro de 2002
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2781 de 31/12/2002
 
 REGULA o processo administrativo de determinação e exigência dos créditos não tributários, no âmbito da Administração Pública Estadual, e dá outras providências. (Decreto Governamental nº 23.223 – D.Of. nº 30.053 de 13.01.2003 – DISPÕE sobre o processo administrativo de determinação e exigência dos créditos não-tributários, no âmbito da
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 2º** - Os processos administrativos específicos continuarão a reger-se por lei própria, aplicando-se-lhes apenas, subsidiariamente, os preceitos do Regulamento do Processo Tributário Administrativo e do Código de Processo Civil.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

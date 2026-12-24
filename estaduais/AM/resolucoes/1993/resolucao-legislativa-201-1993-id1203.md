@@ -26,5 +26,3 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ES TADO DO AMAZONAS, na forma do q
 **Art. 2º** - A entrega da referida MEDALHA será efetuada em Sessão Solene, pela Assembléia Legislativa do Estado, em dia e hora previamente, estabelecidos, pelo Presidente deste Poder.
 
 **Art. 3º** - Esta Resolução entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

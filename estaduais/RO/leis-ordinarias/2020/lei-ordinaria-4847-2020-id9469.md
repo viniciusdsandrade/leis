@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 171 Disponibilização: 03/09/2020 Publicação: 02/09/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.847, DE 2 DE SETEMBRO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Excesso de Arrecadação, até o valor de R$ 153.000,00, e cria Ação em favor da Unidade Orçamentária Fundo Estadual de Assistência Social - FEAS.
@@ -49,8 +47,6 @@ TOTAL R$153.000,00
 
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14900817&in… 1/2
-
 Código Especificação Tipo Fonte de Valor
 
 TRANSFERÊNCIAS DE RECURSOS DO 17181211 FUNDO NACIONAL DE ASSISTÊNCIA A 0222 153.000,00 SOCIAL - FNAS - PRINCIPAL TOTAL R$ 153.000,00
@@ -79,10 +75,4 @@ Unidade de Medida: Unidade.
 
 Meta Física: Acumulativa.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/09/2020, às 18:51, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013306465 e o código CRC B4A7C04F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.310542/2020-42 SEI nº 0013306465
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14900817&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/09/2020, às 18:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

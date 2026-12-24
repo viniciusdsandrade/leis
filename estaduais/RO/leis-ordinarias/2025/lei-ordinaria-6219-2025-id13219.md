@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 215 Disponibilização: 12/11/2025 Publicação: 12/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.219, DE 12 DE NOVEMBRO DE 2025.
 
 Institui, no estado de Rondônia, o “Programa Universal do Sinal de Pedido de Socorro”, como forma de socorro e ajuda às mulheres em situação de violência doméstica ou familiar, e dá outras providências.
@@ -42,11 +40,3 @@ III - incentivar o envolvimento de toda sociedade civil.
 Rondônia, 12 de novembro de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 12/11/2025, às 10:28, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei Nº 6.219, DE 12 DE NOVEMBRO DE 2025. (0066100013) SEI 0005.007061/2025-14 / pg. 1
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066100013 e o código CRC 73910C5F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.007061/2025-14 SEI nº 0066100013
-
-Lei Nº 6.219, DE 12 DE NOVEMBRO DE 2025. (0066100013) SEI 0005.007061/2025-14 / pg. 2

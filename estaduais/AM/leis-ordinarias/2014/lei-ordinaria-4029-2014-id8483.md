@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.029, de 06 de maio de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4029 de 06/05/2014
 
 ALTERA, na forma que especifica, a Lei n. 3.801, de 29 de agosto de 2012, que “DISPÕE sobre a criação da AGÊNCIA DE DEFESA AGROPECUÁRIA E FLORESTAL DO ESTADO DO AMAZONAS - ADAF”, e a Lei n. 3.503, de 12 de maio de 2010, e dá outras providências. Reproduzida no D.O.E. n. 32.807 de 22 de maio de 2014.

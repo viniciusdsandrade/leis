@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 541, de 21 de dezembro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 541, DE 21 DE DEZEMBRO DE 2009.
 
 Altera redação do inciso II do artigo 5o da Lei Complementar n° 283, de 14 de agosto de 2003.

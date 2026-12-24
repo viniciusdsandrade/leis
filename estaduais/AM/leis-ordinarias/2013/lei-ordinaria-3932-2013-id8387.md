@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.932, de 26 de setembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3932 de 26/09/2013
 
 ESTABELECE normas para criação do Comitê de Prevenção à Gravidez na Adolescência.

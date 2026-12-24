@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.815, de 25 de setembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3815 de 25/09/2012
 
 ALTERA, na forma que especifica, a remuneração dos servidores do Quadro de Pessoal Permanente do Sistema Estadual de Saúde, e dá outras providências.

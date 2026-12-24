@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 ~~~. ·~-~-'-~'--""~a~.,",••\_\_ Dulor12e.Q\_:..?~~LÇ~!::!~Tªº 0.0.fl~.~~.1.de.!l? /J..l.../ 19..~1??
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL NQ 04
 
 Altera e acrescenta disposi tivos à Constituição do Es tado.

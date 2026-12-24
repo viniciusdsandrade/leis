@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 30, de 27 de dezembro de 2001
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 30/2001 de 27/12/2001
 
 Ementa: DISPÕE sobre o Regime Próprio de Previdência do Estado do Amazonas, estabelece seus Planos de Benefícios e Custeio, cria Órgão Gestor e dá outras providências. (Publicado no D.O.E. n. 32.424 de 23.10.12 o TEXTO CONSOLIDADO, em função de alterações promovidas pela

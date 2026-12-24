@@ -19,8 +19,6 @@ ESTADO DE RONDÔNIA -
 
 I Autor ~.'=C~ ... 7'-D ..1~ DO. n° T.L U\' J1 ri nO.úxLl o=r=... ~.~.\_- 30 I 06 ,Jtp<:& , ......•
 
-ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 263, DE 25 DE JUNHO DE 2008.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor José Márcio Londe Raposo.

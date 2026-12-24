@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.993, de 11 de julho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.993, DE 11 DE JULHO DE 2024.
 
 DISPÕE sobre a garantia de condições e equipamentos adequados ao atendimento integral de pacientes oncológicos com deficiência, mobilidade reduzida ou idosos.
@@ -34,5 +32,3 @@ II – multa de R$ 3.000,00 (três mil reais) a R$ 30.000,00 (trinta mil reais),
 **Parágrafo único.** Os valores da multa prevista no inciso II deste artigo serão destinados ao Fundo Estadual de Saúde – FES, instituído pela Lei nº 2.880, de 7 de abril de 2004.
 
 **Art. 3º** Esta Lei entra em vigor após decorridos 90 (noventa) dias de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

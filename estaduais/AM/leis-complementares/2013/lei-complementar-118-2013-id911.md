@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 118, de 06 de junho de 2013
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 118/2013 de 06/06/2013
 
 Ementa: ALTERA, na forma que especifica, a remuneração dos Procuradores do Estado e Defensores Públicos de 1.ª, 2.ª, 3.ª e 4.ª Classes, e dá outras providências.

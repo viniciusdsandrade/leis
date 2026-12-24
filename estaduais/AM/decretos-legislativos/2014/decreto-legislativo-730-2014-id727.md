@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 730, de 16 de setembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 730 de 16/09/2014 Ementa:
 
 APROVA os nomes indicados para compor o Conselho Estadual de Regulação e Controle dos Serviços Públicos Concedidos do Estado do Amazonas - CERCON.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Ficam aprovados os nomes constantes da relação abaixo, indicados para compor o Conselho Estadual de Regulação e Controle dos Serviços Públicos Concedidos do Estado do Amazonas – CERCON, em virtude do término do mandato dos atuais Conselheiros. Membro Mandato Representação JANAINA SALES RODRIGUES (Titular) 24 meses a contar de 26.04.2014 PROCON IRANDÊ MATTOS DE OLIVEIRA (Suplente) 24 meses a contar de 26.04.2014 PROCON
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

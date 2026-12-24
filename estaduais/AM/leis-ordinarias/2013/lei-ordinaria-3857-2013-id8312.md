@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.857, de 23 de janeiro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3857 de 23/01/2013
 
 ALTERA dispositivos da Lei n. 3.627, de 15 de junho de 2011 e da Lei n. 2.423, de 10 de dezembro de 1996 e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ·Autor.s'~~~~~~~,I\P, D.O.nO J0j d~+/01lolO ~
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 724, DE 27 DE SETEMBRO DE 2017.
 
 Concede o Título Honorífico de Cidadão Honorífico do Estado de Rondônia ao Senhor Isaias Vieira dos Santos.

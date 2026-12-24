@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 91, de 22 de janeiro de 2003
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 091/03
 
 Acrescenta dispositivos ao Regimento Interno da Assembléia Legislativa do Estado de Rondônia.

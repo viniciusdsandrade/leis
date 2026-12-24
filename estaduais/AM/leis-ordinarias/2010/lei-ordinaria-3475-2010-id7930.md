@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.475, de 04 de fevereiro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3475 de 04/02/2010
 
 DISPÕE sobre a criação do COMPLEXO REGULADOR DO ESTADO DO AMAZONAS, na estrutura organizacional da Secretaria de Estado de Saúde – SUSAM, ALTERA a Lei Delegada nº 77, de 18 de maio de 2007, e dá outras providências. (De autoria do Poder Executivo)

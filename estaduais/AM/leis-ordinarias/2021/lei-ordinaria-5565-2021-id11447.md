@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.565, de 17 de agosto de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.565, DE 17 DE AGOSTO DE 2021.
 
 ASSEGURA ao aluno da Rede Pública e Particular de Ensino do Estado do Amazonas, com restrição alimentar ou diagnóstico clínico que exija alimentação diferenciada, cardápio de merenda escolar especial adaptado às suas condições de saúde.
@@ -27,5 +25,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Parágrafo único.** A condição a que se refere o caput do art. 1.º deve ser comprovada mediante laudo médico com CID, acompanhado ou não de exame comprobatório da patologia, para que haja tempo hábil para adquirir o produto necessário, bem como elaboração do cardápio.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

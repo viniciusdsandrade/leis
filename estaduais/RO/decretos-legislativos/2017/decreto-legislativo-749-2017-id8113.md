@@ -18,8 +18,6 @@ baixado_em: 2026-10-15
 
 AutOr~7Jdilin(Yh-'- D. O. nO J+g de~/jQ1 1-
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 749, DE 23 DE OUTUBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Francisco Hidalgo Farina.

@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.271, de 12 de janeiro de 2022
 
-13/01/2022 12:40 SEI/ABC - 0023216230 - Lei
-
 Diário Oficial do Estado de Rondônia nº 7 Disponibilização: 13/01/2022 Publicação: 12/01/2022
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.271, DE 12 DE JANEIRO DE 2022.
 
@@ -36,9 +32,3 @@ Palácio do Governo do Estado de Rondônia, em 12 de janeiro de 2022, 134° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/01/2022, às 23:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023216230 e o código CRC 28DE356B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.605214/2021-60 SEI nº 0023216230
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25745221&in… 1/1

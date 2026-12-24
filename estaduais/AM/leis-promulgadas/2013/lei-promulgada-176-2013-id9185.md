@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 176, de 26 de dezembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 176 de 26/12/2013
 
 DISPÕE sobre o número de caixas (Check Outs) à disposição dos idosos, portadores de deficiência, gestantes e mulheres com criança de colo, nas lojas de departamentos, hipermercados, supermercados e estabelecimentos congêneres no Estado do Amazonas.
@@ -44,5 +42,3 @@ IV - hipermercados com área superior a 800 (oitocentos) metros quadrados dever�
 **Parágrafo único.** O valor da multa prevista nesta lei será revertido ao Fundo Estadual de Defesa do Consumidor, criado pela Lei n. 2.228, de 29 de junho de 1994.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

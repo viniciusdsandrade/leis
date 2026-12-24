@@ -39,7 +39,7 @@ MILITAR - FUNESBOM ASSEGURAR A MANUTENÇÃO 15.014.06.122.1243.2087 3390
 
 15.014.06.182.1243.1275 REALIZAR OBRAS E 700.000,00
 
-MELHORIAS DE https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9768251&infr... 1/2
+MELHORIAS DE
 
 INFRAESTRUTURA ASSEGURAR A AQUISIÇAO 15.014.06.182.1243.1277 DE BENS PERMANENTE DA 750.000,00
 
@@ -51,4 +51,4 @@ TAXAS PELA PRESTAÇÃO DE SERVIÇOS - 11220111
 
 A
 
-PRINCIPAL R$ 2.482.442,11 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 30/10/2019, às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica : A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 8611931 e o código CRC A74EF97A. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.422602/2019-35 SEl n° 8611931 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9768251&infr... 2/2
+PRINCIPAL R$ 2.482.442,11 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 30/10/2019, às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica :  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.422602/2019-35 SEl n° 8611931

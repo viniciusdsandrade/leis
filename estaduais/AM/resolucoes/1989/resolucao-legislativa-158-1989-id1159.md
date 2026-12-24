@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1º** - Fica reajustada em oitenta por cento (80%), a partir de 1º de Janeiro de 1989, a gratificação mensal atribuída aos Jornalistas credenciados, perante a Assembléia Legislativa do Estado do Amazonas, na forma da Resolução Legislativa nº 135, de 14 de Junho de 1985.
 
 **Art. 2º** - As despesas decorrentes da execução desta Resolução Legislativa correrão à conta das dotações próprias previstas no orçamento deste Poder.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

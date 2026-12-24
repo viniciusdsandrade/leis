@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.351, de 09 de junho de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.351 DE 05/07/2016
 
 INSTITUI, no âmbito do Estado do Amazonas, o pagamento de meia-entrada aos portadores de câncer em espetáculos teatrais e musicais, exposições de arte, exibições cinematográficas e demais manifestações culturais ou esportivas.
@@ -26,5 +24,3 @@ INSTITUI, no âmbito do Estado do Amazonas, o pagamento de meia-entrada aos port
 **Art. 3.º** O Poder Executivo regulamentará esta Lei, estabelecendo as formalidades do documento de identificação do portador da doença e as sanções pelo descumprimento da norma.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

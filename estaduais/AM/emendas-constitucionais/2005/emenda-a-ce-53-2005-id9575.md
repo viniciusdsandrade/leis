@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 53, de 14 de julho de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 53 de 14/07/2005
 
 MODIFICA o artigo que indica, na Constituição do Estado do Amazonas.
@@ -30,5 +28,3 @@ EMENDA CONSTITUCIONAL:
 **§ 2º** - Os valores referentes aos proventos mencionados no caput deste artigo serão repassados mensalmente pelo Poder Executivo ao Tribunal de Contas do Estado do Amazonas, o qual deverá cumprir o que dispõe o Parágrafo Único do artigo 39 desta Constituição”.
 
 **Art. 2°.** Esta Emenda entrará em vigor na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

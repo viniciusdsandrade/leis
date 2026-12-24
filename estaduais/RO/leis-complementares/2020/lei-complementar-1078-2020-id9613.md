@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 250 Disponibilização: 23/12/2020 Publicação: 23/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.078, DE 22 DEZEMBRO DE 2020. Dá nova redação à Lei Complementar n° 1.008, de 20 de dezembro de 2018.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei Complementar:
@@ -44,8 +42,6 @@ Coordenador-Geral do Sistema Penitenciário CDS-09
 Assistente da Escola de Formação Penitenciária do Sistema Penitenciário CDS-03
 
 ## ANEXO II
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17226019&infra\_s… 1/3
 
 CARGOS DE FUNÇÃO GRATIFICADA
 
@@ -99,18 +95,10 @@ Diretor da Escola Estadual de Serviços Penais FG-7
 
 **Art. 2°** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17226019&infra\_s… 2/3
-
 Palácio do Governo do Estado de Rondônia, em 22 de dezembro de 2020, 133° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/12/2020, às 19:01, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/12/2020, às 19:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015395095 e o código CRC 775520C9.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0033.000167/2019-10 SEI nº 0015395095
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17226019&infra\_s… 3/3

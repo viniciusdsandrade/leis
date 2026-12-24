@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.761, de 07 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.761, DE 7 DE JANEIRO DE 2019.
 
 CONCEDE o Título de Cidadão do Amazonas ao Jornalista HUMBERTO OLIVEIRA AMORIM.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A entrega do Título de que trata o caput deste artigo será entregue em Reunião Especial da Assembleia Legislativa, que ocorrerá em dia e hora a ser definidos pela Mesa Diretora deste Poder.
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

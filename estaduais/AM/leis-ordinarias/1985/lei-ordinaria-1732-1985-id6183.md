@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.732, de 07 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1732 de 07/11/1985
 
 REESTRUTURA o Quadro Permanente de Pessoal das Secretarias do Tribunal de Justiça, Corregedoria Geral de Justiça e da Vara de Menores e dá outras providências.

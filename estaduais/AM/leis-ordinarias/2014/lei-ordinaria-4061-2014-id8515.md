@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.061, de 11 de julho de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4061 de 11/07/2014
 
 ALTERA, na forma que especifica, a Lei n. 3.656, de 1.º de setembro de 2011, que “INSTITUI O PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO DO MAGISTÉRIO PÚBLICO SUPERIOR E DOS SERVIDORES TÉCNICOS E ADMINISTRATIVOS DA UNIVERSIDADE DO ESTADO DO AMAZONAS e dá outras providências”.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.583, de 28 de dezembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2583 de 28/12/1999
 
 DETERMINA a inclusão no currículo escolar a partir da 5ª série do 1º grau de escolas públicas e particulares, no Estado do Amazonas, orientação sobre doença sexualmente transmissível, suas conseqüências, formas de prevenção, e dá outras providências.
@@ -26,5 +24,3 @@ DETERMINA a inclusão no currículo escolar a partir da 5ª série do 1º grau d
 **Art. 3º** - As palestras incluídas pelo presente Projeto de Lei não terão cunho reprovatório, apesar de sua participação ser obrigatória aos alunos.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

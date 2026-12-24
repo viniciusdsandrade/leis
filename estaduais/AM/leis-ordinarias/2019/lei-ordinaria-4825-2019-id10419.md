@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.825, de 29 de abril de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.825, DE 29 DE ABRIL DE 2019.
 
 INSTITUI o Dia Estadual do Médico Psiquiatra no Estado do Amazonas, e dá outras providências.
@@ -34,5 +32,3 @@ II – campanhas com o intuito de informar a população sobre a Política Nacio
 III – iniciativas do Poder Público, em parceria com entidades médicas, instituições de ensino superior, sindicatos e demais entidades da sociedade civil, para a organização de palestras sobre saúde mental.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

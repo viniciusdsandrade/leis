@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 58, de 21 de novembro de 2007
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 58/2007 de 21/11/2007
 
 Ementa: ALTERA dispositivos da Lei Complementar nº 17/97.

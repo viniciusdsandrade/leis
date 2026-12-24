@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 24, de 26 de julho de 1989
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N^ 24 DE 26 DE JULHO DE 1989
 
 Dispõe sobre as remunerações dos Membros do Ministério Publico do Estado e do pessoal do Quadro Administrativo e da outras provi dencias.

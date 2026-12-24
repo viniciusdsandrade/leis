@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.095, de 02 de julho de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2095, DE 2 DE JULHO DE 2009.
 
 Acrescenta o inciso VIII ao artigo 9o da Lei n° 872. de 28 de dezembro de 1999.

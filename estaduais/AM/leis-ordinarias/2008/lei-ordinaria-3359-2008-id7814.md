@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.359, de 30 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3359 de 30/12/2008
 
 AUTORIZA o Poder Executivo a prorrogar o prazo de recolhimento do ICMS, relativo aos fatos geradores ocorridos nos meses de dezembro de 2008 e janeiro de 2009.

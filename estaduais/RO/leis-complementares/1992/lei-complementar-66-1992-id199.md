@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI COMPLEMENTAR NQ 66 , DE 07 DE DEZEMBRO DE 1992
 
 Modifica artigos da Lei ,"".-: Complementar nQ 32, de 16 de janeiro de 1990 , e dá outras providências.

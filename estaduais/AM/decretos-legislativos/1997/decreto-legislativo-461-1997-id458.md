@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 461, de 22 de abril de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 461 de 22/04/1997
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO :
 **Art. 1º** - Fica o Governo do Estado do Amazonas autorizado a aderir, mediante convênio, ao Sistema Integrado de Pagamento de Impostos e Contribuições das Microempresas e das Empresas de Pequeno Porte - SIMPLES, instituído pela Medida Provisória nº 1526, de 5 de novembro de 1996.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor, na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

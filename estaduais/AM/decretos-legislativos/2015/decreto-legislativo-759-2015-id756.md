@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 759, de 27 de março de 2015
 
-PODER LEGISLATIVO
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 759 de 27/03/2015 Ementa:
 
 APROVA a indicação dos nomes da Senhora CLÁUDIA ALVES LOPES BERNARDINO (Titular) e do Senhor QUINTINO SOUSA FILHO (Suplente), para compor o Conselho Estadual de Regulação e Controle dos Serviços Públicos Concedidos do Estado do Amazonas - CERCON.
@@ -30,5 +26,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Fica aprovada a indicação dos nomes da Senhora CLÁUDIA ALVES LOPES BERNARDINO (Titular) e do Senhor QUINTINO SOUSA FILHO (Suplente), para compor o Conselho Estadual de Regulação e Controle dos Serviços Públicos Concedidos do Estado do Amazonas - CERCON, em virtude do término do mandato dos atuais Conselheiros, ocorrido em 27 de outubro de 2014.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

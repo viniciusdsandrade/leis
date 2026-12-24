@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 310, de 31 de maio de 2001
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 310/2001 de 31/05/2001
 
 Ementa: ALTERA o artigo 4.º da Resolução Legislativa nº 278, de 08 de abril de 1997 e dá outras providências.

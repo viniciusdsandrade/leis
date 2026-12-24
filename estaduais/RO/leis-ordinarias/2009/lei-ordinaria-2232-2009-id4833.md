@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.232, de 30 de dezembro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2232, DE 30 DE DEZEMBRO DE 2009.
 
 Declara de utilidade pública a Associação Comunitária de Radiodifusão União Bandeirantes, no Município de Porto Velho.

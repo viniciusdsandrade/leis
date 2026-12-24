@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 3.745, DE 23 DE DEZEMBRO DE 2015. A Assembleia Legislativa do Estado de Rondônia, nos termos dos §§ 5° e 7° do Artigo 42 da Constituição Estadual, promulga a Emenda Orçamentária n° 72, objeto de Veto Parcial rejeitado, inclusa nos concernentes Quadros Orçamentários em anexo, da
 
 Lei n° 3.745, de 23 de dezembro de 2015, que "Estima a receita e fixa a despesa do Estado de Rondônia para o exercício financeiro de 2016ồạ
@@ -1949,8 +1947,6 @@ Unidades aparelhadas (Unidade): Estudantes atendidos (Unidade): Pessoas capacita
 
 GOVERNADORIA MENSAGEM N. 331, DE 23 DE DEZEMBRO DE 2015. EXCELENTÍSSIMOS SENHORES MEMBROS DA ASSEMBLEIA LEGISLATIVA: Com amparo no artigo 42, § 1º da Constituição do Estado, impõe-se-me o dever de informar a Vossas Excelências, que vetei parcialmente o Projeto de Lei que "Estima a receita e fixa a despesa do Estado de Rondônia para o exercício de 201ồạồịi encaminhado por meio da Mensagem n. 375, de 16 de dezembro de 2015. Analisado o texto autografado por essa Colenda Casa pertinente à LOA 2016, a Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG, aponta inconstitucionalidade quanto à Emenda Parlamentar n. 72, razão pela qual sofreu veto deste Executivo Estadual que segue baixo justificado: A Emenda Parlamentar n. 72, proposta por essa digna Casa de Leis reduz o montante de R$ 10.000.000,00 (dez milhões de reais) da manutenção do Fundo Estadual de Saúde (P/A - 2087) para investimentos na construção do Hospital do Câncer de Porto Velho (P/A - 0253). Senhores Deputados, embora louvável a iniciativa, tal Emenda contraria a Constituição da República Federativa do Brasil, em seus artigos 166 e 167. Ainda, descaracteriza a programação estabelecida para o exercício das ações de manutenção do Fundo Estadual de Saúde - FES. Ademais, não guarda consonância com a Lei n, 3647, de 6 de novembro de 2015, que "Dispõe sobre o Plano Plurianual do Estado de Rondônia, para o período de 2016-2019, nos termos do caput, do artigo 134, da Constituição Estadual.". Desta forma, veta-se a Emenda Parlamentar n. 72, por ferir, como já afirmado, a Constituição Federal. Certo de ser honrado com a elevada compreensão de Vossas Excelências e, conseqüentemente, com a pronta aprovação do mencionado veto parcial, antecipo sinceros agradecimentos por tão expressiva colaboração e apoio e subscrevo-me com especial consideração e estima. Дига CONFÚCIO AIRES MOURA Governador reta Legislativa do Estado de Rondônia. Diutão de Comunicação e Expediente - DICOM PROTOCOLO Recebido em: 05104115 10 10h 01 min. -Aron itou
 
-GOVERNADORIA
-
 LEI N. 3.745 , DE 23 DE DEZEMBRO DE 2015. Estima a receita e fixa a despesa do Estado de Rondônia para o exercício financeiro de 2016.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -1964,8 +1960,6 @@ II - O Orçamento da Seguridade Social, abrangendo todas as entidades e órgãos
 **Art. 3º.** A receita decorrerá da arrecadação efetuada nos termos da legislação vigente e segundo as especificações constantes dos anexos desta Lei, com o seguinte desdobramento: DESDOBRAMENTO DA RECEITA Em R$ 1,00
 
 Valor Receitas Correntes 8.416.688.505,00 Receita Tributária 3.890.912.610,00 Receitas de Contribuições 256.346.544,00 Receita Patrimonial 176.657.463,00 Receita de Serviços 217.608.799,00 Transferências Correntes 3.403.102.262,00 Outras Receitas Correntes 472.060.826,00 Deduções da Receita Corrente (2.167.150.486,00) Receitas de Capital 161.902.343,00 Operações de Crédito 110.571.553,00 Alienação de Bens 107.109,7 Amortização de Empréstimos 2.810,00 Transferências de Capital 51.220.871,00 Receitas Intra-Orçamentária Correntes 211.571.802,00 Contribuição Patronal do Servidor - Ativo Civil 147.136.339,00 Contribuição Patronal do Servidor - Ativo Militar 28.639.197,00 Contribuição Prev. em Regime de Parcelamento de débito 35.796.266,00 RECEITA TOTAL 6.623.012.164,00
-
-GOVERNADORIA
 
 **Art. 4°** A despesa total, no mesmo valor da receita total, é fixada em R$ 6.623.012.164,00 (seis bilhões, seiscentos e vinte e três milhões, doze mil, cento e sessenta e quatro reais), sendo: 1 - 5.200.568.231,00 (cinco bilhões, duzentos milhões, quinhentos e sessenta e oito mil, duzentos e trinta e um reais) no Orçamento Fiscal; e 1 - 1.422.443.933 (um bilhão, quatrocentos e vinte e dois milhões, quatrocentos e quarenta e três mil, novecentos e trinta e três reais) no Orçamento da Seguridade Social.
 
@@ -2014,8 +2008,6 @@ GOVERNADORIA Centro Edu. Téc. Prof. Área de Saúde 2.668.659 Agência Vigilân
 **§ 2º** Inclui-se no disposto do § 1° deste artigo os ajustes entre as fontes de recursos próprios e de contrapartida.
 
 **Art. 8°** No curso da execução orçamentária fica autorizado o remanejamento de dotações orçamentárias, de uma mesma categoria econômica, ou de uma categoria econômica para outra, dentro da mesma unidade orçamentária, até o limite de 10% (dez por cento) da dotação da Unidade Orçamentária, devendo ser preservada as dotações para execução das despesas decorrentes de emendas parlamentares.
-
-GOVERNADORIA
 
 **§ 1º** O remanejamento de que trata o caput deste artigo será realizado através de atos próprios do Chefe do Poder Executivo, dos Presidentes do Tribunal de Justiça, da Assembleia Legislativa e do Tribunal de Contas do Estado, do Procurador Geral do Ministério Público e do Defensor Geral da Defensoria Pública.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 153 Disponibilização: 07/08/2020 Publicação: 07/08/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.820, DE 6 DE AGOSTO DE 2020. Autoriza o Poder Executivo a conceder subvenção econômica, no corrente exercício de 2020, em favor da Companhia de Água e Esgoto de Rondônia - CAERD, abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 7.577.752,81, para a Unidade Orçamentária Secretaria de Estado de Finanças - SEFIN, abrir Crédito Adicional Especial por Anulação, até o valor de R$ 7.577.752,81, e cria Ação em favor da Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -41,9 +39,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 7°.** Fica vedado o pagamento de despesas com pessoal e encargos sociais com os recursos provenientes da subvenção econômica do artigo 5° desta Lei.
 
-**Parágrafo único.** O descumprimento do disposto no caput deste artigo implicará suspensão imediata dos repasses financeiros oriundos da subvenção econômica, sem prejuízo de eventuais sanções civis e administrativas, bem https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14363168&in… 1/4
-
-como a restituição dos valores à SEDI.
+**Parágrafo único.** O descumprimento do disposto no caput deste artigo implicará suspensão imediata dos repasses financeiros oriundos da subvenção econômica, sem prejuízo de eventuais sanções civis e administrativas, bem como a restituição dos valores à SEDI.
 
 **Art. 8°.** Fica criado no Orçamento Anual do exercício de 2020, Lei n° 4.709, de 30 de dezembro de 2019 e no Plano Plurianual do Estado de Rondônia, a Ação 0260 - “REALIZAR SUBVENÇÃO ECONÔMICA”, para o período de 2020-2023, Lei n° 4.647, de 18 de novembro de 2019, inserida no Programa 2000 - “DESENVOLVE RONDÔNIA”, da Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI, conforme indicada no Anexo IV.
 
@@ -67,8 +63,6 @@ CRÉDITO ADICIONAL ESPECIAL POR ANULAÇÃO SUPLEMENTA Fonte Código Especificaç
 
 ## ANEXO IV
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14363168&in… 2/4
-
 Cria Ação na Lei Orçamentária Anual - Lei n° 4.709, de 30 de dezembro de 2019 e no Plano Plurianual do Estado de Rondônia, para o período de 2020-2023 - Lei n° 4.647, de 18 de novembro de 2019. AÇÃO 0260 - REALIZAR SUBVENÇÃO ECONÔMICA. Finalidade: Realizar subvenção econômica por transferência de recursos financeiros públicos, para instituições privadas e públicas, de caráter assistencial, sem fins lucrativos, com o objetivo de cobrir despesas de seus custeios pela Administração direta à Companhia de Mineração de Rondônia - CMR, à Sociedade de Portos e Hidrovias do Estado de Rondônia - SOPH, à Companhia de Águas e Esgoto de Rondônia - CAERD e Companhia de Gás do Estado de Rondônia - RONGÁS. Modo de Execução: transferência de recursos públicos por subvenção econômica financeira de caráter assistencial, sem fins lucrativos à Companhia de Mineração de Rondônia - CMR, à Sociedade de Portos e Hidrovias do Estado de Rondônia - SOPH, à Companhia de Águas e Esgoto de Rondônia - CAERD e Companhia de Gás do Estado de Rondônia - RONGÁS. Função: Encargos Especiais. Sub-Função: Outras Transferências. Forma de implementação: Direta. Esfera: Fiscal. Descrição do Produto: Realizar Subvenção Econômica. Unidade de Medida: Real. Meta Física: Não Acumulativo
 
 ## ANEXO V
@@ -87,16 +81,8 @@ Aquisição de peças para manutenção dos conjuntos motor bomba da captação 
 
 TOTAL DO ITEM 2 5.614.174,05
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14363168&in… 3/4
-
 TOTAL NO MÊS 2.843.710,56 2.392.105,18 2.341.937,07
 
 TOTAL GERAL 7.577.752,81
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/08/2020, às 17:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012811313 e o código CRC 3DE892F4.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0003.134814/2020-79 SEI nº 0012811313
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14363168&in… 4/4
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/08/2020, às 17:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

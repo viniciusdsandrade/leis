@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.960, de 08 de novembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3960 de 08/11/2013
 
 REGULA o regime disciplinar e o Processo Administrativo Disciplinar para os servidores administrativos da Procuradoria-Geral de Justiça do Estado do Amazonas.

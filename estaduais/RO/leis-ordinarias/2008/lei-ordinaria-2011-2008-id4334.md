@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2011 , DE 30 DE DEZEMBRO DE 2008. Altera e acrescenta dispositivos ao artigo 24, do
 
 Decreto-Lei n° 09-A, de 9 de março de 1982. A ASSEMBLÉIA LEGISLATIVA DECRETA:

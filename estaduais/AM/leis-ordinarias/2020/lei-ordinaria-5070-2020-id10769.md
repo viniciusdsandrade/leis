@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.070, de 02 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.070, DE 2 DE JANEIRO DE 2020.
 
 DISPÕE sobre o desembarque de idosos usuários do sistema de transporte coletivo intermunicipal rodoviário no âmbito do Estado do Amazonas.
@@ -42,5 +40,3 @@ Lei e fixará adesivos, em local de alta visibilidade, no espaço interno de tod
 **Art. 6.º** O Poder Executivo regulamentará a presente Lei.
 
 **Art. 7.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 63, de 07 de fevereiro de 2008
 
-ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUICIONAL N° 063/2008
 
 Altera e acrescenta dispositivo ao § 4° e § 5 do Art. 20 da Constituição Estadual.

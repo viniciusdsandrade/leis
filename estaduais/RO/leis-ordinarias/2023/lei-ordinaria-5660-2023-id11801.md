@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 224 Disponibilização: 30/11/2023 Publicação: 29/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.660, DE 29 DE NOVEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 80.096.913,43 em favor da unidade orçamentária Fundo Estadual de Saúde - FES.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -126,7 +124,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especific
 COMBATE À CALAMIDADE 17.012.10.302.2034.2442 PÚBLICA - CORONAVÍRUS 319004 1.500.0 1.279.323,02 (COVID-19) TOTAL R$ 80.096.913,43
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 29/11/2023, às 21:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0043986166 e o código CRC 3E1393FF.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003478/2023-99 SEI nº 0043986166

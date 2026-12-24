@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.253, de 07 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.253, DE 7 DE MAIO DE 2026.
 
 DISPÕE sobre a prioridade no atendimento odontológico da rede pública de saúde para mulheres vítimas de violência doméstica no Estado do Amazonas.
@@ -48,5 +46,3 @@ III – documento oficial com foto.
 **Art. 5º** Esta Lei não gera despesas adicionais ao erário estadual, devendo ser implementada no âmbito da estrutura e dos serviços odontológicos já existentes na rede pública.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

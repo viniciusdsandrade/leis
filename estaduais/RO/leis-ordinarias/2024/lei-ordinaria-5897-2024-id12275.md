@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 196 Disponibilização: 17/10/2024 Publicação: 17/10/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.897, DE 17 DE OUTUBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado da Educação - Seduc, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - Seosp, até o valor de R$ 4.278.870,55.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -56,7 +54,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 SECRETARIA DE ESTADO DE OBRAS E SERVIÇOS 4.278.870,55 PÚBLICOS - SEOSP EFETUAR TRANSFERÊNCIAS 27.001.15.451.2183.2428 444042 2.500.0 4.278.870,55 VOLUNTÁRIAS TOTAL R$ 4.278.870,55
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/10/2024, às 15:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0053860065 e o código CRC D967AB1E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.006132/2024-23 SEI nº 0053860065

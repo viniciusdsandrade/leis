@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.141, de 18 de março de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.141, DE 18 DE MARÇO DE 2026.
 
 DISPÕE sobre a nulidade de cláusulas contratuais que preveem a responsabilidade do consumidor em indenizar as operadoras de serviços de tv por assinatura e internet que atuam no Estado do Amazonas, nos casos que especifica.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4º** O descumprimento do disposto nesta Lei sujeitará a prestadora de serviços às sanções previstas na Lei Federal nº 8.078 de 11 de setembro de 1990 – Código de Defesa do Consumidor.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

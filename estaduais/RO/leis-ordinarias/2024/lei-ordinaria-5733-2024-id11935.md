@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.733, de 09 de janeiro de 2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.733, DE 9 DE JANEIRO DE 2024. Estima a receita e fixa a despesa do Estado de Rondônia para o exercício financeiro de 2024. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Esta Lei estima a receita e fixa a despesa do Estado para o exercício financeiro de 2024, compreendendo:
@@ -226,10 +224,6 @@ Palácio do Governo do Estado de Rondônia, em 9 de janeiro de 2024, 136° da Re
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 09/01/2024, às 18:42, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044904821 e o código CRC 2E5BF4EC.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003095/2023-11 SEI nº 0044904821
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
@@ -674,7 +668,3 @@ BANCADA DO PATRIOTA Edvaldo Neves (Líder) R$ 5.834.399,00
 TOTAL R$ 140.025.576,00
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 09/01/2024, às 18:42, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044908700 e o código CRC BEF56D82.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.003095/2023-11 SEI nº 0044908700

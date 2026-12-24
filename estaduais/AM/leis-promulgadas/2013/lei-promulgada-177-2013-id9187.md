@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 177, de 26 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 177 de 26/12/2013
 
 DISPÕE sobre a segurança nos caixas eletrônicos existentes no Estado do Amazonas.

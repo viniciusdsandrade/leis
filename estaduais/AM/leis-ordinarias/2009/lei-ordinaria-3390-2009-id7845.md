@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.390, de 22 de junho de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3390 de 22/06/2009
 
 DISPÕE sobre a inclusão da tipagem sangüínea e do fator RH nos documentos de identificação de responsabilidade do estado e dá outras providências.
@@ -30,5 +28,3 @@ DISPÕE sobre a inclusão da tipagem sangüínea e do fator RH nos documentos de
 **Art. 5º** - O Poder Executivo determinará as providências necessárias para o cumprimento desta lei, devendo ser regulamentada no prazo de 120 (cento e vinte) dias.
 
 **Art. 6º** - Esta lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

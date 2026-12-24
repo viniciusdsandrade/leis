@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.049, de 24 de novembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.049, DE 24 DE NOVEMBRO DE 2022.
 
 DISPÕE sobre o direito ao ensino de língua portuguesa para crianças e adolescentes migrantes e refugiados.
@@ -54,5 +52,3 @@ VI – demais atividades escolhidas pela Instituição de ensino que possam dar 
 **Art. 6º** Fica autorizado ao Poder Executivo firmar convênios, parcerias e licitações com instituições do Terceiro Setor com vistas a assegurar e efetivar os direitos previstos na presente Lei.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 177 Disponibilização: 11/09/2020 Publicação: 10/09/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.857, DE 10 DE SETEMBRO DE 2020.
 
 Disciplina a política de compra, pela Administração Pública, de produtos oriundos da agricultura familiar no âmbito do Estado de Rondônia.
@@ -45,12 +43,4 @@ IV - dirija seu estabelecimento ou empreendimento com sua família.
 
 Palácio do Governo do Estado de Rondônia, em 10 de setembro de 2020, 132° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 10/09/2020, às 17:43, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013473180 e o código CRC 8E79EF31.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15081476&in… 1/2
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.329593/2020-03 SEI nº 0013473180
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15081476&in… 2/2
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 10/09/2020, às 17:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

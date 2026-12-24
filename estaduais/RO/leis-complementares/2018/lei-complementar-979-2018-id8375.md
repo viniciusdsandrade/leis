@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 979 , DE 18 DE MAIO DE 2018. Altera o artigo 2° da Lei Complementar n° 944, de 25 de abril de 2017, que "Institui o Fundo de Reconstituição de Bens Lesados - FRBL, dispõe sobre seus objetivos, constituição e gestão e dá outras providências."
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

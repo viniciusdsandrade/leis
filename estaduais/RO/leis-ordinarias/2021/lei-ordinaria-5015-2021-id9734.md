@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 114 Disponibilização: 07/06/2021 Publicação: 07/06/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.015, DE 4 DE JUNHO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 6.349.204,43, em favor da Unidade Orçamentária Secretaria de Estado do Desenvolvimento Ambiental - SEDAM.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -35,7 +33,7 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
-Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DO DESENVOLVIMENTO 6.349.204,43 AMBIENTAL - SEDAM IMPLEMENTAR PROJETO DE 18.001.18.542.2082.2585 INCENTIVO AO 339030 0632 1.558.325,12 REFLORESTAMENTO 449051 0632 353.571,83 1.240.000,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20462539&in… 1/2
+Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DO DESENVOLVIMENTO 6.349.204,43 AMBIENTAL - SEDAM IMPLEMENTAR PROJETO DE 18.001.18.542.2082.2585 INCENTIVO AO 339030 0632 1.558.325,12 REFLORESTAMENTO 449051 0632 353.571,83 1.240.000,00
 
 449052 0632 IMPLEMENTAR A POLÍTICA DE 18.001.18.542.2082.2706 RECURSOS HÍDRICOS E 339014 0616 344.099,13 RESÍDUOS SÓLIDOS 339015 0616 40.000,00
 
@@ -50,9 +48,3 @@ Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO DO D
 449052 0616 708.804,33 PROTEGER, MONITORAR E 18.001.18.542.2082.2709 CONTROLAR OS RECURSOS 449052 0632 600.000,00 NATURAIS TOTAL R$ 6.349.204,43
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/06/2021, às 16:14, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018372800 e o código CRC C91EFAF3.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.147340/2021-39 SEI nº 0018372800
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20462539&in… 2/2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 618, de 16 de dezembro de 2015
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 618, DE 16 DE DEZEMBRO DE 2015.
 
 Concede Medalha do Mérito Legislativo a Senhora Maria de Deus Alves Carneiro.

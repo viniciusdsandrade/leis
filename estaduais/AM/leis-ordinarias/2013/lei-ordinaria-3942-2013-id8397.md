@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.942, de 09 de outubro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3942 de 09/10/2013
 
 DISPÕE sobre a criação de UNIDADES DE PRONTO ATENDIMENTO - UPA 24h, na estrutura organizacional da Secretaria de Estado de Saúde - SUSAM, ALTERA a Lei Delegada n. 77, de 18 de maio de 2007, republicada em 06 de junho de 2007, e dá outras providências.

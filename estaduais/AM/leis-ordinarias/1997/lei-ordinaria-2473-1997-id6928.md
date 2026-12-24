@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.473, de 23 de dezembro de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2473 de 23/12/1997
 
 ALTERA dispositivos da Lei nº 2.435, de 17 de março de 1997.
@@ -26,5 +24,3 @@ IV - a abrir crédito especial, remanejando ou transferindo dotações orçament
 **Art. 8º** - As despesas decorrentes da execução desta Lei correrão à conta das dotações próprias, consignadas nos orçamentos do Poder Executivo,”
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

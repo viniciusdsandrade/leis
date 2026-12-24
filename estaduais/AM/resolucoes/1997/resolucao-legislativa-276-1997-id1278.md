@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA
 **Art. 1º** - É concedida a Medalha do Mérito Legislativo “Ruy Araújo” instituída pela Resolução Nº 105, de 13 de maio de 1981, ao Dr. RAIMUNDO MOURA TAPAJOZ, pelos relevantes e excepcionais serviços prestados ao povo do Estado do Amazonas, no desempenho de suas funções como médico.
 
 **Parágrafo único** - A comenda a que se refere este artigo será entregue, em Sessão Solene, no Plenário da Assembléia Legislativa do Estado, em dia e hora a serem estabelecidos.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

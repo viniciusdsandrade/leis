@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.828, de 30 de dezembro de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1828 de 30/12/1987
 
 CRIA o Município do Careiro da Várzea, dispõe sobre sua sede.

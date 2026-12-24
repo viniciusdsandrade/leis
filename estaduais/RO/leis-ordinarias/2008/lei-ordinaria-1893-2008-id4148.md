@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.893, de 09 de maio de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1893, DE 9 DE MAIO DE 2008.
 
 Declara de utilidade pública a liga Rondoniense de Karatê-Do Shotokan - LIRKA, em Porto Velho.

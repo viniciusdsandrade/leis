@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.223 , DE 18 DE DEZEMBRO DE 2017. Altera dispositivo da Lei n° 1.841, de 28 de dezembro de 2007, que "Dispõe sobre produção, comercialização, transporte, armazenamento e uso de agrotóxicos, seus componentes e afins no Estado de Rondônia e revoga a Lei n° 1.017, de 20 de novembro de 2001, e dá outras providênciasạẠạ
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

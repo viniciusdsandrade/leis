@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.814, de 17 de abril de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.814, DE 17 DE ABRIL DE 2019.
 
 DISPÕE sobre o Programa de Incentivo ALTERA a ementa e os artigos 1.º e 2.º da
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 2.º** Ficam revogados os artigos 3.º e 4.º da Lei n. 4.393, de 1.º de dezembro de 2016.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

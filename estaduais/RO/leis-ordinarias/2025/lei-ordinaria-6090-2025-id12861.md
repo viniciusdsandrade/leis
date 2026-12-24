@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 150 Disponibilização: 11/08/2025 Publicação: 11/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.090, DE 11 DE AGOSTO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 19.334.041,43, e crédito adicional suplementar por anulação, até o valor de R$ 281.196,49.
@@ -41,8 +39,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA
 
-Lei N° 6.090, DE 11 DE AGOSTO DE 2025. (0063035074) SEI 0035.002054/2025-79 / pg. 1
-
 Fonte Código Especificação Despesa de Valor Recurso
 
 SECRETARIA DE ESTADO 281.196,49 DE FINANÇAS - SEFIN ASSEGURAR A MANUTENÇÃO 14.001.04.122.1015.2087 339039 2.759.0 281.196,49 ADMINISTRATIVA DA UNIDADE FUNDO DE INFRAESTRUTURA, 19.052.844,94 TRANSPORTE E HABITAÇÃO - FITHA
@@ -59,14 +55,6 @@ CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Rec
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso FUNDO DE INFRAESTRUTURA, 281.196,49 TRANSPORTE E HABITAÇÃO - FITHA
 
-Lei N° 6.090, DE 11 DE AGOSTO DE 2025. (0063035074) SEI 0035.002054/2025-79 / pg. 2
-
 14.011.26.451.2106.4115 VOLUNTÁRIAS PARA OS 444042 2.759.0 281.196,49
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 11/08/2025, às 15:04, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063035074 e o código CRC F06B8650.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002054/2025-79 SEI nº 0063035074
-
-Lei N° 6.090, DE 11 DE AGOSTO DE 2025. (0063035074) SEI 0035.002054/2025-79 / pg. 3

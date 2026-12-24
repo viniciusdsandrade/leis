@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1524, DE 13 DE SETEMBRO DE 2005. Autoriza o Poder Executivo a abrir crédito suplementar até o montante de R$ 31.659.109,39 e cria elemento de despesa, em favor da Secretaria de Estado da Educação - SEDUC.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

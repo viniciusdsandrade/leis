@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.324, de 22 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3324 de 22/12/2008
 
 ALTERA, na forma que especifica, a Lei n.º 3.098, de 13 de dezembro de 2006, que “INSTITUI o PLANO DE CARREIRA E REMUNERAÇÃO DO MAGISTÉRIO PÚBLICO SUPERIOR DA UNIVERSIDADE DO ESTADO DO AMAZONAS, e dá outras providências.”

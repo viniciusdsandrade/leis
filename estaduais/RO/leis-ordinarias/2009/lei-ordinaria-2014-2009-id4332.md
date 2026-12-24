@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.014, de 05 de janeiro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2014. DE 5 DE JANEIRO DE 2009.
 
 Obriga as instituições de ensino a emitirem a cédula de identidade estudantil.

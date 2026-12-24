@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.268, de 07 de julho de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3268 de 07/07/2008
 
 APROVA, no Estado do Amazonas, o Plano Estadual de Educação-PEE/AM e dá outras providências.
@@ -34,5 +32,3 @@ APROVA, no Estado do Amazonas, o Plano Estadual de Educação-PEE/AM e dá outra
 **Art. 3.°** Os Poderes do Estado empenhar-se-ão na divulgação do Plano Estadual de Educação-PEE/AM e na progressiva realização de seus objetivos e metas, para que a sociedade o conheça amplamente e acompanhe seus resultados.
 
 **Art. 4.°** Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

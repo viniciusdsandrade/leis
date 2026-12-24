@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 59 Disponibilização: 29/03/2023 Publicação: 29/03/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.538, DE 29 DE MARÇO DE 2023. Dispõe sobre a atualização do subsídio mensal dos magistrados do Tribunal de Justiça do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -66,7 +64,3 @@ Palácio do Governo do Estado de Rondônia, em 29 de março de 2023, 135° da Re
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/03/2023, às 12:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0036942508 e o código CRC E6CFBF08.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.001103/2023-41 SEI nº 0036942508

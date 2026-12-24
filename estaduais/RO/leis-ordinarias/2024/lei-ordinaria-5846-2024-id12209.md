@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.846, de 23 de agosto de 2024
 
-26/08/2024 09:48 SEI/RO - 0051757743 - Lei
-
 Diário Oficial do Estado de Rondônia nº 158 Disponibilização: 23/08/2024 Publicação: 23/08/2024
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.846, DE 23 DE AGOSTO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 4.847.690,87, em favor da unidade orçamentária Ministério Público - MP.
 
@@ -38,9 +34,3 @@ ANEXO ÚNICO
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso MINISTÉRIO PÚBLICO - MP 4.847.690,87 ASSEGURAR A REMUNERAÇÃO DE 29.001.03.122.1280.2001 339093 2.501.0 600.000,00 SERVIDORES ADMINISTRATIVOS ATIVOS ASSEGURAR A 29.001.03.122.1280.2025 REMUNERAÇÃO DE 339093 2.501.0 4.247.690,87 MEMBROS ATIVOS TOTAL R$ 4.847.690,87
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/08/2024, às 11:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0051757743 e o código CRC B0503B99.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004570/2024-57 SEI nº 0051757743
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=53354371&inf… 1/1

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.166, de 07 de novembro de 2017
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 4.166 , DE 7 DE NOVEMBRO DE 2017.
 
 Autoriza o Poder Executivo a abrir crédito suplementar por excesso de arrecadação, até o montante de R$ 1.500.000,00, em favor da Unidade Orçamentária: Fundo Penitenciário - FUPEN.

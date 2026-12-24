@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.293, de 29 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.293, DE 29 DE OUTUBRO DE 2020.
 
 DISPÕE sobre a suspensão dos prazos de garantia, troca, devolução ou reembolso decorrentes da aquisição de produtos ou serviços, quando for decretado estado de calamidade pública para fins de prevenção e de enfrentamento ao Coronavírus (SarsCoV-2).
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 3.º** O Poder Executivo poderá regulamentar a presente Lei para a sua fiel execução.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

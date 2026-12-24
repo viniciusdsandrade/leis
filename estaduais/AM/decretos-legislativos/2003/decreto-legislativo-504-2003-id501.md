@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 504, de 13 de junho de 2003
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 504 de 13/06/2003
 
 Ementa:

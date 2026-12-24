@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 78 Disponibilização: 16/04/2021 Publicação: 15/04/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.974, DE 15 DE ABRIL DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 150.000,00, em favor da Unidade Orçamentária Fundação Rondônia de Amparo ao Desenvolvimento das Ações Científicas e Tecnológicas e à Pesquisa do Estado de Rondônia - FAPERO.
@@ -39,7 +37,7 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA
 
 Código Especificação Despesa de Valor
 
-FUNDAÇÃO RONDÔNIA DE AMPARO AO DESENVOLVIMENTO DAS AÇÕES CIENTÍFICAS E 150.000,00 TECNOLÓGICAS E À PESQUISA DO ESTADO DE RONDÔNIA - FAPERO FOMENTAR AÇÕES DE 150.000,000 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19391444&in… 1/2
+FUNDAÇÃO RONDÔNIA DE AMPARO AO DESENVOLVIMENTO DAS AÇÕES CIENTÍFICAS E 150.000,00 TECNOLÓGICAS E À PESQUISA DO ESTADO DE RONDÔNIA - FAPERO FOMENTAR AÇÕES DE 150.000,000
 
 11.033.19.571.2086.2086 DESENVOLVIMENTO 449052 0216 CIENTÍFICO, TECNOLÓGICO E DE INOVAÇÃO TOTAL R$ 150.000,00
 
@@ -51,10 +49,4 @@ Código Especificação Tipo de Valor
 
 OUTRAS TRANSFERÊNCIAS 24181091 DE CONVÊNIOS DA UNIÃO - A 0216 150.000,00 PRINCIPAL TOTAL R$ 150.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017380286 e o código CRC E50B4AB4.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.114109/2021-69 SEI nº 0017380286
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19391444&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

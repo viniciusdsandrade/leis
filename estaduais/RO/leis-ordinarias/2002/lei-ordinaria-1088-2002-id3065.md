@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1088 , DE 10 DE 2002. DE JULHO Autoriza o Poder Executivo a alienar, através de doação, bem imóvel do Estado de Rondônia, situado no município de Ouro Preto do Oeste.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

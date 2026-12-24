@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 538, de 27 de fevereiro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 538 de 27/02/2013
 
 CONCEDE a Medalha do Mérito Ruy Araújo à Banda de Música Coronel PM RAIMUNDO AFONSO DE CARVALHO da PMAM.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA
 **Parágrafo único.** A comenda a que se refere o caput deste artigo será entregue em Sessão Solene, a ser realizada no Plenário da Assembleia Legislativa do Estado, em dia e hora a serem estabelecidos.
 
 **Art. 2.º** Esta Resolução entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

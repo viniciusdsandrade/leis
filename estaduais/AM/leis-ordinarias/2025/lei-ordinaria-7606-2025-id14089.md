@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.606, de 24 de junho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.606, DE 24 DE JUNHO DE 2025.
 
 ALTERA, na forma que especifica, a Lei Estadual nº 5.745, de 23 de dezembro de 2021, que “DISPÕE sobre o Plano de Cargos, Carreiras e Remuneração da Controladoria Geral do Estado e dá outras providências” e dá outras providências.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** As funções do Controlador-Geral do Estado e dos Subcontroladores-Gerais têm natureza técnica e devem ser exercidas por cidadãos que possuam formação e conhecimentos especializados para supervisionar e exercer atividades de controle interno, transparência, ouvidoria e correição, bem como de fiscalização contábil, financeira, orçamentária, operacional e patrimonial.”
 
 **Art. 2º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

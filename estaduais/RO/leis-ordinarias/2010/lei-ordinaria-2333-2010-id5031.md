@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2333, DE 19 DE JULHO DE 2010. Autoriza o Poder Executivo a abrir crédito adicional suplementar para o atendimento de despesas de capital na aquisição de material permanente para atender o Centro Político Administrativo - CPA, do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

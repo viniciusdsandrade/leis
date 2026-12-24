@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 769, de 19 de setembro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 03 de
-
 DECRETO LEGISLATIVO Nº 769 DE 19 DE SETEMBRO DE 2023 Dispõe sobre a concessão do Título de Cidadão Piauiense ao Sr. Ednaldo Rodrigues Gomes.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 19 de setembro de 2023.
 
 03/10/2023, às 13:15, conforme horário oficial de Brasília, com fundamento
-
-código verificador 9424629 e o código CRC D0C959C3.
-
-SEI nº 9424629
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9424629 SEI 00010.009403/2023-08 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 03 de
 
 OFÍCIO PRES. SGM Nº 219/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Documento assinado eletronicamente)
 
 03/10/2023, às 13:17, conforme horário oficial de Brasília, com fundamento
-
-código verificador 9430625 e o código CRC FB7521CA.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9430625 SEI 00010.009403/2023-08 / pg. 2
-
-SEI nº 9430625
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9430625 SEI 00010.009403/2023-08 / pg. 3

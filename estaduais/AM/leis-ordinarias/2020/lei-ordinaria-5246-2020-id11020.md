@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.246, de 11 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.246, DE 11 DE SETEMBRO DE 2020.
 
 AUTORIZA o Poder Executivo a isentar pessoas idosas do pagamento de taxas para a confecção da segunda via de documentos roubados ou furtados.
@@ -38,5 +36,3 @@ II – à apresentação de cópia da ocorrência policial, autenticada pela aut
 III – à requisição da segunda via do documento no prazo de trinta dias contados do registro policial do roubo ou furto.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

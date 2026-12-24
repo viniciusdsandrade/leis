@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.710, de 27 de dezembro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2710 de 27/12/2001
 
 ESTIMA a Receita e Fixa a Despesa do Estado para o exercício financeiro de 2002. (ORÇAMENTO). ( REPRODUZIDA (anexo) da Lei nº 2.710 - D.Of. 29.856, de 22.03.02.)

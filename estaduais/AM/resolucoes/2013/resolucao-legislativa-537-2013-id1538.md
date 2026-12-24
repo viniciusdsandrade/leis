@@ -42,5 +42,3 @@ III - estacionamentos.
 **Parágrafo único.** A acessibilidade aos deficientes visuais será promovida através da capacitação de servidores quanto aos principais sistemas de utilização aos ambientes virtuais, fornecendo as noções básicas, principais características e modo de funcionamento.
 
 **Art. 4.º** Esta Resolução entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

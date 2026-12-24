@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.716, de 16 de abril de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.716 ,DE 16 DE ABRIL DE 2012.
 
 Declara de utilidade pública a Associação dos Produtores Rurais do Rio Claro - APRURIC, no Município de Espigão D'Oeste.

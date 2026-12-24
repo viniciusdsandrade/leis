@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA
-
 DE JANEIRO DE 1989.
 
 LEI N° , DE 25 Dispõe sobre as taxas estaduais.

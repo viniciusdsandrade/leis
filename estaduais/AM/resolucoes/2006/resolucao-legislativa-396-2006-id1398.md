@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 396, de 04 de julho de 2006
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 396/2006 de 04/07/2006
 
 Ementa: DISPÕE sobre a denominação das dependências e instalações pertencentes a nova sede do Poder Legislativo e dá outras providências.

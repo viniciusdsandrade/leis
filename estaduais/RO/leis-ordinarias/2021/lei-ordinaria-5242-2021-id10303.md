@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.242, de 27 de dezembro de 2021
 
-30/12/2021 12:06 SEI/ABC - 0023050465 - Lei
-
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.242, DE 27 DE DEZEMBRO DE 2021. Dispõe sobre as alterações dos Anexos I e II da Lei n° 4.647, de 18 de novembro de 2019.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -32,12 +28,6 @@ parágrafo único do art. 4° da Lei n° 4.647, de 18 de novembro de 2019.
 Palácio do Governo do Estado de Rondônia, em 27 de dezembro de 2021, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/12/2021, às 13:50, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023050465 e o código CRC FA4EB1EB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.416809/2021-95 SEI nº 0023050465
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25557803&infra\_… 1/1
 
 Casa Civil - CASA CIVIL
 
@@ -4786,10 +4776,6 @@ Total Geral 418.034.247,00 567.661.622,00 267.482.350,00 0,00 1.253.178.219,00 T
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/12/2021, às 13:50, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023051085 e o código CRC 241A6F8C.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.416809/2021-95 SEI nº 0023051085
 
 Casa Civil - CASA CIVIL
 
@@ -20570,7 +20556,3 @@ Total Geral - Inclu?da a Receita de Exerc? 8.940.483.121,00 9.187.821.236,00 10.
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/12/2021, às 13:50, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023051123 e o código CRC FC204F40.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.416809/2021-95 SEI nº 0023051123

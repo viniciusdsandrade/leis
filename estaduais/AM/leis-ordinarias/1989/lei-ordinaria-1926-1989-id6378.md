@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.926, de 10 de novembro de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1926 de 10/11/1989
 
 AUTORIZA o Poder Executivo a assinar e/ou intervir operação de financiamento a ser formalizada entre Departamento de Estrada e Rodagem do Amazonas – DER/AM e o BANCO NACIONAL DE DESENVOLVIMENTO ECONÔMICO E SOCIAL.
@@ -26,5 +24,3 @@ Construção de 02 (dois) Ferries-Boats e 03 (três) balsas equipadas com rampa.
 **Art. 2º** - Autoriza o Governo do Estado do Amazonas a vincular parte da receita do FUNDO DE PARTICIPAÇÃO DOS ESTADOS (FPE), ou outros recursos que vierem a substituí-lo, para a garantia da referida operação.
 
 **Art. 3º** - Revogam-se as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

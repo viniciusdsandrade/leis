@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 5 Disponibilização: 09/01/2025 Publicação: 08/01/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.954, DE 8 DE JANEIRO DE 2025. Altera e acrescenta dispositivos à Lei n° 4.675, de 6 de dezembro de 2019, que “Dispõe sobre a comunicação pelos condomínios residenciais aos órgãos de segurança pública, sobre a ocorrência ou de indícios de violência doméstica e familiar contra mulher, criança, adolescente ou idoso, em seus interiores.”. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Ficam alterados a ementa; o caput e o parágrafo único do art. 1°; o caput, o parágrafo único e o inciso II do art. 2°, todos da Lei n° 4.675, de 6 de dezembro de 2019, que passam a vigorar com as seguintes redações:
@@ -49,9 +47,7 @@ III - se tiver, telefone de contato da vítima.
 
 **Art. 1°-C** Os condomínios residenciais, conjuntos habitacionais ou congêneres deverão afixar, em local visível e de fácil acesso, no portão de entrada e nas áreas comuns, placas/cartazes contendo informações sobre a obrigatoriedade de comunicar casos de violência doméstica e familiar, de acordo com esta Lei.
 
-**Art. 1°-D** Havendo captura de imagens pelas câmeras de videomonitoramento do condomínio, deverá ser disponibilizada cópia das imagens à vítima, ficando o condomínio obrigado a manter o arquivo até sua efetiva entrega às https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=57863690&inf… 1/2
-
-autoridades competentes.” (NR)
+**Art. 1°-D** Havendo captura de imagens pelas câmeras de videomonitoramento do condomínio, deverá ser disponibilizada cópia das imagens à vítima, ficando o condomínio obrigado a manter o arquivo até sua efetiva entrega às autoridades competentes.” (NR)
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
@@ -60,9 +56,3 @@ Palácio do Governo do Estado de Rondônia, em 8 de janeiro de 2025, 137° da Re
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 08/01/2025, às 14:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0056042837 e o código CRC 27D4BC9E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.006482/2024-47 SEI nº 0056042837
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=57863690&inf… 2/2

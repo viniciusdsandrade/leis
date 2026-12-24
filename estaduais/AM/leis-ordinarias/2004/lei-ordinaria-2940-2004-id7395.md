@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.940, de 30 de dezembro de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2940 de 30/12/2004
 
 MODIFICA dispositivos da Lei n.º 2.712, de 28 de dezembro de 2001, que disciplina a Política Estadual de Recursos Hídricos e dá outras providências.

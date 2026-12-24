@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.576, de 28 de dezembro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3576 de 28/12/2010
 
 INSTITUI a segunda quarta-feira de outubro de cada ano como o Dia Estadual de Redução de Desastres, e dá outras providências. De autoria do Deputado Marco Antônio Chico Preto
@@ -26,5 +24,3 @@ INSTITUI a segunda quarta-feira de outubro de cada ano como o Dia Estadual de Re
 **Art. 2º** - O Poder Executivo, através do Departamento Estadual de Defesa Civil, poderá criar programas comemorativos ao evento.
 
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

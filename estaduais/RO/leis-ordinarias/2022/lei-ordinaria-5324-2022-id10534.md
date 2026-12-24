@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.324, de 01 de abril de 2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.324, DE 1° DE ABRIL DE 2022.
 
 Regulamenta o parágrafo único do artigo 196 da Constituição do Estado e dispõe sobre a competência, organização e as diretrizes de funcionamento do Conselho Estadual de Educação - CEE.
@@ -220,7 +218,3 @@ Cargos/Funções Quant. Símbolo Secretaria Executiva 1 FG 09 Gerência Técnico
 Coordenador da Comissão Técnica de Avaliação 1 FG 07 da Qualidade do Ensino Assessor III 1 FG 03 TOTAL 10
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/04/2022, às 21:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0027589165 e o código CRC B0ACB6A5.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0029.026054/2021-10 SEI nº 0027589165

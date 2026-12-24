@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.781, de 18 de setembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.781, DE 18 DE SETEMBRO DE 2025.
 
 INSTITUI a Semana Estadual do Agronegócio, a ser comemorada anualmente, na última semana do mês de fevereiro.
@@ -36,5 +34,3 @@ III – incentivar e valorizar as iniciativas dedicadas ao tema.
 **Art. 2º** A Semana Estadual do Agronegócio, também será destinada ao incentivo para a realização de seminários, palestras, debates, exposições e outros eventos relacionados ao tema.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

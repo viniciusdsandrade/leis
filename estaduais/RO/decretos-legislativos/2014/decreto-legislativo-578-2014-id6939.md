@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 -
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 578, DE 3 DE DEZEMBRO DE 2014.
 
 Susta o artigo 4°, parágrafos 1°, 2°, 3° e 4° da Portaria n° 6490, de outubro de 2014, do DETRANIRO.

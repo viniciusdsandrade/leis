@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.217, de 28 de dezembro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3217 de 28/12/2007
 
 CORRIGE o Quadro I - Previsão da Receita por Categoria Econômica, da Lei n° 3.106, de 21 de dezembro de 2006, publicada em 29 de dezembro de 2006, que Estima a Receita e Fixa a Despesa do Estado do Amazonas para o exercício financeiro de 2007, e dá outras providências.

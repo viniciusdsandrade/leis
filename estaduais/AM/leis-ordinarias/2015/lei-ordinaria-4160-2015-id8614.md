@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.160, de 12 de fevereiro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4160 de 12/02/2015
 
 ESTABELECE alterações na tabela de vencimentos dos Servidores Administrativos do Ministério Público do Estado do Amazonas, e dá outras providências. Reproduzida no D.O.E. Edição n. 32.985 de 19.2.15.

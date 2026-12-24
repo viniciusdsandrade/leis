@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 LEI N° 4.967, DE 9 DE ABRIL DE 2021 Estabelece a isenção do Imposto sobre a Circulação de Mercadorias e Serviços ICMS, na aquisição de armas de fogo pelos servidores públicos integrantes dos órgãos de segurança pública indicados no artigo 143 da Constituição do Estado de Rondônia.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que A Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° da Constituição Estadual, promulgo a seguinte Lei:

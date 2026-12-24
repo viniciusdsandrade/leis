@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.526, de 11 de julho de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2.526, DE 11 DE JULHO DE 2011.
 
 Declara de utilidade pública a Associação Cristã Dorcas, no Município de Porto Velho.

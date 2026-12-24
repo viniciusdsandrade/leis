@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.717, de 04 de janeiro de 2002
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2717 de 04/01/2002
 
 TORNA obrigatorio a todos os órgãos públicos estaduais, da Administração Direta Indireta, a cessão de espaço para afixação de fotos de crianças desaparcidas.
@@ -32,5 +30,3 @@ DECRETA:
 **Parágrafo único** – A SETRAB em concomitância com os órgãos policiais e judiciários e os Conselhos Estadual e os Municipais de Direito da Criança e do Adolescente atualizarão as informações.
 
 **Art. 3.º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

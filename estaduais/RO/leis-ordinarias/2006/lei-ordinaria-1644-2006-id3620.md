@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1644, DE 29 DE JUNHO DE 2006. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Implementa, no âmbito do Tribunal de Contas do Estado de Rondônia, o Programa de Assistência à Saúde dos Servidores de que trata a Lei n° 995, de 27 de junho de 2001, alterada pela Lei n° 1.591, de 31 de março de 2006ồẠại A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Fica o Presidente do Tribunal de Contas do Estado de Rondônia, autorizado a implementar o Programa de Assistência à Saúde dos seus servidores ativos, que será executado nas seguintes modalidades:

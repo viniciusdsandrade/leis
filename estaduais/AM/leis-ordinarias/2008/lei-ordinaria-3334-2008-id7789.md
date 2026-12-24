@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.334, de 23 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3334 de 23/12/2008
 
 ESTIMA a receita e fixa a despesa do Estado para o exercício financeiro de 2.009.

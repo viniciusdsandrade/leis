@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 49, de 06 de setembro de 2006
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 49/2006 de 06/09/2006
 
 Ementa: REESTRUTURA a carreira do Ministério Público do Estado do Amazonas, dispõe sobre a política remuneratória de seus membros e dá outras providências.

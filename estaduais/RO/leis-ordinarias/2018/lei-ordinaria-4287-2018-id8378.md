@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.287, de 18 de maio de 2018
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 4.287 , DE 18 DE MAIO DE 2018.
 
 Dispõe sobre a transparência das sessões públicas realizadas no âmbito dos procedimentos licitatórios do Estado de Rondônia.

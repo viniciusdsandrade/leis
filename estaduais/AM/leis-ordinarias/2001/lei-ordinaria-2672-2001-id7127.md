@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.672, de 23 de julho de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2672 de 23/07/2001
 
 CRIA o Fundo de Apoio aos Recursos Humanos de Saúde no Interior – FRHI e dá outras providências.

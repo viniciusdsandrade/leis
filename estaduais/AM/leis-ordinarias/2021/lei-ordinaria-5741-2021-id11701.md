@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.741, de 22 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.741, DE 22 DE DEZEMBRO DE 2021.
 
 DISPÕE sobre o atendimento prioritário, obrigatório e integral de pessoas que sofrem com perda gestacional.
@@ -36,5 +34,3 @@ II – amparo médico, psicológico e social imediatos.
 **Parágrafo único.** Os serviços de que trata esta Lei são prestados de forma gratuita aos que deles necessitarem.
 
 **Art. 4º** Esta Lei entra em vigor após decorridos 90 (noventa) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

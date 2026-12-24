@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1942, DE 19 DE AGOSTO DE 2008. Dá nova redação e acrescenta dispositivos à Lei n° 1.937, de 29 de julho de 2008, para permitir a propaganda eleitoral nos espaços internos de imóveis particulares.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

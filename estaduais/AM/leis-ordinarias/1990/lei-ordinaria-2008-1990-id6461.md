@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.008, de 18 de dezembro de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2008 de 18/12/1990
 
 DISPÕE sobre a carreira do Fiscal do Instituto de Providências e Assistência dos Servidores do Estado do Amazonas - IPASEA e dá outras providências (\*) REPRODUZIDO no D.Of. nº 27.116 de 19.12.90)
@@ -42,5 +40,3 @@ Parágrafo Único - O Poder Executivo estabelecerá, por Decreto, normas complem
 ## ANEXO
 
 CARGOS NÍVEL REFERÊNCIA QUANTIDADE INSPETOR-FISCAL 07 I II III 04 AGENTE DE FISCALIZAÇÃO 07 I II III 04
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

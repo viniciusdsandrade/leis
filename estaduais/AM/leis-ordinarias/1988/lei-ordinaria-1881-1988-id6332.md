@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.881, de 22 de dezembro de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1881 de 22/12/1988
 
 DISPÕE sobre a criação do Instituto de Dermatologia Tropical e Venerologia Alfredo da Mata e dá outras providências.

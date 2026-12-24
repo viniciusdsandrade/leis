@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 46, de 25 de abril de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 46 de 25/04/2000
 
 DISPÕE sobre a obrigatoriedade do Estado do Amazonas em promover vacinação Anti-Gripal, Anti-Pneumococo e Anti-Tetânica em Homens e Mulheres com idade igual ou superior a 60 anos.
@@ -36,5 +34,3 @@ Art. 1º- Fica o Poder Executivo autorizado a criar e desenvolver uma campanha a
 **Art. 3º** - As despesas para a execução dessa lei, correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 4º** - A presente lei entrará em vigor na data de sua publicação, revogado as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.915, de 18 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.915 DE 18 DE NOVEMBRO DE 2025. DISPÕE sobre diretrizes para a criação de Banco de Dados para armazenamento de informações e quantitativos de pessoas com doenças renais crônicas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -38,5 +36,3 @@ IV – usuários terão acesso apenas às informações pertinentes à sua área
 V – utilização de padrões internacionais de intercâmbio de dados, como HL7, FHIR e ICD-10, para garantir a compatibilidade com sistemas globais.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

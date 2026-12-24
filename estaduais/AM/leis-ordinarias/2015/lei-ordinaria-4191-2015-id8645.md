@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.191, de 22 de julho de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4191 de 22/07/2015
 
 AUTORIZA o Chefe do Poder Executivo a incluir ação do Plano Plurianual - PPA 2012/2015 para a Unidade Gestora de Projetos Especiais e a abrir crédito adicional especial no Orçamento Fiscal vigente da Administração Direta, que especifica.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.020, de 28 de dezembro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 3020 de 28/12/2005
 
 ESTIMA a Receita e Fixa a Despesa do Estado para o exercício financeiro de 2006.

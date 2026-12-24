@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 31, de 28 de dezembro de 2001
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 31/2001 de 28/12/2001
 
 Ementa: MODIFICA dispositivos que menciona da Lei Complementar nº 01, de 30 de março de 1.990.

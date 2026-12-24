@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 733, de 20 de junho de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 22 de
-
 DECRETO LEGISLATIVO Nº 733 DE 20 DE JUNHO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Sr. José Salan Barbosa Melo.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 20 de junho de 2023.
 
 26/06/2023, às 11:07, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8096485 e o código CRC 0F63B738.
-
-SEI nº 8096485
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8096485 SEI 00010.005926/2023-77 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 26 de
 
 OFÍCIO PRES. SGM Nº 152/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Assinado eletronicamente)
 
 27/06/2023, às 10:28, conforme horário oficial de Brasília, com fundamento
-
-código verificador 8139944 e o código CRC 619BDF7B.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8139944 SEI 00010.005926/2023-77 / pg. 2
-
-SEI nº 8139944
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8139944 SEI 00010.005926/2023-77 / pg. 3

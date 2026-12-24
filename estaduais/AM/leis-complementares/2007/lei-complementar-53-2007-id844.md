@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 53, de 05 de junho de 2007
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 53/2007 de 05/06/2007
 
 Ementa: REGULAMENTA o inciso V do artigo 230 e o § 1.º do artigo 231 da Constituição Estadual, institui o SISTEMA ESTADUAL DE UNIDADES DE CONSERVAÇÃO - SEUC, dispondo sobre infrações e penalidades e estabelecendo outras providências.

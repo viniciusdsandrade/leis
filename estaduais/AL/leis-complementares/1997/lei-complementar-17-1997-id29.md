@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS
-
 LEI COMPLEMENTAR NO 17 DE 10 DE NOVEMBRO DE 1997 ALTERA A LEI COMPLEMENTAR NO 07 DE 18 18 DE JULHO DE 1991 E DA OUTRAS PROVI DENCIAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:

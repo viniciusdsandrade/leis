@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 750, de 19 de novembro de 1997
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 7 50, DE 19 DE NOVEMBRO DE 1997.
 
 Dispõe sobre denominação de Escola Estadual que menciona.

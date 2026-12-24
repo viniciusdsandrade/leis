@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 3°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 23 de agosto de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-ANEXO I CRÉDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA Fonte Código Especificação Despesa Valor de Recurso ASSEMBLEIA LEGISLATIVA - ALE 5.811.977,33 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503791&infr... 1/8
+ANEXO I CRÉDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA Fonte Código Especificação Despesa Valor de Recurso ASSEMBLEIA LEGISLATIVA - ALE 5.811.977,33
 
 |01.001.01.122.1020.2062 MANTER A ADMINISTRAÇÃO DA 3390
 
@@ -53,7 +53,7 @@ HUMANOS-SERVIDORES 60.000,00 SUPERINTENDÊNCIA DE GESTÃO DOS GASTOS PÚBLICOS 1
 
 4.202.000,00 14.001.04.122.1277.2064 GESTÃO DE T.I. 3390
 
-1.600.000,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503791&infr... 2/8
+1.600.000,00
 
 MANTER O SISTEMAS DE EMISSÃO DE 14.001.04.123.1221.2198 3390
 
@@ -77,7 +77,7 @@ ADULTOS 5.480.000,00 16.001.12.367.1076.2211 MANTER O ENSINO ESPECIAL 4490
 
 880.000,00 3390
 
-814.000,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503791&infr... 3/8
+814.000,00
 
 MANTER E MELHORAR AS UNIDADES 16.001.12.368.1076.2165
 
@@ -100,8 +100,6 @@ SECRETARIA DE ESTADO DA 239.000,00 AGRICULTURA - SEAGRI REVITALIZAR COMUNIDADES 
 POPULAÇÃO CARCERARIA 19.000.000,00 MINISTÉRIO PÚBLICO - MP 6.066.782,19 29.001.03.122.1280.2002 MANTER A ADMINISTRAÇÃO 3390
 
 6.066.782,19 DEFENSORIA PÚBLICA DO ESTADO DE RONDONIA - DPE 1.625.897,63 30.001.03.122.2043.2182 MANTER A ADMINISTRAÇÃO DA DEFENSORIA PÚBLICA 3390 1.625.897,63
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_webåacao\_origem=arvore\_visualizar&id\_documento=85037918infr... 4/8
 
 26/08/20țîșšŘ
 
@@ -129,7 +127,7 @@ TRANSFERÊNCIAS ADVINDAS DE EMENDAS 24180811 PARLAMENTARES INDIVIDUAIS-PRINCIPAL
 
 - 777.937,43ł 19909911 OUTRAS RECEITAS PRIMÁRIAS - PRINCIPAL A
 
-- 5.977.834,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503791&infr... 5/8
+- 5.977.834,00
 
 COMPENSAÇÕES FINANCEIRAS ENTRE O REGIME GERAL E OS REGIMES PRÓPRIOS DE PREVIDÊNCIA 19900311 A
 
@@ -165,7 +163,7 @@ TÍTULOS OU VALORES MOBILIÁRIOS - - 278.577,5ęź COMERCIALIZAÇÃO DO OURO - P
 
 - 412.287,64 13900011 DEMAIS RECEITAS PATRIMONIAIS - PRINCIPAL
 
-1.800,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503791&infr... 6/8
+1.800,00
 
 CESSÃO DO DIREITO DE OPERACIONALIZAÇÃO DE 13600111
 
@@ -193,10 +191,8 @@ IMPOSTO SOBRE A PROPRIEDADE DE VEÍCULOS 11180124 A AUTOMOTORES - DÍVIDA ATIVA 
 
 AUTOMOTORES - MULTAS E JUROS 2.876.563,88 11180121 IMPOSTO SOBRE A PROPRIEDADE DE VEÍCULOS - 67.879.489,5îșšę A
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503791&infr... 7/8
-
 AUTOMOTORES - PRINCIPAL IMPOSTO SOBRE A RENDA - RETIDO NA FONTE - 11130311
 
 A - 26.040.126,59 TRABALHO - PRINCIPAL TOTAL R$ 121.335.643,73 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/08/2019, às Se 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do assinatura eletrônica
 
-Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 7479307 e o código CRC DA6EOFF2. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.356560/2019-37 SEl n° 7479307 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503791&infr... 8/8
+Decreto n° 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.356560/2019-37 SEl n° 7479307

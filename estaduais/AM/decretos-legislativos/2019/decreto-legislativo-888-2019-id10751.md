@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 888, de 18 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 888, DE 18 DE DEZEMBRO DE 2019.
 
 APROVA os nomes indicados para compor o 4.º Conselho Permanente de Disciplina da Polícia Militar do Estado do Amazonas.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Ficam aprovados os nomes indicados para compor o 4.º Conselho Permanente de Disciplina da Polícia Militar do Estado do Amazonas na forma a seguir especificada: DESIGNAR Capitão QOAPM Aldo 4.º Conselho 1.º Membro Seixas de Souza A contar de 8 de Permanente de 1.º Tenente QOAPM Kelly novembro de 2019 Disciplina (PMAM) 2.º Membro Vasconcelos de Lima Santos
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

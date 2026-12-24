@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 456, de 20 de dezembro de 2012
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 456, DE 20 DE DEZEMBRO DE 2012.
 
 Concede Medalha do Mérito Legislativo ao Cabo PM Olivério de Souza Maia.

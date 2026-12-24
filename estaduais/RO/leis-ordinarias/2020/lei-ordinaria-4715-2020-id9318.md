@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 Prioriza a instalação de painéis fotovoltaicos de geração de energia elétrica na lâmina d'água dos reservatórios de centrais hidrelétricas em rios estaduais e dá outras providências no âmbito do Estado. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei.
 
 **Art. 1°** A superfície dos reservatórios das centrais hidrelétricas em rios estaduais fica destinada, prioritária e preferencialmente, à instalação de painéis fotovoltaicos para a geração híbrida de energia elétrica.

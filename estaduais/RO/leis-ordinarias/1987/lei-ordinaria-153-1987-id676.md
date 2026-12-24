@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 153, de 09 de maio de 1987
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI 153 DE 19 M•IA A 10 DE 1987.
 
 Denomina Deputado jô Sato a Mini-Usina Hidroelétrica de Rio Vermelho, localizada no Municí # pio de Vilhena.

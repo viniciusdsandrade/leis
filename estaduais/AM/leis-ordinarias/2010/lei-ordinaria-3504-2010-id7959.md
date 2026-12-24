@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.504, de 13 de maio de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3504 de 13/05/2010
 
 CONCEDE reajuste, na forma e nos percentuais que especifica, aos Agentes Jurídicos, Portuários e Aquaviários, integrantes do Quadro de Pessoal da Superintendência Estadual de Navegação, Portos e Hidrovias – SNPH, e dá outras providências.
@@ -34,5 +32,3 @@ ANEXO ÚNICO
 ANEXO III TABELA DE VENCIMENTOS
 
 CARGO VENCIMENTO (R$) Agente Jurídico 2.565,20 Agente Portuário I 1.923,90 Agente Portuário II 1.049,40 Agente Portuário III 699,60 Agente Aquaviário I 713,10 Agente Aquaviário II 581,23 Agente Aquaviário III Agente Aquaviário IV 518,73
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

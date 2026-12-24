@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 Lei n° 281 de 03 de maio de 1990. Reajusta os vencimentos dos membros da Magistratura do Estado de Rondônia.
 
 O Presidente da Assembléia Legislativa do Esta do de Rondônia; Faço saber que a Assembléia Legislativa do ES tado de Rondônia decretou, o Governador do Estado sancionou, e eu, Oswaldo Piana, Presidente da Assembleia, nos termos do

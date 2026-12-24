@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 222 Disponibilização: 28/11/2024 Publicação: 27/11/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.918, DE 26 DE NOVEMBRO DE 2024. Institui a Declaração de Direitos de Liberdade Econômica do Estado de Rondônia, nos termos da Lei Federal n° 13.874, de 20 de setembro de 2019.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -168,7 +166,3 @@ Palácio do Governo do Estado de Rondônia, em 26 de novembro de 2024, 137° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/11/2024, às 19:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054960150 e o código CRC 847C22FE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0041.383697/2020-19 SEI nº 0054960150

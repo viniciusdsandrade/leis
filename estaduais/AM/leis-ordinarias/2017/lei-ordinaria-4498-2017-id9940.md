@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.498, de 07 de julho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.498, DE 7 DE JULHO DE 2017.
 
 DECLARA 2017 como o ano de comemoração dos 500 anos da Reforma Protestante.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Declara 2017 como o ano de comemoração dos 500 anos da Reforma Protestante.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

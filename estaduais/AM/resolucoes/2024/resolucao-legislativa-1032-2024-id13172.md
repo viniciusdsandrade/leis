@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 1.032, de 25 de abril de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 1032, DE 24 DE ABRIL DE 2024.
 
 CONCEDE a Medalha do Mérito Ruy Araújo ao Senhor PAULO ALEXANDRE NERI DA SILVA.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** A Medalha do Mérito a que se refere o caput do art. 1º desta Resolução Legislativa será entregue em Reunião Especial, a ser realizada no Plenário da Assembleia Legislativa do Estado do Amazonas, em dia e hora a serem definidos pela Mesa Diretora desse Poder.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

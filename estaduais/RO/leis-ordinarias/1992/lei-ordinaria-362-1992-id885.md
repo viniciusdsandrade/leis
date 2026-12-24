@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 LEI NQ 362, DE 06 de JANEIRO DE 1992-
 
 Dispõe sobre o crédito Educativo Estadual em Rondônia.

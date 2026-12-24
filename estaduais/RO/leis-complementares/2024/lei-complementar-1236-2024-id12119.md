@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 101 Disponibilização: 06/06/2024 Publicação: 05/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.236, DE 5 DE JUNHO DE 2024. Altera, acrescenta e revoga dispositivos da Lei Complementar n° 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político- Administrativa da Assembleia Legislativa do Estado de Rondônia”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -222,7 +220,3 @@ Palácio do Governo do Estado de Rondônia, em 5 de junho de 2024, 136° da Rep�
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/06/2024, às 16:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049374909 e o código CRC 481E958E.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.002875/2024-81 SEI nº 0049374909

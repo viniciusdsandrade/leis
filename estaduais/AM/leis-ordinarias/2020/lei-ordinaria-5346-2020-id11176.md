@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.346, de 16 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.346, DE 16 DE DEZEMBRO DE 2020.
 
 ASSEGURA aos locatários de imóveis comerciais, no âmbito do Estado do Amazonas, o abatimento proporcional de valores de locação em razão da determinação de fechamento e interrupção das atividades comerciais para atendimentos às medidas de combate à Covid-19.
@@ -37,5 +35,3 @@ LEI:
 **Art. 3.º** O descumprimento do disposto nesta Lei sujeita os infratores às sanções legais.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

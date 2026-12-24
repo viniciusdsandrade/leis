@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 84 Disponibilização: 06/05/2020 Publicação: 05/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.747, DE 5 DE MAIO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 5.729.774,63, em favor da Unidade Orçamentária Secretaria de Estado do Desenvolvimento Ambiental - SEDAM.
@@ -43,8 +41,6 @@ SECRETARIA DE ESTADO DO 5.729.774,63 DESENVOLVIMENTO AMBIENTAL - SEDAM
 
 18.001.18.542.2082.2585 IMPLEMENTAR 3390 0632 1.839.132,85
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12809363&in… 1/2
-
 PROJETO DE INCENTIVO AO REFLORESTAMENTO
 
 4490 0632 150.000,00
@@ -55,10 +51,4 @@ IMPLEMENTAR A POLÍTICA DE 18.001.18.542.2082.2706 3390 0616 2.935.870,33 RECURS
 
 TOTAL R$ 5.729.774,63
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011384162 e o código CRC 3EBB1A01.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.134539/2020-16 SEI nº 0011384162
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12809363&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

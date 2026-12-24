@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.037, de 26 de maio de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4037 de 26/05/2014
 
 DISPÕE sobre a concessão de anistia total, parcial e renegociação de dívidas de operações de crédito realizadas pela Agência de Fomento do Estado do Amazonas S.A. - AFEAM, no âmbito do Fundo de Apoio às Micro e Pequenas Empresas e ao Desenvolvimento Social do Estado do Amazonas - FMPES, aos produtores rurais dos setores agrícola e pecuário e aos financiados dos setores da indústria,
@@ -30,5 +28,3 @@ DISPÕE sobre a concessão de anistia total, parcial e renegociação de dívida
 **Art. 5.º** Para efeito de fruição dos benefícios de que trata esta Lei, fica estabelecido o prazo de até 31 de dezembro de 2014.
 
 **Art. 6.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

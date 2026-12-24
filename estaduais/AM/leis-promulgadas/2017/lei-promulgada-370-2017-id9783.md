@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 370, de 05 de maio de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 370, DE 5 DE MAIO DE 2017.
 
 INCLUI nos sistemas de registro de ocorrência da polícia civil, militar e órgãos de proteção e defesa de direitos no âmbito do Estado do Amazonas o campo indicativo de crime contra a Pessoa com Deficiência em ocorrências de violência doméstica, familiar ou qualquer outro tipo de violação de direitos.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 4.º** Para tipificação, caracterização e registro do crime contra a Pessoa com Deficiência para efeitos desta Lei são os delitos já estabelecidos na legislação penal e, em especial, os previstos nos artigos 88, 89, 90 e 91 que trata dos crimes e das infrações administrativas da Lei Federal n. 13.146 de 06 de julho de 2015.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

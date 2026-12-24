@@ -33,11 +33,7 @@ O veto do dispositivo decorre do desalinho do comando normativo com aquele previ
 
 Conforme dispõe o artigo 165, § 9º, II, da Constituição Federal, cabe à lei complementar dispor a respeito da instituição e funcionamento dos fundos públicos, os quais permitem a utilização de seus recursos apenas e tão somente nas ações autorizadas pela lei complementar instituidora. Assim é que a proposta de utilização de recursos é inconstitucional. Não há como lei ordinária regulamentar sobre fundos.
 
-Ademais, a proposição, quando destina orçamento dentro das Unidades do Poder Executivo, tem caráter gerencial, não guardando pertinência com a matéria reservada
-
-Mensagem N. 6, DE 7 DE JANEIRO DE 2019. (4284591) SEI 0005.480532/2018-14 / pg. 1
-
-à lei orçamentária que, como se sabe, deve se restringir à previsão da receita e à fixação da despesa, na tentativa de evidenciar a política econômico-financeira e o programa de trabalho do Governo.
+Ademais, a proposição, quando destina orçamento dentro das Unidades do Poder Executivo, tem caráter gerencial, não guardando pertinência com a matéria reservada à lei orçamentária que, como se sabe, deve se restringir à previsão da receita e à fixação da despesa, na tentativa de evidenciar a política econômico-financeira e o programa de trabalho do Governo.
 
 Deste modo justifico o veto ao artigo 14, do Autógrafo de Lei nº 1070/2018.
 
@@ -64,8 +60,6 @@ I - Funcional programática: 03.421.1242.2893 - FORNECER ALIMENTAÇÃO PARA POPU
 II - Funcional programática:03.421.1242.2953 - ASSEGURAR O FUNCIONAMENTO DAS UNIDADES PRISIONAIS, Fonte de recurso: 0100, Natureza da despesa: 3.3.90, Valor: R$ 5.324.664,00 (cinco milhões, trezentos e vinte e quatro mil, seiscentos e sessenta e quatro reais);
 
 III - Funcional programática: 04.122.1015.2087 - ASSEGURAR A MANUTENÇÃO
-
-Mensagem N. 6, DE 7 DE JANEIRO DE 2019. (4284591) SEI 0005.480532/2018-14 / pg. 2
 
 ADMINISTRATIVA DA UNIDADE, Fonte de recurso: 0100, Natureza da despesa: 3.3.90, Valor: R$ 498.000,00;
 
@@ -101,8 +95,6 @@ Sendo assim, diante das razões acima descritas e plenamente justificadas, veto 
 
 **Art.19.** Dos recursos de investimentos originários da fonte de recursos 0112, alocados na Secretaria de Estado da Educação, na ação 2165, R$ 4.440.488,33 (quatro milhões, quatrocentos e quarenta mil, quatrocentos e oitenta e oito reais e trinta e três centavos)
 
-Mensagem N. 6, DE 7 DE JANEIRO DE 2019. (4284591) SEI 0005.480532/2018-14 / pg. 3
-
 deverão ser destinados exclusivamente à construção de escola de ensino fundamental e médio, no Bairro Jardim Cidade Verde II, no Município de Vilhena.
 
 Como oportunamente mencionado, a existência de emendas aditivas que alocam orçamento em determinadas unidades podem comprometer o planejamento governamental, tornando rígido o orçamento estadual, apontando à possibilidade de seu engessamento.
@@ -131,8 +123,6 @@ I - Funcional programática: 99.999.1015.9999 - RESERVA DE CONTINGÊNCIA, Fonte 
 
 I - Funcional programática: 06.181.2020.2147 - ASSEGURAR A REMUMERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS - PC, Fonte de recurso: 0100, Natureza da despesa: 3.1.90, Valor: R$ 9.270.580,67 (nove milhões, duzentos e setenta mil, quinhentos e oitenta reais e sessenta e sete centavos);
 
-Mensagem N. 6, DE 7 DE JANEIRO DE 2019. (4284591) SEI 0005.480532/2018-14 / pg. 4
-
 II - Funcional programática: 06.181.2020.2147 - ASSEGURAR A REMUMERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS - PC, Fonte de recurso: 0100, Natureza da despesa: 3.1.91, valor: R$ 3.708.232,27 (três milhões, setecentos e oito mil, duzentos e trinta e dois reais e vinte e sete centavos).
 
 Verifica-se que na proposta se pretende reduzir orçamento da Funcional Programática: 99.999.1015.9999 - Fonte de recurso: 0100, Natureza da despesa: 9.9.99, que dispõe: “Assegurar recursos para atendimento de passivos contingentes e outros riscos e eventos fiscais imprevistos, recursos já previsto no PLOA, na Fonte /Destinação - 0100”.
@@ -148,12 +138,6 @@ Certo de ser honrado com a elevada compreensão de Vossas Excelências, e conseq
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 10/01/2019, às 15:19, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site http://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4284591 e o código CRC DEF5A436.
-
-Referência: Caso responda esta Mensagem, indicar expressamente o Processo nº 0005.480532/2018- SEI nº 4284591
-
-Mensagem N. 6, DE 7 DE JANEIRO DE 2019. (4284591) SEI 0005.480532/2018-14 / pg. 5
 
 CASA CIVIL - CASA CIVIL
 
@@ -193,8 +177,6 @@ Receita de serviços 265.605.000
 
 Transferências correntes 3.956.788.000
 
-Lei N. 4.455, DE 7 DE JANEIRO DE 2019. (4284695) SEI 0005.480532/2018-14 / pg. 6
-
 Outras receitas correntes 232.810.000
 
 Deduções da Receita Corrente -2.224.159.000
@@ -232,8 +214,6 @@ PODER/UNIDADE ORÇAMENTÁRIA R$ 1,00
 ESPECIFICAÇÃO VALOR
 
 PODER LEGISLATIVO 396.974.000
-
-Lei N. 4.455, DE 7 DE JANEIRO DE 2019. (4284695) SEI 0005.480532/2018-14 / pg. 7
 
 Assembleia Legislativa 238.654.000
 
@@ -281,8 +261,6 @@ Superintendência de Gestão dos Gastos Públicos Administrativos 164.440.000
 
 Secretaria de Estado do Planejamento, Orçamento e Gestão 285.240.266
 
-Lei N. 4.455, DE 7 DE JANEIRO DE 2019. (4284695) SEI 0005.480532/2018-14 / pg. 8
-
 Superintendência Estadual de Gestão de Pessoas 34.263.000
 
 Superintendência Estadual de Compras e Licitação 8.184.000
@@ -328,8 +306,6 @@ Secretaria de Estado de Assistência e Desenvolvimento Social 37.115.000
 Fundos 2.072.030.850
 
 Fundo Especial de Modernização Procuradoria-Geral do Estado de Rondônia 7.256.000
-
-Lei N. 4.455, DE 7 DE JANEIRO DE 2019. (4284695) SEI 0005.480532/2018-14 / pg. 9
 
 Fundo de Investimento e Desenvolvimento Industrial do Estado de Rondônia 14.116.000
 
@@ -377,8 +353,6 @@ Fundo Estadual dos Direitos da Pessoa Idosa 500.000
 
 Fundo Estadual dos Direitos da Mulher 1.000.000
 
-Lei N. 4.455, DE 7 DE JANEIRO DE 2019. (4284695) SEI 0005.480532/2018-14 / pg. 10
-
 Fundações e Autarquias 809.260.182
 
 Junta Comercial do Estado de Rondônia 8.822.000
@@ -421,8 +395,6 @@ TOTAL 8.189.773.479,00
 
 **§ 4º.** Em virtude da reclassificação das fontes de recursos prevista no art. 5º,
 
-Lei N. 4.455, DE 7 DE JANEIRO DE 2019. (4284695) SEI 0005.480532/2018-14 / pg. 11
-
 §§7º, 8º e 9º da Lei Estadual n. 4.337, de 24 de julho de 2018 - LDO 2019 e, para efeito do disposto de que trata o caput deste artigo, na identificação das Fontes de Recursos na despesa em equilíbrio com a receita prevista nesta Lei, considera-se como fonte/destinação 0100 - Recursos do Tesouro/ordinários, a somatória das fontes de recursos 0100 - Recursos do Tesouro/ordinários, 0110 - Recursos para apoio das Ações e Serviços de Saúde, 0112 - Recursos Destinados à Manutenção e Desenvolvimento do Ensino, 0147 - Recursos de Contingenciamento Especial e 1100 - Recursos Ordinários - Contrapartida.
 
 **Art. 6°.** Todas as despesas autorizadas nesta Lei e classificadas como pessoal e encargos sociais só poderão ser remanejadas para outros grupos de despesas com autorização legislativa.
@@ -446,8 +418,6 @@ Lei N. 4.455, DE 7 DE JANEIRO DE 2019. (4284695) SEI 0005.480532/2018-14 / pg. 1
 **Parágrafo único.** Caso até o final do 2º (segundo) quadrimestre a Reserva de Contingência não for utilizada, seu saldo poderá ser utilizado para cobertura de outras despesas mediante créditos adicionais ao orçamento
 
 **Art. 11.** Na forma do disposto no art.2º, § 4º da Emenda à Constituição Federal n.62, de 9 de dezembro de 2009, os recursos orçamentários para pagamento dos precatórios expedidos pelos Tribunais serão alocados no Tribunal de Justiça do Estado de Rondônia.
-
-Lei N. 4.455, DE 7 DE JANEIRO DE 2019. (4284695) SEI 0005.480532/2018-14 / pg. 12
 
 **Parágrafo único.** Se verificado, em 1º de dezembro de 2019, que os recursos orçamentários para pagamento dos precatórios expedido pelo Tribunal são superiores ao total dos depósitos a serem efetuados até o final do exercício financeiro, na forma do artigo 2º, §§1º e 2º da emenda à Constituição Federal n.62, de 9 de dezembro de 2009, fica o Poder Executivo autorizado a remanejar os recursos orçamentários alocados no Tribunal de Justiça para cobertura de possíveis déficits orçamentários para pagamentos de despesa com pessoal do Poder Executivo até o limite da diferença apurada.
 
@@ -483,21 +453,9 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 10/01/2019, às 15:17, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site http://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4284695 e o código CRC 3E2A320F.
-
-Lei N. 4.455, DE 7 DE JANEIRO DE 2019. (4284695) SEI 0005.480532/2018-14 / pg. 13
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.480532/2018-14 SEI nº 4284695
-
-Lei N. 4.455, DE 7 DE JANEIRO DE 2019. (4284695) SEI 0005.480532/2018-14 / pg. 14
-
 Demonstrativo de Despesa por Fonte de Recurso R$ 1,00 Fonte de Recurso Fiscal Seguridade Total 0100 - RECURSOS ORDINÁRIOS. 3.552.781.603 47.329.597 3.600.111.200 0104 - RECURSOS DESTINADOS AO FUNDAT. 2.809.000 2.809.000 0110 - RECURSOS PARA APOIO DAS AÇÕES E SERVIÇOS 833.929.800 833.929.800 DE SAÚDE. 0112 - RECURSOS DESTINADOS À MANUTENÇÃO E 411.827.000 411.827.000 DESENVOLVIMENTO DO ENSINO. 0117 - RECURSOS DESTINADOS AO FUNDO DE 4.000.000 17.895.000 21.895.000 ERRADICAÇÃO DA POBREZA - FECOEP. 0118 - RECURSOS TRANSFERIDOS PELO FUNDEB. 790.862.000 790.862.000 0147 - RECURSOS DE CONTIGENCIAMENTO ESPECIAL. 125.141.000 125.141.000 0201 - RECURSO DO FUNDO DE INFORMAT., EDIFIC. E 94.801.000 94.801.000 APERF. DOS SERVIÇOS JUDICIÁRIOS - FUJU 0202 - RECURSOS DESTINADOS AO FUNRESPOL. 2.040.000 2.040.000 0205 - RECURSOS DESTINADOS AO FEPRAM. 8.925.000 8.925.000 0207 - COTA PARTE FES. 300.000 300.000 0208 - RECURSOS DA CONTRIBUIÇÃO AO SALÁRIO 25.825.000 25.825.000 EDUCAÇÃO. 0209 - TRANSFERÊNICIAS DE RECURSOS DO SISTEMA 269.900.000 269.900.000 ÚNICO DE SAÚDE - SUS. 0211 - RECURSOS DO FGPP. 3.938.000 3.938.000 0213 - COMPENSAÇÃO FINANCEIRA DE RECURSOS 55.211.000 39.463.000 94.674.000 HÍDRICOS 0215 - RECURSOS DE OPERAÇÕES DE CRÉDITO. 174.798.000 174.798.000 0216 - RECURSOS DE CONV. COM OUTRAS ESFERAS DE 177.487.000 6.901.000 184.388.000 GOV. E ONGS FIRMADOS PELA ADM. DIRETA. 0219 - RECURSOS PROVEN. DE INSCRIÇÕES DE 415.000 415.000 CONCURSOS PÚB. NA ADM. DIRETA E INDICRETA. 0220 - TRANSFERÊNCIA FINANCEIRA DA UNIÃO PARA 990.000 990.000 DESPORTO - LEI Nº 9.615 DE 1998. 0221 - TRANSFERÊNICAS DE RECURSOS DO FUNDO 34.128.000 34.128.000 NACIONAL DE DESENVOLV. DA EDUCAÇÃO - FNDE. 0222 - TRANSFERÊNCIAS DE RECURSOS DO FUNDO 316.000 316.000 NACIONAL DE ASSISTÊNCIA SOCIAL - FNAS. 0226 - RECURSOS DESTINADOS AO FUNESBOM. 8.859.000 8.859.000 0227 - RECURSOS DESTINADOS AO FUNDIMPER. 9.400.000 9.400.000 0228 - RECURSOS DESTINADOS AO FITHA. 141.431.000 141.431.000 0229 - CONTRIBUIÇÃO DA INTERVENÇÃO NO DOMÍNIO 19.000.000 19.000.000 ECONÔMICO - CIDE. 0230 - RECURSOS DESTINADOS AO FUNDEP. 7.514.000 7.514.000 0231 - RECURSOS DESTINADOS AO FDI/TCE. 2.922.000 2.922.000 0232 - COMPENSAÇÃO FINANCEIRA DOS RECURSOS 2.858.000 2.858.000 MINERAIS. 0233 - REMUNERAÇÃO DE DEPÓSITOS BANCÁRIO. 48.000 48.000 0234 - COTA PARTE DO FUMORPGE. 7.256.000 7.256.000 0239 - RECURSOS DO FUNDO ESPECIAL DO PETRÓLEO. 13.501.000 13.501.000 0240 - RECURSOS DIRETAMENTE ARRECADADOS. 329.467.000 944.384.479 1.273.851.479 0243 - RECURSOS DE CONV. COM OUTRAS ESFERAS DE 9.017.000 8.398.000 17.415.000 GOV. E ONGS FIRMADOS PELA ADM. INDIRETA.
 
-Demonstrativo DE DESPESA POR FONTE DE RECURSOS (4289196) SEI 0005.480532/2018-14 / pg. 15
-
 Demonstrativo de Despesa por Fonte de Recurso R$ 1,00 0245 - RECURSOS DESTINADOS AO FUNDEC. 11.000 11.000 0249 - RECURSOS PROVENIENTES DO FRBL 550.000 550.000 1100 - RECURSOS ORDINÁRIOS - CONTRAPARTIDA. 3.136.000 3.136.000 1240 - RECURSOS DIRETAMENTE ARRECADADOS - 8.000 8.000 CONTRAPARTIDA. Total Geral 6.020.945.603 2.168.827.876 8.189.773.479
-
-Demonstrativo DE DESPESA POR FONTE DE RECURSOS (4289196) SEI 0005.480532/2018-14 / pg. 16
 
 Demonstrativo de Despesa por Função R$ 1,00
 
@@ -505,23 +463,17 @@ Função Esfera Recursos do Recursos de Total Tesouro Outras Fontes
 
 01 - LEGISLATIVA FISCAL 367.487.407 3.277.000 370.764.407 02 - JUDICIÁRIA FISCAL 687.664.000 89.948.900 777.612.900 03 - ESSENCIAL À JUSTIÇA FISCAL 359.332.000 55.002.000 414.334.000 04 - ADMINISTRAÇÃO SEGURIDADE 17.999.000 17.999.000 FISCAL 834.425.253 283.324.586 1.117.749.839 06 - SEGURANÇA PÚBLICA FISCAL 833.119.093 79.102.514 912.221.607 08 - ASSISTÊNCIA SOCIAL SEGURIDADE 17.785.689 25.203.000 42.988.689 09 - PREVIDÊNCIA SOCIAL SEGURIDADE 942.095.479 942.095.479 10 - SAÚDE FISCAL 100.000 100.000 SEGURIDADE 839.151.708 310.745.000 1.149.896.708 11 - TRABALHO SEGURIDADE 5.523.000 9.525.000 15.048.000 12 - EDUCAÇÃO FISCAL 422.293.532 851.101.000 1.273.394.532 13 - CULTURA FISCAL 8.480.500 400.000 8.880.500 14 - DIREITOS DA CIDADANIA SEGURIDADE 800.000 800.000 15 - URBANISMO FISCAL 13.507.000 13.507.000 17 - SANEAMENTO FISCAL 3.500.000 82.547.000 86.047.000 18 - GESTÃO AMBIENTAL FISCAL 1.187.225 13.082.000 14.269.225 19 - CIÊNCIA E TECNOLOGIA FISCAL 3.155.000 1.000.000 4.155.000 20 - AGRICULTURA FISCAL 170.070.000 251.262.000 421.332.000 21 - ORGANIZAÇÃO AGRÁRIA FISCAL 710.000 710.000 22 - INDÚSTRIA FISCAL 30.000 30.000 23 - COMÉRCIO E SERVIÇOS FISCAL 413.000 14.116.000 14.529.000 26 - TRANSPORTE FISCAL 30.008.000 201.702.000 231.710.000 27 - DESPORTO E LAZER FISCAL 4.530.000 990.000 5.520.000 28 - ENCARGOS ESPECIAIS FISCAL 315.540.593 1.105.000 316.645.593 99 - RESERVA DE CONTINGÊNCIA FISCAL 37.433.000 37.433.000 Total Geral 4.974.145.000 3.215.628.479 8.189.773.479 Total Fiscal 4.092.885.603 1.928.060.000 6.020.945.603 Total Seguridade 881.259.397 1.287.568.479 2.168.827.876
 
-Demonstrativo DE DESPESA POR FUNÇÃO (4289271) SEI 0005.480532/2018-14 / pg. 17
-
 Demonstrativo de Despesa por Grupo de Natureza de Despesa R$ 1,00
 
 Grupo de Natureza de Despesa Esfera Recursos do Recursos de Total Tesouro Outras Fontes
 
 01 - PESSOAL E ENCARGOS SOCIAIS FISCAL 2.591.363.575 751.379.733 3.342.743.308 SEGURIDADE 506.936.000 676.697.674 1.183.633.674 02 - JUROS E ENCARGOS DA DÍVIDA FISCAL 73.505.724 73.505.724 03 - OUTRAS DESPESAS CORRENTES FISCAL 1.060.280.374 642.168.132 1.702.448.506 SEGURIDADE 353.379.647 331.859.120 685.238.767 04 - INVESTIMENTOS FISCAL 191.087.733 524.865.745 715.953.478 SEGURIDADE 20.943.750 27.784.742 48.728.492 05 - INVERSÕES FINANCEIRAS FISCAL 9.646.390 9.646.390 SEGURIDADE 1.000.000 1.000.000 06 - AMORTIZAÇÃO DA DÍVIDA FISCAL 139.215.197 139.215.197 09 - RESERVA DE CONTINGÊNCIA FISCAL 37.433.000 37.433.000 SEGURIDADE 250.226.943 250.226.943 Total Geral 4.974.145.000 3.215.628.479 8.189.773.479 Total Fiscal 4.092.885.603 1.928.060.000 6.020.945.603 Total Seguridade 881.259.397 1.287.568.479 2.168.827.876
 
-Demonstrativo DE DESPESA POR GRUPO DE NATUREZA DE DESPESA (4289307) SEI 0005.480532/2018-14 / pg. 18
-
 Demonstrativo de Despesa por Modalidade de Aplicação R$ 1,00
 
 Modalidade de Aplicação Esfera Recursos do Recursos de Total Tesouro Outras Fontes
 
 20 - TRANSFERÊNCIAS À UNIÃO FISCAL 388.160 920.000 1.308.160 SEGURIDADE 5.000 5.000 40 - TRANSFERÊNCIAS A MUNICÍPIOS FISCAL 109.701.829 86.726.412 196.428.241 SEGURIDADE 22.415.846 7.700.815 30.116.661 50 - TRANSFERÊNCIAS A INSTITUIÇÕES FISCAL 36.088.594 44.261.435 80.350.029 PRIVADAS SEM FINS LUCRATIVOS SEGURIDADE 28.653.050 32.416.021 61.069.071 71 - TRANSFERÊNCIAS A CONSÓRCIOS FISCAL 1.900.000 1.900.000 PÚBLICOS 90 - APLICAÇÕES DIRETAS FISCAL 3.717.027.548 1.732.030.282 5.449.057.830 SEGURIDADE 798.795.501 996.011.700 1.794.807.201 91 - APLICAÇÃO DIRETA DECORRENTE DE FISCAL 190.346.472 64.121.871 254.468.343 OPERAÇÃO ENTRE ÓRGÃOS, FUNDOS E ENTIDADES INTEGRANTES DOS ORÇAMENTOS FISCAL EDA SEGURIDADE SOCIAL SEGURIDADE 31.390.000 1.213.000 32.603.000 99 - A DEFINIR FISCAL 37.433.000 37.433.000 SEGURIDADE 250.226.943 250.226.943 Total Geral 4.974.145.000 3.215.628.479 8.189.773.479 Total Fiscal 4.092.885.603 1.928.060.000 6.020.945.603 Total Seguridade 881.259.397 1.287.568.479 2.168.827.876
-
-Demonstrativo DE DESPESA POR MODALIDADE DE APLICAÇÃO (4289336) SEI 0005.480532/2018-14 / pg. 19
 
 Demonstrativo de Despesa por Poder e Órgão R$ 1,00
 
@@ -577,8 +529,6 @@ SEG 480.538.479 0 30.500 0 0 0 250.226.943 730.795.922
 
 14.000 SECRETARIA DE ESTADO DE FINANÇAS TOT 168.313.000 73.006.828 222.136.216 98.666.956 0 137.367.000 0 699.490.000
 
-Demonstrativo DE DESPESA POR PODER E ÓRGÃO (4289379) SEI 0005.480532/2018-14 / pg. 20
-
 Demonstrativo de Despesa por Poder e Órgão R$ 1,00
 
 Poder , Órgão Esfera Pessoal e Encargos Juros e Encargos Outras Despesas Investimentos Inversões Amortização da Reserva de Total Sociais da Dívida Correntes Financeiras Dívida Constingência
@@ -621,8 +571,6 @@ SEG 0 0 12.223.500 2.824.500 0 0 0 15.048.000
 
 SEG 12.571.000 0 37.886.597 9.730.092 1.000.000 0 0 61.187.689
 
-Demonstrativo DE DESPESA POR PODER E ÓRGÃO (4289379) SEI 0005.480532/2018-14 / pg. 21
-
 Demonstrativo de Despesa por Poder e Órgão R$ 1,00
 
 Poder , Órgão Esfera Pessoal e Encargos Juros e Encargos Outras Despesas Investimentos Inversões Amortização da Reserva de Total Sociais da Dívida Correntes Financeiras Dívida Constingência
@@ -655,8 +603,6 @@ TOTAL FISCAL FIS 3.342.743.308 73.505.724 1.702.448.506 715.953.478 9.646.390 13
 
 TOTAL SEGURIDADE SEG 1.183.633.674 0 685.238.767 48.728.492 1.000.000 0 250.226.943 2.168.827.876
 
-Demonstrativo DE DESPESA POR PODER E ÓRGÃO (4289379) SEI 0005.480532/2018-14 / pg. 22
-
 LEI Nº 4.455 DE 07 DE JANEIRO DE 2019 - LEI ORÇAMENTÁRIA ANUAL PARA O EXERCÍCIO DE 2019 Demonstrativo da Receita e da Despesa segundo a Categoria Econômica Previsão Dotação Categoria Econômica Inicial Categoria Econômica Inicial
 
 RECEITAS CORRENTES 7.537.112.479 DESPESAS CORRENTES 6.987.569.979 Impostos, Taxas e Contribuições de Melhoria 4.610.331.000 Pessoal e Encargos Sociais 4.526.376.982 Receita de contribuições 386.245.479 Juros e Encargos da Dívida 73.505.724 Receita patrimonial 309.492.000 Outras Despesas Correntes 2.387.687.273 Receita agropecuária 0 Receita industrial 0 Receita de serviços 265.605.000 Transferências correntes 3.956.788.000 Outras receitas correntes 232.810.000 - Deduções da Receita Corrente 2.224.159.000 RECEITA DE CAPITAL 324.900.000 DESPESAS DE CAPITAL 914.543.557 Operações de crédito 174.068.000 Investimentos 764.681.970 Alienação de bens 0 Inversões Financeiras 10.646.390 Amortizações de empréstimos 0 Amortização da Dívida 139.215.197 Transferências de capital 150.832.000 Outras receitas de capital 0
@@ -673,15 +619,11 @@ RECEITA DE CAPITAL 324.900.000 DESPESAS DE CAPITAL 914.543.557
 
 RECEITA INTRA-ORÇAMENTÁRIA 327.761.000 RESERVA DE CONTINGÊNCIA 287.659.943 RECEITA TOTAL 8.189.773.479 DESPESA TOTAL 8.189.773.479
 
-Demonstrativo DE RECEITA E DESPESA SEGUNDO CATEGORIA ECONÔMICA (4289433) SEI 0005.480532/2018-14 / pg. 23
-
 Demonstrativo da Receita R$ 1,00
 
 Classificação Descrição Tipo Valor
 
 1.0.0.0.00.00 Receitas Correntes S 9.761.271.479,00 1.1.0.0.00.00 IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA S 4.610.331.000,00 1.1.0.0.00.00 Receita Tributária S 4.610.331.000,00 1.1.1.0.00.00 Impostos S 4.482.448.000,00 1.1.1.3.00.00 Impostos sobre a Produção e a Circulação S 434.477.000,00 1.1.1.3.00.00 Impostos sobre a Renda e Proventos de Qualquer Natureza S 434.477.000,00 1.1.1.3.03.00 Imposto sobre a Renda - Retido na Fonte S 434.477.000,00 1.1.1.3.03.11 Imposto sobre a Renda - Retido na Fonte - Trabalho - Principal A 434.477.000,00 1.1.1.8.00.00 Impostos Específicos de Estados/DF Municípios S 4.047.971.000,00 1.1.1.8.01.00 Impostos sobre o Patrimônio para Estados/DF/Municípios S 392.191.000,00 1.1.1.8.01.21 Imposto sobre a Propriedade de Veículos Automotores - Principal A 356.958.000,00 1.1.1.8.01.22 Imposto sobre a Propriedade de Veículos Automotores - Multas e Juros A 11.364.000,00 1.1.1.8.01.23 Imposto sobre a Propriedade de Veículos Automotores - Dívida Ativa A 3.623.000,00 1.1.1.8.01.24 Imposto sobre a Propriedade de Veículos Automotores - Dívida Ativa - M A 1.551.000,00 1.1.1.8.01.31 Imposto sobre Transmissão “Causa Mortis” e Doação de Bens e Direitos - A 18.555.000,00 1.1.1.8.01.32 Imposto sobre Transmissão “Causa Mortis” e Doação de Bens e Direitos - A 140.000,00 1.1.1.8.02.00 Impostos sobre a Produção, circulação de Mercadorias e Serviços S 3.655.780.000,00 1.1.1.8.02.11 Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre A 3.583.345.000,00 1.1.1.8.02.12 Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre A 19.698.000,00 1.1.1.8.02.13 Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre A 24.317.000,00 1.1.1.8.02.14 Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre A 6.525.000,00 1.1.1.8.02.21 Adicional ICMS - Fundo Estadual de Combate à Pobreza A 21.895.000,00 1.1.2.0.00.00 TAXAS S 127.883.000,00 1.1.2.1.00.00 Taxas pelo Exercício do Poder de Polícia S 9.765.000,00 1.1.2.1.01.00 Taxas de Inspeção, Controle e Fiscalização S 876.000,00 1.1.2.1.01.11 Taxas de Inspeção, Controle e Fiscalização - Principal A 876.000,00 1.1.2.1.04.00 Taxa de Controle e Fiscalização Ambiental S 8.889.000,00 1.1.2.1.04.11 Taxa de Controle e Fiscalização Ambiental - Principal A 8.889.000,00 1.1.2.2.00.00 Taxas pela Prestação de Serviços S 118.118.000,00 1.1.2.2.01.00 Emolumentos Consulares A 75.425.000,00 1.1.2.2.01.00 Taxas pela Prestação de Serviços S 75.425.000,00 1.1.2.2.01.11 Taxas pela Prestação de Serviços - Principal A 75.425.000,00 1.1.2.2.02.00 Emolumentos e Custas Extrajudiciais A 28.552.000,00 1.1.2.2.02.00 Emolumentos e Custas Judiciais A 28.552.000,00 1.1.2.2.02.00 Emolumentos e Custas Judiciais S 28.552.000,00 1.1.2.2.02.11 Emolumentos e Custas Judiciais - Principal A 28.552.000,00 1.1.2.2.03.00 Emolumentos e Custas Extrajudiciais S 14.141.000,00 1.1.2.2.03.00 Taxas de Prestação de Serviços de Turismo A 14.141.000,00 1.1.2.2.03.11 Emolumentos e Custas Extrajudiciais - Principal A 14.141.000,00 1.2.0.0.00.00 CONTRIBUICOES S 386.245.479,00 1.2.0.0.00.00 Receitas de Contribuições S 386.245.479,00 1.2.1.0.00.00 Contribuições Sociais S 335.172.479,00 1.2.1.0.00.00 Contribuições Sociais S 386.245.479,00 1.2.1.0.04.00 Contribuição para o Regime Próprio de Previdência Social - RPPS S 335.172.479,00 1.2.1.0.04.11 Contribuição Patronal de Servidor Ativo Civil para o RPPS A 774.000,00 1.2.1.0.04.21 Contribuição do Servidor Ativo Civil para o RPPS - Principal A 326.529.479,00 1.2.1.0.04.31 Contribuição do Servidores Inativos Civis para o RPPS - Principal A 6.694.000,00 1.2.1.0.04.41 Contribuição dos Pensionistas Civis para o RPPS - Principal A 1.175.000,00 1.2.1.8.00.00 Contribuições Sociais específicas de Estados, DF, Municípios S 51.073.000,00
-
-Demonstrativo RECEITA (4289490) SEI 0005.480532/2018-14 / pg. 24
 
 Demonstrativo da Receita R$ 1,00
 
@@ -689,15 +631,11 @@ Classificação Descrição Tipo Valor
 
 1.2.1.8.02.00 Contribuições para o Regime Próprio de Previdência Social - RPPS de Est S 51.073.000,00 1.2.1.8.02.21 Contribuição de Militar Ativo - Principal A 47.643.000,00 1.2.1.8.02.31 Contribuições de Servidor Inativo Militar - Principal A 3.376.000,00 1.2.1.8.02.41 Contribuições de Servidor Inativo Militar - Principal A 54.000,00 1.3.0.0.00.00 RECEITA PATRIMONIAL S 309.492.000,00 1.3.1.0.00.00 Exploração do Patrimônio Imobiliário do Estado S 450.000,00 1.3.1.0.00.00 Receitas Imobiliárias S 450.000,00 1.3.1.0.01.00 Aluguéis, Arrendamentos, Foros, Laudêmios, Tarifas de Ocupação S 450.000,00 1.3.1.0.01.11 Aluguéis e Arrendamentos - Principal A 450.000,00 1.3.2.0.00.00 Receitas de Valores Mobiliários S 292.068.000,00 1.3.2.0.00.00 Valores Mobiliários S 292.068.000,00 1.3.2.1.00.00 Juros e Correções Monetárias S 292.068.000,00 1.3.2.1.00.11 Remuneração de Depósitos Bancários - Principal A 63.493.000,00 1.3.2.1.00.41 Remuneração dos Recursos do Regime Próprio de Previdência Social - RP A 228.575.000,00 1.3.6.0.00.00 Cessão de Direitos S 15.892.000,00 1.3.6.0.01.00 Cessão do Direito de Operacionalização de Pagamentos S 15.892.000,00 1.3.6.0.01.11 Cessão do Direito de Operacionalização de Pagamentos - Principal A 15.892.000,00 1.3.9.0.00.00 Demais Receitas Patrimoniais S 1.082.000,00 1.3.9.0.00.00 Outras Receitas Patrimoniais S 1.082.000,00 1.3.9.0.00.11 Demais Receitas Patrimoniais - Principal A 1.082.000,00 1.6.0.0.00.00 RECEITA DE SERVICOS S 265.605.000,00 1.6.0.0.00.00 Receita de Serviços S 265.605.000,00 1.6.1.0.00.00 Serviços Administrativos e Comerciais Gerais S 262.004.000,00 1.6.1.0.01.00 Serviços Administrativos e Comerciais Gerais S 218.814.000,00 1.6.1.0.01.11 Serviços Administrativos e Comerciais Gerais - Principal A 218.814.000,00 1.6.1.0.02.00 Inscrição em Concursos e Processos Seletivos S 917.000,00 1.6.1.0.02.11 Inscrição em Concursos e Processos Seletivos - Principal A 917.000,00 1.6.1.0.03.00 Serviços de Registro, Certificação e Fiscalização S 42.273.000,00 1.6.1.0.03.11 Serviços de Registro, Certificação e Fiscalização - Principal A 42.273.000,00 1.6.9.0.00.00 Outros Serviços S 3.601.000,00 1.6.9.0.99.00 Outros Serviços S 3.601.000,00 1.6.9.0.99.11 Outros Serviços - Principal A 3.601.000,00 1.7.0.0.00.00 TRANSFERENCIAS CORRENTES S 3.956.788.000,00 1.7.0.0.00.00 Transferências Correntes S 3.956.788.000,00 1.7.1.0.00.00 Transferências da União e de suas Entidades S 3.156.080.000,00 1.7.1.8.00.00 Transferências da União - Específica E/M S 3.156.080.000,00 1.7.1.8.01.00 Participação na Receita da União S 2.682.198.000,00 1.7.1.8.01.11 Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - A 2.636.031.000,00 1.7.1.8.01.61 Cota-Parte do Imposto Sobre Produtos Industrializados – Estados Export A 22.528.000,00 1.7.1.8.01.71 Cota-Parte da Contribuição de Intervenção no Domínio Econômico - Prin A 23.328.000,00 1.7.1.8.01.81 Cota-Parte do Imposto Sobre Operações de Crédito, Câmbio e Seguro, o A 311.000,00 1.7.1.8.02.00 Transferência da Compensação Financeira pela Exploração de Recursos S 109.669.000,00 1.7.1.8.02.11 Cota-parte da Compensação Financeira de Recursos Hídricos - Principal A 93.564.000,00 1.7.1.8.02.21 Cota-parte da Compensação Financeira de Recursos Minerais - CFEM - A 2.823.000,00 1.7.1.8.02.61 Cota-Parte do Fundo Especial do Petróleo – FEP - Principal A 13.282.000,00 1.7.1.8.03.00 Transferência de Recursos do Sistema Único de Saúde – SUS – Repasses S 260.507.000,00 1.7.1.8.03.11 Transferência de Recursos do Sistema Único de Saúde – SUS – Repasse A 260.507.000,00 1.7.1.8.04.00 Transferências de Recursos do Fundo Nacional de Assistência Social – FN S 201.000,00 1.7.1.8.04.11 Transferências de Recursos do Fundo Nacional de Assistência Social – F A 201.000,00
 
-Demonstrativo RECEITA (4289490) SEI 0005.480532/2018-14 / pg. 25
-
 Demonstrativo da Receita R$ 1,00
 
 Classificação Descrição Tipo Valor
 
 1.7.1.8.05.00 Transferências de Recursos do Fundo Nacional do Desenvolvimento da E S 52.382.000,00 1.7.1.8.05.11 Transferências do Salário-Educação - Principal A 25.755.000,00 1.7.1.8.05.31 Transferências Diretas do FNDE referentes ao Programa Nacional de Ali A 18.546.000,00 1.7.1.8.05.41 Transferências Diretas do FNDE referentes ao Programa Nacional de Ap A 3.520.000,00 1.7.1.8.05.91 Outras Transferências Diretas do Fundo Nacional do Desenvolvimento da A 4.561.000,00 1.7.1.8.06.00 Transferência Financeira do ICMS – Desoneração – L.C. Nº 87/96 S 3.593.000,00 1.7.1.8.06.11 Transferência Financeira do ICMS – Desoneração – L.C. Nº 87/96 - Princi A 3.593.000,00 1.7.1.8.10.00 Transferências de Convênios da União e de Suas Entidades S 46.554.000,00 1.7.1.8.10.31 Transferências de Convênios da União Destinadas a Programas de Assis A 6.901.000,00 1.7.1.8.10.51 Transferências de Convênios da União destinadas a Programas de Sane A 1.500.000,00 1.7.1.8.10.91 Outras Transferências de Convênios da União - Principal A 38.153.000,00 1.7.1.8.99.00 Outras Transferências da União S 976.000,00 1.7.1.8.99.11 Outras Transferências da União - Principal A 976.000,00 1.7.2.0.00.00 Transferências dos Estados e do Distrito Federal e de suas Entidades S 3.560.000,00 1.7.2.0.00.00 Transferências Intergovernamentais S 3.560.000,00 1.7.2.8.00.00 Transferências dos Estados - Específica E/M S 3.560.000,00 1.7.2.8.10.00 Transferência de Convênios dos Estados e do Distrito Federal e de Suas E S 3.560.000,00 1.7.2.8.10.91 Outras Transferências de Convênio dos Estados - Principal A 3.560.000,00 1.7.3.0.00.00 Transferências de Instituições Privadas A 4.172.000,00 1.7.3.0.00.00 Transferências dos Municípios e de suas Entidades S 4.172.000,00 1.7.3.8.99.11 Outras Transferências dos Municípios - Principal A 4.172.000,00 1.7.4.0.00.00 Transferências de Instituições Privadas S 1.567.000,00 1.7.4.0.00.00 Transferências de Instituições Privadas S 3.555.000,00 1.7.4.0.00.11 Transferências de Instituições Privadas - Principal A 1.567.000,00 1.7.4.8.00.00 Transferências de Instituições Privadas - Específica E/M S 1.988.000,00 1.7.4.8.10.00 Transferência de Convênios de Instituições Privadas S 1.988.000,00 1.7.4.8.10.11 Transferência de Convênios de Instituições Privadas - Principal A 1.988.000,00 1.7.5.0.00.00 Transferências de Outras Instituições Públicas S 789.421.000,00 1.7.5.8.00.00 Transferências de Outras Instituições Públicas - Específica E/M S 789.421.000,00 1.7.5.8.01.00 Transferências de Recursos do Fundo de Manutenção e Desenvolvimento S 789.421.000,00 1.7.5.8.01.11 Transferências de Recursos do Fundo de Manutenção e Desenvolviment A 789.421.000,00 1.9.0.0.00.00 OUTRAS RECEITAS CORRENTES S 232.810.000,00 1.9.1.0.00.00 Multas Administrativas, Contratuais e Judiciais S 20.674.000,00 1.9.1.0.00.00 Multas e Juros de Mora S 20.674.000,00 1.9.1.0.01.00 Multas Previstas em Legislação Específica S 19.602.000,00 1.9.1.0.01.11 Multas Previstas em Legislação Específica - Principal A 19.602.000,00 1.9.1.0.04.00 MULTAS PREVISTAS NA LEGISLAÇÃO SOBRE DEFESA DOS DIREITOS S 500.000,00 1.9.1.0.04.11 MULTAS PREVISTAS NA LEGISLAÇÃO SOBRE DEFESA DOS DIREITOS A 500.000,00 1.9.1.0.09.00 Multas e Juros Previstos em Contratos S 572.000,00 1.9.1.0.09.11 Multas e Juros Previstos em Contratos - Principal A 572.000,00 1.9.2.0.00.00 Indenizações e Restituições S 5.626.000,00 1.9.2.0.00.00 Indenizações, Restituições e Ressarcimentos S 5.626.000,00 1.9.2.1.00.00 Indenizações S 26.000,00 1.9.2.1.01.00 Indenizações por Danos Causados ao Patrimônio Público S 26.000,00 1.9.2.1.01.11 Indenizações por Danos Causados ao Patrimônio Público - Principal A 26.000,00 1.9.2.2.00.00 Restituições S 5.600.000,00 1.9.2.2.06.00 Restituição de Despesas de Exercícios Anteriores S 1.572.000,00 1.9.2.2.06.11 Restituição de Despesas de Exercícios Anteriores - Principal A 1.572.000,00 1.9.2.2.99.00 Outras Restituições A 4.028.000,00
-
-Demonstrativo RECEITA (4289490) SEI 0005.480532/2018-14 / pg. 26
 
 Demonstrativo da Receita R$ 1,00
 
@@ -705,15 +643,11 @@ Classificação Descrição Tipo Valor
 
 1.9.2.2.99.00 Outras Restituições S 4.028.000,00 1.9.2.2.99.11 Outras Restituições - Principal A 4.028.000,00 1.9.3.0.00.00 Bens, Direitos e Valores Incorporados ao Patrimônio Público S 80.000,00 1.9.3.0.00.00 Receita da Dívida Ativa S 80.000,00 1.9.3.0.02.00 Alienação de Bens Apreendidos S 80.000,00 1.9.3.0.02.21 Alienação de Bens e Mercadorias Associados ao Tráfico Ilícito de Entorpece A 80.000,00 1.9.9.0.00.00 Demais Receitas Correntes S 206.430.000,00 1.9.9.0.00.00 Receitas Diversas S 206.430.000,00 1.9.9.0.12.00 Encargos Legais pela Inscrição em Dívida Ativa e Receitas de Ônus de Sucu S 196.000,00 1.9.9.0.12.21 Ônus de Sucumbência - Principal A 196.000,00 1.9.9.0.99.00 Outras Receitas A 206.234.000,00 1.9.9.0.99.00 Outras Receitas S 206.234.000,00 1.9.9.0.99.11 Outras Receitas Primárias - Principal A 184.059.000,00 1.9.9.0.99.12 Outras Receitas - Primárias - Multas e Juros A 18.732.000,00 1.9.9.0.99.13 Outras Receitas - Primárias - Dívida Ativa A 3.265.000,00 1.9.9.0.99.14 Outras Receitas - Primárias - Dívida Ativa - Multas e Juros A 178.000,00 2.0.0.0.00.00 RECEITA DE CAPITAL S 324.900.000,00 2.0.0.0.00.00 Receitas de Capital S 324.900.000,00 2.1.0.0.00.00 Operações de Crédito S 174.068.000,00 2.1.1.0.00.00 Operações de Crédito - Mercado Interno S 174.068.000,00 2.1.1.0.00.00 Operações de Crédito Internas S 174.068.000,00 2.1.1.2.00.00 Operações de Crédito Contratuais - Mercado Interno S 174.068.000,00 2.1.1.2.00.11 Operações de Crédito Contratuais - Mercado Interno - Principal A 174.068.000,00 2.4.0.0.00.00 TRANSFERENCIAS DE CAPITAL S 150.832.000,00 2.4.0.0.00.00 Transferências de Capital S 150.832.000,00 2.4.1.0.00.00 Transferências da União e de suas Entidades S 4.005.000,00 2.4.1.0.00.00 Transferências da União e de suas Entidades S 150.832.000,00 2.4.1.0.00.11 Transferências da União e sua entidades - Principal A 4.005.000,00 2.4.1.8.00.00 Transferências da União S 146.827.000,00 2.4.1.8.03.00 Transferências de Recursos do Sistema Único de Saúde – SUS S 8.415.000,00 2.4.1.8.03.11 Transferências de Recursos do Sistema Único de Saúde – SUS - Principa A 8.415.000,00 2.4.1.8.05.00 Transferências de Recursos Destinados a Programas de Educação S 5.422.000,00 2.4.1.8.05.11 Transferências de Recursos Destinados a Programas de Educação - Prin A 5.422.000,00 2.4.1.8.08.00 Tranferencias Advindas de Emendas Parlamentares Indivduais S 3.600.000,00 2.4.1.8.08.00 Transferências Advindas de Emendas Parlamentares Individuais S 3.600.000,00 2.4.1.8.08.11 Tranferências Advindas de Emendas Parlamentares Indivduais-Principal A 3.600.000,00 2.4.1.8.08.11 Transferências Advindas de Emendas Parlamentares Individuais - Princip A 3.600.000,00 2.4.1.8.10.00 Transferência de Convênios da União e de suas Entidades S 119.390.000,00 2.4.1.8.10.51 Transferências de Convênios da União destinadas a Programas de Sane A 37.000.000,00 2.4.1.8.10.91 Outras Transferências de Convênios da União - Principal A 82.390.000,00 2.4.1.8.99.00 Outras Transferências da União S 10.000.000,00 2.4.1.8.99.11 Outras Transferências da União - Principal A 10.000.000,00 7.0.0.0.00.00 RECEITA CORRENTE INTRA-ORCAMENTARIA S 327.761.000,00 7.0.0.0.00.00 Receitas Intra-Orçamentária Correntes S 327.761.000,00 7.2.0.0.00.00 Contribuições S 327.761.000,00 7.2.0.0.00.00 Receitas de Contribuições Intra-Orçamentárias S 327.761.000,00 7.2.1.0.00.00 Contribuições Sociais S 274.595.000,00 7.2.1.0.00.00 Contribuições Sociais S 327.761.000,00 7.2.1.0.04.00 Contribuição para o Regime Próprio de Previdência Social - RPPS S 274.595.000,00
 
-Demonstrativo RECEITA (4289490) SEI 0005.480532/2018-14 / pg. 27
-
 Demonstrativo da Receita R$ 1,00
 
 Classificação Descrição Tipo Valor
 
 7.2.1.0.04.11 Contribuição Patronal de Servidor Ativo Civil para o RPPS - Principal A 274.595.000,00 7.2.1.8.00.00 Contribuições Sociais específicas de Estados, DF, Municípios S 53.166.000,00 7.2.1.8.02.00 Contribuição para Previdência Militar de Estados, DF e Municípios S 53.166.000,00 7.2.1.8.02.11 Contribuição Patronal do Militar - Principal A 53.166.000,00 9.0.0.0.00.00 Deduções da Receita S 2.224.159.000,00 9.0.0.0.00.00 DEDUCÕES DA RECEITA CORRENTE - FUNDEB S 2.224.159.000,00 9.0.0.0.00.00 DEDUCÕES DA RECEITA CORRENTE - MUNICÍPIO S 2.224.159.000,00 9.1.0.0.00.00 DEDUÇÕES DA RECEITA IMPOSTOS - FUNDEB S 1.681.390.600,00 9.1.0.0.00.00 DEDUÇÕES DA RECEITA IMPOSTOS - TRANSF PARA MUNICÍPIOS S 1.681.390.600,00 9.1.1.0.00.00 DEDUÇÃO DE IMPOSTOS - FUNDEB S 1.681.390.600,00 9.1.1.8.00.00 Dedução do Impostos Específicos de Estados/DF Municípios - FUNDEB S 1.681.390.600,00 9.1.1.8.01.00 Dedução do Impostos sobre o Patrimônio para Estados/DF/Municípios - F S 227.836.600,00 9.1.1.8.01.20 Dedução do Imposto sobre a Propriedade de Veículos Automotores - FU S 224.097.600,00 9.1.1.8.01.20 Dedução do Imposto sobre a Propriedade de Veículos Automotores - Mu S 224.097.600,00 9.1.1.8.01.20 Dedução do Imposto sobre a Propriedade de Veículos Automotores- FUN S 224.097.600,00 9.1.1.8.01.30 Dedução do Imposto sobre Transmissão “Causa Mortis” e Doação de Ben S 3.739.000,00 9.1.1.8.02.00 Dedução do Impostos sobre a Produção, circulação de Mercadorias e Serv S 1.453.554.000,00 9.1.1.8.02.10 Dedução do Imposto sobre Operações Relativas à Circulação de Mercad S 1.453.554.000,00 9.1.1.8.02.10 Dedução do Imposto sobre Operações Relativas à Circulação de Mercad S 1.453.554.000,00 9.7.0.0.00.00 Dedução da Transferências Correntes - FUNDEB S 542.768.400,00 9.7.0.0.00.00 Dedução da Transferências Correntes - Município S 542.768.400,00 9.7.1.0.00.00 Dedução das Transferências da União - FUNDEB S 542.768.400,00 9.7.1.8.00.00 Dedução da Transferências da União - Específica E/M - FUNDEB S 542.768.400,00 9.7.1.8.01.00 Dedução da Participação na Receita da União - FUNDEB S 542.049.400,00 9.7.1.8.01.10 Dedução da Cota-Parte do Fundo de Participação dos Estados e do Distri S 527.206.000,00 9.7.1.8.01.60 Dedução da Cota-Parte do Imposto Sobre Produtos Industrializados – Est S 9.011.400,00 9.7.1.8.01.60 Dedução da Cota-Parte do Imposto Sobre Produtos Industrializados – Est S 9.011.400,00 9.7.1.8.01.70 Dedução da Transferência da Contribuição de Intervenção no Domínio E S 5.832.000,00 9.7.1.8.06.00 Dedução da Transferência Financeira do ICMS – Desoneração – L.C. Nº 8 S 719.000,00 9.7.1.8.06.10 Dedução da Transferência Financeira do ICMS – Desoneração – L.C. Nº S 719.000,00 Total Receitas 8.189.773.479,00
-
-Demonstrativo RECEITA (4289490) SEI 0005.480532/2018-14 / pg. 28
 
 Despesa Fixada por Órgão e Unidade Orçamentária R$ 1,00
 
@@ -799,8 +733,6 @@ Poder, Unidade Orçamentária Tesouro Outras Fontes Total
 
 16.001 SECRETARIA DE ESTADO DA EDUCAÇÃO 413.144.532 851.001.000 1.264.145.532
 
-Demonstrativo DESPESA FIXADA POR ORGÃO E UNIDADE ORÇAMENTÁRIA (4289557) SEI 0005.480532/2018-14 / pg. 29
-
 Despesa Fixada por Órgão e Unidade Orçamentária R$ 1,00
 
 Poder, Unidade Orçamentária Tesouro Outras Fontes Total
@@ -881,8 +813,6 @@ Poder, Unidade Orçamentária Tesouro Outras Fontes Total
 
 Total Geral 4.974.145.000 3.215.628.479 8.189.773.479
 
-Demonstrativo DESPESA FIXADA POR ORGÃO E UNIDADE ORÇAMENTÁRIA (4289557) SEI 0005.480532/2018-14 / pg. 30
-
 Programa de Trabalho R$ 1,00
 
 01.000 ASSEMBLEIA LEGISLATIVA
@@ -917,8 +847,6 @@ Efetuar pagamento de Pensionistas.
 
 1379 REALIZAR CONCURSO PÚBLICO PARA PREENCHIMENTO DO QUADRO Fical 415.000 415.000 FUNCIONAL
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 31
-
 Programa de Trabalho R$ 1,00
 
 Preencher o quadro de pessoal da Assembleia Legislativa por meio da realização de concurso público, nos termos da Lei Complementar nº 731/2013, que trata do quadro de pessoal e da Lei Complementar nº 785/2014, que dispõe sobre a Lei Orgânica da Advocacia-Geral. Concurso público realizado (Unidade): 1
@@ -952,8 +880,6 @@ Prédio construído (Porcentagem): 73
 1050 AMPLIAR E MANTER AS AÇÕES DA TECNOLOGIA DA INFORMAÇÃO Fical 1.690.000 1.500.000 3.190.000
 
 Dotar as unidades administrativas da Assembleia Legislativa de serviços e equipamentos necessários à ampliação da informatização e ao aperfeiçoamento da comunicação, no desenvolvimento dos procedimentos e rotinas de trabalho.
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 32
 
 Programa de Trabalho R$ 1,00
 
@@ -993,8 +919,6 @@ Atender cumprimento de Sentenças Judiciais.
 
 02.001 Tribunal de Contas do Estado
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 33
-
 Programa de Trabalho R$ 1,00
 
 Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especificação Seguridade Encargos encargos da Investimentos Total Correntes Financeiras Dívida Contingência Sociais Dívida
@@ -1029,8 +953,6 @@ Reformas e Ampliações realizadas. (Porcentagem): 30
 
 Garantir o pagamento mensal da remuneração dos servidores do TCE-RO e outras eventuais despesas relacionadas.
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 34
-
 Programa de Trabalho R$ 1,00
 
 Servidor remunerado (Porcentagem): 27
@@ -1054,8 +976,6 @@ Dar o suporte logístico necessário para o desenvolvimento da atividade fim rea
 Interligar a rede do TCE-RO com seus usuários interno e externo, proporcionando a coleta de dados, processamento e veiculação de informações prestadas por esta Corte de Contas, a seus jurisdicionados e sociedade em geral e aprimorar os procedimentos relacionados a execução de serviços de Tecnologia da Informação e Comunicação. Rede interligada e área de desenvolvimento de sistemas em 20 condições de realizar suas atividades. (Porcentagem): 128 Formação de Recursos Humanos
 
 1266 GESTÃO DAS AÇÕES DE CAPACITAÇÃO E APERFEIÇOAMENTO DO CAPITAL HUMANO DO TRIBUNAL DE CONTAS 2005 PROMOVER A GESTÃO ADMINISTRATIVA POR COMPETÊNCIA DO Fical 210.000 210.000 TRIBUNAL DE CONTAS Garantir a implantação da política de Gestão de Pessoas por Competências no Tribunal de Contas
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 35
 
 Programa de Trabalho R$ 1,00
 
@@ -1090,8 +1010,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 2977 GERIR AS ATIVIDADES DA ESCOLA DE CONTAS Fical 1.612.000 150.000 1.762.000
 
 Criar condições técnicas e materiais para implantação, estruturação e operacionalização da Escola Superior de Contas, visando a capacitação dos servidores do TCE-RO e jurisdicionados, com cursos de média e longa duração (stricto sensu e lato sensu), cursos técnicos e profissionais.
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 36
 
 Programa de Trabalho R$ 1,00
 
@@ -1130,8 +1048,6 @@ Folhas de Pagamento realizadas (Unidade): 130
 2223 MANTER A ADMINISTRAÇÃO DO PJRO Fical 21.188.840 21.188.840
 
 Garantir funcionamento das atividades jurisdicionais e administrativas no Poder Judiciário Estadual, por meio da viabilização de recursos que garantam o bom desenvolvimento da prestação jurisdicional
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 37
 
 Programa de Trabalho R$ 1,00
 
@@ -1175,8 +1091,6 @@ Promover a resolução de conflitos entre as partes e, na medida do possível, a
 
 122 Administração Geral
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 38
-
 Programa de Trabalho R$ 1,00
 
 2062 APRENDIZAGEM ORGANIZACIONAL
@@ -1211,8 +1125,6 @@ Reformar e adaptar o prédio adquirido para abrigar o novo Fórum da Comarca de 
 
 2223 MANTER A ADMINISTRAÇÃO DO PJRO Fical 39.023.500 1.342.100 40.365.600
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 39
-
 Programa de Trabalho R$ 1,00
 
 Garantir funcionamento das atividades jurisdicionais e administrativas no Poder Judiciário Estadual, por meio da viabilização de recursos que garantam o bom desenvolvimento da prestação jurisdicional Unidade Mantida (Porcentagem): 100
@@ -1242,8 +1154,6 @@ Manter a infraestrutura e a segurança da tecnologia de informação e comunica�
 0236 REALIZAR DEVOLUÇÃO DE CUSTAS E OUTRAS OPERAÇÕES ESPECIAIS Fical 181.000 181.000
 
 Realizar a devolução de custas judiciais e outras despesas classificadas como operações especiais.
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 40
 
 Programa de Trabalho R$ 1,00
 
@@ -1284,8 +1194,6 @@ Garantir recursos para a manutenção das atividades administrativas e dar supor
 2091 ATENDER A SERVIDORES COM AUXÍLIOS Fical 583.000 583.000
 
 Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimentação aos servidores. Servidores atendidos (Unidade): 185
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 41
 
 Programa de Trabalho R$ 1,00
 
@@ -1329,8 +1237,6 @@ Promover a oferta de turismo, através de investimentos na estruturação e cust
 
 Garantir recursos visando a promoção das atividades de apoio e divulgação do turismo de Rondônia.
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 42
-
 Programa de Trabalho R$ 1,00
 
 Ações promovidas. (Unidade): 10
@@ -1372,8 +1278,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 04 Administração
 
 122 Administração Geral
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 43
 
 Programa de Trabalho R$ 1,00
 
@@ -1419,8 +1323,6 @@ Subsidiar os órgãos do Governo e suas atividades vinculadas, em assuntos inter
 
 Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especificação Seguridade Encargos encargos da Investimentos Total Correntes Financeiras Dívida Contingência Sociais Dívida
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 44
-
 Programa de Trabalho R$ 1,00
 
 04 Administração
@@ -1463,8 +1365,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. Unidade mantida. (Porcentagem): 100
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 45
-
 Programa de Trabalho R$ 1,00
 
 2091 ATENDER A SERVIDORES COM AUXÍLIOS Fical 1.239.800 1.239.800
@@ -1488,8 +1388,6 @@ Divulgar informações sobre atividades, atos, programas, ações e serviços re
 Informar, orientar e avisar a população e seguimentos da população dos projetos desenvolvidos pelo Governo que lhes possam trazer benefícios. Veiculação da publicidade de utilidade pública realizada 100 (Porcentagem): 2557 PROMOVER A PUBLICIDADE LEGAL Fical 220.000 220.000
 
 Informar e avisar a sociedade das ações governamentais, através de veiculação impressa da publicidade legal do Governo do Estado de Rondônia, objetivando a publicação de seus editais, atas, extratos, balanços e demonstrações financeiras, notas de esclarecimentos, convocações, avisos, pregões, leilões, licitações, comunicados e outros formatos que venham a ser contemplados por lei, dando atendimento às necessidades de publicação da Administração Estadual. Veiculação da publicidade legal satisfatoriamente realizada 100 (Porcentagem): 131 Comunicação Social
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 46
 
 Programa de Trabalho R$ 1,00
 
@@ -1524,8 +1422,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 4027 PROMOVER MELHORIA DOS SERVIÇOS PRESTADOS PELA PGE/RO Fical 2.454.006 2.454.006
 
 Melhoria da qualidade dos serviços de assistência jurídica, representação judicial e extrajudicial da Procuradoria Geral do Estado - PGE/RO Um imovel comercial medindo aproximadamente 350m² de 100 construção, localizado na cidade de Ji-Paraná; Ampliações e reformas nas Unidades Regionais da PGE/RO e Aquisição de outros bens permanentes (Veiculos, mobiliarios, equipamentos de informatica e outros. (Porcentagem): 122 Administração Geral
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 47
 
 Programa de Trabalho R$ 1,00
 
@@ -1564,8 +1460,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 04 Administração
 
 122 Administração Geral
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 48
 
 Programa de Trabalho R$ 1,00
 
@@ -1607,8 +1501,6 @@ Melhorar o desempenho dos servidores da JUCER, adotando medidas que assegurem at
 
 0205 REALIZAR PAGAMENTOS DA CONTRIBUIÇÃO DO PASEP (PROGRAMA DE Fical 90.000 90.000 FORMAÇÃO DO PATRIMÔNIO DOS SERVIDORES PÚBLICOS)
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 49
-
 Programa de Trabalho R$ 1,00
 
 Formação do patrimônio do servidor.
@@ -1648,8 +1540,6 @@ Servidores Remunerados. (Unidade): 65
 1608 PROMOVER A GESTÃO DO PATRIMÔNIO PARA QUALIDADE Fical 1.821.229 1.821.229
 
 Assegurar a ampliação do laboratório de verificação de cargas perigosas e aquisição de veículos.
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 50
 
 Programa de Trabalho R$ 1,00
 
@@ -1693,8 +1583,6 @@ Acompanhar e controlar os recursos transferidos através de convênios e acordos
 
 Viabilizar e fiscalização e acompanhamento de obras públicas.
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 51
-
 Programa de Trabalho R$ 1,00
 
 Obras acompanhadas e fiscalizadas. (Porcentagem): 100
@@ -1732,8 +1620,6 @@ Executar infraestruturas de transporte aeroviário visando atender a população
 1129 PROGRAMA DE REFORÇO AO DESENVOLVIMENTO SOCIAL E DA INFRAESTRUTURA DE RONDÔNIA - PRODESIN 1013 APOIO A INFRAESTRUTURA DE MUNICÍPIOS E RODOVIAS Fical 15.250.000 15.250.000
 
 Desenvolver ações de apoio a infraestrutura urbana e rodoviária para possibilitar maior dinamismo à economia, com consequente melhoria da qualidade de vida da população. Municípios atendidos (Real): 15250000
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 52
 
 Programa de Trabalho R$ 1,00
 
@@ -1773,8 +1659,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 
 122 Administração Geral
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 53
-
 Programa de Trabalho R$ 1,00
 
 1119 C & T E COOPERAÇÃO PARA O DESENVOLVIMENTO
@@ -1813,8 +1697,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 
 Desenvolver, coordenar, elaborar, fortalecer, avaliar e promover estratégias de políticas públicas em consonância com as diretrizes do governo de forma integrada Acompanhamento das Políticas Públicas Desenvolvidas. 100 (Porcentagem): 122 Administração Geral
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 54
-
 Programa de Trabalho R$ 1,00
 
 1015 GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
@@ -1844,8 +1726,6 @@ Padronizar e simplificar os atos administrativos, previsto no GESPÚBLICA com a 
 Assegurar treinamento e capacitação para todos servidores públicos da unidade, com objetivo de melhor qualificá-los para exercícios de suas atividades, bem como implantar programa de estágio e promover concurso público. servidores treinados e qualificados (Unidade): 200
 
 4013 COORDENAR A IMPLANTAÇÃO DE DESENVOLVIMENTO REGIONAL Fical 1.500.000 1.000.000 2.500.000 DESCENTRALIZADO Articuladora da transformação, nas suas respectivas regiões, em territórios de desenvolvimento sustentável e de bem estar social, auxiliando as secretarias estaduais, bem como os órgãos desconcentrados ou as entidades descentralizadas.
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 55
 
 Programa de Trabalho R$ 1,00
 
@@ -1891,8 +1771,6 @@ Reduzir em pelo menos 50% o tempo de tramitação de processos e melhorar a qual
 
 06 Segurança Pública
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 56
-
 Programa de Trabalho R$ 1,00
 
 122 Administração Geral
@@ -1922,8 +1800,6 @@ Implantação, recuperação ou ampliação de sistemas coletivos de abastecimen
 19 Ciência e Tecnologia
 
 573 Difusão do Conhecimento Científico e Tecnológico
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 57
 
 Programa de Trabalho R$ 1,00
 
@@ -1969,8 +1845,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 
 Realizar pagamentos de remuneração de pessoal Inativos e Pensionistas e encargos sociais. Servidores Remunerados. (Unidade): 138
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 58
-
 Programa de Trabalho R$ 1,00
 
 2087 ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE Fical 4.674.000 100.000 4.774.000
@@ -2012,8 +1886,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 2087 ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE Fical 1.615.000 230.000 1.845.000
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins.
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 59
 
 Programa de Trabalho R$ 1,00
 
@@ -2063,8 +1935,6 @@ Regularizar as posses em áreas estaduais e federais
 
 Propriedades georreferenciadas (Unidade): 920
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 60
-
 Programa de Trabalho R$ 1,00
 
 13.011 Fundo Previdenciário do Iperon
@@ -2102,8 +1972,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 1019 PREVIDÊNCIA SOCIAL ESTATUTÁRIA
 
 0238 ASSEGURAR RECURSOS PARA PAGAMENTO DE DESPESA JUDICIÁRIA Seguridade 1.000 1.000 PREVIDENCIÁRIA Pagamento de despesas judiciais previdenciárias.
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 61
 
 Programa de Trabalho R$ 1,00
 
@@ -2143,8 +2011,6 @@ Criar instrumento de captação, repasse e aplicação de recursos destinados a 
 
 14.001 Secretaria de Estado de Finanças
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 62
-
 Programa de Trabalho R$ 1,00
 
 Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especificação Seguridade Encargos encargos da Investimentos Total Correntes Financeiras Dívida Contingência Sociais Dívida
@@ -2183,8 +2049,6 @@ Implantar recursos de TI (Tecnologia da Informação) visando à redução dos c
 
 123 Administração Financeira
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 63
-
 Programa de Trabalho R$ 1,00
 
 1221 EQUILÍBRIO FISCAL
@@ -2221,8 +2085,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 
 0128 ASSEGURAR OS RECURSOS PARA PAGAMENTO DA DÍVIDA FUNDADA Fical 73.006.828 137.367.000 210.373.828
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 64
-
 Programa de Trabalho R$ 1,00
 
 Assegurar os recursos para o pagamento e o gerenciamento da amortização, juros e encargos finaceiros da dívida fundada interna e externa.
@@ -2257,8 +2119,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 
 123 Administração Financeira
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 65
-
 Programa de Trabalho R$ 1,00
 
 1277 MODERNIZAÇÃO DA GESTÃO PÚBLICA
@@ -2290,8 +2150,6 @@ Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimenta
 2167 FORMAR, QUALIFICAR E CAPACITAR SERVIDORES DO IPERON Seguridade 262.560 262.560
 
 Promover e incentivar o treinamento e formação dos servidores, conselheiros e dirigentes do Instituto/Fundos Previdenciários em áreas e temas que apoiem, auxiliem e subsidiem tomadas de decisões visando promover o equilíbrio e a sustentabilidade dos regimes com as obrigações previdenciárias. Servidores, Conselheiros e Dirigentes do Instituto capacitados e 100 aperfeiçoados (Porcentagem): 2644 ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS Seguridade 16.023.000 16.023.000 SOCIAIS - IPERON
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 66
 
 Programa de Trabalho R$ 1,00
 
@@ -2329,8 +2187,6 @@ Servidores Remunerados. (Unidade): 251
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. Unidade mantida. (Porcentagem): 100
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 67
-
 Programa de Trabalho R$ 1,00
 
 181 Policiamento
@@ -2366,8 +2222,6 @@ Ressarcir e auxiliar os servidores do Corpo de Bombeiros Militar no que tange o 
 2152 ASSEGURAR AUXÍLIO ALIMENTAÇÃO E FARDAMENTO Fical 27.880.000 27.880.000
 
 Efetivar o auxilio financeiro no que tange a alimentação e fardamento para o desempenho das funções dos Servidores Militares da Policia Militar de Rondônia.
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 68
 
 Programa de Trabalho R$ 1,00
 
@@ -2411,8 +2265,6 @@ Qualificar Profissionais (Porcentagem): 100
 
 Prover os Órgãos de Segurança de estrutura necessária para o cumprimento da sua missão institucional. Serviço de Engenharia (Metro Quadrado): 30
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 69
-
 Programa de Trabalho R$ 1,00
 
 2279 MODERNIZAR A AVIAÇÃO DE SEGURANÇA PÚBLICA Fical 1.000.000 1.000.000
@@ -2453,8 +2305,6 @@ Integração entre a Polícia e o Cidadão (Porcentagem): 100
 
 1275 REALIZAR OBRAS E MELHORIAS DE INFRAESTRUTURA Fical 50.000 50.000
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 70
-
 Programa de Trabalho R$ 1,00
 
 Construir, reformar e ampliar as unidades que compõem a estrutura da Polícia Civil do Estado de Rondônia. Unidade reformada (Porcentagem): 100
@@ -2494,8 +2344,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 2894 FORMAR, QUALIFICAR E CAPACITAR RECURSOS HUMANOS Fical 200.250 200.250
 
 Promover a formação, qualificação e capacitação de recursos humanos, para o desenvolvimento das atividades inerentes a função policial militar, e ampliação da politica de policia comunitária e direitos humanos. Recursos humanos formados, qualificados e capacitados. 100 (Porcentagem):
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 71
 
 Programa de Trabalho R$ 1,00
 
@@ -2541,8 +2389,6 @@ Promover circunstâncias seguras de aprendizagem através da integração de tem
 
 181 Policiamento
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 72
-
 Programa de Trabalho R$ 1,00
 
 2020 SEGURANÇA E CIDADANIA
@@ -2580,8 +2426,6 @@ Garantir os recursos necessários para a manutenção e suporte das atividades a
 Aquisição de Bens e Materiais para o reequipamento das Unidades de Polícia Civil no Estado de Rondônia. Bens Permanentes adquiridos (Porcentagem): 100
 
 15.014 Fundo Especial do Corpo de Bombeiros Militar
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 73
 
 Programa de Trabalho R$ 1,00
 
@@ -2623,8 +2467,6 @@ Garantir recursos para a manutenção das atividades administrativas e dar supor
 
 181 Policiamento
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 74
-
 Programa de Trabalho R$ 1,00
 
 2020 SEGURANÇA E CIDADANIA
@@ -2664,8 +2506,6 @@ Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimenta
 2234 ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS Fical 81.074.000 81.074.000 SOCIAIS Realizar pagamentos de remuneração de pessoal ativo e encargos sociais.
 
 Servidores Remunerados. (Unidade): 1450
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 75
 
 Programa de Trabalho R$ 1,00
 
@@ -2707,8 +2547,6 @@ Construir, Reformar e Ampliar Imóveis com a finalidade de garantir a eficácia 
 
 Obras realizadas para melhorias de infraestrutura do DETRAN- 7 RO (Unidade): 2064 PROMOVER A GESTÃO DE T.I. Fical 4.934.036 8.183.324 13.117.360
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 76
-
 Programa de Trabalho R$ 1,00
 
 Implantar recursos de TI (Tecnologia da Informação) visando à redução dos custos operacionais e dos serviços prestados à administração pública, além de acelerar os processos administrativos e possibilitar outras melhorias nas rotinas administrativas e operacionais. Sistema de informação modernizado. (Unidade): 2543
@@ -2728,8 +2566,6 @@ Centros de Formação de Condutores Fiscalizados e vistoriados. 447 (Unidade): 2
 Informar a sociedade mediante as atividades relacionadas ao trânsito, que este pode ser transformado com atitudes conscientes de respeito à vida do semelhante e do meio ambiente. Essa ação guarda relação com o Componente 07 - do Programa Rondônia Segura. Semana Nacional de Trânsito realizada (Unidade): 52
 
 2276 CONFECCIONAR E EMITIR CARTEIRA NACIONAL DE HABILITAÇÃO Fical 14.573.496 14.573.496
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 77
 
 Programa de Trabalho R$ 1,00
 
@@ -2771,8 +2607,6 @@ Servidores Remunerados. (Unidade): 4516
 
 Modernização da infraestrutura tecnológica de TI na Educação do Estado.
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 78
-
 Programa de Trabalho R$ 1,00
 
 Infraestrutura Tecnológica de TI na Educação Modernizada 60 (Porcentagem): 128 Formação de Recursos Humanos
@@ -2808,8 +2642,6 @@ Ensino Fundamental Mantido (Porcentagem): 80
 2719 ASSEGURAR A REMUNERAÇÃO DOS PROFISSIONAIS ATIVOS DO Fical 184.403.486 184.403.486 MAGISTÉRIO NO ENSINO MÉDIO E ENCARGOS Efetuar o pagamento da remuneração de profissionais do magistério atuantes no ensino médio. Professores remunerados (Unidade): 3482
 
 2747 ASSEGURAR A REMUNERAÇÃO DE SERVIDORES DE APOIO DO ENSINO Fical 53.323.392 53.323.392 MÉDIO E ENCARGOS Assegurar o pagamento da remuneração de servidores de apoio que atuam nas unidades escolares.
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 79
 
 Programa de Trabalho R$ 1,00
 
@@ -2861,8 +2693,6 @@ Ensino Especial Mantido (Porcentagem): 80
 
 Oferecer condições à execução das atividades dos Conselhos.
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 80
-
 Programa de Trabalho R$ 1,00
 
 Conselho Mantido (Porcentagem): 80
@@ -2903,8 +2733,6 @@ Educação Integral Mantida (Porcentagem): 37
 
 16.004 Superintendência da Juventude, Cultura, Esporte e Lazer
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 81
-
 Programa de Trabalho R$ 1,00
 
 Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especificação Seguridade Encargos encargos da Investimentos Total Correntes Financeiras Dívida Contingência Sociais Dívida
@@ -2941,8 +2769,6 @@ Servidores Remunerados. (Unidade): 65
 
 Promover concursos para produção e desenvolvimento cultural e artístico da população. Produção cultural promovida (Unidade): 2
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 82
-
 Programa de Trabalho R$ 1,00
 
 1049 APOIAR MANIFESTAÇÕES CULTURAIS TRADICIONAIS E FESTAS Fical 610.000 610.000 POPULARES Apoiar manifestações culturais tradicionais e populares, valorizando e preservando o patrimônio cultural material e imaterial, contribuindo para o desenvolvimento humano da população. Manifestações culturais e festas populares apoiadas (Unidade): 2
@@ -2975,8 +2801,6 @@ Protagonismo juvenil fomentado. (Unidade): 7
 
 1064 IMPLEMENTAR O DESENVOLVIMENTO DO DESPORTO DE RENDIMENTO –  Fical 3.077.950 3.077.950 PRODER Visa a implementação das ações destinadas ao Desporto de Rendimento dentro do Sistema Estadual e Nacional de Desporto de forma a promover o desenvolvimento de competições de alto rendimento, objetivando a elevação da capacidade técnica e profissional de todos os agentes do desporto, de relevante interesse do estado e em todos os níveis de atuação.
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 83
-
 Programa de Trabalho R$ 1,00
 
 Eventos realizados por região. (Unidade): 1
@@ -3004,8 +2828,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 13 Cultura
 
 392 Difusão Cultural
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 84
 
 Programa de Trabalho R$ 1,00
 
@@ -3044,8 +2866,6 @@ Servidores Remunerados. (Unidade): 86
 Assegurar a manutenção das unidades executoras da educação profissional, construção, modernização e ampliação das unidades e a assistência aos educando na educação profissional. Escolas e Educandos atendidos (Porcentagem): 100
 
 2257 FOMENTAR AÇÕES DE DESENVOLVIMENTO CIENTÍFICO, TECNOLÓGICO Fical 265.886 265.886 E DE INOVAÇÃO
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 85
 
 Programa de Trabalho R$ 1,00
 
@@ -3086,8 +2906,6 @@ Realizar pagamentos de auxílio saúde, auxílio transporte e auxílio alimenta�
 2234 ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS Fical 1.350.000 1.350.000 SOCIAIS Realizar pagamentos de renumeração de pessoal ativo e encargos sociais.
 
 Servidores renumerados (Unidade): 19
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 86
 
 Programa de Trabalho R$ 1,00
 
@@ -3133,8 +2951,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 
 2087 ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE Seguridade 114.000 114.000
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 87
-
 Programa de Trabalho R$ 1,00
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. Unidade mantida. (Porcentagem): 100
@@ -3170,8 +2986,6 @@ Garantir os recursos necessários para assegurar a manutenção das Unidades Hos
 Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especificação Seguridade Encargos encargos da Investimentos Total Correntes Financeiras Dívida Contingência Sociais Dívida
 
 10 Saúde
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 88
 
 Programa de Trabalho R$ 1,00
 
@@ -3210,8 +3024,6 @@ Garantir recursos para a manutenção das atividades administrativas e dar supor
 4009 ASSEGURAR ATENDIMENTO EM SAÚDE NAS UNIDADES HOSPITALARES Seguridade 300.000 300.000
 
 Garantir os recursos necessários para assegurar a manutenção das Unidades Hospitalares (POC), de modo a oferecer aos usuários do SUS um atendimento de qualidade. Atendimento das Unidades Hospitalares assegurado 100 (Porcentagem): 17.006 Centro de Medicina Tropical do Estado de Rondônia
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 89
 
 Programa de Trabalho R$ 1,00
 
@@ -3253,8 +3065,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 
 10 Saúde
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 90
-
 Programa de Trabalho R$ 1,00
 
 122 Administração Geral
@@ -3294,8 +3104,6 @@ Assegurar os recursos necessários para as Obras (Construção, Reformas e Ampli
 Assegurar os recursos necessários às aquisições de Equipamentos e Material Permanente para as Unidades da SESAU. Unidades equipadas (Unidade): 22
 
 126 Tecnologia da Informação
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 91
 
 Programa de Trabalho R$ 1,00
 
@@ -3339,8 +3147,6 @@ Assegurar os recursos necessários para os diversos programas estratégicos (Cri
 
 Assegurar os recursos necessários para a implementação e manter 35 Redes de Atenção à Saúde (RAS) no Estado de Rondônia.
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 92
-
 Programa de Trabalho R$ 1,00
 
 Redes de Atenção a saúde fortalecidas (Unidade): 5
@@ -3376,8 +3182,6 @@ Assegurar os recursos necessários para Assistência Farmacêutica das Unidades 
 2129 ASSEGURAR A ASSISTÊNCIA FARMACÊUTICA ESPECIALIZADA Seguridade 2.395.800 2.395.800
 
 Assegurar os recursos necessários para a oferta de medicamentos especializados.
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 93
 
 Programa de Trabalho R$ 1,00
 
@@ -3420,8 +3224,6 @@ Realizar obras de melhorias de infraestruturas em unidades da hemorrede FHEMERON
 1015 GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
 2096 FORMAR, QUALIFICAR E CAPACITAR RECURSOS HUMANOS Seguridade 300.000 300.000
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 94
 
 Programa de Trabalho R$ 1,00
 
@@ -3467,8 +3269,6 @@ Garantir o funcionamento e manutenção da unidade administrativa e demais açõ
 
 Implantar e aparelhar salas de aula para funcionamento de cursos de habilitação técnica profissionalizante para servidores do Sistema Único de Saúde.
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 95
-
 Programa de Trabalho R$ 1,00
 
 Bens permanentes adquiridos (Unidade): 1
@@ -3506,8 +3306,6 @@ Servidores Remunerados. (Unidade): 212
 Servidores formados, capacitados e qualificados (Unidade): 80
 
 305 Vigilância Epidemiológica
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 96
 
 Programa de Trabalho R$ 1,00
 
@@ -3549,8 +3347,6 @@ Servidores Remunerados. (Unidade): 431
 
 Promover treinamento, capacitação de servidores e viabilizar a realização de concursos público.
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 97
-
 Programa de Trabalho R$ 1,00
 
 Proporcionar treinamento e capacitação de servidores visando 24 aperfeiçoamento técnico e funcional adequado a efetividade na execução das atividades, assim como viabilizar a realização de concurso público visando a formação do quadro de servidores efetivos. (Unidade): 18 Gestão Ambiental
@@ -3580,8 +3376,6 @@ Promover ações de controle e fiscalização ambiental em nível estadual.
 Recursos naturais protegidos (Porcentagem): 100
 
 2847 PROMOVER A GESTÃO DAS UNIDADES DE CONSERVAÇÃO Fical 243.346 243.346
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 98
 
 Programa de Trabalho R$ 1,00
 
@@ -3629,8 +3423,6 @@ Autorizações de exploração florestal expedidas. (Unidade): 263
 
 2230 PROMOVER A POLÍTICA DE GOVERNANÇA CLIMÁTICA E SERVIÇOS Fical 130.000 130.000 AMBIENTAIS.
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 99
-
 Programa de Trabalho R$ 1,00
 
 Redução das emissões de gases do efeito estufa, adaptação e mitigação dos efeitos das mudanças climáticas. Política de Governança Climática e serviços ambientais 30 emplementados. (Porcentagem): 542 Controle Ambiental
@@ -3658,8 +3450,6 @@ Manter e ampliar a rede de Unidades de Conservação regularizando a situação 
 Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especificação Seguridade Encargos encargos da Investimentos Total Correntes Financeiras Dívida Contingência Sociais Dívida
 
 04 Administração
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 100
 
 Programa de Trabalho R$ 1,00
 
@@ -3701,8 +3491,6 @@ Produtores assistidos (Unidade): 0
 
 Garantir agricultura familiar à comercialização de sua produção com o preço mais justo que resulta no aumento real de suas rendas, como consequência promover o acesso à alimentação a pessoas que se encontram em situação de insegurança alimentar, através da compra direta com doação simultânea. Produtor assistido (Unidade): 2500
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 101
-
 Programa de Trabalho R$ 1,00
 
 606 Extensão Rural
@@ -3730,8 +3518,6 @@ Incentivar o desenvolvimento das cadeias produtivas agropecuárias, através do 
 Manter emprego no campo, aumentar a produção diversificada de alimentos com melhor qualidade, garantir a disponibilidade de alimento, evitar migração para as cidades, possibilitar meios de geração de renda para o produtor rural, incentivar a sucessão rural mantendo os descendentes do produtor rural no campo. Agricultura familiar apoiada (Unidade): 4000
 
 2022 FOMENTAR A PRODUÇÃO DE ALIMENTOS Fical 300.000 300.000
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 102
 
 Programa de Trabalho R$ 1,00
 
@@ -3766,8 +3552,6 @@ Inserir o pequeno produtor rural no processo produtivo, concedendo-lhes incentiv
 1241 PROGRAMA DE ACESSO A TERRA CRÉDITO FUNDIÁRIO
 
 2100 FORTALECER O PROGRAMA NACIONAL DE CRÉDITO FUNDIÁRIO Fical 170.000 150.000 320.000
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 103
 
 Programa de Trabalho R$ 1,00
 
@@ -3811,8 +3595,6 @@ Incrementar os investimentos em obras civis, com recursos financeiros do Fundo E
 
 Dotar a Defesa Sanitária Animal de mecanismos que proporcionem a produção de conhecimento na área de sanidade e inspeção animal, à modernização e o seu aprimoramento tecnológico.
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 104
-
 Programa de Trabalho R$ 1,00
 
 Pesquisas realizadas. (Unidade): 11
@@ -3844,8 +3626,6 @@ Informar, orientar e avisar a população e seguimentos da população das açõ
 O Programa de Desenvolvimento da Pecuária Leiteira do Estado de Rondônia –  PROLEITE tem por finalidade promover a cadeia produtiva do agronegócio leite do Estado de Rondônia. Cadeia Produtiva Promovida (Porcentagem): 2
 
 19.023 Agência de Defesa Sanitária Agrossilvipastoril do Estado de Rondônia
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 105
 
 Programa de Trabalho R$ 1,00
 
@@ -3881,8 +3661,6 @@ Recolher e repassar os valores relativo ao Fundo de Formação do Patrimônio do
 
 Manter e ampliar a vigilância e defesa sanitária animal; a inspeção e classificação de produtos de origem animal, seus derivados, subprodutos e resíduos de valor econômico; e a fiscalização dos insumos e dos serviços usados nas atividades agropecuárias, buscando prevenir, controlar e erradicar doenças que possam causar danos à produtividade animal, à sanidade agropecuária, à economia do Estado e desenvolver as atividades de sua competência, constantes da Seção II do Decreto n° 5.741, de 30/03/2006, que regulamenta o Sistema Unificado de Atenção à Sanidade Agropecuária. Ações de vigilância, fiscalização e inspeção na defesa sanitária 100 animal consolidada. (Porcentagem): 2634 CONSOLIDAR AS AÇÕES DE INSPEÇÃO E DEFESA SANITÁRIA VEGETAL Fical 2.065.750 2.065.750
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 106
-
 Programa de Trabalho R$ 1,00
 
 Manter e ampliar a vigilância e defesa sanitária vegetal com ações de fiscalização, inspeção e classificação de produtos de origem vegetal, seus derivados, subprodutos e resíduos de valor econômico Ações de vigilância e fiscalização, na defesa sanitária vegetal 100 consolidada. (Porcentagem): 19.025 Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia
@@ -3917,8 +3695,6 @@ Garantir a prestação de Assistência Técnica e Extensão Rural, bem como a di
 
 21.001 Secretaria de Estado da Justiça
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 107
-
 Programa de Trabalho R$ 1,00
 
 Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especificação Seguridade Encargos encargos da Investimentos Total Correntes Financeiras Dívida Contingência Sociais Dívida
@@ -3952,8 +3728,6 @@ Promover o desenvolvimento do Sistema Penitenciário, assegurando condições di
 2893 FORNECER ALIMENTAÇÃO PARA POPULAÇÃO CARCERÁRIA Fical 46.591.000 46.591.000
 
 Prover as necessidades básicas referente a Alimentação da população Carceraria, bem como dos Adolescentes em Conflito com a Lei Alimentação fornecida (Unidade): 693445
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 108
 
 Programa de Trabalho R$ 1,00
 
@@ -3995,8 +3769,6 @@ Promover a Estruturação e Manutenção dos Conselhos Estaduais vinculados à S
 
 2250 SEGURANÇA PARA RECOMEÇAR – SISTEMA PENITENCIÁRIO Fical 400.000 40.000 440.000
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 109
-
 Programa de Trabalho R$ 1,00
 
 Promover a profissionalização e o desenvolvimento do apenado, com ações de ressocialização para oportunizar escolhas mais conscientes e transformadoras para a efetiva inserção social. Profissionalização promovia (Unidade): 100
@@ -4037,8 +3809,6 @@ Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimenta
 
 2234 ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS Seguridade 12.571.000 12.571.000 SOCIAIS Realizar pagamentos de remuneração de pessoal ativo e encargos sociais.
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 110
-
 Programa de Trabalho R$ 1,00
 
 Servidores Remunerados. (Unidade): 315
@@ -4064,8 +3834,6 @@ Contribuir para redução do desemprego, da rotatividade do trabalhador nas empr
 Aprimorar a relação do Estado com as entidades de atendimento, assessoramento, defesa e garantia de direitos, além das Prefeituras Municipais que desenvolvem projetos de enfrentamento à pobreza em suas diversas dimensões. Projetos apoiados. (Unidade): 1
 
 1291 FORTALECIMENTO DA POLÍTICA ESTADUAL DE CIDADANIA E DE DIREITOS HUMANOS 2010 PROMOVER POLÍTICAS PÚBLICAS DE IGUALDADES E DIREITOS Seguridade 1.045.000 10.000 1.055.000 HUMANOS Fortalecer políticas públicas de Direitos Humanos nos municípios do Estado de Rondônia, bem como desenvolver mecanismos, programas, projetos com foco na etnia e gênero. Municípios fortalecidos (Unidade): 52
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 111
 
 Programa de Trabalho R$ 1,00
 
@@ -4094,8 +3862,6 @@ Promover a participação dos beneficiários nos processos de decisão; fomentar
 2049 RONDÔNIA ACOLHE
 
 4542 APOIAR MEDIDAS DE ACOLHIMENTO E DE POLÍTICAS PÚBLICAS SOBRE Seguridade 560.000 40.000 600.000 DROGAS
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 112
 
 Programa de Trabalho R$ 1,00
 
@@ -4137,8 +3903,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 
 2061 FORTALECER A GESTÃO DO SISTEMA ÚNICO DE ASSISTÊNCIA SOCIAL - Seguridade 492.000 10.000 502.000 SUAS Ampliar a proteção socioassistencial contribuindo para o enfrentamento da pobreza e das desigualdades sociais e para a garantia de direitos, potencializando a capacidade gestora dos serviços. SUAS fortalecido (Unidade): 52
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 113
-
 Programa de Trabalho R$ 1,00
 
 2066 ESTRUTURAR A REDE DE PROTEÇÃO SOCIAL BÁSICA E ESPECIAL DE Seguridade 25.000 25.000 MÉDIA E ALTA COMPLEXIDADE Fortalecer a rede de proteção social básica e especial nos municípios do Estado de Rondônia. Municípios apoiados (Unidade): 10
@@ -4168,8 +3932,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 2654 FORTALECER E AMPLIAR A POLÍTICA DE PROTEÇÃO E DEFESA DOS Seguridade 186.000 125.000 311.000 DIREITOS DO CONSUMIDOR DO ESTADO DE RONDÔNIA Fortalecimento e ampliação da política de proteção e defesa dos direitos do consumidor no Estado de Rondônia, com vistas à promover o equilíbrio nas relações de consumo. Estabelecimentos fiscalizados (Unidade): 730
 
 23.015 Fundo Estadual dos Direitos da Pessoa Idosa
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 114
 
 Programa de Trabalho R$ 1,00
 
@@ -4206,8 +3968,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 2087 ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE Fical 1.207.348 63.963 1.271.311
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. Unidade mantida. (Porcentagem): 100
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 115
 
 Programa de Trabalho R$ 1,00
 
@@ -4247,8 +4007,6 @@ Cumprir a missão institucional com atenção prioritária na satisfação do ci
 
 2961 REALIZAR PROJETOS EM DEFESA DOS INTERESSES E DIREITOS DOS Fical 139.090 139.090 CIDADÃOS
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 116
-
 Programa de Trabalho R$ 1,00
 
 Assegurar como prioridade absoluta do Estado e da sociedade: o acompanhamento das políticas públicas de saúde; a conscientização da população no combate a corrupção; a realização da reeducação de infratores ambientais; o estimulo da colocação de calçadas e outras formas de acessibilidade; a conscientização sobre fatores de proteção contra as drogas; a promoção da convivência familiar e comunitária; o incentivo a elaboração do plano socioeducativo; a difusão dos direitos e deveres e garantias dos cidadãos relativos a segurança pública; o enfretamento da violência doméstica; a redução do números de usuários de drogas nos presídios femininos; a promoção da inserção dos reeducandos no mercado de trabalho; a redução da evasão escolar; a identificação das crianças, adolescentes, jovens e adultos que se encontram foram da escola; o cumprimento da previsão constitucional que torna obrigatória a frequência escolar; a promoção da criação dos PROCONs nos municípios; o acompanhamento das políticas de prevenção e controle da dengue; a promoção das ações de cidadania; o diagnóstico do Sistema Único Assistência Social; a melhoraria do atendimento a pessoa com deficiência. Projetos Realizados (Unidade): 7
@@ -4264,8 +4022,6 @@ Proporcionar o desenvolvimento das atividades meio e fim por meio de construçõ
 Gerenciar e Manter a estrutura administrativa do Ministério Público do Estado de Rondônia na capital e interior do Estado, gerenciando o desempenho das atividades, viabilizando recursos para manter o Ministério Público forte, atuante, presente na defesa intransigente dos interesses indisponíveis da sociedade, por meio da aquisição de materiais, contratação de serviços, realização de concursos públicos para servidores e membros, concessão de diárias e passagens para garantir o deslocamento de membros e servidores no desempenho das atividades e/ou representação da Instituição, dentre outras demandas. Ação Administrativa Realizada (Porcentagem): 100
 
 2025 ASSEGURAR A REMUNERAÇÃO DE MEMBROS ATIVOS Fical 82.035.321 82.035.321
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 117
 
 Programa de Trabalho R$ 1,00
 
@@ -4294,8 +4050,6 @@ Dar suporte ao Programa de Estágio do Ministério Público do Estado de Rondôn
 0000 OPERAÇÕES ESPECIAIS
 
 0125 REALIZAR PAGAMENTO DE DESPESAS DE EXERCÍCIOS ANTERIORES Fical 6.276.880 2.268 6.279.148
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 118
 
 Programa de Trabalho R$ 1,00
 
@@ -4331,8 +4085,6 @@ Gerenciar e Manter a estrutura administrativa do Ministério Público do Estado 
 
 Fortalecer as unidades administrativas do Ministério Público com aquisição de bens móveis e imóveis. Bens Adquiridos (Unidade): 50
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 119
-
 Programa de Trabalho R$ 1,00
 
 126 Tecnologia da Informação
@@ -4362,8 +4114,6 @@ Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especif
 2268 CUSTEIO DE HONORÁRIO PERÍCIAIS Fical 25.000 25.000
 
 Atuar no custeio de exames periciais, vistoria e estudos técnicos-cientificos, solicitados pelos órgãos de execução do MPRO para fins de instrução de procedimentos administrativos, inquérito civis, ações civis públicas e ações penais correlatas cujo objetivo seja tutelar os bens, interesses e valores mencionados no artigo 2º da Lei Complementar n. 944/2017. Perícias Aprovadas (Unidade): 10
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 120
 
 Programa de Trabalho R$ 1,00
 
@@ -4397,8 +4147,6 @@ Garantir a operacionalização das atividades finalísticas e administrativas da
 
 2185 DESENVOLVER O PROGRAMA DE ESTÁGIO PARA ESTUDANTES Fical 1.416.000 1.416.000
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 121
-
 Programa de Trabalho R$ 1,00
 
 Oferecer o desenvolvimento de estágio supervisionado no ambiente de trabalho da Defensoria Pública a educandos que estejam frequentando o ensino regular em instituições de educação superior, de educação profissional, de ensino médio, da educação especial e dos anos finais do ensino fundamental, na modalidade profissional da educação de jovens e adultos, visando à preparação para o trabalho produtivo, por meio da prática em atividades específicas, compatíveis com a sua formação e experiência. Estudantes atendidos (Unidade): 100
@@ -4422,8 +4170,6 @@ Expandir e descentralizar o atendimento prestado pela Defensoria Pública, por m
 Promover a cidadania emancipatória, difundir os direitos fundamentais e fortalecer a imagem institucional, por meio da prestação de orientação jurídica, da promoção dos direitos humanos e da defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados, na forma do inciso LXXIV do art. 5º da Constituição Federal. Prestações judiciais, extrajudiciais e multidisciplinares realizadas 541245 (Unidade): 30.011 Fundo Especial da Defensoria Pública do Estado de Rondônia
 
 Pessoal e Juros e Outras Despesas Inversões Amortização da Reserva de Especificação Seguridade Encargos encargos da Investimentos Total Correntes Financeiras Dívida Contingência Sociais Dívida
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 122
 
 Programa de Trabalho R$ 1,00
 
@@ -4451,15 +4197,11 @@ Modernizar os processos de gestão da Defensoria Pública com foco nos aspectos 
 
 Garantir à população um atendimento de qualidade, ágil e contínuo, com foco na reestruturação física, ampliação da acessibilidade aos portadores de necessidades especiais, padronização de rotinas de atendimento e implantação de mecanismos de redução do tempo de espera e de avaliação do atendimento. Unidades aparelhadas (Unidade): 29
 
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 123
-
 Programa de Trabalho R$ 1,00
 
 1098 IMPLANTAR NÚCLEOS DE ATENDIMENTO Fical 525.000 1.425.000 1.950.000
 
 Expandir e descentralizar o atendimento prestado pela Defensoria Pública, por meio da construção de novas sedes de núcleos de comarcas e/ou instalação de núcleos especializados de atendimento. Núcleos implantados (Unidade): 6
-
-Demonstrativo PROGRAMA DE TRABALHO (4289611) SEI 0005.480532/2018-14 / pg. 124
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 01.000 - ASSEMBLÉIA LEGISLATIVA 01.001 - Assembléia Legislativa R$ 1,00 Especificação Esfera Natureza FR Valor 01.001.28.843.0000.0097 - REALIZAR PAGAMENTO DA DÍVIDA FUNDADA 1.039.593
 
@@ -4475,8 +4217,6 @@ Construir, implantar e equipar a nova sede do Poder Legislativo FISCAL 4.4.90 01
 
 Oferecer a profissionalização e a capacitação aos agentes políticos, servidores e comunidades, por meio de programas de formação, aperfeiçoamento e especialização, visando assegurar a qualidade das atividades desempenhadas pela Assembleia Legislativa e fo FISCAL 3.3.90 0100 450.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 125
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 01.001.01.128.2013.2255 - DESENVOLVER O PROGRAMA DE ESTÁGIO E JOVEM APRENDIZ 2.275.602
 
 Oferecer o desenvolvimento de estágio supervisionado e de jovens aprendizes no ambiente de trabalho da Assembleia Legislativa, a educandos que estejam frequentando o ensino regular em instituições de educação superior, de educação profissional, de ensino FISCAL 3.3.90 0100 2.275.602 01.001.01.031.1027.2665 - REALIZAR AÇÕES DE COMUNICAÇÃO E PUBLICIDADE INSTITUCIONAL 14.800.000
@@ -4490,8 +4230,6 @@ Operacionalização e manutenção da Escola do Legislativo através do desenvol
 Operacionalização e manutenção da Assembleia Legislativa do Estado de Rondônia. FISCAL 3.3.90 0100 15.297.000 3.3.91 0100 50.000 4.4.90 0100 1.800.000 01.001.01.122.1020.2063 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS 142.729.324
 
 Garantir o pagamento mensal da remuneração dos servidores da ALE-RO e outras eventuais despesas relacionadas. FISCAL 3.1.90 0100 137.829.324 3.1.91 0100 4.900.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 126
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 01.001.01.122.1020.2563 - ASSEGURAR O PAGAMENTO DE AUXÍLIOS E BENEFÍCIOS AOS SERVIDORES E MEMBROS DO PODER LEGISLATIVO 26.970.000
 
@@ -4511,8 +4249,6 @@ Fortalecer, integrar e modernizar o Tribunal de Contas do Estado de Rondônia. A
 
 Assegurar o cumprimento do dispositivo Constitucional que dita sobre a competência do TCE-RO concernente a realização de Inspeções e Auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial das entidades jurisdicionadas. FISCAL 3.3.90 0100 1.250.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 127
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 02.001.09.272.1019.2854 - REALIZAR PAGAMENTOS DE APOSENTADORIA E PENSÕES 21.109.000
 
 Garantir o pagamento de aposentadorias aos inativos, pensão aos dependentes dos segurados do Tribunal de Contas do Estado. SEGURIDADE 3.1.90 0240 21.109.000 02.001.01.126.1264.1221 - GESTÃO DOS ATIVOS DE TECNOLOGIA DA INFORMAÇÃO E DA COMUNICAÇÃO 1.636.800
@@ -4528,8 +4264,6 @@ Projetar, edificar e aparelhar o Anexo II e, a Escola Superior de Contas do TCE-
 Reformar e Ampliar Imóveis do Tribunal de Contas do Estado de Rondônia. FISCAL 4.4.90 0100 3.000.000 02.001.01.122.1265.2639 - INDENIZAR AUXÍLIO TRANSPORTE, SAÚDE E ALIMENTAÇÃO AOS SERVIDORES DO TRIBUNAL DE CONTAS 16.020.000
 
 Assegurar o deslocamento dos servidores no itinerário residência trabalho residência, auxiliando-os com indenização de auxilio transporte, e ainda, garantindo o pagamento dos auxílios saúde e alimentação, previstos em lei para todos os servidores componen FISCAL 3.3.90 0100 16.020.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 128
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 02.001.01.122.1265.2971 - INDENIZAR AUXÍLIO MORADIA LEGALMENTE INSTITUÍDO 1.130.000
 
@@ -4553,8 +4287,6 @@ Especificação Esfera Natureza FR Valor 02.011.04.122.1220.1217 - REFORMAR E AD
 
 Proporcionar melhorias no espaço físico dos imóveis do Tribunal de Contas do Estado de Rondônia FISCAL 4.4.90 0231 20.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 129
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 02.011.04.122.1220.1237 - PROJETAR, EDIFICAR E APARELHAR O ANEXO II E A ESCOLA SUPERIOR DE CONTAS DO TRIBUNAL DE CONTAS. 40.000
 
 Proporcionar melhores condições de trabalho oferecendo ambiente moderno e seguro para o desempenho das atividades do Tribunal de Contas. Dotar a Escolar Superior de Contas de melhor qualidade de ensino aprendizagem, adequando seus espaços físicos. FISCAL 4.4.90 0231 40.000 02.011.01.122.1220.2640 - CAPACITAR OS SERVIDORES DO TRIBUNAL DE CONTAS E JURISDICIONADOS 1.100.000
@@ -4572,8 +4304,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 Custear o pagamento de despesas decorrentes da decições judiciais em favor de terceiros FISCAL 3.1.90 0147 93.855.130 3.3.90 0147 31.285.870 03.001.02.122.2073.2088 - ASSEGURAR O PAGAMENTO DE BENEFÍCIOS E DESPESAS DE CARÁTER INDENIZATÓRIO 135.180.460
 
 Efetuar o pagamento com benefícios concedidos, bem como custear as despesas de caráter indenizatório devidas a magistrados e servidores FISCAL 3.1.90 0100 10.000.000 3.3.90 0100 125.180.460
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 130
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 03.001.02.122.2073.2063 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS 406.153.700
 
@@ -4595,8 +4325,6 @@ Promover a formação e o aperfeiçoamento de magistrados e servidores do Poder 
 
 Assegurar a manutenção das atividades administrativas da EMERON, visando a execução das iniciativas de formação e aperfeiçoamento de magistrados e servidores para alcance da visão do PJRO e melhoria dos serviços judiciais. FISCAL 3.3.90 0201 867.400 4.4.90 0201 85.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 131
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 03.011.02.128.2062.1274 - PROMOVER O APERFEIÇOAMENTO DE MAGISTRADOS E SERVIDORES POR MEIO DE PROGRAMA DE PÓS-GRADUAÇÃO 3.602.500
 
 Especializar magistrados e servidores do Poder Judiciário estadual, sobre as inovações da ciência, das práticas jurídicas e dos demais ramos do conhecimento, pautados pela Estratégia do PJRO, suas demandas e necessidades, de maneira a contruibuir com o d FISCAL 3.3.90 0201 3.582.500 4.4.90 0201 20.000 03.011.02.122.2063.1606 - PROMOVER O BEM ESTAR DE MAGISTRADOS E SERVIDORES 1.555.600
@@ -4612,8 +4340,6 @@ Reformar e adaptar o prédio adquirido para abrigar o novo Fórum da Comarca de 
 Construir prédio para abrigar o Fórum da Comarca de Ariquemes FISCAL 4.4.90 0201 1.789.000 03.011.02.061.2066.1029 - PROMOVER O DESENVOLVIMENTO DE POLÍTICAS JUDICIÁRIAS 190.000
 
 Promover o desenvolvimento de políticas judiciárias visando à melhoria da prestação jurisdicional. FISCAL 3.3.90 0201 190.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 132
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 03.011.02.061.2066.1062 - ADOTAR SOLUÇÕES ALTERNATIVAS DE CONFLITOS 640.500
 
@@ -4633,8 +4359,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 11.000 - GOVERNADORIA
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 133
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 11.003 - Procuradoria Geral do Estado R$ 1,00 Especificação Esfera Natureza FR Valor 11.003.04.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 2.580.254
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.90 0100 2.563.454 3.3.91 0100 16.800 11.003.04.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 583.000
@@ -4653,8 +4377,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.90 0100 150.000 4.4.90 0100 100.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 134
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 11.004.04.122.1263.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 92.000
 
 Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimentação aos servidores. FISCAL 3.3.90 0100 92.000 11.004.23.695.1263.1215 - PROMOVER A OFERTA DE TURISMO 101.000 Promover a oferta de turismo, através de investimentos na estruturação e custeio de atrativos, visando melhores produtos. FISCAL 3.3.40 0100 50.000 3.3.90 0100 30.000 4.4.90 0100 21.000 11.004.04.122.1263.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS 1.233.000
@@ -4672,8 +4394,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.90 0100 653.000 4.4.90 0100 230.000 11.005.04.122.2036.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 255.000
 
 Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimentação aos servidores. FISCAL 3.3.90 0100 255.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 135
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 11.005.04.122.2036.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS 4.978.000
 
@@ -4695,8 +4415,6 @@ Melhorar a infraestrutura de polos industriais. FISCAL 3.3.50 0100 10.000 3.3.90
 
 Subsidiar os órgãos do Governo e suas atividades vinculadas, em assuntos internacionais, coordenando e orientando a participação do Estado e as entidades vinculadas em organismos, redes, fóruns e eventos internacionais. FISCAL 3.3.90 0100 37.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 136
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 11.006.04.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 110.000
 
 Realizar pagamentos de auxílios saúde, auxílios transporte e auxílio alimentação aos servidores. FISCAL 3.3.90 0100 110.000 11.006.04.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS 2.650.000
@@ -4714,8 +4432,6 @@ Promover a gestão de recursos de TIC (Tecnologia da Informação e Comunicaçã
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.90 0100 427.000 4.4.90 0100 73.000 11.007.04.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 472.500
 
 Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimentação aos servidores. FISCAL 3.3.90 0100 472.500
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 137
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 11.007.04.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS 11.961.000
 
@@ -4735,8 +4451,6 @@ Informar, orientar e avisar a população e seguimentos da população dos proje
 
 Assegurar o acesso da sociedade à informação sobre os direitos e deveres do cidadão, fortalecendo a cidadania e a integração Estadual e Nacional, mediante divulgação das políticas públicas, programas, ações e projetos de interesse público. FISCAL 3.3.90 0100 110.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 138
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 11.009.04.131.2071.2173 - DAR APOIO LOGÍSTICO A EVENTOS GOVERNAMENTAIS 300.000
 
 Organizar toda a logística de apoio as solenidades governamentais, que envolvam a presença do Governador. FISCAL 3.3.90 0100 300.000 11.009.17.512.2050.1193 - APLICAR RECURSOS PROVENIENTES DE CONVÊNIOS 76.547.000
@@ -4750,8 +4464,6 @@ Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimenta
 Realizar pagamentos de remuneração de pessoal ativo e encargos sociais. FISCAL 3.1.90 0100 40.301.000 3.1.91 0100 552.000 11.009.04.122.1015.2174 - ASSEGURAR MANUTENÇÃO DO PALÁCIO RIO MADEIRA E ANEXOS 13.438.200
 
 Garantir recursos para assegurar a manutenção administrativa do Palácio Rio Madeira. FISCAL 3.3.90 0100 12.438.200 4.4.90 0100 1.000.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 139
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 11.009.04.122.1015.2175 - ASSEGURAR MANUTENÇÃO DAS UNIDADES E ÓRGÃOS VINCULADOS 11.140.000
 
@@ -4773,8 +4485,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 3.319.060 3.936.940 7.256.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 140
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 11.013 - Fundo de Investimento e Desenv. Industrial do Estado de Rondônia R$ 1,00
 
 Especificação Esfera Natureza FR Valor 11.013.23.694.2051.2716 - CONCEDER INCENTIVOS FINANCEIROS 12.704.390
@@ -4793,8 +4503,6 @@ Realizar ampliação / Reforma da sede da Junta Comercial do Estado de Rondônia
 
 Melhorar o desempenho dos servidores da JUCER, adotando medidas que assegurem atualizações dos conhecimentos; o desenvolvimento de capacidades técnicas e gerenciais, bem como o incentivo às titulações e especializações. FISCAL 3.3.90 0240 126.383
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 141
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 11.022.04.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 2.298.703
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.90 0240 2.288.703 3.3.91 0240 10.000 11.022.04.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 1.232.528
@@ -4812,8 +4520,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 11.023 - Instituto de Pesos e Medidas R$ 1,00 Especificação Esfera Natureza FR Valor 11.023.04.451.2051.1608 - PROMOVER A GESTÃO DO PATRIMÔNIO PARA QUALIDADE 1.821.229
 
 Assegurar a ampliação do laboratório de verificação de cargas perigosas e aquisição de veículos. FISCAL 4.4.90 0243 1.821.229
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 142
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 11.023.04.123.2051.2191 - REALIZAR VERIFICAÇÃO DE INSTRUMENTOS DE MEDIR E MEDIDAS MATERIALIZADAS 511.911
 
@@ -4837,8 +4543,6 @@ Melhorar a qualidade de vida da população através da implantação de infra-e
 
 Desenvolver ações de apoio a infraestrutura urbana e rodoviária para possibilitar maior dinamismo à economia, com consequente melhoria da qualidade de vida da população. FISCAL 4.4.90 0100 250.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 143
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 FISCAL 4.4.90 0215 15.000.000 11.025.26.781.1249.1318 - REALIZAR INFRAESTRUTURA DOS AEROPORTOS E AERÓDROMOS 15.515.000
 
 Executar infraestruturas de transporte aeroviário visando atender a população com segurança e conforto. FISCAL 3.3.90 0100 10.465.000 3.3.90 0240 2.550.000 4.4.90 0100 1.900.000 4.4.90 0240 600.000 11.025.04.122.1249.0196 - EFETUAR TRANSFERÊNCIAS VOLUNTÁRIAS 28.353.401
@@ -4850,8 +4554,6 @@ Gerir, acompanhar e controlar os recursos repassados ao Estado através de conv�
 Promover melhorias e ampliação da infra-estrutura viária, visando oferecer de forma mais ampla, elementos essenciais para um tráfego disciplinado e seguro, contribuindo para uma vida útil maior do pavimento. FISCAL 3.3.90 0100 9.260.000 3.3.90 0239 13.401.000 4.4.90 0100 2.160.466 4.4.90 0229 18.720.000 11.025.04.122.1254.1339 - FISCALIZAR E ACOMPANHAR OBRAS 206.000
 
 Viabilizar e fiscalização e acompanhamento de obras públicas. FISCAL 3.3.90 0100 206.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 144
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 11.025.15.451.1254.1390 - CONSTRUÇÃO DE OBRAS E SERVIÇOS PÚBLICOS 13.507.000
 
@@ -4871,8 +4573,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 70.250.000 62.616.000 91.871.401 224.737.401
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 145
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 11.026 - Agência de Regulação de Serviços Públicos Delegados do Estado de Rondônia R$ 1,00
 
 Especificação Esfera Natureza FR Valor 11.026.04.122.2012.2846 - FISCALIZAÇÃO DAS AUTARQUIAS 685.504 Fiscalizar e acompanhar os serviços prestados pelas autarquias indiretas e dos serviços intermunicipais de estrada e rodagens do Estado de Rondônia FISCAL 3.3.90 0243 300.000 4.4.90 0240 185.504 4.4.90 0243 200.000 11.026.04.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 689.496
@@ -4890,8 +4590,6 @@ Especificação Esfera Natureza FR Valor 11.033.19.122.1119.2087 - ASSEGURAR A M
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.90 0100 141.015 3.3.91 0100 1.050 4.4.90 0100 65.560 11.033.19.122.1119.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 30.000
 
 Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimentação aos servidores. FISCAL 3.3.90 0100 30.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 146
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 11.033.19.572.1119.2086 - FOMENTAR AÇÕES DE DESENVOLVIMENTO CIENTÍFICO, TECNOLÓGICO E DE INOVAÇÃO 1.356.375
 
@@ -4911,8 +4609,6 @@ Promover a melhoria da qualidade dos serviços prestados.
 
 FISCAL 3.3.90 0100 133.400 4.4.90 0100 1.700.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 147
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 13.001.04.122.1277.4013 - COORDENAR A IMPLANTAÇÃO DE DESENVOLVIMENTO REGIONAL DESCENTRALIZADO 2.500.000
 
 Articuladora da transformação, nas suas respectivas regiões, em territórios de desenvolvimento sustentável e de bem estar social, auxiliando as secretarias estaduais, bem como os órgãos desconcentrados ou as entidades descentralizadas. FISCAL 3.3.90 0100 1.500.000 4.4.90 0100 1.000.000 13.001.04.122.1277.2070 - PROMOVER A GESTÃO DE PESSOAS 200.000
@@ -4924,8 +4620,6 @@ Desenvolver, coordenar, elaborar, fortalecer, avaliar e promover estratégias de
 Estruturar e consolidar o Sistema Estadual de Ciência, Tecnologia e Inovação aumentando a produção, a difusão e aplicação de Ciência, Tecnologia e Inovação para contribuir com o desenvolvimento sustentável do Estado de Rondônia. FISCAL 3.3.90 0216 500.000 4.4.90 0216 500.000 13.001.06.122.1128.1564 - PROMOVER SEGURANÇA PÚBLICA E DIREITOS HUMANOS 5.000.000
 
 Melhorar a infraestrutura da Segurança Pública do Estado, propiciando a celeridade no desenvolvimento de investigações e atendimento à população. FISCAL 4.4.90 0215 5.000.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 148
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 13.001.10.301.1128.1575 - IMPLANTAR, MELHORAR E AMPLIAR OS SERVIÇOS DE SAÚDE E SANEAMENTO 100.000
 
@@ -4942,8 +4636,6 @@ Executar qualitativamente o PIDISE mediante o fortalecimento da capacidade técn
 Ampliar e Modernizar a Educação, o Desporto e o Lazer FISCAL 4.4.90 0215 100.000 13.001.04.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 25.312.871
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.71 0100 1.900.000 3.3.90 0100 10.265.871 3.3.90 0211 3.938.000 3.3.90 0213 6.189.000 3.3.91 0100 20.000 4.4.90 0100 3.000.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 149
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 13.001.04.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 662.000
 
@@ -4967,8 +4659,6 @@ Garantir recursos para a manutenção das atividades administrativas e dar supor
 
 Realizar pagamentos de auxílios saúde; auxílio transporte; auxílio fardamento e auxílio alimentação aos servidores. FISCAL 3.3.90 0100 1.020.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 150
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 13.006.04.122.1015.0142 - ASSEGURAR O PAGAMENTO DE PESSOAL INATIVO E PENSIONISTAS 5.850.000
 
 Realizar pagamentos de remuneração de pessoal Inativos e Pensionistas e encargos sociais. FISCAL 3.1.90 0100 5.850.000 13.006.04.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS 18.501.000
@@ -4988,8 +4678,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.90 0100 1.615.000 4.4.90 0100 230.000 13.008.04.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 277.000
 
 Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimentação aos servidores. FISCAL 3.3.90 0100 277.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 151
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 13.008.04.128.1015.2070 - PROMOVER A GESTÃO DE PESSOAS 150.000
 
@@ -5011,8 +4699,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 1.937.000 560.000 2.497.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 152
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 13.011 - Fundo Previdenciário do Iperon R$ 1,00 Especificação Esfera Natureza FR Valor 13.011.09.272.1019.2854 - REALIZAR PAGAMENTOS DE APOSENTADORIA E PENSÕES 425.356.479
 
 Pagamento de aposentadorias, reformas e pensão aos dependentes dos segurados do Estado, civil e militar. SEGURIDADE 3.1.90 0240 425.336.479 3.3.90 0240 10.000 3.3.91 0240 10.000 13.011.09.272.1019.2855 - REALIZAR PAGAMENTO DE AUXÍLIOS PREVIDENCIÁRIOS 28.000.000
@@ -5032,8 +4718,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 Pagamento de aposentadorias aos inativos e pensão aos dependentes dos segurados do Estado SEGURIDADE 3.1.90 0240 18.151.000 13.012.09.272.1019.2031 - REALIZAR PAGAMENTOS DE AUXÍLIOS PREVIDENCIÁRIOS 7.500.000
 
 Pagamento de Auxílios previdenciários SEGURIDADE 3.1.90 0240 7.500.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 153
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 13.012.09.272.1019.9999 - RESERVA DE CONTINGÊNCIA 250.226.943 Aportar recursos para suplementar as despesas, quando insuficientes com aposentadorias, pensões e outros auxílios previdenciários, sentenças judiciais e despesas de exercícios anteriores. SEGURIDADE 9.9.99 0240 250.226.943 13.012.09.272.1019.0238 - ASSEGURAR RECURSOS PARA PAGAMENTO DE DESPESA JUDICIÁRIA PREVIDENCIÁRIA 1.000
 
@@ -5055,8 +4739,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 14.000 - SECRETARIA DE ESTADO DE FINANÇAS 14.001 - Secretaria de Estado de Finanças R$ 1,00 Especificação Esfera Natureza FR Valor 14.001.04.122.1277.2064 - PROMOVER A GESTÃO DE T.I. 3.916.204 Implantar recursos de TI (Tecnologia da Informação) visando à redução dos custos operacionais e dos serviços prestados à administração pública, além de acelerar os processos administrativos e possibilitar outras melhorias nas rotinas administrativas. FISCAL 3.3.90 0100 3.816.204
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 154
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 FISCAL 3.3.90 0213 100.000 14.001.04.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 12.954.508
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins da Secretaria de Finanças. FISCAL 3.3.90 0100 4.090.672 3.3.90 0213 8.863.836 14.001.04.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 2.095.000
@@ -5070,8 +4752,6 @@ Realizar pagamentos de remuneração de pessoal ativo e encargos sociais. FISCAL
 Estimular a cidadania e aumentar a arrecadação do Estado, através de Campanha Permanente intitulada "Nota Legal Rondoniense", conscientizando e incentivando a sociedade para exigir a nota fiscal no ato da compra. FISCAL 3.3.90 0100 1.050.000 14.001.04.123.1221.2643 - APOIAR O INCREMENTO DA ARRECADAÇÃO 4.026.800
 
 Controlar e gerenciar o ingresso de todas as Receitas Estaduais, através da disponibilização de meios e pontos de arrecadação, visando facilitar o pagamento de tributos pelos contribuintes, maior agilidade e segurança nos controles e análises das informaç FISCAL 3.3.90 0100 4.026.800
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 155
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 14.001.04.123.1221.2198 - MANTER O SISTEMAS DE EMISSÃO DE DOCUMENTOS ELETRONICOS 1.050.000
 
@@ -5091,8 +4771,6 @@ Assegurar os recursos para o pagamento e o gerenciamento da amortização, juros
 
 Efetuar o recolhimento ao Fundo que visa a participação na receita dos órgãos e entidades integrantes da administração pública direta, indireta e fundações mantidas ou supervisionadas pelo poder público, exceto os servidores da SESAU e SEDUC. FISCAL 3.3.90 0100 59.358.950 3.3.90 0213 700.000 3.3.90 0229 280.000 3.3.90 0232 25.000 3.3.90 0239 100.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 156
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 14.002.28.843.0000.0132 - ASSEGURAR OS RECURSOS PARA PAGAMENTO DE SENTENÇAS JUDICIAIS 40.500.772
 
 Assegurar recursos para garantir os pagamentos de custas e sentenças judiciais. FISCAL 3.3.90 0100 40.500.772 TOTAL DA UNIDADE
@@ -5110,8 +4788,6 @@ Promover melhorias e ampliação da infra-estrutura viária, visando oferecer de
 Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes Investimentos Inversões Financeiras Amortização da Dívida Reserva de Contingência Total
 
 53.528.960 87.902.040 141.431.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 157
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 14.012 - Fundo de Desenvolvimento e Aperfeiçoamento da Administração Tributária R$ 1,00
 
@@ -5131,8 +4807,6 @@ Assegurar o pagamento de sentenças judiciais como RPVs e precatórios. SEGURIDA
 
 Desenvolver atividades relacionadas com o pagamento do PASEP - Contribuição para Formação do Patrimônio do Servidor Público. SEGURIDADE 3.3.90 0240 7.000.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 158
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 14.023.09.122.1015.2644 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS - IPERON 16.023.000
 
 Assegurar o pagamento mensal da remuneração dos servidores administrativos efetivos e comissionados, novos servidores concursados e os respectivos encargos sociais. SEGURIDADE 3.1.90 0240 14.823.000 3.1.91 0240 1.200.000 14.023.09.122.1015.2812 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE - IPERON 3.217.123
@@ -5150,8 +4824,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 Reaparelhar as Unidades do Sistema de Segurança Pública e Unidades Integradas de Segurança. FISCAL 4.4.90 0100 100.000 15.001.06.181.2020.2146 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS - PM 343.382.000
 
 Efetuar o pagamento dos Servidores Militares, incluindo os encargos sociais legais. FISCAL 3.1.90 0100 304.352.000 3.1.91 0100 39.030.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 159
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 15.001.06.181.2020.2147 - ASSEGURAR A REMUMERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS - PC 269.992.000
 
@@ -5171,8 +4843,6 @@ Efetivar o auxilio financeiro no que tange a alimentação e fardamento para o d
 
 Efetivar o auxilio financeiro no que tange a alimentação e fardamento para o desempenho das funções dos Servidores Militares do Corpo de Bombeiros Militar. FISCAL 3.3.90 0100 3.540.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 160
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 15.001.06.122.2236.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 3.475.000
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.90 0100 3.430.000 3.3.91 0100 45.000 15.001.06.181.2236.1276 - ASSEGURAR A AQUISIÇÃO DE BENS PERMANENTE 602.600
@@ -5184,8 +4854,6 @@ Garantir pessoas certas, motivadas e éticas, nos lugares certos. FISCAL 3.3.90 
 Manter as operações aéreas de Segurança Pública integradas FISCAL 3.3.90 0100 1.000.000 15.001.06.181.2236.2314 - PROMOVER A COMUNICAÇÃO INSTITUCIONAL 22.200
 
 Definir as formas através das quais o Programa RONDÔNIASEGURA troca informações com seu público interno e externo. FISCAL 3.3.90 0100 22.200
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 161
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 15.001.06.181.2236.2176 - PROMOVER AÇÕES OPERACIONAIS DE SEGURANÇA PÚBLICA 50.250
 
@@ -5206,8 +4874,6 @@ Reaparelhar as unidades de polícia judiciária e os Institutos de Identificaç�
 Construir, reformar e ampliar as unidades que compõem a estrutura da Polícia Civil do Estado de Rondônia. FISCAL 4.4.90 0100 50.000 15.003.06.181.2020.2154 - ASSEGURAR A MANUTENÇÃO OPERACIONAL DA UNIDADE 7.599.000
 
 Manter em operação as unidades que compõe a estrutura da Polícia Civil do Estado de Rondônia. FISCAL 3.3.40 0100 5.000 3.3.90 0100 7.594.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 162
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 15.003.06.122.2236.2233 - SEGURANÇA PARA ESTUDAR 3.000 Promover circunstância seguras de aprendizagem através da integração de tempos e espaços, com a inclusão de diversos atores no processo educativo. FISCAL 3.3.90 0100 3.000 15.003.06.122.2236.2236 - ASSEGURAR RECURSOS PARA A SEGURANÇA 2.000
 
@@ -5231,8 +4897,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 Reaparelhar as Unidades do Sistema de Segurança Pública e Polícia Técnica. FISCAL 4.4.90 0100 350.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 163
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 15.005.06.128.2236.2894 - FORMAR, QUALIFICAR E CAPACITAR RECURSOS HUMANOS 200.250
 
 Promover a formação, qualificação e capacitação de recursos humanos, para o desenvolvimento das atividades inerentes a função policial militar, e ampliação da politica de policia comunitária e direitos humanos. FISCAL 3.3.90 0100 200.250 15.005.06.302.2236.2907 - EXECUTAR POLÍTICAS PÚBLICAS EM SAÚDE 220.000
@@ -5253,8 +4917,6 @@ Aparelhar as unidades da Polícia Técnico-Científica do Estado FISCAL 4.4.90 0
 
 Manter em operação as unidades que compõe a estrutura da Polícia Técnico-Científica do Estado. FISCAL 3.3.90 0100 708.520 3.3.91 0100 3.480
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 164
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 15.006.06.122.2236.2233 - SEGURANÇA PARA ESTUDAR 23.000 Promover circunstâncias seguras de aprendizagem através da integração de tempos e espaços, com a inclusão de diversos atores no processo educativo. FISCAL 3.3.90 0100 23.000 15.006.06.181.2236.2237 - TECNOLOGIA PARA A SEGURANÇA 6.000 Garantir a disponibilidade de soluções tecnológicas demandadas pelo Programa RONDÔNIA SEGURA FISCAL 3.3.90 0100 3.000 4.4.90 0100 3.000 TOTAL DA UNIDADE
 
 Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes Investimentos Inversões Financeiras Amortização da Dívida Reserva de Contingência Total
@@ -5272,8 +4934,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 15.014 - Fundo Especial do Corpo de Bombeiros Militar R$ 1,00 Especificação Esfera Natureza FR Valor 15.014.06.122.1243.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 3.758.020
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.90 0100 70.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 165
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 FISCAL 3.3.90 0226 3.643.020 3.3.91 0226 45.000 15.014.06.182.1243.1277 - ASSEGURAR A AQUISIÇÃO DE BENS PERMANENTES DA UNIDADE 5.054.480
 
@@ -5297,8 +4957,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 113.000 736.000 849.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 166
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 15.020 - Departamento Estadual de Trânsito R$ 1,00 Especificação Esfera Natureza FR Valor 15.020.06.181.1277.1020 - PROMOVER A GESTÃO DE PROCESSOS 2.876.258
 
 Equipar e reequipar as instalações físicas da Unidade Orçamentária, proporcionando celeridade e qualidade aos programas e ações. FISCAL 4.4.90 0240 1.976.200 4.4.90 0243 900.058 15.020.06.181.1277.1608 - PROMOVER A GESTÃO DO PATRIMÔNIO PARA QUALIDADE 12.000.000
@@ -5310,8 +4968,6 @@ FISCAL 3.3.90 0240 200.002 4.4.90 0240 11.799.998 15.020.06.181.1277.2064 - PROM
 Assegurar treinamento e capacitação para todos servidores públicos da unidade, com objetivo de melhor qualificá-los para exercícios de suas atividades. FISCAL 3.3.90 0240 2.178.400 4.4.90 0240 18.000 15.020.06.181.2236.2618 - REALIZAR EXAMES PRÁTICOS E TEÓRICOS 1.633.260
 
 Realizar exames práticos e teóricos para habilitar condutores de veículos conscientes da legislação de trânsito, e aptos a dirigir com prudência e responsabilidade. Essa ação guarda relação com o Componente 07 - do Programa Rondônia Segura. FISCAL 3.3.90 0240 1.633.260
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 167
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 15.020.06.181.2236.2271 - REALIZAR CAMPANHAS EDUCACIONAIS PARA PREVENÇÃO DE ACIDENTES DE TRÂNSITO NOS MUNICÍPIOS 10.500.004
 
@@ -5328,8 +4984,6 @@ Informar a sociedade mediante as atividades relacionadas ao trânsito, que este 
 Emitir documento oficial de habilitação a condutores aptos a conduzir veículos automotores em conformidade com a legislação em vigor. Essa ação guarda relação com o Componente 07 - do Programa Rondônia Segura. FISCAL 3.3.90 0240 14.573.496 15.020.04.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 24.852.221
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.90 0240 22.017.965 3.3.90 0243 700.350 3.3.91 0240 2.094.000 4.4.90 0240 39.906
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 168
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 15.020.04.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 19.008.000
 
@@ -5351,8 +5005,6 @@ Realizar pagamentos de remuneração de pessoal ativo e encargos sociais. FISCAL
 
 Custear a manutenção e a conservação dos bens móveis e imóveis na Capital e Interior do Estado. FISCAL 3.3.90 0240 49.852.600
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 169
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 15.020.04.122.1015.2282 - MANTER E CONSERVAR VEÍCULOS 3.577.000 Custear a manutenção e a conservação da Frota de Veículos do DETRAN. FISCAL 3.3.90 0240 3.577.000 TOTAL DA UNIDADE
 
 Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes Investimentos Inversões Financeiras Amortização da Dívida Reserva de Contingência Total
@@ -5369,15 +5021,11 @@ Manter e desenvolver a Educação Escolar indígena no Estado FISCAL 3.3.90 0118
 
 Garantir o cumprimento das políticas públicas para a educação de jovens e adultos. FISCAL 3.3.90 0118 304.617 4.4.90 0118 100.000 16.001.12.367.1076.2211 - MANTER O ENSINO ESPECIAL 225.322 Manter o funcionamento do Ensino Especial no Estado de Rondônia FISCAL 3.3.90 0118 151.922 4.4.90 0118 73.400
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 170
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 16.001.12.368.1076.2212 - MODERNIZAR E MONITORAR AS ESTATISTICAS EDUCACIONAIS 502.850
 
 Monitorar as Estatísticas Educacionais para melhoria da qualidade e equidade da oferta do ensino da rede pública. FISCAL 3.3.90 0112 316.850 3.3.90 0216 186.000 16.001.12.368.1076.2213 - MANTER AS UNIDADES ESCOLARES E ASSISTÊNCIA AOS EDUCANDOS 199.017.307
 
 Assegurar a manutenção das unidades escolares e a assistência aos educandos na Educação Básica e descentralização de recursos para unidades escolares, municípios e/ou entidades. através dos convênios e acordos celebrados com a Secretaria de Estado da E FISCAL 3.3.40 0112 24.144.108 3.3.40 0118 20.149.892 3.3.40 0208 25.825.000 3.3.50 0100 6.000.000 3.3.50 0112 18.629.726 3.3.50 0118 10.041.000 3.3.50 0221 19.049.435 3.3.90 0100 238.811 3.3.90 0112 13.377.682 3.3.90 0118 54.739.700 3.3.90 0221 3.534.232 4.4.40 0100 1.050.000 4.4.50 0100 1.399.908 4.4.90 0100 837.813 16.001.12.362.1076.2214 - MANTER O ENSINO MÉDIO 10.229.058 Fomentar e manter o Ensino Médio no Estado. FISCAL 3.3.90 0112 840.000 3.3.90 0118 8.504.258 4.4.90 0118 884.800 16.001.12.368.1076.2215 - MANTER A EDUCAÇÃO INTEGRAL 403.639 Melhoria da Qualidade da Educação Integral. FISCAL 3.3.90 0118 355.834 4.4.90 0118 47.805
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 171
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 16.001.12.361.1076.2216 - MANTER O ENSINO FUNDAMENTAL 1.093.607 Melhoria da qualidade do Ensino Fundamental no Estado. FISCAL 3.3.90 0118 984.995 4.4.90 0118 108.612 16.001.12.368.1076.2203 - MANTER E MELHORAR O ENSINO E A APRENDIZAGEM 2.579.399
 
@@ -5390,8 +5038,6 @@ Manter a formação Inicial e continuada de servidores, provimento, promoção d
 Assegurar a manutenção, construção, modernização e ampliação das unidades escolares FISCAL 3.3.90 0112 2.628.000 4.4.90 0112 27.850.812 4.4.90 0118 10.067.380 4.4.90 0221 6.119.704 16.001.12.362.1076.2228 - IMPLEMENTAR O PROGRAMA ESCOLA NOVO TEMPO 5.686.521
 
 Implementar ações de melhoria para Ensino Médio em Tempo Integral no Estado. FISCAL 3.1.90 0221 4.231.300 3.3.90 0118 261.892
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 172
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 FISCAL 3.3.90 0221 197.904 4.4.90 0221 995.425 16.001.12.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 18.346.467
 
@@ -5406,8 +5052,6 @@ Efetuar o pagamento da remuneração de profissionais do magistério atuantes no
 Remunerar os servidores de apoio das escolas na modalidade do ensino fundamental. FISCAL 3.1.90 0118 32.575.086 3.1.91 0118 2.992.388 16.001.12.362.1015.2747 - ASSEGURAR A REMUNERAÇÃO DE SERVIDORES DE APOIO DO ENSINO MÉDIO E ENCARGOS 53.323.392
 
 Assegurar o pagamento da remuneração de servidores de apoio que atuam nas unidades escolares. FISCAL 3.1.90 0118 48.384.268 3.1.91 0118 4.939.124
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 173
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 16.001.12.368.1015.2817 - MODERNIZAR E MANTER OS CONSELHOS 1.188.788
 
@@ -5431,8 +5075,6 @@ FISCAL 3.3.90 0100 120.000 16.004.04.122.1015.2087 - ASSEGURAR A MANUTENÇÃO AD
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.90 0100 856.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 174
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 FISCAL 4.4.90 0100 85.500 16.004.04.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 199.000
 
 Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimentação aos servidores. FISCAL 3.3.90 0100 199.000 16.004.04.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS 2.967.000
@@ -5449,8 +5091,6 @@ Executar infraestruturas para desenvolvimento cultural para implantação, manut
 
 Visa a implementação das ações destinadas ao apoio as entidades esportivas de abrangência estadual e municipal, integrantes do Sistema Estadual de Desporto de forma a promover o fomento da modalidade em todas as suas manifestações, objetivando a elevação FISCAL 3.3.50 0100 650.000 3.3.90 0100 1.324.800
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 175
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 FISCAL 3.3.90 0220 200.000 16.004.27.811.1216.1154 - CAPACITAR OS AGENTES DO ESPORTE – PROCAP 167.250
 
 Implementação ações destinadas a capacitação e aperfeiçoamento dos profissionais de Educação Física, gestores municipais e agentes do desporto através de subsídios que permitam um melhor desempenho e uma maior segurança nos serviços prestados, contribuind FISCAL 3.3.90 0100 167.250 16.004.27.812.1216.1157 - GERIR OS ESPAÇOS DESPORTIVOS – PROGESP 60.000
@@ -5464,8 +5104,6 @@ Visa a implementação das ações destinadas ao Desporto de Rendimento dentro d
 Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes Investimentos Inversões Financeiras Amortização da Dívida Reserva de Contingência Total
 
 2.967.000 8.695.500 145.500 11.808.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 176
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 16.013 - Fundo Estadual de Desenvolvimento da Cultura R$ 1,00 Especificação Esfera Natureza FR Valor 16.013.13.392.1215.4023 - GERENCIAR O FUNDO ESTADUAL DE DESENVOLVIMENTO DA CULTURA - FEDEC 1.000.000
 
@@ -5485,8 +5123,6 @@ Garantir a oferta e expansão do Ensino Agroecológico FISCAL 3.3.90 0112 694.48
 
 Assegurar a manutenção das unidades executoras da educação profissional, construção, modernização e ampliação das unidades e a assistência aos educando na educação profissional. FISCAL 3.3.50 0112 65.280 3.3.90 0100 500.000 3.3.90 0112 148.296 4.4.90 0112 75.424
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 177
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 16.020.12.363.1063.2257 - FOMENTAR AÇÕES DE DESENVOLVIMENTO CIENTÍFICO, TECNOLÓGICO E DE INOVAÇÃO 265.886
 
 Amparar a pesquisa científica básica e aplicada ao desenvolvimento tecnológico e a inovação no Estado de Rondônia nas áreas consideradas estratégias. FISCAL 3.3.90 0112 265.886 16.020.12.363.1063.2258 - MANTER E AMPLIAR A EDUCAÇÃO PROFISSIONAL 150.000
@@ -5504,8 +5140,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 16.031 - Fundação Cultural do Estado de Rondônia R$ 1,00 Especificação Esfera Natureza FR Valor 16.031.13.392.1132.4024 - GERENCIAR A FUNDAÇÃO PALÁCIO DAS ARTES DE RONDÔNIA - FUNPAR 446.400
 
 Garantir o funcionamento dos Teatros Palácio das Artes e Guaporé, em Porto Velho, com atividades artístico- culturais. FISCAL 3.3.90 0100 46.400 3.3.90 0240 278.000 4.4.90 0240 122.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 178
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 16.031.13.392.1132.2219 - GERENCIAR O MUSEU DA MEMÓRIA RONDONIENSE 150.000
 
@@ -5529,8 +5163,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 1.350.000 4.028.000 322.000 5.700.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 179
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 17.000 - SECRETARIA DE ESTADO DE SAÚDE 17.002 - Hospital de Base Doutor Ary Pinheiro R$ 1,00 Especificação Esfera Natureza FR Valor 17.002.10.122.2034.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 114.000
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. SEGURIDADE 3.3.90 0110 114.000 17.002.10.302.2034.4009 - ASSEGURAR ATENDIMENTO EM SAÚDE NAS UNIDADES HOSPITALARES 300.000
@@ -5551,8 +5183,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 414.000 414.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 180
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 17.004 - Hospital e Pronto Socorro João Paulo II R$ 1,00 Especificação Esfera Natureza FR Valor 17.004.10.122.2034.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 114.000
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. SEGURIDADE 3.3.90 0110 114.000 17.004.10.302.2034.4009 - ASSEGURAR ATENDIMENTO EM SAÚDE NAS UNIDADES HOSPITALARES 300.000
@@ -5572,8 +5202,6 @@ Garantir os recursos necessários para assegurar a manutenção das Unidades Hos
 Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes Investimentos Inversões Financeiras Amortização da Dívida Reserva de Contingência Total
 
 414.000 414.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 181
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 17.006 - Centro de Medicina Tropical do Estado de Rondônia R$ 1,00 Especificação Esfera Natureza FR Valor 17.006.10.122.2034.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 114.000
 
@@ -5597,8 +5225,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 Assegurar os repasses da cota-parte estadual referentes à Atenção Básica para os municípios. SEGURIDADE 3.3.40 0110 6.000.020
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 182
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 17.012.10.301.2068.2882 - ADMINISTRAR ATIVIDADES DE PROGRAMAS ESTRATÉGICOS DE SAÚDE 1.560.000
 
 Assegurar os recursos necessários para os diversos programas estratégicos (Criança, Adolescente, Mulher, Homem, Idoso, Prisional, entre outros) de saúde. SEGURIDADE 3.3.90 0100 660.000 3.3.90 0110 100.000 3.3.90 0209 800.000 17.012.10.303.2069.2129 - ASSEGURAR A ASSISTÊNCIA FARMACÊUTICA ESPECIALIZADA 2.395.800
@@ -5613,8 +5239,6 @@ Assegurar os recursos necessários para as Obras (Construção, Reformas e Ampli
 
 Assegurar os recursos necessários para a implementação e manter 35 Redes de Atenção à Saúde (RAS) no Estado de Rondônia. SEGURIDADE 3.3.90 0209 15.000.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 183
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 17.012.10.302.2034.2114 - GESTÃO DAS PARCERIAS PÚBLICAS E PRIVADAS 8.000.000
 
 Implantar e implementar as parcerias com entes públicos e privados para a gestão de Hospital de Urgência e Emergência. SEGURIDADE 3.3.90 0110 8.000.000 17.012.10.302.2034.2117 - INCENTIVO AOS HOSPITAIS DE PEQUENO PORTE 4.000.015
@@ -5627,8 +5251,6 @@ Garantir os recursos necessários para assegurar a manutenção das Unidades Hos
 
 Assegurar os recursos necessários para a manutenção das Unidades Ambulatoriais (POC, SAMD, CDA, CDI, LACEN, CERO, LEPAC, CEO), bem como do CEREST, CEPEM, e Unidade de Saúde Fluvial Walter Bartolo, favorecendo um atendimento de excelência no SUS. SEGURIDADE 3.3.90 0110 12.893.387 3.3.90 0209 28.983.113 17.012.10.301.1093.1118 - REGIONALIZAR A GESTÃO DO SUS 2.442.000 Assegurar os recursos necessários para a Regionalização da Saúde. SEGURIDADE 3.3.90 0110 200.000 3.3.90 0209 2.242.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 184
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 17.012.10.301.1093.4005 - ATENDER USUÁRIOS DO SUS EM SITUAÇÕES EXCEPCIONAIS 11.059.000
 
 Assegurar os atendimentos aos pacientes de saúde sobrevindo de demandas judiciais. SEGURIDADE 3.3.90 0110 11.059.000 17.012.10.122.1093.4006 - ASSEGURAR FUNCIONAMENTO DO CONSELHO ESTADUAL DE SAÚDE 1.000.400
@@ -5640,8 +5262,6 @@ Assegurar o apoio necessário para o financiamento das entidades públicas e pri
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. SEGURIDADE 3.3.20 0110 5.000 3.3.40 0110 5.000 3.3.90 0110 44.401.290 3.3.90 0213 7.589.000 17.012.10.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 26.570.000
 
 Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimentação aos servidores. SEGURIDADE 3.3.90 0110 26.570.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 185
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 17.012.10.122.1015.2115 - QUALIFICAR PROFISSIONAIS PARA O SUS 2.190.000
 
@@ -5658,8 +5278,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 Realizar obras de melhorias de infraestruturas em unidades da hemorrede FHEMERON. SEGURIDADE 3.3.90 0240 200.000 4.4.90 0240 200.000 17.032.10.302.1246.2145 - ASSISTÊNCIA HEMOTERÁPICA E HEMATOLÓGICA 8.682.000
 
 Atender as demandas de produtos e serviços hemoterápicos e hematológicos da rede da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar do sistema SUS, Privados e portadores de patologias hematológicas. SEGURIDADE 3.3.90 0209 7.850.000 3.3.90 0240 682.000 4.4.90 0209 150.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 186
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 17.032.10.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 4.432.000
 
@@ -5681,8 +5299,6 @@ Garantir o funcionamento e manutenção da unidade administrativa e demais açõ
 
 Garantir o pagamento de auxílios saúde e transporte aos servidores da unidade administrativa SEGURIDADE 3.3.90 0110 120.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 187
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 17.033.10.122.1275.2891 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS 1.135.000
 
 Garantir o pagamento do pessoal ativo e encargos sociais SEGURIDADE 3.1.90 0110 1.090.000 3.1.91 0110 45.000 17.033.10.128.1275.2940 - FORMAR, QUALIFICAR E CAPACITAR RECURSOS HUMANOS 563.638
@@ -5700,8 +5316,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 Realizar pagamento de inscrições, diárias e passagens para os servidores SEGURIDADE 3.3.90 0207 29.000 3.3.90 0209 261.000 17.034.10.305.2023.2263 - EXECUTAR AÇÕES DE VIGILÂNCIA EM SAÚDE 4.547.781
 
 Promover ação de vigilância de doenças transmissíveis, não transmissíveis e agravos, com ações capazes de eliminar, diminuir ou prevenir riscos á saúde e de intervir nos problemas sanitários, de saúde ambiental, analisar, conhecer, além de pesquisar os fa SEGURIDADE 3.3.50 0209 168.957 3.3.90 0207 261.000 3.3.90 0209 4.107.824 4.4.90 0207 10.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 188
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 17.034.10.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 4.581.000
 
@@ -5721,8 +5335,6 @@ Promover a Gestão Socioambiental Sustentável. FISCAL 3.3.90 0100 100.000 3.3.9
 
 Promover a implementação, acompanhamento e monitoramento da regularização ambiental das propriedades e posses rurais. FISCAL 3.3.90 0100 430.979 3.3.90 0216 100.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 189
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 18.001.18.542.1075.2847 - PROMOVER A GESTÃO DAS UNIDADES DE CONSERVAÇÃO 243.346
 
 Manter e ampliar a rede de Unidades de Conservação regularizando a situação das terras para atender aos objetivos da conservação e preservação da natureza, protegendo a biodiversidade, os recursos hídricos e manter as populações extrativistas e tradicion FISCAL 3.3.90 0100 82.746 3.3.90 0216 160.600 18.001.18.542.1075.2585 - IMPLEMENTAR PROJETO DE INCENTIVO AO REFLORESTAMENTO 1.862.813
@@ -5734,8 +5346,6 @@ Promover a integração entre a política pública estadual e demais setores ela
 Promover ações de controle e fiscalização ambiental em nível estadual. FISCAL 3.3.90 0100 200.000 3.3.90 0216 50.000 4.4.90 0216 50.000 18.001.04.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 5.637.175
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.90 0100 5.262.175 4.4.90 0100 375.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 190
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 18.001.04.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 916.600
 
@@ -5757,8 +5367,6 @@ Promover a implementação, acompanhamento e monitoramento da regularização am
 
 Redução das emissões de gases do efeito estufa, adaptação e mitigação dos efeitos das mudanças climáticas. FISCAL 3.3.90 0205 130.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 191
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 18.011.18.542.1232.2847 - PROMOVER A GESTÃO DAS UNIDADES DE CONSERVAÇÃO 1.151.000
 
 Manter e ampliar a rede de Unidades de Conservação regularizando a situação das terras para atender aos objetivos da conservação e preservação da natureza, protegendo a biodiversidade, os recursos hídricos e manter as populações extrativistas e tradiciona FISCAL 3.3.90 0205 1.151.000 18.011.18.125.1232.2026 - ADMINISTRAR A EXPLORAÇÃO FLORESTAL 266.000
@@ -5779,8 +5387,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 19.000 - SECRETARIA DE ESTADO DE AGRICULTURA
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 192
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 19.001 - Secretaria de Estado da Agricultura R$ 1,00 Especificação Esfera Natureza FR Valor 19.001.20.608.2053.2033 - PROMOVER A CADEIA PRODUTIVA DA AQUICULTURA 740.000
 
 Planejar, fomentar, desenvolver e coordenar estudos objetivando o desenvolvimento sustentável da aquicultura nos aspectos relacionados à produção, infraestrutura, logística, crédito, assistência técnica e extensão rural, comercialização, pesquisa, geração FISCAL 3.3.90 0100 740.000 19.001.20.608.2037.1018 - FORTALECER O FUNDO ESTADUAL DE DESENVOLVIMENTO DA AGRICULTURA FAMILIAR - FEDAF 180.000
@@ -5792,8 +5398,6 @@ Manter emprego no campo, aumentar a produção diversificada de alimentos com me
 Viabilizar a produção de alimentos básicos, apoiar ao Arranjos Produtivos Locais (APLs), visando o atendimento das demandas regionais, contribuindo para a segurança alimentar e geração de trabalho e renda para produtores da agricultura familiar. FISCAL 3.3.90 0100 300.000 19.001.20.605.2037.1081 - DESENVOLVER A SUSTENTABILIDADE DAS COMUNIDADES TRADICIONAIS 1.070.000
 
 Promover desenvolvimento do setor agropecuário. FISCAL 4.4.40 0100 800.000 4.4.50 0100 270.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 193
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 19.001.20.661.2055.2014 - APOIAR A IMPLANTAÇÃO DE AGROINDUSTRIA 130.000
 
@@ -5809,8 +5413,6 @@ Incentivar e ampliar os sistemas de produção agroecológica e orgânica de ali
 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.20 0100 278.160 3.3.90 0100 3.500.840
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 194
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 FISCAL 3.3.91 0100 30.000 4.4.90 0100 350.000 19.001.04.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 433.000
 
 Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimentação aos servidores. FISCAL 3.3.90 0100 433.000 19.001.04.131.1015.2554 - PROMOVER A PUBLICIDADE INSTITUCIONAL 300.000
@@ -5825,8 +5427,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 9.150.000 10.942.000 87.110.000 107.202.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 195
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 19.011 - Fundo de Apoio à Cultura do Café em Rondônia R$ 1,00 Especificação Esfera Natureza FR Valor 19.011.20.608.1024.1091 - MODERNIZAR A CAFEICULTURA 36.000 Promover a revitalização da cafeicultura com técnicas em manejo gerando a melhoria da qualidade e aumento da produtividade FISCAL 3.3.90 0240 34.095 4.4.90 0240 1.905 TOTAL DA UNIDADE
 
 Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes Investimentos Inversões Financeiras Amortização da Dívida Reserva de Contingência Total
@@ -5840,8 +5440,6 @@ Incrementar os investimentos em obras civis, com recursos financeiros do Fundo E
 Dotar a Defesa Sanitária Animal de mecanismos que proporcionem a produção de conhecimento na área de sanidade e inspeção animal, à modernização e o seu aprimoramento tecnológico. FISCAL 3.3.91 0240 309.750 4.4.91 0240 575.250 19.014.20.609.1223.2467 - PROMOVER A EDUCAÇÃO EM SAÚDE ANIMAL E A CAPACITAÇÃO CONTINUADA 3.853.950
 
 Dotar a Defesa Sanitária Animal de mecanismos que proporcionem maior eficiência e resultados por meio de atividades de Educação em Saúde Animal e Capacitação Continuada. FISCAL 3.3.90 0240 3.853.950
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 196
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 19.014.20.609.1223.2171 - GARANTI O ENFRENTAMENTO DE EMERGÊNCIA SANITÁRIA ANIMAL 194.840
 
@@ -5863,8 +5461,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 4.326.932 1.515.068 4.000.000 9.842.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 197
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 19.023 - Agência de Defesa Sanitária Agrossilvipastoril do Estado de Rondônia R$ 1,00
 
 Especificação Esfera Natureza FR Valor 19.023.20.122.1224.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 16.320.279
@@ -5881,8 +5477,6 @@ Realizar pagamentos de remuneração de pessoal ativo e encargos sociais. FISCAL
 
 Manter e ampliar a vigilância e defesa sanitária animal; a inspeção e classificação de produtos de origem animal, seus derivados, subprodutos e resíduos de valor econômico; e a fiscalização dos insumos e dos serviços usados nas atividades agropecuárias, FISCAL 3.3.90 0240 2.194.759 TOTAL DA UNIDADE
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 198
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes Investimentos Inversões Financeiras Amortização da Dívida Reserva de Contingência Total
 
 68.330.212 25.350.788 93.681.000
@@ -5896,8 +5490,6 @@ Garantir recursos para gestão das atividades Administrativas, Social, Cultural,
 Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimentação aos servidores. FISCAL 3.3.90 0100 3.180.000 19.025.20.606.2024.2019 - PROMOVER ASSISTÊNCIA TÉCNICA E EXTENSÃO RURAL 2.570.900
 
 Garantir a prestação de Assistência Técnica e Extensão Rural, bem como a disponibilização de insumos, material, maquinas e equipamento apropriados ao processo produtivo. dos Agricultores Familiares. FISCAL 3.3.90 0100 237.550 3.3.90 0240 2.121.350 3.3.90 0243 108.000 3.3.90 1240 2.000 4.4.90 0243 100.000 4.4.90 1240 2.000 19.025.20.122.2024.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS 79.000.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 199
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 Realizar pagamentos de remuneração de pessoal ativo e encargos sociais. FISCAL 3.1.90 0100 79.000.000 TOTAL DA UNIDADE
 
@@ -5913,8 +5505,6 @@ Promover a profissionalização e o desenvolvimento do apenado, com ações de r
 
 Construção e ampliação de unidades prisionais visando a expansão e modernização do sistema penitenciário. FISCAL 4.4.40 0233 48.000 4.4.90 0100 1.000.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 200
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 21.001.03.421.1242.2818 - GARANTIR A GESTÃO COMPARTILHADA DO SISTEMA PENITENCIÁRIO 650.000
 
 Promover o desenvolvimento do Sistema Penitenciário, assegurando condições dignas a todos os que se encontram privados de liberdade. FISCAL 3.3.50 0100 500.000 4.4.50 0100 150.000 21.001.03.421.1242.2893 - FORNECER ALIMENTAÇÃO PARA POPULAÇÃO CARCERÁRIA 46.591.000
@@ -5928,8 +5518,6 @@ Promover o desenvolvimento do sistema prisional, assegurando condições dignas 
 Garantir recursos para a manutenção das atividades administrativas e dar suporte as demais ações e programas fins. FISCAL 3.3.90 0100 2.580.000 3.3.91 0100 40.000 4.4.90 0100 498.000 21.001.04.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS 14.740.000
 
 Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimentação aos servidores. FISCAL 3.3.90 0100 14.740.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 201
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 21.001.04.122.1015.2909 - MANTER CONSELHOS ESTADUAIS VINCULADOS A SEJUS 262.000
 
@@ -5951,8 +5539,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 23.000 - SECRETARIA DE ESTADO DE ASSISTÊNCIA E DO DESENVOLVIMENTO SOCIAL
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 202
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 23.001 - Secretaria de Estado da Assistência e do Desenvolvimento Social R$ 1,00 Especificação Esfera Natureza FR Valor 23.001.08.244.1290.2006 - FORTALECER A INCLUSÃO PRODUTIVA E TECNOLÓGICA NAS ÁREAS URBANAS E RURAL 20.000
 
 Fortalecer a inclusão socioprodutiva pelo trabalho decente das pessoas em situação de pobreza e extrema pobreza das zonas urbana e rural, com vistas à emancipação; buscar a elevação da renda da população, reduzindo a vulnerabilidade econômica e social dos SEGURIDADE 3.3.90 0100 20.000 23.001.08.244.1290.2009 - PROMOVER A INTERMEDIAÇÃO DE MÃO DE OBRA 420.000
@@ -5967,8 +5553,6 @@ Minimização da vulnerabilidade temporária e reconstrução das condições de
 
 Implementar e consolidar a política de Segurança Alimentar e Nutricional no Estado de Rondônia. SEGURIDADE 3.3.90 0100 170.000 4.4.90 0100 80.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 203
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 23.001.08.244.1291.2010 - PROMOVER POLÍTICAS PÚBLICAS DE IGUALDADES E DIREITOS HUMANOS 1.055.000
 
 Fortalecer políticas públicas de Direitos Humanos nos municípios do Estado de Rondônia, bem como desenvolver mecanismos, programas, projetos com foco na etnia e gênero. SEGURIDADE 3.3.90 0100 1.045.000 4.4.90 0100 10.000 23.001.08.244.1291.2011 - PROMOVER O ACESSO AOS SERVIÇOS DE ATENDIMENTO AO CIDADÃO 7.172.000
@@ -5982,8 +5566,6 @@ Promover a participação dos beneficiários nos processos de decisão; fomentar
 Aumentar a oferta de serviços de atenção,tratamento, recuperação e reinserção social as pessoas em uso, abuso e dependencia química. SEGURIDADE 3.3.90 0100 560.000 4.4.90 0100 40.000 23.001.14.422.2049.4543 - APOIAR, DIVULGAR E PROMOVER A CULTURA DA PAZ 200.000
 
 Promover ações educativas e de mobilização social. SEGURIDADE 3.3.90 0100 200.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 204
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 23.001.04.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 4.563.000
 
@@ -6003,8 +5585,6 @@ Especificação Esfera Natureza FR Valor 23.011.08.244.1121.2196 - FORTALECER A 
 
 Apoiar ações de incentivo ao trabalho e a geração de renda a partir de projetos de inclusão produtiva por meio de investimento de fomento e custeio para empreendimentos econômicos solidários e empreendedores individuais. SEGURIDADE 3.3.90 0117 4.500.000 4.4.90 0117 300.000 4.5.50 0117 1.000.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 205
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 23.011.08.244.1121.2197 - PROMOVER ACESSO AOS SERVIÇOS PÚBLICOS 12.095.000
 
 Promover autonomia e protagonismo das famílias em situação de vulnerabilidade social no Estado de Rondônia. SEGURIDADE 3.3.40 0117 1.000.000 3.3.90 0117 3.682.620 4.4.40 0117 4.000.000 4.4.90 0117 3.412.380 TOTAL DA UNIDADE
@@ -6018,8 +5598,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 Ampliar a proteção socioassistencial contribuindo para o enfrentamento da pobreza e das desigualdades sociais e para a garantia de direitos, potencializando a capacidade gestora dos serviços. SEGURIDADE 3.3.90 0100 292.000 3.3.90 0222 200.000 4.4.90 0222 10.000 23.012.08.244.1293.2066 - ESTRUTURAR A REDE DE PROTEÇÃO SOCIAL BÁSICA E ESPECIAL DE MÉDIA E ALTA COMPLEXIDADE 25.000
 
 Fortalecer a rede de proteção social básica e especial nos municípios do Estado de Rondônia. SEGURIDADE 3.3.90 0100 5.000 3.3.90 0222 20.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 206
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 23.012.08.244.1293.2074 - FORTALECER A GESTÃO DO TRABALHO DO SISTEMA ÚNICO DE ASSISTÊNCIA SOCIAL - SUAS 86.000
 
@@ -6045,8 +5623,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 186.000 125.000 311.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 207
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 23.015 - Fundo Estadual dos Direitos da Pessoa Idosa R$ 1,00 Especificação Esfera Natureza FR Valor 23.015.08.241.1291.2266 - FORTALECIMENTO DA POLITICA ESTADUAL DOS DIREITOS DA PESSOA IDOSA 500.000
 
 Desenvolver políticas públicas de Direitos da Pessoa Idosa através da gestão integrada com outras políticas setoriais, fortalecendo programas e projetos voltados aos direitos do idoso. SEGURIDADE 3.3.90 0100 485.000 4.4.90 0100 15.000 TOTAL DA UNIDADE
@@ -6069,8 +5645,6 @@ Garantir recursos para a manutenção das atividades administrativas e dar supor
 
 Realizar pagamentos de auxílios saúde, auxílio transporte e auxílio alimentação aos servidores. FISCAL 3.3.90 0100 2.400.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 208
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 23.030.08.243.1026.2273 - PROMOVER E QUALIFICAR O ATENDIMENTO SOCIOEDUCATIVO DO ESTADO RONDÔNIA 3.643.689
 
 Garantir recursos para a execução das medidas socioeducativas SEGURIDADE 3.3.50 0100 50.000 3.3.90 0100 3.452.477 4.4.90 0100 141.212 23.030.04.122.1026.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS 21.601.000
@@ -6089,8 +5663,6 @@ Atender pagamentos de membros e servidores inativos e pensionistas de membros. F
 
 Proporcionar o desenvolvimento das atividades meio e fim por meio de construções, ampliações e reforma das unidades físicas do Ministério Público do Estado de Rondônia, proporcionando, com isso, um ambiente ideal para o desenvolvimento das atividades dos FISCAL 3.3.90 0100 1.648.840 4.4.90 0100 150.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 209
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 29.001.03.128.1280.2989 - MANTER O PROGRAMA DE ESTÁGIO PARA ESTUDANTES 4.340.038
 
 Dar suporte ao Programa de Estágio do Ministério Público do Estado de Rondônia, destinado aos estudantes de ensino médio e superior, para propiciar a complementação do ensino e da aprendizagem, através de atividades extracurriculares. Serão atendidos por FISCAL 3.3.90 0100 4.340.038 29.001.03.122.1280.2994 - ADQUIRIR BENS MÓVEIS E IMÓVEIS 2.597.055 Fortalecer as unidades administrativas do Ministério Público com aquisição de bens móveis e imóveis FISCAL 4.4.90 0100 2.597.055 29.001.03.122.1280.2002 - GERENCIAR E MANTER AS AÇÕES ADMINISTRATIVAS DO MPRO 20.012.534
@@ -6102,8 +5674,6 @@ Garantir aos membros e servidores do Ministério Público Estadual qualidade de 
 Assegurar pagamentos mensais da remuneração dos servidores administrativos efetivos e comissionados, novos servidores concursados e os respectivos encargos sociais. FISCAL 3.1.90 0100 82.530.832 3.1.91 0100 5.797.501 29.001.03.122.1280.2025 - ASSEGURAR A REMUNERAÇÃO DE MEMBROS ATIVOS 82.035.321
 
 Assegurar pagamentos mensais da remuneração de membros ativos, pagamento decorrente de ingresso de novos promotores e respectivos encargos sociais. FISCAL 3.1.90 0100 74.400.080 3.1.91 0100 7.635.241
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 210
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 29.001.03.126.1280.2976 - EXPANDIR, ATUALIZAR E MANTER OS RECURSOS TECNOLÓGICOS 11.200
 
@@ -6125,8 +5695,6 @@ Especificação Esfera Natureza FR Valor 29.012.03.122.1280.2994 - ADQUIRIR BENS
 
 Gerenciar e Manter a estrutura administrativa do Ministério Público do Estado de Rondônia na capital e interior do Estado, gerenciando o desempenho das atividades, viabilizando recursos para manter o Ministério Público forte, atuante, presente na defesa i FISCAL 3.3.90 0227 10.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 211
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 29.012.03.126.1280.2976 - EXPANDIR, ATUALIZAR E MANTER OS RECURSOS TECNOLÓGICOS 6.985.726
 
 Dotar o MPE-RO de recursos de tecnologia da informação e comunicação, criando um ambiente com infraestrutura capaz de tornar as atividades institucionais mais seguras, céleres e econômicas, tanto nas atividades meio e fim, fomentando a inovação e atualiza FISCAL 3.3.90 0227 5.430.886 4.4.90 0227 1.354.840 4.4.90 0249 200.000 29.012.03.128.1280.2951 - CAPACITAR E APERFEIÇOAR AGENTES POLÍTICOS 1.130.164
@@ -6142,8 +5710,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 29.013 - Fundo de Reconstituição de Bens Lesados R$ 1,00 Especificação Esfera Natureza FR Valor 29.013.03.091.1001.4544 - RECONSTITUIR BENS DE INTERESSES DIFUSOS E COLETIVOS LESADOS 275.000
 
 Ressarcir a coletividade por danos causados ao meio ambiente, à economia popular, aos bens e direitos de valor artístico, histórico, estético, turístico e paisagístico, à ordem urbanística, à ordem econômica, ao patrimônio público. FISCAL 4.4.90 0249 275.000
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 212
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 29.013.03.091.1001.2268 - CUSTEIO DE HONORÁRIO PERÍCIAIS 25.000 Atuar no custeio de exames periciais, vistoria e estudos técnicos-cientificos, solicitados pelos órgãos de execução do MPRO para fins de instrução de procedimentos administrativos, inquérito civis, ações civis públicas e ações penais correlatas cujo objet FISCAL 3.3.90 0249 25.000 TOTAL DA UNIDADE
 
@@ -6161,8 +5727,6 @@ Garantir à população um atendimento de qualidade, ágil e contínuo, com foco
 
 Preencher o quadro de pessoal da Defensoria Pública por meio da realização de concurso público, nos termos da Lei Complementar nº 117/1994 e da Lei Complementar nº 703/2013. FISCAL 3.3.90 0100 500.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 213
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 30.001.03.422.2043.2109 - ASSEGURAR O PAGAMENTO DE REMUNERAÇÃO, BENEFÍCIOS E ENCARGOS SOCIAIS DE MEMBROS 35.535.266
 
 Assegurar o pagamento da remuneração dos membros ativos e de novos defensores públicos nomeados por meio de concurso público, incluindo-se os respectivos encargos sociais e os auxílios alimentação, saúde e transporte e demais benefícios de caráter indeniz FISCAL 3.1.90 0100 30.209.103 3.1.91 0100 3.519.253 3.3.90 0100 1.806.910 30.001.03.122.2043.2182 - MANTER O FUNCIONAMENTO DA DEFENSORIA PÚBLICA DO ESTADO 6.899.605
@@ -6177,8 +5741,6 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 49.441.579 16.455.221 750.200 66.647.000
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 214
-
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 30.011 - Fundo Especial da Defensoria Pública do Estado de Rondônia R$ 1,00 Especificação Esfera Natureza FR Valor 30.011.03.422.2046.1026 - APARELHAR AS UNIDADES DA DEFENSORIA PÚBLICA DO ESTADO 302.133
 
 Garantir à população um atendimento de qualidade, ágil e contínuo, com foco na reestruturação física, ampliação da acessibilidade aos portadores de necessidades especiais, padronização de rotinas de atendimento e implantação de mecanismos de redução do te FISCAL 4.4.90 0230 302.133 30.011.03.126.2046.1096 - MODERNIZAR A GESTÃO E SISTEMAS DE INFORMAÇÃO 1.564.824
@@ -6190,8 +5752,6 @@ Expandir e descentralizar o atendimento prestado pela Defensoria Pública, por m
 Investir no aperfeiçoamento do capital humano da Defensoria Pública, por meio da participação em eventos e do estabelecimento de programas de formação continuada presencial e à distância, de forma a garantir a qualidade dos serviços prestados e ampliar o FISCAL 3.3.90 0230 900.000 30.011.03.122.2046.2182 - MANTER O FUNCIONAMENTO DA DEFENSORIA PÚBLICA DO ESTADO 2.797.043
 
 Garantir a operacionalização e o aperfeiçoamento das atividades finalísticas e administrativas da Defensoria Pública do Estado. FISCAL 3.3.90 0230 2.399.395 3.3.91 0230 296.088 4.4.90 0230 101.560
-
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 215
 
 Quadro de Detalhamento de dotações Referente ao Exercício de 2019 TOTAL DA UNIDADE
 
@@ -6205,23 +5765,17 @@ Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes
 
 4.526.376.982 73.505.724 2.387.687.273 764.681.970 10.646.390 139.215.197 287.659.943 8.189.773.479
 
-Demonstrativo QDD MODALIDADE (4289638) SEI 0005.480532/2018-14 / pg. 216
-
 LEI Nº 4.455 DE 07 DE JANEIRO DE 2019 - LEI ORÇAMENTÁRIA PARA O EXERCÍCIO DE 2019 Demonstrativo da Receita Corrente Líquida
 
 PREVISÃO ESPECIFICAÇÃO ESTIMADA LOA2019 RECEITAS CORRENTES (I) 9.761.271.479 Impostos, Taxas e Contribuições de Melhoria 4.610.331.000 ICMS 3.655.780.000 IPVA 373.496.000 ITCD 18.695.000 IRRF 434.477.000 Outros Impostos, Taxas e Contribuições de Melhoria 127.883.000 Contribuições 386.245.479 Receita Patrimonial 309.492.000 Rendimentos de Aplicação Financeira 292.068.000 Outras Receitas Patrimoniais 17.424.000 Receita Agropecuária 0 Receita Industrial 0 Receita de Serviços 265.605.000 Transferências Correntes 3.956.788.000 Cota-Parte do FPE 2.636.031.000 Transferências da LC 87/1996 3.593.000 Transferências da LC 61/1989 22.528.000 Transferências do FUNDEB 789.421.000 Outras Transferências Correntes 505.215.000 Outras Receitas Correntes 232.810.000 DEDUÇÕES (II) -2.610.404.479 Transferências Constitucionais e Legais -1.106.683.250 Contrib. do Servidor para o Plano de Previdência -385.471.479 Compensação Financ. entre Regimes Previdência -774.000 Dedução de Receita para Formação do FUNDEB -1.117.475.750
 
 RECEITA CORRENTE LÍQUIDA (III) = (I - II) 7.150.867.000
 
-Demonstrativo RECEITA CORRENTE LIQUIDA (4289704) SEI 0005.480532/2018-14 / pg. 217
-
 Demonstrativo analítico da receita classificada por fonte de recurso
 
 R$ 1,00
 
 0100 - Recursos Ordinários. R$ 4.971.275.000,00 11130311 Imposto sobre a Renda - Retido na Fonte - Trabalho - Principal R$ 434.477.000,00 11180121 Imposto sobre a Propriedade de Veículos Automotores - Principal R$ 356.958.000,00 11180122 Imposto sobre a Propriedade de Veículos Automotores - Multas e Juros R$ 11.364.000,00 11180123 Imposto sobre a Propriedade de Veículos Automotores - Dívida Ativa R$ 3.623.000,00 11180124 Imposto sobre a Propriedade de Veículos Automotores - Dívida Ativa - R$ 1.551.000,00 Multas e Juros 11180131 Imposto sobre Transmissão “Causa Mortis” e Doação de Bens e Direitos - R$ 18.555.000,00 Principal 11180132 Imposto sobre Transmissão “Causa Mortis” e Doação de Bens e Direitos - R$ 140.000,00 Multas e Juros 11180211 Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre R$ 3.583.345.000,00 Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - Principal 11180212 Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre R$ 19.698.000,00 Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - Multas e Juros 11180213 Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre R$ 24.317.000,00 Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - Dívida Ativa 11180214 Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre R$ 6.525.000,00 Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - Dívida Ativa - Multas e Juros 11220111 Taxas pela Prestação de Serviços - Principal R$ 8.868.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 22.899.000,00 16100211 Inscrição em Concursos e Processos Seletivos - Principal R$ 502.000,00 17180111 Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - R$ 2.636.031.000,00 Principal 17180161 Cota-Parte do Imposto Sobre Produtos Industrializados – Estados R$ 22.528.000,00 Exportadores de Produtos Industrializados - Principal 17180181 Cota-Parte do Imposto Sobre Operações de Crédito, Câmbio e Seguro, R$ 311.000,00 ou Relativas a Títulos ou Valores Mobiliários – Comercialização do Ouro - Principal 17180611 Transferência Financeira do ICMS – Desoneração – L.C. Nº 87/96 - R$ 3.593.000,00 Principal 19220611 Restituição de Despesas de Exercícios Anteriores - Principal R$ 416.000,00 19229911 Outras Restituições - Principal R$ 2.487.000,00 19909911 Outras Receitas Primárias - Principal R$ 11.248.000,00 19909912 Outras Receitas - Primárias - Multas e Juros R$ 18.259.000,00 19909913 Outras Receitas - Primárias - Dívida Ativa R$ 1.907.000,00 91180120 Dedução do Imposto sobre a Propriedade de Veículos Automotores- R$ (37.349.600,00) FUNDEB 91180120 Dedução do Imposto sobre a Propriedade de Veículos Automotores - R$ (186.748.000,00) Municípios 91180130 Dedução do Imposto sobre Transmissão “Causa Mortis” e Doação de R$ (3.739.000,00) Bens e Direitos - FUNDEB 91180210 Dedução do Imposto sobre Operações Relativas à Circulação de R$ (545.082.750,00) Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - FUNDEB
-
-Demonstrativo ANALÍTICO RECEITA CLASSIFICADA POR FONTE RECURSO (4289758) SEI 0005.480532/2018-14 / pg. 218
 
 Demonstrativo analítico da receita classificada por fonte de recurso
 
@@ -6240,8 +5794,6 @@ Demonstrativo analítico da receita classificada por fonte de recurso
 0147 - Recursos de Contigenciamento Especial. R$ 469.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 469.000,00
 
 0201 - Recurso do Fundo de Informat., Edific. e Aperf. dos Serviços Judiciários - R$ 94.801.000,00 FUJU 11220111 Taxas pela Prestação de Serviços - Principal R$ 47.789.000,00 11220211 Emolumentos e Custas Judiciais - Principal R$ 21.323.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 6.309.000,00 13600111 Cessão do Direito de Operacionalização de Pagamentos - Principal R$ 15.292.000,00 16100111 Serviços Administrativos e Comerciais Gerais - Principal R$ 155.000,00 19210111 Indenizações por Danos Causados ao Patrimônio Público - Principal R$ 12.000,00 19220611 Restituição de Despesas de Exercícios Anteriores - Principal R$ 1.156.000,00 19229911 Outras Restituições - Principal R$ 1.005.000,00 19909911 Outras Receitas Primárias - Principal R$ 913.000,00 19909912 Outras Receitas - Primárias - Multas e Juros R$ 32.000,00 19909913 Outras Receitas - Primárias - Dívida Ativa R$ 637.000,00
-
-Demonstrativo ANALÍTICO RECEITA CLASSIFICADA POR FONTE RECURSO (4289758) SEI 0005.480532/2018-14 / pg. 219
 
 Demonstrativo analítico da receita classificada por fonte de recurso
 
@@ -6265,8 +5817,6 @@ Demonstrativo analítico da receita classificada por fonte de recurso
 
 0216 - Recursos de Conv. com Outras Esferas de Gov. e ONGS Firmados pela R$ 184.388.000,00 Adm. Direta. 13210011 Remuneração de Depósitos Bancários - Principal R$ 4.832.000,00 17181031 Transferências de Convênios da União Destinadas a Programas de R$ 6.901.000,00 Assistência Social - Principal
 
-Demonstrativo ANALÍTICO RECEITA CLASSIFICADA POR FONTE RECURSO (4289758) SEI 0005.480532/2018-14 / pg. 220
-
 Demonstrativo analítico da receita classificada por fonte de recurso
 
 17181051 Transferências de Convênios da União destinadas a Programas de R$ 1.500.000,00 Saneamento básico - Principal 17181091 Outras Transferências de Convênios da União - Principal R$ 33.967.000,00 17181091 Outras Transferências de Convênios da União - Principal R$ 186.000,00 17400011 Transferências de Instituições Privadas - Principal R$ 1.364.000,00 17400011 Transferências de Instituições Privadas - Principal R$ 203.000,00 19909911 Outras Receitas Primárias - Principal R$ 40.000,00 24100011 Transferências da União e sua entidades - Principal R$ 4.005.000,00 24180811 Transferências Advindas de Emendas Parlamentares Individuais - R$ 2.000.000,00 Principal 24181051 Transferências de Convênios da União destinadas a Programas de R$ 30.000.000,00 Saneamento básico - Principal 24181051 Transferências de Convênios da União destinadas a Programas de R$ 7.000.000,00 Saneamento básico - Principal 24181091 Outras Transferências de Convênios da União - Principal R$ 82.390.000,00 24189911 Outras Transferências da União - Principal R$ 10.000.000,00
@@ -6282,8 +5832,6 @@ Demonstrativo analítico da receita classificada por fonte de recurso
 0226 - Recursos Destinados ao FUNESBOM. R$ 8.859.000,00 11220111 Taxas pela Prestação de Serviços - Principal R$ 7.864.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 995.000,00
 
 0227 - Recursos Destinados ao FUNDIMPER. R$ 9.400.000,00 11220311 Emolumentos e Custas Extrajudiciais - Principal R$ 7.140.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 1.500.000,00
-
-Demonstrativo ANALÍTICO RECEITA CLASSIFICADA POR FONTE RECURSO (4289758) SEI 0005.480532/2018-14 / pg. 221
 
 Demonstrativo analítico da receita classificada por fonte de recurso
 
@@ -6307,13 +5855,9 @@ Demonstrativo analítico da receita classificada por fonte de recurso
 
 0240 - Recursos Diretamente Arrecadados. R$ 1.273.859.479,00 11220111 Taxas pela Prestação de Serviços - Principal R$ 5.211.000,00 11220111 Taxas pela Prestação de Serviços - Principal R$ 464.000,00
 
-Demonstrativo ANALÍTICO RECEITA CLASSIFICADA POR FONTE RECURSO (4289758) SEI 0005.480532/2018-14 / pg. 222
-
 Demonstrativo analítico da receita classificada por fonte de recurso
 
 12100411 Contribuição Patronal de Servidor Ativo Civil para o RPPS R$ 1.000,00 12100411 Contribuição Patronal de Servidor Ativo Civil para o RPPS R$ 773.000,00 12100421 Contribuição do Servidor Ativo Civil para o RPPS - Principal R$ 86.000.000,00 12100421 Contribuição do Servidor Ativo Civil para o RPPS - Principal R$ 240.529.479,00 12100431 Contribuição do Servidores Inativos Civis para o RPPS - Principal R$ 6.694.000,00 12100441 Contribuição dos Pensionistas Civis para o RPPS - Principal R$ 1.175.000,00 12180221 Contribuição de Militar Ativo - Principal R$ 16.601.000,00 12180221 Contribuição de Militar Ativo - Principal R$ 31.042.000,00 12180231 Contribuições de Servidor Inativo Militar - Principal R$ 3.376.000,00 12180241 Contribuições de Servidor Inativo Militar - Principal R$ 54.000,00 13100111 Aluguéis e Arrendamentos - Principal R$ 400.000,00 13100111 Aluguéis e Arrendamentos - Principal R$ 50.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 259.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 36.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 4.726.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 242.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 42.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 574.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 1.258.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 5.517.000,00 13210041 Remuneração dos Recursos do Regime Próprio de Previdência Social - R$ 120.098.000,00 RPPS - Principal 13210041 Remuneração dos Recursos do Regime Próprio de Previdência Social - R$ 107.847.000,00 RPPS - Principal 13900011 Demais Receitas Patrimoniais - Principal R$ 1.082.000,00 16100111 Serviços Administrativos e Comerciais Gerais - Principal R$ 2.950.000,00 16100111 Serviços Administrativos e Comerciais Gerais - Principal R$ 215.686.000,00 16100311 Serviços de Registro, Certificação e Fiscalização - Principal R$ 21.513.000,00 16100311 Serviços de Registro, Certificação e Fiscalização - Principal R$ 11.938.000,00 16100311 Serviços de Registro, Certificação e Fiscalização - Principal R$ 8.822.000,00 16909911 Outros Serviços - Principal R$ 1.127.000,00 19100111 Multas Previstas em Legislação Específica - Principal R$ 19.602.000,00 19100911 Multas e Juros Previstos em Contratos - Principal R$ 531.000,00 19210111 Indenizações por Danos Causados ao Patrimônio Público - Principal R$ 14.000,00 19229911 Outras Restituições - Principal R$ 536.000,00 19300221 Alienação de Bens e Mercadorias Associados ao Tráfico Ilícito de R$ 80.000,00 Entorpecentes e Drogas Afins - Principal 19901221 Ônus de Sucumbência - Principal R$ 43.000,00 19909911 Outras Receitas Primárias - Principal R$ 1.723.000,00 19909911 Outras Receitas Primárias - Principal R$ 14.116.000,00 19909911 Outras Receitas Primárias - Principal R$ 9.600.000,00 19909911 Outras Receitas Primárias - Principal R$ 144.000,00 19909911 Outras Receitas Primárias - Principal R$ 2.899.000,00
-
-Demonstrativo ANALÍTICO RECEITA CLASSIFICADA POR FONTE RECURSO (4289758) SEI 0005.480532/2018-14 / pg. 223
 
 Demonstrativo analítico da receita classificada por fonte de recurso
 
@@ -6324,5 +5868,3 @@ Demonstrativo analítico da receita classificada por fonte de recurso
 0245 - Recursos Destinados ao FUNDEC. R$ 11.000,00 19909911 Outras Receitas Primárias - Principal R$ 11.000,00
 
 0249 - Recursos Provenientes do FRBL R$ 550.000,00 13210011 Remuneração de Depósitos Bancários - Principal R$ 50.000,00 19100411 MULTAS PREVISTAS NA LEGISLAÇÃO SOBRE DEFESA DOS R$ 500.000,00 DIREITOS DIFUSOS-PRINCIPAL Total Geral: R$ 8.189.773.479,00
-
-Demonstrativo ANALÍTICO RECEITA CLASSIFICADA POR FONTE RECURSO (4289758) SEI 0005.480532/2018-14 / pg. 224

@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 769, de 22 de novembro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 769, DE 22 DE NOVEMBRO DE 2017.
 
 Concede o Título de Cidadão Honorífico do Estado de Rondônia ao Coronel PM Antônio Matias de Alcântara.

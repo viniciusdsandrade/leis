@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.088, de 30 de setembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.088, DE 30 DE SETEMBRO DE 2024.
 
 ALTERA, na forma que especifica, a Lei nº 6.458, de 22 de setembro de 2023, que “CONSOLIDA a Legislação relativa à pessoa com o Transtorno do Espectro Autista - TEA e dá outras providências”, para que as Instituições de Ensino criem meios para o registro de descumprimento da legislação referente aos direitos da pessoa com TEA.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** O Poder Executivo, por meio da Secretaria Estadual de Educação, definirá a espécie de mecanismo para receber as denúncias, e poderão regulamentar esta Lei para sua fiel execução.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

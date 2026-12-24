@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 14 Disponibilização: 22/01/2021 Publicação: 21/01/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.082, DE 21 DE JANEIRO DE 2021. Cria o Fundo Especial do Poder Legislativo de Complementação ao Plano Previdenciário Financeiro do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei Complementar:
@@ -53,12 +51,6 @@ IV - produto da remuneração das aplicações financeiras efetuadas pelo própr
 
 Palácio do Governo do Estado de Rondônia, em 21 de janeiro de 2021, 133° da República.
 
-MARCOS JOSÉ ROCHA DO SANTOS Governador https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17645020&infra\_si… 1/2
+MARCOS JOSÉ ROCHA DO SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/01/2021, às 15:40, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015781224 e o código CRC F6ECAC21.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.024260/2021-63 SEI nº 0015781224
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17645020&infra\_si… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/01/2021, às 15:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

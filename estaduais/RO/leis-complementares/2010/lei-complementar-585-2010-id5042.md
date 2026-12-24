@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 585, DE 19 DE JULHO DE 2010. Revoga o Decreto n° 4.568, de 23 de março de 1990, que dispõe sobre a criação, no Município de Cerejeiras, da Floresta Estadual Extrativista de Laranjeiras, subordinada e integrante, da estrutura básica do Instituto Estadual de Florestas de Rondônia - IEF/RO, autarquia estadual vinculada à Secretaria de Estado do Meio Ambiente - SEMARO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

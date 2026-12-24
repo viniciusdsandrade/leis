@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 457, de 16 de outubro de 2009
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 457/2009 de 16/10/2009
 
 Ementa: CRIA, no âmbito da Assembléia Legislativa do Amazonas, o prêmio “Maria da Penha” de cidadania e, dá outras providências.

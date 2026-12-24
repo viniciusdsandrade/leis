@@ -18,8 +18,6 @@ baixado_em: 2026-10-15
 
 Auto~''1:t{zm~~!!!!2.~~~~' D. O. nO
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 783, DE 6 DE MARÇO DE 2018.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Ronaldo Rocha de Souza.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 240 Disponibilização: 19/12/2022 Publicação: 16/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.482, DE 16 DE DEZEMBRO DE 2022. Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 5.302.634,47, e cria ação em favor da unidade orçamentária Superintendência de Gestão dos Gastos Públicos Administrativos - SUGESP.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -43,8 +41,6 @@ SECRETARIA DE ESTADO DO PLANEJAMENTO, ORÇAMENTO E 5.302.634,47 GESTÃO - SEPOG 
 
 ## ANEXO II
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34925220&in… 1/2
-
 CRÉDITO ADICIONAL ESPECIAL POR ANULAÇÃO SUPLEMENTA
 
 SUPERINTENDÊNCIA DE GESTÃO DOS GASTOS PÚBLICOS 5.302.634,47 ADMINISTRATIVOS -SUGESP CONSÓRCIO INTERFEDERATIVO DE DESENVOLVIMENTO DO 11.009.04.122.2133.4547 317170 0100 742.591,98 ESTADO DE RONDÔNIA - CINDERONDÔNIA 337170 0100 318.253,71 447170 0100 4.241.788,78
@@ -54,9 +50,3 @@ SUPERINTENDÊNCIA DE GESTÃO DOS GASTOS PÚBLICOS 5.302.634,47 ADMINISTRATIVOS -
 Cria Ação na Lei n° 5.246, de 10 de janeiro de 2022, e no Plano Plurianual do estado de Rondônia, para o período de 2020-2023, Lei n° 4.647, de 18 de novembro de 2019. Unidade orçamentária: 11009 - Superintendência de Gestão dos Gastos Públicos Administrativos 4547 AÇÃO - CONSÓRCIO INTERFEDERATIVO DE DESENVOLVIMENTO DO ESTADO DE RONDÔNIA – CINDERONDÔNIA Finalidade: Pagamento de Contrato de consórcio público, cuja finalidade é atender o desenvolvimento de políticas públicas voltadas a fortalecer a governança Interfederativa. Modo de Execução: Implementar uma governança de gestão junto a todos os entes consorciados permitindo ações integradas e diretamente entregando a sociedade eficiência, eficácia e economia na entrega de serviços públicos. Forma de implementação: Direta. Função: Administração Sub-Função: Administração Financeira Esfera: Fiscal Descrição do Produto: Programas de governança promovidas em conjunto com o Consórcio Unidade de medida: unidade Meta Física: Micro Região I, III, IV,V, VI, VII, VIII, IX
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/12/2022, às 14:25, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034438190 e o código CRC 8F1903FE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.070313/2022-41 SEI nº 0034438190
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34925220&in… 2/2

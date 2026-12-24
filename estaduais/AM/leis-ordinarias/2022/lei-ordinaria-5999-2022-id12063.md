@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.999, de 28 de julho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.999, DE 28 DE JULHO DE 2022.
 
 OBRIGA as locadoras de veículos a oferecer alternativas para a efetivação de caução por parte do consumidor.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 2º** O descumprimento do disposto nesta Lei sujeita os infratores às penalidades previstas na Lei nº 8.078, de 11 de setembro de 1990.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

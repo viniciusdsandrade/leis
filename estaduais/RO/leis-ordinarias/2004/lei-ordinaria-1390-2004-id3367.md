@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.390, de 15 de setembro de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1390, DE 15 DE SETEMBRO DE 2004.
 
 Cria o voluntariado junto ao serviço público do Esta do de Rondônia e dá outras providências.

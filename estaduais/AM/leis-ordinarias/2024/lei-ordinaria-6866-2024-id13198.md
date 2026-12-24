@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.866, de 06 de maio de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.866, DE 6 DE MAIO DE 2024.
 
 DISCIPLINA a destinação dos créditos oriundos de disputas judiciais estabelecidas pela concessionária estadual de gás canalizado, envolvendo a exigência dos tributos federais do PIS e da COFINS, e dá outras providências.
@@ -38,5 +36,3 @@ IV – em investimentos em infraestrutura objetivando a monetização das reserv
 **Art. 3º** Caberá à agência reguladora estadual competente a disciplina das diretrizes necessárias para a consecução dos objetivos desta Lei.
 
 **Art. 4º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

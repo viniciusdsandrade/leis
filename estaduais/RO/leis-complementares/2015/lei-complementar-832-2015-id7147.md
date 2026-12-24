@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 832 , DE 11 DE AGOSTO DE 2015. Altera a Lei Complementar n. 827, de 15 de julho de 2015, que "Dispõe sobre a estruturação organizacional e o funcionamento da Administração Pública Estadual, extingue, incorpora órgãos do Poder Executivo Estadual e dá outras providênciasi
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

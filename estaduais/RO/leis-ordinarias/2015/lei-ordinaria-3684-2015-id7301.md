@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N.3.684, DE 8 DE DEZEMBRO DE 2015. Revoga os artigos 2° e 3° da Lei n. 3.368, de 5 de junho de 2014, que "Autoriza o Poder Legislativo a ceder servidores efetivos do seu quadro a outros poderes ou órgãos públicosiằ
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 102, de 14 de dezembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 102 de 14/12/2011
 
 DISCIPLINA a meia entrada para deficientes físicos em salas de cinema, em espetáculos de teatro e circo, em museus, parques e eventos educativos, esportivos e de lazer, realizados em todos os locais públicos de cultura, em casa de diversões, espetáculos, praças esportivas e similares do Estado do Amazonas.
@@ -46,5 +44,3 @@ V - cassação da Licença de Funcionamento.
 **Art. 5º** - O Poder Executivo regulamentará a presente lei no prazo de 90 (noventa) dias.
 
 **Art. 6º** - Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 874, de 10 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 874, DE 10 DE OUTUBRO DE 2019.
 
 APROVA o nome indicado para compor o 2.º Conselho Permanente de Disciplina da Polícia Militar do Estado do Amazonas.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 DESIGNAR 2.º Conselho Permanente Ten. Cel. QOPM Ednilton A contar de 1.º de 1.º Membro de Disciplina (PMAM) Ribeiro Coutinho julho de 2019
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

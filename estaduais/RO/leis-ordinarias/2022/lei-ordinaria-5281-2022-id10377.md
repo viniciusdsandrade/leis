@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 7 Disponibilização: 13/01/2022 Publicação: 12/01/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.281, DE 12 DE JANEIRO DE 2022.
 
 Institui o Setembro Cinza no âmbito do estado de Rondônia e dá outras providências.
@@ -44,11 +42,3 @@ II - elaborar e distribuir cartilhas, panfletos e outros impressos, com o objeti
 Palácio do Governo do Estado de Rondônia, em 12 de janeiro de 2022, 134º da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/01/2022, às 23:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25924130&in… 1/2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023380135 e o código CRC 4F42436F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.604479/2021-41 SEI nº 0023380135
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25924130&in… 2/2

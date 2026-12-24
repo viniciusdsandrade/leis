@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 37 Disponibilização: 24/02/2025 Publicação: 24/02/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.988, DE 20 DE FEVEREIRO DE 2025.
 
 Altera e acresce no Anexo I - Anexo de Metas Fiscais da Lei n° 5.832, de 16 de julho de 2024.
@@ -36,14 +34,6 @@ Lei Orçamentária de 2025.”, conforme o Anexo Único desta Lei.
 Palácio do Governo do Estado de Rondônia, em 20 de fevereiro de 2025, 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 21/02/2025, às 16:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0057562463 e o código CRC 2B26A4F1.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000368/2024-56 SEI nº 0057562463
-
-Lei N° 5.988, DE 20 DE FEVEREIRO DE 2025. (0057562463) SEI 0035.000368/2024-56 / pg. 1
-
-Diário Oficial do Estado de Rondônia nº 37 Disponibilização: 24/02/2025 Publicação: 24/02/2025
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL
 
@@ -84,7 +74,3 @@ ANEXO DE METAS FISCAIS Quadro de Projeção do Produto Interno Bruto e da Receit
 ............................................................................” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/02/2025, às 16:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0057569292 e o código CRC 124B8083.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.000368/2024-56 SEI nº 0057569292

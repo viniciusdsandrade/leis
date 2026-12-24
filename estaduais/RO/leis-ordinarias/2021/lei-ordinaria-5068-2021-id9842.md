@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 145 Disponibilização: 21/07/2021 Publicação: 20/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.068, DE 20 DE JULHO DE 2021. Acrescenta o art. 3°-A e seus incisos e parágrafos à
 
 Lei n°3.537, de 15 de abril de 2015, que “Cria o Fundo Especial da Defensoria Pública do Estado de Rondônia - FUNDEP e o Fundo Especial de Modernização da Procuradoria Geral do Estado de Rondônia - FUMORPGE e dá outras providências”.
@@ -39,8 +37,6 @@ IV - facultativamente, por discricionariedade do gestor do FUNDEP, de fração d
 
 **§ 2°** As fontes relacionadas nos incisos do caput passam a constituir receitas do Fundo Especial da Defensoria Pública do Estado de Rondônia - FUNDEP e sua aplicação na execução das transferências para consecução dos objetivos estabelecidos neste artigo poderá excepcionar o disposto no parágrafo único do art. 2° desta Lei.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21378503&in… 1/2
-
 **Art. 4°** ..................................................................................................................................................
 
 ...............................................................................................................................................................
@@ -54,9 +50,3 @@ Palácio do Governo do Estado de Rondônia, em 20 de julho de 2021, 133° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/07/2021, às 17:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019214154 e o código CRC 60DB55CB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.287524/2021-98 SEI nº 0019214154
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21378503&in… 2/2

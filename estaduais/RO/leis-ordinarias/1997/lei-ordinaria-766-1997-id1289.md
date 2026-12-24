@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI N° 766, DE 29 DE DEZEMBRO DE 1997. Dispõe sobre a Lei n.º 222, de 25 de janeiro de 1989, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: . A Lei n.º 222, de 25 de janeiro de 1989, alterada pelas

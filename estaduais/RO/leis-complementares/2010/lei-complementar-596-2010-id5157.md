@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 596, de 28 de dezembro de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 596, DE 28 DE DEZEMBRO DE 2010.
 
 Acrescenta e altera dispositivos da Lei Complementar n° 94, de 3 de novembro de 1993. que dispõe sobre o Código de Organização e Divisão Judiciária do Estado de Rondônia.

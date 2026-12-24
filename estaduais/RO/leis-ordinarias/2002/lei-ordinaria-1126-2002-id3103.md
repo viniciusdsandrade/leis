@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1126, DE 26 NOVEMBRO DE 2002 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Impede que concessionária de serviços públicos interrompa o fornecimento do bem ou do serviço sem aviso prévio ao consumidor". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** Fica vedado às empresas concessionárias de serviços públicos interromper a prestação dos serviços ou o fornecimento de bens, por qualquer motivo, sem aviso prévio por escrito ao consumidor, com 5 (cinco) dias de antecedência.

@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 ESTADO DE RONDÔNIA 1 ).GPno\_i~):d()~::)!.J,,\_J~ o"
 
-ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 245, DE 21 DE DEZEMBRO DE 2007.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Conselheiro do Tribunal de Contas do Estado de Rondônia, Sr. Valdivino Crispim de Souza.

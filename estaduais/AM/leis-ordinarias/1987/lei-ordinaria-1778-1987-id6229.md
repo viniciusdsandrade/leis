@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.778, de 09 de janeiro de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1778 de 09/01/1987
 
 DISPÕE sobre o Estatuto do Magistério do estado do Amazonas e dá outras providências. (ERRATA D.Of. nº 26.173 de 06.02.87)

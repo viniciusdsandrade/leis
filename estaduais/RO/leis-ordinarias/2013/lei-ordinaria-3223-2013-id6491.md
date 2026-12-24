@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.223, DE 14 DE OUTUBRO DE 2013. Fixa o subsídio do Governador, do Vice- Governador e de Secretário de Estado, nos termos do § 2º do artigo 28 da Constituição Federal e cria o subsídio de Superintendente.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 36 Disponibilização: 21/02/2025 Publicação: 21/02/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.987, DE 20 DE FEVEREIRO DE 2025. Institui os Programas Educacionais Policial Militar Mirim e Bombeiro Militar Mirim a crianças e adolescentes, no âmbito do estado de Rondônia, e revoga as Leis n° 2.089, de 15 de junho de 2009, e n° 4.882, de 27 de outubro de 2020, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -90,7 +88,3 @@ Palácio do Governo do Estado de Rondônia, em 20 de fevereiro de 2025, 137° da
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/02/2025, às 18:54, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0057563252 e o código CRC 6896A99E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0026.006864/2023-41 SEI nº 0057563252

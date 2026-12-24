@@ -6,12 +6,17 @@ cada folha, muitas vezes no meio de uma frase, e "FIM DO DOCUMENTO" na última. 
 Horário de compilação: 12/03/2025 20:31". Nada disso é da norma. O carimbo de Mato Grosso diz ainda se o texto é o publicado ou o compilado, e isso
 vai para `versao_texto`, que o site mostra na ficha da norma.
 
+Nos PDFs das Assembleias de Alagoas, Amazonas, Piauí e Rondônia saem o timbre de cada folha, o endereço do pé e o que o SEI acrescenta: o código de
+verificação, a referência do processo e "LEI 9156 (0027971116) SEI 00010.012059/2026-79 / pg. 1". Quem assinou e quando ("Documento assinado
+eletronicamente por...") e o número do Diário Oficial ficam.
+
     git -c core.quotepath=off ls-files 'estaduais/RS/*.md' | python3 -I scripts/rodape_do_portal.py [--versoes carimbos.json] [--gravar]
 
 O coletor já passa por aqui (comum.gravar). `--versoes` é um JSON {caminho: carimbo} para as normas de Mato Grosso cujo texto já perdeu o carimbo.
 """
 import argparse
 import collections
+import functools
 import hashlib
 import json
 import re
@@ -32,6 +37,38 @@ ALMT_SOLTO = re.compile(r"Texto Compilado - Atualizado até a data \d\d/\d\d/\d{
 VERSAO_MT = "redação atual (PDF gerado pela ALMT)"
 PAGINA = re.compile(r"\bPágina (\d{1,4}) de (\d{1,4})\b")
 MARCA = "\0"
+
+
+# o que o SEI acrescenta ao documento; em parte dos PDFs de Rondônia as letras "ti" e "tt" se perderam ("auten cidade", "h p://")
+SEI_CONFERENCIA = re.compile(r"A auten\S{0,2} ?cidade d\w{3,5}\s+documento pode ser conferida no site [^\n]{0,300}?informando o(?=\s+c[óo]digo\b)|"
+                             r"(?:c[óo]digo )?verificador \d{5,12} e o c[óo]digo CRC\s+[0-9A-FO]{8}\b\.?|"
+                             r"A auten\S{0,2} ?cidade d\w{3,5}\s+documento pode ser conferida no site [^\n]{0,300}?informando o c[óo]digo$", re.M)
+SEI_REFERENCIA = re.compile(r"Refer[êe]ncia: (?:Caso responda est\S{1,5} [^\n]{3,60}?, indicar expressamente o )?Processo n[º°] ?(?:[\d./-]{12,}[ \n]+)?SEI n[º°] ?\d{5,}(?: [\d./-]{12,})?|"
+                            r"(?m:^SEI n[º°] ?\d{6,}(?: \d{5}\.\d{6}/\d{4}-\d\d)?$)")
+SEI_FOLHA = re.compile(r"(?m)^[^\n;]{0,90}\(\d{5,12}\) SEI [\d./-]{12,} / pg\. \d+$|^[^\n;]{0,70} \d{5,12} SE[Il] [\d./-]{12,} / pg\. \d+$")
+SEI_IMPRESSAO = re.compile(r"(?m)^\d\d/\d\d/\d{4}(?:,? \d\d:\d\d)? SEI/[A-Z]+ - \d+ - Lei(?: Complementar)?(?= Di[áa]rio Oficial|$)|"
+                           r"https?://sei\.\S+/controlador\.php\?acao=documento\\?_(?:imprimir|visualizar)\S*(?: ?\d{1,3}/\d{1,3}$)?")
+SEI = (SEI_CONFERENCIA, SEI_REFERENCIA, SEI_FOLHA, SEI_IMPRESSAO)
+_SEDE_AM = r"(?:PODER LEGISLATIVO )?(?:ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS )?Av\. M[áa]rio Ypiranga Monteiro[^\n]{0,220}"
+SEDE_AM_NO_FIM = re.compile(r"(?m) (?:ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS )?Av\. M[áa]rio Ypiranga Monteiro(?: \(antiga Recife\))?,?(?: -)?(?: n\.?[º°]?)? ?3\.?950\b[^\n]{0,160}$")
+# o parágrafo inteiro, onde estiver: a folha seguinte traz o timbre e o endereço de novo
+FOLHA = {
+    "AL": r"(?:E )?ESTADO DE ALAGOAS (?:(?:PODER LEGISLATIVO|ASSEMBL[EÉ]IA LEGISLATIVA(?: ESTADUAL)?)(?: GABINETE DA PRESID[ÊE]NCIA)?|GABINETE DO GOVERNADOR)",
+    "AM": r"PODER LEGISLATIVO ASSEMBL[EÉ]IA LEGISLATIVA DO ESTADO DO AMAZONAS|" + _SEDE_AM,
+    "PI": r"GOVERNO DO ESTADO DO PIAU[ÍI] SECRETARIA DE GOVERNO DO ESTADO DO PIAU[ÍI] - SEGOV-PI [^\n]{0,240}www\.pi\.gov\.br/?|"
+          r"(?:PROPOSI[ÇC][ÃA]O|EXPEDIENTE) (?:N[º°] )?\d+/SEGOV-PI/\S+ Teresina/PI, \d{1,2}[º°]? de(?:\s+[a-zç]{4,9} de)?(?:\s+\d{4})?\.?",
+    "RO": r"(?:GOVERNO DO ESTADO DE ROND[ÔO]NIA )?GOVERNADORIA(?: - CASA CIVIL)?|Assembleia Legislativa do Estado de Rond[ôo]nia ?-? ?ALE/RO|"
+          r"Av\. Farquar, 2562[^\n]{0,90}www\.al\.ro\.leg\.br",
+}
+# estes só saem antes da epígrafe, porque no meio do ato podem ser do texto
+TIMBRE = {
+    "AL": r"\**(?:E )?ESTADO DE ALAGOAS\**|\**GABINETE DO GOVERNADOR\**|\**ASSEMBL[EÉ]IA LEGISLATIVA(?: ESTADUAL)?\**",
+    "AM": r"PODER LEGISLATIVO|ASSEMBL[EÉ]IA LEGISLATIVA(?: DO ESTADO DO AMAZONAS)?|Poder Legislativo Assembl[eé]ia Legislativa do Estado do Amazonas",
+    "PI": r"ESTADO DO PIAU[ÍI](?: ASSEMBL[EÉ]IA LEGISLATIVA)?|ASSEMBL[EÉ]IA LEGISLATIVA",
+    "RO": r"(?:GOVERNO DO )?ESTADO DE ROND[ÔO]NIA(?: ASSEMBL[EÉ]IA LEGISLATIVA)?|ASSEMBL[EÉ]IA LEGISLATIVA|Assembl[eé]ia Legislativa do Estado de Rond[ôo]nia\.?",
+}
+EPIGRAFE = re.compile(r"\W*(?:Texto (?:compilado|original) )?(?:LEI|DECRETO|EMENDA|RESOLU[ÇC][ÃA]O|ATO|CONSTITUI[ÇC][ÃA]O)\b", re.I)
+DIARIO_RO = re.compile(r"Di[áa]rio Oficial do Estado de Rond[ôo]nia n[º°] ?[\d.]+ Disponibiliza[çc][ãa]o: \d\d/\d\d/\d{4} Publica[çc][ãa]o: \d\d/\d\d/\d{4}")
 
 
 def _continua(anterior, bloco):
@@ -93,7 +130,31 @@ def _bahia(corpo):
     return corpo if novo == corpo else novo.rstrip("\n") + "\n"
 
 
-POR_UF = {"BA": _bahia, "MT": _mato_grosso, "RS": _rio_grande}
+def _assembleia(uf, corpo):
+    """O texto do PDF da Assembleia sem o timbre, o endereço do pé e o que o SEI acrescenta a cada folha."""
+    if "```text" in corpo:
+        return corpo
+    novo = corpo
+    for padrao in SEI:
+        novo = padrao.sub(MARCA, novo)
+    novo = re.sub(rf"(?m)^(?:{FOLHA[uf]})$", MARCA, novo)
+    if uf == "AM":
+        novo = SEDE_AM_NO_FIM.sub(MARCA, novo)
+    if uf == "RO":  # o carimbo do Diário Oficial vem em toda folha; o primeiro diz onde a norma saiu
+        vistos = set()
+        novo = DIARIO_RO.sub(lambda m: MARCA if m[0] in vistos else vistos.add(m[0]) or m[0], novo)
+    blocos, timbre = novo.split("\n\n"), re.compile(TIMBRE[uf])
+    for k, bloco in enumerate(blocos[:9]):
+        linha = bloco.strip()
+        if not linha.startswith("# ") and EPIGRAFE.match(linha):
+            break
+        if timbre.fullmatch(linha):
+            blocos[k] = MARCA
+    novo = "\n\n".join(blocos)
+    return corpo if novo == corpo else _sem_marcas(novo).rstrip("\n") + "\n"
+
+
+POR_UF = {"BA": _bahia, "MT": _mato_grosso, "RS": _rio_grande, **{uf: functools.partial(_assembleia, uf) for uf in FOLHA}}
 
 
 def limpar(uf, corpo):

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.780, de 15 de janeiro de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1780 de 15/01/1987
 
 AUTORIZA o Poder Executivo a promover doação de imóvel que menciona para fins que especifica.
@@ -26,5 +24,3 @@ AUTORIZA o Poder Executivo a promover doação de imóvel que menciona para fins
 **Art. 3º** - Revogam-se as disposições em contra rio.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação. P
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.476, de 04 de fevereiro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3476 de 04/02/2010
 
 DISPÕE sobre a Política Estadual de Segurança Alimentar e Nutricional, cria o Sistema Estadual de Segurança Alimentar e Nutricional - SESAN e dá outras providências. (De autoria do Poder Executivo)

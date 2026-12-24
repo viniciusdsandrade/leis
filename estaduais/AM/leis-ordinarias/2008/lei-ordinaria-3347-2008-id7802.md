@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.347, de 30 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3347 de 30/12/2008
 
 ALTERA o vencimento dos servidores da Superintendência Estadual de Navegação, Portos e Hidrovias, constante do Anexo III da Lei n.º 3.127, de 10 de maio de 2007, e dá outras providências.

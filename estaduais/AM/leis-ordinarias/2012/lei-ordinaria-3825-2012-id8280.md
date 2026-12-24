@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.825, de 23 de outubro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3825 de 23/10/2012
 
 AUTORIZA a alienação das ações que especifica da Tele Norte Celular Participações S.A. pertencentes ao Estado do Amazonas, e dá outras providências.
@@ -26,5 +24,3 @@ AUTORIZA a alienação das ações que especifica da Tele Norte Celular Particip
 **Art. 3º** Fica o Chefe do Poder Executivo autorizado a utilizar os recursos líquidos provenientes da alienação das ações de que trata esta Lei, para abertura de créditos adicionais que se fizerem necessários.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

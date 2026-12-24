@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 859, de 16 de dezembro de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 859 , DE 16 DE DEZEMBRO DE 1999.
 
 Declara de Utilidade Pública o instituto Educacional Guarda-Mirim. de Caçoai.

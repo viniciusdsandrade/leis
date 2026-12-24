@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 165, de 07 de julho de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI COMPLEMENTAR N. 165 DE 7/7/2016
 
 DISPÕE sobre as alterações que especifica na Lei Complementar n. 11, de 17 de dezembro de 1993.
@@ -30,5 +28,3 @@ II - promovido, passar a ter exercício na Entrância Final, no valor correspond
 III - removido, mudar de residência de uma para outra sede de Comarca, desde que cumprido o interstício previsto no artigo 264, desta Lei, no valor correspondente em até 1/3 (um terço) do subsídio mensal do cargo que deva assumir.”
 
 **Art. 2.º** Esta Lei Complementar entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

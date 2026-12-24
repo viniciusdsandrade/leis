@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.594, de 02 de maio de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.594, DE 2 DE MAIO DE 2018.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor ALEXANDRE HENRIQUE NOVAES DE ARAÚJO, Juiz Titular da 10ª Vara do Juizado Especial Cível de Manaus e Coordenador do Projeto Justiça Itinerante.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** O Título referido no caput será entregue em Sessão Especial da Assembleia Legislativa, que ocorrerá em dia e hora a serem definidos pela Mesa Diretora.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

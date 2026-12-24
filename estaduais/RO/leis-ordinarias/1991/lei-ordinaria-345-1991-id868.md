@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ^
 
-GOVERNADORIA
-
 LEI NQ 345 DE 11 DE DEZEMBRO DE 1991.
 
 Dispõe sobre o Plano Plurianual de Investimentos do Estado de Rondo nia - 1992/95, e dá outras provi dências.

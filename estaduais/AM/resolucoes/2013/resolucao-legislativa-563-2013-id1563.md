@@ -36,5 +36,3 @@ RESOLUÇÃO LEGISLATIVA:
 **§5.º** A Medalha do Mérito Educacional será concedida uma única vez ao profissional de educação agraciado (a).”
 
 **Art. 2.º** Esta Resolução Legislativa entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

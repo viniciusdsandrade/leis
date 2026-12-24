@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.887, de 04 de maio de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2887 de 04/05/2004
 
 DISPÕE sobre a Política Estadual do Idoso e dá outras providências. (Decreto nº 24.839 – D.O.E.. n. 30.570 de 3 de março de 2005 – Regulamenta esta Lei)

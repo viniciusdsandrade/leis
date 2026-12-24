@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NQ 298 , DE 18 DE DEZEMBRO DE 1990.
 
 Altera, dá nova redação e re voga dispositivos do Deere to-Lei nQ 042, de 03 de ja neiro de 1983.

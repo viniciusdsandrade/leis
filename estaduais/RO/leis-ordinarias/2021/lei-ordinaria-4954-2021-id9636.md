@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 12 Disponibilização: 20/01/2021 Publicação: 19/01/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.954, DE 19 DE JANEIRO DE 2021. Cria a verba indenizatória temporária para cargos de difícil provimento ou de difícil lotação nas unidades hospitalares, referência no tratamento da covid-19 ou que disponham de leitos para tratamento exclusivo para tratamento da doença e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -41,7 +39,7 @@ III - NÍVEL 3: unidades hospitalares com grau de dificuldade moderado para prov
 
 I - NÍVEL 1 - R$ 5.000,00 (cinco mil reais) para servidores com contrato de 40h (quarenta horas), lotados nas unidades com altíssimo grau de dificuldade de provimento e lotação, sendo necessário que os mesmos exerçam suas funções em área/ala exclusiva para assistência a pacientes com covid-19;
 
-Í https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17622810&infra\_s… 1/3
+Í
 
 III - NÍVEL 2 - R$ 2.500,00 (dois mil e quinhentos reais) para servidores com contrato de 40h (quarenta horas), lotados nas unidades com alto grau de dificuldade de provimento e lotação, sendo necessário que os mesmos exerçam suas funções em área/ala exclusiva para assistência a pacientes com covid-19; e
 
@@ -69,14 +67,6 @@ Palácio do Governo do Estado de Rondônia, em 19 de janeiro de 2021, 133° da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/01/2021, às 17:24, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/01/2021, às 17:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015760678 e o código CRC F55FD267.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17622810&infra\_s… 2/3
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0036.010096/2021-40 SEI nº 0015760678
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17622810&infra\_s… 3/3

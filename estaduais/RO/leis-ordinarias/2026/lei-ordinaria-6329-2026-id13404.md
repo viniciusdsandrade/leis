@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 24 Disponibilização: 04/02/2026 Publicação: 04/02/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.329, DE 4 DE FEVEREIRO DE 2026.
 
 Institui o Programa Estadual de Recuperação de Créditos Ambientais e Multas - Recam, no âmbito do estado de Rondônia, e dá outras providências.
@@ -40,8 +38,6 @@ V - contribuir para a preservação dos recursos naturais e para o desenvolvimen
 **Art. 3°** A adesão ao programa, seja por pessoa física ou jurídica, implica a inclusão da totalidade dos débitos do autuado com a Sedam, ainda que tenham sido objeto de parcelamentos anteriores cancelados por falta de pagamento.
 
 **§ 1°** A formalização da adesão ao programa será realizada por meio da assinatura do Termo de Adesão, seja de forma presencial, com assinatura manual, ou de forma remota, com assinatura eletrônica.
-
-Lei N° 6.329, DE 4 DE FEVEREIRO DE 2026. (68596525) SEI 0028.009482/2025-11 / pg. 1
 
 **§ 2°** A assinatura de que trata o § 1° será disponibilizada por meio de formulário constante no sítio eletrônico oficial da Sedam.
 
@@ -79,8 +75,6 @@ II - R$ 500,00 (quinhentos reais), quando o devedor for pessoa jurídica.
 
 **Art. 7°** Quando a adesão ao programa incidir sobre débitos inscritos em dívida ativa ou estiver em fase de execução judicial, será incluso no débito o valor correspondente aos honorários advocatícios da PGE-RO, nos termos do art. 85, § 19, do Código de Processo Civil, e do art. 9° da Lei Complementar n° 1.000, de 31 de outubro de 2018, que “Dispõe sobre a Advocacia Pública na
 
-Lei N° 6.329, DE 4 DE FEVEREIRO DE 2026. (68596525) SEI 0028.009482/2025-11 / pg. 2
-
 Administração Indireta do Estado de Rondônia e altera, acrescenta e revoga dispositivos da Lei Orgânica da Procuradoria Geral do Estado de Rondônia.”.
 
 **Art. 8°** Os parcelamentos ativos, com base na Lei Estadual n° 3.744, de 23 de dezembro de 2015, que “Dispõe sobre as hipóteses de redução e parcelamento de débitos decorrentes de multas por infração à legislação ambiental e dá outras providências.”, não serão contemplados com os benefícios da presente Lei.
@@ -96,9 +90,3 @@ Rondônia, 4 de fevereiro de 2026; 205° da Independência e 138° da República
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 04/02/2026, às 14:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 68596525 e o código CRC 758951D8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0028.009482/2025-11 SEI nº 68596525
-
-Lei N° 6.329, DE 4 DE FEVEREIRO DE 2026. (68596525) SEI 0028.009482/2025-11 / pg. 3

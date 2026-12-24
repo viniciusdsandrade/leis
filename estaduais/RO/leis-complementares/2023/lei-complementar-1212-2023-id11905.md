@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 239 Disponibilização: 20/12/2023 Publicação: 20/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.212, DE 20 DE DEZEMBRO DE 2023. Altera, acresce e revoga dispositivos da Lei Complementar n° 255, de 25 de janeiro de 2002.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -42,8 +40,6 @@ XV - um representante da Fundação Nacional do Índio - FUNAI;
 XVII - um representante da Fundação Nacional de Saúde - FUNASA;
 
 XX - cinco representantes dos Comitês de Bacia Hidrográfica - CBH;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45752346&in… 1/3
 
 XXIII - um representante do Instituto Federal de Educação, Ciência e Tecnologia de Rondônia - IFRO;
 
@@ -81,14 +77,6 @@ XXXI - dois representantes da Assembleia Legislativa do Estado de Rondônia - AL
 
 Palácio do Governo do Estado de Rondônia, em 20 de dezembro de 2023, 136° da República.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45752346&in… 2/3
-
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/12/2023, às 14:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044613093 e o código CRC 700F9669.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0028.364153/2021-15 SEI nº 0044613093
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45752346&in… 3/3

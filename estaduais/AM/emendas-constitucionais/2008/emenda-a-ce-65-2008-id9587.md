@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 65, de 19 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 65 de 19/12/2008
 
 DÁ nova redação ao caput e inciso I do art. 255 da Constituição do Estado do Amazonas, acrescenta § 1º e incisos I e II e transforma o parágrafo único em
@@ -38,5 +36,3 @@ II - desconto de 50% (cinquenta por cento), no mínimo, no valor das passagens, 
 **§ 2º** - Cabe aos proprietários de transporte coletivo rodoviário e aquaviário, a fixação neste do teor deste artigo, incisos e parágrafos, em local visível para o conhecimento dos usuários”.
 
 **Art. 3º** - Esta Emenda Constitucional entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

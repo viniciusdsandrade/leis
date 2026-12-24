@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.048, de 01 de abril de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 2048, DE 1Q DE ABRIL DE 2009.
 
 Dispõe sobre o Conselho Estadual de Saúde - CES.

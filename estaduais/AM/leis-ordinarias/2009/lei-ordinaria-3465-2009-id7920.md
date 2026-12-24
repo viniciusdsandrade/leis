@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.465, de 23 de dezembro de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3465 de 23/12/2009
 
 INSTITUI no âmbito do Estado do Amazonas a semana de incentivo a agricultura familiar e dá outras providências.
@@ -36,5 +34,3 @@ IV - criar espaços para os agricultores discutirem questões locais relacionada
 **Art. 4º** - Com antecedência de 90 (noventa) dias da Semana Estadual da Agricultura Familiar a Secretaria de Agricultura do Estado realizará reunião preparatória do evento.
 
 **Art. 5º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

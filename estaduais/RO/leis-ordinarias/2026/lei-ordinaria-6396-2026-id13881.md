@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 85 Disponibilização: 05/05/2026 Publicação: 05/05/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.396, DE 5 DE MAIO DE 2026.
 
 Dispõe sobre a instituição da semana de combate à Mortalidade Materna no âmbito do estado de Rondônia e dá outras providências.
@@ -40,11 +38,3 @@ Rondônia, 5 de maio de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 05/05/2026, às 17:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.396, DE 5 DE MAIO DE 2026. (71183501) SEI 0005.001958/2026-15 / pg. 1
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71183501 e o código CRC 174B6ABF.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.001958/2026-15 SEI nº 71183501
-
-Lei N° 6.396, DE 5 DE MAIO DE 2026. (71183501) SEI 0005.001958/2026-15 / pg. 2

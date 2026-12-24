@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 186, de 26 de dezembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 186 de 26/12/2013
 
 DISPÕE sobre a obrigatoriedade das empresas e associações de rádio-táxi e de transporte intermunicipais por veículos leves a disponibilizarem em sua frota de veículos adaptados para pessoas com necessidades especiais e dá outras providências.
@@ -48,5 +46,3 @@ d) cassação do alvará de funcionamento da empresa ou associação, a partir d
 **Art. 6.º** O prazo para adequações ao cumprimento desta Lei é de até 240 (duzentos e quarenta) dias a contar da data de sua publicação, necessários para as adaptações e ou aquisições dos veículos.
 
 **Art. 7.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

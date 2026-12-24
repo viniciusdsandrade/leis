@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI N. 3.496 DE 29 DE DEZEMBRO DE 2014 Dispõe sobre a alteração dos Anexos 1 e II. de que trata o artigo 3°, da Lei n. 2.623, de 4 de novembro de 2011 - Plano Plurianual para o período de 2012- 2015. A ASSEMBLEIA LEGISLATIVA DECRETA:
 
 **Art. 1°.** Esta Lei altera o Plano Plurianual - PPA, para o período 2012-2015, nos termos do capur do artigo 134 da Constituição Estadual.

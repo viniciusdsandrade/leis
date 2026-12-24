@@ -45,11 +45,7 @@ c) organizar e ministrar cursos voltados à qualificação e ao aprimoramento de
 
 d) patrocinar a edição de periódicos, livros e outras publicações;
 
-e) sugerir ao Procurador-Geral a participação de Procuradores em eventos que importem
-
-LEI COMPLEMENTAR 287 (9826494) SEI 00003.004461/2023-26 / pg. 1
-
-em atualização e qualificação profissional.
+e) sugerir ao Procurador-Geral a participação de Procuradores em eventos que importem em atualização e qualificação profissional.
 
 VI - executar o Programa de Residência Jurídica.
 
@@ -105,8 +101,6 @@ V - Corpo Residente.
 
 I - promoção e continuidade dos processos de formação e capacitação científica e tecnológica dos profissionais da área jurídica;
 
-LEI COMPLEMENTAR 287 (9826494) SEI 00003.004461/2023-26 / pg. 2
-
 II - promoção e continuidade dos processos de desenvolvimento científico, tecnológico e de inovação, com o fomento da pesquisa básica ou aplicada de caráter científico na área jurídica e de políticas públicas;
 
 III - o desenvolvimento de novos serviços e processos de trabalho na área jurídica e de políticas públicas.
@@ -153,8 +147,6 @@ III - ser egresso de curso de Graduação há, no máximo, 15 (quinze) anos;
 
 IV - preencher outras condições estabelecidas em regulamento.
 
-LEI COMPLEMENTAR 287 (9826494) SEI 00003.004461/2023-26 / pg. 3
-
 **§ 1º** O Residente Jurídico será desligado do Programa nas seguintes hipóteses:
 
 I - quando não atender às expectativas do Programa;
@@ -195,8 +187,6 @@ VII - outras receitas eventuais.” (NR)
 
 PALÁCIO DE KARNAK, em Teresina (PI), 01 de novembro de 2023.
 
-LEI COMPLEMENTAR 287 (9826494) SEI 00003.004461/2023-26 / pg. 4
-
 (assinado digitalmente) THEMÍSTOCLES DE SAMPAIO PEREIRA FILHO Governador do Estado do Piauí, em exercício
 
 (assinado digitalmente) MARCELO NUNES NOLLETO Secretário de Governo
@@ -205,14 +195,6 @@ ANEXO ÚNICO
 
 DENOMINAÇÃO QUANTIDADE SÍMBOLO Procurador-Geral do Estado 01 REPRESENTAÇÃO Procurador-Geral Adjunto para Assuntos Jurídicos 01 REPRESENTAÇÃO Procurador-Geral Adjunto para Assuntos Administrativos 01 REPRESENTAÇÃO Corregedor-Geral 01 DAS-4 Corregedor-Geral Adjunto 01 DAS-3 Chefe da Procuradoria Judicial 01 DAS-4 Chefe Adjunto I da Procuradoria Judicial 01 DAS-3 Chefe Adjunto II da Procuradoria Judicial 01 DAS-3 Chefe da Procuradoria Tributária 01 DAS-4 Chefe Adjunto da Procuradoria Tributária 01 DAS-4 Chefe da Procuradoria do Patrimônio Imobiliário 01 DAS-4 Chefe da Procuradoria de Fiscalização e Controle dos Atos Administrativos 01 DAS-4 Chefe da Consultoria Jurídica 01 DAS-4 Chefe Adjunto da Consultoria Jurídica 01 DAS-4 Chefe da Procuradoria do Meio Ambiente 01 DAS-4 Chefe da Procuradoria de Licitações e Contratos 01 DAS-4 Chefe Adjunto I da Procuradoria de Licitações e Contratos 01 DAS-4 Chefe Adjunto II da Procuradoria de Licitações e Contratos 01 DAS-4 Chefe da Procuradoria de Representação de Agentes Públicos e Atuação 01 DAS-4 perante os Tribunais de Contas Chefe de Procuradoria 04 DAS-4 Chefe da Escola Superior da Procuradoria Geral do Estado 01 DAS-4 Chefe do Centro de Estudos 01 DAS-3 Chefe de Consultoria Setorial 09 DAS-3 Chefe da Procuradoria Regional 01 DAS-3 Procurador Assessor de Gabinete do Procurador Geral do Estado 01 DAS-3
 
-LEI COMPLEMENTAR 287 (9826494) SEI 00003.004461/2023-26 / pg. 5
-
 Diretor da Unidade Administrativo- Financeira 01 DAS-4 Diretor-Chefe da Dívida Ativa Estadual 01 DAS-4 Gerente da Dívida Ativa Tributária 01 DAS-3 Gerente da Dívida Ativa Não-Tributária 01 DAS-3 Gerente 05 DAS-3 Assessor Técnico I 04 DAS-2 Assessor Técnico II 07 DAS-3 Assessor Técnico III 04 DAS-4 Coordenador 06 DAS-2 Assistente de Serviços I 03 DAS-1 Assistente de Serviços II 02 DAS-2
 
 Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 01/11/2023, às 15:49, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por THEMISTOCLES DE SAMPAIO PEREIRA FILHO - Matr.0371373-3, Governador do Estado em Exercício, em 01/11/2023, às 18:02, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 9826494 e o código CRC F07EDB45.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 9826494 00003.004461/2023-26
-
-LEI COMPLEMENTAR 287 (9826494) SEI 00003.004461/2023-26 / pg. 6

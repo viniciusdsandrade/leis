@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.216, de 09 de junho de 1993
 
-PODER LEGISLATIVO
-
 LEI Nº 2216 de 09/06/1993
 
 EXTINGUE a Superintendência de Televisão e Rádio Educativa do Amazonas, (STREA); autoriza a criação da Fundação Televisão e Rádio Cultura do Amazonas - (FUNTEC). (ERRATA – D. Of. nº 27.775 de 26.06.93).

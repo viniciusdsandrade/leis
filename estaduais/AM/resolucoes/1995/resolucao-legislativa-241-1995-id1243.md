@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 241, de 30 de junho de 1995
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 241/1995 de 30/06/1995
 
 Ementa: DISCIPLINA a concessão do Auxilio-Transporte instituído pela Resolução Legislativa nº 182, de 22 de abril de 1992, e dá outras providências

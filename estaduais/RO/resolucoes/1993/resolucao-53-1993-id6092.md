@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 53, de 12 de março de 1993
 
-ESTADO DE RONDÔNIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 RESOLUçAo Nº 053
 
 Altera o Art. 109, da Resolução nº 32, de 21 de agosto de 1990, alterada pela Resolução nº 042 - A, de 18 de novembro de 1991.

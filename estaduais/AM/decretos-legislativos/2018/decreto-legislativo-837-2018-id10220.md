@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 837, de 31 de outubro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 837, DE 31 DE OUTUBRO DE 2018.
 
 APROVA os nomes indicados para compor os Conselhos Fiscal e Administrativo da AMAZONASTUR.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 DESIGNAR MEMBRO TITULAR A CONTAR DE CONSELHO ARLETE NOGUEIRA VIANA, em FISCAL substituição à Sra. Mariete do Carmo 2 de maio de 2018 Maia MEMBRO TITULAR A CONTAR DE CONSELHO DE ALBA DO SOCORRO VINENTE ADMINISTRAÇÃO DE ALMEIDA, em substituição ao Sr. 2 de julho de 2018 Jean Mendonça dos Santos
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

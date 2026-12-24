@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.811, de 25 de novembro de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1811 de 25/11/1987
 
 DISPÕE sobre a reformulação do Fundo Estadual de Desenvolvimento Econômico - FUNEDE.

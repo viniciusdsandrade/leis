@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.169, de 10 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.169, DE 10 DE ABRIL DE 2026.
 
 ESTABELECE diretrizes para o incentivo à participação da mulher no mercado digital.
@@ -50,5 +48,3 @@ VIII – facilitar o acesso a linhas de crédito com condições favoráveis, po
 **Art. 3º** O Poder Executivo poderá regulamentar esta Lei no tocante ao necessário para a sua fiel execução.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 49 Disponibilização: 16/03/2023 Publicação: 15/03/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.534, DE 15 DE MARÇO DE 2023. Dispõe sobre a recomposição salarial dos servidores públicos estaduais do Poder Judiciário do Estado de Rondônia. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica assegurada a recomposição salarial de 8% (oito por cento) para os servidores estaduais efetivos e comissionados do Poder Judiciário do Estado de Rondônia, a ser implementado no mês de março de 2023, nos termos do inciso X do artigo 37 da Constituição Federal.
@@ -34,7 +32,3 @@ LEI N° 5.534, DE 15 DE MARÇO DE 2023. Dispõe sobre a recomposição salarial 
 Palácio do Governo do Estado de Rondônia, em 15 de março de 2023, 135° da República.
 
 SÉRGIO GONÇALVES DA SILVA Governador em exercício Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 15/03/2023, às 19:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0036591688 e o código CRC E45812D8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.000989/2023-14 SEI nº 0036591688

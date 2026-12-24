@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.543, de 25 de junho de 1999
 
-PODER LEGISLATIVO
-
 LEI Nº 2543 de 25/06/1999
 
 DISPÕE sobre o limite de remuneração dos agentes políticos e dos servidores dos Poderes Legislativo, Executivo e Judiciário e dá outras providências.

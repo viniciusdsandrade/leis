@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.651, de 22 de agosto de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3651 de 22/08/2011
 
 TORNA obrigatória a notificação do ingresso na rede de atendimento à saúde de vítimas de acidentes com armas, aos órgãos de segurança pública.
@@ -36,5 +34,3 @@ III - instrumentos contundentes.
 **Art. 4º** - O formulário a ser utilizado para a comunicação do acidente e as formas de envio será regulamentado pela Secretaria de Segurança Pública.
 
 **Art. 5º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 851 , DE 23 DE DEZEMBRO DE 2015. Altera a redação do § 1°, do artigo 133, da Lei Complementar n. 369, de 22 de fevereiro de 2007, e do artigo 4°, da Lei Complementar n. 846, de 8 de dezembro de 2015.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

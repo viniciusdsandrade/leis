@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 245 Disponibilização: 01/01/2024 Publicação: 29/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.714, DE 29 DE DEZEMBRO DE 2023. Dispõe sobre a Tabela de Serviços e Taxas do Departamento Estadual de Trânsito do Estado de Rondônia - DETRAN/RO, revoga a Lei n° 2.186, de 25 de novembro de 2009, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -112,7 +110,3 @@ Inscrição para Curso de Formação Inscrição para Curso de Especializada em 
 Ciclomotores - ACC 206 Exame Prático Categoria 1ª ACC 0,50 207 Expedição de 1ª ACC 0,55 Valor total do Serviço 2,05 Utilização de Pista de Teste - 93 Utilização de Pista de Teste - TUPT 210 8,70 TUPT Valor total do Serviço 8,70
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/12/2023, às 17:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044840099 e o código CRC 4BF30080.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0010.054690/2023-01 SEI nº 0044840099

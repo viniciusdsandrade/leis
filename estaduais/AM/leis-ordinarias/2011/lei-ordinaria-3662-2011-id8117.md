@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.662, de 03 de outubro de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3662 de 03/10/2011
 
 ALTERA, na forma que especifica, a Lei Delegada n. 81, de 18 de maio de 2007, e dá outras providências.

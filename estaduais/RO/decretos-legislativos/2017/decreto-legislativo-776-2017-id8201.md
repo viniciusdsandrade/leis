@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 776, de 13 de dezembro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 776, DE 13 DE DEZEMBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Soldado PM Carlos Eduardo Lucena de Souza.

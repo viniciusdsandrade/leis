@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.195, de 25 de maio de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.195, DE 25 DE MAIO DE 2020.
 
 ESTABELECE os serviços e estabelecimentos de saúde, como clínicas, consultórios médicos, odontológicos, veterinários e afins, como atividades essenciais e indispensáveis em períodos de calamidade pública.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3.º** O Poder Executivo regulamentará esta Lei no que couber.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

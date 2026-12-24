@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI N.°6.128, DE 16 DE DEZEMBRO DE 1999. AUTORIZA PODER EXECUTIVO ESTADUAL A PROMOVER NEGOCIAÇÃO JUNTO À CAIXA ECONÓMICA FEDERAL, PARA CONSTITUIÇÃO DO FUNDO DE PREVIDÊNCIA DOS SERVIDORES ESTADUAIS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:

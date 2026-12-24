@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.541, de 03 de janeiro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.541, DE 3 DE JANEIRO DE 2018.
 
 CONCEDE o Título de Cidadã do Amazonas à Professora e Médica, Doutora Maria do Socorro de Lucena Cardoso.
@@ -28,5 +26,3 @@ D E C R E T A:
 **Parágrafo único.** A entrega do Título de que trata o caput deste artigo 1.º será entregue em Sessão Especial da Assembleia Legislativa, que ocorrerá em dia e hora a serem definidos pela Mesa Diretora deste Poder.
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

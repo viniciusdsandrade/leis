@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 \ , c
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 057/2007
 
 Acrescenta artigo ao Ato das Disposições Constitucionais Transitórias.

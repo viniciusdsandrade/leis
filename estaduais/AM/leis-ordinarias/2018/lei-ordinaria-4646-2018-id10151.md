@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.646, de 24 de julho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.646, DE 24 DE JULHO DE 2018.
 
 DISPÕE sobre o fornecimento de declaração por escrito ao usuário do Sistema Único de Saúde (SUS), quando não houver medicamento à disposição na Central de Medicamentos e nas Unidades de Saúde da rede pública do Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3.º** O Poder Executivo regulamentará a presente Lei no que couber.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

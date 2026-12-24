@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 405, DE 28 DE DEZEMBRO DE 2007. Dispõe sobre a criação das Unidades Locais de Sanidade Animal e Vegetal - ULSAV's e Postos fixos da Agência Agrosilvopastoril do Estado de Rondônia - IDARON.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

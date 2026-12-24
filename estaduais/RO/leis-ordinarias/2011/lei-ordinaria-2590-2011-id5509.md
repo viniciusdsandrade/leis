@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.590, de 28 de outubro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN.2.590 , DE 28 DE OUTUBRO DE2011.
 
 Dispõe sobre a criação do Dia de Combate ao Bullying no âmbito do Estado de Rondônia.

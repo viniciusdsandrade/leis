@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.101, de 05 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4101 de 05/12/2014
 
 AUTORIZA o Poder Executivo a conceder remissão, anistia e parcelamento de créditos tributários do ICMS, IPVA e ITCMD, na forma e nas condições que especifica.

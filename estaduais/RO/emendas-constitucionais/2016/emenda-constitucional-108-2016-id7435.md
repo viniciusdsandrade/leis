@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 108, de 06 de abril de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 108/2016
 
 Acrescenta o § 14 ao art. 24 da Constituição Estadual de Rondônia que dispõe sobre os Servidores Públicos Militares.

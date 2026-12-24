@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.202, de 04 de maio de 1993
 
-PODER LEGISLATIVO
-
 LEI Nº 2202 de 04/05/1993
 
 AUTORIZA o Poder Executivo a transformar a Empresa de Assistência Técnica e Extensão Rural do Estado do Amazonas - EMATER-AM, em instituto de Desenvolvimento Rural do Estado do Amazonas-EMATER

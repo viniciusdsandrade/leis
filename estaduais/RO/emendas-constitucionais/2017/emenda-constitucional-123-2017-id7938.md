@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 123, de 17 de maio de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 123/2017
 
 Acrescenta dispositivo à Constituição do Estado de Rondônia.

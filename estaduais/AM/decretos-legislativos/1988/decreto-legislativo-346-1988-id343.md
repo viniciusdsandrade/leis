@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 346, de 04 de janeiro de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 346 de 04/01/1988
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica autorizado o Governador do Estado, Dr. AMAZONINO ARMANDO MENDES, a ausentar-se do País, no período de 10 a 17 de janeiro de 1988, na conformidade da que estabelece a art. 42, da Constituição Estadual, afim de, nos Estados Unidos da América do Norte, tratar de assuntos de interesse do Estado, junto ao Banco Mundial.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

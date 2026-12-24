@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.606, de 19 de maio de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3606 de 19/05/2011
 
 AUTORIZA o Chefe do Poder Executivo a incluir no Plano Plurianual - PPA 2008/2011 ações para a Unidade Gestora do Projeto Copa - UGP Copa e, a abrir crédito adicional especial, no Orçamento Fiscal vigente da Administração Direta, e dá outras providências.

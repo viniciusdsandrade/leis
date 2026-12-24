@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI Nº 391 DE 09 DE ABRIL DE 1992. Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa, do Projeto de Lei que "Institui o Conselho Estadual de Política Cafeeira - CEPC RO, órgão vinculado ao Conselho Nacional de Política Cafeei ra - C.N.C". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Silvernani Santos, Presidente da Assembléia Le gislativa, nos termos do $ 7º do Art. 42 da Constituição Esta dual, promulgo a seguinte Lei:
 
 **Art. 19** - Fica criado o Conselho Estadual de Política Cafeeira do Estado de Rondônia - C.E.P.C, órgão de assessoramento do Governador do Estado, ao qual compete a pro moção de estudos, assessoramento na formação e no acompanha mento da execução da Política Cafeeira do Estado de Rondônia.

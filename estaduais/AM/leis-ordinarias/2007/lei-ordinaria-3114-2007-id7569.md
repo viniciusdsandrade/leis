@@ -15,12 +15,8 @@ revogada: true
 ---
 # Lei Ordinária nº 3.114, de 08 de janeiro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3114 de 08/01/2007
 
 REVOGADA PELA LEI Nº 3656/2011
 
 REVOGADA PELA LEI Nº 3656/2011
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

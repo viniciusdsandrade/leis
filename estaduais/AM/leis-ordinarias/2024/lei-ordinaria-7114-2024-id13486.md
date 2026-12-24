@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.114, de 03 de outubro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.114, DE 3 DE OUTUBRO DE 2024.
 
 INSTITUI a Campanha sobre a Educação de Jovens e Adultos (EJA) no âmbito do Amazonas, a ser realizada anualmente durante o mês de setembro.
@@ -48,5 +46,3 @@ VII – relação de estabelecimentos educacionais que oferecem a Educação de 
 **Art. 5º** As despesas decorrentes desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 6º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

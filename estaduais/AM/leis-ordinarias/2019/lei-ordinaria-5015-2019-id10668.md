@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.015, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.015, DE 11 DE NOVEMBRO DE 2019.
 
 DECLARA como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas o evento cultural popular FESTA DA MELANCIA no Município de Manicoré/AM.
@@ -27,5 +25,3 @@ DECRETA:
 **Art. 1.º** Fica declarado Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas o evento cultural popular FESTA DA MELANCIA no Município de Manicoré/AM.
 
 **Art. 2.º** Esta Lei entra em vigor após decorridos 30 (trinta) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

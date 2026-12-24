@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 223 Disponibilização: 11/11/2021 Publicação: 11/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.147, DE 11 DE NOVEMBRO DE 2021. Institui o Programa Educação Antirracista no âmbito do Estado de Rondônia. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica instituído o Programa Educação Antirracista nas escolas no âmbito do estado de Rondônia.
@@ -47,14 +45,6 @@ V - aulas, atividades em sala de aula, discussões e seminários que visem comba
 
 Palácio do Governo do Estado de Rondônia, em 11 de novembro de 2021, 133° da República.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24283608&in… 1/2
-
 JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício
 
 Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 11/11/2021, às 11:29, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0021878113 e o código CRC 7E3B6677.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.491259/2021-41 SEI nº 0021878113
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24283608&in… 2/2

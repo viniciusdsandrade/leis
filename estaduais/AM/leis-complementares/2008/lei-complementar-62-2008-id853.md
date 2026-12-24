@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 62, de 08 de julho de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 62/2008 de 08/07/2008
 
 Ementa: ALTERA, na forma que especifica, a Lei Complementar n° 30, de 27 de dezembro de 2001, e dá outras providências.
@@ -46,5 +44,3 @@ X - praticar os demais atos atribuídos por esta Lei Complementar como de sua co
 **Art. 2º** - O Poder Executivo promoverá, por intermédio da Casa Civil, no prazo de 30 (trinta) dias, a republicação da Lei Complementar n° 30, de 27 de dezembro de 2001, com texto consolidado em face das alterações promovidas por esta Lei Complementar.
 
 **Art. 3º** - Esta Lei Complementar entrará em vigor na data de sua publicação, retroagindo seus efeitos a 27 de dezembro de 2001.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

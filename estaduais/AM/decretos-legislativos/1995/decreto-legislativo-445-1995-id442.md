@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 445, de 03 de fevereiro de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 445 de 03/02/1995
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 2º** - As despesas decorrentes da execução deste Decreto Legislativo, correrão à conta da dotação orçamentária própria do Gabinete do Governador.
 
 **Art. 3º** - Revogadas as disposições em contrário, este Decreto Legislativo entrará em vigor na data de sua publicação, com efeitos financeiros a contar de 1º de janeiro de 1995.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.204, de 21 de dezembro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3204 de 21/12/2007
 
 DISPÕE sobre a Corregedoria Geral do Sistema de Segurança Pública do Estado do Amazonas, estabelece normas para a sua organização e manutenção, define sua competência, atribuições e estrutura organizacional e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 141 Disponibilização: 23/07/2026 Publicação: 23/07/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.492, DE 23 DE JULHO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 200.000,00, e cria ação em favor da unidade orçamentária Agência Estadual de Vigilância em Saúde de Rondônia - Agevisa- RO.
@@ -39,8 +37,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
-Lei N° 6.492, DE 23 DE JULHO DE 2026. (74690665) SEI 0035.001972/2026-61 / pg. 1
-
 AGÊNCIA ESTADUAL DE VIGILÂNCIA EM SAÚDE DE 200.000,00 RONDÔNIA - AGEVISA-RO
 
 ASSEGURAR A MANUTENÇÃO 17.034.10.122.1015.2087 ADMINISTRATIVA DA 339039 1.500.0 200.000,00 UNIDADE TOTAL R$ 200.000,00
@@ -59,14 +55,6 @@ Tipo de Ação: Projeto.
 
 Incentivar e garantir a participação da sociedade nos órgãos ou entidades públicas de qualquer natureza, integrantes da estrutura administrativa do Finalidade da Ação: Poder Executivo do estado de Rondônia, selecionando cidadãos para serviços voluntários sociais, profissionais e prestação voluntária de serviços administrativos.
 
-Lei N° 6.492, DE 23 DE JULHO DE 2026. (74690665) SEI 0035.001972/2026-61 / pg. 2
-
 Os prestadores atuarão na organização, triagem e controle de processos administrativos; sistematização de dados, planilhas, relatórios e documentos técnicos; apoio em ações educativas, campanhas, eventos e atividades de promoção da saúde; apoio às atividades de comunicação institucional e mobilização social; apoio no atendimento, orientação inicial e organização Modo de Execução: de fluxos internos; apoio em atividades de arquivo, digitalização, conferência documental e organização administrativa; apoio técnico complementar, quando compatível com a formação do voluntário e com as normas profissionais aplicáveis; apoio às atividades de planejamento, monitoramento e acompanhamento de ações institucionais; suporte operacional às áreas técnicas da vigilância em saúde. Função: Saúde (10). Subfunção: Administração Geral (122). Esfera: Seguridade. Descrição do produto: Prestadores Voluntários. Unidade de medida: Unidade. Forma de Direta. Implementação:
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 23/07/2026, às 16:21, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 74690665 e o código CRC 8BF97F45.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001972/2026-61 SEI nº 74690665
-
-Lei N° 6.492, DE 23 DE JULHO DE 2026. (74690665) SEI 0035.001972/2026-61 / pg. 3

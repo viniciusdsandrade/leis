@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.242, de 02 de junho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.242, DE 2 DE JUNHO DE 2023.
 
 INSTITUI o Dia Estadual de Prevenção ao Acidente Vascular Cerebral - AVC no Calendário Oficial do Estado do Amazonas.
@@ -38,5 +36,3 @@ III – estimular a realização de debates e outras atividades que divulguem as
 IV – estimular ações desenvolvidas pela sociedade civil organizada na prevenção ao AVC.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.505, de 12 de agosto de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 8.505, DE 12 DE AGOSTO DE 2026.
 
 DISPÕE sobre o reconhecimento do Praça Heliodoro Balbi como Patrimônio Cultural de Natureza Material e Imaterial do Estado do Amazonas.
@@ -33,5 +31,3 @@ LEI:
 **Art. 4º** Fica incentivada a realização de atividades culturais, artísticas, educativas e turísticas no espaço, bem como a promoção de eventos que fortaleçam a identidade histórica e cultural da cidade de Manaus.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

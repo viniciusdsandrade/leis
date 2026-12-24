@@ -25,8 +25,6 @@ f.https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&i
 
 09/07/24 Aulado Filmone
 
-PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 05 de julho de 2024.
-
 DECRETO LEGISLATIVO Nº 901 DE 03 DE JULHO DE 2024 Outorga a Medalha do Mérito Legislativo do Piauí ao Sr. Tadeu Simplicio de Resende Júnior.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que a Assembleia Legislativa do estado do Piauí, nos termos da Resolução n° 175/1991, aprovou e eu, promulgo o seguinte:
@@ -43,6 +41,6 @@ ser
 
 asenatura eletronica com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
 
-https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id orgao\_acesso\_ externo=0, informando o código verificador 013357648 e o código CRC 61BDE975.
+https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id orgao\_acesso\_ externo=0, informando o
 
 SEl n° 013357648

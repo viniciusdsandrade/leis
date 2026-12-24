@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.502, de 08 de setembro de 1998
 
-PODER LEGISLATIVO
-
 LEI Nº 2502 de 08/09/1998
 
 CRIA os cargos que especifica, nos Quadros de Pessoal das entidades vinculadas à Superintendência Estadual de Saúde, e dá outras providências.

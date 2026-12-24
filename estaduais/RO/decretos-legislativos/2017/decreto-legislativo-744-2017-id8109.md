@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autor·.J.:'~~~~~~~""" D. O. nO \_Jt~
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 744, DE 23 DE OUTUBRO DE. 2017.
 
 Concede a Medalha do Mérito Legislativo ao Tenente Coronel PM Capelão RR Josué Fernandes Marrieli.

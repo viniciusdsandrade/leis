@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 243, de 31 de março de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 243 de 31/03/2015
 
 INSTITUI, no âmbito do Estado do Amazonas, a Política Estadual de Coleta, Tratamento e Reciclagem de Óleo e Gordura de Origem Animal ou Vegetal de Uso Culinário e dá outras providências. (Reproduzida no e-DOALEAM, Edição n. 578 de 8.4.15)

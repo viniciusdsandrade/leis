@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.742, de 03 de setembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.742, DE 3 DE SETEMBRO DE 2025.
 
 INSTITUI a Semana do Bem-Estar.
@@ -48,5 +46,3 @@ IV – outras ações que estejam de acordo com os princípios e diretrizes esta
 **Art. 4º** O Poder Executivo poderá regulamentar esta Lei para garantir sua execução, podendo firmar parcerias com municípios e organizações não governamentais.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 483, de 20 de dezembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 483 de 20/12/1999
 
 Ementa:
@@ -36,5 +34,3 @@ RELAÇÃO DO NOME INDICADO PARA INTEGRAR O CONSELHO ESTADUAL DE ENTORPECENTES CO
 MEMBRO
 
 1. Dra. ANA CYRA DOS SANTOS LUCAS Representante da Universidade do Amazonas
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

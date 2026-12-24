@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI N° 667, DE 10 DE JULHO 1996. Regulamenta a organização do Tribunal Administrativo de Tributos Estaduais - TATE.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -40,8 +38,6 @@ IV - Unidade de Julgamento de Primeira Instância.
 **§ 1°** - Cada Câmara terá quatro Julgadores e dois Suplentes, de reconhecida competência e detentores de conhecimentos especializados em assuntos tributários, de formação superior obrigatória, em uma das áreas de Direito, Ciências Econômicas, Ciências Contábeis e Administração de Empresas.
 
 Pul icado no Diário Offefal 193547 do dia 1 0,07 1.96 Diário Oficlat Publicado no r° 3597 do dia 181.091.96 Republicado por incorreção
-
-GOVERNADORIA
 
 I - os funcionários da Secretaria de Estado da Fazenda, na ativa, exercerão seu mandato sem prejuízo de suas atividades funcionais;
 
@@ -68,8 +64,6 @@ IV - perder a qualidade de servidor.
 **§ 8º** - A perda do mandato será declarada pelo Secretário de Estado da Fazenda, atendendo à comunicação do Presidente do Tribunal Administrativo de Tributos Estaduais - TATE por infringência ao § 7º, do Art. 3° desta Lei, ou às conclusões de inquérito administrativo que mande instaurar para apuração de fato referido no inciso II do parágrafo anterior, garantida ampla defesa.
 
 **§ 9°** - Junto a cada Câmara de Julgamento funcionará um Procurador de Estado da Procuradoria Fiscal, designado pelo Procurador Geral do Estado.
-
-GOVERNADORIA
 
 **§ 10** - O Procurador de Estado será substituído, em suas faltas e impedimentos, por Procurador designado pelo Procurador Geral do Estado.
 
@@ -378,8 +372,6 @@ XII - outras atribuições que lhe forem conferidas no Regimento Interno do Trib
 **§ 1°** - Os Presidentes e os Vice-Presidentes têm, também, as mesmas atribuições dos Julgadores.
 
 **§ 2°** - O Julgador, no exercício da Presidência, além de seu voto, poderá proferir o de desempate.
-
-GOVERNADORIA
 
 **Art. 33** - Ao Procurador de Estado incumbe zelar pela fiel observância das leis, decretos e regulamentos, comparecer às reuniões da Câmara, participar dos debates, prestar assessoramento jurídico ao Presidente e ao Plenário e interpor recurso para a Câmara Plena.
 

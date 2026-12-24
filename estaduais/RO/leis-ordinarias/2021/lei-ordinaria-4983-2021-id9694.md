@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 89 Disponibilização: 29/04/2021 Publicação: 29/04/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.983, DE 28 DE ABRIL DE 2021. Institui o Programa de Recuperação de Créditos da Fazenda Pública Estadual, relacionados ao Imposto sobre a Propriedade de Veículos Automotores - IPVA e ao Imposto sobre a Transmissão “Causa Mortis” e Doação de Quaisquer Bens ou Direitos - ITCD, “REFAZ IPVA/ITCD”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -43,7 +41,7 @@ art. 5° para pagamento da multa punitiva fica condicionada ao pagamento do impo
 
 **§ 3°** Caso o decurso do prazo previsto no caput ocorra em dia não útil ou sem expediente bancário, o pagamento da parcela única ou da primeira parcela deverá ser antecipada para o dia útil e com expediente bancário anterior àquele.
 
-**Art. 4°** Independente do pagamento de taxas, a adesão ao Programa dar-se-á mediante o recolhimento aos cofres públicos, dentro do prazo previsto no art. 3°, dos valores contemplados com o https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19612046&in… 1/3
+**Art. 4°** Independente do pagamento de taxas, a adesão ao Programa dar-se-á mediante o recolhimento aos cofres públicos, dentro do prazo previsto no art. 3°, dos valores contemplados com o
 
 benefício, cujo cálculo e emissão do Documento de Arrecadação de Receitas Estaduais - DARE, será disponibilizado por meio do Portal do Contribuinte, acessível no sítio da SEFIN, na internet, no endereço eletrônico www.sefin.ro.gov.br.
 
@@ -75,7 +73,7 @@ II - a falta de pagamento de qualquer uma das parcelas, por prazo superior a 90 
 
 III - a ausência do pagamento do mesmo tributo beneficiado, por prazo superior a 90 (noventa) dias, a contar da data do vencimento previsto na legislação, cujo fato gerador tenha ocorrido a partir da data de efetivação, da adesão ao Programa.
 
-IV - a inclusão de qualquer débito, anteriormente incluído no programa de parcelamento previsto nas Leis n° 3.835, de 27 de junho de 2016, n° 4.214, de 18 de dezembro de 2017 e n° 4.702, de 12 de dezembro de 2019, sem a observância dos requisitos previstos no art. 9°. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19612046&in… 2/3
+IV - a inclusão de qualquer débito, anteriormente incluído no programa de parcelamento previsto nas Leis n° 3.835, de 27 de junho de 2016, n° 4.214, de 18 de dezembro de 2017 e n° 4.702, de 12 de dezembro de 2019, sem a observância dos requisitos previstos no art. 9°.
 
 **Parágrafo único.** Ocorrida a exclusão nos termos do caput deverão ser restabelecidos em relação ao saldo devedor, os valores originários das multas e dos juros dispensados, prosseguindo-se na cobrança do débito remanescente.
 
@@ -99,10 +97,4 @@ Palácio do Governo do Estado de Rondônia, em 28 de abril de 2021, 133° da Rep
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 28/04/2021, às 17:02, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017585182 e o código CRC E7773E9D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.023705/2021-81 SEI nº 0017585182
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19612046&in… 3/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 28/04/2021, às 17:02, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

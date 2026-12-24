@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 56 Disponibilização: 28/03/2022 Publicação: 28/03/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.137, DE 24 DE MARÇO DE 2022.
 
 Altera Anexos e revoga dispositivo da Lei Complementar n° 965, de 20 de dezembro de 2017 e dá outras providências.
@@ -52,7 +50,3 @@ Secretário Adjunto 1 CDS-16 Diretor 2 CDS-15 Chefe de Gabinete 1 CDS-14 Coorden
 Funções gratificadas Quant. Símbolo Chefe de equipe X 5 FG-10 Chefe de equipe IX 5 FG-09 Chefe de equipe VIII 5 FG-08 Chefe de equipe VII 5 FG-07 TOTAL 20 ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/03/2022, às 22:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0027600466 e o código CRC 8AF8B73F.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0026.050218/2022-31 SEI nº 0027600466

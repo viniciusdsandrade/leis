@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 756, de 11 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 756 de 11/12/2014 Ementa:
 
 APROVA as indicações dos nomes para recondução e designação de membros do Conselho Deliberativo da Agência Amazonense de Desenvolvimento Econômico e Social - AADES, em conformidade com o artigo 3.º da

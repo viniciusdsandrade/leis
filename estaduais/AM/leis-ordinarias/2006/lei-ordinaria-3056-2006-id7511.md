@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.056, de 11 de maio de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3056 de 11/05/2006
 
 INSTITUI a Semana Estadual de Prevenção do Câncer do Colo Uterino no Estado do Amazonas.
@@ -30,5 +28,3 @@ INSTITUI a Semana Estadual de Prevenção do Câncer do Colo Uterino no Estado d
 **Art. 5°** - Revogadas as disposições em contrário.
 
 **Art. 6°** - Esta Lei entrará em vigor a partir da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

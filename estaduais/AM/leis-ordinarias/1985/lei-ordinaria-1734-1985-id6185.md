@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.734, de 07 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1734 de 07/11/1985
 
 RESTRUTURA o Quadro de Pessoal Estatutário da Secretaria de estado da Fazenda que, Dispõe sobre a Produtividade Fazendária e dá outras providências.

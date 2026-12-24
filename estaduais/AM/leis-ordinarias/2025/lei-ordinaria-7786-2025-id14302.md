@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.786, de 18 de setembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.786, DE 18 DE SETEMBRO DE 2025.
 
 DISPÕE sobre o prazo mínimo de 30 (trinta) dias para retorno às consultas médicas, sem qualquer cobrança adicional.
@@ -40,5 +38,3 @@ II – aplicação de multa no valor de R$ 2.000,00 (dois mil reais), para cada 
 **Art. 6º** O Poder Executivo regulamentará a presente Lei para sua fiel execução.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.922, de 16 de agosto de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3922 de 16/08/2013
 
 ALTERA, na forma que especifica, as Leis Delegadas n. 93, 95, 119 e 120, de 18 de maio de 2007, e dá outras providências.

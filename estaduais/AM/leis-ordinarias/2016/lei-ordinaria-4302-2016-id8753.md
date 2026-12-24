@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.302, de 18 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4302 de 18/01/2016
 
 DISPÕE sobre a obrigatoriedade de as assistências técnicas fornecerem aos consumidores um protocolo de atendimento no âmbito do Estado do Amazonas.
@@ -30,5 +28,3 @@ DISPÕE sobre a obrigatoriedade de as assistências técnicas fornecerem aos con
 **Art. 4.º** O não atendimento ao disposto nesta Lei sujeitará o responsável às penalidades estabelecidas pelo Código de Defesa do Consumidor.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

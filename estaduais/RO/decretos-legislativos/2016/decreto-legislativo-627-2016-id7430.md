@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 627, de 30 de março de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 627, DE 30 DE MARÇO DE 2016.
 
 Dá nova redação ao parágrafo único do art. 3° do Decreto Legislativo n° 591/2015, que "Cria a Medalha do Mérito Legislativo, e dá outras providências".

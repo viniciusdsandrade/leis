@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.819 , DE 14 DE JUNHO DE 2016. Altera o artigo 1° da Lei n° 3.689, de 14 de dezembro de 2015, que "Dispõe sobre o reparcelamento de débitos da Assembleia Legislativa do Estado de Rondônia com o Instituto de Previdência dos Servidores Públicos do Estado de Rondônia - IPERONẠỊ
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

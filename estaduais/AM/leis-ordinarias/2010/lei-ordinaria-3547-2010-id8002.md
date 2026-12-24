@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.547, de 20 de agosto de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3547 de 20/08/2010
 
 MODIFICA o artigo 3.º da Lei n.º 2.938, de 30 de dezembro de 2004, e dá outras providências. (De autoria do Poder Executivo)
@@ -26,5 +24,3 @@ I - R$ 75.900.000,00 (setenta e cinco milhões e novecentos mil de reais) de aç
 II - R$ 40.000.000,00 (quarenta milhões de reais), representadas por ações ordinárias nominativas, sem valor nominal, da CIAMAPAR Investimentos e Participações S.A., sociedade de economia mista subsidiária da Companhia de Desenvolvimento do Estado do Amazonas, cuja criação foi autorizada pela Lei n.° 2.337, de 11 de julho de 1995, observados os preceitos e formalidades da Lei n° 6.404, de 15 de dezembro de 1976.”
 
 **Art. 2.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

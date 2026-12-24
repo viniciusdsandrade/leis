@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.785, de 08 de outubro de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1785, DE 8 DE OUTUBRO DE 2007.
 
 Denomina de Rodovia César Filho Cassol a RO- 370, mais conhecida como Estrada do Boi, que liga os Municípios da Zona da Mata aos Municípios do Cone Sul do Estado.

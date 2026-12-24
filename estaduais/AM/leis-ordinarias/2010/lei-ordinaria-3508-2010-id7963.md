@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.508, de 20 de maio de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3508 de 20/05/2010
 
 ALTERA, na forma que especifica, a remuneração dos servidores da Secretaria de Estado de Educação e Qualidade do Ensino, constante do Anexo II da

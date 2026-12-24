@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LE I COMPLEMENTAR N° 57 , DE 30 DE JUNHO DE 1992.
 
 Altera redação do § 39 do artigo 2° da Lei Comple mentar nQ 37, de 18 de julho de 1990.

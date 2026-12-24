@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 36 Disponibilização: 21/02/2025 Publicação: 21/02/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.268, DE 20 DE FEVEREIRO DE 2025. Altera, acresce e revoga dispositivos da Lei Complementar n° 965, de 20 de dezembro de 2017.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -82,7 +80,3 @@ III - o art. 161 e a Seção I do Capítulo X.
 Palácio do Governo do Estado de Rondônia, em 20 de fevereiro de 2025, 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/02/2025, às 18:54, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0057562978 e o código CRC 02F217B1.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0037.006570/2023-91 SEI nº 0057562978

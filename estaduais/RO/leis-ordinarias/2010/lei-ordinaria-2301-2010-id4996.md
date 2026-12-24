@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.301, de 25 de maio de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2301, DE 25 DE MAIO DE 2010.
 
 Revoga o parágrafo único do artigo 1° da Lei n° 2.285, de 6 de abril de 2010.

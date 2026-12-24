@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 147 Disponibilização: 30/07/2020 Publicação: 30/07/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.817, DE 29 DE JULHO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 5.653.469,72, em favor da Unidade Orçamentária Superintendência Estadual de Patrimônio e Regularização Fundiária - SEPAT.
@@ -37,14 +35,8 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso SUPERINTENDÊNCIA ESTADUAL DE PATRIMÔNIO E 5.653.469,72 REGULARIZAÇÃO FUNDIÁRIA - SEPAT 13.009.16.481.2119.2421 PROMOVER O PROCESSO DE 3390 0616 5.084.450,40
 
-Á https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14254278&in… 1/2
+Á
 
 REGULARIZAÇÃO FUNDIÁRIA RURAL 3390 1300 528.951,00 PROMOVER O PROCESSO DE 13.009.16.482.2119.2288 REGULARIZAÇÃO FUNDIÁRIA 3390 0300 14.822,99 URBANA 3390 0616 25.245,33 TOTAL R$ 5.653.469,72
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2020, às 17:33, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012711634 e o código CRC 17B1EFC4.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.193651/2020-99 SEI nº 0012711634
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14254278&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2020, às 17:33, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

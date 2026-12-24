@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 776, de 19 de novembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 776, DE 18 DE NOVEMBRO DE 2020.
 
 CONCEDE a Medalha Ruy Araújo ao Senhor FLÁVIO CORDEIRO ANTONY FILHO, Secretário de Estado Chefe da Casa Civil.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** A outorga da Medalha ocorrerá em Reunião Solene, a ser realizada no Plenário Ruy Araújo, convocada pela Presidência da Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 2.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

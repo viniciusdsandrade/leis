@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 400, de 06 de outubro de 2011
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 400, DE 6 DE OUTUBRO DE 2011.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Pastor Lourival Ferreira Macêdo.

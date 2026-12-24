@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.489, de 29 de março de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3489 de 29/03/2010
 
 DISPÕE sobre a remessa, o depósito legal e guarda de obras culturais na Secretaria de Estado de Cultura, e dá outras providências. (De autoria do Poder Executivo)

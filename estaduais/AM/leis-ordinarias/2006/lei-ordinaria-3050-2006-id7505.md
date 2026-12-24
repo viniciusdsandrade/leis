@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.050, de 24 de abril de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3050 de 24/04/2006
 
 ALTERA dispositivos da Lei nº 3.013, de 14 de dezembro de 2005 e dá outras providências.
@@ -54,5 +52,3 @@ VII - Presidente da Comissão de Regime Disciplinar - CC5.
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação, com efeitos retroativos a 1º de março de 2006.
 
 **Art. 4º** - Revogam-se as disposições em contrário constantes na Lei nº 3.013, de 14 de dezembro de 2006.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 59 Disponibilização: 27/03/2026 Publicação: 27/03/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.349, DE 27 DE MARÇO DE 2026.
 
 Institui a Política Estadual de Arborização Urbana e dá outras providências.
@@ -45,11 +43,7 @@ I - apoio à elaboração e à implementação de planos municipais de arboriza�
 
 II - incentivo à adoção de instrumentos de gestão, monitoramento e avaliação da arborização urbana;
 
-III - fomento a programas de educação ambiental e capacitação de profissionais para atuação
-
-Lei N° 6.349, DE 27 DE MARÇO DE 2026. (70220631) SEI 0005.001130/2026-67 / pg. 1
-
-na área;
+III - fomento a programas de educação ambiental e capacitação de profissionais para atuação na área;
 
 IV - estímulo à definição de indicadores e metas de arborização urbana; e
 
@@ -64,9 +58,3 @@ Rondônia, 27 de março de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 27/03/2026, às 15:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 70220631 e o código CRC 913D5C21.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.001130/2026-67 SEI nº 70220631
-
-Lei N° 6.349, DE 27 DE MARÇO DE 2026. (70220631) SEI 0005.001130/2026-67 / pg. 2

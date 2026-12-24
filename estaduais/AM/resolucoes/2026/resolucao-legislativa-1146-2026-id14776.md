@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 1.146, de 23 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 1.146, DE 22 DE ABRIL DE 2026.
 
 CONCEDE a Medalha Ruy Araújo ao Senhor ELSON JOSÉ BENTES FARIAS.
@@ -28,5 +26,3 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, nos termos do a
 **Art. 3º** Fica sugerida à Mesa Diretora a realização da solenidade de entrega da Medalha no dia 11 de junho de 2026, data em que o homenageado celebra seus 90 (noventa) anos de idade, conferindo à honraria elevado significado simbólico e histórico.
 
 **Art. 4º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

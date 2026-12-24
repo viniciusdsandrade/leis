@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.071, de 04 de agosto de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4071 de 04/08/2014
 
 DISPÕE sobre o atendimento veterinário gratuito aos animais da população carente, no âmbito do Estado do Amazonas.
@@ -28,5 +26,3 @@ DISPÕE sobre o atendimento veterinário gratuito aos animais da população car
 **Art. 4º** - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias.
 
 **Art. 5º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

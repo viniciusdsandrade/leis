@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.976, de 03 de setembro de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 1976 de 03/09/1990
 
 AUTORIZA o Poder Executivo a instituir a Fundação para Estudos Avançados no Trópico Úmido – UNITROP.

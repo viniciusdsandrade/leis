@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.014, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.014, DE 11 DE NOVEMBRO DE 2019.
 
 INSTITUI, no âmbito do Estado do Amazonas, a Semana Estadual da Juventude Evangélica.
@@ -35,5 +33,3 @@ DECRETA:
 **Art. 4.º** O Poder Público poderá celebrar convênio juntamente com instituições evangélicas, organizações não governamentais, empresas públicas ou privadas e institutos de classes, para a consecução dos desígnios desta Lei.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

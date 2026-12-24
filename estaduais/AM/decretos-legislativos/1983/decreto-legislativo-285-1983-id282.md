@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 285, de 13 de janeiro de 1983
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 285 de 13/01/1983
 
 Ementa:
@@ -22,5 +20,3 @@ Ementa:
 APROVA os nomes dos senhores JOSÉ DE JESUS LINS DE ALBUQUERQUE e FELISMINO FRANCISCO SOARES FILHO para exercerem o cargo de Conselheiro do Conselho de Contas dos Municípios do Estado do Amazonas.
 
 Texto:
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

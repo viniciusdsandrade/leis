@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.306, de 06 de novembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.306, DE 6 DE NOVEMBRO DE 2020.
 
 DECLARA como Patrimônio Cultural de Natureza Imaterial o Cultivo de Abacaxi de Novo Remanso.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** O Poder Executivo regulamentará esta Lei no que couber.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

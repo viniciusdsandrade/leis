@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 799, de 09 de março de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 799, DE 9/3/2017
 
 APROVA os nomes indicados para compor o Conselho Fiscal da Agência de Desenvolvimento Sustentável do Amazonas - ADS.
@@ -35,5 +33,3 @@ MARIA DAS GRAÇAS TEIXEIRA PINTO LUCILENE DOS SANTOS NUNES
 VIVIANE MATOS CORREIA MARCO ANTONIO MENEZES PETILLO LIMA
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

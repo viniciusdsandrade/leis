@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.868, de 17 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.868 DE 17 DE NOVEMBRO DE 2025.
 
 INSTITUI a Semana de Conscientização contra apostas e jogos de azar.
@@ -40,5 +38,3 @@ DECRETA:
 **Art. 7º** O Poder Executivo regulamentará esta Lei no que couber, estabelecendo normas complementares para sua fiel execução.
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

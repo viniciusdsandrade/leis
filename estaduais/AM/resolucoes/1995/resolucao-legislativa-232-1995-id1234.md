@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1º** - Constituir a COMISSÃO TEMPORÁRIA para coordenar a instalação do COMITÊ PERMANENTE DE DEFESA DA ZONA FRANCA DE MANAUS a ser composta de representantes dos Poderes Executivo, Legislativo, das Classes Empresariais, Sindicatos de Trabalhadores, Imprensa, demais representantes da Sociedade Civil e Suframa.
 
 **Art. 2º** - Esta Resolução Legislativa entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

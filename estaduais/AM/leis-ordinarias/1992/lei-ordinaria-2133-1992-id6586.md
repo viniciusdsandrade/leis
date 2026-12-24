@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.133, de 29 de junho de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2133 de 29/06/1992
 
 CORRIGE os valores dos vencimentos do servidores da Procuradoria Geral de Justiça.
@@ -32,5 +30,3 @@ CORRIGE os valores dos vencimentos do servidores da Procuradoria Geral de Justi�
 ## ANEXO I
 
 NÍVEIS VENCIMENTO (Cr$ 1,00) DEFGHIJLMNO 230.000 250.000 270.000 290.000 310.000 330.000 350.000 380.000 410.000 442.000 585.000
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.213, de 28 de dezembro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3213 de 28/12/2007
 
 AUTORIZA o Poder Executivo a instituir o Programa Estadual de Reciclagem de Papel, no âmbito da administração estadual, e dá outras providências.
@@ -34,5 +32,3 @@ III - realização de concorrência pública, destinada à seleção de empresas
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação.
 
 **Art. 5º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

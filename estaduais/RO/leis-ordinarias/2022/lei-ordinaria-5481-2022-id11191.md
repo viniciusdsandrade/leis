@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 240 Disponibilização: 19/12/2022 Publicação: 16/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.481, DE 16 DE DEZEMBRO DE 2022. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 3.492.119,00, em favor da unidade orçamentária Assembleia Legislativa do Estado de Rondônia - ALE.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,8 +37,6 @@ Código Especificação Despesa de Valor
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO 3.492.119,00 DE RONDÔNIA - ALE ASSEGURAR A REMUNERAÇÃO, 01.001.01.122.1020.2418 BENEFÍCIOS E ENCARGOS 339093 0133 3.492.119,00 SOCIAIS DA ÁREA ADMINISTRATIVA
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34946905&in… 1/2
-
 TOTAL R$ 3.492.119,00
 
 ## ANEXO II
@@ -52,9 +48,3 @@ Código Especificação Tipo de Valor
 REMUNERAÇÃO DE DEPÓSITOS 13210101 A 0133 3.492.119,00 BANCÁRIOS - PRINCIPAL TOTAL R$ 3.492.119,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/12/2022, às 14:25, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034458680 e o código CRC 1682ED57.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.070151/2022-41 SEI nº 0034458680
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34946905&in… 2/2

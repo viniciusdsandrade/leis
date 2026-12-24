@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 878, de 09 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 878, DE 4 DEZEMBRO DE 2019.
 
 APROVA os nomes para compor o Conselho Fiscal da Agência de Desenvolvimento Sustentável do Amazonas.
@@ -26,5 +24,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Ficam aprovados os nomes para compor o Conselho Fiscal da Agência de Desenvolvimento Sustentável do Amazonas - ADS, na qualidade de membros titulares e suplentes para o biênio 2018/2020, os representantes abaixo nominados: MEMBROS FUNÇÃO Maria Helena Stone Arnoud da Rosa Luiz Florêncio da Silva Nunes Filho Titular Joalisson Sales Mota Luis Otávio Rodrigues da Silva Jacinta Moreira Coelho Suplente Manoel Mourão Neto
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

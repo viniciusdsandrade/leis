@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.472, de 13 de maio de 2005
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1472, DE 13 DE MAIO DE 2005.
 
 Concede Crédito Presumido nas Operações que especifica.

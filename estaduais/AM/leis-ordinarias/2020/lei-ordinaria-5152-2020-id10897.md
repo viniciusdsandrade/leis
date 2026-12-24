@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.152, de 02 de abril de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.152, DE 2 DE ABRIL DE 2020.
 
 DISPÕE sobre a concessão de meia-entrada para doadores de sangue do Estado do Amazonas, em eventos culturais, esportivos e de lazer, em locais públicos.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 4.º** O Poder Executivo regulamentará a presente Lei, para todos os efeitos legais.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

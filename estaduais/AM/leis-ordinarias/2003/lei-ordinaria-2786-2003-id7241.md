@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.786, de 04 de abril de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2786 de 04/04/2003
 
 REORGANIZA a SOCIEDADE DE NAVEGAÇÃO, PORTOS E HIDROVIAS DO ESTADO DO AMAZONAS – SNPH e dá outras providências.

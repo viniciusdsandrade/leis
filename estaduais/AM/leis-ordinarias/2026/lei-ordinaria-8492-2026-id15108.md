@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.492, de 20 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 8.492, DE 20 DE JULHO DE 2026. RECONHECE a criança e ao adolescente vítima de violência sexual como pessoas em situação de vulnerabilidade social extrema no âmbito do Estado do Amazonas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -46,5 +44,3 @@ III – à adoção de interpretação mais protetiva, nos termos do princípio 
 **Art. 5º** O reconhecimento da vulnerabilidade social extrema de que trata esta Lei, visa a fortalecer a aplicação dos mecanismos de proteção e assistência já estabelecidos no ordenamento jurídico brasileiro, conferindo segurança jurídica aos agentes públicos estaduais na garantia dos direitos das vítimas de violência sexual de crianças e adolescentes.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

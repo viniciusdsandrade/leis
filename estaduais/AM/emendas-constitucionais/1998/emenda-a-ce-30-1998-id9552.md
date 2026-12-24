@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 30, de 06 de janeiro de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 30 de 06/01/1998
 
 SUPRIME o art. 277 das Di s p o s i ç õ e s Constitucionais Gerais da Constituição do Estado do Amazonas.
@@ -26,5 +24,3 @@ EMENDA CONSTITUCIONAL
 **Art. 1º.** Fica suprimido o artigo 277, do Ato das Disposições Constitucionais Gerais da Constituição do Estado do Amazonas.
 
 **Art. 2º.** Esta Emenda entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

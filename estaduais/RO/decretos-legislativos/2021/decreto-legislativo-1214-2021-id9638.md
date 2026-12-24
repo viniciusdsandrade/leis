@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 1.214, DE 2 DE FEVEREIRO DE 2021. Aprova a indicação de nome sabatinado para o cargo de Provimento em Comissão de Advogado- Geral da Assembleia Legislativa do Estado de Rondônia.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso V do artigo 135, Regimento Interno, decreta:

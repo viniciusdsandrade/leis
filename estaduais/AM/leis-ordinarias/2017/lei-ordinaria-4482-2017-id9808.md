@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.482, de 30 de maio de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.482, DE 30 DE MAIO DE 2017.
 
 AUTORIZA o Poder Executivo a contratar operação de crédito junto ao Banco do Brasil S/A, e dá outras providências.
@@ -38,5 +36,3 @@ DECRETA:
 **Art. 4.º** O Orçamento do Estado consignará, anualmente, os recursos necessários ao atendimento das despesas relativas à amortização do principal, juros e demais encargos decorrentes da operação de crédito autorizada por esta Lei.
 
 **Art. 5.º** Revogadas as disposições em contrário, em especial a Lei n. 4.390, de 29 de novembro de 2016, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

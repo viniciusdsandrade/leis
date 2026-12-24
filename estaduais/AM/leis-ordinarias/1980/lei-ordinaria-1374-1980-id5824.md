@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.374, de 23 de janeiro de 1980
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1374 de 23/01/1980
 
 DISPÕE sobre o Estatuto do Magistério Público do Estado do Amazonas. (Lei nº 1.430, D.Of. nº 24.664 de 16.12.80 –Altera os artigos 13 e 18 desta Lei). (Lei nº 1.492, D.Of. nº 24.914 de 17.12.81 – Altera esta Lei). (Lei nº 1.540, D.Of. nº 25.068 de 05.08.82 - Acrescenta o parágrafo ao art. 179 desta Lei).
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

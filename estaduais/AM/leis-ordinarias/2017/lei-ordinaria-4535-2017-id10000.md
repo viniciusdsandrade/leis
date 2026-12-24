@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.535, de 28 de dezembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.535, DE 28 DE DEZEMBRO DE 2017.
 
 DISPÕE sobre as atribuições de Gestor de Delegacia Interativa de Polícia do Interior do Estado, que compõe o quadro de funções gratificadas da Polícia Civil do Estado do Amazonas, altera o artigo 2.º, da Lei n. 3.722, de 19 de março de 2012, e dá outras providências.
@@ -48,5 +46,3 @@ VIII - realizar diligências requisitadas pela Autoridade Judiciária e Ministé
 **Art. 3.º** As despesas decorrentes da execução desta Lei correrão à conta das dotações consignadas no Orçamento do Poder Executivo para a Polícia Civil.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

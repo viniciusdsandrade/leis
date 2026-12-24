@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 184 Disponibilização: 26/09/2022 Publicação: 26/09/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.424, DE 26 DE SETEMBRO DE 2022. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 595.824,00.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,7 +37,7 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 319093 0641 410.000,00
 
-27.001.15.122.1015.2091 ATENDER A SERVIDORES 319093 0100 85.824,00 Í https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32732215&in… 1/2
+27.001.15.122.1015.2091 ATENDER A SERVIDORES 319093 0100 85.824,00 Í
 
 COM AUXÍLIOS TOTAL R$ 595.824,00
 
@@ -54,9 +52,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 ATENDER A SERVIDORES 27.001.15.122.1015.2091 339093 0100 85.824,00 COM AUXÍLIOS TOTAL R$ 595.824,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 26/09/2022, às 11:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0032381898 e o código CRC F9ECC5A1.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.067790/2022-20 SEI nº 0032381898
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32732215&in… 2/2

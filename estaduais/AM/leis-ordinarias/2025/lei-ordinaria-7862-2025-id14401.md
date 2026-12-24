@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.862, de 17 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.862 DE 17 DE NOVEMBRO DE 2025.
 
 INSTITUI o Dia do Fisiculturista.
@@ -36,5 +34,3 @@ III – homenagear os atletas, treinadores, profissionais da saúde e demais env
 **Art. 3º** O Dia do Fisiculturista passa a integrar o calendário oficial de eventos estadual.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

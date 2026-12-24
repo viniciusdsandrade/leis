@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 68, de 14 de novembro de 1985
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LJál N? 68 , DE 14 DE NOVbMBRO DE iy85.
 
 Declara de utilidade

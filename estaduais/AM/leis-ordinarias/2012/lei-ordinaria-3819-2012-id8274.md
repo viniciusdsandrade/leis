@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.819, de 26 de setembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3819 de 26/09/2012
 
 AUTORIZA a Procuradoria-Geral de Justiça do Estado do Amazonas a doar ao Município de Itacoatiara o imóvel que especifica.
@@ -42,5 +40,3 @@ III - oneração, por qualquer meio, do bem doado;
 IV - não ser efetivada a finalidade a que se destina a doação.
 
 **Art. 4º** - Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.117, de 02 de setembro de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1117 ,DE 2 DE SETEMBRO DE 2002.
 
 Declara de Utilidade Pública a Casa Assistencial Abrigo Nosso Lar, em Cacoal-RO.

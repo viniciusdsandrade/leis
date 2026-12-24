@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N°
 
 , DE 10 DE NOVEMBRO DE 1989. Fixa novo valor para o Soldo de Co ronel PM, e dá outras providências.

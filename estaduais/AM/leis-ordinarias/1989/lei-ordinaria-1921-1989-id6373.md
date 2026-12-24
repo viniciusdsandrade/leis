@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.921, de 20 de setembro de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1921 de 20/09/1989
 
 DISPÕE sobre a remuneração dos servidores públicos civis e militares.

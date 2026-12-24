@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 231, de 22 de dezembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 231 de 22/12/2014
 
 DISPÕE sobre a obrigatoriedade de instalação de câmera de vídeo em berçários e em Unidades de Terapia Intensiva Neonatal nas maternidades públicas ou privadas do Estado do Amazonas.
@@ -42,5 +40,3 @@ II - multa no valor de até R$ 5.000,00 (cinco mil reais), duplicando-se o valor
 **Art. 4.º** Os recursos financeiros necessários à cobertura da despesa decorrente desta Lei advirão do Tesouro Estadual e serão consignados no Orçamento Setorial da Secretaria da Saúde, integrante do Orçamento Geral do Estado.
 
 **Art. 5.º** Esta Lei entra em vigor 90 (noventa) dias após a sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

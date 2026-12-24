@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.214, de 28 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.214, DE 28 DE NOVEMBRO DE 2024.
 
 INCLUI, no Calendário Oficial de Eventos do Estado do Amazonas, a Copa Evangélica Amazonense.
@@ -40,5 +38,3 @@ IV – o apoio logístico e técnico necessário para a realização do evento.
 **Art. 4º** As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

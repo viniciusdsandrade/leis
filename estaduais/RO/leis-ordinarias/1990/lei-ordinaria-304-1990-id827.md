@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 DE 28 DE DEZEMBRO DE 1990
 
 Dispõe sobre o Plano Plurianual do Estado de Rondônia para o período de 1991 a 1993.

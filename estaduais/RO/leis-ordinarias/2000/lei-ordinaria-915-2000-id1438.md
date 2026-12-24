@@ -47,8 +47,6 @@ a) diagnósticos realizado
 
 Publicado no Diário Ofid-I n^5dodl,3i /03/20CO
 
-GOVERNADORIA
-
 b) exames solicitados;
 
 c) ações terapêuticas;
@@ -80,8 +78,6 @@ a) todas as medicações, com suas dosagens utilizadas;
 b) registro da quantidade de sangue recebida e dos dados que permitam identificar sua origem;
 
 ( X - receber ou recusar assistência moral, psicológica, social ou religiosa; ^-—-
-
-GOVERNADORIA
 
 XI - ser prévia e expressamente informado quando o tiatamento proposto for experimental ou fizer parte de pesquisa.
 

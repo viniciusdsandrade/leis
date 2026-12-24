@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 163, de 10 de julho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 163 de 12/07/2013
 
 INSTITUI a obrigatoriedade de reserva de mesas e cadeiras para idosos, pessoas com deficiência e para mulheres gestantes, nas praças de alimentação dos shoppings centers, bares e nos restaurantes no âmbito do Estado.
@@ -49,5 +47,3 @@ LEI PROMULGADA N. 163, DE 10 DE JULHO DE 2013.
 **Art. 4.º** Cabe ao PROCON/AM (Programa de Proteção e Orientação ao Consumidor do Estado do Amazonas) a fiscalização para cumprimento das disposições desta lei e a aplicação da penalidade de multa prevista no artigo 3º.
 
 **Art. 5.º** Esta Lei entra em vigor 90 (noventa) dias a partir da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

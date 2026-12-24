@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.399, de 24 de fevereiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.399, DE 24 DE FEVEREIRO DE 2021.
 
 DISPÕE sobre a realização do exame de oximetria de pulso ou de dedo como protocolo de triagem nos pacientes suspeitos de Covid-19, atendidos nos hospitais, clínicas médicas e postos de atendimentos de saúde públicos e privados do Estado do Amazonas.
@@ -31,5 +29,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Art. 3.º** As despesas decorrentes da execução desta Lei correrão por conta do Sistema Único de Saúde – SUS, no caso das instituições públicas.
 
 **Art. 4.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

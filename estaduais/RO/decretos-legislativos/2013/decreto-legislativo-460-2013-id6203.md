@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 460, de 10 de abril de 2013
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 460, DE 10 DE ABRIL DE 2013 .
 
 Concede Título de Honra ao Mérito ao Senhor José Milton de Andrade Rios.

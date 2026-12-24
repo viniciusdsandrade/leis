@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 792, de 14 de novembro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 22 de
-
 DECRETO LEGISLATIVO Nº 792 DE 14 DE NOVEMBRO DE 2023 Dispõe sobre a concessão da Medalha “Petrônio Portella”, ao Excelentíssimo Senhor Senador da República Marcelo Costa e Castro.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 14 de
 
 23/11/2023, às 11:17, conforme horário oficial de Brasília, com fundamento
-
-código verificador 10100550 e o código CRC 5A755186.
-
-SEI nº 10100550
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 10100550 SEI 00010.010913/2023-10 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 23 de
 
 PRES. SGM Nº 279/2023
 
@@ -52,11 +42,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 23/11/2023, às 11:18, conforme horário oficial de Brasília, com fundamento
-
-código verificador 10118452 e o código CRC 997470FD.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 10118452 SEI 00010.010913/2023-10 / pg. 2
-
-SEI nº 10118452
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 10118452 SEI 00010.010913/2023-10 / pg. 3

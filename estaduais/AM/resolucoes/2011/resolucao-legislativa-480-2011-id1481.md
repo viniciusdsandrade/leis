@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 480, de 14 de fevereiro de 2011
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 480/2011 de 14/02/2011
 
 Ementa: ALTERA dispositivos dos artigos 17 e 27, do Regimento Interno, inclusive criando a Comissão de Desporto e Lazer e a Comissão de Assuntos Municipais, e dá outras providências.

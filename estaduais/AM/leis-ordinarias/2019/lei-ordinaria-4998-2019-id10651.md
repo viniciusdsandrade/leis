@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.998, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.998, DE 11 DE NOVEMBRO DE 2019.
 
 INSTITUI a Semana Estadual da Saúde do Trabalhador na Agricultura Familiar no Estado do Amazonas.
@@ -42,5 +40,3 @@ V – promover ações educativas que incluam a identificação de demanda de eq
 VI – atender demandas de equipamentos de proteção individual para prevenção das doenças ocupacionais relacionadas ao trabalho rural.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

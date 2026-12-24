@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 109 Disponibilização: 12/06/2025 Publicação: 11/06/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.051, DE 11 DE JUNHO DE 2025.
 
 Dispõe sobre a convocação de Militares da Reserva Remunerada para compor Conselho Especial de Justiça e Conselho de Justificação e atuar em Procedimentos Apuratórios de Correição, no âmbito das Corporações Militares do Estado de Rondônia, e dá outra providências.
@@ -38,8 +36,6 @@ III - ser portariado, na condição de encarregado, para realizar a instrução 
 #### CAPÍTULO I DAS CONVOCAÇÕES COMPULSÓRIAS POR MOTIVO DE JUSTIÇA
 
 ##### Seção I
-
-Lei N° 6.051, DE 11 DE JUNHO DE 2025. (0061020953) SEI 0021.010927/2024-95 / pg. 1
 
 Do Conselho Especial de Justiça
 
@@ -69,8 +65,6 @@ VI - os juízes militares escolhidos deverão providenciar o fardamento militar 
 
 **Art. 8°** Na ausência de oficial da ativa mais antigo que o justificante será convocado compulsoriamente para compor o Conselho de Justificação oficiais da reserva remunerada, devendo:
 
-Lei N° 6.051, DE 11 DE JUNHO DE 2025. (0061020953) SEI 0021.010927/2024-95 / pg. 2
-
 I - ser escolhido pelo Corregedor-Geral das Corporações, no âmbito de cada Instituição, tantos quantos forem necessários para compor o Conselho, por meio de sorteio, em audiência pública, mediante relação encaminhada pela Coordenadoria de Pessoal de todos os oficiais que figurem no Almanaque das Corporações como mais antigos que o justificante; e
 
 II - os oficiais sorteados serão escolhidos dentre os mais antigos que o envolvido e que fixem domicílio na capital, e o Conselho funcionará nos termos da legislação que dispõe sobre o Conselho de Justificação dos Militares Estaduais.
@@ -95,11 +89,7 @@ II - os oficiais sorteados serão escolhidos dentre os mais antigos que o envolv
 
 ##### Seção I Das condições e dos requisitos
 
-**Art. 14.** O Comandante-Geral das respectivas Corporações, seguido de ato do Governador do Estado, poderá convocar, mediante necessidade fundamentada e em caráter transitório, Oficiais e Praças inscritos no Corpo Voluntário de Militares do Estado da Reserva Remunerada, do âmbito de cada Corporação Militar do Estado, para trabalhar no órgão de correição, no âmbito das Corregedorias Gerais
-
-Lei N° 6.051, DE 11 DE JUNHO DE 2025. (0061020953) SEI 0021.010927/2024-95 / pg. 3
-
-das Instituições Militares.
+**Art. 14.** O Comandante-Geral das respectivas Corporações, seguido de ato do Governador do Estado, poderá convocar, mediante necessidade fundamentada e em caráter transitório, Oficiais e Praças inscritos no Corpo Voluntário de Militares do Estado da Reserva Remunerada, do âmbito de cada Corporação Militar do Estado, para trabalhar no órgão de correição, no âmbito das Corregedorias Gerais das Instituições Militares.
 
 **§ 1°** Os Militares do Estado da Reserva Remunerada que tiverem interesse em ser convocados para o serviço ativo em caráter transitório devem se inscrever, voluntariamente, no Corpo Voluntário de Militares do Estado da Reserva Remunerada, por meio dos órgãos de pessoal das respectivas Corporações Militares.
 
@@ -128,8 +118,6 @@ II - estar apto de saúde mental.
 **Art. 18.** Os Militares Estaduais convocados nos termos dos arts. 2° e 3° desta Lei serão agregados aos seus respectivos Quadros e não serão computados nos limites dos efetivos de postos e graduações, previstos nas Leis de efetivos das Corporações Militares Estaduais, bem como terão as suas situações definidas como “situação especial”, devendo ficar adidos nas Corregedorias Gerais das respectivas Corporações Militares.
 
 **Parágrafo único.** O Corregedor-Geral de cada Corporação Militar terá precedência funcional sobre os Oficiais convocados.
-
-Lei N° 6.051, DE 11 DE JUNHO DE 2025. (0061020953) SEI 0021.010927/2024-95 / pg. 4
 
 **Art. 19.** Os militares da reserva remunerada convocados de forma compulsória ou voluntária farão jus a uma Gratificação de Convocação Extraordinária equivalente à 52,526% (cinquenta e dois vírgula quinhentos e vinte e seis por cento) do soldo do posto ou graduação do militar convocado, enquanto durar a atividade que deu origem a convocação, e não sofrerão alteração de sua situação jurídica perante o Sistema de Proteção Social dos Militares do Estado de Rondônia - SPSM/RO, mantendo seus proventos integrais, fazendo jus, desde que previsto em lei própria.
 
@@ -161,14 +149,6 @@ Capítulo II desta Lei, o Corregedor-Geral, dentro de suas respectivas institui�
 
 Rondônia, 11 de junho de 2025; 204° da Independência e 137° da República.
 
-Lei N° 6.051, DE 11 DE JUNHO DE 2025. (0061020953) SEI 0021.010927/2024-95 / pg. 5
-
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 11/06/2025, às 15:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0061020953 e o código CRC 10538388.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0021.010927/2024-95 SEI nº 0061020953
-
-Lei N° 6.051, DE 11 DE JUNHO DE 2025. (0061020953) SEI 0021.010927/2024-95 / pg. 6

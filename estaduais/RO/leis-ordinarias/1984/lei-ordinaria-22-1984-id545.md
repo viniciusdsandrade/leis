@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ESTADO DE ^ONDOnia
 
-ASSEMBLÉIA LEGISLATIVA
-
 LEI N9 .22 DE 13 DE ABRIL DE 191
 
 Autoriza o Poder Executivo Esta d u a1 a criar a Casa do Estudante Universitário, em Porto Velho.

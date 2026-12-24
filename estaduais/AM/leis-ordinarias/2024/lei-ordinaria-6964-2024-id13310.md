@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.964, de 01 de julho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.964, DE 1º DE JULHO DE 2024.
 
 DECLARA a Utilidade Pública do CONSELHO ESCOLAR DO COLÉGIO MILITAR DA POLÍCIA MILITAR – CMPM 1.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A utilidade pública prevista no caput aplica-se, no que couber, no âmbito do Estado do Amazonas, ficando o Poder executivo responsável pelas providencias necessárias ao cumprimento da presente Lei.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

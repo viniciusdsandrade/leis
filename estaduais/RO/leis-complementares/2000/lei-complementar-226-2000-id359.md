@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 226 , DE 10 DE JANEIRO DE 2000 Extingue órgãos da Administração do Poder Executivo Indireta Estadual e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço Assembléia Legislativa decreta e eu sanciono a seguinte Lei saber que a Complementar:

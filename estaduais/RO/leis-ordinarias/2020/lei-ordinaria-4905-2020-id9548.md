@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.905, de 08 de dezembro de 2020
 
-10/12/2020 SEI/ABC - 0014891220 - Lei
-
 Diário Oficial do Estado de Rondônia nº 239 Disponibilização: 09/12/2020 Publicação: 08/12/2020
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 4.905, DE 8 DE DEZEMBRO DE 2020. Dispõe sobre a proibição de uso da substância dietilenoglicol em qualquer fase de produção de cervejas no âmbito do Estado de Rondônia.
 
@@ -41,12 +37,6 @@ III - em caso de reincidência, a multa será duplicada.
 
 Palácio do Governo do Estado de Rondônia, em 8 de dezembro de 2020, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014891220 e o código CRC B950DCD8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.465951/2020-32 SEI nº 0014891220
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16681918&infra\_s… 1/1

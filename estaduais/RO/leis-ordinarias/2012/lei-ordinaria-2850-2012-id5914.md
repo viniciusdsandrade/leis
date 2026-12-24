@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.850, de 21 de setembro de 2012
 
-Assembleia Legislativa do Estado de Rondônia.
-
 LEI N° 2.850, DE 21 DE SETEMBRO DE 2012.
 
 Institui a Semana Estadual do Profissional de Educação Física.

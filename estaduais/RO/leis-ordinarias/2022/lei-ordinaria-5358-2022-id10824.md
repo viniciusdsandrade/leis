@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 110 Disponibilização: 14/06/2022 Publicação: 14/06/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.358, DE 14 DE JUNHO DE 2022. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 4.965,69, em favor da unidade orçamentária Superintendência Estadual da Juventude, Cultura, Esporte e Lazer - SEJUCEL.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -41,16 +39,8 @@ SUPERINTENDÊNCIA ESTADUAL DA JUVENTUDE, CULTURA, 4.965,69 ESPORTE E LAZER - SEJ
 
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Código Especificação Tipo Fonte Valor
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=29693324&inf… 1/2
-
 de
 
 REMUNERAÇÃO DE DEPÓSITOS 1321010107 A 0216 4.965,69 BANCÁRIOS - PRINCIPAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/06/2022, às 13:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0029534171 e o código CRC 00064E9C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.068360/2022-25 SEI nº 0029534171
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=29693324&inf… 2/2

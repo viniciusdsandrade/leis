@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 66, de 18 de novembro de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 66 de 18/11/2009
 
 ALTERA os incisos I e II do § 4º do art. 29 e acrescenta o § 3º ao art. 21 da Constituição do Estado do Amazonas e dá outras providências.
@@ -40,5 +38,3 @@ II - às quinze horas do dia em que ocorrer a última reunião ordinária da seg
 **§ 3º.** A Assembleia Legislativa é administrada por uma Mesa Diretora, composta por oito cargos, com denominação e atribuições estabelecidas no Regimento Interno do Parlamento, vedada a recondução de membro da Mesa para idêntico cargo, na mesma legislatura.
 
 **Art. 3º.** Esta Emenda entra em vigor na data de sua publicação, com efeitos a contar da Décima Sétima Legislatura.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

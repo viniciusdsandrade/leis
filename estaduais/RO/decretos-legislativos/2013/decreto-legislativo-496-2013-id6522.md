@@ -23,8 +23,6 @@ baixado_em: 2026-10-15
 
 'õ
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 496, DE 07 DE NOVEMBRO DE 2013.
 
 Concede Título Honorífico. .de Cidadão do Estado de Rondônia ao Pastor Carlos Milton Morais.

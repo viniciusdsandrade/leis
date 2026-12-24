@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.655, de 11 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.655, DE 11 DE JULHO DE 2025.
 
 ALTERA, na forma que especifica, a Lei nº 6.293, de 14 de julho de 2023, que DISPÕE sobre o uso da telemedicina em qualquer atividade de saúde pública ou privada no âmbito do Estado do Amazonas.
@@ -40,5 +38,3 @@ IV – responsabilidade profissional.
 **Art. 2º-D.** A consulta por telemedicina deve ser registrada em prontuário eletrônico, contendo todas as informações relevantes para o acompanhamento do paciente.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor após decorridos 45 (quarenta e cinco) dias da data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

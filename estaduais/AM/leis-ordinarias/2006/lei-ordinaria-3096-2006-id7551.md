@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.096, de 20 de novembro de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3096 de 20/11/2006
 
 AUTORIZA o Poder Executivo a ceder o uso do imóvel que especifica à Associação do Grupo Especial das Escolas de Samba de Manaus.
@@ -26,5 +24,3 @@ AUTORIZA o Poder Executivo a ceder o uso do imóvel que especifica à Associaç�
 **Art. 3º** - A cessão deverá ser formalizada por Termo de Cessão de Uso.
 
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

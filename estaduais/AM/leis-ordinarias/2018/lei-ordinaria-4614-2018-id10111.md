@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.614, de 08 de junho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.614, DE 8 DE JUNHO DE 2018.
 
 INCLUI o parágrafo único ao artigo 29, bem como o Quadro Anexo V, à Lei n. 3.226, de 4 de março de 2008, que dispõe sobre o Plano de Cargos, Carreiras e Salários dos Servidores e Serventuários dos Órgãos do Poder Judiciário do Estado do Amazonas, e dá outras providências.
@@ -40,5 +38,3 @@ I - DIREÇÃO E Secretário- Formação superior e ASSESSORAMENTO PJ-DAS I Geral
 **Art. 2.º** Fica Revogada a Lei n. 4.408, de 28 de dezembro de 2016.
 
 **Art. 3.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

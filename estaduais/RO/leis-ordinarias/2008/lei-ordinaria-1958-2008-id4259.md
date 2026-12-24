@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.958, de 09 de setembro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1958, DE 17 DE SETEMBRO DE 2008.
 
 Dá nova redação e acrescenta dispositivo à Lei 1.810, de 20 de novembro de 2007, que Autoriza a Assembléia Legislativa a instituir a FUNDARON - Fundação da Assembléia Legislativa do Estado de Rondônia.

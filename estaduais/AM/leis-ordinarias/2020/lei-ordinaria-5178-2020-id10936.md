@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.178, de 25 de maio de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.178, DE 25 DE MAIO DE 2020.
 
 INCLUI no Calendário Oficial de Eventos do Estado do Amazonas as festividades alusivas dos municípios que especifica.
@@ -40,5 +38,3 @@ VI – FESTA DO BOTO: que se realiza no Município de Maraã, no mês de julho;
 VII – FESTISOL - (FESTA DAS ONÇAS): Festival Internacional das Tribos do Alto Solimões, que se realiza no Município de Tabatinga, no mês de setembro.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

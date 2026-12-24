@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.351, de 30 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3351 de 30/12/2008
 
 ALTERA os artigos 1º a 8º da Lei nº 3.173, de 20 de setembro de 2007, que DISCIPLINA as atividades de “Lan House”, “Cibercafés”, “Cyber Offices” e estabelecimentos congêneres no Estado do Amazonas.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 8 T
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 231, DE 7 DE NOVEMBRO DE 2007 .
 
 . Concede Título de Honra ao Mérito, em homenagem póstuma, ao Doutor Ricardo Antonio Santana de Aguiar.

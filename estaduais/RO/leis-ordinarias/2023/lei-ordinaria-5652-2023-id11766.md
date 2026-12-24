@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 216 Disponibilização: 17/11/2023 Publicação: 17/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.652, DE 17 DE NOVEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 81.000,00, em favor da unidade orçamentária Fundo Estadual dos Direitos da Mulher - FUNEDM.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -46,7 +44,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 23.016.08.244.2116.2267 POLÍTICA ESTADUAL DOS 449052 1.500.0 81.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/11/2023, às 13:14, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0043623745 e o código CRC 24C0D600.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003102/2023-84 SEI nº 0043623745

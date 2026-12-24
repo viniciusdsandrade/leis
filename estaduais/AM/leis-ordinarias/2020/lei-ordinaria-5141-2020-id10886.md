@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.141, de 17 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.141, DE 17 DE MARÇO DE 2020.
 
 ALTERA, na forma que especifica, a
@@ -36,5 +34,3 @@ f) .............................................................................
 **Art. 3.º** As despesas decorrentes desta Lei correrão à conta das dotações próprias consignadas no orçamento do Poder Executivo para a Universidade do Estado do Amazonas.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

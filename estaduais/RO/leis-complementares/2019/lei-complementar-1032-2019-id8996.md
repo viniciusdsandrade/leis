@@ -51,7 +51,7 @@ VI - Gerência de Planejamento, Monitoria, Acompanhamento, Supervisão e Avalia�
 
 VII - Gerência de Engenharia; e
 
-VIII - Gerência Administrativa e Financeira. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8497648&infr... 1/9
+VIII - Gerência Administrativa e Financeira.
 
 **Art. 3°.** Compete à Coordenação Geral/Ordenação de Despesas:
 
@@ -97,7 +97,7 @@ III - da Superintendência Estadual de Compras e Licitações - SUPEL.
 
 **Art. 6º.** Compete à Assessoria Especial referente ao núcleo representativo da PGE:
 
-I - assistir a Coordenação Geral/Ordenador de Despesas, Coordenação Técnica/Gestor de Contratos e demais Gerências nos processos e atividades que requeiram análise jurídica; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8497648&infr... 2/9
+I - assistir a Coordenação Geral/Ordenador de Despesas, Coordenação Técnica/Gestor de Contratos e demais Gerências nos processos e atividades que requeiram análise jurídica;
 
 II - elaborar minuta de documentos oficiais, cuja expedição seja da competência do Núcleo Especial de Gestão do PAC;
 
@@ -139,7 +139,7 @@ V - orientar, registrar e controlar a distribuição de correspondências;
 
 VI - manter organizada a documentação recebida, expedida, tanto processual, quanto arquivos do Programa; e
 
-VII - dar providências a outras atividades correlatas. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8497648&infr... 3/9
+VII - dar providências a outras atividades correlatas.
 
 **Art. 10.** Compete à Ouvidoria:
 
@@ -177,7 +177,7 @@ XIII - apoiar o Coordenador Técnico na implantação e manutenção da sistemá
 
 XIV - implantar, manter e atualizar as bases de dados da gestão do PAC, especialmente no que se refere aos indicadores de resultado e de execução;
 
-XV - articular-se com demais unidades técnicas, objetivando a coleta e o tratamento das informações sobre o andamento das ações e à preparação de Relatórios de Progresso; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8497648&infr... 4/9
+XV - articular-se com demais unidades técnicas, objetivando a coleta e o tratamento das informações sobre o andamento das ações e à preparação de Relatórios de Progresso;
 
 XVI - informar a Coordenação Técnica e a Gerência Administrativo - Financeira os desvios. retardamentos e fatores externos que afetem o Programa, propondo ao Coordenador Técnico, quando for o caso, medidas corretivas;
 
@@ -217,7 +217,7 @@ V - certificar as faturas apresentadas pela Contratada;
 
 VI - apresentar manifestação técnica sobre aditamentos contratuais;
 
-VII - comunicar ao superior imediato, por escrito, da ocorrência de circunstâncias que sujeitem a Contratada à multa ou mesmo rescisão contratual; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8497648&infr... 5/9
+VII - comunicar ao superior imediato, por escrito, da ocorrência de circunstâncias que sujeitem a Contratada à multa ou mesmo rescisão contratual;
 
 VIII - manter o controle permanente de custo e dos valores totais dos serviços realizados e a serem realizados;
 
@@ -253,7 +253,7 @@ XXIII - solicitar a realização de testes, exames, ensaios e quaisquer provas n
 
 XXIV - aprovar partes, etapas ou totalidade dos serviços executados, verificando e atestando as respectivas medições, bem como conferir, certificar e encaminhar para pagamento as faturas emitidas pela Contratada;
 
-XXV - verificar e aprovar os relatórios periódicos de execução dos serviços e obras, elaborados em conformidade com requisitos estabelecidos contratualmente; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8497648&infr... 6/9
+XXV - verificar e aprovar os relatórios periódicos de execução dos serviços e obras, elaborados em conformidade com requisitos estabelecidos contratualmente;
 
 XXVI - verificar, aprovar ou desaprovar os desenhos de como construído (as built) elaborados pela Contratada, registrando todas as modificações introduzidas no projeto original, de modo a documentar fielmente os serviços e as obras efetivamente executados;
 
@@ -293,7 +293,7 @@ XIV - manter organizada a documentação administrativo-financeira do Programa;
 
 XV - promover e praticar os atos de gestão administrativa e financeira necessários ao desempenho das atividades do NGPAC e ações vinculadas; e
 
-XVI - exercer outras atribuições conexas ou correlatas. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8497648&infr... 7/9
+XVI - exercer outras atribuições conexas ou correlatas.
 
 **Art. 15.** Poderão ser convidados para participar de reuniões e/ou levantamento de informações e prestação de serviços, quando considerado necessário, representantes de órgãos da Administração Pública das esferas federal, estadual e municipal, dos demais Poderes, bem como entidades privadas e especialistas em assuntos ligados a áreas correlatas ao Programa.
 
@@ -321,7 +321,7 @@ II - outras fontes de recursos destinadas ao Programa.
 
 **Art. 24.** Fica criado junto ao Departamento Estadual de Estradas de Rodagem, Infraestrutura e Serviços Públicos - DER, os cargos com suas gratificações/vencimentos conforme Anexo Único desta Lei Complementar.
 
-**Art. 25.** O Quadro de Pessoal do PAC é de livre nomeação e exoneração do Governador do Estado de Rondônia, cujos vencimentos e simbologia constam no Anexo I da Lei Complementar n° 965, de 20 de dezembro de 2017. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8497648&infr... 8/9
+**Art. 25.** O Quadro de Pessoal do PAC é de livre nomeação e exoneração do Governador do Estado de Rondônia, cujos vencimentos e simbologia constam no Anexo I da Lei Complementar n° 965, de 20 de dezembro de 2017.
 
 **§ 1°.** A estrutura remuneratória dos cargos constantes do Anexo Único desta Lei Complementar é formada por 90% (noventa por cento) a título de verba de representação, e 10% (dez por cento) a título de vencimento básico, no que se refere aos servidores efetivos.
 
@@ -337,4 +337,4 @@ Lei Complementar n° 965, de 20 de dezembro de 2017, os quais passarão a compor
 
 **Art. 27.** Fica revogado o artigo 176 da Lei Complementar n° 965, de 20 de dezembro de 2017.
 
-**Art. 28.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de agosto de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 22/08/2019, às 14:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7473716 e o código CRC 15336703. Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0014.171937/2019-28 SEl n° 7473716 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8497648&infr... 9/9
+**Art. 28.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de agosto de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 22/08/2019, às 14:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0014.171937/2019-28 SEl n° 7473716

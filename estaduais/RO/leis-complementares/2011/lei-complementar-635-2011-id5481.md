@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 635 , DE 17 DE OUTUBRO DE 2011. Altera a simbologia de Cargo de Direção Superior da Junta Comercial do Estado de Rondônia - JUCER, relativo à Lei Complementar n° 224, de 4 de janeiro de 2000, alterada pela Lei Complementar n° 619, de 26 de maio de 2011.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

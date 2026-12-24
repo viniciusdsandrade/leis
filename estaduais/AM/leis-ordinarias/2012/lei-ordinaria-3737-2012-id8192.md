@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.737, de 12 de abril de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3737 de 12/04/2012
 
 ALTERA, na forma que especifica a Lei n. 3.501, de 28 de abril de 2010, e dá outras providências.
@@ -24,5 +22,3 @@ ALTERA, na forma que especifica a Lei n. 3.501, de 28 de abril de 2010, e dá ou
 **Art. 3º** - O Poder Executivo promoverá, por intermédio da Casa Civil, no prazo de 30 (trinta) dias, a republicação da Lei n. 3.501, de 28 de abril de 2010, com texto consolidado em face das disposições desta Lei.
 
 **Art. 4º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

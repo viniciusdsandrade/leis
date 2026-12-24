@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 832, de 10 de outubro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 832, DE 10 DE OUTUBRO DE 2018.
 
 APROVA os nomes indicados para compor o Conselho Fiscal da Agência de Desenvolvimento Sustentável do Amazonas - ADS.
@@ -31,5 +29,3 @@ DECRETO LEGISLATIVO:
 DESIGNAÇÃO MEMBROS FUNÇÃO VALÉRIA LIMA GUIMARÃES ANA PAULA CARDOSO NAZARÉ Titular HÉLIO LOBO REGO NETO LÚCIO EMÍLIO DE MATOS VIANA MARIA JOSÉ DE MELO ANDREOLA Suplente MARIA DAS GRAÇAS BARBOSA DA SILVA
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

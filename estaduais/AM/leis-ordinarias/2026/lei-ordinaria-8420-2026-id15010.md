@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.420, de 19 de junho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.420, DE 19 DE JUNHO DE 2026.
 
 INSTITUI o Selo Empresa Mão Amiga.
@@ -36,5 +34,3 @@ II – estimular as empresas a concederem política interna permanente destinada
 **Art. 4º** Esta Lei poderá ser regulamentada para garantir a sua fiel execução.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

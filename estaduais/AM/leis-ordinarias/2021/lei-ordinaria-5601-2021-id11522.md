@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.601, de 29 de setembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.601, DE 29 DE SETEMBRO DE 2021.
 
 DISPÕE sobre a validade das receitas médicas com prazo indeterminado durante a pandemia do COVID-19.
@@ -25,5 +23,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Art. 1º** Enquanto durar a pandemia do COVID-19, todas as receitas médicas terão prazo de validade indeterminado para medicamentos simples e de uso contínuo no Estado do Amazonas. Paragrafo único. Sobre os medicamentos de uso controlado, os procedimentos continuam os já definidos pela Agência Nacional de Vigilância Sanitária (Anvisa), com retenção da receita pela farmácia e prazo determinado de validade dentro do território de sua emissão.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

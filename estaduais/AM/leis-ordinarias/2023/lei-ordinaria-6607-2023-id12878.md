@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.607, de 12 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.607, DE 12 DE DEZEMBRO DE 2023.
 
 INSTITUI, no âmbito do Estado, o Dia Estadual do Capelão Civil.
@@ -29,5 +27,3 @@ LEI:
 **Art. 2º** O Poder Executivo regulamentará a presente Lei.
 
 **Art. 3º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

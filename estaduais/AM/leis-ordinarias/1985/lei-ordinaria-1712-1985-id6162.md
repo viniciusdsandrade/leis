@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.712, de 05 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1712 de 05/11/1985
 
 DISPÕE sobre o Quadro de Pessoal Estatutário da Secretaria de Governo do Gabinete do Governador e dá outras providências.

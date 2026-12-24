@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 359, de 21 de dezembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 359, DE 21 DE DEZEMBRO DE 2016.
 
 DISPÕE sobre a autorização para o consumidor ter o direito de solicitar a interrupção do fornecimento de serviços de prestação continuada, uma vez por ano, gratuitamente, por até noventa dias.
@@ -33,5 +31,3 @@ LEI PROMULGADA:
 **Art. 3.º** O descumprimento do disposto nesta Lei sujeita os infratores às sanções penais e administrativas dispostas na Lei n. 8.078, de 11 de setembro de 1990, sem prejuízo de outras dispostas na legislação em vigor.
 
 **Art. 4.º** Esta Lei entra em vigor noventa dias a contar da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

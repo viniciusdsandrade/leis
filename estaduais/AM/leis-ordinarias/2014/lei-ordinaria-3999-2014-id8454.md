@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.999, de 18 de fevereiro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 3999 de 18/02/2014
 
 DISPÕE sobre a criação dos Serviços Residenciais Terapêuticos - SRT, no âmbito do Centro de Atenção Psicossocial - CAPS Dr. Silvério Tundis, na estrutura organizacional da Secretaria de Estado de Saúde - SUSAM, constante da Lei Delegada n. 77, de 18 de maio de 2007, republicada em 06 de junho de 2007, e dá outras providências.

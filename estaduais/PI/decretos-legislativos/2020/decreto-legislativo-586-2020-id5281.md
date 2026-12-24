@@ -19,8 +19,6 @@ Assembleia Legislativa AL-P-(SGM) N° 011/2021 Teresina (PI), 11 de fevereiro de
 
 Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco, 201 CEP.: 64.000-810 - Fone: (86) 3221-7214
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 586 DE 15 DE DEZEMBRO DE 2020 Dispõe sobre a atribuição do Título de Cidadão Honorário Piauiense ao Senhor Gilmar Shinelli Pereira.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "j" do mesmo Regimento, promulgo o seguinte:

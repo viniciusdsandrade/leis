@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.224, de 21 de fevereiro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3224 de 21/02/2008
 
 ALTERA os artigos que especifica das Leis n° 2.708, de 26 de dezembro de 2001 e 3.147, de 06 de julho de 2007 e dá outras providências. (Leis referentes aos Planos de Carreira e Quadros de Vencimentos dos Servidores Administrativos do Ministério Público) (Reproduzida no D.Of. nº 31.290 de 25.02.08)

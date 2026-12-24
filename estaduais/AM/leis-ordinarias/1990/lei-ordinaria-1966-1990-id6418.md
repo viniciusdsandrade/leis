@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.966, de 10 de julho de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 1966 de 10/07/1990
 
 AUTORIZA o Poder Executivo a abrir Crédito Especial.

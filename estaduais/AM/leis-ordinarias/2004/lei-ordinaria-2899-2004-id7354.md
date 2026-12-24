@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.899, de 15 de junho de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2899 de 15/06/2004
 
 AUTORIZA o Chefe do Poder Executivo a abrir crédito adicional especial que especifica e a criar Ação, Grupo e Elemento de Despesa na Unidade Orçamentária – SEFAZ, no Orçamento Fiscal vigente.
@@ -26,5 +24,3 @@ AUTORIZA o Chefe do Poder Executivo a abrir crédito adicional especial que espe
 **Art. 3°** - O crédito de que trata o artigo anterior poderá ser suplementado, nos termos do artigo 43, §§ 1°, inciso II, 2°, 3° e 4º da Lei n° 4.320, de 17 de março de 1964, à conta de excesso de arrecadação, até o limite verificado no exercício de 2004.
 
 **Art. 4°** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 7 de abril de 2004.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -35,8 +35,6 @@ LEGISLATIVA - ALE MANTER A 01.001.01.122.1020.2062 ADMINISTRAÇÃO
 
 3390 DA UNIDADE R$ 1.257.528,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10504676&in... 1/2
-
 SEIABC - 9283501 - Lei 11/12/201îšŚš
 
 ANEXO II CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
@@ -49,4 +47,4 @@ UNIDADES DE
 
 4490 SAÚDE. R$ 1.257.528,09
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 09/12/2019, às 17:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 9283501 e o código CRC 826CE7E1. SEl n° 9283501 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.506950/2019-64 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10504676&in... 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 09/12/2019, às 17:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletronica  SEl n° 9283501 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.506950/2019-64

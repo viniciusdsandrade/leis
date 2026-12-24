@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.316, de 10 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.316, DE 10 DE JANEIRO DE 2025.
 
 INSTITUI o Dia Estadual de Conscientização sobre as Coagulopatias Hereditárias.
@@ -44,5 +42,3 @@ VI – difundir informações sobre os meios de acessibilidade para pessoas com 
 **Art. 4º** O Poder Executivo poderá firmar convênios e parcerias com entidades sem fins lucrativos e instituições que tratam do tema para realização de eventos, campanhas e atividades de conscientização sobre sintomas, diagnósticos e tratamentos de doenças oculares raras.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

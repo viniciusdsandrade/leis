@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.515, de 16 de outubro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.515, DE 16 DE OUTUBRO DE 2023.
 
 DISPÕE sobre as diretrizes para implementação do Programa Estadual de Compostagem de Resíduos Orgânicos, no âmbito do Estado do Amazonas.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 6º** O Poder Executivo poderá regulamentar a presente Lei, fins de possibilitar a sua execução.
 
 **Art. 7º** Esta Lei entra em vigor 60 (sessenta) dias após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

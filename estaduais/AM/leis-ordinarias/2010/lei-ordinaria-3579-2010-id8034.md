@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.579, de 29 de dezembro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3579 de 29/12/2010
 
 ALTERA, na forma que especifica, a Lei Delegada n.º 73, de 18 de maio 2007, que “DISPÕE sobre a SECRETARIA DE ESTADO DA FAZENDA - SEFAZ, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.” , e dá outras providências.

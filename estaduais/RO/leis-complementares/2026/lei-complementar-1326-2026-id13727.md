@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 65 Disponibilização: 07/04/2026 Publicação: 06/04/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.326, DE 6 DE ABRIL DE 2026. Dispõe sobre a concessão de abono excepcional aos servidores ativos da Secretaria de Estado da Educação - Seduc, dos cargos de Técnico Educacional e Analista Educacional.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -74,7 +72,3 @@ Rondônia, 6 de abril de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/04/2026, às 23:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 70894951 e o código CRC 46E9ABB1.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0029.018724/2026-39 SEI nº 70894951

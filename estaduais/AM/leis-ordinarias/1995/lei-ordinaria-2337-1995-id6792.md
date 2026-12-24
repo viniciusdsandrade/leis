@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.337, de 11 de julho de 1995
 
-PODER LEGISLATIVO
-
 LEI Nº 2337 de 11/07/1995
 
 AUTORIZA o Estado do Amazonas, através da Companhia de Desenvolvimento do Estado do Amazonas - CIAMA, a criar a empresa subsidiária “CIAMAPAR INVESTIMENTOS E PARTICIPAÇÕES S/A” e dá outras providências.

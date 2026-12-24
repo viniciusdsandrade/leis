@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.857, de 27 de junho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.857, DE 27 DE JUNHO DE 2019.
 
 INSTITUI a Semana Estadual da Educação Financeira no âmbito do Estado do Amazonas.
@@ -36,5 +34,3 @@ II – capacitar profissionais e indivíduos de todas as idades com cursos, pale
 **Art. 4.º** Fica o Poder Executivo autorizado a regulamentar esta Lei no que couber.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

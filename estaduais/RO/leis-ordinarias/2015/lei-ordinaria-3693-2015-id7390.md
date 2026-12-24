@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI N. 3.693, DE 22 DE DEZEMBRO DE 2015. Altera os Anexos 1 e II, de que trata o artigo 3°, da
 
 Lei n. 3.647, de 6 de novembro de 2015 - Plano Plurianual para o período de 2016-2019.

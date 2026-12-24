@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 430, de 04 de outubro de 1993
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 430 de 04/10/1993
 
 Ementa:

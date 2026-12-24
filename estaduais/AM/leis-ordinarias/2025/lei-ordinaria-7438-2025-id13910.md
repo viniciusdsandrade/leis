@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.438, de 23 de abril de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.438, DE 23 DE ABRIL DE 2025.
 
 DISPÕE sobre a realização do curso de Língua Brasileira de Sinais – LIBRAS, para a equipe médica de plantão que atue no serviço de Atendimento Móvel de Urgência – SAMU.
@@ -37,5 +35,3 @@ LEI:
 **Art. 5º** O Poder Executivo poderá regulamentar esta Lei estabelecendo normas necessárias para a sua fiel execução.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

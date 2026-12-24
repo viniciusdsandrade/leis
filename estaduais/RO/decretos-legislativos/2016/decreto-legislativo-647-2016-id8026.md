@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 rAu~~1Jm;rnVJ;;~~~~ 1 D. O. I" -:.A4-:3 Je \\2S IO'LjQJ@f; f •••• ". ••• --- ••• , • •••••••.• -- Â ,..\_ •.•• -,,\_o .~,. . 4 ja.\j.~'
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 647, DE 24 DE AGOSTO DE 2016.
 
 Altera dispositivo do Decreto Legislativo n? 591, de 20/05/2015.

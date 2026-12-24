@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.301, de 08 de outubro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3301 de 08/10/2008
 
 DISPÕE sobre a concessão da Gratificação de Atividades Técnico-Administrativas - GATA a ser concedida aos servidores do Poder Executivo Estadual, ocupantes de cargos de provimento em comissão, e dá outras providências.

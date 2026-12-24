@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 121 Disponibilização: 25/06/2020 Publicação: 24/06/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.794, DE 23 DE JUNHO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 1.130.000,00, em favor da Unidade Orçamentária Fundo Estadual de Saúde - FES.
@@ -43,7 +41,7 @@ LEGISLATIVA - ALE
 
 PROMOVER A ATIVIDADE 01.001.01.031.2126.2409 3390 0100 230.000,00 LEGISLATIVA E A PARTICIPAÇÃO CIDADÃ
 
-FORTALECER A 01.001.01.122.1006.2406 ESTRUTURA DO PODER 4490 0100 400.000,00 LEGISLATIVO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13625088&in… 1/2
+FORTALECER A 01.001.01.122.1006.2406 ESTRUTURA DO PODER 4490 0100 400.000,00 LEGISLATIVO
 
 01.001.01.122.1020.2062 MANTER A 3390 0100 500.000,00 ADMINISTRAÇÃO DA UNIDADE
 
@@ -61,10 +59,4 @@ APOIAR ENTIDADES PÚBLICAS E PRIVADAS 17.012.10.301.2084.0253 4450 0100 1.130.00
 
 TOTAL R$ 1.130.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/06/2020, às 17:32, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012133186 e o código CRC E0819879.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.217836/2020-04 SEI nº 0012133186
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13625088&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/06/2020, às 17:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

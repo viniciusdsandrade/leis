@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 149, de 21 de maio de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 149 de 21/05/2013
 
 DISPÕE sobre a instituição da obrigatoriedade de instalação de “Balança do Consumidor” nos estabelecimentos comerciais, supermercados, mercearias, padarias e similares e dá outras providências.
@@ -48,5 +46,3 @@ V - cassação da Licença de Funcionamento.
 **Art. 4.º** O Poder executivo regulamentará a presente lei no prazo de 90 (noventa) dias.
 
 **Art. 5.º** A presente Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

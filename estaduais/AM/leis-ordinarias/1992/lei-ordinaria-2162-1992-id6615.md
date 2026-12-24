@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.162, de 17 de setembro de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2162 de 17/09/1992
 
 REAJUSTA as Tabelas de vencimentos, salários, soldos e proventos dos servidores públicos, civis e militares da Administração Direta do Poder Executivo.

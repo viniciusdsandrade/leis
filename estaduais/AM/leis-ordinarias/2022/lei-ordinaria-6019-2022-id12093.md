@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.019, de 02 de agosto de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 6019, DE 2 DE AGOSTO DE 2022. DISPÕE sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2023.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -48,10 +46,6 @@ VIII – as disposições finais.
 #### CAPÍTULO III DA PROJEÇÃO DAS RECEITAS E DESPESAS PARA O EXERCÍCIO FINANCEIRO DE 2022
 
 **Art. 3º** A Receita de Recolhimento Centralizado, para o exercício de 2023, será apresentada no seu demonstrativo, com a previsão de 100% do ingresso, e com um grupo de receita dedutível, que representa a contribuição do Estado para o Fundo de Manutenção e Desenvolvimento da
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 Educação Básica e de Valorização dos Profissionais da Educação – FUNDEB, resultando numa Receita Total Líquida do Estado, para a fixação de despesas orçamentárias, de acordo com os critérios estabelecidos na Portaria Conjunta STN/SOF/ME n. 103, de 05 de outubro de 2021.
 
@@ -91,9 +85,7 @@ Lei Complementar Federal n. 101, de 4 de maio de 2000.
 
 **Art. 5º** O orçamento dos Poderes Judiciário, Legislativo, Ministério Público e da Defensoria Pública, no que se relaciona à previsão de despesa custeada com recursos do Tesouro Estadual, não poderá exceder aos seguintes percentuais do total da receita tributária líquida estimada nos orçamentos Fiscal e da Seguridade Social:
 
-I – Poder Judiciário 8,31%; Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
+I – Poder Judiciário 8,31%;
 
 II – Ministério Público 3,6%;
 
@@ -139,13 +131,7 @@ XIV – o Estado destinará recursos para atender à assistência, à valorizaç
 
 **§ 1º** De acordo com o inciso II do artigo 60 do ADCT da Constituição Federal, alterado pela
 
-Emenda Constitucional n. 108, de 26 de agosto de 2020, incisos de I a VIII do § 2º do artigo 157 da Constituição do Amazonas e regulamentada pela Lei n. 14.113, de 25 de dezembro de 2020, serão
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-destinados ao Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação, pelo menos, 20% (vinte por cento) dos recursos a que se referem os incisos I, II e III do artigo 155, o inciso II do artigo 157, a alínea “a” do inciso I e o inciso II do artigo 159 da Constituição Federal.
+Emenda Constitucional n. 108, de 26 de agosto de 2020, incisos de I a VIII do § 2º do artigo 157 da Constituição do Amazonas e regulamentada pela Lei n. 14.113, de 25 de dezembro de 2020, serão destinados ao Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação, pelo menos, 20% (vinte por cento) dos recursos a que se referem os incisos I, II e III do artigo 155, o inciso II do artigo 157, a alínea “a” do inciso I e o inciso II do artigo 159 da Constituição Federal.
 
 **§ 2º** Com relação à repartição de receita aos municípios, de que trata o inciso I deste artigo, será observado o disposto nos §§ 7º e 8º do artigo 147 da Constituição Estadual.
 
@@ -177,10 +163,6 @@ II – 6% (seis por cento) da Receita Corrente Líquida Estadual para o Poder Ju
 
 III – 49% (quarenta e nove por cento) da Receita Corrente Líquida Estadual para o Poder
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Executivo;
 
 IV – 2% (dois por cento) da Receita Corrente Líquida Estadual para o Ministério Público.
@@ -211,10 +193,6 @@ III – não caracterizem relação direta de emprego.
 
 **§ 2º** As despesas decorrentes da concessão de pensões especiais, previstas em leis específicas, só serão classificadas como pessoal se vinculadas a cargo público estadual.
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 **§ 3º** Para assegurar o cumprimento das metas fiscais do exercício e dos limites de que tratam os artigos 18 a 23 da Lei Complementar Federal nº 101, de 4 de maio de 2000, todos os órgãos e unidades da Administração Direta e Indireta do Poder Executivo e os serviços sociais autônomos observarão as diretrizes da Lei de Responsabilidade Fiscal.
 
 **Art. 13.** As disposições de servidores civis e militares do Poder Executivo deverão obedecer ao disposto no inciso XXIII do artigo 109 da Constituição Estadual e Leis Complementares nº 152 e 155, de 9 de março e 18 de junho de 2015, e suas alterações.
@@ -243,9 +221,7 @@ VII – ÓRGÃO ORÇAMENTÁRIO: maior nível da classificação institucional, q
 
 VIII – CONCEDENTE: órgão ou entidade da administração pública estadual direta ou indireta, responsável pela transferência de recursos financeiros, inclusive os decorrentes de descentralização de créditos orçamentários;
 
-IX – CONVENENTE: órgão ou entidade da administração pública estadual direta ou indireta dos Governos do âmbito federal ou municipal, e entidades privadas com os quais a Administração Estadual pactue a transferência de recursos financeiros; Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
+IX – CONVENENTE: órgão ou entidade da administração pública estadual direta ou indireta dos Governos do âmbito federal ou municipal, e entidades privadas com os quais a Administração Estadual pactue a transferência de recursos financeiros;
 
 X – DESCENTRALIZAÇÃO DE CRÉDITOS ORÇAMENTÁRIOS: operação descentralizadora de crédito orçamentário, em que uma unidade orçamentária disponibiliza, para outra unidade, o poder de utilização dos recursos que lhe foram dotados.
 
@@ -287,9 +263,7 @@ IV – Investimentos (4);
 
 V – Inversões Financeiras, incluídas quaisquer despesas referentes à constituição ou aumento de capital de empresas (5);
 
-VI – Amortização da Dívida (6). Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
+VI – Amortização da Dívida (6).
 
 **§ 3º** A Reserva de Contingência, prevista no artigo 22 desta Lei, será identificada pelo dígito (9), no que se refere ao grupo de natureza da despesa.
 
@@ -343,10 +317,6 @@ XIX – Aplicação Direta Decorrente de Operação de Órgãos, Fundos e Entida
 
 XX – a Reserva de Contingência, prevista no artigo 22 desta Lei, será identificada pelo dígito (99), no que se refere à modalidade de aplicação, sendo vedada a execução orçamentária na referida modalidade.
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 **Art. 18.** Fica o Poder Executivo autorizado a incorporar na elaboração dos orçamentos, as eventuais modificações ocorridas na estrutura organizacional do Estado, bem como na classificação orçamentária da receita e da despesa, por alterações na legislação federal, ocorridas após o encaminhamento do Projeto da Lei de Diretrizes Orçamentárias 2023 à Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 19.** A alocação dos créditos orçamentários será feita diretamente à unidade orçamentária responsável pela execução das ações correspondentes, ficando proibida a consignação de recursos a título de transferências para unidades integrantes dos Orçamentos Fiscal e da Seguridade Social.
@@ -379,13 +349,7 @@ II – DESPESAS: discriminadas na forma prevista no artigo 17 e nos demais dispo
 
 I – à participação em constituição ou aumento de capital das empresas;
 
-II – ao pagamento de precatórios judiciais de que trata o artigo 100 da Constituição Federal,
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-alterado pelas Emendas Constitucionais nºs 62, de 9 de dezembro de 2009, 113 de 08 de dezembro de 2021 e 114, de 16 dezembro de 2021;
+II – ao pagamento de precatórios judiciais de que trata o artigo 100 da Constituição Federal, alterado pelas Emendas Constitucionais nºs 62, de 9 de dezembro de 2009, 113 de 08 de dezembro de 2021 e 114, de 16 dezembro de 2021;
 
 III – ao cumprimento de débitos judiciais transitados em julgado considerados de pequeno valor.
 
@@ -414,10 +378,6 @@ Lei Complementar Federal nº 101, de 4 de maio de 2000.
 **Art. 28.** Na programação da despesa não poderão ser:
 
 I – fixadas despesas, sem que estejam legalmente instituídas as unidades executoras;
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 II – incluídas despesas a título de Investimentos - Regime de Execução Especial, ressalvados os casos de calamidade pública, formalmente reconhecidos, na forma do artigo 167, § 3º, da Constituição Federal.
 
@@ -448,10 +408,6 @@ VI – valor do precatório a ser pago.
 **§ 3º** Compete aos Poderes, ao Ministério Público e à Defensoria Pública alocar recursos, em seus respectivos orçamentos, para o pagamento de precatórios e requisições de pequeno valor, decorrentes de decisões judiciais favoráveis aos servidores a eles vinculados, não sendo permitido ao Poder Executivo assumir as referidas despesas.
 
 **Art. 33.** Se o Projeto de Lei Orçamentária não for aprovado pela Assembleia Legislativa do Estado do Amazonas e a respectiva Lei não for sancionada pelo Governador do Estado, até 31 de dezembro de 2022, a programação nele constante poderá ser executada para o atendimento de despesas que constituem obrigações constitucionais ou legais do Estado, selecionadas no Anexo III desta Lei.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 **Parágrafo único.** As despesas não contempladas no caput poderão ser executadas até o limite de um doze avos do valor previsto para cada órgão no Projeto de Lei Orçamentária de 2023, multiplicado pelo número de meses decorridos até a sanção da respectiva Lei.
 
@@ -493,10 +449,6 @@ III – de atendimento direto e gratuito ao público, na área de assistência s
 
 IV – consórcios públicos, legalmente instituídos;
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 V – qualificadas para o desenvolvimento de atividades culturais;
 
 **§ 1º** É vedada a destinação de recursos públicos para instituições que sejam administradas e/ou controladas, formal ou informalmente, por pessoas que se encontrem em exercício de mandato eletivo, membro do Ministério Público, dirigente de órgão ou entidade da administração pública, cônjuges, companheiras ou companheiros de exercentes de mandatos eletivos, de membros do Ministério Público e de dirigentes de órgãos ou entidades da Administração Pública, parentes naturais, até o 2º grau, de exercentes de mandatos eletivos, de membros do Ministério Público e de dirigentes de órgãos ou entidades da administração pública direta ou indireta, bem como por pessoas condenadas pelos crimes previstos na Lei Complementar nº 135, de 4 de junho de 2010.
@@ -516,10 +468,6 @@ título, submeter-se-ão à fiscalização do Poder Concedente, com a finalidade
 **Art. 40.** As transferências voluntárias de recursos do Estado para os municípios dependerão da comprovação, por parte da unidade beneficiada, no ato da assinatura do instrumento original, de que atende aos requisitos estabelecidos nos §§ 1º, 2º e 3º do artigo 25 da Lei Complementar Federal n. 101, de 4 de maio de 2000.
 
 **Parágrafo único.** Será observado, ainda, o disposto na Resolução nº 12, de 31 de maio de 2012, do Tribunal de Contas do Amazonas.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 **Art. 41.** Nas transferências voluntárias de recursos pelo Estado aos municípios será exigida contrapartida, estabelecida em termos percentuais do valor previsto no instrumento de transferência voluntária, de modo compatível com a capacidade financeira do respectivo município beneficiado e considerando o seu índice de Desenvolvimento Humano – IDH.
 
@@ -547,9 +495,7 @@ II – 2% (dois por cento) a 4% (quatro por cento) para Municípios acima de 50.
 
 ##### Seção IV Da Administração da Dívida e das Operações de Crédito
 
-**Art. 43.** É vedada a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo por maioria absoluta, nos termos do inciso III do artigo 167 da Constituição Federal. Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
+**Art. 43.** É vedada a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo por maioria absoluta, nos termos do inciso III do artigo 167 da Constituição Federal.
 
 **Art. 44.** A administração da dívida pública tem por objetivo principal viabilizar fontes de recursos, de forma que o Tesouro Estadual possa garantir as necessidades de financiamento dos investimentos públicos, minimizando os custos e encargos financeiros, alongando os prazos e diluindo os riscos.
 
@@ -577,9 +523,7 @@ II – do Secretário de Estado da Fazenda, quando as alterações orçamentári
 
 **§ 6º** As modificações a que se refere o inciso II do caput deste artigo também poderão ocorrer quando houver frustração de receita e instituição de novas classificações por fonte de recursos/destinação de recursos.
 
-**§ 7º** As alterações orçamentárias, no que se referem ao detalhamento da justificativa ou classificação da despesa realizadas pelos órgãos no Sistema Integrado de Gestão Orçamentária – SIGO, referentes às solicitações de alteração do detalhamento da despesa, abertura de crédito adicional suplementar com compensação, bem como as solicitações de crédito adicional suplementar sem compensação, são de responsabilidade dos órgãos e entidades solicitantes. Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
+**§ 7º** As alterações orçamentárias, no que se referem ao detalhamento da justificativa ou classificação da despesa realizadas pelos órgãos no Sistema Integrado de Gestão Orçamentária – SIGO, referentes às solicitações de alteração do detalhamento da despesa, abertura de crédito adicional suplementar com compensação, bem como as solicitações de crédito adicional suplementar sem compensação, são de responsabilidade dos órgãos e entidades solicitantes.
 
 **Art. 47.** Os projetos de lei relativos a créditos adicionais serão apresentados na forma e com o detalhamento dos quadros dos Créditos Orçamentários, excetuando informações pertinentes ao produto, constantes na Lei Orçamentária Anual.
 
@@ -603,13 +547,7 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 **Art. 51.** O Projeto de Lei Orçamentária Anual para o exercício de 2023 conterá autorização para abertura de créditos suplementares até determinado percentual do valor do orçamento, conforme preconiza inciso I do artigo 7º da Lei Federal nº 4.320, de 17 de março de 1964.
 
-**Art. 52.** As alterações orçamentárias de que trata esta Seção serão processadas no Sistema Integrado de Gestão Orçamentária – SIGO, na forma disposta no Decreto nº 31.400, de 29 de junho
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-de 2011, alterado pelo Decreto nº 45.164, de 08 de fevereiro de 2022.
+**Art. 52.** As alterações orçamentárias de que trata esta Seção serão processadas no Sistema Integrado de Gestão Orçamentária – SIGO, na forma disposta no Decreto nº 31.400, de 29 de junho de 2011, alterado pelo Decreto nº 45.164, de 08 de fevereiro de 2022.
 
 **Art. 53.** A criação de autarquias, fundações, e fundos no âmbito do Poder Executivo, fica condicionada à manifestação técnica e prévia dos Órgãos Centrais de Orçamento e Tesouro Estadual.
 
@@ -641,10 +579,6 @@ V – de outras origens.
 
 **§ 5º** Não se aplicam às empresas integrantes do Orçamento de Investimentos as normas gerais da Lei Federal nº 4.320, de 17 de março de 1964, no que concerne ao regime contábil, à execução do orçamento e ao demonstrativo de resultado.
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 **Art. 56.** A proposta orçamentária relativa aos investimentos de que trata esta Seção terá sua elaboração sob responsabilidade da Secretaria de Estado da Fazenda, ficando as empresas referidas no artigo 55 desta Lei, obrigadas a fornecer as informações necessárias para a elaboração da referida proposta.
 
 ##### Seção VIII Das Disposições sobre a Limitação Orçamentária e Financeira
@@ -670,10 +604,6 @@ b) dotações custeadas com recursos de doações e convênios.
 #### CAPÍTULO VII DAS DISPOSIÇÕES SOBRE AS ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA
 
 **Art. 59.** O Poder Executivo poderá encaminhar à Assembleia Legislativa do Estado do Amazonas proposta de alteração na legislação tributária, que vise a equalização na carga tributária e
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 o aperfeiçoamento e melhoria dos controles fiscais, bem como à integração, expansão, modernização e consolidação dos setores econômicos com vistas ao desenvolvimento do Estado, desde que observadas as disposições contidas no artigo 14 da Lei Complementar nº 101, de 4 de maio de 2000.
 
@@ -701,13 +631,7 @@ V – tratamento diferenciado às microempresas e empresas de pequeno porte e co
 
 **Parágrafo único.** Nos termos do § 1º do artigo 151 da Constituição Estadual, alterado pela
 
-Emenda Constitucional nº 20, de 22 de dezembro de 1995, 50% (cinquenta por cento) dos recursos
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-provenientes do Fundo de Apoio às Micro e Pequenas Empresas e ao Desenvolvimento Social do Estado do Amazonas – FMPES serão destinados ao financiamento de atividades econômicas, dos quais 60% (sessenta por cento) deverão ser aplicados no interior do Estado.
+Emenda Constitucional nº 20, de 22 de dezembro de 1995, 50% (cinquenta por cento) dos recursos provenientes do Fundo de Apoio às Micro e Pequenas Empresas e ao Desenvolvimento Social do Estado do Amazonas – FMPES serão destinados ao financiamento de atividades econômicas, dos quais 60% (sessenta por cento) deverão ser aplicados no interior do Estado.
 
 **Art. 61.** Na concessão de financiamentos a que se refere o artigo anterior, serão observadas as seguintes prioridades:
 
@@ -732,10 +656,6 @@ IX – melhoria da qualidade de vida da população mais carente, com ênfase na
 X – expansão da infraestrutura da indústria, da agricultura e da agroindústria, com prioridade para o investimento no Interior do Estado, com enfoque em ações integradas, objetivando a criação de Arranjos Produtivos Locais (APL’s) de diversas atividades econômicas por meio do incentivo à produção, à organização da classe produtiva (associações e cooperativas), à articulação para comercialização e ao beneficiamento da produção;
 
 XI – necessidade de sustentabilidade ambiental, com a desburocratização para fins de financiamento agropecuário no Bioma Amazônia, usando-se o crédito para promover ganhos de produtividade e possibilitar maior produção em menos terras, aumentando a redução do desmatamento;
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 XII – as concessões de financiamentos ao setor rural estão condicionadas ao cumprimento da Lei nº 12.651, de 25 de maio de 2012, Decreto nº 7.830, de 17 de outubro de 2012, que dispõe sobre o Cadastro Ambiental Rural e Resolução nº 4.422, de 25 de junho de 2015;
 
@@ -764,10 +684,6 @@ XXI – apoio ao desenvolvimento de cooperativas de catadores de materiais recic
 art. 158 da Emenda Constitucional nº 126, de 13 de julho de 2021.
 
 **§ 1º** As emendas parlamentares impositivas individuais serão aprovadas no limite de 1,2% (um inteiro e dois décimos por cento) da Receita Corrente Líquida prevista no Projeto de Lei
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 Orçamentária Anual, sendo que a metade deste percentual será destinada a ações e serviços públicos de saúde.
 
@@ -807,9 +723,7 @@ Emendas Parlamentares ao Orçamento Estadual da Assembleia Legislativa do Estado
 
 **§ 7º** As alterações posteriores nas emendas impositivas de bancadas, só poderão ser realizadas pela bancada autora da emenda, desde que não tenha ocorrido qualquer modificação superveniente na respectiva composição, seja decorrente de troca de partido feita por deputado estadual, seja em virtude de mudança na composição do bloco partidário.
 
-**§ 8º** Em caso de sucessão do mandato, não serão admitidas alterações de beneficiário e objeto da emenda parlamentar impositiva individual e coletiva de bancada na forma do caput do artigo. Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
+**§ 8º** Em caso de sucessão do mandato, não serão admitidas alterações de beneficiário e objeto da emenda parlamentar impositiva individual e coletiva de bancada na forma do caput do artigo.
 
 **§ 9º** O Governo do Estado do Amazonas disponibilizará em sítio eletrônico para consulta pública, contendo a autoria, os beneficiários e seus respectivos valores para fins de acompanhamento e monitoramento da sociedade em geral.
 
@@ -835,10 +749,6 @@ Lei Orçamentária Anual de que trata o artigo 62.
 
 **Art. 68.** Os procedimentos e prazos de cadastro e operacionalização de emendas parlamentares impositivas individuais e bancada e de superação de impedimentos de ordem técnica não previstos nesta Lei serão elaborados pelo Poder Legislativo em conjunto com o Executivo
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Estadual e formalizados por meio de Portaria regulamentada anualmente pela Secretaria de Estado da Fazenda.
 
 **Parágrafo único.** Os procedimentos de execução orçamentária e financeira das emendas parlamentares individuais de execução obrigatória na modalidade de transferência especial aos municípios, prevista no art. 158-A da Emenda Constitucional do Estado do Amazonas nº 126, de 13 de julho de 2021, serão normatizados pelo Poder Executivo Estadual por meio de Instrução Normativa regulamentada anualmente pela Secretaria de Estado da Fazenda.
@@ -858,10 +768,6 @@ Estadual e formalizados por meio de Portaria regulamentada anualmente pela Secre
 **§ 3º** A estimativa do impacto orçamentário-financeiro deverá constar exposição de motivos, caso a proposição seja de autoria do Poder Executivo ou da justificativa, caso a proposição tenha origem no Poder Legislativo.
 
 **§ 4º** No caso de aumento de despesa, se for obrigatória de caráter continuado, estar acompanhada de medidas de compensação, no exercício em que entre em vigor e nos dois exercícios subsequentes, por meio do aumento de receita, proveniente de elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição, ou da redução permanente de despesas.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 **§ 5º** É vedado à proposta que implique o aumento de despesa sem que esteja acompanhado das medidas definidas nos artigos 16 e 17 da Lei complementar nº 101/2000 – Lei de Responsabilidade Fiscal.
 
@@ -885,13 +791,7 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 **Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentária, patrimonial e financeira, efetivamente ocorridos, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
 
-**Art. 78.** A arrecadação de todas as receitas realizadas pelos órgãos, fundos, autarquias e fundações integrantes dos Orçamentos Fiscal e da Seguridade Social, inclusive as diretamente
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-arrecadadas, serão devidamente classificadas e contabilizadas no Sistema de Administração Financeira Integrada do Estado do Amazonas – AFI, de acordo com a legislação atual - Normas Brasileiras de Contabilidade Aplicadas ao Setor Público – NBCASP.
+**Art. 78.** A arrecadação de todas as receitas realizadas pelos órgãos, fundos, autarquias e fundações integrantes dos Orçamentos Fiscal e da Seguridade Social, inclusive as diretamente arrecadadas, serão devidamente classificadas e contabilizadas no Sistema de Administração Financeira Integrada do Estado do Amazonas – AFI, de acordo com a legislação atual - Normas Brasileiras de Contabilidade Aplicadas ao Setor Público – NBCASP.
 
 **Art. 79.** Fica o Tesouro Estadual autorizado a antecipar recursos provenientes de quaisquer receitas para execução das despesas, até o limite das respectivas dotações orçamentárias, mediante utilização de disponibilidades de caixa.
 
@@ -923,10 +823,6 @@ II – pela execução da despesa orçamentária: empenho, liquidação e pagame
 
 III – pela observância da precedência para a execução de ações governamentais de natureza contínua e permanente.
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 **Art. 85.** Acompanha esta Lei o Anexo III, contendo a relação das ações que constituem obrigações constitucionais ou legais do Estado, nos termos do § 2º do artigo 9º da Lei Complementar Federal nº 101, de 4 de maio de 2000.
 
 **Art. 86.** Integra, ainda, esta Lei, em atendimento ao disposto no § 3º do artigo 4º da Lei Complementar Federal nº 101, de 4 de maio de 2000, o Anexo IV, contendo o Anexo de Riscos Fiscais.
@@ -934,8 +830,6 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 **Art. 87.** Caso sejam verificadas alterações na projeção das receitas e despesas primárias, as metas fiscais estabelecidas nesta Lei podem ser ajustadas, mediante Projeto de Lei específico a ser submetido ao Poder Legislativo, quando do encaminhamento do Projeto de Lei Orçamentária Anual de 2023, ou durante a execução do orçamento de 2023.
 
 **Art. 88.** Revogadas as demais disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
 
 Assembleia Legislativa do Estado do Amazonas
 

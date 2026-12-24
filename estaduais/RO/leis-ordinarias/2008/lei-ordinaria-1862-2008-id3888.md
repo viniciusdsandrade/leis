@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.862, de 10 de janeiro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1862, DE 10 DE JANEIRO DE 2008.
 
 Dispõe sobre autorização ao Poder Executivo para alienação de bens móveis.

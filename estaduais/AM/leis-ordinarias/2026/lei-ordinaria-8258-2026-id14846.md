@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.258, de 07 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.258, DE 7 DE MAIO DE 2026.
 
 DISPÕE sobre o incentivo ao reaproveitamento de resíduos da indústria pesqueira para a produção de produtos sustentáveis.
@@ -40,5 +38,3 @@ IV – campanhas de conscientização sobre os benefícios ambientais e econômi
 **Art. 4º** Os projetos desenvolvidos com base nesta Lei deverão observar os princípios da sustentabilidade ambiental, viabilidade econômica e segurança sanitária.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

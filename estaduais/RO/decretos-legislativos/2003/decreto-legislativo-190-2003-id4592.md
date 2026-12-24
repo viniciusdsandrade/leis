@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 190, de 12 de setembro de 2003
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 190, DE 12 DE SETEMBRO DE 2003.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Nelson Luchtenberg, Pastor Presidente da Igreja Evangélica Assembléia de Deus do Estado de Rondônia.

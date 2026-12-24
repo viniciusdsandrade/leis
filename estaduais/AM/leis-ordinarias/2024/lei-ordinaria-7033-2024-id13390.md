@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.033, de 03 de setembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.033, DE 3 DE SETEMBRO DE 2024.
 
 INSTITUI a Semana Estadual de Combate à Psicofobia no Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3º** A Semana Estadual ora instituída tem como objetivo realizar ações socioeducativas e preventivas para conscientização acerca do respeito devido às pessoas com transtornos mentais e aos profissionais da área de saúde mental.
 
 **Art. 4º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

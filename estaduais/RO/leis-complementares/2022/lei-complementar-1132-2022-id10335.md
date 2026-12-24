@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 7 Disponibilização: 13/01/2022 Publicação: 12/01/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.132, DE 12 DE JANEIRO DE 2022.
 
 Altera a Lei Complementar n° 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia”, dá nova redação ao artigo 153 e seu parágrafo único da Lei Complementar n° 785, de 09 de julho de 2014, e dá outras providências.
@@ -37,7 +35,7 @@ Parágrafo Único. Os cargos a que se refere o caput deste artigo poderão ser o
 
 “Art. 19 ..............................................................................................................................
 
-............................................................................................................................................ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_has… 1/24
+............................................................................................................................................
 
 **§ 2°** Os servidores cedidos, que trata o § 1° deste artigo, fazem jus ao recebimento dos auxílios de transporte, saúde, alimentação e creche, pagos aos demais servidores da Assembleia Legislativa do Estado de Rondônia.” (NR)
 
@@ -65,8 +63,6 @@ VI - Quando determinado pelo Advogado-Geral ou Adjunto, efetuar estudos e pesqui
 
 **Parágrafo único.** O subsídio dos demais níveis da referida carreira serão fixados com diferença de 10% (dez por cento) entre os níveis ou classes, nos termos do artigo 252, § 3° da Constituição do Estado.” (NR)
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_has… 2/24
-
 **Art. 7°** Em razão das alterações promovidas por esta Lei Complementar, fica a Superintendência de Recursos Humanos da ALE/RO autorizada a realizar a retificação do código de remuneração dos cargos que permanecerem com a mesma nomenclatura, sendo, nesses casos, prescindível nova nomeação.
 
 **Art. 8°** As despesas resultantes da aplicação desta Lei Complementar correrão à conta das dotações orçamentárias consignadas ao Poder Legislativo.
@@ -90,8 +86,6 @@ GABINETE DA Chefe de Gabinete da Presidência DAG-01 1 PRESIDÊNCIA Assessor Exe
 Secretária de Apoio DAG-03 3
 
 Assessor Especial da Presidência DAG-04 3
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_has… 3/24
 
 Secretária de Gabinete DAG-05 5
 
@@ -117,7 +111,7 @@ TABELA 01 SECRETARIA GERAL
 
 Unidade Cargo Código Quant. Administrativa
 
-Secretário Geral Subsídio 1 GABINETE DO SECRETÁRIO Assessor AS 01-07 1 GERAL Assessor Especial AE 01-05 6 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_has… 4/24
+Secretário Geral Subsídio 1 GABINETE DO SECRETÁRIO Assessor AS 01-07 1 GERAL Assessor Especial AE 01-05 6
 
 GABINETE DO Secretário Geral Adjunto DAS-01 1 SECRETÁRIO GERAL ADJUNTO Assessor AS 01-07 1
 
@@ -145,7 +139,7 @@ GABINETE DO Consultor Jurídico do Gabinete DAS-04 2 ADVOGADO GERAL ADJUNTO Asse
 
 Assessor AS 01-07 2
 
-TABELA 03 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_has… 5/24
+TABELA 03
 
 CONTROLADORIA GERAL
 
@@ -165,8 +159,6 @@ Secretário Legislativo DAS-01 1 GABINETE DO SECRETÁRIO Assessor AS 01-07 3 LEG
 
 Diretor de Departamento DAS-05 1 DEPARTAMENTO Legislativo LEGISLATIVO Assessor AS 01-07 3
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_has… 6/24
-
 DIVISÃO DE Chefe de Divisão de Expediente e DAS-06 1 EXPEDIENTE E Controle CONTROLE Assessor AS 01-07 1
 
 Chefe de Divisão das Comissões DAS-06 1 DIVISÃO DAS COMISSÕES Assessor AS 01-07 1
@@ -182,8 +174,6 @@ Chefe de Divisão de Estudos, DIVISÃO DE ESTUDOS, Pesquisas e Informações DAS
 Chefe de Divisão de Apoio as DIVISÃO DE APOIO ÀS DAS-06 1 Atividades Parlamentares ATIVIDADES PARLAMENTARES Assessor AS 01-07 1
 
 Assessor da Mesa Diretora DAS-05 2 ASSESSORIA DA MESA DIRETORA Assessor AS 01-07 2
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_has… 7/24
 
 TABELA 06 SECRETARIA ADMINISTRATIVA
 
@@ -205,8 +195,6 @@ Secretário de Planejamento e DAS-01 1 GABINETE DO Orçamento SECRETÁRIO DE PLA
 
 Diretor de Departamento de DEPARTAMENTO DE Planejamento e DAS-05 1 PLANEJAMENTO E Acompanhamento ACOMPANHAMENTO Orçamentário ORÇAMENTÁRIO Assessor AS 01-07 1
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_has… 8/24
-
 DIVISÃO Chefe de Divisão de DAS-06 1 ACOMPANHAMENTO Acompanhamento ORÇAMENTÁRIO E Orçamentário e Informações INFORMAÇÕES Gerenciais GERENCIAIS Assessor AS 01-07 1
 
 Chefe de Divisão de Execução DIVISÃO DE DAS-06 1 Orçamentária EXECUÇÃO ORÇAMENTÁRIA Assessor AS 01-07 1
@@ -223,7 +211,7 @@ TABELA 09 SECRETARIA DE ENGENHARIA E ARQUITETURA
 
 Unidade Administrativa Cargo Código Quant.
 
-GABINETE DO Secretário de Engenharia e DAS-01 1 SECRETÁRIO DE Arquitetura https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_has… 9/24
+GABINETE DO Secretário de Engenharia e DAS-01 1 SECRETÁRIO DE Arquitetura
 
 ENGENHARIA E ARQUITETURA Assessor AS 01-07 3
 
@@ -243,8 +231,6 @@ Unidade Administrativa Cargo Código Quant.
 
 Secretário de Segurança DAS-01 1 GABINETE DO Institucional SECRETÁRIO DE SEGURANÇA Assessor AS 01-07 2 INSTITUCIONAL Assessor Especial AE 01-05 5
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 10/24
-
 GABINETE DO Secretário Adjunto de DAS-02 1 SECRETÁRIO ADJUNTO Segurança Institucional DE SEGURANÇA INSTITUCIONAL Assessor AS 01-07 2
 
 Assessor Especial AE 01-05 3
@@ -259,7 +245,7 @@ Diretor de Departamento de DEPARTAMENTO DE Segurança Legislativa do DAS-05 1 SE
 
 Superintendente de Assuntos SUPERINTENDÊNCIA DAS-02 1 Estratégicos DE ASSUNTOS ESTRATÉGICOS Assessor AS 01-07 1
 
-TABELA 11 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 11/24
+TABELA 11
 
 CORREGEDORIA GERAL
 
@@ -275,7 +261,7 @@ Presidente de Comissão Permanente de Sindicância e de COMISSÃO DAS-07 2 Proce
 
 TABELA 12 OUVIDORIA ADMINISTRATIVA Unidade Administrativa Cargo Código Quant. Ouvidor Chefe DAS-02 1 GABINETE DO OUVIDOR Assessor AS 01-07 6 Assessor Especial AE 01-05 6
 
-TABELA 13 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 12/24
+TABELA 13
 
 ESCOLA DO LEGISLATIVO
 
@@ -297,8 +283,6 @@ Chefe de Divisão de Biblioteca DAS-06 1 DIVISÃO DE BLIBIOTECA Assessor AS 01-0
 
 Diretor Pedagógico DAS-05 1 DIRETORIA PEDAGÓGICA Assessor AS 01-07 5
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 13/24
-
 TABELA 14 SUPERINTENDÊNCIA DE COMPRAS E LICITAÇÕES
 
 Unidade Cargo Código Quant. Administrativa GABINETE DO Superintendente de Compras e DAS-02 1 SUPERINTENDENTE Licitações DE COMPRAS E Assessor AS 01-07 2 LICITAÇÕES Assessor Especial AE 01-05 7 Diretor de Departamento de DAS-05 1 Compras Assessor AS 01-07 1 Presidente da Comissão DEPARTAMENTO DE DAS-05 1 Permanente de Licitação COMPRAS Presidente da Comissão DAS-05 1 Permanente de Pregão Membro de Comissão de Compras e DAS-06 4 Licitações
@@ -309,7 +293,7 @@ Unidade Administrativa Cargo Código Quant.
 
 Superintendente de Recursos DAS-02 1 Humanos GABINETE DO SUPERINTENDENTE DE Assessor AS 01-07 2 RECURSOS HUMANOS Assessor Especial AE 01-05 6
 
-GERÊNCIA DE GESTÃO Gerente de Gestão de Pessoas e DAS-04 1 DE PESSOAS E FOLHA Folha de Pagamento DE PAGAMENTO Assessor AS 01-07 2 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 14/24
+GERÊNCIA DE GESTÃO Gerente de Gestão de Pessoas e DAS-04 1 DE PESSOAS E FOLHA Folha de Pagamento DE PAGAMENTO Assessor AS 01-07 2
 
 DEPARTAMENTO DE Diretor de Cadastros, CADASTRO, Informações e Suporte DAS-05 1 INFORMAÇÕES E Previdenciário SUPORTE PREVIDÊNCIÁRIO Assessor AS 01-07 2
 
@@ -325,7 +309,7 @@ Superintendente de Finanças DAS-02 1 GABINETE DO SUPERINTENDENTE Assessor AS 01
 
 Diretor do Departamento DAS-05 1 DEPARTAMENTO Financeiro FINANCEIRO Assessor AS 01-07 2
 
-DIVISÃO DE Chefe de Divisão de Execução DAS-06 1 EXECUÇÃO Financeira https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 15/24
+DIVISÃO DE Chefe de Divisão de Execução DAS-06 1 EXECUÇÃO Financeira
 
 FINANCEIRA Assessor AS 01-07 1
 
@@ -345,8 +329,6 @@ DEPARTAMENTO DE Diretor de Infraestrutura e Suporte DAS-05 1 INFRAESTRUTURA E Op
 
 DIVISÃO DE Chefe de Divisão de Infraestrutura DAS-06 1
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 16/24
-
 INFRAESTRUTURA de Redes e Segurança DE REDES E SEGURANÇA Assessor AS 01-07 1
 
 Chefe de Divisão de DAS-06 1 DIVISÃO DE Desenvolvimento DESENVOLVIMENTO Assessor AS 01-07 1
@@ -365,8 +347,6 @@ Chefe de Divisão de Documentação DIVISÃO DE DAS-06 1 e Arquivo DOCUMENTAÇÃ
 
 DIVISÃO DE Chefe de Divisão de Transporte DAS-06 1 TRANSPORTE
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 17/24
-
 Assessor AS 01-07 1
 
 TABELA 19 SUPERINTENDÊNCIA DE COMUNICAÇÃO SOCIAL
@@ -384,8 +364,6 @@ Chefe de Divisão de Fotografia DAS-06 1 DIVISÃO DE FOTOGRAFIA Assessor AS 01-0
 Chefe de Divisão de Mídia DAS-06 1 DIVISÃO DE MÍDIA Eletrônica ELETRONICA Assessor AS 01-07 1
 
 Chefe de Divisão de Redes DAS-06 1 DIVISÃO DE REDES Sociais SOCIAIS Assessor AS 01-07 1
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 18/24
 
 DEPARTAMENTO DE Diretor de Rádio e TV DAS-05 1 RÁDIO E TV Assessor AS 01-07 2
 
@@ -409,7 +387,7 @@ Chefe de Divisão de Recepção DAS-06 1 DIVISÃO DE RECEPÇÃO Assessor AS 01-0
 
 DIVISÃO DE Chefe de Divisão de Línguas DAS-06 1
 
-Í https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 19/24
+Í
 
 LÍNGUAS Estrangeiras e Especiais ESTRANGEIRAS E ESPECIAIS Assessor AS 01-07 1
 
@@ -426,8 +404,6 @@ DIVISÃO DE Chefe de Divisão de Autuação DAS-06 1 AUTUAÇÃO Processual Inter
 Chefe de Divisão de Protocolo DIVISÃO DE DAS-06 1 Geral PROTOCOLO GERAL Assessor AS 01-07 1
 
 ANEXO III ESTRUTURA REMUNERATÓRIA DE CARGOS DE PROVIMENTO EM COMISSÃO DE LIVRE NOMEAÇÃO E EXONERAÇÃO DOS ÓRGÃOS DE NATUREZA POLÍTICA
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 20/24
 
 TABELA 01 REMUNERAÇÃO DE CARGOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO SUPERIOR DE GABINETES
 
@@ -460,8 +436,6 @@ Código Valor (R$) AP/AT/AST/ASP
 05 730,00
 
 06 748,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 21/24
 
 Código Valor (R$) AP/AT/AST/ASP
 
@@ -501,8 +475,6 @@ Código Valor (R$) AP/AT/AST/ASP
 
 24 3.300,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 22/24
-
 Código Valor (R$) AP/AT/AST/ASP
 
 25 3.520,00
@@ -527,7 +499,7 @@ TABELA 01 REMUNERAÇÃO DE CARGOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO SUPERIOR
 
 Código Valor (R$)
 
-Subsídio 23.500,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 23/24
+Subsídio 23.500,00
 
 DAS-01 18.000,00
 
@@ -544,9 +516,3 @@ DAS-06 4.400,00
 DAS-07 2.720,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/01/2022, às 23:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023358077 e o código CRC 7C367163.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.604986/2021-84 SEI nº 0023358077
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25900262&infra\_sistema=100000100&infra\_unidade\_atual=110000199&infra\_ha… 24/24

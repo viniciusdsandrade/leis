@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 152 Disponibilização: 30/07/2021 Publicação: 29/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.074, DE 29 DE JULHO DE 2021. Altera e acresce dispositivos à Lei n° 1.063, de 10 de abril de 2002, e altera dispositivo da Lei n° 4.781, de 27 de maio de 2020.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -45,7 +43,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ANEXO ÚNICO “ANEXO II
 
-Cargo Reajuste em fevereiro de 2022 de 11,50% Coronel 17.575,53 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21795177&in… 1/3
+Cargo Reajuste em fevereiro de 2022 de 11,50% Coronel 17.575,53
 
 Tenente-Coronel 15.925,18
 
@@ -97,16 +95,10 @@ Segundo-Sargento 5.940,53
 
 Terceiro-Sargento 5.372,07
 
-Cabo 4.423,41 Soldado https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21795177&in… 2/3
+Cabo 4.423,41 Soldado
 
 4.054,18
 
 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2021, às 20:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019599483 e o código CRC 83EDABCE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0020.283783/2021-51 SEI nº 0019599483
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21795177&in… 3/3

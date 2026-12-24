@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 187, de 26 de dezembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 187 de 26/12/2013
 
 DISPÕE sobre a concessão de desconto na aquisição de livros didáticos e acadêmicos para os Profissionais do Magistério integrantes do Sistema de Educação do Estado do Amazonas.
@@ -36,5 +34,3 @@ LEI PROMULGADA:
 **Parágrafo único.** A regulamentação de que trata o caput deste artigo deverá dispor sobre o órgão competente para fiscalização da Lei e as penalidades pelo descumprimento.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

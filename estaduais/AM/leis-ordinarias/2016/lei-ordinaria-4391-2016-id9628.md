@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.391, de 01 de novembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.391, DE 1.º/12/2016
 
 DISPÕE sobre a iniciativa das empresas do setor de construção civil em incentivar a alfabetização de seus trabalhadores e dá outras providências.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** Fica o Poder Executivo autorizado a estabelecer convênios ou parcerias com instituições que comprovadamente cumpram o objetivo desta Lei.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

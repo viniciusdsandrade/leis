@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.546, de 04 de janeiro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.546, DE 4 DE JANEIRO DE 2018.
 
 INSTITUI a Semana Estadual do Rim, e dá outras providências.
@@ -40,5 +38,3 @@ IV - avaliar e aprimorar as políticas públicas relacionadas à promoção, man
 **Art. 4.º** As despesas decorrentes da aplicação desta Lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

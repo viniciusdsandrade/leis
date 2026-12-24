@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 233 Disponibilização: 26/11/2021 Publicação: 26/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.158, DE 25 DE NOVEMBRO DE 2021. Altera dispositivos da Lei n° 4.700, de 12 de dezembro de 2019.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,8 +37,6 @@ I - o Programa Estadual de Transferência de Renda Crescendo Bem; e
 
 **§ 4°** Os valores pecuniários do Programa não podem ser utilizados para aquisição de bebidas alcoólicas, cigarros e outros produtos não qualificados como gêneros de primeira necessidade, sob pena de exclusão do beneficiário do Programa.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24769498&in… 1/2
-
 **§ 5°** Os valores oriundos do Programa não poderão ser objeto de garantia de pagamento de empréstimos, fianças, financiamentos e afins.
 
 **Art. 6°** ...............................................................................................................................
@@ -58,9 +54,3 @@ Palácio do Governo do Estado de Rondônia, em 25 de novembro de 2021, 134° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/11/2021, às 14:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022329386 e o código CRC 63BDCB49.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0026.366878/2021-50 SEI nº 0022329386
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24769498&in… 2/2

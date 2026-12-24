@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 633, de 24 de março de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 633, DE 24/3/2017.
 
 CONCEDE a Medalha Ruy Araújo ao paratleta amazonense e medalhista paralímpico GUILHERME MARCIÃO DA COSTA.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2.º** A Medalha Ruy Araújo será concedida em sessão solene convocada pela Presidência da Assembleia Legislativa do Estado do Amazonas, a ser realizada no Plenário Ruy Araújo.
 
 **Art. 3.º** Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

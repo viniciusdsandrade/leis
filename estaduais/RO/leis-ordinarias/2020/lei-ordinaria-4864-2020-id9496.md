@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 199 Disponibilização: 09/10/2020 Publicação: 09/10/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.864, DE 8 DE OUTUBRO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 14.400.000,00, em favor da Unidade Orçamentária Secretaria de Estado da Educação - SEDUC.
@@ -37,14 +35,8 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
-Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO 14.400.000,00 DA EDUCAÇÃO - SEDUC 16.001.12.368.2125.1448 CONCEDER AUXÍLIO PARA 3390 0300 14.400.000,00 AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS (MERENDA ESCOLAR) https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15651082&in… 1/2
+Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO 14.400.000,00 DA EDUCAÇÃO - SEDUC 16.001.12.368.2125.1448 CONCEDER AUXÍLIO PARA 3390 0300 14.400.000,00 AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS (MERENDA ESCOLAR)
 
 TOTAL R$ 14.400.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013973922 e o código CRC 965128E2.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.386209/2020-12 SEI nº 0013973922
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15651082&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

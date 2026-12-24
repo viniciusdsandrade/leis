@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 0198/2018 http
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42804"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42804/3679_cl_304759_1.pdf"
 sha256_fonte: "f056b208225c6174ec200bc2ed99252013fc24ade9fa9342692d7629cf4ddcf8"
-sha256_texto: "afc4f7fcf5b9ed20e3569ea05b32fd452be1f1aad8dfbccc3287efb06404d90d"
+sha256_texto: "8ef8adb7364ac8a11bda383cd7a06d883661de0af84a91e5f426af2fe78e82d7"
 baixado_em: "2026-12-22"
 ---
 
@@ -22,19 +22,19 @@ PROC. Nº 0198/18 PLL Nº 011/18
 
 LEI Nº 12.740, DE 19 DE OUTUBRO DE 2020.
 
-Ins tui o Selo Municipal Sem Glúten no Município de Porto Alegre.
+Institui o Selo Municipal Sem Glúten no Município de Porto Alegre.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE, Faço saber, no uso das atribuições que me obrigam os §§ 5º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei nº 12.740, de 19 de outubro de 2020, como segue:
 
-**Art. 1º** Fica ins tuído, no Município de Porto Alegre, o Selo Municipal Sem Glúten, a ser conferido aos produtores e aos estabelecimentos que fabriquem ou comercializem produtos que não contenham glúten em sua composição.
+**Art. 1º** Fica instituído, no Município de Porto Alegre, o Selo Municipal Sem Glúten, a ser conferido aos produtores e aos estabelecimentos que fabriquem ou comercializem produtos que não contenham glúten em sua composição.
 
-**§ 1º** A emissão do Selo Municipal Sem Glúten deverá ser requerida pelo estabelecimento interessado e constará em cer ficado emi do pelo Execu vo Municipal com validade de 1 (um) ano, podendo o Selo ser reproduzido nas embalagens e produtos da empresa cer ficada.
+**§ 1º** A emissão do Selo Municipal Sem Glúten deverá ser requerida pelo estabelecimento interessado e constará em certificado emitido pelo Executivo Municipal com validade de 1 (um) ano, podendo o Selo ser reproduzido nas embalagens e produtos da empresa certificada.
 
-**§ 2º** O Selo Municipal Sem Glúten deverá ser padronizado pelo Execu vo Municipal, com destaque para os dizeres “sem glúten” e a data de validade do cer ficado referido no § 1º do caput deste ar go.
+**§ 2º** O Selo Municipal Sem Glúten deverá ser padronizado pelo Executivo Municipal, com destaque para os dizeres “sem glúten” e a data de validade do certificado referido no § 1º do caput deste artigo.
 
-**§ 3º** A emissão do Selo Municipal Sem Glúten e seu respec vo cer ficado ficará condicionada à inspeção e à análise do produto fabricado ou comercializado pelo produtor ou pelo estabelecimento, mediante a apresentação de laudo que ateste a ausência de glúten em sua composição.
+**§ 3º** A emissão do Selo Municipal Sem Glúten e seu respectivo certificado ficará condicionada à inspeção e à análise do produto fabricado ou comercializado pelo produtor ou pelo estabelecimento, mediante a apresentação de laudo que ateste a ausência de glúten em sua composição.
 
-**§ 4º** Eventuais custos que possam decorrer do modelo de emissão do Selo Municipal Sem Glúten e seu respec vo cer ficado serão de responsabilidade do estabelecimento interessado.
+**§ 4º** Eventuais custos que possam decorrer do modelo de emissão do Selo Municipal Sem Glúten e seu respectivo certificado serão de responsabilidade do estabelecimento interessado.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
@@ -50,7 +50,7 @@ Ver. João Carlos Nedel, 1º Secretário. Documento assinado eletronicamente por
 
 Documento assinado eletronicamente por Reginaldo da Luz Pujol, Presidente, em 10/11/2020, às 10:37, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
 
-A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0178644 e o código CRC 9E99641F.
+A auten cidade deste documento pode ser conferida no site https://sei.camarapoa.rs.gov.br, informando o código verificador 0178644 e o código CRC 9E99641F.
 
 Referência: Processo nº 203.00012/2020-55 SEI nº 0178644
 

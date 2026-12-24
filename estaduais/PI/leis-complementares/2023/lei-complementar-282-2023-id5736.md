@@ -49,8 +49,6 @@ VI - fazer o sorteio e a convocação dos jurados componentes do júri para a se
 
 **Art. 2º** Fica criada uma Vara Criminal na Comarca de Teresina, com competência exclusiva para processar e julgar delitos praticados por organizações criminosas, que passa a ser denominada Vara de Delitos de Organização Criminosa, com sede na Capital e jurisdição em todo o território do Estado do Piauí.
 
-LEI COMPLEMENTAR 282 (8630133) SEI 00010.006669/2023-91 / pg. 1
-
 **Art. 3º** Fica criada uma Vara Criminal na Comarca de Teresina, com competência exclusiva para crimes de roubo, que passa a ser denominada Vara de Delitos de Roubo da Comarca de Teresina-PI.
 
 **Art. 4º** Fica criada uma Vara Criminal na Comarca de Teresina, com competência do Tribunal do Júri, que passa a ser denominada 3ª Vara do Júri da Comarca de Teresina-PI.
@@ -81,8 +79,6 @@ k) Vara de Delitos de Roubo, com competência exclusiva para processar e julgar 
 
 **Art. 8º** O artigo 95, inciso IX da Lei Complementar n. 266, de 20 de setembro de 2022, passa a vigorar com a seguinte redação:
 
-LEI COMPLEMENTAR 282 (8630133) SEI 00010.006669/2023-91 / pg. 2
-
 "Art. 95 ....................................................... .....................................................................
 
 IX – 03 (três) Varas de competência do Tribunal do Júri. ...................................................................." (NR)
@@ -111,8 +107,6 @@ IX – 03 (três) Varas de competência do Tribunal do Júri. ..................
 
 "Art. 98 ...................................................... ....................................................................
 
-LEI COMPLEMENTAR 282 (8630133) SEI 00010.006669/2023-91 / pg. 3
-
 **Parágrafo único.** Haverá, também, em Picos, 03 (três) Juízes Auxiliares de Entrância Final que atuarão, por designação do Presidente do Tribunal de Justiça, perante qualquer Vara ou Juizado Especial da mesma comarca, com jurisdição plena." (NR)
 
 **Art. 15.** Esta Lei Complementar entrará em vigor na data de sua publicação.
@@ -124,9 +118,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 02 de agosto de 2023.
 (assinado eletronicamente) MARCELO NUNES NOLLETO Secretário de Governo
 
 Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 02/08/2023, às 15:40, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 02/08/2023, às 15:40, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 8630133 e o código CRC 63BD741B.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 8630133 00010.006669/2023-91
-
-LEI COMPLEMENTAR 282 (8630133) SEI 00010.006669/2023-91 / pg. 4

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ~I
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 135, DE 30 DE ABRIL DE 1997.
 
 Aprova o nome do Senhor lVO SCBE- RER para ocupar o cargo de Procurador Geral de Justiça.

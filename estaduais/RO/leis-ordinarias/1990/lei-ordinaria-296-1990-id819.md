@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N° DE 18 DE DEZEMBRO DE 1990. 296, Institui a Gratificação de Apoio a Saúde, no âmbito
 
 Secretaria de Estado da Saúde, e dá outras providências.

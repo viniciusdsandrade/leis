@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.078, de 02 de outubro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4078 de 02/10/2014
 
 INSTITUI a “Semana da Mobilidade Urbana” no Estado do Amazonas.
@@ -40,5 +38,3 @@ VI - proporcionar aos cidadãos uma oportunidade para redescobrirem a sua cidade
 **Art. 4.º** O Poder Executivo regulamentará a presente Lei.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

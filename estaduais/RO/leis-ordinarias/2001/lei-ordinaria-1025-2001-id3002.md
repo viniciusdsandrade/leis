@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.025, de 20 de dezembro de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1025 ,DE 20 DE DEZEMBRO DE 2001.
 
 Autoriza o Poder Executivo a doar bens móveis, na forma que especifica.

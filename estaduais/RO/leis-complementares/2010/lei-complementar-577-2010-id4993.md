@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 577, de 14 de maio de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 577, DE 14 DE MAIO DE 2010.
 
 Altera a redação de dispositivos da Lei Complementar n° 568, de 29 de março de 2010.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 l"Autor~I!..B4~' ~~~~~~ D. d.(í0 .A30 .L~, ~
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 399, DE 5 DE OUTUBRO DE 2011.
 
 Concede Título Honorífico de Honra ao Mérito ao Senhor Anízio Gorayeb Filho.

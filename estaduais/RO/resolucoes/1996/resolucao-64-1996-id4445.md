@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 64, de 29 de fevereiro de 1996
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 064
 
 Dá nova redação a dispositivo do Artigo 14 do Regimento Interno.

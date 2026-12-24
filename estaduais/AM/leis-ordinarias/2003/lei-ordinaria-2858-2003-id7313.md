@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.858, de 11 de dezembro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2858 de 11/12/2003
 
 FIXA os valores das parcelas de remuneração que especifica, dos servidores da Secretaria de Estado de Educação e Qualidade do Ensino, e dá outras providências.

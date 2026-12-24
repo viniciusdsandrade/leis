@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.199, de 22 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.199, DE 22 DE ABRIL DE 2026.
 
 ALTERA, na forma que específica, a Lei Ordinária nº 7.131, de 17 de outubro de 2024, que “DECLARA como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas, a Cultura Gospel”.
@@ -29,5 +27,3 @@ LEI:
 **Art. 2º** O artigo 1º da Lei Ordinária nº 7.131, de 17 de outubro de 2024 passa a vigorar com a seguinte redação: “Art. 1º Ficam reconhecidas, no âmbito do Estado do Amazonas, a Cultura Cristã como segmento cultural e a Cultura Gospel como Patrimônio Cultural de Natureza Imaterial, englobando todas as suas manifestações artísticas e culturais, tais como música, artes cênicas, vestuário, literatura, artes visuais, dança, audiovisual, gastronomia, artesanato e demais expressões que tenham a vida cristã como base.
 
 **Art. 3º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

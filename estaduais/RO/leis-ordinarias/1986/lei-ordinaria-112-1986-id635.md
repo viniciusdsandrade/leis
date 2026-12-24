@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 112 , DE 24 DE DE 1986. JUNHO Denomina "Deputado Jô Yutaka Sato" a rodovia que liga os municípios de Vi lhena, Colorado do Oeste e Cerejeiras.
 
 O GOVERNADOR DO ESTADO DE RONDONIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -38,8 +38,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **§ 3º.** A apresentação científco-biológico de informações sobre o ser humano e seu sistema reprodutivo é permitida, respeitada a idade apropriada.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4747645&infr… 1/2
-
 **Art. 4º.** Ao contratar serviços adquirir produtos de qualquer natureza, bem como patrocinar eventos ou espetáculos públicos ou programas de rádio, televisão ou redes sociais, a administração direta ou indireta do estado fará constar cláusula obrigatória de respeito ao disposto no artigo 3º desta Lei pelo contratado, patrocinado ou beneficiado.
 
 **Parágrafo único.** O disposto neste artigo se aplica a contratações de propaganda ou publicidade, assim como aos de concessão de benefícios fiscais ou creditícios.
@@ -57,9 +55,3 @@ Palácio do Governo do Estado de Rondônia, em 20 de dezembro de 2018, 131º da 
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/12/2018, às 16:08, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4141659 e o código CRC CA668D35.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.466430/2018-88 SEI nº 4141659
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4747645&infr… 2/2

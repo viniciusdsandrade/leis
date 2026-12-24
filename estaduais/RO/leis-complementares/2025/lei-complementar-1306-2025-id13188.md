@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 202 Disponibilização: 23/10/2025 Publicação: 23/10/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.306, DE 23 DE OUTUBRO DE 2025.
 
 Institui o auxílio-deslocamento, altera a Lei Complementar n° 68, de 9 de dezembro de 1992, e revoga a Lei n° 243, de 1° de novembro de 1989, e o Decreto n° 4.451, de 7 de dezembro de 1989.
@@ -38,8 +36,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 **Art. 4°** O art. 83, caput, inciso I; Subseção I, art. 84, caput, § 1° e § 2°, da Lei Complementar n° 68, de 9 de dezembro de 1992, que “Dispõe sobre o Regime Jurídico dos Servidores Públicos Civil do Estado de Rondônia, das Autarquias e das Fundações Públicas Estaduais e dá outras providências.”, passam a vigorar com as seguintes alterações:
 
 “Art. 83. ........................................................................................................
-
-Lei Complementar N° 1.306, DE 23 DE OUTUBRO DE 2025. (0065695856) SEI 0035.004346/2025-46 / pg. 1
 
 I - auxílio-deslocamento;
 
@@ -70,9 +66,3 @@ Rondônia, 23 de outubro de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 23/10/2025, às 16:21, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0065695856 e o código CRC 35D517FD.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0035.004346/2025-46 SEI nº 0065695856
-
-Lei Complementar N° 1.306, DE 23 DE OUTUBRO DE 2025. (0065695856) SEI 0035.004346/2025-46 / pg. 2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.372, de 12 de julho de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.372 DE 4/8/2016
 
 ESTABELECE a obrigatoriedade de fornecimento, pelas escolas da rede pública e privada da educação infantil e fundamental, de lista de veículos credenciados para o serviço de transporte escolar, e dá outras providências.
@@ -32,5 +30,3 @@ ESTABELECE a obrigatoriedade de fornecimento, pelas escolas da rede pública e p
 **Art. 4.º** O gestor de estabelecimento público que descumpra a determinação legal fica sujeito às penalidades administrativas cabíveis.
 
 **Art. 5.º** Esta Lei entra em vigor 45 (quarenta e cinco) dias após sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

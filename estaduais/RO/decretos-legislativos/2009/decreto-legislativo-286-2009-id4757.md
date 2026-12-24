@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 JL S~vVv"O,vv't..-, de ;2:i '-!!L! -«;09
 
-ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 286, DE 8 DE SETEMBRO DE 2009.
 
 Aprova as contas do Governador do Estado, referente ao exercício financeiro de 2002.

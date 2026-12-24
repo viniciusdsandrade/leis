@@ -36,5 +36,3 @@ Símbolo Vencimento Representação TOTAL ALC – 6 100.800,00 249.200,00 350.00
 ## ANEXO II
 
 Símbolo Quantidade Cargos ALC – 6 ALC – 4 24 01 Chefe de Gabinete Parlamentar Subchefe de Gabinete da Presidência
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

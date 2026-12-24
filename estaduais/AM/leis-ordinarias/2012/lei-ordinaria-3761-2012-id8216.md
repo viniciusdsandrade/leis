@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.761, de 30 de maio de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3761 de 30/05/2012
 
 DISPÕE sobre a campanha de "COMBATE À PEDOFILIA NO ESTADO DO AMAZONAS", na forma que especifica.
@@ -26,5 +24,3 @@ DISPÕE sobre a campanha de "COMBATE À PEDOFILIA NO ESTADO DO AMAZONAS", na for
 **Art. 3º** - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

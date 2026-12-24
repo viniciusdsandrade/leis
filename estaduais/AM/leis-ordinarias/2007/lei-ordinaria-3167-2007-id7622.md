@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.167, de 28 de agosto de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3167 de 28/08/2007
 
 REFORMULA as normas disciplinadoras da Política Estadual de Recursos Hídricos e do Sistema Estadual de Gerenciamento de Recursos Hídricos, e estabelece outras providências.

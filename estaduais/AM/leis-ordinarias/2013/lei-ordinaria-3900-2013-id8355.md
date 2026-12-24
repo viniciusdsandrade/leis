@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.900, de 12 de julho de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3900 de 12/07/2013
 
 DISPÕE sobre a qualificação de pessoa jurídica de direito privado, com fins não econômicos, como organizações sociais, e dá outras providências.

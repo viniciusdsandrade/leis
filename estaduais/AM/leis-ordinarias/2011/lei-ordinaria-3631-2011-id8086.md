@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.631, de 28 de junho de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3631 de 28/06/2011
 
 INSTITUI no âmbito do Estado do Amazonas o Dia de Luta Contra a Corrupção.
@@ -22,5 +20,3 @@ INSTITUI no âmbito do Estado do Amazonas o Dia de Luta Contra a Corrupção.
 **Art. 1º** - Fica instituído no âmbito do Estado do Amazonas o dia 09 de dezembro como o Dia de Luta Contra a Corrupção.
 
 **Art. 2º** - Esta lei entrará em vigor a partir da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2368-B, de 22 de dezembro de 1995
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 2.368-B, DE 22 DE DEZEMBRO DE 1995.
 
 ALTERA a alínea “a” do § 1º e o § 4º da
@@ -42,5 +40,3 @@ a) Na data da assinatura do ato que promove, passa para a inatividade ou demite,
 **Art. 2º** - Revogam-se as disposições em contrário.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 990, de 21 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 990, DE 21 DE SETEMBRO DE 2023.
 
 INSTITUI a Campanha de doação de frascos de vidro "Doe frascos de vidro - Amamentação Solidária" na Assembleia Legislativa do Estado do Amazonas, e dá outras providências.
@@ -40,5 +38,3 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, nos termos do a
 **Art. 7º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
 
 **Art. 8º** Revogam-se as disposições em contrário.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

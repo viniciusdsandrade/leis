@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.044, de 31 de março de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 2044 , DE 31 DE MARÇO DE 2009.
 
 Altera redação do § Io do artigo Io da Lei n° 552. de 14 de janeiro de 1994.

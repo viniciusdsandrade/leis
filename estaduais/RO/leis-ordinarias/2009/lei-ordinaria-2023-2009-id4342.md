@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.023, de 19 de janeiro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2023 , DE 19 DE JANEIRO DE 2009.
 
 Denomina de Rodovia Estadual João Suruí. a Rodovia Estadual RO-473. no trecho que liga os Municípios de Alvorada D\*Oeste a Ouro Preto D\*Oeste.

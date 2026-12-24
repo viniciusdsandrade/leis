@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.175, de 04 de maio de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4175 de 04/05/2015
 
 ALTERA, na forma que especifica, a Lei n. 3.583, de 29 de dezembro de 2010, que “AUTORIZA o Poder Executivo a instituir Serviço Social Autônomo denominado Agência Amazonense de Desenvolvimento Econômico e Social - AADES”, e dá outras providências.

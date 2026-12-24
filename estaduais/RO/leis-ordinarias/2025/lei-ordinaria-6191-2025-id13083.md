@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 192 Disponibilização: 10/10/2025 Publicação: 09/10/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.191, DE 9 DE OUTUBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Fundação Rondônia de Amparo ao Desenvolvimento das Ações Científicas e Tecnológicas e à Pesquisa do Estado de Rondônia - Fapero, até o valor de R$ 5.000.000,00.
@@ -36,8 +34,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Rondônia, 9 de outubro de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS
-
-Lei N° 6.191, DE 9 DE OUTUBRO DE 2025. (0065250084) SEI 0035.004603/2025-40 / pg. 1
 
 Governador
 
@@ -63,16 +59,8 @@ SECRETARIA DE ESTADO 5.000.000,00 DE FINANÇAS - SEFIN ASSEGURAR A MANUTENÇÃO 
 
 ## ANEXO IV
 
-Lei N° 6.191, DE 9 DE OUTUBRO DE 2025. (0065250084) SEI 0035.004603/2025-40 / pg. 2
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 FUNDAÇÃO RONDÔNIA DE AMPARO AO DESENVOLVIMENTO DAS AÇÕES CIENTÍFICAS E 5.000.000,00 TECNOLÓGICAS E À PESQUISA DO ESTADO DE RONDÔNIA - FAPERO FOMENTAR AÇÕES DE DESENVOLVIMENTO 11.033.19.573.2086.2086 339020 1.899.0 5.000.000,00 CIENTÍFICO, TECNOLÓGICO E DE INOVAÇÃO
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 09/10/2025, às 16:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0065250084 e o código CRC 2544BAC5.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004603/2025-40 SEI nº 0065250084
-
-Lei N° 6.191, DE 9 DE OUTUBRO DE 2025. (0065250084) SEI 0035.004603/2025-40 / pg. 3

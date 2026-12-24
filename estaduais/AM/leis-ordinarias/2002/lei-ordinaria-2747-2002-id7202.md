@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.747, de 03 de setembro de 2002
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2747 de 03/09/2002
 
 REVOGA o artigo 5º da Lei nº 2.721, de 02 de abril de 2.002, modifica o § 2º do artigo 13 da Lei nº 2.390, de 08 de maio de 1.996, e dá outras providências.
@@ -36,5 +34,3 @@ DECRETA:
 **§ 2º** - Fica isenta da contribuição a que se refere o inciso VIII deste artigo a empresa fabricante de produto que utilize tecnologia digital, sujeita ao investimento compulsório em pesquisa e desenvolvimento tecnológico previsto em lei federal.”
 
 **Art. 4º** - Revogadas as disposições em contrário e respeitado o disposto no caput do artigo 3º, parte final, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

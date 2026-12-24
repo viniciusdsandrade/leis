@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 379, de 13 de dezembro de 2005
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 379/2005 de 13/12/2005
 
 Ementa: DISPÕE sobre a estrutura orgânico-funcional da Assembléia Legislativa do Estado do Amazonas e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 36, de 15 de setembro de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 36/2004 de 15/09/2004
 
 Ementa: DISPÕE sobre o quantitativo do cargo de Desembargador, mediante a alteração de dispositivos, que especifica, da
@@ -48,5 +46,3 @@ V - 2ª Câmara Criminal”.
 **Art. 5.°** - O Poder Judiciário, através da Secretaria Geral do Tribunal de Justiça, promoverá, no prazo de 30 (trinta) dias, a republicação da Lei Complementar n.° 17, de 23 de janeiro de 1997, com texto consolidado em face das alterações posteriores, inclusive as determinadas por esta Lei Complementar.
 
 **Art. 6.º** - Revogadas as disposições em contrário, esta Lei Complementar entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

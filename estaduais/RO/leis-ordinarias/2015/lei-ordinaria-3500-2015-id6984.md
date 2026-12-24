@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 r-- 2" x# \_\_ @se .• - Autor rlf5..5A ~i ~6TO,Q A D. O. n02624 de~O /011 lôfYl5
 
-Assembléia Legislativa do Estado de Rondônia
-
 LEI N° 3.500, DE 19 DE JANEIRO DE 2015.
 
 Fixa o subsídio do Governador, do Vice- Governador e de Secretário de Estado, nos termos do § 2° do artigo 28 da Constituição Federal.

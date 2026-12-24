@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.386, de 26 de abril de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2386 de 26/04/1996
 
 CRIA na estrutura da Justiça do Estado do Amazonas, os Juizados Especiais Cíveis e Criminais, e da outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.634, de 09 de janeiro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2634 de 09/01/2001
 
 CRIA cargos no Quadro de Pessoal da Policia Civil.

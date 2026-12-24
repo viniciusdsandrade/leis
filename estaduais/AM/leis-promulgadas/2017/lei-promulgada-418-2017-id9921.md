@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 418, de 30 de agosto de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 418, DE 30 DE AGOSTO DE 2017.
 
 DISPÕE sobre exames de vista para recém-nascidos nas maternidades dos hospitais da rede pública e privada de Saúde do Estado do Amazonas.
@@ -33,5 +31,3 @@ LEI PROMULGADA:
 **Art. 4.º** O Poder Executivo regulamentará a presente Lei no prazo de 60 (sessenta) dias, contados a partir de sua publicação.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

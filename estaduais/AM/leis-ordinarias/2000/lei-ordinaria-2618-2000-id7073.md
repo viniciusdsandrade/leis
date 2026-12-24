@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.618, de 27 de novembro de 2000
 
-PODER LEGISLATIVO
-
 LEI Nº 2618 de 27/11/2000
 
 AUTORIZA o Poder Executivo Estadual a aumentar sua participação acionária na Companhia de Desenvolvimento do Estado do Amazonas - CIAMA, e dá outras providências.

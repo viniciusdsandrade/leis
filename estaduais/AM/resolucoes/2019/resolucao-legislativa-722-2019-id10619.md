@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 722, de 21 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 722, DE 17 DE OUTUBRO DE 2019.
 
 CONCEDE a Medalha Ruy Araújo ao Senhor MARCELO MAGALDI ALVES, Secretário Municipal de Saúde da Prefeitura de Manaus.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2.º** A entrega da referida Medalha será outorgada em Sessão Solene, realizada no Plenário Ruy Araújo, previamente convocada pela Presidência da Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 3.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

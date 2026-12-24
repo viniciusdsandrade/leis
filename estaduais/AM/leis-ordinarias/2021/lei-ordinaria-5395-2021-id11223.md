@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.395, de 24 de fevereiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.395, DE 24 DE FEVEREIRO DE 2021.
 
 DISPÕE sobre a criação do Banco de Dados de Doação Cruzada de Órgãos em Intervivos, no Estado do Amazonas.
@@ -39,5 +37,3 @@ LEI:
 **Art. 6.º** A doação de órgãos não pode afetar a saúde do doador que deve estar ciente dos riscos e consequências da cirurgia.
 
 **Art. 7.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

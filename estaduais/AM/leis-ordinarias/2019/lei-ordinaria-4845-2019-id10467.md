@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.845, de 25 de junho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.845, DE 25 DE JUNHO DE 2019.
 
 DISPÕE sobre a criação da Semana Estadual de Conscientização e Prevenção de Doenças Crônicas não Transmissíveis, e dá outras providências.
@@ -41,5 +39,3 @@ V – engajamento da sociedade civil, notadamente, pessoas do grupo de risco, a 
 **Art. 4.º** Compete à Secretaria de Estado da Saúde - SUSAM, a criação e a implementação do Plano Estadual de Ações Estratégicas para o Enfrentamento das Doenças Crônicas não Transmissíveis (DCNT).
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

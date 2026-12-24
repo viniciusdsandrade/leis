@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 953 , DE 21 DE SETEMBRO DE 2017. Acrescenta o § 3° ao artigo 20 da Lei Complementar Estadual n° 117, de 4 de novembro de 1994, quanto à área de atuação dos Defensores Públicos de entrância especial da Defensoria Pública do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

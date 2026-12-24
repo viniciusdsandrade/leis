@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.773, de 11 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.773, DE 11 DE JANEIRO DE 2019.
 
 TORNA obrigatório, no âmbito do Estado do Amazonas, o atendimento, no térreo das agências bancárias, aos idosos, gestantes e pessoas com deficiência.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3.º** Caberá ao PROCON/AM a fiscalização para o cumprimento das disposições e a aplicação de penalidade de multa prevista no artigo anterior, respeitando sempre o princípio do contraditório e da ampla defesa no procedimento administrativo.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

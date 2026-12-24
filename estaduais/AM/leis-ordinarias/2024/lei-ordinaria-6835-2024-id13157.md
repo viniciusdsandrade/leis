@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.835, de 12 de abril de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.835, DE 12 DE ABRIL DE 2024.
 
 REAJUSTA o valor do auxílio instituído pela
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2º** As despesas decorrentes da execução desta Lei correrão à conta das dotações específicas consignadas no Orçamento do Poder Executivo para a Secretaria de Estado de Administração e Gestão - SEAD.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º de janeiro de 2024.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

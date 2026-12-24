@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.492, de 29 de março de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3492 de 29/03/2010
 
 ALTERA, na forma que especifica, a Lei nº 3.092, de 13 de novembro de 2006, e dá outras providências. (De autoria do Poder Executivo)

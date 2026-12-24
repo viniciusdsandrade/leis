@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 75, de 02 de agosto de 2010
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 75/2010 de 02/08/2010
 
 Ementa: ALTERA dispositivos da Lei Complementar Estadual nº 011, de 17 de dezembro de 1993, e dá outras providências

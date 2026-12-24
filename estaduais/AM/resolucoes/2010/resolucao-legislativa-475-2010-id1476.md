@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 475, de 15 de outubro de 2010
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 475/2010 de 15/10/2010
 
 Ementa: CONCEDE a Medalha do Mérito Legislativo Educacional “Professora Ignês de Vasconcelos Dias” aos Profissionais de Educação que indica.

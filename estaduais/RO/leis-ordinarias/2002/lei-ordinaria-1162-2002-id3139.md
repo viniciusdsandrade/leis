@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.162, de 30 de dezembro de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1162 ,DE 30 DE DEZEMBRO DE 2002.
 
 Autoriza o Poder Executivo a doar bem móvel na forma que especifica.

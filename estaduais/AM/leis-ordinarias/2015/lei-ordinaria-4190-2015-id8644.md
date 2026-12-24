@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.190, de 17 de julho de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4190 de 17/07/2015
 
 AUTORIZA o Estado do Amazonas a ceder à Secretaria de Políticas para as Mulheres da Presidência da República a área que especifica.
@@ -32,5 +30,3 @@ IV - OESTE: Com área do Estado, matrícula n. 62.433, partindo do ponto P-04, n
 **Art. 2.º** O imóvel descrito no artigo anterior destina-se à implantação da Casa da Mulher Brasileira em Manaus/AM.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

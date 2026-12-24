@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.533, de 14 de março de 2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.533, DE 14 DE MARÇO DE 2023. Altera e revoga dispositivos da Lei n° 5.527, de 6 de janeiro de 2023. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** O caput do art. 14 da Lei n° 5.527, de 6 de janeiro de 2023, que “Estima a receita e fixa a despesa do estado de Rondônia para o exercício financeiro de 2023.”, passa a vigorar com a seguinte alteração:
@@ -60,10 +58,6 @@ Palácio do Governo do Estado de Rondônia, em 14 de março de 2023, 135° da Re
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 15/03/2023, às 00:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0036564953 e o código CRC 7A5E952A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.069164/2022-78 SEI nº 0036564953
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
@@ -862,7 +856,3 @@ Total Geral 13.402.836.510,00
 NOTAS: 1 - A integralidade da renúncia potencial foi considerada mensalmente de forma linear no último semestre. 2 - Não foi possível segregar os benefícios fiscais em estudo nas 10 micro regiões de planejamento estadual, por ainda estarem em fase de implementação e aprovação legislativa. Destacando que as atuais propostas de renúncia elencadas poderão ser aprovadas em sua integralidade ou com alterações significativas e podendo até mesmo nem ser aprovadas, portanto, caracterizando-se como renúncias potênciais.
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 15/03/2023, às 00:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0036564987 e o código CRC 07A432E4.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.069164/2022-78 SEI nº 0036564987

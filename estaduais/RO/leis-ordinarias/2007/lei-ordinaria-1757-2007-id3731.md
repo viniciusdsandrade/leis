@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.757, de 31 de julho de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1757 , DE 31 DE JULHO DE 2007.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar para atender exclusivamente as adequações das emendas parlamentares do presente exercício e dá outras providências.

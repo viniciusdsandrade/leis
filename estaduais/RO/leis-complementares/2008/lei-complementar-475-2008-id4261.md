@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 475, de 18 de setembro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 475, DE 18 DE SETEMBRO DE 2008.
 
 Altera e acrescenta dispositivos à Lei Complementar n° 328. de 13 de dezembro de 2005.

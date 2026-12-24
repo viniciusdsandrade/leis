@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 y
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 276, DE 16 DE ABRIL DE 2009.
 
 Concede Título Honorífico de Honra ao Mérito ao Pastor Joel Holder.

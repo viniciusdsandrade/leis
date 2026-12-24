@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 139 Disponibilização: 26/07/2023 Publicação: 25/07/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.575, DE 25 DE JULHO DE 2023. Dispõe sobre a obrigatoriedade de empresas que prestam serviço público de transporte intermunicipal no âmbito do estado de Rondônia a disponibilizarem assentos a crianças ou adolescentes, próximos aos de seus responsáveis, e dá outras providências. O VICE-GOVERNADOR DO ESTADO DE RONDÔNIA, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Ficam as empresas que prestam serviço público de transporte intermunicipal no Estado de Rondônia obrigadas a disponibilizarem assentos próximos aos de seus responsáveis para crianças ou adolescentes.
@@ -44,7 +42,3 @@ Palácio do Governo do Estado de Rondônia, em 25 de julho de 2023, 135° da Rep
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 25/07/2023, às 20:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0040061411 e o código CRC E70E9899.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003254/2023-34 SEI nº 0040061411

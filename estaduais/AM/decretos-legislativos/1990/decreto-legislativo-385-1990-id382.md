@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 385, de 04 de janeiro de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 385 de 04/01/1990
 
 Ementa:
@@ -42,5 +40,3 @@ Parágrafo Único - Os valores fixados na Tabela anexa, terão validade a partir
 TABELA ANEXA
 
 MANDATÁRIO (NCz$) SUBSÍDIO (NCz$) REPRESENTAÇÕES (NCz$) DIÁRIAS (NCz$) GOVERNADOR DO ESTADO 20.000,00 20.000,00 1.300,00 VICE-GOVERNADOR 14.000,00 14.000,00 1.000,00
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

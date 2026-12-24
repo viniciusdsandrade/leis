@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 311, de 02 de março de 2010
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 311, DE 2 DE MARÇO DE 2010.
 
 Concede Título Honorífico de Honra ao Mérito ao Médico Veterinário, Senhor Jamil Gomes de Souza.

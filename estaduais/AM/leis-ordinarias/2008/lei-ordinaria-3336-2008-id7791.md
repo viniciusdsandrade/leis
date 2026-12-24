@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.336, de 26 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3336 de 26/12/2008
 
 ABRE no Orçamento Fiscal do Estado, em favor do Fundo de Apoio do Ministério Público do Amazonas - FAMP/AM, crédito especial no valor de R$580.147,59.

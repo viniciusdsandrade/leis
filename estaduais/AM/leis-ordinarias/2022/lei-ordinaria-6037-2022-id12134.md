@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.037, de 09 de novembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.037, DE 9 DE NOVEMBRO DE 2022.
 
 ALTERA o Anexo XII da Lei Estadual nº 3.147, de 6 de julho de 2007, modificado pela na Lei Ordinária nº 5.718, de 2 de dezembro de 2021, com a inclusão de mais uma Gratificação de Atuação do Ministério Público do Estado do Amazonas GAMPE- D/Militares Adm. Superior.
@@ -28,5 +26,3 @@ DECRETA:
 ANEXO XII VALORES GAMPE-D GRATIFICAÇÃO QUANTIDADE GRATIFICAÇÃO GAMPE-D/Militares 34 R$ 2.458,55 GAMPE-D/Militares Adm. Superior 6 R$ 4.694,19 TOTAL 40
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

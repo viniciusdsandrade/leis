@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 144, de 11 de julho de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 144/2014 de 11/07/2014
 
 Ementa: ALTERA, na forma que especifica, a Lei n. 1.154, de 09 de dezembro de 1975, que "DISPÕE sobre o Estatuto dos Policiais-Militares do Estado do Amazonas e dá outras providências.".
@@ -40,5 +38,3 @@ e) para os oficiais do Quadro de Oficiais de Administração: 59 anos."
 Lei n. 1.154, de 09 de dezembro de 1975, com texto consolidado em face das alterações promovidas por esta Lei.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

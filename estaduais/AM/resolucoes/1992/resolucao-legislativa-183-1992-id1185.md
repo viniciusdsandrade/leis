@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 183, de 25 de maio de 1992
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 183/1992 de 25/05/1992
 
 Ementa: CORRIGE os valores dos vencimentos e das gratificações de representação dos cargos da Assembléia Legislativa que especifica e dá outras providências.

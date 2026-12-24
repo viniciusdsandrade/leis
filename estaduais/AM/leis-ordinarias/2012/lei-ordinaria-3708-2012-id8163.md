@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.708, de 13 de janeiro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3708 de 13/01/2012
 
 DISPÕE sobre a obrigatoriedade de hotéis, motéis, pousadas e demais estabelecimentos congêneres do Estado do Amazonas, afixarem em local visível da recepção, cartaz informando ser proibida a hospedagem de criança e/ou adolescente, salvo se autorizado ou acompanhado pelos pais ou responsáveis.
@@ -26,5 +24,3 @@ DISPÕE sobre a obrigatoriedade de hotéis, motéis, pousadas e demais estabelec
 **Art. 2º** - O não cumprimento desta lei acarretará para o estabelecimento uma multa no valor de 1000 (mil) UFIR's.
 
 **Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

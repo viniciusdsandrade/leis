@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 7.147, de 05 de março de 2010
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 7.147, DE 05 DE MARÇO DE 2010.
 
 NOTA: A Lei n° 7.175, de 15 de julho de 2010, promoveu alterações no anexo desta Lei.

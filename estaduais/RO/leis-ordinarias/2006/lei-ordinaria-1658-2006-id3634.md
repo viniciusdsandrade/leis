@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.658, de 8 de agosto de 2006
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1658, DE 8 DE AGOSTO DE 2006.
 
 Autoriza o Poder Executivo a alienar veículos automotores, através de doação, em favor da Federação dos Portadores de Deficiências de Rondônia.

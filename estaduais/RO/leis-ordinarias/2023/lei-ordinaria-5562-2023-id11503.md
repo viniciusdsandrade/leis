@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 5.562, DE 22 DE JUNHO DE 2023. Torna obrigatória a instalação de portais de detecção de metais nas escolas da rede pública estadual.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:

@@ -25,13 +25,9 @@ Lei n° 3.910, de 14 de outubro de 2016.", publicada no Diário Oficial do Estad
 
 sei! Governador, em 21/02/2020, às 14:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 19 e 2°, do Decreto nº assinatura eletrônica
 
-• informando o código verificador 10337308 e o código CRC B67104F3. Referência: Caso responda este(a) Errata, indicar expressamente o Processo n° SEl n° 10337308
-
-Errata CASACIVIL-DITELGAB 10337308 SEl 0036.013479/2020-99 / pg. 1
+• informando o Referência: Caso responda este(a) Errata, indicar expressamente o Processo n° SEl n° 10337308
 
 Diário Oficial do Estado de Rondônia n° 34 Disponibilização: 20/02/2020 Publicação: 19/02/2020
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 4.711, DE 19 DE FEVEREIRO DE 2020. Altera o artigo 1° da Lei n° 3.910, de 14 de outubro de 2016.
 
@@ -43,7 +39,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Governador, em 19/02/2020, às 16:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §$ 1° e 2º, do Decreto nº
 
-• informando o código verificador 10290035 e o código CRC 954EB1D7. Referência: Caso responda esta Lei, indicar expressamente o Processo nº SEl n° 10290035
+• informando o Referência: Caso responda esta Lei, indicar expressamente o Processo nº SEl n° 10290035
 
 SEI 0036.013479/2020-99 / pg. 2
 

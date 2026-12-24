@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 tce lólO(3 l.- --- ----de~8' ......,...,.,~
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 470, DE 26 DE JUNHO DE 2013
 
 Aprova a nomeação do Senhor Antônio Fontoura Coimbra no cargo de Defensor Público-Geral do Estado.

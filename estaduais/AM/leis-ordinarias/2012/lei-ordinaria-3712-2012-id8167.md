@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.712, de 13 de fevereiro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3712 de 13/02/2012
 
 ALTERA, na forma que especifica, a remuneração dos Servidores Médicos do Sistema Estadual de Saúde, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.449, de 12 de novembro de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3449 de 12/11/2009
 
 AUTORIZA o Poder Executivo a doar o imóvel que especifica à Arquidiocese de Manaus.
@@ -34,5 +32,3 @@ IV - OESTE: com a Escola Estadual Antônio Nunes Jimenez, por uma linha entre os
 **Art. 3.º** Na hipótese de descumprimento, pela donatária, do disposto no artigo anterior, ou ocorrendo qualquer das hipóteses previstas no artigo 52 da Lei n.º 2.754, de 29 de outubro de 2002, a doação autorizada resolver-se-á de pleno direito, revertendo-se, automaticamente, o bem doado, ao patrimônio do Estado, independentemente de qualquer procedimento ou indenização por benfeitorias realizadas.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

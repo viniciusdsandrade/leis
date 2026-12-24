@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.215, de 28 de agosto de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.215, DE 28 DE AGOSTO DE 2020.
 
 DISPÕE sobre a obrigatoriedade de edificações residenciais e empresariais disponibilizarem álcool em gel 70% dentro dos elevadores para higienização das mãos dos usuários, durante a vigência do Decreto de Calamidade Pública no Estado do Amazonas.
@@ -38,5 +36,3 @@ III – em caso de reincidência, a multa será duplicada.
 **Art. 3.º** O Poder Executivo poderá regulamentar esta Lei, estabelecendo as normas necessárias ao seu fiel cumprimento.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

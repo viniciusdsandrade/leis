@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 306, de 14 de setembro de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 306, DE 14 DE SETEMBRO DE 2004.
 
 Altera dispositivos da Lei Complementar n° 283, de 14 de agosto de 2003.

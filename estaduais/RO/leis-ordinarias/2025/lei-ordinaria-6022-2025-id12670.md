@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 89 Disponibilização: 14/05/2025 Publicação: 14/05/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.022, DE 9 DE MAIO DE 2025. Altera, acresce e revoga dispositivos da Lei n° 3.262, de 5 de dezembro de 2013.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -88,7 +86,3 @@ Rondônia, 9 de maio de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/05/2025, às 09:33, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059964196 e o código CRC 2CA38D7E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0026.001183/2024-78 SEI nº 0059964196

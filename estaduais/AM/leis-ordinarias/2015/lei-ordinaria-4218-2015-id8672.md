@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.218, de 08 de outubro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4218 de 08/10/2015
 
 DISPÕE sobre o repasse ao Poder Executivo do Estado do Amazonas de parcela dos depósitos judiciais e administrativos em dinheiro, bem como a instituição de um fundo de reserva para garantia de devolução desses valores, e dá outras providências.

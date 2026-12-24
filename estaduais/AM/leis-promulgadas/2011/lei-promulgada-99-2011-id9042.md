@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 99, de 20 de outubro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 99 de 20/10/2011
 
 DECLARA o dia 21 de outubro de 1930 como data histórica comemorativa da colonização agrária dos Koutakusseis precursora do Ciclo Econômico da Juta no Amazonas e dá outras providências. (Republicada no DOE-ALE, n. 059 de 01.11.2011.)
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 3º** - Em preito de perene gratidão esta lei consigna o pedido formal de desculpas aos briosos Koutakusseis e descendentes, pelos excessos aos quais foram injustamente submetidos durante a 2ª Guerra Mundial, enquanto trabalhavam pelo Brasil em solo amazonense.
 
 **Art. 4º** - A presente lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

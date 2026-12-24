@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.690, de 12 de julho de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1690 de 12/07/1985
 
 DISPÕE sobre o piso salarial dos Membros do Magistério Público da Secretária de Estado da Educação e Cultura.

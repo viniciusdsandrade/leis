@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 184, de 28 de dezembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI COMPLEMENTAR N. 184, DE 28 DE DEZEMBRO DE 2017.
 
 ALTERA o Anexo I, Quadro do Ministério Público, Procuradores de Justiça, parte integrante da Lei Complementar n. 11, de 17 de dezembro de 1993.
@@ -32,5 +30,3 @@ QUADRO DO MINISTÉRIO PÚBLICO
 PROCURADORES DE JUSTIÇA Quantidade Procuradores de Justiça junto às Câmaras Reunidas 6 Procuradores de Justiça junto à 1.ª Câmara Cível 2 Procuradores de Justiça junto à 2.ª Câmara Cível 2 Procuradores de Justiça junto à 3.ª Câmara Cível 2 Procuradores de Justiça junto à 1.ª Câmara Criminal 5 Procuradores de Justiça junto à 2.ª Câmara Criminal 4 TOTAL 21
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

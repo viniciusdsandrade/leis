@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.791, de 16 de junho de 2020
 
-17/06/2020 SEI/ABC - 0011914746 - Lei
-
 Diário Oficial do Estado de Rondônia nº 115 Disponibilização: 17/06/2020 Publicação: 16/06/2020
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 4.791, DE 16 DE JUNHO DE 2020.
 
@@ -35,10 +31,4 @@ Palácio do Governo do Estado de Rondônia, em 16 de junho de 2020, 132° da Rep
 
 MARCOS JOSÉ ROCHA DO SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/06/2020, às 20:27, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011914746 e o código CRC B831B67A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.208681/2020-64 SEI nº 0011914746
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13388101&in… 1/1
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/06/2020, às 20:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

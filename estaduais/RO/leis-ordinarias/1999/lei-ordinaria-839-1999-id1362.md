@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 839, de 27 de outubro de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 839 , DE 27 DE OUTUBRO DE 1999.
 
 Declara de Utilidade Pública a Fundação de Serviços da Igreja Evangélica Assembléia de Deus - FUNDADE

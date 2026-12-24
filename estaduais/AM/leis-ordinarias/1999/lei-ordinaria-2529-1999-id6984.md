@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.529, de 23 de março de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2529 de 23/03/1999
 
 AUTORIZA o Poder Executivo a contrair empréstimo junto ao Banco do Brasil e dá outras providências.
@@ -24,5 +22,3 @@ AUTORIZA o Poder Executivo a contrair empréstimo junto ao Banco do Brasil e dá
 **Art. 2º** - Como garantia ao empréstimo contraído na forma desta Lei, fica o Poder Executivo autorizado a utilizar os recursos provenientes da arrecadação do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS e complementarmente das cotas de Fundo de Participação dos Estados e do Distrito Federal - FPE .
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

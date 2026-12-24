@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.749, de 16 de setembro de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2749 de 16/09/2002
 
 DISPÕE sobre os critérios para crédito das parcelas do produto da arrecadação dos impostos do Estado pertencentes aos Municípios, e dá outras providências. (Reproduzida por ter sido publicada c/omissão do artigo 9º - D. Of. de 30.12.2002)

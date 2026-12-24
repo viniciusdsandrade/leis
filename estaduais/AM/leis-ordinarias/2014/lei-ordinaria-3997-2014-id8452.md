@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.997, de 15 de janeiro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3997 de 15/01/2014
 
 TORNA obrigatória aos supermercados e estabelecimentos afins a colocação de gôndolas específicas para os produtos que estão próximos da data de vencimento.
@@ -44,5 +42,3 @@ V - a partir da quarta reincidência, aplicação da multa equivalente a R$15.00
 **Art. 5.º** Os casos omissos na presente lei serão dirimidos de acordo com as disposições contidas no Código de Defesa do Consumidor e nas legislações correlatas.
 
 **Art. 6.º** Esta lei entrará em vigor no prazo de 30 (trinta) dias após a data de sua publicação, revogando todas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

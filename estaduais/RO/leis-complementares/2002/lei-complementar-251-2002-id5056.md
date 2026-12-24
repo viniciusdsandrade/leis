@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 251 , DE DE JANEIRO DE 2002. Altera quadro do Anexo II da Lei Complementar n° 224, de 4 de janeiro de 2000, e acrescenta o item 1 a alínea "e" inciso VIII do artigo 16.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -34,8 +32,6 @@ e) . 1. Compete à Coordenadoria Técnico-Legislativa; formalizar os atos normat
 **Art. 4°** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 9 de janeiro de 2002, 114° da República. MIGUEL DE SOUZA ador exercício)
 
 Publicado no Diário Oficial 191898 do dia 9 / 1 / 2002
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 ANEXO I COORDENADORIA-GERAL DE APOIO A GOVERNADORIA SIMBOLO CARGO QUANT. Coordenador-Geral CDS - 19 Secretária do Coordenador-Geral CDS - 11 Chefe de Gabinete CDS - 13
 

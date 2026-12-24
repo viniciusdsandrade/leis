@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS
-
 LEI N° DE 17 DE DEZEMBRO DE 1999. 6.129 ENGENHEIRO CARLOS JORGE DENOMINA AMORIM A RODOVIA ESTADUAL QUE LIGA MARIBONDO A ANADIA.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:

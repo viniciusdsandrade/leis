@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.115, de 19 de agosto de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1115 ,DE 19 DE AGOSTO DE 2002.
 
 Dispõe sobre a abertura de crédito especial, cria atividade, elemento de despesa e dá outras providências.

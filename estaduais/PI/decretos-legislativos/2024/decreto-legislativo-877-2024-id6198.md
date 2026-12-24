@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 877, de 04 de junho de 2024
 
-EXPEDIENTE 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 06 de junho de
-
 OFÍCIO PRES. SGM Nº 148/2024
 
 Ilustríssimo Senhor Bruno Cardoso Rocha Saraiva Teixeira
@@ -31,16 +29,6 @@ Atenciosamente
 
 06/06/2024, às 11:35, conforme horário oficial de Brasília, com fundamento
 
-código verificador 012876696 e o código CRC C0FC8309.
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 012876696 SEI 00010.006387/2024-74 / pg. 1
-
-SEI nº 012876696
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 012876696 SEI 00010.006387/2024-74 / pg. 2
-
-PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 06 de junho de
-
 DECRETO LEGISLATIVO Nº 877 DE 04 DE JUNHO DE 2024 Dispõe sobre a atribuição do Título de Cidadão Piauiense ao contador BRUNO CARDOSO ROCHA SARAIVA TEIXEIRA.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo nos termos do art. 27, V, "g" do Regimento Interno e em obediência ao disposto no art. 19, VI, "j" do mesmo Regimento, promulgo o seguinte:
@@ -54,9 +42,3 @@ DECRETO LEGISLATIVO:
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 04 de junho de
 
 06/06/2024, às 12:42, conforme horário oficial de Brasília, com fundamento
-
-código verificador 012881736 e o código CRC B058F164.
-
-SEI nº 012881736
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 012881736 SEI 00010.006387/2024-74 / pg. 3

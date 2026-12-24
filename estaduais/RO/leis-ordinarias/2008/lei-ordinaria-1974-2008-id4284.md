@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1974, DE 11 DE NOVEMBRO DE 2008. Autoriza o Poder Executivo a transferir, mediante doação, imóvel pertencente ao Estado de Rondônia, para o Departamento Estadual de Trânsito - DETRAN/RO em Vilhena.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 442, de 29 de agosto de 2012
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 442 DE 29 DE AGOSTO DE 2012.
 
 Concede Título de Honra ao Mérito in memoriam a ex-Deputada Federal e jornalista Rita Furtado.

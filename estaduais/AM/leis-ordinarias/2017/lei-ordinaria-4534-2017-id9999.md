@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.534, de 28 de dezembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.534, DE 28 DE DEZEMBRO DE 2017.
 
 AUTORIZA o Poder Executivo a celebrar termos aditivos aos contratos firmados com a União, com base na Lei Federal n. 9.496, de 11 de setembro de 1997, e na Medida Provisória n. 2.192-70, de 24 de agosto de 2001, para adoção das condições estabelecidas pela Lei Complementar Federal n. 156, de 28 de dezembro de 2016.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica o Poder Executivo autorizado a celebrar termos aditivos aos contratos firmados com a União, com base na Lei Federal n. 9.496, de 11 de setembro de 1997, relacionados com a modificação no Programa de Reestruturação e de Ajuste Fiscal de que tratam os artigos 8.º a 10 da Lei Complementar Federal n. 156, de 28 de dezembro de 2016.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

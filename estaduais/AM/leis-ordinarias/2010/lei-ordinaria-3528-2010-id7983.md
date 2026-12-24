@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.528, de 03 de agosto de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3528 de 03/08/2010
 
 DISPÕE sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2011 e dá outras providências. (De autoria do Poder Executivo)

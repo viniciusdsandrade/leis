@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1459, DE 9 DE MARÇO DE 2005. Estima a Receita e fixa a Despesa do Estado de Rondônia para o exercício financeiro de 2005. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Estima a Receita e fixa a Despesa do Estado de Rondônia para o exercício financeiro de 200ẠạỊi A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Esta Lei estima a receita e fixa a despesa do Estado de Rondônia para o exercício financeiro de 2005, compreendendo: 1 - o Orçamento Fiscal referente aos Poderes do Estado, seus Fundos, Órgãos e Entidades da Administração Direta e Indireta, incluídas as Fundações instituídas ou mantidas pelo Poder Público;

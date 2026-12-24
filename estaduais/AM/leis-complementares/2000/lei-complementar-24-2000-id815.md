@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 24, de 19 de setembro de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 24/2000 de 19/09/2000
 
 Ementa: DÁ nova redação aos artigos 15, § 1.º, e 20, § § 2.º e 3.º, da Lei Complementar n.º 06, de 22 de janeiro de 1991.
@@ -42,5 +40,3 @@ b) se, ainda assim, as contas não forem apresentadas, representar ao Governador
 **Art. 2.º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3.º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.797, de 09 de maio de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2797 de 09/05/2003
 
 DISPÕE sobre a instituição da EMPRESA ESTADUAL DE TURISMO - AMAZONASTUR e dá outras providências. (Errata publicada no D. Of. nº 30.175 de 14.07.03)

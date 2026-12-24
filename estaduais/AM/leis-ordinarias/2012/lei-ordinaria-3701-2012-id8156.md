@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.701, de 03 de janeiro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3701 de 03/01/2012
 
 TORNA obrigatório, no âmbito do Estado do Amazonas, a disponibilização de cadeiras de rodas, nas agências bancárias, para o transporte de pessoas portadoras de necessidades especiais, ou maiores de 65 (sessenta e cinco anos), que apresentem alguma dificuldade de locomoção.
@@ -28,5 +26,3 @@ TORNA obrigatório, no âmbito do Estado do Amazonas, a disponibilização de ca
 **Art. 4º** - O Poder Executivo regulamentará esta lei no prazo de 90 (noventa) dias, a contar de sua publicação, indicando os órgãos responsáveis para o seu fiel cumprimento.
 
 **Art. 5º** - Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

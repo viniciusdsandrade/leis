@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.789, de 27 de fevereiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.789, DE 27 DE FEVEREIRO DE 2019.
 
 INSTITUI, no âmbito do Estado do Amazonas, o Sistema “A Mulher na Política”.
@@ -41,5 +39,3 @@ V - incentivo às jovens mulheres entre dezesseis e dezoito anos ao alistamento 
 **Art. 3.º** Com o intuito de viabilizar as ações e objetivos previstos nesta Lei, o Estado poderá realizar parcerias com outras entidades e órgãos públicos, com organizações da sociedade civil, fundações de direito público ou privado e instituições de ensino.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

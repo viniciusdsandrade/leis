@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 306, de 23 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 306 de 23/12/2015
 
 DISPÕE sobre os pedidos de cancelamentos de compras parceladas nas faturas de cartão de crédito, no âmbito do Estado do Amazonas.
@@ -40,5 +38,3 @@ LEI PROMULGADA:
 **Art. 7.º** Aos órgãos de defesa do consumidor do Poder Executivo e do Poder Legislativo, dentro de suas competências legais, cabe a adoção das medidas necessárias para o fiel cumprimento das disposições contidas na presente Lei.
 
 **Art. 8.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

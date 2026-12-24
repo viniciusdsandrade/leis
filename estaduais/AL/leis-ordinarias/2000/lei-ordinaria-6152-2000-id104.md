@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.152, de 11 de maio de 2000
 
-**ESTADO DE ALAGOAS**
-
-**ASSEMBLÉIA LEGISLATIVA ESTADUAL**
-
 **A PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS**, no uso de suas atribuições que lhe confere o parágrafo 6º do artigo 89 da Constituição Estadual, promulga a seguinte Lei:
 
 **LEI N.º 6.152, DE 11 DE MAIO DE 2000.**

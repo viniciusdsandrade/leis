@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.463, de 17 de maio de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2463, DE 17 DE MAIO DE 2011.
 
 Institui a gratificação de centro cirúrgico aos cirurgiões bucomaxilofaciais.

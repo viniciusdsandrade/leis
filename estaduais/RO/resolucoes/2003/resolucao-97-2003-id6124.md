@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 97, de 12 de novembro de 2003
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 097/03
 
 Transfere, eventualmente, a sede do Poder Legislativo para o fim que menciona.

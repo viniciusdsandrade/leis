@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 493, de 18 de julho de 2011
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 493/2011 de 18/07/2011
 
 Ementa: AUTORIZA doação de bens inservíveis do patrimônio da Assembleia Legislativa do Estado do Amazonas e dá outras providências.

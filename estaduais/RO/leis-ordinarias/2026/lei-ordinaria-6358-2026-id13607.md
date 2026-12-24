@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 68 Disponibilização: 10/04/2026 Publicação: 09/04/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.358, DE 9 DE ABRIL DE 2026.
 
 Institui a Taxa de Controle, Monitoramento e Fiscalização das Atividades de Pesquisa, Lavra, Exploração e Aproveitamento de Recursos Minerários - TFRM, o Cadastro Estadual de Controle, Monitoramento e Fiscalização das Atividades de Pesquisa, Lavra, Exploração e Aproveitamento de Recursos Minerários - CERM, e dá outras providências.
@@ -41,11 +39,7 @@ c) a lavra garimpeira, para fins de aproveitamento econômico;
 
 III - beneficiamento:
 
-a) processo realizado por fragmentação, pulverização, classificação, concentração, separação
-
-Lei N° 6.358, DE 9 DE ABRIL DE 2026. (71032846) SEI 0028.013247/2023-82 / pg. 1
-
-magnética, flotação, homogeneização, aglomeração ou aglutinação, briquetagem, nodulação, sinterização, pelotização, ativação, coqueificação, calcinação, desaguamento, inclusive secagem, desidratação, filtragem e levigação; e
+a) processo realizado por fragmentação, pulverização, classificação, concentração, separação magnética, flotação, homogeneização, aglomeração ou aglutinação, briquetagem, nodulação, sinterização, pelotização, ativação, coqueificação, calcinação, desaguamento, inclusive secagem, desidratação, filtragem e levigação; e
 
 b) qualquer outro processo de beneficiamento, ainda que exija adição ou retirada de outras substâncias e não implique inclusão no campo de incidência do Imposto sobre Produtos Industrializados - IPI;
 
@@ -78,8 +72,6 @@ X - apoiar o fomento de ações setoriais relativas à utilização de recursos 
 I - Secretaria de Estado de Finanças - Sefin;
 
 II - Secretaria de Estado do Desenvolvimento Econômico - Sedec; e
-
-Lei N° 6.358, DE 9 DE ABRIL DE 2026. (71032846) SEI 0028.013247/2023-82 / pg. 2
 
 III - Secretaria da Segurança, Defesa e Cidadania - Sesdec.
 
@@ -119,8 +111,6 @@ IX - 35,81 (trinta e cinco inteiros e oitenta e um centésimos) x UPF/RO por ton
 
 X - 60,83 (sessenta inteiros e oitenta e três centésimos) x UPF/RO por tonelada de tantalita;
 
-Lei N° 6.358, DE 9 DE ABRIL DE 2026. (71032846) SEI 0028.013247/2023-82 / pg. 3
-
 XI - 11,38 (onze inteiros e trinta e oito centésimos) x UPF/RO por tonelada de titânio;
 
 XII - 0,20 (vinte centésimos) x UPF/RO por tonelada de mármore e granito para uso ornamental;
@@ -157,8 +147,6 @@ II - utilização do mineral ou minério em processo de transformação industri
 
 **Art. 7°** O Poder Executivo poderá conceder desconto de até 50% (cinquenta por cento) do valor da TFRM, na forma, nos prazos e nas condições previstas em regulamento, para o contribuinte que se estabelecer no estado de Rondônia durante os primeiros 5 (cinco) anos de atividade e para substâncias minerais que sejam utilizadas dentro do próprio Estado.
 
-Lei N° 6.358, DE 9 DE ABRIL DE 2026. (71032846) SEI 0028.013247/2023-82 / pg. 4
-
 #### CAPÍTULO II DA FISCALIZAÇÃO E DAS INFRAÇÕES E MULTAS
 
 **Art. 8°** A fiscalização tributária da TFRM, incluindo o lançamento, a arrecadação, a fiscalização e a gestão do Processo Administrativo Tributário, compete à Sefin, cabendo aos demais órgãos, no exercício de suas atribuições legais, exigir a comprovação do seu pagamento.
@@ -186,8 +174,6 @@ IV - multa equivalente a 50 (cinquenta) UPF/RO por decurso do prazo estabelecido
 **§ 4°** Incumbe à Sefin o lançamento das penalidades por infrações previstas nesta Lei, na forma disposta em regulamento.
 
 **Art. 10.** Os contribuintes da TFRM remeterão à Sefin, na forma, no prazo e nas condições estabelecidos em regulamento, informações relativas à apuração e ao pagamento da taxa.
-
-Lei N° 6.358, DE 9 DE ABRIL DE 2026. (71032846) SEI 0028.013247/2023-82 / pg. 5
 
 **§ 1°** A falta de recolhimento da taxa prevista nesta Lei, bem como o seu recolhimento fora do prazo regulamentar ou menor que o devido, sujeitará à incidência de acréscimos legais, calculados pelos mesmos critérios estabelecidos na legislação do ICMS.
 
@@ -227,8 +213,6 @@ X - outros dados solicitados, no prazo estabelecido em notificação.
 
 #### CAPÍTULO IV
 
-Lei N° 6.358, DE 9 DE ABRIL DE 2026. (71032846) SEI 0028.013247/2023-82 / pg. 6
-
 DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 **Art. 13.** Dos recursos arrecadados relativos à TFRM, que serão destinados ao custeio do exercício regular do poder de polícia do Estado para fiscalizar e controlar as atividades minerárias, sendo que, desse total, o percentual de 90% (noventa por cento) será destinado diretamente ao Fundo Especial de Proteção Ambiental - Fepram e 10% (dez por cento) ao Fundo Estadual de Segurança Pública - Funesp.
@@ -244,9 +228,3 @@ Rondônia, 9 de abril de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 09/04/2026, às 16:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71032846 e o código CRC 65553B48.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0028.013247/2023-82 SEI nº 71032846
-
-Lei N° 6.358, DE 9 DE ABRIL DE 2026. (71032846) SEI 0028.013247/2023-82 / pg. 7

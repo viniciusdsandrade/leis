@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.710, de 13 de janeiro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3710 de 13/01/2012
 
 OBRIGA a divulgação, no rótulo das embalagens de óleo motor, da informação sobre a destinação correta do produto após o uso, e dá outras providências.
@@ -34,5 +32,3 @@ OBRIGA a divulgação, no rótulo das embalagens de óleo motor, da informação
 **Art. 4º** - O prazo para adequações ao cumprimento desta lei é de até 120 (cento e vinte) dias a contar da data de sua publicação.
 
 **Art. 5º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

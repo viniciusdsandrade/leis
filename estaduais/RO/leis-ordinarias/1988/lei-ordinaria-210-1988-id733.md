@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA GOVERNADORIA
-
 LEI Nº 210, DE 08 DE SETEMBRO DE 1988. Declara de utilidade pública a Academia Rondoniense de Educação .
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

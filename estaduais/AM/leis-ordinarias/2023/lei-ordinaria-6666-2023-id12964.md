@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.666, de 22 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.666, DE 22 DE DEZEMBRO DE 2023.
 
 ALTERA o § 2º do artigo 2º e os §§ 2º e 3º do artigo 3º da Lei nº 6.025, de 3 de agosto de 2022, que “Dispõe sobre o alinhamento e a retirada de fios em desuso e desordenados existentes em postes de energia elétrica”.
@@ -34,5 +32,3 @@ DECRETA:
 **§ 3º** A distância mínima entre o fio mais baixo e o solo tem de ser de 5,00 (cinco metros) em ruas e avenidas, conforme dispõe a ABNT NBR 15688:2012.” (NR)
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

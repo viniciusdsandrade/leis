@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.538, de 28 de setembro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.538, DE 28 DE SETEMBRO DE 2026.
 
 ALTERA o Anexo da Lei nº 3.226, de 4 de março de 2008 do Estado do Amazonas, para o fim de criar cargos em comissão, funções gratificadas na estrutura do Tribunal de Justiça do Estado do Amazonas, e dá outras providências.
@@ -44,5 +42,3 @@ VI – 8 (oito) funções gratificadas FG-5.
 **Art. 4º** O provimento dos cargos criados por esta Lei fica condicionado à disponibilidade de recursos orçamentários e à observância das exigências previstas no § 1º do artigo 169 da Constituição Federal e na Lei Complementar Federal nº 101/2000.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação, condicionada a produção de seus efeitos à entrada em vigor da Lei Complementar que criar os cargos de Desembargador correspondentes.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

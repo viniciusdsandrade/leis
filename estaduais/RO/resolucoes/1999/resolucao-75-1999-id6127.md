@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 75, de 24 de agosto de 1999
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 75/99
 
 Aprova o relatório final da Comissão Parlamentar de Inquérito criada através do Ato P/630/99, de 16 de março de 1999.

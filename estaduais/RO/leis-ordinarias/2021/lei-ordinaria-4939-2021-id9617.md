@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.939, de 11 de janeiro de 2021
 
-13/01/2021 SEI/ABC - 0015511367 - Lei
-
 Diário Oficial do Estado de Rondônia nº 6 Disponibilização: 12/01/2021 Publicação: 12/01/2021
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 4.939, DE 11 DE JANEIRO DE 2021. Inclui no calendário cultural oficial do Estado de Rondônia o evento anual denominado Marcha para Jesus.
 
@@ -31,10 +27,4 @@ Palácio do Governo do Estado de Rondônia, em 11 de janeiro de 2021, 133° da R
 
 JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício
 
-Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 11/01/2021, às 18:07, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015511367 e o código CRC DD13BE53.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.513401/2020-37 SEI nº 0015511367
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17350963&infra\_s… 1/1
+Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 11/01/2021, às 18:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

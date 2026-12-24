@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.636, de 11 de janeiro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2636 de 11/01/2001
 
 TORNA obrigatório a avaliação e acompanhamento médico, psicológico e social, aos policiais civis e militares em atividades no Estado do Amazonas.

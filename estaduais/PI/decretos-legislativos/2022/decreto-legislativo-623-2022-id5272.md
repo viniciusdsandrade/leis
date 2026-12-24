@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 623 DE 04 DE MAIO DE 2022 Dispõe sobre a aprovação do nome de LEONARDO SILVA SOUSA, para ocupar o cargo de Presidente da Águas e Esgotos do Piauí S/A - AGESPISA.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, na conformidade do disposto no inciso VIII, do art. 63, da Constituição do estado do Piauí, com a redação conferida pela

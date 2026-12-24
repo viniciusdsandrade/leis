@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 565, DE 3 DE MARÇO DE 2010. Altera redação do caput dos artigos 10, 11 e 12 da
 
 Lei Complementar n° 524, de 28 de setembro de 2009.

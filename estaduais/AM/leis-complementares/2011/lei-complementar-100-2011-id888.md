@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 100, de 14 de dezembro de 2011
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 100/2011 de 14/12/2011
 
 Ementa: INCLUI o autista como portador de deficiência, para fins de fruição dos direitos assegurados nos artigos 244, X e 248 da Constituição do Estado do Amazonas e dá outras providências.

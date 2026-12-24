@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 81, de 23 de dezembro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 81/2010 de 23/12/2010
 
 Ementa: ALTERA a redação do artigo 287, parágrafos 1º e 2º, da Lei Complementar nº 011/93.
@@ -28,5 +26,3 @@ Texto:
 **§ 2º.** O valor será calculado por dia de afastamento e será destinado ao custeio das despesas com alimentação, hospedagem e locomoção urbana do membro”.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

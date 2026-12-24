@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 80, de 05 de junho de 2001
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 80/01
 
 Acrescenta dispositivos aos artigos 15 e 33 do Regimento Interno.

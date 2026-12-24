@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 274, de 02 de janeiro de 1997
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 274/1997 de 02/01/1997
 
 Ementa: AUTORIZA doação de bens inservíveis da Assembléia Legislativa do Estado do Amazonas e dá outras providências.

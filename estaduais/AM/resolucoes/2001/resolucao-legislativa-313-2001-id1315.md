@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 313, de 31 de outubro de 2001
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 313/2001 de 31/10/2001
 
 Ementa: INSTITUI a Comissão do Mercosul e Assuntos Internacionais e dá providências.

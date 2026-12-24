@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.584, de 29 de dezembro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3584 de 29/12/2010
 
 INSTITUI o FUNDO DE PROMOÇÃO SOCIAL - FPS, e dá outras providências.

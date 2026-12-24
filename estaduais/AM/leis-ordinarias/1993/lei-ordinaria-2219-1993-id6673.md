@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.219, de 18 de junho de 1993
 
-PODER LEGISLATIVO
-
 LEI Nº 2219 de 18/06/1993
 
 ALTERA os anexos I, II e III da Lei nº 1.372 de 28 de dezembro 1979.

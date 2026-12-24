@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 124, de 09 de outubro de 2013
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 124/2013 de 09/10/2013
 
 Ementa: INTRODUZ as alterações que especifica na Lei Complementar n. 11, de 17 de dezembro de 1993, e dá outras providências.

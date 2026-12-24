@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.324, de 14 de julho de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2324, DE 14 DE JULHO DE 2010.
 
 Declara de utilidade pública a Associação de Pais e Professores da Escola de Educação Infantil Tia Dora - APP, localizada no Município de Vilhena.

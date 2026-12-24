@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NO 9, DE 05 DE DEZEMBRO DE 1983. Autoriza o Poder Executivo a contratar empréstimo com a Caixa Econômica Federal e dá providências cor relatas. Faço saber que a ASSEMBLÉIA LEGISLATIVA decre ta e eu sanciono a seguinte lei:
 
 **Art. 1º** Fica o Poder Executivo autorizado a, em nome do Estado de Rondônia, contratar financiamento com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvol vimento Social - FAS, no valor equivalente a 136.948,42 Obriga ções Reajustáveis do Tesouro Nacional - ORTN, destinado à implantação de Penitenciária Agro-Industrial do Estado de Rondônia.

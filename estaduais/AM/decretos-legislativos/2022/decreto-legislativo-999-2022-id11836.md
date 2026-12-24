@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 999, de 06 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 999, DE 6 DE ABRIL DE 2022.
 
 APROVA o nome indicado para compor o Conselho Permanente de Disciplina do Corpo de Bombeiros Militar do Estado do Amazonas.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Fica aprovada a designação da 2º TEN. QOABM DANIELLY DA SILVA ALENCAR TAPAJÓS, para compor, na qualidade de 2º Membro Titular, o Conselho Permanente de Disciplina do Corpo de Bombeiros Militar do Estado do Amazonas da Corregedoria-Geral do Sistema de Segurança Pública do Estado do Amazonas.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação, com efeitos retroativos a 3 de janeiro de 2022.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

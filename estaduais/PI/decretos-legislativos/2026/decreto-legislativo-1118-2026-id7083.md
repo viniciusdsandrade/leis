@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.118, de 09 de junho de 2026
 
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Antonino Freire, 1450 Palácio de Karnak - Bairro Centro, Teresina/PI, CEP 64001-140 Telefone: - http://www.pi.gov.br
-
-PROPOSIÇÃO 2026/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 11 de junho de 2026.
-
 DECRETO LEGISLATIVO Nº 1118 DE 9 DE JUNHO DE 2026 Dispõe sobre a concessão de Título de Cidadania Piauiense a Leonardo de Faria Stoch.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo, nos termos do artigo 27, inciso V, alínea "g" do Regimento Interno, aprovou e eu, em obediência ao contido no art. 19, do mesmo Regimento, promulgo o seguinte:
@@ -32,9 +28,3 @@ DECRETO LEGISLATIVO
 Dep. SEVERO EULÁLIO Presidente
 
 Documento assinado eletronicamente por SEVERO MARIA EULALIO NETO - Matr.0000000- 0, Presidente da ALEPI, em 11/06/2026, às 12:37, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0024657447 e o código CRC C2A7872A.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0024657447 00010.006723/2026-41
-
-SEGOV\_Proposição 0024657447 SEI 00010.006723/2026-41 / pg. 1

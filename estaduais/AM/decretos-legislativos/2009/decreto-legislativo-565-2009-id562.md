@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 565, de 02 de abril de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 565 de 02/04/2009
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 CONSELHO ESTADUAL DE POLÍTICA SOBRE DROGAS Representação Membro Titular Membro Suplente Conselho Regional de Serviço Social Hamida Assunção Pereira Sarah de Souza Lima Conselho Regional de Psicologia Janete Santos Vieira Jaqueline Lopes Marques
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

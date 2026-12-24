@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 965, de 06 de maio de 2025
 
-PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 09 de maio de
-
 DECRETO LEGISLATIVO Nº 965 DE 6 DE MAIO DE 2025 Dispõe sobre a concessão de Título de Cidadão Piauiense ao Senhor Jorge Luiz Holanda Gusmão.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos do artigo 27, inciso V, alínea “g” do Regimento Interno, aprovou e eu, em obediência ao contido no art. 19, do mesmo Regimento, promulgo o seguinte:
@@ -26,14 +24,6 @@ DECRETO LEGISLATIVO
 **Art. 2º** A entrega da honraria será realizada na Assembleia Legislativa do Piauí.
 
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 6 de maio de
-
-código verificador 018056424 e o código CRC 650BFC79.
-
-SEI nº 018056424
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 018056424 SEI 00010.005886/2025-25 / pg. 1
-
-EXPEDIENTE 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 09 de maio de
 
 OFÍCIO PRES. SGM Nº 116/2025
 
@@ -48,11 +38,3 @@ Tenho a satisfação de comunicar que, acolhendo a proposição do Deputado Mard
 Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente,
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 018063192 SEI 00010.005886/2025-25 / pg. 2
-
-código verificador 018063192 e o código CRC 2852AF1B.
-
-SEI nº 018063192
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 018063192 SEI 00010.005886/2025-25 / pg. 3

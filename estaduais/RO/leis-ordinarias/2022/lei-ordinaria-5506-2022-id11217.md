@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 243 Disponibilização: 22/12/2022 Publicação: 21/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.506, DE 21 DE DEZEMBRO DE 2022. Institui a Política Estadual de Orientação sobre a Síndrome de Down e a Semana Estadual de Conscientização sobre a Síndrome de Down no âmbito do estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -38,11 +36,3 @@ II - incentivar o incremento da interação entre profissionais da saúde, da ed
 Palácio do Governo do Estado de Rondônia, em 21 de dezembro de 2022, 135° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/12/2022, às 19:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34951924&in… 1/2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034463462 e o código CRC A9B5CB21.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.072228/2022-75 SEI nº 0034463462
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34951924&in… 2/2

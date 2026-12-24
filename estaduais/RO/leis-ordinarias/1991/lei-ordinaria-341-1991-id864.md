@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 341, de 04 de dezembro de 1991
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI NQ 341 DE 04 DE DEZEMBRO DE 1991.
 
 Dispõe sobre a proteção e con servação da Estrada de Ferro Madeira-Mamoré.

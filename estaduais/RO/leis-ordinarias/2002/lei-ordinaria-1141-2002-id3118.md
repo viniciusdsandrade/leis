@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.141, de 10 de dezembro de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1141 ,DE 10 DE DEZEMBRO DE 2002.
 
 Dispõe sobre a abertura de crédito adicional suplementar para o Tribunal de Justiça do Estado.

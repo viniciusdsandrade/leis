@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.934, de 27 de dezembro de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2934 de 27/12/2004
 
 AUTORIZA a dispensa ou redução de débitos fiscais relacionados com o ICMS, multa e juros, nos casos em que especifica, de contribuintes enquadrados como microempresas, e dá outras providências. (Lei nº 2947 - D.Of. nº 30.595 de 11.04.05 - Prorroga o prazo estabelecido desta Lei)
@@ -28,5 +26,3 @@ II - dos juros e multas relacionados ao ICMS, de valor superior ao previsto no i
 **Parágrafo único** - Na hipótese de parcelamento, o pedido e o pagamento da parcela inicial deverá ser efetuado até 31 de janeiro de 2005, não podendo o valor de cada parcela mensal ser inferior a R$ 100,00 (cem reais).
 
 **Art. 2º** - Esta Lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

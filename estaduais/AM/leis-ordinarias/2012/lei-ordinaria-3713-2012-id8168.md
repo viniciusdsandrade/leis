@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.713, de 13 de fevereiro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3713 de 13/02/2012
 
 CONCEDE reajuste, na forma e nos percentuais que especifica, aos Agentes Jurídicos, Portuários e Aquaviários, integrantes do Quadro de Pessoal da Superintendência Estadual de Navegação, Portos e Hidrovias.
@@ -33,4 +31,4 @@ ANEXO ÚNICO
 
 ANEXO III TABELA DE VENCIMENTOS
 
-CARGO VENCIMENTO (R$) Agente Jurídico 2.770,42 Agente Portuário I 2.077,81 Agente Portuário II 1.133,35 Agente Portuário III 755,57 Agente Aquaviário I 770,15 Agente Aquaviário II 627,73 Agente Aquaviário III 627,73 Agente Aquaviário IV 560,23 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46
+CARGO VENCIMENTO (R$) Agente Jurídico 2.770,42 Agente Portuário I 2.077,81 Agente Portuário II 1.133,35 Agente Portuário III 755,57 Agente Aquaviário I 770,15 Agente Aquaviário II 627,73 Agente Aquaviário III 627,73 Agente Aquaviário IV 560,23

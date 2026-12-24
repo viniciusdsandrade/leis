@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 2 Disponibilização: 04/01/2024 Publicação: 04/01/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.718, DE 3 DE JANEIRO DE 2024.
 
 Dispõe sobre o Plano Plurianual - PPA para o quadriênio 2024 a 2027 e dá outras providências.
@@ -41,11 +39,7 @@ IV - indicador: instrumento gerencial que permite a mensuração de desempenho d
 
 V - regionalização: conjunto de informações, no âmbito das metas do PPA 2024-2027, com vistas a compatibilizar os recursos públicos disponíveis com o atendimento de necessidades da sociedade no território estadual e a possibilitar a avaliação da execução do gasto público;
 
-VI - programa: instrumentos de organização que articulam um conjunto de ações suficientes para enfrentar um problema demandado da sociedade ou aproveitar uma oportunidade, devendo seu
-
-Lei N° 5.718, DE 3 DE JANEIRO DE 2024. (0044830520) SEI 0035.000231/2023-11 / pg. 1
-
-desempenho ser passível de aferição por indicadores e metas coerentes com o objetivo do programa;
+VI - programa: instrumentos de organização que articulam um conjunto de ações suficientes para enfrentar um problema demandado da sociedade ou aproveitar uma oportunidade, devendo seu desempenho ser passível de aferição por indicadores e metas coerentes com o objetivo do programa;
 
 VII - ação: operação da qual resulta um produto (bem ou serviço) ofertado à sociedade que contribui para atender aos objetivos de um programa;
 
@@ -81,8 +75,6 @@ VII - Segurança Pública voltada ao combate da criminalidade com prioridade par
 
 #### CAPÍTULO II DA ESTRUTURA E DA ORGANIZAÇÃO DO PLANO PLURIANUAL DO ESTADO DE RONDÔNIA
 
-Lei N° 5.718, DE 3 DE JANEIRO DE 2024. (0044830520) SEI 0035.000231/2023-11 / pg. 2
-
 **Art. 5°** O PPA 2024-2027 reflete políticas públicas, orienta a atuação governamental e define diretrizes, objetivos, metas e programas.
 
 **§ 1°** O PPA 2024-2027 está estruturado em programas e ações.
@@ -117,8 +109,6 @@ III - Anexo III - Demonstrativo de Metas e Prioridades.
 
 #### CAPÍTULO IV DA GOVERNANÇA DO PLANO PLURIANUAL DO ESTADO DE RONDÔNIA
 
-Lei N° 5.718, DE 3 DE JANEIRO DE 2024. (0044830520) SEI 0035.000231/2023-11 / pg. 3
-
 ##### Seção I Aspectos Gerais
 
 **Art. 11.** A gestão do PPA 2024-2027 observará os princípios de eficiência, eficácia e efetividade e compreenderá a execução, o monitoramento, a avaliação e a revisão de programas, seus objetivos, indicadores, ações, produtos, metas e valores.
@@ -151,19 +141,9 @@ Lei N° 5.718, DE 3 DE JANEIRO DE 2024. (0044830520) SEI 0035.000231/2023-11 / p
 
 Palácio do Governo do Estado de Rondônia, em 3 de janeiro de 2024, 136° da República.
 
-Lei N° 5.718, DE 3 DE JANEIRO DE 2024. (0044830520) SEI 0035.000231/2023-11 / pg. 4
-
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 03/01/2024, às 18:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044830520 e o código CRC 07081DD1.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000231/2023-11 SEI nº 0044830520
-
-Lei N° 5.718, DE 3 DE JANEIRO DE 2024. (0044830520) SEI 0035.000231/2023-11 / pg. 5
-
-Diário Oficial do Estado de Rondônia nº 2 Disponibilização: 04/01/2024 Publicação: 04/01/2024
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL
 
@@ -236,8 +216,6 @@ Total do Programa 184.558.140,00 189.816.995,00 194.893.632,00 213.391.867,00 78
 2417-ASSEGURAR A REMUNERAÇÃO, BENEFÍCIOS E ENCARGOS SOCIAIS DA ÁREA FINALÍSTICA
 
 15000 150.689.299,00 162.635.022,00 164.633.607,00 175.340.266,00 653.298.194,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 6
 
 2665-REALIZAR AÇÕES DE COMUNICAÇÃO E PUBLICIDADE INSTITUCIONAL
 
@@ -323,8 +301,6 @@ Total do Programa 9.185.711,00 12.745.200,00 15.690.600,00 16.950.520,00 54.572.
 
 15000 5.800.000,00 6.950.000,00 8.000.000,00 9.050.000,00 29.800.000,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 7
-
 Total do Programa 5.950.000,00 7.100.000,00 8.150.000,00 9.200.000,00 30.400.000,00 Total UO/fonte 264.441.829,00 281.683.197,00 298.361.340,00 316.064.498,00 1.160.550.864,00 15000
 
 31.783.676,00 34.962.044,00 38.458.248,00 42.304.074,00 147.508.042,00 18000
@@ -388,8 +364,6 @@ Total do Programa 18.344.000,00 19.521.685,00 20.679.321,00 23.344.885,00 81.889
 2854-REALIZAR PAGAMENTOS DE APOSENTADORIA E PENSÕES
 
 18000 375.132.672,00 249.388.428,00 267.973.270,00 291.339.473,00 1.183.833.843,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 8
 
 Total do Programa 375.132.672,00 249.388.428,00 267.973.270,00 291.339.473,00 1.183.833.843,00
 
@@ -470,8 +444,6 @@ Total do Programa 13.820.000,00 14.175.000,00 14.577.000,00 15.320.000,00 57.892
 4142-MONITORAR E FISCALIZAR ESTABELECIMENTOS PENAIS E UNIDADES SOCIOEDUCATIVAS
 
 17590 940.000,00 742.000,00 777.000,00 815.000,00 3.274.000,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 9
 
 Total do Programa 4.138.000,00 4.749.000,00 4.229.000,00 5.067.000,00 18.183.000,00
 
@@ -559,8 +531,6 @@ Total do Programa 777.000,00 809.000,00 847.000,00 882.000,00 3.315.000,00
 
 Total do Programa 500.000,00 500.000,00 500.000,00 500.000,00 2.000.000,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 10
-
 Total UO/fonte 246.077.067,00 260.644.099,00 275.524.046,00 292.556.251,00 1.074.801.463,00 17590
 
 Total Unidade 246.077.067,00 260.644.099,00 275.524.046,00 292.556.251,00 1.074.801.463,00
@@ -641,8 +611,6 @@ Fonte 2024 2025 2026 2027 Total
 
 15000 140.209,00 149.219,00 158.079,00 167.455,00 614.962,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 11
-
 15010 2.591,00 2.757,00 2.921,00 3.094,00 11.363,00
 
 2234-ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS
@@ -718,8 +686,6 @@ Total do Programa 15.123.309,00 16.094.213,00 17.048.922,00 18.059.184,00 66.325
 15000 8.000,00 8.000,00 8.000,00 8.000,00 32.000,00
 
 Total do Programa 303.496,00 328.334,00 352.364,00 378.059,00 1.362.253,00 Total UO/fonte 15.173.864,00 16.153.351,00 17.116.107,00 18.135.150,00 66.578.472,00 15000
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 12
 
 252.941,00 269.196,00 285.179,00 302.093,00 1.109.409,00 15010
 
@@ -809,8 +775,6 @@ Total do Programa 820.000,00 787.908,00 102.978,00 167.103,00 1.877.989,00
 
 Total do Programa 8.000,00 8.000,00 8.000,00 8.000,00 32.000,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 13
-
 Total UO/fonte 16.682.887,00 18.792.108,00 18.379.492,00 19.741.786,00 73.596.273,00 15000
 
 376.448,00 400.639,00 424.427,00 449.600,00 1.651.114,00 15010
@@ -886,8 +850,6 @@ Fonte 2024 2025 2026 2027 Total
 15000 45.500,00 56.000,00 60.000,00 64.000,00 225.500,00
 
 2234-ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 14
 
 15000 8.791.872,00 9.356.863,00 9.912.431,00 10.500.326,00 38.561.492,00
 
@@ -971,8 +933,6 @@ Total do Programa 2.760.846,00 2.866.930,00 2.983.623,00 3.111.986,00 11.723.385
 
 Total do Programa 10.579.742,00 11.786.362,00 11.832.396,00 12.980.670,00 47.179.170,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 15
-
 2128-COMUNICAÇÃO GOVERNAMENTAL
 
 2172-PROMOVER A COMUNICAÇÃO E TRANSMISSÃO DE ATOS E FATOS DO GOVERNO
@@ -1049,8 +1009,6 @@ Total Unidade 12.593.970,00 13.047.353,00 13.504.011,00 14.118.443,00 53.263.777
 
 Fonte 2024 2025 2026 2027 Total
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 16
-
 2000-DESENVOLVE RONDÔNIA
 
 2009-PROMOVER A INTERMEDIAÇÃO DE MÃO DE OBRA
@@ -1122,8 +1080,6 @@ Fonte 2024 2025 2026 2027 Total
 2087-ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
 
 15000 866.379,00 322.217,00 324.884,00 320.097,00 1.833.577,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 17
 
 15010 173.812,00 184.981,00 195.965,00 207.587,00 762.345,00
 
@@ -1198,8 +1154,6 @@ Total Unidade 11.883.163,00 12.473.046,00 13.092.659,00 13.743.092,00 51.191.960
 Fonte 2024 2025 2026 2027 Total
 
 1015-GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 18
 
 2087-ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
 
@@ -1280,8 +1234,6 @@ Total do Programa 2.890.758,00 2.998.157,00 3.176.778,00 3.364.565,00 12.430.258
 1015-GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
 1490-REALIZAR PAGAMENTOS DE PROFISSIONAIS TEMPORÁRIOS
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 19
 
 15000 25.000.000,00 20.928.815,00 20.473.586,00 21.097.528,00 87.499.929,00
 
@@ -1373,8 +1325,6 @@ Total do Programa 20.116.981,00 21.133.808,00 22.225.556,00 23.371.992,00 86.848
 
 1318-REALIZAR INFRAESTRUTURA E INVESTIMENTOS NOS AEROPORTOS E AERÓDROMOS
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 20
-
 15000 3.500.000,00 3.630.033,00 3.818.391,00 4.015.760,00 14.964.184,00
 
 15010 300.000,00 311.145,00 329.683,00 349.171,00 1.289.999,00
@@ -1444,8 +1394,6 @@ Total do Programa 5.096.058,00 5.423.545,00 5.745.571,00 6.086.334,00 22.351.508
 Total do Programa 1.279.393,00 1.504.804,00 1.730.213,00 1.955.624,00 6.470.034,00 Total UO/fonte 5.003.602,00 5.325.148,00 5.641.331,00 5.975.912,00 21.945.993,00 15000
 
 92.456,00 98.397,00 104.240,00 110.422,00 405.515,00 15010
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 21
 
 390.490,00 442.368,00 494.244,00 546.123,00 1.873.225,00 17030
 
@@ -1528,8 +1476,6 @@ Fonte 2024 2025 2026 2027 Total
 Total do Programa 350.063.945,00 373.327.018,00 394.830.709,00 416.654.463,00 1.534.876.135,00
 
 1015-GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 22
 
 2064-PROMOVER A GESTÃO DE T.I.
 
@@ -1615,8 +1561,6 @@ Total do Programa 2.845.860,00 3.067.836,00 3.248.832,00 3.440.520,00 12.603.048
 
 2234-ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 23
-
 15000 18.446.899,00 21.558.978,00 22.936.809,00 24.387.465,00 87.330.151,00
 
 15010 528.585,00 571.529,00 605.463,00 641.372,00 2.346.949,00
@@ -1695,8 +1639,6 @@ Total do Programa 1.800.000,00 945.000,00 695.000,00 550.000,00 3.990.000,00 Tot
 
 21.727.379,00 23.252.169,00 24.751.527,00 26.338.129,00 96.069.204,00 15010
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 24
-
 3.813.937,00 4.122.865,00 4.447.541,00 4.797.785,00 17.182.128,00 17530
 
 30.064.574,00 31.045.722,00 32.896.731,00 34.858.636,00 128.865.663,00 18990
@@ -1768,8 +1710,6 @@ Total do Programa 155.913.090,00 152.409.900,00 161.686.094,00 171.532.714,00 64
 Total Unidade 155.913.090,00 152.409.900,00 161.686.094,00 171.532.714,00 641.541.798,00
 
 14.012 - Fundo de Desenvolvimento e Aperfeiçoamento da Administração Tributária
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 25
 
 Fonte 2024 2025 2026 2027 Total
 
@@ -1849,8 +1789,6 @@ Total do Programa 10.410.401,00 10.550.138,00 10.790.490,00 11.934.200,00 43.685
 
 18020 26.307.819,00 31.428.883,00 31.428.883,00 31.428.883,00 120.594.468,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 26
-
 Total do Programa 35.982.317,00 41.739.608,00 41.844.728,00 41.965.120,00 161.531.773,00
 
 2173-CONSULTORIA EM GESTÃO PREVIDENCIÁRIA
@@ -1926,8 +1864,6 @@ Fonte 2024 2025 2026 2027 Total
 15000 328.197.283,00 360.923.287,00 414.320.349,00 436.718.164,00 1.540.159.083,00
 
 2148-ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS - BM
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 27
 
 15000 100.172.700,00 118.926.642,00 141.402.245,00 143.019.046,00 503.520.633,00
 
@@ -2019,8 +1955,6 @@ Total do Programa 251.975.748,00 264.152.262,00 286.972.282,00 311.257.808,00 1.
 
 15000 727.520,00 863.905,00 1.007.096,00 1.157.442,00 3.755.963,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 28
-
 2475-ASSEGURAR A MANUTENÇÃO DAS UNIDADES DE SEGURANÇA PÚBLICA ATRAVÉS DE CONVÊNIOS
 
 17000 210.912,00 2.816.212,00 4.251.003,00 0,00 7.278.127,00
@@ -2096,8 +2030,6 @@ Fonte 2024 2025 2026 2027 Total
 15000 8.455.847,00 8.605.710,00 8.686.250,00 9.817.020,00 35.564.827,00
 
 Total do Programa 8.455.847,00 8.605.710,00 8.686.250,00 9.817.020,00 35.564.827,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 29
 
 2103-DEFESA CONTRA SINISTRO
 
@@ -2177,8 +2109,6 @@ Total Unidade 22.510.542,00 23.027.825,00 24.519.799,00 26.098.589,00 96.156.755
 
 15.006 - Superintendência de Polícia Técnico-Científica
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 30
-
 Fonte 2024 2025 2026 2027 Total
 
 1015-GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
@@ -2257,8 +2187,6 @@ Fonte 2024 2025 2026 2027 Total
 
 1015-GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 31
-
 1490-REALIZAR PAGAMENTOS DE PROFISSIONAIS TEMPORÁRIOS
 
 17590 798.000,00 798.000,00 798.000,00 798.000,00 3.192.000,00
@@ -2332,8 +2260,6 @@ Fonte 2024 2025 2026 2027 Total
 1015-GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
 4000-PROMOVER AÇÕES PREVENTIVAS DE SAÚDE OCUPACIONAL E QUALIDADE DE VIDA NO TRABALHO
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 32
 
 17130 4.300.000,00 1.000.000,00 1.000.000,00 1.000.000,00 7.300.000,00
 
@@ -2417,8 +2343,6 @@ Total do Programa 5.588.333,00 6.039.786,00 6.522.733,00 7.042.034,00 25.192.886
 
 Total do Programa 304.015.704,00 340.380.924,00 362.254.177,00 397.166.493,00 1.403.817.298,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 33
-
 2002-EDUCAÇÃO E SEGURANÇA NO TRÂNSITO
 
 2000-REALIZAR OPERAÇÕES DE FISCALIZAÇÃO DE TRÂNSITO
@@ -2500,8 +2424,6 @@ Total Unidade 420.163.742,00 458.328.650,00 499.419.646,00 543.702.217,00 1.921.
 16.001 - Secretaria de Estado da Educação
 
 Fonte 2024 2025 2026 2027 Total
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 34
 
 1015-GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
@@ -2590,8 +2512,6 @@ Total do Programa 344.411.349,00 367.247.120,00 398.814.825,00 441.215.867,00 1.
 4037-COMBATER O ABANDONO ESCOLAR NO ENSINO FUNDAMENTAL
 
 15000 58.090.945,00 66.064.382,00 76.158.544,00 86.273.207,00 286.587.078,00 15400 61.503.303,00 61.503.303,00 61.503.303,00 61.503.303,00 246.013.212,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 35
 
 15500 32.473.013,00 35.720.314,00 39.292.345,00 43.221.580,00 150.707.252,00
 
@@ -2683,8 +2603,6 @@ Total do Programa 731.267.094,00 778.609.394,00 814.802.176,00 870.892.334,00 3.
 
 1617-REALIZAR PAGAMENTOS DE PROFISSIONAIS TEMPORÁRIOS DA EDUCAÇÃO DE JOVENS E ADULTOS (EJA)
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 36
-
 15000 4.035.806,00 4.035.806,00 4.035.806,00 4.035.806,00 16.143.224,00
 
 15400 35.887.519,00 38.918.992,00 40.918.600,00 43.120.992,00 158.846.103,00
@@ -2768,8 +2686,6 @@ Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 36
 15990 180.346,00 0,00 0,00 0,00 180.346,00 4054-FORMAR, QUALIFICAR E CAPACITAR PROFISSIONAIS DA EDUCAÇÃO INDÍGENA NO ENSINO FUNDAMENTAL
 
 15000 1.365.690,00 1.547.743,00 1.568.649,00 1.588.205,00 6.070.287,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 37
 
 4055-COMBATER O ABANDONO ESCOLAR DA EDUCAÇÃO INDÍGENA NO ENSINO FUNDAMENTAL
 
@@ -2855,8 +2771,6 @@ Total do Programa 58.011.036,00 58.011.036,00 58.011.036,00 58.011.036,00 232.04
 
 1.735.075.920,00 1.891.295.996,00 1.991.239.641,00 2.100.269.042,00 7.717.880.599,00 15400
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 38
-
 11.497.700,00 11.497.700,00 11.497.700,00 11.497.700,00 45.990.800,00 15430
 
 32.473.013,00 35.720.314,00 39.292.345,00 43.221.580,00 150.707.252,00 15500
@@ -2932,8 +2846,6 @@ Total do Programa 11.865.370,00 12.396.163,00 13.044.886,00 13.419.469,00 50.725
 15000 813.400,00 881.443,00 953.347,00 1.033.681,00 3.681.871,00
 
 Total do Programa 17.559.893,00 18.997.375,00 20.191.297,00 21.772.232,00 78.520.797,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 39
 
 Total UO/fonte 26.425.263,00 28.123.428,00 29.793.267,00 31.560.271,00 115.902.229,00 15000
 
@@ -3012,8 +2924,6 @@ Total do Programa 550.000,00 562.343,00 611.081,00 624.606,00 2.348.030,00
 2039-DESENVOLVIMENTO DE POLÍTICAS PÚBLICAS SOBRE DROGAS
 
 4014-FOMENTAR A POLÍTICA SOBRE DROGAS
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 40
 
 15000 200.000,00 248.707,00 260.000,00 310.000,00 1.018.707,00
 
@@ -3096,8 +3006,6 @@ Total do Programa 994.794.809,00 1.057.506.346,00 1.102.604.488,00 1.172.987.142
 2442-COMBATE À CALAMIDADE PÚBLICA - CORONAVÍRUS (COVID-19)
 
 15010 200.000,00 0,00 0,00 0,00 200.000,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 41
 
 16020 11.218.416,00 11.667.152,00 12.133.839,00 12.619.192,00 47.638.599,00
 
@@ -3189,8 +3097,6 @@ Total do Programa 4.436.320,00 4.615.773,00 4.796.804,00 4.979.477,00 18.828.374
 
 1118-REGIONALIZAR A GESTÃO DO SUS
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 42
-
 15000 57.492,00 61.118,00 61.118,00 68.454,00 248.182,00
 
 16000 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00
@@ -3256,8 +3162,6 @@ Total do Programa 4.725.315,00 4.989.964,00 5.356.983,00 5.522.683,00 20.594.945
 8.431,00 8.768,00 9.119,00 9.484,00 35.802,00 17060
 
 337.624,00 351.129,00 365.174,00 379.781,00 1.433.708,00 17090
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 43
 
 1.115,00 1.159,00 1.206,00 1.254,00 4.734,00 17610
 
@@ -3341,8 +3245,6 @@ Total do Programa 50.094.921,00 47.324.999,00 49.939.074,00 53.486.263,00 200.84
 
 2145-ASSISTÊNCIA HEMOTERÁPICA E HEMATOLÓGICA
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 44
-
 15000 5.933.384,00 6.193.154,00 6.677.321,00 6.399.351,00 25.203.210,00
 
 16000 6.802.310,00 7.142.425,00 7.499.546,00 7.874.524,00 29.318.805,00
@@ -3423,8 +3325,6 @@ Total do Programa 350.000,00 104.437,00 350.000,00 435.000,00 1.239.437,00
 
 15000 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 45
-
 4094-DESENVOLVER PROGRAMA DE BOLSAS
 
 15000 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00
@@ -3496,8 +3396,6 @@ Fonte 2024 2025 2026 2027 Total
 2087-ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
 
 15000 2.915.749,00 3.360.877,00 3.910.744,00 4.517.919,00 14.705.289,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 46
 
 2091-ATENDER A SERVIDORES COM AUXÍLIOS
 
@@ -3583,8 +3481,6 @@ Total do Programa 3.626.159,00 3.982.813,00 3.690.938,00 3.959.752,00 15.259.662
 
 Total do Programa 2.567.162,00 2.610.361,00 3.176.832,00 3.170.421,00 11.524.776,00 Total UO/fonte 52.227.954,00 55.886.310,00 59.483.647,00 63.290.304,00 230.888.215,00 15000
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 47
-
 1.051.907,00 1.119.506,00 1.185.977,00 1.256.316,00 4.613.706,00 15010
 
 3.569.349,00 3.718.123,00 3.872.848,00 4.033.762,00 15.194.082,00 17080
@@ -3662,8 +3558,6 @@ Fonte 2024 2025 2026 2027 Total
 17590 307.901,00 338.691,00 372.560,00 300.346,00 1.319.498,00
 
 Total do Programa 1.665.101,00 1.695.891,00 1.729.760,00 1.657.546,00 6.748.298,00 Total UO/fonte 1.357.200,00 1.357.200,00 1.357.200,00 1.357.200,00 5.428.800,00 17000
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 48
 
 307.901,00 338.691,00 372.560,00 300.346,00 1.319.498,00 17590
 
@@ -3745,8 +3639,6 @@ Total do Programa 12.261.803,00 13.786.465,00 15.002.474,00 16.278.198,00 57.328
 
 15000 3.000.000,00 3.000.000,00 3.000.000,00 3.000.000,00 12.000.000,00 2474-FOMENTAR A AGRICULTURA FAMILIAR, ATRAVÉS DE SERVIÇOS DE MECANIZAÇÃO AGRÍCOLAS E ATIVIDADES CORRELATAS - (AÇÃO PRIORITÁRIA) 15000 50.000,00 50.000,00 50.000,00 50.000,00 200.000,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 49
-
 2485-FOMENTAR A AGRICULTURA EM PEQUENAS E MÉDIAS PROPRIEDADES POR MEIO DE TRANSFERÊNCIA VOLUNTÁRIA.
 
 15000 190.000,00 195.000,00 195.000,00 205.000,00 785.000,00
@@ -3820,8 +3712,6 @@ Total do Programa 16.683.000,00 18.112.000,00 19.539.000,00 20.966.000,00 75.300
 Total Unidade 18.541.000,00 20.128.000,00 21.714.000,00 23.301.000,00 83.684.000,00
 
 19.017 - Fundo de Inv. e Apoio ao Programa de Desenv. da Pecuária Leiteira do Estado
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 50
 
 Fonte 2024 2025 2026 2027 Total
 
@@ -3905,8 +3795,6 @@ Total do Programa 68.779.865,00 75.424.860,00 80.747.580,00 86.466.325,00 311.41
 
 17530 701.600,00 707.400,00 713.800,00 720.700,00 2.843.500,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 51
-
 2516-PROMOVER A EDUCAÇÃO SANITÁRIA E COMUNICAÇÃO NA ÁREA ANIMAL E VEGETAL
 
 17530 750.000,00 750.000,00 750.000,00 750.000,00 3.000.000,00
@@ -3984,8 +3872,6 @@ Total do Programa 27.478.913,00 28.012.406,00 29.215.629,00 31.456.295,00 116.16
 15010 931.811,00 1.096.094,00 1.226.677,00 435.763,00 3.690.345,00
 
 18990 632.000,00 688.447,00 749.364,00 717.685,00 2.787.496,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 52
 
 4091-ATENDER SERVIDORES DE ATIVIDADES FINALÍSTICAS COM AUXÍLIOS
 
@@ -4067,8 +3953,6 @@ Total do Programa 284.999.874,00 334.445.164,00 385.600.922,00 406.750.585,00 1.
 
 2950-ASSEGURAR ASSISTÊNCIA MÉDICA AOS APENADOS
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 53
-
 15000 500.000,00 500.000,00 500.000,00 500.000,00 2.000.000,00
 
 2953-ASSEGURAR O FUNCIONAMENTO, DESENVOLVIMENTO E A MODERNIZAÇÃO DO SISTEMA PRISIONAL
@@ -4142,8 +4026,6 @@ Total do Programa 1.200.000,00 0,00 0,00 0,00 1.200.000,00 Total UO/fonte 2.668.
 14.789.068,00 15.814.303,00 16.910.804,00 18.083.535,00 65.597.710,00 17590
 
 Total Unidade 18.709.068,00 18.615.524,00 19.790.224,00 21.051.523,00 78.166.339,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 54
 
 23.001 - Secretaria de Estado da Assistência e do Desenvolvimento Social
 
@@ -4233,8 +4115,6 @@ Total do Programa 450.000,00 478.890,00 507.330,00 537.480,00 1.973.700,00
 
 4069-PROMOVER O ACESSO E/OU MELHORIA DA HABITAÇÃO POPULAR E DE INTERESSE SOCIAL - (AÇÃO PRIORITÁRIA)
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 55
-
 15000 74.999.472,00 69.635.934,00 8.276.855,00 777.145,00 153.689.406,00
 
 17540 188.460,00 220.306,00 253.724,00 292.188,00 954.678,00
@@ -4304,8 +4184,6 @@ Fonte 2024 2025 2026 2027 Total
 Total do Programa 44.056.287,00 46.323.743,00 48.869.016,00 48.098.642,00 187.347.688,00 Total UO/fonte 44.056.287,00 46.323.743,00 48.869.016,00 48.098.642,00 187.347.688,00 17610
 
 Total Unidade 44.056.287,00 46.323.743,00 48.869.016,00 48.098.642,00 187.347.688,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 56
 
 23.012 - Fundo Estadual de Assistência Social
 
@@ -4379,8 +4257,6 @@ Fonte 2024 2025 2026 2027 Total
 
 2093-FORTALECER O SISTEMA DE GARANTIA DE DIREITOS DE CRIANÇA E ADOLESCENTE
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 57
-
 15000 116.257,00 123.728,00 131.074,00 138.848,00 509.907,00
 
 15010 2.148,00 2.286,00 2.422,00 2.566,00 9.422,00
@@ -4444,8 +4320,6 @@ Total Unidade 131.272,00 139.403,00 147.641,00 158.552,00 576.868,00
 23.030 - Fundação Estadual de Atendimento Socioeducativo
 
 Fonte 2024 2025 2026 2027 Total
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 58
 
 0000-OPERAÇÕES ESPECIAIS
 
@@ -4529,8 +4403,6 @@ Fonte 2024 2025 2026 2027 Total
 
 15000 400.000,00 400.000,00 400.000,00 400.000,00 1.600.000,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 59
-
 2234-ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS
 
 15000 24.174.694,00 25.326.911,00 26.538.693,00 27.810.836,00 103.851.134,00
@@ -4608,8 +4480,6 @@ Fonte 2024 2025 2026 2027 Total
 15000 1.535.778,00 1.492.177,00 1.712.026,00 1.539.455,00 6.279.436,00
 
 Total do Programa 1.535.778,00 1.492.177,00 1.712.026,00 1.539.455,00 6.279.436,00
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 60
 
 1019-PREVIDÊNCIA SOCIAL ESTATUTÁRIA
 
@@ -4693,8 +4563,6 @@ Fonte 2024 2025 2026 2027 Total
 
 17590 192.000,00 233.000,00 335.000,00 455.000,00 1.215.000,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 61
-
 4544-RECONSTITUIR BENS DE INTERESSES DIFUSOS E COLETIVOS LESADOS
 
 17590 1.108.000,00 1.342.000,00 1.515.000,00 1.745.000,00 5.710.000,00
@@ -4770,8 +4638,6 @@ Fonte 2024 2025 2026 2027 Total
 17590 1.000,00 0,00 1.000,00 0,00 2.000,00
 
 2530-PROMOVER A GESTÃO DO CONHECIMENTO NA DPE/RO
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 62
 
 17590 1.027.530,00 1.096.723,00 1.138.580,00 1.179.089,00 4.441.922,00
 
@@ -4859,8 +4725,6 @@ Total do Programa 218.400,00 573.896,00 559.756,00 573.896,00 1.925.948,00
 
 15000 430.500,00 472.250,00 514.000,00 555.750,00 1.972.500,00
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 63
-
 Total do Programa 430.500,00 472.250,00 514.000,00 555.750,00 1.972.500,00 Total UO/fonte 14.779.993,00 15.840.716,00 16.883.747,00 17.987.469,00 65.491.925,00 15000
 
 304.996,00 324.596,00 343.869,00 364.263,00 1.337.724,00 15010
@@ -4933,8 +4797,6 @@ Total do Programa 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00 Total UO/fonte 7.
 
 158.417,00 168.395,00 178.393,00 188.974,00 694.179,00 15010
 
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 64
-
 Total Unidade 7.731.742,00 8.281.722,00 8.832.828,00 9.416.002,00 34.262.294,00
 
 32.012 - Fundo de Desenvolvimento dos Desportos
@@ -4973,14 +4835,6 @@ Total Geral 16.077.435.997,00 17.013.246.560,00 17.890.362.118,00 18.842.470.852
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 03/01/2024, às 18:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044837000 e o código CRC 71ABF14C.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.000231/2023-11 SEI nº 0044837000
-
-Adendo 0044837000 SEI 0035.000231/2023-11 / pg. 65
-
-Diário Oficial do Estado de Rondônia nº 2 Disponibilização: 04/01/2024 Publicação: 04/01/2024
-
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL
 
 ADENDO GOVERNO DO ESTADO DE RONDÔNIA Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG Plano Plurianual - 2024-2027
@@ -5016,8 +4870,6 @@ Efetuar pagamento de pensionistas da Assembleia Legislativa, nos termos da legis
 Processamento mensal das folhas de pagamento de pensionistas; classificação contábil dos proventos e dos descontos; emissão de reserva orçamentária, empenho, documentos de liquidação e pagamento; transferência de arquivo eletrônico à instituição bancária para crédito das remunerações dos pensionistas, impostos e consignações.
 
 2.145.403,00 2.260.611,00 2.260.611,00 2.393.846,00 9.060.471,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 66
 
 Total: 2.145.403,00 2.260.611,00 2.260.611,00 2.393.846,00 9.060.471,00 Total Geral: 2.145.403,00 2.260.611,00 2.260.611,00 2.393.846,00 9.060.471,00
 
@@ -5063,8 +4915,6 @@ Autuação de processos administrativos para Contratação serviços de terceiro
 
 Capacitações realizadas Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 67
-
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
 1.526.900,00 1.561.552,00 1.596.573,00 1.632.501,00 6.317.526,00
@@ -5098,8 +4948,6 @@ Realizar despesas voltadas ao fortalecimento da estrutura da Assembleia Legislat
 Autuação de processos administrativos para aquisições de bens e serviços por meio de procedimentos licitatórios, contratação direta e/ou adesão à atas de registro de preços; celebração de instrumentos contratuais, designação de gestores e fiscais de contratos; emissão de reservas orçamentárias, notas de empenho, documentos de liquidação e pagamento; e demais atividades operacionais necessárias à estruturação da unidade.
 
 Investimentos Realizados %
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 68
 
 11.607.366,00 11.737.777,00 12.176.551,00 12.627.488,00 48.149.182,00
 
@@ -5141,8 +4989,6 @@ Justificativa
 
 Prover o suporte necessário à operacionalização e execução das atividades-meio da Assembleia Legislativa, de modo a garantir o pleno funcionamento do exercício do Poder Legislativo Estadual.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 69
-
 Eixo Estratégico Gerente
 
 Gestão Estratégica Roger André Fernandes
@@ -5180,8 +5026,6 @@ Servidores Remunerado Un
 130.529.263,00 135.051.987,00 134.303.363,00 147.442.554,00 547.327.167,00
 
 Total: 130.529.263,00 135.051.987,00 134.303.363,00 147.442.554,00 547.327.167,00 Total Geral: 130.529.263,00 135.051.987,00 134.303.363,00 147.442.554,00 547.327.167,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 70
 
 Região I 776,00 776,00 776,00 776,00 776,00 Total 0,00 0,00 0,00 0,00 0,00
 
@@ -5225,8 +5069,6 @@ Autuação de processos administrativos de execução de despesas com diárias d
 
 Audiências públicas realizadas Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 71
-
 30.562.400,00 34.630.676,00 36.396.447,00 36.867.781,00 138.457.304,00
 
 Total: 30.562.400,00 34.630.676,00 36.396.447,00 36.867.781,00 138.457.304,00 Total Geral: 30.562.400,00 34.630.676,00 36.396.447,00 36.867.781,00 138.457.304,00
@@ -5264,8 +5106,6 @@ Deputados e servidores da área finalística atendidos Un
 150.689.299,00 162.635.022,00 164.633.607,00 175.340.266,00 653.298.194,00
 
 Total: 150.689.299,00 162.635.022,00 164.633.607,00 175.340.266,00 653.298.194,00 Total Geral: 150.689.299,00 162.635.022,00 164.633.607,00 175.340.266,00 653.298.194,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 72
 
 Região I 1.507,00 1.507,00 1.507,00 1.507,00 1.507,00 Total 0,00 0,00 0,00 0,00 0,00
 
@@ -5311,8 +5151,6 @@ Gestão Estratégica Alex Sandro de Amorim
 
 Público Alvo
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 73
-
 Servidores do Tribunal de Contas do Estado de Rondônia Objetivo: Promover aos servidores do Tribunal de Contas o pagamento de sentenças e/ou acordo judiciais. Ação: 02.001.01.122.0000.0163 - CUMPRIR SENTENÇAS E/OU ACORDOS JUDICIAIS
 
 Garantir o pagamento decorrente de sentenças e/ ou acordos judiciais.
@@ -5353,8 +5191,6 @@ Ativos tangíveis e intangíveis de Tecnologia da Informação e Comunicação m
 
 Programas PDES:
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 74
-
 Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
 Despesas de Capital
@@ -5392,8 +5228,6 @@ Ampliação da força de trabalho voltada a projetos de desenvolvimento de softw
 Implantação/Continuidade do uso de softwares e serviços voltados para % evolução tecnológica do TCERO.
 
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 75
 
 20.950.000,00 15.030.000,00 18.860.500,00 16.240.000,00 71.080.500,00
 
@@ -5437,8 +5271,6 @@ Justificativa
 
 Os servidores públicos do Tribunal de Contas do Estado de Rondônia (TCE RO) desempenham papel - direta ou indiretamente - crucial no exercício do controle externo, que, a seu turno, objetiva assegurar a alocação e dispêndio de recursos públicos pelo Estado em ações e políticas vertidas em prol da sociedade. Neste diapasão, o trabalho dos servidores desta casa está intrinsecamente conectado ao avanço social. Portanto, valorizá-los e proporcioná-los melhores condições de trabalho é fundamental para assegurar melhoria à população do Estado de Rondônia.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 76
-
 Eixo Estratégico Gerente
 
 Gestão Estratégica Alex Sandro de Amorim
@@ -5479,8 +5311,6 @@ Região I 80,00 80,00 80,00 80,00 0,00 Total 0,00 0,00 0,00 0,00 0,00
 
 Ação: 02.001.01.128.1011.2543 - COORDENAR ESTÁGIOS E BOLSAS NA ADMINISTRAÇÃO DO TCE/RO
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 77
-
 Proporcionar a realização de estágios aos alunos da rede pública estadual (nível médio) e instituições de ensino de nível superior no TCE-RO, bem como, fazer a gestão dos bolsistas que desenvolvem trabalhos técnicos especializados.
 
 Coordenação de estágios e de bolsistas na administração do TCE-RO.
@@ -5518,8 +5348,6 @@ Dados Financeiros Consolidados do Programa
 Total: 166.979.015,00 182.824.031,00 185.562.686,00 195.941.226,00 731.306.958,00 Total Geral: 166.979.015,00 182.824.031,00 185.562.686,00 195.941.226,00 731.306.958,00
 
 Órgão: 02.000 - TRIBUNAL DE CONTAS DO ESTADO Unidade: 02.001 - Tribunal de Contas do Estado
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 78
 
 Programa: 1019 - PREVIDÊNCIA SOCIAL ESTATUTÁRIA
 
@@ -5564,8 +5392,6 @@ Gestão Estratégica Igor Tadeu Ribeiro de Carvalho
 Público Alvo
 
 Servidores do Tribunal de Contas e jurisdicionados Objetivo: Contribuir para o alcance de objetivos priorizados do Plano Nacional de Educação, bem como, para o alcance de objetivos priorizados do Plano de Ação para Prevenção e Controle do Desmatamento na Amazônia Legal (PPCDAm).
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 79
 
 Indicador: Índice de Governança em Políticas Educacionais
 
@@ -5614,8 +5440,6 @@ Justificativa
 Promover a gestão fiscal responsável é condição essencial para garantir o financiamento da atuação governamental em todas as políticas públicas e, por conseguinte, para o desenvolvimento econômico e social sustentável. No geral, a maioria dos entes jurisdicionados destinam reduzida parcela da receita total aos investimentos que geram bem-estar à população e melhoram o ambiente de negócios. Para a garantia da sustentabilidade do financiamento das políticas públicas, o TCE deve atuar por meio de ações de controle tempestivas, sempre que possível de caráter preventivo, para assegurar o equilíbrio financeiro, provendo recomendações, alertas e determinações.
 
 Eixo Estratégico Gerente
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 80
 
 Gestão Estratégica Francisco Régis Ximenes de Almeida
 
@@ -5669,8 +5493,6 @@ Região I 25,00 25,00 25,00 25,00 100,00 Total 25,00 25,00 25,00 25,00 100,00
 
 Ação: 02.001.01.032.2147.2539 - CONTROLE EXTERNO DA GESTÃO DE RECURSOS PÚBLICOS
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 81
-
 Atuar por meio de ações de controle tempestivas para apreciar contas de governo, realizar o julgamento de contas e fiscalizações em volume de recursos relevantes.
 
 Analisar contas de governo e gestão para fins de julgamento e apreciação e realizar de auditorias e inspeções in loco para avaliar a conformidade e divulgar os resultados para o público.
@@ -5707,8 +5529,6 @@ Público Alvo
 
 Administração pública em geral Objetivo: Assegurar o desenvolvimento institucional, o aperfeiçoamento de instrumento de gestão e a disseminação de metodologias desenvolvidas pelo TCE-RO. Ação: 02.011.01.122.1220.2640 - CAPACITAR OS SERVIDORES DO TRIBUNAL DE CONTAS E JURISDICIONADOS
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 82
-
 Criar condições técnicas e materiais que promovam o aperfeiçoamento e a capacitação do corpo funcional do TCE-RO e dos jurisdicionados, utilizando-se de metodologias e formas de aprimoramento das práticas administrativas. Tendo por objetivo treinar e capacitar no horizonte 2024 a 2027.
 
 Realizar cursos de capacitação profissional ao corpo funcional e seus jurisdicionados, preparar técnicos instrutores do TCE/RO.
@@ -5741,8 +5561,6 @@ Dados Financeiros Consolidados do Programa
 
 Total da Unidade: 4.789.000,00 4.978.000,00 5.177.000,00 5.390.000,00 20.334.000,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 83
-
 Órgão: 03.000 - TRIBUNAL DE JUSTIÇA Unidade: 03.001 - Tribunal de Justiça Programa: 1012 - GESTÃO DE PESSOAS E QUALIDADE DE VIDA NO TRABALHO
 
 Justificativa
@@ -5769,8 +5587,6 @@ Total: 487.000,00 536.000,00 604.000,00 622.000,00 2.249.000,00 Total Geral: 487
 
 Região I 654,00 654,00 654,00 654,00 2.616,00 Região II 104,00 104,00 104,00 104,00 416,00 Região III 84,00 84,00 84,00 84,00 336,00 Região VI 36,00 36,00 36,00 36,00 144,00 Região V 153,00 153,00 153,00 153,00 612,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 84
-
 Região VI 161,00 161,00 161,00 161,00 644,00 Região VII 158,00 158,00 158,00 158,00 632,00 Região VIII 145,00 145,00 145,00 145,00 580,00 Região IX 123,00 123,00 123,00 123,00 492,00 Região X 39,00 39,00 39,00 39,00 156,00 Total 1.657,00 1.657,00 1.657,00 1.657,00 6.628,00
 
 Ação: 03.001.02.122.1012.1486 - PROMOVER O BEM-ESTAR DE MAGISTRADOS (AS) E SERVIDORES (AS) DO PJRO
@@ -5790,8 +5606,6 @@ Região I 2.342,00 2.342,00 2.342,00 2.342,00 9.368,00 Região II 189,00 189,00 
 Ação: 03.001.02.122.1012.2072 - MANTER PROGRAMA DE ESTÁGIO PARA ESTUDANTES NO PODER JUDICIÁRIO DE RONDÔNIA
 
 Dar suporte ao programa de estágio do Poder Judiciário de Rondônia para propiciar aos estudantes de nível médio e superior a oportunidade de aperfeiçoamento e complementação de ensino e aprendizagem, visando ao estímulo do desenvolvimento profissional.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 85
 
 Principais processo em que atual: - Processo de Folha de Pagamento dos Estagiários (Ensino Superior/Médio); - Processo de Verbas Residuais de Estagiários (Ensino Superior/Médio); Rotina resumida dos processos em que atua: 1. Recepção de informações cadastrais para preparação da Folha de Pagamento. 2. Emitir, examinar e ajustar a Folha prévia. 3. Elaborar e instruir o processo financeiro da Folha de Pagamento dos Estagiários (Normal e Suplementares). 4. Analisar e conferir o processo financeiro da Folha de Pagamento dos Estagiários (Normal e Suplementares). 5. Consultar e acompanhar o saldo no SIGEF (Sistema Integrado e Planejamento e Gestão Fiscal). 6. Encaminhar o processo para execução orçamentária e pagamento. Realização de procedimento licitatório ou prorrogação dos contratos contemplados nesta ação. Após assinatura dos contratos, são realizadas atividades gerenciais, como acompanhamento da execução contratual, recebimento provisório e definitivo, certificação da nota fiscal e envio para pagamento.
 
@@ -5819,8 +5633,6 @@ Total: 405.000,00 375.000,00 558.000,00 658.000,00 1.996.000,00 Total Geral: 405
 
 Região I 3,00 3,00 3,00 3,00 3,00 Total 3,00 3,00 3,00 3,00 3,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 86
-
 03.001.02.122.1012.2481 - ASSEGURAR A REMUNERAÇÃO, O PAGAMENTO DE BENEFÍCIOS E DESPESAS DE CARÁTER Ação: INDENIZATÓRIO AOS MAGISTRADOS DO PJRO
 
 Efetuar o pagamento de magistrados(as) do Poder Judiciário
@@ -5844,8 +5656,6 @@ Principais processos em que atua: - Processo de Folha de Pagamento dos Servidore
 Pessoas Beneficiadas Un
 
 783.781.619,00 890.378.750,00 946.618.460,00 977.609.000,00 3.598.387.829,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 87
 
 Total: 783.781.619,00 890.378.750,00 946.618.460,00 977.609.000,00 3.598.387.829,00 Total Geral: 783.781.619,00 890.378.750,00 946.618.460,00 977.609.000,00 3.598.387.829,00
 
@@ -5871,8 +5681,6 @@ Público Alvo
 
 Magistrados e Servidores do Poder Judiciário de Rondônia Objetivo: Manter a segurança patrimonial e humana, de modo contribuir para segurança de magistrados(as), servidores(as), colaboradores(as) e o público em geral nas unidades prediais do poder Judiciário do Estado de Rondônia, assim como, estabelecer ações que visem à prevenção de ações adversas de qualquer natureza contra pessoal, áreas, instalações, documentos, materiais e sistemas de informações do Poder Judiciário do Estado de Rondônia. 03.001.02.122.1014.4078 - GERIR ATIVIDADES DE SEGURANÇA PESSOAL E PATRIMONIAL DO PODER JUDICIÁRIO DO Ação: ESTADO DE RONDÔNIA
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 88
-
 Manter os serviços de vigilância eletrônica e de controle de acesso de pessoas e veículos, com a disponibilização de todos os componentes, tais como câmeras de circuito fechado de televisão (CFTV), sensores e alarmes, incluindo a atualização de softwares e manutenção preventiva e corretiva dos componentes disponibilizados; Serviços de Portaria terão como base o atendimento com presteza e periodicidade, observando a peculiaridade e frequência em cada caso, podendo para tanto atender, cadastrar, controlar, anunciar e encaminhar visitantes ao local desejado, prestar informações a magistrados, servidores, advogados e jurisdicionados, recepcionar e fazer ligações telefônicas, controlar e distribuir crachás de identificação, fazer registro em livros de ocorrência, auxiliar nos procedimentos de inspeção de segurança com o uso dos equipamentos necessários, monitorar por circuito interno de televisão, controlar a entrada e saída de veículos no estacionamento e prover equipamentos de controle de acesso que possibilitarão efetivo monitoramento do trânsito de pessoas armadas ou não nas dependências dos prédios, garantindo desenvolver as inspeções de segurança com discrição e agilidade imprimindo maior eficiência aos trabalhos da área de segurança, assim como, recursos humanos para realizar o monitorameno eletrônico no Centro Integrado de Monitoramento.
 
 Para garantir a segurança patrimonial e humana é imprescídivel manter as contratações de caráter continuo de locação Solução de Vigilância Eletrônica e de serviços de Portaria terceirizados nas unidades do Tribunal de Justiça do Estado de Rondônia na Capital e Interior. Assim como, aquisição de equipamentos de voltados ao controle de acesso e segurança patrimonial e humana.
@@ -5894,8 +5702,6 @@ Realizar o policiamento ostensivo nos prédios do Poder Judiciário, garantindo 
 A Segurança Institucional é executada pelos Policiais Militares que compõe a Assessoria Militar do TJRO e por policiais empregados através do Convênio da DERSO, os quais passam por treinamentos e capacitações que visam preparar o profissional para atuar de forma técnica e eficaz na prevenção do surgimento de situações que coloquem em risco a integridade física e o ambiente de tranquilidades de magistrados(as), servidores(as), prestadores de serviços e demais jurisdicionadosdos, agindo a priori ostesivamente e quando necessário, intervindo prontamente no surgimento de alguma crise. É imprescindível manter um número de policiais militares para o atendimento das demandas do Poder Judiciário, bem como o Convênio da DERSO para emprego de policiais em apoio, no desenvolvimento de atividades de segurança institucional. Outro ponto importante é o Convênio de Guarda de Armas, tendo em vista a necessidade de tirar das dependências dos prédios do judiciários, materiais que tragam vulnerabilidade na segurança.
 
 Unidades Atendidas com segurança ostensiva e aproximada Un
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 89
 
 3.568.000,00 3.568.000,00 3.568.000,00 3.568.000,00 14.272.000,00
 
@@ -5922,8 +5728,6 @@ Total: 150.000,00 150.000,00 150.000,00 150.000,00 600.000,00 Total Geral: 208.0
 Região I 8,00 8,00 8,00 8,00 8,00 Região II 2,00 2,00 2,00 2,00 2,00 Região III 2,00 2,00 2,00 2,00 2,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região V 3,00 3,00 3,00 3,00 3,00 Região VI 2,00 2,00 2,00 2,00 2,00 Região VII 4,00 4,00 4,00 4,00 4,00 Região VIII 4,00 4,00 4,00 4,00 4,00 Região IX 3,00 3,00 3,00 3,00 3,00 Região X 1,00 1,00 1,00 1,00 1,00 Total 30,00 30,00 30,00 30,00 30,00
 
 Dados Financeiros Consolidados do Programa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 90
 
 18.194.000,00 19.371.685,00 20.529.321,00 23.194.885,00 81.289.891,00
 
@@ -5964,8 +5768,6 @@ Fundo em Capitalização 375.132.672,00 249.388.428,00 267.973.270,00 291.339.47
 Órgão: 03.000 - TRIBUNAL DE JUSTIÇA Unidade: 03.001 - Tribunal de Justiça Programa: 2065 - APRIMORAMENTO DA ESTRUTURA DO PJRO
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 91
 
 O programa justifica-se pela importância que possui na dotação de estrutura adequada para que a Instituição tenha condições de cumprir sua missão de prestar serviço jurisdicional. Possuindo unidades prediais distribuídas em parte dos municípios do Estado de Rondônia, o PJRO tem o dever de apresentar unidades prediais adequadas para atendimento dos servidores, magistrados e jurisdicionado. Assim, para esta finalidade o programa contribui na medida em que se presta a realizar reformas nos locais em que prédios do TJRO não tem a estrutura adequada, como espaço, acessibilidade, segurança, mobiliário, dentre outros. O programa também soluciona situações em que as atuais unidades já não atendem a necessidade do TJRO quanto ao tamanho, localidade e disposição, propondo a construção de fóruns modernos e condizentes com a atuação do Tribunal no Estado.
 
@@ -6009,8 +5811,6 @@ Dados Financeiros Consolidados do Programa
 
 Total: 100.000,00 100.000,00 0,00 0,00 200.000,00 Despesas de Capital
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 92
-
 11.900.000,00 4.900.000,00 0,00 0,00 16.800.000,00
 
 Total: 11.900.000,00 4.900.000,00 0,00 0,00 16.800.000,00 Total Geral: 12.000.000,00 5.000.000,00 0,00 0,00 17.000.000,00
@@ -6045,8 +5845,6 @@ Dados Financeiros Consolidados do Programa
 
 Justificativa
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 93
-
 O principal problema enfrentado é a necessidade de uma infraestrutura de TI moderna, escalável e segura, que permita inovação, eficiência operacional e melhor governança de dados, enquanto reduz a vulnerabilidade a ameaças cibernéticas. Para isso, é necessário a renovação das garantias dos equipamentos de microinformática, bem como a manutenção dos contratos relacionados à infraestrutura, segurança, serviços, sistemas e governança. A crescente judicialização das demandas e a necessidade de modernização da área administrativa do Poder judiciários do Estado de Rondônia resultam em necessidades de armazenamento, processamento, segurança e governança de dados. Por isso tem sido realizado investimentos contínuos em soluções de Tecnologia da Informação (TI) para dar suporte e agilizar o fluxo dessas demandas. Além disso, as demandas atuais da área de Tecnologia da Informação e Comunicação (TIC) são cada vez mais complexas e exigentes, porém, a infraestrutura existente mostra-se limitada e incapaz de atender ao aumento na utilização de recursos, o que afeta diretamente a velocidade dos sistemas judiciais e administrativos. Com relação a inovação, um ponto crítico a ser destacado é a ausência de automação na elaboração de minutas de documentos decisórios, o que prejudica a duração razoável dos processos. Além disso, a falta de disponibilidade de alguns sistemas impede uma identificação eficiente das informações necessárias para a automação adequada. Outro ponto a ser ressaltado é o fato de que a maioria dos serviços utilizados pelo Poder Judiciário está disponível internamente e na internet, aumentando assim o risco potencial de incidentes de segurança cibernética. Com os serviços institucionais se tornando cada vez mais dependentes dos recursos computacionais, é necessário enfrentar continuamente as novas ameaças e vulnerabilidades que surgem constantemente, nem sempre sendo possível solucioná-las de forma definitiva internamente. Diante desses desafios, fica evidente que a tecnologia da informação exerce um impacto direto nas estratégias do Poder Judiciário de Rondônia (PJRO), viabilizando a construção de soluções inovadoras, a eficiência do desempenho operacional e a otimização da produtividade. Além disso, é responsável por manter em funcionamento todas as soluções de TIC atualmente utilizadas pelo Poder Judiciário. Portanto, investir em uma infraestrutura de TI moderna e escalável é fundamental para atender às necessidades crescentes do Poder Judiciário, garantindo a eficiência e eficácia na prestação de serviços jurisdicionais à sociedade.
 
 Eixo Estratégico Gerente
@@ -6066,8 +5864,6 @@ Estratégia e serviços de TIC executados %
 17590 Recursos vinculados a fundo 2.058.000,00 2.058.000,00 2.058.000,00 2.058.000,00 8.232.000,00 Total: 2.058.000,00 2.058.000,00 2.058.000,00 2.058.000,00 8.232.000,00 Despesas de Capital
 
 17590 Recursos vinculados a fundo 3.250.000,00 3.250.000,00 3.250.000,00 3.250.000,00 13.000.000,00 Total: 3.250.000,00 3.250.000,00 3.250.000,00 3.250.000,00 13.000.000,00 Total Geral: 5.308.000,00 5.308.000,00 5.308.000,00 5.308.000,00 21.232.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 94
 
 Região I 100,00 100,00 100,00 100,00 100,00 Total 100,00 100,00 100,00 100,00 100,00
 
@@ -6103,8 +5899,6 @@ Dados Financeiros Consolidados do Programa
 
 17590 Recursos vinculados a fundo 49.720.000,00 53.135.000,00 56.811.000,00 64.800.000,00 224.466.000,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 95
-
 Total: 49.720.000,00 53.135.000,00 56.811.000,00 64.800.000,00 224.466.000,00 Despesas de Capital
 
 17590 Recursos vinculados a fundo 17.151.000,00 13.096.000,00 8.388.000,00 23.589.000,00 62.224.000,00 Total: 17.151.000,00 13.096.000,00 8.388.000,00 23.589.000,00 62.224.000,00 Total Geral: 66.871.000,00 66.231.000,00 65.199.000,00 88.389.000,00 286.690.000,00
@@ -6137,8 +5931,6 @@ Total Geral: 500.000,00 523.000,00 242.000,00 268.000,00 1.533.000,00
 
 Região I 1,00 1,00 1,00 1,00 1,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 96
-
 Região V 1,00 1,00 1,00 1,00 1,00 Total 2,00 2,00 2,00 2,00 2,00
 
 03.011.02.128.1017.2478 - PROMOVER A FORMAÇÃO CONTINUADA DE MAGISTRADOS (AS) E SERVIDORES (AS) DO PODER Ação: JUDICIÁRIO E DEMAIS PESSOAS DE OUTRAS INSTITUIÇÕES DA ADMINISTRAÇÃO PÚBLICA DO ESTADO DE RONDÔNIA
@@ -6161,8 +5953,6 @@ A pós-graduação lato sensu é conduzida através da oferta de disciplinas rel
 
 Pessoas especializadas em nível de Pós-graduação em cursos ofertados Un pela Emeron.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 97
-
 17590 Recursos vinculados a fundo 5.017.000,00 4.944.000,00 5.191.000,00 5.451.000,00 20.603.000,00 Total: 5.017.000,00 4.944.000,00 5.191.000,00 5.451.000,00 20.603.000,00 Total Geral: 5.017.000,00 4.944.000,00 5.191.000,00 5.451.000,00 20.603.000,00
 
 Região I 128,00 42,00 42,00 17,00 229,00 Região II 4,00 0,00 0,00 0,00 4,00 Região III 1,00 0,00 0,00 0,00 1,00 Região V 3,00 0,00 0,00 0,00 3,00 Região VI 18,00 12,00 12,00 12,00 54,00 Região VII 4,00 0,00 0,00 0,00 4,00 Região VIII 2,00 0,00 0,00 0,00 2,00 Região IX 1,00 0,00 0,00 0,00 1,00 Região X 2,00 0,00 0,00 0,00 2,00 Total 163,00 54,00 54,00 29,00 300,00
@@ -6176,8 +5966,6 @@ Dados Financeiros Consolidados do Programa
 Órgão: 03.000 - TRIBUNAL DE JUSTIÇA Unidade: 03.011 - Fundo de Aperfeiçoamento dos Serviços Judiciários Programa: 1018 - GESTÃO E SERVIÇOS JUDICIAIS DO 1° GRAU
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 98
 
 Segundo o Relatório Justiça em Números 2022, produzido pelo Conselho Nacional de Justiça (CNJ), o Tribunal de Justiça de Rondônia (TJRO) é o mais demandado do país, com a maior quantidade de casos novos por habitante no Brasil. Com cerca de 15.972 processos novos por habitante, o TJRO enfrenta carga significativa de trabalho, com 1.684 casos por magistrado. Mesmo com a maior produtividade por magistrados entre os tribunais de pequeno porte, com um Índice de Produtividade dos Magistrados (IPM) de 1.863, o TJRO tem o desafio de melhorar o seu Índice de Atendimento à Demanda (IAD), refletindo a capacidade do tribunal em dar vazão ao volume de casos ingressados. Em 2022, o IAD do Judiciário rondoniense foi de 96%, mas alcançou maior capacidade em 2021, com 101,9%. Esses números demonstram o compromisso e a dedicação dos magistrados do TJRO em lidar com a alta demanda processual e em garantir a prestação jurisdicional eficiente à população de Rondônia. No entanto, é fundamental implementar iniciativas para aperfeiçoar e impulsionar a prestação jurisdicional. A exemplo, embora o tempo médio de tramitação dos processos pendentes e baixados, bem como o tempo médio da inicial até a sentença no segundo grau e primeiro grau, estejam entre os menores tempos de tramitação do país, o TJRO tem a intenção de melhorar ainda mais esses indicadores. Dentre as melhorias necessárias, destaca-se a simplificação e padronização de procedimentos e modelos, a fim de garantir maior uniformidade e agilidade nos trâmites processuais. É preciso aprimorar o controle da litigância serial e o gerenciamento dos precedentes, modernizar a Justiça Criminal e aperfeiçoar a transparência dos processos, e fortalecer a comunicação com os jurisdicionados. A integração do sistema PJe com outras plataformas judiciais, como Sisbajud, BNMP e SEEU, dentre outras, é essencial para uma tramitação mais eficiente dos processos. O Programa Justiça 4.0 implementado pelo CNJ com a finalidade de impulsionar a transformação digital do Judiciário para garantir serviços mais rápidos, eficazes e acessíveis, é oportunidade que o TJRO pode aproveitar, pois é parceiro do CNJ em uma das principais frentes do programa, a Plataforma Sinapses/Codex, onde atua como desenvolvedor. As soluções digitais colaborativas instadas pelo Programa, automatizam as atividades dos tribunais, otimizam o trabalho dos magistrados, servidores e advogados, e garantem mais produtividade, celeridade, governança e a transparência dos processos. O TJRO é reconhecido como um dos melhores tribunais do país, com tradição na modernização e inovação de procedimentos, sistemas e estruturas. É vencedor do Selo Diamante concedido pelo CNJ, pela quarta vez consecutiva em 2022. Suas práticas também são premiadas, tais como os fóruns digitais, laureados com o Prêmio Innovare. Importa à Instituição, manter-se no topo dos tribunais mais eficientes do país, com o propósito maior de garantir justiça mais ágil e eficiente, com foco na transformação dos processos judiciais, ao mesmo tempo em que reforça o compromisso de fortalecer os direitos e garantias individuais dos cidadãos rondonienses. A execução do presente programa, baseia-se principalmente na necessidade de garantir a eficiência e efetividade do sistema judicial de Rondônia. Portanto, por meio do programa será fortalecido o alinhamento da prestação jurisdicional do 1º Grau de Jurisdição à Estratégia do Poder Judiciário de Rondônia (PJRO), para assegurar que os serviços judiciais estejam em conformidade com os objetivos estratégicos do Tribunal de Justiça e do Conselho Nacional de Justiça, promovendo a efetividade das políticas e diretrizes estabelecidas. Este alinhamento contribui com o atingimento das Metas Nacionais e outros instrumentos de orientação estabelecidas pelo CNJ, fundamentais para o desempenho e a eficiência do sistema de Justiça em todo o país, demonstrando o compromisso em buscar a excelência na prestação de serviços judiciais. Para o alcance da excelência desejada, deve ser considerado o embate às ineficiências nos procedimentos judiciais que resultam em uma série de consequências negativas para a prestação jurisdicional, como a morosidade na resolução e a insegurança dos processos judiciais. Portanto, torna-se imprescindível aperfeiçoar as práticas e procedimentos em vista da celeridade, eficiência e qualidade.
 
@@ -6196,8 +5984,6 @@ Promover o aperfeiçoamento dos processos e das rotinas visando aprimorar proced
 Processos e Rotinas Remodeladas Un
 
 17590 Recursos vinculados a fundo 224.000,00 232.000,00 239.000,00 247.000,00 942.000,00 Total: 224.000,00 232.000,00 239.000,00 247.000,00 942.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 99
 
 Total Geral: 224.000,00 232.000,00 239.000,00 247.000,00 942.000,00
 
@@ -6227,8 +6013,6 @@ Iniciativas realizadas Un
 
 Região I 3,00 3,00 3,00 3,00 12,00 Total 3,00 3,00 3,00 3,00 12,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 100
-
 Ação: 03.011.02.061.1018.4140 - REALIZAR CORREIÇÕES E INSPEÇÕES NAS UNIDADES JUDICIAIS DO 1° GRAU
 
 Realizar correições, inspeções, visitas técnicas e orientações com vista ao aperfeiçoamento dos serviços judiciais do 1° grau, promovendo a eficiência, a qualidade e a celeridade da prestação jurisdicional.
@@ -6253,8 +6037,6 @@ Intervenções no âmbito da Infância e Juventude realizadas Un
 
 Região I 8,00 9,00 10,00 11,00 38,00 Total 8,00 9,00 10,00 11,00 38,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 101
-
 Ação: 03.011.02.061.1018.4142 - MONITORAR E FISCALIZAR ESTABELECIMENTOS PENAIS E UNIDADES SOCIOEDUCATIVAS
 
 Promover o monitoramento e a fiscalização efetiva dos estabelecimentos penais e unidades Socioeducativas, com o objetivo de garantir o cumprimento dos direitos dos detentos e adolescentes em cumprimento de medida socioeducativa, assegurando condições adequadas de encarceramento e internação e contribuir para a segurança e ressocialização dos indivíduos privados de liberdade.
@@ -6275,8 +6057,6 @@ Dados Financeiros Consolidados do Programa
 
 Justificativa
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 102
-
 Os serviços notariais e registrais são prestados por particulares, que recebem delegação do Poder Público, conforme disposto no art. 236 da Constituição Federal do Brasil, os quais devem ser fiscalizados pelo Poder Judiciário, mais precisamente pela atuação direta da Corregedoria Geral de Justiça (CGJ). Em Rondônia, a Lei Estadual 2.936, de 26 de dezembro de 2012, regulamenta o regimento de custas e emolumentos relativos ao atos dos serviços extrajudiciais. Cabe aos notários e oficiais de registros, a título de remuneração, os emolumentos pelos atos que praticarem. Parte do valor arrecadado com as custas e selos é destinado ao ressarcimento dos atos gratuitos praticados pelo Tabelionato de Registro Civil, como, por exemplo, o registro e a expedição da primeira certidão de nascimento. Conforme o art. 7°, § 1° da Lei Estadual n. 918, de 20 de setembro de 2000, após o ressarcimento e complementação de renda mínima às serventias que praticam atos do registro civil das pessoas naturais, caso haja sobra de recursos, este será destinado ao FUJU para o desenvolvimento de ações de aprimoramento dos serviços notariais e registrais do Estado, por meio de projetos vinculados à Corregedoria Geral. Cabe ressaltar que o aperfeiçoamento do Sistema Gerencial do Extrajudicial do Poder Judiciário de Rondônia (Sigextra) deve ser constante, a fim de que sejam cumpridas as normas do Conselho Nacional de Justiça e garantida a eficiência na prestação dos serviços extrajudiciais. Para isso, é necessário que sejam implementados sistemas, ferramentas e tecnologias para a unificação e a proteção de dados, bem como a prestação dos serviços extrajudiciais de forma mais ágil e segura. Além disso, é necessário que haja a edição de legislação específica, complementar e/ou modificativa, em âmbito estadual, visando acompanhar as inovações e atualizações normativas em nível nacional. Embora haja um ressarcimento mensal e uma complementação de renda mínima para os Registros Civis das Pessoas Naturais (RCPN), há um superávit (sobra) anual que deve ser usado para melhorar a prestação dos serviços extrajudiciais. Para tanto, o programa visa englobar projetos e atividades capazes fomentar a desjudicialização, a desburocratização, a regularização fundiária, a capacitação dos profissionais envolvidos e a transformação digital, entre outras iniciativas. A capacitação dos (as) delegatários (as), interinos (as), prepostos (as) e servidores (as) da Corregedoria-Geral de Justiça é considerada essencial para garantir a qualidade dos serviços prestados pelas serventias extrajudiciais e reduzir a possibilidade de erros que possam prejudicar a eficiência e segurança jurídica dos atos. Além disso, a regularização fundiária é vista como uma importante política pública que garante o direito fundamental à moradia e está diretamente ligada a outros direitos sociais previstos na Constituição Federal. Embora a responsabilidade pelo processo de regularização seja do ente municipal, o Poder Judiciário tem o desafio de atuar de forma ativa para garantir a efetivação desse direito e reduzir litígios. Registre-se, por oportuno, a obrigatoriedade do Poder Judiciário na realização de concurso público, em até 6 (seis) meses, para provimento de serventias vagas, nos moldes dos arts. 15 e 16 da Lei 8.935/1994, de 18 de novembro de 1994, que dispõe o seguinte: Art. 15. Os concursos serão realizados pelo Poder Judiciário, com a participação, em todas as fases, da Ordem dos Advogados do Brasil, do Ministério Público, de um notário e um registrador. Art. 16. As vagas serão preenchidas alternadamente, duas terças partes do concurso público de provas e títulos e uma terça parte por meio de remoções reguladas por lei estadual ou do Distrito Federal, homologadas pelo respectivo Tribunal de Justiça, que ocorreram no período anterior à publicação desta Lei. Por fim, cumpre ressaltar que o programa abrange ações relacionadas às atividades de 111 (cento e onze) serventias extrajudiciais, com impacto nos 52 (cinquenta e dois) municípios de Rondônia.
 
 Eixo Estratégico Gerente
@@ -6294,8 +6074,6 @@ Será realizado um conjunto de ações, que incluem reuniões, termos de convên
 Iniciativas voltadas à regularização fundiária realizadas Un
 
 17590 Recursos vinculados a fundo 55.000,00 61.000,00 65.000,00 68.000,00 249.000,00 Total: 55.000,00 61.000,00 65.000,00 68.000,00 249.000,00 Total Geral: 55.000,00 61.000,00 65.000,00 68.000,00 249.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 103
 
 Região I 30,00 25,00 20,00 15,00 90,00 Total 30,00 25,00 20,00 15,00 90,00
 
@@ -6320,8 +6098,6 @@ Promover a excelência na administração dos serviços extrajudiciais, garantin
 Verificar serventias que estão incluídas na "Lista Permanente de Serventias Vagas", com o objetivo de divulgar o número de vagas disponíveis até a abertura do edital; Contratar empresa para realizar concurso; Elaborar Edital para realização do Concurso; Realizar concurso Extrajudicial; Prover as Serventias. Análise das correições realizadas no exercício anterior para extrair indicadores; A partir dos indicadores, estabelecer as serventias que serão correicionadas prioritariamente; Avaliar os resultados dos indicadores após as correições; Atuar e correicionar o que foi identificado. Identificar por meio dos relatórios correicionais, das pesquisas feitas com as Serventias, de Políticas Nacionais e dos instrumentos estratégicos de instâncias superiores, as oportunidades de melhorias que podem ser aplicadas nos serviços Extrajudiciais do Estado de Rondônia; Realizar o devido planejamento das atividades que serão investidas; Aplicar as intervenções de aperfeiçoamento e capacitação de delegatários, servidores das serventias, Magistrados e Servidores do Tribunal de Justiça de Rondônia; Demonstrar os benefícios adquiridos.
 
 Serventias Extrajudiciais Atendidas Un
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 104
 
 17590 Recursos vinculados a fundo 878.000,00 967.000,00 1.065.000,00 1.171.000,00 4.081.000,00 Total: 878.000,00 967.000,00 1.065.000,00 1.171.000,00 4.081.000,00 Total Geral: 878.000,00 967.000,00 1.065.000,00 1.171.000,00 4.081.000,00
 
@@ -6355,8 +6131,6 @@ Fonte
 
 Relatório da Engenharia Índice 2024 2025 2026 2027 Esperado 12,00 3,00 0,00 0,00 Ação: 03.011.02.122.2065.1480 - CONSTRUIR NOVO FÓRUM DE ROLIM DE MOURA/RO
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 105
-
 Construção de unidade predial para abrigo do Novo Fórum de Rolim de Moura/RO, visando atender a demanda de processos judiciais e oferecer espaço adequado para prestação jurisdicional e recepção do jurisdicionado, observando as normas atinentes à execução da obra, à acessibilidade, à segurança, meio ambiente e aos princípios da Administração Pública. O projeto prevê a construção de um prédio moderno e funcional, com fachada e espaço aberto de praça/paisagismo e com a reutilização de águas pluviais e cobertura com possibilidade de instalação de placas solares. A edificação possui 3.371,65 metros quadrados, em um terreno de 3.672,82 m2. Obra iniciada em 09/08/2022 com previsão de conclusão em 18/06/2024 (660 dias).
 
 1. Planejamento e levantamento de necessidades: Este Departamento de Engenharia e Arquitetura - DEA geralmente começa definindo as necessidades e demandas das unidades do Tribunal de Justiça do Estado de Rondônia. Isso pode envolver a realização de estudos de viabilidade, análise de dados demográficos, identificação de problemas ou oportunidades e o estabelecimento de metas e objetivos. 2. Elaboração de projetos: Com base nas necessidades identificadas, o DEA elabora projetos para resolver problemas específicos ou atender a demandas das unidades. Isso envolve a concepção de projetos, soluções técnicas, criação de layouts e desenhos, cálculos estruturais e planejamento de recursos necessários. 3. Análise de viabilidade e orçamento: Antes de implementar um projeto, o DEA realiza uma análise de viabilidade para avaliar se a solução proposta é possível, eficaz e financeiramente viável. Isso pode incluir estimativas de custo, avaliação de impactos ambientais, consulta a regulamentações e normas técnicas, entre outros. 4. Licitação e contratação: Se o projeto exigir a contratação de serviços externos ou aquisição de materiais é realizado um processo de licitação para selecionar prestadores de serviços ou fornecedores qualificados. Isso envolve a elaboração de editais, recebimento e análise de propostas, e seleção de contratados de acordo com critérios pré-estabelecidos. 5. Execução e acompanhamento: Após a contratação, o departamento de engenharia acompanha a execução do projeto, buscando o cumprimento dos prazos, a qualidade do trabalho e a conformidade com as especificações técnicas e normas. Isso pode envolver visitas ao canteiro de obras, reuniões de acompanhamento, revisões de documentação e relatórios de progresso. 6. Supervisão e fiscalização: O DEA também é responsável por supervisionar e fiscalizar obras e serviços executados por terceiros contratados. Isso envolve a verificação do cumprimento das cláusulas contratuais, garantindo a segurança, a qualidade e a conformidade com as normas e regulamentos. 7. Avaliação e manutenção: Após a conclusão dos serviços/fornecimento/projeto, o DEA realiza uma vistoria para verificar se os objetivos foram alcançados e se há necessidade de ajustes ou melhorias. Além disso, o departamento também pode ser responsável pela manutenção das infraestruturas e sistemas sob sua responsabilidade.
@@ -6373,8 +6147,6 @@ Ação: 03.011.02.122.2065.1507 - CONSTRUIR FÓRUNS DIGITAIS
 
 Construção de edificação para abrigar Fóruns Digitais que oferecem serviços judiciais à população, de forma eletrônica e remota, em parceria com as Prefeituras, MP, DPE, TRT, TRF, TRE, MPT, MPF e outras instituições públicas para assegurar direitos e cidadania a quem não pode se deslocar até a sede da Comarca.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 106
-
 1. Planejamento e levantamento de necessidades: Este Departamento de Engenharia e Arquitetura - DEA geralmente começa definindo as necessidades e demandas das unidades do Tribunal de Justiça do Estado de Rondônia. Isso pode envolver a realização de estudos de viabilidade, análise de dados demográficos, identificação de problemas ou oportunidades e o estabelecimento de metas e objetivos. 2. Elaboração de projetos: Com base nas necessidades identificadas, o DEA elabora projetos para resolver problemas específicos ou atender a demandas das unidades. Isso envolve a concepção de projetos, soluções técnicas, criação de layouts e desenhos, cálculos estruturais e planejamento de recursos necessários. 3. Análise de viabilidade e orçamento: Antes de implementar um projeto, o DEA realiza uma análise de viabilidade para avaliar se a solução proposta é possível, eficaz e financeiramente viável. Isso pode incluir estimativas de custo, avaliação de impactos ambientais, consulta a regulamentações e normas técnicas, entre outros. 4. Licitação e contratação: Se o projeto exigir a contratação de serviços externos ou aquisição de materiais é realizado um processo de licitação para selecionar prestadores de serviços ou fornecedores qualificados. Isso envolve a elaboração de editais, recebimento e análise de propostas, e seleção de contratados de acordo com critérios pré-estabelecidos. 5. Execução e acompanhamento: Após a contratação, o departamento de engenharia acompanha a execução do projeto, buscando o cumprimento dos prazos, a qualidade do trabalho e a conformidade com as especificações técnicas e normas. Isso pode envolver visitas ao canteiro de obras, reuniões de acompanhamento, revisões de documentação e relatórios de progresso. 6. Supervisão e fiscalização: O DEA também é responsável por supervisionar e fiscalizar obras e serviços executados por terceiros contratados. Isso envolve a verificação do cumprimento das cláusulas contratuais, garantindo a segurança, a qualidade e a conformidade com as normas e regulamentos. 7. Avaliação e manutenção: Após a conclusão dos serviços/fornecimento/projeto, o DEA realiza uma vistoria para verificar se os objetivos foram alcançados e se há necessidade de ajustes ou melhorias. Além disso, o departamento também pode ser responsável pela manutenção das infraestruturas e sistemas sob sua responsabilidade.
 
 Fóruns Digitais Construídos Un
@@ -6389,8 +6161,6 @@ Ação: 03.011.02.122.2065.1508 - CONSTRUIR NOVO FÓRUM DE COLORADO DO OESTE/RO
 
 Construção de unidade predial para abrigo do Novo Fórum de Colorado do Oeste/RO visando o atendimento de demandas de processos judiciais e o oferecimento de espaço adequado para prestação jurisdicional e recepção do jurisdicionado Deverão ser observadas as normas atinentes à execução da obra, à acessibilidade, à segurança, meio ambiente e aos princípios da Administração Pública. O projeto prevê a construção de um prédio moderno e funcional baseado nas recentes concepções arquitetônicas das obras de Rolim de Moura/RO e Vilhena/RO, incluindo a utilização da metodologia de Light Steel Frame - LSF.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 107
-
 1. Planejamento e levantamento de necessidades: Este Departamento de Engenharia e Arquitetura - DEA geralmente começa definindo as necessidades e demandas das unidades do Tribunal de Justiça do Estado de Rondônia. Isso pode envolver a realização de estudos de viabilidade, análise de dados demográficos, identificação de problemas ou oportunidades e o estabelecimento de metas e objetivos. 2. Elaboração de projetos: Com base nas necessidades identificadas, o DEA elabora projetos para resolver problemas específicos ou atender a demandas das unidades. Isso envolve a concepção de projetos, soluções técnicas, criação de layouts e desenhos, cálculos estruturais e planejamento de recursos necessários. 3. Análise de viabilidade e orçamento: Antes de implementar um projeto, o DEA realiza uma análise de viabilidade para avaliar se a solução proposta é possível, eficaz e financeiramente viável. Isso pode incluir estimativas de custo, avaliação de impactos ambientais, consulta a regulamentações e normas técnicas, entre outros. 4. Licitação e contratação: Se o projeto exigir a contratação de serviços externos ou aquisição de materiais é realizado um processo de licitação para selecionar prestadores de serviços ou fornecedores qualificados. Isso envolve a elaboração de editais, recebimento e análise de propostas, e seleção de contratados de acordo com critérios pré-estabelecidos. 5. Execução e acompanhamento: Após a contratação, o departamento de engenharia acompanha a execução do projeto, buscando o cumprimento dos prazos, a qualidade do trabalho e a conformidade com as especificações técnicas e normas. Isso pode envolver visitas ao canteiro de obras, reuniões de acompanhamento, revisões de documentação e relatórios de progresso. 6. Supervisão e fiscalização: O DEA também é responsável por supervisionar e fiscalizar obras e serviços executados por terceiros contratados. Isso envolve a verificação do cumprimento das cláusulas contratuais, garantindo a segurança, a qualidade e a conformidade com as normas e regulamentos. 7. Avaliação e manutenção: Após a conclusão dos serviços/fornecimento/projeto, o DEA realiza uma vistoria para verificar se os objetivos foram alcançados e se há necessidade de ajustes ou melhorias. Além disso, o departamento também pode ser responsável pela manutenção das infraestruturas e sistemas sob sua responsabilidade.
 
 Fórum Construído %
@@ -6404,8 +6174,6 @@ Região VII 100,00 0,00 0,00 0,00 100,00 Total 100,00 0,00 0,00 0,00 100,00
 Ação: 03.011.02.122.2065.1509 - CONSTRUIR NOVO FÓRUM DE NOVA MAMORÉ/RO
 
 Construção de unidade predial para abrigo do Novo Fórum de Nova Mamoré/RO visando o atendimento de demandas de processos judiciais e o oferecimento de espaço adequado para prestação jurisdicional e recepção do jurisdicionado Deverão ser observadas as normas atinentes à execução da obra, à acessibilidade, à segurança, meio ambiente e aos princípios da Administração Pública. O projeto prevê a construção de um prédio moderno e funcional baseado nas recentes concepções arquitetônicas das obras de Rolim de Moura/RO e Vilhena/RO, incluindo a utilização da metodologia de Light Steel Frame - LSF.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 108
 
 1. Planejamento e levantamento de necessidades: Este Departamento de Engenharia e Arquitetura - DEA geralmente começa definindo as necessidades e demandas das unidades do Tribunal de Justiça do Estado de Rondônia. Isso pode envolver a realização de estudos de viabilidade, análise de dados demográficos, identificação de problemas ou oportunidades e o estabelecimento de metas e objetivos. 2. Elaboração de projetos: Com base nas necessidades identificadas, o DEA elabora projetos para resolver problemas específicos ou atender a demandas das unidades. Isso envolve a concepção de projetos, soluções técnicas, criação de layouts e desenhos, cálculos estruturais e planejamento de recursos necessários. 3. Análise de viabilidade e orçamento: Antes de implementar um projeto, o DEA realiza uma análise de viabilidade para avaliar se a solução proposta é possível, eficaz e financeiramente viável. Isso pode incluir estimativas de custo, avaliação de impactos ambientais, consulta a regulamentações e normas técnicas, entre outros. 4. Licitação e contratação: Se o projeto exigir a contratação de serviços externos ou aquisição de materiais é realizado um processo de licitação para selecionar prestadores de serviços ou fornecedores qualificados. Isso envolve a elaboração de editais, recebimento e análise de propostas, e seleção de contratados de acordo com critérios pré-estabelecidos. 5. Execução e acompanhamento: Após a contratação, o departamento de engenharia acompanha a execução do projeto, buscando o cumprimento dos prazos, a qualidade do trabalho e a conformidade com as especificações técnicas e normas. Isso pode envolver visitas ao canteiro de obras, reuniões de acompanhamento, revisões de documentação e relatórios de progresso. 6. Supervisão e fiscalização: O DEA também é responsável por supervisionar e fiscalizar obras e serviços executados por terceiros contratados. Isso envolve a verificação do cumprimento das cláusulas contratuais, garantindo a segurança, a qualidade e a conformidade com as normas e regulamentos. 7. Avaliação e manutenção: Após a conclusão dos serviços/fornecimento/projeto, o DEA realiza uma vistoria para verificar se os objetivos foram alcançados e se há necessidade de ajustes ou melhorias. Além disso, o departamento também pode ser responsável pela manutenção das infraestruturas e sistemas sob sua responsabilidade.
 
@@ -6424,8 +6192,6 @@ Prover o Fórum Geral da Comarca de Porto Velho com um imóvel adequado e seguro
 A ação orçamentária de dotar o Fórum Geral da Comarca de Porto Velho com instalações físicas adequadas à entrega da prestação jurisdicional é crucial para garantir o acesso à justiça de forma efetiva e adequada. Contudo, é importante observar que a possível aquisição e/ou construção de imóvel para atender a prestação jurisdicional da Comarca de Porto Velho deve levar em consideração diversos aspectos técnicos e normativos, além de considerações socioambientais. Nesse sentido, a qualidade do imóvel, bem como a técnica de instalação ou construção adequada e a disponibilidade de mão de obra especializada, são fatores importantes a serem considerados. Além disso, é crucial observar os aspectos de fornecimento, vida útil e manutenção dos equipamentos e do ambiente, a fim de garantir sua durabilidade e eficiência. No que diz respeito aos aspectos socioambientais, é necessário levar em consideração a obtenção de certificações de sustentabilidade, como a concedida pelo Instituto Nacional de Metrologia, Normalização e Qualidade Industrial - INMETRO, para produtos sustentáveis ou de menor impacto ambiental em relação aos seus similares. Além disso, é fundamental que o projeto de construção ou aquisição leve em consideração as normas e padrões de acessibilidade estabelecidos pela ABNT NBR 9050:2020 e ABNT NBR 16537:2016, bem como as prescrições da legislação local. Dessa forma, é possível garantir que as instalações físicas do Fórum Geral da Comarca de Porto Velho atendam aos padrões técnicos e normativos, além de considerações socioambientais, garantindo assim um ambiente acessível, sustentável, seguro e adequado para a entrega da prestação jurisdicional.
 
 Imóvel construído/adquirido. Un
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 109
 
 Despesas de Capital
 
@@ -6449,8 +6215,6 @@ Região I 72,00 0,00 0,00 0,00 72,00 Total 72,00 0,00 0,00 0,00 72,00
 
 Ação: 03.011.02.122.2065.1629 - REFORMAR O ANEXO ADMINISTRATIVO
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 110
-
 Reforma do anexo administrativo a fim de oferecer espaço adequado para a realização das atividades da unidade, observando as normas atinentes à execução da obra, à acessibilidade, à segurança, ao meio ambiente e aos princípios da Administração Pública.
 
 1. Planejamento e levantamento de necessidades: Este Departamento de Engenharia e Arquitetura - DEA geralmente começa definindo as necessidades e demandas das unidades do Tribunal de Justiça do Estado de Rondônia. Isso pode envolver a realização de estudos de viabilidade, análise de dados demográficos, identificação de problemas ou oportunidades e o estabelecimento de metas e objetivos. 2. Elaboração de projetos: Com base nas necessidades identificadas, o DEA elabora projetos para resolver problemas específicos ou atender a demandas das unidades. Isso envolve a concepção de projetos, soluções técnicas, criação de layouts e desenhos, cálculos estruturais e planejamento de recursos necessários. 3. Análise de viabilidade e orçamento: Antes de implementar um projeto, o DEA realiza uma análise de viabilidade para avaliar se a solução proposta é possível, eficaz e financeiramente viável. Isso pode incluir estimativas de custo, avaliação de impactos ambientais, consulta a regulamentações e normas técnicas, entre outros. 4. Licitação e contratação: Se o projeto exigir a contratação de serviços externos ou aquisição de materiais é realizado um processo de licitação para selecionar prestadores de serviços ou fornecedores qualificados. Isso envolve a elaboração de editais, recebimento e análise de propostas, e seleção de contratados de acordo com critérios pré-estabelecidos. 5. Execução e acompanhamento: Após a contratação, o departamento de engenharia acompanha a execução do projeto, buscando o cumprimento dos prazos, a qualidade do trabalho e a conformidade com as especificações técnicas e normas. Isso pode envolver visitas ao canteiro de obras, reuniões de acompanhamento, revisões de documentação e relatórios de progresso. 6. Supervisão e fiscalização: O DEA também é responsável por supervisionar e fiscalizar obras e serviços executados por terceiros contratados. Isso envolve a verificação do cumprimento das cláusulas contratuais, garantindo a segurança, a qualidade e a conformidade com as normas e regulamentos. 7. Avaliação e manutenção: Após a conclusão dos serviços/fornecimento/projeto, o DEA realiza uma vistoria para verificar se os objetivos foram alcançados e se há necessidade de ajustes ou melhorias. Além disso, o departamento também pode ser responsável pela manutenção das infraestruturas e sistemas sob sua responsabilidade.
@@ -6470,8 +6234,6 @@ Reforma da unidade predial que abriga o Fórum de Guajará Mirim/RO visando o at
 Reforma concluída com ambiente adequado às funções jurisdicionais, contemplando dentre outros itens: ??Substituição de todo o piso cerâmico por porcelanato; ??Substituição de todo o forro de PVC e entarugamento por forro de gesso monolítico e modular; ??Reforma completa dos banheiros públicos e assessores; ??Reforma do palco e portas de acesso do Tribunal do Júri adequando as normas de acessibilidade; ??Substituição de todas as portas por portas de 80 cm por portas de 90cm de largura conforme normas de acessibilidade; ??Construção de nova fachada com área coberta; ??Requalificação do estacionamento para servidores; ??Ajuste de todas as calçadas internas para atender as normas de acessibilidade; ??Ajuste de todas as calçadas externas atendendo transito de pedestres, área de serviço com plantação de arvores com raízes profundas e gramado e piso tátil; ??Remarcação das vagas para o público localizadas em frente ao fórum; ??Ajuste das esquinas; ??Recuperação de todos os jardins, tendo em vista que o atual está deteriorado; ??Substituição da caixa d'agua tipo taça.
 
 Fórum reformado. %
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 111
 
 17590 Recursos vinculados a fundo 50.000,00 0,00 0,00 0,00 50.000,00 Total: 50.000,00 0,00 0,00 0,00 50.000,00 Despesas de Capital
 
@@ -6493,8 +6255,6 @@ Fórum Reformado %
 
 Região III 57,00 43,00 0,00 0,00 100,00 Total 57,00 43,00 0,00 0,00 100,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 112
-
 Ação: 03.011.02.122.2065.1632 - REFORMAR E AMPLIAR O CENTRO DE APOIO LOGÍSTICO
 
 Reforma da unidade predial que abriga o Centro de Apoio Logístico visando o oferecimento de espaço adequado para realização de atividades administrativas no local. Deverão ser observadas as normas relativas à execução da obra, à acessibilidade, à segurança, ao meio ambiente e aos princípios da Administração Pública.
@@ -6512,8 +6272,6 @@ Região I 100,00 0,00 0,00 0,00 100,00 Total 100,00 0,00 0,00 0,00 100,00
 Ação: 03.011.02.122.2065.1633 - REVITALIZAR AS INSTALAÇÕES DO PODER JUDICIÁRIO DE RONDÔNIA
 
 Revitalizar as instalações do Poder Judiciário do Estado de Rondônia (PJRO) em geral, com o propósito de melhorar a funcionalidade, a segurança e a sustentabilidade das edificações, ao mesmo tempo em que se promove um ambiente mais acolhedor e acessível para Magistrados(as), Servidores(as) e o público em geral.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 113
 
 1. Planejamento e levantamento de necessidades: Este Departamento de Engenharia e Arquitetura - DEA geralmente começa definindo as necessidades e demandas das unidades do Tribunal de Justiça do Estado de Rondônia. Isso pode envolver a realização de estudos de viabilidade, análise de dados demográficos, identificação de problemas ou oportunidades e o estabelecimento de metas e objetivos. 2. Elaboração de projetos: Com base nas necessidades identificadas, o DEA elabora projetos para resolver problemas específicos ou atender a demandas das unidades. Isso envolve a concepção de projetos, soluções técnicas, criação de layouts e desenhos, cálculos estruturais e planejamento de recursos necessários. 3. Análise de viabilidade e orçamento: Antes de implementar um projeto, o DEA realiza uma análise de viabilidade para avaliar se a solução proposta é possível, eficaz e financeiramente viável. Isso pode incluir estimativas de custo, avaliação de impactos ambientais, consulta a regulamentações e normas técnicas, entre outros. 4. Licitação e contratação: Se o projeto exigir a contratação de serviços externos ou aquisição de materiais é realizado um processo de licitação para selecionar prestadores de serviços ou fornecedores qualificados. Isso envolve a elaboração de editais, recebimento e análise de propostas, e seleção de contratados de acordo com critérios pré-estabelecidos. 5. Execução e acompanhamento: Após a contratação, o departamento de engenharia acompanha a execução do projeto, buscando o cumprimento dos prazos, a qualidade do trabalho e a conformidade com as especificações técnicas e normas. Isso pode envolver visitas ao canteiro de obras, reuniões de acompanhamento, revisões de documentação e relatórios de progresso. 6. Supervisão e fiscalização: O DEA também é responsável por supervisionar e fiscalizar obras e serviços executados por terceiros contratados. Isso envolve a verificação do cumprimento das cláusulas contratuais, garantindo a segurança, a qualidade e a conformidade com as normas e regulamentos. 7. Avaliação e manutenção: Após a conclusão dos serviços/fornecimento/projeto, o DEA realiza uma vistoria para verificar se os objetivos foram alcançados e se há necessidade de ajustes ou melhorias. Além disso, o departamento também pode ser responsável pela manutenção das infraestruturas e sistemas sob sua responsabilidade.
 
@@ -6538,8 +6296,6 @@ Justificativa
 Este Programa justifica-se pela necessidade de manutenção das atividades administrativas e judiciárias do PJRO, por meio de serviços, bens/materiais, infraestrutura indispensáveis à continuidade do serviço, prezando pela qualidade, eficiência e celeridade da Justiça de Rondônia.
 
 Eixo Estratégico Gerente
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 114
 
 Gestão Estratégica Elaine Piacentini Bettanin
 
@@ -6568,8 +6324,6 @@ Dados Financeiros Consolidados do Programa
 Órgão: 03.000 - TRIBUNAL DE JUSTIÇA Unidade: 03.011 - Fundo de Aperfeiçoamento dos Serviços Judiciários Programa: 2185 - POLÍTICA DA PAZ
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 115
 
 A implementação do programa Política da Paz, estabelece no âmbito do Poder Judiciário de Rondônia uma ferramenta estratégica para o devido planejamento de ações e iniciativas que tem como objetivo a efetivação do devido acesso à justiça, tratamento adequado dos conflitos de interesses, pacificação social e prevenção de litígios. Verifica-se ser necessário a concretrização deste programa para: 1) Descontruir Barreiras e resistências para a implementação de Métodos Consensuais de Solução de Conflitos, 2) Dificuldade na tomada de decisões ágeis e eficientes; 3) Sobrecarga na programação das atividades do Nupemec. Estes problemas dificultam as implementações, os aperfeiçoamentos e a efetividades de soluções consensuais para solução de conflitos desenvolvidas por este Poder Judiciário, uma vez que a existências e a persistências destas virão a colaborar com a cultura do litígio em nossa sociedade, resultando no congestionamento de processos no Poder Judiciário, tornando mais longos e custosos e impactando negativamente na imagem desta instituição em frente à sociedade, pela não efetividade das políticas adotadas. A implementação do programa visa contornar esse impacto negativo, com adoção de medidas que melhorem a efetividade das políticas adotadas, decisões com agilidade e eficiência e assegurar recursos para melhorar a capacidade de execução das atividades do Nupemec. As principais causas que contribuem para causar esta situação são: As barreiras e resistências para a efetivação dos Métodos Consensuais de Solução de Conflitos; Dificuldade na tomada de decisões ágeis e eficientes e Sobrecarga da programação das atividades do Nupemec. Também, a ineficácia dos canais de comunicação comprometem e acabam impactando a comunicação intersetorial e interinstitucional desta Instituição, gerando a adoção de práticas divergentes dos direcionamentos externados pela administração. Concernente às estrutura das unidades vinculadas à temática, nos 23 Cejusc's averiguou-se que estas demonstraram estarem insuficientes quanto ao quadro de pessoal, com demanda acima de suas capacidades de atendimento, gerando produtividade abaixo do esperado. Com a implementação do programa, esperamos direcionar os esforços do Tribunal de Justiça do Estado de Rondônia para fortalecer os métodos consensuais de solução de conflitos, fomentando a padronização, integração, agilidade, eficiência e mudança cultural na sociedade, promovendo a paz, a justiça e a harmonia social, tornando sua implementação essencial para o aprimoramento do sistema de justiça, atingindo objetivos específicos: 1) Descontruir Barreiras e resistências para a implementação de Métodos Consensuais de Solução de Conflitos, 2) Dificuldade na tomada de decisões ágeis e eficientes; 3) Sobrecarga na programação das atividades do Nupemec.
 
@@ -6604,8 +6358,6 @@ Sistema PJe Índice 2024 2025 2026 2027 Esperado 58,71 59,88 61,08 62,30 Ação:
 Realizar iniciativas para efetivar os Métodos Consensuais de Solução de Conflitos no PJRO.
 
 1. Analisar demandas e necessidades relacionadas à promoção dos métodos consensuais de solução de conflitos, levando em consideração os problemas identificados anteriormente; 2. Realizar planejamento, definindo e priorizando as atividades específicas a serem desenvolvidas no âmbito da ação, levando em consideração o executado nos anos anteriores, como a realização da Justiça Rápida, o POP Rua, a Semana do Registro Civil, o Casamento Comunitário, entre outras; 3. Monitorar e avaliar o progresso e os resultados das intervenções, por meio de indicadores e avaliações periódicas; 4. Documentar todas as etapas, atividades e resultados da ação orçamentária, a fim de fornecer subsídios para relatórios, prestação de contas e aprendizado institucional.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 116
 
 Acordos homologados Un
 
@@ -6647,8 +6399,6 @@ Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base ge
 
 Dias 1,76 2023-07-31 Anual Estadual
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 117
-
 Fonte
 
 Painel Datajud - Tempos e Indicadores Índice 2024 2025 2026 2027 Esperado 1,00 1,00 1,00 1,00 Ação: 03.011.02.061.2186.1643 - ENFRENTAR A VIOLÊNCIA CONTRA A MULHER
@@ -6672,8 +6422,6 @@ Total da Unidade: 246.077.067,00 260.644.099,00 275.524.046,00 292.556.251,00 1.
 Órgão: 11.000 - GOVERNADORIA Unidade: 11.003 - Procuradoria-Geral do Estado Programa: 0000 - OPERAÇÕES ESPECIAIS
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 118
 
 A Requisição de Pequeno Valor (RPV) representa uma obrigação a pagar após o trânsito em julgado de decisão judicial, o teto é estipulado pela Lei Estadual nº 1788/2007, que fixou em 10 Salários mínimos o limite para pagamento da RPV, e o prazo para pagamento é de 60 (sessenta) dias, e o presente programa visa realizar pagamentos de honorários em favor de advogados dativos, peritos, tradutores, intérpretes e órgãos técnicos ou científicos, eventualmente nomeados pelo Poder Judiciário para atuar em processos em que a parte for beneficiária da justiça gratuita, a fim de garantir o acesso à justiça aos que comprovarem carência de recursos e para pagamento de sentenças judiciais mediante RPV, exceto precatórios.
 
@@ -6717,8 +6465,6 @@ Unidades orçamentárias do Poder Executivo
 
 Objetivo: Prover a Unidade de recursos orçamentários e financeiros para atender as atividades administrativas, com aquisição de bens e serviços, gestão de pessoal, Operações Especiais e outras, de natureza administrativa, classificadas como despesas correntes e de capital Ação: 11.003.04.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 119
-
 Prover os meios administrativos para a gestão dos programas e ações da instituição e para o funcionamento da unidade.
 
 Contratação de produtos e serviços necessários para a manutenção da unidade.
@@ -6752,8 +6498,6 @@ Viabilizar remuneração de pessoal ativo e encargos sociais, bem como a contrib
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
 
 Servidor remunerado. Un
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 120
 
 83.818.750,00 77.232.230,00 81.817.925,00 86.670.450,00 329.539.355,00
 
@@ -6797,8 +6541,6 @@ Público Alvo
 
 Administração pública em geral Objetivo: Prover a Unidade da PGE de recursos orçamentários e financeiros para atender as despesas com aquisição de bens e serviços, gestão de pessoal, Operações Especiais e outras, de natureza administrativa, classificadas como despesas correntes e de capital
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 121
-
 Indicador: Indice de satisfação com as instalações físicas
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
@@ -6841,8 +6583,6 @@ Cidadania Franciele Soares da Costa
 
 Público Alvo
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 122
-
 SOCIEDADE DE RONDÔNIA Objetivo: Promover uma melhora substantiva na recuperação de créditos tributários inscritos em dívida ativa.
 
 Indicador: Índice de Eficiência da Cobrança
@@ -6882,8 +6622,6 @@ Total: 200.000,00 1.600.000,00 1.600.000,00 1.825.363,00 5.225.363,00 Total Gera
 Região I 1,00 1,00 1,00 1,00 4,00 Total 1,00 1,00 1,00 1,00 4,00
 
 Dados Financeiros Consolidados do Programa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 123
 
 400.000,00 2.140.000,00 2.200.000,00 2.385.363,00 7.125.363,00
 
@@ -6929,8 +6667,6 @@ Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
 
 Servidor remunerado Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 124
-
 15000 impostos 140.209,00 149.219,00 158.079,00 167.455,00 614.962,00
 
 Outros Recursos não 2.591,00 2.757,00 2.921,00 3.094,00 11.363,00 15010 Vinculados Total: 142.800,00 151.976,00 161.000,00 170.549,00 626.325,00 Total Geral: 142.800,00 151.976,00 161.000,00 170.549,00 626.325,00
@@ -6964,8 +6700,6 @@ Pagamentos realizados para reeducandos Un
 Total: 31.680,00 31.680,00 31.680,00 31.680,00 126.720,00 Total Geral: 31.680,00 31.680,00 31.680,00 31.680,00 126.720,00
 
 Região I 2,00 2,00 2,00 2,00 2,00 Total 2,00 2,00 2,00 2,00 2,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 125
 
 Dados Financeiros Consolidados do Programa
 
@@ -7021,8 +6755,6 @@ Unidade 50,00 2023-07-28 Anual Estadual
 
 Fonte
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 126
-
 SUPERINTENDENCIA ESTADUAL DE TURISMO - SETUR/RO Índice 2024 2025 2026 2027 Esperado 50,00 75,00 100,00 125,00 Objetivo: Fomentar a atividade turística com vista a geração de emprego e renda para o Estado.
 
 Indicador: Criação de novos empregos voltado ao Turismo
@@ -7056,8 +6788,6 @@ Programas PDES: Diretriz Competitividade Sustentável Programa 015 - Promoção 
 Outros Recursos não 22.381,00 23.821,00 25.234,00 26.731,00 98.167,00 15010 Vinculados Total: 22.381,00 23.821,00 25.234,00 26.731,00 98.167,00 Total Geral: 22.381,00 23.821,00 25.234,00 26.731,00 98.167,00
 
 Região I 1,00 1,00 1,00 1,00 4,00 Região II 1,00 1,00 1,00 1,00 4,00 Região III 1,00 1,00 1,00 1,00 4,00 Região VI 1,00 1,00 1,00 1,00 4,00 Região V 1,00 1,00 1,00 1,00 4,00 Região VI 1,00 1,00 1,00 1,00 4,00 Região VII 1,00 1,00 1,00 1,00 4,00 Região VIII 1,00 1,00 1,00 1,00 4,00 Região IX 1,00 1,00 1,00 1,00 4,00 Região X 1,00 1,00 1,00 1,00 4,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 127
 
 Total 10,00 10,00 10,00 10,00 40,00
 
@@ -7094,8 +6824,6 @@ Total: 280.040,00 311.180,00 338.480,00 364.680,00 1.294.380,00 Despesas de Capi
 3.400,00 3.672,00 3.793,00 3.798,00 14.663,00
 
 Total: 3.400,00 3.672,00 3.793,00 3.798,00 14.663,00 Total Geral: 283.440,00 314.852,00 342.273,00 368.478,00 1.309.043,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 128
 
 Região I 1,00 1,00 1,00 1,00 4,00 Região X 1,00 1,00 1,00 1,00 4,00 Total 2,00 2,00 2,00 2,00 8,00
 
@@ -7139,8 +6867,6 @@ Total: 596.801,00 641.580,00 685.611,00 732.205,00 2.656.197,00 Despesas de Capi
 
 Outros Recursos não 252.941,00 269.196,00 285.179,00 302.093,00 1.109.409,00 15010 Vinculados Total: 252.941,00 269.196,00 285.179,00 302.093,00 1.109.409,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 129
-
 Total Geral: 849.742,00 910.776,00 970.790,00 1.034.298,00 3.765.606,00
 
 Região I 1,00 1,00 1,00 1,00 4,00 Total 1,00 1,00 1,00 1,00 4,00
@@ -7181,8 +6907,6 @@ Ação: 11.005.04.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E E
 
 Viabilizar remuneração de pessoal ativo e encargos sociais, bem como a contribuição do Estado para o custeio dos regime de previdência próprio e complementar.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 130
-
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
 
 Servidor remunerado. Un
@@ -7218,8 +6942,6 @@ Dados Financeiros Consolidados do Programa
 Total: 14.870.368,00 15.825.017,00 16.763.743,00 17.757.091,00 65.216.219,00 Despesas de Capital
 
 Outros Recursos não 15010 Vinculados 252.941,00 269.196,00 285.179,00 302.093,00 1.109.409,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 131
 
 Total: 252.941,00 269.196,00 285.179,00 302.093,00 1.109.409,00 Total Geral: 15.123.309,00 16.094.213,00 17.048.922,00 18.059.184,00 66.325.628,00
 
@@ -7275,8 +6997,6 @@ Aquisição de Ativos e Contratações de Serviços de Tecnologias da Informaç�
 
 Ativos e Serviços de Tecnologia da Informação. Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 132
-
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
 80.000,00 92.853,00 105.490,00 118.864,00 397.207,00
@@ -7310,8 +7030,6 @@ Região I 106,00 106,00 106,00 106,00 106,00 Total 106,00 106,00 106,00 106,00 1
 Implantar ações que visem a prática cidadã na comunidade escolar pública estadual através do Projeto Estudante Auditor, com escolas públicas de ensino fundamental e médio (do sexto ano do ensino fundamental ao segundo do ensino médio) tendo como público-alvo direto estudantes, professores/profissionais de educação e gestores de escolas públicas e de maneira indireta pais ou responsáveis e os envolvidos no ambiente da comunidade escolar.
 
 Premiação em Pecúnia Referente ao Projeto Estudante Auditor.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 133
 
 Premiação das melhores ações avaliadas conforme critérios do Projeto Estudante Auditor, que buscam a conscientização da comunidade escolar Un pública estadual em relação às boas práticas cidadãs.
 
@@ -7359,8 +7077,6 @@ Concurso realizado / Processo seletivo realizado Un
 
 Total: 1.000,00 500.000,00 1.000,00 1.000,00 503.000,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 134
-
 Total Geral: 1.000,00 500.000,00 1.000,00 1.000,00 503.000,00
 
 Região I 0,00 1,00 0,00 0,00 1,00 Total 0,00 1,00 0,00 0,00 1,00
@@ -7401,8 +7117,6 @@ Ação: 11.006.04.122.1015.2096 - FORMAR, QUALIFICAR, TREINAR E CAPACITAR RECURS
 
 Melhorar a qualidade dos serviços prestados pela instituição por meio da formação e melhoria contínua de seus servidores.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 135
-
 Contratação/Disponibilização de cursos/Capacitações/Pós-Graduação para os servidores da unidade, dentre outros.
 
 Servidor capacitado e treinado. Un
@@ -7440,8 +7154,6 @@ Total: 500.000,00 200.000,00 200.000,00 200.000,00 1.100.000,00 Total Geral: 13.
 Órgão: 11.000 - GOVERNADORIA Unidade: 11.006 - Secretaria de Estado do Desenvolvimento Econômico Programa: 2000 - DESENVOLVE RONDÔNIA
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 136
 
 O apoio governamental ao desenvolvimento econômico justifica-se em razão da capacidade contributiva dos resultados alcançados através do avanço econômico e social obtido com o aprimoramento da ciência, tecnologia e inovação nas cadeias produtivas do Estado, com o desenvolvimento e apoio ao Empreendedorismo fomentando o crescimento do PIB estadual, através da comercialização e fortalecimento das cadeias produtivas regionais e promovendo a atração de investimentos, impactando diretamente no fomento do Emprego e Renda.
 
@@ -7489,8 +7201,6 @@ Disposição recursos administrativos e logísticos para o atendimento inerente 
 
 Apoio administrativo e logístico para execução das atividades finalísticas % executadas pelo SINE (COTER)
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 137
-
 180.000,00 180.000,00 180.000,00 180.000,00 720.000,00
 
 Total: 180.000,00 180.000,00 180.000,00 180.000,00 720.000,00 Total Geral: 180.000,00 180.000,00 180.000,00 180.000,00 720.000,00
@@ -7512,8 +7222,6 @@ Total: 100.000,00 100.000,00 100.000,00 100.000,00 400.000,00 Total Geral: 100.0
 Região I 30,00 40,00 50,00 60,00 180,00 Região II 10,00 20,00 30,00 40,00 100,00 Região III 5,00 10,00 15,00 20,00 50,00 Região VI 1,00 2,00 3,00 4,00 10,00 Região V 1,00 2,00 3,00 4,00 10,00 Região VI 10,00 15,00 20,00 25,00 70,00 Região VII 10,00 15,00 20,00 25,00 70,00 Região VIII 1,00 2,00 3,00 4,00 10,00 Região IX 1,00 2,00 3,00 4,00 10,00 Região X 5,00 10,00 15,00 20,00 50,00 Total 74,00 118,00 162,00 206,00 560,00
 
 Ação: 11.006.23.691.2000.4145 - PROMOVER A COMPETITIVIDADE DAS CADEIAS PRODUTIVAS REGIONAIS
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 138
 
 Assegurar recursos para a realização de incentivo de natureza financeira às micro, pequenas e médias empresas, aos microempreendedores e empreendedores cadastrados no Cadastro Único para Programas Sociais - CadÚnico, bem como o desenvolvimento às cadeias produtivas regionais, aumentar a competitividade e incentivar o empreendedorismo; Programa de Apoio as Micro e Pequenas Empresas e Empreendedores de Pequenos Negócios.
 
@@ -7544,8 +7252,6 @@ Aumento de exportações, comércio, serviços e Empresas Instaladas Un
 50.000,00 50.000,00 50.000,00 50.000,00 200.000,00
 
 Total: 50.000,00 50.000,00 50.000,00 50.000,00 200.000,00 Despesas de Capital
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 139
 
 100.000,00 100.000,00 100.000,00 100.000,00 400.000,00
 
@@ -7580,8 +7286,6 @@ Total: 2.104.134,00 2.214.848,00 1.924.949,00 2.288.791,00 8.532.722,00 Despesas
 150.000,00 120.000,00 150.000,00 120.000,00 540.000,00
 
 Total: 150.000,00 120.000,00 150.000,00 120.000,00 540.000,00 Total Geral: 2.254.134,00 2.334.848,00 2.074.949,00 2.408.791,00 9.072.722,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 140
 
 Órgão: 11.000 - GOVERNADORIA Unidade: 11.006 - Secretaria de Estado do Desenvolvimento Econômico Programa: 2072 - PROTEÇÃO E DEFESA DOS DIREITOS DO CONSUMIDOR
 
@@ -7633,8 +7337,6 @@ Efetivação de ações para melhoria da qualidade da prestação de serviços d
 
 Estabelecimento Fiscalizado, Atendimento realizado nas Unidades Procon Un Rondônia e Acessos ao pacote de serviços.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 141
-
 200.000,00 200.000,00 200.000,00 200.000,00 800.000,00
 
 Total: 200.000,00 200.000,00 200.000,00 200.000,00 800.000,00 Total Geral: 200.000,00 200.000,00 200.000,00 200.000,00 800.000,00
@@ -7670,8 +7372,6 @@ Porcentagem 2023-08-08 Anual Estadual
 Fonte
 
 Coordenadoria de Parcerias Público Privada/SEDEC Índice 2024 2025 2026 2027 Esperado 100,00 100,00 100,00 100,00 Ação: 11.006.23.130.2142.1505 - MODELAGEM PARA CONCESSÃO DE SERVIÇOS PÚBLICOS. - (AÇÃO PRIORITÁRIA)
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 142
 
 Definir a viabilidade econômico-financeira objetivando a atratividade para concessão de serviços públicos.
 
@@ -7721,8 +7421,6 @@ Porcentagem 100,00 2023-08-08 Anual Estadual
 
 Fonte
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 143
-
 Coordenadoria de Parcerias Público Privada/SEDEC Índice 2024 2025 2026 2027 Esperado 100,00 100,00 100,00 100,00 Ação: 11.006.23.122.2187.4150 - REALIZAR APORTE DE CAPITAL
 
 Realizar aporte de capital e subvenções econômicas à Companhia de Mineração de Rondônia (CMR), à Sociedade de Portos e Hidrovias do Estado de Rondônia - SOPH, à Companhia de Águas de Rondônia (CAERD) e à Companhia de Gás do Estado de Rondônia (RONGÁS)
@@ -7758,8 +7456,6 @@ Dados Financeiros Consolidados do Programa
 6.000,00 6.000,00 6.000,00 6.000,00 24.000,00
 
 Outros Recursos não 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00 15010 Vinculados
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 144
 
 Total: 7.000,00 7.000,00 7.000,00 7.000,00 28.000,00 Despesas de Capital
 
@@ -7807,8 +7503,6 @@ Unidade Mantida. Un
 
 Total: 510.000,00 490.000,00 490.000,00 490.000,00 1.980.000,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 145
-
 Despesas de Capital
 
 0,00 20.000,00 20.000,00 20.000,00 60.000,00
@@ -7846,8 +7540,6 @@ Outros Recursos não 369.263,00 392.993,00 416.327,00 441.019,00 1.619.602,00 15
 Região I 180,00 180,00 180,00 180,00 720,00 Total 180,00 180,00 180,00 180,00 720,00
 
 Dados Financeiros Consolidados do Programa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 146
 
 21.075.906,00 22.377.532,00 21.077.113,00 22.452.313,00 86.982.864,00
 
@@ -7909,8 +7601,6 @@ Hora 12,00 2023-07-27 Mensal Regional
 
 Fonte
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 147
-
 SISTEMA GLPI Índice 2024 2025 2026 2027 Esperado 12,00 12,00 12,00 12,00
 
 Indicador: Municípios Atendidos pela INFOVIA
@@ -7948,8 +7638,6 @@ Garantir o pleno funcionamento dos sistemas computacionais utilizados % pelos ó
 1.350.541,00 1.408.915,00 747.334,00 510.137,00 4.016.927,00
 
 Outros Recursos não 160.435,00 170.745,00 180.883,00 191.611,00 703.674,00 15010 Vinculados Total: 1.510.976,00 1.579.660,00 928.217,00 701.748,00 4.720.601,00 Despesas de Capital
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 148
 
 90.000,00 90.000,00 90.000,00 90.000,00 360.000,00
 
@@ -7991,8 +7679,6 @@ Total da Unidade: 29.588.896,00 30.503.217,00 27.285.608,00 29.277.532,00 116.65
 
 Justificativa
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 149
-
 Desenvolver atividades-meios para o bom desenvolvimento das funções operacionais-fins da Unidade para qual foi criada por lei, visando à eficiência e eficácia das Políticas Públicas do Poder Executivo.
 
 Eixo Estratégico Gerente
@@ -8033,8 +7719,6 @@ Outros Recursos não 5.885,00 6.264,00 6.635,00 7.029,00 25.813,00 15010 Vincula
 
 Região I 117,00 117,00 117,00 117,00 468,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 150
-
 Total 117,00 117,00 117,00 117,00 468,00
 
 Ação: 11.008.04.128.1015.2096 - FORMAR, QUALIFICAR, TREINAR E CAPACITAR RECURSOS HUMANOS.
@@ -8072,8 +7756,6 @@ Viabilizar o pagamento de mão de obra de reeducandos do sistema prisional do Es
 Trata-se de ação executada por meio de descentralização do recurso para pagamento de mão de obra de reeducandos do sistema prisional do Estado de Rondônia, realizado pelas unidades do estado para o Fundo Penitenciário. Haverá a descentralização dos valores utilizando esta ação na origem e no destino para melhor rastreabilidade dos recursos.
 
 Pagamentos realizados para reeducandos Un
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 151
 
 21.972,00 24.384,00 27.072,00 30.192,00 103.620,00
 
@@ -8125,8 +7807,6 @@ Fonte
 
 Relatório Anual de Licitações elaborado pela unidade Índice 2024 2025 2026 2027 Esperado 100,00 95,00 90,00 85,00 Ação: 11.008.04.122.2058.1523 - REALIZAR PROJETO PARA COMPRAS COMPARTILHADAS DO PODER EXECUTIVO
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 152
-
 Viabilizar a elaboração de Projeto Técnico que conterá estudo sobre o resultado da possível implantação e idealização das compras compartilhadas em âmbito estadual de Rondônia.
 
 Realizar benchmarking através de visitas em órgãos públicos do Brasil na busca das melhores práticas de Compras compartilhadas e promover Oficinas aos servidores do Estado de Rondônia.
@@ -8169,8 +7849,6 @@ Desenvolver atividades meio de forma a subsidiar o alcance dos objetivos, finali
 
 Eixo Estratégico Gerente
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 153
-
 Gestão Estratégica Anderson Assunção
 
 Público Alvo
@@ -8208,8 +7886,6 @@ Servidor remunerado Un
 Outros Recursos não 147.964,00 157.473,00 166.823,00 176.717,00 648.977,00 15010 Vinculados Total: 8.155.608,00 8.679.711,00 9.195.073,00 9.740.422,00 35.770.814,00 Total Geral: 8.155.608,00 8.679.711,00 9.195.073,00 9.740.422,00 35.770.814,00
 
 Região I 1.353,00 1.353,00 1.353,00 1.353,00 1.353,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 154
 
 Total 1.353,00 1.353,00 1.353,00 1.353,00 1.353,00
 
@@ -8251,8 +7927,6 @@ Ação: 11.009.04.123.1015.4103 - MANTER A MÃO DE OBRA REEDUCANDA
 
 Viabilizar o pagamento de mão de obra de reeducandos do sistema prisional do Estado de Rondônia, por meio de descentralização realizada pelas unidades do estado para o Fundo Penitenciário.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 155
-
 Trata-se de ação executada por meio de descentralização do recurso para pagamento de mão de obra de reeducandos do sistema prisional do Estado de Rondônia, realizado pelas unidades do estado para o Fundo Penitenciário. Haverá a descentralização dos valores utilizando esta ação na origem e no destino para melhor rastreabilidade dos recursos.
 
 Pagamentos realizados para reeducandos Un
@@ -8288,8 +7962,6 @@ Público Alvo
 Administração pública em geral Objetivo: Repasse de recursos na participação de consórcios públicos, para fomentar políticas públicas para o desenvolvimento do Estado de Rondônia.
 
 Indicador: Consórcio Mantido
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 156
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
@@ -8328,8 +8000,6 @@ Repasse financeiro Un
 950.000,00 950.000,00 950.000,00 950.000,00 3.800.000,00
 
 Total: 950.000,00 950.000,00 950.000,00 950.000,00 3.800.000,00 Total Geral: 950.000,00 950.000,00 950.000,00 950.000,00 3.800.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 157
 
 Região I 4,00 4,00 4,00 4,00 16,00 Total 4,00 4,00 4,00 4,00 16,00
 
@@ -8375,8 +8045,6 @@ Cidadania Paulo Robson Batista de Sousa
 
 Público Alvo
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 158
-
 Cidadão que necessitar dos serviços assistenciais. Objetivo: Promover a qualidade e celeridade dos processos de atendimento; resgatar a credibilidade do cidadão no serviço público, bem como a do agente público.
 
 Indicador: Unidades Mantidas
@@ -8416,8 +8084,6 @@ Dados Financeiros Consolidados do Programa
 Total: 10.579.742,00 11.286.362,00 11.332.396,00 12.480.670,00 45.679.170,00 Despesas de Capital
 
 0,00 500.000,00 500.000,00 500.000,00 1.500.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 159
 
 Total: 0,00 500.000,00 500.000,00 500.000,00 1.500.000,00 Total Geral: 10.579.742,00 11.786.362,00 11.832.396,00 12.980.670,00 47.179.170,00
 
@@ -8461,8 +8127,6 @@ Havendo recursos serão retomadas as atividades planejadas anteriormente complem
 
 Campanhas publicitárias veiculadas; ações publicitárias de menor vulto realizadas. Havendo os recursos previstos inicialmente, amplia-se para Un produtos como notícias produzidas (mensuradas pelo clipping de notícias); eventos realizados; treinamentos realizados.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 160
-
 26.674.219,00 26.674.219,00 26.674.219,00 26.674.219,00 106.696.876,00
 
 Total: 26.674.219,00 26.674.219,00 26.674.219,00 26.674.219,00 106.696.876,00 Total Geral: 26.674.219,00 26.674.219,00 26.674.219,00 26.674.219,00 106.696.876,00
@@ -8494,8 +8158,6 @@ Total: 27.374.219,00 27.374.219,00 27.374.219,00 27.374.219,00 109.496.876,00 To
 Órgão: 11.000 - GOVERNADORIA Unidade: 11.009 - Superintendência de Gestão dos Gastos Públicos Administrativos Programa: 2133 - FORTALECIMENTO DO DESENVOLVIMENTO REGIONAL
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 161
 
 O desenvolvimento socioeconômico do Estado de Rondônia perpassa por macropolíticas públicas estabelecidas pelas unidades Governamentais, o apoio para fortalecimento dessas políticas junto as prefeituras dos 52 Municípios e sociedade civil é competência das Secretarias Executivas Regionais as quais fomentam e buscam o desenvolvimento mais amiúde valorizando os recursos e realidades locais, sendo as mesmas fundamentais desde os diagnósticos e busca de soluções muitas vezes dentro da própria região. A busca pelo desenvolvimento requer inovações de metodologias e benchmarking que se busca com a participação do Estado no Consórcio Brasil Central BrC que traz projetos para melhorar indicadores de competências Estaduais e Municipais, o programa busca trazer esse desenvolvimento regional para todas as dez regiões do Estado por meio da implantação de 09 NÚCLEOS DE PROJETOS REGIONAIS que serão a base, instâncias de integração para o desenvolvimento regional local onde estão estabelecidos órgãos do Governo Federal, Estadual, e Municipal a serviço e diálogo da Sociedade Civil Organizada.
 
@@ -8539,8 +8201,6 @@ Coordenação das Secretarias Executivas Regionais Índice 2024 2025 2026 2027 E
 
 Apoiar as ações de políticas públicas das unidades governamentais nos 09 polos regionais existentes e estabelecidos com equipes técnicas, articulando e integrando o Governo do Estado com as Organizações da Sociedade Civil, treinando e capacitando os órgãos do Governo, prefeituras e legislativo objetivando a criação dos NÚCLEO DE PROJETOS num arranjo institucional na busca constante do Desenvolvimento Regional sustentável buscando a inovação e intercâmbios metodológicos.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 162
-
 Com articulações de integração do arranjo institucional, formalização legal com os termos de cooperação técnicas, regimentos internos de cada núcleo de projetos, capacitações técnicas voltadas a projetos para os municípios com adesão ao núcleo de projetos e associações, além de suporte e infraestrutura para as Secretarias Executivas Regionais para que as mesmas possam manter em pleno funcionamento os Núcleos de Projetos Regionais.
 
 Fomentar políticas públicas regionalizadas %
@@ -8574,8 +8234,6 @@ Total da Unidade: 224.298.293,00 216.749.330,00 223.235.947,00 237.486.520,00 90
 Órgão: 11.000 - GOVERNADORIA Unidade: 11.010 - Fundo Especial de Modernização Procuradoria-Geral do Estado de Rondônia Programa: 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 163
 
 Buscar capacitação dos membros e servidores, sendo essencial para que as atribuições profissionais sejam realizados de forma mais eficaz, eficiente e ética. Além disso, a capacitação aumenta o conhencimento dos individuos, melhorando as habilidades, destreza e desenvolve ou modifica comportamentos, contribuindo para que os Servidores tomem decisões mais seguras no desempenho de suas funções.
 
@@ -8614,8 +8272,6 @@ Região I 1,00 1,00 1,00 1,00 4,00 Total 1,00 1,00 1,00 1,00 4,00
 Dados Financeiros Consolidados do Programa
 
 17590 Recursos vinculados a fundo 2.481.000,00 2.550.000,00 2.611.000,00 2.776.000,00 10.418.000,00 Total: 2.481.000,00 2.550.000,00 2.611.000,00 2.776.000,00 10.418.000,00 Total Geral: 2.481.000,00 2.550.000,00 2.611.000,00 2.776.000,00 10.418.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 164
 
 Órgão: 11.000 - GOVERNADORIA Unidade: 11.010 - Fundo Especial de Modernização Procuradoria-Geral do Estado de Rondônia Programa: 2085 - FORTALECIMENTO DA ESTRUTURA FÍSICA DA PGE/RO
 
@@ -8656,8 +8312,6 @@ Região I 1,00 1,00 1,00 1,00 4,00 Região V 1,00 1,00 1,00 1,00 4,00 Região VI
 Dados Financeiros Consolidados do Programa
 
 17590 Recursos vinculados a fundo 964.159,00 993.549,00 1.132.700,00 1.216.300,00 4.306.708,00 Total: 964.159,00 993.549,00 1.132.700,00 1.216.300,00 4.306.708,00 Despesas de Capital
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 165
 
 17590 Recursos vinculados a fundo 500.000,00 510.000,00 520.000,00 300.000,00 1.830.000,00 Total: 500.000,00 510.000,00 520.000,00 300.000,00 1.830.000,00 Total Geral: 1.464.159,00 1.503.549,00 1.652.700,00 1.516.300,00 6.136.708,00
 
@@ -8702,8 +8356,6 @@ Região I 1,00 1,00 1,00 1,00 4,00 Total 1,00 1,00 1,00 1,00 4,00
 Dados Financeiros Consolidados do Programa
 
 17590 Recursos vinculados a fundo 1.562.000,00 1.632.500,00 1.577.527,00 1.582.619,00 6.354.646,00 Total: 1.562.000,00 1.632.500,00 1.577.527,00 1.582.619,00 6.354.646,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 166
 
 Despesas de Capital
 
@@ -8753,8 +8405,6 @@ Desenvolvimento Econômico Kívia Vilarim Pereira Dos Santos
 
 Público Alvo
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 167
-
 Empresas dos setores Agroindustriais, Industriais, Comerciais, Mineração, Prestação de Serviços, Turismo, Empreendedores e Microempreendedores, Cooperativas, de Tecnologia, Inovação, Indústria da Construção Civil, Farmacêutica e Médica Objetivo: Proporcionar o desenvolvimento econômico do Estado de Rondônia, através do fomento e desenvolvimento das cadeias produtivas, do Empreendedorismo, promoção do desenvolvimento e ampliação do parque industrial e tecnológico do Estado através da mitigação da cultura da inovação, ciência e tecnologia.
 
 Indicador: Concessões de Incentivos Tributários
@@ -8797,8 +8447,6 @@ Pessoas Atendidas Un
 
 Região I 4.000,00 4.000,00 4.000,00 4.000,00 16.000,00 Região II 2.000,00 2.000,00 2.000,00 2.000,00 8.000,00 Região III 2.000,00 2.000,00 2.000,00 2.000,00 8.000,00 Região VI 2.000,00 2.000,00 2.000,00 2.000,00 8.000,00 Região V 2.000,00 2.000,00 2.000,00 2.000,00 8.000,00 Região VI 2.000,00 2.000,00 2.000,00 2.000,00 8.000,00 Região VII 2.000,00 2.000,00 2.000,00 2.000,00 8.000,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 168
-
 Região VIII 2.000,00 2.000,00 2.000,00 2.000,00 8.000,00 Região X 2.000,00 2.000,00 2.000,00 2.000,00 8.000,00 Total 20.000,00 20.000,00 20.000,00 20.000,00 80.000,00
 
 11.013.19.573.2000.4144 - PROMOVER A MODERNIZAÇÃO E DESENVOLVIMENTO DA ECONOMIA POR MEIO DA CIÊNCIA E Ação: TECNOLOGIA E INOVAÇÃO
@@ -8823,8 +8471,6 @@ Proporcionar recursos para concessão de microcrédito, capacitação em gestão
 
 Fomento as Micro, Pequenas e Médias empresas e empreendedores de pequenos negócios através do PROAMPE e feiras de Un empreendendedorismo.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 169
-
 18990 Outros Recursos Vinculados 11.895.866,00 12.471.625,00 12.956.770,00 11.956.013,00 49.280.274,00 Total: 11.895.866,00 12.471.625,00 12.956.770,00 11.956.013,00 49.280.274,00 Total Geral: 11.895.866,00 12.471.625,00 12.956.770,00 11.956.013,00 49.280.274,00
 
 Região I 222,00 265,00 312,00 360,00 1.159,00 Região II 299,00 351,00 412,00 586,00 1.648,00 Região III 187,00 265,00 377,00 533,00 1.362,00 Região VI 149,00 211,00 298,00 337,00 995,00 Região V 187,00 211,00 240,00 297,00 935,00 Região VI 261,00 324,00 402,00 545,00 1.532,00 Região VII 261,00 301,00 348,00 337,00 1.247,00 Região VIII 261,00 301,00 348,00 337,00 1.247,00 Região IX 149,00 188,00 236,00 421,00 994,00 Região X 75,00 133,00 238,00 302,00 748,00 Total 2.051,00 2.550,00 3.211,00 4.055,00 11.867,00
@@ -8846,8 +8492,6 @@ Região I 10,00 10,00 10,00 10,00 40,00 Região II 5,00 5,00 5,00 5,00 20,00 Reg
 Ação: 11.013.22.661.2000.4147 - INCENTIVAR A PROMOÇÃO DO DESENVOLVIMENTO ECONÔMICO
 
 Assegurar recursos para operacionalização dos Programas de Natureza Tributária, Natureza Locacional e Repasses de recursos Financeiros.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 170
 
 O FIDER, apoia a política de Desenvolvimento do Estado de Rondônia, por meio dos Incentivos de Natureza Tributária, que consiste na outorga de crédito presumido de ICMS a empreendimentos industriais e agroindustriais, com abrangência em todo território estadual, bem como o Incentivo de Natureza Locacional, que consiste na Concessão de Áreas no Distrito Industrial de Porto Velho, através de chamamento público e Incentivos de repasses financeiros em consonância com os subprogramas do PRODIC.
 
@@ -8872,8 +8516,6 @@ Relatórios, Estudos e Painéis em Sítios Eletrônicos (Infraestrutura de % dad
 Região I 100,00 100,00 100,00 100,00 100,00 Total 100,00 100,00 100,00 100,00 100,00
 
 11.013.22.122.2000.4149 - ASSEGURAR APOIO FINANCEIRO, ADMINISTRATIVO E LOGÍSTICO ÀS COORDENADORIAS Ação: CONSULTIVAS DE INDÚSTRIA E COMÉRCIO E DE INCENTIVO TRIBUTÁRIO
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 171
 
 Proporcionar o apoio financeiro, administrativo e logístico necessários ao suporte das atividades das Coordenadorias Consultivas de Indústria e Comércio e de Incentivo Tributário, em cumprimento ao Art. 3º, Inciso I, do Regulamento do Fundo de Investimento e de Desenvolvimento Industrial do Estado de Rondônia - FIDER, aprovado pelo Decreto 10.677/2003.
 
@@ -8913,8 +8555,6 @@ Indicador: Estabelecimento Fiscalizado
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 172
-
 Unidade 2.000,00 2023-08-09 Anual Estadual
 
 Fonte
@@ -8952,8 +8592,6 @@ Atendimentos, Audiências e Fiscalizações Un
 17590 Recursos vinculados a fundo 50.000,00 70.000,00 55.565,00 80.000,00 255.565,00 Total: 50.000,00 70.000,00 55.565,00 80.000,00 255.565,00 Total Geral: 413.211,00 403.872,00 455.565,00 478.344,00 1.750.992,00
 
 Região I 8.500,00 9.000,00 1.000,00 10.500,00 29.000,00 Região II 5.500,00 6.000,00 6.500,00 7.000,00 25.000,00 Região III 2.000,00 2.500,00 3.000,00 3.500,00 11.000,00 Região VI 1.000,00 1.500,00 2.000,00 3.000,00 7.500,00 Região V 4.000,00 4.500,00 5.000,00 6.000,00 19.500,00 Região VI 2.000,00 2.500,00 3.000,00 3.500,00 11.000,00 Região VII 3.000,00 4.000,00 5.700,00 6.800,00 19.500,00 Região VIII 2.500,00 3.200,00 4.700,00 5.700,00 16.100,00 Região IX 800,00 1.500,00 2.000,00 3.000,00 7.300,00 Total 29.300,00 34.700,00 32.900,00 49.000,00 145.900,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 173
 
 Dados Financeiros Consolidados do Programa
 
@@ -8997,8 +8635,6 @@ Pessoas empregadas Un
 
 Região I 3.000,00 3.000,00 3.000,00 3.000,00 12.000,00 Região II 200,00 200,00 200,00 200,00 800,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 174
-
 Região III 100,00 100,00 100,00 100,00 400,00 Região VI 100,00 100,00 100,00 100,00 400,00 Região V 200,00 200,00 200,00 200,00 800,00 Região VI 200,00 200,00 200,00 200,00 800,00 Região VII 200,00 200,00 200,00 200,00 800,00 Região VIII 100,00 100,00 100,00 100,00 400,00 Região X 50,00 50,00 50,00 50,00 200,00 Total 4.150,00 4.150,00 4.150,00 4.150,00 16.600,00
 
 Dados Financeiros Consolidados do Programa
@@ -9039,8 +8675,6 @@ Ação: 11.020.04.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNI
 
 Prover os meios administrativos para a gestão dos programas e ações da instituição e para o funcionamento da unidade.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 175
-
 Contratação de produtos e serviços necessários para a manutenção da unidade.
 
 Unidade Mantida. Un
@@ -9079,8 +8713,6 @@ Contratação/Disponibilização de cursos/Capacitações/Pós-Graduação para 
 
 Servidor capacitado e treinado. Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 176
-
 Programas PDES:
 
 Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
@@ -9118,8 +8750,6 @@ Outros Recursos não 173.812,00 184.981,00 195.965,00 207.587,00 762.345,00 1501
 Total: 173.812,00 184.981,00 195.965,00 207.587,00 762.345,00 Total Geral: 18.965.295,00 20.373.172,00 20.659.497,00 21.801.423,00 81.799.387,00
 
 Órgão: 11.000 - GOVERNADORIA Unidade: 11.020 - Contabilidade Geral do Estado Programa: 2148 - MODERNIZAR A CONTABILIDADE GERAL DO ESTADO
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 177
 
 Justificativa
 
@@ -9181,8 +8811,6 @@ Porcentagem 2024-12-31 Anual Estadual
 
 Fonte
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 178
-
 Sistema de Controle Interno Índice 2024 2025 2026 2027 Esperado 80,00 90,00 95,00 100,00
 
 Indicador: Porcentagem de controles internos que estão em conformidade com as normas contábeis
@@ -9225,8 +8853,6 @@ Obter estratégias para propagar informações contábeis, fiscais e orçamentá
 
 Através de sites, relatórios, painéis interativos e distribuição de exemplares do balanço cidadão.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 179
-
 Apresentar ao cidadão rondoniense, órgãos de controles e demais setores da sociedade um instrumento de fácil compreensão, com linguagem clara e objetiva, sobre a administração transparente dos recursos públicos e Un auxiliá lo no controle e na fiscalização dos valores aplicados nas áreas principais: Saúde, Educação, Segurança e Assistência Social.
 
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
@@ -9266,8 +8892,6 @@ Recolhimento mensal da Contribuição legal e repasse ao Fundo de Formação do 
 Recursos provenientes de 120.000,00 124.000,00 129.000,00 133.000,00 506.000,00 17530 taxas e contribuições Total: 120.000,00 124.000,00 129.000,00 133.000,00 506.000,00 Total Geral: 120.000,00 124.000,00 129.000,00 133.000,00 506.000,00
 
 Dados Financeiros Consolidados do Programa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 180
 
 Recursos provenientes de 120.000,00 124.000,00 129.000,00 133.000,00 506.000,00 17530 taxas e contribuições Total: 120.000,00 124.000,00 129.000,00 133.000,00 506.000,00 Total Geral: 120.000,00 124.000,00 129.000,00 133.000,00 506.000,00
 
@@ -9309,8 +8933,6 @@ Servidor remunerado Un
 
 Recursos provenientes de 1.992.624,00 2.060.400,00 2.132.400,00 2.203.200,00 8.388.624,00 17530 taxas e contribuições Total: 1.992.624,00 2.060.400,00 2.132.400,00 2.203.200,00 8.388.624,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 181
-
 Total Geral: 1.992.624,00 2.060.400,00 2.132.400,00 2.203.200,00 8.388.624,00
 
 Região I 78,00 78,00 78,00 78,00 78,00 Região II 3,00 3,00 3,00 3,00 3,00 Região III 1,00 1,00 1,00 1,00 1,00 Região V 5,00 5,00 5,00 5,00 5,00 Região VI 3,00 3,00 3,00 3,00 3,00 Região VII 3,00 3,00 3,00 3,00 3,00 Região VIII 2,00 2,00 2,00 2,00 2,00 Região X 1,00 1,00 1,00 1,00 1,00 Total 96,00 96,00 96,00 96,00 96,00
@@ -9336,8 +8958,6 @@ Recursos provenientes de 300.000,00 313.500,00 407.000,00 488.500,00 1.509.000,0
 Órgão: 11.000 - GOVERNADORIA Unidade: 11.022 - Junta Comercial do Estado de Rondônia Programa: 1260 - SIMPLIFICAÇÃO DO REGISTRO E DA LEGALIZAÇÃO DE EMPRESAS
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 182
 
 Manutenção e aprimoramento da Redesim Rondônia e o sistema integrado de registro e legalização de empresas com foco na desburocratização e automatização dos processo de registro e legalização para estimular a abertura e regularização de empresas reduzindo a informalidade e contribuindo para o desenvolvimento econômico e a geração de emprego e renda.
 
@@ -9370,8 +8990,6 @@ Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Moder
 Recursos provenientes de 241.300,00 247.400,00 257.950,00 264.050,00 1.010.700,00 17530 taxas e contribuições Total: 241.300,00 247.400,00 257.950,00 264.050,00 1.010.700,00 Total Geral: 241.300,00 247.400,00 257.950,00 264.050,00 1.010.700,00
 
 Região I 3,00 3,00 3,00 3,00 3,00 Região II 8,00 8,00 8,00 8,00 8,00 Região III 5,00 5,00 5,00 5,00 5,00 Região VI 4,00 4,00 4,00 4,00 4,00 Região V 5,00 5,00 5,00 5,00 5,00 Região VI 7,00 7,00 7,00 7,00 7,00 Região VII 7,00 7,00 7,00 7,00 7,00 Região VIII 7,00 7,00 7,00 7,00 7,00 Região IX 4,00 4,00 4,00 4,00 4,00 Região X 2,00 2,00 2,00 2,00 2,00 Total 52,00 52,00 52,00 52,00 52,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 183
 
 Dados Financeiros Consolidados do Programa
 
@@ -9411,8 +9029,6 @@ Viabilizar remuneração de servidores com auxílios
 
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 184
-
 Servidor remunerado Un
 
 182.712,00 194.453,00 205.999,00 218.217,00 801.381,00
@@ -9444,8 +9060,6 @@ Trata-se de ação executada por meio de descentralização do recurso para paga
 Pagamentos realizados para reeducandos Un
 
 Outras Transferências de Convênios ou Instrumentos 90.000,00 90.000,00 95.000,00 98.000,00 373.000,00 17000 Congêneres da União Total: 90.000,00 90.000,00 95.000,00 98.000,00 373.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 185
 
 Total Geral: 90.000,00 90.000,00 95.000,00 98.000,00 373.000,00
 
@@ -9487,8 +9101,6 @@ Estabelecer adequada transparência e confiança com base em ensaios imparciais.
 
 Através de visita aos estabelecimentos e verificação dos instrumentos de medir
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 186
-
 Instrumentos de medir e medidas materializadas verificados Un
 
 Programas PDES: Diretriz Competitividade Sustentável Programa 012 - Desenvolvimento da Indústria
@@ -9510,8 +9122,6 @@ Programas PDES: Diretriz Competitividade Sustentável Programa 012 - Desenvolvim
 Outras Transferências de Convênios ou Instrumentos 200.000,00 270.000,00 340.000,00 410.000,00 1.220.000,00 17000 Congêneres da União Total: 200.000,00 270.000,00 340.000,00 410.000,00 1.220.000,00 Total Geral: 200.000,00 270.000,00 340.000,00 410.000,00 1.220.000,00
 
 Região I 2.498,00 2.747,00 2.884,00 3.028,00 11.157,00 Região II 801,00 841,00 883,00 927,00 3.452,00 Região III 416,00 457,00 479,00 502,00 1.854,00 Região VI 238,00 261,00 274,00 287,00 1.060,00 Região V 727,00 799,00 838,00 879,00 3.243,00 Região VI 618,00 679,00 712,00 747,00 2.756,00 Região VII 663,00 699,00 733,00 769,00 2.864,00 Região VIII 554,00 609,00 639,00 670,00 2.472,00 Região IX 261,00 287,00 301,00 316,00 1.165,00 Região X 206,00 226,00 237,00 248,00 917,00 Total 6.982,00 7.605,00 7.980,00 8.373,00 30.940,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 187
 
 Ação: 11.023.04.665.2051.2345 - FISCALIZAR PRODUTOS PRÉ-EMBALADOS
 
@@ -9546,8 +9156,6 @@ Desenvolvimento Econômico Ayrton Senna Ferreira Lucena Oliveira
 Público Alvo
 
 Servidores do órgão e usuários dos serviços do IPEM/RO. Objetivo: Construções de novas instalações dos laboratórios e ambientes de trabalho em conformidade com as atribuições delegadas pelo INMETRO, implementação de novos ramos de atuação da fiscalização no Estado de Rondônia,
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 188
 
 Indicador: CONSTRUÇÃO DE SEDE DO IPEM
 
@@ -9590,8 +9198,6 @@ Outras Transferências de Convênios ou Instrumentos 1.000,00 1.000,00 1.000,00 
 Região I 10,00 20,00 30,00 40,00 100,00 Total 10,00 20,00 30,00 40,00 100,00
 
 Dados Financeiros Consolidados do Programa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 189
 
 Despesas de Capital
 
@@ -9636,8 +9242,6 @@ Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Moder
 2.450.758,00 2.541.810,00 2.693.244,00 2.852.448,00 10.538.260,00
 
 Total: 2.450.758,00 2.541.810,00 2.693.244,00 2.852.448,00 10.538.260,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 190
 
 Total Geral: 2.450.758,00 2.541.810,00 2.693.244,00 2.852.448,00 10.538.260,00
 
@@ -9685,8 +9289,6 @@ Unidade Mantida. Un
 
 Programas PDES:
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 191
-
 Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
 2.813.503,00 2.918.031,00 3.091.880,00 3.274.648,00 12.098.062,00
@@ -9717,8 +9319,6 @@ Região I 533,00 533,00 533,00 533,00 533,00 Região II 89,00 89,00 89,00 89,00 
 
 Ação: 11.025.26.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 192
-
 Viabilizar remuneração de pessoal ativo e encargos sociais, bem como a contribuição do Estado para o custeio dos regime de previdência próprio e complementar.
 
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
@@ -9747,8 +9347,6 @@ Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Moder
 
 Outros Recursos não 211.501,00 254.644,00 269.534,00 285.756,00 1.021.435,00 15010 Vinculados Transf. da União Referentes às participações destinadas 3.825.000,00 3.967.109,00 4.203.459,00 4.451.935,00 16.447.503,00 17200 ao FEP - Lei 9.478/1997 Total: 8.430.000,00 8.778.481,00 9.301.199,00 9.851.306,00 36.360.986,00 Despesas de Capital
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 193
-
 Transf. da União Referentes às participações destinadas 550.000,00 570.433,00 604.418,00 640.360,00 2.365.211,00 17200 ao FEP - Lei 9.478/1997 Total: 550.000,00 570.433,00 604.418,00 640.360,00 2.365.211,00 Total Geral: 8.980.000,00 9.348.914,00 9.905.617,00 10.491.666,00 38.726.197,00
 
 Região I 2,00 2,00 2,00 2,00 2,00 Região II 3,00 3,00 3,00 3,00 3,00 Região III 3,00 3,00 3,00 3,00 3,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região V 3,00 3,00 3,00 3,00 3,00 Região VI 3,00 3,00 3,00 3,00 3,00 Região VII 3,00 3,00 3,00 3,00 3,00 Região VIII 2,00 2,00 2,00 2,00 2,00 Região IX 1,00 1,00 1,00 1,00 1,00 Total 21,00 21,00 21,00 21,00 21,00
@@ -9774,8 +9372,6 @@ Região II 31,00 31,00 31,00 31,00 31,00 Região III 36,00 36,00 36,00 36,00 36,
 Dados Financeiros Consolidados do Programa
 
 154.197.419,00 156.247.462,00 162.968.489,00 171.238.045,00 644.651.415,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 194
 
 Outros Recursos não 3.133.921,00 3.357.005,00 3.556.160,00 3.767.245,00 13.814.331,00 15010 Vinculados Transf. da União Referentes às participações destinadas 3.825.000,00 3.967.109,00 4.203.459,00 4.451.935,00 16.447.503,00 17200 ao FEP - Lei 9.478/1997 18990 Outros Recursos Vinculados 5.475.097,00 5.678.511,00 6.016.824,00 6.372.493,00 23.542.925,00 Total: 166.631.437,00 169.250.087,00 176.744.932,00 185.829.718,00 698.456.174,00 Despesas de Capital
 
@@ -9817,8 +9413,6 @@ Programas PDES: Diretriz Competitividade Sustentável Programa 016 - Infraestrut
 
 Total: 0,00 834.306,00 356.784,00 320.690,00 1.511.780,00 Despesas de Capital
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 195
-
 2.000.000,00 1.351.457,00 643.216,00 679.310,00 4.673.983,00
 
 Total: 2.000.000,00 1.351.457,00 643.216,00 679.310,00 4.673.983,00 Total Geral: 2.000.000,00 2.185.763,00 1.000.000,00 1.000.000,00 6.185.763,00
@@ -9854,8 +9448,6 @@ Total: 0,00 834.306,00 356.784,00 320.690,00 1.511.780,00 Despesas de Capital
 Total: 2.300.000,00 1.788.609,00 1.148.901,00 1.194.960,00 6.432.470,00 Total Geral: 2.300.000,00 2.622.915,00 1.505.685,00 1.515.650,00 7.944.250,00
 
 Órgão: 11.000 - GOVERNADORIA Unidade: 11.025 - Departamento Estadual de Estradas de Rodagem e Transportes
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 196
 
 Programa: 2106 - DESENVOLVIMENTO DA INFRAESTRUTURA DE TRANSPORTE E LOGÍSTICA
 
@@ -9903,8 +9495,6 @@ Programas PDES: Diretriz Competitividade Sustentável Programa 016 - Infraestrut
 
 Transf. da União Referentes às participações destinadas 23.000.000,00 29.500.000,00 31.827.097,00 33.117.623,00 117.444.720,00 17200 ao FEP - Lei 9.478/1997 Total: 55.669.437,00 51.228.492,00 55.290.761,00 58.376.955,00 220.565.645,00 Despesas de Capital
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 197
-
 7.544.425,00 7.504.639,00 4.720.802,00 3.076.326,00 22.846.192,00
 
 Recursos da Contribuição de Intervenção no Domínio 5.144.499,00 5.102.800,00 5.404.010,00 5.582.128,00 21.233.437,00 17500 Econômico - CIDE Total: 12.688.924,00 12.607.439,00 10.124.812,00 8.658.454,00 44.079.629,00 Total Geral: 68.358.361,00 63.835.931,00 65.415.573,00 67.035.409,00 264.645.274,00
@@ -9928,8 +9518,6 @@ Outros Recursos não 500.000,00 518.576,00 549.472,00 581.952,00 2.150.000,00 15
 Transf. da União Referentes às participações destinadas 9.855.501,00 9.897.200,00 9.595.990,00 9.417.873,00 38.766.564,00 17200 ao FEP - Lei 9.478/1997 Recursos da Contribuição de Intervenção no Domínio 5.144.499,00 5.102.799,00 5.404.010,00 5.582.127,00 21.233.435,00 17500 Econômico - CIDE Total: 15.000.000,00 14.999.999,00 15.000.000,00 15.000.000,00 59.999.999,00 Total Geral: 16.030.000,00 16.068.267,00 16.131.911,00 16.198.821,00 64.428.999,00
 
 Região I 43,01 0,00 0,00 0,00 43,01 Região II 14,34 0,00 0,00 7,62 21,96 Região III 0,00 19,47 30,45 0,00 49,92 Região V 10,48 26,84 51,81 0,00 89,13
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 198
 
 Região VI 0,00 0,00 17,74 0,00 17,74 Região VII 0,00 0,00 0,00 92,38 92,38 Região VIII 32,17 0,00 0,00 0,00 32,17 Região X 0,00 53,69 0,00 0,00 53,69 Total 100,00 100,00 100,00 100,00 400,00
 
@@ -9973,8 +9561,6 @@ Promover o gerenciamento dos recursos através de convênios com órgãos da esf
 
 Instrumentos celebrados com os entes federais %
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 199
-
 Programas PDES: Diretriz Competitividade Sustentável Programa 016 - Infraestrutura Logística de Transporte
 
 60.000,00 61.857,00 64.947,00 68.195,00 254.999,00
@@ -10012,8 +9598,6 @@ Dados Financeiros Consolidados do Programa
 Total: 60.000,00 61.857,00 64.947,00 68.195,00 254.999,00 Despesas de Capital
 
 507.000,00 544.427,00 606.658,00 672.093,00 2.330.178,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 200
 
 Outras Transferências de Convênios ou Instrumentos 19.549.981,00 20.527.524,00 21.553.951,00 22.631.704,00 84.263.160,00 17000 Congêneres da União Total: 20.056.981,00 21.071.951,00 22.160.609,00 23.303.797,00 86.593.338,00 Total Geral: 20.116.981,00 21.133.808,00 22.225.556,00 23.371.992,00 86.848.337,00
 
@@ -10057,8 +9641,6 @@ Transf. da União Referentes às participações destinadas 1.782.177,00 2.071.7
 
 Outros Recursos não 300.000,00 311.145,00 329.683,00 349.171,00 1.289.999,00 15010 Vinculados Total: 2.600.000,00 2.696.595,00 2.857.252,00 3.026.151,00 11.179.998,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 201
-
 Total Geral: 11.681.478,00 12.636.405,00 14.011.982,00 16.534.507,00 54.864.372,00
 
 Região II 1,00 1,00 1,00 1,00 1,00 Região V 1,00 1,00 1,00 1,00 1,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região VII 1,00 1,00 1,00 1,00 1,00 Região VIII 1,00 1,00 1,00 1,00 1,00 Região IX 1,00 1,00 1,00 1,00 1,00 Região X 1,00 1,00 1,00 1,00 1,00 Total 7,00 7,00 7,00 7,00 7,00
@@ -10088,8 +9670,6 @@ Transf. da União Referentes às participações destinadas 1.782.177,00 2.071.7
 2.300.000,00 2.385.450,00 2.527.569,00 2.676.980,00 9.889.999,00
 
 Outros Recursos não 300.000,00 311.145,00 329.683,00 349.171,00 1.289.999,00 15010 Vinculados Total: 2.600.000,00 2.696.595,00 2.857.252,00 3.026.151,00 11.179.998,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 202
 
 Total Geral: 12.681.478,00 13.710.710,00 15.163.353,00 17.765.807,00 59.321.348,00
 
@@ -10143,8 +9723,6 @@ Total da Unidade: 293.059.015,00 293.919.937,00 304.870.240,00 319.903.227,00 1.
 
 Órgão: 11.000 - GOVERNADORIA Unidade: 11.026 - Agência de Regulação de Serviços Públicos Delegados do Estado de Rondônia Programa: 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 203
-
 Justificativa
 
 Assegurar a manutenção administrativa da unidade, atender os servidores com auxílios e assegurar a remuneração de pessoal ativo e encargos sociais
@@ -10188,8 +9766,6 @@ Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Moder
 200.144,00 213.006,00 225.653,00 239.037,00 877.840,00
 
 Total: 200.144,00 213.006,00 225.653,00 239.037,00 877.840,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 204
 
 Total Geral: 200.144,00 213.006,00 225.653,00 239.037,00 877.840,00
 
@@ -10235,8 +9811,6 @@ Público Alvo
 
 População do Estado e demais usuários dos sistemas de transportes
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 205
-
 Objetivo: O programa finalístico 2012 tem por objetivo dar cobertura às ações executadas pela autarquia no que tange às atividades de fiscalização e normatização dos serviços públicos delegados do Estado de Rondônia, abrangidos pela Lei Complementar n.º 826, de 09/07/2015, no âmbito do Estado de Rondônia.
 
 Indicador: Normatização e Fiscalização dos Serviços Públicos Delegados
@@ -10266,8 +9840,6 @@ Região I 10,00 10,00 10,00 10,00 40,00 Região II 10,00 10,00 10,00 10,00 40,00
 Dados Financeiros Consolidados do Programa
 
 Outras Transferências de Convênios ou Instrumentos 273.343,00 309.658,00 345.971,00 382.286,00 1.311.258,00 17030 Congêneres -outras Entidades
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 206
 
 Recursos provenientes de 622.232,00 743.705,00 865.178,00 986.651,00 3.217.766,00 17530 taxas e contribuições Total: 895.575,00 1.053.363,00 1.211.149,00 1.368.937,00 4.529.024,00 Despesas de Capital
 
@@ -10309,8 +9881,6 @@ Contratação de produtos e serviços necessários para a manutenção da unidad
 
 Unidade Mantida. Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 207
-
 173.528,00 182.272,00 191.196,00 201.192,00 748.188,00
 
 Total: 173.528,00 182.272,00 191.196,00 201.192,00 748.188,00 Despesas de Capital
@@ -10348,8 +9918,6 @@ Servidor capacitado e treinado. Un
 Total: 58.000,00 0,00 68.000,00 0,00 126.000,00 Total Geral: 58.000,00 0,00 68.000,00 0,00 126.000,00
 
 Região I 4,00 0,00 4,00 0,00 8,00 Total 4,00 0,00 4,00 0,00 8,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 208
 
 Ação: 11.033.19.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS
 
@@ -10389,8 +9957,6 @@ Outros Recursos não 38.285,00 40.746,00 43.166,00 45.726,00 167.923,00 15010 Vi
 
 Total: 91.008,00 45.012,00 60.000,00 90.000,00 286.020,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 209
-
 Total Geral: 2.494.801,00 2.541.162,00 2.764.589,00 2.880.995,00 10.681.547,00
 
 Órgão: 11.000 - GOVERNADORIA Unidade: 11.033 - Fundação Rondônia de Amparo ao Desenv. das Ações Cient. e Tecnol. e a Pesq. do Est de Rondônia Programa: 2086 - C & T E COOPERAÇÃO PARA O DESENVOLVIMENTO
@@ -10419,8 +9985,6 @@ Ranking de competitividade do Centro de Liderança Politica CLP Índice 2024 202
 
 Fomentar projetos e bolsas de pesquisa que promovam a cooperação e a integração estadual, nacional e internacional entre as instituições locais de ensino, pesquisa e inovação tecnológica e empreendedorismo científico, além de apoiar a implementação adequação e modernização da infraestrutura.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 210
-
 Fomentar o amparo à pesquisa básica e aplicada ao desenvolvimento científico e inovação tecnológica no estado que tem como objetivo à melhoria geral da qualidade da sociedade por meio do sistema de CT&I, dessa forma, intensificar o relacionamento entre Instituições de Ensino Superior e Pesquisa, empresas, microempreendedor ao fomentar o apoio à Pesquisa em Inovação Tecnológica, de modo a intensificar o relacionamento entre Instituições de Ensino Superior e Pesquisa, empresas e microempreendedor, por meio da realização de projetos de pesquisa cooperativos e cofinanciados por instituições parceiras.
 
 Fomento a projetos de CT&I que contribua com a resolutividade de demandas em áreas estratégicas do Governo e a formulação de políticas públicas para o desenvolvimento do Estado, por meio de concessão de Un recursos destinados a projetos, bolsa e auxílio-pesquisa para pesquisadores vinculados a instituições de ensino, pesquisa e inovação no âmbito estadual, nacional e internacional.
@@ -10448,8 +10012,6 @@ Outros Recursos não 123.915,00 131.877,00 139.706,00 147.992,00 543.490,00 1501
 Região I 13,00 13,00 13,00 13,00 52,00 Total 13,00 13,00 13,00 13,00 52,00
 
 Ação: 11.033.19.571.2086.2567 - FOMENTAR AO DESENVOLVIMENTO E AO FORTALECIMENTO DO ECOSSISTEMA DE INOVAÇÃO
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 211
 
 Ao fomentar projetos de empreendedorismo científico e de base tecnológica ao pesquisador envolvido no ecossistema de inovação do Estado de Rondônia, visando a melhoria da qualidade de processos e obtenção de novos produtos. Com o objetivo intensificar o registro de patentes e o relacionamento entre Instituições de Ensino Superior e Pesquisa, empresas e microempreendedor, por meio da realização de projetos de pesquisa cooperativos e cofinanciados por instituições parceiras.
 
@@ -10488,8 +10050,6 @@ Gestão Estratégica Isadora Carla Galvão Soares
 Público Alvo
 
 Unidades administrativas direta e indireta do Governo Estadual e municípios de Rondônia
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 212
 
 Objetivo: Prover esta Unidade Orçamentária de recursos financeiros para dar cobertura às despesas enquadradas na Função Encargos Especiais, em conformidade ao Parágrafo Único do Art. 4o da Portaria no 42, de 14 de abril de 1999 do Ministério de Orçamento e Gestão. Ação: 13.001.28.846.0000.0256 - ATENDER EMENDAS PARLAMENTARES
 
@@ -10537,8 +10097,6 @@ Gestão Estratégica Pascalini Carvalho Chagas
 
 Público Alvo
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 213
-
 Unidade administrativa e servidores Objetivo: Prover a Unidade de recursos orçamentários e financeiros para atender as atividades administrativas, manutenção da unidade através de aquisição de bens e contratação de serviços, gestão de pessoal e outras, de natureza administrativa, classificadas como despesas correntes e de capital. Ação: 13.001.04.126.1015.2064 - PROMOVER A GESTÃO DE T.I.
 
 Prover soluções de Tecnologia da Informação e Comunicação (TIC) que agreguem valor, recursos e ativos necessários ao funcionamento e à evolução tecnológica da Secretaria de Estado do Planejamento, Orçamento e Gestão (SEPOG). O objetivo é fortalecer a infraestrutura de TI da SEPOG, garantindo o suporte adequado para suas atividades, bem como possibilitar o aprimoramento contínuo de suas operações por meio de recursos tecnológicos eficientes e atualizados. A ação visa assegurar que a SEPOG esteja equipada com soluções de TIC que atendam às suas necessidades específicas, promovendo maior eficiência, segurança, e contribuindo para o alcance de suas metas institucionais.
@@ -10572,8 +10130,6 @@ Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Moder
 7.714.182,00 2.887.890,00 3.060.369,00 3.241.855,00 16.904.296,00
 
 Total: 7.714.182,00 2.887.890,00 3.060.369,00 3.241.855,00 16.904.296,00 Despesas de Capital
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 214
 
 1.794.074,00 1.909.436,00 2.022.860,00 2.142.818,00 7.869.188,00
 
@@ -10610,8 +10166,6 @@ Outros Recursos não 960.457,00 1.022.200,00 1.082.894,00 1.147.119,00 4.212.670
 Região I 228,00 228,00 228,00 228,00 228,00 Total 228,00 228,00 228,00 228,00 228,00
 
 Ação: 13.001.04.122.1015.2486 - CELEBRAR CONVÊNIOS E INSTRUMENTOS DE REPASSE CONGÊNERES
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 215
 
 Celebração convênios e instrumentos de repasse congêneres para apoiar os entes convenentes na melhoria da qualidade dos serviços públicos entregues à população.
 
@@ -10661,8 +10215,6 @@ Fonte
 
 SEPOG-DEDP Índice 2024 2025 2026 2027 Esperado 12.600,00 12.600,00 12.600,00 12.600,00 Ação: 13.001.04.128.2178.4111 - CAPACITAR E APERFEIÇOAR OS SERVIDORES PÚBLICOS ESTADUAIS
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 216
-
 Promover a formação e o aperfeiçoamento dos Servidores Públicos, através de valorização, capacitação e propostas de modernização da administração publica que assegurem atualizações de conhecimento.
 
 Através de treinamentos, cursos, oficinas, encontros, reuniões, palestras, seminarios, foruns e capacitações de Servidores Públicos.
@@ -10707,8 +10259,6 @@ Público Alvo
 
 Indicador: Instrumentos publicados
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 217
-
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
 Unidade 2023-07-27 Anual Estadual
@@ -10744,8 +10294,6 @@ Relatórios publicados Un
 308.864,00 308.864,00 308.864,00 308.864,00 1.235.456,00
 
 Total: 308.864,00 308.864,00 308.864,00 308.864,00 1.235.456,00 Total Geral: 308.864,00 308.864,00 308.864,00 308.864,00 1.235.456,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 218
 
 Região I 8,00 8,00 8,00 8,00 32,00 Total 8,00 8,00 8,00 8,00 32,00
 
@@ -10797,8 +10345,6 @@ Justificativa
 
 Prover a Unidade de recursos orçamentários e financeiros para atender às atividades administrativas, com aquisição de bens e serviços, gestão de pessoal e outras, de natureza administrativa, classificadas como despesas correntes e de capital.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 219
-
 Eixo Estratégico Gerente
 
 Gestão Estratégica Fernando Luiz Pereira Lima
@@ -10839,8 +10385,6 @@ Prover os meios administrativos para a gestão dos programas e ações da instit
 
 Contratação de produtos e serviços necessários para a manutenção da unidade.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 220
-
 Unidade Mantida. Un
 
 3.567.793,00 2.675.234,00 2.758.041,00 2.840.974,00 11.842.042,00
@@ -10878,8 +10422,6 @@ Servidor remunerado. Un
 18.446.899,00 21.558.978,00 22.936.809,00 24.387.465,00 87.330.151,00
 
 Outros Recursos não 528.585,00 571.529,00 605.463,00 641.372,00 2.346.949,00 15010 Vinculados Total: 18.975.484,00 22.130.507,00 23.542.272,00 25.028.837,00 89.677.100,00 Total Geral: 18.975.484,00 22.130.507,00 23.542.272,00 25.028.837,00 89.677.100,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 221
 
 Região I 385,00 385,00 385,00 385,00 385,00 Total 385,00 385,00 385,00 385,00 385,00
 
@@ -10927,8 +10469,6 @@ Concursos ou Processos Seletivos Realizados Un
 
 Total: 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00 Total Geral: 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 222
-
 Região I 1,00 1,00 1,00 1,00 1,00 Total 1,00 1,00 1,00 1,00 1,00
 
 Ação: 13.006.04.128.2097.2096 - FORMAR, QUALIFICAR, TREINAR E CAPACITAR RECURSOS HUMANOS.
@@ -10975,8 +10515,6 @@ Contratações realizadas e diárias custeadas Un
 
 Programas PDES:
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 223
-
 Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
 5.000,00 5.000,00 5.000,00 5.000,00 20.000,00
@@ -11008,8 +10546,6 @@ Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
 Servidor remunerado Un
 
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 224
 
 Outros Recursos não 2.523.683,00 2.745.756,00 2.985.191,00 3.245.480,00 11.500.110,00 15010 Vinculados Total: 2.523.683,00 2.745.756,00 2.985.191,00 3.245.480,00 11.500.110,00 Total Geral: 2.523.683,00 2.745.756,00 2.985.191,00 3.245.480,00 11.500.110,00
 
@@ -11044,8 +10580,6 @@ Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Moder
 258.067.400,00 274.333.673,00 279.372.207,00 295.952.313,00 1.107.725.593,00
 
 Outros Recursos não 12.786.822,00 13.751.280,00 14.470.740,00 14.757.489,00 55.766.331,00 15010 Vinculados Total: 270.854.222,00 288.084.953,00 293.842.947,00 310.709.802,00 1.163.491.924,00 Total Geral: 270.854.222,00 288.084.953,00 293.842.947,00 310.709.802,00 1.163.491.924,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 225
 
 Região I 600,00 600,00 600,00 600,00 600,00 Total 600,00 600,00 600,00 600,00 600,00
 
@@ -11089,8 +10623,6 @@ Indicador: Incremento Percentual na Receita Estadual
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 226
-
 Porcentagem 8,50 2023-07-24 Anual Estadual
 
 Fonte
@@ -11114,8 +10646,6 @@ Região II 1.105.744,00 1.222.138,00 1.344.352,00 1.466.566,00 5.138.800,00 Regi
 Dados Financeiros Consolidados do Programa
 
 Outros Recursos não 2.581.063,00 2.917.135,00 2.092.459,00 1.597.215,00 9.187.872,00 15010 Vinculados Recursos provenientes de 763.937,00 2.427.865,00 3.252.541,00 3.747.785,00 10.192.128,00 17530 taxas e contribuições
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 227
 
 Total: 3.345.000,00 5.345.000,00 5.345.000,00 5.345.000,00 19.380.000,00 Total Geral: 3.345.000,00 5.345.000,00 5.345.000,00 5.345.000,00 19.380.000,00
 
@@ -11157,8 +10687,6 @@ Dados Financeiros Consolidados do Programa
 
 Recursos provenientes de 1.800.000,00 945.000,00 695.000,00 550.000,00 3.990.000,00 17530 taxas e contribuições Total: 1.800.000,00 945.000,00 695.000,00 550.000,00 3.990.000,00 Total Geral: 1.800.000,00 945.000,00 695.000,00 550.000,00 3.990.000,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 228
-
 Total da Unidade: 313.756.490,00 332.837.629,00 341.551.206,00 362.030.063,00 1.350.175.388,00
 
 Órgão: 14.000 - SECRETARIA DE ESTADO DE FINANÇAS Unidade: 14.002 - Recursos Sob a Supervisao da Sefin Programa: 0000 - OPERAÇÕES ESPECIAIS
@@ -11196,8 +10724,6 @@ Assegurar os recursos para a realização de aportes periódicas ao RPPS Estadua
 Os recursos assegurados possibilitarão o equacionamento do déficit atuarial do fundo de previdência capitalizado do RPPS Estadual, sob responsabilidade do Poder.
 
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 229
 
 624.655.574,00 605.930.508,00 635.536.781,00 661.440.277,00 2.527.563.140,00
 
@@ -11239,8 +10765,6 @@ Os recursos assegurados possibilitarão a efetivação do pagamento da contribui
 
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 230
-
 158.191.129,00 122.479.361,00 119.348.331,00 126.820.283,00 526.839.104,00
 
 Transferência da União Referente à Compensação 150.000,00 150.000,00 150.000,00 150.000,00 600.000,00 Financeira de Recursos 17080 Minerais Transferência da União referente à Compensação 1.000.000,00 1.000.000,00 1.000.000,00 1.000.000,00 4.000.000,00 Financeira de Recursos 17090 Hídricos Transf. da União Referentes às participações destinadas 600.000,00 600.000,00 600.000,00 600.000,00 2.400.000,00 17200 ao FEP - Lei 9.478/1997 Total: 159.941.129,00 124.229.361,00 121.098.331,00 128.570.283,00 533.839.104,00 Total Geral: 159.941.129,00 124.229.361,00 121.098.331,00 128.570.283,00 533.839.104,00
@@ -11277,8 +10801,6 @@ Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base ge
 
 Kilometro 79,61 2023-08-21 Anual Estadual
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 231
-
 Fonte
 
 Coordenadoria de Usinas de Asfalto Índice 2024 2025 2026 2027 Esperado 40,72 43,10 45,56 48,20 Objetivo: Promover melhoria da infraestrutura de transporte rodoviária através da execução de manutenção e recuperação das rodovias não pavimentadas integrantes do Sistema Rodoviário Estadual - SRE nos termos do Decreto n.º 22.474 de 14 de dezembro de 2017.
@@ -11308,8 +10830,6 @@ Programas PDES: Diretriz Competitividade Sustentável Programa 016 - Infraestrut
 Região I 121,19 133,30 146,64 161,30 562,43 Região II 485,44 533,98 587,38 646,12 2.252,92 Região III 219,12 241,03 265,13 291,64 1.016,92 Região VI 87,00 95,70 105,27 115,79 403,76 Região V 183,00 201,30 221,43 243,57 849,30 Região VI 239,00 262,90 289,19 318,10 1.109,19 Região VII 224,00 246,40 271,04 298,14 1.039,58 Região VIII 168,50 185,35 203,88 224,27 782,00 Região IX 94,50 103,95 114,34 125,77 438,56 Região X 1,50 1,65 1,81 1,99 6,95 Total 1.823,25 2.005,56 2.206,11 2.426,69 8.461,61
 
 Ação: 14.011.26.451.2106.4115 - REALIZAR TRANSFERÊNCIAS VOLUNTÁRIAS PARA OS MUNICÍPIOS
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 232
 
 Transferir recursos para melhoria da malha municipal, mediante recuperação de estradas, construções de pontes e aquisição de maquinários que auxiliam na manutenção continuamente.
 
@@ -11345,8 +10865,6 @@ Gestão Estratégica Daniel Piedade de Oliveira Soler
 
 Público Alvo
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 233
-
 Toda sociedade rondoniense Objetivo: Promover às unidades gestoras do Poder Executivo a modernização da gestão, por meios de reestruturação administrativa, gerenciamento institucional, gestão orientada para resultados, desenho institucional, simplificação de processos, implementação de projetos estratégicos, formação de recursos humanos e gestão por competências, objetivando a eficiência, eficácia e efetividade das unidades em geral.
 
 Indicador: Percentual de Execução Orçamentária
@@ -11381,8 +10899,6 @@ Alterada pela Lei Complementar n. 1092, de 13/07/2021.
 
 Construção/reforma realizada %
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 234
-
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
 Despesas de Capital
@@ -11408,8 +10924,6 @@ Outros Recursos não 104.785,00 111.519,00 118.140,00 125.147,00 459.591,00 1501
 17590 Recursos vinculados a fundo 3.377.908,00 4.197.046,00 3.137.046,00 3.375.207,00 14.087.207,00 Total: 3.377.908,00 4.197.046,00 3.137.046,00 3.375.207,00 14.087.207,00 Total Geral: 15.022.085,00 16.503.480,00 16.332.656,00 20.096.164,00 67.954.385,00
 
 Região I 100,00 100,00 100,00 100,00 400,00 Total 100,00 100,00 100,00 100,00 400,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 235
 
 Dados Financeiros Consolidados do Programa
 
@@ -11451,8 +10965,6 @@ Despesas judiciais previdenciárias vinculadas ao montante de processos aptos pa
 
 Dados Financeiros Consolidados do Programa
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 236
-
 18020 Taxa de Administração 14.765.608,00 10.214.104,00 10.042.705,00 8.918.346,00 43.940.763,00 Total: 14.765.608,00 10.214.104,00 10.042.705,00 8.918.346,00 43.940.763,00 Total Geral: 14.765.608,00 10.214.104,00 10.042.705,00 8.918.346,00 43.940.763,00
 
 Órgão: 14.000 - SECRETARIA DE ESTADO DE FINANÇAS Unidade: 14.023 - Instituto de Previdência dos Servidores Públicos Programa: 1000 - PRÓ-GESTÃO DO RPPS
@@ -11489,8 +11001,6 @@ Contratação/Disponibilização de cursos/Capacitações/Pós-Graduação para 
 
 Servidor capacitado e treinado. Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 237
-
 18020 Taxa de Administração 1.870.000,00 1.870.000,00 1.870.000,00 1.870.000,00 7.480.000,00 Total: 1.870.000,00 1.870.000,00 1.870.000,00 1.870.000,00 7.480.000,00 Total Geral: 1.870.000,00 1.870.000,00 1.870.000,00 1.870.000,00 7.480.000,00
 
 Região I 120,00 130,00 140,00 150,00 150,00 Região II 1,00 1,00 1,00 1,00 1,00 Região VI 4,00 4,00 4,00 4,00 4,00 Região V 3,00 3,00 3,00 3,00 3,00 Região VII 2,00 2,00 2,00 2,00 2,00 Região VIII 3,00 3,00 3,00 3,00 3,00 Região X 3,00 3,00 3,00 3,00 3,00 Total 136,00 146,00 156,00 166,00 166,00
@@ -11518,8 +11028,6 @@ Servidores atendidos com educação previdenciária. Un
 18020 Taxa de Administração 360.000,00 360.000,00 360.000,00 360.000,00 1.440.000,00 Total: 360.000,00 360.000,00 360.000,00 360.000,00 1.440.000,00 Total Geral: 360.000,00 360.000,00 360.000,00 360.000,00 1.440.000,00
 
 Região I 207,00 207,00 207,00 207,00 207,00 Região II 1,00 1,00 1,00 1,00 1,00 Região VI 4,00 4,00 4,00 4,00 4,00 Região V 3,00 3,00 3,00 3,00 3,00 Região VII 2,00 2,00 2,00 2,00 2,00 Região VIII 3,00 3,00 3,00 3,00 3,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 238
 
 Região X 3,00 3,00 3,00 3,00 3,00
 
@@ -11559,8 +11067,6 @@ Público Alvo
 
 Servidores públicos do Estado e seus dependentes legais Objetivo: Prover a Unidade de recursos orçamentários e financeiros para atender as atividades administrativas, com aquisição de bens e serviços, gestão de pessoal, Operações Especiais e outras, de natureza administrativa, classificadas como despesas correntes e de capital. Ação: 14.023.09.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 239
-
 Prover os meios administrativos para a gestão dos programas e ações da instituição e para o funcionamento da unidade.
 
 Contratação de produtos e serviços necessários para a manutenção da unidade.
@@ -11588,8 +11094,6 @@ Ação: 14.023.09.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E E
 Viabilizar remuneração de pessoal ativo e encargos sociais, bem como a contribuição do Estado para o custeio dos regime de previdência próprio e complementar.
 
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 240
 
 Servidor remunerado. Un
 
@@ -11635,8 +11139,6 @@ Fonte
 
 Diretoria de Administração e Finanças - Iperon Índice 2024 2025 2026 2027 Esperado 1,00 0,00 0,00 0,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 241
-
 Objetivo: Proporcionar aos representantes legais: gestores, presidentes dos poderes, órgãos autônomos e colegiados, nas tomadas de decisões juntamente com o atuário elegendo as hipóteses biométricas, demográficas, econômicas e financeiras adequadas às características da massa de segurados e de seus dependentes ao correto dimensionamento dos compromissos futuros do Regime Próprio de Previdência Social - RPPS, contendo soluções para equacionar os eventuais desequilíbrios verificados, de forma a possibilitar sua sustentabilidade
 
 Indicador: Relatório de Consultoria e Assessoria em Gestão atuarial por benefício.
@@ -11681,8 +11183,6 @@ Ex-servidores aposentados, pensionista. Objetivo: Promover pagamento de Sentenç
 
 Pagamento do PASEP sobre rendimento de aplicação financeira.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 242
-
 Recolhimento mensal da contribuição legal e repasse ao Fundo de Formação do Patrimônio do Servidor Público.
 
 Fundo em Capitalização 4.576.000,00 6.175.000,00 8.333.000,00 11.258.000,00 30.342.000,00 18000 (Plano Previdenciário) Total: 4.576.000,00 6.175.000,00 8.333.000,00 11.258.000,00 30.342.000,00 Total Geral: 4.576.000,00 6.175.000,00 8.333.000,00 11.258.000,00 30.342.000,00
@@ -11721,8 +11221,6 @@ Pagamento de aposentadorias e pensões Un
 
 Fundo em Capitalização 1.237.019.141,00 1.438.926.530,00 1.450.542.355,00 1.441.562.779,00 5.568.050.805,00 18000 (Plano Previdenciário)
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 243
-
 Total: 1.237.019.141,00 1.438.926.530,00 1.450.542.355,00 1.441.562.779,00 5.568.050.805,00 Total Geral: 1.237.019.141,00 1.438.926.530,00 1.450.542.355,00 1.441.562.779,00 5.568.050.805,00
 
 Região I 18.439,00 18.480,00 18.459,00 18.667,00 18.667,00 Total 18.439,00 18.480,00 18.459,00 18.667,00 18.667,00
@@ -11755,8 +11253,6 @@ Dados Financeiros Consolidados do Programa
 
 Fundo em Capitalização 1.302.781.547,00 1.505.095.275,00 1.516.958.158,00 1.508.205.901,00 5.833.040.881,00 18000 (Plano Previdenciário) Total: 1.302.781.547,00 1.505.095.275,00 1.516.958.158,00 1.508.205.901,00 5.833.040.881,00 Total Geral: 1.302.781.547,00 1.505.095.275,00 1.516.958.158,00 1.508.205.901,00 5.833.040.881,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 244
-
 Total da Unidade: 1.309.317.547,00 1.512.890.275,00 1.526.911.158,00 1.521.083.901,00 5.870.202.881,00
 
 Órgão: 15.000 - SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA Unidade: 15.001 - Secretaria de Estado de Segurança, Defesa e Cidadania Programa: 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
@@ -11788,8 +11284,6 @@ Ação: 15.001.06.122.1015.1490 - REALIZAR PAGAMENTOS DE PROFISSIONAIS TEMPORÁR
 Viabilizar remuneração de profissionais temporários e pagamento de outros benefícios/auxílios e encargos sociais .
 
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 245
 
 Profissional remunerado. Un
 
@@ -11825,8 +11319,6 @@ Servidor remunerado Un
 
 Total: 2.436.060,00 2.557.068,00 2.685.408,00 2.820.228,00 10.498.764,00 Total Geral: 2.436.060,00 2.557.068,00 2.685.408,00 2.820.228,00 10.498.764,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 246
-
 Região I 268,00 268,00 268,00 268,00 268,00 Total 268,00 268,00 268,00 268,00 268,00
 
 Ação: 15.001.06.128.1015.2096 - FORMAR, QUALIFICAR, TREINAR E CAPACITAR RECURSOS HUMANOS.
@@ -11861,8 +11353,6 @@ Ação: 15.001.06.183.1015.2147 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E E
 
 Efetuar pagamento de pessoal e encargos sociais da Polícia Civil.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 247
-
 Remuneração dos servidores da Polícia Civil.
 
 Servidores Remunerados. Un
@@ -11891,8 +11381,6 @@ Ação: 15.001.06.183.1015.2149 - ATENDER A SERVIDORES COM AUXÍLIOS - PC
 
 Realizar pagamentos de auxílios, indenizações e restituições.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 248
-
 Pagamento de benefícios aos Servidores como forma de implantar ações sociais para os funcionários públicos.
 
 Servidor atendido financeiramente. Un
@@ -11918,8 +11406,6 @@ Total: 58.008.012,00 56.908.424,00 58.358.268,00 59.151.544,00 232.426.248,00 To
 Região I 1.722,00 1.722,00 1.722,00 1.722,00 1.722,00 Região II 428,00 428,00 428,00 428,00 428,00 Região III 281,00 281,00 281,00 281,00 281,00 Região VI 112,00 112,00 112,00 112,00 112,00 Região V 434,00 434,00 434,00 434,00 434,00 Região VI 408,00 408,00 408,00 408,00 408,00 Região VII 380,00 380,00 380,00 380,00 380,00 Região VIII 372,00 372,00 372,00 372,00 372,00 Região IX 410,00 410,00 410,00 410,00 410,00 Região X 462,00 462,00 462,00 462,00 462,00 Total 5.009,00 5.009,00 5.009,00 5.009,00 5.009,00
 
 Ação: 15.001.06.182.1015.2151 - ATENDER A SERVIDORES COM AUXÍLIOS - BM
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 249
 
 Custear as despesas com auxílios, indenizações e restituições para o desempenho das funções do servidores militares do Corpo de Bombeiros Militar do Estado de Rondônia.
 
@@ -11953,8 +11439,6 @@ Efetuar pagamento de pessoal e encargo sociais da Polícia Técnica Científica
 
 Remuneração dos servidores da Polícia Técnica Científica.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 250
-
 Servidores remunerados. Un
 
 60.278.597,00 65.510.433,00 75.173.222,00 86.496.104,00 287.458.356,00
@@ -11980,8 +11464,6 @@ Região I 64,00 64,00 64,00 64,00 64,00 Região II 15,00 15,00 15,00 15,00 15,00
 Ação: 15.001.06.181.1015.2414 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL INATIVO E ENCARGOS SOCIAIS
 
 Efetuar o pagamento dos Servidores Militares reconvocados da reserva remunerada, pertencentes ao Corpo de Bombeiros Militar e Polícia Militar.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 251
 
 Pagamento de Pessoal Militar reconvocados da reserva remunerada.
 
@@ -12019,8 +11501,6 @@ Pagamentos realizados para reeducandos Un
 
 Total: 549.356,00 576.798,00 605.613,00 635.869,00 2.367.636,00 Total Geral: 549.356,00 576.798,00 605.613,00 635.869,00 2.367.636,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 252
-
 Região I 30,00 30,00 30,00 30,00 30,00 Região II 1,00 1,00 1,00 1,00 1,00 Total 31,00 31,00 31,00 31,00 31,00
 
 Dados Financeiros Consolidados do Programa
@@ -12055,8 +11535,6 @@ Outros Recursos não 14.234.650,00 15.282.015,00 16.280.281,00 17.340.989,00 63.
 
 Região I 645,00 648,00 650,00 650,00 650,00 Região II 228,00 228,00 228,00 228,00 228,00 Região III 397,00 397,00 399,00 399,00 399,00 Região VI 227,00 227,00 227,00 227,00 227,00 Região V 113,00 113,00 113,00 113,00 113,00 Região VI 102,00 102,00 102,00 102,00 102,00 Região VII 107,00 107,00 107,00 107,00 107,00 Região VIII 56,00 56,00 56,00 56,00 56,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 253
-
 Região IX 25,00 25,00 25,00 25,00 25,00 Região X 50,00 50,00 50,00 50,00 50,00 Total 1.950,00 1.953,00 1.957,00 1.957,00 1.957,00
 
 Ação: 15.001.06.274.1025.2437 - REALIZAR PAGAMENTOS DO SISTEMA DE PROTEÇÃO SOCIAL E PENSIONISTAS - BM
@@ -12090,8 +11568,6 @@ Eixo Estratégico Gerente
 Seguranaça Pública Daiana Gonçalves de Oliveira
 
 Público Alvo
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 254
 
 População do Estado de Rondônia Objetivo: Implementar a execução de mecanismos de prevenção e repressão à criminalidade, reduzindo os indicadores de homicídio doloso por 100 mil habitantes nas áreas urbanas e rurais.
 
@@ -12131,8 +11607,6 @@ Despesas de Capital
 
 Outras Transferências de Convênios ou Instrumentos 4.831.100,00 6.023.300,00 0,00 0,00 10.854.400,00 17000 Congêneres da União Total: 4.831.100,00 6.023.300,00 0,00 0,00 10.854.400,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 255
-
 Total Geral: 4.831.100,00 6.023.300,00 0,00 0,00 10.854.400,00
 
 Região I 5,00 4,00 0,00 0,00 9,00 Região II 3,00 2,00 0,00 0,00 5,00 Região III 1,00 1,00 0,00 0,00 2,00 Região VI 1,00 1,00 0,00 0,00 2,00 Região V 4,00 3,00 0,00 0,00 7,00 Região VI 3,00 2,00 0,00 0,00 5,00 Região VII 4,00 3,00 0,00 0,00 7,00 Região VIII 4,00 3,00 0,00 0,00 7,00 Região IX 3,00 3,00 0,00 0,00 6,00 Região X 6,00 6,00 0,00 0,00 12,00 Total 34,00 28,00 0,00 0,00 62,00
@@ -12163,8 +11637,6 @@ Unidade Mantida. Un
 
 Total: 58.344.631,00 61.273.022,00 64.364.882,00 67.652.797,00 251.635.332,00 Total Geral: 58.344.631,00 61.273.022,00 64.364.882,00 67.652.797,00 251.635.332,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 256
-
 Região I 3,00 3,00 3,00 3,00 3,00 Região II 8,00 8,00 8,00 8,00 8,00 Região III 5,00 5,00 5,00 5,00 5,00 Região VI 4,00 4,00 4,00 4,00 4,00 Região V 5,00 5,00 5,00 5,00 5,00 Região VI 7,00 7,00 7,00 7,00 7,00 Região VII 7,00 7,00 7,00 7,00 7,00 Região VIII 7,00 7,00 7,00 7,00 7,00 Região IX 4,00 4,00 4,00 4,00 4,00 Região X 2,00 2,00 2,00 2,00 2,00 Total 52,00 52,00 52,00 52,00 52,00
 
 Ação: 15.001.06.126.2166.2237 - TECNOLOGIA E INOVAÇÃO PARA A SEGURANÇA - (AÇÃO PRIORITÁRIA)
@@ -12192,8 +11664,6 @@ Obras e reformas realizadas m²
 1.500.000,00 1.500.000,00 1.500.000,00 1.500.000,00 6.000.000,00
 
 Total: 1.500.000,00 1.500.000,00 1.500.000,00 1.500.000,00 6.000.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 257
 
 Despesas de Capital
 
@@ -12229,8 +11699,6 @@ Unidade Atendida. Un
 
 Outras Transferências de Convênios ou Instrumentos 210.912,00 2.816.212,00 4.251.003,00 0,00 7.278.127,00 17000 Congêneres da União Total: 210.912,00 2.816.212,00 4.251.003,00 0,00 7.278.127,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 258
-
 Total Geral: 210.912,00 2.816.212,00 4.251.003,00 0,00 7.278.127,00
 
 Região I 10,00 10,00 10,00 10,00 10,00 Região II 4,00 4,00 4,00 4,00 4,00 Região III 2,00 2,00 2,00 2,00 2,00 Região VI 2,00 2,00 2,00 2,00 2,00 Região V 6,00 6,00 6,00 6,00 6,00 Região VI 5,00 5,00 5,00 5,00 5,00 Região VII 6,00 6,00 6,00 6,00 6,00 Região VIII 6,00 6,00 6,00 6,00 6,00 Região IX 3,00 3,00 3,00 3,00 3,00 Região X 2,00 2,00 2,00 2,00 2,00 Total 46,00 46,00 46,00 46,00 46,00
@@ -12258,8 +11726,6 @@ Outras Transferências de Convênios ou Instrumentos 210.912,00 2.816.212,00 4.2
 3.286.000,00 3.253.000,00 3.308.000,00 3.395.000,00 13.242.000,00
 
 Outras Transferências de Convênios ou Instrumentos 18.968.600,00 15.963.300,00 0,00 0,00 34.931.900,00 17000 Congêneres da União
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 259
 
 Total: 22.254.600,00 19.216.300,00 3.308.000,00 3.395.000,00 48.173.900,00 Total Geral: 93.306.326,00 96.587.165,00 85.979.312,00 85.893.432,00 361.766.235,00
 
@@ -12296,8 +11762,6 @@ Ação: 15.003.06.128.1015.2096 - FORMAR, QUALIFICAR, TREINAR E CAPACITAR RECURS
 Melhorar a qualidade dos serviços prestados pela instituição por meio da formação e melhoria contínua de seus servidores.
 
 Contratação/Disponibilização de cursos/Capacitações/Pós-Graduação para os servidores da unidade, dentre outros.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 260
 
 Servidor capacitado e treinado. Un
 
@@ -12341,8 +11805,6 @@ Público Alvo
 
 Administração pública em geral Objetivo: Ampliar a quantidade de Equipamentos (Computadores) existentes e criar a rede de dados nas unidades da Polícia Civil
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 261
-
 Indicador: Ampliar a quantidade de Equipamentos (Computadores) existentes
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
@@ -12384,8 +11846,6 @@ Dados Financeiros Consolidados do Programa Despesas de Capital
 Total: 1.000.000,00 1.000.000,00 1.000.000,00 1.000.000,00 4.000.000,00 Total Geral: 1.000.000,00 1.000.000,00 1.000.000,00 1.000.000,00 4.000.000,00
 
 Órgão: 15.000 - SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA Unidade: 15.003 - Polícia Civil
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 262
 
 Programa: 2166 - SEGURANÇA PÚBLICA, INTEGRAÇÃO E PROTEÇÃO
 
@@ -12437,8 +11897,6 @@ Unidades Mantidas Un
 
 Total: 1.874.600,00 1.874.600,00 1.874.600,00 1.999.600,00 7.623.400,00 Total Geral: 1.874.600,00 1.874.600,00 1.874.600,00 1.999.600,00 7.623.400,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 263
-
 Região I 1,00 1,00 1,00 1,00 1,00 Região II 1,00 1,00 1,00 1,00 1,00 Região III 1,00 1,00 1,00 1,00 1,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região V 1,00 1,00 1,00 1,00 1,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região VII 1,00 1,00 1,00 1,00 1,00 Região VIII 1,00 1,00 1,00 1,00 1,00 Região IX 1,00 1,00 1,00 1,00 1,00 Região X 1,00 1,00 1,00 1,00 1,00 Total 1,00 1,00 1,00 1,00 1,00
 
 Dados Financeiros Consolidados do Programa
@@ -12478,8 +11936,6 @@ Unidade Mantida. Un
 Total: 8.455.847,00 8.605.710,00 8.686.250,00 9.817.020,00 35.564.827,00 Total Geral: 8.455.847,00 8.605.710,00 8.686.250,00 9.817.020,00 35.564.827,00
 
 Região I 1,00 1,00 1,00 1,00 1,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 264
 
 Região II 1,00 1,00 1,00 1,00 1,00 Região III 1,00 1,00 1,00 1,00 1,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região V 1,00 1,00 1,00 1,00 1,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região VII 1,00 1,00 1,00 1,00 1,00 Região VIII 1,00 1,00 1,00 1,00 1,00 Região X 1,00 1,00 1,00 1,00 1,00 Total 9,00 9,00 9,00 9,00 9,00
 
@@ -12527,8 +11983,6 @@ Construir, ampliar, reformar as instalações estruturais dos quartéis da Corpo
 
 Através da contratação de empresa especializada para construção, reformas e ampliação dos quartéis nas Unidade
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 265
-
 Quartéis construídos, reformados e ampliados nas Unidades da m² Corporação
 
 Despesas de Capital
@@ -12564,8 +12018,6 @@ Outros Recursos não 112.394,00 132.470,00 152.210,00 173.099,00 570.173,00 1501
 Total da Unidade: 19.518.789,00 9.930.319,00 10.213.392,00 11.364.777,00 51.027.277,00
 
 Órgão: 15.000 - SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA Unidade: 15.005 - Polícia Militar
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 266
 
 Programa: 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
@@ -12605,8 +12057,6 @@ Servidor capacitado e treinado. Un
 
 Programas PDES:
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 267
-
 Diretriz Bem-Estar Social Programa 006 - Segurança Pública
 
 148.671,00 158.225,00 177.620,00 197.562,00 682.078,00
@@ -12644,8 +12094,6 @@ Aquisição de insumos materiais e tecnológicos e contratação de serviços de
 Manutenção e reforma de instalações policiais militares, de forma a proporcionar melhores condições de trabalho para o policial militar e m² melhores condições de atendimento à população.
 
 Programas PDES:
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 268
 
 Diretriz Bem-Estar Social Programa 006 - Segurança Pública
 
@@ -12694,8 +12142,6 @@ Indicador: Aquisição de equipamentos de informática para substituição daque
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
 Porcentagem 1.000,00 2023-07-31 Anual Estadual
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 269
 
 Fonte
 
@@ -12749,8 +12195,6 @@ Aquisições de insumos materiais e tecnológicos e contratação de serviços d
 
 Construção de instalações policiais militares, de forma a proporcionar melhores condições de trabalho para o policial militar e melhores m² condições de atendimento à população.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 270
-
 Programas PDES: Diretriz Bem-Estar Social Programa 006 - Segurança Pública
 
 Despesas de Capital
@@ -12782,8 +12226,6 @@ Total: 5.011.450,00 5.741.818,00 6.248.316,00 5.993.046,00 22.994.630,00 Despesa
 Outros Recursos não 283.216,00 301.417,00 319.313,00 338.252,00 1.242.198,00 15010 Vinculados Total: 1.446.015,00 1.474.677,00 1.542.862,00 2.037.113,00 6.500.667,00 Total Geral: 6.457.465,00 7.216.495,00 7.791.178,00 8.030.159,00 29.495.297,00
 
 Região I 30,55 30,55 30,55 30,55 30,55 Região II 11,70 11,70 11,70 11,70 11,70 Região III 6,70 6,70 6,70 6,70 6,70 Região VI 3,63 3,63 3,63 3,63 3,63 Região V 11,40 11,40 11,40 11,40 11,40 Região VI 11,00 11,00 11,00 11,00 11,00 Região VII 9,32 9,32 9,32 9,32 9,32 Região VIII 7,90 7,90 7,90 7,90 7,90 Região IX 3,80 3,80 3,80 3,80 3,80 Região X 4,00 4,00 4,00 4,00 4,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 271
 
 Total 100,00 100,00 100,00 100,00 100,00
 
@@ -12819,8 +12261,6 @@ Total: 254.247,00 264.159,00 299.572,00 344.646,00 1.162.624,00 Total Geral: 254
 
 Região I 31,00 31,00 31,00 31,00 124,00 Região II 12,00 12,00 12,00 12,00 48,00 Região III 7,00 7,00 7,00 7,00 28,00 Região VI 4,00 4,00 4,00 4,00 16,00 Região V 11,00 11,00 11,00 11,00 44,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 272
-
 Região VI 11,00 11,00 11,00 11,00 44,00 Região VII 8,00 8,00 8,00 8,00 32,00 Região VIII 8,00 8,00 8,00 8,00 32,00 Região IX 4,00 4,00 4,00 4,00 16,00 Região X 4,00 4,00 4,00 4,00 16,00 Total 100,00 100,00 100,00 100,00 400,00
 
 15.005.06.181.2182.4121 - FORTALECER O POLICIAMENTO PELA DERSO (DIÁRIA ESPECIAL DE REFORÇO DO SERVIÇO Ação: OPERACIONAL)
@@ -12848,8 +12288,6 @@ Aquisição de insumos materiais e serviços de reparo e manutenção necessári
 combustível, lubrificantes e serviços para manutenção da frota de viaturas Un administrativas e operacionais.
 
 Programas PDES: Diretriz Bem-Estar Social Programa 006 - Segurança Pública
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 273
 
 7.603.073,00 6.963.140,00 7.347.204,00 7.745.246,00 29.658.663,00
 
@@ -12891,8 +12329,6 @@ Unidade Mantida. Un
 
 Programas PDES: Diretriz Bem-Estar Social Programa 006 - Segurança Pública
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 274
-
 560.672,00 598.705,00 638.639,00 680.572,00 2.478.588,00
 
 Total: 560.672,00 598.705,00 638.639,00 680.572,00 2.478.588,00 Total Geral: 560.672,00 598.705,00 638.639,00 680.572,00 2.478.588,00
@@ -12920,8 +12356,6 @@ Região I 12,00 15,00 20,00 20,00 67,00 Região II 0,00 5,00 5,00 0,00 10,00 Reg
 Promover saúde ocupacional e qualidade de vida dos servidores no trabalho.
 
 Promoção, disponibilização, contratação, fomento e serviços voltados a melhoria da saúde ocupacional e qualidade de vida dos servidores no trabalho.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 275
 
 Pessoas atendidas Un
 
@@ -12963,8 +12397,6 @@ Fonte
 
 Instituto Nacional de Criminalística Índice 2024 2025 2026 2027 Esperado 0,80 0,80 0,80 0,80
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 276
-
 Ação: 15.006.06.183.2166.1006 - MODERNIZAÇÃO DA POLÍCIA TÉCNICO-CIENTÍFICA
 
 Promover a modernização e estruturação da Polícia Técnico-Científica, visando garantir a agilidade dos serviços e o atendimento dos usuários com efetividade e economicidade.
@@ -13000,8 +12432,6 @@ Total: 1.000,00 1.000,00 1.000,00 0,00 3.000,00 Total Geral: 1.000,00 1.000,00 1
 Região I 1.000,00 1.000,00 1.000,00 0,00 3.000,00 Total 1.000,00 1.000,00 1.000,00 0,00 3.000,00
 
 Ação: 15.006.06.122.2166.2154 - ASSEGURAR A MANUTENÇÃO OPERACIONAL DA UNIDADE
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 277
 
 Manutenção operacional da unidade
 
@@ -13042,8 +12472,6 @@ Gestão Estratégica Joseclei Schereder
 Público Alvo
 
 Unidades Administrativas, Operacioais, Servidores da Polícia Civil e População do Estado de Rondônia Objetivo: Promover a gestão das Atividades das Unidades Administrativas e Operacionais da Polícia Civil Ação: 15.011.06.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 278
 
 Prover os meios administrativos para a gestão dos programas e ações da instituição e para o funcionamento da unidade.
 
@@ -13087,8 +12515,6 @@ Indicador: Implantar a Segurança de Rede Firewalls na Polícia Civil
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 279
-
 Porcentagem 2023-08-01 Anual Estadual
 
 Fonte
@@ -13118,8 +12544,6 @@ Unidades Modernizadas %
 17590 Recursos vinculados a fundo 50.000,00 50.000,00 50.000,00 50.000,00 200.000,00 Total: 50.000,00 50.000,00 50.000,00 50.000,00 200.000,00 Despesas de Capital
 
 17590 Recursos vinculados a fundo 950.000,00 1.042.953,00 1.132.163,00 1.229.647,00 4.354.763,00 Total: 950.000,00 1.042.953,00 1.132.163,00 1.229.647,00 4.354.763,00 Total Geral: 1.000.000,00 1.092.953,00 1.182.163,00 1.279.647,00 4.554.763,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 280
 
 Região I 1,00 1,00 1,00 1,00 1,00 Região II 1,00 1,00 1,00 1,00 1,00 Região III 1,00 1,00 1,00 1,00 1,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região V 1,00 1,00 1,00 1,00 1,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região VII 1,00 1,00 1,00 1,00 1,00 Região VIII 1,00 1,00 1,00 1,00 1,00 Região IX 1,00 1,00 1,00 1,00 1,00 Região X 1,00 1,00 1,00 1,00 1,00 Total 1,00 1,00 1,00 1,00 1,00
 
@@ -13165,8 +12589,6 @@ Despesas de Capital
 
 17590 Recursos vinculados a fundo 100.000,00 100.000,00 100.000,00 100.000,00 400.000,00 Total: 100.000,00 100.000,00 100.000,00 100.000,00 400.000,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 281
-
 Total Geral: 100.000,00 100.000,00 100.000,00 100.000,00 400.000,00
 
 Região I 1,00 0,00 0,00 0,00 1,00 Região V 0,00 0,00 1,00 0,00 1,00 Região VI 0,00 1,00 0,00 0,00 1,00 Região VII 0,00 0,00 0,00 1,00 1,00 Total 1,00 1,00 1,00 1,00 4,00
@@ -13205,8 +12627,6 @@ Ação: 15.014.06.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNI
 
 Prover os meios administrativos para a gestão dos programas e ações da instituição e para o funcionamento da unidade.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 282
-
 Contratação de produtos e serviços necessários para a manutenção da unidade.
 
 Unidade Mantida. Un
@@ -13230,8 +12650,6 @@ Programas PDES: Diretriz Bem-Estar Social Programa 006 - Segurança Pública
 17590 Recursos vinculados a fundo 550.000,00 620.000,00 670.000,00 710.000,00 2.550.000,00 Total: 550.000,00 620.000,00 670.000,00 710.000,00 2.550.000,00 Total Geral: 550.000,00 620.000,00 670.000,00 710.000,00 2.550.000,00
 
 Região I 55,00 55,00 110,00 110,00 110,00 Região II 5,00 5,00 10,00 10,00 10,00 Região III 5,00 5,00 10,00 10,00 10,00 Região VI 5,00 5,00 10,00 10,00 10,00 Região V 5,00 5,00 10,00 10,00 10,00 Região VI 5,00 5,00 10,00 10,00 10,00 Região VII 5,00 5,00 10,00 10,00 10,00 Região VIII 5,00 5,00 10,00 10,00 10,00 Região IX 5,00 5,00 10,00 10,00 10,00 Região X 5,00 5,00 10,00 10,00 10,00 Total 100,00 100,00 200,00 200,00 200,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 283
 
 Dados Financeiros Consolidados do Programa
 
@@ -13277,8 +12695,6 @@ Região I 1.500,00 1.000,00 2.500,00 3.000,00 3.000,00 Região II 0,00 1.500,00 
 
 Ação: 15.014.06.182.2103.1276 - MODERNIZAR O APARATO DE SEGURANÇA PÚBLICA
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 284
-
 Modernizar e Reequipar as Unidades, visando garantir a agilidade dos serviços e o atendimento dos usuários com qualidade e economicidade.
 
 Aquisição de Bens Permanentes.
@@ -13317,8 +12733,6 @@ Prover os meios administrativos para a gestão dos programas e ações da instit
 
 Contratação de produtos e serviços necessários para a manutenção da unidade.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 285
-
 Unidade Mantida. Un
 
 Programas PDES: Diretriz Bem-Estar Social Programa 006 - Segurança Pública Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
@@ -13348,8 +12762,6 @@ Seguranaça Pública Francisco Laerte de Freitas Júnior
 Público Alvo
 
 Todos habitantes do Estado de Rondônia
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 286
 
 Objetivo: Reaparelhar e modernizar as unidades policiais do Estado de Rondônia e contribuir para reduzir os índices de criminalidades no Estado. Proporcionar melhores condições de trabalho e qualidade no atendimento aos usuários dos serviços da Polícia Militar do Estado de Rondônia, de forma mais eficiente, e eficaz.
 
@@ -13389,8 +12801,6 @@ Programas PDES: Diretriz Bem-Estar Social Programa 006 - Segurança Pública Dir
 
 Despesas de Capital
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 287
-
 Outras Transferências de Convênios ou Instrumentos 282.759,00 313.926,00 363.057,00 285.350,00 1.245.092,00 17020 Congêneres dos Municípios 17590 Recursos vinculados a fundo 92.171,00 117.780,00 143.295,00 180.248,00 533.494,00 Total: 374.930,00 431.706,00 506.352,00 465.598,00 1.778.586,00 Total Geral: 374.930,00 431.706,00 506.352,00 465.598,00 1.778.586,00
 
 Região I 173,00 202,00 219,00 184,00 778,00 Região II 33,00 37,00 39,00 41,00 150,00 Região III 5,00 6,00 6,00 5,00 22,00 Região VI 5,00 6,00 7,00 5,00 23,00 Região V 28,00 30,00 32,00 26,00 116,00 Região VI 6,00 6,00 7,00 5,00 24,00 Região VII 11,00 12,00 13,00 10,00 46,00 Região VIII 11,00 12,00 13,00 10,00 46,00 Região IX 5,00 6,00 6,00 5,00 22,00 Região X 11,00 12,00 13,00 11,00 47,00 Total 288,00 329,00 355,00 302,00 1.274,00
@@ -13422,8 +12832,6 @@ Promover saúde ocupacional e qualidade de vida dos servidores no trabalho.
 Promoção, disponibilização, contratação, fomento e serviços voltados a melhoria da saúde ocupacional e qualidade de vida dos servidores no trabalho.
 
 Pessoas atendidas Un
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 288
 
 Transferências Fundo a Fundo de Recursos do Fundo de 2.100.000,00 1.000.000,00 1.000.000,00 1.000.000,00 5.100.000,00 17130 Segurança Pública - FSP Total: 2.100.000,00 1.000.000,00 1.000.000,00 1.000.000,00 5.100.000,00 Despesas de Capital
 
@@ -13459,8 +12867,6 @@ Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base ge
 
 1/100.000 34,30 2023-07-01 Anual Estadual
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 289
-
 Fonte
 
 Anuário de Segurança Pública 2023 Índice 2024 2025 2026 2027 Esperado 31,30 28,30 25,30 22,30 Ação: 15.017.06.181.2166.1276 - MODERNIZAR O APARATO DE SEGURANÇA PÚBLICA
@@ -13491,8 +12897,6 @@ Transferências Fundo a Fundo de Recursos do Fundo de 7.999.400,00 7.999.400,00 
 
 Região I 1.600,00 1.600,00 1.600,00 1.600,00 6.400,00 Região II 900,00 900,00 900,00 900,00 3.600,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 290
-
 Região III 1.200,00 1.200,00 1.200,00 1.200,00 4.800,00 Região VII 300,00 300,00 300,00 300,00 1.200,00 Total 4.000,00 4.000,00 4.000,00 4.000,00 16.000,00
 
 Ação: 15.017.06.181.2166.2176 - PROMOVER AÇÕES OPERACIONAIS DE SEGURANÇA PÚBLICA
@@ -13521,8 +12925,6 @@ Transferências Fundo a Fundo de Recursos do Fundo de 17130 Segurança Pública 
 
 Total: 10.000.000,00 1.389.780,00 4.568.000,00 4.054.000,00 20.011.780,00 Total Geral: 12.583.000,00 2.889.780,00 6.068.000,00 5.554.000,00 27.094.780,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 291
-
 Região I 3,00 1,00 1,00 1,00 6,00 Região II 2,00 1,00 1,00 1,00 5,00 Região III 2,00 1,00 1,00 1,00 5,00 Região VI 2,00 1,00 1,00 1,00 5,00 Região V 2,00 1,00 1,00 1,00 5,00 Região VI 3,00 1,00 1,00 1,00 6,00 Região VII 3,00 1,00 1,00 1,00 6,00 Região VIII 3,00 1,00 1,00 1,00 6,00 Região IX 2,00 1,00 1,00 1,00 5,00 Região X 2,00 1,00 1,00 1,00 5,00 Total 24,00 10,00 10,00 10,00 54,00
 
 Ação: 15.017.06.181.2166.2269 - ASSEGURAR A MANUTENÇÃO OPERACIONAL DA UNIDADE
@@ -13544,8 +12946,6 @@ Realizar investimento de modo a modernizar a aviação da segurança pública
 Estruturar as operações aéreas integradas de Segurança Pública.
 
 Aeronave adquirida para a Segurança Pública Un
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 292
 
 Transferências Fundo a Fundo de Recursos do Fundo de 0,00 50.000,00 50.000,00 50.000,00 150.000,00 17130 Segurança Pública - FSP Total: 0,00 50.000,00 50.000,00 50.000,00 150.000,00 Despesas de Capital
 
@@ -13581,8 +12981,6 @@ Controle e Acompanhamento bem como o pagamento da Dívida Pública do Estado Int
 
 Programas PDES: Diretriz Bem-Estar Social Programa 006 - Segurança Pública
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 293
-
 Recursos provenientes de 404.736,00 426.000,00 447.120,00 470.124,00 1.747.980,00 17530 taxas e contribuições Total: 404.736,00 426.000,00 447.120,00 470.124,00 1.747.980,00 Despesas de Capital
 
 Recursos provenientes de 12.000,00 12.000,00 12.000,00 12.000,00 48.000,00 17530 taxas e contribuições Total: 12.000,00 12.000,00 12.000,00 12.000,00 48.000,00 Total Geral: 416.736,00 438.000,00 459.120,00 482.124,00 1.795.980,00
@@ -13617,8 +13015,6 @@ Recursos provenientes de 981.960,00 1.030.500,00 1.081.416,00 1.134.888,00 4.228
 
 Órgão: 15.000 - SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA Unidade: 15.020 - Departamento Estadual de Trânsito
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 294
-
 Programa: 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
 Justificativa
@@ -13651,8 +13047,6 @@ Viabilizar remuneração de servidores com auxílios
 
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 295
-
 Servidor remunerado Un
 
 Programas PDES: Diretriz Bem-Estar Social Programa 006 - Segurança Pública
@@ -13676,8 +13070,6 @@ Recursos provenientes de 1.904.584,00 2.361.612,00 3.097.526,00 4.022.861,00 11.
 Região I 600,00 600,00 600,00 700,00 2.500,00 Região II 65,00 60,00 50,00 75,00 250,00 Região III 60,00 55,00 55,00 65,00 235,00 Região VI 60,00 50,00 50,00 60,00 220,00 Região V 80,00 60,00 70,00 80,00 290,00 Região VI 80,00 70,00 60,00 60,00 270,00 Região VII 70,00 50,00 60,00 70,00 250,00 Região VIII 70,00 50,00 60,00 70,00 250,00 Região IX 25,00 25,00 25,00 25,00 100,00 Região X 20,00 20,00 20,00 20,00 80,00 Total 1.130,00 1.040,00 1.050,00 1.225,00 4.445,00
 
 Ação: 15.020.06.181.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 296
 
 Viabilizar remuneração de pessoal ativo e encargos sociais, bem como a contribuição do Estado para o custeio dos regime de previdência próprio e complementar.
 
@@ -13705,8 +13097,6 @@ Recursos Vinculados ao 3.600.000,00 4.128.000,00 4.450.560,00 4.594.560,00 16.77
 
 Região I 12,00 12,00 12,00 12,00 12,00 Região II 10,00 10,00 10,00 10,00 10,00 Região III 6,00 6,00 6,00 6,00 6,00 Região VI 6,00 6,00 6,00 6,00 6,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 297
-
 Região V 8,00 8,00 8,00 8,00 8,00 Região VI 7,00 7,00 7,00 7,00 7,00 Região VII 7,00 7,00 7,00 7,00 7,00 Região VIII 8,00 8,00 8,00 8,00 8,00 Região IX 5,00 5,00 5,00 5,00 5,00 Região X 3,00 3,00 3,00 3,00 3,00 Total 72,00 72,00 72,00 72,00 72,00
 
 Ação: 15.020.06.122.1015.2282 - CONSERVAR VEÍCULOS
@@ -13730,8 +13120,6 @@ Recursos Vinculados ao 5.600.000,00 6.328.000,00 6.850.560,00 7.194.560,00 25.97
 Órgão: 15.000 - SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA Unidade: 15.020 - Departamento Estadual de Trânsito Programa: 2002 - EDUCAÇÃO E SEGURANÇA NO TRÂNSITO
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 298
 
 A Organização Mundial da Saúde (OMS) prevê que até 2030 ocorrerão mais de 2,4 milhões de mortes por acidentes de trânsito, incluindo o Brasil. Acredita ainda que os índices de acidentes de trânsito representam a primeira maior causa de óbitos entre os indivíduos na faixa de 15 a 29 anos de idade (BRASIL, 2010; WAISELFISZ, 2012). Iniciativas como o Plano Nacional de Redução de Acidentes e Segurança Viária de 2011 - 2020, apresentado à época originalmente pela Organização das Nações Unidas - ONU, possui como diretrizes gerais o alcance da meta de redução de 50% dos acidentes de trânsito. Deste modo, para essa mudança, medidas sustentadas por cinco pilares devem ser tomadas: fiscalização, saúde, infraestrutura, segurança veicular e, principalmente, educação. Nesta linha, os pilares estabelecidos pela Organização das Nações Unidas - ONU, incluem: a capacitação de profissionais com conhecimento indispensável de Trânsito; implementação da Educação para o Trânsito com ações pedagógicas permanentes nas escolas; capilarização da Educação para o Trânsito, para a valorização da segurança, das regras e da cidadania no trânsito; difusão de políticas e ações com foco na promoção da vida no trânsito; e finalmente disponibilização de obras técnicas e científicas, artigos e outras informações de interesse da comunidade, relacionadas ao trânsito. Tendo o "caráter educativo" como uma de suas diretrizes primárias, esta Autarquia incumbe-se da atribuição de disseminar informações de cunho institucional, focando na conscientização do indivíduo que, no contexto da atual realidade brasileira, com uma profunda divisão social e uma injusta distribuição de renda, tem dificultado o desenvolvimento de um processo democrático que oportunize a inclusão de todos em uma sociedade na qual os valores de respeito, solidariedade, dignidade e honestidade estejam presentes. Tais dificuldades, porém, não podem se tornar elementos impeditivos de ações que oportunizem a formação de um indivíduo consciente, crítico, com valores morais éticos, movido por atitudes, hábitos e habilidades que possam vir a transformar essa realidade. Legalmente, a propositura de ações visando educação e segurança no trânsito encontra respaldo na legislação estadual vigente que estabelece a estrutura organizacional ao Departamento Estadual de Trânsito do Estado de Rondônia - DETRAN/RO, nos moldes do Código de Trânsito Brasileiro - CTB.
 
@@ -13780,8 +13168,6 @@ Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base ge
 Porcentagem 2023-08-03 Anual Estadual
 
 Fonte
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 299
 
 Escola Pública de Trânsito Índice 2024 2025 2026 2027 Esperado 25,00 50,00 75,00 100,00 Objetivo: Capacitar e qualificar instrutores e examinadores.
 
@@ -13837,8 +13223,6 @@ Diretoria Técnica de Fiscalização e Ações de Trânsito Índice 2024 2025 20
 
 Fiscalizar e controlar o cumprimento das normas estabelecidas na legislação de trânsito, por meio do poder de polícia administrativa de trânsito, no âmbito do Estado de acordo com as competências definidas no CTB, prevalecendo a redução do número de acidentes e vítimas.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 300
-
 Realização de operações de fiscalização de trânsito nos municípios, atuando em parceria com outros agentes de autoridade de trânsito, mantendo a eficácia das normas legais, atuando na mudança de comportamento dos usuários e na fluidez do trânsito agindo no papel de agente educador, por meio de orientações e conscientização de pedestre e condutores de veículos nas vias públicas.
 
 Operações de fiscalização de trânsito realizadas por municípios. Un
@@ -13863,8 +13247,6 @@ Recursos Vinculados ao 5.700.000,00 6.499.800,00 7.120.000,00 7.895.000,00 27.21
 
 Região I 36,00 36,00 36,00 36,00 144,00 Região II 108,00 108,00 108,00 108,00 432,00 Região III 48,00 48,00 48,00 48,00 192,00 Região VI 60,00 60,00 60,00 60,00 240,00 Região V 60,00 60,00 60,00 60,00 240,00 Região VI 84,00 84,00 84,00 84,00 336,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 301
-
 Região VII 84,00 84,00 84,00 84,00 336,00 Região VIII 72,00 72,00 72,00 72,00 288,00 Região IX 48,00 48,00 48,00 48,00 192,00 Região X 24,00 24,00 24,00 24,00 96,00 Total 624,00 624,00 624,00 624,00 2.496,00
 
 Ação: 15.020.06.181.2002.2272 - PROMOVER O DESENVOLVIMENTO DA ESCOLA PÚBLICA DE TRÂNSITO
@@ -13888,8 +13270,6 @@ Recursos Vinculados ao 9.320.000,00 10.399.800,00 11.288.000,00 12.285.000,00 43
 Órgão: 15.000 - SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA Unidade: 15.020 - Departamento Estadual de Trânsito Programa: 2170 - DETRAN CIDADÃO
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 302
 
 A independência pessoal, como motriz cumprimento do direito constitucional à liberdade depende em grande parte da capacidade que o indivíduo possui de se locomover. Em diversas situações, pessoas em situação de vulnerabilidade financeira e social encontram dificuldade em alcançar a liberdade plena de locomoção devido aos custos envolvidos na emissão de suas habilitações veiculares. Economicamente, a falta de habilitação veicular pode engessar a progressão funcional de futuros profissionais que pretendem utilizar o meio de transporte privado como principal aparato de deslocamento profissional, ou - em casos exponencialmente crescentes - como ponto central da própria profissão. Sabe-se que - originalmente - os pilares de investimento público do DETRAN se concentram em Educação, Fiscalização e Engenharia de Tráfego. Tais ações são realizadas diretamente pela Autarquia ou indiretamente por meio de parceiros credenciados, a exemplo dos convênios municipais de sinalização vertical e horizontal. As ações sociais pretendidas atendem - difusamente - as atribuições correlatas estabelecidas por legislação estadual vigente, as quais incumbiram o Departamento Estadual de Trânsito de adotar um quarto - e igualmente importante - viés social na prática de suas atividades. Portanto os olhares atentos da sociedade às atividades desenvolvidas pelo governo que, por sua vez, tem como princípio básico prestar serviços que supram as necessidades coletivas de forma eficiente e eficaz, indicam a importância do gestor público em ter como preceitos motrizes modernos para administrar o setor público. A importância dessas visões na gestão pública tem como vertente o desenvolvimento social que afeta diretamente a sociedade como um todo, contribuindo na melhoria dos serviços públicos prestados a sociedade.
 
@@ -13931,8 +13311,6 @@ Recursos Vinculados ao 1.500.000,00 1.500.000,00 1.500.000,00 1.500.000,00 6.000
 
 Total Geral: 1.500.000,00 1.500.000,00 1.500.000,00 1.500.000,00 6.000.000,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 303
-
 Região I 150,00 150,00 150,00 150,00 600,00 Região II 60,00 60,00 60,00 60,00 240,00 Região III 50,00 50,00 50,00 50,00 200,00 Região VI 20,00 20,00 20,00 20,00 80,00 Região V 50,00 50,00 50,00 50,00 200,00 Região VI 50,00 50,00 50,00 50,00 200,00 Região VII 50,00 50,00 50,00 50,00 200,00 Região VIII 30,00 30,00 30,00 30,00 120,00 Região IX 20,00 20,00 20,00 20,00 80,00 Região X 20,00 20,00 20,00 20,00 80,00 Total 500,00 500,00 500,00 500,00 2.000,00
 
 Ação: 15.020.06.845.2170.4089 - PROMOVER PARCERIAS COM MUNICÍPIOS PARA GESTÃO DO TRÁFEGO
@@ -13956,8 +13334,6 @@ Recursos Vinculados ao 13.500.000,00 13.500.000,00 13.900.000,00 17.300.000,00 5
 Órgão: 15.000 - SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA Unidade: 15.020 - Departamento Estadual de Trânsito Programa: 2171 - CIDADE DO TRÂNSITO
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 304
 
 O Município de Porto Velho possui diversas unidades administrativas e funcionais que - a exceção dos postos avançados - descentralizam as Diretorias Técnicas e setores subordinados à locais diversos, dificultando por vezes o acesso, tanto de servidores quanto da população às principais unidades de atividade-meio da Autarquia. Desta feita, sob égide motriz do princípio da eficiência, conforme elencado no Art. 37, caput, da Constituição Federal, a integração de diversas unidades, inclusive unidades funcionais, como pistas de testes e treinamento, permitirá acelerar o atendimento e comunicação administrativa das unidades, assim como garantir a economicidade financeira de custos administrativos de manutenção, deslocamento e realocação estratégica de bens patrimoniais e servidores públicos relotados.
 
@@ -13998,8 +13374,6 @@ Recursos provenientes de 2.000.000,00 2.000.000,00 18.000.000,00 18.000.000,00 4
 Órgão: 15.000 - SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA Unidade: 15.020 - Departamento Estadual de Trânsito Programa: 2172 - HABILITAÇÃO DE CONDUTORES E VEÍCULOS
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 305
 
 Três pontos são consensuais entre todos os profissionais que laboram com a temática de trânsito no Brasil. Primeiramente, a educação para o trânsito é absolutamente imprescindível para reduzir a grande acidentalidade de trânsito do país e transformar o espaço público de deslocamento em um espaço de melhor convívio social. Ademais, a educação para o trânsito não tem sido tratada com a importância que deve ter. Senda reta, é necessário aperfeiçoar os conteúdos programáticos relativos à educação para o trânsito no ensino fundamental. No caso dos Centros de Formação de Condutores, os esclarecimentos ministrados em sala de aula, não devem ficar no campo meramente informativo, mas, sobretudo, deve se buscar que os mesmos se tornem valiosas lições para que os alunos refletirem sobre a temática debatida, neste caso o trânsito, bem como seus comportamentos ao dirigir, sendo portanto responsabilidade destes institutos não apenas ensinar o domínio do veículo, mas também de conscientizar aos futuros motoristas sobre a realidade complexa que o mesmo está inserido, demonstrando e conscientizando sobre a premente necessidade de se sentirem responsáveis por suas atitudes e eventuais falhas no trânsito. Por conseguinte, compete ao Departamento Estadual de Trânsito a responsabilidade de garantir que este ensinamento está sendo corretamente repassado e - diretamente - absorvido. Sendo o trânsito um organismo de constante transformação, constitui-se em um ambiente complexo onde há uma convivência indissociável entre pedestre, motociclista, ciclista e diversos outros atores. O pretenso condutor está inserido no trânsito como pedestre ou passageiro e possui valores e conceitos pré-estabelecidos sobre o trânsito que devem ser testados e eticamente validados quando do momento de sua habilitação, como garantia futura de minimizar os acidentes automobilísticos que ocorrem anualmente no Estado de Rondônia. Situação semelhante se aplica à correta e minuciosa fiscalização das Empresas Credenciadas de Vistoria dos veículos que compõem a frota comum de tráfego do Estado de Rondônia. A proba correição e auditoria das empresas atinge diretamente o número de veículos que provocam sinistros de trânsito, desde leves até gravíssimos, devido a falhas técnicas e mecânicas envolvendo componentes que deveriam ter sido corretamente vetados pelas empresas. Nesta seara, compete legalmente ao Departamento Estadual de Trânsito do Estado de Rondônia o fomento de ações que incentivem a habilitação de condutores, fiscalização e vistoria de veículos, bem como a correta transmissão de conhecimento técnico e ético aos futuros condutores, sob garantia de um trânsito mais seguro.
 
@@ -14044,8 +13418,6 @@ Diretoria Técnica de Habilitação Índice 2024 2025 2026 2027 Esperado 100,00 
 Indicador: Exames teóricos e práticos realizados
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 306
 
 Unidade 2023-08-03 Anual Estadual
 
@@ -14111,8 +13483,6 @@ Porcentagem 2023-08-03 Anual Estadual
 
 Fonte
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 307
-
 Diretoria Técnica de Veículos Índice 2024 2025 2026 2027 Esperado 48,00 54,00 60,00 66,00 Ação: 15.020.06.181.2172.2276 - EXPEDIR CARTEIRA NACIONAL DE HABILITAÇÃO
 
 Emitir documento oficial de habilitação a condutores aptos a conduzir veículos automotores em conformidade com a legislação em vigor.
@@ -14141,8 +13511,6 @@ Recursos Vinculados ao 560.000,00 620.000,00 680.000,00 760.000,00 2.620.000,00 
 
 Região I 56,00 56,00 56,00 56,00 224,00 Região II 48,00 48,00 48,00 48,00 192,00 Região III 24,00 24,00 24,00 24,00 96,00 Região VI 28,00 28,00 28,00 28,00 112,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 308
-
 Região V 18,00 18,00 18,00 18,00 72,00 Região VI 32,00 32,00 32,00 32,00 128,00 Região VII 34,00 34,00 34,00 34,00 136,00 Região VIII 34,00 34,00 34,00 34,00 136,00 Região IX 14,00 14,00 14,00 14,00 56,00 Região X 9,00 9,00 9,00 9,00 36,00 Total 297,00 297,00 297,00 297,00 1.188,00
 
 Ação: 15.020.06.181.2172.2618 - REALIZAR EXAMES PRÁTICOS E TEÓRICOS
@@ -14168,8 +13536,6 @@ Recursos provenientes de 22.704.000,00 24.912.000,00 27.420.000,00 30.144.000,00
 Órgão: 15.000 - SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA Unidade: 15.020 - Departamento Estadual de Trânsito Programa: 2174 - MODERNIZAÇÃO DO DETRAN/RO
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 309
 
 O Departamento Estadual de Trânsito possui atribuições baseadas nos pilares da Educação, Fiscalização e Engenharia de Tráfego, as quais exigem o constante uso de ferramentas tecnológicas para a garantia de suas execuções, tanto em macro escala - no gerenciamento das atividades de educação e fiscalização - quanto em microescala - nas ferramentas diretas de captação de estatísticas de trânsito - as quais não podem sucumbir à estagnação temporal inerentes à natureza da tecnologia da informação. O fomento da modernização tecnológica atinge diretamente a eficácia do serviço a ser acessado pelo cidadão, a eficiência - leia-se: celeridade - com a qual consegue alcançar seu objetivo de atendimento, bem como a efetividade do cumprimento deste serviço. Uma vez que novas tecnologias - a exemplo do advento da Inteligência Artificial - o qual renasceu sob força herculana, propõe o desafio de proporções igualmente herculanas ao Departamento Estadual de Trânsito: garantir que os servidores e o cidadão - como é de seu direito - tenha acesso às ferramentas tecnológicas mais avançadas sob égide do cumprimento das atribuições funcionais da Autarquia. Esta modernização ocorre não só por meio do fomento de sistemas informáticos mais avançados, como também na implementação de sistemas com enfoque em modernização administrativa e gerencial no patrimônios dos recursos físicos e financeiros disponíveis pela Autarquia, garantindo uma aplicação mais ordenada. Em igual forma, a modernização tecnológica e melhor gerência patrimonial exigem a manutenção de sedes e unidades adjacentes bem estruturadas e seguras, como forma de proteção e segurança da vida e bem-estar dos servidores e cidadãos-usuários, bem como garantia de conservação do patrimônio físico e financeiro da Autarquia.
 
@@ -14223,8 +13589,6 @@ Fonte
 
 Coordenadoria de Tecnologia da Informação Índice 2024 2025 2026 2027 Esperado 70,00 75,00 80,00 85,00 Objetivo: Construir, Reformar e Ampliar Imóveis;
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 310
-
 Indicador: Medições técnicas de engenharia realizadas
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
@@ -14259,8 +13623,6 @@ Instalações Físicas Reequipadas Un
 
 Programas PDES: Diretriz Bem-Estar Social Programa 006 - Segurança Pública
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 311
-
 Despesas de Capital
 
 Outras Transferências de Convênios ou Instrumentos 1.472.089,00 1.605.804,00 1.749.771,00 1.904.920,00 6.732.584,00 17030 Congêneres -outras Entidades Recursos Vinculados ao 6.891.084,00 8.281.410,00 10.033.856,00 9.145.359,00 34.351.709,00 17520 Trânsito Recursos provenientes de 10.248.690,00 10.500.000,00 8.100.000,00 8.700.000,00 37.548.690,00 17530 taxas e contribuições Total: 18.611.863,00 20.387.214,00 19.883.627,00 19.750.279,00 78.632.983,00 Total Geral: 18.611.863,00 20.387.214,00 19.883.627,00 19.750.279,00 78.632.983,00
@@ -14284,8 +13646,6 @@ Recursos provenientes de 18.863.842,00 14.148.926,00 12.664.109,00 13.569.411,00
 Região I 6,00 6,00 0,00 0,00 12,00 Região II 6,00 0,00 6,00 0,00 12,00 Região III 6,00 6,00 0,00 0,00 12,00 Região VI 6,00 6,00 0,00 0,00 12,00 Região V 6,00 0,00 6,00 0,00 12,00 Região VI 0,00 6,00 6,00 0,00 12,00 Região VII 6,00 0,00 0,00 6,00 12,00 Região VIII 6,00 6,00 0,00 0,00 12,00 Região IX 0,00 0,00 6,00 12,00 18,00 Região X 6,00 3,00 0,00 6,00 15,00 Total 48,00 33,00 24,00 24,00 129,00
 
 Dados Financeiros Consolidados do Programa Despesas de Capital
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 312
 
 Outras Transferências de Convênios ou Instrumentos 1.472.089,00 1.605.804,00 1.749.771,00 1.904.920,00 6.732.584,00 17030 Congêneres -outras Entidades Recursos Vinculados ao 6.891.084,00 8.281.410,00 10.033.856,00 9.145.359,00 34.351.709,00 17520 Trânsito Recursos provenientes de 29.124.532,00 24.664.926,00 20.784.109,00 22.289.411,00 96.862.978,00 17530 taxas e contribuições Total: 37.487.705,00 34.552.140,00 32.567.736,00 33.339.690,00 137.947.271,00
 
@@ -14321,8 +13681,6 @@ Total: 8.929.943,00 6.208.059,00 5.962.999,00 1.314.000,00 22.415.001,00 Despesa
 
 Total: 0,00 1.400.000,00 2.650.000,00 1.250.000,00 5.300.000,00 Total Geral: 8.929.943,00 7.608.059,00 8.612.999,00 2.564.000,00 27.715.001,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 313
-
 Região I 7,00 6,00 6,00 0,00 19,00 Região II 1,00 1,00 1,00 1,00 4,00 Região III 1,00 2,00 2,00 1,00 6,00 Região VI 1,00 1,00 1,00 1,00 4,00 Região VII 1,00 1,00 1,00 1,00 4,00 Região VIII 0,00 0,00 1,00 1,00 2,00 Total 11,00 11,00 12,00 5,00 39,00
 
 Ação: 16.001.12.122.1015.1490 - REALIZAR PAGAMENTOS DE PROFISSIONAIS TEMPORÁRIOS
@@ -14355,8 +13713,6 @@ Total: 67.586.101,00 72.842.688,00 74.381.294,00 77.115.073,00 291.925.156,00 To
 
 Região I 10,00 10,00 10,00 10,00 10,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 314
-
 Região II 2,00 2,00 2,00 2,00 2,00 Região III 2,00 2,00 2,00 2,00 2,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região V 1,00 1,00 1,00 1,00 1,00 Região VI 3,00 3,00 3,00 3,00 3,00 Região VII 3,00 3,00 3,00 3,00 3,00 Região VIII 2,00 2,00 2,00 2,00 2,00 Região IX 2,00 2,00 2,00 2,00 2,00 Região X 2,00 2,00 2,00 2,00 2,00 Total 28,00 28,00 28,00 28,00 28,00
 
 Ação: 16.001.12.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS
@@ -14385,8 +13741,6 @@ Servidor capacitado e treinado. Un
 
 Total: 5.107.035,00 2.480.396,00 5.471.102,00 4.887.896,00 17.946.429,00 Total Geral: 5.107.035,00 2.480.396,00 5.471.102,00 4.887.896,00 17.946.429,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 315
-
 Região I 216,00 246,00 206,00 191,00 859,00 Região II 110,00 126,00 108,00 103,00 447,00 Região III 91,00 102,00 89,00 85,00 367,00 Região VI 64,00 69,00 63,00 61,00 257,00 Região V 106,00 119,00 92,00 86,00 403,00 Região VI 127,00 156,00 123,00 121,00 527,00 Região VII 105,00 125,00 103,00 100,00 433,00 Região VIII 115,00 128,00 109,00 104,00 456,00 Região IX 77,00 86,00 80,00 78,00 321,00 Região X 58,00 67,00 56,00 54,00 235,00 Total 1.069,00 1.224,00 1.029,00 983,00 4.305,00
 
 Ação: 16.001.12.122.1015.2351 - REMUNERAR PROFISSIONAIS DA EDUCAÇÃO
@@ -14412,8 +13766,6 @@ Contratação de serviços, pagamento de diárias e passagens para fiscalizaçã
 Conselhos mantidos Un
 
 1.740.927,00 1.686.477,00 1.799.714,00 1.874.722,00 7.101.840,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 316
 
 Total: 1.740.927,00 1.686.477,00 1.799.714,00 1.874.722,00 7.101.840,00 Total Geral: 1.740.927,00 1.686.477,00 1.799.714,00 1.874.722,00 7.101.840,00
 
@@ -14447,8 +13799,6 @@ Eventos e Campanhas para promoção da saúde e bem estar realizados Un
 
 Total: 1.039.332,00 1.051.436,00 1.073.808,00 1.075.359,00 4.239.935,00 Despesas de Capital
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 317
-
 836,00 0,00 0,00 0,00 836,00
 
 Total: 836,00 0,00 0,00 0,00 836,00 Total Geral: 1.040.168,00 1.051.436,00 1.073.808,00 1.075.359,00 4.240.771,00
@@ -14480,8 +13830,6 @@ Transferências do FUNDEB - Impostos e Transferências de 162.581.489,00 187.478
 Total: 21.570.174,00 23.795.998,00 23.999.138,00 19.778.178,00 89.143.488,00 Total Geral: 344.411.349,00 367.247.120,00 398.814.825,00 441.215.867,00 1.551.689.161,00
 
 Órgão: 16.000 - SECRETARIA DE ESTADO DA EDUCAÇÃO
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 318
 
 Unidade: 16.001 - Secretaria de Estado da Educação Programa: 2156 - ENSINO FUNDAMENTAL + : AVANÇANDO NA PROFICIÊNCIA
 
@@ -14539,8 +13887,6 @@ INEP - Censo Escolar Índice 2024 2025 2026 2027 Esperado 95,00 96,00 97,00 97,0
 
 Viabilizar remuneração de profissionais temporários e pagamento de outros benefícios/auxílios e encargos sociais .
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 319
-
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
 
 Profissionais pagos Un
@@ -14568,8 +13914,6 @@ Total: 5.742.423,00 9.743.672,00 6.642.524,00 5.278.385,00 27.407.004,00 Despesa
 Total: 1.000.000,00 3.000.000,00 5.000.000,00 5.000.000,00 14.000.000,00 Total Geral: 6.742.423,00 12.743.672,00 11.642.524,00 10.278.385,00 41.407.004,00
 
 Região I 4,00 12,00 12,00 10,00 38,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 320
 
 Região II 3,00 4,00 4,00 2,00 13,00 Região III 1,00 3,00 2,00 1,00 7,00 Região VI 1,00 1,00 1,00 1,00 4,00 Região V 3,00 4,00 4,00 2,00 13,00 Região VI 2,00 3,00 3,00 1,00 9,00 Região VII 1,00 1,00 1,00 1,00 4,00 Região VIII 1,00 2,00 2,00 1,00 6,00 Região IX 1,00 1,00 1,00 1,00 4,00 Região X 2,00 3,00 1,00 1,00 7,00 Total 19,00 34,00 31,00 21,00 105,00
 
@@ -14601,8 +13945,6 @@ Transferências do FUNDEB - Impostos e Transferências de 465.846.557,00 512.404
 
 Região I 2.479,00 2.479,00 2.479,00 2.479,00 2.479,00 Região II 743,00 743,00 743,00 743,00 743,00 Região III 491,00 491,00 491,00 491,00 491,00 Região VI 327,00 327,00 327,00 327,00 327,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 321
-
 Região V 1.053,00 1.053,00 1.053,00 1.053,00 1.053,00 Região VI 836,00 836,00 836,00 836,00 836,00 Região VII 897,00 897,00 897,00 897,00 897,00 Região VIII 773,00 773,00 773,00 773,00 773,00 Região IX 230,00 230,00 230,00 230,00 230,00 Região X 291,00 291,00 291,00 291,00 291,00 Total 8.120,00 8.120,00 8.120,00 8.120,00 8.120,00
 
 Ação: 16.001.12.361.2156.4035 - FORMAR, QUALIFICAR E CAPACITAR PROFESSORES DO ENSINO FUNDAMENTAL
@@ -14631,8 +13973,6 @@ Unidades escolares com estrutura e funcionamento do ensino Un assegurados
 
 Transferências do FUNDEB - Impostos e Transferências de 1.252.973,00 1.315.621,00 1.381.402,00 1.450.472,00 5.400.468,00 15400 Impostos
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 322
-
 Convênios e Instrumentos Congêneres vinculados à 46.471,00 79.855,00 105.105,00 90.855,00 322.286,00 15700 Educação Total: 105.740.519,00 106.081.220,00 115.109.471,00 120.281.564,00 447.212.774,00 Despesas de Capital
 
 657.304,00 540.144,00 748.192,00 560.540,00 2.506.180,00
@@ -14658,8 +13998,6 @@ Transferências do FUNDEB - Impostos e Transferências de 61.503.303,00 61.503.3
 Total: 531.342,00 531.704,00 532.528,00 533.472,00 2.129.046,00 Total Geral: 166.695.385,00 178.772.530,00 193.222.950,00 208.180.286,00 746.871.151,00
 
 Região I 33.946,00 33.946,00 33.946,00 33.946,00 33.946,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 323
 
 Região II 9.839,00 9.839,00 9.839,00 9.839,00 9.839,00 Região III 6.876,00 6.876,00 6.876,00 6.876,00 6.876,00 Região VI 3.079,00 3.079,00 3.079,00 3.079,00 3.079,00 Região V 13.828,00 13.828,00 13.828,00 13.828,00 13.828,00 Região VI 9.713,00 9.713,00 9.713,00 9.713,00 9.713,00 Região VII 8.980,00 8.980,00 8.980,00 8.980,00 8.980,00 Região VIII 6.073,00 6.073,00 6.073,00 6.073,00 6.073,00 Região IX 2.957,00 2.957,00 2.957,00 2.957,00 2.957,00 Região X 4.735,00 4.735,00 4.735,00 4.735,00 4.735,00 Total 100.026,00 100.026,00 100.026,00 100.026,00 100.026,00
 
@@ -14689,8 +14027,6 @@ Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
 
 Servidores Remunerados Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 324
-
 52.315.474,00 52.315.474,00 52.315.474,00 52.315.474,00 209.261.896,00
 
 Total: 52.315.474,00 52.315.474,00 52.315.474,00 52.315.474,00 209.261.896,00 Total Geral: 52.315.474,00 52.315.474,00 52.315.474,00 52.315.474,00 209.261.896,00
@@ -14718,8 +14054,6 @@ O programa "Proficiência 360: Fortalecendo o Ensino Médio" surge como resposta
 Eixo Estratégico Gerente
 
 Educação Rosane Seitz Magalhães
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 325
 
 Público Alvo
 
@@ -14775,8 +14109,6 @@ Profissionais Temporários Pagos Un
 
 Transferências do FUNDEB - Impostos e Transferências de 122.752.720,00 133.121.826,00 139.961.459,00 147.494.705,00 543.330.710,00 15400 Impostos Total: 136.765.557,00 147.134.663,00 153.974.296,00 161.507.542,00 599.382.058,00 Total Geral: 136.765.557,00 147.134.663,00 153.974.296,00 161.507.542,00 599.382.058,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 326
-
 Região I 699,00 699,00 699,00 699,00 699,00 Região II 397,00 397,00 397,00 397,00 397,00
 
 Região III 239,00 239,00 239,00 239,00 239,00 Região VI 44,00 44,00 44,00 44,00 44,00 Região V 284,00 284,00 284,00 284,00 284,00 Região VI 235,00 235,00 235,00 235,00 235,00 Região VII 232,00 232,00 232,00 232,00 232,00 Região VIII 343,00 343,00 343,00 343,00 343,00 Região IX 142,00 142,00 142,00 142,00 142,00 Região X 116,00 116,00 116,00 116,00 116,00 Total 2.731,00 2.731,00 2.731,00 2.731,00 2.731,00
@@ -14802,8 +14134,6 @@ Região I 4,00 12,00 12,00 10,00 38,00 Região II 3,00 4,00 4,00 2,00 13,00 Regi
 Região X 2,00 3,00 1,00 1,00 7,00 Total 19,00 34,00 31,00 21,00 105,00
 
 16.001.12.362.2157.1648 - EXECUTAR PLANO DE ACESSIBILIDADE E PREVENÇÃO A INCÊNDIO E PÂNICO NAS ESCOLAS DE Ação: ENSINO MÉDIO
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 327
 
 Garantir a segurança das pessoas, proteger os bens materiais e preservar o meio ambiente em caso de ocorrência de incêndios ou situações de pânico em edificações e locais públicos. Ainda, garantir que todos que possuem algum tipo de necessidade especial ou mobilidade reduzida, tenham acesso às instalações educacionais e aos serviços oferecidos.
 
@@ -14835,8 +14165,6 @@ Ação: 16.001.12.362.2157.4040 - FORMAR, QUALIFICAR E CAPACITAR PROFESSORES DO 
 
 Melhorar a qualidade do ensino médio, por meio da formação continuada dos Professores.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 328
-
 Contratação ou disponibilização de cursos/Capacitações/Pós-Graduação/Palestras/Seminários/Treinamento/ congressos e outros.
 
 Professores formados, qualificados e capacitados Un
@@ -14863,8 +14191,6 @@ Transferências do FUNDEB - Impostos e Transferências de 11.907.810,00 12.503.1
 
 Outras Transferências de 6.165.420,00 6.677.420,00 7.217.420,00 7.783.420,00 27.843.680,00 15690 Recursos do FNDE Convênios e Instrumentos Congêneres vinculados à 110.750,00 0,00 110.750,00 0,00 221.500,00 15700 Educação Outros Recursos Vinculados à 1.489.880,00 0,00 0,00 0,00 1.489.880,00 15990 Educação
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 329
-
 Total: 8.551.333,00 7.583.348,00 7.869.341,00 8.044.860,00 32.048.882,00 Total Geral: 110.568.376,00 107.855.219,00 109.192.227,00 131.460.631,00 459.076.453,00
 
 Região I 49,00 49,00 49,00 49,00 49,00 Região II 17,00 17,00 17,00 17,00 17,00 Região III 18,00 18,00 18,00 18,00 18,00 Região VI 6,00 6,00 6,00 6,00 6,00 Região V 24,00 24,00 24,00 24,00 24,00 Região VI 28,00 28,00 28,00 28,00 28,00 Região VII 20,00 20,00 20,00 20,00 20,00
@@ -14890,8 +14216,6 @@ Total: 1.795.004,00 3.252.463,00 3.602.414,00 3.720.522,00 12.370.403,00 Total G
 Região I 18.635,00 18.635,00 18.635,00 18.635,00 18.635,00 Região II 6.926,00 6.926,00 6.926,00 6.926,00 6.926,00 Região III 3.974,00 3.974,00 3.974,00 3.974,00 3.974,00 Região VI 1.989,00 1.989,00 1.989,00 1.989,00 1.989,00 Região V 6.186,00 6.186,00 6.186,00 6.186,00 6.186,00 Região VI 5.990,00 5.990,00 5.990,00 5.990,00 5.990,00 Região VII 4.952,00 4.952,00 4.952,00 4.952,00 4.952,00 Região VIII 4.477,00 4.477,00 4.477,00 4.477,00 4.477,00 Região IX 2.424,00 2.424,00 2.424,00 2.424,00 2.424,00
 
 Região X 2.532,00 2.532,00 2.532,00 2.532,00 2.532,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 330
 
 Total 58.085,00 58.085,00 58.085,00 58.085,00 58.085,00
 
@@ -14927,8 +14251,6 @@ Região III 528,00 528,00 528,00 528,00 528,00 Região VI 235,00 235,00 235,00 2
 
 Dados Financeiros Consolidados do Programa
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 331
-
 192.710.221,00 201.112.417,00 209.861.280,00 236.440.239,00 840.124.157,00
 
 Transferências do FUNDEB - Impostos e Transferências de 503.180.620,00 542.214.425,00 568.584.734,00 597.342.757,00 2.211.322.536,00 15400 Impostos Transferências do FUNDEB - Complementação da União - 11.497.700,00 11.497.700,00 11.497.700,00 11.497.700,00 45.990.800,00 15430 VAAR Transferências de Recursos 8.336.491,00 8.753.316,00 9.190.982,00 9.650.531,00 35.931.320,00 15520 do FNDE (PNAE) Outras Transferências de 4.136.580,00 4.136.580,00 4.136.580,00 4.136.580,00 16.546.320,00 15690 Recursos do FNDE Convênios e Instrumentos Congêneres vinculados à 59.145,00 59.145,00 59.145,00 59.145,00 236.580,00 15700 Educação Total: 719.920.757,00 767.773.583,00 803.330.421,00 859.126.952,00 3.150.151.713,00 Despesas de Capital
@@ -14962,8 +14284,6 @@ Fonte
 GEEI/SEDUC Índice 2024 2025 2026 2027 Esperado 84,00 85,00 88,00 90,00 Objetivo: Garantir a inclusão de estudantes com deficiência, transtornos globais do desenvolvimento e altas habilidades/superdotação, assegurando a oferta de recursos humanos, físicos, tecnológicos e pedagógicos necessários para sua plena participação no ambiente escolar.
 
 Indicador: Índice de atendimento escolar para a população com deficiências, transtornos globais do desenvolvimento e altas habilidades/superdotação em classes comuns.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 332
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
@@ -15005,8 +14325,6 @@ Transferências do FUNDEB - Impostos e Transferências de 53.642.838,00 58.315.2
 
 Região I 256,00 256,00 256,00 256,00 256,00 Região II 137,00 137,00 137,00 137,00 137,00 Região III 104,00 104,00 104,00 104,00 104,00 Região VI 84,00 84,00 84,00 84,00 84,00 Região V 188,00 188,00 188,00 188,00 188,00 Região VI 165,00 165,00 165,00 165,00 165,00 Região VII 397,00 397,00 397,00 397,00 397,00 Região VIII 111,00 111,00 111,00 111,00 111,00 Região IX 36,00 36,00 36,00 36,00 36,00 Região X 17,00 17,00 17,00 17,00 17,00 Total 1.495,00 1.495,00 1.495,00 1.495,00 1.495,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 333
-
 16.001.12.367.2158.1582 - MODERNIZAR A INFRAESTRUTURA FÍSICA DAS UNIDADES ESCOLARES DA EDUCAÇÃO Ação: ESPECIAL- (AÇÃO PRIORITÁRIA)
 
 Assegurar infraestrutura adequada para melhoria da qualidade do ensino e aprendizado nas escolas de ensino especial/educação inclusiva. Criando um ambiente propício ao desenvolvimento educacional, garantindo que alunos, professores e funcionários tenham acesso a condições adequadas para o ensino-aprendizagem.
@@ -15037,8 +14355,6 @@ Profissionais Temporários Pagos Un
 
 Transferências do FUNDEB - Impostos e Transferências de 35.887.519,00 38.918.992,00 40.918.600,00 43.120.992,00 158.846.103,00 15400 Impostos Total: 39.923.325,00 42.954.798,00 44.954.406,00 47.156.798,00 174.989.327,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 334
-
 Total Geral: 39.923.325,00 42.954.798,00 44.954.406,00 47.156.798,00 174.989.327,00
 
 Região I 443,00 443,00 443,00 443,00 443,00 Região II 75,00 75,00 75,00 75,00 75,00 Região III 17,00 17,00 17,00 17,00 17,00 Região VI 9,00 9,00 9,00 9,00 9,00 Região V 23,00 23,00 23,00 23,00 23,00 Região VI 58,00 58,00 58,00 58,00 58,00 Região VII 17,00 17,00 17,00 17,00 17,00 Região VIII 34,00 34,00 34,00 34,00 34,00 Região IX 42,00 42,00 42,00 42,00 42,00 Região X 26,00 26,00 26,00 26,00 26,00 Total 744,00 744,00 744,00 744,00 744,00
@@ -15062,8 +14378,6 @@ Região I 2,00 6,00 6,00 5,00 19,00 Região II 1,00 1,00 1,00 1,00 4,00 Região 
 Viabilizar remuneração de profissionais temporários e pagamento de outros benefícios/auxílios e encargos sociais.
 
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 335
 
 Profissionais Temporários Pagos Un
 
@@ -15090,8 +14404,6 @@ Total: 9.600.000,00 8.000.000,00 7.000.000,00 2.000.000,00 26.600.000,00 Total G
 Região I 3,00 3,00 3,00 3,00 12,00 Região V 2,00 2,00 2,00 2,00 8,00 Região VI 2,00 2,00 2,00 2,00 8,00 Região VII 1,00 1,00 1,00 1,00 4,00 Região VIII 2,00 2,00 2,00 2,00 8,00 Região IX 1,00 1,00 1,00 0,00 3,00 Região X 3,00 3,00 3,00 3,00 12,00 Total 14,00 14,00 14,00 13,00 55,00
 
 16.001.12.362.2158.1622 - REALIZAR PAGAMENTOS DE PROFISSIONAIS TEMPORÁRIOS DA EDUCAÇÃO INDÍGENA NO Ação: ENSINO MÉDIO
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 336
 
 Viabilizar remuneração de profissionais temporários e pagamento de outros benefícios/auxílios e encargos sociais.
 
@@ -15120,8 +14432,6 @@ Despesas de Capital
 Total: 400.000,00 3.000.000,00 3.000.000,00 4.000.000,00 10.400.000,00 Total Geral: 400.000,00 3.000.000,00 3.000.000,00 4.000.000,00 10.400.000,00
 
 Região I 2,00 2,00 2,00 2,00 8,00 Região V 1,00 1,00 1,00 1,00 4,00 Região VI 1,00 1,00 1,00 1,00 4,00 Região VIII 1,00 1,00 1,00 1,00 4,00 Região IX 1,00 1,00 1,00 1,00 4,00 Região X 1,00 2,00 2,00 1,00 6,00 Total 7,00 8,00 8,00 7,00 30,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 337
 
 16.001.12.366.2158.1649 - EXECUTAR PLANO DE ACESSIBILIDADE E PREVENÇÃO A INCÊNDIO E PÂNICO NAS ESCOLAS DE Ação: EDUCAÇÃO DE JOVENS E ADULTOS
 
@@ -15159,8 +14469,6 @@ Pagar mensalmente os servidores registrados na unidade conforme seus cargos, out
 
 Profissionais da Educação Remunerados Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 338
-
 Transferências do FUNDEB - Impostos e Transferências de 72.741.193,00 79.625.849,00 84.262.618,00 89.307.377,00 325.937.037,00 15400 Impostos Total: 72.741.193,00 79.625.849,00 84.262.618,00 89.307.377,00 325.937.037,00 Total Geral: 72.741.193,00 79.625.849,00 84.262.618,00 89.307.377,00 325.937.037,00
 
 Região I 184,00 184,00 184,00 184,00 184,00 Região II 88,00 88,00 88,00 88,00 88,00 Região III 59,00 59,00 59,00 59,00 59,00 Região VI 57,00 57,00 57,00 57,00 57,00 Região V 61,00 61,00 61,00 61,00 61,00 Região VI 134,00 134,00 134,00 134,00 134,00 Região VII 105,00 105,00 105,00 105,00 105,00 Região VIII 77,00 77,00 77,00 77,00 77,00 Região IX 17,00 17,00 17,00 17,00 17,00 Região X 25,00 25,00 25,00 25,00 25,00 Total 807,00 807,00 807,00 807,00 807,00
@@ -15184,8 +14492,6 @@ Total: 7.105.381,00 1.756.871,00 1.090.115,00 1.248.192,00 11.200.559,00 Total G
 Região I 81,00 81,00 81,00 81,00 81,00 Região II 24,00 24,00 24,00 24,00 24,00 Região III 21,00 21,00 21,00 21,00 21,00 Região VI 12,00 12,00 12,00 12,00 12,00 Região V 47,00 47,00 47,00 47,00 47,00 Região VI 36,00 36,00 36,00 36,00 36,00 Região VII 31,00 31,00 31,00 31,00 31,00 Região VIII 28,00 28,00 28,00 28,00 28,00 Região IX 13,00 13,00 13,00 13,00 13,00 Total 293,00 293,00 293,00 293,00 293,00
 
 Ação: 16.001.12.367.2158.4046 - FORMAR, QUALIFICAR E CAPACITAR PROFISSIONAIS DA EDUCAÇÃO ESPECIAL
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 339
 
 Melhorar a qualidade da Educação Especial, por meio da formação continuada dos Profissionais que atuam na educação inclusiva ou escola exclusiva de ensino especial.
 
@@ -15214,8 +14520,6 @@ Transferências de Recursos 515.448,00 541.220,00 568.281,00 596.695,00 2.221.64
 Região I 2.139,00 2.139,00 2.139,00 2.139,00 2.139,00 Região II 820,00 820,00 820,00 820,00 820,00 Região III 642,00 642,00 642,00 642,00 642,00 Região VI 282,00 282,00 282,00 282,00 282,00
 
 Região V 920,00 920,00 920,00 920,00 920,00 Região VI 847,00 847,00 847,00 847,00 847,00 Região VII 531,00 531,00 531,00 531,00 531,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 340
 
 Região VIII 436,00 436,00 436,00 436,00 436,00 Região IX 236,00 236,00 236,00 236,00 236,00 Região X 250,00 250,00 250,00 250,00 250,00 Total 7.103,00 7.103,00 7.103,00 7.103,00 7.103,00
 
@@ -15247,8 +14551,6 @@ Total: 26.254.960,00 27.267.237,00 29.177.556,00 30.573.124,00 113.272.877,00 De
 
 62.272,00 240.352,00 188.384,00 212.832,00 703.840,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 341
-
 Outros Recursos Vinculados à 527.338,00 0,00 0,00 0,00 527.338,00 15990 Educação Total: 589.610,00 240.352,00 188.384,00 212.832,00 1.231.178,00 Total Geral: 26.844.570,00 27.507.589,00 29.365.940,00 30.785.956,00 114.504.055,00
 
 Região I 34,00 34,00 34,00 34,00 34,00 Região II 9,00 9,00 9,00 9,00 9,00 Região III 2,00 2,00 2,00 2,00 2,00 Região VI 5,00 5,00 5,00 5,00 5,00 Região V 8,00 8,00 8,00 8,00 8,00 Região VI 8,00 8,00 8,00 8,00 8,00 Região VII 6,00 6,00 6,00 6,00 6,00 Região VIII 6,00 6,00 6,00 6,00 6,00 Região IX 5,00 5,00 5,00 5,00 5,00 Região X 4,00 4,00 4,00 4,00 4,00 Total 87,00 87,00 87,00 87,00 87,00
@@ -15275,8 +14577,6 @@ O acesso e permanência dos estudantes será assegurada por meio da oferta de tr
 
 Estudantes com permanência na Educação de Jovens e Adultos Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 342
-
 2.566.823,00 3.188.948,00 3.285.574,00 3.387.032,00 12.428.377,00
 
 Transferências de Recursos 1.310.403,00 1.375.923,00 1.444.719,00 1.516.955,00 5.648.000,00 15520 do FNDE (PNAE) Total: 3.877.226,00 4.564.871,00 4.730.293,00 4.903.987,00 18.076.377,00 Total Geral: 3.877.226,00 4.564.871,00 4.730.293,00 4.903.987,00 18.076.377,00
@@ -15300,8 +14600,6 @@ Região I 27,00 27,00 27,00 27,00 27,00 Região III 2,00 2,00 2,00 2,00 2,00 Reg
 16.001.12.361.2158.4053 - ASSEGURAR A ESTRUTURA E FUNCIONAMENTO DA EDUCAÇÃO INDÍGENA NO ENSINO Ação: FUNDAMENTAL
 
 Garantir um ambiente educacional estimulado ao aprendizado, assegurando a manutenção das escolas, os recursos físicos, tecnológicos e pedagógicos necessários e o fortalecendo da gestão escolar e conselhos escolares.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 343
 
 A ação assegura a manutenção da estrutura física e os recursos necessários para o funcionamento do ensino com contratação de serviços essenciais, disponibilização de passagens e diárias, aquisição de materiais pedagógicos e de suporte pedagógico, equipamentos, utensílios, mobílias e demais materiais necessários ao funcionamento das escolas e do ensino. Ainda, garante o repasse financeiro para aquisição de insumos para estrutura e funcionamento do ensino.
 
@@ -15333,8 +14631,6 @@ Região I 61,00 61,00 61,00 61,00 244,00 Região III 10,00 10,00 10,00 10,00 40,
 
 Região V 63,00 63,00 63,00 63,00 252,00 Região VI 40,00 40,00 40,00 40,00 160,00 Região VII 37,00 37,00 37,00 37,00 148,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 344
-
 Região VIII 46,00 46,00 46,00 46,00 184,00 Região IX 10,00 10,00 10,00 10,00 40,00 Região X 108,00 108,00 108,00 108,00 432,00 Total 384,00 384,00 384,00 384,00 1.536,00
 
 Ação: 16.001.12.361.2158.4055 - COMBATER O ABANDONO ESCOLAR DA EDUCAÇÃO INDÍGENA NO ENSINO FUNDAMENTAL
@@ -15362,8 +14658,6 @@ Profissionais da Educação Remunerados Un
 Transferências do FUNDEB - Impostos e Transferências de 3.066.645,00 3.352.470,00 3.545.047,00 3.754.519,00 13.718.681,00 15400 Impostos Total: 3.066.645,00 3.352.470,00 3.545.047,00 3.754.519,00 13.718.681,00 Total Geral: 3.066.645,00 3.352.470,00 3.545.047,00 3.754.519,00 13.718.681,00
 
 Região I 16,00 16,00 16,00 16,00 16,00 Região V 8,00 8,00 8,00 8,00 8,00 Região VI 27,00 27,00 27,00 27,00 27,00 Região VII 9,00 9,00 9,00 9,00 9,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 345
 
 Região VIII 8,00 8,00 8,00 8,00 8,00 Região IX 6,00 6,00 6,00 6,00 6,00 Região X 10,00 10,00 10,00 10,00 10,00 Total 84,00 84,00 84,00 84,00 84,00
 
@@ -15399,8 +14693,6 @@ Professores formados, qualificados e capacitados Un
 
 Total: 410.658,00 641.430,00 642.906,00 643.249,00 2.338.243,00 Total Geral: 410.658,00 641.430,00 642.906,00 643.249,00 2.338.243,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 346
-
 Região I 31,00 31,00 31,00 31,00 124,00 Região V 42,00 42,00 42,00 42,00 168,00 Região VI 25,00 25,00 25,00 25,00 100,00 Região VII 25,00 25,00 25,00 25,00 100,00 Região VIII 22,00 22,00 22,00 22,00 88,00 Região IX 4,00 4,00 4,00 4,00 16,00 Região X 36,00 36,00 36,00 36,00 144,00 Total 185,00 185,00 185,00 185,00 740,00
 
 Ação: 16.001.12.362.2158.4059 - COMBATER O ABANDONO ESCOLAR DA EDUCAÇÃO INDÍGENA NO ENSINO MÉDIO
@@ -15433,8 +14725,6 @@ Total: 11.370.780,00 11.370.780,00 11.370.780,00 11.370.780,00 45.483.120,00 Tot
 
 Região I 1.564,00 1.564,00 1.564,00 1.564,00 1.564,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 347
-
 Região II 489,00 489,00 489,00 489,00 489,00 Região III 76,00 76,00 76,00 76,00 76,00 Região VI 136,00 136,00 136,00 136,00 136,00 Região V 202,00 202,00 202,00 202,00 202,00 Região VI 369,00 369,00 369,00 369,00 369,00 Região VII 183,00 183,00 183,00 183,00 183,00 Região VIII 169,00 169,00 169,00 169,00 169,00 Região IX 89,00 89,00 89,00 89,00 89,00 Região X 93,00 93,00 93,00 93,00 93,00 Total 3.370,00 3.370,00 3.370,00 3.370,00 3.370,00
 
 Ação: 16.001.12.367.2158.4106 - ATENDER SERVIDORES DA EDUCAÇÃO ESPECIAL COM AUXÍLIOS
@@ -15465,8 +14755,6 @@ Total: 1.540.755,00 1.540.755,00 1.540.755,00 1.540.755,00 6.163.020,00 Total Ge
 
 Região I 27,00 27,00 27,00 27,00 27,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 348
-
 Região III 2,00 2,00 2,00 2,00 2,00 Região VI 4,00 4,00 4,00 4,00 4,00 Região V 27,00 27,00 27,00 27,00 27,00 Região VI 50,00 50,00 50,00 50,00 50,00 Região VII 18,00 18,00 18,00 18,00 18,00 Região VIII 14,00 14,00 14,00 14,00 14,00 Região IX 9,00 9,00 9,00 9,00 9,00 Região X 92,00 92,00 92,00 92,00 92,00 Total 243,00 243,00 243,00 243,00 243,00
 
 Ação: 16.001.12.362.2158.4108 - ATENDER SERVIDORES DA EDUCAÇÃO INDÍGENA ENSINO MÉDIO COM AUXÍLIOS
@@ -15494,8 +14782,6 @@ Transferências do FUNDEB - Impostos e Transferências de 325.200.972,00 354.881
 Outros Recursos Vinculados à 707.684,00 0,00 0,00 0,00 707.684,00 15990 Educação Total: 17.934.105,00 15.084.087,00 14.343.659,00 10.563.040,00 57.924.891,00 Total Geral: 449.838.366,00 485.940.173,00 506.531.306,00 524.321.127,00 1.966.630.972,00
 
 Órgão: 16.000 - SECRETARIA DE ESTADO DA EDUCAÇÃO Unidade: 16.001 - Secretaria de Estado da Educação Programa: 2176 - LEITURA PARA O FUTURO: PARCERIA PELA ALFABETIZAÇÃO
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 349
 
 Justificativa
 
@@ -15533,8 +14819,6 @@ Total Geral: 32.342.036,00 32.342.036,00 32.342.036,00 32.342.036,00 129.368.144
 
 Região I 98,00 98,00 98,00 98,00 98,00 Região II 1,00 1,00 1,00 1,00 1,00 Região III 3,00 3,00 3,00 3,00 3,00 Região VI 10,00 10,00 10,00 10,00 10,00 Região V 11,00 11,00 11,00 11,00 11,00 Região VI 11,00 11,00 11,00 11,00 11,00 Região VII 94,00 94,00 94,00 94,00 94,00 Região VIII 54,00 54,00 54,00 54,00 54,00 Região IX 4,00 4,00 4,00 4,00 4,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 350
-
 Total 286,00 286,00 286,00 286,00 286,00
 
 Ação: 16.001.12.361.2176.4096 - PROMOVER CAPACITAÇÕES PARA FORMAÇÃO CONTINUADA E EM SERVIÇO DE PROFISSIONAIS
@@ -15564,8 +14848,6 @@ Bolsas Concedidas Un
 Total: 3.220.000,00 3.220.000,00 3.220.000,00 3.220.000,00 12.880.000,00 Total Geral: 3.220.000,00 3.220.000,00 3.220.000,00 3.220.000,00 12.880.000,00
 
 Região I 110,00 110,00 110,00 110,00 440,00 Região II 180,00 180,00 180,00 180,00 720,00 Região III 120,00 120,00 120,00 120,00 480,00 Região VI 90,00 90,00 90,00 90,00 360,00 Região V 110,00 110,00 110,00 110,00 440,00 Região VI 170,00 170,00 170,00 170,00 680,00 Região VII 160,00 160,00 160,00 160,00 640,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 351
 
 Região VIII 160,00 160,00 160,00 160,00 640,00 Região IX 100,00 100,00 100,00 100,00 400,00 Região X 50,00 50,00 50,00 50,00 200,00 Total 1.250,00 1.250,00 1.250,00 1.250,00 5.000,00
 
@@ -15599,8 +14881,6 @@ Total: 2.700.000,00 2.700.000,00 2.700.000,00 2.700.000,00 10.800.000,00 Total G
 
 Região I 4.481,00 4.481,00 4.481,00 4.481,00 17.924,00 Região II 2.074,00 2.074,00 2.074,00 2.074,00 8.296,00 Região III 1.481,00 1.481,00 1.481,00 1.481,00 5.924,00 Região VI 1.074,00 1.074,00 1.074,00 1.074,00 4.296,00 Região V 1.222,00 1.222,00 1.222,00 1.222,00 4.888,00 Região VI 1.741,00 1.741,00 1.741,00 1.741,00 6.964,00 Região VII 1.630,00 1.630,00 1.630,00 1.630,00 6.520,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 352
-
 Região VIII 1.519,00 1.519,00 1.519,00 1.519,00 6.076,00 Região IX 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00 Região X 1.778,00 1.778,00 1.778,00 1.778,00 7.112,00 Total 18.000,00 18.000,00 18.000,00 18.000,00 72.000,00
 
 Ação: 16.001.12.361.2176.4100 - PROMOVER AVALIAÇÃO PERIÓDICA DA APRENDIZAGEM
@@ -15633,8 +14913,6 @@ Região I 121,00 121,00 121,00 121,00 121,00
 
 Região II 58,00 58,00 58,00 58,00 58,00 Região III 42,00 42,00 42,00 42,00 42,00 Região VI 26,00 26,00 26,00 26,00 26,00 Região V 40,00 40,00 40,00 40,00 40,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 353
-
 Região VI 39,00 39,00 39,00 39,00 39,00 Região VII 48,00 48,00 48,00 48,00 48,00 Região VIII 41,00 41,00 41,00 41,00 41,00 Região IX 23,00 23,00 23,00 23,00 23,00 Região X 48,00 48,00 48,00 48,00 48,00 Total 486,00 486,00 486,00 486,00 486,00
 
 Ação: 16.001.12.361.2176.4102 - CELEBRAR PACTOS COM PREFEITURAS
@@ -15666,8 +14944,6 @@ Total: 4.500.000,00 4.500.000,00 4.500.000,00 4.500.000,00 18.000.000,00 Total G
 Total da Unidade: 2.637.838.963,00 2.822.995.336,00 2.976.248.713,00 3.157.292.353,00 11.594.375.365,00
 
 Órgão: 16.000 - SECRETARIA DE ESTADO DA EDUCAÇÃO Unidade: 16.020 - Instituto Estadual de Desenvolvimento da Educação Profissional Programa: 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 354
 
 Justificativa
 
@@ -15715,8 +14991,6 @@ Total: 3.062.000,00 3.296.461,00 3.575.000,00 3.545.000,00 13.478.461,00 Despesa
 
 Total: 60.000,00 10.000,00 20.000,00 50.000,00 140.000,00 Total Geral: 3.122.000,00 3.306.461,00 3.595.000,00 3.595.000,00 13.618.461,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 355
-
 Região I 1,00 1,00 1,00 1,00 1,00 Total 1,00 1,00 1,00 1,00 1,00
 
 Ação: 16.020.12.363.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS
@@ -15752,8 +15026,6 @@ Total: 3.388.739,00 3.524.287,00 3.665.253,00 3.811.854,00 14.390.133,00 Total G
 Região I 57,00 57,00 57,00 57,00 57,00 Região VI 2,00 2,00 2,00 2,00 2,00 Total 59,00 59,00 59,00 59,00 59,00
 
 Ação: 16.020.12.363.1015.4103 - MANTER A MÃO DE OBRA REEDUCANDA
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 356
 
 Viabilizar o pagamento de mão de obra de reeducandos do sistema prisional do Estado de Rondônia, por meio de descentralização realizada pelas unidades do estado para o Fundo Penitenciário.
 
@@ -15803,8 +15075,6 @@ Fonte
 
 Dados da Diretoria Pedagógica - DIP-IDEP Índice 2024 2025 2026 2027
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 357
-
 Esperado 17.660,00 17.830,00 18.090,00 18.420,00 Objetivo: Certificações Profissionais e de Pessoas
 
 Indicador: Certificação Profissionais e de Pessoas
@@ -15837,8 +15107,6 @@ Ofertar matrículas nos Cursos de Formação Inicial Continuada e Qualificação
 
 Promoção dos Cursos de Formação Inicial e Continuada, desenvolvendo e aprimorando as aptidões em diferentes etapas de escolaridade, mediante a formação didático pedagógica enfatizando a iniciação científica, complementação pedagógica para os docentes, diversidade, capacitação, visitas técnicas para monitoramento, avaliação e assessoramento, participação em feiras, congressos, eventos educacionais e de desenvolvimento, bem como apoio técnico e pedagógico às atividades que visam o desenvolvimento dos Cursos de Formação Inicial e Continuada.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 358
-
 Matrículas ofertadas Un
 
 Programas PDES: Diretriz Bem-Estar Social Programa 002 - Educação
@@ -15868,8 +15136,6 @@ Total: 7.874.000,00 8.074.000,00 8.468.752,00 8.448.916,00 32.865.668,00 Despesa
 Total: 50.000,00 135.002,00 72.735,00 752.849,00 1.010.586,00 Total Geral: 7.924.000,00 8.209.002,00 8.541.487,00 9.201.765,00 33.876.254,00
 
 Região I 3,00 3,00 3,00 3,00 3,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 359
 
 Região II 1,00 1,00 1,00 1,00 1,00 Região III 1,00 1,00 1,00 1,00 1,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região V 1,00 1,00 1,00 1,00 1,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região VIII 1,00 1,00 1,00 1,00 1,00 Região X 1,00 1,00 1,00 1,00 1,00 Total 10,00 10,00 10,00 10,00 10,00
 
@@ -15904,8 +15170,6 @@ Programas PDES: Diretriz Bem-Estar Social Programa 002 - Educação
 Total: 3.695.000,00 3.807.440,00 3.985.257,00 4.130.666,00 15.618.363,00 Total Geral: 3.695.000,00 3.807.440,00 3.985.257,00 4.130.666,00 15.618.363,00
 
 Região I 90,00 90,00 90,00 90,00 90,00 Região VI 11,00 11,00 11,00 11,00 11,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 360
 
 Região VII 3,00 3,00 3,00 3,00 3,00 Região X 1,00 1,00 1,00 1,00 1,00 Total 105,00 105,00 105,00 105,00 105,00
 
@@ -15951,8 +15215,6 @@ Público Alvo
 
 População em geral, pessoa física e jurídica (pública e privada), Setores Administrativos: Setor de Contratos, Setor de Compras, Setor de Patrimônio e Almoxarifado e Outros, e, de apoio às Unidades: Complexo Teatral, BPE, MERO, CCIM e Teatro de Ariquemes.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 361
-
 Objetivo: Suprir com materiais, bens e serviços as atividades administrativas, a fim de garantir a manutenção das Unidades relacionadas à Fundação Cultural do Estado de Rondônia - FUNCER, bem como, prestar o apoio imprescíndivel as ações finalísticas. Setores Administrativos: Setor de Contratos, Setor de Compras, Setor de Patrimônio e Almoxarifado, Setor de manutenção e Outros, e, de apoio às Unidades: Complexo Teatral, BPE, MERO, CCIM e Teatro de Ariquemes. Ação: 16.031.13.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
 
 Prover os meios administrativos para a gestão dos programas e ações da instituição e para o funcionamento da unidade.
@@ -15988,8 +15250,6 @@ Ação: 16.031.13.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E E
 Viabilizar remuneração de pessoal ativo e encargos sociais, bem como a contribuição do Estado para o custeio dos regime de previdência próprio e complementar.
 
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 362
 
 Servidor remunerado. Un
 
@@ -16035,8 +15295,6 @@ Gerenciar o Museu da Memória Rondoniense
 
 Promover e fomentar o desenvolvimento histórico, patrimonial, artístico e cultural por meio de métodos e práticas museais.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 363
-
 Gerenciar, fomentar e executar ações museais. Un
 
 Programas PDES: Diretriz Competitividade Sustentável Programa 014 - Promoção da Cultura e Apoio ao Desenvolvimento da Economia Criativa
@@ -16077,8 +15335,6 @@ Gerenciar a Biblioteca - BPE
 
 Gerenciar e fomentar as ações voltadas as atividades biblioteconomia, leitura, literatura.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 364
-
 Incentivo e desenvolvimento do caráter intelectual, inovar novas fontes de conhecimento trazendo para biblioteca novos perfis de usuários e Un frequentadores, promover o conhecimento pessoal e profissional do servidor e fomentar a cultura do estado de Rondônia.
 
 Programas PDES: Diretriz Competitividade Sustentável Programa 014 - Promoção da Cultura e Apoio ao Desenvolvimento da Economia Criativa
@@ -16116,8 +15372,6 @@ Região I 1,00 1,00 1,00 1,00 1,00 Total 1,00 1,00 1,00 1,00 1,00
 Ação: 16.031.13.392.2090.2448 - GERENCIAR OS TEATROS PALÁCIO DAS ARTES E GUAPORÉ
 
 Gerenciar o Complexo Teatral
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 365
 
 Gerenciar os complexos teatrais e as formações de elencos nas artes cênicas e danças, apoiar as exposições culturais e artisticas do estado de Rondônia.
 
@@ -16163,8 +15417,6 @@ Unidades administrativas direta e indireta do Governo Estadual e municípios de 
 
 Prover os meios administrativos para a gestão dos programas e ações da instituição e para o funcionamento da unidade.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 366
-
 Contratação de produtos e serviços necessários para a manutenção da unidade.
 
 Unidade Mantida. Un
@@ -16202,8 +15454,6 @@ Público Alvo
 População do Estado de Rondônia Objetivo: O Programa tem como objetivo primordial fomentar a política sobre drogas com ações para redução da demanda e oferta do uso de drogas lícitas e ilícitas de forma articulada com todos os órgãos governamentais e não governamentais que compõem o sistema antidrogas. Realizar atividades que colaborarem com o cuidado e a reinserção social de dependentes, e apoio as Comunidades Terapêuticas, às associações e outros seguimentos afins.
 
 Indicador: Quantidade de comitês escolares ativados e atendimento as comunidades teraupeuticas
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 367
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
@@ -16244,8 +15494,6 @@ Justificativa
 Atendimento à alocação temporária de recursos durante o processo de elaboração orçamentária, por indicação parlamentar, até o limite individual da
 
 Emenda prevista no Projeto de Lei Orçamentária Anual, atendendo ao disposto no artigo 166 §9° da Constituição Federal.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 368
 
 Eixo Estratégico Gerente
 
@@ -16295,8 +15543,6 @@ Voluntários Atendidos Un
 
 Programas PDES:
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 369
-
 Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
 300.000,00 300.000,00 300.000,00 300.000,00 1.200.000,00
@@ -16328,8 +15574,6 @@ Realizar concurso público e/ou processo seletivo para provimento de cargos púb
 Contratação de empresa para realização de concurso público e/ou processo seletivo.
 
 Concurso realizado / Processo seletivo realizado Un
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 370
 
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
@@ -16365,8 +15609,6 @@ Unidade Mantida. Un
 
 Programas PDES:
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 371
-
 Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
 66.694.300,00 70.980.271,00 75.194.754,00 79.654.467,00 292.523.792,00
@@ -16393,8 +15635,6 @@ Região I 5.169,00 5.297,00 5.451,00 5.630,00 5.630,00 Região II 259,00 265,00 
 
 Ação: 17.012.10.128.1015.2096 - FORMAR, QUALIFICAR, TREINAR E CAPACITAR RECURSOS HUMANOS.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 372
-
 Melhorar a qualidade dos serviços prestados pela instituição por meio da formação e melhoria contínua de seus servidores.
 
 Contratação/Disponibilização de cursos/Capacitações/Pós-Graduação para os servidores da unidade, dentre outros.
@@ -16420,8 +15660,6 @@ Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Moder
 Assistência financeira da União destinada à complementação ao 7.812.044,00 7.812.044,00 0,00 0,00 15.624.088,00 pagamento dos pisos salariais para profissionais da 16050 enfermagem Total: 797.812.044,00 848.579.752,00 890.688.632,00 943.514.334,00 3.480.594.762,00 Total Geral: 797.812.044,00 848.579.752,00 890.688.632,00 943.514.334,00 3.480.594.762,00
 
 Região I 5.169,00 5.297,00 5.451,00 5.630,00 5.630,00 Região II 259,00 265,00 273,00 282,00 282,00 Região III 24,00 24,00 25,00 26,00 26,00 Região VI 24,00 24,00 25,00 26,00 26,00 Região V 149,00 153,00 158,00 163,00 163,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 373
 
 Região VI 1.071,00 1.098,00 1.129,00 1.167,00 1.167,00 Região VII 136,00 139,00 143,00 148,00 148,00 Região VIII 74,00 76,00 78,00 81,00 81,00 Região IX 153,00 157,00 161,00 166,00 166,00 Região X 52,00 53,00 55,00 56,00 56,00 Total 7.111,00 7.286,00 7.498,00 7.745,00 7.745,00
 
@@ -16454,8 +15692,6 @@ Pagamentos realizados para reeducandos Un
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
 Outros Recursos não 950.000,00 950.000,00 950.000,00 950.000,00 3.800.000,00 15010 Vinculados Total: 950.000,00 950.000,00 950.000,00 950.000,00 3.800.000,00 Total Geral: 950.000,00 950.000,00 950.000,00 950.000,00 3.800.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 374
 
 Região I 48,00 48,00 48,00 48,00 48,00 Total 48,00 48,00 48,00 48,00 48,00
 
@@ -16497,8 +15733,6 @@ Usuários do Sistema Único de Saúde-SUS Objetivo: Fornecer os recursos necess�
 
 Indicador: Taxa média de rotatividade de leitos hospitalares da rede estadual
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 375
-
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
 Porcentagem 23,00 2023-08-09 Anual Estadual
@@ -16529,8 +15763,6 @@ Ações de enfrentamento, combate e tratamento de infectados % desenvolvidas
 
 Outros Recursos não 200.000,00 0,00 0,00 0,00 200.000,00 15010 Vinculados Recursos destinados ao enfrentamento da COVID-19 16020 no bojo da ação 21C0. 11.218.416,00 11.667.152,00 12.133.839,00 12.619.192,00 47.638.599,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 376
-
 Recursos destinados ao enfrentamento da COVID-19 451.246,00 469.296,00 488.068,00 507.590,00 1.916.200,00 16030 no bojo da ação 21C0. Outros Recursos Vinculados à 29.773,00 30.964,00 32.203,00 33.491,00 126.431,00 16590 Saúde Total: 11.899.435,00 12.167.412,00 12.654.110,00 13.160.273,00 49.881.230,00 Total Geral: 11.899.435,00 12.167.412,00 12.654.110,00 13.160.273,00 49.881.230,00
 
 Região I 100,00 100,00 100,00 100,00 100,00 Região II 100,00 100,00 100,00 100,00 100,00 Região III 100,00 100,00 100,00 100,00 100,00 Região VI 100,00 100,00 100,00 100,00 100,00 Região V 100,00 100,00 100,00 100,00 100,00 Região VI 100,00 100,00 100,00 100,00 100,00 Região VII 100,00 100,00 100,00 100,00 100,00 Região VIII 100,00 100,00 100,00 100,00 100,00 Região IX 100,00 100,00 100,00 100,00 100,00 Região X 100,00 100,00 100,00 100,00 100,00 Total 100,00 100,00 100,00 100,00 100,00
@@ -16550,8 +15782,6 @@ Outros Recursos não 3.208.085,00 3.852.019,00 4.228.548,00 4.750.478,00 16.039.
 Outros Recursos Vinculados à 33.445.843,00 34.783.677,00 36.175.026,00 37.622.025,00 142.026.571,00 16590 Saúde Total: 175.340.958,00 184.618.691,00 200.981.017,00 202.043.089,00 762.983.755,00 Total Geral: 175.340.958,00 184.618.691,00 200.981.017,00 202.043.089,00 762.983.755,00
 
 Região I 27,00 27,00 27,00 27,00 27,00 Região II 6,00 6,00 6,00 6,00 6,00 Região VI 2,00 2,00 2,00 2,00 2,00 Região V 3,00 3,00 3,00 3,00 3,00 Região VI 6,00 6,00 6,00 6,00 6,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 377
 
 Região VII 2,00 2,00 2,00 2,00 2,00 Região IX 1,00 1,00 1,00 1,00 1,00 Total 47,00 47,00 47,00 47,00 47,00
 
@@ -16589,8 +15819,6 @@ Região I 6,00 6,00 6,00 6,00 6,00 Região VI 2,00 2,00 2,00 2,00 2,00 Região I
 
 Ação: 17.012.10.302.2034.4011 - MANTER SERVIÇOS DE SAÚDE ESPECIALIZADOS
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 378
-
 Promover a manutenção das unidades ambulatoriais.
 
 Viabilizar os recursos necessários para a manutenção das unidades ambulatoriais.
@@ -16622,8 +15850,6 @@ Saúde Rute Pereira da Silva
 Público Alvo
 
 Dependentes químicos, familiares e demais pessoas em situação de vulnerabilidade e risco
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 379
 
 Objetivo: A CPOAD procura articular e se integrar com instituições e entidades a?ns para a implementação de programas e projetos, em consonância com sua função programática, que dentre as suas diversas vertentes, objetiva a criação de uma rede de acolhimento para atendimento de adolescentes, jovens e adultos de ambos os sexos em situação de risco, decorrente do uso de drogas, em todo o Estado de Rondônia.
 
@@ -16661,8 +15887,6 @@ Total: 552.080,00 581.560,00 627.120,00 645.880,00 2.406.640,00 Total Geral: 552
 
 Justificativa
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 380
-
 Desenvolver ações de aquisição e distribuição de medicamentos, com o devido planejamento, formulação, implementação das políticas de gestão da assistência farmacêutica, exigindo programas e atividades específicas. A eficácia na gestão dessas ações pressupõe além da disponibilidade de recursos financeiros a organização dos serviços e, de forma a prestar uma assistência digna, humanizada, segura aos usuários portadores de doenças crônicas, com a ação de pessoal capacitado para coordenar as atividades a serem desenvolvidas.
 
 Eixo Estratégico Gerente
@@ -16699,8 +15923,6 @@ Região I 14.594,00 15.323,00 16.090,00 16.894,00 62.901,00 Região II 5.207,00 
 
 Ação: 17.012.10.303.2069.2764 - INCENTIVAR A FARMÁCIA BÁSICA DOS MUNICÍPIOS
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 381
-
 Assegurar os repasses referentes a cota-parte estadual da Farmácia Básica para os municípios.
 
 A ampliação de acesso dos usuários do SUS aos medicamentos básicos, promovendo seu uso racional condicionados à transferência do recurso federal e estadual para os municípios.
@@ -16730,8 +15952,6 @@ Região I 9,00 9,00 9,00 9,00 9,00 Região II 2,00 2,00 2,00 2,00 2,00 Região V
 Dados Financeiros Consolidados do Programa
 
 51.709.117,00 54.970.238,00 54.970.237,00 61.570.284,00 223.219.876,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 382
 
 Manutenção das Ações e 58.093.784,00 60.417.535,00 62.834.237,00 65.347.606,00 246.693.162,00 16000 Serviços Públicos de Saúde Total: 109.802.901,00 115.387.773,00 117.804.474,00 126.917.890,00 469.913.038,00 Total Geral: 109.802.901,00 115.387.773,00 117.804.474,00 126.917.890,00 469.913.038,00
 
@@ -16775,8 +15995,6 @@ Outros Recursos não 1.025.000,00 1.025.000,00 1.025.000,00 1.025.000,00 4.100.0
 
 Região I 1,00 1,00 1,00 1,00 4,00 Região II 1,00 1,00 1,00 1,00 4,00 Região III 0,00 0,00 1,00 0,00 1,00 Região VI 1,00 0,00 1,00 0,00 2,00 Região V 0,00 1,00 0,00 0,00 1,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 383
-
 Região VI 1,00 1,00 1,00 1,00 4,00 Região VII 0,00 1,00 1,00 1,00 3,00 Região IX 1,00 1,00 0,00 0,00 2,00 Total 5,00 6,00 6,00 4,00 21,00
 
 Ação: 17.012.10.122.2070.1615 - EQUIPAR AS UNIDADES DE SAÚDE
@@ -16810,8 +16028,6 @@ Justificativa
 Necessidade de assegurar ao usuário o acesso universal das ações e serviços do SUS, de forma regionalizada, com a transparência, integralidade, equidade e participação popular nas regiões de saúde do estado. Além disso, fortalecer a estrutura de governança do SUS.
 
 Eixo Estratégico Gerente
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 384
 
 Saúde Michelle Dahiane Dutra
 
@@ -16853,8 +16069,6 @@ Conselho mantido Un
 
 Programas PDES: Diretriz Bem-Estar Social Programa 003 - Saúde
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 385
-
 390.123,00 414.727,00 414.727,00 464.522,00 1.684.099,00
 
 Total: 390.123,00 414.727,00 414.727,00 464.522,00 1.684.099,00 Total Geral: 390.123,00 414.727,00 414.727,00 464.522,00 1.684.099,00
@@ -16882,8 +16096,6 @@ Ação: 17.012.10.301.2084.4029 - APOIAR ENTIDADES PÚBLICAS E PRIVADAS COM ATUA
 Assegurar o apoio financeiro às prefeituras e entidades para execução de projetos, atividades e programas na área da saúde, voltados à atenção básica, em regime de mútua cooperação de modo a garantir a consecução de finalidades de interesse público e recíproco.
 
 Repassar recursos financeiros originados de emendas parlamentares às entidades públicas e privadas com atuação na área de saúde, por meio de contratos de repasse ou convênios.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 386
 
 Entidades púbicas e privadas com atuação na área de saúde apoiadas Un
 
@@ -16914,8 +16126,6 @@ Saúde Patricia Juliana Dos Santos Nienow
 Público Alvo
 
 Todos os municípios de Rondônia Objetivo: Este programa objetiva-se garantir os principios do SUS através de políticas públicas estaduais que possam fortalecer as redes de atenção à saúde, regionalizadas e descentralizadas tendo a atenção primária como centro comunicador das redes de atenção.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 387
 
 Indicador: Quantidade de ações e repasses relacionados às Redes de Atenção à Saúde.
 
@@ -16957,8 +16167,6 @@ Recursos vinculados ao Fundo de Combate e 1.115,00 1.159,00 1.206,00 1.254,00 4.
 
 Região I 2,00 2,00 2,00 1,00 7,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 388
-
 Total 2,00 2,00 2,00 1,00 7,00
 
 Ação: 17.012.10.122.2189.4158 - ADMINISTRAR ATIVIDADES DOS PROGRAMAS ESTRATÉGICOS DE SAÚDE
@@ -16999,8 +16207,6 @@ Público Alvo
 
 Usuários do Sistema Único de Saúde-SUS Objetivo: Manter a locação do prédio do Novo Hospital de Urgencia e Emergencia sob medida de reversão ao final do contrato, bem como assegurar a manutenção da Parceria Público-Privada PPP.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 389
-
 Indicador: Alugueis pagos
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
@@ -17038,8 +16244,6 @@ Equipagem, Operação e Manutenção do Novo Hospital de Urgência e Emergência
 Programas PDES: Diretriz Bem-Estar Social Programa 003 - Saúde
 
 Outros Recursos não 2.100.603,00 3.129.832,00 4.263.000,00 4.515.833,00 14.009.268,00 15010 Vinculados Total: 2.100.603,00 3.129.832,00 4.263.000,00 4.515.833,00 14.009.268,00 Despesas de Capital
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 390
 
 101.818.493,00 110.585.144,00 115.205.571,00 120.327.599,00 447.936.807,00
 
@@ -17080,8 +16284,6 @@ Assegurar o pagamento de créditos devidos a particulares, em cumprimento às de
 Total: 500.000,00 1.000.000,00 1.000.000,00 500.000,00 3.000.000,00 Total Geral: 500.000,00 1.000.000,00 1.000.000,00 500.000,00 3.000.000,00
 
 Dados Financeiros Consolidados do Programa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 391
 
 500.000,00 1.000.000,00 1.000.000,00 500.000,00 3.000.000,00
 
@@ -17125,8 +16327,6 @@ Concurso realizado / Processo seletivo realizado Un
 
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 392
-
 2.000.000,00 0,00 0,00 0,00 2.000.000,00
 
 Total: 2.000.000,00 0,00 0,00 0,00 2.000.000,00 Total Geral: 2.000.000,00 0,00 0,00 0,00 2.000.000,00
@@ -17163,8 +16363,6 @@ Servidor remunerado Un
 
 Programas PDES:
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 393
-
 Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
 4.470.187,00 4.757.454,00 5.039.930,00 5.338.842,00 19.606.413,00
@@ -17192,8 +16390,6 @@ Total: 677.800,00 677.800,00 677.800,00 677.800,00 2.711.200,00 Despesas de Capi
 Total: 475.615,00 0,00 0,00 0,00 475.615,00 Total Geral: 1.153.415,00 677.800,00 677.800,00 677.800,00 3.186.815,00
 
 Região I 99,00 119,00 158,00 198,00 198,00 Região II 18,00 27,00 38,00 44,00 44,00 Região III 4,00 6,00 7,00 10,00 10,00 Região VI 1,00 5,00 6,00 8,00 8,00 Região V 21,00 36,00 45,00 59,00 59,00 Região VI 19,00 40,00 47,00 66,00 66,00 Região VII 26,00 38,00 56,00 63,00 63,00 Região VIII 15,00 28,00 35,00 46,00 46,00 Região IX 1,00 3,00 3,00 4,00 4,00 Região X 9,00 15,00 19,00 24,00 24,00 Total 213,00 317,00 414,00 522,00 522,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 394
 
 Ação: 17.032.10.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS
 
@@ -17226,8 +16422,6 @@ Programas PDES: Diretriz Bem-Estar Social Programa 003 - Saúde
 Total: 563.850,00 563.850,00 563.850,00 463.850,00 2.155.400,00 Total Geral: 563.850,00 563.850,00 563.850,00 463.850,00 2.155.400,00
 
 Região I 198,00 198,00 198,00 198,00 198,00 Região II 44,00 44,00 44,00 44,00 44,00 Região III 10,00 10,00 10,00 10,00 10,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 395
 
 Região VI 8,00 8,00 8,00 8,00 8,00 Região V 59,00 59,00 59,00 59,00 59,00 Região VI 66,00 66,00 66,00 66,00 66,00 Região VII 63,00 63,00 63,00 63,00 63,00 Região VIII 46,00 46,00 46,00 46,00 46,00 Região IX 4,00 4,00 4,00 4,00 4,00 Região X 24,00 24,00 24,00 24,00 24,00 Total 522,00 522,00 522,00 522,00 522,00
 
@@ -17275,8 +16469,6 @@ Fonte
 
 Setor de Estatística da FHEMERON Índice 2024 2025 2026 2027 Esperado 100,00 100,00 100,00 100,00 Ação: 17.032.10.302.2105.2145 - ASSISTÊNCIA HEMOTERÁPICA E HEMATOLÓGICA
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 396
-
 Garantir o atendimento da demanda transfusional no Estado de Rondônia, com qualidade assegurada, bem como o atendimento ambulatorial multidisciplinas às pessoas portadoras de coagulpatias e hemoglobinopatias hereditárias.
 
 Promovendo campanhas de estímulos à doação de sangue, captação, coleta, processamento e armazenamento de hemocomponentes, bem como a sua distribuição, por meio de realização direta de aquisição de bens ou serviços, contratação de serviços de terceiros, aquisição de insumos, locação de equipamentos, diárias, material de distribuição gratuita, material gráfico, material de consumo, fomento a parceria com projetos de pesquisa, passagens.
@@ -17311,8 +16503,6 @@ Programas PDES: Diretriz Bem-Estar Social Programa 003 - Saúde
 
 Total: 500.000,00 500.000,00 500.000,00 1.000.000,00 2.500.000,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 397
-
 Despesas de Capital
 
 800.000,00 900.000,00 900.000,00 900.000,00 3.500.000,00
@@ -17342,8 +16532,6 @@ Total: 759.500,00 827.378,00 900.000,00 849.615,00 3.336.493,00 Total Geral: 2.4
 Região I 1,00 1,00 1,00 1,00 1,00 Região II 1,00 1,00 1,00 1,00 1,00 Região V 1,00 1,00 1,00 1,00 1,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região VII 1,00 1,00 1,00 1,00 1,00 Região VIII 1,00 1,00 1,00 1,00 1,00 Região X 1,00 1,00 1,00 1,00 1,00 Total 7,00 7,00 7,00 7,00 7,00
 
 Ação: 17.032.10.302.2105.4032 - ATENDER AS UNIDADES COM MOBILIÁRIOS
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 398
 
 Equipar os Hemocentros, unidades de coletas e Agências Transfusionais com mobiliários, em cumprimento as determinações da Resolução - RDC N° 34/2014 e Portaria Consolidada nº 05/2017.
 
@@ -17387,8 +16575,6 @@ Público Alvo
 
 Profissionais de saúde de nível fundamental, médio e superior que atuam no SUS e usuários Objetivo: I - Assegurar condições de infraestrutura administrativa e financeira para a Escola de Saúde Pública do SUS/ CETAS para execução da política estadual de educação permanente junto aos profissionais da Escola/ CETAS e das Unidades de Saúde proporcionando atualização de novos conhecimentos e práticas voltados aos processos de trabalho para a melhoria da assistência em saúde no âmbito do Estado de Rondônia
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 399
-
 Objetivo: II - Garantir infraestrutura física e de mobilidade para a equipe técnica da Escola de Saúde Pública do SUS/ CETAS no desenvolvimento e execução das ações finalísticas Objetivo: III - Garantir o pagamento da remuneração e auxílios aos servidores da Escola de Saúde Pública do SUS/ CETAS Objetivo: IV - Propor a realização de estudos para identificação do quadro de necessidades/quantitativo de RH para contratação temporária e de concurso público para atender as demandas da Escola de Saúde Pública do SUS/ CETAS na execução das ações finalísticas no âmbito do Estado de Rondônia Ação: 17.033.10.122.1015.1490 - REALIZAR PAGAMENTOS DE PROFISSIONAIS TEMPORÁRIOS
 
 Viabilizar remuneração de profissionais temporários e pagamento de outros benefícios/auxílios e encargos sociais .
@@ -17424,8 +16610,6 @@ Região I 1,00 1,00 1,00 1,00 1,00 Total 1,00 1,00 1,00 1,00 1,00
 Ação: 17.033.10.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS
 
 Viabilizar remuneração de servidores com auxílios
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 400
 
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
 
@@ -17464,8 +16648,6 @@ Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
 Servidor remunerado. Un
 
 Programas PDES: Diretriz Bem-Estar Social Programa 003 - Saúde
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 401
 
 2.957.093,00 3.147.125,00 3.333.986,00 3.531.721,00 12.969.925,00
 
@@ -17515,8 +16697,6 @@ DEOSAD/SESAU Índice 2024 2025 2026 2027 Esperado 0,00 0,00 0,00 100,00 Ação: 
 
 Construção e ampliação das dependências físicas do CETAS/ Escola de Saúde Pública de Rondônia (área administrativa, convivência, salas de aula, estacionamento e outros espaços)
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 402
-
 Contratação de empresa especializada para realização de ampliação da sede da escola em 2027 (área administrativa, espaços de aprendizagem, de convivência, estacionamento e outros espaços)
 
 Construção da ampliação dos espaços administrativos, de aprendizagem Un e de convivência no CETAS/ Escola de Saúde Pública de Rondônia
@@ -17556,8 +16736,6 @@ Dados Financeiros Consolidados do Programa Despesas de Capital
 Total: 350.000,00 104.437,00 350.000,00 435.000,00 1.239.437,00 Total Geral: 350.000,00 104.437,00 350.000,00 435.000,00 1.239.437,00
 
 Órgão: 17.000 - SECRETARIA DE ESTADO DE SAÚDE Unidade: 17.033 - Centro de Educação Técnico-Profissional na Área de Saúde Programa: 2109 - EDUCAÇÃO PERMANENTE EM SAÚDE
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 403
 
 Justificativa
 
@@ -17613,8 +16791,6 @@ Plano Estadual de Saúde/ PES, Portarias e resoluções Ministério da Saúde e 
 
 Indicador: Quantidade de ações de ciência, ensino, pesquisa, tecnologia e inovação em educação em saúde desenvolvidas com o objetivo de atender as necessidades do SUS do Estado de Rondônia
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 404
-
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
 Unidade 10,00 2024-01-01 Anual Estadual
@@ -17646,8 +16822,6 @@ Contratação de empresas e/ ou instituições especializadas na realização de
 Número de alunos capacitados nos cursos stricto sensu, pós-graduação, Un extensão e/ ou desenvolvimento de pesquisas
 
 Programas PDES: Diretriz Bem-Estar Social Programa 003 - Saúde
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 405
 
 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00
 
@@ -17682,8 +16856,6 @@ Total da Unidade: 5.379.734,00 5.725.452,00 6.065.402,00 6.425.134,00 23.595.722
 Órgão: 17.000 - SECRETARIA DE ESTADO DE SAÚDE Unidade: 17.034 - Agência Estadual de Vigilância e Saúde Programa: 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 406
 
 Desenvolver atividades-meios para o bom desenvolvimento das funções operacionais-fins da Unidade para qual foi criada por lei, visando à eficiência e eficácia das Políticas Públicas do Poder Executivo
 
@@ -17725,8 +16897,6 @@ Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Moder
 
 878.752,00 935.223,00 990.752,00 1.049.513,00 3.854.240,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 407
-
 Total: 878.752,00 935.223,00 990.752,00 1.049.513,00 3.854.240,00 Total Geral: 878.752,00 935.223,00 990.752,00 1.049.513,00 3.854.240,00
 
 Região I 240,00 240,00 240,00 240,00 240,00 Total 240,00 240,00 240,00 240,00 240,00
@@ -17762,8 +16932,6 @@ Total: 14.480.932,00 15.334.892,00 16.245.408,00 17.208.904,00 63.270.136,00 Tot
 Região I 240,00 240,00 240,00 240,00 240,00 Total 240,00 240,00 240,00 240,00 240,00
 
 Dados Financeiros Consolidados do Programa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 408
 
 20.562.540,00 22.108.869,00 23.629.406,00 25.238.419,00 91.539.234,00
 
@@ -17807,8 +16975,6 @@ Programas PDES: Diretriz Bem-Estar Social Programa 003 - Saúde
 
 Manutenção das Ações e 3.729.222,00 3.729.222,00 3.729.222,00 3.729.222,00 14.916.888,00 16000 Serviços Públicos de Saúde Total: 3.729.222,00 3.729.222,00 3.729.222,00 3.729.222,00 14.916.888,00 Total Geral: 3.729.222,00 3.729.222,00 3.729.222,00 3.729.222,00 14.916.888,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 409
-
 Região I 50,00 50,00 50,00 50,00 200,00 Região II 60,00 60,00 60,00 60,00 240,00 Região III 60,00 60,00 60,00 60,00 240,00 Região VI 60,00 60,00 60,00 60,00 240,00 Região V 60,00 60,00 60,00 60,00 240,00 Região VI 60,00 60,00 60,00 60,00 240,00 Região VII 60,00 60,00 60,00 60,00 240,00 Região VIII 60,00 60,00 60,00 60,00 240,00 Região IX 60,00 60,00 60,00 60,00 240,00 Região X 30,00 30,00 30,00 30,00 120,00 Total 560,00 560,00 560,00 560,00 2.240,00
 
 Ação: 17.034.10.305.2023.2496 - VIGILÂNCIA E PREVENÇÃO E CONTROLE DAS IST/AIDS, HEPATITES VIRAIS E SIFILIS
@@ -17834,8 +17000,6 @@ Realização de atividades de Cadastramento, Inspeção Sanitária, Investigaç�
 Ações de Vigilância Sanitária executadas Un
 
 Programas PDES: Diretriz Bem-Estar Social Programa 003 - Saúde
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 410
 
 Manutenção das Ações e 500.000,00 500.000,00 500.000,00 500.000,00 2.000.000,00 16000 Serviços Públicos de Saúde Outros Recursos Vinculados à 300.000,00 300.000,00 300.000,00 300.000,00 1.200.000,00 16590 Saúde Total: 800.000,00 800.000,00 800.000,00 800.000,00 3.200.000,00 Total Geral: 800.000,00 800.000,00 800.000,00 800.000,00 3.200.000,00
 
@@ -17869,8 +17033,6 @@ Unidade Mantida. Un
 
 Programas PDES:
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 411
-
 Diretriz Territorialização e Gestão Programa 003 - Gestão Ambiental Ambiental
 
 2.915.749,00 3.360.877,00 3.910.744,00 4.517.919,00 14.705.289,00
@@ -17899,8 +17061,6 @@ Ação: 18.001.18.122.1015.2096 - FORMAR, QUALIFICAR, TREINAR E CAPACITAR RECURS
 
 Melhorar a qualidade dos serviços prestados pela instituição por meio da formação e melhoria contínua de seus servidores.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 412
-
 Contratação/Disponibilização de cursos/Capacitações/Pós-Graduação para os servidores da unidade, dentre outros.
 
 Servidor capacitado e treinado. Un
@@ -17928,8 +17088,6 @@ Total: 45.565.612,00 48.493.792,00 51.373.130,00 54.420.010,00 199.852.544,00 To
 Região I 330,00 330,00 330,00 330,00 330,00 Região II 9,00 9,00 9,00 9,00 9,00 Região III 6,00 6,00 6,00 6,00 6,00 Região V 14,00 14,00 14,00 14,00 14,00 Região VI 14,00 14,00 14,00 14,00 14,00 Região VII 21,00 21,00 21,00 21,00 21,00 Região VIII 13,00 13,00 13,00 13,00 13,00 Região IX 6,00 6,00 6,00 6,00 6,00 Região X 7,00 7,00 7,00 7,00 7,00 Total 420,00 420,00 420,00 420,00 420,00
 
 Ação: 18.001.18.122.1015.4103 - MANTER A MÃO DE OBRA REEDUCANDA
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 413
 
 Viabilizar o pagamento de mão de obra de reeducandos do sistema prisional do Estado de Rondônia, por meio de descentralização realizada pelas unidades do estado para o Fundo Penitenciário.
 
@@ -17976,8 +17134,6 @@ Unidade 2023-08-01 Anual Estadual
 Fonte
 
 SEDAM/COLMAM Índice 2024 2025 2026 2027 Esperado 2,00 10,00 18,00 26,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 414
 
 Indicador: Número de Vistorias Realizadas para o Encerramento de Lixões.
 
@@ -18045,8 +17201,6 @@ Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base ge
 
 Unidade 18.868,21 2022-12-10 Anual Estadual
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 415
-
 Fonte
 
 SEDAM/COMRAR Índice 2024 2025 2026 2027 Esperado 22.641,85 26.415,49 30.189,13 33.962,77
@@ -18110,8 +17264,6 @@ Unidade 40,00 2023-08-03 Anual Estadual
 Fonte
 
 SEDAM/ASDEA Índice 2024 2025 2026 2027 Esperado 50,00 50,00 50,00 50,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 416
 
 Objetivo: Construir, Ampliar e Reformar Bases das Unidades de Conservação Estaduais e as Sedes da SEDAM.
 
@@ -18179,8 +17331,6 @@ Indicador: Número de Equipamentos Adquiridos e Serviços Contratados Visando ap
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 417
-
 Unidade 2023-08-03 Anual Estadual
 
 Fonte
@@ -18211,8 +17361,6 @@ Aquisição de bens, contratação de serviços e aquisição de materiais. Un
 
 Programas PDES: Diretriz Territorialização e Gestão Programa 003 - Gestão Ambiental Ambiental
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 418
-
 Transferência da União Referente à Compensação 75.000,00 75.000,00 75.000,00 75.000,00 300.000,00 Financeira de Recursos 17080 Minerais Total: 75.000,00 75.000,00 75.000,00 75.000,00 300.000,00 Despesas de Capital
 
 Transferência da União Referente à Compensação 125.000,00 202.000,00 202.000,00 202.000,00 731.000,00 Financeira de Recursos 17080 Minerais Total: 125.000,00 202.000,00 202.000,00 202.000,00 731.000,00 Total Geral: 200.000,00 277.000,00 277.000,00 277.000,00 1.031.000,00
@@ -18236,8 +17384,6 @@ Transferência da União Referente à Compensação 70.000,00 70.000,00 70.000,0
 Transferência da União Referente à Compensação 180.000,00 250.000,00 180.000,00 0,00 610.000,00 Financeira de Recursos 17080 Minerais Total: 180.000,00 250.000,00 180.000,00 0,00 610.000,00 Total Geral: 542.810,00 783.690,00 767.090,00 684.990,00 2.778.580,00
 
 Região I 1.680,00 1.680,00 1.680,00 1.680,00 6.720,00 Região II 1.806,00 1.806,00 1.806,00 1.806,00 7.224,00 Região III 1.707,00 1.707,00 1.707,00 1.707,00 6.828,00 Região VI 681,00 681,00 681,00 681,00 2.724,00 Região V 391,00 391,00 391,00 391,00 1.564,00 Região VI 1.754,00 1.754,00 1.754,00 1.754,00 7.016,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 419
 
 Região VII 939,00 939,00 939,00 939,00 3.756,00
 
@@ -18269,8 +17415,6 @@ Quantidade de equipamentos, softwares, materiais adquiridos e visitas Un técnic
 
 Programas PDES: Diretriz Territorialização e Gestão Programa 003 - Gestão Ambiental Ambiental
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 420
-
 137.950,00 137.950,00 137.950,00 137.950,00 551.800,00
 
 Transferência da União Referente à Compensação 775.000,00 582.741,00 325.000,00 558.527,00 2.241.268,00 Financeira de Recursos 17080 Minerais Total: 912.950,00 720.691,00 462.950,00 696.477,00 2.793.068,00 Despesas de Capital
@@ -18295,8 +17439,6 @@ Transferência da União Referente à Compensação 631.960,00 100.000,00 362.02
 
 Região I 6,00 6,00 6,00 6,00 24,00 Região II 8,00 8,00 8,00 8,00 32,00 Região III 5,00 5,00 5,00 5,00 20,00 Região VI 4,00 4,00 4,00 4,00 16,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 421
-
 Região V 5,00 5,00 5,00 5,00 20,00 Região VI 10,00 10,00 10,00 10,00 40,00 Região VII 7,00 7,00 7,00 7,00 28,00 Região VIII 7,00 7,00 7,00 7,00 28,00 Região IX 4,00 4,00 4,00 4,00 16,00 Região X 2,00 2,00 2,00 2,00 8,00 Total 58,00 58,00 58,00 58,00 232,00
 
 Ação: 18.001.18.541.2153.2587 - PROMOVER A DESCENTRALIZAÇÃO AMBIENTAL PARA OS MUNICÍPIOS
@@ -18320,8 +17462,6 @@ Total: 23.000,00 0,00 0,00 0,00 23.000,00 Total Geral: 196.100,00 173.100,00 173
 Região I 2,00 2,00 2,00 2,00 8,00 Região II 6,00 6,00 6,00 6,00 24,00 Região III 3,00 3,00 3,00 3,00 12,00 Região VI 2,00 2,00 2,00 2,00 8,00 Região V 2,00 2,00 2,00 2,00 8,00 Região VI 8,00 8,00 8,00 8,00 32,00 Região VII 4,00 4,00 4,00 4,00 16,00 Região VIII 8,00 8,00 8,00 8,00 32,00 Região IX 2,00 2,00 2,00 2,00 8,00 Região X 1,00 1,00 1,00 1,00 4,00 Total 38,00 38,00 38,00 38,00 152,00
 
 Dados Financeiros Consolidados do Programa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 422
 
 989.810,00 1.160.690,00 1.214.090,00 1.311.990,00 4.676.580,00
 
@@ -18375,8 +17515,6 @@ Fonte
 
 CUC/SEDAM Índice 2024 2025 2026 2027
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 423
-
 Esperado 24,00 26,00 28,00 30,00 Objetivo: Proteger as Unidades de Conservação Estaduais.
 
 Indicador: Número de Ações de Educação Ambiental Orientativas nas Unidades de Conservação Estaduais.
@@ -18417,8 +17555,6 @@ Total: 40.000,00 0,00 0,00 0,00 40.000,00 Total Geral: 590.375,00 490.375,00 1.0
 
 Região I 13,00 13,00 13,00 13,00 52,00 Região II 5,00 5,00 5,00 5,00 20,00 Região III 18,00 18,00 18,00 18,00 72,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 424
-
 Região VI 1,00 1,00 1,00 1,00 4,00
 
 Região VII 1,00 1,00 1,00 1,00 4,00 Região VIII 1,00 1,00 1,00 1,00 4,00 Região IX 20,00 20,00 20,00 20,00 80,00 Região X 15,00 15,00 15,00 15,00 60,00 Total 74,00 74,00 74,00 74,00 296,00
@@ -18444,8 +17580,6 @@ Ação: 18.001.18.541.2154.2601 - DESENVOLVER A PROTEÇÃO AMBIENTAL DAS UNIDADE
 Executar as atividades de comando e controle com monitoramento e fiscalização das unidades de conservação, além de práticas específicas como prevenção e combate a incêndios e a caça predatória.
 
 Viabilizar recursos para aquisição de materiais, serviços, equipamentos, concessão de diárias visando a realização de fiscalização nas Unidades de Conservação.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 425
 
 Número de aquisições de materiais, serviços, equipamentos e Un fiscalizações realizadas.
 
@@ -18474,8 +17608,6 @@ Transferência da União Referente à Compensação 292.000,00 292.000,00 292.00
 Total da Unidade: 56.849.210,00 60.723.939,00 64.542.472,00 68.580.382,00 250.696.003,00
 
 Órgão: 18.000 - SECRETARIA DE ESTADO DO DESENVOLVIMENTO AMBIENTAL
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 426
 
 Unidade: 18.011 - Fundo Especial de Proteção Ambiental Programa: 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
@@ -18524,8 +17656,6 @@ População do Estado de Rondônia Objetivo: Reduzir o desmatamento ilegal e os 
 Indicador: Número de Operações de Fiscalização Ambiental Realizadas
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 427
 
 Unidade 29,00 2022-12-31 Anual Estadual
 
@@ -18593,8 +17723,6 @@ Fonte
 
 SEDAM/DIREX/GAB Índice 2024 2025 2026 2027 Esperado 259,00 259,00 259,00 259,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 428
-
 Indicador: Número de Boletins Sobre Focos de Calor Emitidos.
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
@@ -18661,8 +17789,6 @@ Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base ge
 
 Unidade 40,00 2023-08-11 Anual Estadual
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 429
-
 Fonte
 
 SEDAM/CODEF Índice 2024 2025 2026 2027 Esperado 30,00 35,00 40,00 45,00
@@ -18727,8 +17853,6 @@ SEDAM/COGEO Índice 2024 2025 2026 2027 Esperado 4,00 4,00 4,00 4,00
 
 Indicador: Número de Alertas Climáticos Emitidos.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 430
-
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
 Unidade 2,00 2023-08-15 Anual Estadual
@@ -18771,8 +17895,6 @@ Região I 56,00 56,00 56,00 56,00 224,00 Região II 22,00 22,00 22,00 22,00 88,0
 
 Ação: 18.011.18.541.2098.2164 - PROMOVER A GESTÃO SOCIOAMBIENTAL SUSTENTÁVEL
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 431
-
 Prover os meios administrativos para a gestão dos programas e ações da instituição e para o funcionamento da unidade.
 
 Promoção de ações que viabilizem o levantamento de bens; atender demandas administrativas; realizar deslocamento para revisões de veículos; viabilizar o deslocamento de servidores para treinamentos e capacitações; viabilizar o deslocamento de servidores para entrega de materiais; viabilizar aquisições e contratações.
@@ -18801,8 +17923,6 @@ Despesas de Capital
 
 17590 Recursos vinculados a fundo 53.500,00 15.000,00 0,00 0,00 68.500,00 Total: 53.500,00 15.000,00 0,00 0,00 68.500,00 Total Geral: 1.080.600,00 1.117.625,00 958.001,00 695.585,00 3.851.811,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 432
-
 Região I 728,00 728,00 728,00 728,00 2.912,00 Região II 355,00 355,00 355,00 355,00 1.420,00 Região III 136,00 136,00 136,00 136,00 544,00 Região VI 119,00 119,00 119,00 119,00 476,00 Região V 228,00 228,00 228,00 228,00 912,00 Região VI 354,00 354,00 354,00 354,00 1.416,00 Região VII 258,00 258,00 258,00 258,00 1.032,00 Região VIII 199,00 199,00 199,00 199,00 796,00 Região IX 136,00 136,00 136,00 136,00 544,00 Região X 55,00 55,00 55,00 55,00 220,00 Total 2.568,00 2.568,00 2.568,00 2.568,00 10.272,00
 
 Ação: 18.011.18.541.2098.2583 - REALIZAR EDUCAÇÃO E DIFUSÃO DA PRESERVAÇÃO AMBIENTAL
@@ -18826,8 +17946,6 @@ Ação: 18.011.18.541.2098.2589 - MONITORAR OS RECURSOS NATURAIS
 Promover o Monitoramento dos Recursos Naturais.
 
 Esta ação é realizadas através da análise e interpretação de imagens de satélites, visitas in loco para verificação de dados, realização de georefenciamento, diagnósticos e monitoramentos.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 433
 
 Emissões periódicas de boletins (monitoramento de seca, climático, hidrológico, focos de calor; Mosaico do Estado (resolução 4.7m) Dashboard: focos de calor, alertas de desmatamento; Cartas imagem; Un Laudos de valoração ambiental remota; Refinamento da base cartográfica do estado; Publicação da base cartográfica; 3ª Aproximação do ZSEE.
 
@@ -18854,8 +17972,6 @@ Programas PDES: Diretriz Territorialização e Gestão Programa 003 - Gestão Am
 17590 Recursos vinculados a fundo 7.040.340,00 7.040.340,00 7.129.340,00 7.307.340,00 28.517.360,00 Total: 7.040.340,00 7.040.340,00 7.129.340,00 7.307.340,00 28.517.360,00 Total Geral: 7.040.340,00 7.040.340,00 7.129.340,00 7.307.340,00 28.517.360,00
 
 Região I 160,00 160,00 160,00 160,00 160,00 Região II 90,00 90,00 90,00 90,00 90,00 Região III 60,00 60,00 60,00 60,00 60,00 Região VI 25,00 25,00 25,00 25,00 25,00 Região V 25,00 25,00 25,00 25,00 25,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 434
 
 Região VI 40,00 40,00 40,00 40,00 40,00 Região VII 30,00 30,00 30,00 30,00 30,00 Região VIII 40,00 40,00 40,00 40,00 40,00 Região IX 15,00 15,00 15,00 15,00 15,00 Região X 25,00 25,00 25,00 25,00 25,00 Total 520,00 520,00 520,00 520,00 520,00
 
@@ -18904,8 +18020,6 @@ CUC/SEDAM Índice 2024 2025 2026 2027 Esperado 10,00 10,00 10,00 10,00 Objetivo:
 Indicador: Número de Missões Voltadas para a Área Temática Sociobioeconomia dos Povos e Comunidades Tradicionais das Unidades de Conservação Estaduais.
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 435
 
 Unidade 10,00 2023-07-31 Anual Estadual
 
@@ -18961,8 +18075,6 @@ Número de aquisições de materiais, serviços, equipamentos e Un fiscalizaçõ
 
 Programas PDES: Diretriz Territorialização e Gestão Programa 003 - Gestão Ambiental Ambiental
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 436
-
 17590 Recursos vinculados a fundo 1.634.980,00 1.632.980,00 1.632.980,00 1.632.980,00 6.533.920,00 Total: 1.634.980,00 1.632.980,00 1.632.980,00 1.632.980,00 6.533.920,00 Despesas de Capital
 
 17590 Recursos vinculados a fundo 40.000,00 0,00 0,00 0,00 40.000,00 Total: 40.000,00 0,00 0,00 0,00 40.000,00 Total Geral: 1.674.980,00 1.632.980,00 1.632.980,00 1.632.980,00 6.573.920,00
@@ -18988,8 +18100,6 @@ Região I 3,00 3,00 3,00 3,00 12,00 Região II 5,00 5,00 5,00 5,00 20,00 Região
 Total 35,00 35,00 35,00 35,00 140,00
 
 18.011.18.541.2154.2603 - PROMOVER A SOCIOBIOECONOMIA DOS POVOS E COMUNIDADES TRADICIONAIS DAS Ação: UNIDADES DE CONSERVAÇÃO
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 437
 
 Preservar o modo de vida dos Povos e comunidades tradicionais, bem como fortalecer o fomento de projetos sustentáveis nas UC's, visando a melhoria da qualidade de vida dos extrativistas e a sustentabilidade das áreas protegidas.
 
@@ -19032,8 +18142,6 @@ Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base ge
 Unidade 100,00 2022-12-30 Anual Estadual
 
 Fonte
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 438
 
 SEDAM/DIREX/GAB Índice 2024 2025 2026 2027 Esperado 100,00 100,00 100,00 100,00
 
@@ -19101,8 +18209,6 @@ SEDAM/DIREX/GAB Índice 2024 2025 2026 2027 Esperado 25,00 25,00 25,00 25,00
 
 Indicador: Número de Análises de Efluentes Industriais.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 439
-
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
 Unidade 2023-07-31 Anual Estadual
@@ -19142,8 +18248,6 @@ Programas PDES: Diretriz Territorialização e Gestão Programa 003 - Gestão Am
 Outras Transferências de Convênios ou Instrumentos 950.040,00 950.040,00 950.040,00 950.040,00 3.800.160,00 17000 Congêneres da União 17590 Recursos vinculados a fundo 277.901,00 308.691,00 342.560,00 270.346,00 1.199.498,00 Total: 1.227.941,00 1.258.731,00 1.292.600,00 1.220.386,00 4.999.658,00 Despesas de Capital
 
 Outras Transferências de Convênios ou Instrumentos 407.160,00 407.160,00 407.160,00 407.160,00 1.628.640,00 17000 Congêneres da União 17590 Recursos vinculados a fundo 30.000,00 30.000,00 30.000,00 30.000,00 120.000,00 Total: 437.160,00 437.160,00 437.160,00 437.160,00 1.748.640,00 Total Geral: 1.665.101,00 1.695.891,00 1.729.760,00 1.657.546,00 6.748.298,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 440
 
 Região I 99,00 99,00 99,00 99,00 396,00 Região II 50,00 50,00 50,00 50,00 200,00 Região III 21,00 21,00 21,00 21,00 84,00 Região VI 15,00 15,00 15,00 15,00 60,00 Região V 42,00 42,00 42,00 42,00 168,00 Região VI 116,00 116,00 116,00 116,00 464,00 Região VII 30,00 30,00 30,00 30,00 120,00 Região VIII 116,00 116,00 116,00 116,00 464,00 Região IX 36,00 36,00 36,00 36,00 144,00 Região X 77,00 77,00 77,00 77,00 308,00 Total 602,00 602,00 602,00 602,00 2.408,00
 
@@ -19188,8 +18292,6 @@ Unidade 1,00 2023-08-11 Anual Estadual
 Fonte
 
 Plataforma On Line vinculada ao Projeto Governança Climática - SEDAM
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 441
 
 Índice 2024 2025 2026 2027 Esperado 2,00 2,00 2,00 2,00
 
@@ -19249,8 +18351,6 @@ Criação e execução do plano com medidas para reduzir as emissões antrópica
 
 Plano de Redução de Emissões de Gases de Efeito Estufa (GEE) de Rondônia criado; medidas do Plano de Redução de Emissões de Gases % de Efeito Estufa implementadas.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 442
-
 Programas PDES: Diretriz Territorialização e Gestão Programa 003 - Gestão Ambiental Ambiental
 
 17590 Recursos vinculados a fundo 1.236.537,00 1.360.191,00 1.496.210,00 1.645.831,00 5.738.769,00 Total: 1.236.537,00 1.360.191,00 1.496.210,00 1.645.831,00 5.738.769,00 Total Geral: 1.236.537,00 1.360.191,00 1.496.210,00 1.645.831,00 5.738.769,00
@@ -19284,8 +18384,6 @@ Contratação de produtos e serviços necessários para a manutenção da unidad
 Unidade Mantida. Un
 
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 443
 
 2.477.000,00 2.472.000,00 3.042.100,00 3.188.207,00 11.179.307,00
 
@@ -19322,8 +18420,6 @@ Servidor capacitado e treinado. Un
 Programas PDES: Diretriz Competitividade Sustentável Programa 004 - Fortalecimento da Agricultura Familiar
 
 Outros Recursos não 350.000,00 250.000,00 100.000,00 100.000,00 800.000,00 15010 Vinculados Total: 350.000,00 250.000,00 100.000,00 100.000,00 800.000,00 Total Geral: 350.000,00 250.000,00 100.000,00 100.000,00 800.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 444
 
 Região I 50,00 30,00 20,00 20,00 120,00 Total 50,00 30,00 20,00 20,00 120,00
 
@@ -19366,8 +18462,6 @@ Público Alvo
 Agricultor familiar Objetivo: Melhorar a produção e produtividade agropecuária do estado de Rondônia, impulsionando o desenvolvimento econômico com a implementação a adoção de tecnologias de manejo e insumos, fomentando a organização da produção agropecuária, incluindo a aquicultura e pesca, com redução do impacto ambiental e garantindo a qualidade dos produtos, aumentando a diversidade produtiva e contribuindo para a segurança alimentar local.
 
 Indicador: Cafeicultores apoiados
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 445
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
@@ -19415,8 +18509,6 @@ Atendimento de agricultores familiares (cafeicultores, cacauicultores e Un outro
 
 Programas PDES: Diretriz Competitividade Sustentável Programa 004 - Fortalecimento da Agricultura Familiar
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 446
-
 10.691.803,00 11.820.803,00 13.188.803,00 14.031.803,00 49.733.212,00
 
 Total: 10.691.803,00 11.820.803,00 13.188.803,00 14.031.803,00 49.733.212,00 Despesas de Capital
@@ -19447,8 +18539,6 @@ Total: 150.000,00 150.000,00 150.000,00 150.000,00 600.000,00 Total Geral: 500.0
 
 Região I 10,00 20,00 30,00 40,00 100,00 Região II 10,00 20,00 30,00 40,00 100,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 447
-
 Região III 10,00 20,00 30,00 40,00 100,00 Região VI 10,00 20,00 30,00 40,00 100,00 Região V 10,00 20,00 30,00 40,00 100,00 Região VI 10,00 20,00 30,00 40,00 100,00 Região VII 10,00 20,00 30,00 40,00 100,00 Região VIII 10,00 20,00 30,00 40,00 100,00 Região IX 10,00 20,00 30,00 40,00 100,00 Região X 10,00 20,00 30,00 40,00 100,00 Total 100,00 200,00 300,00 400,00 1.000,00
 
 Ação: 19.001.20.608.2003.2489 - ORGANIZAÇÃO DAS CADEIAS PRODUTIVAS AGROPECUÁRIAS
@@ -19472,8 +18562,6 @@ Dados Financeiros Consolidados do Programa
 11.091.803,00 12.220.803,00 13.588.803,00 14.431.803,00 51.333.212,00
 
 Total: 11.091.803,00 12.220.803,00 13.588.803,00 14.431.803,00 51.333.212,00 Despesas de Capital
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 448
 
 1.170.000,00 1.565.662,00 1.413.671,00 1.846.395,00 5.995.728,00
 
@@ -19515,8 +18603,6 @@ Total: 100.000,00 100.000,00 100.000,00 100.000,00 400.000,00 Total Geral: 100.0
 
 Região I 1,00 1,00 1,00 1,00 4,00 Região II 1,00 1,00 1,00 1,00 4,00 Região III 1,00 1,00 1,00 1,00 4,00 Região VI 1,00 1,00 1,00 1,00 4,00 Região V 1,00 1,00 1,00 1,00 4,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 449
-
 Região VI 1,00 1,00 1,00 1,00 4,00 Região VIII 1,00 1,00 1,00 1,00 4,00 Região IX 1,00 1,00 1,00 1,00 4,00 Total 8,00 8,00 8,00 8,00 32,00
 
 Ação: 19.001.20.608.2011.2021 - APOIAR O DESENVOLVIMENTO DA AGRICULTURA FAMILIAR
@@ -19542,8 +18628,6 @@ Região I 80,00 80,00 80,00 80,00 320,00 Região II 100,00 100,00 100,00 100,00 
 Ação: 19.001.20.608.2011.2340 - APOIAR A GESTÃO E COMERCIALIZAÇÃO - (AÇÃO PRIORITÁRIA)
 
 Fomentar a agricultura familiar através do Programa Estadual de Aquisição de Alimentos - PAA Rondônia e atender a pessoas que se encontram em situação de vulnerabilidade social e insegurança alimentar e nutricional. Realizar estudo de consultoria técnica para a implantação do CEASA-RO.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 450
 
 Aquisição direta de alimentos de produtores da agricultura familiar no modelo de compra com doação simultânea. Os produtos adquiridos dos produtores são destinados a entidades socioassistênciais que atendem a pessoas e famílias em vulnerabilidade. Contratação de empresa especializada em consultoria técnica.
 
@@ -19575,8 +18659,6 @@ Região I 30,00 30,00 30,00 30,00 120,00 Total 30,00 30,00 30,00 30,00 120,00
 
 19.001.20.608.2011.2485 - FOMENTAR A AGRICULTURA EM PEQUENAS E MÉDIAS PROPRIEDADES POR MEIO DE Ação: TRANSFERÊNCIA VOLUNTÁRIA.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 451
-
 Incentivar, apoiar e Fomentar a politica agrícola no Estado, tendo como referência a inclusão produtiva do agricultor familiar individual ou de grupos, associações, dentre outras, por meio de parcerias com as entidades governamental e não governamentais, através de formalização de Convênios, Termo de Cooperação, Termos de Fomento, Termos de Colaboração e Acordos de Cooperação, com recurso do Estado ou através de Emendas Parlamentares, visando proporcionar ao pequeno e médio produtor o acesso a novas tecnologias, com a aquisição de: equipamentos agrícolas, implementos agrícolas, veículos, mudas, insumos e outros equipamentos necessários para a ampliação ou diversificação da produção bem como, outras atividades geradoras de renda, de forma mais moderna e com melhores condições, aumentando a produção, gerando renda e contribuindo para a qualidade de vida e a permanência do homem no campo.
 
 A ação será executada através de parceria celebradas com os municípios, associações, administração pública, autarquias, fundação pública e empresa estatal dependente do Estado, através da análise dos projetos apresentados, formalização, e acompanhamento e monitoramento da execução dos Convênios, Termos de Cooperação, Termos de Fomento, Termos de Colaboração e Acordos de Cooperação celebrados.
@@ -19604,8 +18686,6 @@ Total: 3.560.000,00 3.570.000,00 3.575.000,00 3.590.000,00 14.295.000,00 Despesa
 585.000,00 385.000,00 380.000,00 1.277.593,00 2.627.593,00
 
 Outras Transferências de Convênios ou Instrumentos 50.257.829,00 0,00 0,00 0,00 50.257.829,00 17000 Congêneres da União Total: 50.842.829,00 385.000,00 380.000,00 1.277.593,00 52.885.422,00 Total Geral: 54.402.829,00 3.955.000,00 3.955.000,00 4.867.593,00 67.180.422,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 452
 
 Órgão: 19.000 - SECRETARIA DE ESTADO DE AGRICULTURA Unidade: 19.001 - Secretaria de Estado da Agricultura Programa: 2055 - VERTICALIZAÇÃO DA PRODUÇÃO AGROINDUSTRIAL - PROVE RONDÔNIA
 
@@ -19646,8 +18726,6 @@ Total: 155.000,00 160.000,00 165.000,00 170.000,00 650.000,00 Despesas de Capita
 600.000,00 470.729,00 654.702,00 600.000,00 2.325.431,00
 
 Total: 600.000,00 470.729,00 654.702,00 600.000,00 2.325.431,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 453
 
 Total Geral: 755.000,00 630.729,00 819.702,00 770.000,00 2.975.431,00
 
@@ -19691,8 +18769,6 @@ Promover acesso ao Crédito Fundiário
 
 Divulgar, capacitar, mobilizar, fiscalizar e acompanhar as unidades financiadas com recursos do fundo de terras e da reforma agrária - FTRA por meio do Programa Nacional de Crédito Fundiário, bem como ações de suporte, incentivo, promoção e implantação de outras políticas públicas dentro das comunidades de unidades adquiridas por meio do Programa Nacional de Crédito Fundiário.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 454
-
 Trabalhadores Rurais assistidos pelo Crédito Fundiário Un
 
 Programas PDES: Diretriz Competitividade Sustentável Programa 004 - Fortalecimento da Agricultura Familiar
@@ -19733,8 +18809,6 @@ Público Alvo
 
 Agricultor familiar
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 455
-
 Objetivo: Apoiar produtores da cadeia produtiva do café para aumento da produção e produtividade com qualidade.
 
 Indicador: Cafeicultores apoiados
@@ -19770,8 +18844,6 @@ Dados Financeiros Consolidados do Programa
 Total da Unidade: 190.228,00 199.739,00 209.726,00 220.112,00 819.805,00
 
 Órgão: 19.000 - SECRETARIA DE ESTADO DE AGRICULTURA
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 456
 
 Unidade: 19.014 - Fundo Estadual de Sanidade Animal Programa: 0000 - OPERAÇÕES ESPECIAIS
 
@@ -19815,8 +18887,6 @@ Público Alvo
 
 Produtores rurais que atuam no agronegócio e a sociedade do Estado de Rondônia.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 457
-
 Objetivo: Apoiar as atividades de inspeção e defesa sanitária animal desempenhas pela IDARON, dando lastro financeiro aos investimentos em obras e instalações, em equipamentos e material permanentes, bem como a outros custeios, necessários a pleno desenvolvimento da pecuária do Estado de Rondônia.
 
 Indicador: Índice de Satisfação de Infraestrutura - IDI
@@ -19853,8 +18923,6 @@ Despesas de Capital
 
 17590 Recursos vinculados a fundo 1.749.638,00 3.272.000,00 7.329.000,00 7.856.000,00 20.206.638,00 Total: 1.749.638,00 3.272.000,00 7.329.000,00 7.856.000,00 20.206.638,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 458
-
 Total Geral: 1.749.638,00 3.272.000,00 7.329.000,00 7.856.000,00 20.206.638,00
 
 Região I 200,00 76,00 40,00 204,00 520,00 Região II 175,00 55,00 25,00 126,00 381,00 Região III 238,00 55,00 25,00 99,00 417,00 Região VI 18,00 55,00 25,00 15,00 113,00 Região V 163,00 50,00 20,00 133,00 366,00 Região VI 110,00 50,00 20,00 119,00 299,00 Região VII 174,00 55,00 25,00 93,00 347,00 Região VIII 112,00 50,00 20,00 106,00 288,00 Região IX 58,00 50,00 20,00 85,00 213,00 Região X 20,00 45,00 20,00 10,00 95,00 Total 1.268,00 541,00 240,00 990,00 3.039,00
@@ -19880,8 +18948,6 @@ Dados Financeiros Consolidados do Programa
 Total da Unidade: 18.541.000,00 20.128.000,00 21.714.000,00 23.301.000,00 83.684.000,00
 
 Órgão: 19.000 - SECRETARIA DE ESTADO DE AGRICULTURA
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 459
 
 Unidade: 19.017 - Fundo de Inv. e Apoio ao Programa de Desenv. da Pecuária Leiteira do Estado Programa: 2004 - PROGRAMA DE DESENVOLVIMENTO DA PECUÁRIA LEITEIRA DE RONDÔNIA
 
@@ -19925,8 +18991,6 @@ Transportar o calcário das usinas de produção até a sede dos municípios, at
 
 Transporte de Calcário para Municípios t
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 460
-
 18990 Outros Recursos Vinculados 4.000.000,00 6.720.000,00 7.360.000,00 7.360.000,00 25.440.000,00 Total: 4.000.000,00 6.720.000,00 7.360.000,00 7.360.000,00 25.440.000,00 Total Geral: 4.000.000,00 6.720.000,00 7.360.000,00 7.360.000,00 25.440.000,00
 
 Região I 1,00 1,00 1,00 1,00 4,00 Total 1,00 1,00 1,00 1,00 4,00
@@ -19965,8 +19029,6 @@ Desenvolver atividades relacionadas com o pagamento do PASEP - Contribuição pa
 
 Recolhimento mensal da contribuição legal e repasse ao Fundo de Formação do Patrimônio do Servidor Público.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 461
-
 Recursos provenientes de 500.000,00 550.000,00 605.000,00 665.500,00 2.320.500,00 17530 taxas e contribuições Total: 500.000,00 550.000,00 605.000,00 665.500,00 2.320.500,00 Total Geral: 500.000,00 550.000,00 605.000,00 665.500,00 2.320.500,00
 
 19.023.28.846.0000.0221 - REALIZAR PAGAMENTO DE SENTENÇAS JUDICIAIS REFERENTES A SERVIDORES ATIVOS E Ação: OUTROS (RPV E PRECATÓRIOS)
@@ -20001,8 +19063,6 @@ Gestão Estratégica Ana Aparecida Pereira Poquiviqui
 
 Público Alvo
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 462
-
 Unidades orçamentárias do Poder Executivo Objetivo: Manter as Unidades Administrativas que compõem a Agência de Defesa Agrosilvopastoril do Estado de Rondônia - IDARON, dotando-as dos meios necessários para o bom desempenho das atividades da área finalística. Ação: 19.023.20.122.1015.1490 - REALIZAR PAGAMENTOS DE PROFISSIONAIS TEMPORÁRIOS
 
 Viabilizar remuneração de profissionais temporários e pagamento de outros benefícios/auxílios e encargos sociais .
@@ -20031,8 +19091,6 @@ Ação: 19.023.20.122.1015.1644 - ASSEGURAR A AQUISIÇÃO DE BENS PERMANENTES
 
 Reequipar as unidades administrativas, com equipamentos modernos, com vistas a garantir celeridade e qualidade na prestação dos serviços, proporcionando melhorias no atendimento aos usuários, e nas condições trabalho aos servidores.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 463
-
 Os investimentos em equipamentos e material permanente: veículos(terrestre, fluvial e aéreo), tecnologia da informação e comunicação - TIC, container modular para fiscalização, mobiliário geral, entre outros, serão executados obedecendo as prioridades identificadas, tendo em vista a melhoria constante da infraestrutura de equipamento desta IDARON.
 
 Bens permanentes adquiridos Un
@@ -20057,8 +19115,6 @@ Região I 12,00 12,00 12,00 12,00 12,00 Região II 10,00 10,00 10,00 10,00 10,00
 
 Ação: 19.023.20.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 464
-
 Viabilizar remuneração de servidores com auxílios
 
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
@@ -20082,8 +19138,6 @@ Servidor capacitado e treinado. Un
 Recursos provenientes de 1.000.000,00 1.000.000,00 1.000.000,00 1.000.000,00 4.000.000,00 17530 taxas e contribuições Total: 1.000.000,00 1.000.000,00 1.000.000,00 1.000.000,00 4.000.000,00 Total Geral: 1.000.000,00 1.000.000,00 1.000.000,00 1.000.000,00 4.000.000,00
 
 Região I 47,00 47,00 47,00 47,00 188,00 Região II 13,00 13,00 13,00 13,00 52,00 Região III 10,00 10,00 10,00 10,00 40,00 Região VI 7,00 7,00 7,00 7,00 28,00 Região V 7,00 7,00 7,00 7,00 28,00 Região VI 15,00 15,00 15,00 15,00 60,00 Região VII 13,00 13,00 13,00 13,00 52,00 Região VIII 22,00 22,00 22,00 22,00 88,00 Região IX 14,00 14,00 14,00 14,00 56,00 Região X 4,00 4,00 4,00 4,00 16,00 Total 152,00 152,00 152,00 152,00 608,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 465
 
 Ação: 19.023.20.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS
 
@@ -20110,8 +19164,6 @@ Pagamentos realizados para reeducandos Un
 Recursos provenientes de 475.200,00 475.200,00 475.200,00 475.200,00 1.900.800,00 17530 taxas e contribuições Total: 475.200,00 475.200,00 475.200,00 475.200,00 1.900.800,00 Total Geral: 475.200,00 475.200,00 475.200,00 475.200,00 1.900.800,00
 
 Região I 11,00 11,00 11,00 11,00 11,00 Região II 4,00 4,00 4,00 4,00 4,00 Região III 4,00 4,00 4,00 4,00 4,00 Região VI 2,00 2,00 2,00 2,00 2,00 Região V 2,00 2,00 2,00 2,00 2,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 466
 
 Região VI 1,00 1,00 1,00 1,00 1,00 Região VII 1,00 1,00 1,00 1,00 1,00 Região VIII 2,00 2,00 2,00 2,00 2,00 Região IX 2,00 2,00 2,00 2,00 2,00 Região X 1,00 1,00 1,00 1,00 1,00 Total 30,00 30,00 30,00 30,00 30,00
 
@@ -20164,8 +19216,6 @@ Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base ge
 Porcentagem 73,70 2022-12-31 Anual Estadual
 
 Fonte
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 467
 
 Gerência de Defesa Sanitária Animal - GDSA/IDARON Índice 2024 2025 2026 2027 Esperado 94,00 95,00 96,00 96,00
 
@@ -20225,8 +19275,6 @@ Desenvolve-se através de ações de verificação oficial dos programas de auto
 
 Ações de inspeção em estabelecimentos das categorias de carne, leite, Un ovos, mel, pescados e seus derivados.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 468
-
 Recursos provenientes de 701.600,00 707.400,00 713.800,00 720.700,00 2.843.500,00 17530 taxas e contribuições Total: 701.600,00 707.400,00 713.800,00 720.700,00 2.843.500,00 Total Geral: 701.600,00 707.400,00 713.800,00 720.700,00 2.843.500,00
 
 Região I 144,00 144,00 144,00 144,00 576,00 Região II 24,00 24,00 24,00 24,00 96,00 Região III 72,00 72,00 72,00 72,00 288,00 Região VI 84,00 84,00 84,00 84,00 336,00 Região V 96,00 96,00 96,00 96,00 384,00 Região VI 72,00 72,00 72,00 72,00 288,00 Região VII 24,00 24,00 24,00 24,00 96,00 Região VIII 72,00 72,00 72,00 72,00 288,00 Região X 24,00 24,00 24,00 24,00 96,00 Total 612,00 612,00 612,00 612,00 2.448,00
@@ -20245,8 +19293,6 @@ Região I 26,00 26,00 26,00 26,00 104,00 Região II 34,00 34,00 34,00 34,00 136,
 
 Ação: 19.023.20.609.2096.2631 - CONSOLIDAR AS AÇÕES DE DEFESA SANITÁRIA ANIMAL
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 469
-
 Desenvolver ações de prevenção, controle e erradicação das doenças nos animais, dessa forma promovendo garantias mais efetivas e econômicas para assegurar a produção de alimentos e a proteção da saúde pública. Garantir que o serviço de saúde animal em Rondônia seja estruturado e apto para a detecção e adoção precoce de medidas sanitárias frente às principais ameaças de doenças nos animais.
 
 A Defesa Sanitária Animal se desenvolve através das ações de vigilância e fiscalização sanitária dos animais, seus produtos e subprodutos; da emissão de documentos zoosanitários e certificados; da fiscalização de eventos agropecuários; e do cadastramento/registro e fiscalização de propriedades rurais e de estabelecimentos que processam e comercializam produtos agropecuários. A dinâmica da Ação requer intervenções concomitantes que abrangem a Vigilância e a Fiscalização, com o intuito de: controlar e erradicar doenças endêmicas, muitas delas zoonoses; detectar e enfrentar doenças emergenciais ou exóticas; assegurar o bem-estar na produção animal; garantir a proteção do consumidor por meio da oferta de alimentos livres de perigos; certificar os animais, material genético e produtos de origem animal, destinados comércio, local, nacional e internacional.
@@ -20264,8 +19310,6 @@ Garantir bom ambiente ao mercado consumidor de produtos de origem vegetal e uma 
 O desempenho da Ação abrange os seguintes aspectos: a defesa; a fiscalização; a inspeção; e a classificação. A Defesa Sanitária Vegetal abarca as atividades de monitoramentos, de levantamentos fitossanitários, de identificação e de erradicação de pragas agropecuárias de importância econômica. A Fiscalização Sanitária Vegetal, envolve o comercio, uso, armazenamento e trânsito de produtos e subprodutos de origem vegetal, os insumos e matérias primas agropecuárias. Quanto ao Serviço de Classificação, trata-se de uma atividade auxiliar da comercialização, que tem como objetivo determinar as qualidades intrínsecas e extrínsecas de produtos vegetais, com base em padrões físicos e descritivos estabelecidos na legislação, para assegurar padrão e qualidade.
 
 Ações de vigilância e fiscalização, na defesa sanitária vegetal consolidada. Un
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 470
 
 Recursos provenientes de 1.354.000,00 1.429.800,00 1.549.400,00 1.325.400,00 5.658.600,00 17530 taxas e contribuições Total: 1.354.000,00 1.429.800,00 1.549.400,00 1.325.400,00 5.658.600,00 Total Geral: 1.354.000,00 1.429.800,00 1.549.400,00 1.325.400,00 5.658.600,00
 
@@ -20292,8 +19336,6 @@ Região I 79,00 79,00 79,00 79,00 79,00 Região II 35,00 35,00 35,00 35,00 35,00
 Viabilizar remuneração de pessoal ativo e encargos sociais, bem como a contribuição do Estado para o custeio dos regime de previdência próprio e complementar.
 
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 471
 
 Servidor remunerado. Un
 
@@ -20327,8 +19369,6 @@ A demanda decorrente da sociedade abrangendo todo o Estado de Rondônia Objetivo
 
 Pagamento da dívida pública fundada interna e externa, bem como despesas com o PASEP e as Requisições de Pequeno Valor (RPV) por Sentenças Judiciais provindas de ações trabalhistas
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 472
-
 Pagamento das sentenças judiciais, dívidas públicas fundada e RPV
 
 Outros Recursos não 238.665,00 300.000,00 159.582,00 233.503,00 931.750,00 15010 Vinculados Total: 238.665,00 300.000,00 159.582,00 233.503,00 931.750,00 Despesas de Capital
@@ -20356,8 +19396,6 @@ Outros Recursos não 157.944,00 157.944,00 157.944,00 157.944,00 631.776,00 1501
 Justificativa
 
 Nos termos da constituição do Estado de Rondônia, no TITULO VI: Da ordem econômica e social, CAPÍTULO I: Da ordem econômica, SEÇÃO III: Da política agrícola, ARTIGO 161 e SS, impõem ao Estado a prestação do Serviço de assistência Técnica e Extensão rural de forma gratuita aos pequenos e médios agricultores, elegendo a Emater-RO, como órgão executor desses Serviços. Diante do exposto o programa de Gestão Administrativa do Poder Executivo é plenamente justificável em função das atividades de suporte para o bom desenvolvimento das ações do programa finalístico, junto ao público alvo, bem como a operacionalização das políticas do governo do Estado, que visam o bem estar socioeconômico, ambiental e inclusão social do público alvo, culminado com o pleno Desenvolvimento Sustentável.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 473
 
 Eixo Estratégico Gerente
 
@@ -20393,8 +19431,6 @@ Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
 
 Servidor remunerado Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 474
-
 Programas PDES: Diretriz Competitividade Sustentável Programa 004 - Fortalecimento da Agricultura Familiar Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
 1.840.728,00 1.840.728,00 1.840.728,00 1.840.728,00 7.362.912,00
@@ -20428,8 +19464,6 @@ Outros Recursos não 132.744,00 146.019,00 160.619,00 154.065,00 593.447,00 1501
 678.824,00 146.003,00 0,00 0,00 824.827,00
 
 Outros Recursos não 513.209,00 401.194,00 521.192,00 1.376.761,00 2.812.356,00 15010 Vinculados Total: 1.192.033,00 547.197,00 521.192,00 1.376.761,00 3.637.183,00 Total Geral: 27.478.913,00 28.012.406,00 29.215.629,00 31.456.295,00 116.163.243,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 475
 
 Órgão: 19.000 - SECRETARIA DE ESTADO DE AGRICULTURA Unidade: 19.025 - Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia Programa: 2024 - FORTALECIMENTO DA AGRICULTURA FAMILIAR
 
@@ -20474,8 +19508,6 @@ Porcentagem 25,00 2022-12-31 Anual Estadual
 Fonte
 
 EMATER/GEPIN Índice 2024 2025 2026 2027 Esperado 25,00 50,00 75,00 100,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 476
 
 Indicador: IBPM - Implantar em 25% ao ano Boas Práticas de Manejo (reprodutivo, sanitário, alimentar) na Bovinocultura de Corte, nas 3014 propriedades cadastradas para resultados.
 
@@ -20537,8 +19569,6 @@ Fonte
 
 EMATER/GEPIN Índice 2024 2025 2026 2027 Esperado 5,00 10,00 15,00 20,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 477
-
 Indicador: CPRA - Capacitar 10.000 propriedades sobre Plano de Recuperação Ambiental - PRA e/ou Retificação de Cadastro Ambiental Rural das propriedades cadastradas e não cadastradas
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
@@ -20579,8 +19609,6 @@ Ação: 19.025.20.606.2024.2019 - PROMOVER ASSISTÊNCIA TÉCNICA E EXTENSÃO RUR
 
 Apoiar o Desenvolvimento Sustentável e bem estar junto aos agricultores familiares, com o Serviço de Assistência Técnica e Extensão Rural que promova a inovação tecnológica, uso racional do meio ambiente, gestão da unidade produtiva, inclusão social, verticalização da produção, agroindustrialização, armazenamento e comercialização.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 478
-
 Os agricultores familiares serão atendidos com ações de inovações tecnológicas inerentes ao processo produtivo, uso racional do meio ambiente, gestão da propriedade e inclusão social, para tanto serão utilizados metodologias e métodos de ATER, de forma holística e participativa com e para o público alvo, através de processos educativos e capacitação continuada, visando o Desenvolvimento Sustentável e bem estar das famílias atendidas.
 
 Prestar atendimentos aos agricultores familiares com Serviço de Un Assistência técnica e Extensão Rural
@@ -20600,8 +19628,6 @@ Ação: 19.025.20.122.2024.4091 - ATENDER SERVIDORES DE ATIVIDADES FINALÍSTICAS
 Realizar pagamentos de auxílios a servidores ativos - saúde e auxílio alimentação.
 
 Efetuar o pagamento dos auxílios a saúde e alimentação aos servidores lotados nas regiões administrativas de I a X, com exceção de servidores lotados no Centro Gerencial (CENGE).
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 479
 
 Pagamento de auxílios a servidores ativos Un
 
@@ -20628,8 +19654,6 @@ Programas PDES: Diretriz Competitividade Sustentável Programa 004 - Fortalecime
 Total: 59.067.967,00 62.070.620,00 65.239.148,00 68.581.112,00 254.958.847,00 Total Geral: 59.067.967,00 62.070.620,00 65.239.148,00 68.581.112,00 254.958.847,00
 
 Região I 84,00 84,00 84,00 84,00 84,00 Região II 61,00 61,00 61,00 61,00 61,00 Região III 50,04 54,00 54,00 54,00 54,00 Região VI 81,00 81,00 81,00 81,00 81,00 Região V 92,00 92,00 92,00 92,00 92,00 Região VI 67,00 67,00 67,00 67,00 67,00 Região VII 56,00 56,00 56,00 56,00 56,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 480
 
 Região VIII 70,00 70,00 70,00 70,00 70,00 Região IX 32,00 32,00 32,00 32,00 32,00 Região X 23,00 23,00 23,00 23,00 23,00 Total 620,00 620,00 620,00 620,00 620,00
 
@@ -20669,8 +19693,6 @@ Colaboradores Atendidos %
 
 Total: 900.000,00 900.000,00 900.000,00 900.000,00 3.600.000,00 Total Geral: 900.000,00 900.000,00 900.000,00 900.000,00 3.600.000,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 481
-
 Região I 100,00 100,00 100,00 100,00 100,00 Total 100,00 100,00 100,00 100,00 100,00
 
 Ação: 21.001.14.421.1015.1490 - REALIZAR PAGAMENTOS DE PROFISSIONAIS TEMPORÁRIOS
@@ -20705,8 +19727,6 @@ Ação: 21.001.14.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS
 
 Viabilizar remuneração de servidores com auxílios
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 482
-
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
 
 Servidor remunerado Un
@@ -20732,8 +19752,6 @@ Total: 600.000,00 700.000,00 800.000,00 900.000,00 3.000.000,00 Total Geral: 600
 Região I 150,00 150,00 150,00 150,00 600,00 Região II 32,00 32,00 32,00 32,00 128,00 Região III 20,00 20,00 20,00 20,00 80,00 Região VI 12,00 12,00 12,00 12,00 48,00 Região V 30,00 30,00 30,00 30,00 120,00 Região VI 20,00 20,00 20,00 20,00 80,00 Região VII 20,00 20,00 20,00 20,00 80,00 Região VIII 20,00 20,00 20,00 20,00 20,00 Região IX 10,00 10,00 10,00 10,00 40,00 Região X 10,00 10,00 10,00 10,00 40,00 Total 324,00 324,00 324,00 324,00 1.296,00
 
 Ação: 21.001.14.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 483
 
 Viabilizar remuneração de pessoal ativo e encargos sociais, bem como a contribuição do Estado para o custeio dos regime de previdência próprio e complementar.
 
@@ -20768,8 +19786,6 @@ Dados Financeiros Consolidados do Programa
 Total: 284.999.874,00 334.445.164,00 385.600.922,00 406.750.585,00 1.411.796.545,00 Total Geral: 284.999.874,00 334.445.164,00 385.600.922,00 406.750.585,00 1.411.796.545,00
 
 Órgão: 21.000 - SECRETARIA DE ESTADO DE JUSTIÇA
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 484
 
 Unidade: 21.001 - Secretaria de Estado da Justiça Programa: 2102 - MELHORIA E HUMANIZAÇÃO DO SISTEMA PRISIONAL
 
@@ -20819,8 +19835,6 @@ Promoção de ações para ressocializar o indivíduo, reduzindo a reincidência
 
 Reeducandos atendidos com tornozeleiras eletrônicas Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 485
-
 6.000.000,00 6.000.000,00 6.000.000,00 6.000.000,00 24.000.000,00
 
 Total: 6.000.000,00 6.000.000,00 6.000.000,00 6.000.000,00 24.000.000,00 Total Geral: 6.000.000,00 6.000.000,00 6.000.000,00 6.000.000,00 24.000.000,00
@@ -20861,8 +19875,6 @@ Total: 300.000,00 200.000,00 100.000,00 100.000,00 700.000,00 Despesas de Capita
 
 Total: 200.000,00 300.000,00 400.000,00 400.000,00 1.300.000,00 Total Geral: 500.000,00 500.000,00 500.000,00 500.000,00 2.000.000,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 486
-
 Região I 1,00 1,00 1,00 1,00 4,00 Total 1,00 1,00 1,00 1,00 4,00
 
 Ação: 21.001.14.421.2102.2818 - GARANTIR A GESTÃO COMPARTILHADA DO SISTEMA PENITENCIÁRIO
@@ -20892,8 +19904,6 @@ Reeducandos atendidos com alimentação Un
 Outros Recursos não 6.396.686,00 6.807.755,00 7.211.969,00 7.639.702,00 28.056.112,00 15010 Vinculados Total: 41.396.686,00 47.450.385,00 53.486.509,00 62.386.400,00 204.719.980,00 Total Geral: 41.396.686,00 47.450.385,00 53.486.509,00 62.386.400,00 204.719.980,00
 
 Região I 7.117,00 7.117,00 7.117,00 7.117,00 7.117,00 Região II 1.216,00 1.216,00 1.216,00 1.216,00 1.216,00 Região III 729,00 729,00 729,00 729,00 729,00 Região VI 221,00 221,00 221,00 221,00 221,00 Região V 1.180,00 1.180,00 1.180,00 1.180,00 1.180,00 Região VI 1.602,00 1.602,00 1.602,00 1.602,00 1.602,00 Região VII 858,00 858,00 858,00 858,00 858,00 Região VIII 514,00 514,00 514,00 514,00 514,00 Região IX 391,00 391,00 391,00 391,00 391,00 Região X 673,00 673,00 673,00 673,00 673,00 Total 14.501,00 14.501,00 14.501,00 14.501,00 14.501,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 487
 
 Ação: 21.001.14.421.2102.2950 - ASSEGURAR ASSISTÊNCIA MÉDICA AOS APENADOS
 
@@ -20928,8 +19938,6 @@ Total: 32.330.000,00 32.330.000,00 32.330.000,00 32.330.000,00 129.320.000,00 De
 5.000.000,00 5.000.000,00 5.000.000,00 5.000.000,00 20.000.000,00
 
 Total: 5.000.000,00 5.000.000,00 5.000.000,00 5.000.000,00 20.000.000,00 Total Geral: 37.330.000,00 37.330.000,00 37.330.000,00 37.330.000,00 149.320.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 488
 
 Região I 12,00 12,00 12,00 12,00 12,00 Região II 3,00 3,00 3,00 3,00 3,00 Região III 3,00 3,00 3,00 3,00 3,00 Região VI 1,00 1,00 1,00 1,00 1,00 Região V 6,00 6,00 6,00 6,00 6,00 Região VI 3,00 3,00 3,00 3,00 3,00 Região VII 6,00 6,00 6,00 6,00 6,00 Região VIII 4,00 4,00 4,00 4,00 4,00 Região IX 3,00 3,00 3,00 3,00 3,00 Região X 4,00 4,00 4,00 4,00 4,00 Total 45,00 45,00 45,00 45,00 45,00
 
@@ -20973,8 +19981,6 @@ Executar projetos de reinserção social através de recursos oriundos de Convê
 
 Número de Projetos Vigentes Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 489
-
 Outras Transferências de Convênios ou Instrumentos 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00 17000 Congêneres da União Total: 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00 Total Geral: 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00
 
 Região I 1,00 1,00 1,00 1,00 0,00 Total 1,00 1,00 1,00 1,00 1,00
@@ -21002,8 +20008,6 @@ Realizar projetos de melhorias na execução penal através de recursos oriundos
 Unidades prisionais aprimoradas Un
 
 Outras Transferências de Convênios ou Instrumentos 600,00 600,00 600,00 600,00 2.400,00 17000 Congêneres da União Total: 600,00 600,00 600,00 600,00 2.400,00 Despesas de Capital
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 490
 
 Outras Transferências de Convênios ou Instrumentos 400,00 400,00 400,00 400,00 1.600,00 17000 Congêneres da União Total: 400,00 400,00 400,00 400,00 1.600,00 Total Geral: 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00
 
@@ -21043,8 +20047,6 @@ Pagamentos realizados para reeducandos Un
 
 Total: 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00 Total Geral: 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 491
-
 Região I 209,00 209,00 209,00 209,00 209,00 Região II 49,00 49,00 49,00 49,00 49,00 Região III 27,00 27,00 27,00 27,00 27,00 Região VI 12,00 12,00 12,00 12,00 12,00 Região V 9,00 9,00 9,00 9,00 9,00 Região VI 34,00 34,00 34,00 34,00 34,00 Região VII 14,00 14,00 14,00 14,00 14,00 Região VIII 25,00 25,00 25,00 25,00 25,00 Região IX 1,00 1,00 1,00 1,00 1,00 Região X 9,00 9,00 9,00 9,00 9,00 Total 0,00 0,00 0,00 0,00 0,00
 
 Dados Financeiros Consolidados do Programa
@@ -21083,8 +20085,6 @@ Possibilitar que os reeducandos cumpram suas penas com dignidade, através de im
 
 Reeducandos atendidos Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 492
-
 2.667.838,00 2.745.771,00 2.820.737,00 2.905.884,00 11.140.230,00
 
 Outros Recursos não 51.162,00 54.450,00 57.683,00 61.104,00 224.399,00 15010 Vinculados 17590 Recursos vinculados a fundo 12.100.000,00 12.700.000,00 13.300.000,00 13.900.000,00 52.000.000,00 Total: 14.819.000,00 15.500.221,00 16.178.420,00 16.866.988,00 63.364.629,00 Total Geral: 14.819.000,00 15.500.221,00 16.178.420,00 16.866.988,00 63.364.629,00
@@ -21112,8 +20112,6 @@ Dados Financeiros Consolidados do Programa
 Outros Recursos não 51.162,00 54.450,00 57.683,00 61.104,00 224.399,00 15010 Vinculados 17590 Recursos vinculados a fundo 13.489.068,00 14.314.303,00 15.110.804,00 16.083.535,00 58.997.710,00 Total: 16.208.068,00 17.114.524,00 17.989.224,00 19.050.523,00 70.362.339,00 Despesas de Capital
 
 17590 Recursos vinculados a fundo 1.300.000,00 1.500.000,00 1.800.000,00 2.000.000,00 6.600.000,00 Total: 1.300.000,00 1.500.000,00 1.800.000,00 2.000.000,00 6.600.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 493
 
 Total Geral: 17.508.068,00 18.614.524,00 19.789.224,00 21.050.523,00 76.962.339,00
 
@@ -21159,8 +20157,6 @@ Total da Unidade: 18.709.068,00 18.615.524,00 19.790.224,00 21.051.523,00 78.166
 
 Órgão: 23.000 - SECRETARIA DE ESTADO DE ASSISTÊNCIA E DO DESENVOLVIMENTO SOCIAL Unidade: 23.001 - Secretaria de Estado da Assistência e do Desenvolvimento Social Programa: 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 494
-
 Justificativa
 
 Desenvolver atividades-meios para o bom desenvolvimento das funções operacionais-fins da Unidade para qual foi criada por lei, visando à eficiência e eficácia das Políticas Públicas do Poder Executivo
@@ -21199,8 +20195,6 @@ Servidor remunerado Un
 
 8.246.774,00 10.118.759,00 10.719.579,00 11.355.388,00 40.440.500,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 495
-
 Outros Recursos não 4.443,00 4.728,00 5.009,00 5.307,00 19.487,00 15010 Vinculados Total: 8.251.217,00 10.123.487,00 10.724.588,00 11.360.695,00 40.459.987,00 Total Geral: 8.251.217,00 10.123.487,00 10.724.588,00 11.360.695,00 40.459.987,00
 
 Região I 378,00 378,00 378,00 378,00 1.512,00 Total 378,00 378,00 378,00 378,00 1.512,00
@@ -21236,8 +20230,6 @@ Região I 378,00 378,00 378,00 378,00 1.512,00 Total 378,00 378,00 378,00 378,00
 Ação: 23.001.08.244.1015.4103 - MANTER A MÃO DE OBRA REEDUCANDA
 
 Viabilizar o pagamento de mão de obra de reeducandos do sistema prisional do Estado de Rondônia, por meio de descentralização realizada pelas unidades do estado para o Fundo Penitenciário.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 496
 
 Trata-se de ação executada por meio de descentralização do recurso para pagamento de mão de obra de reeducandos do sistema prisional do Estado de Rondônia, realizado pelas unidades do estado para o Fundo Penitenciário. Haverá a descentralização dos valores utilizando esta ação na origem e no destino para melhor rastreabilidade dos recursos.
 
@@ -21283,8 +20275,6 @@ Fonte
 
 Secretaria de Estado de Assistência Social - SEAS
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 497
-
 Índice 2024 2025 2026 2027 Esperado 260,00 260,00 364,00 364,00
 
 Indicador: Número de mulheres do Estado de Rondônia, com direitos violados, participantes das estratégias ofertadas pelo Programa Mulher Protegida
@@ -21315,8 +20305,6 @@ Ação: 23.001.08.244.2112.2509 - PROMOVER E FORTALECER O DESENVOLVIMENTO DO PRO
 
 Fortalecer o desenvolvimento e garantir a manutenção do Programa Mulher Protegida
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 498
-
 Prestar assistência à mulher vítima de violência doméstica e familiar, em especial àquela em situação de vulnerabilidade socioeconômica, através da transferência de renda, em caráter temporário, para suprir suas necessidades ordinárias; bem como referenciá-la à rede socioassistencial do município partícipe, além de oportunizar o acesso à cursos para capacitação, aperfeiçoamento profissional ou empreendedorismo, com vistas à inserção no mercado de trabalho e o alcance do protagonismo econômico.
 
 Mulheres do Estado de Rondônia, com direitos violados, participantes das estratégias ofertadas pelo Programa Mulher Protegida; que tem como Un objetivo contribuir com o rompimento do ciclo da violência contra a mulher.
@@ -21346,8 +20334,6 @@ Total: 2.650.000,00 2.900.000,00 1.950.000,00 2.000.000,00 9.500.000,00 Despesas
 3.000.000,00 3.050.000,00 2.100.000,00 2.150.000,00 10.300.000,00
 
 Total: 3.000.000,00 3.050.000,00 2.100.000,00 2.150.000,00 10.300.000,00 Total Geral: 5.650.000,00 5.950.000,00 4.050.000,00 4.150.000,00 19.800.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 499
 
 Região I 6,00 6,00 9,00 9,00 30,00 Região II 16,00 16,00 24,00 24,00 80,00 Região III 10,00 10,00 15,00 15,00 50,00 Região VI 8,00 8,00 12,00 12,00 40,00 Região V 10,00 10,00 15,00 15,00 50,00 Região VI 14,00 14,00 21,00 21,00 70,00 Região VII 14,00 14,00 21,00 21,00 70,00 Região VIII 14,00 14,00 21,00 21,00 70,00 Região IX 8,00 8,00 12,00 12,00 40,00 Região X 4,00 4,00 6,00 6,00 20,00 Total 104,00 104,00 156,00 156,00 520,00
 
@@ -21386,8 +20372,6 @@ Unidade 2024-01-01 Anual Estadual
 Fonte
 
 Secretaria de Estado de Assistência Social - SEAS Índice 2024 2025 2026 2027 Esperado 20.000,00 22.000,00 24.200,00 26.620,00 Objetivo: Oportunizar a capacitação e facilitar a entrada no mercado de trabalho como também auxiliar no desenvolvimento de atividades econômicas por pessoas que encontram-se em situação de extrema pobreza, a fim de proporcionar emancipação socioeconômica e bem-estar social.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 500
 
 Indicador: Porcentagem de pessoas qualificadas integralmente pela ação "Fortalecer o Desenvolvimento Socioeconômico"
 
@@ -21433,8 +20417,6 @@ Total: 40.000,00 40.000,00 40.000,00 40.000,00 160.000,00 Total Geral: 40.000,00
 
 Região I 1,00 1,00 1,00 1,00 4,00 Região II 1,00 1,00 1,00 1,00 4,00 Região III 1,00 1,00 1,00 1,00 4,00 Região VI 1,00 1,00 1,00 1,00 4,00 Região V 1,00 1,00 1,00 1,00 4,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 501
-
 Região VI 1,00 1,00 1,00 1,00 4,00 Região VII 1,00 1,00 1,00 1,00 4,00 Região VIII 1,00 1,00 1,00 1,00 4,00 Região IX 1,00 1,00 1,00 1,00 4,00 Região X 1,00 1,00 1,00 1,00 4,00 Total 10,00 10,00 10,00 10,00 40,00
 
 Ação: 23.001.08.244.2162.2296 - DESENVOLVER A INCLUSÃO SOCIAL PRODUTIVA- (AÇÃO PRIORITÁRIA)
@@ -21464,8 +20446,6 @@ Promover a cidadania e o acesso a serviços públicos como documentação básic
 Através de um conjunto de ações realizadas de maneira itinerante em todo o território rondoniense, por meio de parcerias com entidades governamentais e não governamentais que têm como missão a disponibilização de serviços de forma gratuita para a população em situação de vulnerabilidade social.
 
 Atendimentos Realizados. Un
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 502
 
 Programas PDES: Diretriz Bem-Estar Social Programa 001 - Enfrentamento à Pobreza
 
@@ -21499,8 +20479,6 @@ Total: 286.486,00 25.000,00 26.750,00 28.622,00 366.858,00 Total Geral: 3.103.23
 
 Região I 50,00 19,00 22,00 27,00 118,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 503
-
 Região II 0,00 8,00 10,00 12,00 30,00 Região III 0,00 3,00 3,00 4,00 10,00 Região VI 0,00 2,00 3,00 3,00 8,00 Região V 0,00 6,00 8,00 9,00 23,00 Região VI 0,00 6,00 8,00 9,00 23,00 Região VII 0,00 6,00 7,00 8,00 21,00 Região VIII 0,00 5,00 5,00 7,00 17,00 Região IX 0,00 2,00 3,00 3,00 8,00 Região X 0,00 2,00 3,00 4,00 9,00 Total 50,00 59,00 72,00 86,00 267,00
 
 Ação: 23.001.08.244.2162.4068 - FORTALECER O DESENVOLVIMENTO SOCIECONÔMICO - (AÇÃO PRIORITÁRIA)
@@ -21528,8 +20506,6 @@ Dados Financeiros Consolidados do Programa
 58.056.595,00 62.059.301,00 37.238.596,00 40.638.868,00 197.993.360,00
 
 Total: 58.056.595,00 62.059.301,00 37.238.596,00 40.638.868,00 197.993.360,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 504
 
 Despesas de Capital
 
@@ -21573,8 +20549,6 @@ Secretaria de Estado da Assistência e do Desenvolvimento Social - SEAS Índice 
 
 Fortalecer a política pública de segurança alimentar e nutricional, por meio do apoio aos Órgãos e Estabelecimentos.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 505
-
 Prestar apoio técnico, podendo ser através da realização de monitoramento, reuniões, eventos, capacitações e fiscalizações junto aos Órgãos estaduais e municipais que atuam na política de segurança alimentar e nutricional e/ou Estabelecimentos da rede de distribuição de refeições.
 
 Número de ações que promovam a Política de Segurança Alimentar e Un Nutricional.
@@ -21604,8 +20578,6 @@ Total: 59.680,00 50.000,00 50.000,00 50.000,00 209.680,00 Total Geral: 450.000,0
 Órgão: 23.000 - SECRETARIA DE ESTADO DE ASSISTÊNCIA E DO DESENVOLVIMENTO SOCIAL Unidade: 23.001 - Secretaria de Estado da Assistência e do Desenvolvimento Social Programa: 2175 - PROGRAMA HABITACIONAL
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 506
 
 Com a promulgação da Constituição da República Federativa do Brasil de 1988, a moradia passou a figurar como Direito Social em seu Art. 6º, sendo-lhe garantido a todos os brasileiros, ao mesmo tempo em que se reconheceu a função social da propriedade, nos termos do Inciso XXIII do Art. 5º da Carta Magna em comento. Importante ressaltar que a Política de Habitação é um tipo específico de política pública, que tem como objetivo promover o acesso da população à moradia digna. Desta forma, é importante que o poder público vise a realização de programas voltados a habitação de interesse social, bem como, destinados à habitação popular. O bem imóvel habitado possui várias especificidades que justificam a atuação governamental no setor. Assim, a habitação atende a uma necessidade básica do ser humano e seu acesso é constitucionalmente assegurado a todos os cidadãos. Produzir habitação é produzir a cidade. Além de benefícios que serão concedidos aos cidadãos de baixa renda, cumpre salientar que a construção de moradias responde por uma parcela significativa do setor da construção civil, gerando empregos e o aumento do Produto Interno Bruto (PIB). Trata-se de um mecanismo redistributivo, que pode melhorar o padrão de vida da população e promover a sua inclusão social. Tais especificidades, juntamente com as demandas habitacionais observadas concentradas nas famílias de baixa renda reforçam a necessidade de atuação do Estado no setor, a fim de promover uma maior eficiência e justiça social.
 
@@ -21641,8 +20613,6 @@ Outras Transferências de Convênios ou Instrumentos 3.523.076,00 3.523.076,00 3
 
 Região I 16.000,00 6.617,00 6.617,00 6.617,00 35.851,00 Região III 363,00 360,00 360,00 360,00 1.443,00 Região V 2.500,00 1.520,00 1.520,00 1.520,00 7.060,00 Total 18.863,00 8.497,00 8.497,00 8.497,00 44.354,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 507
-
 23.001.08.482.2175.4069 - PROMOVER O ACESSO E/OU MELHORIA DA HABITAÇÃO POPULAR E DE INTERESSE SOCIAL - Ação: (AÇÃO PRIORITÁRIA)
 
 Possibilitar o acesso à moradia e/ou melhoria habitacional às famílias inseridas no percentual do deficit habitacional no Estado de Rondônia.
@@ -21674,8 +20644,6 @@ Outras Transferências de Convênios ou Instrumentos 3.523.076,00 3.523.076,00 3
 Recursos de Operações de 188.460,00 220.306,00 253.724,00 292.188,00 954.678,00 17540 Crédito Total: 74.919.089,00 69.585.022,00 8.259.361,00 798.115,00 153.561.587,00 Total Geral: 80.310.167,00 74.978.475,00 12.452.814,00 4.991.568,00 172.733.024,00
 
 Total da Unidade: 197.996.702,00 200.222.653,00 107.134.473,00 106.545.398,00 611.899.226,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 508
 
 Órgão: 23.000 - SECRETARIA DE ESTADO DE ASSISTÊNCIA E DO DESENVOLVIMENTO SOCIAL Unidade: 23.002 - Superintendência Estadual do Indígena Programa: 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
@@ -21721,8 +20689,6 @@ Total: 139.200,00 148.135,00 156.933,00 166.246,00 610.514,00 Total Geral: 139.2
 
 Região I 40,00 40,00 40,00 40,00 160,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 509
-
 Total 40,00 40,00 40,00 40,00 160,00
 
 Ação: 23.002.08.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E ENCARGOS SOCIAIS
@@ -21760,8 +20726,6 @@ Eixo Estratégico Gerente
 Cidadania Daglliany Santos Schineider
 
 Público Alvo
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 510
 
 Povos Indígenas do Estado de Rondônia. Objetivo: Promover e difundir os direitos dos povos indígenas no Estado de Rondônia.
 
@@ -21801,8 +20765,6 @@ Total: 80.000,00 85.136,00 90.192,00 95.544,00 350.872,00 Despesas de Capital
 
 20.000,00 21.284,00 22.548,00 23.886,00 87.718,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 511
-
 Total: 20.000,00 21.284,00 22.548,00 23.886,00 87.718,00 Total Geral: 100.000,00 106.420,00 112.740,00 119.430,00 438.590,00
 
 Total da Unidade: 3.552.273,00 3.780.553,00 4.005.025,00 4.242.558,00 15.580.409,00
@@ -21839,8 +20801,6 @@ Refeições fornecidas Un
 
 Programas PDES: Diretriz Bem-Estar Social Programa 001 - Enfrentamento à Pobreza
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 512
-
 Recursos vinculados ao Fundo de Combate e 34.193.358,00 35.952.874,00 38.898.384,00 37.331.283,00 146.375.899,00 17610 Erradicação da Pobreza Total: 34.193.358,00 35.952.874,00 38.898.384,00 37.331.283,00 146.375.899,00 Total Geral: 34.193.358,00 35.952.874,00 38.898.384,00 37.331.283,00 146.375.899,00
 
 Região I 1.458.000,00 1.458.000,00 1.458.000,00 1.458.000,00 5.832.000,00 Região II 97.200,00 97.200,00 97.200,00 97.200,00 388.800,00 Região III 0,00 97.200,00 97.200,00 97.200,00 291.600,00 Região V 97.200,00 97.200,00 97.200,00 97.200,00 388.800,00 Região VI 97.200,00 97.200,00 97.200,00 97.200,00 388.800,00 Região VII 97.200,00 97.200,00 97.200,00 97.200,00 388.800,00 Região VIII 0,00 97.200,00 97.200,00 97.200,00 291.600,00 Região X 194.400,00 194.400,00 194.400,00 194.400,00 777.600,00 Total 2.041.200,00 2.235.600,00 2.235.600,00 2.235.600,00 8.748.000,00
@@ -21860,8 +20820,6 @@ Recursos vinculados ao Fundo de Combate e 4.262.930,00 4.482.473,00 4.063.783,00
 Região I 200,00 200,00 200,00 200,00 800,00 Região II 200,00 200,00 200,00 200,00 800,00 Região III 200,00 200,00 200,00 200,00 800,00 Região VI 200,00 200,00 200,00 200,00 800,00 Região V 200,00 200,00 200,00 200,00 800,00 Região VI 200,00 200,00 200,00 200,00 800,00 Região VII 200,00 200,00 200,00 200,00 800,00 Região VIII 200,00 200,00 200,00 200,00 800,00 Região IX 200,00 200,00 200,00 200,00 800,00 Região X 200,00 200,00 200,00 200,00 800,00 Total 2.000,00 2.000,00 2.000,00 2.000,00 8.000,00
 
 Ação: 23.011.08.244.2087.4068 - FORTALECER O DESENVOLVIMENTO SOCIECONÔMICO
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 513
 
 Atuar como auxiliador e fomentador do desenvolvimento socioeconômico, a fim de promover a empregabilidade, o bem-estar social e o empreendedorismo. Vislumbra-se atingir diretamente a vida das famílias rondonienses para que se enxergue novos horizontes para superação da vulnerabilidade social e da situação de hipossuficiência.
 
@@ -21888,8 +20846,6 @@ Total da Unidade: 44.056.287,00 46.323.743,00 48.869.016,00 48.098.642,00 187.34
 Justificativa
 
 A Assistência Socal é politica pública não contributiva, regida pela Lei 8.742/1993 e no Estado de Rondônia pela Lei Complementar nº 1.052/2019. Por meio da Norma Operacional Básica da Assistência Social - NOB/SUAS, fora criado o Sistema Único da Assistência Social - SUAS, tendo sua ultima atualização normativa no ano de 2012. A gestão do Sistema Único de Assistência Social - SUAS é dever compartilhado por todos os entes da Federação. Aos Estados compete a busca contínua e permanente pelo aprimoramento da Gestão da Política de Assistência Social, por meio do planejamento, articulação, monitoramento e avaliação da oferta de serviços e programas federais executados pela rede municipal do SUAS e a execução estadual da educação permanente, vigilância socioassistencial, controle social concessão de benefícios eventuais, repasse financeiro fundo a fundo e a proteção social especial de alta complexidade por meio do acolhimento institucional de idosos.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 514
 
 Eixo Estratégico Gerente
 
@@ -21935,8 +20891,6 @@ Outros Recursos não 165.000,00 175.607,00 186.039,00 197.078,00 723.724,00 1501
 
 Outros Recursos não 12.315,00 13.103,00 13.876,00 14.694,00 53.988,00 15010 Vinculados Transferência de Recursos do Fundo Nacional de 15.000,00 15.000,00 15.000,00 15.000,00 60.000,00 16600 Assistência Social - FNAS
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 515
-
 Total: 57.315,00 60.023,00 62.679,00 65.491,00 245.508,00 Total Geral: 752.065,00 790.705,00 828.934,00 869.288,00 3.240.992,00
 
 Região I 3,00 3,00 3,00 3,00 4,00 Região II 1,00 1,00 1,00 1,00 4,00 Região III 1,00 1,00 1,00 1,00 4,00 Região VI 1,00 1,00 1,00 1,00 4,00 Região V 1,00 1,00 1,00 1,00 4,00 Região VI 1,00 1,00 1,00 1,00 4,00 Região VII 1,00 1,00 1,00 1,00 4,00 Região VIII 1,00 1,00 1,00 1,00 4,00 Região IX 1,00 1,00 1,00 1,00 4,00 Região X 1,00 1,00 1,00 1,00 4,00 Total 12,00 12,00 12,00 12,00 48,00
@@ -21962,8 +20916,6 @@ Total: 150.000,00 159.600,00 169.016,00 178.988,00 657.604,00 Total Geral: 780.4
 Região I 24,00 36,00 36,00 36,00 132,00 Região II 64,00 96,00 96,00 96,00 352,00 Região III 40,00 60,00 60,00 60,00 220,00 Região VI 32,00 48,00 48,00 48,00 176,00 Região V 40,00 60,00 60,00 60,00 220,00 Região VI 56,00 84,00 84,00 84,00 308,00 Região VII 56,00 84,00 84,00 84,00 308,00 Região VIII 56,00 84,00 84,00 84,00 308,00 Região IX 32,00 48,00 48,00 48,00 176,00 Região X 16,00 24,00 24,00 24,00 88,00 Total 416,00 624,00 624,00 624,00 2.288,00
 
 Ação: 23.012.08.244.2168.2348 - COFINANCIAMENTO DO SISTEMA ÚNICO DA ASSISTÊNCIA SOCIAL
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 516
 
 Cofinanciar a política pública de assistência social no Estado de Rondônia.
 
@@ -21999,8 +20951,6 @@ Transferência de Recursos do Fundo Nacional de 10.000,00 10.000,00 10.000,00 10
 
 Total: 1.000,00 1.320,00 1.331,00 1.966,00 5.617,00 Total Geral: 74.000,00 88.416,00 98.380,00 103.300,00 364.096,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 517
-
 Região I 12,00 12,00 12,00 12,00 12,00 Região II 9,00 9,00 9,00 9,00 9,00 Região III 9,00 9,00 9,00 9,00 9,00 Região VI 5,00 5,00 5,00 5,00 5,00 Região V 9,00 9,00 9,00 9,00 9,00 Região VI 9,00 9,00 9,00 9,00 9,00 Região VII 9,00 9,00 9,00 9,00 9,00 Região VIII 10,00 10,00 10,00 10,00 10,00 Região IX 4,00 4,00 4,00 4,00 4,00 Região X 4,00 4,00 4,00 4,00 4,00 Total 80,00 80,00 80,00 80,00 80,00
 
 23.012.08.244.2168.2510 - MANUTENÇÃO DE UNIDADE DE ACOLHIMENTO INSTITUCIONAL PARA A PESSOA IDOSA - Ação: PROTEÇÃO DE ALTA COMPLEXIDADE
@@ -22031,8 +20981,6 @@ Equipamentos monitorados. Un
 
 Programas PDES: Diretriz Bem-Estar Social Programa 001 - Enfrentamento à Pobreza
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 518
-
 240.000,00 210.672,00 270.426,00 286.381,00 1.007.479,00
 
 Total: 240.000,00 210.672,00 270.426,00 286.381,00 1.007.479,00 Despesas de Capital
@@ -22058,8 +21006,6 @@ Programas PDES: Diretriz Bem-Estar Social Programa 001 - Enfrentamento à Pobrez
 Total: 627.000,00 645.368,00 663.385,00 682.464,00 2.618.217,00 Total Geral: 627.000,00 645.368,00 663.385,00 682.464,00 2.618.217,00
 
 Região I 870,00 870,00 870,00 870,00 3.480,00 Região II 300,00 300,00 300,00 300,00 1.200,00 Região III 150,00 150,00 150,00 150,00 600,00 Região V 453,00 453,00 453,00 453,00 1.812,00 Região VI 760,00 760,00 760,00 760,00 3.040,00 Região VII 180,00 180,00 180,00 180,00 720,00 Região VIII 420,00 420,00 420,00 420,00 1.680,00 Região IX 150,00 150,00 150,00 150,00 600,00 Região X 600,00 600,00 600,00 600,00 2.400,00 Total 3.883,00 3.883,00 3.883,00 3.883,00 15.532,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 519
 
 Dados Financeiros Consolidados do Programa
 
@@ -22097,8 +21043,6 @@ Gerencia de Proteção Social Básica - GPSB/SEAS Índice 2024 2025 2026 2027 Es
 
 Indicador: Evolução Estadual - Percentual de Gestantes com mais de 7 consultas pré-natal
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 520
-
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
 Porcentagem 69,59 2021-12-31 Anual Estadual
@@ -22131,8 +21075,6 @@ Famílias atendidas. Un
 
 Programas PDES: Diretriz Bem-Estar Social Programa 001 - Enfrentamento à Pobreza
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 521
-
 9.000.000,00 9.841.601,00 4.964.233,00 5.202.904,00 29.008.738,00
 
 Total: 9.000.000,00 9.841.601,00 4.964.233,00 5.202.904,00 29.008.738,00 Despesas de Capital
@@ -22164,8 +21106,6 @@ Total: 2.002.000,00 2.214.578,00 1.345.239,00 1.483.608,00 7.045.425,00 Despesas
 Total: 10.000,00 10.640,00 11.267,00 11.932,00 43.839,00 Total Geral: 2.012.000,00 2.225.218,00 1.356.506,00 1.495.540,00 7.089.264,00
 
 Região I 706,00 770,00 847,00 931,00 3.254,00 Região II 449,00 493,00 543,00 597,00 3.275,00 Região III 442,00 486,00 534,00 587,00 2.049,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 522
 
 Região VI 200,00 220,00 242,00 266,00 928,00 Região V 449,00 493,00 504,30 597,00 2.082,00 Região VI 389,00 427,00 470,00 517,00 1.803,00 Região VII 196,00 215,00 237,00 260,00 908,00 Região VIII 443,00 487,00 536,00 589,00 2.055,00 Região IX 353,00 388,00 427,00 469,00 1.637,00
 
@@ -22217,8 +21157,6 @@ Unidade 2024-01-01 Anual Estadual
 
 Fonte
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 523
-
 Secretaria de Estado de Assistência Social - SEAS Índice 2024 2025 2026 2027 Esperado 52,00 52,00 52,00 52,00 Ação: 23.013.08.243.2115.2093 - FORTALECER O SISTEMA DE GARANTIA DE DIREITOS DE CRIANÇA E ADOLESCENTE
 
 Fortalecer a política pública estadual da criança e do adolescência no Estado de Rondônia.
@@ -22244,8 +21182,6 @@ Outros Recursos não 2.148,00 2.286,00 2.422,00 2.566,00 9.422,00 15010 Vinculad
 Total da Unidade: 216.406,00 237.654,00 260.871,00 287.008,00 1.001.939,00
 
 Órgão: 23.000 - SECRETARIA DE ESTADO DE ASSISTÊNCIA E DO DESENVOLVIMENTO SOCIAL Unidade: 23.015 - Fundo Estadual dos Direitos da Pessoa Idosa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 524
 
 Programa: 2117 - FORTALECIMENTO DA POLÍTICA ESTADUAL DOS DIREITOS DA PESSOA IDOSA
 
@@ -22285,8 +21221,6 @@ Outros Recursos não 2.946,00 3.136,00 3.322,00 3.519,00 12.923,00 15010 Vincula
 
 Região I 3,00 3,00 3,00 3,00 12,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 525
-
 Região II 3,00 3,00 3,00 3,00 12,00 Região III 3,00 3,00 3,00 3,00 12,00 Região VI 3,00 3,00 3,00 3,00 12,00 Região V 3,00 3,00 3,00 3,00 12,00 Região VI 3,00 3,00 3,00 3,00 12,00 Região VII 3,00 3,00 3,00 3,00 12,00 Região VIII 3,00 3,00 3,00 3,00 12,00 Região IX 3,00 3,00 3,00 3,00 12,00 Região X 3,00 3,00 3,00 3,00 12,00 Total 30,00 30,00 30,00 30,00 120,00
 
 Dados Financeiros Consolidados do Programa
@@ -22323,8 +21257,6 @@ Secretaria de Estado de Assistência Social - SEAS Índice 2024 2025 2026 2027 E
 
 Indicador: Municípios fortalecidos no exercício.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 526
-
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
 Unidade 2024-01-01 Anual Estadual
@@ -22354,8 +21286,6 @@ Dados Financeiros Consolidados do Programa
 Outros Recursos não 2.148,00 2.286,00 2.422,00 2.566,00 9.422,00 15010 Vinculados 17590 Recursos vinculados a fundo 12.867,00 13.389,00 14.145,00 17.138,00 57.539,00 Total: 131.272,00 139.403,00 147.641,00 158.552,00 576.868,00
 
 Total Geral: 131.272,00 139.403,00 147.641,00 158.552,00 576.868,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 527
 
 Total da Unidade: 131.272,00 139.403,00 147.641,00 158.552,00 576.868,00
 
@@ -22403,8 +21333,6 @@ Público Alvo
 
 Unidades orçamentárias do Poder Executivo Objetivo: Garantir o pleno funcionamento das atividades de apoio administrativo de todas as Unidades subordinadas a esta UG (Unidade Gestora), coordenando recursos humanos, materiais, financeiros e técnicos, como forma de assegurar e otimizar as tarefas executadas. Ação: 23.030.08.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 528
-
 Prover os meios administrativos para a gestão dos programas e ações da instituição e para o funcionamento da unidade.
 
 Contratação de produtos e serviços necessários para a manutenção da unidade.
@@ -22437,8 +21365,6 @@ Região I 200,00 200,00 200,00 200,00 407,00 Região II 30,00 30,00 30,00 30,00 
 
 Ação: 23.030.08.122.1015.2096 - FORMAR, QUALIFICAR, TREINAR E CAPACITAR RECURSOS HUMANOS.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 529
-
 Melhorar a qualidade dos serviços prestados pela instituição por meio da formação e melhoria contínua de seus servidores.
 
 Contratação/Disponibilização de cursos/Capacitações/Pós-Graduação para os servidores da unidade, dentre outros.
@@ -22468,8 +21394,6 @@ Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Moder
 Outros Recursos não 203.875,00 219.112,00 232.121,00 245.888,00 900.996,00 15010 Vinculados Total: 30.350.486,00 34.186.494,00 37.988.532,00 40.146.707,00 142.672.219,00 Total Geral: 30.350.486,00 34.186.494,00 37.988.532,00 40.146.707,00 142.672.219,00
 
 Região I 200,00 200,00 200,00 200,00 200,00 Região II 30,00 30,00 30,00 30,00 30,00 Região V 67,00 67,00 67,00 67,00 67,00 Região VI 40,00 40,00 40,00 40,00 40,00 Região VII 35,00 35,00 35,00 35,00 35,00 Região VIII 30,00 30,00 30,00 30,00 30,00 Região X 5,00 5,00 5,00 5,00 5,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 530
 
 Total 407,00 407,00 407,00 407,00 407,00
 
@@ -22517,8 +21441,6 @@ Fonte
 
 Central de Vagas- ASCV-FEASE Índice 2024 2025 2026 2027 Esperado 120,00 125,00 125,00 125,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 531
-
 23.030.08.122.2006.2339 - PROGRAMA DE GESTÃO FINANCEIRA ÀS UNIDADES PRISIONAIS E CENTROS Ação: SOCIOEDUCATIVOS DO ESTADO DE RONDÔNIA
 
 Garantir a transferência dos recursos provenientes do Programa de Gestão Financeira às Unidades Prisionais e Socioeducativas - PROGESFI para a execução das medidas socioeducativas, garantindo ainda os direitos fundamentais dos socioeducandos e socioeducadores.
@@ -22548,8 +21470,6 @@ Contração de cursos profissionalizantes para atendimento em todas as Unidades 
 Atender os adolescentes inseridos no sistemas em cumprimento de Un Medidas Socioeducativas
 
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 532
 
 3.163.158,00 3.421.741,00 3.771.298,00 3.972.810,00 14.329.007,00
 
@@ -22597,8 +21517,6 @@ Coordenação de Infraestrutura (CINF) Índice 2024 2025 2026 2027
 
 Esperado 2,00 2,00 2,00 0,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 533
-
 Indicador: Manutenções realizadas
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
@@ -22638,8 +21556,6 @@ Unidade: 27.001 - Secretaria de Estado de Obras e Serviços Públicos Programa: 
 Justificativa
 
 Oferecer recursos para aquisição de bens e serviços que gerem condições de modernizações dos recursos de execução dos escritórios da SEOSP/RO, para o desenvolvimento das funções estratégicas, táticas e operacionais, para a qual a Secretaria foi criada por Lei, visando promover a eficiência, eficácia e efetividade das políticas públicas do Poder executivo, inclusive no atendimento as parcerias com os poderes Legislativo, Judiciários e órgãos de controle.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 534
 
 Eixo Estratégico Gerente
 
@@ -22681,8 +21597,6 @@ Região I 1,00 1,00 1,00 1,00 1,00 Total 1,00 1,00 1,00 1,00 1,00
 
 Ação: 27.001.15.122.1015.2091 - ATENDER A SERVIDORES COM AUXÍLIOS
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 535
-
 Viabilizar remuneração de servidores com auxílios
 
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
@@ -22716,8 +21630,6 @@ Viabilizar remuneração de pessoal ativo e encargos sociais, bem como a contrib
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
 
 Servidor remunerado. Un
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 536
 
 24.174.694,00 25.326.911,00 26.538.693,00 27.810.836,00 103.851.134,00
 
@@ -22753,8 +21665,6 @@ Total: 1.744.067,00 3.285.279,00 3.338.834,00 3.464.386,00 11.832.566,00 Total G
 
 Justificativa
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 537
-
 O PAC é regido pelo Manual de Instruções para Contratação e Execução dos Programas e Ações do Ministério das Cidades (Divulgado pela Portaria nº 164, de 12 de abril de 2013, publicada no DOU nº 71, de 15 de abril de 2013, Seção 1, pág. 101 e com as alterações introduzidas pelas Portarias nºs 270, de 13 de junho de 2013, publicada no DOU nº 113, de 14 de junho de 2013, Seção 1, pág. 47; 280, de 25 de junho de 2013, publicada no DOU nº 121, de 26 de junho de 2013, Seção 1, pág. 70; 287, de 28 de junho de 2013, publicada no DOU nº 124, de 1º de julho de 2013, Seção 1, pág. 57; 349, de 26 de julho de 2013, publicada no DOU nº 144, de 29 de julho de 2013, Seção 1, pág. 176; 444, de 26 de setembro de 2013, publicada no DOU nº 189, de 30 de setembro de 2013, Seção 1, págs. 84 e 85; 13, de 14 de janeiro de 2014, publicada no DOU nº 10, de 15 de janeiro de 2014,
 
 Seção 1, págs. 43 e 44; 43, de 28 de janeiro de 2014, publicada no DOU nº 21, de 30 de janeiro de 2014, Seção 1, pág. 93; 685, de 24 de outubro de 2014, publicada no DOU nº 207, de 27 de outubro de 2014, Seção 1, pág. 53; e 686, de 24 de outubro de 2014, publicada no DOU nº 207, de 27 de outubro de 2014, Seção 1, pág. 53.). A região Norte é a que apresenta os índices mais preocupantes, onde apenas 54,5% da população tem acesso ao abastecimento de água, 7,8% à coleta dos esgotos e apenas 14% de todo volume de esgoto gerado é tratado (SNIS, 2014). Rondônia é um típico caso da grande deficiência em saneamento básico na Região Norte. E foi inserido no programa do Governo Estadual, com o objetivo de melhorar as condições de saneamento básico em Rondônia. Para aumentar a cobertura de abastecimento de água tratada, de coleta e tratamento de esgoto, e de coleta e destinação adequada de resíduos sólidos. Os investimentos do PAC são disponibilizados aos municípios de Jaru, Ji-Paraná, Porto Velho e União bandeirantes, pelo grupo sob a coordenação do Ministério das Cidades, tendo como interveniente a CAIXA. Haja vista o estado encontra-se com um baixo índice de saneamento em todos os seus municípios, o PAC tem como objetivo, trazer uma melhor qualidade de vida a população. Pois a falta de condições adequadas de saneamento podem contribuir para a proliferação de inúmeras doenças parasitárias e infecciosas além da degradação do corpo da água. A disposição adequada dos esgotos é essencial para a proteção da saúde pública.
@@ -22787,8 +21697,6 @@ Programas PDES: Diretriz Bem-Estar Social Programa 005 - Saneamento
 
 Recursos não Vinculados de 115.000,00 115.000,00 130.000,00 130.000,00 490.000,00 15001 impostos com contrapartidas Outras Transferências de Convênios ou Instrumentos 675.000,00 675.000,00 0,00 0,00 1.350.000,00 17000 Congêneres da União
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 538
-
 Transferência da União referente à Compensação Financeira de Recursos 353.500,00 468.500,00 450.250,00 450.250,00 1.722.500,00 17090 Hídricos
 
 Recursos de Operações de 50.000,00 50.000,00 0,00 0,00 100.000,00 17540 Crédito Total: 1.193.500,00 1.308.500,00 580.250,00 580.250,00 3.662.500,00 Despesas de Capital
@@ -22818,8 +21726,6 @@ Dados Financeiros Consolidados do Programa
 1.000.000,00 1.000.000,00 1.000.000,00 0,00 3.000.000,00
 
 Recursos não Vinculados de 115.000,00 115.000,00 130.000,00 130.000,00 490.000,00 15001 impostos com contrapartidas
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 539
 
 Outras Transferências de Convênios ou Instrumentos 675.000,00 675.000,00 0,00 0,00 1.350.000,00 17000 Congêneres da União Transferência da União referente à Compensação 353.500,00 468.500,00 450.250,00 450.250,00 1.722.500,00 Financeira de Recursos 17090 Hídricos Recursos de Operações de 50.000,00 50.000,00 0,00 0,00 100.000,00 17540 Crédito Total: 2.193.500,00 2.308.500,00 1.580.250,00 580.250,00 6.662.500,00 Despesas de Capital
 
@@ -22857,8 +21763,6 @@ Obras Realizadas %
 
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 540
-
 2.000.000,00 2.000.000,00 2.000.000,00 2.000.000,00 8.000.000,00
 
 Total: 2.000.000,00 2.000.000,00 2.000.000,00 2.000.000,00 8.000.000,00 Despesas de Capital
@@ -22891,8 +21795,6 @@ Ação: 27.001.15.451.2183.2465 - EXECUTAR SERVIÇOS PÚBLICOS
 
 Realizar obras e serviços públicos, adquirir equipamentos e materiais de construção.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 541
-
 Execução de trabalhos pela SEOSP e/ou contratação de empresas especializadas para realização de serviços de reformas, manutenções prediais, aquisições de materiais básicos de construção e equipamentos permanentes.
 
 Serviços concluídos. %
@@ -22918,8 +21820,6 @@ Outros Recursos não 1.252.647,00 1.333.146,00 1.412.302,00 1.496.065,00 5.494.1
 15.599.156,00 7.424.589,00 8.305.579,00 10.360.405,00 41.689.729,00
 
 Recursos não Vinculados de 215.473,00 215.473,00 215.473,00 215.473,00 861.892,00 15001 impostos com contrapartidas Outras Transferências de Convênios ou Instrumentos 1.400.000,00 1.400.000,00 0,00 0,00 2.800.000,00 17000 Congêneres da União
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 542
 
 Transferência da União referente à Compensação 6.650.000,00 4.944.609,00 3.457.199,00 1.323.345,00 16.375.153,00 Financeira de Recursos 17090 Hídricos Total: 23.864.629,00 13.984.671,00 11.978.251,00 11.899.223,00 61.726.774,00 Total Geral: 46.083.250,00 36.956.389,00 39.263.472,00 43.499.109,00 165.802.220,00
 
@@ -22959,8 +21859,6 @@ Projetos Realizados Un
 
 Total: 1.435.452,00 1.413.152,00 1.645.873,00 1.483.597,00 5.978.074,00 Despesas de Capital
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 543
-
 100.326,00 79.025,00 66.153,00 55.858,00 301.362,00
 
 Total: 100.326,00 79.025,00 66.153,00 55.858,00 301.362,00 Total Geral: 1.535.778,00 1.492.177,00 1.712.026,00 1.539.455,00 6.279.436,00
@@ -22998,8 +21896,6 @@ Pagamento aos Membros e Servidores, e seus dependentes, valores previstos em lei
 Aposentados e Pensionistas atendidos. Un
 
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 544
 
 Fundo em Capitalização 65.765.020,00 69.545.980,00 75.634.589,00 82.288.757,00 293.234.346,00 18000 (Plano Previdenciário) Total: 65.765.020,00 69.545.980,00 75.634.589,00 82.288.757,00 293.234.346,00 Total Geral: 65.765.020,00 69.545.980,00 75.634.589,00 82.288.757,00 293.234.346,00
 
@@ -23039,8 +21935,6 @@ Total: 3.500.000,00 5.500.000,00 7.500.000,00 8.500.000,00 25.000.000,00 Despesa
 
 Total: 23.157.844,00 29.191.240,00 28.434.117,00 25.088.016,00 105.871.217,00 Total Geral: 26.657.844,00 34.691.240,00 35.934.117,00 33.588.016,00 130.871.217,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 545
-
 Região I 3,00 3,00 2,00 2,00 10,00 Região II 0,00 0,00 1,00 0,00 1,00 Região VI 1,00 0,00 0,00 0,00 1,00 Região V 0,00 0,00 0,00 1,00 1,00 Região VI 1,00 1,00 1,00 0,00 3,00 Região VII 2,00 0,00 0,00 0,00 2,00 Região VIII 0,00 1,00 1,00 1,00 3,00 Região IX 1,00 2,00 0,00 0,00 3,00 Região X 1,00 0,00 0,00 0,00 1,00 Total 9,00 7,00 5,00 4,00 25,00
 
 Ação: 29.001.03.122.1280.2001 - ASSEGURAR A REMUNERAÇÃO DE SERVIDORES ADMINISTRATIVOS ATIVOS
@@ -23064,8 +21958,6 @@ Região I 570,00 580,00 580,00 580,00 580,00 Região II 50,00 50,00 52,00 52,00 
 Ação: 29.001.03.122.1280.2002 - GERENCIAR E MANTER AS AÇÕES ADMINISTRATIVAS DO MPRO
 
 Gerenciar, Manter e Fortalecer as unidades e estrutura administrativa do Ministério Público do Estado de Rondônia na capital e interior do Estado, gerenciando o desempenho das atividades, viabilizando recursos para manter o Ministério Público forte, atuante, presente na defesa intransigente dos interesses indisponíveis da sociedade.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 546
 
 Despesa com contratação de serviços de pessoas físicas e jurídicas; consultorias; diárias, combustíveis, aquisição de materiais de consumo e permanente, coquetéis, arranjos de flores, uniformes, munições, passagens, água, energia elétrica, telefone, seguros em geral comunicação de dados, locações de imóveis, impressos em geral, manutenção de veículos, locação de mão-de-obra, terceirização, despesas pequenas de pronto pagamento (suprimento de fundos) e outros serviços destinados a regular manutenção das atividades da Instituição, tanto na Sede como nas demais Promotorias da capital e do interior.
 
@@ -23099,8 +21991,6 @@ Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Moder
 
 Total: 220.669.894,00 236.689.959,00 252.894.311,00 271.080.467,00 981.334.631,00 Total Geral: 220.669.894,00 236.689.959,00 252.894.311,00 271.080.467,00 981.334.631,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 547
-
 Região I 87,00 90,00 95,00 95,00 95,00 Região II 9,00 9,00 10,00 10,00 10,00 Região III 4,00 5,00 5,00 5,00 5,00 Região VI 3,00 3,00 3,00 3,00 3,00 Região V 11,00 11,00 12,00 12,00 12,00 Região VI 11,00 11,00 12,00 12,00 12,00 Região VII 10,00 11,00 11,00 11,00 11,00 Região VIII 5,00 5,00 5,00 5,00 5,00 Região IX 4,00 4,00 5,00 5,00 5,00 Região X 3,00 3,00 4,00 4,00 4,00 Total 147,00 152,00 162,00 162,00 162,00
 
 29.001.03.122.1280.2960 - ATENDER MEMBROS E SERVIDORES COM AUXÍLIOS, BENEFÍCIOS E DESPESAS DE CARÁTER Ação: INDENIZATÓRIO
@@ -23126,8 +22016,6 @@ Dotar o MPE-RO de recursos de tecnologia da informação e comunicação, criand
 Expandir, atualizar e manter os recursos tecnológicos do Ministério Público, mediante a aquisição de softwares, equipamentos de tecnologia da informação e comunicação, peças para manutenção preventiva e corretiva e contratação de consultoria.
 
 Atividades Administrativas Realizadas %
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 548
 
 Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
@@ -23158,8 +22046,6 @@ Total: 7.814.500,00 8.956.700,00 9.978.900,00 11.001.100,00 37.751.200,00 Total 
 Região I 160,00 165,00 165,00 165,00 165,00 Região II 10,00 10,00 10,00 10,00 10,00 Região III 4,00 4,00 4,00 4,00 4,00 Região VI 4,00 4,00 4,00 4,00 4,00 Região V 14,00 14,00 14,00 14,00 14,00 Região VI 12,00 12,00 12,00 12,00 12,00 Região VII 8,00 8,00 9,00 9,00 9,00 Região VIII 10,00 10,00 10,00 10,00 10,00 Região IX 8,00 8,00 8,00 8,00 8,00 Região X 3,00 3,00 3,00 3,00 3,00 Total 233,00 238,00 239,00 239,00 239,00
 
 Dados Financeiros Consolidados do Programa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 549
 
 465.550.118,00 494.281.012,00 527.130.505,00 563.168.879,00 2.050.130.514,00
 
@@ -23201,8 +22087,6 @@ Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Moder
 
 Região I 1,00 1,00 1,00 1,00 1,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 550
-
 Total 1,00 1,00 1,00 1,00 1,00
 
 Ação: 29.012.03.128.1280.2951 - CAPACITAR E APERFEIÇOAR AGENTES POLÍTICOS
@@ -23231,8 +22115,6 @@ Programas PDES: Diretriz Modernização da Gestão Programa 001 - Apoio à Moder
 
 17590 Recursos vinculados a fundo 1.817.687,00 1.621.790,00 1.469.836,00 1.866.805,00 6.776.118,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 551
-
 Total: 1.817.687,00 1.621.790,00 1.469.836,00 1.866.805,00 6.776.118,00 Total Geral: 1.817.687,00 1.621.790,00 1.469.836,00 1.866.805,00 6.776.118,00
 
 Região I 380,00 380,00 380,00 380,00 1.520,00 Região II 40,00 40,00 40,00 40,00 160,00 Região III 15,00 15,00 15,00 15,00 60,00 Região VI 40,00 40,00 40,00 40,00 160,00 Região V 40,00 40,00 40,00 40,00 160,00 Região VI 40,00 40,00 40,00 40,00 160,00 Região VII 35,00 35,00 35,00 35,00 140,00 Região VIII 35,00 35,00 35,00 35,00 140,00 Região IX 12,00 12,00 12,00 12,00 48,00 Região X 12,00 12,00 12,00 12,00 48,00 Total 649,00 649,00 649,00 649,00 2.596,00
@@ -23260,8 +22142,6 @@ Dados Financeiros Consolidados do Programa
 17590 Recursos vinculados a fundo 7.365.649,00 7.053.075,00 7.434.562,00 8.869.199,00 30.722.485,00 Total: 7.365.649,00 7.053.075,00 7.434.562,00 8.869.199,00 30.722.485,00 Total Geral: 17.140.000,00 18.460.000,00 19.330.000,00 21.060.000,00 75.990.000,00
 
 Total da Unidade: 17.140.000,00 18.460.000,00 19.330.000,00 21.060.000,00 75.990.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 552
 
 Órgão: 29.000 - MINISTÉRIO PÚBLICO Unidade: 29.013 - Fundo de Reconstituição de Bens Lesados Programa: 1001 - MP TRANSFORMANDO A SOCIEDADE
 
@@ -23301,8 +22181,6 @@ Região I 3,00 3,00 5,00 5,00 16,00 Total 3,00 3,00 5,00 5,00 16,00
 
 Ação: 29.013.03.091.1001.4544 - RECONSTITUIR BENS DE INTERESSES DIFUSOS E COLETIVOS LESADOS
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 553
-
 Ressarcir a coletividade por danos causados ao meio ambiente, à economia popular, aos bens e direitos de valor artístico, histórico, estético, turístico e paisagístico, à ordem urbanística, à ordem econômica, ao patrimônio público.
 
 Os recursos desta ação serão utilizados direta ou indiretamente, através do financiamento de projetos, na promoção de eventos educativos e/ou científicos, bem como na edição de material informativo de cunho pedagógico cuja finalidade seja o fomento de cultura ou práticas protetivas dos bens; e em investimentos necessários à modernização tecnológica, à capacitação e ao aparelhamento finalístico do Ministério Público e dos Órgãos Estaduais do Poder Executivo, incumbidos da fiscalização dos bens, como a Polícia Civil, Polícia Militar e demais setores da Segurança Pública e também na reparação, preservação e prevenção dos bens, interesses e valores mencionados no artigo 2º, da Lei Complementar nº 944/2017.
@@ -23339,8 +22217,6 @@ Público Alvo
 
 Público interno da Defensoria Pública Objetivo: Aprimorar a gestão das pessoas que trabalham na Defensoria Pública, por meio do pagamento de remuneração, benefícios e encargos, atração e retenção de talentos, melhoria das condições de trabalho e estabelecimento de boas práticas. Ação: 30.001.03.122.1007.1520 - REALIZAR CONCURSOS PÚBLICOS PARA PROVIMENTO DO QUADRO FUNCIONAL DA DPE/RO
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 554
-
 Realização de concursos públicos para provimento do quadro funcional da DPE/RO.
 
 Contratação de empresa especializada na realização de concursos públicos.
@@ -23373,8 +22249,6 @@ Ação: 30.001.03.122.1007.2520 - GERIR O QUADRO DE SERVIDORES DA DPE/RO
 
 Gestão do quadro de servidores da Defensoria Pública, tendo em vista o pleno funcionamento do órgão.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 555
-
 Pagamento de remuneração, benefícios e encargos, atração e retenção de talentos, melhoria das condições de trabalho e estabelecimento de boas práticas.
 
 Servidores Ativos Un
@@ -23400,8 +22274,6 @@ Total: 5.611.500,00 6.588.840,00 7.651.716,00 8.801.752,00 28.653.808,00 Total G
 Região I 150,00 175,00 200,00 225,00 225,00 Região II 11,00 11,00 11,00 11,00 11,00 Região III 4,00 4,00 4,00 4,00 4,00 Região VI 4,00 4,00 4,00 4,00 4,00 Região V 17,00 17,00 17,00 17,00 17,00 Região VI 13,00 13,00 13,00 13,00 13,00 Região VII 12,00 12,00 12,00 12,00 12,00 Região VIII 8,00 8,00 8,00 8,00 8,00 Região IX 4,00 4,00 4,00 4,00 4,00 Região X 2,00 2,00 2,00 2,00 2,00 Total 225,00 250,00 275,00 300,00 300,00
 
 Dados Financeiros Consolidados do Programa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 556
 
 138.638.363,00 147.062.660,00 155.369.101,00 165.089.495,00 606.159.619,00
 
@@ -23445,8 +22317,6 @@ Realização de aquisições e contratações de bens e serviços estratégicos,
 
 Unidades Mantidas Un
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 557
-
 14.071.143,00 15.478.258,00 17.026.082,00 17.536.865,00 64.112.348,00
 
 Total: 14.071.143,00 15.478.258,00 17.026.082,00 17.536.865,00 64.112.348,00 Total Geral: 14.071.143,00 15.478.258,00 17.026.082,00 17.536.865,00 64.112.348,00
@@ -23487,8 +22357,6 @@ Fonte
 
 Solução Avançada em Atendimento de Referência - SOLAR (DPE/RO) Índice 2024 2025 2026 2027 Esperado 605.682,00 666.139,00 732.754,00 806.031,00 Ação: 30.001.03.422.2145.2527 - DESENVOLVER ATOS DE DEFESA E PROMOÇÃO DE DIREITOS
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 558
-
 Aperfeiçoamento da área finalística da Defensoria Pública, tendo em vista o cumprimento de seu dever constitucional de prestar assistência jurídica integral e gratuita aos vulneráveis.
 
 Promoção de assistência jurídica integral e gratuita aos vulneráveis e fortalecimento da atuação extrajudicial, por meio da realização de atendimentos, audiências, petições e recursos.
@@ -23516,8 +22384,6 @@ Total: 18.600,00 20.460,00 22.506,00 24.757,00 86.323,00 Total Geral: 18.600,00 
 Região I 20,00 20,00 20,00 20,00 80,00 Região VI 1,00 1,00 1,00 1,00 4,00 Região VII 1,00 1,00 1,00 1,00 4,00 Total 22,00 22,00 22,00 22,00 88,00
 
 Dados Financeiros Consolidados do Programa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 559
 
 15000 impostos 118.600,00 130.460,00 143.506,00 157.857,00 550.423,00
 
@@ -23559,8 +22425,6 @@ Ações realizadas para a gestão do conhecimento do quadro funcional da Un DPE.
 
 17590 Recursos vinculados a fundo 1.027.530,00 1.096.723,00 1.138.580,00 1.179.089,00 4.441.922,00 Total: 1.027.530,00 1.096.723,00 1.138.580,00 1.179.089,00 4.441.922,00 Total Geral: 1.027.530,00 1.096.723,00 1.138.580,00 1.179.089,00 4.441.922,00
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 560
-
 Região I 24,00 24,00 24,00 24,00 96,00 Total 24,00 24,00 24,00 24,00 96,00
 
 Dados Financeiros Consolidados do Programa
@@ -23595,8 +22459,6 @@ Região I 5,00 5,00 5,00 5,00 5,00 Região II 2,00 2,00 2,00 2,00 2,00 Região I
 
 Ação: 30.011.03.122.1009.2532 - CONSTRUIR, REFORMAR E AMPLIAR AS UNIDADES DA DPE/RO
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 561
-
 Construção, reforma e ampliação das unidades da DPE/RO, tendo em vista a garantia de espaços físicos adequados para o público interno e externo.
 
 Realização de construções, reformas e ampliações de núcleo, por meio de contratação de serviços especializados.
@@ -23626,8 +22488,6 @@ Região I 28,00 28,00 28,00 28,00 112,00 Total 28,00 28,00 28,00 28,00 112,00
 Ação: 30.011.03.126.1009.2535 - GERIR E IMPLANTAR SOLUÇÕES DE TIC NA DPE/RO
 
 Gestão e implantação de soluções de Tecnologia da Informação e Comunicação na DPE/RO, tendo em vista o pleno funcionamento do órgão.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 562
 
 Realização de aquisições de equipamentos, bem como contratação de serviços e licença de softwares.
 
@@ -23660,8 +22520,6 @@ Gestão Estratégica Ellen Cristiane Souza da Costa
 Público Alvo
 
 População do Estado de Rondônia Objetivo: Prover a Unidade de recursos orçamentários e financeiros para atender as atividades administrativas, manutenção da unidade através de aquisição de bens e contratação de serviços, gestão de pessoal e outras, de natureza administrativa, classificadas como despesas correntes e de capital. Ação: 31.001.16.122.1015.2087 - ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 563
 
 Prover os meios administrativos para a gestão dos programas e ações da instituição e para o funcionamento da unidade.
 
@@ -23700,8 +22558,6 @@ Ação: 31.001.16.122.1015.2234 - ASSEGURAR A REMUNERAÇÃO DE PESSOAL ATIVO E E
 Viabilizar remuneração de pessoal ativo e encargos sociais, bem como a contribuição do Estado para o custeio dos regime de previdência próprio e complementar.
 
 Pagar mensalmente os servidores registrados na unidade conforme seus cargos.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 564
 
 Servidor remunerado. Un
 
@@ -23745,8 +22601,6 @@ Fonte
 
 Sepat/ Gerência de Regularização Fundiária Urbana Índice 2024 2025 2026 2027 Esperado 4.362,00 7.200,00 10.570,00 11.411,00 Objetivo: Imóvel Titulados
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 565
-
 Indicador: Imóveis Titulados
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
@@ -23788,8 +22642,6 @@ Total: 110.000,00 110.000,00 110.000,00 110.000,00 440.000,00 Total Geral: 853.9
 Órgão: 31.000 - Secretaria de Estado de Patrimônio e Regularização Fundiária. Unidade: 31.001 - Secretaria de Estado de Patrimônio e Regularização Fundiária Programa: 2138 - GESTÃO DO PATRIMÔNIO IMOBILIÁRIO
 
 Justificativa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 566
 
 Gerenciamento do patrimônio estadual e prestação de informação e orientação técnica e normativa aos órgãos e entidades estaduais sobre gestão do patrimônio do Estado. Fiscalizar, acompanhar a entrega de bens de uso coletivo (imóveis) do Estado de Rondônia, a solicitação de projetos de leis pertinentes a doação bens imóveis de propriedade estaduais. Realizar relatório de fiscalização do estado atual de cada uma das edificações ou terreno do imóvel para atualização e verificação das condições, guarda, conservação, manutenção e outras que se fizerem necessárias. A promoção de ações para regularização cartorial dos bens imóveis de propriedade do Estado. E a viabilização dos laudos de avaliação mercadológica para alienação, aquisição, locação, doação, permuta, usucapião, desapropriação e o auxilio nos inventários dos imóveis ocupados pela administração pública.
 
@@ -23851,8 +22703,6 @@ Fonte
 
 Sepat/ Gerência de Regularização Fundiária Urbana
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 567
-
 Índice 2024 2025 2026 2027 Esperado 21,00 23,00 25,00 26,00 Ação: 31.001.16.482.2138.4060 - FISCALIZAÇÃO E MANUTENÇÃO DE IMÓVEIS
 
 Fiscalizar, zelar e realizar manutenções nas áreas estaduais, através da inspeção nos imóveis em que se realiza o relatório fotográfico do estado atual de cada uma das edificações e/ou terreno para atualização e verificação das condições, guarda, conservação, manutenção dos imóveis ociosos, notificação e outras que se fizerem necessárias. Além de verificar a utilização do imóvel consoante as normas sanitárias e de uso e ocupação do solo.
@@ -23880,8 +22730,6 @@ Parcerias com as prefeituras municipais e Cartórios de Imóveis e Notas a fim d
 Quantidade de imóveis regularizados, Quantidade de Laudos de Avaliação Rural e Urbano, Quantidade de atualização Cadastral (planta de localização, matrícula no registro de imóveis, valor venal atualizado, Un cadastro imobiliário, termo de recebimento de obras entre outras documentações referente ao acervo patrimonial do Estado de Rondônia).
 
 Programas PDES: Diretriz Territorialização e Gestão Programa 003 - Gestão Ambiental Ambiental
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 568
 
 550.000,00 100.000,00 500.000,00 500.000,00 1.650.000,00
 
@@ -23924,8 +22772,6 @@ Fonte
 Sepat/ Gerência de Regularização Fundiária Índice 2024 2025 2026 2027 Esperado 90,00 90,00 90,00 90,00 Ação: 31.001.16.125.2159.4063 - REALIZAR A FISCALIZAÇÃO DO PATRIMÔNIO MOBILIÁRIO
 
 Monitorar, Fiscalizar e controlar o Patrimônio mobiliário do Estado, garantindo o gerenciamento e controle dos bens móveis.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 569
 
 Monitorar as aquisições, ingressos, movimentações e baixas dos bens móveis, por meio de sistema de controle patrimonial. Realizar visitas às Unidades Gestoras, a fim de, orientar, controlar e certificar a regularidade da gestão patrimonial mobiliaria.
 
@@ -23971,8 +22817,6 @@ Indicador: Georreferenciamento do Patrimônio Imobiliário
 
 Unid. Medida Índice de Referência Data Índ. Referência Periodicidade Base geográfica
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 570
-
 Unidade 2023-07-31 Anual Estadual
 
 Fonte
@@ -24015,8 +22859,6 @@ Total da Unidade: 15.084.989,00 16.165.312,00 17.227.616,00 18.351.732,00 66.829
 
 Órgão: 31.000 - Secretaria de Estado de Patrimônio e Regularização Fundiária. Unidade: 31.010 - Fundo Especial de Regularização Fundiária Urbana e Rural do Estado de Rondônia
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 571
-
 Programa: 2129 - PROGRAMA ESTADUAL DE REGULARIZAÇÃO FUNDIÁRIA
 
 Justificativa
@@ -24056,8 +22898,6 @@ Programas PDES: Diretriz Territorialização e Gestão Programa 003 - Gestão Am
 Região III 4,00 0,00 0,00 0,00 4,00 Total 4,00 0,00 0,00 0,00 4,00
 
 Dados Financeiros Consolidados do Programa
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 572
 
 17590 Recursos vinculados a fundo 171.000,00 0,00 0,00 0,00 171.000,00 Total: 171.000,00 0,00 0,00 0,00 171.000,00 Despesas de Capital
 
@@ -24103,8 +22943,6 @@ Região I 4,00 0,00 0,00 0,00 4,00 Total 4,00 0,00 0,00 0,00 4,00
 
 Dados Financeiros Consolidados do Programa
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 573
-
 17590 Recursos vinculados a fundo 60.000,00 0,00 0,00 0,00 60.000,00 Total: 60.000,00 0,00 0,00 0,00 60.000,00 Despesas de Capital
 
 17590 Recursos vinculados a fundo 3.000,00 0,00 0,00 0,00 3.000,00 Total: 3.000,00 0,00 0,00 0,00 3.000,00 Total Geral: 63.000,00 0,00 0,00 0,00 63.000,00
@@ -24147,8 +22985,6 @@ Servidor remunerado Un
 
 Programas PDES:
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 574
-
 Diretriz Modernização da Gestão Programa 001 - Apoio à Modernização da Gestão Pública Pública
 
 608.740,00 608.740,00 608.740,00 689.740,00 2.515.960,00
@@ -24184,8 +23020,6 @@ Pagamentos realizados para reeducandos Un
 212.445,00 212.445,00 212.445,00 212.445,00 849.780,00
 
 Outros Recursos não 37.555,00 37.555,00 37.555,00 37.555,00 150.220,00 15010 Vinculados Total: 250.000,00 250.000,00 250.000,00 250.000,00 1.000.000,00 Total Geral: 250.000,00 250.000,00 250.000,00 250.000,00 1.000.000,00
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 575
 
 Região I 15,00 15,00 15,00 15,00 60,00 Total 15,00 15,00 15,00 15,00 60,00
 
@@ -24227,8 +23061,6 @@ Visa a modernização, construção, reforma e ampliação dos espaços Un Espor
 
 Programas PDES: Diretriz Bem-Estar Social Programa 007 - Esporte
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 576
-
 Outros Recursos não 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00 15010 Vinculados Total: 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00 Total Geral: 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00
 
 Região III 1,00 1,00 1,00 1,00 4,00 Região X 1,00 1,00 1,00 1,00 4,00 Total 2,00 2,00 2,00 2,00 8,00
@@ -24269,8 +23101,6 @@ ações para o desenvolvimento cultural promovidas Un
 
 Programas PDES: Diretriz Competitividade Sustentável Programa 014 - Promoção da Cultura e Apoio ao Desenvolvimento da Economia Criativa
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 577
-
 Outros Recursos não 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00 15010 Vinculados Total: 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00 Total Geral: 1.000,00 1.000,00 1.000,00 1.000,00 4.000,00
 
 Região I 1,00 1,00 1,00 1,00 4,00 Total 1,00 1,00 1,00 1,00 4,00
@@ -24306,8 +23136,6 @@ Fonte
 SEJUCEL Índice 2024 2025 2026 2027 Esperado 4.000,00 4.500,00 5.000,00 6.000,00 Ação: 32.012.27.812.2094.2896 - GERENCIAR O FUNDO ESTADUAL DE DESENVOLVIMENTO DO DESPORTO - FUNDER
 
 Formatar recursos do Funder objetivando o apoio financeiro as Entidade Desportivas por meio de projetos de caráter desportivos, que se enquadrem nas diretrizes e prioridades constantes na Política Estadual do Desporto.
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 578
 
 A aplicação financeira dar-se-á por recurso do Tesouro Estadual, que concederá a esta Administração Pública maior operacionalidade, controle, gestão, fiscalização do patrimônio histórico e cultural material e imaterial rondoniense, conforme a seguinte programação: - Auxilio financeiro às Entidades Administrativas do Desporto, no âmbiteo estadual, em projetos direcionados ao desporto de rendimento; - Auxilio financeiro às entidades esportivas sem fins lucrativos na promoção do desporto; - Aquisição de equipamentos esportivos de natureza permanente; - Construções e reformas de instalações esportivas; - Projetos de pesquisas relacionados ao desporto; - Fomento a programas de capacitação de profissionais da área-fim do desporto, e que integram o sistema estaudal do desporto; - Participação na execução de eventos esportivos promovidos pelos integrantes do sistema estadual do desporto, constantes de calendário oficial; - Custeio de publicações, a título de participação, referentes à àrea do desporto e do lazer; - Auxilio financeiro a atletas e paratletas através da criação de estratégias que pemitam o incentivo aos praticantes de atividades esportivas de rendimento; - Progamas de resgate histórico, preservação e documentação do patrimônio cultural desportivo rondoniense; - Financiamento de passagens aéreas ou terrestres que viabilizem a participação de atletas e paratletas rondonienses em competições nacionais e internacionais.
 
@@ -24351,8 +23179,6 @@ Unidade 5,00 2024-01-01 Anual Estadual
 
 Fonte
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 579
-
 SEJUCEL/FEDEC Índice 2024 2025 2026 2027 Esperado 5,00 5,00 5,00 5,00 Ação: 32.013.13.392.2093.4023 - GERENCIAR O FUNDO ESTADUAL DE DESENVOLVIMENTO DA CULTURA - FEDEC
 
 Gerenciar recursos do FEDEC, tendo como foco financiar projetos culturais de iniciativa de pessoas jurídicas de direito público e privado, destinados a fomentar a produção artistico-cultural do Estado de Rondônia.
@@ -24381,31 +23207,17 @@ Total Geral: 16.077.435.997,00 17.013.246.560,00 17.890.362.118,00 18.842.470.85
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 03/01/2024, às 18:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 580
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044839823 e o código CRC 9D3C7C06.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.000231/2023-11 SEI nº 0044839823
-
-Adendo 0044839823 SEI 0035.000231/2023-11 / pg. 581
-
-Diário Oficial do Estado de Rondônia nº 2 Disponibilização: 04/01/2024 Publicação: 04/01/2024
-
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL
 
 ADENDO
 
 DEMONSTRATIVO DE AÇÕES PRIORITÁRIAS
 
-Adendo 0044837477 SEI 0035.000231/2023-11 / pg. 582
-
 Programa Descrição Produto Quantidade Unidade Região Valor(RS) 2024 Unidade: 11.006 - Secretaria de Estado do Desenvolvimento Econômico
 
 Programa: 2142 - PROGRAMA DE PARCERIAS PÚBLICO-PRIVADAS DO ESTADO DE RONDÔNIA – PPP Ação: 1505 - MODELAGEM PARA CONCESSÃO DE SERVIÇOS PÚBLICOS. 820.000,00 Resultado dos Estudos de Viabilidade de pactuação de 25 % Região I PPP no âmbito do Estado de Rondônia. Unidade: 11.007 - Superintendência Estadual de Tecnologia da Informação e Comunicação Programa: 2074 - GESTÃO INTEGRADA DAS ATIVIDADES DE GESTÃO GOVERNAMENTAL E TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO Ação: 1000 - EXPANSÃO DA INFOVIA 12.000,00 Fornecer acesso à INFOVIA, preferencialmente, para os 1 Un Região I municípios do eixo da BR-364. Ação: 2283 - GERENCIAR AS ATIVIDADES DE AQUISIÇÃO, MANUTENÇÃO, 1.600.976,00 DESENVOLVIMENTO E IMPLANTAÇÃO DE SISTEMAS Garantir o pleno funcionamento dos sistemas 99 % Região I computacionais utilizados pelos órgãos públicos do Estado. Unidade: 11.025 - Departamento Estadual de Estradas de Rodagem e Transportes Programa: 2106 - DESENVOLVIMENTO DA INFRAESTRUTURA DE TRANSPORTE E LOGÍSTICA Ação: 1386 - REALIZAR INFRAESTRUTURA DA MALHA VIÁRIA 68.358.361,00 Infraestrutura da malha viária realizada e mantida. 121,19 Km Região I 485,44 Região II 219,12 Região III 87 Região IV 183 Região V 239 Região VI 224 Região VII 168,5 Região VIII 94,5 Região IX 1,5 Região X
 
 Unidade: 14.012 - Fundo de Desenvolvimento e Aperfeiçoamento da Administração Tributária Programa: 2139 - MODERNIZAÇÃO DA GESTÃO FISCAL Ação: 2488 - ASSEGURAR CONTRATAÇÕES ESTRATÉGICAS 15.022.085,00
-
-Adendo 0044837477 SEI 0035.000231/2023-11 / pg. 583
 
 Por meio da contratação de empresas e serviços 100 % Região I relacionados com a entrega das ações planejadas. Tais como: contratações de consultorias para o suporte e aprimoramento da Tecnologia da Informação e Comunicação - TIC, assim como aquisições/atualizações de licenças de softwares, suporte e solução voltadas ao atendimento dos sistemas utilizados, serviço de assessoria especializada, serviços especializados de tecnologia da informação e assessoria técnica para adequação do Sistema Integrado De Planejamento E Gestão Financeira-SIGEF, entre outros. Unidade: 15.001 - Secretaria de Estado de Segurança, Defesa e Cidadania
 
@@ -24415,15 +23227,11 @@ Ação: 2237 - TECNOLOGIA E INOVAÇÃO PARA A SEGURANÇA 8.550.138,00 Equipament
 
 Programa: 2156 - ENSINO FUNDAMENTAL + : AVANÇANDO NA PROFICIÊNCIA Ação: 1578 - MODERNIZAR A INFRAESTRUTURA FÍSICA DAS UNIDADES ESCOLARES 6.742.423,00 DO ENSINO FUNDAMENTAL Infraestrutura Física Modernizada 4 Un Região I 3 Região II 1 Região III 1 Região IV
 
-Adendo 0044837477 SEI 0035.000231/2023-11 / pg. 584
-
 3 Região V 2 Região VI 1 Região VII 1 Região VIII 1 Região IX 2 Região X Programa: 2157 - PROFICIÊNCIA 360: FORTALECENDO O ENSINO MÉDIO Ação: 1580 - MODERNIZAR A INFRAESTRUTURA FÍSICA DAS UNIDADES ESCOLARES 5.149.256,00 DO ENSINO MÉDIO 4 Região I 3 Região II 1 Região III 1 Região IV 3 Região V 2 Região VI 1 Região VII 1 Região VIII 1 Região IX 2 Região X Programa: 2158 - EDUCAÇÃO PARA TODOS: RUMO À INCLUSÃO
 
 Ação: 1582 - MODERNIZAR A INFRAESTRUTURA FÍSICA DAS UNIDADES ESCOLARES DA 937.695,00 EDUCAÇÃO ESPECIAL
 
 4 Região I 3 Região II 1 Região III 1 Região IV 3 Região V 2 Região VI 1 Região VII 1 Região VIII 1 Região IX 1 Região X Unidade: 16.020 - Instituto Estadual de Desenvolvimento da Educação Profissional Programa: 2134 - EXPANSÃO DA EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA Ação: 2354 - PROMOVER OS CURSOS TÉCNICOS 617.750,00 Matrículas ofertadas 875 Região I 70 Região II 105 Região III 70 Região IV 70 Região V 770 Região VI 105 Região VII 70 Região VIII 60 Região IX 65 Região X Ação: 2355 - PROMOVER CURSOS DE QUALIFICAÇÃO PROFISSIONAL E FORMAÇÃO 900.000,00 INICIAL E CONTINUADA
-
-Adendo 0044837477 SEI 0035.000231/2023-11 / pg. 585
 
 4825 Região I 1200 Região II 1100 Região III 755 Região IV 1275 Região V 2075 Região VI 1220 Região VII 1200 Região VIII 1050 Região IX 700 Região X Unidade: 17.012 - Fundo Estadual de Saúde
 
@@ -24432,8 +23240,6 @@ Programa: 2070 - INVESTIMENTOS EM SAÚDE Ação: 1614 - CONSTRUIR, AMPLIAR E REF
 Ação: 2578 - IMPLEMENTAR A POLÍTICA DE RESÍDUOS SÓLIDOS 221.300,00 Apoio na implementação e gestão de coleta seletiva; 3 Região I Educação ambiental para ações de saneamento e saúde pública; Identificação de impactos e danos ambientais de correntes da gestão inadequada de resíduos sólidos; Orientação para construção de planos de recuperação de áreas degradadas e áreas órfãs. 8 Região II 5 Região III 4 Região IV 5 Região V 7 Região VI 7 Região VII 7 Região VIII 4 Região IX 2 Região X Unidade: 19.001 - Secretaria de Estado da Agricultura
 
 Programa: 2011 - DESENVOLVIMENTO DA PRODUÇÃO SUSTENTÁVEL DA AGRICULTURA FAMILIAR Ação: 2340 - APOIAR A GESTÃO E COMERCIALIZAÇÃO 3.000.000,00 Produtor atendido 100 Região I 70 Região II
-
-Adendo 0044837477 SEI 0035.000231/2023-11 / pg. 586
 
 70 Região III 70 Região IV 80 Região V 70 Região VI 70 Região VII 80 Região VIII 50 Região IX 50 Região X Ação: 2474 - FOMENTAR A AGRICULTURA FAMILIAR, ATRAVÉS DE SERVIÇOS DE 50.000,00 MECANIZAÇÃO AGRÍCOLAS E ATIVIDADES CORRELATAS
 
@@ -24447,8 +23253,6 @@ Ação: 2296 - DESENVOLVER A INCLUSÃO SOCIAL PRODUTIVA 1.282.768,00 Pessoas Ate
 
 Ação: 4068 - FORTALECER O DESENVOLVIMENTO SOCIECONÔMICO 50.000.000,00 Pessoas atendidas. 5345 Região I 857 Região II 378 Região III 259 Região IV 779 Região V 743 Região VI 366 Região VII 414 Região VIII 331 Região IX 528 Região X Programa: 2163 - PROMOVER A POLÍTICA ESTADUAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL Ação: 2663 - APOIAR A POLÍTICA DE SEGURANÇA ALIMENTAR E NUTRICIONAL 450.000,00 Número de ações que promovam a Política de 1074 Região I Segurança Alimentar e Nutricional. 48 Região II
 
-Adendo 0044837477 SEI 0035.000231/2023-11 / pg. 587
-
 27 Região V 27 Região VI 27 Região VII 42 Região X Programa: 2175 - PROGRAMA HABITACIONAL
 
 Ação: 4069 - PROMOVER O ACESSO E/OU MELHORIA DA HABITAÇÃO POPULAR E DE 75.187.932,00 INTERESSE SOCIAL Famílias beneficiadas. 1000 Região I 250 Região II 250 Região III 200 Região IV 400 Região V 250 Região VI 250 Região VII 200 Região VIII 150 Região IX 200 Região X Unidade: 27.001 - Secretaria de Estado de Obras e Serviços Públicos
@@ -24458,11 +23262,3 @@ Programa: 2183 - DESENVOLVIMENTO DA INFRAESTRUTURA URBANA Ação: 1638 - REALIZA
 Unidade: 31.001 - Secretaria de Estado de Patrimônio e Regularização Fundiária Programa: 2119 - MEU IMÓVEL LEGAL Ação: 2288 - PROMOVER O PROCESSO DE REGULARIZAÇÃO FUNDIÁRIA URBANA 853.999,00 Lotes regularizados e imóveis titulados 2442 Un Região I 900 Região II 250 Região VI 370 Região VII 950 Região VIII
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 03/01/2024, às 18:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Adendo 0044837477 SEI 0035.000231/2023-11 / pg. 588
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044837477 e o código CRC DC02943A.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.000231/2023-11 SEI nº 0044837477
-
-Adendo 0044837477 SEI 0035.000231/2023-11 / pg. 589

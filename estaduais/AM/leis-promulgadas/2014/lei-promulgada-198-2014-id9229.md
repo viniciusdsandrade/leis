@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 198, de 27 de março de 2014
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 198 de 27/03/2014
 
 DISPÕE sobre os critérios para a adoção e utilização de material escolar e material didático pelos estabelecimentos de educação básica da rede privada do Estado do Amazonas e dá outras providências.

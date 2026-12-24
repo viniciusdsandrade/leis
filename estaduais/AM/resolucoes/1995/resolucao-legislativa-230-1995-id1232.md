@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 230, de 04 de janeiro de 1995
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 230/1995 de 04/01/1995
 
 Ementa: DISPÕE sobre o Quadro de Pessoal da Assembléia Legislativa do Amazonas e dá outras providências.

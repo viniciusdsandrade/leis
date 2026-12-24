@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.636, de 13 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.636, DE 13 DE DEZEMBRO DE 2023.
 
 ATUALIZA o valor da receita bruta mínima dos cartórios extrajudiciais deficitários, previsto no inciso V do art. 2º da Lei nº 4.108/2014 e altera os valores dos emolumentos referentes aos atos de reconhecimento de firma e autenticação de documentos, estabelecidos na
@@ -38,5 +36,3 @@ V – a complementação da receita bruta mínima das serventias deficitárias n
 **Parágrafo único.** Se for verificada a situação exposta no caput, os valores proporcionais a serem rateados deverão ser pagos no mês de referência, não podendo o numerário devido ser compensando.
 
 **Art. 5º** Esta Lei entra em vigor 90 (noventa) dias após a sua publicação, respeitada a anterioridade do exercício quanto à cobrança dos tributos.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

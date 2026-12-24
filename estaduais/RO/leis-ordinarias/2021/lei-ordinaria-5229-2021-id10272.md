@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 252 Disponibilização: 27/12/2021 Publicação: 23/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.229, DE 23 DE DEZEMBRO DE 2021.
 
 Estabelece requisitos para o ingresso de militares temporários no Corpo de Bombeiros Militar do Estado de Rondônia e dá outras providências, conforme o inciso II do art. 24-I do Decreto-Lei Federal n° 667, de 2 de julho de 1969.
@@ -46,8 +44,6 @@ TOTAL 40
 b) QCOBMT - Quadro Complementar de Oficiais Bombeiro Militar Temporário:
 
 POSTO SUBTOTAL
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25529577&in… 1/8
 
 PRIMEIRO TENENTE 3
 
@@ -83,11 +79,7 @@ III - nível médio, para o Quadro de Praças Bombeiro Militar Temporário - QPB
 
 **§ 5°** É autorizada estabelecer nos Editais, vagas destinadas exclusivamente para candidatos incluídos em cadastro de reserva dos Processos Seletivos descritos na presente Lei.
 
-**Art. 2°** Os Oficiais do Quadro de Oficiais Bombeiro Militar Combatente Temporário - QOBMT exercerão as atividades operacionais e administrativas, com prevalência do emprego
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25529577&in… 2/8
-
-nas atividades operacionais no âmbito institucional.
+**Art. 2°** Os Oficiais do Quadro de Oficiais Bombeiro Militar Combatente Temporário - QOBMT exercerão as atividades operacionais e administrativas, com prevalência do emprego nas atividades operacionais no âmbito institucional.
 
 **§ 1°** Os Oficiais do Quadro Complementar de Oficiais Bombeiro Militar Temporário - QCOBMT exercerão as atividades técnicas específicas correspondente a sua formação superior.
 
@@ -133,8 +125,6 @@ a) prova objetiva (classificatório e eliminatório);
 
 b) inspeção de saúde (eliminatório);
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25529577&in… 3/8
-
 c) teste de aptidão física (classificatório e eliminatório);
 
 d) investigação social (eliminatório); e
@@ -170,8 +160,6 @@ e) entrevista (classificatório).
 **§ 3°** A partir do terceiro ano do Serviço Militar Temporário, a Praça BM Temporário será promovido a Graduação de Soldado BM classe única Temporário na qual se equipara a Graduação de Soldado BM classe única da Praça BM de carreira.
 
 **Art. 7°** Durante o Serviço Militar Temporário, o Soldado 3ª Classe Temporário terá direito a remuneração com a seguinte estrutura base:
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25529577&in… 4/8
 
 I - 50% (cinquenta por cento) do soldo do Soldado BM classe única de carreira;
 
@@ -213,7 +201,7 @@ V - auxílio Saúde Condicional.
 
 I - Curso de Adaptação de Oficial Temporário - CADOFCT: 1320 (mil trezentos e vinte) horas aula;
 
-II - Curso de Adaptação de Oficial do Quadro Complementar - CADOFQCT: 660 (seiscentos e sessenta) horas aula; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25529577&in… 5/8
+II - Curso de Adaptação de Oficial do Quadro Complementar - CADOFQCT: 660 (seiscentos e sessenta) horas aula; e
 
 III - Curso de Formação de Soldado Temporário - CFSDT: 1320 (mil trezentos e vinte) horas aula.
 
@@ -253,8 +241,6 @@ VI - razoabilidade e proporcionalidade.
 
 **§ 3°** Para efeito do inciso IV deste artigo, são estabelecidas as seguintes equivalências entre as punições:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25529577&in… 6/8
-
 I - duas punições por transgressões leves se equiparam a uma punição por transgressão média; e
 
 II - duas punições por transgressões médias se equiparam a uma punição por transgressão grave.
@@ -284,11 +270,3 @@ Palácio do Governo do Estado de Rondônia, em 23 de dezembro de 2021, 134° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2021, às 16:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023023816 e o código CRC A0AAFFFB.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25529577&in… 7/8
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0004.363573/2021-44 SEI nº 0023023816
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25529577&in… 8/8

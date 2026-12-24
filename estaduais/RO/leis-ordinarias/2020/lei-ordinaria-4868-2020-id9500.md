@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 199 Disponibilização: 09/10/2020 Publicação: 09/10/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.868, DE 8 DE OUTUBRO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 48.166.087,90, em favor da Unidade Orçamentária Secretaria de Estado de Segurança, Defesa e Cidadania - SESDEC.
@@ -45,16 +43,8 @@ CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Fonte de Código Especificação Tipo Valor Recurso CONTRIBUIÇÃO MILITAR ATIVO - 12180511 A 0257 40.378.035,10
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15652245&in… 1/2
-
 12180521 CONTRIBUIÇÃO MILITAR INATIVO - A 0257 7.331.638,68
 
 CONTRIBUIÇÃO PENSIONISTA MILITAR 12180531 A 0257 456.414,12 - PRINCIPAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013975011 e o código CRC AEFC2781.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.337943/2020-40 SEI nº 0013975011
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15652245&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

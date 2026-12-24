@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.402, de 02 de setembro de 1980
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1402 de 02/09/1980
 
 CRIA o Fundo Estadual da Previdência do Parlamentar do Amazonas (FEPPAM). (Lei nº 1.558, D.Of. nº 25.136 de 18.11.82 - Acrescenta parágrafo ao art.29 desta Lei). (Lei nº 1.657, D.Of. nº 25.602 de 08.10.84 - Altera o dispositivo desta Lei). (Lei nº 1.676, D.Of. nº 25.650 de 18.12.84 –Altera esta Lei).
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

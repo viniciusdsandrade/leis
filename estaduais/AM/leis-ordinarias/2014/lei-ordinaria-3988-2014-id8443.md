@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.988, de 15 de janeiro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3988 de 15/01/2014
 
 DISPÕE sobre reserva de vagas para presos, egressos do sistema carcerário e cumpridores de medidas e penas alternativas, na prestação de serviços com fornecimento de mão-de-obra para o Estado do Amazonas.
@@ -40,5 +38,3 @@ II - 01 (uma) vaga quando da contratação de 06 (seis) a 19 (dezenove) trabalha
 Deputado JOSUÉ NETO Presidente
 
 Projeto de autoria do Deputado Sinésio Campos
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

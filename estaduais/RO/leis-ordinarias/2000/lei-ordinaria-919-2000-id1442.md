@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 -
 
-ESTADO DE RONDÔNIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 919, DE 10 DE OUTUBRO DE 2000.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que «Autoriza o Poder Executivo a criar o Centro de Produção de Sementes, Estudos ePesquisas Agropecuárias do Estado". A Assembléia Legislativa do Estado de Rondônia manteve e eu Sirvernani Santos, Presidente da Assembléia Legislativa, nos termos do § 7o do art 42 de Constituição Estadual, promulgo a seguinte Lei:

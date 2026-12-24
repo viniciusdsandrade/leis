@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 115, de 07 de dezembro de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 115/2016
 
 Dá nova redação e acrescenta dispositivos ao artigo 195, da Constituição do Estado de Rondônia.

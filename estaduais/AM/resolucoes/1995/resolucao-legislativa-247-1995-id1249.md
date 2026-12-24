@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 247, de 30 de agosto de 1995
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 247/1995 de 30/08/1995
 
 Ementa: ALTERA o piso salarial e concede abono aos servidores da Assembléia Legislativa e dá outras providências

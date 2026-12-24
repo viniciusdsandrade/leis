@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.914, de 12 de setembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.914, DE 12 DE SETEMBRO DE 2019.
 
 CRIA a Semana Estadual de Combate à Agressão ao Professor no Estado do Amazonas.
@@ -31,5 +29,3 @@ LEI:
 **Art. 3.º** Durante a Semana aludida no art. 1.º desta Lei, serão realizadas ações nas Escolas Públicas Estaduais do Amazonas para a sensibilização dos alunos e pais sobre a gravidade de gestos agressivos aos professores.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

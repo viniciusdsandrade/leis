@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.081, de 02 de outubro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4081 de 02/10/2014
 
 INSTITUI, em âmbito estadual, o dia 05 de novembro como o Dia do Escrivão de Polícia.
@@ -28,5 +26,3 @@ INSTITUI, em âmbito estadual, o dia 05 de novembro como o Dia do Escrivão de P
 **Art. 4.º** As despesas da presente Lei correrão por conta das dotações orçamentárias próprias.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

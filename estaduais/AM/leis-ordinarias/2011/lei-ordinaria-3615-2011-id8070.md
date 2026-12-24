@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.615, de 31 de maio de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3615 de 31/05/2011
 
 INSTITUI, no Calendário Oficial do Estado do Amazonas, o “Dia Estadual do Líder Comunitário”, a ser comemorado todo dia 16 de março.
@@ -30,5 +28,3 @@ INSTITUI, no Calendário Oficial do Estado do Amazonas, o “Dia Estadual do Lí
 **Art. 4º** - É de livre iniciativa do Poder Legislativo outras formas de homenagem aos líderes comunitários.
 
 **Art. 5º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

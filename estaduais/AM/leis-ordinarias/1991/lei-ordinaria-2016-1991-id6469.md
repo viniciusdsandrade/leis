@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.016, de 03 de janeiro de 1991
 
-PODER LEGISLATIVO
-
 LEI Nº 2016 de 03/01/1991
 
 ORGANIZA o Quadro de Pessoal Civil da Polícia Militar do Amazonas e dá outras providências e dá outras providências. (\*) Reproduzida no D. Of. nº 27.280, de 20.08.91.

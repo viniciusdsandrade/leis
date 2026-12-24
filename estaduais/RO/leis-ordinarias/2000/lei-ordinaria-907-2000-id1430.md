@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 907, de 29 de junho de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 907 ,DE 29 DE JUNHO DE 2000.
 
 Introduz alterações na Lei n° 222, de 25 de janeiro de 1989, que Dispõe sobre taxas estaduais.

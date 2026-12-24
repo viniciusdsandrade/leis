@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 142 Disponibilização: 28/07/2023 Publicação: 28/07/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.583, DE 28 DE JULHO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 54.180.183,75.
 
 O VICE-GOVERNADOR DO ESTADO DE RONDÔNIA, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -110,7 +108,3 @@ PROFISSIONAL FUNDO ESTADUAL DE 32.123.269,01 SAÚDE - FES
 ASSEGURAR A REMUNERAÇÃO DE 17.012.10.122.1015.2234 319011 1.500.0 29.560.718,66 PESSOAL ATIVO E ENCARGOS SOCIAIS 319113 1.500.0 2.390.407,84 FUNDAÇÃO DE HEMATOLOGIA E 1.557.275,92 HEMOTERAPIA DE RONDÔNIA - FHEMERON REALIZAR PAGAMENTOS 17.032.10.122.1015.1490 DE PROFISSIONAIS 319004 1.500.0 1.283.275,92 TEMPORÁRIOS 339004 1.500.0 50.000,00 ASSEGURAR A REMUNERAÇÃO DE 17.032.10.122.1015.2234 319016 1.500.0 24.000,00 PESSOAL ATIVO E ENCARGOS SOCIAIS 319113 1.500.0 200.000,00 TOTAL R$ 54.180.183,75
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 28/07/2023, às 12:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0040371307 e o código CRC 059E8D0F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002351/2023-52 SEI nº 0040371307

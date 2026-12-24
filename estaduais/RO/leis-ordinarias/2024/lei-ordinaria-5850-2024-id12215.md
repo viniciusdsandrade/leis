@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 163 Disponibilização: 30/08/2024 Publicação: 30/08/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.850, DE 30 DE AGOSTO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 5.010.700,91, em favor das unidades orçamentárias Secretaria de Estado do Desenvolvimento Ambiental - Sedam e Fundo Estadual de Recursos Hídricos - FRH, e crédito adicional suplementar por anulação, até o valor de R$ 4.475.000,00, em favor da unidade orçamentária Fundo Estadual de Recursos Hídricos - FRH.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -56,7 +54,3 @@ FUNDO ESTADUAL DE RECURSOS HÍDRICOS - 4.475.000,00 FRH PROTEGER, MONITORAR E 18
 339036 2.700.0 60.000,00 339039 2.700.0 87.000,00 449052 2.700.0 1.688.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/08/2024, às 14:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052356959 e o código CRC 034B7548.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001100/2024-31 SEI nº 0052356959

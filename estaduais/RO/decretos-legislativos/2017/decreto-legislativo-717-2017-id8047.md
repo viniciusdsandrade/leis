@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 Autor..:-oj~~~~;..;..:... D, 0, nO .J~5 d~/Ql/~
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 717, DE 31 DE AGOSTO DE 2017.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Francisco Reginaldo Joca.

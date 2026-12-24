@@ -19,8 +19,6 @@ ESTADO DO PIAUÍ Assembleia Legislativa AL-P-(SGM) N° 580 Teresina (PI), 08 de 
 
 ENTREGUE DO !/VLA. Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco, 201 CEP.: 64.000-810 - Fone: (86) 3221-7214
 
-ESTADO DO PIAUI ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 543 DE 02 DE OUTUBRODE 2019 Dispõe sobre a atribuição do Título de Cidadão Honorário Piauiense ao Senhor José Tadeu Carneiro Cardoso "Mestre Camisaồạị
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "j" do mesmo Regimento, promulgo o seguinte:

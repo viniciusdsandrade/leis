@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.190, de 10 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.190, DE 10 DE ABRIL DE 2026.
 
 INSTITUI a Semana da Inovação, a ser comemorada no mês de outubro.
@@ -44,5 +42,3 @@ V – divulgar projetos inovadores desenvolvidos no Estado.
 **Art. 5º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, podendo contar com apoio de patrocínios, parcerias e convênios.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

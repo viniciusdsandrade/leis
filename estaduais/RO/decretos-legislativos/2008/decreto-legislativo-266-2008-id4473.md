@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 266, de 07 de agosto de 2008
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 266, DE 7 DE AGOSTO DE 2008.
 
 Concede a Medalha do Mérito Legislativo ao Capitão da Polícia Militar Aurio Cezar da Silva.

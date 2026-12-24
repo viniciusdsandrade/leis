@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 46, de 29 de abril de 2004
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 46 de 29/04/2004
 
 MODIFICA o artigo 54 da Constituição do Estado do Amazonas, (Competência Privativa do Governador do Estado). (Errata no D. Of. nº 30.271 de 05/05/04)

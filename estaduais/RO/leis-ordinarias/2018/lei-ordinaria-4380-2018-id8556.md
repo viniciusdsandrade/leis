@@ -40,7 +40,7 @@ ESTADO PARA RESULTADOS - 125.000,00 EPR
 
 11.007.04.122.1015.2087 4490 0100 125.000,00
 
-SECRETARIA DE ESTADO DO 69.078,00 PLANEJAMENTO, ORÇAMENTO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595361&infr… 1/3
+SECRETARIA DE ESTADO DO 69.078,00 PLANEJAMENTO, ORÇAMENTO
 
 E GESTÃO - SEPOG
 
@@ -68,10 +68,4 @@ TOTAL R$ 334.078,00
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 24/09/2018, às 19:07, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595361&infr… 2/3
-
-h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3121416 e o código CRC D88F0BE6.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.341023/2018-69 SEI nº 3121416
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595361&infr… 3/3
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o

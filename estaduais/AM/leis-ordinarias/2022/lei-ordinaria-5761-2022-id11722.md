@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.761, de 07 de janeiro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei n. 5.761, DE 7 DE JANEIRO DE 2022.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor LUCIANO HANG.

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.617, de 29 de setembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.617, DE 29 DE SETEMBRO DE 2021.
 
 DISPÕE sobre a isenção do Imposto sobre Transmissão Causa Mortis e Doação - ITCMD, enquanto durar o período de calamidade pública, em decorrência da pandemia de COVID-19.
@@ -29,5 +27,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Art. 2º** Quando da abertura do inventário ou arrolamento, o herdeiro ou legatário deverá comprovar, através de documento que possua fé pública, como certidão de óbito, que a causa mortis se deu em decorrência de Síndrome Respiratória Aguda Grave, provocada pelo vírus COVID-19.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

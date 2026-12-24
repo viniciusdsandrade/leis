@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.121, de 13 de julho de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2121. DE 13 DE JULHO DE 2009.
 
 Denomina Delegado Cézar Pizzano a Ia Delegacia de Polícia do Município de Ji-Paraná.

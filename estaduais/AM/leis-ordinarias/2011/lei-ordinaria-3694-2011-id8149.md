@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.694, de 21 de dezembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3694 de 21/12/2011
 
 CRIA a indenização de transporte para Oficial de Justiça Avaliador do Poder Judiciário.
@@ -38,5 +36,3 @@ II - estiver em gozo de férias regulamentares e de licenças superior a 30 (tri
 **Art. 3.°** As despesas decorrentes da implantação desta lei correrão à conta dos recursos orçamentários do Poder Judiciário.
 
 **Art. 4.°** Revogadas as disposições em contrário, esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

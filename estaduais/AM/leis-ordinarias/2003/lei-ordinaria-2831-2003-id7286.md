@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.831, de 06 de outubro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2831 de 06/10/2003
 
 EXTINGUE e Cria Cargos em Comissão, e altera o disposto no § 3º do artigo 64 e nos anexos IX, X e XI da Lei nº 2.708, de 26 de dezembro de 2.001, com a redação dada pela Lei nº 2.741, de 08 de julho de 2.002. (Lei nº 3147, D.Of. nº 31.138 de 09.07.07 – Revoga esta Lei)

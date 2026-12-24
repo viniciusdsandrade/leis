@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 518, de 19 de abril de 2007
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 518 de 19/04/2007
 
 Ementa:

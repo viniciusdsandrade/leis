@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 .IÁ~ ~1i T
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 230, DE 24 DE OUTUBRO DE 2007.
 
 Concede a Medalha do Mérito Legislativo ao Major PM Rildo José Flores.

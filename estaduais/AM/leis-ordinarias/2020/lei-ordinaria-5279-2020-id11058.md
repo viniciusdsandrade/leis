@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.279, de 21 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.279, DE 21 DE OUTUBRO DE 2020.
 
 DISPÕE sobre a inserção de produto de higiene como sabão antibactericida na cesta básica, enquanto perdurar a Pandemia Covid-19 (Coronavírus).
@@ -42,5 +40,3 @@ III – multa de R$ 6.000,00 (seis mil reais) e suspensão do alvará de funcion
 **§ 2.º** A penalidade prevista no inciso III do art. 3.º será aplicada na hipótese de o infrator já ter sofrido a pena prevista no inciso II.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

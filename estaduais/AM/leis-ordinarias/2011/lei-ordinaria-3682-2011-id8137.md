@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.682, de 15 de dezembro de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3682 de 15/12/2011
 
 AUTORIZA o Chefe do Poder Executivo a criar no Plano Plurianual - PPA 2008/2011 ação para a Secretaria de Estado de Cultura e a abrir crédito adicional especial no Orçamento Fiscal vigente da Administração Direta, e dá outras providências.

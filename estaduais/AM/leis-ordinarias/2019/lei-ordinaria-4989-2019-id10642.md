@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.989, de 01 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.989, DE 1 DE NOVEMBRO DE 2019.
 
 DISPÕE sobre a afixação de cartaz informativo nos serviços públicos de atendimento às mulheres do Estado do Amazonas.
@@ -44,5 +42,3 @@ b) serem legíveis, com caracteres compatíveis;
 c) serem afixadas em locais de fácil visualização ao público em geral.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 784, de 28 de janeiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 784, DE 17 DE DEZEMBRO DE 2020.
 
 CONCEDE a Medalha Ruy Araújo ao Cel. QOPM FABIANO MACHADO BÓ, Secretário de Estado Chefe da Casa Militar.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2.º** A entrega da referida Medalha será efetuada em Reunião Solene, a ser previamente convocada pelo Presidente da Assembleia Legislativa.
 
 **Art. 3.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.558, de 06 de novembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.558, DE 6 DE NOVEMBRO DE 2023.
 
 ASSEGURA aos portadores de transtornos psíquicos o direito a se fazer acompanhar de animal de assistência emocional nos estabelecimentos públicos estaduais, estabelecimentos privados e meios de transporte.
@@ -46,5 +44,3 @@ Lei acarretará a imposição de multa entre 50 (cinquenta) e 500 (quinhentas) v
 **Art. 5º** O Poder Executivo expedirá os regulamentos necessários para a fiel execução desta Lei.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 2, de 02 de abril de 1991
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 2 de 02/04/1991
 
 ALTERA a redação do Capítulo VIII do Título III da Constituição do Estado do Amazonas, (Segurança Pública).

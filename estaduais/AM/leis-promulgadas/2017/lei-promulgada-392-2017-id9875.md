@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 392, de 28 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 392, DE 28 DE JUNHO DE 2017.
 
 DISPÕE sobre o Programa Estadual de Combate à Obsolescência de Produtos no Estado do Amazonas.
@@ -41,5 +39,3 @@ LEI PROMULGADA:
 **Art. 4.º** A fiscalização e aplicação de penalidades ficarão sob a responsabilidade do PROCON.
 
 **Art. 5.º** Esta Lei entra vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

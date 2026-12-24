@@ -31,10 +31,10 @@ ANEXO I CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código E
 
 DESENVOLVIMENTO SOCIAL - SEAS 23.001.08.244.1291.2663 APOIAR A POLÍTICA DE 95.492,13 4490
 
-SEGURANÇA ALIMENTAR E https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503887&infr... 1/2
+SEGURANÇA ALIMENTAR E
 
 NUTRICIONAL 3390
 
 82.420,30 R$ TOTAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código E verificador 7479398 e o código CRC 11CD4E20. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.226146/2019-02 SEl n° 747939ąłą https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8503887&infr... 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. código E Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.226146/2019-02 SEl n° 747939ąłą

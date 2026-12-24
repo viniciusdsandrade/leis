@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.462, de 17 de setembro de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2462 de 17/09/1997
 
 AUTORIZA o Poder Executivo Estadual aumentar sua participação acionária na Companhia de Desenvolvimento do Estado do Amazonas - CIAMA, e dá outras providências.
@@ -24,5 +22,3 @@ AUTORIZA o Poder Executivo Estadual aumentar sua participação acionária na Co
 **Art. 2º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
 
 nte
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

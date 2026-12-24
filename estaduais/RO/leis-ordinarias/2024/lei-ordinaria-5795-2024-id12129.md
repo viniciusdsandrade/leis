@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 108 Disponibilização: 17/06/2024 Publicação: 14/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.795, DE 14 DE JUNHO DE 2024. Altera e acresce dispositivos à Lei n° 5.584, de 31 de julho de 2023.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -44,12 +42,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/06/2024, às 17:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049783953 e o código CRC DB72D557.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001427/2023-22 SEI nº 0049783953
-
-Diário Oficial do Estado de Rondônia nº 108 Disponibilização: 17/06/2024 Publicação: 14/06/2024
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
@@ -112,7 +104,3 @@ Notas: 1 - metodologia aplicada para o cálculo de margem de expansão 1.1 - Aum
 ...........................................................................................................................................”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/06/2024, às 17:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049790013 e o código CRC 5D1F1211.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.001427/2023-22 SEI nº 0049790013

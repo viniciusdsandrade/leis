@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.350, de 30 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3350 de 30/12/2008
 
 DISPÕE sobre a obrigação de todas as Delegacias de Polícia do Estado Amazonas, afixar informações em local visível e de fácil acesso, sobre os DIREITOS DAS MULHERES VÍTIMAS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR, na forma que especifica.
@@ -40,5 +38,3 @@ VII - de ser acompanhada por policiais para realizar o exame de corpo de delito 
 VIII - de ser acompanhada por policias até o local onde ocorreu a violência para retirar seus pertences e os de seus filhos com segurança.
 
 **Art. 3º** - Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

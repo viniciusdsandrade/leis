@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 588, de 14 de julho de 2015
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 588/2015 de 14/07/2015
 
 Ementa: INSTITUI a Frente Parlamentar para acompanhar a construção e reforma de aeroportos e portos nos municípios amazonenses; a construção de novas hidrovias e a privatização da hidrovia do Rio Madeira.

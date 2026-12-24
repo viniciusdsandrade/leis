@@ -18,8 +18,6 @@ baixado_em: 2026-10-13
 
 Autor·~\~~~~~--I D. O. nO ~6<1 de~/d:Y tlQ 1-
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.225, DE 18 DE DEZEMBRO DE 2017.
 
 Altera e acrescenta dispositivos à Lei n° 920, de 10 de outubro de 2000.

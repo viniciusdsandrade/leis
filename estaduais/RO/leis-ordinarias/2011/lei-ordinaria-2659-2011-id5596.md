@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.659, de 20 de dezembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.659 DE 20 DE DEZEMBRO DE 2011.
 
 Institui Sistema de Premiação com Base em Indicadores de Excelência da Educação Básica, na Rede Pública Estadual de Ensino do Estado de Rondônia.

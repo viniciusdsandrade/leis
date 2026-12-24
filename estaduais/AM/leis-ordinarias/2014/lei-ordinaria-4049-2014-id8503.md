@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.049, de 23 de junho de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4049 de 23/06/2014
 
 ALTERA, na forma que especifica, a remuneração dos Servidores da Administração Direta, Fundações e Autarquias do Governo do Estado do Amazonas, integrantes do Plano de Cargos, Carreiras e Remuneração objeto da Lei n. 3.510, de 21 de maio de 2010, e dá outras providências.

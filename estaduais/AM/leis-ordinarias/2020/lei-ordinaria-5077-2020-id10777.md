@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.077, de 07 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.077, DE 7 DE JANEIRO DE 2020.
 
 INSTITUI a Campanha de Conscientização sobre a doença Herpes Zóster.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** Esta campanha será desenvolvida por meio da veiculação de anúncios nos meios de comunicação como internet, rádio, televisão, jornais, revistas, fixação de cartazes e distribuição de cartilhas nos estabelecimentos de saúde públicos e privados, realização de palestras e audiências públicas sobre o tema, atualização e treinamento dos profissionais da saúde.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

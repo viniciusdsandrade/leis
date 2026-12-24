@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 -
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 583, DE 18 DE DEZEMBRO DE 2014.
 
 Concede Medalha do Mérito Legislativo ao Dr. João Batista Paulino de Lima.

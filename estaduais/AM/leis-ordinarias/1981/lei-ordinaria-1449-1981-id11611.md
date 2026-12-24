@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.449, de 04 de junho de 1981
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 1.449, DE 04 DE JUNHO DE 1981.
 
 AUTORIZA o Chefe do Poder Executivo a alienar bens móveis do patrimônio do Estado considerados inservíveis ao uso do serviço público estadual e dá outras providências.
@@ -33,5 +31,3 @@ Lei nº 200, de 25 de fevereiro de 1967.
 Art 2.º Tratando-se de doação a título gratuito, esta só poderá ser efetivada se o donatário for pessoa jurídica de direito público ou entidade de caráter filantrópico.
 
 **Art. 3º** Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

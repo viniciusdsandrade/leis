@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.189, de 10 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.189, DE 10 DE ABRIL DE 2026.
 
 DISPÕE sobre a prioridade de atendimento psicológico na rede estadual de saúde, aos profissionais da educação vítimas de agressões ou ameaças, no exercício do trabalho.
@@ -30,5 +28,3 @@ DECRETA:
 **§ 2º** Os profissionais da educação vítimas de agressões ou ameaças, deverão apresentar cópia do Boletim de Ocorrência ou Declaração emitida pelo responsável da instituição escolar relatando os fatos para que tenham o atendimento prioritário disposto no caput deste artigo.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

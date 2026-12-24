@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.361, de 01 de dezembro de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2361 de 01/12/1995
 
 CRIA no calendário oficial do Estado do Amazonas , a “Semana de Prevenção ao Uso Indevido de Drogas”.
@@ -26,5 +24,3 @@ CRIA no calendário oficial do Estado do Amazonas , a “Semana de Prevenção a
 **Art. 3º** - As Secretarias Estaduais de Saúde e Segurança Pública caberão a coordenação das ações relativas a presente proposição, utilizando, para isso, todos os meios e recursos indicados na legislação federal.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

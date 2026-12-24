@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.516, de 18 de dezembro de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2516 de 18/12/1998
 
 AUTORIZA o Chefe do Poder Executivo a doar para o Serviço Social da Indústria do Amazonas - SESI-AM o imóvel que específica.
@@ -26,5 +24,3 @@ Art. 1º- Fica o Poder Executivo autorizado a doar ao Serviço Social da Indúst
 **Art. 3º** - A doação de que trata está Lei será formalizado através de Escritura Pública de Doação, que será levada a registro no competente Cartório Imobiliário da Comarca de Manaus.
 
 **Art. 4º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

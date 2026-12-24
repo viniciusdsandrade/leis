@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 203 Disponibilização: 26/10/2023 Publicação: 26/10/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.631, DE 25 DE OUTUBRO DE 2023. Institui, no calendário oficial do Estado de Rondônia, a Semana do Nascituro, a ser realizada anualmente na primeira semana do mês de outubro.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -46,7 +44,3 @@ Palácio do Governo do Estado de Rondônia, em 25 de outubro de 2023, 135° da R
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 26/10/2023, às 15:04, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0042781437 e o código CRC B210FF02.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.004985/2023-05 SEI nº 0042781437

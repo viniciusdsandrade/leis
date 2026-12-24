@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 768, de 22 de novembro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 768, DE 22 DE NOVEMBRO DE 2017.
 
 Concede o Título de Cidadão Honorífico do Estado de Rondônia ao Senhor Dr. Mauro NazifRasul.

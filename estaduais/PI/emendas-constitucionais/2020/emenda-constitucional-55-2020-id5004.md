@@ -21,8 +21,6 @@ ANO XII - N° 240 - Teresina(PI), 22 de dezembro de 2020. Diário da Assembleia 
 
 EMENDAS CONSTITUCIONAIS
 
-ESTADO DO PIAUÍ
-
 4 Diário da Assembleia PODER LEGISLATIVO
 
 ANO XII - N° 240 - Teresina(PI), 22 de dezembro de 2020.

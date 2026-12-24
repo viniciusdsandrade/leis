@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 248 Disponibilização: 20/12/2021 Publicação: 17/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.210, DE 17 DE DEZEMBRO DE 2021. Cria o projeto Universitários no Parlamento, no âmbito da Assembleia Legislativa do Estado de Rondônia e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -47,14 +45,6 @@ III - informar aos participantes do projeto quais os temas que serão abordados 
 
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25338584&infra\_… 1/2
-
 Palácio do Governo do Estado de Rondônia, em 17 de dezembro de 2021, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2021, às 15:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022856903 e o código CRC 920B215A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.563188/2021-95 SEI nº 0022856903
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25338584&infra\_… 2/2

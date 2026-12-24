@@ -16,7 +16,7 @@ baixado_em: 2026-10-15
 
 PORTARIA CGAUT/SUSEP nº 35, de 27 de ABRIL de 2026
 
-O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência subdelegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no ar go I do ar go 36 do Decreto-Lei nº 73, de 21 de novembro de 1966, com base no inciso I do artigo 5º da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta do processo Susep nº 15414.659858/2025-57, resolve:
+O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência subdelegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no artigo I do artigo 36 do Decreto-Lei nº 73, de 21 de novembro de 1966, com base no inciso I do artigo 5º da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta do processo Susep nº 15414.659858/2025-57, resolve:
 
 **Art. 1º** Fica homologada a reforma do estatuto social de LIGGÊRO SEGURADORA S.A., CNPJ nº 60.436.959/0001-04, com sede na cidade de Belo Horizonte - MG, conforme deliberado na assembleia geral extraordinária realizada 3 de outubro de 2025.
 

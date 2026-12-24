@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 116, de 03 de julho de 1986
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI N? 116 , DE Oi DE JULHO DE 1986
 
 Dispõe sobre a contagem do tempo de serviço presta do â Justiça Eleitoral,e da outras providências.

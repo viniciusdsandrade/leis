@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 938, de 13 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 938 , DE 13 DE DEZEMBRO DE 2000.
 
 Declara de Utilidade Pública a Associação Beneficente Saúde da Família, de Ouro Preto do Oeste.

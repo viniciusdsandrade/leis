@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 38, de 19 de dezembro de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 38 de 19/12/2001
 
 ACRESCENTE-SE um novo parágrafo ao art. 58 da Constituição do Estado do Amazonas. O parágrafo acrescentado será numerado como parágrafo 1º e o parágrafo único será renumerado como parágrafo 2º.
@@ -44,5 +42,3 @@ V - praticar os atos pertinentes às atribuições que lhe forem outorgadas e de
 VI - delegar atribuições, por ato expresso, aos seus subordinados.
 
 **Art. 2º.** Esta Emenda Constitucional entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

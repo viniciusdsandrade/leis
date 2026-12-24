@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 45 Disponibilização: 10/03/2025 Publicação: 10/03/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.990, DE 6 DE MARÇO DE 2025. Institui o Programa Estadual de Acesso à Alimentação - PEAA.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -47,16 +45,8 @@ II - inexistência ou insuficiência de infraestrutura varejista de distribuiç�
 
 Lei Estadual n° 2.221, de 21 de dezembro de 2009, que “Dispõe sobre a Lei Orgânica de Segurança Alimentar e Nutricional do Estado de Rondônia - LOSAN-RO.”.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=59753768&inf… 1/2
-
 **Art. 6°** Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de janeiro de 2025.
 
 Rondônia, 6 de março de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/03/2025, às 19:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0057826376 e o código CRC 43A1197B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0026.007191/2024-28 SEI nº 0057826376
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=59753768&inf… 2/2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.734, de 30 de março de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3734 de 30/03/2012
 
 MODIFICA dispositivos da Lei n. 2.826, de 29 de setembro de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado e dá outras providências.

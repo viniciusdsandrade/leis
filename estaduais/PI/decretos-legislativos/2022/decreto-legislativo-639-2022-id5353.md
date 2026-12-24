@@ -19,8 +19,6 @@ VIA DA ALEPI Assembleia Legislativa Teresina (PI), 09 de maio de 2022. AL-P-(SGM
 
 /Presidente Tomilla Clark Roc: 78/06/22 Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco, 201 CEP.: 64.000-810 - Fone: (86) 3221-7214
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 639 DE 04 DE MAIO DE 2022 Dispõe sobre a concessão de Título de Cidadão Piauiense ao Reverendo Senhor Padre Carlos Alberto Oliveira Sales.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUI, Faço saber que, o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "j" do mesmo Regimento, promulgo o seguinte:

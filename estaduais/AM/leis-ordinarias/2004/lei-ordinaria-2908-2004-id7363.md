@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.908, de 13 de julho de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2908 de 13/07/2004
 
 DISPÕE sobre a política de desenvolvimento do ecoturismo e do turismo sustentável no Estado do Amazonas.

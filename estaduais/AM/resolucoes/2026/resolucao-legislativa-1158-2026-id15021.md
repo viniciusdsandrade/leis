@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 1.158, de 19 de junho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 1.158, DE 16 DE JUNHO DE 2026.
 
 ALTERA na forma específica, a Resolução Legislativa nº 1.140, de 14 de abril de 2026, que: “INSTITUI o regulamento para a concessão da Medalha de Honra ao Mérito Cultural - Zezinho Corrêa.”
@@ -38,5 +36,3 @@ RESOLUÇÃO LEGISLATIVA:
 **§ 5º** Não será admitida a apresentação de indicações coincidentes para o mesmo homenageado.” (NR)
 
 **Art. 2º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

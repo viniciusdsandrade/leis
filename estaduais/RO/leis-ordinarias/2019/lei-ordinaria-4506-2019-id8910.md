@@ -33,6 +33,6 @@ CEP: 76.301-189 - Fone: (69) 3218-5605 - 5645 | www.al.ro.leg.br
 
 PRODUTIVA DO LEITE
 
-TOTAL R$ 1.350.000,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 05/06/2019, às 17:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código \* verificador 6196926 e o código CRC 48653F43. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.164750/2019-20 SEl n° 6196926
+TOTAL R$ 1.350.000,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 05/06/2019, às 17:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. código \* Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.164750/2019-20 SEl n° 6196926
 
 CEP: 76.801-189 - Fone: (69) 3218-5605 - 5645 | www.al.ro.leg.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 139, de 24 de março de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 139/2014 de 24/03/2014
 
 Ementa: ALTERA a Lei n. 1.639, de 30 de dezembro de 1983, Lei Orgânica da Procuradoria-Geral do Estado do Amazonas, e dá outras providências.
@@ -30,5 +28,3 @@ Texto:
 **Art. 2.º** As despesas decorrentes desta Lei Complementar correrão à conta dos recursos orçamentários próprios da Procuradoria-Geral do Estado.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei Complementar entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

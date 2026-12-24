@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 748, de 12 de dezembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 748 de 12/12/2014 Ementa:
 
 APROVA os nomes, indicados para compor o Conselho Penitenciário do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETO LEGISLATIVO:
 N. DE ORDEM REPRESENTAÇÃO TITULAR SUPLENTE A CONTAR DE: 01 Ordem dos Advogados do Brasil - Seccional Amazonas Mario Vitor Magalhães Aufiero Raimundo de Amorim Francisco Soares Filho 1.º de julho de 2014. 02 Profissional Atuante na Área de Direito Penitenciário ou ciência correlata Camila Cunha de Souza Daniella Silva Freitas 08 de julho de 2014. 03 Defensoria Pública da União Edilson Santana Gonçalves Filho Caio Cezar de Figueiredo Paiva 19 de janeiro de 2014.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

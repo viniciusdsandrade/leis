@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.325, de 22 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3325 de 22/12/2008
 
 DISPÕE sobre a concessão de Abono Compensatório aos servidores do Tribunal de Contas do Estado do Amazonas.
@@ -24,5 +22,3 @@ DISPÕE sobre a concessão de Abono Compensatório aos servidores do Tribunal de
 **Art. 2°** - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias consignadas no Orçamento vigente.
 
 **Art. 3°** - Esta lei entra em vigor na data da sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

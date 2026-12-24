@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 143, de 23 de junho de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 143/2014 de 23/06/2014
 
 Ementa: ALTERA, na forma que especifica, a remuneração dos Servidores do Quadro de Pessoal Permanente da Fundação AMAZONPREV - Fundo Previdenciário do Estado do Amazonas, e dá outras providências.
@@ -36,5 +34,3 @@ ANEXO ÚNICO
 (ALTERAÇÃO DO ANEXO II DA LEI COMPLEMENTAR N. 30/2001)
 
 CARGO VENCIMENTO (R$) AGENTE PREVIDENCIÁRIO 5.320,59 ADVOGADO 8.936,40
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

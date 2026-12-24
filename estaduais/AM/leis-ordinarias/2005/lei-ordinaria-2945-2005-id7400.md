@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.945, de 11 de março de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2945 de 11/03/2005
 
 CONCEDE O Título de Cidadão do Amazonas, ao Sr. LUIZ INÁCIO LULA DA SILVA, Presidente da República Federativa do Brasil.
@@ -24,5 +22,3 @@ CONCEDE O Título de Cidadão do Amazonas, ao Sr. LUIZ INÁCIO LULA DA SILVA, Pr
 **Parágrafo único** - O Título referido no caput deste artigo será entregue em reunião especial da Assembléia Legislativa, que ocorrerá no Teatro Amazonas, em dia e hora a serem definidos pela Mesa Diretora.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação. P
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

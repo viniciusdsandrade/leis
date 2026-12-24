@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.884, de 25 de maio de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.884, DE 25 DE MAIO DE 2022.
 
 DISPÕE sobre a divulgação de dados da Segurança Pública no Portal da Transparência pelo Governo do Estado do Amazonas.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.468, de 14 de maio de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.468, DE 14 DE MAIO DE 2021.
 
 INSTITUI o Dia da Esperança no âmbito do Estado do Amazonas.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica instituído, e incluído no Calendário Oficial do Estado do Amazonas, o Dia da Esperança, a ser comemorado, anualmente, no dia 18 de janeiro.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

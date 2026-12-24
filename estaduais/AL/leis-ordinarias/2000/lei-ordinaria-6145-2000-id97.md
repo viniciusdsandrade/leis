@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.145, de 13 de janeiro de 2000
 
-**ESTADO DE ALAGOAS**
-
-**GABINETE DO GOVERNADOR**
-
 **LEI N.º 6.145, DE 13 DE JANEIRO DE 2000**
 
 ***Dispõe sobre as diretrizes básicas para a reforma e organização do Poder Executivo do Estado de Alagoas, e dá outras providências***.

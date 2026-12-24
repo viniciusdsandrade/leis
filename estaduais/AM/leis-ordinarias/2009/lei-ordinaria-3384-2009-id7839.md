@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.384, de 17 de junho de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3384 de 17/06/2009
 
 ALTERA o Anexo II da Lei Delegada nº 78, de 18 de maio de 2007.

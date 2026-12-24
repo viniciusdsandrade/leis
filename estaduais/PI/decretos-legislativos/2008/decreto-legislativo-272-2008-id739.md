@@ -15,10 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ
-
-ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 272 DE 17 DE JUNHO DE 2008 Dispõe sobre a atribuição de Título de Cidadão Piauiense a ZUENIR VENTURA e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PIAUÍ. FAÇO saber que o Poder Legislativo, nos termos do art. 27, inciso V, alínea "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, inciso VI, alínea j", do mesmo Regimento, promulgo o seguinte

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 , ••
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 049/2006
 
 Altera o artigo 99 da Constituição do Estado de Rondô- ma.

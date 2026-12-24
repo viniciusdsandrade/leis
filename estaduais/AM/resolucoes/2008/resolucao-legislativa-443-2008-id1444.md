@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 443, de 23 de outubro de 2008
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 443/2008 de 23/10/2008
 
 Ementa: ALTERA os parâmetros da remuneração dos cargos pertencentes ao quadro da Assembléia Legislativa do Estado do Amazonas e dá outras providências.

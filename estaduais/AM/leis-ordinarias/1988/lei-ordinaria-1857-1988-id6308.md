@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.857, de 22 de julho de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1857 de 22/07/1988
 
 CRIA o fundo do Desenvolvimento Comunitário FUNDECO, para operacionalizar o segmento Comunitário do Projeto de Desenvolvimento Rural Integrado do Estado do Amazonas PDRI/AM.

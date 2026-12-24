@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.949, de 28 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.949 DE 28 DE NOVEMBRO DE 2025.
 
 INSTITUI diretrizes para a criação do Programa de Incentivo à Indústria Sustentável da Zona Franca de Manaus (PIISZFM).
@@ -46,5 +44,3 @@ II – apoio técnico e consultoria, por meio de convênios com instituições e
 **Art. 4º** As ações elencáveis para a viabilização e implantação do Programa de Incentivo à Indústria Sustentável da Zona Franca de Manaus (PIIS-ZFM) que trata esta Lei, submetemse aos critérios de conveniência e oportunidade definidos pelo Poder Executivo.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 234 Disponibilização: 30/11/2021 Publicação: 29/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.165, DE 29 DE NOVEMBRO DE 2021. Institui o Programa Mulher Protegida no âmbito do Estado de Rondônia, da Secretaria de Estado da Assistência e do Desenvolvimento Social - SEAS.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -44,8 +42,6 @@ III - oferta dos cursos de capacitação ou aperfeiçoamento profissional à ben
 
 **§ 1°** Fica estabelecido o valor de até R$ 400,00 (quatrocentos reais) mensais, em pecúnia, do auxílio disposto no inciso I deste artigo.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24870391&in… 1/2
-
 **§ 2°** Caberá ao Poder Executivo, nos termos desta Lei, repassar mensalmente o valor de que trata o § 1° ao agente financeiro para operacionalização dos pagamentos de benefícios.
 
 **§ 3°** O valor estabelecido poderá, por ato do Poder Executivo, ser atualizado monetariamente e sofrer o acréscimo de até 50% (cinquenta por cento).
@@ -61,9 +57,3 @@ Palácio do Governo do Estado de Rondônia, em 29 de novembro de 2021, 134° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/11/2021, às 14:38, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022422316 e o código CRC 15B9D9F0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0026.160445/2021-92 SEI nº 0022422316
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24870391&in… 2/2

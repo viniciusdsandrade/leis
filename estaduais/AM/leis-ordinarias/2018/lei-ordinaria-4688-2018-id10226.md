@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.688, de 09 de novembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.688, DE 9 DE NOVEMBRO DE 2018.
 
 DISPÕE sobre a divulgação dos dados de violência contra crianças, idosos, negros, mulheres, índios, homoafetivos e pessoas com deficiência no âmbito do Estado do Amazonas.
@@ -58,5 +56,3 @@ III - a qualificação de vítima, contendo a faixa etária, a profissão ou car
 **Art. 3.º** Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários à sua efetiva aplicação.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

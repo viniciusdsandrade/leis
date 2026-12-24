@@ -45,11 +45,7 @@ VI - executar políticas habitacionais definidas pelo Governo do Estado;
 
 VII - elaborar projetos de saneamento básico estabelecendo diretrizes no que concerne aos planos e projetos a seu cargo;
 
-VIII - analisar e aprovar programas de trabalho específicos da área de
-
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 1
-
-construção civil, bem como orçamentos correspondentes verificando a adequação da distribuição de recursos e consolidação dos elementos componentes;
+VIII - analisar e aprovar programas de trabalho específicos da área de construção civil, bem como orçamentos correspondentes verificando a adequação da distribuição de recursos e consolidação dos elementos componentes;
 
 IX - promover estudos para a elaboração do programa anual de construção, manutenção e reforma dos prédios estaduais, em articulação com as Unidades interessadas;
 
@@ -86,8 +82,6 @@ Anexo II da Lei Complementar nº 965, de 2017, passa a vigorar conforme o Anexo 
 **Art. 6º.** Os atuais ocupantes de Cargos de Direção Superior e Função Gratificada que forem exonerados e nomeados em função da reestruturação de que trata esta Lei Complementar, sem descontinuidade do vínculo, ficam excepcionalmente dispensados da apresentação da documentação exigida no ato da nomeação.
 
 **Art. 7º.** Fica o Governador do Estado autorizado a, por meio de Decreto, renomear, remanejar, transformar, fundir ou cindir Cargos de Direção Superior -
-
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 2
 
 CDS e Funções Gratificadas - FG, no âmbito de um mesmo órgão ou entidade da Estrutura Organizacional da Administração Pública Estadual Direta e Indireta, desde que não resulte em aumento de despesas.
 
@@ -128,8 +122,6 @@ Assessor Técnico do Diretor-Geral I 2 CDS-08
 Assessor Técnico II 4 CDS-08
 
 Assessor VII 5 CDS-07
-
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 3
 
 Assessor de Gabinete 2 CDS-07
 
@@ -181,8 +173,6 @@ Assessor de Procurador 6 CDS-07
 
 Chefe de Cartório da Procuradoria 1 CDS-05
 
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 4
-
 Coordenadoria Administrativa e Financeira - CAF 1 CDS-13
 
 Assessor Técnico da Coordenadoria Administrativa e 3 CDS-07 Financeira
@@ -231,8 +221,6 @@ Chefe de Seção de Controle de Fornecedores e 1 CDS-05 Protocolo
 
 Chefe de Seção de Almoxarifado 1 CDS-05
 
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 5
-
 Chefe de Seção de Arquivo 1 CDS-05
 
 Gerente de Transportes 1 CDS-08
@@ -280,8 +268,6 @@ Assessor Técnico da CPPOO 5 CDS-08
 Assessor Técnico I 1 CDS-03
 
 Gerente de Contratos e Fiscalização 1 CDS-08
-
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 6
 
 Assessor Técnico de Gerência 1 CDS-05
 
@@ -333,8 +319,6 @@ Coordenador de Usina 1 CDS-13
 
 Assessor Técnico do Coordenador de Usina 2 CDS-04
 
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 7
-
 Gerente da Usina CBUQ 1 CDS-09
 
 Chefe de Operações da Usina 1 CDS-02
@@ -384,8 +368,6 @@ Chefe de Equipe de Obras de Arte 1 CDS-02
 Chefe de Campo 2 CDS-03
 
 Gerente da Usina CBUQ 1 CDS-09
-
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 8
 
 Chefe de Operações da Usina 1 CDS-02
 
@@ -437,8 +419,6 @@ Chefe de Equipe I 1 CDS-01
 
 Chefe de Equipe Administrativa 1 CDS-01
 
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 9
-
 Chefe de Oficina 1 CDS-01
 
 Chefe de Pátio 1 CDS-01
@@ -489,7 +469,53 @@ Chefe de Equipe I 1 CDS-01
 
 Chefe de Equipe Administrativa 1 CDS-01
 
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 10
+Chefe de Oficina 1 CDS-01
+
+Chefe de Pátio 1 CDS-01
+
+Chefe de Equipe de Obras de Arte 1 CDS-02
+
+Chefe de Campo 3 CDS-03
+
+Residente 1 CDS-09
+
+Assessor Técnico I 1 CDS-03
+
+Chefe de Equipe I 1 CDS-01
+
+Chefe de Equipe Administrativa 1 CDS-01
+
+Chefe de Oficina 1 CDS-01
+
+Chefe de Pátio 1 CDS-01
+
+Chefe de Equipe de Obras de Arte 1 CDS-02
+
+Chefe de Campo 3 CDS-03
+
+Residente 1 CDS-09
+
+Assessor Técnico I 1 CDS-03
+
+Chefe de Equipe I 1 CDS-01
+
+Chefe de Equipe Administrativa 1 CDS-01
+
+Chefe de Oficina 1 CDS-01
+
+Chefe de Pátio 1 CDS-01
+
+Chefe de Equipe de Obras de Arte 1 CDS-02
+
+Chefe de Campo 3 CDS-03
+
+Residente 1 CDS-09
+
+Assessor Técnico I 1 CDS-03
+
+Chefe de Equipe I 1 CDS-01
+
+Chefe de Equipe Administrativa 1 CDS-01
 
 Chefe de Oficina 1 CDS-01
 
@@ -541,8 +567,6 @@ Chefe de Equipe Administrativa 1 CDS-01
 
 Chefe de Oficina 1 CDS-01
 
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 11
-
 Chefe de Pátio 1 CDS-01
 
 Chefe de Equipe de Obras de Arte 1 CDS-02
@@ -593,59 +617,7 @@ Chefe de Oficina 1 CDS-01
 
 Chefe de Pátio 1 CDS-01
 
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 12
-
 Chefe de Equipe de Obras de Arte 1 CDS-02
-
-Chefe de Campo 3 CDS-03
-
-Residente 1 CDS-09
-
-Assessor Técnico I 1 CDS-03
-
-Chefe de Equipe I 1 CDS-01
-
-Chefe de Equipe Administrativa 1 CDS-01
-
-Chefe de Oficina 1 CDS-01
-
-Chefe de Pátio 1 CDS-01
-
-Chefe de Equipe de Obras de Arte 1 CDS-02
-
-Chefe de Campo 3 CDS-03
-
-Residente 1 CDS-09
-
-Assessor Técnico I 1 CDS-03
-
-Chefe de Equipe I 1 CDS-01
-
-Chefe de Equipe Administrativa 1 CDS-01
-
-Chefe de Oficina 1 CDS-01
-
-Chefe de Pátio 1 CDS-01
-
-Chefe de Equipe de Obras de Arte 1 CDS-02
-
-Chefe de Campo 3 CDS-03
-
-Residente 1 CDS-09
-
-Assessor Técnico I 1 CDS-03
-
-Chefe de Equipe I 1 CDS-01
-
-Chefe de Equipe Administrativa 1 CDS-01
-
-Chefe de Oficina 1 CDS-01
-
-Chefe de Pátio 1 CDS-01
-
-Chefe de Equipe de Obras de Arte 1 CDS-02
-
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 13
 
 Chefe de Campo 3 CDS-03
 
@@ -697,8 +669,6 @@ DOS CARGOS DE DIREÇÃO SUPERIOR DA SECRETARIA DE ESTADO DE OBRAS E SERVIÇOS P�
 
 Cargos Quant. Símbolo
 
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 14
-
 Secretário de Estado 1 SUBSÍDIO
 
 Secretário Adjunto 1 CDS-15
@@ -745,8 +715,6 @@ Membros de Comissão de Produtividade 3 4
 
 TOTAL 4
 
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 15
-
 ## ANEXO III
 
 TABELA DE PRODUTIVIDADE
@@ -763,8 +731,6 @@ Operador de Máquinas Pesadas; Mecânico de Máquinas Pesadas; Residentes; Torne
 
 Administrador; Analista de Sistema; Assistente Social; Auditor Financeiro e Contábil; Bibliotecário; Contador; Jornalista; Psicólogo; Técnico em Planejamento; Técnico em Redação; Tecnólogo; Chefe de Gabinete; Gerentes Áreas Administrativa, Financeira e de Pessoas; Assessor Especial de Gestão de Pessoas; Assessor Técnico II; Chefe de Assessoria de Imprensa; Assessor Técnico de Controle Interno; Chefe de Análise de Licitação; 05 30% a 100% R$ 2.420,00 Chefe de Análise de Pagamento; Chefe de Análise de Prestação de Contas de Convênios; Chefe de Prestação de Contas de Diárias e de Suprimento de Fundos; Chefe de Desenvolvimento de Sistema; Técnico em Legislação; Membro de Comissão de Tomada de Contas Especial; Gerente IV; Gerente III; Gerente II; Gerente I; Chefe de Núcleo III; Assessor XIV; Assessor XIII; Assessor XII; Assessor XI; Assessor X;
 
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 16
-
 Assessor IX; Assessor VIII; e Ouvidor.
 
 Motorista de Veículos Pesados (Tipo 06 Ônibus, Caminhões e afins); e Chefe de 30% a 100% R$ 2.000,00 Obras de Arte
@@ -776,8 +742,6 @@ Assessor de Gabinete; Assessor de Coordenadoria Aeroportuária; Assessor da Coor
 Chefe de Equipe II; Chefe de Equipe I; Laboratorista de Solo; Auxiliar de 09 Laboratório; Chefe de Protocolo; Técnico 30% a 100% R$ 1.500,00 em Serviços de Engenharia; Topógrafo; e Auxiliar de Topografia.
 
 Almoxarife; Apontador; Assessor Técnico I; Carpinteiro; Chefe de Setor de Almoxarifado de Ji-Paraná; Chefe de Seção de Almoxarifado; Chefe de Seção de Arquivo; Eletricista; Mecânico de Veículo Leve;
-
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 17
 
 Motorista de Veículos Leves; Oficial de 10 Manutenção; Auxiliar Oficial de 30% a 100% R$ 1.403,08 Manutenção; Auxiliar de Serviços Gerais na Área de Operário (Atividade de Campo); Operário (Atividade de Campo); Pedreiro; Pintor de Obras; Cozinheiro; Secretário da Corregedoria; Assessor IV; Assessor III; Assessor II; e Assessor I.
 
@@ -793,15 +757,7 @@ A gratificação acima fica estendida aos cargos criados no DER disposto no Anex
 
 Documento assinado eletronicamente por Santicleia da Costa Portela, Assessor(a), em 25/05/2020, às 21:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011699013 e o código CRC 8075FE3A.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº SEI nº 0011699013 0005.201031/2020-98
-
-Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 18
-
 Diário Oficial do Estado de Rondônia nº 96 Disponibilização: 22/05/2020 Publicação: 21/05/2020
-
-GOVERNADORIA - CASA CIVIL
 
 LEI COMPLEMENTAR N° 1.060, DE 21 DE MAIO DE 2020. Altera, acresce dispositivos e desmembra Tabela de Cargos da Lei Complementar nº 965, de 20 de dezembro de 2017 e dá outras providências.
 
@@ -829,11 +785,7 @@ VI - executar políticas habitacionais definidas pelo Governo do Estado;
 
 VII - elaborar projetos de saneamento básico estabelecendo diretrizes no que concerne aos planos e projetos a seu cargo;
 
-VIII - analisar e aprovar programas de trabalho específicos da área de construção civil, bem como orçamentos correspondentes verificando a adequação
-
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 19
-
-da distribuição de recursos e consolidação dos elementos componentes;
+VIII - analisar e aprovar programas de trabalho específicos da área de construção civil, bem como orçamentos correspondentes verificando a adequação da distribuição de recursos e consolidação dos elementos componentes;
 
 IX - promover estudos para a elaboração do programa anual de construção, manutenção e reforma dos prédios estaduais, em articulação com as Unidades interessadas;
 
@@ -870,8 +822,6 @@ Anexo II da Lei Complementar nº 965, de 2017, passa a vigorar conforme o Anexo 
 **Art. 6º.** Os atuais ocupantes de Cargos de Direção Superior e Função Gratificada que forem exonerados e nomeados em função da reestruturação de que trata esta Lei Complementar, sem descontinuidade do vínculo, ficam excepcionalmente dispensados da apresentação da documentação exigida no ato da nomeação.
 
 **Art. 7º.** Fica o Governador do Estado autorizado a, por meio de Decreto, renomear, remanejar, transformar, fundir ou cindir Cargos de Direção Superior - CDS e Funções Gratificadas - FG, no âmbito de um mesmo órgão ou entidade da
-
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 20
 
 Estrutura Organizacional da Administração Pública Estadual Direta e Indireta, desde que não resulte em aumento de despesas.
 
@@ -915,8 +865,6 @@ Assessor VII 5 CDS-07
 
 Assessor de Gabinete 2 CDS-07
 
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 21
-
 Assessor do Gabinete da Direção Adjunta 1 CDS-07
 
 Assessor V 12 CDS-05
@@ -964,8 +912,6 @@ Chefe do Contencioso e Administrativo 1 CDS-09
 Assessor de Procurador 6 CDS-07
 
 Chefe de Cartório da Procuradoria 1 CDS-05
-
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 22
 
 Coordenadoria Administrativa e Financeira - CAF 1 CDS-13
 
@@ -1015,8 +961,6 @@ Chefe de Seção de Controle de Fornecedores e 1 CDS-05 Protocolo
 
 Chefe de Seção de Almoxarifado 1 CDS-05
 
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 23
-
 Chefe de Seção de Arquivo 1 CDS-05
 
 Gerente de Transportes 1 CDS-08
@@ -1064,8 +1008,6 @@ Assessor Técnico da CPPOO 5 CDS-08
 Assessor Técnico I 1 CDS-03
 
 Gerente de Contratos e Fiscalização 1 CDS-08
-
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 24
 
 Assessor Técnico de Gerência 1 CDS-05
 
@@ -1117,8 +1059,6 @@ Coordenador de Usina 1 CDS-13
 
 Assessor Técnico do Coordenador de Usina 2 CDS-04
 
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 25
-
 Gerente da Usina CBUQ 1 CDS-09
 
 Chefe de Operações da Usina 1 CDS-02
@@ -1168,8 +1108,6 @@ Chefe de Equipe de Obras de Arte 1 CDS-02
 Chefe de Campo 2 CDS-03
 
 Gerente da Usina CBUQ 1 CDS-09
-
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 26
 
 Chefe de Operações da Usina 1 CDS-02
 
@@ -1221,8 +1159,6 @@ Chefe de Equipe I 1 CDS-01
 
 Chefe de Equipe Administrativa 1 CDS-01
 
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 27
-
 Chefe de Oficina 1 CDS-01
 
 Chefe de Pátio 1 CDS-01
@@ -1273,7 +1209,53 @@ Chefe de Equipe I 1 CDS-01
 
 Chefe de Equipe Administrativa 1 CDS-01
 
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 28
+Chefe de Oficina 1 CDS-01
+
+Chefe de Pátio 1 CDS-01
+
+Chefe de Equipe de Obras de Arte 1 CDS-02
+
+Chefe de Campo 3 CDS-03
+
+Residente 1 CDS-09
+
+Assessor Técnico I 1 CDS-03
+
+Chefe de Equipe I 1 CDS-01
+
+Chefe de Equipe Administrativa 1 CDS-01
+
+Chefe de Oficina 1 CDS-01
+
+Chefe de Pátio 1 CDS-01
+
+Chefe de Equipe de Obras de Arte 1 CDS-02
+
+Chefe de Campo 3 CDS-03
+
+Residente 1 CDS-09
+
+Assessor Técnico I 1 CDS-03
+
+Chefe de Equipe I 1 CDS-01
+
+Chefe de Equipe Administrativa 1 CDS-01
+
+Chefe de Oficina 1 CDS-01
+
+Chefe de Pátio 1 CDS-01
+
+Chefe de Equipe de Obras de Arte 1 CDS-02
+
+Chefe de Campo 3 CDS-03
+
+Residente 1 CDS-09
+
+Assessor Técnico I 1 CDS-03
+
+Chefe de Equipe I 1 CDS-01
+
+Chefe de Equipe Administrativa 1 CDS-01
 
 Chefe de Oficina 1 CDS-01
 
@@ -1325,8 +1307,6 @@ Chefe de Equipe Administrativa 1 CDS-01
 
 Chefe de Oficina 1 CDS-01
 
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 29
-
 Chefe de Pátio 1 CDS-01
 
 Chefe de Equipe de Obras de Arte 1 CDS-02
@@ -1377,59 +1357,7 @@ Chefe de Oficina 1 CDS-01
 
 Chefe de Pátio 1 CDS-01
 
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 30
-
 Chefe de Equipe de Obras de Arte 1 CDS-02
-
-Chefe de Campo 3 CDS-03
-
-Residente 1 CDS-09
-
-Assessor Técnico I 1 CDS-03
-
-Chefe de Equipe I 1 CDS-01
-
-Chefe de Equipe Administrativa 1 CDS-01
-
-Chefe de Oficina 1 CDS-01
-
-Chefe de Pátio 1 CDS-01
-
-Chefe de Equipe de Obras de Arte 1 CDS-02
-
-Chefe de Campo 3 CDS-03
-
-Residente 1 CDS-09
-
-Assessor Técnico I 1 CDS-03
-
-Chefe de Equipe I 1 CDS-01
-
-Chefe de Equipe Administrativa 1 CDS-01
-
-Chefe de Oficina 1 CDS-01
-
-Chefe de Pátio 1 CDS-01
-
-Chefe de Equipe de Obras de Arte 1 CDS-02
-
-Chefe de Campo 3 CDS-03
-
-Residente 1 CDS-09
-
-Assessor Técnico I 1 CDS-03
-
-Chefe de Equipe I 1 CDS-01
-
-Chefe de Equipe Administrativa 1 CDS-01
-
-Chefe de Oficina 1 CDS-01
-
-Chefe de Pátio 1 CDS-01
-
-Chefe de Equipe de Obras de Arte 1 CDS-02
-
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 31
 
 Chefe de Campo 3 CDS-03
 
@@ -1479,8 +1407,6 @@ TOTAL 415
 
 DOS CARGOS DE DIREÇÃO SUPERIOR DA SECRETARIA DE ESTADO DE OBRAS E SERVIÇOS PÚBLICOS - SEOSP
 
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 32
-
 Cargos Quant. Símbolo
 
 Secretário de Estado 1 SUBSÍDIO
@@ -1529,8 +1455,6 @@ Membros de Comissão de Produtividade 3 4
 
 TOTAL 4
 
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 33
-
 ## ANEXO III
 
 TABELA DE PRODUTIVIDADE
@@ -1548,9 +1472,3 @@ Gerente IV; Gerente III; Gerente II; Gerente I; Chefe de Núcleo III; R$ 02 Asse
 Chefe de Equipe II; Chefe de Equipe I; Auxiliar de Laboratório; e R$ 03 30% a 100% Auxiliar de Topografia. 1.500,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 20:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011659707 e o código CRC 5DDFC6B8.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº SEI nº 0011659707 0005.201031/2020-98
-
-Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 34

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 365, de 22 de dezembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 365, DE 22 DE DEZEMBRO DE 2016.
 
 DISPÕE sobre a criação do “Programa Estadual de Combate e Prevenção ao Câncer de Pele” junto aos pescadores profissionais do Estado do Amazonas.
@@ -41,5 +39,3 @@ IV - consulta a especialistas e acesso aos exames e tratamentos necessários.
 **Art. 4.º** As despesas decorrentes da presente Lei correrão por conta de verbas próprias, consignadas em orçamento, suplementadas quando necessárias.
 
 **Art. 5.º** Esta Lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

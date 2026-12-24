@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.423, de 12 de agosto de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3423 de 12/08/2009
 
 ALTERA, na forma que especifica, a Lei Delegada n.º 84, de 18 de maio de 2007, e estabelece outras providências.

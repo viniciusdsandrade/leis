@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL
-
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o parágrafo 60 do artigo 89 da Constituição Estadual, Promulga a seguinte Lei:
 
 LEI Nº 6107 de 05 de julho de 1999. CONSIDERA DE UTILIDADE PÚBLICA, A ASSOCIAÇÃO COMUNITÁRIA DOS MORADORES E AMIGOS DO CONJUN TO RESIDENCIAL PREFEITO JOÃO SAMPAIO II, EM MACEIÓ-AL..

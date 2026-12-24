@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.482, de 15 de maio de 2019
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N. 4.482, DE 15 DE MAIO DE 2019.
 
 Autoriza o Poder Executivo a abrir crédito suplementar por excesso de arrecadação, até o montante de R$ 200.000,00, em favor da Unidade Orçamentária: Superintendência da Juventude, Cultura, Esporte e Lazer - SEJUCEL.
@@ -56,8 +54,4 @@ TRANSF ADVINDAS EMENDAS PARL 17180811 A 0216 200.000,00 INDIVIDUAIS
 
 TOTAL R$ 200.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5935451 e o código CRC ADF95B2C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.116319/2019-77 SEI nº 5935451
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

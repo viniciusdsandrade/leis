@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.909, de 01 de junho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.909, DE 1.º DE JUNHO DE 2022. DISPÕE sobre a colocação de placa informativa em obra pública paralisada no Estado do Amazonas, contendo a exposição dos motivos de sua interrupção.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -44,5 +42,3 @@ IV – a previsão de retomada dos trabalhos.
 **Art. 4º** Decorrido o prazo de paralisação de que trata o art. 1º desta Lei, o órgão público e/ou empresa responsável pela obra deverá remeter à Assembleia Legislativa do Amazonas e ao Tribunal de Contas do Estado, no prazo de 30 (trinta) dias, relatório que apresente os motivos da paralisação da obra pública.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

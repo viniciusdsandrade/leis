@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.862, de 28 de fevereiro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3862 de 28/02/2013
 
 DISPÕE sobre a Taxa de Utilização dos Serviços Especiais do Corpo de Bombeiros Militar do Estado do Amazonas - TUSEBM e dá outras providências.

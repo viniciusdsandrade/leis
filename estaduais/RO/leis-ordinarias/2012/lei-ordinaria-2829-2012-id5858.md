@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.829, de 22 de agosto de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.829 , DE 22 DE AGOSTO DE 2012.
 
 Declara de utilidade pública a Associação Beneficente da Força Jovem Independente do Município de Porto Velho - AFORJI.

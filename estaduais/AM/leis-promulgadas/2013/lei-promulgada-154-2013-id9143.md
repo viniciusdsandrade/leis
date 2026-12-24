@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 154, de 05 de junho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 154 de 05/06/2013
 
 ALTERA a Lei n. 3.013, de 14 de dezembro de 2005, que “DISPÕE sobre o Plano de Cargos, Carreiras e Remuneração da esfera administrativa da Assembleia Legislativa do Estado do Amazonas, e dá outras providências”.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 3.º** Ficam criados 02 cargos de Auxiliar de Bancada 1, para cada gabinete parlamentar, com remuneração equivalente a setenta por cento do valor do cargo de Auxiliar de Bancada e 01 CC3 e 03 CC7 na estrutura orgânico funcional deste Poder.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.355, de 30 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3355 de 30/12/2008
 
 DISPÕE sobre a redefinição dos limites territoriais da ÁREA DE PROTEÇÃO AMBIENTAL DA MARGEM DIREITA DO RIO NEGRO, SETOR PADUARI-SOLIMÕES, criada pelo Decreto n° 16.498, de 2 de abril de 1995, e redelimitada pela

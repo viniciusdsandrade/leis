@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.184, de 22 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.184, DE 22 DE NOVEMBRO DE 2024.
 
 INSTITUI a Semana de Conscientização do Transtorno do Desenvolvimento da Linguagem (TDL) no Estado do Amazonas.
@@ -38,5 +36,3 @@ III – estimular uma ação proativa do Estado em direção à construção de 
 **Art. 3º** O Poder Executivo poderá firmar convênios e parcerias com entidades sem fins lucrativos e instituições de apoio para promover a Semana Estadual de Conscientização do Transtorno do Desenvolvimento da Linguagem (TDL), instituída por esta Lei.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

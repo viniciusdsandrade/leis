@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 · Auto~l..!..1~~~...L.ll.~~~ o.o.e
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 741, DE 23 DE OUTUBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao TC PM Antônio Matias de Alcântara.

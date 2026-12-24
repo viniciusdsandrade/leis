@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.006, de 30 de julho de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1006 ,DE30 DE JULHO DE 2001.
 
 Dispõe sobre a obrigatoriedade de instalação de porta giratória com detector de metais nos estabelecimentos bancários.

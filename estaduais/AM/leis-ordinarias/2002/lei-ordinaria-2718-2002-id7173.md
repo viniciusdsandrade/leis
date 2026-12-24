@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.718, de 08 de janeiro de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2718 de 08/01/2002
 
 AUTORIZA o Poder Executivo a alienar os imóveis que especifica e dá outras providências.

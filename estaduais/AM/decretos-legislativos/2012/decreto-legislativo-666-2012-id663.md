@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 666, de 14 de agosto de 2012
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 666 de 17/08/2012 Ementa:
 
 APROVA os nomes constantes no anexo único, indicados pelo Secretário de Estado de Segurança Pública, para recondução, dispensa e designação dos membros dos Conselhos de Justificação e de Disciplina da Polícia Militar e do Corpo de Bombeiros Militar do Estado do Amazonas.

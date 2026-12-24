@@ -34,5 +34,3 @@ RESOLUÇÃO LEGISLATIVA:
 RELAÇÃO DO MATERIAL INSERVÍVEL
 
 01 – 02 Mesas em Madeira S/PL; 02 – 06 Cadeiras fixas s/braços S/PL; 03 – 01 Poltrona Fixa c/braços S/PL; 04 – 01 Máquina de escrever marca OLIVETTI PL – 0766.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI N° 323 DE 17 DE JULHO DE 1991.
 
 Dispõe sobre as Diretrizes Orça mentárias para o ano de 1992, e dá outras providências.
@@ -155,8 +153,6 @@ I - das contribuições sociais a que se refere o artigo 235, incisos I, II e II
 
 II - de receitas próprias dos órgãos, fundos e entidades que integram exclusivamente o orçamento de que trata esta Seção;
 
-GOVERNADORIA
-
 III - de outras receitas.
 
 **Art. 16** - A proposta orçamentária da segurida de social, a ser apresentada ao órgão central do sistema de pia nejamento, será elaborada por comissão especial,constituída por representantes das Secretarias e demais órgãos responsáveis pe Ias ações incluídas no orçamento de que trata esta Seção.
@@ -249,8 +245,6 @@ g) - Outras Despesas de Capital.
 
 •' i"V
 
-GOVERNADORIA
-
 Ia indicação suscinta de metas que caracterizam o produto espe rado da ação pública.
 
 **Art. 25** - Acompanharão o projeto de lei orça mentãria a que se refere o artigo 36 desta Lei:
@@ -282,8 +276,6 @@ dos previstos nos três orçamentos do Estado;
 VI - demonstrativos da despesa por grupo de des^ pesa e fonte de recursos, identificando os valores de cada um dos orçamentos fiscal e da seguridade social, a nível global e por órgão;
 
 VII - demonstrativo a nível de projeto e ativida de, contendo toda a programação orçamentária da unidade Encar gos Gerais do Estado - Recursos sob a supervisão das Secretarias de Estado do Planejamento e Coordenação Geral e Secretaria de Estado da Fazenda, bem como aquelas relativas â concessão de quaisquer empréstimos e financiamentos, com respectivos subs.í dios quando houver, no âmbito das demais unidades orçamentárias dos orçamentos fiscal e da seguridade social;
-
-GOVERNADORIA
 
 VIII - demonstrativos sintéticos dos orçamentos globais de cada uma das empresas que trata o artigo 22 desta Lei, a nível de grupo de despesa e com indicação das fontes de recursos para atender a cada um grupo de despesa;
 

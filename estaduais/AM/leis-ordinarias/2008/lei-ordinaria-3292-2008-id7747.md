@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.292, de 09 de setembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3292 de 09/09/2008
 
 ALTERA os artigos 2°, 4°, 7° e o Anexo Único da

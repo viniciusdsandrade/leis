@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.592, de 28 de outubro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.592, DE 28 DE OUTUBRO DE 2011.
 
 Declara de utilidade pública a Associação Beneficente de Assistência Social as Mulheres de Guajará-Mirim e Regiões-ASBEM.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.871, de 19 de março de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3871 de 19/03/2013
 
 ALTERA, na forma que especifica, os Anexos I, III, IV e V da Lei n. 3.469, de 24 de dezembro de 2009, que instituiu o Plano de Cargos, Carreiras e Remuneração dos Servidores do Quadro de Pessoal Permanente do Sistema Estadual de Saúde do Amazonas.

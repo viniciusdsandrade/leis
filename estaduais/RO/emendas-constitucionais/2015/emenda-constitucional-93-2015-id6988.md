@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 93, de 28 de janeiro de 2015
 
-Assembléia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 093/2015
 
 Altera os artigos 33 e 35 da Constituição Estadual.

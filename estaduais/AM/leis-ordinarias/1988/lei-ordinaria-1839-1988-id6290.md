@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.839, de 18 de maio de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1839 de 18/05/1988
 
 REAJUSTA os vencimentos, salários, soldos e proventos dos servidores públicos civis e militares e dá outras providências. Errata no D.O.E. n. 26.485 de 23.05.88

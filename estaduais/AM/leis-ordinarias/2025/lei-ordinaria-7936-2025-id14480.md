@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.936, de 18 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.936 DE 18 DE NOVEMBRO DE 2025. DISPÕE sobre o direito de os estudantes portadores da doença celíaca poderem levar seu próprio alimento para instituições de Ensino públicas ou privadas Estado do Amazonas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -38,5 +36,3 @@ IV – incentivar a capacitação de seus profissionais para lidar com as especi
 **Art. 4º** O Poder Executivo poderá regulamentar a presente Lei, no que couber, para garantir a sua efetiva aplicação.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

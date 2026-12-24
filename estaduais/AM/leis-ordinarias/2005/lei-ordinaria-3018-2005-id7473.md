@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.018, de 27 de dezembro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 3018 de 27/12/2005
 
 CORRIGE o Quadro I - Previsão da Receita por Categoria Econômica da Lei n° 2.930, de 21 de dezembro de 2004, que Estima a Receita e Fixa a Despesa do Estado do Amazonas para o exercício financeiro de 2005, e dá outras providências.

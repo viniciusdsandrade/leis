@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 224 Disponibilização: 12/11/2021 Publicação: 12/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.150, DE 12 DE NOVEMBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 2.929.753,46, em favor da Unidade Orçamentária Departamento Estadual de Estradas de Rodagem e Transportes - DER.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -41,8 +39,6 @@ ESTADUAL DE ESTRADAS 2.929.753,46 DE RODAGEM E
 
 ## ANEXO II
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24435329&in… 1/2
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 ESTADUAL DE ESTRADAS DE 2.929.753,46 RODAGEM E
@@ -50,9 +46,3 @@ ESTADUAL DE ESTRADAS DE 2.929.753,46 RODAGEM E
 11.025.28.846.0000.0221 DE SENTENÇAS 339091 0100 2.929.753,46
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/11/2021, às 12:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022019438 e o código CRC 892EC250.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.312075/2021-76 SEI nº 0022019438
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24435329&in… 2/2

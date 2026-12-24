@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 547, de 29 de maio de 2013
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 547/2013 de 29/05/2013
 
 Ementa: INSTITUI e REGULAMENTA o Programa de Estágio Acadêmico no âmbito da Assembleia Legislativa do Estado do Amazonas, previsto no art. 40 da Lei Estadual n. 3.013/2005, e dá outras providências.

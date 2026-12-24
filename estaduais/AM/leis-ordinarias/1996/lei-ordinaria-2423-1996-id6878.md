@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.423, de 10 de dezembro de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2423 de 10/12/1996
 
 DISPÕE sobre a Lei Orgânica do Tribunal de Contas do Estado do Amazonas.

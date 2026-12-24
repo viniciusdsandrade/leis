@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 249 Disponibilização: 29/12/2022 Publicação: 29/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.174, DE 28 DE DEZEMBRO DE 2022.
 
 Dispõe sobre a criação de unidades judiciárias no âmbito do 1° Grau do Poder Judiciário do Estado de Rondônia, altera a Lei Complementar n° 94, de 3 de novembro de 1993, que “Dispõe sobre o Código de Organização e Divisão Judiciária do Estado de Rondônia.”, a Lei Complementar n° 926, de 21 de dezembro de 2016, que “Altera a Lei Complementar n° 94 que ‘Dispõe sobre o Código de Organização e Divisão Judiciária do Estado de Rondônia.’ ”e revoga a Lei n° 656, de 22 de maio 1996, que “Dispõe sobre os Juizados Especiais Cíveis e Criminais no Estado de Rondônia, e dá outras providências.”.
@@ -43,7 +41,7 @@ II - 1 (um) cargo para o 2° Juizado de Violência Doméstica e Familiar Contra 
 
 III - 1 (um) cargo para o 5° Juizado Especial Cível da Comarca de Porto Velho;
 
-IV - 1 (um) cargo para o 2° Juizado Especial Cível e Criminal da Comarca de Ariquemes; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35277932&in… 1/7
+IV - 1 (um) cargo para o 2° Juizado Especial Cível e Criminal da Comarca de Ariquemes;
 
 V - 1 (um) cargo para o 2° Juizado Especial Cível e Criminal da Comarca de Cacoal;
 
@@ -89,8 +87,6 @@ III - os Juizados Especiais.
 
 I - processar e julgar os recursos interpostos contra decisões dos Juizados Especiais;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35277932&in… 2/7
-
 II - embargos de declaração de suas próprias decisões; e
 
 III - processar e julgar os mandados de segurança e os habeas corpus impetrados contra atos dos Juízes de Direito dos Juizados Especiais.
@@ -131,8 +127,6 @@ III - atender à constante necessidade de crescimento estrutural do Poder Judici
 
 IV - suprir, na Comarca de Porto Velho, a falta decorrente da convocação de:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35277932&in… 3/7
-
 a) 6 (seis) juízes(as) auxiliares, prevista nos artigos 18 e 24 deste Código;
 
 b) 6 (seis) juízes(as) para auxiliar em outros órgãos administrativos e substituir nos órgãos jurisdicionais do Tribunal de Justiça.
@@ -165,22 +159,10 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 QUANTITATIVO DE UNIDADES JUDICIÁRIAS NO 1º GRAU DO PODER JUDICIÁRIO DO ESTADO DE RONDÔNIA Quantitativo de Unidades Entrância Comarca Judiciárias (Art. 93-A) Porto Velho 42 3ª Entrância Ji-Paraná 11 Total da 3ª Entrância 53
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35277932&in… 4/7
-
 Ariquemes 9 Buritis 2 Cacoal 8 Cerejeiras 2 Colorado D`Oeste 2 Espigão D´Oeste 2 2ª Entrância Guajará-Mirim 5 Jaru 4 Ouro Preto D`Oeste 4 Pimenta Bueno 4 Presidente Médici 2 Rolim de Moura 4 Vilhena 7 Total da 2ª Entrância 55 Alta Floresta D´Oeste 1 Alvorado D´Oeste 1 Costa Marques 1 Machadinho D´Oeste 1 Mirante da Serra 1 1ª Entrância Nova Brasilândia D´Oeste 1 Nova Mamoré 1 São Francisco do Guaporé 1 São Miguel do Guaporé 1 Santa Luzia D´oeste 1 Total da 1ª Entrância 10 TOTAL DAS UNIDADES JUDICIÁRIAS 118
 
 ANEXO II QUANTITATIVO DE CARGOS DE JUÍZ DE DIREITO DO PODER JUDICIÁRIO DO ESTADO DE RONDÔNIA Quantitativo de cargos de Juiz de Direito Para as Para o Para as Para substituições Turmas 2º Juízo ENTRÂNCIA COMARCA unidades das convocações TOTAL Recursais (Art. judiciárias do TJRO (Art. 93- GERAL (Art. 93-B, 93-B, (Art. 93-B, I) B, IV) II) III) Porto Velho 42 6 10 12 70 3ª Entrância Ji-Paraná 11 11 Total da 3ª Entrância 53 6 10 12 81
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35277932&in… 5/7
-
 Ariquemes 9 9 Buritis 2 2 Cacoal 8 8 Cerejeiras 2 2 Colorado 2 2 D`Oeste Espigão D 2 2 ´Oeste Guajará- 5 5 Mirim 2ª Entrância Jaru 4 4 Ouro Preto 4 4 D`Oeste Pimenta 4 4 Bueno Presidente 2 2 Médici Rolim de 4 4 Moura Vilhena 7 7 Total da 2ª Entrância 55 0 0 0 55 Alta Floresta 1 1 D´Oeste Alvorado D 1 1 ´Oeste Costa 1 1 Marques Machadinho D 1 1 ´Oeste Mirante da 1 1 Serra 1ª Entrância Nova Brasilândia D 1 1 ´Oeste Nova Mamoré 1 1 São Francisco 1 1 do Guaporé São Miguel do 1 1 Guaporé Santa Luzia D 1 1 ´oeste Total da 1ª Entrância 10 0 0 0 10 Sub-Total 118 6 10 12 146
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/12/2022, às 15:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034772759 e o código CRC 72C455C7.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35277932&in… 6/7
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.072388/2022-14 SEI nº 0034772759
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35277932&in… 7/7

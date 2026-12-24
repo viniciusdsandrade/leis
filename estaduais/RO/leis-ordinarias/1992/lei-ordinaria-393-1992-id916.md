@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI NO 393 DE 09 DE ABRIL DE 1992. Matéria vetada pelo Governador do Estado mantida pela Assembléia Legislativa, do Projeto de Lei que "Autoriza o Poder Executivo a conceder isenção de taxas pa ra desmatamento em pequenas propriedades rurais". A Assembléia Legislativa do Estado de Rondô nia manteve, e eu, Silvernani santos, Presidente da Assem bléia Legislativa, nos $ 70 do Art. 42 da Constituição Es tadual, promulgo a seguinte Lei:
 
 **Art. 1º** - Fica isento de taxas, o desmatamen to de até 08 (oito) hectares, em pequenas propriedades ru rais, no Estado de Rondônia.

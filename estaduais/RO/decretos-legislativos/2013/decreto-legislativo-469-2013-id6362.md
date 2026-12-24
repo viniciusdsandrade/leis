@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 469, de 12 de junho de 2013
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 469, DE 12 DE JUNHO DE 2013
 
 Concede Medalha do Mérito Legislativo ao Senhor Héverton Alves de Aguiar, Procurador-Geral de Justiça do Ministério Público do Estado de Rondônia,

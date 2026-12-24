@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 977, de 03 de maio de 2018
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEICOMPI EMENTAR N. 977, DE 3 DE MAIO DE 2018.
 
 Altera e acrescenta Anexo ã Lei Complementar n" 965, de 21) de dezembro de 201 7, que "Dispõe sobre a organização c estrutura do Poder Executivo do Estado de Rondônia e dá outras providências.", e dá outras providencias.

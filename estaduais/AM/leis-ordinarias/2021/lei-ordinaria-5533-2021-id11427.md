@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.533, de 14 de julho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.533, DE 14 DE JULHO DE 2021.
 
 PROÍBE a troca de medidores e padrões de energia elétrica, como de similares, instalados pelas concessionárias e prestadoras de fornecimento de energia elétrica, sem a devida comunicação prévia ao consumidor.
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único.** A empresa concessionária deverá notificar o consumidor responsável pela unidade consumidora 72 (setenta e duas) horas antes da execução do serviço.
 
 **Art. 3.º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

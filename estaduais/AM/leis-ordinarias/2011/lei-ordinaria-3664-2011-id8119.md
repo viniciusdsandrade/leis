@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.664, de 28 de novembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3664 de 28/11/2011
 
 DISPÕE sobre a obrigatoriedade das casas de shows, boates, salões de festas e estabelecimentos similares exibirem advertência sobre o perigo da associação entre bebida alcoólica e direção no trânsito, e dá outras providências.
@@ -48,5 +46,3 @@ IV - as mensagens deverão seguir o mesmo padrão e dizeres àqueles postados em
 **Art. 5º.** O prazo para adequações ao cumprimento desta lei é de até 90 (noventa) dias a contar da data da sua publicação.
 
 **Art. 6º.** Esta lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

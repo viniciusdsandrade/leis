@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.938, de 09 de outubro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3938 de 09/10/2013
 
 AUTORIZA o Poder Executivo Estadual a conceder subsídio para custeio do serviço público de transporte coletivo urbano convencional de passageiros, no município de Manaus.
@@ -28,5 +26,3 @@ AUTORIZA o Poder Executivo Estadual a conceder subsídio para custeio do serviç
 **Art. 3.º** A concessão do subsídio a que se refere esta Lei vigorará até a próxima revisão tarifária anual, limitada a 31 de dezembro de 2014.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

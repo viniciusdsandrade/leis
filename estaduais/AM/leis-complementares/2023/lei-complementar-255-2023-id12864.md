@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 255, de 05 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 255, DE 5 DE DEZEMBRO DE 2023.
 
 MODIFICA dispositivos da Lei Complementar nº 17, de 23 de janeiro de 1997, que dispõe sobre a Divisão e Organização Judiciária do Estado do Amazonas, bem como sobre o Regime Jurídico da Magistratura e a Organização dos Serviços Auxiliares da Justiça.
@@ -34,5 +32,3 @@ b) em instância única, o processo especial de indignidade ou incompatibilidade
 c) em instância única, os processos de perda da graduação das praças da Polícia Militar e do Corpo de Bombeiros Militar, na forma do Regimento Interno do Tribunal de Justiça do Estado do Amazonas;”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2098, DE 3 DE JULHO DE 2009. Autoriza a contratação, em caráter excepcional, para o cargo de Agente de Escolta e Vigilância Penitenciária, a fim de atender necessidade temporária de excepcional interesse público.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

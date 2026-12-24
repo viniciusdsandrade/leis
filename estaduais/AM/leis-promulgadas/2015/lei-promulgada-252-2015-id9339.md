@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 252, de 31 de março de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 252 de 31/03/2015
 
 DISPÕE sobre a divulgação dos direitos da criança, do adolescente e do idoso, nos materiais escolares impressos no Estado do Amazonas.
@@ -30,5 +28,3 @@ LEI PROMULGADA:
 **Art. 2.º** Fica a Secretaria de Estado de Educação e Qualidade do Ensino - SEDUC, através de seu setor competente a regulamentação da referida lei para a inclusão do texto no material.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

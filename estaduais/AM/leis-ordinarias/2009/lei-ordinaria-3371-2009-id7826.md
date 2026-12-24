@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.371, de 28 de abril de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3371 de 28/04/2009
 
 RATIFICA o Protocolo de Intenções firmado entre o Estado do Amazonas e os Municípios de Amaturá, Atalaia do Norte, Benjamin Constant, Fonte Boa, Jutaí, Santo Antônio do Içá, São Paulo de Olivença, Tabatinga e Tonantins, com finalidade de constituir um Consórcio Público de Saneamento Básico, e dá outras providências.

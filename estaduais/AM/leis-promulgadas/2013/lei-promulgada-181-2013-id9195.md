@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 181, de 26 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 181 de 26/12/2013
 
 CRIA o Selo “Empresa com Entretenimento Responsável” no âmbito do Estado do Amazonas.

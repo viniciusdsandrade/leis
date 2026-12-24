@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.296, de 17 de dezembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4296 de 18/01/2016
 
 INSTITUI a gratuidade na utilização de banheiros públicos, em todo Estado do Amazonas, para pessoas com idade igual ou superior a 60 (sessenta) anos.
@@ -26,5 +24,3 @@ INSTITUI a gratuidade na utilização de banheiros públicos, em todo Estado do 
 **Art. 2.º** Para o fim do disposto nesta Lei, nos casos de recusa ao seu cumprimento, poderá a respectiva vítima solicitar ajuda para o exercício de seu direito a qualquer agente de segurança pública da Polícia Militar, Polícia Civil ou Guarda Municipal, que estejam próximos do local da ocorrência, independente dos demais procedimentos, previstos em Lei nos casos de constrangimento a que for submetida à pessoa idosa.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

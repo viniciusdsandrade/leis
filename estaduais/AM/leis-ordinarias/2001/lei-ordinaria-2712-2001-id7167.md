@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.712, de 28 de dezembro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2712 de 28/12/2001
 
 DISCIPLINA a Política Estadual de Recursos Hídricos, estabelece o Sistema Estadual de Gerenciamento de Recursos Hídricos. (Texto consolidado na forma do art. 3º da Lei nº 2.940/2004)

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 141, de 09 de outubro de 1995
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI COMPLEMENTAR NQ 141 , DE 0 9 DE OUTUBRO DE 19 95
 
 Dá nova redação ao "caput" do Art. 1° e acrescenta parágrafo único à Lei Complementar nQ 135, de 11 de julho de 1995.

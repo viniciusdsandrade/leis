@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.316, de 25 de novembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3316 de 25/11/2008
 
 AUTORIZA a Superintendência Estadual de Habitação - SUHAB a doar ao Estado do Amazonas, o imóvel que especifica.
@@ -32,5 +30,3 @@ IV - OESTE - limitando-se com terras da SUHAB, por duas linhas quebradas ligando
 **Art. 2º** - O imóvel descrito no artigo anterior destina-se à construção de Escola Padrão de 12 salas com Ginásio Coberto Poliesportivo, pela Secretaria de Estado de Educação e Qualidade do Ensino - SEDUC e no desenvolvimento de suas finalidades institucionais.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

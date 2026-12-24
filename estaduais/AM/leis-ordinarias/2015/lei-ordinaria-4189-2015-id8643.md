@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.189, de 26 de junho de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4189 de 26/06/2015
 
 AUTORIZA o Chefe do Poder Executivo a criar no Plano Plurianual - PPA 2012/2015, ação para a Secretaria de Estado da Fazenda - Encargos Gerais do Estado e a abrir crédito adicional especial no Orçamento Fiscal vigente da Administração Direta, que especifica.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.544, de 19 de agosto de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3544 de 19/08/2010
 
 PROÍBE o desconto no valor do tíquete refeição e alimentação utilizados em restaurantes, lanchonetes, supermercados e congêneres. (De autoria da Deputada Conceição Sampaio)
@@ -28,5 +26,3 @@ PROÍBE o desconto no valor do tíquete refeição e alimentação utilizados em
 **Art. 4º** - O Poder Executivo regulamentará esta lei no prazo de 60 (sessenta) dias, a contar da data de sua publicação.
 
 **Art. 5º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 'rir:'
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1400, DE 16 DE SETEMBRO DE 2004.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Estabelece a política estadual de saúde mental e assistência psiquiátrica, e dá outras providências".

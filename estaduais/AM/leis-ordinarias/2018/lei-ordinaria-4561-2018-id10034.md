@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.561, de 05 de março de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.561, DE 5 DE MARÇO DE 2018.
 
 DISPÕE sobre a obrigatoriedade da instalação de placas com orientações sobre a forma correta de utilização de aparelhos de ginástica nas academias ao ar livre existentes no âmbito do Estado do Amazonas.
@@ -38,5 +36,3 @@ III - hidratação antes, durante, e depois da prática de exercícios físicos.
 **Art. 2.º** As despesas decorrentes da execução desta Lei correrão à conta de dotação própria alocada no orçamento do Poder Executivo.
 
 **Art. 3.º** Esta Lei entra em vigor após decorridos 90 (noventa) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

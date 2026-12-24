@@ -37,9 +37,7 @@ II - locação de imóvel sob medida: contrato de aluguel que tem por objeto, im
 
 III - valor da locação sob medida: montante devido pelo uso do imóvel, somado à possível amortização do investimento feito pelo locador, excluídas as taxas condominiais, eventualmente aplicáveis;
 
-IV - memorial descritivo: documento unilateral, produzido pela Administração, no qual são especificadas as intervenções exigidas pela Administração Pública como condição para a celebração do https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10577989&in... 1/9
-
-contrato de locação, sob medida;
+IV - memorial descritivo: documento unilateral, produzido pela Administração, no qual são especificadas as intervenções exigidas pela Administração Pública como condição para a celebração do contrato de locação, sob medida;
 
 V - orçamento: documento produzido pelo locador, informando detalhadamente a composição dos custos, com quantitativos e preços unitários, para fazer frente ao atendimento das especificações constantes do memorial descritivo, que deverá ser avaliado e aprovado pela Administração;
 
@@ -65,7 +63,7 @@ III - justificativa fundamentada para aprovação da proposta de locação.
 
 **§ 4º.** Caberá ao contratado a realização de todos os serviços de manutenção predial, incluídas nestas a manutenção estrutural, elétrica, hidrossanitária, hidráulica e, se for o caso, de equipamentos permanentes e acessórios, deixando o imóvel em plenas condições de uso, durante todo o período do contrato.
 
-**§ 5º.** No caso de locação sob medida para atendimento às áreas de saúde, educação, segurança pública e sistema penitenciário, o memorial descritivo deverá observar as normas específicas de construção de cada uma das referidas áreas, sem prejuízo da Administração incluir disposições sobre equipamentos permanentes e acessórios indispensáveis às funções básicas do imóvel a ser locado. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10577989&in... 2/9
+**§ 5º.** No caso de locação sob medida para atendimento às áreas de saúde, educação, segurança pública e sistema penitenciário, o memorial descritivo deverá observar as normas específicas de construção de cada uma das referidas áreas, sem prejuízo da Administração incluir disposições sobre equipamentos permanentes e acessórios indispensáveis às funções básicas do imóvel a ser locado.
 
 **Art. 4º.** A decisão pela locação sob medida deverá ser baseada em estudos técnicos, • pareceres e documentos comprobatórios que justifiquem tal opção contratual, incluindo a necessidade de se demonstrar que a utilização da locação sob medida mostra-se mais eficiente e favorável economicamente do que a realização de nova construção, de reforma ou readequação em imóvel próprio
 
@@ -91,7 +89,7 @@ III - justificativa fundamentada para aprovação da proposta de locação.
 
 **§ 1º.** O edital especificará, no mínimo:
 
-I - a programação orçamentária que autoriza e viabiliza a celebração do contrato; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10577989&in... 3/9
+I - a programação orçamentária que autoriza e viabiliza a celebração do contrato;
 
 SEIABC - 9350704 - Lei Complementar
 
@@ -123,7 +121,7 @@ IX - a minuta do instrumento contratual.
 
 **§ 1º.** Será impedida de participar da comissão de seleção a pessoa que, nos últimos 5 (cinco) anos, tenha mantido relação jurídica com, ao menos, 1 (um) dos participantes do chamamento público.
 
-**§ 2º.** Configurado o impedimento previsto no parágrafo anterior, deverá ser designado membro substituto que possua qualificação equivalente ao do substituído. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10577989&in... 4/9
+**§ 2º.** Configurado o impedimento previsto no parágrafo anterior, deverá ser designado membro substituto que possua qualificação equivalente ao do substituído.
 
 **§ 3º.** A Administração Pública homologará e divulgará o resultado do julgamento no Diário Oficial e em sítios eletrônicos.
 
@@ -151,7 +149,7 @@ IV - o contrato referido no caput poderá prever a reversão dos bens à Adminis
 
 #### CAPÍTULO V DO PRAZO DA LOCAÇÃO SOB MEDIDA
 
-**Art. 12.** O prazo de vigência do contrato da locação de imóvel sob medida, deverá ser compatível com a amortização dos investimentos e não será superior a 30 (trinta) anos, incluindo eventual prorrogação. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=105779898in... 5/9
+**Art. 12.** O prazo de vigência do contrato da locação de imóvel sob medida, deverá ser compatível com a amortização dos investimentos e não será superior a 30 (trinta) anos, incluindo eventual prorrogação.
 
 SEVABC - 9350704 - Lei Complementar
 
@@ -179,7 +177,7 @@ SEVABC - 9350704 - Lei Complementar
 
 I - vinculação de recursos do Estado, observado o disposto no inciso IV do artigo 167 da Constituição Federal;
 
-II - vinculação de recursos do Fundo Garantidor de Parcerias Público-Privadas - FGPPP- RO; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10577989&in... 6/9
+II - vinculação de recursos do Fundo Garantidor de Parcerias Público-Privadas - FGPPP- RO;
 
 III - contratação de seguro-garantia com companhias seguradoras, que não sejam controladas pelo Poder Público;
 
@@ -207,7 +205,7 @@ VIII - outros mecanismos admitidos no artigo 37 da Lei n° 8.245/1991.
 
 **Art. 16.** O Estado de Rondônia não terá qualquer responsabilidade ou vinculação a eventuais contratos de financiamento ou cujo objeto seja o aporte financeiro ou atividades de securitização imobiliária, firmados entre o locador e terceiros.
 
-**Art. 17.** O locador deverá admitir que prepostos da Administração Pública ingressem a qualquer momento nos locais onde se realizem as obras, reformas e demais atividades relativas à https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10577989&in... 7/9
+**Art. 17.** O locador deverá admitir que prepostos da Administração Pública ingressem a qualquer momento nos locais onde se realizem as obras, reformas e demais atividades relativas à
 
 construção, à adaptação ou ampliação do imóvel, para fins de fiscalizar a sua execução.
 
@@ -229,6 +227,6 @@ Lei Complementar.
 
 **Art. 23.** Fica acrescido o artigo 6°-A ao Decreto-Lei n° 17, de 25 maio de 1982, nos termos abaixo: "Art 6°-A. Fica o Poder Executivo Estadual autorizado a dar, em garantia pignoratícia, cotas e direitos da Companhia de Mineração de Rondônia - CMR, inclusive sobre as concessões, permissões e autorizações de lavra de minérios, no casos em que a lei atribua à Administração Pública a concessão de garantia ou contragarantia em contratos administrativos, termos de confissão de dívidas e operações de créditos em todas as suas modalidadesẠạ
 
-**Art. 24.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 12 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10577989&in... 8/9
+**Art. 24.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 12 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 9350704 e o código CRC 76B01755. Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.537552/2019-47 SEl n° 9350704 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10577989&in... 9/9
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.537552/2019-47 SEl n° 9350704

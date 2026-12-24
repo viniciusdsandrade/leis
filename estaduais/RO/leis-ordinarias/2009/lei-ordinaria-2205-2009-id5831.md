@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2205, DE 18 DE DEZEMBRO DE 2009. Autoriza o Poder Executivo Estadual a proceder a cessão de uso gratuito de área urbana de propriedade do Estado de Rondônia para a SUFRAMA.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

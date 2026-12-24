@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.817, de 11 de dezembro de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1817 de 11/12/1987
 
 AUTORIZA o Poder Executivo a contrair empréstimo externo com a entidade crediticias nacionais ou internacionais até o limite de US$ 100.000.000,00 (Cem Milhões de Dólares) ou equivalente em cruzados, e dá outras providências.
@@ -36,5 +34,3 @@ III - Firmar os contratos, aditivos e outros instrumentos públicos e particular
 **Art. 5º** - Fica o Poder Executivo Estadual autorizado a prestar ao Governo Federal as contra-garantias previstas na Portaria Interministerial nº 039, de 08 de março de 1984.
 
 **Art. 6º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

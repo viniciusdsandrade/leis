@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 358, de 21 de dezembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 358, DE 21 DE DEZEMBRO DE 2016.
 
 OBRIGA os estabelecimentos de supermercados a informar aos consumidores os caixas disponíveis para atendimento, no intuito de evitar filas desnecessárias.
@@ -29,5 +27,3 @@ LEI PROMULGADA:
 **Art. 2.º** O descumprimento do disposto nesta Lei sujeitará o estabelecimento infrator às sansões previstas na Lei n. 8.078, de 11 de setembro de 1990, Código de Defesa do Consumidor.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

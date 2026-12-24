@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.324, de 27 de abril de 2016
 
-PODER LEGISLATIVO
-
 LEI Nº 4324 de 17/05/2016
 
 AUTORIZA o Poder Executivo a realizar a compensação de dívidas reconhecidas e a equalização de custos das prestadoras de serviços públicos de distribuição de água e esgotamento sanitário na forma que especifica, e dá outras providências.

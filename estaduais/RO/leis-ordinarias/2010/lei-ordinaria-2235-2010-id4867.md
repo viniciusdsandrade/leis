@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.235, de 05 de janeiro de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2235, DE 5 DE JANEIRO DE 2010.
 
 Torna obrigatório a inclusão do logotipo do Estado de Rondônia em produtos que recebem incentivos fiscais do Estado.

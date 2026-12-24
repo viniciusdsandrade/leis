@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 380, de 13 de dezembro de 2005
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 380/2005 de 13/12/2005
 
 Ementa: INSTITUI o Manual de Cargos Efetivos, Comissionados e Funções de Confiança da esfera administrativa da Assembléia Legislativa do Estado do Amazonas e dá outras providências.

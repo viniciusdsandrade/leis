@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.275, de 15 de julho de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3275 de 15/07/2008
 
 MODIFICA o artigo 4.°, caput, e o seu inciso III, da
@@ -38,5 +36,3 @@ Lei n.° 3.259, de 30 de maio de 2008.
 **Art. 2.°** O Poder Executivo promoverá, através da Casa Civil, no prazo de quinze (15) dias, a republicação da Lei n.° 3.203, de 20 de dezembro de 2007, com texto consolidado em face das disposições desta Lei e demais alterações.
 
 **Art. 3.°** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º. de julho do corrente ano.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

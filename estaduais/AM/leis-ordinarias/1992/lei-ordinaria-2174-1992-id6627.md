@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.174, de 15 de dezembro de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2174 de 15/12/1992
 
 AMPLIA o limite para abertura de Créditos Suplementares no Curso de exercício orçamentário em vigor.
@@ -26,5 +24,3 @@ AMPLIA o limite para abertura de Créditos Suplementares no Curso de exercício 
 da na Lei nº. 2105 de 30.12.91, as suplementações autorizadas no exercício, a título de excesso de arrecadação ou outras razões previstas em Lei.
 
 **Art. 3º** - Esta Lei entrará era vigor na data de sua publicação, retroagindo seus efeitos a 01 de agosto do corrente exercício.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

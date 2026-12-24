@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.015 , DE 15 DE ABRIL DE 2013. Prorroga o prazo para adesão ao Programa de Recuperação de Créditos da Fazenda Pública Estadual relacionados com o Imposto sobre a Propriedade de Veículos Automotores, REFAZ - IPVA, instituído pela Lei n. 2.926, de 19 de dezembro de 2012.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

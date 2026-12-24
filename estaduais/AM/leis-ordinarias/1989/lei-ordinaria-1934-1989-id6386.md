@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.934, de 20 de dezembro de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1934 de 20/12/1989
 
 AUTORIZA o Poder Executivo a doar ao Serviço Nacional de Aprendizagem Industrial - SENAI, para construção de uma escola o imóvel que menciona.
@@ -26,5 +24,3 @@ AUTORIZA o Poder Executivo a doar ao Serviço Nacional de Aprendizagem Industria
 Art. 3ª - A entidade donatária obriga-se a utilizar a área exclusivamente para o fim previsto nesta lei, no prazo de 03 (três) anos, contado de sua vigência, sob pena de reversão automática do imóvel ao patrimônio do Estado.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

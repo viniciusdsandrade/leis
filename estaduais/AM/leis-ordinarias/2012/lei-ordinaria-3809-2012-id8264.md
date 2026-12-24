@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.809, de 24 de setembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3809 de 24/09/2012
 
 ALTERA, na forma que especifica, a remuneração dos servidores do Quadro de Pessoal da Fundação Televisão Rádio e Cultura do Amazonas - FUNTEC, e dá outras providências.

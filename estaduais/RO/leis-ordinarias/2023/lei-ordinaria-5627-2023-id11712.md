@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 194 Disponibilização: 16/10/2023 Publicação: 14/10/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.627, DE 13 DE OUTUBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 22.732.944,00, em favor das unidades orçamentárias Departamento Estadual de Estradas de Rodagem e Transportes - DER e Secretaria de Estado de Obras e Serviços Públicos - SEOSP.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -50,7 +48,3 @@ DEPARTAMENTO ESTADUAL DE ESTRADAS DE 16.435.582,00 RODAGEM E TRANSPORTES - DER E
 ESTADO DE OBRAS E 6.297.362,00 SERVIÇOS PÚBLICOS - SEOSP EFETUAR 27.001.15.451.2057.2428 TRANSFERÊNCIAS 444042 1.500.0 6.297.362,00 VOLUNTÁRIAS TOTAL R$ 22.732.944,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/10/2023, às 09:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0042628891 e o código CRC 64BB81C3.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003077/2023-39 SEI nº 0042628891

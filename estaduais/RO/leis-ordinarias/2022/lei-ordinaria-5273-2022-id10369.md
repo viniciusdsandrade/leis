@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 7 Disponibilização: 13/01/2022 Publicação: 12/01/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.273, DE 12 DE JANEIRO DE 2022.
 
 Dispõe sobre a concessão aos consultórios profissionais de saúde em trânsito (credenciados junto ao DETRAN) para realização de exames de aptidão física e mental, para condutores em processo de 1° habilitação, adição de categoria e mudança de categoria, conforme medidas implementadas através do Decreto n° 24.919, de 5 de abril de 2020, durante vigência do
@@ -49,8 +47,6 @@ VIII - fixação, e local visível ao profissional de saúde e pacientes, de inf
 
 **Art. 4°** Ficam estabelecidos como produtos de limpeza e higienização:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25893743&in… 1/2
-
 I - álcool em gel ou líquido;
 
 II - solução de água sanitária;
@@ -68,9 +64,3 @@ V - glucoprotamina.
 Palácio do Governo do Estado de Rondônia, em 12 de janeiro de 2022, 134° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/01/2022, às 23:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023351936 e o código CRC FCF2BFBA.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.605206/2021-13 SEI nº 0023351936
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25893743&in… 2/2

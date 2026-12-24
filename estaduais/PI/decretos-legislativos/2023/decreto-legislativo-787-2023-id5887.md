@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 787, de 31 de outubro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 06 de
-
 DECRETO LEGISLATIVO Nº 787 DE 31 DE OUTUBRO DE 2023 Dispõe sobre a atribuição de Título de Cidadania Piauiense ao Sr. Rodrigo Tolentino.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -26,14 +24,6 @@ DECRETO LEGISLATIVO
 **Art. 2º** A entrega da honraria será feita em Sessão da Assembleia Legislativa do estado do Piauí.
 
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 31 de outubro de 2023.
-
-código verificador 9853512 e o código CRC D8AF80E5.
-
-SEI nº 9853512
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9853512 SEI 00010.010266/2023-46 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 06 de
 
 OFÍCIO PRES. SGM Nº 256/2023
 
@@ -50,11 +40,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 (Assinado eletronicamente)
-
-código verificador 9862341 e o código CRC 5FF695FE.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9862341 SEI 00010.010266/2023-46 / pg. 2
-
-SEI nº 9862341
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9862341 SEI 00010.010266/2023-46 / pg. 3

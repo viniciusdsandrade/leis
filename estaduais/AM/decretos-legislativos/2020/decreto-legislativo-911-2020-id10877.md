@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 911, de 29 de abril de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 911, DE 29 DE ABRIL DE 2020.
 
 RECONHECE, para os fins do art. 65 da Lei Complementar n. 101, de 4 de maio de 2000, a ocorrência do estado de calamidade pública no Município de Itamarati, em razão da pandemia da COVID-19, com efeitos até o dia 31/12/2020, nos termos da solicitação do Prefeito Municipal de Itamarati, por meio do
@@ -35,5 +33,3 @@ DECRETO LEGISLATIVO:
 **Art. 3.º** A Assembleia constituirá Comissões Especiais, com 5 (cinco) titulares e 3 (três) suplentes, uma para cada calha de rio, para acompanhar o reconhecimento da calamidade pública nos municípios do interior.
 
 **Art. 4.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

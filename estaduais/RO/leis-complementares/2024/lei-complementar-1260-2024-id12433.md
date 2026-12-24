@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 240 Disponibilização: 23/12/2024 Publicação: 20/12/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.260, DE 20 DE DEZEMBRO DE 2024. Altera, acresce e revoga dispositivos da Lei Complementar n° 665, de 21 de maio de 2012.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -250,7 +248,3 @@ TABELA III CARGOS DE AUXILIAR DE SERVIÇO DE DEFESA AGROSILVOPASTORIL NAS HABILI
 GRAU NÍVEL A B C D E F I R$ 661,69 R$ 678,23 R$ 711,32 R$ 760,94 R$ 810,57 R$ 860,19 II R$ 681,54 R$ 698,57 R$ 732,65 R$ 783,77 R$ 834,88 R$ 886,00 III R$ 701,98 R$ 719,53 R$ 754,63 R$ 807,28 R$ 859,93 R$ 912,58 IV R$ 723,04 R$ 741,12 R$ 777,28 R$ 831,50 R$ 885,73 R$ 939,96 V R$ 744,73 R$ 763,35 R$ 800,59 R$ 856,45 R$ 912,30 R$ 968,16 VI R$ 767,08 R$ 786,25 R$ 824,61 R$ 882,14 R$ 939,67 R$ 997,20 VII R$ 790,09 R$ 809,84 R$ 849,34 R$ 908,61 R$ 967,86 R$ 1.027,12 VIII R$ 813,79 R$ 834,14 R$ 874,82 R$ 935,86 R$ 996,89 R$ 1.057,93 IX R$ 838,20 R$ 859,16 R$ 901,07 R$ 963,94 R$ 1.026,80 R$ 1.089,67 X R$ 863,35 R$ 884,94 R$ 928,10 R$ 992,86 R$ 1.057,61 R$ 1.122,36 XI R$ 889,26 R$ 911,49 R$ 955,94 R$ 1.022,64 R$ 1.089,34 R$ 1.156,03 XII R$ 915,93 R$ 938,82 R$ 984,62 R$ 1.053,32 R$ 1.122,01 R$ 1.190,71 XIII R$ 943,41 R$ 967,00 R$ 1.014,16 R$ 1.084,92 R$ 1.155,68 R$ 1.226,43 XIV R$ 971,71 R$ 996,00 R$ 1.044,59 R$ 1.117,47 R$ 1.190,35 R$ 1.263,22 XV R$ 1.000,86 R$ 1.025,88 R$ 1.075,93 R$ 1.150,99 R$ 1.226,06 R$ 1.301,12 XVI R$ 1.030,89 R$ 1.056,66 R$ 1.108,20 R$ 1.185,52 R$ 1.262,84 R$ 1.340,16 XVII R$ 1.061,81 R$ 1.088,36 R$ 1.141,45 R$ 1.221,08 R$ 1.300,72 R$ 1.380,35 XVIII R$ 1.093,67 R$ 1.121,02 R$ 1.175,70 R$ 1.257,71 R$ 1.339,74 R$ 1.421,77 XIX R$ 1.126,48 R$ 1.154,64 R$ 1.210,96 R$ 1.295,45 R$ 1.379,94 R$ 1.464,43 XX R$ 1.160,27 R$ 1.189,28 R$ 1.247,30 R$ 1.334,31 R$ 1.421,34 R$ 1.508,35 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/12/2024, às 15:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0055817931 e o código CRC 9C174F4F.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0015.008066/2024-64 SEI nº 0055817931

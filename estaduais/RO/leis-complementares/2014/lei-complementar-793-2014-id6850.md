@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 793 , DE 9 DE SETEMBRO DE 2014. Altera o inciso I, do artigo 1°, da Lei Complementar n. 559, de 3 de março de 2010, que "Cria a Agência de Regulação de Serviços Públicos do Estado de RondôniạẠại
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

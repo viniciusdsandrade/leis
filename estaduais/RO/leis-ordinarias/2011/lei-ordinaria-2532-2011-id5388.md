@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.532, de 26 de julho de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N.2,532, DE26 DE JULHO DE 2011.
 
 Altera redação do inciso II do § Io do artigo 10 do

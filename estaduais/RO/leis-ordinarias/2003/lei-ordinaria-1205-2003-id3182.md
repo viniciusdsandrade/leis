@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1205, DE 11 DE JULHO DE 2003. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 146.550,46 (cento e quarenta e seis mil, quinhentos e cinqüenta reais e quarenta e seis centavos), no orçamento vigente, em favor do Tribunal de Justiça do Estado e da Secretaria de Estado de Finanças.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu Carlão de Oliveira, Presidente da Assembléia, nos termos dos §$ 3° e 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:

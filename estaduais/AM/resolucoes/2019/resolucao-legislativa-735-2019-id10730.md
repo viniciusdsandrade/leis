@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 735, de 19 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 735, DE 18 DE DEZEMBRO DE 2019.
 
 VEDA a nomeação, para todos os cargos em comissão de livre nomeação e exoneração, no âmbito da Assembleia Legislativa do Estado do Amazonas, de pessoa que tiver sido condenada com fundamento na Lei n. 11.340, de 7 de agosto de 2006.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** A pessoa interessada na ocupação de cargo comissionado no âmbito da Assembleia Legislativa do Estado do Amazonas declarará expressamente ao referido Poder Legislativo não ter sido condenada com fundamento na Lei n. 11.340, de 7 de agosto de 2006, sob pena de incorrer nas sanções previstas no art. 299 do Decreto-Lei n. 2.848, de 7 de dezembro de 1940, em caso de omissão ou falsidade.
 
 **Art. 2.º** Esta Resolução Legislativa entra em vigor após decorridos 90 (noventa) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

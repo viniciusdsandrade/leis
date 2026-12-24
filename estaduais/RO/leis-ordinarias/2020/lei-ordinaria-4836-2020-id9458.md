@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 163 Disponibilização: 24/08/2020 Publicação: 21/08/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.836, DE 21 DE AGOSTO DE 2020.
 
 Institui a Rede Estadual de Incubadoras de Empresas, no âmbito do Estado de Rondônia, vinculada à Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI.
@@ -34,8 +32,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 **Art. 4º.** A REI-RONDÔNIA será implantada e desenvolvida pela Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI.
 
 #### CAPÍTULO II DOS CONCEITOS
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14685997&inf… 1/6
 
 **Art. 5º.** Para os efeitos desta Lei, considera-se:
 
@@ -59,7 +55,7 @@ VI - Residência Compartilhada: empresas já constituídas, que tenham a possibi
 
 #### CAPÍTULO III DOS OBJETIVOS
 
-Ô https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14685997&inf… 2/6
+Ô
 
 **Art. 7º.** A REI-RONDÔNIA terá como objetivos:
 
@@ -87,9 +83,7 @@ IX - estimular e apoiar a captação de recursos dos órgãos de fomento para ap
 
 I - exercer as funções de Secretaria Técnica da REI-RONDÔNIA;
 
-II - decidir, nos termos desta Lei, sobre a inclusão e exclusão de incubadoras na REI-RONDÔNIA, observados os princípios da isonomia, do https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14685997&inf… 3/6
-
-contraditório e da ampla defesa;
+II - decidir, nos termos desta Lei, sobre a inclusão e exclusão de incubadoras na REI-RONDÔNIA, observados os princípios da isonomia, do contraditório e da ampla defesa;
 
 III - harmonizar as atividades das incubadoras integrantes do REI- RONDÔNIA com a política científica, tecnológica e de inovação do Estado de Rondônia;
 
@@ -117,9 +111,7 @@ V - desenvolver e manter sistema de informações sobre as incubadoras e o movim
 
 **Art. 10.** A inclusão da incubadora na REI-RONDÔNIA, será realizada por intermédio de Chamada Pública para seleção de interessados que atendam aos requisitos previstos em edital, conforme os critérios estabelecidos nesta Lei e em Decreto de regulamentação.
 
-**Art. 11.** A exclusão da incubadora da REI-RONDÔNIA, dar-se-á quando verificado o descumprimento das finalidades previstas nesta Lei e em Decreto, após https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14685997&inf… 4/6
-
-observado o devido processo legal, o contraditório e a ampla defesa.
+**Art. 11.** A exclusão da incubadora da REI-RONDÔNIA, dar-se-á quando verificado o descumprimento das finalidades previstas nesta Lei e em Decreto, após observado o devido processo legal, o contraditório e a ampla defesa.
 
 **Art. 12.** As incubadoras de empresas integrantes da REI- RONDÔNIA, deverão contemplar os seguintes objetivos:
 
@@ -145,16 +137,8 @@ VII - estimular a associação entre pesquisadores, empreendedores e empresário
 
 **Art. 15.** Esta Lei entrará em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14685997&inf… 5/6
-
 Palácio do Governo do Estado de Rondônia, em 21 de agosto de 2020, 132° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/08/2020, às 14:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013108702 e o código CRC 2E70C9A4.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0041.324582/2019- SEI nº 0013108702
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14685997&inf… 6/6
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/08/2020, às 14:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

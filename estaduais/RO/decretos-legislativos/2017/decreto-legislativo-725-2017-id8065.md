@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autor; ~~~~:":':"~~jYU D.O. nO -16\
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 725, DE 27 DE SETEMBRO DE 2017
 
 Concede o Título Honorífico de Cidadão Honorífico do Estado de Rondônia ao Padre José Warcken.

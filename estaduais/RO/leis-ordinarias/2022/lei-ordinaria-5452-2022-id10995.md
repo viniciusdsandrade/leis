@@ -37,7 +37,7 @@ LEI N° 5.452, DE 16 DE NOVEMBRO DE 2022. Parte Vetada pelo Governador do Estado
 
 **Art. 7º** O Poder Executivo poderá firmar convênios e parcerias com entidades sem fins lucrativos e instituições que tratem do tema com o objetivo de programar as atividades, palestras e afins que deem efetividade ao instituído por esta LeiỊại ASSEMBLEIA LEGISLATIVA, 20 de dezembro de 2022. Deputado ALEX REDANO Presidente - ALE/RO 4089 Autenticidade, integridade e interoperalidade - ICP BRASIL VIDE ORIGINAL https://transparencia.al.ro.leg.br/Diario/
 
-17/11/2022 09:26 SEI/ABC - 0033350404 - Lei Diário Oficial do Estado de Rondônia nịỊẠỊi218 Disponibilização: 17/11/2022 Publicação: 16/11/2022 Governo do Estado de RONDÔNIA GOVERNADORIA - CASA CIVIL
+Diário Oficial do Estado de Rondônia nịỊẠỊi218 Disponibilização: 17/11/2022 Publicação: 16/11/2022 Governo do Estado de RONDÔNIA GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.452, DE 16 DE NOVEMBRO DE 2022. Institui Cultural dos Povos Semana a Indígenas no âmbito do estado de Rondônia. O VICE-GOVERNADOR DO ESTADO DE RONDONIA, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -71,6 +71,6 @@ VIII - fortalecimento do real significado dos povos indígenas na construção e
 
 **Art. 7°** VETADO.
 
-**Art. 8°** Esta Lei entra em vigor na data de sua publicação. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=33767405&in... 1/2
+**Art. 8°** Esta Lei entra em vigor na data de sua publicação.
 
-17/11/2022 09:26ł SEI/ABC - 0033350404 - Lei Palácio do Governo do Estado de Rondônia, em 16 de novembro de 2022, 135° da República. JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em sei! 16/11/2022, às 17:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1º e 2°, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0033350404 e o código CRC 9AD48289. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.071688/2022-86 SEl n° 0033350404 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=33767405&in... 2/2
+17/11/2022 09:26ł SEI/ABC - 0033350404 - Lei Palácio do Governo do Estado de Rondônia, em 16 de novembro de 2022, 135° da República. JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em sei! 16/11/2022, às 17:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1º e 2°, do Decreto n° 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.071688/2022-86 SEl n° 0033350404

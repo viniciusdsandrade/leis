@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.700, de 03 de janeiro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3700 de 03/01/2012
 
 DISPÕE sobre a obrigatoriedade no âmbito do Estado do Amazonas de adaptação de provadores aos portadores de necessidades especiais nos estabelecimentos comerciais de roupas e similares e dá outras providências.
@@ -30,5 +28,3 @@ DISPÕE sobre a obrigatoriedade no âmbito do Estado do Amazonas de adaptação 
 **Art. 3º** - Esta lei entrará em vigor na data de sua publicação.
 
 **Art. 4º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

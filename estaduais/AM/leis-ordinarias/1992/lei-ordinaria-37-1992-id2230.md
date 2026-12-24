@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 37, de 04 de novembro de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 37 de 04/11/1992
 
 ASSEGURA a percepção do salário mínimo profissional aos diplomados em Curso Superior de Engenharia Arquitetura e Agronomia
@@ -43,4 +41,4 @@ b) Terão Direito a 100% de vantagem pessoal, os pro fissionais que estiverem lo
 
 Parágrafo Único - Fica ressalvado os casos em que o profissional já esteja percebendo gratificação, que considera, inclusive, o trabalho extraordinário de que trata este artigo.
 
-**Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br
+**Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.701, de 04 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 CONFERE o Título de Capital Estadual do Cará ao Município de Caapiranga no Estado do Amazonas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação. PAÇO DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, em Manaus, 12 de dezembro de 2023.
 
 Deputado ROBERTO CIDADE Presidente
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

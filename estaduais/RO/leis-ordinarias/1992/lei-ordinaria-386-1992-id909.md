@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 386, de 09 de abril de 1992
 
-ESTADO DE RONDÔNIA
-
 ASSEMBLÉIA LEGISLATIVA •.'!•'
 
 LEI NQ 386 DE 09 DE ABRIL DE 1992.

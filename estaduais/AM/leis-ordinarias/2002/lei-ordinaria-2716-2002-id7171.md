@@ -15,12 +15,8 @@ revogada: true
 ---
 # Lei Ordinária nº 2.716, de 04 de janeiro de 2002
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2716 de 04/01/2002
 
 (REVOGADA PELA LEI Nº 2783/2003)
 
 (REVOGADA PELA LEI Nº 2783/2003)
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

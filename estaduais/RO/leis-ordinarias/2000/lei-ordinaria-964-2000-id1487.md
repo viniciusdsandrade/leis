@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 ^
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 964 , DE 28 DE DEZEMBRO DE 2000.
 
 Autoriza o Poder Executivo a alienar veículos automotores, da Frota Oficial do Estado.

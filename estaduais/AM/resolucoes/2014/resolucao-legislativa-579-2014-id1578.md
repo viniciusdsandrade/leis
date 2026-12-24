@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 579, de 22 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 579/2014 de 22/12/2014
 
 Ementa: AUTORIZA e DISCIPLINA a concessão de auxílio-alimentação aos servidores da Assembleia Legislativa do Estado do Amazonas.

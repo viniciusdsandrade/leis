@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.269, de 15 de dezembro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4269 de 15/12/2015
 
 ESTIMA a receita e fixa a despesa do Estado para o exercício financeiro de 2016.

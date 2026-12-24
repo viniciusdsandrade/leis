@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.815, de 11 de março de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.815, DE 11 DE MARÇO DE 2022.
 
 AUTORIZA o Poder Executivo Estadual a desapropriar, em favor do Estado do Amazonas, as acessões e benfeitorias do imóvel que especifica, ao Município de Manaus.

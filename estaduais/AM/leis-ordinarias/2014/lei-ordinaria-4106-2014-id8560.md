@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.106, de 15 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4106 de 15/12/2014
 
 AUTORIZA o Poder Executivo Estadual a alienar, mediante permuta, a área que especifica. Revogada pela Lei n. 4.313/2016.

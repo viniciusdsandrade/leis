@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.739, de 05 de julho de 2002
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2739 de 05/07/2002
 
 CONSIDERA potencilamente danosas para a vida, para a qualidade de vida e do meio ambiente, no Estado do Amazonas, as atividades de transporte, por meio de conduto, dos produtos que especifica, e dá outras providências. (Lei nº 2.755 D.Of. nº 30.006 de 04.11.02 – Convalida, em caráter especial, para efeitos do art. 2º desta Lei).
@@ -42,5 +40,3 @@ V - anuência prévia do órgão gestor das Unidades de Conservação, nos casos
 **Art. 4º** - Revogam-se as disposições em contrário.
 
 **Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.364, de 10 de junho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.364, DE 10 DE JUNHO DE 2026.
 
 ALTERA, na forma que especifica, a Lei nº 3514, de 8 de junho de 2010, que: “DISPÕE sobre a organização básica da Polícia Militar do Estado do Amazonas e dá outras providências”.
@@ -36,5 +34,3 @@ d) Batalhão de Operações Policiais Especiais - BOPE - “Batalhão Guarani”
 **Art. 4º** As despesas decorrentes da execução desta Lei correrão à conta das dotações próprias consignadas no orçamento do Poder Executivo para a Polícia Militar do Estado do Amazonas.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

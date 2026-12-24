@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.759, de 10 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.759, DE 10 DE JANEIRO DE 2024.
 
 ALTERA, na forma que especifica, a Lei Estadual nº 4.605, de 28 de maio de 2018, que estabelece normas gerais para realização de concurso público pela administração direta, autárquica e fundacional no Estado do Amazonas.
@@ -36,5 +34,3 @@ III – doadores de um dos rins e doadores de parte: do pulmão, do fígado ou d
 **Art. 2º** Fica revogada a Lei Promulgada nº 404, de 12 de julho de 2017.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.045, de 11 de junho de 1991
 
-PODER LEGISLATIVO
-
 LEI Nº 2045 de 11/06/1991
 
 AUTORIZA o Poder Executivo a Constituir a Sociedade de Economia Mista COMPANHIA DOCAS DO ESTADO DO AMAZONAS S/A – CODAMA.

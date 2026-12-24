@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 975, de 28 de maio de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 975 ,DE 28 DE MAIO DE 2001.
 
 Dispõe sobre prevenção à criança e ao adolescente contra a violência, o uso de drogas e doenças sexualmente transmissíveis e dá outras providências.

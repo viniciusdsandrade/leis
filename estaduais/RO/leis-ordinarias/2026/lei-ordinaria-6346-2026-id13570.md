@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 56 Disponibilização: 25/03/2026 Publicação: 24/03/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.346, DE 24 DE MARÇO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado de Segurança, Defesa e Cidadania - Sesdec, até o valor de R$ 18.418.339,84.
@@ -36,8 +34,6 @@ Anexo I.
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
 Rondônia, 24 de março de 2026; 205° da Independência e 138° da República.
-
-Lei N° 6.346, DE 24 DE MARÇO DE 2026. (70512825) SEI 0035.001035/2026-14 / pg. 1
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
@@ -65,8 +61,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 MANUTENÇÃO 14.001.04.122.1015.2087 339039 1.500.0 18.418.339,84 ADMINISTRATIVA DA UNIDADE
 
-Lei N° 6.346, DE 24 DE MARÇO DE 2026. (70512825) SEI 0035.001035/2026-14 / pg. 2
-
 ## ANEXO IV
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
@@ -76,9 +70,3 @@ DE SEGURANÇA, DEFESA 18.418.339,84 E CIDADANIA - SESDEC
 REMUNERAÇÃO DE 15.001.06.183.1015.2147 319011 1.500.0 18.418.339,84 PESSOAL ATIVO E ENCARGOS SOCIAIS - PC
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 24/03/2026, às 22:45, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 70512825 e o código CRC 208E41BD.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001035/2026-14 SEI nº 70512825
-
-Lei N° 6.346, DE 24 DE MARÇO DE 2026. (70512825) SEI 0035.001035/2026-14 / pg. 3

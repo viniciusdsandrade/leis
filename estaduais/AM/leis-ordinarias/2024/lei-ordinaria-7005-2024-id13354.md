@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.005, de 18 de julho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.005, DE 18 DE JULHO DE 2024.
 
 ASSEGURA aos idosos a prioridade de atendimento no serviço de delivery de medicamentos no âmbito do Estado do Amazonas.
@@ -42,5 +40,3 @@ II – serviço de delivery de medicamentos: serviço de entrega de medicamentos
 **Art. 5º** O estabelecimento farmacêutico deve assegurar ao cliente idoso e/ou ao seu responsável o direito à informação e à orientação quanto ao uso dos medicamentos solicitados por meio remoto.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

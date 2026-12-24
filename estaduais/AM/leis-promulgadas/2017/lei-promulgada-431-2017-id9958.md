@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 431, de 18 de outubro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 431, DE 18 DE OUTUBRO DE 2017.
 
 DISPÕE sobre a obrigatoriedade dos administradores de feiras livres, feiras artesanais ou culturais, em funcionamento no Estado do Amazonas, de instalarem banheiros químicos sempre que não for possível a construção de sanitários públicos definitivos e dá outras providências.
@@ -33,5 +31,3 @@ LEI PROMULGADA:
 **Art. 3.º** A fiscalização desta Lei ficará por conta dos órgãos responsáveis pela adequação sanitária destes locais.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

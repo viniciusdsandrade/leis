@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.956, DE 26 DE DEZEMBRO DE 2012. Dá nova redação aos incisos I e II, do artigo 40, da
 
 Lei n° 2.507, de 04 de julho de 2011, alterado pela

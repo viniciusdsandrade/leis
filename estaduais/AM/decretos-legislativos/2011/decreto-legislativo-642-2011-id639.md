@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 642, de 29 de setembro de 2011
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 642 de 29/09/2011
 
 Ementa:

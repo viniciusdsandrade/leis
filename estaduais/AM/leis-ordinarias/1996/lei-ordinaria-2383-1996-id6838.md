@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.383, de 18 de março de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2383 de 18/03/1996
 
 ORGANIZA os Quadros de Pessoal dos órgãos do Sistema Estadual de Saúde e dá outras providências.

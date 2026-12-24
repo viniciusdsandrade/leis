@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 170 Disponibilização: 24/08/2021 Publicação: 24/08/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.092, DE 24 DE AGOSTO DE 2021. Dispõe sobre a gestão patrimonial mobiliária e imobiliária, institui normas para alienação de bens públicos pertencentes ao Estado de Rondônia e revoga a Lei n° 2.734, de 27 de abril de 2012.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,11 +37,7 @@ IV - transferência: mudança na administração de bens imóveis, entre Órgão
 
 V - alienação: operação de transferência do direito de propriedade do bem, mediante venda, doação, permuta, dação em pagamento, investidura, legitimação fundiária, regularização ou outras formas previstas no ordenamento jurídico;
 
-VI - cessão de uso: ato administrativo pelo qual é cedida a posse de um bem em favor de outro Órgão da Administração Direta de outros Entes Federados, Empresas Públicas, Sociedades de Economia Mista e Entidade Autárquica ou Fundacional, com finalidade específica, gratuitamente, por
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946&i… 1/20
-
-tempo determinado e mediante termo próprio, em que serão definidos os direitos e as obrigações das partes, assim como o respectivo prazo;
+VI - cessão de uso: ato administrativo pelo qual é cedida a posse de um bem em favor de outro Órgão da Administração Direta de outros Entes Federados, Empresas Públicas, Sociedades de Economia Mista e Entidade Autárquica ou Fundacional, com finalidade específica, gratuitamente, por tempo determinado e mediante termo próprio, em que serão definidos os direitos e as obrigações das partes, assim como o respectivo prazo;
 
 VII - concessão de uso: ato administrativo pelo qual o Estado concede a posse de bem a terceiro, quando houver interesse público justificado, de forma onerosa ou gratuita, para fins comerciais ou não, por tempo determinado e mediante contrato administrativo, em que serão definidos os direitos e as obrigações das partes, o prazo da concessão, o valor da retribuição pecuniária a ser suportada pelo cessionário, se for o caso, e a finalidade pública a que se destina a concessão;
 
@@ -70,8 +64,6 @@ XVII - órgãos independentes: são órgãos que exercem funções políticas, j
 XVIII - unidade gestora: é um órgão ou entidade que realiza atos de gestão orçamentária, financeira e/ou patrimonial.
 
 **Art. 3°** Fica criado o Sistema de Administração do Patrimônio Estadual, que tem como objetivo a integração das ações a serem articuladas e desenvolvidas pelos órgãos e entidades que compõem a estrutura organizacional da Administração do Estado, com a finalidade de definir, agilizar e racionalizar os procedimentos relativos à gestão de seu patrimônio, como de proporcionar ao Poder
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946&i… 2/20
 
 Executivo o conhecimento do acervo imobiliário à disposição de seus órgãos e dos demais Poderes do Estado e órgãos independentes.
 
@@ -111,8 +103,6 @@ II - planejar, acompanhar e orientar as atividades de gestão de bens móveis;
 
 III - executar atividades de gestão patrimonial;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946&i… 3/20
-
 IV - controlar e fiscalizar as Unidades Gestoras quanto às suas atividades de gestão patrimonial; e
 
 V - subsidiar os órgãos de controle interno e externo informações acerca da gestão patrimonial.
@@ -150,8 +140,6 @@ V - o Usuário, sendo qualquer servidor que utilize efetivamente o bem móvel pa
 **§ 2°** Nos casos de extravio ou dano a bem público que implicar em prejuízo de pequeno valor, poderá ser realizada a apuração simplificada mediante Termo de Ajustamento de Conduta - TAC, de acordo com a Lei Complementar n° 68, de 9 de agosto de 1.992.
 
 **§ 3°** Ao término do processo administrativo, garantido o contraditório e a ampla defesa e, constatada a responsabilidade do servidor pela perda ou dano de bem, será exigido deste o devido ressarcimento ao erário.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946&i… 4/20
 
 **Art. 9°** Todo servidor em processo de desligamento da Administração deverá solicitar formalmente ao Gestor de Bens Móveis ou Agente de Bens Móveis que providencie a transferência de responsabilidade dos bens sob sua guarda, bem como a lavratura da Certidão de “Nada Consta” referente à responsabilidade patrimonial, que será apresentada à Superintendência de Gestão de Pessoas - SEGEP, ou a quem vier a substituí-la, devendo ser juntadas ao processo de desligamento.
 
@@ -191,8 +179,6 @@ I - interna, quando realizada internamente pela Unidade Gestora; ou
 
 II - externa, quando realizada entre as Unidades Gestoras da Administração Direta do Estado.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946&i… 5/20
-
 **§ 1°** Tratando-se de transferência interna entre Unidades Administrativas, a movimentação será realizada pelo Gestor de Bens Móveis da Unidade Gestora.
 
 **§ 2°** Tratando-se de transferência interna à Unidade Administrativa, a movimentação será realizada pelo Agente de Bens Móveis da referida Unidade, dispensado o processo administrativo, neste caso.
@@ -229,7 +215,7 @@ II - gerar a listagem atualizada da carga patrimonial do órgão; e
 
 III - constatar das condições físicas e funcionais dos bens móveis e, consequentemente, a necessidade de manutenção, reparos ou reposições.
 
-**Art. 16.** A elaboração dos inventários é de responsabilidade da Unidade Gestora, da Unidade Administrativa e do Setor responsável. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946&i… 6/20
+**Art. 16.** A elaboração dos inventários é de responsabilidade da Unidade Gestora, da Unidade Administrativa e do Setor responsável.
 
 **Art. 17.** Os tipos de inventários serão, obrigatoriamente:
 
@@ -269,7 +255,7 @@ I - antieconômico, sendo aquele cuja manutenção seja onerosa ou o referido re
 
 II - irrecuperável, sendo aquele que não pode ser utilizado para o fim a que se destina, tendo em vista a perda de suas características ou em razão de seu custo de recuperação ser mais de 50% (cinquenta por cento) de seu valor de mercado ou quando a análise do seu custo e benefício demonstrar ser injustificável à sua recuperação;
 
-III - ocioso, sendo aquele que se encontra em perfeitas condições de uso, mas não é aproveitado; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946&i… 7/20
+III - ocioso, sendo aquele que se encontra em perfeitas condições de uso, mas não é aproveitado; e
 
 IV - recuperável, sendo aquele que não se encontra em condições de uso e, cujo custo da recuperação seja de até 50% (cinquenta por cento) de seu valor de mercado ou quando a devida análise de custo e benefício demonstrar ser justificável à sua recuperação.
 
@@ -303,7 +289,7 @@ II - cadastro, registro e controle financeiro dos bens imóveis estaduais;
 
 III - responsabilidade pelo uso, zelo, guarda e manutenção dos imóveis à sua disposição, observadas as finalidades para as quais lhe foram destinadas;
 
-IV - destinação, utilização fiscalização e defesa dos bens imóveis estaduais. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946&i… 8/20
+IV - destinação, utilização fiscalização e defesa dos bens imóveis estaduais.
 
 **Parágrafo único.** Admitir-se-á a delegação das competências indicadas neste artigo na forma e nos limites estabelecidos em Regulamento do Poder Executivo.
 
@@ -345,8 +331,6 @@ VIII - termo de recebimento de obras;
 
 #### CAPÍTULO II DA AQUISIÇÃO E REGISTRO DE IMÓVEIS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946&i… 9/20
-
 **Art. 31.** O ingresso de bens imóveis ao patrimônio estadual dar-se-á por compra, desapropriação, doação, reversão, adjudicação, permuta, dação em pagamento, usucapião, aquisição testamentária e outras formas admitidas pelo ordenamento jurídico.
 
 **§ 1°** Todo ingresso de bens imóveis deverá ser precedido de avaliação imobiliária.
@@ -383,8 +367,6 @@ V - procedimento licitatório, quando legalmente exigido.
 
 **Art. 38.** A avaliação dos aspectos de conveniência e oportunidade administrativa da aceitação ou recusa da doação por parte do órgão interessado, deverá considerar:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946… 10/20
-
 I - a existência de interesse público, econômico ou social no recebimento do imóvel ofertado em doação, levando-se em conta, principalmente, as potencialidades, o estado físico, as restrições de uso e ocupação, assim como eventuais ônus ou encargos incidentes sobre o bem; e
 
 II - na hipótese de doação com encargos, a demonstração, pelo órgão interessado, da capacidade de cumprimento dos encargos e condições estabelecidas pelo doador, tais como prazos, vinculação do uso e as obrigações do donatário no tocante a obras e reformas.
@@ -417,7 +399,7 @@ VII - minuta prévia do Decreto declaratório de utilidade pública para fins de
 
 #### CAPÍTULO III DA ALIENAÇÃO DE BENS IMÓVEIS
 
-**Art. 42.** A alienação de bens imóveis do Estado seguirá as regras das legislações Federais sobre o tema, dependerá de autorização, mediante ato do Governador do Estado ou conforme sua delegação. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946&… 11/20
+**Art. 42.** A alienação de bens imóveis do Estado seguirá as regras das legislações Federais sobre o tema, dependerá de autorização, mediante ato do Governador do Estado ou conforme sua delegação.
 
 **Parágrafo único.** Os processos administrativos referentes às alienações de imóveis públicos de propriedade do Estado tramitarão, exclusivamente, perante a SEPAT, e serão submetidos à análise jurídica pela PGE/RO.
 
@@ -451,7 +433,7 @@ I - na venda por leilão público, a publicação do edital observará as mesmas
 
 II - os licitantes apresentarão propostas ou lances distintos para cada imóvel;
 
-III - o leilão público será realizado por leiloeiro oficial ou por servidor especialmente designado, conforme designação da Superintendência Estadual de Licitações - SUPEL, e seguirá as regras estabelecidas pela Lei de Licitações e Contratos Administrativos ou de norma que a vier substituir; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946… 12/20
+III - o leilão público será realizado por leiloeiro oficial ou por servidor especialmente designado, conforme designação da Superintendência Estadual de Licitações - SUPEL, e seguirá as regras estabelecidas pela Lei de Licitações e Contratos Administrativos ou de norma que a vier substituir; e
 
 IV - o preço mínimo de venda será fixado com base no valor de mercado do imóvel, estabelecido em avaliação de precisão feita por servidor público capacitado, cuja validade será de 12 (doze) meses.
 
@@ -489,7 +471,7 @@ VI - a beneficiários, pessoas físicas ou jurídicas, de programas de provisão
 
 I - não for cumprida, dentro do prazo a finalidade da doação;
 
-II - cessarem as razões que justificaram a doação; ou https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946… 13/20
+II - cessarem as razões que justificaram a doação; ou
 
 III - ao imóvel, no todo ou em parte, vier a ser dada aplicação diversa da prevista.
 
@@ -527,7 +509,7 @@ art. 356 e seguintes do Código Civil.
 
 I - qualificação das partes;
 
-II - caracterização do imóvel, incluindo: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946… 14/20
+II - caracterização do imóvel, incluindo:
 
 a) registro imobiliário atualizado;
 
@@ -567,7 +549,7 @@ IV - compatibilidade do imóvel com as necessidades do órgão, quanto aos aspec
 
 **Parágrafo único.** Os custos e as despesas comuns relativas à operacionalidade e manutenção dos imóveis, tais como água, energia elétrica, serviços terceirizados de manutenção, limpeza, conservação predial, segurança, instalação de equipamentos de uso comum e outros que se fizerem necessários, serão rateados entre órgãos ou entidades ocupantes.
 
-#### CAPÍTULO V DA UTILIZAÇÃO DE IMÓVEL PÚBLICO POR TERCEIROS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=22419946… 15/20
+#### CAPÍTULO V DA UTILIZAÇÃO DE IMÓVEL PÚBLICO POR TERCEIROS
 
 ##### Seção I Das Disposições Gerais
 
@@ -605,8 +587,6 @@ IV - demais obrigações das partes necessárias ao caso.
 
 **Art. 61.** Extinta a outorga, caso o beneficiário não desocupe o imóvel no prazo que lhe for comunicado, deverá a Administração, de maneira vinculada, adotar as medidas necessárias à reintegração da posse.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946… 16/20
-
 **Parágrafo único.** No caso de descumprimento pelo beneficiário das condições impostas para a outorga, poderá a Administração, após apuração em regular processo administrativo, com a garantia da ampla defesa e do contraditório, aplicar multa administrativa prevista no respectivo instrumento negocial, em decisão devidamente fundamentada.
 
 ##### Seção II Da Autorização de Uso
@@ -636,8 +616,6 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 **Parágrafo único.** Além das normas estabelecidas nesta Lei aplicam-se a concessão de uso, as normas estabelecidas na legislação em vigor referente à licitação e celebração de contratos pela Administração Pública Direta, Autárquica e Fundacional.
 
 **Art. 66.** A concessão de uso, de caráter personalíssimo e intransferível, uma vez autorizado pela autoridade administrativa, somente será firmado após procedimento licitatório, ressalvadas as hipóteses de contratação direta estabelecidas na legislação federal.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946… 17/20
 
 **Art. 67.** Submetem-se ao regime de concessão de uso as outorgas de uso para a exploração lucrativa, em dependências pré-determinadas e de serviços considerados úteis às repartições públicas, tais como lanchonete, bar, papelaria e reprodução gráfica.
 
@@ -670,8 +648,6 @@ IV - obrigação do órgão cessionário em responder pela manutenção, posse d
 ##### Seção VII Do Uso Compartilhado
 
 **Art. 71.** A critério do gestor, poderá ser outorgado o uso compartilhado de imóvel público, de forma a estabelecer ajuste pluripessoal, com obrigações e direitos mútuos entre o órgão gestor do imóvel e terceiros, formalizado mediante permissão de uso, com prazo máximo de 1 (um) ano, prorrogável por igual período.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946… 18/20
 
 **Parágrafo único.** A gestão compartilhada será outorgada após realização de Chamada Pública que assegure igualdade de oportunidade entre os interessados.
 
@@ -711,16 +687,8 @@ parágrafo único, da Constituição Estadual e institui normas para a alienaç�
 
 **Art. 80.** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946… 19/20
-
 Palácio do Governo do Estado de Rondônia, em 24 de agosto de 2021, 133° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/08/2021, às 11:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0020166805 e o código CRC 70FAC626.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0064.009020/2021-34 SEI nº 0020166805
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22419946… 20/20

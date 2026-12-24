@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.813, de 25 de setembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3813 de 25/09/2012
 
 ALTERA, na forma que especifica, a remuneração dos Servidores da Secretaria de Estado de Produção Rural - SEPROR e do Instituto de Desenvolvimento Agropecuário e Florestal Sustentável - IDAM, e dá outras providências.

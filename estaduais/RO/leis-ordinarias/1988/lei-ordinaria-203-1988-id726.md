@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA
-
 LEI N° 203, DE 20 DE JUNHO DE 1988. Cria o Instituto de Terras e Colonização de Rondônia-ITERON e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço ' saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei.

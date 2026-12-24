@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ---
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 574, DE 3 DE DEZEMBRO DE 2014.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia, ao Senhor João Durval Ramalho Trigueiro Mendes.

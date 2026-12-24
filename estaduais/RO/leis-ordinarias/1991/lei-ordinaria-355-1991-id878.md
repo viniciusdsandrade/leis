@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 t-T •
 
-GOVERNADORIA
-
 LEI NQ 355 DE 27 DE DEZEMBRO DE 1991.
 
 Cria o Conselho Estadual dos Di

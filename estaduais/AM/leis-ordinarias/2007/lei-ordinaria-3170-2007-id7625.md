@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.170, de 19 de setembro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3170 de 19/09/2007
 
 AUTORIZA o Chefe do Poder Executivo a criar ação no Plano Plurianual - PPA 2004/2007 e no Orçamento de Investimento das Empresas Estatais, Exercício 2007, que especifica.

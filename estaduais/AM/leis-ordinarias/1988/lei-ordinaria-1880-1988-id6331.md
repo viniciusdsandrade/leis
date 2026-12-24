@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.880, de 22 de dezembro de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1880 de 22/12/1988
 
 CONSIDERA de utilidade Pública o Grupo de Prevenção as Drogas do Amazonas.
@@ -26,5 +24,3 @@ CONSIDERA de utilidade Pública o Grupo de Prevenção as Drogas do Amazonas.
 **Art. 2º** - Revogam-se as disposições em cartório.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

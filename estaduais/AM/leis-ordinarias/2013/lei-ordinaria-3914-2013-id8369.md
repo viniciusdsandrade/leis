@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.914, de 19 de julho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3914 de 19/07/2013
 
 DISPÕE sobre o Dia Estadual do Vendedor Ambulante, no âmbito do Estado do Amazonas.
@@ -26,5 +24,3 @@ DISPÕE sobre o Dia Estadual do Vendedor Ambulante, no âmbito do Estado do Amaz
 **Parágrafo único.** Como parte da comemoração do dia do vendedor ambulante, serão abordados assuntos voltados à qualificação profissional, educação sanitária, higiene e limpeza do ambiente de trabalho, direito do consumidor e noções das leis que normatizam o comércio ambulante, para que sejam norteados conhecimentos dos direitos e deveres do vendedor ambulante.
 
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

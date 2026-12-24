@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 106, de 28 de maio de 1986
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 L EI N2 106 DE 2 DE MAIO DE 1986.
 
 D"í nova redação ao CAPUT do artigo 12 da Lei n^ 90, de 07 de janeiro de 1986.

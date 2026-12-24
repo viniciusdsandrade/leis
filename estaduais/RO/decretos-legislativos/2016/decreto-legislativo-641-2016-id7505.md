@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 641, de 18 de maio de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 641, DE 18 DE MAIO DE 2016
 
 Susta os efeitos do Decreto Governamental n° 20.858, de 9 de maio de 2016.

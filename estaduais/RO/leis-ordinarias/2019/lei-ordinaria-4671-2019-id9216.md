@@ -41,7 +41,7 @@ II - queijaria: local destinado à produção de queijo artesanal localizado em 
 
 **Art. 3º** As propriedades rurais onde estão localizadas as queijarias devem implementar:
 
-I - controle de mastite com a realização de exames para detecção de mastite clínica e subclínica, incluindo análise do leite da propriedade em laboratório da Rede Brasileira da Qualidade do Leite (RBQL) para composição centesimal, Contagem de Células Somáticas e Contagem Bacteriana Total (CBT) com uma periodicidade mínima trimestral; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10444461&in... 1/6
+I - controle de mastite com a realização de exames para detecção de mastite clínica e subclínica, incluindo análise do leite da propriedade em laboratório da Rede Brasileira da Qualidade do Leite (RBQL) para composição centesimal, Contagem de Células Somáticas e Contagem Bacteriana Total (CBT) com uma periodicidade mínima trimestral;
 
 11/12/2019ł
 
@@ -79,7 +79,7 @@ III - controle de potabilidade da água utilizada nas atividades.
 
 **§ 2°** Fica proibido o uso de leite proveniente de fêmeas que estejam no último mês de gestação ou na fase colostral ou que estejam sendo submetidas a tratamento com produtos de uso veterinário, atentando-se também para o período de carência recomendado pelo fabricante.
 
-##### Seção III Da Queijaria https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=10444461&in... 2/6
+##### Seção III Da Queijaria
 
 **Art. 8º** A queijaria deve dispor de ambientes adequados para produção de laticínios, de acordo com as normas de inspeção sanitária dos produtos de origem animal.
 
@@ -113,7 +113,7 @@ V- outras simplificações que não incorram em riscos sanitários.
 
 **Art. 13.** Todos os manipuladores envolvidos, direta ou indiretamente, no processo de produção devem possuir treinamento em boas práticas de ordenha e/ou fabricação de laticínios, ficando obrigados a cumprir práticas de higiene pessoal e operacional que preservem a inocuidade do produto.
 
-#### CAPÍTULO III DA COMERCIALIZAÇÃO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=10444461&in... 3/6
+#### CAPÍTULO III DA COMERCIALIZAÇÃO
 
 ##### Seção I Da Embalagem
 
@@ -151,7 +151,7 @@ III - cópia do contrato social registrado na junta comercial, quando de registr
 
 IV - cópia do registro da propriedade elou do contrato de arrendamento ou equivalente;
 
-V- alvará de licença e funcionamento da prefeitura; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10444461&in... 4/6
+V- alvará de licença e funcionamento da prefeitura;
 
 VI - exame negativo de brucelose e tuberculose atualizado de todos os animais;
 
@@ -183,8 +183,8 @@ IX - formulário simplificado e layout dos rótulos para registro dos queijos co
 
 **Art. 23.** Esta Lei será regulamentada nos termos do artigo 38-A da Constituição Estadual.
 
-**Art. 24.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 6 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/12/2019, às 17:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10444461&in... 5/6
+**Art. 24.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 6 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/12/2019, às 17:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017.
 
 sei!
 
-assinatura eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 9228520 e o código CRC B23A23CA. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.508785/2019-32 SEl n° 9228520 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10444461&in... 6/6
+assinatura eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.508785/2019-32 SEl n° 9228520

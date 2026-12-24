@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.747, de 03 de janeiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.747, DE 3 DE JANEIRO DE 2019.
 
 INSTITUI o Dia Estadual do Macaco Sauim de Manaus (Saguinus bicolor), a ser comemorado, anualmente, no dia 24 de outubro, e dá outras providências.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** A Comissão de Meio Ambiente e Desenvolvimento Sustentável - CAAMA, da Assembleia Legislativa do Estado do Amazonas, promoverá, nesse período, audiência pública ou sessão especial em alusão a esta data comemorativa.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

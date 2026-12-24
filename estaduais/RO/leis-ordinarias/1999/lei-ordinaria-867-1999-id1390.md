@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 867, de 23 de dezembro de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 867 , DE 23 DE DEZEMBRO DE 1999.
 
 Introduz alterações na Lei n° 590, de 20 de setembro de 1994, que autoriza o Poder Executivo a atribuir tratamento especial às Microempresas, aos Microprodutores Rurais e às Empresas de Pequeno Porte.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.484, de 15 de maio de 2019
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N. 4.484, DE 15 DE MAIO DE 2019.
 
 Transfere a Sede do Governo do Estado de Rondônia, no período de 22 a 25 de maio de 2019, para o Município de Ji-Paraná.
@@ -29,8 +27,4 @@ Palácio do Governo do Estado de Rondônia, em 15 de maio de 2019, 131º da Rep�
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5936111 e o código CRC 8C6021E5.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.154517/2019-96 SEI nº 5936111
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

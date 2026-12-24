@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 172 Disponibilização: 12/09/2024 Publicação: 12/09/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.870, DE 12 DE SETEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 1.331.230,74, em favor da unidade orçamentária Secretaria de Estado da Juventude, Cultura, Esporte e Lazer - Sejucel.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -48,7 +46,3 @@ Código Especificação Tipo de Valor
 OUTRAS TRANSFERÊNCIAS DE 17179901 CONVÊNIOS DA UNIÃO E DE A 1.749.0 1.187.809,74 SUAS ENTIDADES - PRINCIPAL REMUNERAÇÃO DE 13210101 DEPÓSITOS BANCÁRIOS - A 1.749.0 143.421,00 PRINCIPAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/09/2024, às 14:09, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052788024 e o código CRC 3D4528BC.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.005984/2024-01 SEI nº 0052788024

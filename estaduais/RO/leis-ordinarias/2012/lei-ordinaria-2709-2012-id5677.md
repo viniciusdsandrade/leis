@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.709 DE 2012. DE 09 DE ABRIL Autoriza o Ministério Público do Estado de Rondônia a transferir, mediante doação, imóvel de sua propriedade para a construção da sede do Corpo de Bombeiros Militar do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: . Fica o Procurador-Geral de Justiça autorizado a transferir, mediante doação, o imóvel

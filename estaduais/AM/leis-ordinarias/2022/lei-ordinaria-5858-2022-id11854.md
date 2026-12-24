@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.858, de 13 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.858, DE 13 DE ABRIL DE 2022.
 
 DISPÕE sobre a garantia de atendimento preferencial às vítimas de violência sexual, junto à autoridade policial, ao Ministério Público e à Defensoria Pública no Estado do Amazonas.

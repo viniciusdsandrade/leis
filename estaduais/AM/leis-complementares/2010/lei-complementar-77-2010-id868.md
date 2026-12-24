@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 77, de 05 de agosto de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 77/2010 de 05/08/2010
 
 Ementa: INSTITUI a Aposentadoria Especial aos servidores Policiais Civis do Estado do Amazonas, na forma do § 4.º, inciso II, do artigo 40 da Constituição Federal, e dá outras providências.
@@ -44,5 +42,3 @@ III - paridade de proventos com a remuneração do pessoal em atividade, em cons
 Emenda Constitucional n.º 41, de 19 de dezembro de 2003.
 
 **Art. 4.º** Esta Lei Complementar entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

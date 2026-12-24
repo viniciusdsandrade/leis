@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 200, de 08 de outubro de 2004
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 200, DE 08 DE OUTUBRO DE 2004.
 
 Concede o título honorífico de Cidadão do Estado de Rondônia ao Senador Romeu Tuma.

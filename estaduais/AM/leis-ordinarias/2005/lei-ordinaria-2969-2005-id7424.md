@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.969, de 18 de agosto de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2969 de 18/08/2005
 
 MODIFICA o Anexo II da Lei nº 2.871, de 05 de janeiro de 2004,(INSTITUI o Plano de Classsificação de Cargo, Carreira e Remuneração dos servidores da Secretaria de estado de Educação e Qualidade de Ensino) (Republicada D.Of. nº 30.685 de 19.08.05)

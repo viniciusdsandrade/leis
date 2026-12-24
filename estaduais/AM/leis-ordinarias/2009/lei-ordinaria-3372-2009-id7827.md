@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.372, de 25 de maio de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3372 de 25/05/2009
 
 AUTORIZA o Poder Executivo a conceder remissão do ICMS e do ITCMD, na forma e condições que especifica e dá outras providências.

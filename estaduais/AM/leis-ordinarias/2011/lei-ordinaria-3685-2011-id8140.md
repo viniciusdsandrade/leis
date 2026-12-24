@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.685, de 15 de dezembro de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3685 de 15/12/2011
 
 DISPÕE sobre a criação do Conselho Estadual das Cidades do Amazonas - CONCIDADES/AM e dá outras providências.

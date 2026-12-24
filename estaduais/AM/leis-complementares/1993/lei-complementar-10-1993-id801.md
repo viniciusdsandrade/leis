@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 10, de 20 de maio de 1993
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 10/1993 de 20/05/1993
 
 Ementa: Dispõe sobre os direitos e vantagens dos membros do Ministério Público do Estado do Amazonas e dá outras providências.

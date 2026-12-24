@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.733, de 28 de março de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3733 de 28/03/2012
 
 AUTORIZA o Poder Executivo a permutar imóvel de propriedade do Estado do Amazonas com imóvel de propriedade da YAMAHA MOTOR DA

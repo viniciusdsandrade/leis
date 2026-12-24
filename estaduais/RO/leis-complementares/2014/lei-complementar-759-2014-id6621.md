@@ -23,8 +23,6 @@ GOVERNO •
 
 DO ESTADO DE RONDONIA A ~~O . ..21• i3~ D3 '1 I 04. '4 . c
 
-GOVERNADORIA
-
 LEI COMPLEMENTAR N. 759 DE 02 DE JANEIRO DE 2014.
 
 Acrescenta dispositivos à Lei Complementar 11. 215, de 19 de julho de 1999, que "Cria a Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônla- IDARON" e dá outras providências.

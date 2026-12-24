@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.578, de 29 de dezembro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3578 de 29/12/2010
 
 AUTORIZA o Poder Executivo a conceder remissão, anistia e parcelamento de créditos tributários do ICMS, na forma e condições que especifica.

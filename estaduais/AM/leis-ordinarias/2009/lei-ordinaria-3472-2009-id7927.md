@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.472, de 28 de dezembro de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3472 de 28/12/2009
 
 DISPÕE sobre o PRÊMIO DE INCENTIVO AO CUMPRIMENTO DE METAS DE SEGURANÇA PÚBLICA, e dá outras providências.

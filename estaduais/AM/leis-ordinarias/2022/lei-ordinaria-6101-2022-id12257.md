@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.101, de 23 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.101, DE 23 DE DEZEMBRO DE 2022.
 
 INSTITUI a Política Estadual para o estímulo da atividade de cuidador de idosos, e dá outras providências.
@@ -50,5 +48,3 @@ V – estimular a realização de palestras e cursos com esclarecimentos a respe
 VI – incentivar a criação de fóruns de cuidadores de idosos, como meio de fortalecer a profissão.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

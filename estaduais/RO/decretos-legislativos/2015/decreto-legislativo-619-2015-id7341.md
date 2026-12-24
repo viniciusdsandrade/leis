@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 619, de 16 de janeiro de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 619, DE 16 DE DEZEMBRO DE 2015.
 
 Homologa a Declaração de Irmandade que celebram o Governo do Estado de Rondônia e o Governo do Departamento Autônomo do Beni - Bolívia.

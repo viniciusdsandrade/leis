@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.580, de 20 de janeiro de 2006
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1580 ,DE 20 DE JANEIRO DE 2006.
 
 Institui no Estado de Rondônia a meia-entrada para os deficientes físicos em estabelecimentos culturais e de lazer, e dá outras providências.

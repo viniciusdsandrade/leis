@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.603, de 28 de maio de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.603, DE 28 DE MAIO DE 2018.
 
 MODIFICA a Lei Ordinária n. 3.761, de 30 de maio de 2012, que DISPÕE sobre a campanha de "COMBATE À PEDOFILIA NO ESTADO DO AMAZONAS", na forma que especifica.
@@ -38,5 +36,3 @@ DECRETA:
 **Art.3.º** O artigo 3.º da Lei de n. 3.761, de 30 de maio de 2012, passará a vigorar com a seguinte redação: “Art. 3.º As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias, se necessário suplementadas segundo normas gerais sobre licitações e contratos administrativos da Lei n. 8.666, de 21 de junho de 1993, e da Lei n. 12.232, de 29 de abril de 2010.”
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

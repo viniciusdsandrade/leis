@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 150, de 21 de maio de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 150 de 21/05/2013
 
 DISPÕE sobre a obrigatoriedade de instalar displays contendo álcool em gel em locais que menciona no Estado do Amazonas e dá outras providências.
@@ -44,5 +42,3 @@ III - multa em dobro em caso de reincidência.
 **Art. 4.º** O Poder Executivo regulamentará a presente lei no prazo de 60 (sessenta) dias, designando órgão responsável pela fiscalização e aplicação da penalidade caso ocorra descumprimento desta lei.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

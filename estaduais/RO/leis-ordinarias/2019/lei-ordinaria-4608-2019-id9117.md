@@ -71,7 +71,7 @@ FUNDO ESTADUAL DE 170.000,00 SAÚDE - FES ASSEGURAR A MANUTENÇÃO ADMINISTRATIV
 
 UNIDADE
 
-R$ 170.000,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9436234&infr... 2/3
+R$ 170.000,00
 
 ANEXO III CRÉDITO ADICIONAL ESPECIAL POR ANULAÇÃO
 
@@ -79,4 +79,4 @@ FUNDO ESTADUAL DE SAÚDE 400.000,00 - FES REFORMA E AMPLIAÇÃO DO 400.000,00 17
 
 CEMETRON R$ 400.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 15/10/2019, às 13:37, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 8310033 e o código CRC BAE21AEA. SEl n° 8310033 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.413327/2019-69 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9436234&infr... 3/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 15/10/2019, às 13:37, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica  SEl n° 8310033 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.413327/2019-69

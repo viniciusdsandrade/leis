@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 15, de 21 de março de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 15 de 21/03/1995
 
 ALTERA a redação dos dispositivos, que indica, da Constituição do Estado do Amazonas.
@@ -38,5 +36,3 @@ EMENDA CONSTITUCIONAL
 **Parágrafo único.** O Tribunal de Contas do Estado constituirá Comissão para proceder o tombamento e transferência do acervo documental e material do órgão extinto para sua administração.
 
 **Art. 4º.** Revogadas as disposições constitucionais e ordinárias em contrário, esta Emenda entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.937, de 27 de dezembro de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1937 de 27/12/1989
 
 REORGANIZA o Quadro de Pessoal do Tribunal de Contas dos Municípios do Estado do Amazonas. (VETO PARCIAL - Vetado os art. 5º, 6º e 7º desta Lei).

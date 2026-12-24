@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.254, de 16 de novembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4254 de 16/11/2015
 
 DETERMINA o registro prévio e obrigatório das pessoas autorizadas a ingressarem nos estabelecimentos públicos e privados de ensino do Estado do Amazonas, na forma que menciona.
@@ -34,5 +32,3 @@ DETERMINA o registro prévio e obrigatório das pessoas autorizadas a ingressare
 **Art. 4.º** Eventuais despesas públicas em função desta lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 5.º** Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

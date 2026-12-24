@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS PODER LEGISLATIVO GABINETE DA PRESIDÊNCIA
-
 LEI N° 9.910, DE 26 DE MAIO DE 2026. PATRIMÔNIO COMO RECONHECE CULTURAL DE NATUREZA IMATERIAL DO ESTADO DE ALAGOAS, A FESTA DE BOM JESUS DOS NAVEGANTES DE PENEDO.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o parágrafo 6° do art. 89 da Constituição Estadual, promulga a seguinte Lei:

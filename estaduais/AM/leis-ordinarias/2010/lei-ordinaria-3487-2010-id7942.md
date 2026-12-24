@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.487, de 24 de março de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3487 de 24/03/2010
 
 ALTERA, na forma que especifica, a Lei n.º 3.145, de 29 de junho de 2007, que “INSTITUI o Projeto Jovem Cidadão, estabelecendo o seu objetivo geral, a disciplina da sua execução e dá outras providências.” (De autoria do Poder Executivo)
@@ -38,5 +36,3 @@ b) participação do representante da família nas reuniões sócio - pedagógic
 **Art. 2.°** A Casa Civil promoverá, com o auxílio do Conselho de Desenvolvimento Humano – CDH, no prazo de 30 (trinta) dias, a republicação da Lei n.º 3.145, de 29 de junho de 2007, com as alterações promovidas pela presente Lei.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

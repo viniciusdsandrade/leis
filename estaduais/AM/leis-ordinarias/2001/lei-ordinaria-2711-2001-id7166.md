@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.711, de 28 de dezembro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2711 de 28/12/2001
 
 DISPÕE sobre o Estatuto Penitenciário do Estado do Amazonas. ( Reproduzida no D.Of. nº 29.852, de 26.03.02 ).

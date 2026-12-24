@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 Autor Dep. Delegado Lucas DO-e-ALE n° / 11de 05/20
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 2.360, DE 27 DE SETEMBRO DE 2023. Concede o Título Honorífico de Honra ao Mérito ao Senhor Aparecido Barbosa da Rosa.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:

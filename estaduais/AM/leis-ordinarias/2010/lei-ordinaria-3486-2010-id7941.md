@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.486, de 14 de abril de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3486 de 14/04/2010
 
 DISPÕE sobre o Quadro de Pessoal e o Plano de Cargos, Carreiras e Remunerações do Tribunal de Contas do Estado do Amazonas, estabelece diretrizes de administração de pessoal e dá outras providências. (De autoria do Tribunal de Contas do Estado)

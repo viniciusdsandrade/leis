@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.002, de 27 de julho de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1002, DE 27 DE JULHO DE 2001.
 
 Autoriza o Poder Executivo a conceder isenção de 100% (cem por cento) do Imposto sobre Operações Relativas a Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS às operações de compra e venda de automóveis, nas condições que especifica.

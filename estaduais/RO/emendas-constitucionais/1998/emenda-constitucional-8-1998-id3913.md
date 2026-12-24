@@ -19,8 +19,6 @@ baixado_em: 2026-10-13
 
 C-. -Ojjiv\ f\~ Jqj~
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 08
 
 Dá nova redação ao art. 137 da Constituição Estadual.

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 354, de 21 de dezembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 354, DE 21 DE DEZEMBRO DE 2016.
 
 DISPÕE sobre a obrigatoriedade dos hospitais públicos e privados conveniados ao Sistema Único de Saúde - SUS, ou à rede particular, a informar através de afixação de cartaz, sobre o direito de acompanhante à parturiente.
@@ -31,5 +29,3 @@ LEI PROMULGADA:
 **Art. 3.º** O texto do cartaz deverá ser escrito com letras maiúsculas e exposto em local visível ao público, possibilitando sua leitura e visualização à distância.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

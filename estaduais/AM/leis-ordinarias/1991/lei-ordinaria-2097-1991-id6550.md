@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.097, de 17 de dezembro de 1991
 
-PODER LEGISLATIVO
-
 LEI Nº 2097 de 17/12/1991
 
 FIXA os vencimentos dos Desembargadores e Juizes do Poder Judiciário do Estado do Amazonas (VETO PARCIAL – Vetado o § 3º desta Lei).

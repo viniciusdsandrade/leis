@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 249 Disponibilização: 29/12/2022 Publicação: 29/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.522, DE 28 DE DEZEMBRO DE 2022. Altera a Lei n° 4.912, de 8 de dezembro de 2020, que “Dispõe sobre a obrigação das empresas públicas e privadas a manter cadastro no sistema de processo judicial eletrônico do Poder Judiciário do Estado de Rondônia, para efeito de recebimento de citações e intimações”, e a Lei n° 3.896, de 24 de agosto de 2016, que “Dispõe sobre a cobrança de custas dos serviços forenses no âmbito do Poder Judiciário do Estado de Rondônia e dá outras providências”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -31,7 +29,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 .........................................................................................................................................
 
-**§ 1°-A.** As microempresas e as pequenas empresas somente se sujeitam ao disposto no caput deste artigo quando não possuírem endereço eletrônico cadastrado no sistema integrado da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios - Redesim. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35276117&inf… 1/3
+**§ 1°-A.** As microempresas e as pequenas empresas somente se sujeitam ao disposto no caput deste artigo quando não possuírem endereço eletrônico cadastrado no sistema integrado da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios - Redesim.
 
 ........................................................................................................................................
 
@@ -60,11 +58,3 @@ TABELA 1 CUSTAS EM PROCEDIMENTOS DE NATUREZA CÍVEL CÓDIGO ATO PERCENTUAL/VALOR
 Palácio do Governo do Estado de Rondônia, em 28 de dezembro de 2022, 135° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/12/2022, às 15:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35276117&inf… 2/3
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034771049 e o código CRC 1AD00A08.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.072390/2022-93 SEI nº 0034771049
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35276117&inf… 3/3

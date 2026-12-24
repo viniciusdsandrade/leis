@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.409, de 11 de julho de 1996
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2409 de 11/07/1996
 
 ALTERA a Lei nº 2.395 de 22 maio de 1996.
@@ -30,5 +28,3 @@ ALTERA a Lei nº 2.395 de 22 maio de 1996.
 “Art. 8º - A organização administrativa e as normas de funcionamento da autarquia serão objeto dos Estatutos e Regimento Interno próprios.”
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação, com efeitos a contar de 1º de janeiro de 1996, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDONIA ASSEMBLEIA LEGISLATIVA
-
 Lei Complementar n° 41, de 18 de janeiro de 1991. Dá nova redação ao S 1º e acrescenta o $ 3º ao artigo 71, da Lei Complementar 32, de 16 de janeiro de 1990.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTA DO DE RONDÔNIA: Faço saber que a Assembléia Legislativa do Esta do de Rondônia decretou, o Governador do Estado sancionou, e eu, Oswaldo Piana, Presidente da Assembléia, nos termos do 7º do Art. 42 ¿a Constituição Estadual, promulgo a seguinte Lei:

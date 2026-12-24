@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.342, de 19 de julho de 1995
 
-PODER LEGISLATIVO
-
 LEI Nº 2342 de 19/07/1995
 
 DISPÕE sobre as diretrizes orçamentárias para o ano de 1996 e dá outras providências.

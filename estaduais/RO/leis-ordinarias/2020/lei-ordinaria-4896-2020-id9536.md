@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 07/12/2020 Publicação: 04/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.896, DE 4 DE DEZEMBRO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 24.725,00, em favor da Unidade Orçamentária Fundo de Investimento e Apoio ao Programa de Desenvolvimento da Pecuária Leiteira do Estado - Fundo PROLEITE.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -35,16 +33,10 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
-Fonte Código Especificação Despesa de Valor Recurso FUNDO DE INVESTIMENTO 24.725,00 E APOIO AO PROGRAMA DE DESENVOLVIMENTO DA https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16825521&infra\_s… 1/2
+Fonte Código Especificação Despesa de Valor Recurso FUNDO DE INVESTIMENTO 24.725,00 E APOIO AO PROGRAMA DE DESENVOLVIMENTO DA
 
 PECUÁRIA LEITEIRA DO ESTADO - FUNDO PROLEITE PROMOVER A CADEIA 19.017.20.608.2004.1087 PRODUTIVA DO 3390 0640 24.725,00 AGRONEGÓCIO LEITE TOTAL R$ 24.725,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015023065 e o código CRC F18DF01E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.421898/2020-19 SEI nº 0015023065
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16825521&infra\_s… 2/2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 89, de 05 de outubro de 1979
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA Nº 89, DE 03 DE OUTUBRO DE 1979.
 
 REVOGA a Alínea “b”, item I, do art. 1º da Resolução Legislativa nº 71, de 10 de dezembro de 1977.

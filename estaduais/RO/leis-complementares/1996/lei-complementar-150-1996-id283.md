@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 150, de 28 de maio de 1996
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI COMPLEMENTAR N^ 150 , DE 28 DE MAIO DE 1996
 
 Da nova redação ao art. 22 da

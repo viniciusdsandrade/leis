@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.104, de 27 de dezembro de 1991
 
-PODER LEGISLATIVO
-
 LEI Nº 2104 de 27/12/1991
 
 DISPÕE sobre criação da Companhia de Veículos Leves Sobre Trilhos – VLT de Manaus.

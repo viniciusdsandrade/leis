@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.437, de 03 de abril de 1997
 
-PODER LEGISLATIVO
-
 LEI Nº 2437 de 03/04/1997
 
 ALTERA a redação de dispositivos da Lei nº 2.435, de 17 de março de 1997, que especifica.

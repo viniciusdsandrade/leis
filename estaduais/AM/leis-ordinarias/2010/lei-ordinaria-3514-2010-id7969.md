@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.514, de 08 de junho de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3514 de 08/06/2010
 
 DISPÕE sobre a organização básica da Polícia Militar do Estado do Amazonas e dá outras providências. (De autoria do Poder Executivo)

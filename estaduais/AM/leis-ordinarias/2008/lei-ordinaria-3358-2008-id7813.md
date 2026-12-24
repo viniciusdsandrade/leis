@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.358, de 30 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3358 de 30/12/2008
 
 AUTORIZA o Poder Executivo a conceder remissão e anistia de débitos fiscais na forma e condições que especifica, e dá outras providências.

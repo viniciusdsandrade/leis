@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 2.000, de 01 de setembro de 1956
 
-ESTADO DE ALAGOAS
-
 LEI n. 2000 de de SETEMBRO de 19 56
 
 Cria umacadeira mista de instrução primária no sítio Riacho sêco, munic1pio- d Paulo Jacinto.

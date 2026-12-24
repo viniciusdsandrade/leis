@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.054, de 24 de novembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.054, DE 24 DE NOVEMBRO DE 2022.
 
 DISPÕE sobre a criação do Selo de Qualidade e Autenticidade Artesanal Indígena, produzidos no âmbito do Estado do Amazonas.
@@ -36,5 +34,3 @@ DECRETA:
 **§ 3º** Os exemplos dos produtos artesanais depositados serão de propriedade do órgão público competente, que os manterá, permanentemente, em exposição no seu acervo.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

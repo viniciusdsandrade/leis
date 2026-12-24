@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 96, de 26 de dezembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 96/2011 de 26/12/2011
 
 Ementa: MODIFICA dispositivos da Lei Complementar n. 19, de 29 de dezembro de 1997, que institui o Código Tributário do Estado do Amazonas.
@@ -32,5 +30,3 @@ e) trinta por cento para fumo e seus derivado; bebidas alcoólicas, inclusive ce
 f) dos serviços de comunicação, à internet fica reservado o percentual de vinte por cento.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei Complementar entra em vigor no prazo de noventa dias, a partir da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

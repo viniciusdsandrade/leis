@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.097, de 06 de agosto de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1097 , DE 6 DE AGOSTO DE 2002.
 
 Impede que concessionárias de serviços públicos efetivem a cobrança na conta mensal de diferenças relativas a contas já pagas, bem como a interrupção do fornecimento do bem ou do serviço por tal motivo.

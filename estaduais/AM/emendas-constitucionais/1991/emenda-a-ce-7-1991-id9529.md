@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 7, de 16 de dezembro de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 7 de 16/12/1991
 
 MODIFICA o parágrafo 2º do art. 46 da Constituição do Estado do Amazonas.
@@ -32,5 +30,3 @@ EMENDA CONSTITUCIONAL
 **§ 2º.** O Procurador-Geral da Assembléia Legislativa será nomeado, em comissão pelo Presidente do Poder Legislativo Estadual dentre os membros da categoria, ativos ou inativos, maiores de trinta anos.
 
 **Art. 2º.** Esta Emenda Constitucional entrará em vigor na data de sua promulgação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

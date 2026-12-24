@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 • ~
 
-ESTADO DE RONDONIA
-
 Assembléia Legislativa
 
 RESOLUÇÃO NQ 16/87.

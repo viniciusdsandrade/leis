@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL
-
 DECRETO LEGISLATIVO N° 427, DE 06 DE JUNHO DE 2011 CRIA COMISSÃO PARLAMENTAR DE INQUÉRITO.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS faz saber que o Poder Legislativo decreta e promulga o seguinte Decreto Legislativo:

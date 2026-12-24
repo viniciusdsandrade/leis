@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.303, de 08 de outubro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3303 de 08/10/2008
 
 DISPÕE sobre a remuneração dos ocupantes do cargo de provimento efetivo de Procurador do Estado, e dá outras providências.
@@ -38,5 +36,3 @@ DISPÕE sobre a remuneração dos ocupantes do cargo de provimento efetivo de Pr
 ANEXO ÚNICO TABELA DE REMUNERAÇÃO
 
 CLASSE VENCIMENTO (R$) GRATIFICAÇÃO DO PROCURATÓRIO DO ESTADO 1ª 800,00 13.210,20 2ª 750,00 12.783,61 3ª 700,00 12.361,16
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

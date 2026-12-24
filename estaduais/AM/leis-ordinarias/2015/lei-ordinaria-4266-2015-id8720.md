@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.266, de 01 de dezembro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4266 de 01/12/2015
 
 INSTITUI a Política do Estado do Amazonas de Serviços Ambientais e o Sistema de Gestão dos Serviços Ambientais, cria o Fundo Estadual de Mudanças Climáticas, Conservação Ambiental e Serviços Ambientais, altera as Leis Estaduais n. 3.135/2007 e 3.184/2007, e dá outras providências.

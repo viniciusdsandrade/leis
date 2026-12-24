@@ -29,8 +29,8 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 ANEXO I SUPLEMENTA CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO Fonte Valor de Despesa Especificação Código Recurso ASSEMBLEIA LEGISLATIVA -
 
-ALE REALIZAR CONCURSO PÚBLICO 142.337,84 0619 3390 PARA PREENCHIMENTO DO 01.001.01.122.1020.1379 QUADRO FUNCIONAL https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7850503&infr... 1/2
+ALE REALIZAR CONCURSO PÚBLICO 142.337,84 0619 3390 PARA PREENCHIMENTO DO 01.001.01.122.1020.1379 QUADRO FUNCIONAL
 
 ASSEGURAR A REMUNERAÇÃO 0300 3.723.213,97 3190 01.001.01.122.1020.2063 PESSOAL CIVIL ATIVO E ENCARGOS SOCIAIS 26.150,32 0333 3190 R$ TOTAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em ser 02/08/2019, às 15:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6886607 e o código CRC 4D753A33. SEl n° 6886607 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.197886/2019-16 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7850503&infr... 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em ser 02/08/2019, às 15:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017.  SEl n° 6886607 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.197886/2019-16

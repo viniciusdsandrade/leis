@@ -31,8 +31,6 @@ ANEXO VI Vantagens devidas aos servidores do Poder Judiciário VANTAGENS VALOR (
 
 Adicional de insalubridade GRAU PERCENTUAL BASE DE CÁLCULO mínimo (...) (...) médio (...) (...) ADICIONAIS máximo (...) (...)
 
-LEI COMPLEMENTAR 303 (013417205) SEI 00010.005084/2024-34 / pg. 1
-
 subsídio do nível 3A - III Adicional de periculosidade ---------- 10% subsídio do nível 4A - II
 
 **Art. 3º** Esta Lei Complementar entrará em vigor na data de sua publicação, com efeitos financeiros a partir de 1º de janeiro de 2024.
@@ -40,9 +38,3 @@ subsídio do nível 3A - III Adicional de periculosidade ---------- 10% subsídi
 PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 09 de julho de 2024.
 
 Dep. FRANZÉ SILVA Presidente Documento assinado eletronicamente por Francisco José Alves da Silva - RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em 09/07/2024, às 18:07, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 013417205 e o código CRC E4D159FC.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 013417205 00010.005084/2024-34
-
-LEI COMPLEMENTAR 303 (013417205) SEI 00010.005084/2024-34 / pg. 2

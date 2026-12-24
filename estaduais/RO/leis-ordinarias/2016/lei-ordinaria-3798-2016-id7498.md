@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.798, de 09 de maio de 2016
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 Ofício n. 67 /2016/GOV Porto Velho, 12 de maio de 2016.
 
 A Sua Excelência o Senhor .. .nc- . ir JURACI JORGE DA SILVA BEBIDO BlUâJSsJ Procurador-Geral do Estado de Rondônia - PGE Ísi£>'-.Ík£JS. NESTA ASS.\_\_£a •

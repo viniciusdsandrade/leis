@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 ??&
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 790, DE 10 DE NOVEMBRO DE 1998.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Estende benefício da Lei n° 770, de 31 de I» dezembro de 1997, aos servidores da Assembléia Legislativa do Estado de Rondônia".

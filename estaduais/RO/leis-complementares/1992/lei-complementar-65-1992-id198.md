@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI COMPLEMENTAR NQ 65 , DE 30 DE NOVEMBRO DE 1992.
 
 Acresce cargo de Secretário Executivo ao Anexo II, da

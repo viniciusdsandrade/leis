@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 52, de 21 de agosto de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 52 de 21/08/2007
 
 RESTABELECE o inciso III e alínea “a” do artigo 5º da Lei 3.161, de 02 de agosto de 2007, que dispõe sobre as diretrizes para a elaboração da Lei Orçamentária de 2008 e dá outras providências.
@@ -28,5 +26,3 @@ a) Assembléia Legislativa 3,8%.
 **Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, em Manaus, 21 de agosto de 2007.
 
 Deputado Vicente Lopes 1º. Vice-Presidente
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

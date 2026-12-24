@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 221, de 12 de novembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR N. 221, DE 12 DE NOVEMBRO DE 2021.
 
 ALTERA, na forma que especifica, a
@@ -30,5 +28,3 @@ DECRETA:
 TAXA DE SEGURANÇA PÚBLICA - DETRAN Item Discriminação da Incidência Valor em R$ D 18 Taxa Formal Proc. Despachante 4,44
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

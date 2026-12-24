@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.259, de 20 de junho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.259, DE 20 DE JUNHO DE 2023.
 
 DISPÕE sobre o dever de inserção do símbolo mundial da conscientização sobre o Transtorno do Espectro Autista – TEA nas placas de atendimento prioritário no âmbito do Estado do Amazonas.
@@ -54,5 +52,3 @@ art. 1º, fins de assegurar a devida execução da presente Lei.
 **Art. 4º** O Governo do Estado no que couber, regulamentará a presente Lei.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

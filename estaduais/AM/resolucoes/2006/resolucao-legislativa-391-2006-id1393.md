@@ -32,5 +32,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 4°** - Até que seja implantado o registro eletrônico, as horas prestadas em serviço extraordinário serão apuradas mediante controle de ponto a cargo do Titular da Diretoria de lotação do servidor e homologado pelo Diretor Geral, obedecido o limite de 90 (noventa) horas mensais.
 
 **Art. 5°** - Esta Resolução entrará em vigor na data de sua publicação e produzirá efeitos financeiros a contar de 1° de março de 2006.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

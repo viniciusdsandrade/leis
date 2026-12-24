@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 386, de 31 de julho de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 386, DE 31 DE JULHO DE 2007.
 
 Altera dispositivos da Lei Complementar n° 329, de 19 de dezembro de 2005.

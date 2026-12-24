@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.356, de 30 de dezembro de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3356 de 30/12/2008
 
 ISENTA do IPVA a propriedade dos veículos automotores que especifica, na forma e condições que estabelece.
@@ -32,5 +30,3 @@ IV - misto: camioneta e utilitário licenciados nos meses de janeiro a março de
 **Parágrafo único.** Para os efeitos deste artigo, considera-se a classificação constante do inciso II do art. 96 da Lei nº 9.503, de 23 de setembro de 1997, que instituiu o Código Brasileiro de Trânsito.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1.º de janeiro de 2009.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

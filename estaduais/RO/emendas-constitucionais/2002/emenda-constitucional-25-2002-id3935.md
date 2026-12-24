@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 - • DEP .MILENI MOTEL . Â ut. \ 1"\. XOJ, hO -5030\ ?'5 O.,.. 1 ..••••••• \_ l.1 . TI
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 025/02
 
 Modifica o artigo 215 da Constituição Estadual.

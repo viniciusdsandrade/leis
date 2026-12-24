@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.609, de 16 de setembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.609, DE 16 DE SETEMBRO DE 2021.
 
 INSTITUI o terceiro domingo de novembro como o Dia Estadual em Memória das Vítimas de Trânsito no Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A data ora instituída passará a constar do Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

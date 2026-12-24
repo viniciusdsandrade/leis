@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 9.782, de 29 de dezembro de 2025
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 9.782, DE 29 DE DEZEMBRO DE 2025. ALTERA A LEI ESTADUAL Nº 8.194, DE 14 DE NOVEMBRO DE 2019.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:

@@ -28,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2º** - Respeitado o disposto no artigo anterior, continuam em plena vigência as disposições da Resolução Legislativa nº 135, de 14 de junho de 1985.
 
 **Art. 3º** - Esta Resolução Legislativa entrará em vigor na data de sua publicação, e terá efeitos a partir de 1º de novembro de 1986.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

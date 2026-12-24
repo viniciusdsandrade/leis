@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.879, de 16 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.879, DE 16 DE JULHO DE 2019.
 
 DISPÕE sobre a obrigatoriedade, no âmbito do Estado do Amazonas, de as empresas prestadoras de serviço informarem, previamente, ao consumidor, dados do funcionário que executará o serviço demandado em sua residência ou sede.
@@ -46,5 +44,3 @@ V – empresas fornecedoras de gás encanado para fins residenciais.
 **Art. 4.º** VETADO
 
 **Art. 5.º** Esta Lei entra em vigor 60 (sessenta) dias após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

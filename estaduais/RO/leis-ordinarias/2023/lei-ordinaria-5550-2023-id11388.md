@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 89 Disponibilização: 12/05/2023 Publicação: 12/05/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.550, DE 12 DE MAIO DE 2023.
 
 Institui incentivos ao desenvolvimento do cicloturismo no estado de Rondônia.
@@ -94,7 +92,3 @@ Palácio do Governo do Estado de Rondônia, em 12 de maio de 2023, 135° da Rep�
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 12/05/2023, às 12:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0038040530 e o código CRC 30CCCEE2.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.001736/2023-50 SEI nº 0038040530

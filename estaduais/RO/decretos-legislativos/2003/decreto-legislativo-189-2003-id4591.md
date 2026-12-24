@@ -19,8 +19,6 @@ Autcr ME.~A DIRE'J'ORA ~~r,"JA ' c,}l,' ',Qtj I ~
 
 -- --..--,=---\_ ,-... . ",.j
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 189, DE 10 DE SETEMBRO DE 2003.
 
 Concede a Medalha do Mérito Legislativo à Senhora Aurélia Banfield.

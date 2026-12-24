@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.083, de 25 de outubro de 1991
 
-PODER LEGISLATIVO
-
 LEI Nº 2083 de 25/10/1991
 
 EXTINGUE os cargos de Consultor do Quadro de Pessoal da Assembléia Legislativa e dá outras providências. (ERRATA – Publicada no D.Of. nº 27.328 de 31.10.91)

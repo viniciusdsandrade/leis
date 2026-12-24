@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 6 Disponibilização: 11/01/2024 Publicação: 10/01/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.734, DE 9 DE JANEIRO DE 2024. Estabelece e regulamenta auxílios para servidores e membros da Assembleia Legislativa de Rondônia e dá outras providências. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Ficam estabelecidos o auxílio-transporte, o auxílio-interiorização e o auxílio- manutenção pessoal aos membros do Poder Legislativo Estadual e aos ocupantes dos cargos em comissão de Secretário-Geral, de Advogado-Geral, de Advogado-Geral Adjunto e de Chefes de Gabinetes junto à Presidência, aos Gabinetes Parlamentares e à Primeira Secretaria da Assembleia Legislativa de Rondônia.
@@ -39,16 +37,8 @@ LEI N° 5.734, DE 9 DE JANEIRO DE 2024. Estabelece e regulamenta auxílios para 
 
 **Art. 10.** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45767863&in… 1/2
-
 Palácio do Governo do Estado de Rondônia, em 9 de janeiro de 2024, 136° da República.
 
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 10/01/2024, às 15:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044627903 e o código CRC 26BCB522.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.006213/2023-08 SEI nº 0044627903
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45767863&in… 2/2

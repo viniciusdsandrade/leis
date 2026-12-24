@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 1.110, DE 17 DE SETEMBRO DE 2019. Institui a "Ordem do Mérito Destemidos Pioneiros", no âmbito do Estado de Rondônia, e aprova o seu regulamento. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA aprovou, e eu promulgo a seguinte Resolução:
 
 **Art. 1°.** Fica instituída a "Ordem do Mérito Destemidos Pioneiros" destinada a agraciar personalidades ou instituições nacionais e estrangeiras que se hajam distinguidas pela notoriedade do saber, por ações meritórias ou por relevantes serviços prestados ao Estado de Rondônia e ao seu povo.

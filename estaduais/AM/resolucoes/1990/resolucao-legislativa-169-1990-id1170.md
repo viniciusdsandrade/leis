@@ -38,5 +38,3 @@ RESOLUÇÃO LEGISLTIVA
 **Art. 5º** - Ficam criados, no Quadro Permanente de Pessoal desta Assembléia Legislativa, dois cargos de Consultor Técnico Especial, dois de Consultor Técnico de 1ª Classe, quatro de Consultor Técnico de 2ª Classe, dois de Assessor Técnico Especial, três de Consultor Especial de 1ª Classe, dois de Consultor Especial de 2ª Classe e quatro de Consultor Especial de 3ª Classe, bem como uma Função Gratificada FG-2 de Redator de Atas.
 
 **Art. 6º** - Esta Resolução entrará em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 1º de março do ano em curso.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

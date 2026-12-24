@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 748, de 19 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 748, DE 18 DE DEZEMBRO DE 2019.
 
 DISPÕE sobre a criação, no âmbito da Assembleia Legislativa do Estado do Amazonas, do aplicativo para smartphones e tablets “Por dentro da Lei”.
@@ -52,5 +50,3 @@ V – participe: canais para falar com o deputado e com a Assembleia.
 **Art. 4.º** A Assembleia Legislativa adotará estratégias para realizar o levantamento das leis referidas no art. 1.º para dar efetividade a esta Resolução.
 
 **Art. 5.º** Esta Resolução Legislativa entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

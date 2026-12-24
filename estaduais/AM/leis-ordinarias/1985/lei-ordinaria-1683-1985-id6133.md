@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.683, de 07 de junho de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1683 de 07/06/1985
 
 DEFINE microempresa para efeito do tratamento fiscal previsto na Lei Complementar nº 48, de 10 de dezembro de 1984.

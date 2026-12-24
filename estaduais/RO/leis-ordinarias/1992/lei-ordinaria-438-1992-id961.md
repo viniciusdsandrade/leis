@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA
-
 LEI NO 438 , DE 30 DE NOVEMBRO DE 1992. DISPÕE SOBRE OPERAÇÕES DE CRÉDITOS INTERNOS, E DÁ OUTRAS PROVIDEN CIAS.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 949, de 20 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 949 , DE 20 DE DEZEMBRO DE 2000.
 
 Declara de Utilidade Pública a Associação Beneficente Marcos Donadon - A.M.D., em Vilhena.

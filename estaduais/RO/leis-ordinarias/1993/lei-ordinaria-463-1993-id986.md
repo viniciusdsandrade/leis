@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI NQ 463, DE 22 DE JANEIRO DE 1993.
 
 Dispõe sobre a criação do Centro Estadual de Recuperação de Meno res e Adolescentes Viciados em Drogas do Estado.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 246, de 31 de março de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 246 de 31/03/2015
 
 ASSEGURA às pessoas portadoras de albinismo o exercício de direitos básicos nas áreas de educação, saúde e trabalho, no Estado do Amazonas.

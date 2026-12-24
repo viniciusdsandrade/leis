@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.970, de 23 de dezembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3970 de 23/12/2013
 
 CONCEDE isenção do ICMS nas operações internas com produtos madeireiros nativos, originários de Plano de Manejo Florestal Sustentável de Pequena Escala e de Plano de Manejo Florestal Sustentável de Menor Impacto de Colheita.
@@ -38,5 +36,3 @@ III - consumidor final, quando se tratar de produtos acabados produzidos na flor
 **Art. 3.º** Fica a SEFAZ autorizada a expedir normas complementares que se fizerem necessárias à execução desta Lei.
 
 **Art. 4.º** Esta Lei entra em vigor na data da sua publicação, revogando as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

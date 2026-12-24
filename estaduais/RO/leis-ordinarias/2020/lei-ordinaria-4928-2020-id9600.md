@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.928, de 17 de dezembro de 2020
 
-07/01/2021 SEI/ABC - 0015293122 - Lei
-
 Diário Oficial do Estado de Rondônia nº 246 Disponibilização: 18/12/2020 Publicação: 17/12/2020
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 4.928, DE 17 DE DEZEMBRO DE 2020. Altera e revoga dispositivos da Lei nº 4.619, de 22 de outubro de 2019.
 
@@ -39,12 +35,6 @@ Palácio do Governo do Estado de Rondônia, em 17 de dezembro de 2020, 133° da 
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015293122 e o código CRC 2F6DA8C7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0036.475606/2020-40 SEI nº 0015293122
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116644&infra\_si… 1/1

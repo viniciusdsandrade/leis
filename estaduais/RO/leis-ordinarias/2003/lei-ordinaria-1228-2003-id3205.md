@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.228, de 01 de outubro de 2003
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1228 ,DE 10 DE OUTUBRO DE 2003.
 
 Proíbe a exigência de depósito prévio (caução) nas internações emergenciais de pacientes em hospitais e clínicas no âmbito do Estado de Rondônia e dá outras providências.

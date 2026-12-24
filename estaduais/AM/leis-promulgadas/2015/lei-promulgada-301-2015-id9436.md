@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 301, de 18 de dezembro de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 301 de 18/12/2015
 
 INSTITUI o Selo Empresa Amiga do Esporte no âmbito do Estado do Amazonas.

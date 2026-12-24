@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.407, de 28 de junho de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2407 de 28/06/1996
 
 ESTABELECE o Sistema Estadual de Meio Ambiente, Ciência e Tecnologia e define a composição e objetivos do órgão colegiado estadual consultivo e deliberativo encarregado dessas funções.

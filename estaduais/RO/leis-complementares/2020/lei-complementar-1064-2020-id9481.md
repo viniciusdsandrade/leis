@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 163 Disponibilização: 24/08/2020 Publicação: 21/08/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.064, DE 21 DE AGOSTO DE 2020.
 
 Altera o artigo 66 da Lei Complementar n° 965, de 20 de dezembro de 2017, cria e regulamenta o Fundo Especial de Regularização Fundiária Urbana e Rural do Estado de Rondônia - FRFUR, institui as taxas para utilização dos serviços prestados pelo Órgão responsável pela Regularização Fundiária, dispõe sobre a gestão dos recursos pertinentes a esse Órgão e revoga a Lei n° 3.136, de 3 de julho de 2013.
@@ -32,8 +30,6 @@ Lei Complementar:
 “Art. 66. Fica transferida a gestão do Fundo de Regularização Fundiária Urbana e Rural do Estado de Rondônia - FRFUR da Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG para a Superintendência Estadual de Patrimônio e Regularização Fundiária - SEPAT.
 
 **Parágrafo único.** O Chefe do Poder Executivo adotará as providências Financeiras, Orçamentárias e Patrimoniais cabíveis, decorrentes da transferência disposta no caput.”
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&i… 1/14
 
 #### CAPÍTULO II DO FUNDO ESPECIAL DE REGULARIZAÇÃO FUNDIÁRIA URBANA E RURAL
 
@@ -66,8 +62,6 @@ g) emissão do título definitivo;
 h) 2ª via do título definitivo;
 
 i) legitimação de posse;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&i… 2/14
 
 j) registro de averbação;
 
@@ -111,8 +105,6 @@ IV - as decorrentes de dotações consignadas no orçamento do Estado e de créd
 
 V - os saldos de exercícios financeiros anteriores;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&i… 3/14
-
 VI - o valor venal das alienações onerosas dos lotes de áreas de propriedade do Estado de Rondônia em Programa de Regularização Fundiária, avaliados e definidos pela Comissão de Avaliação de Imóveis, conforme o artigo 11 da Lei n° 2.909, de 2012;
 
 VII - empréstimos externos e internos para programas de regularização fundiária;
@@ -141,9 +133,7 @@ b) inversões financeiras: aquisição de imóveis e diversas inversões finance
 
 c) transferências de capital: amortização da dívida pública, auxílios para obras públicas, auxílios para equipamentos e instalações, auxílios para inversões financeiras e outras contribuições.
 
-**§ 1°.** Classificam-se como despesas de custeio as dotações para manutenção de serviços anteriormente criados inclusive as destinadas a atender a obras https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&i… 4/14
-
-de conservação e adaptação de bens imóveis.
+**§ 1°.** Classificam-se como despesas de custeio as dotações para manutenção de serviços anteriormente criados inclusive as destinadas a atender a obras de conservação e adaptação de bens imóveis.
 
 **§ 2°.** Classificam-se como Transferências Correntes as dotações para despesas as quais não corresponda contraprestação direta em bens ou serviços, inclusive para contribuições e subvenções destinadas a atender à manutenção de outras entidades de direito público ou privado.
 
@@ -167,9 +157,7 @@ III - constituição ou aumento do capital de entidades ou empresas que visem a 
 
 **§ 7°.** Os recursos do FRFUR devem ser aplicados, preferencialmente de forma descentralizada em ações vinculadas à regularização fundiária de áreas caracterizadas de interesse social, que contemplem:
 
-I - planejamento e execução de programas, ações e projetos de modernização, reaparelhamento e operacionalização das atividades do Órgão Estadual https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&i… 5/14
-
-responsável pela Regularização Fundiária;
+I - planejamento e execução de programas, ações e projetos de modernização, reaparelhamento e operacionalização das atividades do Órgão Estadual responsável pela Regularização Fundiária;
 
 II - construção reforma e ampliação de instalações físicas do Órgão Estadual responsável pela Regularização Fundiária;
 
@@ -200,8 +188,6 @@ II - constituir Conselho que contemple a participação de Entidades Públicas e
 III - apresentar Plano de Regularização Fundiária, considerando as especificidades do local e da demanda;
 
 IV - elaborar relatórios de gestão financeira bem como apresentar a prestação de contas acerca dos recursos recebidos do Fundo; e
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&i… 6/14
 
 V - observar os parâmetros e diretrizes para a regularização fundiária estabelecidas em legislação vigente no âmbito federal e estadual.
 
@@ -237,8 +223,6 @@ VII - o Coordenador da Regularização Fundiária Rural.
 
 **Art. 11.** Compete ao Conselho Deliberativo:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&i… 7/14
-
 I - estabelecer diretrizes e critérios de alocação dos recursos do FRFUR, observado o disposto em leis especiais e nas políticas de regularização fundiária do Estado;
 
 II - definir a política de aplicação e de administração dos recursos do FRFUR;
@@ -267,7 +251,7 @@ X - aprovar o seu regimento interno e demais normas necessárias à gestão do F
 
 **Art. 13.** A Coordenadoria Executiva será composta por servidores do Órgão Estadual Responsável pela Regularização Fundiária, indicados pelo titular da Pasta, a qual terá a finalidade de executar as atividades técnicas e de apoio administrativo, competindo-lhe:
 
-I - promover o registro contábil das receitas e despesas, conforme as normas vigentes, devidamente atestadas por profissional habilitado em contabilidade; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&i… 8/14
+I - promover o registro contábil das receitas e despesas, conforme as normas vigentes, devidamente atestadas por profissional habilitado em contabilidade;
 
 II - manter registros e controle da documentação dos bens móveis e imóveis adquiridos com recursos do FRFUR, bem como as medidas administrativas necessárias ao seu tombamento e incorporação ao patrimônio do Órgão Estadual responsável pela Regularização Fundiária;
 
@@ -295,7 +279,7 @@ IX - realizar outras atividades correlatas.
 
 ##### Seção I Criação das Taxas de Serviços
 
-**Art. 16.** Ficam instituídas as taxas de serviços de Regularização Fundiária em razão da utilização, efetiva ou potencial de serviços públicos específicos e divisíveis, prestados ao sujeito passivo ou postos à sua disposição pelo Órgão Estadual responsável pela Regularização Fundiária, fixadas no Anexo Único. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&i… 9/14
+**Art. 16.** Ficam instituídas as taxas de serviços de Regularização Fundiária em razão da utilização, efetiva ou potencial de serviços públicos específicos e divisíveis, prestados ao sujeito passivo ou postos à sua disposição pelo Órgão Estadual responsável pela Regularização Fundiária, fixadas no Anexo Único.
 
 **§ 1°.** As taxas de que trata o caput deste artigo têm como fatos geradores as atividades desenvolvidas pelos servidores do Órgão Estadual responsável pela Regularização Fundiária, discriminadas nas alíneas e nos incisos do artigo 4°, assim como na Tabela constante no Anexo Único.
 
@@ -323,8 +307,6 @@ III - outros previstos em Lei.
 
 **§ 1°.** Os valores de pagamento da taxa de que trata este artigo são os constantes no Anexo Único, onde se tem para cada fato gerador indicado, o correspondente valor em Unidade Padrão Fiscal.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&… 10/14
-
 **§ 2°.** O pagamento da taxa será efetuado antes da atuação estatal correspondente.
 
 **§ 3°.** Quando a taxa for de pagamento mensal, este será efetuado até o 5° (quinto) dia do período considerado.
@@ -347,13 +329,13 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 Palácio do Governo do Estado de Rondônia, em 21 de agosto de 2020, 132° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&… 11/14
+MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ANEXO ÚNICO
 
-TABELA PROGRESSIVA PARA ARRECADAÇÃO EM ALIENAÇÕES ONEROSAS E REGULARIZAÇÃO FUNDIÁRIA FORMA DE VALOR SERVIÇO ARRECADAÇÃO em (UPF/RO) REQUERIMENTO INICIAL PARA ABERTURA DE PROCESSO ADM. DE ALIENAÇÃO UPF/RO GRATUITO ONEROSA REQUERIMENTO INICIAL PARA ABERTURA DE PROCESSO ADM. DE ALIENAÇÃO NÃO UPF/RO GRATUITO ONEROSA CÓPIA DE REQUERIMENTO INICIAL UPF/RO 0,5 TRANSFORMAÇÃO DE PROCESSO DE UPF/RO 1 ALIENAÇÃO NÃO ONEROSA EM ONEROSA DESARQUIVAMENTO DE PROCESSO UPF/RO 1,5 DIGITALIZAÇÃO DE PROCESSO ( CÓPIA EM UPF/RO 1,5 MÍDIA DIGITAL) EXPEDIÇÃO DE CERTIDÕES (INFORMATIVA, NARRATIVA, ANUÊNCIA, UPF/RO 1 INTEIRO TEOR) EMISSÃO DE TÍTULO DEFINITIVO UPF/RO 3,5 ALIENAÇÃO ONEROSA 2º VIA DE TÍTULO DEFINITIVO UPF/RO 2 LEGITIMAÇÃO DE POSSE UPF/RO 2,5 REGISTRO DE AVERBAÇÃO UPF/RO 1 PARECER TÉCNICO OU JURÍDICO UPF/RO 7,5 LEVANTAMENTO SOCIOECONÔMICO UPF/RO 3,55 VISTORIA IN LOCO URBANA UPF/RO 7,5 ANÁLISE DE PEÇAS TÉCNICAS TOPOGRÁFICAS GEORREFERENCIADAS UPF/RO 3,55 URBANAS REANÁLISE DE PEÇAS TÉCNICAS TOPOGRÁFICAS GEORREFERENCIADAS UPF/RO 2,5 URBANAS FISCALIZAÇÃO DE DEMARCAÇÃO/GEORREFERENCIAMENTO UPF/RO 5,55 URBANO REMEMBRAMENTO/DESMEMBRAMENTO UPF/RO 3 URBANO CONFECÇÃO DE CROQUIS, PLANTAS E UPF/RO 2 MEMORIAIS DESCRITIVOS URBANO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&… 12/14
+TABELA PROGRESSIVA PARA ARRECADAÇÃO EM ALIENAÇÕES ONEROSAS E REGULARIZAÇÃO FUNDIÁRIA FORMA DE VALOR SERVIÇO ARRECADAÇÃO em (UPF/RO) REQUERIMENTO INICIAL PARA ABERTURA DE PROCESSO ADM. DE ALIENAÇÃO UPF/RO GRATUITO ONEROSA REQUERIMENTO INICIAL PARA ABERTURA DE PROCESSO ADM. DE ALIENAÇÃO NÃO UPF/RO GRATUITO ONEROSA CÓPIA DE REQUERIMENTO INICIAL UPF/RO 0,5 TRANSFORMAÇÃO DE PROCESSO DE UPF/RO 1 ALIENAÇÃO NÃO ONEROSA EM ONEROSA DESARQUIVAMENTO DE PROCESSO UPF/RO 1,5 DIGITALIZAÇÃO DE PROCESSO ( CÓPIA EM UPF/RO 1,5 MÍDIA DIGITAL) EXPEDIÇÃO DE CERTIDÕES (INFORMATIVA, NARRATIVA, ANUÊNCIA, UPF/RO 1 INTEIRO TEOR) EMISSÃO DE TÍTULO DEFINITIVO UPF/RO 3,5 ALIENAÇÃO ONEROSA 2º VIA DE TÍTULO DEFINITIVO UPF/RO 2 LEGITIMAÇÃO DE POSSE UPF/RO 2,5 REGISTRO DE AVERBAÇÃO UPF/RO 1 PARECER TÉCNICO OU JURÍDICO UPF/RO 7,5 LEVANTAMENTO SOCIOECONÔMICO UPF/RO 3,55 VISTORIA IN LOCO URBANA UPF/RO 7,5 ANÁLISE DE PEÇAS TÉCNICAS TOPOGRÁFICAS GEORREFERENCIADAS UPF/RO 3,55 URBANAS REANÁLISE DE PEÇAS TÉCNICAS TOPOGRÁFICAS GEORREFERENCIADAS UPF/RO 2,5 URBANAS FISCALIZAÇÃO DE DEMARCAÇÃO/GEORREFERENCIAMENTO UPF/RO 5,55 URBANO REMEMBRAMENTO/DESMEMBRAMENTO UPF/RO 3 URBANO CONFECÇÃO DE CROQUIS, PLANTAS E UPF/RO 2 MEMORIAIS DESCRITIVOS URBANO
 
-REPRODUÇÃO DE MAPAS E DESENHOS UPF/RO 1 URBANOS VISTORIA IN LOCO RURAL UPF/RO 18 ANÁLISE DE PEÇAS TÉCNICAS TOPOGRÁFICAS GEORREFERENCIADAS UPF/RO 2 RURAIS REANÁLISE DE PEÇAS TÉCNICAS TOPOGRÁFICAS GEORREFERENCIADAS UPF/RO 2,5 RURAIS 0,03 x MEDIÇÃO/DEMARCAÇÃO (ÁREA URBANA) UPF/RO (Perímetro) GEORREFERENCIAMENTO (ÁREA 0,075 x UPF/RO URBANA) (Perímetro) 0,5 x hectare (meia MEDIÇÃO/ DEMARCAÇÃO RURAL UPF/RO UPF/RO por hectare) Até 60 ha UPF/RO ISENTO 25 + 0,4 UPF/RO por de 60,01 ha a 100 ha UPF/RO hectare excedente 25 + 0,4 UPF/RO por Acima de 100,01 ha UPF/RO hectare excedente 1 x hectare GEORREFERENCIAMENTO (ÁREA RURAL) UPF/RO (uma UPF/RO por hectare) ATÉ 60 ha UPF/RO ISENTO de 25 à 40 + 0,4 UPF/RO 60,01 a 100 ha UPF/RO por hectare excendente 25 + 0,4 UPF/RO Acima de 100,01 UPF/RO por hectare excedente FISCALIZAÇÃO DE DEMARCAÇÃO/GEORREFERENCIAMENTO UPF/RO 10 RURAL REMEMBRAMENTO/DESMEMBRAMENTO UPF/RO 10 RURAL CONFECÇÃO DE CROQUIS, PLANTAS E UPF/RO 3,5 MEMORIAL DESCRITIVO RURAL REPRODUÇÃO DE MAPAS E DESENHOS UPF/RO 1,5 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&… 13/14
+REPRODUÇÃO DE MAPAS E DESENHOS UPF/RO 1 URBANOS VISTORIA IN LOCO RURAL UPF/RO 18 ANÁLISE DE PEÇAS TÉCNICAS TOPOGRÁFICAS GEORREFERENCIADAS UPF/RO 2 RURAIS REANÁLISE DE PEÇAS TÉCNICAS TOPOGRÁFICAS GEORREFERENCIADAS UPF/RO 2,5 RURAIS 0,03 x MEDIÇÃO/DEMARCAÇÃO (ÁREA URBANA) UPF/RO (Perímetro) GEORREFERENCIAMENTO (ÁREA 0,075 x UPF/RO URBANA) (Perímetro) 0,5 x hectare (meia MEDIÇÃO/ DEMARCAÇÃO RURAL UPF/RO UPF/RO por hectare) Até 60 ha UPF/RO ISENTO 25 + 0,4 UPF/RO por de 60,01 ha a 100 ha UPF/RO hectare excedente 25 + 0,4 UPF/RO por Acima de 100,01 ha UPF/RO hectare excedente 1 x hectare GEORREFERENCIAMENTO (ÁREA RURAL) UPF/RO (uma UPF/RO por hectare) ATÉ 60 ha UPF/RO ISENTO de 25 à 40 + 0,4 UPF/RO 60,01 a 100 ha UPF/RO por hectare excendente 25 + 0,4 UPF/RO Acima de 100,01 UPF/RO por hectare excedente FISCALIZAÇÃO DE DEMARCAÇÃO/GEORREFERENCIAMENTO UPF/RO 10 RURAL REMEMBRAMENTO/DESMEMBRAMENTO UPF/RO 10 RURAL CONFECÇÃO DE CROQUIS, PLANTAS E UPF/RO 3,5 MEMORIAL DESCRITIVO RURAL REPRODUÇÃO DE MAPAS E DESENHOS UPF/RO 1,5
 
 RURAIS AVALIAÇÃO DE VALOR COMERCIAL DE UPF/RO 15 IMÓVEL URBANO AVALIAÇÃO DE VALOR COMERCIAL DE UPF/RO 18 IMÓVEL RURAL AVALIAÇÃO DE ESTRUTURA DE IMÓVEL UPF/RO 18 AVALIAÇÃO DE BENS FUNGÍVEIS DE UPF/RO 18 IMÓVEL RURAL DEMARCATÓRIA UPF/RO 5 PERÍCIA DE INSALUBRIDADE E/OU UPF/RO 10 SEGURANÇA DO TRABALHO SERVIÇO DE GEORREFERENCIAMENTO UPF/RO 2 COM DRONE OU VANT
 
@@ -361,10 +343,4 @@ TABELA DE ARRECADAÇÃO
 
 METRAGEM VALOR DA METRAGEM INICIAL FINAL ARRECADAÇÃO LOTES COM 1.001 M² ATÉ 1.500 M² 1 e 1/2 UPF/RO LOTES COM 1.501 M² ATÉ 2.000 M² 2 UPF/RO LOTES COM 2.001 M² ATÉ 2.500 M² 2 e 1/2 UPF/RO LOTES COM 2.501 M² ATÉ 3.000 M² 3 UPF/RO LOTES COM 3.001 M² ATÉ 3.500 M² 3 e 1/2 UPF/RO LOTES COM 3.501 M² ATÉ 4.000 M² 4 UPF/RO LOTES COM 4.001 M² ATÉ 4.500 M² 4 e 1/2 UPF/RO LOTES COM 4.501 M² ATÉ 5.000 M² 5 UPF/RO LOTES ACIMA DE 5.000 10 UPF/RO M²
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/08/2020, às 14:45, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013110165 e o código CRC 7CE4D331.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº SEI nº 0013110165 0064.199392/2019-29
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14687543&… 14/14
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/08/2020, às 14:45, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

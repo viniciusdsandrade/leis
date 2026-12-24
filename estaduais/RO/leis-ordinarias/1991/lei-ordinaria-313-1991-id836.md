@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI NQ 313 DE 25 DE JUNHO DE 1991.
 
 Altera a redação do art. 1Q e seu

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.593, de 05 de janeiro de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2593 de 05/01/2000
 
 DETERMINA a realização de concurso público de provas ou provas e títulos em Municípios do Interior nas condições que especifica.
@@ -32,5 +30,3 @@ DETERMINA a realização de concurso público de provas ou provas e títulos em 
 **Art. 4º** - Ficam as instituições públicas autorizadas a celebrar convênios para os fins dispostos nesta Lei.
 
 **Art. 5º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

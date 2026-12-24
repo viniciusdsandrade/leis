@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 526, de 06 de dezembro de 1993
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NQ 526 DE 06 DE DEZEMBRO DE 1993
 
 Altera o artigo 3Q da Lei n° 327, de 03 de setembro de 1991, e dá outras providências.

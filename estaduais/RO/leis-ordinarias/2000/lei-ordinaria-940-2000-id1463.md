@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 940, de 13 de dezembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 940 , DE 13 DE DEZEMBRO DE 2000.
 
 Declara de Utilidade Pública a Associação Beneficente Cultural e Educacional "Sete Estrelas" - ABCESE , de Vilhena.

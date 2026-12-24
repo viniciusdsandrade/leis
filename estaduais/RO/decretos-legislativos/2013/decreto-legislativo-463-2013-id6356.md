@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 f~~:ruv , D. h.·. 051 --aavõ l dejlj1iL./~oI3 J .1........ .. \_·\_~r~'-----""":""'r'--r. ..'·
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 463, DE 16 DE ABRIL DE 2013
 
 Revoga o Decreto Legislativo n° 460, de 10 de abril de 2013.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 412, de 02 de agosto de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 412, DE 12 DE JULHO DE 2017.
 
 DISPÕE sobre acesso educacional às crianças e jovens órfãos.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 3.º** As crianças e adolescentes órfãos assistidos pelo Poder Público serão incluídos pelo Governo do Estado de Amazonas entre os beneficiários dos seus programas sociais, ficando as instituições que os abrigam responsáveis por monitorar o cumprimento das condicionalidades do programa.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

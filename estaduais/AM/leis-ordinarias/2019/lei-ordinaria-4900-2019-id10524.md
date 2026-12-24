@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.900, de 02 de agosto de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.900, DE 2 DE AGOSTO DE 2019.
 
 INSTITUI, no âmbito do Estado do Amazonas, a Semana Estadual de Fortalecimento e Apoio ao Terceiro Setor.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 3.º** Durante a Semana, aludida no art. 1.º desta Lei, serão realizadas ações que promovam conhecimentos técnicos específicos e que fortaleçam as entidades e organização do Terceiro Setor.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

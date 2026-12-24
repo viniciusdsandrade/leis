@@ -49,7 +49,7 @@ VII - ofertar medicamentos que promovam o controle dos sintomas das pessoas enfe
 
 **Art. 5°** São princípios norteadores para a organização dos cuidados paliativos por parte dos serviços públicos e privados:
 
-I - início dos cuidados paliativos juntamente com o tratamento modificador da doença e início das investigações necessárias, para melhor compreender e controlar situações clínicas, emocionais e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10438635&in... 1/2
+I - início dos cuidados paliativos juntamente com o tratamento modificador da doença e início das investigações necessárias, para melhor compreender e controlar situações clínicas, emocionais e
 
 espirituais que causem sofrimento;
 
@@ -71,4 +71,4 @@ VIII - oferecimento de um sistema de cuidados com familiares enlutados, como for
 
 **Art. 7°** VETADO.
 
-**Art. 8°** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 6 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 06/12/2019, às 17:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código E verificador 9223270 e o código CRC 7F900ED7. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.508455/2019-47 SEl n° 9223270 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10438635&in... 2/2
+**Art. 8°** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 6 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 06/12/2019, às 17:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica código E Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.508455/2019-47 SEl n° 9223270

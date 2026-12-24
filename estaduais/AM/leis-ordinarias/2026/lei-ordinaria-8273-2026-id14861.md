@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.273, de 11 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.273, DE 11 DE MAIO DE 2026.
 
 DISPÕE sobre a criação do Cadastro Estadual de Vitimização, Suicídio e Doenças Psicológicas dos Profissionais da Segurança Pública.
@@ -46,5 +44,3 @@ VI – criação de mecanismos de proteção dos agentes públicos que compõem 
 **Art. 4º** VETADO
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 I fi: Wi@bJ Aulor . o. O. n- de\_\_ C1A~ /~--=.l
 
-Assembléia Legislativa do Estado de Rondônia
-
 LEI N° 3.422, DE 26 DE AGOSTO DE 2014
 
 Institui o dia 9 de agosto como dia em "Memória às Vítimas do Massacre de Corumbiara", no âmbito do Estado de Rondônia e dá outras Providências.

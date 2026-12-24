@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.143, de 25 de fevereiro de 2026
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1.143, DE 25 DE FEVEREIRO DE 2026.
 
 APROVA a indicação dos nomes que especifica para composição do Conselho Estadual dos Direitos da Mulher – CEDIM/AM.

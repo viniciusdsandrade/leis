@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 432, de 18 de outubro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 432, DE 18 DE OUTUBRO DE 2017.
 
 DISPÕE sobre a obrigatoriedade de utilização da Caderneta de Saúde da Pessoa Idosa nas unidades de saúde do Estado do Amazonas e dá outras providências.
@@ -43,5 +41,3 @@ II - nas unidades básicas de saúde.
 **Art. 7.º** Não apresentando a caderneta no ato do atendimento, o idoso ou pessoa por este responsável, deverá comprometer-se a apresentá-la no prazo de 15 dias contados da data do atendimento inicial.
 
 **Art. 8.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

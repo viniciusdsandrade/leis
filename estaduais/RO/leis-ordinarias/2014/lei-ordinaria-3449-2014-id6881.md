@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 --- r ;o.;. Gl1<iW{;;J Autor Tg . 1 ~. o. necls4<{ .de-.!lJ ocr ;.20/4 ! ...•.....•. ---...\_".,. .. .,.... , .
 
-Assembléia Legislativa do Estado de Rondônia
-
 LEI N° 3.449, DE 15 DE SETEMBRO DE 2014.
 
 Denomina de Dr. Antônio Paulo dos Santos, o fórum a ser instalado na Avenida Cuiabá no Município de Cacoal.

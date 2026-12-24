@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA
-
 DE 18
 
 LEI N° DE DE DEZEMBRO 1990. dispositi Altera e revoga vos do Decreto-Lei n° 11, de 09 de março de 1982. O GOVERNADO DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

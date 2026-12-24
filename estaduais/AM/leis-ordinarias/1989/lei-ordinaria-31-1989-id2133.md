@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 31, de 16 de março de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 31 de 16/03/1989
 
 DISPÕE sobre a medida de integração das pessoas portadoras de deficiência no mercado de trabalho e dá outras providências. (Lei nº 3243 - D.Of. nº 31.315 de 02.04.08 - Altera e revoga dispositivos desta Lei)

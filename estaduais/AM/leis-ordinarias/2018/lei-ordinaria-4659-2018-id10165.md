@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.659, de 27 de agosto de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.659. DE 27 DE AGOSTO, DE 2018.
 
 DISPÕE sobre cadastro para compra, venda ou troca de cabo de cobre, alumínio, baterias e transformadores para reciclagem no Estado do Amazonas.
@@ -48,5 +46,3 @@ II - apreensão de todo material identificado como cabo de cobre, alumínio, bat
 **Art. 4.º** Caberá ao Poder Executivo regulamentar a presente Lei no que couber.
 
 **Art. 5.º** Esta Lei entra em vigor após 180 (cento e oitenta) dias de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

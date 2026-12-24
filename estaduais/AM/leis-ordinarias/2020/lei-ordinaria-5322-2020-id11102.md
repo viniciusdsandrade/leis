@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.322, de 23 de novembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.322, DE 23 DE NOVEMBRO DE 2020.
 
 DISPÕE sobre a realização do exame da Síndrome Alcoólica Fetal - SAF, nas maternidades públicas e privadas do Estado do Amazonas.
@@ -38,5 +36,3 @@ DECRETA:
 **Art. 5.º** Esta Lei poderá ser regulamentada pelo Poder Executivo para garantir sua execução.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

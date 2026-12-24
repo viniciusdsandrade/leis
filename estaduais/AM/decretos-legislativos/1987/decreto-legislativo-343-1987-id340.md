@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 343, de 18 de dezembro de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 343 de 18/12/1987
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica concedida licença a Exma. Sra. Deputada BETTY SUELY LOPES, 2ª Secretária da Assembléia Legislativa, para ausentar-se do País a partir do dia 10 de janeiro de 1988.
 
 **Art. 2º** - Respeitado o disposto no artigo anterior, este Decreto entrará em vigor na data de sua Promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

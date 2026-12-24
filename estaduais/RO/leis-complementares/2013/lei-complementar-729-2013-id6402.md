@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 729 , DE 11 DE SETEMBRO DE 2013. Dá nova redação ao artigo 3° da Lei Complementar n. 307, de 1° de outubro de 2004, artigo 5° da Lei Complementar n. 659, de 13 de abril de 2012 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

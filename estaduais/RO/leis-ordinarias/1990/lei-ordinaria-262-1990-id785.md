@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 A •
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N2 262 , DE 11 DE JANEIRO DE 1990.
 
 Dá nova redação a dispositivos da

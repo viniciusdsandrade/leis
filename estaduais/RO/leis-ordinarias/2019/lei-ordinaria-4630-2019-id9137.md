@@ -39,7 +39,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 I - coordenar atividades de inteligência e contra-inteligência de interesse da Polícia Civil, integrando-se aos órgãos federais e estaduais congêneres quando necessário;
 
-II - realizar estudos, pesquisas e levantamentos relacionados à inteligência policial e estratégia de segurança pública estadual e nacional; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&in... 1/15
+II - realizar estudos, pesquisas e levantamentos relacionados à inteligência policial e estratégia de segurança pública estadual e nacional;
 
 III - coordenar e executar atividades de busca, coleta, processamento e difusão de informações inerentes à inteligência policial e de segurança pública;
 
@@ -87,7 +87,7 @@ VIII - Delegacia de Repressão à Lavagem de Dinheiro - DRLD;
 
 IX - Delegacias de Repressão ao Crime Organizado - DRACOs:
 
-a) 1ª Delegacia de Repressão ao Crime Organizado - DRACO1; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&in... 2/15
+a) 1ª Delegacia de Repressão ao Crime Organizado - DRACO1; e
 
 b) 2ª Delegacia de Repressão ao Crime Organizado - DRACO2;
 
@@ -127,7 +127,7 @@ I - elaborar e encaminhar expedientes do Diretor do Departamento;
 
 II - encaminhar os atos administrativos e normativos direcionados ao Departamento, supervisionando os encaminhamentos indicados;
 
-III - encaminhar, revisar e controlar documentação e correspondência no âmbito do Departamento; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&in... 3/15
+III - encaminhar, revisar e controlar documentação e correspondência no âmbito do Departamento;
 
 IV - elaborar folhas de ponto e escalas de plantão; e
 
@@ -165,7 +165,7 @@ I - administrar a plataforma de interceptação telefônica e telemática, nos t
 
 II - receber, organizar e cumprir decisões judiciais, garantindo a execução das medidas cautelares, sigilosas e inerentes à quebra de sigilo telemático, informático e demais sistemas de análise de dados;
 
-III - produzir mídias digitais visando a implementação, renovação, prorrogação ou encerramento de medidas cautelares em curso no Núcleo; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&in... 4/15
+III - produzir mídias digitais visando a implementação, renovação, prorrogação ou encerramento de medidas cautelares em curso no Núcleo;
 
 IV - confeccionar relatórios de inteligência contendo informações coletadas por meio de interceptação e análise de dados telefônicos, dados telemáticos e de localização, fornecidos pelos aparelhos eletrônicos utilizados pelos suspeitos;
 
@@ -199,7 +199,7 @@ VI - adotar medidas passivas e ativas para proteger e preservar o pessoal, a doc
 
 VII - promover ações especializadas para identificar, avaliar e acompanhar ameaças reais ou potenciais na esfera de Segurança Pública, orientadas para a produção e salvaguarda de conhecimentos necessários para assessorar o processo decisório no planejamento, execução e acompanhamento de uma política de Segurança Pública;
 
-VIII - organizar eventos e cursos no âmbito de atribuição do Departamento; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&in... 5/15
+VIII - organizar eventos e cursos no âmbito de atribuição do Departamento; e
 
 IX - executar outras tarefas correlatas.
 
@@ -227,7 +227,7 @@ II - disponibilizar às autoridades policiais o acesso ao sistema e a bancos de 
 
 III - analisar casos de interesse dos órgãos operacionais da Polícia Civil;
 
-IV - aplicar soluções tecnológicas à análise do volume expressivo de dados decorrentes da investigação do crime de lavagem de dinheiro; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&in... 6/15
+IV - aplicar soluções tecnológicas à análise do volume expressivo de dados decorrentes da investigação do crime de lavagem de dinheiro; e
 
 V - produzir relatórios técnicos com os resultados das análises, a fim de subsidiar a investigação do órgão solicitante.
 
@@ -253,9 +253,7 @@ II - o Analista de Dados Fiscais, Contabeis e Financeiros, preferencialmente com
 
 IV - o Analista Estatístico, preferencialmente com formação superior em Estatística ou na área de Ciências Exatas com curso em Estatística, terá a função de executar as atividades designadas pelo Núcleo de Análise de Dados, principalmente àquelas destinadas à coleta, análise, tratamento e interpretação de dados, fenômenos naturais, econômicos e sociais, visando traçar tendências e perfis, levantamento e organização da interpretação de resultados, através da implementação de ferramentas e metodologias de análises, consubstanciado em Relatórios Técnicos, o resultado dos trabalhos;
 
-V - o Analista de Dados Telefônicos e Telemáticos, preferencialmente com formação superior em qualquer área do conhecimento e curso na área de Tecnologia da Informação, terá a função de executar as atividades designadas pelo Núcleo de Análise de Dados, principalmente para àquelas relacionadas às comprovações de contatos entre pessoas, através da análise de dados fundamentais, https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&in... 7/15
-
-inclusive àqueles constantes de conta reversa de ligações telefônicas, como a data, o horário, a duração da chamada, cotejando com dados alusivos às Estações Rádio-Base - ERBs utilizadas e os dados de Identificação Internacional de Equipamento Móvel - IMEI, bem como análises de dados relacionados a mensagens de e-mails, a fim de verificar vínculos e possibilitar relacionar aqueles dados a eventos específicos, inclusive movimentações bancárias, consubstanciando em Relatórios Técnicos o resultado dos trabalhos; e
+V - o Analista de Dados Telefônicos e Telemáticos, preferencialmente com formação superior em qualquer área do conhecimento e curso na área de Tecnologia da Informação, terá a função de executar as atividades designadas pelo Núcleo de Análise de Dados, principalmente para àquelas relacionadas às comprovações de contatos entre pessoas, através da análise de dados fundamentais, inclusive àqueles constantes de conta reversa de ligações telefônicas, como a data, o horário, a duração da chamada, cotejando com dados alusivos às Estações Rádio-Base - ERBs utilizadas e os dados de Identificação Internacional de Equipamento Móvel - IMEI, bem como análises de dados relacionados a mensagens de e-mails, a fim de verificar vínculos e possibilitar relacionar aqueles dados a eventos específicos, inclusive movimentações bancárias, consubstanciando em Relatórios Técnicos o resultado dos trabalhos; e
 
 VI - Analista de Vínculos Cadastrais, preferencialmente com formação superior em qualquer área do conhecimento e curso na área de Tecnologia da Informação, especificamente em ferramenta voltada para análises de vínculos, terá a função de executar as atividades designadas pelo Núcleo de Análise de Dados, principalmente para aquelas relacionadas à coleta, em base de dados de fonte aberta ou fechada, de informações acerca de pessoas e empresas, com o objetivo de subsidiar os outros tipos de análises e desvendar elementos essenciais, utilizando expertise e ferramentas próprias de coletas, de buscas e de análise de círculo social, a exemplo os softwares de obter a averiguação inteligente e de análise de vínculos, consubstanciando em Relatórios Técnicos o resultado dos trabalhos.
 
@@ -267,7 +265,7 @@ III - o Analista de Rede e Infraestrutura, preferencialmente com formação supe
 
 IV - o Analista de Tecnologia da Informação e de Desenvolvimento de Software, preferencialmente com formação superior na área de Tecnologia da Informação com pós-graduação em Desenvolvimento de software, terá a função de executar as atividades designadas pelo Núcleo de Tecnologia da Informação, principalmente criar, desenvolver, implantar, configurar, gerenciar, monitorar, manter e dar suporte aos Sistemas Computacionais, desenvolvidos ou adquiridos, devendo compreender os processos das atividades administrativas e de análise, além de realizar a integração dos Sistemas de Análise e de Gestão com os demais Sistemas componentes do LAB-LD, capacitando os usuários finais para a utilização dos Sistemas, bem como proceder no recebimento, carga e preservação da integridade dos dados, assim como organizar documentos digitais no servidor de arquivos.
 
-**Art. 19.** Como condição para ingresso no LAB-LD é imprescindível o atendimento às qualificações técnicas específicas de cada função a ser desempenhada, sendo que, após o citado ingresso, o servidor deverá ser inscrito em um curso introdutório na área de Inteligência de Segurança Pública, ministrado por qualquer uma das Agências de Inteligência do Sistema Estadual de Inteligência Policial do https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&in... 8/15
+**Art. 19.** Como condição para ingresso no LAB-LD é imprescindível o atendimento às qualificações técnicas específicas de cada função a ser desempenhada, sendo que, após o citado ingresso, o servidor deverá ser inscrito em um curso introdutório na área de Inteligência de Segurança Pública, ministrado por qualquer uma das Agências de Inteligência do Sistema Estadual de Inteligência Policial do
 
 Estado de Rondônia ou do Subsistema de Inteligência de Segurança Pública - SISP, com as respectivas avaliações e aproveitamento mínimo exigido.
 
@@ -293,7 +291,7 @@ I - exercer a função de polícia judiciária e investigativa na apuração de 
 
 II - apurar os crimes que sejam ou tenham sido objeto de investigação por Comissão Parlamentar de Inquérito, em matéria de atribuição da Polícia Civil, e que sejam praticados por organização criminosa;
 
-III - exercer a função de polícia judiciária e investigativa na apuração das infrações penais praticadas contra a Fazenda Pública Estadual e/ou Municipal em detrimento de bens e serviços do Estado, cujos valores sejam superiores a R$ 1.000.000,00 (um milhão de reais), executando todos os atos procedimentais previstos em lei, especialmente no Código Tributário Nacional, Código Penal Brasileiro e leis específicas estaduais e municipais; os procedimentos cujo valor seja inferior ao referido neste dispositivo serão da atribuição da Delegacia Especializada em Combate às Defraudações ou outras delegacias de polícia da capital, desde que devidamente regulamentado através de Resolução do Conselho Superior de Polícia Civil; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&in... 9/15
+III - exercer a função de polícia judiciária e investigativa na apuração das infrações penais praticadas contra a Fazenda Pública Estadual e/ou Municipal em detrimento de bens e serviços do Estado, cujos valores sejam superiores a R$ 1.000.000,00 (um milhão de reais), executando todos os atos procedimentais previstos em lei, especialmente no Código Tributário Nacional, Código Penal Brasileiro e leis específicas estaduais e municipais; os procedimentos cujo valor seja inferior ao referido neste dispositivo serão da atribuição da Delegacia Especializada em Combate às Defraudações ou outras delegacias de polícia da capital, desde que devidamente regulamentado através de Resolução do Conselho Superior de Polícia Civil;
 
 IV - exercer a função de polícia judiciária e investigativa na apuração das infrações penais praticadas contra a Administração Pública, em que haja fundada suspeita de crimes que causem dano ao erário acima de R$ 500.000,00 (quinhentos mil reais), desde que devidamente instruído de lastro indiciário previamente apurado pela Delegacia Especializada na Repressão aos Crimes Funcionais; e
 
@@ -319,7 +317,7 @@ II - articular-se diretamente com outras instituições policiais, órgãos e en
 
 **Art. 26.** Fica criada, na estrutura organizacional da Polícia Civil o Laboratório de Tecnologia de combate a Crimes Cibernéticos - CIBER-LAB, subordinado ao Departamento de Estratégia e Inteligência, com circunscrição no município de Porto Velho.
 
-**Parágrafo único.** Caberá ao CIBER-LAB o desenvolvimento de tecnologias visando o combate a crimes cibernéticos, a capacitação de servidores da Polícia Civil para que possam atuar no combate a crimes cibernéticos, a busca de novas soluções tecnológicas para proceder posterior multiplicação do conhecimento junto às unidades da Polícia Civil do Estado de Rondônia, promover cursos, seminários e outros meios de disseminar a cultura e know-how para que as unidades de polícia e seus servidores possam atuar com efetividade nas investigações de delitos praticados por meios cibernéticos. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&i... 10/15
+**Parágrafo único.** Caberá ao CIBER-LAB o desenvolvimento de tecnologias visando o combate a crimes cibernéticos, a capacitação de servidores da Polícia Civil para que possam atuar no combate a crimes cibernéticos, a busca de novas soluções tecnológicas para proceder posterior multiplicação do conhecimento junto às unidades da Polícia Civil do Estado de Rondônia, promover cursos, seminários e outros meios de disseminar a cultura e know-how para que as unidades de polícia e seus servidores possam atuar com efetividade nas investigações de delitos praticados por meios cibernéticos.
 
 ##### Seção XII Delegacia Interativa - DEINT
 
@@ -363,7 +361,7 @@ XI - outras ocorrências não criminais.
 
 #### CAPÍTULO IV DAS DIRETRIZES BÁSICAS DE FUNCIONAMENTO
 
-##### Seção I https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=9675731&i... 11/15
+##### Seção I
 
 Da Organização Funcional
 
@@ -395,7 +393,7 @@ VI - equipamentos utilizados.
 
 **Art. 34.** O detalhamento das disposições de caráter geral necessárias ao cumprimento das missões e ao bom funcionamento do Departamento, serão reguladas por meio de Resolução do Conselho Superior de Polícia, enquanto que as regras específicas serão definidas, conforme Portaria do Diretor do Departamento.
 
-**Art. 35.** As despesas necessárias à gestão e manutenção do sistema de interceptação Guardião, correrão por conta de dotação orçamentária da Polícia Civil, ficando autorizadas a promover as adequações na Lei Orçamentária Anual de 2019 e Plano Plurianual do Estado de Rondônia, para o período de 2016-2019. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&i... 12/15
+**Art. 35.** As despesas necessárias à gestão e manutenção do sistema de interceptação Guardião, correrão por conta de dotação orçamentária da Polícia Civil, ficando autorizadas a promover as adequações na Lei Orçamentária Anual de 2019 e Plano Plurianual do Estado de Rondônia, para o período de 2016-2019.
 
 **Art. 36.** Ficam revogados o inciso IV do artigo 3° da Lei n° 2.112, de 07 de julho de 2009 e o
 
@@ -403,8 +401,6 @@ Decreto n° 19.502, de 3 de fevereiro de 2015.
 
 **Art. 37.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 31 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-ANEXO ÚNICO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&i.…. 13/15
+ANEXO ÚNICO
 
-Departamento de Estratégia e Inteligência - DEI Núcleo de Inteligência de Sinais - NIS Núcleo de Administração - NAD Núcleo de Operações de Inteligência - NOI Setor Administrativo Núcleo de Inteligência Regionais e Locais - NIRL Setor de Comissariado Núcleo de Segurança Institucional - NSI Setor Disque Denúncia - 197 Laboratorio de Tecnologia contra Lavagem de Dinheiro - LAB-LD 1ª Delegacia de Repressão ao Crime Organizado - DRACO1 Coordenação-Gera Gabinete Núcieo de Núcleo de Tecnologia da Análise de Dados Informação SEVIC Cartório 2ª Delegacia de Repressão ao Crime Organizado - DRACO2 Delegacia de Repressão à Lavagem de Dinheiro - DRLD Gabinete Gabinete SEVIC Cartório Cartório SEVIC Delegacia de Combate à Corrupção - DECOR Laboratório de Tecnologia de combate a Crimes Cibernéticos - CIBER-LAB Gabinete Núcleo de Núcleo Análise de Administrativo SEVIC Cartório Dados Delegacia Interativa - DEINT Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 31/10/2019, às 17:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 19 e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8527628 e o código CRC D787A452. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0019.034446/2019-57 SEl n° 8527628 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&i... 14/15
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9675731&i... 15/15
+Departamento de Estratégia e Inteligência - DEI Núcleo de Inteligência de Sinais - NIS Núcleo de Administração - NAD Núcleo de Operações de Inteligência - NOI Setor Administrativo Núcleo de Inteligência Regionais e Locais - NIRL Setor de Comissariado Núcleo de Segurança Institucional - NSI Setor Disque Denúncia - 197 Laboratorio de Tecnologia contra Lavagem de Dinheiro - LAB-LD 1ª Delegacia de Repressão ao Crime Organizado - DRACO1 Coordenação-Gera Gabinete Núcieo de Núcleo de Tecnologia da Análise de Dados Informação SEVIC Cartório 2ª Delegacia de Repressão ao Crime Organizado - DRACO2 Delegacia de Repressão à Lavagem de Dinheiro - DRLD Gabinete Gabinete SEVIC Cartório Cartório SEVIC Delegacia de Combate à Corrupção - DECOR Laboratório de Tecnologia de combate a Crimes Cibernéticos - CIBER-LAB Gabinete Núcleo de Núcleo Análise de Administrativo SEVIC Cartório Dados Delegacia Interativa - DEINT Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 31/10/2019, às 17:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 19 e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0019.034446/2019-57 SEl n° 8527628

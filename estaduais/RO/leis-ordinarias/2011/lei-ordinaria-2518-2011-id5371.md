@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2.518, DE 11 DE JULHO DE 2011. Declara de utilidade pública a Associação Beneficente Vida Nova de Alto Alegre dos Parecis - ASBEVINAAP, localizada no Município de Alto Alegre dos Parecis.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

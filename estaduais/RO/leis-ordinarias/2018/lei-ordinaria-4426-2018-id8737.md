@@ -41,7 +41,7 @@ b) quando o Município praticar alguma das condutas a que se refere o artigo 5º
 
 **§ 3º.** Na hipótese de que trata a alínea “a” do inciso II do § 1º deste artigo, a rescisão ocorrerá em 90 (noventa) dias após a manifestação do interesse público justificado.
 
-**Art. 3º.** Os critérios de cálculo para definição do valor dos recursos do Programa Estadual de Transporte Escolar Compartilhado Ir e Vir a serem repassados a cada Município e a forma de execução do https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4560364&infr… 1/6
+**Art. 3º.** Os critérios de cálculo para definição do valor dos recursos do Programa Estadual de Transporte Escolar Compartilhado Ir e Vir a serem repassados a cada Município e a forma de execução do
 
 Programa serão estabelecidos e regulamentados por meio de Decreto do Chefe do Poder Executivo Estadual, considerando:
 
@@ -71,7 +71,7 @@ IV - os custos fixos e variáveis do transporte aquaviário.
 
 **§ 9º.** A correção dos valores indicados pela SUPEL para formação do valor médio do transporte escolar de cada Município será realizada de acordo com a normativa definida em Decreto do Chefe do Poder Executivo, utilizando índices oficiais.
 
-**Art. 4º.** Os Municípios que aderirem ao Programa Estadual de Transporte Escolar Compartilhado Ir e Vir prestarão contas dos recursos recebidos, anualmente, até o último dia útil do 1º https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4560364&infr… 2/6
+**Art. 4º.** Os Municípios que aderirem ao Programa Estadual de Transporte Escolar Compartilhado Ir e Vir prestarão contas dos recursos recebidos, anualmente, até o último dia útil do 1º
 
 (primeiro) bimestre do ano subsequente ao repasse nos termos do regulamento.
 
@@ -108,8 +108,6 @@ V - apresentar má prestação do serviço, conforme constatado pela fiscalizaç
 I - alunos com deficiência temporária ou permanente de locomoção, decorrente de alguma deficiência física, sensorial ou mental;
 
 II - ausência de acessibilidade arquitetônica ao longo do trajeto e presença de barreiras impeditivas ao exercício do direito de ir e vir com independência e autonomia;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4560364&infr… 3/6
 
 III - quando no trajeto percorrido há obstáculos físicos, como rodovias, ferrovias, rios, fundos de vale ou outros que obrigam o aluno a utilizar trajeto alternativo mais longo; e
 
@@ -151,8 +149,6 @@ I - analisar os Relatórios Anuais, que deverão ser fornecidos pela SEDUC conte
 
 II - verificar a correta aplicação dos recursos, podendo requisitar ao Governo do Estado e aos Municípios cópias dos documentos que julgar necessário ao esclarecimento de quaisquer fatos relacionados à aplicação dos recursos do Transporte Escolar;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4560364&infr… 4/6
-
 III - realizar visitas técnicas para verificar a adequação e a regularidade do Transporte Escolar;
 
 IV - requisitar informações e solicitar aos órgãos de controle e fiscalização apoio nas ações propostas pelo Comitê;
@@ -173,10 +169,4 @@ Palácio do Governo do Estado de Rondônia, em 10 de dezembro de 2018, 131º da 
 
 DANIEL PEREIRA Governador
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/12/2018, às 10:46, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4560364&infr… 5/6
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3971436 e o código CRC 7FEFC8FC.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0029.306806/2018-28 SEI nº 3971436
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4560364&infr… 6/6
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/12/2018, às 10:46, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.

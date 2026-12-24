@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 81 Disponibilização: 30/04/2025 Publicação: 30/04/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.019, DE 30 DE ABRIL DE 2025. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 20.000.000,00, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, abrir crédito adicional suplementar por anulação, até o valor de R$ 6.000.000,00, e crédito adicional especial por anulação, até o valor de R$ 14.000.000,00, e cria programa e ação em favor da unidade orçamentária Polícia Militar - PM.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -82,7 +80,3 @@ Através da intensificação do policiamento ostensivo e preventivo, realizaçã
 Função: Segurança Pública Sub-função: Policiamento Esfera: Fiscal Descrição do produto: Quantidade de operações realizadas Unidade de medida: Unidade Forma de Implementação: Direta
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/04/2025, às 16:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059745319 e o código CRC 6D71A45E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002086/2025-74 SEI nº 0059745319

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.277, de 14 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.277, DE 14 DE MAIO DE 2026.
 
 DISPÕE sobre medidas de prevenção à fraude conhecida como “golpe da maquininha quebrada”.
@@ -44,5 +42,3 @@ III – qualquer transação realizada de forma alternativa, como por transferê
 **Art. 5º** O Poder Executivo, por meio dos órgãos competentes, poderá firmar convênios e parcerias com entidades públicas e privadas para a realização de campanhas de conscientização e educação sobre fraudes eletrônicas, com enfoque no “golpe da maquininha quebrada”.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

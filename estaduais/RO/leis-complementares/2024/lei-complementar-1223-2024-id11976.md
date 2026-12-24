@@ -362,7 +362,3 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 (\*) Republicação da Lei Complementar n° 1.223, de 8 de abril de 2024, por ter constado incorreção material, quanto ao original, na Edição do Diário Oficial do Estado de n° 63, de 8 de abril de 2024.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/04/2024, às 14:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0047560463 e o código CRC 4F11425F.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.001631/2024-81 SEI nº 0047560463

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.571, de 23 de dezembro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3571 de 23/12/2010
 
 ESTIMA a receita e fixa a despesa do Estado para o exercício financeiro de 2011.

@@ -32,8 +32,6 @@ Palácio do Governo do Estado de Rondônia, em 6 de agosto de 2018, 130º da Rep
 
 DANIEL PEREIRA Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2968128&infr… 1/3
-
 ## ANEXO I
 
 CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
@@ -55,9 +53,3 @@ CONSOLIDAR AS AÇÕES DE 19.023.20.609.1224.2634 INSPEÇÃO E DEFESA 3390 0240 7
 TOTAL R$ 1.544.000,00
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 07/08/2018, às 12:09, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2568954 e o código CRC 4EB258C1. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2968128&infr… 2/3
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.221659/2018-38 SEI nº 2568954
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2968128&infr… 3/3

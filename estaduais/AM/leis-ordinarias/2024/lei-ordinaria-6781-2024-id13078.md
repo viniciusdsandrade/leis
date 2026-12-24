@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.781, de 07 de março de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.781, DE 7 DE MARÇO DE 2024. AUTORIZA o Poder Executivo Estadual a alienar, por meio de doação, imóveis pertencentes ao patrimônio público estadual, ao Fundo de Arrendamento Residencial – FAR, para fins de implantação de projeto habitacional de interesse social no âmbito dos Programas “Amazonas Meu Lar” e “Minha Casa, Minha Vida”, e dá outras providências.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -36,5 +34,3 @@ DECRETA:
 **Parágrafo único.** Na ocorrência do disposto no caput deste artigo, o imóvel e todas as suas benfeitorias retornarão ao patrimônio público estadual, sem que haja obrigação de reparação, reposição ou indenização, a qualquer título.
 
 **Art. 5º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

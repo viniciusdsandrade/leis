@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.798, de 21 de maio de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2798 de 21/05/2003
 
 INSTITUI o Programa de Renda Mínima, ação social integrante do Projeto Cidadão, e dá outras providências. (Decreto nº 24.001 – D.Of. nº 30.289 de 30.12.03 – Regulamenta esta Lei).

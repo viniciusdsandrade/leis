@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 615, de 10 de novembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 615, DE 10/11/2016
 
 MODIFICA a redação do inciso III e a alínea a do artigo 27 da Resolução Legislativa n. 469, de 19 de março de 2010.
@@ -30,5 +28,3 @@ III - Comissão de Agricultura, Pecuária, Pesca, Aquicultura, Abastecimento e D
 a) política e fomento da produção agrícola, da pecuária, pesca e da aquicultura;”
 
 **Art. 2.º** Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

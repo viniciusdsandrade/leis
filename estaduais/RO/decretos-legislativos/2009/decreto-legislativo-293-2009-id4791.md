@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 293, de 14 de outubro de 2009
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 293, DE 14 DE OUTUBRO DE 2009.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Pastor Luiz Carlos da Silva, da Igreja Presbiteriana do Brasil.

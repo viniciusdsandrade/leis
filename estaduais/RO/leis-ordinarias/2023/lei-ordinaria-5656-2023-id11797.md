@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 224 Disponibilização: 30/11/2023 Publicação: 29/11/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.656, DE 29 DE NOVEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 25.290.371,01, em favor da unidade orçamentária Secretaria de Estado de Segurança, Defesa e Cidadania - SESDEC.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -50,7 +48,3 @@ Código Especificação Tipo de Valor
 CONTRIBUIÇÃO DOS 12155231 PENSIONISTAS MILITARES - A 1.803.0 1.493.471,07 PRINCIPAL CONTRIBUIÇÃO DO MILITAR 12155221 A 1.803.0 19.632.933,64 INATIVO - PRINCIPAL CONTRIBUIÇÃO DE MILITAR 12155211 A 1.803.0 4.163.966,30 ATIVO - PRINCIPAL TOTAL R$ 25.290.371,01
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 29/11/2023, às 21:27, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0043986628 e o código CRC B0AD1703.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003224/2023-71 SEI nº 0043986628

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.556, de 26 de agosto de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3556 de 26/08/2010
 
 ALTERA, na forma que especifica, a Lei nº 3.501, de 28 de abril de 2010, e dá outras providências. (De autoria do Poder Executivo)
@@ -30,5 +28,3 @@ ALTERA, na forma que especifica, a Lei nº 3.501, de 28 de abril de 2010, e dá 
 Lei n.º 3.501, de 28 de abril de 2010, com texto consolidado em face das disposições desta Lei.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

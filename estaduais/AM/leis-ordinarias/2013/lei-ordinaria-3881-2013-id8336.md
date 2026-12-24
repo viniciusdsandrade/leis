@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.881, de 20 de maio de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3881 de 20/05/2013
 
 ALTERA, na forma que especifica, a Lei Delegada n. 104, de 18 de maio de 2007, que “DISPÕE sobre o CENTRO DE EDUCAÇÃO TECNOLÓGICA DO AMAZONAS - CETAM, definindo sua estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.”.
@@ -34,5 +32,3 @@ Lei Delegada n. 104, de 18 de maio de 2007, com texto consolidado em face das al
 **Art. 4.º** As despesas decorrentes das modificações promovidas por esta Lei correrão à conta das dotações consignadas no orçamento do Poder Executivo para o Centro de Educação Tecnológica do Amazonas - CETAM.
 
 **Art. 5.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.772, de 08 de junho de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.772 , DE 08 DE JUNHO DE 2012.
 
 Dispõe sobre a criação do Dia da Agricultura Familiar no Estado de Rondônia.

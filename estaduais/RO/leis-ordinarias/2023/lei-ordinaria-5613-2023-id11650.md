@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 171 Disponibilização: 11/09/2023 Publicação: 08/09/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.613, DE 6 DE SETEMBRO DE 2023.
 
 Altera, acresce e revoga dispositivos da Lei n° 2.204, de 18 de dezembro de 2009, e altera e revoga dispositivos da Lei n° 4.294, de 6 de junho de 2018.
@@ -47,8 +45,6 @@ ANEXO ÚNICO
 
 “ANEXO ÚNICO
 
-Lei N° 5.613, DE 6 DE SETEMBRO DE 2023. (0041534361) SEI 0004.070989/2022-01 / pg. 1
-
 I - Oficiais BM:
 
 .......................................................................................................................................
@@ -60,9 +56,3 @@ POSTO TOTAL Tenente-Coronel 1 Major 3 Capitão 7 Primeiro-Tenente 12 Segundo-Ten
 ............................................................................................................................................... ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 08/09/2023, às 16:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0041534361 e o código CRC CCD034C9.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0004.070989/2022-01 SEI nº 0041534361
-
-Lei N° 5.613, DE 6 DE SETEMBRO DE 2023. (0041534361) SEI 0004.070989/2022-01 / pg. 2

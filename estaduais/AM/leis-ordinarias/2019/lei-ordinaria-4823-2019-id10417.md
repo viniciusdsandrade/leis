@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.823, de 29 de abril de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.823, DE 29 DE ABRIL DE 2019.
 
 INSTITUI, no Estado do Amazonas, a Semana de Conscientização sobre a Alienação Parental, a ser realizada, anualmente, na semana que incluir o dia 25 de abril.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 3.º** A Semana de Conscientização sobre Alienação Parental fica instituída no Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

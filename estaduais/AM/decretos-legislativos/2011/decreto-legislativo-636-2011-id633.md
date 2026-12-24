@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 636, de 05 de agosto de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 636 de 05/08/2011
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 PODER PÚBLICO Representação Titulares Suplentes Secretaria de Estado de Cultura Robério dos Santos Pereira Braga Elizabeth Guerra Cantanhede Secretaria de Estado de Educação e Qualidade do Ensino Marinete Castro Luciana Figueiredo Secretaria de Estado da Ação Social Regina Fernandes do Nascimento Nádia Lúcia da Costa Soares Secretaria de Estado da Fazenda Francisco de Araújo Ferreira Júnior Aline Barros Fernandes Pontes Universidade do Estado do Amazonas Marly Guimarães Fernandes Costa José Antônio Nunes de Melo SOCIEDADE CIVIL Representação Titulares Suplentes Federação da Indústria do Estado do Amazonas Antônio Carlos da Silva Athayde Mariano Félix Centro da Indústria do Estado do Amazonas Wilson Luiz Buzato Périco João Ronaldo Melo Mota Academia Amazonense de Letras Max Carphentier Luiz da Costa Almir Diniz de Carvalho Instituto Geográfico e Histórico do Amazonas Humberto Figliuolo Luiz Carlos de Matos Bonates
 
 **Art. 2º** - Este Decreto entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

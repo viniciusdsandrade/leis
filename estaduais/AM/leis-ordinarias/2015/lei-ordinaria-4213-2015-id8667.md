@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.213, de 08 de outubro de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4213 de 08/10/2015
 
 DISPÕE sobre a modificação na estrutura administrativa do Poder Executivo Estadual, na forma que especifica, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.691, de 04 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.691, DE 4 DE JANEIRO DE 2024.
 
 INSTITUI, no Calendário Oficial do Estado do Amazonas, o Dia Estadual do Igarapé, a ser comemorado em 24 de novembro.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** O Poder Executivo Estadual, em comemoração ao Dia Estadual do Igarapé, poderá homenagear, por meio da realização de estudos, reuniões, seminários, workshops, palestras e demais eventos que promovam a sensibilização, a valorização, a valoração, a educação e a difusão do conhecimento sobre esses corpos hídricos típicos da região amazônica, incluindo as entidades e pessoas que se dedicam a preservar esses pequenos rios urbanos ou não.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 119 Disponibilização: 28/06/2023 Publicação: 27/06/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.195, DE 27 DE JUNHO DE 2023.
 
 Dispõe sobre alteração da Lei Complementar n° 94, de 3 de novembro de 1993, que “Dispõe sobre o Código de Organização e Divisão Judiciária do Estado de Rondônia”.
@@ -53,8 +51,6 @@ Anexo IV da Lei Complementar nº 94, de 1993, passa a vigorar, em face de remane
 
 Anexo Único desta Lei Complementar.
 
-Lei Complementar Nº 1.195, DE 27 DE JULHO DE 2023. (0039288804) SEI 0005.002826/2023-68 / pg. 1
-
 **Art. 4°** Fica autorizado o Poder Judiciário do Estado de Rondônia deliberar por Resolução a maneira pela qual os atuais Presidente e Corregedor Geral da Justiça retornarão para os órgãos fracionários.
 
 **Art. 5°** Esta Lei Complementar entra em vigor na data de sua publicação.
@@ -80,8 +76,6 @@ Cacoal 8 8
 Cerejeiras 2 2
 
 Colorado 2 2
-
-Lei Complementar Nº 1.195, DE 27 DE JULHO DE 2023. (0039288804) SEI 0005.002826/2023-68 / pg. 2
 
 Espigão D’Oeste 2 2
 
@@ -113,8 +107,6 @@ Mirante da 1 1 Serra
 
 1ª Entrância
 
-Lei Complementar Nº 1.195, DE 27 DE JULHO DE 2023. (0039288804) SEI 0005.002826/2023-68 / pg. 3
-
 Nova Brasilândia 1 1
 
 Nova Mamoré 1 1
@@ -130,9 +122,3 @@ Total da 1ª Entrância 10 0 0 0 10 Subtotal 118 6 8 14 146
 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 27/06/2023, às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0039288804 e o código CRC C444EBF9.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.002826/2023-68 SEI nº 0039288804
-
-Lei Complementar Nº 1.195, DE 27 DE JULHO DE 2023. (0039288804) SEI 0005.002826/2023-68 / pg. 4

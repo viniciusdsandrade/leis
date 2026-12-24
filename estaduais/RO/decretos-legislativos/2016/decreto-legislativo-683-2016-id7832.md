@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 683, de 07 de dezembro de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 683, DE 7 DE DEZEMBRO DE 2016.
 
 Concede a Medalha do Mérito Legislativo ao Cabo PM Tiago Carvalho de Assis Ribeiro.

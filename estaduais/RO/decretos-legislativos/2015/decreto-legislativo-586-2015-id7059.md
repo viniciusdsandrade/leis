@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 jAu~~~ i D, .. 069 ,••";1;\)," . ~ I de30 1E!L.J-àJi5:.: sca..~---- '. -:
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 586, DE 29 DE ABRIL DE 2015.
 
 Concede o Título Honorífico de Honra ao Mérito ao Policial Militar Carlos Alberto Holanda .lúnior.

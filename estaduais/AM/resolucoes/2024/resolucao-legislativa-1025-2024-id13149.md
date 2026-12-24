@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 1.025, de 11 de abril de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 1025, DE 10 DE ABRIL DE 2024.
 
 INSTITUI a Licença Remunerada do Trabalho para servidoras vítimas de violência sexual, doméstica e familiar.
@@ -36,5 +34,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** Fará jus ao benefício instituído por esta Lei a servidora vítima de violência sexual, mediante apresentação do boletim de ocorrência, ou quando concedida medida protetiva emitida em seu favor, conforme inteligência do inciso III do art. 12 e artigos 18, 19 e 22 todos da Lei nº 11.340, de 7 de agosto de 2006 - Lei Maria da Penha.
 
 **Art. 3º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

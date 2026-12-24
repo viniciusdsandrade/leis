@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 697, de 27 de dezembro de 2022
 
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Mal. Castelo Branco, 201 - Bairro Cabral, Teresina/PI, CEP 64001-923 Telefone: (86) 3133-3022 - http://www.pi.gov.br
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 13 de fevereiro de 2023.
-
 OFÍCIO PRES. SGM Nº 032/2023
 
 Ilustríssimo(as) Senhor(as) Daisy Satomi Ykeda Gisella Maria Lustoza Serafim Gilberto Costa Cardoso
@@ -35,21 +31,7 @@ Atenciosamente
 
 (Assinado Eletronicamente)
 
-Dep. FRANZÉ SILVA Presidente Documento assinado eletronicamente por Francisco José Alves da Silva - RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em 15/02/2023, às 11:13, conforme horário oficial de Brasília, com fundamento
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6626956 SEI 00010.000974/2023-79 / pg. 1
-
-no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 6626956 e o código CRC DED6231E.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 6626956 00010.000974/2023-79
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6626956 SEI 00010.000974/2023-79 / pg. 2
-
-GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI SETOR DE PROTOCOLO ALEPI - SEGOV-PI Av. Mal. Castelo Branco, 201 - Bairro Cabral, Teresina/PI, CEP 64001-923 Telefone: (86) 3133-3022 - http://www.pi.gov.br
-
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 14 de fevereiro de 2023.
+Dep. FRANZÉ SILVA Presidente Documento assinado eletronicamente por Francisco José Alves da Silva - RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em 15/02/2023, às 11:13, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
 
 DECRETO LEGISLATIVO Nº 697 DE 27 DE DEZEMBRO DE 2022
 
@@ -71,12 +53,4 @@ PALÁCIO PETRÔNIO PORTELA, em Teresina (PI), 27 de dezembro de 2022.
 
 Dep. FRANZÉ SILVA Presidente
 
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6637962 SEI 00010.000974/2023-79 / pg. 3
-
 Documento assinado eletronicamente por Francisco José Alves da Silva - RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em 15/02/2023, às 11:13, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 6637962 e o código CRC FD9DB54B.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 6637962 00010.000974/2023-79
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 6637962 SEI 00010.000974/2023-79 / pg. 4

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 132 Disponibilização: 10/07/2020 Publicação: 09/07/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.805, DE 9 DE JULHO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 835.000,00, em favor da Unidade Orçamentária Superintendência Estadual de Patrimônio e Regularização Fundiária - SEPAT.
@@ -41,16 +39,10 @@ SUPERINTENDÊNCIA ESTADUAL DE PATRIMÔNIO E 835.000,00 REGULARIZAÇÃO FUNDIÁRI
 
 ## ANEXO II
 
-CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO EXCESSO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13896724&in… 1/2
+CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Código Especificação Tipo Fonte Valor de
 
 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS 17181091 A 0216 835.000,00 DA UNIÃO - PRINCIPAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/07/2020, às 14:31, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012381930 e o código CRC A62DDEDF.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.193688/2020-17 SEI nº 0012381930
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13896724&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/07/2020, às 14:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

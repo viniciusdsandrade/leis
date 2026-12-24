@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 53, de 16 de outubro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 53 de 16/10/2007
 
 ALTERA dispositivos da Lei nº 3.013, de 14 de dezembro de 2005, nos termos que especifica e dá outras providências.
@@ -44,5 +42,3 @@ V - acrescenta 02 cargos de Secretário da Procuradoria Geral no Anexo III, part
 **Art. 5º** - São extintos trinta e cinco cargos de Supervisor de Comunicação do quadro da Assembléia Legislativa do Estado do Amazonas.
 
 **Art. 6º** - Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

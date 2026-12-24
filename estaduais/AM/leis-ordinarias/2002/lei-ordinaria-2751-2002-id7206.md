@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.751, de 24 de setembro de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2751 de 24/09/2002
 
 ADAPTA a legislação estadual às normas gerais instituídas pela Lei Federal nº 10.169, de 29.12.00, que regulamentou o § 2º do art. 236 da vigente Constituição da República; indica os atos passíveis de cobrança e pagamento de emolumentos relativos aos serviços notariais e de registros públicos; e, cria mecanismo de receita para compensação aos registradores civis de pessoas naturais desta Capital,

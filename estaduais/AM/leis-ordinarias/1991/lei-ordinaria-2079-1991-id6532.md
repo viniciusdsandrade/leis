@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.079, de 16 de outubro de 1991
 
-PODER LEGISLATIVO
-
 LEI Nº 2079 de 16/10/1991
 
 TORNA obrigatório aos estabelecimentos públicos e particulares de saúde, a realização de exames para o diagnóstico precoce de Distúrbios Metabólicos de Fenilcetonúria e Hipotireoidismo.

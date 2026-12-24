@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.759, de 15 de setembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.759, DE 15 DE SETEMBRO DE 2025.
 
 DISPÕE sobre a afixação de informações sobre Hemofilia em unidades de saúde e estabelecimentos de ensino.
@@ -40,5 +38,3 @@ V – os direitos das pessoas com Hemofilia, de acordo com a legislação vigent
 **§ 2º** As informações deverão ser claras e acessíveis, e o material informativo deve ser fornecido gratuitamente pelos próprios estabelecimentos.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

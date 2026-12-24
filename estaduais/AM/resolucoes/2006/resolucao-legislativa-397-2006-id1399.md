@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1º** - Em razão das diligências necessárias à mudança deste Poder para a sua nova sede, fica excepcionalmente autorizada a antecipação do encerramento do primeiro período da Sessão Legislativa Ordinária da Assembléia Legislativa do Estado do Amazonas para o dia 7 de julho de 2006.
 
 **Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

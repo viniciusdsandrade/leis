@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.585, de 27 de novembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.585, DE 27 DE NOVEMBRO DE 2023.
 
 REVOGA a Lei Ordinária nº 4.823, de 29 de abril de 2019, que “Institui no Estado Amazonas a Semana de Conscientização sobre a Alienação Parental” e a Lei Ordinária nº 5.240, de 10 de setembro 2020, que “Dispõe sobre a colocação de cartazes informativos sobre alienação parental nas dependências das escolas estaduais, dos prédios do Poder Judiciário e delegacias de polícia do Estado do Amazonas”.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** Fica revogada a Lei Ordinária nº 4.823, de 29 de abril de 2019, que “Institui no Estado Amazonas a “Semana de Conscientização sobre a Alienação Parental” e a Lei Ordinária nº 5.240, de 10 de setembro 2020, que “Dispõe sobre a colocação de cartazes informativos sobre alienação parental nas dependências das escolas estaduais, dos prédios do Poder Judiciário e delegacias de polícia do Estado do Amazonas”.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

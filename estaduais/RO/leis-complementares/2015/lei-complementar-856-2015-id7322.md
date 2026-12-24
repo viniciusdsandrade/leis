@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 856 , DE 30 DE DEZEMBRO DE 2015. Altera a redação do inciso II e do Parágrafo único, do artigo 5°, da Lei Complementar n. 283, de 14 de agosto de 2003, que "Cria o Fundo de Investimento e de Desenvolvimento Industrial do Estado de Rondônia - FIDER sucessor do Fundo de Planejamento e de Desenvolvimento Industrial do Estado de Rondônia - FIDER, e dá outras providênciasiại e revoga a Lei Complementar n. 642, de 13 de dezembro de 2011, e a Lei Complementar n. 541, de 21 de dezembro de 2009.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

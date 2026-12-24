@@ -38,7 +38,7 @@ DANIEL PEREIRA Governador
 
 REDUZ
 
-Código Especificação Despesa Fonte de Valor https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3896914&infr… 1/3
+Código Especificação Despesa Fonte de Valor
 
 Recurso
 
@@ -62,7 +62,7 @@ Fonte de Código Especificação Despesa Valor Recurso
 
 ESTADUAL DE DESENVOLVIMENTO 237.600,00 ECONÔMICO E INFRAESTRUTURA - SEDI
 
-11.006.04.122.2051.2087 ASSEGURAR A MANUTENÇÃO 4490 0216 237.600,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3896914&infr… 2/3
+11.006.04.122.2051.2087 ASSEGURAR A MANUTENÇÃO 4490 0216 237.600,00
 
 ADMINISTRATIVA DA UNIDADE
 
@@ -75,9 +75,3 @@ FUNDO ESPECIAL DE MODERNIZAÇÃO E REAPARELHAMENTO DA 40.000,00 POLÍCIA MILITAR
 15.015.06.122.2020.2087 3390 0100 40.000,00 ADMINISTRATIVA DA UNIDADE
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 19/10/2018, às 13:47, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3386660 e o código CRC 9D5A70F1.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.375197/2018-78 SEI nº 3386660
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3896914&infr… 3/3

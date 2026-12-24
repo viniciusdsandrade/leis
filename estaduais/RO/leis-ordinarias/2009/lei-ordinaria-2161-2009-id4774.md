@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.161, de 20 de outubro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2161, DE 20 DE OUTUBRO DE 2009.
 
 Dispõe sobre o repasse de recursos para fazer frente ao processo de liquidação da Companhia de Processamento de Dados do Estado de Rondônia - CEPRORD.

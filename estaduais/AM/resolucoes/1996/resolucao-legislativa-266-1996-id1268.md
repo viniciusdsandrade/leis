@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA :
 **Art. 1º** - Considerar mantido, nos meses de março e abril de 1996, respectivamente, o abono salarial aos servidores ativos, inativos, comissionados, funções gratificadas e pessoal credenciado do Poder Legislativo, tendo como base de cálculo, o estabelecido na Resolução Legislativa nº 237, de 06 de junho de 1995.
 
 **Art. 2º** - A despesa decorrente desta Resolução Legislativa correrá a conta da dotação 3.1.1.1.- Pessoal Civil, do Orçamento Fiscal da Assembléia Legislativa, do corrente ano, sendo suplementada se necessário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

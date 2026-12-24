@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.170, de 03 de dezembro de 2021
 
-04/12/2021 17:03 SEI/ABC - 0022577657 - Lei
-
 Diário Oficial do Estado de Rondônia nº 238 Disponibilização: 06/12/2021 Publicação: 03/12/2021
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.170, DE 3 DE DEZEMBRO DE 2021. Autoriza o Poder Executivo a transferir, mediante doação, imóvel constituído por terreno e edificação pertencente ao Estado de Rondônia ao Município de Porto Velho.
 
@@ -38,9 +34,3 @@ Palácio do Governo do Estado de Rondônia, em 3 de dezembro de 2021, 134° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/12/2021, às 14:46, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022577657 e o código CRC E764D055.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0014.063822/2017-07 SEI nº 0022577657
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25038595&infra\_si… 1/1

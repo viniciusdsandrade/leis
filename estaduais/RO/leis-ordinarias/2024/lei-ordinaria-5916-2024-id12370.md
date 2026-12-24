@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 218 Disponibilização: 21/11/2024 Publicação: 21/11/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.916, DE 21 DE NOVEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional especial por superávit financeiro, até o valor de R$ 13.928.346,54, e cria ações em favor da unidade orçamentária Fundo de Desenvolvimento Institucional - FDI.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,8 +37,6 @@ CRÉDITO ADICIONAL ESPECIAL POR SUPERÁVIT FINANCEIRO SUPLEMENTA
 
 Código Especificação Despesa Fonte Valor de
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=56708798&inf… 1/4
-
 Recurso FUNDO DE DESENVOLVIMENTO 13.928.346,54 INSTITUCIONAL - FDI PROMOVER AÇÕES EDUCACIONAIS E DE 02.011.01.032.2146.2538 339035 2.759.0 2.040.185,14 COOPERAÇÃO TÉCNICA CONTROLE EXTERNO 02.011.01.032.2147.2539 DA GESTÃO DE 339035 2.759.0 650.300,00 RECURSOS PÚBLICOS REFORMA E 02.011.01.122.1010.1421 ADAPTAÇÃO DE 449051 2.759.0 1.977.793,54 IMÓVEIS DO TCE/RO GESTÃO DOS ATIVOS DE TECNOLOGIA DA 02.011.01.126.1010.1221 449040 2.759.0 1.523.706,96 INFORMAÇÃO E DA COMUNICAÇÃO 449052 2.759.0 2.502.574,00 GESTÃO DOS RECURSOS DE TI E 02.011.01.126.1010.2973 339040 2.759.0 5.233.786,90 DESENVOLVIMENTO DE SOFTWARE TOTAL R$ 13.928.346,54
 
 ## ANEXO II
@@ -52,8 +48,6 @@ INFORMAÇÃO E DA COMUNICAÇÃO Tem o objetivo de garantir a ampliação e manut
 maneira a contribuir com o fortalecimento e manutenção da capacidade operacional e laboral do TCE-RO. Contratação de serviço de fornecimento de softwares e aquisição de equipamentos permanentes, para viabilizar a manutenção da Modo de Execução: infraestrutura tecnológica do TCE-RO e garantir a disponibilidade de soluções para o suporte das demandas crescentes de processamento de dados e conectividade.
 
 Subfunção: Tecnologia da Informação (126).
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=56708798&inf… 2/4
 
 Ativos tangíveis e intangíveis de Tecnologia da Informação e Descrição do produto: Comunicação. Unidade de medida: Unidade. Forma de Implementação: Direta.
 
@@ -77,8 +71,6 @@ Descrição do produto: Softwares e serviços voltados para evolução tecnológ
 
 PROGRAMA: 2146 - AVALIAÇÃO DE POLÍTICAS PÚBLICAS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=56708798&inf… 3/4
-
 2538 - PROMOVER AÇÕES EDUCACIONAIS E DE COOPERAÇÃO
 
 TÉCNICA Disseminar boas práticas que produzam resultados relevantes nas políticas públicas priorizadas no planejamento estratégico, visando a
@@ -98,9 +90,3 @@ Subfunção: Controle Externo (032).
 Descrição do produto: Apreciação de contas de governo e gestão tempestivamente. Unidade de medida: Unidade. Forma de Implementação: Direta.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/11/2024, às 16:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054941071 e o código CRC 77D16DE8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.007211/2024-51 SEI nº 0054941071
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=56708798&inf… 4/4

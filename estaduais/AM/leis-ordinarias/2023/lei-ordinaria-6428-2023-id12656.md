@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.428, de 18 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.428, DE 18 DE SETEMBRO DE 2023.
 
 DISPÕE sobre a obrigatoriedade de atendimento prioritário aos ostomizados e a inclusão do símbolo nacional da pessoa ostomizada nas placas ou avisos de atendimento prioritário no Estado do Amazonas.
@@ -38,5 +36,3 @@ DECRETA:
 **Art. 5º** Os valores da multa estabelecida no artigo 4º serão destinados ao Fundo Estadual de Saúde - FES, instituído pela Lei nº 2.880, de 7 de abril de 2004.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

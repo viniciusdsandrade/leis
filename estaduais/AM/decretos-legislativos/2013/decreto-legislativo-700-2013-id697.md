@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 700, de 21 de agosto de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 700 de 21/08/2013 Ementa:
 
 APROVA, para compor o Conselho Superior da Fundação de Amparo à Pesquisa do Estado do Amazonas/FAPEAM, a indicação do nome do Senhor Odenildo Teixeira Sena, como Presidente/ e dos Senhores Afonso Lobo Moraes, Antônio Carlos da Silva, Isa Assef dos Santos, Mário Neto Borges, Cleinaldo de Almeida Costa, Adele Schwartz Benzaken, Luiz Marcelo Brum Rossi, Felipe Gomes Naveca, Ernesto Renan Melo de Freitas Pinto e Niro Higuchi, como membros, para um mandato de dois anos, a contar de 16 de fevereiro de 2013.
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 REPRESENTAÇÃO NOMEAÇÃO RECONDUÇÃO Secretaria de Estado de Ciência, Tecnologia e Inovação Odenildo Teixeira Sena (Presidente) Governador do Estado do Amazonas Afonso Lobo Moraes; Antônio Carlos da Silva e Isa Assef dos Santos (membros) Mário Neto Borges (membro) Entidades de Pesquisa e Instituições de Ensino Superior, criadas e mantidas pelo Governo do Estado do Amazonas Cleinaldo de Almeida Costa (membro) Adele Schwartz Benzaken (membro) Institutos de Pesquisa e Instituições de Ensino Superior, criados e mantidos pelo Governo Federal, com sede no Estado do Amazonas Luiz Marcelo Brum Rossi; Felipe Gomes Naveca (membros) Ernesto Renan Melo de Freitas Pinto; Niro Higuchi (membros)
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

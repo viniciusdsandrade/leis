@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 19/12/2023 Publicação: 18/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.690, DE 18 DE DEZEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 3.353.757,80, e cria ação no orçamento-programa do estado de Rondônia, para o exercício de 2023, em favor da unidade orçamentária Corpo de Bombeiros Militar - CBM.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -52,7 +50,3 @@ ASSEGURAR A AQUISIÇÃO 15.004.06.122.2103.1276 449052 1.500.0 3.353.757,80 DE B
 Cria Ação na Lei n° 5.527, de 6 de janeiro de 2023, bem como Plano Plurianual do estado de Rondônia para o período de 2020-2023, Lei n° 4.647, de 18 de novembro de 2019. Unidade Orçamentária 15004 - Corpo de Bombeiros Militar - CBM Programa 2103 - DEFESA CONTRA SINISTRO AÇÃO 1276 - ASSEGURAR A AQUISIÇÃO DE BENS PERMANENTE Tipo da Ação Projeto. Garantir recursos orçamentários para assegurar a aquisição de bens e Finalidade materiais permanentes para a Corporação. No desempenho das atividades operacionais e administrativas da Modo de Execução Corporação. Função Segurança Pública (06). Subfunção Defesa Civil (182). Forma de Direta. Implementação Esfera Fiscal. Descrição do produto Bens permanentes adquiridos. Unidade de medida Unidade. Tipo de meta física Acumulativo.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/12/2023, às 16:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044552832 e o código CRC 26C41C29.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003045/2023-33 SEI nº 0044552832

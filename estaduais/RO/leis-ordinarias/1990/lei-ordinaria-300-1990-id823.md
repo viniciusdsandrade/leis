@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI N9 300 DE 21 DE DEZEMBRO DE 1990.
 
 Dispõe sobre as Diretrizes Orça mentárias para o ano de 1991, e dá outras providências.
@@ -231,8 +229,6 @@ III - de outras receitas.
 
 ;ão IV DAS ALTERAÇÕES, NA\LEGISLAÇÃO TRIBUTÁRIA
 
-GOVERNADORIA
-
 Art. 28-0 Poder Executivo enviará, até cinco meses antes do encerramento do atual exercício financeiro, pro jetos de lei dispondo sobre alterações na Legislação de Tributos e de contribuições econômicas e sociais, com vistas a:
 
 I - adequar o Sistema Tributário do Esta do ao estabelecido pela Constituição Federal; e
@@ -376,8 +372,6 @@ contrário.
 Palácio do Governo do Estado de Rondo nia, em 21 de dezembro de 1990, 103Q da República.
 
 JERONIMO GARCIA DE SANTANA Governador
-
-GOVERNADORIA
 
 ## ANEXO I
 

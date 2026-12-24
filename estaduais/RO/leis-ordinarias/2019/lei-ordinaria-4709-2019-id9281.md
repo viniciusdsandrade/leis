@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.709, de 30 de dezembro de 2019
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.709, DE 30 DE DEZEMBRO DE 2019.
 
 Estima a receita e fixa a despesa do Estado de Rondônia para o exercício financeiro de 2020.
@@ -64,8 +62,6 @@ Receitas de Contribuições Intraorçamentárias 301.416.130,00
 Outras Receitas Correntes Intraorçamentárias 168.403,00
 
 RECEITA DE CAPITAL INTRAORÇAMENTÁRIA 9.384,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10813561&in… 1/6
 
 RECEITA TOTAL 8.539.766.630,00
 
@@ -124,8 +120,6 @@ Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI
 Estado para Resultado - EPR 16.635.500
 
 Superintendência de Gestão dos Gastos Públicos Administrativos - SUGESP 89.839.260
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10813561&in… 2/6
 
 Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG 281.918.491
 
@@ -187,8 +181,6 @@ Fundo Especial de Regularização Fundiária Urbana - FRFUR 106.863
 
 Fundo para Infraestrutura de Transporte e Habitação - FITHA 156.960.669
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10813561&in… 3/6
-
 Fundo de Desenvolvimento e Aperfeiçoamento da Administração Tributária - FUNDAT 7.701.685
 
 Fundo Especial de Reequipamento Policial - FUNRESPOL 2.999.150
@@ -249,8 +241,6 @@ Fundação de Hematologia e Hemoterapia do Estado - FHEMERON 33.399.489
 
 Centro de Educação Técnica Profissional da Área de Saúde - CETAS 5.591.695
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10813561&in… 4/6
-
 Agência Estadual de Vigilância e Saúde - AGEVISA 23.573.825
 
 Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON 97.946.813
@@ -297,8 +287,6 @@ TOTAL 8.539.766.630
 
 **Art. 13.** Durante o exercício financeiro de 2020, fica o Poder Executivo autorizado a reprogramar as despesas desta Lei Orçamentária para adequações de Emendas Parlamentares, aprovadas pelo Poder Legislativo, mediante Ofício do autor da Emenda à Secretaria de Estado de Planejamento, Orçamento e Gestão - SEPOG.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10813561&in… 5/6
-
 **Parágrafo único.** Os limites mínimos de contrapartida fixados para as transferências voluntárias de recursos do Estado, poderão ser reduzidos ou dispensados pelo ordenador de despesa concedente, desde que devidamente motivado em Convênios celebrados com as Entidades privadas sem fins lucrativos que tenham em seu Estatuto ou Contrato Social; atuação na área de saúde e/ou na área da educação.
 
 **Art. 14.** Fica autorizada a abertura de crédito adicional suplementar na Unidade Orçamentária 13.011 - Fundo Previdenciário do IPERON; no Programa Atividade 02.001.09.272.1019.2854 - Realizar pagamento de aposentadorias e pensões; na fonte/destinação de recursos 0641; elemento de despesa 31.90.01 - Aposentadorias e Reformas, no valor de R$ 364.103.497,00 (trezentos e sessenta e quatro milhões, cento e três mil e quatrocentos e noventa e sete reais).
@@ -313,10 +301,4 @@ Palácio do Governo do Estado de Rondônia, em 30 de dezembro de 2019, 132° da 
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/12/2019, às 17:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 9568800 e o código CRC AE6BB06E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.471608/2019-36 SEI nº 9568800
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10813561&in… 6/6
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 30/12/2019, às 17:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

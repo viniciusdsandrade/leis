@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 745, de 19 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 745, DE 18 DE DEZEMBRO DE 2019.
 
 ALTERA o art. 132 da Resolução Legislativa n. 469, de 19 de março de 2010, que “INSTITUI o Regimento Interno da Assembleia Legislativa do Estado do Amazonas”.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 II – o parecer da Comissão de Constituição, Justiça e Redação é emitido em até 02 (dois) dias, a contar do fim do prazo das emendas, podendo as demais comissões apreciarem a proposição em parecer conjunto nos dois dias subsequentes, dispensados os prazos do art. 37 deste Regimento; vencido o prazo do parecer, em qualquer dos casos, aplica-se a regra do art. 71, § 4.º deste Regimento.” (NR)
 
 **Art. 2.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

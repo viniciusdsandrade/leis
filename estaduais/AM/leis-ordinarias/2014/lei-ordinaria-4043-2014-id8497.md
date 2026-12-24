@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.043, de 29 de maio de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4043 de 29/05/2014
 
 DISPÕE sobre a reestruturação remuneratória dos Servidores da Secretaria de Estado de Educação e Qualidade do Ensino, e dá outras providências.

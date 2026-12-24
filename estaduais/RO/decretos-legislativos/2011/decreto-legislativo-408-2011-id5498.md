@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 f
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 408, DE 20 DE OUTUBRO DE 2011.
 
 Concede Título Honorífico de Honra ao Mérito ao Senhor João Batista Beraldo.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.759, de 06 de janeiro de 2022
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei n. 5.759, DE 6 DE JANEIRO DE 2022.
 
 ALTERA, na forma que especifica, a Lei n. 3.510, de 21 de maio de 2010, que “INSTITUIU O PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO dos Servidores da Administração Direta, Fundações e Autarquias do Governo do Estado do Amazonas.

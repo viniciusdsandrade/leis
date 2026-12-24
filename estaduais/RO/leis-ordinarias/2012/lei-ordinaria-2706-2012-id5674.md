@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.706, de 09 de abril de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN.2.706 DE 09 DE ABRIL DE 2012.
 
 Declara de utilidade pública a Associação de Produtores Rurais, Pescadores e Extrativistas União e Força - APRUF, no Município de Porto Velho.

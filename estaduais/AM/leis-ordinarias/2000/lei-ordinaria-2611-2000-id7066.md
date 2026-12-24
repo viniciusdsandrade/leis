@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.611, de 04 de julho de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2611 de 04/07/2000
 
 AUTORIZA o Poder Executivo a conceder subvenções econômicas a produtores extrativistas e agrícolas, na forma que especifica. (Decreto Governamental nº 21.159, D.Of. nº 29.496 de 19.09.00 – Regulamenta esta Lei). (Decreto Governamental nº 23.636, D. Of. Nº 30.196 de 12.08.03 – Aprova novo Regulamento de Lei)
@@ -44,5 +42,3 @@ d) a atividade realizada deverá enquadrar-se como de baixo impacto ambiental, e
 **Art. 4º** - As despesas decorrentes desta Lei correrão à conta de dotação orçamentaria própria do Poder Executivo, ficando o Governador do Estado autorizado a abrir o competente crédito adicional especial, no valor de R$ 840.000,00 (oitocentos e quarenta mil reais).
 
 **Art. 5º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

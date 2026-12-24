@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.687, de 04 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.687, DE 4 DE JANEIRO DE 2024.
 
 INSTITUI o Dia Estadual do Educador em Libras, a ser comemorado anualmente, no dia 24 de abril.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2º** O Poder Executivo regulamentará a presente Lei.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.365, de 11 de dezembro de 1995
 
-PODER LEGISLATIVO
-
 LEI Nº 2365 de 11/12/1995
 
 DISPÕE sobre a reorganização do Conselho Estadual de Educação e dá outras providências.

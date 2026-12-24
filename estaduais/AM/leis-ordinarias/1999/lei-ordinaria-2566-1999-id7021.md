@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.566, de 23 de novembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2566 de 23/11/1999
 
 AUTORIZA o Chefe do Poder Executivo a doar para o Serviço Nacional de Aprendizagem Industrial - SENAI o imóvel que específica.
@@ -26,5 +24,3 @@ AUTORIZA o Chefe do Poder Executivo a doar para o Serviço Nacional de Aprendiza
 **Art. 3º** - A doação de que trata o artigo 1º será formalizada através de Escritura Pública de Doação, que será levada a registro no competente Cartório Imobiliário da Comarca de Manaus.
 
 **Art. 4º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente a Lei nº 2.515, de 18 de dezembro de 1998.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

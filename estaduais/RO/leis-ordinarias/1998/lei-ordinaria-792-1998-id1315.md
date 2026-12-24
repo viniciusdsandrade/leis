@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDONIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 792, DE 10 DE NOVEMBRO DE 1998. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Autoriza o Poder Executivo Estadual a isentar de multas, veículos que trafegam pelas avenidas que passuem lombadas eletrônicas". A Assembléia Legislativa do Estado de Rondônia manteve e eu, Marcos Donadon, Presidente da Assembléia Legislativa, nos termos do § 7º do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** - Fica autorizado o Poder Executivo Estadual a isentar de multas, veículos que trafegam pelas ruas e avenidas onde estejam instaladas "lombadas eletrônicas" no período de 01 de dezembro de 1997 à 30 de março de 1998.

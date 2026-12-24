@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 845, de 21 de dezembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 845, DE 21 DE DEZEMBRO DE 2018.
 
 APROVA os nomes indicados para a composição do Conselho Fiscal da Fundação Fundo Previdenciário do Estado do Amazonas - AMAZONPREV.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 REPRESENTAÇÃO TITULAR SUPLENTE Representante do Poder Denis Moura de Oliveira Jefferson de Oliveira Carlos Executivo Rocha Representante do Poder Eduardo Martins de Souza Gilmar de Souza Torres Judiciário Representante do Poder Riamburgo Ricardo Maia Katy-Ann de Matos Aquino Legislativo Uchôa Milanêz Representante dos Servidores Ativos, Inativos e Emerson Oliveira de Alex Del Giglio Pensionistas do Poder Queiroz Executivo Representante dos Servidores Ativos, Inativos e Martha Dutra Gadelha de Jaspe Corrêa Filho Pensionistas do Poder Albuquerque Legislativo
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.630, de 27 de junho de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3630 de 27/06/2011
 
 PROÍBE as empresas concessionárias de serviços públicos a cobrança casada de produtos e outros serviços nas faturas mensais.
@@ -30,5 +28,3 @@ PROÍBE as empresas concessionárias de serviços públicos a cobrança casada d
 **Art. 3º** - As empresas abrangidas por esta lei terão 60 (sessenta) dias para se adequar à mesma, devendo, a partir de então, emitir as faturas somente com o valor dos serviços efetivamente prestados.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

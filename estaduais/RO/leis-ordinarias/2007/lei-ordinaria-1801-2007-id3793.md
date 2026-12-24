@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1801, DE 8 DE NOVEMBRO DE 2007. Autoriza o Poder Executivo a abrir crédito adicional suplementar para o atendimento de despesas correntes e de capital da Secretaria de Estado de Segurança Pública e Defesa da Cidadania - SESDEC, até o montante de R$ 8.000.000,00 (oito milhões de reais).
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: . Fica o Poder Executivo autorizado a abrir crédito adicional suplementar, em conformidade

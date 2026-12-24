@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 89, de 11 de novembro de 2002
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 089/02
 
 Altera dispositivos da Resolução n° 088, de 14 de outubro de 2002.

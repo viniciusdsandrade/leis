@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 431, de 14 de maio de 2008
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 431/2008 de 14/05/2008
 
 Ementa: APROVA o Regulamento da Gratificação por Especial Desempenho - GED, dos servidores da Assembléia Legislativa do Estado do Amazonas.

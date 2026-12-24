@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.810, de 24 de setembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3810 de 24/09/2012
 
 ALTERA, na forma que especifica, a remuneração dos Agentes Jurídicos, Portuários e Aquaviários, integrantes do Quadro de Pessoal da Superintendência Estadual de Navegação, Portos e Hidrovias, e dá outras providências.
@@ -30,5 +28,3 @@ ALTERA, na forma que especifica, a remuneração dos Agentes Jurídicos, Portuá
 ANEXO ÚNICO (ALTERAÇÃO DO ANEXO III DA LEI N. 3.127/2007) TABELA DE VENCIMENTOS
 
 CARGO VENCIMENTO (R$) Agente Jurídico 2.911,82 Agente Portuário I 2.183,87 Agente Portuário II 1.191,20 Agente Portuário III 794,13 Agente Aquaviário I 809,46 Agente Aquaviário II 659,77 Agente Aquaviário III 659,77 Agente Aquaviário IV 588,82
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

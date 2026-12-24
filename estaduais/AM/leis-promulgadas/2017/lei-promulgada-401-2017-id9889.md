@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 401, de 05 de julho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 401, DE 5 DE JULHO DE 2017.
 
 OBRIGA a exibição de sessões de cinema para deficientes visuais e auditivos em todas as salas cinematográficas do Estado do Amazonas.
@@ -49,5 +47,3 @@ II - adotar o sistema de legendas closed caption, em cada filme, para os deficie
 **Art. 5.º** O valor dos ingressos das sessões especiais não poderá ser superior ao valor dos ingressos das demais sessões exibidas.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

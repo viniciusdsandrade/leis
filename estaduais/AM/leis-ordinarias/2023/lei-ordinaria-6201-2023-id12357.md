@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.201, de 04 de janeiro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.201, DE 4 DE JANEIRO DE 2023.
 
 DISPÕE sobre a doação de equipamentos de informática apreendidos pelas Polícias Civil e Militar do Estado do Amazonas a alunos da rede pública estadual de ensino, na forma em que menciona.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3º** Os alunos assinarão um termo de compromisso de devolução dos aparelhos entregues após a pandemia, documento que ficará acautelado nas instituições de ensino.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

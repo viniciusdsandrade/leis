@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 130, de 13 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 130/2013 de 13/12/2013
 
 Ementa: ALTERA, na forma que especifica, a remuneração dos Procuradores do Estado, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.962, de 09 de setembro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1962. DE 6 DE OUTUBRO DE 2008.
 
 Autoriza o Poder Executivo a proceder a cessão de uso gratuito de área urbana de propriedade do Estado de Rondônia, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 169, de 07 de dezembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI COMPLEMENTAR N. 169 DE 7/12/2016
 
 ALTERA, na forma que especifica o caput do artigo 80 da Lei Complementar n. 30, de 27 de dezembro de 2001, que “DISPÕE sobre o Regime Próprio de Previdência do Estado do Amazonas, estabelece seus Planos de Benefícios e Custeio, cria Órgão Gestor e dá outras providências”.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** O Poder Executivo promoverá, por intermédio da Casa Civil, no prazo de 30 (trinta) dias, a republicação da Lei Complementar n. 30, de 27 de dezembro de 2001, com texto consolidado em face das alterações promovidas por esta Lei.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 235 Disponibilização: 15/12/2023 Publicação: 14/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.676, DE 14 DE DEZEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 1.003.953,54, e cria programa e ação, em favor da unidade orçamentária Centro de Educação Técnico-Profissional na Área de Saúde - CETAS.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -58,7 +56,3 @@ AÇÃO 2096 - Formar, Qualificar e Capacitar Recursos Humanos. Tipo da Ação At
 trabalho visando a melhoria da assistência em saúde prestada a população do Estado de Rondônia. Realizar por meio de pactuações com os municípios do Estado de Rondônia, o desenvolvimento de atividades de educação permanente e Modo de Execução continuada em saúde (cursos, treinamentos, capacitações, etc.) voltada aos servidores do SUS dos municípios e do estado visando a melhoria da assistência em saúde prestada a população de Rondônia. Forma de Implementação Direta. Esfera Seguridade. Treinamentos, cursos, oficinas, encontros, reuniões, palestras, Descrição do Produto seminários, fóruns e capacitação aos servidores do SUS desenvolvidos. Unidade de Medida Unidade. Meta física Acumulativo. Diretrizes: Bem estar social (02). Programa PDES Programa: Saúde (003).
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/12/2023, às 16:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0040304719 e o código CRC 97660EEA.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002229/2023-86 SEI nº 0040304719

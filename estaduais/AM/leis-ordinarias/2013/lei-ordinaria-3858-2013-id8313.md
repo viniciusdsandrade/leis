@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.858, de 25 de fevereiro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3858 de 25/02/2013
 
 DISPÕE sobre o subsídio de Desembargador do Tribunal de Justiça do Estado do Amazonas e dá outras providências.
@@ -34,5 +32,3 @@ III - R$27.919,16 (vinte e sete mil, novecentos e dezenove reais e dezesseis cen
 **Art. 4.º** As despesas decorrentes da implantação desta Lei correrão à conta das dotações orçamentárias consignadas ao Poder Judiciário do Estado do Amazonas e, se houver necessidade, serão suplementadas.
 
 **Art. 5.º** Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

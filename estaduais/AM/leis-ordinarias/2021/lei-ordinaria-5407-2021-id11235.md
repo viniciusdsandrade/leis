@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.407, de 24 de fevereiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.407, DE 24 DE FEVEREIRO DE 2021.
 
 DETERMINA a disponibilização de informações oficiais atualizadas acerca da pandemia da COVID-19.
@@ -45,5 +43,3 @@ VIII – número de óbitos por outras patologias.
 **Art. 3.º** As despesas para a execução desta Lei correrão por dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

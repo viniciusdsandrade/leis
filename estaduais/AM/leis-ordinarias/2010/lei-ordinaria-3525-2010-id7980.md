@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.525, de 06 de julho de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3525 de 06/07/2010
 
 DISPÕE sobre a criação do CONSELHO DE DESENVOLVIMENTO SUSTENTÁVEL DE POVOS E COMUNIDADES TRADICIONAIS DO ESTADO DO AMAZONAS CDSPCT/AM, na estrutura organizacional da Secretaria de Estado do Meio Ambiente e Desenvolvimento Sustentável, ALTERA a Lei Delegada nº 66, de 09 de maio de 2007, republicada em 18 de maio de 2007, e dá

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.826, de 29 de setembro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2826 de 29/09/2003
 
 REGULAMENTA a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado e dá outras providências. (Reproduzida no D.Of. nº 30.231 de 01.10.03) (Errata – D.Of. nº 30.262 de 17.11.03) (Decreto nº 23.994 - D. OF. nº 30.288 de 29.12.03 aprova o Regulamento desta Lei) (Reproduzida no D.Of. nº 30.330 de 04.03.04)

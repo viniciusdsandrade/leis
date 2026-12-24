@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.349, de 18 de outubro de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2349 de 18/10/1995
 
 EXPLICITA os itens das despesas aduaneiras e dá outras providências.
@@ -36,5 +34,3 @@ EXPLICITA os itens das despesas aduaneiras e dá outras providências.
 **§ 3º** - Este artigo terá eficácia somente por 120 (cento e vinte) dias.
 
 **Art. 4º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

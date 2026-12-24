@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.508, de 04 de junho de 2019
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N. 4.508, DE 4 DE JUNHO DE 2019. Autoriza o Poder Executivo a abrir Crédito Suplementar por Excesso de Arrecadação, até o montante de R$ 1.661.225,23, em favor da Unidade Orçamentária Fundo Especial do Corpo de Bombeiros Militar - FUNESBOM.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -51,8 +49,4 @@ OUTRAS TRANSFERÊNCIAS DA 17189911 A 0216 1.661.225,23 UNIÃO - PRINCIPAL
 
 TOTAL R$ 1.661.225,23
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/06/2019, às 17:18, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6201236 e o código CRC 2D85FF52.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.120636/2019-98 SEI nº 6201236
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/06/2019, às 17:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

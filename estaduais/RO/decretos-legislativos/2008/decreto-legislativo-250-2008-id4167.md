@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 D O. n ..-l-I ••, de ,----Oj\_1 G O I
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 250, DE 27 DE MARÇO DE 2008.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor José de Abreu Bianco.

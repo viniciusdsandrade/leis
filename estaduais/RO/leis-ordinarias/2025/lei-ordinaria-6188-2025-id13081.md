@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 192 Disponibilização: 10/10/2025 Publicação: 09/10/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.188, DE 9 DE OUTUBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional especial por superávit financeiro, até o valor de R$ 2.000.000,00, e cria programa e ação em favor da unidade orçamentária Fundo de Desenvolvimento Institucional do Tribunal de Contas do Estado - FDI/TC.
@@ -41,8 +39,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO ADICIONAL ESPECIAL POR SUPERÁVIT FINANCEIRO SUPLEMENTA
 
-Lei N° 6.188, DE 9 DE OUTUBRO DE 2025. (0065250553) SEI 0035.004643/2025-91 / pg. 1
-
 Fonte Código Especificação Despesa de Valor Recurso
 
 FUNDO DE DESENVOLVIMENTO INSTITUCIONAL DO 2.000.000,00 TRIBUNAL DE CONTAS DO ESTADO - FDI/TC GESTÃO DOS ATIVOS DE TECNOLOGIA DA 02.011.01.122.1010.1221 449052 2.759.0 2.000.000,00 INFORMAÇÃO E DA COMUNICAÇÃO TOTAL R$ 2.000.000,00
@@ -55,16 +51,8 @@ Horizonte Temporal Contínuo. Servidores do Tribunal de Contas do Estado de Rond
 
 Tipo de Ação Projeto. Tem o objetivo de garantir a ampliação e manutenção de hardware e softwares, essenciais para o funcionamento eficiente do TCE-RO de Finalidade da Ação maneira a contribuir com o fortalecimento e manutenção da capacidade operacional e laboral do TCE-RO.
 
-Lei N° 6.188, DE 9 DE OUTUBRO DE 2025. (0065250553) SEI 0035.004643/2025-91 / pg. 2
-
 Contratação de serviço de fornecimento de softwares e aquisição de equipamentos permanentes, para viabilizar a manutenção da infraestrutura Modo de Execução tecnológica do TCE-RO e garantir a disponibilidade de soluções para o suporte das demandas crescentes de processamento de dados e conectividade. Função Legislativa (01). Sub-função Tecnologia da Informação (126). Esfera Fiscal. Ativos tangíveis e intangíveis de Tecnologia da Informação e Descrição do produto
 
 Unidade de medida Porcentagem. Forma de Implementação Direta.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 09/10/2025, às 16:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0065250553 e o código CRC 02C16E8F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004643/2025-91 SEI nº 0065250553
-
-Lei N° 6.188, DE 9 DE OUTUBRO DE 2025. (0065250553) SEI 0035.004643/2025-91 / pg. 3

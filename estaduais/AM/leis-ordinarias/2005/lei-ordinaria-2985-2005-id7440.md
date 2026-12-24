@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.985, de 18 de outubro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2985 de 18/10/2005
 
 REGULAMENTA o Art. 220, § 1º e § 2º da Constituição Estadual, institui o Conselho Estadual de Meio Ambiente do Estado do Amazonas – CEMAAM e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA
-
 RESOLUÇÃO N° 23 Altera dispositivos do Regimento Inter no • A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguinte Resolução:
 
 **Art. 1º** - O § 70 do Art. 2º do Regimento Interno, pas sa a ter a seguinte redação: "Art. 29 - ..

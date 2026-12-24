@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 246 Disponibilização: 18/12/2020 Publicação: 17/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.925, DE 17 DE DEZEMBRO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar e Especial por Excesso de Arrecadação, até o valor de R$ 11.923.340,40 e cria Ações na Unidade Orçamentária Fundo Especial de Regularização Fundiária Urbana e Rural do Estado de Rondônia - FRFUR.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -37,8 +35,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116613&infra\_si… 1/4
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO SUPLEMENTA
 
 Fonte Código Especificação Despesa de Valor Recurso FUNDO ESPECIAL DE REGULARIZAÇÃO FUNDIÁRIA URBANA E 11.439.640,15 RURAL DO ESTADO DE RONDÔNIA - FRFUR PROMOVER A 13.019.16.482.2129.2427 REGULARIZAÇÃO 3390 0258 9.939.640,15 FUNDIÁRIA 4490 0258 1.500.000,00 TOTAL R$ 11.439.640,15
@@ -51,7 +47,7 @@ Fonte Código Especificação Despesa de Valor Recurso FUNDO ESPECIAL DE REGULAR
 
 ## ANEXO III
 
-CRÉDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO EXCESSO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116613&infra\_si… 2/4
+CRÉDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Código Especificação Tipo Fonte Valor de Recurso REMUNERAÇÃO DE DEPÓSITOS 13210011 A 0258 39.476,40 BANCÁRIOS - PRINCIPAL OUTRAS TRANSFERÊNCIAS DA UNIÃO - 17189911 A 0258 11.883.864,00 PRINCIPAL TOTAL R$ 11.923.340,40
 
@@ -85,7 +81,7 @@ Forma de implementação: Direta.
 
 Esfera: Fiscal.
 
-Descrição do Produto: Servidores Atendidos. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116613&infra\_si… 3/4
+Descrição do Produto: Servidores Atendidos.
 
 Unidade de Medida: Unidade.
 
@@ -111,12 +107,6 @@ Unidade de Medida: Unidade.
 
 Produto da ação em relação à Meta Física: Não Acumulativo.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015293093 e o código CRC 9D126BD0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.469748/2020-88 SEI nº 0015293093
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116613&infra\_si… 4/4

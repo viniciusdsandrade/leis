@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 76 Disponibilização: 23/04/2025 Publicação: 23/04/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.006, DE 23 DE ABRIL DE 2025. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Secretaria de Estado da Agricultura - Seagri, até o valor de R$ 10.000.000,00.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -56,7 +54,3 @@ SECRETARIA DE ESTADO DA AGRICULTURA - 10.000.000,00 SEAGRI ASSEGURAR A MANUTENÇ
 AQUICULTURA APOIAR O 19.001.20.608.2011.2021 DESENVOLVIMENTO DA 449052 2.500.0 588.000,00 AGRICULTURA FAMILIAR FOMENTAR A 19.001.20.608.2055.2388 AGROINDÚSTRIA 449052 2.500.0 1.000.000,00 FAMILIAR
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/04/2025, às 11:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059452447 e o código CRC 8F15A66B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002029/2025-95 SEI nº 0059452447

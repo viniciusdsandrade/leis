@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.211, de 17 de maio de 1993
 
-PODER LEGISLATIVO
-
 LEI Nº 2211 de 17/05/1993
 
 DISPÕE sobre a organização e atribuições do Conselho Estadual de Saúde - CES

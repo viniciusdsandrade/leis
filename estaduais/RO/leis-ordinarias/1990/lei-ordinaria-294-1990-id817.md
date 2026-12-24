@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDONIA ASSEMBLEIA LEGISLATIVA
-
 Lei n° 294 de 22 de outubro de 1990. Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa, do Projeto de Lei que "Revoga dispo sitivos da Lei nº 259, de 28 de dezembro de 1989". Estado
 
 O Presidente da Assembléia Legislativa do Assem de Rondônia manteve e eu, Oswaldo Piana, Presidente da bléia, nos termos do $ 7º, do art. 42 da Constituição do Esta do, promulgo a seguinte Lei:

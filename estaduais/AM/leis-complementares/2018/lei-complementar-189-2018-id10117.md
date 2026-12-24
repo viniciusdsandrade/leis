@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 189, de 13 de julho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI COMPLEMENTAR N. 189, DE 13 DE JULHO DE 2018.
 
 ALTERA o artigo 1.º da Lei Complementar n. 184, de 28 de dezembro de 2017, Anexo I - Quadro do Ministério Público - Procuradores de Justiça, parte integrante da Lei Complementar n. 11, de 17 de dezembro de 1993.
@@ -34,5 +32,3 @@ DESCRIÇÃO DO CARGO Quantidade Procurador de Justiça com exercício de atribui
 Tribunal de Justiça do Estado do Amazonas
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

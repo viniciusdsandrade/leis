@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.895, de 26 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.895, DE 26 DE JULHO DE 2019.
 
 DISPÕE sobre a Caminhada em Combate à LGBTFOBIA.
@@ -30,5 +28,3 @@ DECRETA:
 **§ 2.º** Toda a sociedade, as escolas, os familiares, as autoridades de todas as esferas e as entidades sociais poderão participar da Caminhada.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

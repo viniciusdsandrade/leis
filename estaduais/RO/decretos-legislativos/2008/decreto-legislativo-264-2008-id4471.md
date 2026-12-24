@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 • '-',. <
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 264, DE 7 DE AGOSTO DE 2008.
 
 Concede a Medalha do Mérito Legislativo ao 10 Sargento BM Adilson José de Souza.

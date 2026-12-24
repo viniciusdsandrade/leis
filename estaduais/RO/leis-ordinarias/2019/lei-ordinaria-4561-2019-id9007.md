@@ -37,8 +37,6 @@ Recurso FUNDO ESTADUAL DE SEGURANÇA PÚBLICA - FUNESP
 
 10219 3390
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8504122&infr... 1/2
-
 ANEXO II CRÉDITO ADICIONAL ESPECIAL POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Tipo Recurso
@@ -47,4 +45,4 @@ INSCRIÇÃO EM CONCURSOS E PROCESSOS SELETIVOS 16100211 0219
 
 - PRINCIPAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 7479614 e o código CRC 57BD973E. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.349542/2019-07 SEl n° 7479614 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8504122&infr... 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/08/2019, às 13:06, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletronica  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.349542/2019-07 SEl n° 7479614

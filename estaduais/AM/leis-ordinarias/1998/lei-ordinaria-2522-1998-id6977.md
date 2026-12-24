@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.522, de 30 de dezembro de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2522 de 30/12/1998
 
 DISPÕE sobre a contribuição para o custeio e prestação da Previdência Social do Estado do Amazonas, e dá outras providências.
@@ -42,5 +40,3 @@ DISPÕE sobre a contribuição para o custeio e prestação da Previdência Soci
 **Art. 10** - Ficam revogados os incisos II, III e IV do artigo 9º da Lei nº 1.543 de 16 de agosto de 1982.
 
 **Art. 11** - Esta Lei entra em vigor após noventa dias da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.576, de 23 de novembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.576, DE 23 DE NOVEMBRO DE 2023.
 
 INSTITUI a Semana Estadual em Prol da Saúde Mental Policial.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** Para os fins previsto nesta Lei, na Semana Estadual em Prol da Saúde Mental Policial, entre outras medidas, também serão difundidas em seminários e palestras, sob responsabilidade da Instituição ou Corporação a que esteja vinculado os Profissionais de Segurança Pública, sobre as diretrizes nacionais de promoção e defesa dos direitos humanos dos profissionais de segurança pública e defesa social, instituída pela Lei Federal nº 14.531, de 10 de janeiro de 2023
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

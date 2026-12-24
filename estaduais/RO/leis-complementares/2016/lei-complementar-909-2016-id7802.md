@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 909 , DE 6 DE DEZEMBRO DE 2016. Revoga os incisos IV, VIII e X, do artigo 3° e o inciso X do artigo 4", todos da Lei Complementar ni 685, de 14 de novembro de 2012, que "Cria o Sistema Estadual de Defesa do Consumidor - SISDEC, o Conselho Estadual de Defesa do Consumidor - CONDECON, a Coordenadoria do Programa Estadual de Proteção e Defesa do Consumidor - PROCON/RO e a Comissão Estadual Permanente de Normatização - CEPN.".
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

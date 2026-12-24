@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.725, de 27 de abril de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.725 . DE27 DE ABRIL DE 2012.
 
 Institui a Medalha do Mérito Desportivo Dr. César Augusto de Oliveira Queiroz.

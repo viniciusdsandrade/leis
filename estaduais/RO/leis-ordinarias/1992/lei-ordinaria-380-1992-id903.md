@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI NQ 380 DE 12 DE MARÇO DE 1992.
 
 Altera e acrescenta dispositi vos â Lei nQ 357, de 30 de de zembro de 1991.

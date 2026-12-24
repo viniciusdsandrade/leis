@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 de~f-)O{O
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 331, 10 DE NOVEMBRO DE 2010.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Cabo da Polícia Militar Valdir José de Oliveira.

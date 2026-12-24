@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.988, de 11 de outubro de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 1988 de 11/10/1990
 
 INSTITUI o Conselho Estadual de Defesa da Criança e do Adolescente.

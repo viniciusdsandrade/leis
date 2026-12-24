@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 815, de 25 de junho de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 815 , DE 25 DE junho DE 1999.
 
 Denomina Datiloscopista RIVELINO CAMPOS AMOEDO, o prédio da Delegacia de Polícia em Machadinho D'Oeste.

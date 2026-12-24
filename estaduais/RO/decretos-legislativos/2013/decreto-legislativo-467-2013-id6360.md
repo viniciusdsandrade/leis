@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 467, de 29 de maio de 2013
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 467, DE 29 DE MAIO DE 2013
 
 Susta o andamento de Ação Penal contra o Deputado Jean Oliveira ..

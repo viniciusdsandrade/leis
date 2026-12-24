@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 156, de 04 de setembro de 2015
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 156/2015 de 04/09/2015
 
 Ementa: MODIFICA dispositivos do Código Tributário do Estado do Amazonas, instituído pela Lei Complementar n. 19, de 1997.

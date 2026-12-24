@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 974, de 11 de agosto de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 974, DE 11 DE AGOSTO DE 2021.
 
 APROVA a indicação do nome para compor o Conselho de Administração da Agência de Desenvolvimento Sustentável do Amazonas - ADS.
@@ -31,5 +29,3 @@ NOME FUNÇÃO
 SANDYE ZURRA GARCEZ Conselheira Efetiva
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

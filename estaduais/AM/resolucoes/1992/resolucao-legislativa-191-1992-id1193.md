@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 191, de 09 de novembro de 1992
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 191/1992 de 09/11/1992
 
 Ementa: REORGANIZA, fixa e estabelece critérios quantitativos de cargos de provimento em comissão e gratificações de função, dos Gabinetes dos Deputados, Membros da Mesa Diretora, Liderança e Vice-Liderança. (Errata publicada no D.Of. nº 27.585 de 17.11.95) - (Errata publicada no D.Of. nº 27.643 de 12.02.93)

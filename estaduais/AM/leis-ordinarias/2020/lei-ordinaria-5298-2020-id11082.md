@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.298, de 03 de novembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.298, DE 3 DE NOVEMBRO DE 2020.
 
 DISPÕE sobre a regulamentação do funcionamento das Centrais de Serviços Eletrônicos Compartilhados no Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Parágrafo único.** A pedido da Administração Pública Direta ou Corregedoria-Geral da Justiça, os tabeliães e registradores disponibilizarão, sem qualquer ônus, acesso às informações nos bancos de dados constantes das respectivas Centrais, para fins exclusivamente estatísticos, sendo-lhes vedado o envio, repasse e compartilhamento desses dados, em respeito ao princípio e à garantia previstos no inciso X do artigo 5.º da Constituição Federal de 1988.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 129, de 28 de setembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 129 de 28/09/2012
 
 DISPÕE sobre a obrigatoriedade da disponibilização de editais em Braille para os concursos públicos que especifica.
@@ -34,5 +32,3 @@ LEI PROMULGADA:
 **Art. 4º** - A despesa decorrente da execução desta lei correrá à conta de dotações orçamentárias próprias consignadas no orçamento do Estado.
 
 **Art. 5º** - Esta lei entra em vigor na data de sua publicação, não produzindo efeitos, porém, para os concursos públicos que já se encontram em andamento naquela data.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

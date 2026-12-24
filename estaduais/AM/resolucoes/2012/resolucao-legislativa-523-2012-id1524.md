@@ -28,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** A comenda a que se refere este artigo será entregue em Sessão Solene, a ser realizada no Plenário da Assembleia Legislativa do Estado, em dia e hora a serem estabelecidos.
 
 **Art. 2º** - Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

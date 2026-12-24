@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA
-
 78, DE 25 DE MAIO DE 1993.
 
 LEI COMPLEMENTAR N° Altera, acrescenta e revoga dispo sitivos da Lei Complementar nº 67, de 09 de dezembro de 1992, e dá outras providências.

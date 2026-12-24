@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.789, de 07 de agosto de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1789 de 07/08/1987
 
 REAJUSTA os vencimentos, salários, soldos e proventos dos servidores públicos civis e militares. (VETO PARCIAL – Vetados os § 1º, 2º e 3º do art. 12 desta Lei – Publicado no D.Of. nº 26.3295 de 07.08.97). (ERRATA – D.Of. nº 26.298 de 12.08.87). (ERRATA - D.Of. nº 26.314 de 03.09.87 ). (ERRATA - D.Of. nº 26.302, de 18.08.87; 2º

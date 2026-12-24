@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2459, DE 17 DE MAIO DE 2011. Dispõe sobre a revisão geral das remunerações e subsídios dos servidores públicos estaduais do Poder Executivo, das Autarquias e Fundações Públicas Estaduais.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

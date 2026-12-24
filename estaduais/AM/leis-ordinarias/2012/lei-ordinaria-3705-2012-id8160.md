@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.705, de 10 de janeiro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3705 de 10/01/2012
 
 ESTABELECE as representações, gratificações e diárias dos Militares à disposição do Tribunal de Justiça do Estado do Amazonas e dá outras providências.

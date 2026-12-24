@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.874, de 20 de fevereiro de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2874 de 20/02/2004
 
 AUTORIZA o Chefe do Poder Executivo a abrir crédito adicional especial que especifica, no Orçamento Fiscal vigente.

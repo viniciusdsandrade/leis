@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.107, de 06 de agosto de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1107, DE 6 DE AGOSTO DE 2002.
 
 Dispõe sobre a inclusão de questões sobre a História e Geografia de Rondônia nas provas objetivas dos concursos públicos.

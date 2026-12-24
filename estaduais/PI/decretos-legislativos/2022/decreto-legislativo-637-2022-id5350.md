@@ -19,8 +19,6 @@ Assembleia Legislativa VIA DA ALEPI AL-P-(SGM) N° 135/2022 Teresina (PI), 09 de
 
 RECEBIDO TE 28/06/22 Glicia Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco. 201 CEP.: 64.000-810 - Fone: (86) 3221-7214
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 637 DE 04 DE MAIO DE 2022 Dispõe sobre a concessão do Título de Cidadania Piauiense a Sra. Marlene Teresinha Neusquen Giroto.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que, o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "¿" do mesmo Regimento, promulgo o seguinte:

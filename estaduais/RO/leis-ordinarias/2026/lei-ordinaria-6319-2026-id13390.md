@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 6 Disponibilização: 12/01/2026 Publicação: 09/01/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.319, DE 9 DE JANEIRO DE 2026.
 
 Institui, no âmbito do Estado de Rondônia, o Mês Abril Laranja, dedicado a ações de conscientização e prevenção à crueldade contra os animais, e dá outras providências.
@@ -43,8 +41,6 @@ VI - difundir informações sobre a legislação vigente que protege os direitos
 
 **Art. 4°** Durante o Mês Abril Laranja, o Estado poderá promover a ampla divulgação de evento, valendo-se de ações integradas e intersetoriais, através de parcerias ou cooperação com órgãos e entidades que integram a rede de proteção aos animais, seja de iniciativa pública ou de outros setores da sociedade civil que atuem em sua defesa.
 
-Lei Nº 6.319, DE 9 DE JANEIRO DE 2026. (67734035) SEI 0005.008081/2025-11 / pg. 1
-
 **Art. 5°** A campanha de conscientização e prevenção à crueldade contra os animais pode ocorrer por meio de:
 
 I - realização de palestras, feiras de adoção, seminários e rodas de conversa sobre os direitos e a proteção dos animais;
@@ -68,9 +64,3 @@ Rondônia, 9 de janeiro de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 09/01/2026, às 21:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 67734035 e o código CRC EA4705A8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.008081/2025-11 SEI nº 67734035
-
-Lei Nº 6.319, DE 9 DE JANEIRO DE 2026. (67734035) SEI 0005.008081/2025-11 / pg. 2

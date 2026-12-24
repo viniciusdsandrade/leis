@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.698, de 21 de novembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.698, DE 21 DE NOVEMBRO DE 2018.
 
 INSTITUI, no âmbito do Estado do Amazonas, a Semana Estadual do Uso Racional de Medicamentos.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3.º** Esta data passa a integrar o Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

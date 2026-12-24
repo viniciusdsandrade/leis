@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.460, de 23 de dezembro de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3460 de 23/12/2009
 
 AUTORIZA o Poder Executivo a ceder o uso dos imóveis que especifica, localizados nos Bairros Armando Mendes e Santo Antônio, na cidade de Manaus, à Prefeitura Municipal de Manaus.

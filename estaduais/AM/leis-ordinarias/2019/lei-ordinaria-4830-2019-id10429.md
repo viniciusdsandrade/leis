@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.830, de 13 de maio de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.830, DE 13 DE MAIO DE 2019.
 
 ALTERA, na forma que especifica, o artigo 1.º da Lei n. 4.444, de 15 de março de 2017, que institui, no Calendário Oficial do Estado do Amazonas, a Semana de Conscientização pelo Diagnóstico precoce do HIV, e dá outras providências.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** O caput do artigo 1.º, da Lei n. 4.444, de 15 de março de 2017, passa a vigorar com a seguinte redação: “Art. 1.º Fica instituída no calendário oficial do Estado do Amazonas, a Semana de Conscientização pelo diagnóstico precoce do HIV, a ser realizada anualmente na semana do dia 1.º de dezembro. ”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

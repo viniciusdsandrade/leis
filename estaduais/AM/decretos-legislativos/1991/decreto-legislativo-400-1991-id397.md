@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 400, de 21 de maio de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 400 de 21/05/1991
 
 Ementa:
@@ -42,5 +40,3 @@ Parágrafo Único - Ausentando-se do Estado, a serviço, o Governador e o Vice-G
 **Art. 5º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 15 de março de 1991. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, em Manaus, 14 de maio de 1991.
 
 Deputado JOSUÉ FILHO Presidente
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

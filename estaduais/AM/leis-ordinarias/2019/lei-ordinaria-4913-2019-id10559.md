@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.913, de 12 de setembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.913, DE 12 DE SETEMBRO DE 2019.
 
 OBRIGA as prestadoras de serviço de telecomunicações, no âmbito do Estado do Amazonas, a fornecer aos seus consumidores relatório detalhado dos serviços e facilidades prestados.
@@ -41,5 +39,3 @@ VI – volume diário de dados trafegados; e
 VII – tributos detalhados, por serviços.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

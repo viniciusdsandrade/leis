@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 498 DE 10 DE ABRIL DE 2018 Dispõe sobre a atribuição de Título de Cidadão Honorário Piauiense ao Coronel Ronald Lúcio Carvalho Barbosa.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUI Faço saber que o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, ij do mesmo Regimento, promulgo o seguinte

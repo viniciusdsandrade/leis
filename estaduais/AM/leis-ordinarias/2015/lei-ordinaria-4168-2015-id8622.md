@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.168, de 09 de março de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4168 de 09/03/2015
 
 ALTERA, na forma que especifica, a Lei n. 3.951, de 04 de novembro de 2013, que “INSTITUI o PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores da Secretaria de Estado de Educação e Qualidade do Ensino - SEDUC, e dá outras providências.”

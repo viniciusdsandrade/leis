@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 ,e.T
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 261, DE 25 DE JUNHO DE 2008.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Valdeci Cavalcante Machado.

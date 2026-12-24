@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.865, de 08 de março de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3865 de 08/03/2013
 
 ALTERA, na forma que especifica, a Lei Delegada n. 81, de 18 de maio de 2007, que “DISPÕE sobre a SECRETARIA DE ESTADO DE CULTURA - SEC, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.”

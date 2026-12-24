@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 8.930, de 24 de julho de 2023
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI Nº 8.930, DE 24 DE JULHO DE 2023.
 
 DISPÕE SOBRE AS DIRETRIZES PARA A ELABORAÇÃO E A EXECUÇÃO DA LEI ORÇAMENTÁRIA DE 2024 – LDO/2024, NOS TERMOS DO § 2º DO ART. 176 DA CONSTITUIÇÃO ESTADUAL, E DÁ OUTRAS PROVIDÊNCIAS.
@@ -47,8 +45,6 @@ I – Anexo I: Anexo de Metas Fiscais; e
 
 II – Anexo II: Anexo de Riscos Fiscais.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **§ 2º** As prioridades e as metas da administração pública estadual para o exercício de 2024 constarão na Lei do Plano Plurianual 2024-2027, e deverão ser consideradas, em caráter indicativo, durante a elaboração, a aprovação e a execução do orçamento.
 
 **§ 3º** As despesas que contribuem para o atendimento das prioridades e das metas referidas no caput deste artigo serão evidenciadas no Projeto de Lei Orçamentária de 2024 e na respectiva Lei e acompanhadas de projeções de médio prazo, para o exercício de 2024 e os três exercícios seguintes.
@@ -77,8 +73,6 @@ II – Unidade Orçamentária: o menor nível da classificação institucional;
 
 III – Órgão Orçamentário: o maior nível da classificação institucional, cuja finalidade é agrupar Unidades Orçamentárias;
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 IV – Concedente: o órgão ou a entidade da Administração Pública Estadual Direta ou Indireta responsável pela transferência de recursos financeiros oriundos dos Orçamentos Fiscal e da Seguridade Social destinados à execução de ações orçamentárias;
 
 V – Convenente: o Órgão ou a Entidade da Administração Pública Direta ou Indireta, de qualquer esfera de Governo, bem como a organização da Sociedade Civil, com os quais a Administração Pública Estadual pactue a execução de ações orçamentárias com transferência de recursos financeiros;
@@ -102,8 +96,6 @@ XIII – Operação Especial: as despesas que não contribuem para a manutençã
 **§ 1º** As categorias de programação de que trata esta Lei serão identificadas no PLOA/2024, na Lei Orçamentária de 2024 e nos créditos adicionais, por programas, projetos, atividades ou operações especiais e respectivas regiões de planejamento, com indicação, quando for o caso, do produto, da unidade de medida e da meta física.
 
 **§ 2º** A meta física deve ser indicada em nível de região de planejamento e agregada segundo o projeto à atividade, estabelecida em função do custo de cada unidade do produto e montante de recursos alocados.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **§ 3º** A subfunção, nível de agregação imediatamente inferior à função, deverá evidenciar cada área da atuação governamental.
 
@@ -133,8 +125,6 @@ VI – amortização da dívida (GND 6).
 
 I – diretamente, pela unidade detentora do crédito orçamentário, ou em decorrência de descentralização de crédito orçamentário, por outro órgão ou entidade integrante dos Orçamentos Fiscal ou da Seguridade Social;
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 II – indiretamente, mediante transferência, por outras esferas de governo, seus órgãos, fundos ou entidades, ou por entidades privadas, exceto o caso previsto no inciso III desse parágrafo; ou
 
 III – indiretamente, mediante delegação, por outros entes federativos ou consórcios públicos para a aplicação de recursos em ações de responsabilidade exclusiva do Estado, especialmente nos casos que impliquem preservação ou acréscimo no valor de bens públicos estaduais.
@@ -163,8 +153,6 @@ b) despesas, por função, por subfunção, por programa, por modalidade de apli
 
 IV – anexo do Orçamento de Investimento a que se refere o inciso II do § 5º do art. 176 da Constituição Estadual, na forma definida nesta Lei.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **Art. 9º** A LOA conterá reserva de contingência, constituída exclusivamente com recursos do Orçamento Fiscal, equivalente a, no mínimo, 0,5% (zero vírgula cinco por cento) da receita corrente líquida, a ser utilizada como fonte de recursos para a abertura de créditos adicionais e para o atendimento de passivos contingentes e outros riscos e eventos imprevistos, conforme dispõe o inciso III do caput do art. 5º da Lei Complementar Federal nº 101, de 2000.
 
 **Parágrafo único.** Considera-se eventos fiscais imprevistos a abertura de créditos adicionais para o atendimento de despesas não previstas ou insuficientemente dotadas na Lei Orçamentária Anual de 2024.
@@ -189,8 +177,6 @@ I – por programa e ação orçamentária, com a identificação da classifica�
 
 II – diretamente à Unidade Orçamentária responsável pela execução da ação orçamentária correspondente, excetuadas aquelas cujas dotações se enquadrem no parágrafo único deste artigo.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **Parágrafo único.** As dotações destinadas ao atendimento de despesas ou encargos da Administração Pública Estadual que não sejam específicos de determinado órgão, fundo ou entidade, ou cuja gestão e controle centralizados interessam à administração, com vistas à sua melhor gestão financeira e patrimonial, serão alocadas nos Encargos Gerais do Estado, sob gestão de Unidade Administrativa integrante da Secretaria de Estado da Fazenda – SEFAZ.
 
 **Art. 13.** Observada a vedação contida no inciso VI, do art. 178 da Constituição Estadual, fica facultada, na execução orçamentária do Estado de Alagoas, a utilização do regime de descentralização de créditos orçamentários.
@@ -206,8 +192,6 @@ ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 **§ 5º** Ainda que o crédito tenha sido consignado na Unidade Orçamentária à qual pertencem as ações correspondentes, a descentralização de créditos orçamentários à unidade gestora executante para execução de ações pertencentes à Unidade Orçamentária Descentralizadora não caracteriza infringência à vedação contida no inciso VI do caput do art. 167 da Constituição Federal e no inciso VI, do art. 178 da Constituição Estadual.
 
 **§ 6º** As operações entre Órgãos, Fundos e Entidades integrantes dos Orçamentos Fiscal e da Seguridade Social que se derem por meio de descentralização serão executadas, obrigatoriamente, por meio de empenho, liquidação e pagamento, nos termos da Lei Federal nº 4.320, de 1964, utilizando-se a correspondente modalidade de aplicação.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **§ 7º** A Descentralização de Créditos Orçamentários compreende:
 
@@ -241,8 +225,6 @@ IV – ressarcimento de despesas.
 
 I – Identificação: composta por título, objeto e Plano de Trabalho;
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 II – UG/Gestão Repassadora e UG/Gestão Recebedora; e
 
 III – Justificativa.
@@ -262,8 +244,6 @@ III – Justificativa.
 **Art. 18.** As transferências constitucionais e legais destinadas aos municípios e ao Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – FUNDEB serão contabilizadas como dedução da receita orçamentária.
 
 **Art. 19.** As receitas próprias das Autarquias, Fundações Públicas, Fundos que tenham estruturas administrativas e/ou operacionais próprias, Empresas Públicas, Sociedades de Economia Mista e demais entidades controladas, direta ou indiretamente, pelo Estado serão programadas para atender prioritariamente aos gastos com pessoal e encargos sociais, serviço da dívida, contrapartida de financiamentos e de convênios, contratos de repasse, termos de cooperação, termo de fomento, acordo de cooperação e outros instrumentos congêneres com Entidades Federais, e outras despesas com custeio administrativo e operacional.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **Art. 20.** A Secretaria de Estado do Planejamento, Gestão e Patrimônio – SEPLAG, com base na estimativa da receita efetuada pela SEFAZ, e tendo em vista o equilíbrio fiscal do Estado, estabelecerá o limite global máximo para a elaboração da proposta orçamentária de cada Órgão da Administração Direta do Poder Executivo, incluindo as Entidades da Administração Indireta e os fundos a ele vinculados.
 
@@ -286,8 +266,6 @@ II – forem compatíveis com o Plano Plurianual – PPA vigente.
 **Art. 25.** Os Órgãos e Entidades dos Poderes Legislativo e Judiciário, do MPE/AL e da DPE/AL encaminharão à Superintendência de Orçamento Público – SOP da SEPLAG, por meio do SIAFE/AL, até 14 de agosto de 2023, suas propostas orçamentárias, para fins de consolidação do PLOA/2024, observadas as disposições desta Lei.
 
 **Parágrafo único.** A SEFAZ tornará disponíveis para os demais Poderes, para o MPE/AL, para a DPE/AL e para o TCE/AL, até o dia 10 de julho de 2023, os estudos e as estimativas das receitas para o exercício de 2024, inclusive da receita corrente líquida, conforme dispõe o § 3º do art. 12 da Lei Complementar Federal nº 101, de 2000.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **Art. 26.** A centralização da execução dos precatórios dos Órgãos e Entidades da Administração Direta será efetuada pela Unidade Gestora de Encargos Centralizados, ficando as entidades da Administração Indireta responsáveis por incluí-los em seus respectivos orçamentos e por sua execução.
 
@@ -315,8 +293,6 @@ V – nome do beneficiário e número de sua inscrição no Cadastro de Pessoas 
 
 **§ 2º** As empresas estatais cuja receita e despesa constem integralmente no Orçamento Fiscal, não comporão o orçamento de que trata este artigo.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **Art. 29.** Fica facultado às empresas públicas e sociedades de economia mista que compõem o Orçamento de Investimento do Estado, se solicitadas pelo Poder Executivo, executar o orçamento de entidades pertencentes às esferas orçamentárias fiscal e de seguridade social, desde que por meio de Unidades Gestoras abertas nessas entidades, especificamente para atender esta finalidade, não se caracterizando, neste caso, transferência de recursos orçamentários.
 
 ##### Seção IV Dos Orçamentos Fiscal e da Seguridade Social
@@ -334,8 +310,6 @@ I – à aplicação mínima em ações e serviços públicos de saúde, para cu
 II – à aplicação mínima na manutenção e desenvolvimento do ensino, para cumprimento do disposto no art. 212 e 212-A, ambos da Constituição Federal, destacando as dotações do FUNDEB, nos termos da Lei Federal nº 14.113, de 25 de dezembro de 2020, que o instituiu;
 
 III – ao Fundo Estadual de Combate e Erradicação da Pobreza – FECOEP, de acordo com o disposto na Lei Estadual nº 6.558, de 30 de dezembro de 2004; e
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 IV – à Fundação de Amparo à Pesquisa do Estado de Alagoas – FAPEAL, conforme estabelecido no art. 216 da Constituição do Estado de Alagoas, e na Lei Complementar Estadual nº 20, de 4 de abril de 2002.
 
@@ -367,8 +341,6 @@ b) programações constantes da LOA/2024, caso em que os recursos de cada emenda
 
 IV – houver cumprimento do percentual mínimo destinado a ações e serviços públicos de saúde, em conformidade com o § 12, do art. 177 da Constituição Estadual; e
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 V – não houver descumprimento da destinação mínima de recursos a despesas de capital em se tratando de transferências especiais.
 
 **§ 1º** Para fins de remanejamentos entre grupos de Natureza de Despesa e categoria econômica, no âmbito da mesma emenda, será suficiente o atendimento ao disposto no inciso II, do caput deste artigo.
@@ -390,8 +362,6 @@ V – não houver descumprimento da destinação mínima de recursos a despesas 
 ##### Seção VI Da Limitação Orçamentária e Financeira
 
 **Art. 36.** Fica autorizado o Poder Executivo a estabelecer limitação quanto ao crescimento das despesas primárias correntes, em decorrência da regulamentação de ato normativo que venha propor tal medida.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **Art. 37.** Se, ao final de cada bimestre, a realização da receita demonstrar que não comporta o cumprimento das metas de resultado primário ou nominal estabelecidas no Anexo de metas fiscais, os Poderes, inclusive o TCE/AL, o MPE/AL e a DPE/AL, promoverão, por ato próprio e nos montantes necessários, nos 30 (trinta) dias subsequentes, limitação de empenho e movimentação financeira, excluídos os recursos destinados às despesas que se constituem em obrigações constitucionais ou legais de execução, de acordo com os seguintes procedimentos abaixo:
 
@@ -418,8 +388,6 @@ VI – ao pagamento de benefícios a servidores; e
 VII – às ações custeadas com recursos oriundos de operações de crédito, convênios e transferências da União e suas respectivas contrapartidas.
 
 **§ 2º** Ocorrendo o restabelecimento da receita prevista, a recomposição far-se-á obedecendo ao estabelecido no § 1º, do art. 9º da Lei Complementar Federal nº 101, de 2000.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 ##### Seção VII Da Execução Provisória do Projeto de Lei Orçamentária
 
@@ -453,8 +421,6 @@ III – transferências tributárias constitucionais para Municípios.
 
 **§ 2º** Os recursos que, em decorrência de veto, emenda ou rejeição de dispositivo do PLOA 2024 ficarem sem despesas correspondentes, podem ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com prévia e específica autorização legislativa.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **§ 3º** Os recursos de que trata o § 2º deste artigo ficarão bloqueados até que, por meio de lei, lhes sejam dadas novas destinações.
 
 **§ 4º** Caso o veto ao PLOA 2024 não seja mantido, as Programações Orçamentárias serão reestabelecidas nos montantes ainda não utilizados, em conformidade com a execução provisória.
@@ -480,8 +446,6 @@ Da Subseção II Do Regime de Elaboração e Execução das Emendas Individuais 
 **§ 2º** Os recursos destinados por meio de transferência especial pertencerão aos Municípios no ato da efetiva transferência financeira, não podendo o Parlamentar indicar área ou finalidade específica, conforme inciso II, do § 2º, do art. 177-A da Constituição Estadual.
 
 **§ 3º** Pelo menos 70% (setenta por cento) das transferências especiais deverão ser aplicadas em despesas de capital, observada a vedação do § 2º deste artigo.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **§ 4º** Para a apuração do cumprimento da regra estabelecida no § 3º deste artigo, deverá a destinação, por emenda ao Município, atender ao percentual estipulado.
 
@@ -523,8 +487,6 @@ b) identificação do beneficiário;
 
 c) CNPJ do beneficiário;
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 d) Unidade Orçamentária Executora da Emenda;
 
 e) Programa de Trabalho – PT;
@@ -558,8 +520,6 @@ e) valor da emenda.
 **§ 3º** Caberá à ALE indicar, nos quadros a que se referem os incisos deste artigo, respeitado o limite constitucional, a ordem de prioridade das emendas que serão de execução orçamentária e financeira obrigatória.
 
 **§ 4º** Caso o recurso correspondente à emenda parlamentar, referida no quadro do inciso I, do caput deste artigo, seja alocado em Órgão ou Secretaria que não tenha competência para implementá-la, ou em grupo de despesa que impossibilite sua utilização, fica autorizado o Poder Executivo, cientificado o parlamentar, a remanejar o respectivo valor individual e respectivo Programa de Trabalho para o Órgão ou Secretaria com atribuição para a execução da iniciativa, excetuada a respectiva alteração do limite de crédito suplementar.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **§ 5º** As Emendas Individuais com finalidade definida destinadas a entidades privadas sem fins lucrativos e a municípios deverão observar o disposto no Capítulo V desta Lei, salvo o que dispõe o § 17, do art. 177 da Constituição Estadual.
 
@@ -597,8 +557,6 @@ b) manifestação de órgão ou entidade do Poder Executivo referente à conveni
 
 c) problemas que possam ser sanados mediante procedimentos ou providências de responsabilidade exclusiva do Órgão de Execução; e
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 d) a indicação a menor que o limite total por parlamentar, obedecido o percentual destinado à saúde.
 
 **§ 1º** À unidade orçamentária responsável pela execução da Emenda Individual compete realizar a verificação da viabilidade técnica, o pagamento dos valores decorrentes da execução do Programa de Trabalho e a respectiva prestação de contas.
@@ -620,8 +578,6 @@ II – em até 30 (trinta) dias após provocação da SEPLAG, os Órgãos e Enti
 I – em até 30 (trinta) dias após o recebimento das justificativas mencionadas no caput deste artigo, a ALE indicará ao Poder Executivo, por meio de Ofício, o remanejamento da programação cujo impedimento seja insuperável e as eventuais propostas saneadoras para os demais impedimentos apresentados;
 
 II – em até 30 (trinta) dias após recebimento do Ofício indicado no inciso I, do caput deste artigo, o Poder Executivo encaminhará e publicará os créditos suplementares, por ato próprio, cujo impedimento seja insuperável e as eventuais propostas saneadoras apresentadas; e
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 III – enquanto não houver a devolutiva da ALE quanto às medidas saneadoras indicadas no inciso I, do caput deste artigo, os saldos ficarão bloqueados para movimentação orçamentária até que sejam ajustados.
 
@@ -647,8 +603,6 @@ b) nova proposta de alocação orçamentária da dotação a ser redistribuída,
 
 **§ 3º** Constatada a insuficiência de informações ou a impossibilidade de sua operacionalização, será remetido à ALE o processo originado pelo Ofício a que se refere o artigo para esclarecimentos e/ou ajustes.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **Art. 50.** Fica vedado, sem autorização expressa do Parlamentar autor das emendas de que trata o art. 40 desta Lei, o cancelamento, anulação ou remanejamento de dotação, ressalvado o disposto nos arts. 34, 35, no § 4º do art. 44 e no arts. 46 e 48, todos desta Lei.
 
 **Art. 51.** A inclusão, alteração ou remanejamento de dotações decorrentes de emendas individuais impositivas não poderão ser realizadas em descumprimento aos limites estabelecidos no art. 40 desta Lei e ao limite estabelecido no § 5º, do art. 177-A da Constituição Estadual.
@@ -668,8 +622,6 @@ ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 **Art. 54.** É vedada a inclusão na LOA e em seus Créditos Adicionais a destinação de quaisquer recursos do Estado, inclusive das receitas próprias das entidades mencionadas no art. 5º desta Lei de dotações a título de subvenções sociais, ressalvadas aquelas destinadas à entidades privadas sem fins lucrativos que atuem nas áreas de assistência social, saúde, educação, cultura, esporte, meio ambiente, desenvolvimento econômico e turismo.
 
 **§ 1º** O Poder Executivo e os demais poderes informarão e disponibilizarão com atualização nos termos da Lei Complementar Federal nº 101, de 2000, e de suas alterações decorrentes da Lei Complementar Federal nº 131, de 27 de maio de 2009, a relação completa das entidades beneficiadas com recursos públicos.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **§ 2º** As entidades privadas beneficiadas com recursos públicos estaduais, a qualquer
 
@@ -697,8 +649,6 @@ III – as áreas de atuação das entidades beneficiadas que devem atuar nas á
 
 **Art. 57.** As transferências voluntárias entre o Estado e os municípios, consignadas na LOA/2024 e em seus créditos adicionais a título de cooperação, auxílio ou assistência financeira, dependerão da comprovação pelo ente beneficiado, no ato da assinatura do ajuste, das regularidades necessárias, atendendo ao disposto no art. 25 da Lei Complementar Federal nº 101, de 2000.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **§ 1º** A transferência dos recursos na forma do caput deste artigo dar-se-á mediante a celebração de Convênio, Contrato de Repasse, Termo de Cooperação ou outro instrumento congênere, que devem obedecer ao que determina a Lei Federal nº 8.666, de 1993, Lei Federal nº 14.133 de 2021, e suas alterações e a Lei Complementar Federal nº 101, de 2000, e suas alterações.
 
 **§ 2º** É vedada:
@@ -722,8 +672,6 @@ II – a destinação para o pagamento de despesas de pessoal, conforme inciso X
 I – sejam acessórias, instrumentais ou complementares aos assuntos que constituem área de competência legal do órgão ou entidade; e
 
 II – não sejam inerentes a categorias funcionais abrangidas por plano de cargos do quadro de pessoal do órgão ou entidade, salvo se expresso em disposição legal em contrário, ou quando se tratar de cargo ou categoria extinta ou em fase de extinção.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **§ 3º** Durante a execução orçamentária do exercício de 2024, não poderão ser canceladas ou anuladas as dotações previstas para pessoal e encargos sociais, visando atender créditos adicionais com outras finalidades, exceto haja justificativa fundamentada da Unidade Orçamentária solicitante perante a SEPLAG, e desde que não implique deficiência da dotação parcial ou integralmente anulada.
 
@@ -750,8 +698,6 @@ I – a criação de cargos, funções e gratificações por meio de transforma�
 II – a contratação de pessoal por tempo determinado, quando caracterizarem substituição de servidores e empregados públicos, desde que comprovada a disponibilidade orçamentária;
 
 III – a concessão de vantagens e aumentos de remuneração e a criação de cargos e funções até o montante das quantidades e dos limites orçamentários disponíveis, cujos valores deverão constar de programação orçamentária específica e ser compatíveis com os limites estabelecidos na Lei Complementar Federal nº 101, de 2000; e
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 IV – a reestruturação de carreiras, desde que comprovada a disponibilidade orçamentária.
 
@@ -780,8 +726,6 @@ IX – operacionalização das linhas de crédito que atendam às políticas de 
 X – concessão de apoio financeiro aos Municípios, dentro das restrições do contingenciamento de crédito para o setor público e instruções complementares do Banco Central do Brasil;
 
 XI – prestação de serviços, compatíveis com sua natureza jurídica, à Administração Pública Federal, Estadual e Municipal; e
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 XII – operacionalização da política de taxas de juros de acordo com a fonte de capacitação e interesses do Estado de Alagoas, inclusive praticar o mecanismo da equalização de taxas de juros.
 
@@ -813,8 +757,6 @@ X – apoiar com projetos de fomento e crédito, empreendedorismo, inclusão dig
 
 **§ 1º** A justificativa ou mensagem que acompanhe o Projeto de Lei de alteração da Legislação Tributária discriminará os recursos esperados em decorrência da alteração proposta.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **§ 2º** Caso as alterações não sejam aprovadas, as despesas correspondentes, se contempladas na LOA, terão suas realizações canceladas mediante decreto do Poder Executivo.
 
 **Art. 66.** A criação e a modificação de incentivo ou benefício fiscal e financeiro relacionados com tributos estaduais dependerão de Lei, atendendo às diretrizes de política fiscal e de desenvolvimento do Estado e às disposições contidas no art. 14 da Lei Complementar Federal nº 101, de 2000 (Lei de Responsabilidade Fiscal – LRF).
@@ -832,8 +774,6 @@ ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 **§ 3º** Mesmo na hipótese do § 2º deste artigo, para fins de acompanhamento e controle da execução orçamentária, financeira, patrimonial e contábil do Estado, serão consideradas exclusivamente as informações constantes nos programas de computador mantidos pelo Poder Executivo, por ser este o órgão central da gestão financeira e orçamentária do Estado, e responsável pela execução orçamentária, nos termos das disposições constitucionais, e para fins de apuração do atendimento das limitações, restrições e condições impostas por normas financeiras de superior hierarquia, em atendimento ao disposto no § 6º, do art. 48 da Lei Complementar Federal nº 101, de 2000.
 
 **Art. 68.** No prazo de até 30 (trinta) dias úteis, contados da data da publicação da LOA, serão divulgados, por Unidade Orçamentária de cada órgão, fundo e entidade que integram os Orçamentos Fiscal e da Seguridade Social, os Quadros de Detalhamento da Despesa, especificando para cada categoria de programação a fonte, a categoria econômica, o grupo e a modalidade de aplicação, cabendo a responsabilidade pela sistematização dos Quadros de Detalhamento de Despesa à SEPLAG.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **Art. 69.** Até 30 (trinta) dias após a publicação dos orçamentos, o Poder Executivo estabelecerá a programação financeira e o cronograma de execução mensal de desembolso.
 
@@ -857,8 +797,6 @@ II – na inexistência de programação específica, a indicação da nova prog
 
 **Art. 73.** Sem prejuízo das competências constitucionais e legais dos outros Poderes, inclusive o MPE/AL, o TCE/AL e a DPE/AL, e dos Órgãos da Administração Pública Estadual, as unidades responsáveis pelos seus orçamentos ficam sujeitas às orientações normativas que vierem a ser adotadas pelo Poder Executivo.
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 **Art. 74.** Os Órgãos e Entidades dos Poderes Executivo, Legislativo e Judiciário, inclusive o MPE/AL, o TCE/AL e a DPE/AL, deverão prever em seus orçamentos recursos destinados à quitação de quaisquer obrigações que impliquem em sua inclusão no Cadastro Único de Convênio – CAUC, instituído pela Instrução Normativa STN nº 2, de 2 de fevereiro de 2012, da Secretaria do Tesouro Nacional, bem como no Cadastro Informativo de Créditos não Quitados do Setor Público Federal – CADIN, regulado pela Lei Federal nº 10.522, de 19 de julho de 2002.
 
 **Parágrafo único.** No caso da ocorrência de inscrição nos cadastros mencionados, o órgão responsável deverá quitar a pendência evitando sanções que impeçam o Estado de Alagoas de receber e contratar transferências voluntárias e financiamentos.
@@ -878,8 +816,6 @@ II – a liquidação e o pagamento, admitida a inscrição em restos a pagar re
 **§ 2º** O relatório a que se refere o caput deste artigo deverá conter ações detalhadas em
 
 anexo específico.
-
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
 
 **Art. 78.** Fica assegurado aos membros da ALE, o acompanhamento e à fiscalização orçamentária, incluídas por Emendas Individuais ou Coletivas dos Deputados Estaduais ao PLOA, a que se referem o art. 93 e o inciso II, do § 1º do art. 177, ambos da Constituição Estadual, a consulta ao Sistema Integrado de Administração Financeira de Alagoas – SIAFE/ AL e demais sistemas ou informações gerenciadas pelo Poder Executivo Estadual, com exceção do que trata a Lei Complementar Federal nº 105, de 10 de janeiro de 2001.
 

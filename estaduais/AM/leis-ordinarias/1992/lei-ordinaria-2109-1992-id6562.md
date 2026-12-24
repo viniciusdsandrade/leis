@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.109, de 27 de março de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2109 de 27/03/1992
 
 REAJUSTA os vencimentos, salários, soldos e proventos dos servidores públicos, civis e militares da Administração Direta do Poder Executivo dos Tribunais de contas do Estado e dos Municípios.

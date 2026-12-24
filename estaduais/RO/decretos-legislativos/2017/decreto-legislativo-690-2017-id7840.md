@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 . .;;;; ..----\_ ..
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 690, DE 15 DE MARÇO DE 2017
 
 Concede a Medalha do Mérito Legislativo ao Senhor Williames Pimentel de Oliveira.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.467, de 13 de julho de 2026
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.467, DE 13 DE JULHO DE 2026.
 
 DISPÕE sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2027, e dá outras providências.

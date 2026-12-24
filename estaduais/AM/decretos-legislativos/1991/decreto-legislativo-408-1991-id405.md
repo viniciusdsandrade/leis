@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 408, de 20 de dezembro de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 408 de 20/12/1991
 
 Ementa:
@@ -38,5 +36,3 @@ Parágrafo Único - A correção dos subsídios de que trata o “caput” deste
 **Art. 4º** - Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 ANEXO CARGO Subsídio Representação Governador 2.400,000 2.400,000 Vice-Governador 2.160,000 2.160,000
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

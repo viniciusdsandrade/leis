@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 294, de 05 de maio de 1999
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 294/1999 de 05/05/1999
 
 Ementa: EXTINÇÃO, TRANSFORMAÇÃO e ALTERAÇÃO de cargos efetivos e comissionados da Assembléia Legislativa do Estado do Amazonas e dá outras providências.

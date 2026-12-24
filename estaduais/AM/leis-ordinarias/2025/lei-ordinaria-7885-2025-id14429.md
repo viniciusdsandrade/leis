@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.885, de 17 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.885 DE 17 DE NOVEMBRO DE 2025.
 
 CLASSIFICA os coletores de lixo como serviço essencial, reconhecendo a importância dessa atividade para a saúde pública e bem-estar da sociedade, e estabelece medidas de proteção e valorização da profissão.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 4º** O Poder Executivo, por meio dos órgãos competentes, deverá elaborar campanhas de conscientização sobre a importância do trabalho realizado pelos coletores de lixo, a fim de valorizar a profissão e sensibilizar a população sobre o impacto positivo na saúde pública e no meio ambiente.
 
 **Art. 5º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

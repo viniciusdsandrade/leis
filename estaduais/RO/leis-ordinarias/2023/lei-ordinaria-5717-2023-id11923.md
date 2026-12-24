@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.717, de 03 de janeiro de 2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.717, DE 3 DE JANEIRO DE 2024. Altera o Anexo I - Anexo de Metas Fiscais da Lei n° 5.584, de 31 de julho de 2023.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -28,10 +26,6 @@ Palácio do Governo do Estado de Rondônia, em 3 de janeiro de 2024, 136° da Re
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 03/01/2024, às 18:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044811348 e o código CRC 90C41E30.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001427/2023-22 SEI nº 0044811348
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
@@ -64,7 +58,3 @@ Fonte: CPG/GPG/SEPOG; dezembro/2024.
 ....................................................................................................................................................................................................................................................................”(NR)
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 03/01/2024, às 18:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044811383 e o código CRC 6D0978F0.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.001427/2023-22 SEI nº 0044811383

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 230 Disponibilização: 05/12/2025 Publicação: 05/12/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.286, DE 5 DE DEZEMBRO DE 2025.
 
 Altera a Lei n° 2.771, de 8 de junho de 2012, que “Reorganiza os serviços notariais e registrais do estado de Rondônia.”.
@@ -55,8 +53,6 @@ II - um Ofício de Registro Civil das Pessoas Naturais, Tabelionato de Notas, Re
 
 Títulos e Documentos e Civil das Pessoas Jurídicas e Tabelionato de Protesto de Títulos.
 
-Lei N° 6.286, DE 5 DE DEZEMBRO DE 2025. (0066718025) SEI 0005.007517/2025-46 / pg. 1
-
 ..........................................................................................................................................
 
 **Art. 17-A.** O Ofício de Distribuição de Títulos da Comarca de Porto Velho fica definitivamente anexado ao 3° Tabelionato de Protesto de Títulos e Documentos do Município e Comarca de Porto Velho, que passa a denominar-se 3° Tabelionato de Protesto e Ofício de Registro de Distribuição de Títulos do Município de Porto Velho.” (NR)
@@ -87,8 +83,6 @@ Alvorada D’Oeste Ofício de Registro Civil das Pessoas Urupá Naturais e Tabel
 
 Alvorada D’Oeste Naturais e Tabelionato de Notas do Município de Alvorada D´Oeste 1° Ofício de Registro de Imóveis, Títulos Ariquemes e Documentos e Civil das Pessoas Jurídicas do Município de Ariquemes 1° Ofício de Registro Civil das Pessoas Ariquemes Naturais e Tabelionato de Notas do Município de Ariquemes
 
-Lei N° 6.286, DE 5 DE DEZEMBRO DE 2025. (0066718025) SEI 0005.007517/2025-46 / pg. 2
-
 Tabelionato de Protesto de Títulos do Ariquemes Município de Ariquemes
 
 Alto Paraíso Naturais e Tabelionato de Notas do Município de Alto Paraíso
@@ -110,8 +104,6 @@ Buritis Buritis
 Município de Buritis
 
 Campo Novo de Rondônia Naturais e Tabelionato de Notas do Município de Campo Novo de Rondônia 1° Ofício de Registro de Imóveis, Títulos Cacoal e Documentos e Civil das Pessoas Jurídicas do Município de Cacoal 1° Ofício de Registro Civil das Pessoas Cacoal Naturais e Tabelionato de Notas do Município de Cacoal Tabelionato de Protesto de Títulos do Cacoal Município de Cacoal Cacoal Ofício de Registro Civil das Pessoas Ministro Andreazza Naturais e Tabelionato de Notas do Município de Ministro Andreazza 2° Ofício de Registro Civil das Pessoas Cacoal Naturais e Tabelionato de Notas do Município de Cacoal
-
-Lei N° 6.286, DE 5 DE DEZEMBRO DE 2025. (0066718025) SEI 0005.007517/2025-46 / pg. 3
 
 Cacoal Município de Cacoal
 
@@ -143,8 +135,6 @@ Naturais, Registro de Imóveis, Registro Guajará-Mirim de Títulos e Documentos
 
 Jaru Naturais e Tabelionato de Notas do Município de Jaru
 
-Lei N° 6.286, DE 5 DE DEZEMBRO DE 2025. (0066718025) SEI 0005.007517/2025-46 / pg. 4
-
 Jaru Documentos e Civil das Pessoas Jurídicas do Município de Jaru Tabelionato de Protesto de Títulos do Jaru Município de Jaru Jaru
 
 Tarilândia Naturais e Tabelionato de Notas do Distrito de Tarilândia
@@ -166,8 +156,6 @@ Machadinho D’Oeste
 Município de Machadinho D´Oeste
 
 Nova Brasilândia D’Oeste Naturais e Tabelionato de Notas do Município de Nova Brasilândia D´Oeste
-
-Lei N° 6.286, DE 5 DE DEZEMBRO DE 2025. (0066718025) SEI 0005.007517/2025-46 / pg. 5
 
 Nova Brasilândia D’Oeste Novo Horizonte D’Oeste Naturais e Tabelionato de Notas do Município de Novo Horizonte D´Oeste
 
@@ -195,8 +183,6 @@ São Felipe D’Oeste Naturais e Tabelionato de Notas do Município de São Feli
 
 Primavera de Rondônia Naturais e Tabelionato de Notas do Município de Primavera de Rondônia
 
-Lei N° 6.286, DE 5 DE DEZEMBRO DE 2025. (0066718025) SEI 0005.007517/2025-46 / pg. 6
-
 Pimenta Bueno Documentos e Civil das Pessoas Jurídicas do Município de Pimenta Bueno 1° Ofício de Notas e Registro Civil das Porto Velho Pessoas Naturais e Tabelionato de Notas do Município de Porto Velho 2° Ofício de Registro Civil das Pessoas Porto Velho Naturais e Tabelionato de Notas do Município de Porto Velho 3° Ofício de Registro Civil das Pessoas Porto Velho Naturais e Tabelionato de Notas do Município de Porto Velho Ofício de Registro de Títulos e
 
 do Município de Porto Velho e Porto Velho Tabelionato e Ofício de Registro de Contratos Marítimos do Estado de Rondônia 1° Tabelionato de Protesto de Títulos do Porto Velho Município de Porto Velho 2° Tabelionato de Protesto de Títulos do Porto Velho Município de Porto Velho
@@ -212,8 +198,6 @@ Distrito de Extrema de Naturais e Tabelionato de Notas do Rondônia Distrito de 
 Jaci-Paraná Naturais e Tabelionato de Notas do Distrito de Jaci-Paraná
 
 Itapuã do Oeste Naturais e Tabelionato de Notas do Município de Itapuã do Oeste 4° Ofício de Registro Civil das Pessoas Porto Velho Naturais e Tabelionato de Notas do Município de Porto Velho
-
-Lei N° 6.286, DE 5 DE DEZEMBRO DE 2025. (0066718025) SEI 0005.007517/2025-46 / pg. 7
 
 3° Ofício de Registro de Imóveis do Porto Velho Município de Porto Velho 5° Ofício de Registro Civil das Pessoas Porto Velho Naturais e Tabelionato de Notas do Município de Porto Velho
 
@@ -241,8 +225,6 @@ Parecis Naturais e Tabelionato de Notas do Município de Parecis
 
 São Francisco do Guaporé Naturais e Tabelionato de Notas do Município de São Francisco do Guaporé
 
-Lei N° 6.286, DE 5 DE DEZEMBRO DE 2025. (0066718025) SEI 0005.007517/2025-46 / pg. 8
-
 São Francisco do Guaporé Ofício de Registro de Imóveis, Títulos e
 
 São Francisco do Guaporé
@@ -264,9 +246,3 @@ Vilhena Município de Vilhena
 2° Tabelionato de Protesto e Ofício de Vilhena Registro de Distribuição de Títulos do Município de Vilhena ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 05/12/2025, às 11:38, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066718025 e o código CRC 7B1763EF.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.007517/2025-46 SEI nº 0066718025
-
-Lei N° 6.286, DE 5 DE DEZEMBRO DE 2025. (0066718025) SEI 0005.007517/2025-46 / pg. 9

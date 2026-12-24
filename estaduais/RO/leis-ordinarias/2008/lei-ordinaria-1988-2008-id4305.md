@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1988, DE 26 DE NOVEMBRO DE 2008. Dispõe sobre a proibição, no âmbito do Estado de Rondônia, da venda de fardas, coletes e qualquer tipo de vestuário, bem como de distintivos e de acessórios dos órgãos de segurança pública.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

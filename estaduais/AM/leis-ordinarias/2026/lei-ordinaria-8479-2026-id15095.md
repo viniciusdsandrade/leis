@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.479, de 15 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 8.479, DE 15 DE JULHO DE 2026.
 
 ALTERA, na forma que especifica, a Lei Ordinária nº 6.573, de 21 de novembro de 2023, que: “DISPÕE sobre a iniciação esportiva e estabelece protocolos de prevenção e combate ao assédio e abuso infantil em clubes formadores e academias esportivas”.
@@ -38,5 +36,3 @@ I – presença de pelo menos dois adultos responsáveis em todas as atividades 
 II – restrições de acesso a áreas sensíveis, como vestiários e alojamentos, para evitar situações de vulnerabilidade.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

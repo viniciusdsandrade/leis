@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.974, de 23 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3974 de 23/12/2013
 
 DISPÕE sobre a criação dos cargos de provimento efetivo que especifica no Quadro de Pessoal Permanente do Sistema Estadual de Saúde.

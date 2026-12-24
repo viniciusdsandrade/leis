@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 754, de 22 de dezembro de 1997
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 754 , DE 22 DE DEZEMBRO DE 1997.
 
 Autoriza o Poder Executivo a prorrogar os contratos emergenciais, objeto das Leis n°s 654, de 20 de maio de 1996 e 672, de 17 de setembro de 1996.

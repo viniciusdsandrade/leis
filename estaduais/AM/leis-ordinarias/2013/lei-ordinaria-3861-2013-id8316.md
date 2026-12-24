@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.861, de 28 de fevereiro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3861 de 28/02/2013
 
 ESTABELECE alterações no quadro de servidores administrativos da Procuradoria-Geral de Justiça do Estado do Amazonas, retificando os anexos da Lei n. 3.718, de 17 de fevereiro de 2012.

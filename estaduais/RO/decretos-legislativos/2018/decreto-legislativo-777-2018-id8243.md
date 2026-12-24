@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 Au~\~~~~~~~~- 0.0. nO
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 777, DE 6 DE MARÇO DE 2018.
 
 Concede o Título de Cidadão Honorífico do Estado de Rondônia ao Dr. Marco Túlio Costa Teodoro.

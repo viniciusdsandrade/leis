@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.146, de 27 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.146, DE 27 DE DEZEMBRO DE 2022.
 
 CRIA a Campanha Coração Azul e institui o Dia Estadual em Enfrentamento ao Tráfico de Pessoas.
@@ -42,5 +40,3 @@ II – proteção e auxílio as vítimas do tráfico de pessoas.
 **Art. 6º** As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 7º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

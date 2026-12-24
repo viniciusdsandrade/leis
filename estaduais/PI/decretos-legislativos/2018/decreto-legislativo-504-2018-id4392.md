@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 504 DE 17 DE JULHO DE 2018 Dispõe sobre a concessão da Medalha "Dr. Dirceu Arcoverde" ao Dr. Eberval Gadelha Figueiredo, por relevantes serviços prestados à saúde no Estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUI Faço saber que a Assembleia Legislativa do Estado do Piauí, nos termos da Resolução n° 384, de 14 de junho de 2006, aprovou e eu, promulgo o seguinte

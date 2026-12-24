@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1220, DE 22 DE SETEMBRO DE 2003. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Estabelece a Política Estadual de Reciclagem de Materiais e dá outras providências". A Assembléia Legislativa do Estado de Rondônia manteve e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** A política estadual de reciclagem de materiais tem o objetivo de incentivar o uso, a comercialização e a industrialização de materiais recicláveis, tais como: 1 - papel usado, aparas de papel e papelão;

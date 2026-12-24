@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 6 Disponibilização: 12/01/2021 Publicação: 12/01/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.945, DE 11 DE JANEIRO DE 2021. Fica instituído, no âmbito do Estado de Rondônia, o certificado de qualidade de acessibilidade municipal, denominado Selo de Acessibilidade, a ser outorgado aos Municípios que adotem medidas que garantam a acessibilidade de pessoas com deficiência ou com mobilidade reduzida. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
 
 **Art. 1°** Fica instituído, no âmbito do Estado de Rondônia, o certificado de qualidade de acessibilidade municipal, denominado Selo de Acessibilidade, a ser outorgado aos municípios que promovam a acessibilidade de pessoas com deficiência ou com mobilidade reduzida.
@@ -33,12 +31,4 @@ LEI N° 4.945, DE 11 DE JANEIRO DE 2021. Fica instituído, no âmbito do Estado 
 
 Palácio do Governo do Estado de Rondônia, em 11 de janeiro de 2021, 133° da República.
 
-JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 12/01/2021, às 12:31, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015529595 e o código CRC A9F9930E.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17370997&infra\_s… 1/2
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.514314/2020-05 SEI nº 0015529595
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17370997&infra\_s… 2/2
+JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 12/01/2021, às 12:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

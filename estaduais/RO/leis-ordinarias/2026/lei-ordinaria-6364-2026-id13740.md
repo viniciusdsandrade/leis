@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 72 Disponibilização: 16/04/2026 Publicação: 15/04/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.364, DE 15 DE ABRIL DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin, e crédito adicional especial por anulação, e cria ação, em favor da unidade orçamentária Fundação Estadual de Atendimento Socioeducativo - Fease, até o valor de R$ 5.930.938,76.
@@ -37,8 +35,6 @@ Anexo III.
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
-Lei N° 6.364, DE 15 DE ABRIL DE 2026. (71220559) SEI 0035.000833/2026-11 / pg. 1
-
 Rondônia, 15 de abril de 2026; 205° da Independência e 138° da República.
 
 ALEXANDRE MIGUEL Governador em exercício
@@ -55,8 +51,6 @@ CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Rec
 
 CRÉDITO ADICIONAL ESPECIAL POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso FUNDAÇÃO ESTADUAL DE ATENDIMENTO 5.930.938,76 SOCIOEDUCATIVO - FEASE
 
-Lei N° 6.364, DE 15 DE ABRIL DE 2026. (71220559) SEI 0035.000833/2026-11 / pg. 2
-
 CONSTRUIR E AMPLIAR AS 23.030.08.243.2164.1651 UNIDADES 449051 2.501.0 5.930.938,76 SOCIOEDUCATIVAS
 
 ## ANEXO IV
@@ -64,9 +58,3 @@ CONSTRUIR E AMPLIAR AS 23.030.08.243.2164.1651 UNIDADES 449051 2.501.0 5.930.938
 Cria Ação na Lei Orçamentária Anual - Lei n° 6.324, de 22 de janeiro de 2026, bem como no Plano Plurianual do estado de Rondônia, para o período de 2024-2027, estabelecido pela Lei n° 5.718, de 3 de janeiro de 2024. Unidade Orçamentária: 23030 - Fundação Estadual de Atendimento Socioeducativo - Fease. 2164 - APRIMORAMENTO DA ESTRUTURA FÍSICA DAS Programa: UNIDADES SOCIOEDUCATIVAS. 1651 - CONSTRUIR E AMPLIAR AS UNIDADES Ação: SOCIOEDUCATIVAS. Tipo de Ação: Projeto. Construção de uma unidade Socioeducativa no município de Porto Finalidade da Ação: Velho (CASE-PVH), com capacidade de 90 (noventa) vagas. Realizar a contratação de empresa especializada para construção do Modo de Execução: Centro Socioeducativo - CASE/PVH, para proporcionar estruturas mais adequadas conforme preconiza o Sinase. Função: Assistência Social (08). Subfunção: Assistência à Criança e ao Adolescente (243). Esfera: Seguridade. Descrição do produto: Construir Centro Socioeducativo. Unidade de medida: Unidade. Forma de Implementação: Direta.
 
 Documento assinado eletronicamente por ALEXANDRE MIGUEL, Governador em Exercício, em 15/04/2026, às 17:13, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71220559 e o código CRC DE107443.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000833/2026-11 SEI nº 71220559
-
-Lei N° 6.364, DE 15 DE ABRIL DE 2026. (71220559) SEI 0035.000833/2026-11 / pg. 3

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 640, de 30 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 640, DE 30 DE JUNHO DE 2017.
 
 ALTERA o artigo 83, da Resolução Legislativa n. 469, de 19 de março de 2010, Regimento Interno.
@@ -30,5 +28,3 @@ I - (...)
 II - se autorizado o aparte, sem prejuízo do tempo do orador originário, o desconto será feito no tempo do partido do aparteante no Grande Expediente;”
 
 **Art. 2.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

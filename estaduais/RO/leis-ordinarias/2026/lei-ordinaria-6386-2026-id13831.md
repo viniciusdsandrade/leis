@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 82 Disponibilização: 04/05/2026 Publicação: 30/04/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.386, DE 30 DE ABRIL DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por operação de crédito, até o valor de R$ 130.463.840,41, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - Seosp.
@@ -41,8 +39,6 @@ Código Especificação Despesa de Valor
 
 SECRETARIA DE ESTADO DE OBRAS E SERVIÇOS 130.463.840,41 PÚBLICOS - SEOSP
 
-Lei N° 6.386, DE 30 DE ABRIL DE 2026. (71726040) SEI 0035.001149/2026-56 / pg. 1
-
 REALIZAR A 27.001.15.451.2183.1638 CONSTRUÇÃO DE OBRAS 449051 1.754.0 125.272.852,36 PÚBLICAS EXECUTAR SERVIÇOS 27.001.15.451.2183.2465 449052 1.754.0 5.190.988,05 PÚBLICOS TOTAL R$ 130.463.840,41
 
 ## ANEXO II
@@ -54,9 +50,3 @@ Código Especificação Tipo de Valor
 OPERAÇÕES DE CRÉDITO 21120101 CONTRATUAIS - MERCADO A 1.754.0 130.463.840,41 INTERNO - PRINCIPAL TOTAL R$ 130.463.840,41
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 30/04/2026, às 22:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71726040 e o código CRC 36A8C1ED.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001149/2026-56 SEI nº 71726040
-
-Lei N° 6.386, DE 30 DE ABRIL DE 2026. (71726040) SEI 0035.001149/2026-56 / pg. 2

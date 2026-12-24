@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NQ 448 , DE 23 DE DEZEMBRO DE 1992
 
 Dispõe sobre criação e alteração de Sub-Programas no Plano Pluria nual de Investimentos, do Depar tamento de Estradas de Rodagem para o período de 1992/1995, e dá outras providências.

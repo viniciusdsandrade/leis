@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.783, de 31 de janeiro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2783 de 31/01/2003
 
 DISPÕE sobre a organização administrativa do Poder Executivo do Estado do Amazonas e dá outras providências. (Republicada no D. Of. nº 30.293 de 08.01.04 – Com alterações dada pela Lei nº 2848/03)

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.331, de 05 de maio de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4331 de 30/05/2016
 
 REVOGA o inciso VII do artigo 10 da Lei n. 4.170, de 27 de março de 2015, e dá outras providências.
@@ -26,5 +24,3 @@ REVOGA o inciso VII do artigo 10 da Lei n. 4.170, de 27 de março de 2015, e dá
 Lei n. 4.170, de 27 de março de 2015, com texto consolidado em face das alterações promovidas por esta Lei.
 
 **Art. 3.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 211, de 28 de novembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 211 de 28/11/2014
 
 ESTABELECE às concessionárias de abastecimento de água a obrigatoriedade de instalação de dispositivo que elimine o ar na medição do consumo de água, e dá outras providências.
@@ -36,5 +34,3 @@ LEI PROMULGADA:
 **Art. 3.º** Sem prejuízo das demais sanções cabíveis, em caso de descumprimento do que preceitua esta Lei, fica ainda, a empresa concessionária passível de multa no valor de 2.000 UBAs.
 
 **Art. 4.º** As penalidades decorrentes de infrações às disposições desta Lei serão impostas, nos respectivos âmbitos de atribuições, pelos órgãos estaduais competentes e ou de defesa do consumidor.Art. 5.º Esta Lei entra em vigor 180 (cento e oitenta) dias após a data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

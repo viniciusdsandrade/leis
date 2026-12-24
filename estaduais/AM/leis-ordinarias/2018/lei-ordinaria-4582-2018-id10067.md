@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.582, de 19 de abril de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.582, DE 19 DE ABRIL DE 2018.
 
 DISPÕE sobre a obrigatoriedade da comunicação pelos Oficiais de Registro Civil das Pessoas Naturais, de nascimentos sem identificação de paternidade à Defensoria Pública.
@@ -32,5 +30,3 @@ DECRETA:
 **§3.º** Os cartórios também deverão manter afixado, em local visível ao público, cartaz com as informações descritas no parágrafo anterior.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

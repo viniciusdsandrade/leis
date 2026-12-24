@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.413, de 15 de março de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.413, DE 15 DE MARÇO DE 2021.
 
 DISPÕE sobre o acesso de animais domésticos aos abrigos emergenciais, casas de passagem, albergues e centro de serviços destinados ao atendimento das pessoas em situação de rua, na forma que menciona.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 5.º** Os órgãos institucionais de bem-estar animal e guarda responsável poderão, mediante anuência do tutor, realizar procedimentos médico-veterinários, bem como realizar castrações e implantação de chip de identificação nos animais que se encontrarem nos espaços disponibilizados.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 Autor Dep. Luís do Hospital DO-e-ALE n° 179 de
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 2.355, DE 27 DE SETEMBRO DE 2023. Concede o Título Honorífico de Honra ao Mérito ao Senhor José Liberato Filho.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso Ix do § 1º do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:

@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 lnter .DEP ~ ..LEUDO ...B.URI.TI iAbbno:)-lt ce';l\ ..l (lq ...... \_-.\_- .. 1.)003
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 192, DE 12 DE SETEMBRO DE 2003.
 
 Concede a Medalha do Mérito Legislativo a Vossa Reverendíssima Dom Antônio Possamai, Bispo de

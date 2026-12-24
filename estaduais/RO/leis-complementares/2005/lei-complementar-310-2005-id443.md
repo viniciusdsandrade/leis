@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 310, de 02 de fevereiro de 2005
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 310, DE 2 DE FEVEREIRO DE 2005.
 
 Altera dispositivos da Lei Complementar n° 92, de 3 de novembro de 1993 - Plano de Cargos e Salários dos Servidores do Poder Judiciário do Estado de Rondônia, e dá outras providências.

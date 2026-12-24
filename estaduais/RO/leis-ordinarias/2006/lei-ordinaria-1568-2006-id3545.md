@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.568, de 13 de janeiro de 2006
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 lei n° 1568 ,de 13 de janeiro DE2006.
 
 Declara de utilidade pública a Fundação de Educação, Cultura e Desenvolvimento Empresarial c Social - Fundação Jicred/CDL, em Ji-Paraná.

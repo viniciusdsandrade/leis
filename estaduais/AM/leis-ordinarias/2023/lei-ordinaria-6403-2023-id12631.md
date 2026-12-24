@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.403, de 18 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.403, DE 18 DE SETEMBRO DE 2023.
 
 DISPÕE sobre a divulgação, nos sítios eletrônicos de hospitais públicos e privados, de informações sobre pacientes desconhecidos internados, no âmbito do Estado do Amazonas.
@@ -35,5 +33,3 @@ DECRETA:
 **Art. 4º** O Poder Executivo poderá regulamentar a presente Lei, a fim de possibilitar a sua devida execução.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

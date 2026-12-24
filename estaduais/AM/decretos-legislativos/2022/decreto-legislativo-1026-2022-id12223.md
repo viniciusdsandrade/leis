@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.026, de 13 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1.026, DE 13 DE DEZEMBRO DE 2022.
 
 APROVA o Relatório Sintético de Atividades referente ao 2º Trimestre de 2019 do Tribunal de Contas do Amazonas.
@@ -39,5 +37,3 @@ Deputado SINÉSIO CAMPOS Deputado FAUSTO JÚNIOR 2º Secretário 3º Secretário
 Deputado FELIPE SOUZA Deputada THEREZINHA RUIZ Ouvidor Corregedor
 
 Visto: WANDER MOTTA Diretor-Geral
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.372, de 05 de janeiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.372, DE 5 DE JANEIRO DE 2021.
 
 RECONHECE como essencial no âmbito do Estado do Amazonas a prática de atividades e exercícios físicos em estabelecimentos prestadores de serviços destinados a essa finalidade, em períodos de calamidade pública.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** Em caso de pandemia, os estabelecimentos moldarão o seu funcionamento, pelo período da calamidade pública, de acordo com as determinações do Poder Executivo Estadual, mesmo que seja necessária a temporária suspensão de suas atividades.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

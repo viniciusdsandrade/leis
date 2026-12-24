@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 33, de 28 de abril de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 33/2004 de 28/04/2004
 
 Ementa: MODIFICA a Lei Complementar n.º 19, de 29 de dezembro de 1.997 (Código Tributário Estadual).
@@ -28,5 +26,3 @@ Texto:
 **Art. 2.º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, em Manaus,
 
 Deputado LINO CHÍXARO Presidente
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

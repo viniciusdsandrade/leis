@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.107, de 19 de dezembro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4107 de 19/12/2014
 
 ALTERA, com vistas ao fortalecimento dos serviços do 1.º Grau de Jurisdição, a Lei n. 3.226, de 04 de março de 2008, estabelecendo outras providências.

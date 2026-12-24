@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.566, de 26 de outubro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3566 de 26/10/2010
 
 ALTERA, na forma que especifica, a Lei n.o 2.871, de 05 de janeiro de 2004, que “INSTITUI o PLANO DE CLASSIFICAÇÃO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores da Secretaria de Estado de Educação e Qualidade do Ensino”. (De autoria do Poder Executivo)

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 454 DE 16 DE JUNHO DE 2008 Altera redação do inciso II, do § 1º do artigo 65, da
 
 Lei Complementar n° 420, de 9 de janeiro de 2008.

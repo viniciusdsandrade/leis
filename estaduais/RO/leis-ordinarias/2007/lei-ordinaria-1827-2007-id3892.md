@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1827 , DE 20 DE DEZEMBRO DE 2007. Autoriza o Poder Executivo a fazer dação de Imóvel havido por extinção da Companhia de Desenvolvimento Urbano e Rural de Rondônia - CDHUR, para quitação de débitos da empresa Companhia de Processamento de Dados do Estado de Rondônia - CEPRORD e Companhia de Abastecimento, Armazéns Gerais e Entrepostos de Rondônia - CAGERO, junto ao Município de Porto
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

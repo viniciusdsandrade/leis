@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 249 Disponibilização: 21/12/2021 Publicação: 20/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.217, DE 20 DE DEZEMBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 100.000,00, em favor da Unidade Orçamentária Superintendência Estadual da Juventude, Cultura, Esporte e Lazer - SEJUCEL.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -37,8 +35,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 DEPARTAMENTO ESTADUAL DE ESTRADAS 100.000,00 DE RODAGEM E TRANSPORTES - DER EFETUAR TRANSFERÊNCIAS 11.025.26.122.2106.2428 444042 0100 100.000,00 VOLUNTÁRIAS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25459480&in… 1/2
-
 ## ANEXO II
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
@@ -46,9 +42,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 SUPERINTENDÊNCIA ESTADUAL DA JUVENTUDE, CULTURA, 100.000,00 ESPORTE E LAZER - SEJUCEL IMPLEMENTAR O DESENVOLVIMENTO DO 16.004.27.811.2094.1064 339033 0100 100.000,00 DESPORTO DE RENDIMENTO - PRODER
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/12/2021, às 16:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022958691 e o código CRC 957D7A79.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.540419/2021-35 SEI nº 0022958691
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25459480&in… 2/2

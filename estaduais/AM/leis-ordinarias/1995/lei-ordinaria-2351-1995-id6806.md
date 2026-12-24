@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.351, de 18 de outubro de 1995
 
-PODER LEGISLATIVO
-
 LEI Nº 2351 de 18/10/1995
 
 INSTITUI o Selo Fiscal no Estado do Amazonas, e dá outras providências.

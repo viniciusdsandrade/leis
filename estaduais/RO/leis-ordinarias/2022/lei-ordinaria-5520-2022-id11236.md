@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 249 Disponibilização: 29/12/2022 Publicação: 29/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.520, DE 28 DE DEZEMBRO DE 2022. Altera a Lei n° 2.936, de 26 de dezembro de 2012, que “Dispõe sobre a fixação de emolumentos relativos aos atos praticados pelos serviços notariais e de registro”, para alterar os códigos 504 e 506 da Tabela V - Do Registro de Títulos e Documentos e Civil das Pessoas Jurídicas.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -33,8 +31,6 @@ ANEXO ÚNICO
 
 Tabela V - DO REGISTRO DE TÍTULOS E DOCUMENTOS E CIVIL DAS PESSOAS JURÍDICAS AVERBAÇÃO
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35275022&in… 1/3
-
 Ato de DO FUJU FUNDIMPER FUNDEP FUMORPGE Averbação de SELO TOTAL OFICIAL 20% 7.5% 4% 3% documento
 
 a) Sem conteúdo R$ R$ R$ R$ 98,30 R$ 7,37 R$ 3,93 R$ 2,95 financeiro 19,66 1,31 133,52
@@ -46,11 +42,3 @@ a) Registro de pessoa jurídica sem fins lucrativos (científica, cultural, espo
 b) Por folha que acrescer, limitado a cobrança de 100 R$ R$ 3,01 R$ 0,23 R$ 0,12 R$ 0,09 ---- R$ 4,05 folhas, estando 0,60 isento de cobrança até 10 folhas.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/12/2022, às 15:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35275022&in… 2/3
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034770032 e o código CRC 2495DF3C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.072392/2022-82 SEI nº 0034770032
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35275022&in… 3/3

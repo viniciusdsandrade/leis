@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA
 **Art. 1º** - Fica revogado o § 6º do artigo 152 do Regimento Interno, aprovado pela Resolução Legislativa nº 181, de 13.12.1991.
 
 **Art. 2º** - Esta Resolução entrará em vigor na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

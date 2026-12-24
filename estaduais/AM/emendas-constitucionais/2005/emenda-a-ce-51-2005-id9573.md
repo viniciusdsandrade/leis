@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 51, de 28 de fevereiro de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 51 de 28/02/2005
 
 MODIFICA a redação do caput do artigo 29, da Constituição do Estado do Amazonas. (Redução do recesso parlamentar) Reproduzida no D.O.E. Edição de 4 de março de 2005.
@@ -26,5 +24,3 @@ EMENDA CONSTITUCIONAL
 **Art. 1º** - O caput do artigo 29 da Constituição do Estado do Amazonas passa a vigorar com a seguinte redação: “Art. 29 - A Assembléia Legislativa do Estado do Amazonas se reunirá anualmente, na Capital do Estado, de 1º de fevereiro a 16 de julho, e de 1º de agosto a 31 de dezembro.”
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Emenda Constitucional entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

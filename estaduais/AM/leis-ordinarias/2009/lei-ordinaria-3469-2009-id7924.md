@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.469, de 24 de dezembro de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3469 de 24/12/2009
 
 INSTITUI o PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos Servidores do Quadro de Pessoal Permanente do Sistema Estadual de Saúde e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.481, de 09 de outubro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.481, DE 9 DE OUTUBRO DE 2023.
 
 DISPÕE sobre procedimentos de acessibilidade nos sítios eletrônicos públicos no âmbito do Estado do Amazonas.
@@ -58,5 +56,3 @@ XIV – tradução de texto e imagens através de avatar animado do português p
 **Art. 2º** Devem ser retiradas todas as dificuldades de acesso às pessoas com deficiência visual, cegas, com baixa visão, surdas, com dislexia, devendo o sítio eletrônico seguir os protocolos internacionais de acessibilidade e ser validado por profissional especialista em acessibilidade na web, a fim de ser classificado como acessível.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

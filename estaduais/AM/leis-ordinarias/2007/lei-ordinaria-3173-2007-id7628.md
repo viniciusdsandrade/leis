@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.173, de 20 de setembro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3173 de 20/09/2007
 
 DISCIPLINA as atividades de “Lan Houses”, “Cybercafés”, “Cyber Offices” e estabelecimentos congêneres no Estado do Amazonas. (Reproduzida no D.Of. nº 31.296 de 04.03.08)

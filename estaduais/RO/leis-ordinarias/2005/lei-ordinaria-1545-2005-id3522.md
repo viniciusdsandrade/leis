@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.545, de 12 de dezembro de 2005
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1545, DE 12 DE DEZEMBRO DE 2005.
 
 Altera dispositivos da Lei n° 1184, de 27 de março de 2003.

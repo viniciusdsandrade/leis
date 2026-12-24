@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.157, de 27 de março de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.157, DE 27 DE MARÇO DE 2026.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor ROGÉRIO PORTUGAL BACELLAR.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** A outorga do Título deve ocorrer em Reunião Especial da Assembleia Legislativa, que ocorrerá em dia e hora a serem definidos pela Mesa Diretora.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

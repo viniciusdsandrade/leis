@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 420, de 30 de agosto de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 420, DE 30 DE AGOSTO DE 2017.
 
 ESTENDE, por mais três meses, a Licença Maternidade às servidoras públicas estaduais, cujos filhos recém-nascidos sejam portadores de deficiência física, mental ou sofram de má formação congênita.
@@ -35,5 +33,3 @@ LEI PROMULGADA:
 **Art. 4.º** O Poder Público Estadual disporá de um prazo de 180 (cento e oitenta) dias, a partir da data da publicação desta Lei, para se adaptar às suas diretrizes.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

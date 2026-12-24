@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.473, de 28 de dezembro de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3473 de 28/12/2009
 
 ESTIMA a receita e fixa a despesa do Estado para o exercício financeiro de 2010.

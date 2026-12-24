@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 IOlar .1V!-~~\_~-.~lgEIP..BJL\_ B.O. DO••• \_\_ • ..d~ i.. .I19 .. \_
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLA TIVO N° 140, DE 18 DE NOVEMBRO DE 1998.
 
 Determina a realização de consulta plebiscitária na área que menciona, e dá outras providências.

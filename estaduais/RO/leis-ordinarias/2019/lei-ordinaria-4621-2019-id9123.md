@@ -33,7 +33,7 @@ ANEXO I CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte
 
 21.001.03.126.2236.2237 PARA A
 
-1.456.280,38 ASSEGURAR 21.001.03.421.1242.295îź ASSISTÊNCIA https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_webåacao\_origem=arvore\_visualizar&id\_documento=9681385&infr... 1/2
+1.456.280,38 ASSEGURAR 21.001.03.421.1242.295îź ASSISTÊNCIA
 
 29/10/2019 MÉDICA AOS APENADOS ASSEGURAR O FUNCIONAMENTO 209.340,78
 
@@ -47,4 +47,4 @@ PARA
 
 RECOMEÇAR - 21.001.12.363.2236.225îîź SISTEMA PENITENCIÁRIO 9190 51.882,20
 
-R$ 4.320.962,34 TOTAL sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/10/2019, às 15:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 19 e 29, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8532869 e o código CRC B6B219C7. SEl n° 8532869 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.413346/2019-95 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9681385&infr... 2/2
+R$ 4.320.962,34 TOTAL sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/10/2019, às 15:12, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 19 e 29, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica  SEl n° 8532869 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.413346/2019-95

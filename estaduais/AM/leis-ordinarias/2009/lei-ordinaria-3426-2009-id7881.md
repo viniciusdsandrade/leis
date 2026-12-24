@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.426, de 27 de agosto de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3426 de 27/08/2009
 
 MODIFICA dispositivos da Lei nº 2.826, de 29 de setembro de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado, e dá outras providências.

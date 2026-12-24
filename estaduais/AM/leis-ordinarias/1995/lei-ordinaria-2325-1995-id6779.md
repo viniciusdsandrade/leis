@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.325, de 08 de maio de 1995
 
-PODER LEGISLATIVO
-
 LEI Nº 2325 de 08/05/1995
 
 CRIA a Sociedade de Economia Mista denominada Companhia de Gás do Amazonas - CIGÁS e dá outras providências.

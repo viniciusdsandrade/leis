@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.685, de 07 de novembro de 2018
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.685, DE 7 DE NOVEMBRO DE 2018.
 
 PROÍBE a pintura, para fins estéticos, de troncos e galhos de toda e qualquer árvore da arborização do Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Parágrafo único.** As penalidades decorrentes de infrações dispostas nesta Lei serão impostas, pelos órgãos estaduais de fiscalização do meio ambiente e os valores arrecadados deverão ser revertidos ao Fundo Estadual do Meio Ambiente.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

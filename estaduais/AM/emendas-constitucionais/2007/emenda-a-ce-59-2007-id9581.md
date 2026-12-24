@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 59, de 15 de março de 2007
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 59 de 15/03/2007
 
 MODIFICA o artigo 9º da Constituição do Estado do Amazonas. (Direitos do consumidor à proteção do Estado e do Município, assegurada a sua defesa)

@@ -33,12 +33,4 @@ PALÁCIO DE KARNAK, em Teresina (PI), 28 de maio de 2024.
 
 RAFAEL TAJRA FONTELES Governador do Estado do Piauí
 
-LEI COMPLEMENTAR 296 (012743346) SEI 00010.005085/2024-89 / pg. 1
-
 MARCELO NUNES NOLLETO Secretário de Governo Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 29/05/2024, às 11:46, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 29/05/2024, às 11:46, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 012743346 e o código CRC 18555C3A.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 012743346 00010.005085/2024-89
-
-LEI COMPLEMENTAR 296 (012743346) SEI 00010.005085/2024-89 / pg. 2

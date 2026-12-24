@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.023, de 19 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.023, DE 19 DE NOVEMBRO DE 2019.
 
 DISPÕE sobre o embarque de animais vivos no transporte fluvial ou marítimo, com a finalidade de abate para o consumo.
@@ -40,5 +38,3 @@ III – exclusão do registro de atividade, no caso de reincidência.
 **Art. 3.º** Os valores recolhidos em função das multas previstas por esta Lei serão revertidos ao Fundo Estadual de Meio Ambiente - FEMA, criado pela Lei Complementar n. 187, de 25 de abril de 2018, para o custeio das ações, publicações, fiscalizações e conscientização da população sobre direitos dos animais, bem como programas que visem à sua proteção e bem-estar.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

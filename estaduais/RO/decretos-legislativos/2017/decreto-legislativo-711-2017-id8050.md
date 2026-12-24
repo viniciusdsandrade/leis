@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 Autor·.1&~~~~~~\ D. O. nO Jôlt
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 711, DE 16 DE AGOSTO DE 2017.
 
 Aprova candidato sabatinado para o cargo de membro do Mecanismo Estadual para Prevenção e Combate à Tortura.

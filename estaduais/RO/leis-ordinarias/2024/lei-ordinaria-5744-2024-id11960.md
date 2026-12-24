@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 53 Disponibilização: 21/03/2024 Publicação: 21/03/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.744, DE 21 DE MARÇO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 347.722,53, em favor da unidade orçamentária Recursos Sob a Supervisão da SEFIN - RS-SEFIN.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -42,7 +40,3 @@ CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 Fonte de Código Especificação Tipo Valor Recurso TRANSFERÊNCIA OBRIGATÓRIA DECORRENTE DA LEI 17195801 A 1.711.0 347.722,53 COMPLEMENTAR N° 176/2020 - PRINCIPAL TOTAL R$347.722,53
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/03/2024, às 13:11, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0047017790 e o código CRC A8B3393F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000280/2024-34 SEI nº 0047017790

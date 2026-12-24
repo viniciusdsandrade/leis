@@ -27,8 +27,8 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 2º.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 22 de agosto de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-ANEXO I CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte de Recurso Especificação Código Valor Despesa SECRETARIA DE ESTADO DO PLANEJAMENTO, ORÇAMENTO E GESTÃO - 6.973,44 SEPOG DESENVOLVER POLÍTICAS PÚBLICAS 13.001.04.121.2041.2079 6.973,44 0616 4420 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8496124&infr.. 1/2
+ANEXO I CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte de Recurso Especificação Código Valor Despesa SECRETARIA DE ESTADO DO PLANEJAMENTO, ORÇAMENTO E GESTÃO - 6.973,44 SEPOG DESENVOLVER POLÍTICAS PÚBLICAS 13.001.04.121.2041.2079 6.973,44 0616 4420
 
 23/02/2019
 
-TOTAL R$ 6.973,44 sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/08/2019, às 14:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus assinatura eletrônica §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código \* verificador 7472326 e o código CRC 56FC4A9C. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.276525/2019-35 SEl n° 7472326 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8496124&infr... 2/2
+TOTAL R$ 6.973,44 sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/08/2019, às 14:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus assinatura eletrônica §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. código \* Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.276525/2019-35 SEl n° 7472326

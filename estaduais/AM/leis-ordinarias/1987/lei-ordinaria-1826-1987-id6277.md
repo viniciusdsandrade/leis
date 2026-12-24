@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.826, de 14 de dezembro de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1826 de 14/12/1987
 
 CRIA o Município de Apuí, dispõe de sua sede.
@@ -38,5 +36,3 @@ V - Com o município de Manicoré: - começando na interseção do paralelo de 0
 **Art. 4º** - Fica autorizada a realização de eleições para a Chefia do Executivo e membros da Câmara Municipal do novo município no prazo máximo de 18 (dezoito) meses, a contar da presente data.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.670, de 23 de julho de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2670 de 23/07/2001
 
 ALTERA dispositivos da Lei n.º 2.371, de 26 de dezembro de 1.995, que dispõe sobre a reorganização e atribuições do CONSELHO ESTADUAL DE SAÚDE - CES, e dá outras providencias.
@@ -36,5 +34,3 @@ II - oito representantes de organizações não-governamentais, de reconhecida l
 III - Promover estudos para a instituição de políticas e programas de interesse para a saúde, cuja execução envolva áreas compreendidas no âmbito do Sistema Único de Saúde — SUS, em especial as que se relacionam a recursos humanos, política e gestão, e financiamento”.
 
 **Art. 2.º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

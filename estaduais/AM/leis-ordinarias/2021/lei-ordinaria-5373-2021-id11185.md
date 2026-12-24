@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.373, de 05 de janeiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.373, DE 5 DE JANEIRO DE 2021.
 
 DISPÕE sobre a Campanha de Combate aos Golpes Financeiros Praticados contra os Idosos.
@@ -46,5 +44,3 @@ II – a violência financeira institucional, entendida como a contratação de 
 **Art. 4.º** O Poder Público, em parceria com a iniciativa privada e entidades civis, realizará ações educativas de conscientização e prevenção, bem como divulgará dados atualizados do atual número de idosos que sofrem golpes de natureza financeira.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

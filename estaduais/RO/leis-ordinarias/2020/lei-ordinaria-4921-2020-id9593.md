@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 246 Disponibilização: 18/12/2020 Publicação: 17/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.921, DE 17 DE DEZEMBRO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 37.461.103,00, em favor da Unidade Orçamentária Fundo Estadual de Saúde - FES.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -41,14 +39,6 @@ Fonte Código Especificação Despesa Valor de Recurso SECRETARIA DE ESTADO DE 3
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116966&infra\_si… 1/2
-
 Código Especificação Despesa Fonte de Valor Recurso FUNDO ESTADUAL DE SAÚDE - FES 37.461.103,00 CUSTEAR AÇÕES DE PREVENÇÃO, CONTENÇÃO, COMBATE E 17.012.10.302.2034.2446 MITIGAÇÃO A PANDEMIA DO 3390 0100 37.461.103,00 CORONAVÍRUS - COVID-19 (LEI COMPLEMENTAR Nº 173, DE 2020)
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015293426 e o código CRC 3B60A858.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.495407/2020-68 SEI nº 0015293426
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116966&infra\_si… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

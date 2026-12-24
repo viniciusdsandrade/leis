@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.871, de 05 de janeiro de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2871 de 05/01/2004
 
 INSTITUI o PLANO DE CLASSIFICAÇÃO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores da Secretaria de Estado de Educação e Qualidade do Ensino. (Republicada no D.Of. nº 30.294 de 09.01.04) (Decreto nº 24.968 – P.S.C – D.Of. 15.04.05 -Dispõe sobre o enquadramento aprovado por esta Lei)

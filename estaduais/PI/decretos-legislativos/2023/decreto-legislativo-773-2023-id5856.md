@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 773, de 03 de outubro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 06 de
-
 DECRETO LEGISLATIVO Nº 773 DE 03 DE OUTUBRO DE 2023 Dispõe sobre a atribuição de Título de Cidadão Honorário Piauiense a Daniel Braga Fernandes Vieira.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos do artigo 27, V,”g” do Regimento Interno e em obediência ao disposto do artigo 19, VI, ”j” do mesmo Regimento Interno promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 03 de outubro de 2023.
 
 17/10/2023, às 11:03, conforme horário oficial de Brasília, com fundamento
-
-código verificador 9488870 e o código CRC 9DE115F6.
-
-SEI nº 9488870
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9488870 SEI 00010.009523/2023-05 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 10 de
 
 OFÍCIO PRES. SGM Nº 230/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Documento assinado eletronicamente)
 
 17/10/2023, às 11:04, conforme horário oficial de Brasília, com fundamento
-
-código verificador 9538446 e o código CRC 50CF5D68.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9538446 SEI 00010.009523/2023-05 / pg. 2
-
-SEI nº 9538446
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9538446 SEI 00010.009523/2023-05 / pg. 3

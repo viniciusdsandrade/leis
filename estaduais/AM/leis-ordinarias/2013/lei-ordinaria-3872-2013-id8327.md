@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.872, de 20 de março de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3872 de 20/03/2013
 
 DISPÕE sobre a imunização da população do sexo feminino, na faixa etária que especifica, matriculada na rede pública estadual, municipal e privada de ensino, com a vacina antipapilomavírus humano (HPV).
@@ -28,5 +26,3 @@ DISPÕE sobre a imunização da população do sexo feminino, na faixa etária q
 **Art. 4.º** As despesas decorrentes da execução desta Lei correrão à conta das dotações específicas consignadas no Orçamento do Poder Executivo para a Secretaria de Estado de Saúde - SUSAM.
 
 **Art. 5.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

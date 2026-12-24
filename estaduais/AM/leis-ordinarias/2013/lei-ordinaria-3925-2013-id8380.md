@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.925, de 02 de setembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3925 de 02/09/2013
 
 ALTERA, na forma que especifica, a Lei Delegada n. 98, de 18 de maio de 2007, que “DISPÕE sobre a JUNTA COMERCIAL DO ESTADO DO AMAZONAS - JUCEA, definindo sua estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.”

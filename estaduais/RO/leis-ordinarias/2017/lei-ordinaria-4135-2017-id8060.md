@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.135, de 18 de setembro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.135, DE 18 DE SETEMBRO DE 2017.
 
 Altera o inciso IV do artigo 2° da Lei n? 1.143, de 12 de dezembro de 2002.

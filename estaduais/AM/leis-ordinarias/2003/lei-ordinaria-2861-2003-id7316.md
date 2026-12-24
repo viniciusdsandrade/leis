@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.861, de 16 de dezembro de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2861 de 16/12/2003
 
 AUTORIZA o Poder Executivo a contratar financiamento com a Caixa Economica Federal para os fins que especifica e dá outras providências.
@@ -28,5 +26,3 @@ Art. l° Fica o Poder Executivo autorizado a contratar financiamento com a Caixa
 **Art. 4°** O Poder Executivo consignará nos orçamentos anual e plurianual do Estado, durante os prazos que vierem a ser estabelecidos, dotações suficientes à amortização do principal e acessórios do financiamento contratado com autorização desta Lei.
 
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

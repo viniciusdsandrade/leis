@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.117, de 15 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.117, DE 15 DE JANEIRO DE 2020.
 
 VEDA qualquer forma de discriminação no acesso aos elevadores de todos os edifícios públicos ou particulares, comerciais, industriais e residenciais multifamiliares.
@@ -38,5 +36,3 @@ DECRETA:
 **Art. 4.º** Recomenda-se ao Poder Público desenvolver ações de cunho educativo e de combate à discriminação racial, de cor, sexo, origem, orientação sexual, identidade de gênero, idade, condição social, doença não contagiosa por contato social, de porte ou presença de deficiência ou qualquer outro tipo de preconceito nos serviços públicos e demais atividades exercidas no Estado, conforme o disposto no art. 204, I, da Constituição Federal e art. 4.º, II, III e IV da Lei Federal n. 8.742, de 7 de dezembro de 1993.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

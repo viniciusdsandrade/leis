@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.346, de 05 de maio de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.346 DE 10/06/2016
 
 CONCEDE o Título de Cidadão do Amazonas ao Dr. PHILIP MARTIN FEARNSIDE, e dá outras providências.
@@ -24,5 +22,3 @@ CONCEDE o Título de Cidadão do Amazonas ao Dr. PHILIP MARTIN FEARNSIDE, e dá 
 **Parágrafo único.** O Título a que se refere o caput deste artigo será entregue em reunião especial da Assembleia Legislativa do Estado do Amazonas, em dia e hora a serem definidos pela Mesa Diretora.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

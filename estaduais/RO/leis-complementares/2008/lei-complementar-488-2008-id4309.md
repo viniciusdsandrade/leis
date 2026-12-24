@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 488, de 27 de novembro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 488. DE 27 DE NOVEMBRO DE 2008.
 
 Altera redação do parágrafo único, do artigo 5o, da

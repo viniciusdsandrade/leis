@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.956, de 04 de novembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3956 de 04/11/2013
 
 INSTITUI o “Programa de Reciclagem de Entulhos da Construção Civil e Demolição”, para a promoção da construção sustentável no Estado do Amazonas e dá outras providências.

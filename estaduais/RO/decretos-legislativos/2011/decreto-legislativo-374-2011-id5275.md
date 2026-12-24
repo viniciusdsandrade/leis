@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 374, de 25 de abril de 2011
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 374, DE 25 DE ABRIL DE 2011.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Divino Cardoso Campos.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 54 Disponibilização: 24/03/2020 Publicação: 23/03/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.722, DE 23 DE MARÇO DE 2020.
 
 Altera e acrescenta dispositivos na Lei n° 3.924, de 17 de outubro de 2016, que “Dispõe sobre normas de segurança contra incêndio e evacuação de pessoas e bens no Estado de Rondônia e dá outras providências.” e dá outras providências.”.
@@ -45,7 +43,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 ............................................................................................................................................
 
-**Art. 21.** .............................................................................................................................. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12186769&in… 1/2
+**Art. 21.** ..............................................................................................................................
 
 **Parágrafo único.** Exclui-se a obrigatoriedade da apresentação do laudo técnico de execução ou de manutenção dos sistemas, as edificações com PPCIP, aprovado apenas com sistemas preventivos mínimos, tais como: Proteção por Extintores, de Iluminação de Emergência e Sinalização de Emergência.”
 
@@ -53,10 +51,4 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Palácio do Governo do Estado de Rondônia, em 23 de março de 2020, 132° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/03/2020, às 18:53, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0010810139 e o código CRC 0173BA50.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0004.290459/2019-73 SEI nº 0010810139
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12186769&in… 2/2
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/03/2020, às 18:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

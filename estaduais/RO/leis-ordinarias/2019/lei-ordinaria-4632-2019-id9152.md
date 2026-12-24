@@ -35,10 +35,10 @@ IV - Pneu ou pneumático inservível: aquele que não mais se presta a processo 
 
 **Art. 2º.** Os atos praticados referidos no artigo 1° serão punidos com base nas sanções previstas no artigo 54 da Lei n° 9.605, de 12 de fevereiro de 1998.
 
-**Art. 3°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 31 de outubro de 2019, 131º da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 31/10/2019, às 17:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 19 e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=972000... 1/2
+**Art. 3°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 31 de outubro de 2019, 131º da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 31/10/2019, às 17:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 19 e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica código
 
 CEP: 76.801-189 - Fone: (69) 3218-5605 - 5645 | www.al.ro.leg.br
 
-1 verificador 8568002 e o código CRC 505AD368 Assembleia Legislativa do Estado de Rondônia. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.448779/2019-19 SEl n° 8568002 Criado por 02253373206, versão 4 por 02833271204 em 31/10/2019 14:39:59. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=972000... 2/2
+1 Assembleia Legislativa do Estado de Rondônia. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.448779/2019-19 SEl n° 8568002 Criado por 02253373206, versão 4 por 02833271204 em 31/10/2019 14:39:59.
 
 CEP: 76.801-189 - Fone: (69) 3218-5605 - 5645 | www.al.ro.ieg.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 229, de 14 de setembro de 2007
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 229, DE 14 DE SETEMBRO DE 2007.
 
 Concede o Título de Cidadão Honorífico do Estado de Rondônia ao Senhor Luiz Inácio Lula da Silva, Presidente da República Federativa do Brasil.

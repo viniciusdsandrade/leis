@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 90, de 22 de outubro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 90 de 22/10/2010
 
 TORNA obrigatório a inserção de mensagens educativas sobre o uso de drogas e substâncias entorpecentes, durante a realização de shows, eventos culturais e esportivos, voltados para o público infanto-juvenil e dá outras providências.
@@ -34,5 +32,3 @@ LEI PROMULGADA:
 **Art. 5º** - Esta lei entra em vigor na data da sua publicação.
 
 **Art. 6º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

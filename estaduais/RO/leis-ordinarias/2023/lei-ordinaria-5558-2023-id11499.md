@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 115 Disponibilização: 21/06/2023 Publicação: 21/06/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.558, DE 21 DE JUNHO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 1.260.420,00, e cria programa e ação no orçamento-programa do Estado de Rondônia, para o exercício de 2023, em favor da unidade orçamentária Polícia Civil - PC.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -50,7 +48,3 @@ ANEXO III Programa 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO Ação 2087 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/06/2023, às 11:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0039249016 e o código CRC 8FF0F390.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001374/2023-40 SEI nº 0039249016

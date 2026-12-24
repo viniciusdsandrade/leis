@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.367, de 05 de janeiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.367, DE 5 DE JANEIRO DE 2021.
 
 DISPÕE sobre a obrigatoriedade das empresas de centrais de atendimento telefônico “call centers”, serviço de atendimento ao cliente “SAC” e congêneres aderirem método de atendimento de chamada de vídeo para pessoas surdas, no âmbito do Estado do Amazonas.
@@ -40,5 +38,3 @@ III - Em caso de reincidência, a multa será duplicada.
 **Parágrafo único.** Sendo descumprido o que está estabelecido nesta lei, o consumidor deverá de imediato, comunicar aos órgãos ou Entidade Estadual que será definida em decreto.
 
 **Art. 4.º** Esta Lei entra em vigor após decorridos 90 (noventa) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

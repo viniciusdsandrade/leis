@@ -13,10 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 308, de 25 de novembro de 1985
 
-PODER LEGISLATIVO
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 308 de 25/11/1985
 
 Ementa:
@@ -44,5 +40,3 @@ Parágrafo Único - Os valores fixados na Tabela Anexa terão validade a partir 
 TABELA ANEXA
 
 MANDATÁRIO SUBSÍDIO (Cr$ 1.00) REPRESENTAÇÃO (Cr$ 1.00) DIÁRIA (Cr$ 1.00) GOVERNADOR DO ESTADO 15.186.528 15.186.528 1.012.435 VICE-GOVERNADOR 10.630.570 10.630.570 708.705
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

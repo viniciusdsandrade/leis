@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 23, de 14 de junho de 1996
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 23 de 14/06/1996
 
 ALTERA a redação do inciso XXII do artigo 109 da Constituição do Estado do Amazonas.
@@ -30,5 +28,3 @@ EMENDA CONSTITUCIONAL
 XXII - Em nenhuma hipótese os proventos da inatividade dos servidores públicos, civis ou militares, assim como as pensões que lhes forem correspondentes, poderão exceder à remuneração percebida pelos agentes públicos em atividade, aplicando-se-lhes o disposto nos incisos X e XI deste artigo, vedadas as promoções para efeito de aposentadoria, reforma ou reserva e não se admitindo a percepção ou manutenção de excesso a qualquer título.
 
 **Art. 2º.** Revogadas as disposições em contrário, esta Emenda entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

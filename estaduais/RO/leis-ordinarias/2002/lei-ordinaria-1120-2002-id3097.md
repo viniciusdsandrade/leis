@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 .
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 lei N° 1120 ,de 10 de SETEMBRO de 2002.
 
 Autoriza o Poder Executivo a realizar convênio com a Escola Agrotécnica Federal de Colorado D'Oeste.

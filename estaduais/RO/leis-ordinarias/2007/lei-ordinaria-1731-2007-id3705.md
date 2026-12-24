@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.731, de 09 de maio de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1731 , DE 9 DE MAIO DE 2007.
 
 Dá denominação ao Trevo da RO-399.

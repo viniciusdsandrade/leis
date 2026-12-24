@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.066, de 14 de julho de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3066 de 14/07/2006
 
 CRIA o “Dia Estadual da Amizade entre Amazonas e Pará”.
@@ -28,5 +26,3 @@ CRIA o “Dia Estadual da Amizade entre Amazonas e Pará”.
 **Art. 4°** - O Poder Executivo regulamentará a presente Lei, para todos os efeitos legais.
 
 **Art. 5°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

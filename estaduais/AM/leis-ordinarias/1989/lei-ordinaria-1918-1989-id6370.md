@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.918, de 24 de agosto de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1918 de 24/08/1989
 
 CRIA Unidade Orçamentária no Orçamento da Secretaria de Estado de Saúde.
@@ -30,5 +28,3 @@ CRIA Unidade Orçamentária no Orçamento da Secretaria de Estado de Saúde.
 **§ 2º** - Os recursos financeiros a que se refere este artigo serão os da Fonte -00- Recursos Ordinários, vinculados a excesso de arrecadação e/ou convênio.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

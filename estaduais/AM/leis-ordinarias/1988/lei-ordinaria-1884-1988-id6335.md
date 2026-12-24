@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.884, de 23 de dezembro de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1884 de 23/12/1988
 
 AUTORIZA o tombamento ao Patrimônio Histórico e Artístico do Estado do Amazonas da Igreja Matriz de Nossa Senhora das Dôres de Manicoré/Am.
@@ -22,5 +20,3 @@ AUTORIZA o tombamento ao Patrimônio Histórico e Artístico do Estado do Amazon
 **Art. 1º** - Fica autorizado, através de competente ato legal do Chefe do Poder Executivo, o tombamento da Igreja Matriz de Nossa Senhora das Dores, da cidade de Manicoré, município do mesmo nome, Estado do Amazonas, como patrimônio histórico deste Estado.
 
 **Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

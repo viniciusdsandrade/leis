@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 1.007, de 18 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 1.007, DE 12 DE DEZEMBRO DE 2023.
 
 ALTERA, na forma que especifica, a Resolução Legislativa nº 588, de 14 de julho de 2015, que “Institui a Frente Parlamentar para acompanhar a construção e reforma de aeroportos e portos nos municípios amazonenses; a construção de novas hidrovias e a privatização da hidrovia do Rio Madeira”.
@@ -32,5 +30,3 @@ IX – fiscalizar, buscar recursos e acompanhar a implantação da Política Nac
 X – acompanhar e fiscalizar a efetiva observância à Lei Federal nº 12.725, de 16 de outubro de 2012, que dispõe sobre o controle da fauna nas imediações de aeródromos, objetivando a diminuição do risco de acidentes e incidentes aeronáuticos decorrentes da colisão de aeronaves com espécimes da fauna nas imediações de aeródromos.” (NR)
 
 **Art. 2º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

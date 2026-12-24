@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.142, de 15 de janeiro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4142 de 15/01/2015
 
 DISPÕE sobre o Dia e a Semana Estadual do Hip-Hop Galera Nota 10, e dá providências.
@@ -34,5 +32,3 @@ Decreto n. 23.619, de 01 de agosto de 2003, pelo Governo do Estado do Amazonas, 
 **Art. 5º** - As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias.
 
 **Art. 6º** - Esta lei entra em vigor 180 (cento e oitenta) dias a contar da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

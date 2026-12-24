@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 418, DE 9 DE JANEIRO DE 2008. Cria e altera nomenclatura e simbologia de Cargos de Direção Superior da Coordenadoria Geral de Apoio à Governadoria, da Superintendência de Representação em Brasília, da Casa Civil e da Secretaria de Estado da Administração - SEAD, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.255, de 19 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.255, DE 19 DE DEZEMBRO DE 2024.
 
 INSTITUI o Dia Estadual da Segurança e Saúde nas Escolas das redes pública e privada de ensino do Amazonas, a ser comemorado no dia 10 de outubro.
@@ -44,5 +42,3 @@ IV – visitações em empresas.
 **Art. 5º** As despesas decorrentes da aplicação desta legislação, serão definidas pelo poder Executivo quando da regulamentação desta Lei.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

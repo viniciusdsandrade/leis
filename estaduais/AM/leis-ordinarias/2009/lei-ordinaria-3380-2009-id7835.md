@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.380, de 04 de junho de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3380 de 04/06/2009
 
 DISPÕE sobre a transferência para o Quadro de Pessoal Permanente da Casa Militar dos cargos de provimento efetivo de Piloto e Co-Piloto de Aeronaves, CRIA cargo de provimento em comissão no Escritório de Representação do Governo em Brasília, CRIA e EXTINGUE cargos de provimento em comissão na Casa Civil, e dá outras providências.

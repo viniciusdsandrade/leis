@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 535, de 08 de fevereiro de 2013
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 535/2013 de 08/02/2013
 
 Ementa: DISPÕE sobre a instituição da Frente Parlamentar de Políticas da Regularização Fundiária Urbana no âmbito do Estado do Amazonas e dá outras providências.

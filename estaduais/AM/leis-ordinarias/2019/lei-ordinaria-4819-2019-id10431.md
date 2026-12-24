@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.819, de 09 de maio de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 \*LEI N. 4.819, DE 9 DE MAIO DE 2019.
 
 INSTITUI o Dia Estadual do Auditor de Controle Externo, e dá outras providências.
@@ -33,5 +31,3 @@ LEI:
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
 
 \*Reproduzida integralmente por haver sido publicada no e-DOALEAM, n. 1.298, edição de 12.04.2019, em coincidência numérica com a Lei, já existente, n. 4.794, publicada no D.O.E., n. 33.977, de 08.04.2019.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

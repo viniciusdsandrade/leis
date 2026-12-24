@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 330, de 24 de janeiro de 2003
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 330/2003 de 24/01/2003
 
 Ementa: ALTERA os artigos 18 e 78, II, alíneas "a" e "b", da Resolução Legislativa nº 312, de 23 de outubro de 2.001, (INSTITUI o novo Regimento da Assembléia Legislativa do Estado do Amazonas), e dá outras providências.

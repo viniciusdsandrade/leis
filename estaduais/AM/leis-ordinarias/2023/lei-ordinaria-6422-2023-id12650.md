@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.422, de 18 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.422, DE 18 DE SETEMBRO DE 2023.
 
 ALTERA, na forma que especifica, a Lei Promulgada nº 241, de 31 de março de 2015 que “Consolida a legislação relativa à pessoa com deficiência no Estado do Amazonas, e dá outras providências.”
@@ -34,5 +32,3 @@ II – faculta-se ao servidor em regime de trabalho remoto, sempre que entender 
 **§ 4º** O servidor que realizar atividades em regime home office poderá, em qualquer momento, solicitar o retorno ao sistema de trabalho anterior”.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

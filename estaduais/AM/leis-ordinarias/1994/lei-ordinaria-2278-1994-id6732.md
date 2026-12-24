@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.278, de 27 de abril de 1994
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2278 de 27/04/1994
 
 INSTITUI regras e diretrizes para a política de fixação e de revisão dos vencimentos da magistratura amazonense, nos termos e nos limites preconizados pelo art. 109, inciso X, da Constituição do Estado do Amazonas.
@@ -40,5 +38,3 @@ art. 7º, VIII e XVII, da Constituição Federal.
 **Art. 5º** - As despesas decorrentes da execução desta Lei correrão à conta dos recursos orçamentários do Poder Judiciário do Estado do Amazonas, previsto na Lei de Diretrizes Orçamentárias, repassados pelo Poder Executivo, na forma do art. 160 da Constituição Estadual.
 
 **Art. 6º** - Esta Lei entrará em vigor na data de sua publicação. Retroagindo os seus efeitos a 1º de janeiro de 1994, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

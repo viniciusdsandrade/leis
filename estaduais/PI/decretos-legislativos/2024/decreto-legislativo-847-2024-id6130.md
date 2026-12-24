@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 847, de 23 de abril de 2024
 
-PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 03 de maio de
-
 DECRETO LEGISLATIVO Nº 847 DE 23 DE ABRIL DE 2024 Outorga a Medalha do Mérito Legislativo do Piauí ao Tenente-Coronel Alípio Gomes de Assis.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo do estado do Piauí, nos termos da Resolução nº 175, de 04 de dezembro de 1991, aprovou e eu, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 23 de abril de
 
 08/05/2024, às 09:41, conforme horário oficial de Brasília, com fundamento
-
-código verificador 012329929 e o código CRC 345DB355.
-
-SEI nº 012329929
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 012329929 SEI 00010.004817/2024-13 / pg. 1
-
-EXPEDIENTE 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 07 de maio de
 
 OFÍCIO PRES. SGM Nº 115/2024
 
@@ -52,11 +42,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 08/05/2024, às 09:42, conforme horário oficial de Brasília, com fundamento
-
-código verificador 012396685 e o código CRC C0CED357.
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 012396685 SEI 00010.004817/2024-13 / pg. 2
-
-SEI nº 012396685
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 012396685 SEI 00010.004817/2024-13 / pg. 3

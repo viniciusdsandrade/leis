@@ -47,4 +47,4 @@ ESTADO CONSTRUIR, AMPLIAR E 500.000,00 30.011.03.422.2046.1098 REFORMAR UNIDADES
 
 DA DEFENSORIA PÚBLICA
 
-1.000.000,00 4490 R$ 9.363.362,58 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 05/06/2019, às 17:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus assinatura §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 6198548 e o código CRC 6BA7D2FC. Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.127753/2019-82 SEl n° 619854ął
+1.000.000,00 4490 R$ 9.363.362,58 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 05/06/2019, às 17:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus assinatura §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.127753/2019-82 SEl n° 619854ął

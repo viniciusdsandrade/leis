@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 161 Disponibilização: 25/08/2023 Publicação: 24/08/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.595, DE 24 DE AGOSTO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 431.989.878,69 e crédito adicional suplementar por anulação, até o valor de R$ 431.989.878,69, para reforço de dotações consignadas no vigente orçamento, e autoriza a abrir credito adicional suplementar por superávit financeiro no valor de R$ 12.315.027,21 e credito adicional suplementar por anulação, até o valor de R$ 12.315.027,21.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -186,7 +184,3 @@ MANUTENÇÃO 16.001.12.122.1015.2087 339039 1.500.0 12.236.482,58 ADMINISTRATIVA
 ATUAÇÃO NA ÁREA DE SAÚDE SECRETARIA DE ESTADO DA 2.870.000,00 AGRICULTURA - SEAGRI APOIAR O 19.001.20.608.2011.2021 DESENVOLVIMENTO DA 449052 1.500.0 2.570.000,00 AGRICULTURA FAMILIAR FOMENTAR A AGRICULTURA EM PEQUENAS E MÉDIAS 19.001.20.608.2011.2485 PROPRIEDADES POR 334041 1.500.0 300.000,00 MEIO DE TRANSFERÊNCIA VOLUNTÁRIA. ENTIDADE AUTÁRQUICA DE ASSISTÊNCIA TÉCNICA 10.000.000,00 E EXTENSÃO RURAL DO ESTADO DE RONDÔNIA - EMATER PROMOVER ASSISTÊNCIA 19.025.20.606.2024.2019 TÉCNICA E EXTENSÃO 449052 1.500.0 10.000.000,00 RURAL SECRETARIA DE ESTADO DA JUSTIÇA - 1.000.000,00 SEJUS CONSTRUIR, REFORMAR E AMPLIAR AS 21.001.14.421.2102.1001 339039 1.500.0 1.000.000,00 UNIDADES PRISIONAIS DO ESTADO SECRETARIA DE ESTADO DE OBRAS E 13.542.678,50 SERVIÇOS PÚBLICOS - SEOSP EXECUTAR SERVIÇOS 27.001.15.451.2057.2465 339039 1.500.0 13.542.678,50 PÚBLICOS TOTAL R$ 156.580.918,58
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/08/2023, às 23:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0041162382 e o código CRC 7E0523FE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002603/2023-43 SEI nº 0041162382

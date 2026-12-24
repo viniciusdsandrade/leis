@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1884, DE 16 DE ABRIL DE 2008. Denomina de Rodovia Pastor Ermelino Alves de Araújo a RO 470, no trecho que liga o Município de Ouro Preto D'Oeste ao Município de Vale do Paraíso.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

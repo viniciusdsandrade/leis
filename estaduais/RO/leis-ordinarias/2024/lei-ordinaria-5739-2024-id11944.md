@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.739, de 01 de fevereiro de 2024
 
-05/02/2024 10:03 SEI/ABC - 0045401617 - Lei
-
 Diário Oficial do Estado de Rondônia nº 22 Disponibilização: 02/02/2024 Publicação: 02/02/2024
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.739, DE 1° DE FEVEREIRO DE 2024. Institui o Dia Estadual do Controle Externo e dá outras providências.
 
@@ -34,9 +30,3 @@ Palácio do Governo do Estado de Rondônia, em 1° de fevereiro de 2024, 136° d
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 02/02/2024, às 11:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0045401617 e o código CRC D579E5AA.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.000199/2024-10 SEI nº 0045401617
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=46590745&in… 1/1

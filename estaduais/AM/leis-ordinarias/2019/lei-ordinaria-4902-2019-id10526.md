@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.902, de 02 de agosto de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.902, DE 2 DE AGOSTO DE 2019.
 
 DISPÕE sobre a obrigatoriedade de os estabelecimentos comerciais de produtos agropecuários, feiras, comércio de rações e similares, no Estado do Amazonas, afixarem cartaz sobre a proibição do comércio e utilização do agrotóxico denominado “chumbinho”.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** O cartaz deverá ser afixado em local visível, medindo, no mínimo, 500 (quinhentos) centímetros quadrados, com os seguintes dizeres: “É PROIBIDO NO ESTADO DO AMAZONAS O COMÉRCIO E A UTILIZAÇÃO DE AGROTÓXICO DENOMINADO ‘CHUMBINHO’. Lei Estadual n. \_\_\_\_/2018”.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

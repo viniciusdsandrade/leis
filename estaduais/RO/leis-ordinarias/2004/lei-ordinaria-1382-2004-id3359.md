@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.382, de 31 de agosto de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1382, DE 31 DE AGOSTO DE 2004. Autoriza o Poder Executivo a transferir, mediante doação, bem imóvel do Estado de Rondônia, situado na zona urbana de Porto Velho, e dá outras provi dências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: Art. Io. Fica o Poder Executivo autorizado a transferir, mediante doação, bem imóvel do Estado de Rondônia, em favor da União Federal.

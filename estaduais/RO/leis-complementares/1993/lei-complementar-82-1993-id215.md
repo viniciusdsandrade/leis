@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 082 , DE 20 DE JULHO DE 1993. Acrescenta dispositivo à Lei Com plementar n° 67, de 09 de dezem bro de 1992, e dá outras provi dencias.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembleia Legislativa decreta e eu sanciono a seguinte

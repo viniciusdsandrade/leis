@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.139, de 27 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.139, DE 27 DE DEZEMBRO DE 2022.
 
 ALTERA o Plano Plurianual para o exercício de 2023.
@@ -31,15 +29,9 @@ DECRETA:
 
 Deputado ROBERTO CIDADE Presidente
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 ## ANEXO I
 
 PROGRAMAS DE GOVERNO
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
 
 Área de Resultado SAÚDE INTEGRAL Objetivo do Governo Pessoas com seus direitos fundamentais assegurados, com segurança, saúde, educação transformadora e cultura diversa e criativa - Saúde Integral. Tipo de Programa Gestão de Políticas Públicas Programa 3231 GESTÃO SUS Órgão Responsável Secretaria de Estado de Saúde Órgãos Participantes FES Objetivo Aperfeiçoar os processos de trabalho nas áreas de planejamento, financiamento, monitoramento, controle e avaliação, regulação, ouvidoria, contratualização, comunicação, informática e tecnologia em saúde; Promover a institucionalização das Políticas Gestão do Trabalho e Educação em Saúde com ênfase nos processos de avaliação e educação no SUS; Fortalecer as instâncias do controle social e os canais de interação com o usuário, com garantia de transparência e participação cidadã; Aprimorar a relação interfederativa e fortalecendo a gestão compartilhada nas regiões de saúde por meio do planejamento regional integrado.
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.763, de 24 de novembro de 1986
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1763 de 24/11/1986
 
 AUTORIZA o Chefe do Poder Executivo a contratar empréstimo com a Caixa Econômica Federal até o limite de 423.000 (quatrocentos e vinte três mil) OTN ou equivalente em cruzados e dá outras providências.
@@ -26,5 +24,3 @@ AUTORIZA o Chefe do Poder Executivo a contratar empréstimo com a Caixa Econômi
 **Art. 3º** - Para garantir o pagamento do principal, juros e demais encargos financeiros decorrentes do empréstimo de que trata esta Lei, fica o Poder Executivo autorizado a outorgar às entidades financeiras as garantias em tributos, nos limites suficientes.
 
 **Art. 4º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

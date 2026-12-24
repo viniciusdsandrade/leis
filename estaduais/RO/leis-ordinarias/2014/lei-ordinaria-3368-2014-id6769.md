@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembléia Legislativa do Estado de Rondônia
-
 LEI N° 3.368, DE 5 DE JUNHO DE 2014 Autoriza o Poder Legislativo a ceder servidores efetivos do seu quadro a outros poderes ou órgãos públicos.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:

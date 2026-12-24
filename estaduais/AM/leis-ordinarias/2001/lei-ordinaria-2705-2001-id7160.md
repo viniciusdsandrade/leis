@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.705, de 26 de dezembro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2705 de 26/12/2001
 
 DISPÕE sobre o Regulamento da Procuradoria Geral da Assembléia Legislativa do Estado do Amazonas.

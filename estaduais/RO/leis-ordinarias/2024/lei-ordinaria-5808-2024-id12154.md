@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.808, de 27 de junho de 2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.808, DE 27 DE JUNHO DE 2024. Altera Anexo da Lei n° 5.733, de 9 de janeiro de 2024.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -30,10 +28,6 @@ Palácio do Governo do Estado de Rondônia, em 27 de junho de 2024, 136° da Rep
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 27/06/2024, às 15:38, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050204169 e o código CRC 3D3B6970.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003095/2023-11 SEI nº 0050204169
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
@@ -54,7 +48,3 @@ NOTA: IDARON: Indicação Parlamentar nº 2748/21 (SEI ID 0017425953), visto que
 ..................................................................................................................................................” (NR)
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 27/06/2024, às 15:38, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050204682 e o código CRC 141855E5.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.003095/2023-11 SEI nº 0050204682

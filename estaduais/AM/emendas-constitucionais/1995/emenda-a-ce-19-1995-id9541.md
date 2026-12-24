@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 19, de 28 de dezembro de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 19 de 28/12/1995
 
 SUPRIME o § 9º do art. 105 da Constituição do Estado do Amazonas.
@@ -26,5 +24,3 @@ EMENDA CONSTITUCIONAL
 **Art. 1º.** Fica suprimido o § 9º do art. 105, da Constituição do Estado do Amazonas.
 
 **Art. 2º.** Esta Emenda Constitucional entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

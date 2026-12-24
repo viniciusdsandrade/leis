@@ -49,8 +49,6 @@ v. .J
 
 v0'
 
-GOVERNADORIA
-
 d) empréstimos; e,
 
 e) assistência médica e hospitalar.
@@ -146,8 +144,6 @@ XI - resultado das aplicações finaceiras, inversão de capital e juros emergen
 - Conselho Deliberativo;
 
 .J
-
-GOVERNADORIA
 
 .5
 

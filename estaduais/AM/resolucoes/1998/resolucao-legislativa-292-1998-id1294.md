@@ -30,5 +30,3 @@ RESOLUÇÃO LEGISLATIVA :
 **Art. 3º** - Esta Resolução entrará em vigor na data de sua publicação, com efeitos retroativos a 1º de novembro de 1998.
 
 **Art. 4º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

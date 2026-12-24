@@ -44,10 +44,6 @@ Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=5538305&infr… 1/2
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php?
 
-acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4819929 e o código CRC E78306B6.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.473657/2018-80 SEI nº 4819929
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=5538305&infr… 2/2
+acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.784, de 31 de janeiro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2784 de 31/01/2003
 
 INSTITUI o Fundo de Desenvolvimento Humano do Estado do Amazonas e dá outras providências.

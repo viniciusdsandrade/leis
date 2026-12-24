@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 112, de 21 de dezembro de 2012
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 112/2012 de 21/12/2012
 
 Ementa: MODIFICA dispositivos da Lei Complementar n. 19, de 29 de dezembro de 1997, que institui o Código Tributário do Estado do Amazonas, e dá outras providências.

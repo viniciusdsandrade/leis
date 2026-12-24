@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 6 Disponibilização: 12/01/2021 Publicação: 12/01/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.941, DE 11 DE JANEIRO DE 2021. Dispõe sobre a instalação de placas em braile nas paradas de ônibus e seu roteiro de viagens nos terminais e rodoviárias do Estado de Rondônia. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
 
 **Art. 1°** As estações de ônibus e terminais rodoviários no âmbito do Estado de Rondônia disponibilização placas em braile e mapas táteis contendo informações e direcionamento acerca das linhas de ônibus e seus respectivos roteiros de viagens.
@@ -41,12 +39,4 @@ Palácio do Governo do Estado de Rondônia, em 11 de janeiro de 2021, de 133° d
 
 JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício
 
-Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 11/01/2021, às 18:09, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17452695&infra\_s… 1/2
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015604397 e o código CRC 835AD6AC.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.513022/2020-47 SEI nº 0015604397
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17452695&infra\_s… 2/2
+Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 11/01/2021, às 18:09, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

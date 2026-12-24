@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.442, de 01 de novembro de 2022
 
-03/11/2022 15:02 SEI/ABC - 0033242160 - Lei
-
 Diário Oficial do Estado de Rondônia nº 210 Disponibilização: 02/11/2022 Publicação: 01/11/2022
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.442, DE 1° DE NOVEMBRO DE 2022. Dispõe sobre o pagamento de Auxílio Extraordinário aos servidores ativos do Quadro de Pessoal do Ministério Público do Estado de Rondônia para o exercício de 2022.
 
@@ -36,9 +32,3 @@ Palácio do Governo do Estado de Rondônia, em 1° de novembro de 2022, 134° da
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/11/2022, às 15:33, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0033242160 e o código CRC 8B6D5DCF.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.071679/2022-95 SEI nº 0033242160
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=33652104&inf… 1/1

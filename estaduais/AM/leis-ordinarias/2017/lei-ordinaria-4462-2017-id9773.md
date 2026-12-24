@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.462, de 26 de abril de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.462, DE 26/4/2017
 
 DISPÕE sobre a obrigatoriedade de o estabelecimento de ensino privado, no Estado do Amazonas, entregar ao estudante, no prazo máximo de 20 (vinte) dias, os documentos necessários para sua transferência.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** O descumprimento da presente Lei sujeitará o estabelecimento de ensino infrator à penalidade de multa de R$500,00 (quinhentos reais) a R$3.000,00 (três mil reais), considerando a gravidade da infração e a capacidade econômica do infrator, aplicável em dobro em caso de reincidência.
 
 **Art. 4.º** Esta Lei entra em vigor 60 (sessenta) dias após a sua publicação oficial.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

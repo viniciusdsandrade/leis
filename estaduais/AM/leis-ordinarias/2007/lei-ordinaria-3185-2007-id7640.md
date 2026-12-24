@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.185, de 19 de novembro de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3185 de 19/11/2007
 
 CRIA os cargos de Piloto e Co-Piloto de Aeronaves no Quadro de Pessoal da Casa Civil, e dá outras providências. (Reproduzida no D.Of. nº 31.227 de 21.11.07)

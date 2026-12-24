@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.500, de 01 de setembro de 1998
 
-PODER LEGISLATIVO
-
 LEI Nº 2500 de 01/09/1998
 
 DISPÕE sobre a Inspeção Industrial e Sanitária de Produtos de Origem Animal e Vegetal no Estado do Amazonas e dá outras providências.

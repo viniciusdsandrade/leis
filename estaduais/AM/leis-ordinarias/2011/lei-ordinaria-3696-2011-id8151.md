@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.696, de 23 de dezembro de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3696 de 23/12/2011
 
 DISPÕE sobre o Plano Plurianual para o período 2012-2015.

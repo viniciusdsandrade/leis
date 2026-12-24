@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.531, de 16 de abril de 1999
 
-PODER LEGISLATIVO
-
 LEI Nº 2531 de 16/04/1999
 
 ESTABELECE normas relativas ao Regime Estatutário dos Servidores Públicos Estaduais e dá outras providências. (Decreto nº 20.306, D.Of. nº 29.247 de 10.09.99. -Regulamenta o parágrafo único do artigo 1º desta Lei).

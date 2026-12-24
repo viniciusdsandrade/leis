@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.641, de 24 de julho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.641, DE 24 DE JULHO DE 2018.
 
 DISPÕE sobre a realização da Campanha Anual de Conscientização em todo o Estado do Amazonas, sobre a Síndrome de Guillain-Barré.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 4.º** As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

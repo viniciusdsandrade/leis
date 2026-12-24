@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.853, de 05 de julho de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 3.853, DE 5 DE JULHO DE 2016.
 
 Declara de utilidade pública à Associação de Agropecuaristas de Terra Boa - APETEB, com sede no Distrito de Terra Boa, Município de Alvorada do Oeste.

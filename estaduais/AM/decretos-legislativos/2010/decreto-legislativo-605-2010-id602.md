@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 605, de 17 de junho de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 605 de 17/06/2010
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 REPRESENTACÃO TITULARES Polícia Militar do Estado do Amazonas Lindomar Gonçalves de Vasconcelos Instituto Municipal de Trânsito e Transporte Urbano - IMTT Katy Arnne da Silva Ferreira Sindicato dos Trabalhadores em Empresas de Transportes de Cargas Secas e Molhadas, Distribuidoras de Bebidas em geral, Gás, Petróleo seus derivados e veículos automotores de duas rodas e similares do Município de Manaus e do Estado do Amazonas – SINDICARGAS-AM Geraldo Albano de Souza Junior
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

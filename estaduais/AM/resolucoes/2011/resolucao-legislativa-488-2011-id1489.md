@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 1º** - Ficam acrescidos no quantitativo de funções de confiança do Plano de Cargos, Carreiras e Remuneração, 07 (sete) funções FC2 e 16 (dezesseis) funções FC3, destinada a Casa Militar da Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 2º** - Revogadas as disposições em contrário, esta Resolução entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de 1º de julho de 2011.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

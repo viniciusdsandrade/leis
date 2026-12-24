@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.946, de 14 de março de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 1946 de 14/03/1990
 
 REAJUSTA os vencimentos, salários, soldos e proventos dos servidores civis e militares e dá outras providências.

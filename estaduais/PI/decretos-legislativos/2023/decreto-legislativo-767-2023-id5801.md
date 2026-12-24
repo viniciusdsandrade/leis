@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 767, de 12 de setembro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 13 de
-
 DECRETO LEGISLATIVO Nº 767 DE 12 DE SETEMBRO DE 2023 Dispõe sobre a concessão da Medalha do Mérito Legislativo ao Senhor Leonardo Sobral Santos, por relevantes serviços prestados ao estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos da Resolução nº 175, de 04 de dezembro de 1991, aprovou e eu promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 12 de
 
 18/09/2023, às 12:22, conforme horário oficial de Brasília, com fundamento
-
-código verificador 9168826 e o código CRC F561BEBC.
-
-SEI nº 9168826
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9168826 SEI 00010.008824/2023-11 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 15 de
 
 OFÍCIO PRES. SGM Nº 201/2023
 
@@ -54,11 +44,3 @@ Atenciosamente,
 (Assinado eletronicamente)
 
 18/09/2023, às 12:23, conforme horário oficial de Brasília, com fundamento
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9208780 SEI 00010.008824/2023-11 / pg. 2
-
-código verificador 9208780 e o código CRC E9A1E6E1.
-
-SEI nº 9208780
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9208780 SEI 00010.008824/2023-11 / pg. 3

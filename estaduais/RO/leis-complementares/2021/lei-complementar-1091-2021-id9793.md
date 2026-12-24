@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 137 Disponibilização: 09/07/2021 Publicação: 08/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.091, DE 8 DE JULHO DE 2021.
 
 Altera a Lei Complementar nº 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político- Administrativa da Assembleia Legislativa do Estado de Rondônia”.
@@ -48,8 +46,6 @@ XXV - SUPERINTENDÊNCIA DE RECURSOS HUMANOS ....................................
 Palácio do Governo do Estado de Rondônia, em 8 de julho de 2021, 133° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
-
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 1
 
 ## ANEXO I
 
@@ -85,8 +81,6 @@ Consultor Jurídico do Gabinete DAS-04 2
 
 ADVOGADO GERAL
 
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 2
-
 ADJUNTO Assessor Especial AE 01-05 3
 
 TABELA 03 CONTROLADORIA GERAL
@@ -115,8 +109,6 @@ Legislativo DEPARTAMENTO LEGISLATIVO Assessor AS 01-07 3
 
 DIVISÃO DE DAS-06 1 Expediente e Controle EXPEDIENTE E
 
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 3
-
 CONTROLE
 
 Chefe de Divisão das
@@ -142,8 +134,6 @@ Secretário Administrativo DAS-02 1
 Chefe de Gabinete DAS-05 1
 
 SECRETÁRIO ADMINISTRATIVO Assessor AS 01-07 2
-
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 4
 
 Assessor Especial AE 01-05 6
 
@@ -172,8 +162,6 @@ TABELA 08 SECRETARIA DE MODERNIZAÇÃO DA GESTÃO
 Secretário de Modernização da DAS-02 1 Gestão
 
 SECRETÁRIO DE
-
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 5
 
 MODERNIZAÇÃO DA Assessor AS 01-07 2 GESTÃO
 
@@ -209,8 +197,6 @@ TABELA 10 SECRETARIA DE SEGURANÇA INSTITUCIONAL
 
 Secretário de Segurança DAS-02 1 Institucional
 
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 6
-
 Institucional
 
 SECRETÁRIO DE SEGURANÇA Assessor AS 01-07 2 INSTITUCIONAL
@@ -237,8 +223,6 @@ TABELA 11 CORREGEDORIA GERAL
 
 Corregedor Geral DAS-02 1
 
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 7
-
 CORREGEDOR GERAL
 
 Assessor Especial AE 01-05 3
@@ -264,8 +248,6 @@ Diretor Administrativo DAS-05 1 DIRETORIA ADMINISTRATIVA Assessor AS 01-07 5
 Chefe de Divisão de Apoio
 
 DIVISÃO DE APOIO Administrativo ADMINISTRATIVO
-
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 8
 
 Assessor AS 01-07 3
 
@@ -294,8 +276,6 @@ Permanente de Pregão
 Membro de Comissão de DAS-06 4 Compras e Licitações
 
 TABELA 15 SUPERINTENDÊNCIA DE RECURSOS HUMANOS
-
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 9
 
 Superintendente de Recursos DAS-03 1 Humanos
 
@@ -329,8 +309,6 @@ Chefe de Divisão de Execução
 
 Financeira DIVISÃO DE EXECUÇÃO
 
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 10
-
 FINANCEIRA
 
 Contabilidade DEPARTAMENTO DE CONTABILIDADE
@@ -363,8 +341,6 @@ Chefe de Divisão de Arte e
 
 DIVISÃO DE ARTE E Criação
 
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 11
-
 CRIAÇÃO
 
 TABELA 18 SUPERINTENDÊNCIA DE LOGÍSTICA
@@ -390,8 +366,6 @@ SUPERINTENDENTE DE Assessor AS 01-07 3 COMUNICAÇÃO SOCIAL
 Assessor Especial AE 01-05 6
 
 DIVISÃO DE Jornalismo JORNALISMO
-
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 12
 
 DIVISÃO DE DAS-06 1 Publicidade e Propaganda PUBLICIDADE E PROPAGANDA
 
@@ -435,8 +409,6 @@ Chefe de Divisão de Eventos e
 
 DIVISÃO DE EVENTOS E Agendas AGENDA
 
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 13
-
 Chefe de Divisão de Recepção DAS-06 1 DIVISÃO DE RECEPÇÃO
 
 Chefe de Divisão de Línguas DIVISÃO DE LÍNGUAS DAS-06 1 Estrangeiras e Especiais ESTRANGEIRAS E ESPECIAIS
@@ -462,11 +434,3 @@ Chefe de Divisão de Protocolo
 DIVISÃO DE Geral PROTOCOLO GERAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/07/2021, às 19:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019166081 e o código CRC AD9EEFAE.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº SEI nº 0019166081 0005.302750/2021-14
-
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 14
-
-Lei Complementar Nº 1.091, DE 8 DE JULHO DE 2021 (0019166081) SEI 0005.302750/2021-14 / pg. 15

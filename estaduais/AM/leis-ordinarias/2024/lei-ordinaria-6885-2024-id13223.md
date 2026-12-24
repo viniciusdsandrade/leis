@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.885, de 16 de maio de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.885, DE 16 DE MAIO DE 2024.
 
 DISPÕE sobre o pagamento de fiança via Pix.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4º** As despesas relacionadas ao cumprimento da presente Lei serão suportadas por dotações orçamentárias próprias.
 
 **Art. 5º** A presente Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

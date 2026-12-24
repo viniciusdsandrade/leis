@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.165, de 28 de outubro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2165, DE 28 DE OUTUBRO DE 2009.
 
 Dispõe sobre a concessão de adicional de insalubridade, de periculosidade e de atividade penosa aos servidores públicos da administração direta, das autarquias e das fundações públicas do Estado.

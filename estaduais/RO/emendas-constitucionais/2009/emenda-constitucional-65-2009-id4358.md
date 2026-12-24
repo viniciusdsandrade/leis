@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 65, de 04 de março de 2009
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 065/2009
 
 Dá nova redação ao § 4° do artigo 11 da Constituição Estadual, para disciplinar o exercício de cargo em comissão ou de confiança e de função gratificada na administração pública direta e indireta.

@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 193 Disponibilização: 10/10/2025 Publicação: 10/10/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.198, DE 10 DE OUTUBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por operação de crédito, até o valor de R$ 130.463.840,41, em favor da unidade orçamentária Secretaria de Estado de Obras e Serviços Públicos - Seosp.
@@ -40,8 +38,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR OPERAÇÃO DE CRÉDITO SUPLEMENTA
 
 Código Especificação Despesa de Valor
 
-Lei N° 6.198, DE 10 DE OUTUBRO DE 2025. (0065287635) SEI 0035.004522/2025-40 / pg. 1
-
 SECRETARIA DE ESTADO DE OBRAS E SERVIÇOS 130.463.840,41 PÚBLICOS - SEOSP
 
 REALIZAR A CONSTRUÇÃO 27.001.15.451.2183.1638 449051 1.754.0 125.272.852,36 DE OBRAS PÚBLICAS EXECUTAR SERVIÇOS 27.001.15.451.2183.2465 449052 1.754.0 5.190.988,05 PÚBLICOS TOTAL R$ 130.463.840,41
@@ -55,9 +51,3 @@ Código Especificação Tipo de Valor
 OPERAÇÕES DE CRÉDITO 21120101 CONTRATUAIS - MERCADO A 1.754.0 130.463.840,41 INTERNO - PRINCIPAL TOTAL R$ 130.463.840,41
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 10/10/2025, às 17:14, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0065287635 e o código CRC DC60FDA6.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004522/2025-40 SEI nº 0065287635
-
-Lei N° 6.198, DE 10 DE OUTUBRO DE 2025. (0065287635) SEI 0035.004522/2025-40 / pg. 2

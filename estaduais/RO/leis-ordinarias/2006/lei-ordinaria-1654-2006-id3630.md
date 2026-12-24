@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.654, de 14 de julho de 2006
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1654, DE ll\ DE JULHO DE 2006.
 
 Autoriza o Poder Executivo a abrir crédito adicio nal suplementar para atender, exclusivamente, as adequações das emendas parlamentares do presente exercício.

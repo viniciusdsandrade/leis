@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 701, de 30 de agosto de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 701 de 30/08/2013 Ementa:
 
 APROVA a indicação dos nomes do 1.º Ten. QOAPM Lércio de Souza Rodrigues e do 1.º Ten. Edilson Rodrigues Monteiro, para compor o 3.º Conselho Permanente de Disciplina (PMAM) como 1.º e 2.º membros; da Cap. QOPM Núbia do Carmo Brandão, do 2.º Ten. QOAPM Hugo Rabelo da Silva e da 2.º Ten. QOAPM Sádia Maria Lima de Passos, para compor o 4.º Conselho Permanente de Disciplina (PMAM), como Presidente, 1.º e 2.º membros; e do TC QOPM R/R Romeu Reis Barbosa Vasconcelos de Azevedo, do 1.º Ten. QOAPM José Augusto Silva de Souza e da 1.º Ten. QOAPM Rita de Cássia Fragoso Pacheco, para compor o 5.º Conselho Permanente de Disciplina (PMAM), como Presidente, 1.º e 2.º membros.
@@ -32,5 +30,3 @@ DESIGNAR Órgão Titular Função Validade 3.º Conselho Permanente de Disciplin
 CONSTITUIR Órgão Titular Função Validade 4.º Conselho Permanente de Disciplina (PMAM) Cap. QOPM Núbia do Carmo Brandão Presidente 15/04/2013 2.º Ten. QOAPM Hugo Rabelo da Silva 1.º Membro 15/04/2013 2.º Ten. QOAPM Sádia Maria Lima Passos 2.º Membro 15/04/2013 5.º Conselho Permanente de Disciplina (PMAM) TC QOPM R/R Romeu Reis Barbosa Vasconcelos de Azevedo Presidente 15/04/2013 1.º Ten. QOAPM José Augusto Silva de Souza 1.º Membro 15/04/2013 1.º Ten. QOAPM Rita de Cássia Fragoso Pacheco 2.º Membro 15/04/2013
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

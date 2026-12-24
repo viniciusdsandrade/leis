@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 246 Disponibilização: 18/12/2020 Publicação: 17/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.929, DE 17 DE DEZEMBRO DE 2020. Dispõe sobre a estrutura administrativa do Tribunal Administrativo de Tributos Estaduais - TATE e revoga a Lei n° 912, de 12 de julho de 2000.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -47,7 +45,7 @@ IX - Câmara Plena.
 
 **Art. 3°** O TATE será dirigido por um Presidente com notório saber jurídico-tributário, nomeado pelo Chefe do Poder Executivo, dentre os Auditores Fiscais de Tributos Estaduais - AFTEs, com experiência mínima de 5 (cinco) anos de efetivo exercício no cargo.
 
-**Art. 4°** No caso de impedimento ou afastamento temporário do Presidente, este nomeará um substituto com notório saber jurídico-tributário, dentre os AFTEs, com experiência mínima de 5 (cinco) anos de efetivo exercício no cargo e que atue no Tribunal na função de Representante Fiscal ou Julgador. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116796&infra\_si… 1/8
+**Art. 4°** No caso de impedimento ou afastamento temporário do Presidente, este nomeará um substituto com notório saber jurídico-tributário, dentre os AFTEs, com experiência mínima de 5 (cinco) anos de efetivo exercício no cargo e que atue no Tribunal na função de Representante Fiscal ou Julgador.
 
 **Art. 5°** A Secretaria do Tribunal será dirigida por um Secretário-Geral, nomeado pelo Chefe do Poder Executivo, dentre os servidores da SEFIN, mediante previa indicação do Presidente e aprovação do Secretário de Estado de Finanças.
 
@@ -72,8 +70,6 @@ IX - Câmara Plena.
 **Art. 10.** Cada Câmara de Segunda Instância de Julgamento será paritária e terá 4 (quatro) Julgadores efetivos, metade representando a Fazenda Pública Estadual e será constituída de AFTEs ativos, com pelo menos 5 (cinco) anos de efetivo exercício no cargo, enquanto a outra metade, representará os setores produtivos, sendo estes indicados em lista tríplice para cada câmara de julgamento pela Federação do Comércio de Bens, Serviços e Turismo do Estado de Rondônia - FECOMÉRCIO, pela Federação das Indústrias do Estado de Rondônia - FIERO, por solicitação do Secretário de Estado de Finanças.
 
 **§ 1°** Os 2 (dois) julgadores efetivos que representarão a Fazenda Pública Estadual serão escolhidos em processo seletivo interno aberto a todos os Auditores Fiscais que preencherem os requisitos legais, cujos melhores qualificados serão indicados pelo Presidente do TATE, aprovados pelo Secretário de Finanças e nomeados pelo Chefe do Poder Executivo, incumbindo-lhes o cumprimento das atividades, conforme dispuser esta Lei e o Regimento Interno do TATE.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116796&infra\_si… 2/8
 
 **§ 2°** Os 2 (dois) julgadores efetivos que representarão os Setores Produtivos deverão ter graduação em nível superior em Direito, Contabilidade, Administração ou Economia, com conhecimentos tributários e experiência mínima de 3 (três) anos na área.
 
@@ -110,8 +106,6 @@ VI - descumprir os demais prazos e disposições do Regimento Interno do TATE; e
 VII - praticar ou dar causa a outros motivos relevantes que caracterizem infração disciplinar ou impliquem em falta de comprometimento ético.
 
 #### CAPÍTULO III DA COMPETÊNCIA
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116796&infra\_si… 3/8
 
 **Art. 15.** Compete ao TATE julgar os Processos Administrativos Tributários - PATs, em instância singular, em grau de recurso e a homologação ou rejeição dos processos sem defesa, observado o seguinte:
 
@@ -150,8 +144,6 @@ I - presidir as sessões das Câmaras de Julgamento de Segunda Instância e da C
 II - determinar o funcionamento das Câmaras de Julgamento, de acordo com a conveniência dos serviços;
 
 III - proferir, nos julgamentos, o voto de desempate;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116796&infra\_si… 4/8
 
 IV - determinar o número de sessões ordinárias das Câmaras, de acordo com a conveniência dos serviços;
 
@@ -195,8 +187,6 @@ XXIII - designar servidor para substituir o Secretário-Geral no caso de faltas 
 
 XXIV - expedir os demais atos necessários ao exercício de suas atribuições e outras atribuições que lhe forem conferidas pelo Regimento Interno ou não previstos pelo mesmo.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116796&infra\_si… 5/8
-
 **Art. 18.** O Presidente-Substituto, poderá realizar todos os atos e competências previstas nesta
 
 Lei ao Presidente do TATE.
@@ -237,7 +227,7 @@ II - poderão ser realizadas até 4 (quatro) sessões extraordinárias, mensalme
 
 **Art. 23.** A forma como os trabalhos serão desenvolvidos pelo TATE será determinada pelo seu Regimento Interno.
 
-**Art. 24.** A Secretaria de Estado de Finanças fornecerá o suporte técnico, financeiro e pessoal para a operacionalização do Tribunal. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116796&infra\_si… 6/8
+**Art. 24.** A Secretaria de Estado de Finanças fornecerá o suporte técnico, financeiro e pessoal para a operacionalização do Tribunal.
 
 CAPITULO V DAS DECISÕES
 
@@ -269,8 +259,6 @@ IV - 65 (sessenta e cinco) UPF/RO ou outro indexador que venha substitui-lo quan
 
 **Parágrafo único.** Fica limitado o pagamento desta verba aos Julgadores representantes do Setor Produtivo e ao Presidente a no máximo 8 (oito) sessões mensais.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116796&infra\_si… 7/8
-
 **Art. 31.** As horas excedentes ao horário normal necessárias para atingir o resultado extra, em razão do pagamento da verba de que tratam os arts. 27 e 28, não conferirão direito ao adicional pela prestação de serviços extraordinários, tratado no art. 92 da Lei Complementar n° 68, de 9 de dezembro de 1992, que “Dispõe sobre o Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, das Autarquias e das Fundações Públicas Estaduais e dá outras providências.”, aos membros do TATE.
 
 **Parágrafo único.** A verba de que tratam os arts. 27 e 28, em virtude do seu caráter indenizatório, não se incorpora ao vencimento para qualquer efeito.
@@ -289,12 +277,6 @@ Palácio do Governo do Estado de Rondônia, em 17 de dezembro de 2020, 133° da 
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015293265 e o código CRC 9BD6E291.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.077130/2019-00 SEI nº 0015293265
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17116796&infra\_si… 8/8

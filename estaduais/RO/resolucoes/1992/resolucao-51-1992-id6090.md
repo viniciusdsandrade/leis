@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ESTADO DE RONDÓNIA
 
-ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO Nº 051
 
 Revoga a Resolução nº 045, de 17 de dezembro de 1992.

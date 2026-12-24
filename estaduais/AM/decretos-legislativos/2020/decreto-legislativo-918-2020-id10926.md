@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 918, de 06 de maio de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 918, DE 6 DE MAIO DE 2020.
 
 RECONHECE, para os fins do art. 65 da Lei Complementar n. 101, de 4 de maio de 2000, a ocorrência do estado de calamidade pública, no Município de Presidente Figueiredo, nos termos da solicitação do Prefeito Municipal de Presidente Figueiredo com efeitos até o dia 31/12/2020, em razão da pandemia da COVID-19, solicitada por meio do Ofício n. 0105/2020-GP, de 27 de abril de 2020, que encaminha o Decreto n. 2879/2020, de 22 de abril de 2020.
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 **Art. 3.º** A Assembleia constituirá Comissões Especiais, com 5 (cinco) titulares e 3 (três) suplentes, uma para cada calha de rio, para acompanhar o reconhecimento da calamidade pública nos municípios do interior.
 
 **Art. 4.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

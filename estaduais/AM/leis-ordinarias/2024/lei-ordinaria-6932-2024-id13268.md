@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.932, de 06 de junho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.932, DE 6 DE JUNHO DE 2024.
 
 ALTERA a Lei Ordinária nº 4.679, de 5 de novembro de 2018, que INSTITUI o Estatuto da Pessoa com Câncer no Estado do Amazonas.
@@ -38,5 +36,3 @@ V – pessoa com suspeita de neoplasia maligna: paciente com prognóstico que po
 VI – garantia de entrega de resultados de exames no prazo máximo de 30 dias da sua realização.” (NR)
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

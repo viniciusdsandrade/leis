@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 809, de 03 de maio de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 809, DE 5/5/2017
 
 APROVA o nome indicado para compor o Conselho Estadual de Trânsito do Amazonas.
@@ -26,5 +24,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Fica aprovado o nome da Senhora JANIE GOMES DOMINGUES, para compor o Conselho Estadual de Trânsito do Amazonas, na qualidade de membro titular, para cumprir o restante do mandato no biênio 2016/2018.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

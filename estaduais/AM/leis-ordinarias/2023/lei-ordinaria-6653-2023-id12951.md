@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.653, de 22 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.653, DE 22 DE DEZEMBRO DE 2023.
 
 ESTABELECE penalidades administrativas destinadas a combater o roubo, o furto e a receptação de cabos e fios metálicos, geradores, baterias, transformadores e placas metálicas no Estado.
@@ -44,5 +42,3 @@ II – cancelamento da inscrição no cadastro de contribuintes do Imposto sobre
 **Art. 3º** O Poder Executivo regulamentará a presente Lei no que couber.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

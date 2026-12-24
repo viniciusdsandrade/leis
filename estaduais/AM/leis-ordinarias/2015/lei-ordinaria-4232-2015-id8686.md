@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.232, de 13 de outubro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4232 de 13/10/2015
 
 INSTITUI a Semana de Valorização da Vida do Trabalhador no Estado do Amazonas.
@@ -40,5 +38,3 @@ V - conscientizar e inibir, empregadores e dirigentes de estabelecimentos públi
 **Art. 4.º** O Poder Executivo publicará no Diário Oficial do Estado, quadro estatístico trimestral de acidentes de trabalho, de óbitos, mutilações e lesões, atendidos em seus estabelecimentos de saúde pública, principalmente dos pacientes que regularmente não são registrados em estatísticas oficiais tais como: servidores públicos, cooperados, autônomos, trabalhadores informais e da agricultura.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

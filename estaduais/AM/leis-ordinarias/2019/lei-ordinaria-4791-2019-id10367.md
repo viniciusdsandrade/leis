@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.791, de 27 de fevereiro de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.791, DE 27 DE FEVEREIRO 2019.
 
 ALTERA, na forma que especifica, a Lei n. 2.826, de 29 de setembro de 2003, que “REGULAMENTA a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado e dá outras providências.”
@@ -43,5 +41,3 @@ VII – Produção Rural, destinando-se até 25% (vinte e cinco por cento) da do
 **Art. 2.º** A repartição de recursos aos municípios será regulamentada através de Decreto do Chefe do Poder Executivo Estadual.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1.º de janeiro de 2019, e revogando-se, em 31 de dezembro de 2019, o inciso VII, do § 2.º e os §§ 7.º e 8.º do artigo 43-A da Lei n. 2.826, de 29 de setembro de 2003.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

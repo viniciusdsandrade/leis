@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.047, de 18 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.047, DE 18 DE DEZEMBRO DE 2019.
 
 DISPÕE sobre a cassação da inscrição estadual de empresa que provoque maus-tratos a animais no Estado do Amazonas.
@@ -41,5 +39,3 @@ Lei Federal n. 9.605, de 12 de fevereiro de 1998, tais como abusar, ferir, mutil
 **Art. 3.º** As despesas decorrentes da execução desta Lei correrão à conta de verbas próprias consignadas no orçamento, suplementadas se necessário.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

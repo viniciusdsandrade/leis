@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.998, de 11 de novembro de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2998 de 11/11/2005
 
 INSTITUI o selo de identificação nos produtos de indústrias que operam no Estado do Amazonas, e que usem pelo menos 1% de qualquer tipo de material de origem transgênica em sua composição.
@@ -32,5 +30,3 @@ INSTITUI o selo de identificação nos produtos de indústrias que operam no Est
 **Art. 3°** - O não cumprimento desta Lei por parte dos fabricantes acarretará a aplicação de sanções e multas previstas em Lei.
 
 **Art. 4°** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA GOVERNADORIA
-
 LEI N° 461, DE 06 DE JANEIRO DE 1993. Altera e acrescenta dispositivos ao art. 30 da Lei n° 105, de
 
 de maio de 1986.

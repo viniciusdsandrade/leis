@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.633, de 22 de novembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.633 , DE 22 DE NOVEMBRO DE 2011.
 
 Autoriza o Poder Executivo a transferir, mediante doação, edificações de sua propriedade para o Município de Alto Paraíso.

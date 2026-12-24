@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 180, de 26 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 180 de 26/12/2013
 
 ESTABELECE critérios de funcionamento para empresas que praticam a venda eletrônica de produtos e serviços através de websites de compra coletiva no Estado do Amazonas e dá outras providências.

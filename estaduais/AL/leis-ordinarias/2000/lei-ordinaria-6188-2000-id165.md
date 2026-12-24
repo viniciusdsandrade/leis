@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.188, de 14 de agosto de 2000
 
-**ESTADO DE ALAGOAS**
-
-**GABINETE DO GOVERNADOR**
-
 **LEI N.º 6.188, DE 14 DE AGOSTO DE 2000.**
 
 <table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><strong>ESTABELECE AS DIRETRIZES ORÇAMENTÁRIAS DO ESTADO DE ALAGOAS PARA O EXERCÍCIO FINANCEIRO DE 2001, NOS TERMOS DO ARTIGO 176, ß 2º, DA CONSTITUIÇÃO DO ESTADO DE ALAGOAS.</strong></p>       </td>     </tr>   </tbody> </table>

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.362, de 21 de agosto de 2018
 
-22/08/2018 SEI/ABC - 2715448 - Lei
-
 CASA CIVIL - CASA CIVIL
 
 LEI N. 4.362, DE 21 DE AGOSTO DE 2018.
@@ -33,9 +31,3 @@ Palácio do Governo do Estado de Rondônia, em 21 de agosto de 2018, 130º da Re
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 22/08/2018, às 10:13, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2715448 e o código CRC 34A32F9D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.280016/2018-83 SEI nº 2715448
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3134335&infr… 1/1

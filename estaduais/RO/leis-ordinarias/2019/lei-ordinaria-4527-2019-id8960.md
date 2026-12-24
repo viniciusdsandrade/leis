@@ -33,8 +33,6 @@ Fonte
 
 de
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7704408&infr.…. 1/3
-
 MINISTÉRIO PÚBLICO - MP 666.616,10 ADQUIRIR BENS MOVEIS E 29.001.03.122.1280.2994 266.526,63 4490 0300 IMÓVEIS 0627 4490 89,47 EXPANDIR, ATUALIZAR E 0300 4490 29.001.03.126.1280.2976 MANTER OS RECURSOS 400.000,00 TECNOLOGICOS FUNDO DE DESENVOLVIMENTO 2.939.671,07 INSTITUCIONAL DO MINISTÉRIO PÚBLICO DE RONDÔNIA - FUNDIMPER ADQUIRIR BENS MÓVEIS E 854.856,93 L290 4490 29.012.03.122.1280.2994 IMÓVEIS 4490 0649 1.084.814,14 EXPANDIR, ATUALIZAR E 29.012.03.126.1280.2976 MANTER OS RECURSOS 1.000.000.00 4490 0649 TECNOLÓGICOS
 
 R$ 3.606.287,17
@@ -45,8 +43,8 @@ Fonte de
 
 FUNDO DE DESENVOLVIMENTO INSTITUCIONAL DO
 
-MINISTÉRIO PÚBLICO DE RONDÔNIA - FUNDIMPER CONSTRUIR, AMPLIAR E 29.012.03.122.1280.1196 REFORMAR AS UNIDADES 0627 7.000.000,00 4490 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7704408&infr... 2/3
+MINISTÉRIO PÚBLICO DE RONDÔNIA - FUNDIMPER CONSTRUIR, AMPLIAR E 29.012.03.122.1280.1196 REFORMAR AS UNIDADES 0627 7.000.000,00 4490
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/07/2019, às 16:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2°, do
 
-Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6753202 e o código CRC CAA68F4F. SEl n° 6753202 1º 0035.194100/2019-17 Referência: Caso responda esta Lei https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7704408&infr.…. 3/3
+Decreto n° 21.794, de 5 Abril de 2017.  SEl n° 6753202 1º 0035.194100/2019-17 Referência: Caso responda esta Lei

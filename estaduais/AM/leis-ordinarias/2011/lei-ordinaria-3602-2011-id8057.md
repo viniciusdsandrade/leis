@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.602, de 09 de maio de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3602 de 09/05/2011
 
 DISPÕE sobre a transformação do PARQUE ESTADUAL NHAMUNDÁ, criado pelo Decreto n. 12.175, de 06 de julho de 1989, em ÁREA DE PROTEÇÃO AMBIENTAL GUAJUMA, e dá outras providências.
@@ -28,5 +26,3 @@ DISPÕE sobre a transformação do PARQUE ESTADUAL NHAMUNDÁ, criado pelo Decret
 **Art. 4.°** Os Planos de Manejo das unidades de conservação de que cuida esta Lei serão elaborados no prazo de até 5 (cinco) anos, a contar da publicação desta Lei.
 
 **Art. 5.°** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

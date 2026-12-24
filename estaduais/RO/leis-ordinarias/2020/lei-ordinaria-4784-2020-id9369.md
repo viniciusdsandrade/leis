@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 106 Disponibilização: 04/06/2020 Publicação: 04/06/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI Nº 4.784, DE 3 DE JUNHO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 87.147,06, em favor da Unidade Orçamentária Secretaria de Estado da Educação - SEDUC.
@@ -41,8 +39,6 @@ Código Especificação Despesa de Valor
 
 SECRETARIA DE ESTADO DA 87.147,06 EDUCAÇÃO - SEDUC DESENVOLVER ATIVIDADES 16.001.12.368.2124.2378 DE APOIO À EDUCAÇÃO 3390 0216 87.147,06 BÁSICA
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13302249&in… 1/2
-
 ## ANEXO II
 
 CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
@@ -51,10 +47,4 @@ Código Especificação Tipo de Valor
 
 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS 17181091 A 0216 87.147,06 DA UNIÃO - PRINCIPAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011836034 e o código CRC 89FEFA6A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.107332/2020-79 SEI nº 0011836034
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13302249&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

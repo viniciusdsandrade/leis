@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 672, de 17 de setembro de 1996
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 672 ,DE 17 DE SETEMBRO DE 1996.
 
 Altera dispositivos da Lei n° 654, de 20 de maio de 1996.

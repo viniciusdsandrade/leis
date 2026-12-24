@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 245 Disponibilização: 17/12/2020 Publicação: 16/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.075, DE 16 DE DEZEMBRO DE 2020. Altera dispositivo da Lei Complementar n° 93, de 3 de novembro de 1993, e dá outras providências, e revoga a Lei Complementar n° 380, de 11 de junho de 2007.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei Complementar:
@@ -41,14 +39,6 @@ IV - tenha completado o interstício de, no mínimo, 1 (um) ano de exercício na
 
 Palácio do Governo do Estado de Rondônia, em 16 de dezembro de 2020, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/12/2020, às 17:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 16/12/2020, às 17:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16838800&infra\_s… 1/2
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015035303 e o código CRC 262C9F64.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.476553/2020-41 SEI nº 0015035303
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16838800&infra\_s… 2/2

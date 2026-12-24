@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.369, de 26 de julho de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1369, DE 26 DE JULHO DE 2004.
 
 Autoriza o Poder Executivo a abrir créditos suplementares no curso da execução orçamentária do exercício de 2004.

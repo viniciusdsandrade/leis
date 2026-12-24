@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.671, de 28 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.671, DE 28 DE DEZEMBRO DE 2023.
 
 DISPÕE sobre o Plano Plurianual para o período de 2024-2027.
@@ -49,10 +47,6 @@ c) Programa de Apoio Administrativo: engloba ações de natureza tipicamente adm
 
 III – AÇÃO: instrumento de programação que contribui para atender ao objetivo de um programa, podendo ser orçamentária ou não orçamentária, sendo a orçamentária classificada conforme a sua natureza, em:
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 a) Projeto: instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações limitadas no tempo, das quais resulta um produto que concorre para a expansão ou aperfeiçoamento da ação de governo;
 
 b) Atividade: instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações que se realizam de modo contínuo e permanente, do qual resulta um produto necessário à manutenção da ação de governo;
@@ -85,10 +79,6 @@ c) Operação Especial: despesas que não contribuem para a manutenção, expans
 
 I – avaliação do comportamento das variáveis macroeconômicas que embasaram a
 
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 elaboração do Plano, explicitando, se for o caso, as razões das discrepâncias verificadas entre os valores previstos e observados;
 
 II – demonstrativo, por programa e por ação, de forma regionalizada, da execução física e financeira do exercício anterior e a acumulada, distinguindo-se as fontes de recursos oriundas:
@@ -112,8 +102,6 @@ II – elaborar, com a orientação da Secretaria de Estado de Desenvolvimento E
 **Art. 12.** As diretrizes que contemplam as Metas e Prioridades da Administração Pública Estadual, para o exercício de 2024, conforme determina o artigo 2º da Lei de Diretrizes Orçamentárias, ficam estabelecidas no Anexo III desta Lei.
 
 **Art. 13.** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
 
 PLANO PLURIANUAL 2024-2027
 

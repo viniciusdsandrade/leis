@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 450, de 07 de novembro de 2012
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 450, DE 7 DE NOVEMBRO DE 2012.
 
 Concede Medalha do Mérito Legislativo ao Tenente Coronel da Polícia Militar Marcos José Rocha dos Santos.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.714, de 28 de dezembro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2714 de 28/12/2001
 
 Publicado no Diário Oficial nº 29.801 de 28.12.2001 - 2ª Edição

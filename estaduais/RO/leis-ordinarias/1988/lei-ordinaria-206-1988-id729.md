@@ -37,8 +37,6 @@ V. J
 
 . \*a\* \*Y
 
-GOVERNADORIA
-
 **Art. 52** - Fica revogada a Lei n2 200, de 07 de junho de 1988 e demais disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 06 de julho:de 1988, 100^ da República.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 125 Disponibilização: 09/07/2024 Publicação: 09/07/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.826, DE 9 DE JULHO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 238.750,00, em favor da unidade orçamentária Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - Emater.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -50,7 +48,3 @@ Código Especificação Tipo de Valor
 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS DA UNIÃO E 17179901 A 1.700.0 238.750,00 DE SUAS ENTIDADES - PRINCIPAL
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 09/07/2024, às 14:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050609452 e o código CRC 53FE9A4B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003276/2024-28 SEI nº 0050609452

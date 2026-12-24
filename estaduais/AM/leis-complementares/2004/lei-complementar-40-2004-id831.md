@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 40, de 30 de dezembro de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 40/2004 de 30/12/2004
 
 Ementa: CRIA cargos de Procurador de Justiça, altera o quadro funcional do Ministério Público do Estado do Amazonas e dá outras providências.
@@ -40,5 +38,3 @@ II - será efetivada mediante a edição de Ato do Procurador-Geral de Justiça.
 **Art. 5°** - Fica a Procuradoria-Geral de Justiça autorizada a efetuar a consolidação de sua legislação institucional em decorrência desta ou de outras Leis Complementares que alteraram a Lei Complementar nº 011, de 17 de dezembro de 1993.
 
 **Art. 6º** - Esta Lei Complementar entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

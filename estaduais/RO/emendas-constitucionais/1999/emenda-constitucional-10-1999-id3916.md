@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 10, de 10 de junho de 1999
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 E:MENDA CONSTITUCIONAL N° 10
 
 Dá nova redação ao art. 215 da Constituição Estadual.

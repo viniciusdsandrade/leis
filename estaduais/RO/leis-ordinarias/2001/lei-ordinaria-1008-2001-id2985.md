@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.008, de 30 de julho de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1008 ,DE 30 DE JULHO DE 2001.
 
 Autoriza o Poder Executivo a conceder Passe Livre às pessoas portadoras de deficiência no sistema de transporte coletivo intermunicipal.

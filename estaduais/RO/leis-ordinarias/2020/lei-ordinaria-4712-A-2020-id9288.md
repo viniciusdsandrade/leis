@@ -23,13 +23,11 @@ Emendas Parlamentares Individuais, identificadas por fonte destinação específ
 
 Governador, em 21/02/2020, às 14:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §$ 1° e 2º, do Decreto nº
 
-informando o código verificador 10337502 e o código CRC 9CF085B7. Referência: Caso responda este(a) Errata, indicar expressamente o Processo n° SEl n° 10337502
+informando o Referência: Caso responda este(a) Errata, indicar expressamente o Processo n° SEl n° 10337502
 
 SEI 0035.067147/2020-34 / pg. 1 Errata CASACIVIL-DITELGAB 10337502
 
 Disponibilização: 20/02/2020 Publicação: 19/02/2020
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 4.712, DE 19 DE FEVEREIRO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, para
 
@@ -61,6 +59,6 @@ SECRETARIA DE ESTADO DO 22.609.890,9ćł PLANEJAMENTO, ORÇAMENTO E GESTÃO - SE
 
 Governador, em 19/02/2020, às 17:00, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto n°
 
-informando o código verificador 10290784 e o código CRC 2DD56BAC. Referência: Caso responda esta Lei, indicar expressamente o Processo n° SEl n° 10290784
+informando o Referência: Caso responda esta Lei, indicar expressamente o Processo n° SEl n° 10290784
 
 SEI 0035.067147/2020-34 / pg. 3

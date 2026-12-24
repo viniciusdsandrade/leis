@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.113, de 26 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.113, DE 26 DE DEZEMBRO DE 2022.
 
 ALTERA o Plano Plurianual para o exercício de 2020-2023.
@@ -30,12 +28,6 @@ DECRETA:
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação. PAÇO DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, em Manaus, 12 de dezembro de 2022.
 
 Deputado ROBERTO CIDADE Presidente
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
-
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030
 
 Área de Resultado SAÚDE INTEGRAL Objetivo do Governo Tipo Pessoas com seus direitos fundamentais assegurados, com segurança, saúde, educação transformadora e cultura diversa e criativa - Saúde Integral. de Programa Programa Gestão de Políticas Públicas Órgão Responsável 3231 GESTÃO SUS Órgãos Participantes Secretaria de Estado de Saúde Objetivo FES Aperfeiçoar os processos de trabalho nas áreas de planejamento, financiamento, monitoramento, controle e avaliação, regulação, auditoria, ouvidoria, contratualização, comunicação, informação, informática e tecnologia em saúde; Promover a institucionalização das Políticas Gestão do Trabalho e Educação em Saúde com ênfase nos processos de avaliação e educação no SUS; Fortalecer as instâncias do controle social e os canais de interação com o usuário, com garantia de transparência e participação cidadã; Aprimorar a relação interfederativa e fortalecendo a gestão compartilhada nas regiões de Público-alvo saúde por meio do planejamento regional integrado. População do Estado do Amazonas.
 

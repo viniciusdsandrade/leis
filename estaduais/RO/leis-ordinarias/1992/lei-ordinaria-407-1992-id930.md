@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA
-
 LEI NQ 407 DE 15 DE JUNHO DE 1992.
 
 Cria cargos efetivos, cargos em comissão e funções gratificadas com os vencimentos mensais cor
@@ -48,8 +46,6 @@ v -•• '.. .
 <SJ
 
 9^' X? "P <r -^
-
-GOVERNADORIA
 
 JUNTA COMERCIAL DO ESTADO DE RONDÔNIA
 
@@ -84,8 +80,6 @@ Auxiliar Administrativo OAS-206 06 130.000,00 Recepcionista OAS-207 02 130.000,0
 GRUPO EFETIVO - NÍVEL ELEMENTAR VENCIMENTO CÓDIGO QUANT. BÁSICO Motorista OAS-209 02 120.000,00 Auxiliar Operacional OAS-210 06 120.000,00 Vigilante rx OAS-211 03 120.000,00
 
 ^ >
-
-GOVERNADORIA
 
 JUNTA COMERCIAL DO ESTADO DE RONDÔNIA
 

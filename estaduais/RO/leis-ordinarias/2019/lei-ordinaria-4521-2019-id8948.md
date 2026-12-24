@@ -49,4 +49,4 @@ ESPORTE E LAZER - SEJUCEL APOIAR ENTIDADES
 
 3350
 
-16.004.27.812.1216.1149 DESPORTIVAS - PRODESP R$ 150.000,00 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em se 24/06/2019, às 14:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6427844 e o código CRC FODOFC7F. SEl n° 6427844 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.212758/2019-18
+16.004.27.812.1216.1149 DESPORTIVAS - PRODESP R$ 150.000,00 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em se 24/06/2019, às 14:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017.  SEl n° 6427844 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.212758/2019-18

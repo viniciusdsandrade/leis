@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 60 Disponibilização: 04/04/2022 Publicação: 01/04/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.323, DE 1° DE ABRIL DE 2022.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 14.363.800,00 e revoga dispositivo da Lei n° 5.246, de 10 de janeiro de 2022.
@@ -64,7 +62,3 @@ SUPERINTENDÊNCIA ESTADUAL DE GESTÃO 6.086.000,00 DE PESSOAS - SEGEP
 339093 0100 405.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/04/2022, às 18:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0027794857 e o código CRC 3383FEB8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.067678/2022-99 SEI nº 0027794857

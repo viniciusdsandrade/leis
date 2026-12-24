@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.771, de 08 de junho de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.771 .DE 08 DE JUNHO DE 2012.
 
 Reorganiza os serviços notariais e registrais do Estado de Rondônia.

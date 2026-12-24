@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.087, de 04 de setembro de 2024
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1.087, DE 4 DE SETEMBRO DE 2024.
 
 APROVA a recondução dos nomes que especifica para composição do 1º e 6º Conselhos Permanentes de Disciplina e do Conselho Permanente de Justificação da Polícia Militar do Estado do Amazonas.

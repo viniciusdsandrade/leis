@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 84, de 03 de julho de 2014
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 84 de 03/07/2014
 
 ALTERA o inciso XXII e acrescenta as alíneas a e b no art. 109 e altera o § 13 do art. 113 da Constituição do Estado do Amazonas.

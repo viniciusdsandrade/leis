@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 - - Autor ~ . G ucL / bE5 ml)clf:: . . D. cf.l,o 03+ de!i?:lJl!.L/~ , O .~ ~ A q.5~ I to. o <-I. ,-<..
 
-Assembleia Legislativa do Estado de Rondônia.
-
 EMENDA CONSTITUCIONAL N° 078/2012
 
 Dá nova redação ao inciso 11 do artigo 210 da Constituição Estadual, Sessão IV do Desporto e do Lazer.

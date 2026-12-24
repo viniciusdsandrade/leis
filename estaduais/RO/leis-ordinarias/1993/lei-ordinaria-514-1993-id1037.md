@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 514, de 04 de outubro de 1993
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI NO 514, DE 04 DE OUTUBRO DE 19 93.
 
 Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa, do Projeto de Lei que "Estabelece normas para cobrança de tarifas de água e esgoto no Estado de Rondônia".

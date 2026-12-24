@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.110, de 03 de outubro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.110, DE 3 DE OUTUBRO DE 2024.
 
 DISPÕE sobre a implementação do diploma digital no âmbito do Estado do Amazonas.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 5º** As universidades e as instituições de ensino a que se refere esta Lei terão 12 (doze) meses para a implementação do diploma digital, contados da publicação desta Lei.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 70, de 03 de dezembro de 2009
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 70/2009 de 03/12/2009
 
 Ementa: INSTITUI, no âmbito do Estado do Amazonas o Código de Saúde e dá outras providências.

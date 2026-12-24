@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 21, de 13 de abril de 1984
 
-ESTADO DE RONDÔNIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 LEI N9 2 1 DE 13 DE ABRIL DE 1 984.
 
 Dispõe sobre a proibição de cobrança de taxa de inscrição, para concurso de seleção de pessoal na área de ser viço publicos estabelece critério a ser adotado e da outras providências.

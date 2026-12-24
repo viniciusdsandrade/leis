@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 135 Disponibilização: 15/07/2026 Publicação: 15/07/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.485, DE 14 DE JULHO DE 2026.
 
 Altera e acresce dispositivos à Lei n° 5.245, de 7 de janeiro de 2022.
@@ -40,8 +38,6 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO ESTADO DE RONDÔNIA, no exercício do ca
 **§ 2°** VETADO.
 
 **§ 3°** A regularização das pendências resultará reativação do pagamento da remuneração ou do benefício no prazo máximo de 5 (cinco) dias úteis, contado da comprovação da regularização, independentemente do fechamento ou processamento da folha de pagamento ordinária, assegurado o pagamento dos valores que permaneceram suspensos.
-
-Lei N° 6.485, DE 14 DE JULHO DE 2026. (74479351) SEI 0031.002888/2023-52 / pg. 1
 
 **§ 4°** O pagamento de valores retroativos resultantes da suspensão ocorrerá sem incidência de juros e correção monetária quando a pendência for imputável exclusivamente ao militar ativo, inativo ou pensionista.
 
@@ -70,8 +66,6 @@ Lei N° 6.485, DE 14 DE JULHO DE 2026. (74479351) SEI 0031.002888/2023-52 / pg. 
 **§ 6°** A transferência prevista neste artigo não gera direito à promoção, remuneração do grau hierárquico superior ou qualquer outra vantagem não incorporada proporcionalmente aos proventos calculados na forma desta Lei.
 
 **Art. 11-A.** VETADO.
-
-Lei N° 6.485, DE 14 DE JULHO DE 2026. (74479351) SEI 0031.002888/2023-52 / pg. 2
 
 **§ 1°** VETADO.
 
@@ -115,11 +109,7 @@ III - da integração eletrônica dos dados com os sistemas corporativos dos ór
 
 **§ 2°** Compete à respectiva instituição militar:
 
-I - realizar a coleta, validação, armazenamento, auditoria e manutenção dos dados cadastrais
-
-Lei N° 6.485, DE 14 DE JULHO DE 2026. (74479351) SEI 0031.002888/2023-52 / pg. 3
-
-e dos registros de comprovação de vida;
+I - realizar a coleta, validação, armazenamento, auditoria e manutenção dos dados cadastrais e dos registros de comprovação de vida;
 
 II - garantir a segurança da informação e a proteção dos dados pessoais em seus sistemas corporativos, observada a legislação vigente; e
 
@@ -138,9 +128,3 @@ Rondônia, 14 de julho de 2026; 205° da Independência e 138° da República.
 ALEXANDRE MIGUEL Governador em exercício
 
 Documento assinado eletronicamente por ALEXANDRE MIGUEL, Governador em Exercício, em 15/07/2026, às 13:54, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 74479351 e o código CRC FDA0604B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0031.002888/2023-52 SEI nº 74479351
-
-Lei N° 6.485, DE 14 DE JULHO DE 2026. (74479351) SEI 0031.002888/2023-52 / pg. 4

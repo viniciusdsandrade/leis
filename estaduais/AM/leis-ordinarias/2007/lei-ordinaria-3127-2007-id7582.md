@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.127, de 10 de maio de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3127 de 10/05/2007
 
 DISPÕE sobre a transformação da empresa SOCIEDADE DE NAVEGAÇÃO, PORTOS E HIDROVIAS – SNPH em autarquia, e dá outras providências. (Reproduzida no D.Of. nº 31.100 de 14.05.07.)

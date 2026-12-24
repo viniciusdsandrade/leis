@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.251, de 28 de abril de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3251 de 28/04/2008
 
 DISPÕE sobre o vencimento base e a gratificação de produtividade de saúde dos servidores integrantes do Quadro de Pessoal Permanente do Sistema Estadual de Saúde, que especifica.
@@ -54,5 +52,3 @@ d) Nível Elementar: R$ 543,50 (quinhentos e quarenta e três reais e cinqüenta
 **Art. 4.º** Ficam mantidas aos servidores alcançados por esta Lei as demais parcelas remuneratórias constantes da Lei n.º 2.383, de 18 de março de 1996.
 
 **Art. 5.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1.º de março de 2008.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

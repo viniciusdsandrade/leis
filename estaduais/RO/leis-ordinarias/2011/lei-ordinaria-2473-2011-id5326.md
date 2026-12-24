@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2473, DE 25 DE MAIO DE 2011. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 5.000.000,00, em favor do Fundo Estadual de Saúde, para serem aplicados nas obras de conclusão do Hospital São Daniel Comboni, no Município de Cacoal.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

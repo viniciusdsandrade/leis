@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.840, de 28 de dezembro de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1840, DE 28 DE DEZEMBRO DE 2007.
 
 Acrescenta dispositivo à Lei n° 301, de 21 de dezembro de 1990, na forma que específica.

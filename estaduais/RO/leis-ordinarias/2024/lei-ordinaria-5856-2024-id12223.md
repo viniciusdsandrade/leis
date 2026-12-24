@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 166 Disponibilização: 04/09/2024 Publicação: 04/09/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.856, DE 4 DE SETEMBRO DE 2024. Institui o Sistema Transcolar Rural como meio oficial de gerenciamento de informações do Transporte Escolar do estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -54,8 +52,6 @@ b) quando o Município praticar alguma das condutas a que se refere o art. 6°.
 
 **Art. 5°** A rede estadual e a rede municipal serão responsáveis pela geolocalização de cada aluno e escola, para que seja desenvolvida a malha viária e hidroviária a ser utilizada para o transporte dos alunos.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54121457&inf… 1/2
-
 **Art. 6°** Será suspenso o acesso ao Sistema Transcolar Rural o município que:
 
 I - utilizar o software em desacordo com os objetivos e as normas estabelecidas em Termo de Cooperação Técnica para execução do sistema;
@@ -81,9 +77,3 @@ Palácio do Governo do Estado de Rondônia, em 4 de setembro de 2024, 136° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/09/2024, às 12:38, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052484420 e o código CRC 87F0EDDC.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0029.068730/2023-94 SEI nº 0052484420
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54121457&inf… 2/2

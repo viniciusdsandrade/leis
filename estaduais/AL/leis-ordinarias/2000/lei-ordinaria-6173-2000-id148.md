@@ -15,10 +15,6 @@ revogada: true
 ---
 # LEI ORDINARIA nº 6.173, de 31 de julho de 2000
 
-**ESTADO DE ALAGOAS**
-
-**GABINETE DO GOVERNADOR**
-
 **LEI N.º 6.173, DE 31 DE JULHO DE 2000**.
 
 **(Revogada pelo art. 31 da Lei nº 6.423, de 17/12/2003)**

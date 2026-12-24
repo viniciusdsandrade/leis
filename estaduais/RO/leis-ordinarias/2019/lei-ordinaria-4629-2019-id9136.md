@@ -39,8 +39,6 @@ ASSISTÊNCIA SOCIAL - FEAS FORTALECER A GESTÃO DO SISTEMA ÚNICO DE
 
 4490 ASSISTÊNCIA SOCIAL - SUAS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9775363&infr... 1/2
-
 ANEXO II CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO Fonte de
 
 Tipo
@@ -49,4 +47,4 @@ TRANSFERÊNCIAS DE RECURSOS DO FUNDO NACIONAL DE
 
 A 17180411 ASSISTÊNCIA SOCIAL- FNAS - PRINCIPAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 30/10/2019, às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. : A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8618341 e o código CRC 752DDA8D. SEl n° 8618341 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.450437/2019-10 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9775363&infr... 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 30/10/2019, às 16:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. :  SEl n° 8618341 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.450437/2019-10

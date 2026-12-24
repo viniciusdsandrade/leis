@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.412, de 15 de março de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.412, DE 15 DE MARÇO DE 2021.
 
 ALTERA a Lei Ordinária n. 5.143, de 26 de março de 2020, que “PROÍBE que as concessionárias de serviços públicos de água e energia elétrica realizem o corte do fornecimento residencial de seus serviços por falta de pagamento, em situações de extrema gravidade social, incluindo pandemias”.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** Acrescenta o artigo 5.º à Lei Ordinária n. 5.143, de 26 de março de 2020, com a seguinte redação: “Art. 5.º Caberá ao PROCON/AM a fiscalização para o cumprimento das disposições e a aplicação de penalidade de multa prevista no parágrafo único do artigo 1º desta Lei, respeitando sempre o princípio do contraditório e ampla defesa no procedimento administrativo.”
 
 **Art. 3.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

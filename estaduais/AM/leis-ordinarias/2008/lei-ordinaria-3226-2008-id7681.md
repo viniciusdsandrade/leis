@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.226, de 04 de março de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3226 de 04/03/2008
 
 DISPÕE sobre o Plano de Cargos, Carreira e Salários dos Servidores e Serventuários dos Órgãos do Poder Judiciário do Estado do Amazonas. Estabelece as diretrizes básicas para a administração de pessoal, introduz modificações nas normas anteriores e dá outras providências.

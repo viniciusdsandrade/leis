@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 64, de 18 de novembro de 2008
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 064/2008
 
 Dá nova redação ao § 3° do artigo 34 e acrescenta parágrafo único ao artigo 63 da Constituição Estadual.

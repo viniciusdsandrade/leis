@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 973, de 13 de julho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 973, DE 13 DE JULHO DE 2021.
 
 RECONHECE, para os fins do art. 65 da
@@ -37,5 +35,3 @@ Decreto com o objetivo de acompanhar a situação fiscal e a execução orçamen
 **Art. 3.º** A Comissão de Assuntos Econômicos e a Comissão de Saúde, técnicas e permanentes desta Casa, ficam responsáveis por, conjuntamente, acompanhar e fiscalizar o reconhecimento da calamidade pública no Estado do Amazonas.
 
 **Art. 4.º** Este Decreto Legislativo entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

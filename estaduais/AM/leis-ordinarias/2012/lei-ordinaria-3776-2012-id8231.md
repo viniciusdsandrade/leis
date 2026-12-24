@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.776, de 10 de julho de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3776 de 10/07/2012
 
 ALTERA, na forma que especifica, a remuneração dos policiais e bombeiros militares do Estado do Amazonas, constante do Anexo I da Lei n. 3.725, de 19 de março de 2012.

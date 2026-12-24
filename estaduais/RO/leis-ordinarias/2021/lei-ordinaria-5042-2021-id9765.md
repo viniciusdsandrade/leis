@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 132 Disponibilização: 01/07/2021 Publicação: 01/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.042, DE 1° DE JULHO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação e Crédito Adicional Especial por Anulação, até o valor de R$ 22.220.049,28, e cria Ação, em favor da Unidade Orçamentária Secretaria de Estado de Segurança, Defesa e Cidadania - SESDEC.
@@ -39,8 +37,6 @@ MARCOS JOSÉ ROCHA DO SANTOS Governador
 
 ## ANEXO I
 
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21108719&infra\_… 1/5
-
 CRÉDITO POR ANULAÇÃO REDUZ
 
 SECRETARIA DE ESTADO DE 22.220.049,28 SEGURANÇA, DEFESA E
@@ -59,8 +55,6 @@ SECRETARIA DE ESTADO DE 22.220.049,28 SEGURANÇA, DEFESA E
 
 ## ANEXO II
 
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21108719&infra\_… 2/5
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 SECRETARIA DE ESTADO DE 21.966.288,00 SEGURANÇA, DEFESA E
@@ -78,8 +72,6 @@ SECRETARIA DE ESTADO DE 21.966.288,00 SEGURANÇA, DEFESA E
 15.001.06.183.1015.2147 319013 0100 1.380,00 PESSOAL ATIVO E ENCARGOS SOCIAIS - PC 319016 0100 61.000,00
 
 15.001.06.183.1015.2149 339046 0100 225.000,00 COM AUXÍLIOS - PC 339049 0100 470.000,00 339093 0100 4.920.000,00
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21108719&infra\_… 3/5
 
 339008 0100 16.500,00
 
@@ -107,7 +99,7 @@ UNIDADE ORÇAMENTÁRIA: 15001 - SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E
 
 PROGRAMA: 1015 - GESTÃO ADMINISTRATIVA DO PODER EXECUTIVO
 
-AÇÃO 1490 - REALIZAR PAGAMENTOS DE PROFISSIONAIS TEMPORÁRIOS https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21108719&infra\_… 4/5
+AÇÃO 1490 - REALIZAR PAGAMENTOS DE PROFISSIONAIS TEMPORÁRIOS
 
 Tipo: Projeto.
 
@@ -132,9 +124,3 @@ O produto desta ação em relação aos totais de meta física, é: não cumulat
 Programa PDES: Diretriz 04 e Programa 001 - Apoio à Modernização da Gestão Pública.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2021, às 11:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018966679 e o código CRC 53873F2A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.216289/2021-12 SEI nº 0018966679
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21108719&infra\_… 5/5

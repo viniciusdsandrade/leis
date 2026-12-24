@@ -41,7 +41,7 @@ IV - aos meios de comunicação de massa, colaborar de maneira ativa e permanent
 
 V- às empresas, entidades de classe, instituições públicas e privadas, oportunizar programas destinados à capacitação dos trabalhadores, visando à melhoria e ao controle efetivo sobre o ambiente de trabalho, e também como sobre as repercussões do processo produtivo no meio ambiente; e
 
-VI - à sociedade como um todo, manter atenção permanente à formação de valores, atitudes e habilidades que propiciem a atuação individual e coletiva voltada para a prevenção, identificação e a https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9452387&infr... 1/6
+VI - à sociedade como um todo, manter atenção permanente à formação de valores, atitudes e habilidades que propiciem a atuação individual e coletiva voltada para a prevenção, identificação e a
 
 solução de problemas ambientais.
 
@@ -83,7 +83,7 @@ VII - o fortalecimento da cidadania, autodeterminação dos povos e solidariedad
 
 ##### Seção I Das Disposições Gerais
 
-**Art. 7°.** Fica instituída a Política Estadual de Educação Ambiental. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9452387 &infr.. 2/6
+**Art. 7°.** Fica instituída a Política Estadual de Educação Ambiental. &infr.. 2/6
 
 **Art. 8º.** A Política Estadual de Educação Ambiental envolve, em sua esfera de ação, as instituições educacionais públicas e privadas dos sistemas de ensino, os órgãos públicos do Estado e dos Municípios e organizações não governamentais, com atuação em educação ambiental.
 
@@ -127,7 +127,7 @@ VI - a montagem de uma rede de banco de dados e imagens, para o apoio às açõe
 
 **§ 4º.** A aplicação dos recursos destinados à educação ambiental, obedecerá aos ordenamentos de origem.
 
-##### Seção II https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=9452387&infr... 3/6
+##### Seção II
 
 Da Educação Ambiental no Ensino Formal
 
@@ -167,7 +167,7 @@ VII - a educação para o ecoturismo.
 
 #### CAPÍTULO III DA EXECUÇÃO DA POLÍTICA ESTADUAL DE EDUCAÇÃO AMBIENTAL
 
-##### Seção I Da Educação Ambiental Formal https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=9452387&infr... 4/6
+##### Seção I Da Educação Ambiental Formal
 
 **Art. 13.** A coordenação da Política Estadual de Educação Ambiental Formal ficará a cargo dos mantenedores das Instituições Educacionais.
 
@@ -203,10 +203,10 @@ IV - economicidade, medida pela relação entre a magnitude dos recursos a aloca
 
 **Parágrafo único.** A eleição a que se refere o caput deste artigo contemplará, de forma equânime, os planos, programas e projetos para as diferentes regiões do Estado.
 
-**Art. 18.** Os programas de assistência técnica e financeira relativos ao meio ambiente e à educação ambiental não formal, nas esferas estadual e municipal, devem alocar recursos às ações de educação ambiental não formal. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9452387&infr... 5/6
+**Art. 18.** Os programas de assistência técnica e financeira relativos ao meio ambiente e à educação ambiental não formal, nas esferas estadual e municipal, devem alocar recursos às ações de educação ambiental não formal.
 
 #### CAPÍTULO IV DAS DISPOSIÇÕES FINAIS
 
 **Art. 19.** O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias de sua publicação e instituirá o Fórum Estadual de Educação Ambiental Formal e Não Formal, com a participação do Conselho Estadual de Política Ambiental - CONSEPA, do Conselho Estadual de Educação - CEE e de outras instituições afins e interessadas no desenvolvimento das políticas de que trata esta Lei.
 
-**Art. 20.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 15 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 15/10/2019, às 13:37, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8324864 e o código CRC CDE4A716. SEl n° 8324864 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0028.178452/2018-25 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9452387&infr... 6/6
+**Art. 20.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 15 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 15/10/2019, às 13:37, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. eletronica  SEl n° 8324864 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0028.178452/2018-25

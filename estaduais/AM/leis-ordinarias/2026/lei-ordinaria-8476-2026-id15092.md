@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.476, de 14 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 8.476, DE 14 DE JULHO DE 2026.
 
 DISPÕE sobre a validade do laudo médico que atesta a síndrome de fibromialgia.
@@ -44,5 +42,3 @@ III – tratamento médico de caráter contínuo.
 **Art. 6º** O paciente deverá apresentar, junto ao laudo, documento de identificação original.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

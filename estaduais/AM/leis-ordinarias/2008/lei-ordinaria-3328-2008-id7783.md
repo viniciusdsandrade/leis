@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.328, de 23 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3328 de 23/12/2008
 
 ALTERA, na forma que especifica, a Lei n.º 352, de 16 de dezembro de 1965, que doa terras ao Instituto Nacional de Colonização e Reforma Agrária - INCRA, e dá outras providências.

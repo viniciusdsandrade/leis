@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.085, de 16 de agosto de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3085 de 16/08/2006
 
 DISPÕE sobre a realização da Semana de Conscientização e Incentivo a Doação de Córneas na Escola, integrando o calendário escolar da Secretaria de Estado da Educação e Qualidade do Ensino, e dá outras providências.
@@ -30,5 +28,3 @@ DISPÕE sobre a realização da Semana de Conscientização e Incentivo a Doaç�
 **Art. 4°** - Revogam-se as disposições em contrário.
 
 **Art. 5°** - Esta Lei entrará em vigor a partir da data de sua publicação. P
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

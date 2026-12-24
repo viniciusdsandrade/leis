@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 314, de 02 de maio de 1986
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 314 de 02/05/1986
 
 Ementa:
@@ -42,5 +40,3 @@ PARÁGRAFO ÚNICO – Os valores fixados na Tabela Anexa, terão validade a part
 TABELA ANEXA
 
 MANDATÁRIO SUBSÍDIO (Cz$ 1,00) REPRESENTAÇÕES (Cz$ 1,00) DIÁRIAS (Cz$ 1,00) GOVERNADOR 19.425,08 19.425,08 1.295,01 VICE-GOVERNADOR 13.597,56 13.597,56 906,50
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

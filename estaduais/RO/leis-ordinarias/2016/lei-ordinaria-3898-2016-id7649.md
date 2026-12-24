@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.898 , DE 29 DE AGOSTO DE 2016. Institui o Setembro Verde, mês da Doação de Orgãos no Estado de Rondônia. O VICE-GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°.** Fica instituído no Estado de Rondônia o mês de Doações de Órgãos, denominado Setembro Verde.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.225, de 27 de fevereiro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3225 de 27/02/2008
 
 DISPÕE sobre a criação do Conselho Estadual de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - Conselho do FUNDEB.

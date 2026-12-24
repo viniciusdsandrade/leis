@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.823, de 30 de dezembro de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1823 de 30/12/1987
 
 DISPÕE sobre o Estatuto do Magistério Superior do Instituto de Tecnologia do Amazônia. (\*) REPRODUZIDO D.Of. nº 26.409, de 27.01.87. (\*) REPRODUZIDO D.Of. nº 26.445, de 22.03.88. (\*) REPRODUZIDO d.Of. nº 26.499, de 13.06.88.

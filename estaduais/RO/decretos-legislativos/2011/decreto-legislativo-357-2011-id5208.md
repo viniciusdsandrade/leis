@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 357, de 17 de fevereiro de 2011
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 357, DE 17 DE FEVEREIRO DE 2011.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor José Roberto Tadros.

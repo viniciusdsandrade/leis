@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 228, de 08 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR N. 228, DE 8 DE ABRIL DE 2022.
 
 ALTERA os artigos 67 e 433-B da
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único.** A eleição dos dirigentes do Tribunal de Justiça ocorrerá, no mínimo, 60 (sessenta) dias antes do término do mandato dos antecessores.” “Art. 433-A. No dia 3 de maio de 2022, será realizada eleição extraordinária para os cargos de Presidente, Vice-Presidente e Corregedor- Geral de Justiça do Tribunal de Justiça do Estado do Amazonas para exercer mandato temporário no período de 4 de julho de 2022 a 1º de janeiro de 2023. ...............................................................................................................” “Art. 433-B. A eleição para os cargos diretivos do Tribunal de Justiça do Estado do Amazonas de que trata parágrafo único do art. 67 desta Lei, eleição ordinária de 2022, será realizada no prazo mínimo de antecedência de 60 (sessenta) dias, contados do dia 02 de janeiro de 2023.”
 
 **Art. 2º** Esta Lei Complementar entra em vigor a contar de 4 de abril de 2022, revogadas as disposições em contrário.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

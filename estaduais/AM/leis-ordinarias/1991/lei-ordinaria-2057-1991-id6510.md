@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.057, de 19 de julho de 1991
 
-PODER LEGISLATIVO
-
 LEI Nº 2057 de 19/07/1991
 
 CORRIGE as Tabelas de Vencimentos dos Funcionários e Servidores do Poder Judiciário do Estado do Amazonas.

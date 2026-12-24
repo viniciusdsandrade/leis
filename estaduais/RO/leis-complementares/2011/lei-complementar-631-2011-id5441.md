@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N.631, DE 31 DE AGOSTO DE 2011. Altera e acrescenta dispositivos à Lei Complementar n° 283, de 14 de agosto de 2003.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar: °. O inciso II do artigo 5° da Lei Complementar n° 283 de 14 de agosto de 2003, passa a

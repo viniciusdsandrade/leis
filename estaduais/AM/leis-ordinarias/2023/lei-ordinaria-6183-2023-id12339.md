@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.183, de 03 de janeiro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.183, DE 3 DE JANEIRO DE 2023.
 
 RECONHECE o risco da atividade e a efetiva necessidade do porte de armas de fogo aos Oficiais de Justiça nos termos do inciso VI do artigo 6º da Lei Federal nº 10.826, de 22 de dezembro de 2003.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** O Poder Executivo, dentro do prazo de 90 (noventa) dias, regulamentará a presente Lei e estabelecerá os critérios para sua implementação e cumprimento.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

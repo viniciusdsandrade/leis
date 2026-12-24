@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 164 Disponibilização: 29/08/2025 Publicação: 29/08/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.145, DE 29 DE AGOSTO DE 2025. Altera e acresce dispositivos à Lei n° 1.221, de 22 de setembro de 2003.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -36,8 +34,6 @@ V - doações, transferências, créditos, contribuições e subvenções, inclu
 VI - taxas provenientes de bilhetes de passagem terrestres, aéreo, fluvial e Ficha Nacional de Registro de Hóspedes;
 
 **Art. 3°** O Fundo para o Desenvolvimento do Turismo do Estado de Rondônia será dotado de conta própria com movimentação descentralizada, vinculado orçamentariamente ao órgão competente pelo turismo estadual.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65887268&inf… 1/2
 
 **Art. 4°** O Fundo para o Desenvolvimento do Turismo do Estado de Rondônia será administrado e gerido pelo órgão competente pelo turismo estadual, deliberado pelo Conselho Estadual de Turismo, conforme a Lei Complementar n° 1.031, de 22 de agosto de 2019, que “Cria o Conselho Estadual de Turismo - CONSETUR, no âmbito da Superintendência Estadual de Turismo - SETUR.”, e acompanhados por uma Comissão de Contas, integrada por 3 (três) membros titulares e 3 (três) suplentes indicados pelo Conselho Estadual de Turismo, entre servidores do Estado, que se disponham em prestar esses serviços igualmente de forma voluntária, sem prejuízos das funções e remunerações que percebam em seus órgãos de origem.
 
@@ -62,9 +58,3 @@ Rondônia, 29 de agosto de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/08/2025, às 14:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063648408 e o código CRC 8D814097.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0038.000898/2023-93 SEI nº 0063648408
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=65887268&inf… 2/2

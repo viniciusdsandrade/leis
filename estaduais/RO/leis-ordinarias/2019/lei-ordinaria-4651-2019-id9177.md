@@ -45,7 +45,7 @@ COORDENAR A IMPLANTAÇÃO DE DESENVOLVIMENTO REGIONAL 230.610,00
 
 DESCENTRALIZADO SUPERINTENDÊNCIA ESTADUAL DE
 
-GESTÃO DE PESSOAS - SEGEP https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10120577&in... 1/3
+GESTÃO DE PESSOAS - SEGEP
 
 ASSEGURAR O PAGAMENTO DE 13.006.04.122.1015.0142 PESSOAL INATIVO E PENSIONISTAS
 
@@ -91,7 +91,7 @@ PRECURADORIA GERAL DO ESTADO - 350.000,00
 
 11.003.04.122.1015.2234
 
-2/3 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10120577&in...
+2/3
 
 CONTROLADORIA GERAL DO ESTADO
 
@@ -113,4 +113,4 @@ ENTIDADE AUTARQUICA DE ASSISTÊNCIA TÉCNICA E EXTENSÃO 375.900,00 RURAL DO EST
 
 375.900,00 19.025.20.122.2024.2087 4490
 
-sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/11/2019, às 16:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017 assinatura eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 8932889 e o código CRC 3EEOC7DB. Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.475712/2019-08 SEl n° 8932889 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10120577&in... 3/3
+sei! Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/11/2019, às 16:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017 assinatura eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.475712/2019-08 SEl n° 8932889

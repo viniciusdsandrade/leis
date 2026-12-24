@@ -69,8 +69,6 @@ gens de caráter pessoal previstas no Estatuto dos Funcionários PÚ blicos Civi
 
 \_
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 Aft. 4Q - Ficam criados e incorporados no Anexo
 
 I - ASSISTÊNCIA INTERMEDIÁRIA - da Lei NQ 76, de 03 de dezembro

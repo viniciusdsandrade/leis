@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.559, de 02 de março de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.559, DE 2 DE MARÇO DE 2018.
 
 DISPÕE sobre o ensino da Linguagem Brasileira de Sinais - LIBRAS, no ensino médio da Rede Pública de Ensino do Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3.º** O Governo do Estado do Amazonas regulamentará esta Lei.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

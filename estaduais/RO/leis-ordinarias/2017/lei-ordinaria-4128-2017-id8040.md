@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 d~lt IO'Õ 11::t-- ---
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.128, DE 24 DE AGOSTO DE 2017.
 
 Declara de utilidade pública à Associação Evangélica Vencedores por Cristo, com sede no Município de Presidente Médici.

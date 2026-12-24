@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-28/11/2019 SEI/ABC - 9039879 - Lei Diário Oficial do Estado de Rondônia n° 220 Disponibilização: 25/11/2019 Publicação: 25/11/2019 Governo do Estado de RONDÔNIA GOVERNADORIA - CASA CIVIL
+Diário Oficial do Estado de Rondônia n° 220 Disponibilização: 25/11/2019 Publicação: 25/11/2019 Governo do Estado de RONDÔNIA GOVERNADORIA - CASA CIVIL
 
 LEI N°4.658, DE 22 DE NOVEMBRO DE 2019. Autoriza e disciplina o uso de Veículos Aéreos órgãos Tripulados segurança pública, no ambilo do Estado de (Vants) Rondônia.
 

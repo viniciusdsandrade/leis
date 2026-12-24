@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.765, de 10 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.765, DE 10 DE JANEIRO DE 2024.
 
 PROÍBE ações de telemarketing via ligação telefônica realizada por bots, robôs ou qualquer programa de software que execute tarefas automatizadas, repetitivas e pré-definidas no Estado do Amazonas.
@@ -46,5 +44,3 @@ V – bancos e instituições financeiras.
 **Art. 4º** O Poder Executivo poderá regulamentar a presente Lei, fins de lhe assegurar a sua devida execução.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

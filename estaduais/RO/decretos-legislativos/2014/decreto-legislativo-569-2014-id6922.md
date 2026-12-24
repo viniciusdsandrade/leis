@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 Autor ?f fI-01 rY}'U/rlA-o D. O. nol> Ale; de~/-11-'~
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 569, DE 12 DE NOVEMBRO DE 2014.
 
 Concede a Medalha do Mérito Legislativo ao Senhor José Aparecido Gonçalves.

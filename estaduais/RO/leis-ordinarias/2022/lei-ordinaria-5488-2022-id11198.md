@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 241 Disponibilização: 20/12/2022 Publicação: 19/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.488, DE 19 DE DEZEMBRO DE 2022. Regulamenta a prescrição punitiva no âmbito administrativo do Poder Executivo Estadual, Legislativo e Judiciário, na administração direta e indireta, no exercício do poder de polícia, ou em face dos ilícitos sujeitos a sua fiscalização, objetivando apurar infração à legislação em vigor, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -48,8 +46,6 @@ I - da data do fato gerador, da data em que foi praticado o ato ou, no caso de i
 II - da data em que as contas deveriam ter sido prestadas, no caso de omissão de prestação de contas;
 
 III - da data da apresentação da prestação de contas ao órgão competente para a sua análise inicial;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34986058&inf… 1/3
 
 IV - do recebimento da denúncia, da representação pelo órgão competente ou pelos órgãos de controle interno, quanto às apurações decorrentes de processos dessas naturezas;
 
@@ -95,8 +91,6 @@ V - no período em que, o juízo do órgão competente, determinar a suspensão 
 
 #### CAPÍTULO II DOS EFEITOS DO RECONHECIMENTO DA PRESCRIÇÃO
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34986058&inf… 2/3
-
 **Art. 11.** A ocorrência de prescrição será aferida, de ofício ou por provocação do interessado, em qualquer fase do processo.
 
 **Art. 12.** Reconhecida pelo Tribunal a prescrição da pretensão punitiva e da pretensão ressarcitória em relação à totalidade das irregularidades, o processo deverá ser arquivado.
@@ -118,9 +112,3 @@ Palácio do Governo do Estado de Rondônia, em 19 de dezembro de 2022, 135° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/12/2022, às 19:48, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034495866 e o código CRC 89DEBB21.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.072125/2022-13 SEI nº 0034495866
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34986058&inf… 3/3

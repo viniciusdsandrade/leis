@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.143, de 06 de julho de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2143 de 06/07/1992
 
 CORRIGE os vencimentos, salários, proventos dos funcionários das Secretarias de Justiça, Corregedoria Geral de Justiça, Vara Especializada de Menores a Serventuários de Justiça

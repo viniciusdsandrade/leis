@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 159 Disponibilização: 22/08/2022 Publicação: 19/08/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.412, DE 19 DE AGOSTO DE 2022. Altera, acresce e revoga dispositivos da Lei n° 5.280, de 12 de janeiro de 2022.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -52,8 +50,6 @@ XIX - canais de derivação: valetas ou tubulações que levam a água de um cur
 ...........................................................................................................................
 
 **Art. 19.** ............................................................................................................
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=31666332&inf… 1/5
 
 **§ 1°** A utilização de espécies alóctones ou exóticas, nos casos em que é admitida, somente será autorizada em ambiente terrestre e fora de área de preservação permanente.
 
@@ -109,8 +105,6 @@ VI - piscicultor de pesque-pague: aquele que cultiva ou adquire peixe vivo, oriu
 
 ..........................................................................................................................
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=31666332&inf… 2/5
-
 VII - não possua dimensão superior a 10 (dez) hectares de lâmina d’água, no caso de empreendimento de médio porte com baixo potencial de severidade das espécies.
 
 ...........................................................................................................................
@@ -163,8 +157,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRITÉRIOS DE PORTE E DE POTENCIAL DE SEVERIDADE DAS ESPÉCIES PARA CLASSIFICAÇÃO DOS EMPREENDIMENTOS AQUÍCOLAS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=31666332&inf… 3/5
-
 Tabela 1 - Porte do empreendimento aquícola
 
 Porte Unidade Item Atividade Pequeno Médio Grande Taxa de Medida (P) (M) (G) Carcinicultura de água doce e 5,00 a 1 Piscicultura em viveiros Área (ha) <5,00 >50,00 Anexo II 50,00 escavados Carcinicultura de água doce e 1.000 Volume 2 Piscicultura em tanques-rede ou <1.000 a >5.000 Anexo II (m³) tanque- revestido 5.000 400 a 3 Ranicultura e formas jovens Área (m²) <400 >1.200 Anexo II 1.200 5,00 a 4 Malacocultura Área (ha) <5,00 >30,00 Anexo II 30,00 10,00 5 Algicultura Área (ha) <10,00 a >40,00 Anexo II 40,00
@@ -192,11 +184,3 @@ de porte grande
 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/08/2022, às 13:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0031380732 e o código CRC 469DC12C.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=31666332&inf… 4/5
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0025.068926/2022-38 SEI nº 0031380732
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=31666332&inf… 5/5

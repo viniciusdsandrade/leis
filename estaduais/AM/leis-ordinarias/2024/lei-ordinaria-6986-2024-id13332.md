@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.986, de 11 de julho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.986, DE 11 DE JULHO DE 2024.
 
 PROÍBE que os consumidores de água e luz sejam cobrados com base em estimativa e/ou média de consumo anterior no Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2º** O disposto nesta Lei aplica-se aos prestadores de serviços e concessionárias de serviços públicos responsáveis pelo fornecimento de água e energia elétrica que atuam no Estado do Amazonas.
 
 **Art. 3º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

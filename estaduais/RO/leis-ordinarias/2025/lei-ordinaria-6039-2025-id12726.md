@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 97 Disponibilização: 26/05/2025 Publicação: 26/05/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.039, DE 26 DE MAIO DE 2025.
 
 Altera e acresce dispositivos à Lei n° 1.860, de 10 de janeiro de 2008.
@@ -32,8 +30,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 **Art. 3°** Todo ato administrativo resultante de assédio moral e sexual no trabalho é nulo de pleno direito.
 
 **Art. 4°** O assédio moral e sexual no trabalho praticado por agente que exerça função de autoridade nos termos desta Lei, é infração grave e sujeitará o infrator às seguintes penalidades:
-
-Lei N° 6.039, DE 26 DE MAIO DE 2025. (0060454114) SEI 0005.003133/2024-73 / pg. 1
 
 **Art. 5°** Por provocação da parte ofendida ou de ofício pela autoridade que tiver conhecimento da prática de assédio moral e sexual no trabalho, será promovida sua imediata apuração, mediante sindicância ou processo administrativo.
 
@@ -69,8 +65,6 @@ XI - pedidos explícitos da prática de atos libidinosos; e
 
 XII - praticar o crime de importunação sexual, previsto no art. 215-A do Decreto-Lei n° 2.848, de 7 de dezembro de 1940 - Código Penal.
 
-Lei N° 6.039, DE 26 DE MAIO DE 2025. (0060454114) SEI 0005.003133/2024-73 / pg. 2
-
 **Parágrafo único.** As atitudes descritas neste artigo são meramente exemplificativas, estendendo-se a todo e qualquer comportamento sexual, seja ele físico, verbal ou escrito, que cause perturbação ou constrangimento, e crie um ambiente intimidativo, hostil, humilhante e desestabilizador.
 
 2°-B Se a conduta tiver natureza sexual e não for bem vinda pela pessoa que recebe, e, provavelmente, gerar ofensa, humilhação ou intimidação, será considerado assédio sexual, independentemente da motivação do assediador.
@@ -86,9 +80,3 @@ Rondônia, 26 de maio de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 26/05/2025, às 11:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0060454114 e o código CRC A36C550E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003133/2024-73 SEI nº 0060454114
-
-Lei N° 6.039, DE 26 DE MAIO DE 2025. (0060454114) SEI 0005.003133/2024-73 / pg. 3

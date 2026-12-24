@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.782, de 07 de março de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.782, DE 7 DE MARÇO DE 2024. ALTERA, na forma que especifica, a Lei nº 5.754 de 23 de dezembro de 2021, que “INSTITUI o Programa de Assistência Familiar no âmbito do Estado do Amazonas, e dá outras providências”, e dá outras providências.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -26,5 +24,3 @@ DECRETA:
 **§ 2º** Os preços de referência para a execução desta Lei serão praticados através da Tabela de Produtos Regionais da Agência de Desenvolvimento Sustentável do Amazonas – ADS, disposta em Portaria, a ser divulgada no sítio eletrônico da Agência.”
 
 **Art. 2º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 171 Disponibilização: 09/09/2025 Publicação: 09/09/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.150, DE 8 DE SETEMBRO DE 2025.
 
 Institui o Programa de Recuperação de Créditos de ICMS da Fazenda Pública Estadual - Refaz ICMS.
@@ -44,8 +42,6 @@ II - pagamento à vista ou parcelado do crédito tributário.
 art. 5°, para pagamento da multa punitiva, fica condicionada ao pagamento do imposto lançado.
 
 **§ 2°** A parcela do crédito tributário referente ao imposto deverá ser recolhida, conforme a modalidade do benefício escolhida entre os incisos I a VII do art. 5°, por meio de Documento de Arrecadação de Receitas Estaduais - DARE, pago antecipadamente a parcela referente à multa pecuniária, a
-
-Lei N° 6.150, DE 8 DE SETEMBRO DE 2025. (0063649133) SEI 0030.013682/2023-68 / pg. 1
 
 qual somente será disponibilizada para pagamento na mesma modalidade escolhida para o pagamento do imposto.
 
@@ -81,8 +77,6 @@ I - R$ 600,00 (seiscentos reais), para os contribuintes enquadrados no regime no
 
 II - R$ 400,00 (quatrocentos reais), para os contribuintes optantes pelo Regime Especial
 
-Lei N° 6.150, DE 8 DE SETEMBRO DE 2025. (0063649133) SEI 0030.013682/2023-68 / pg. 2
-
 Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional; e
 
 III - R$ 200,00 (duzentos reais), para o Microempreendedor Individual - MEI, produtor rural e pessoas físicas.
@@ -115,8 +109,6 @@ V - a inclusão de qualquer débito, anteriormente incluído no programa de parc
 
 **Art. 8°** Tratando de parcelamento ou reparcelamento em curso ou já rescindido efetuado com os benefícios decorrentes dos programas de parcelamento previstos nas Leis n° 2.840, de 2012, n° 3.835, de 2016, n° 4.214, de 2017, n° 4.703, de 2019, n° 4.953, de 2021, e n° 5.621, de 2023, somente será permitida a adesão ao Refaz ICMS para pagamento parcelado, nos termos do art. 5°, desde que a primeira parcela seja de no mínimo 20% (vinte por cento) do valor do saldo devedor.
 
-Lei N° 6.150, DE 8 DE SETEMBRO DE 2025. (0063649133) SEI 0030.013682/2023-68 / pg. 3
-
 **Parágrafo único.** O limite mínimo de que trata o caput não se aplica aos contribuintes que aderiram ao Programa COMPENSA-RO, por meio de pedido administrativo dirigido à Procuradoria Geral do Estado, nos termos do art. 4° da Lei n° 4.200, de 12 de dezembro de 2017.
 
 **Art. 9°** O benefício de que trata esta Lei:
@@ -136,9 +128,3 @@ Rondônia, 8 de setembro de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 08/09/2025, às 18:14, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063649133 e o código CRC F2AA82E3.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.013682/2023-68 SEI nº 0063649133
-
-Lei N° 6.150, DE 8 DE SETEMBRO DE 2025. (0063649133) SEI 0030.013682/2023-68 / pg. 4

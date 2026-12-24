@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.453, de 10 de dezembro de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3453 de 10/12/2009
 
 INSTITUI o PROGRAMA DE REGIONALIZAÇÃO DO MOBILIÁRIO ESCOLAR, no âmbito do Poder Executivo Estadual, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.053, de 05 de julho de 1991
 
-PODER LEGISLATIVO
-
 LEI Nº 2053 de 05/07/1991
 
 CORRIGE a Tabela de Vencimentos dos Funcionários da Assembléia Legislativa (\*) Reproduzida o anexo IV no D. Of. nº 27.278 16.08.91

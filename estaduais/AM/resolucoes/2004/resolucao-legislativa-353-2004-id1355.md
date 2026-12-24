@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 353, de 10 de setembro de 2004
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 353/2004 de 10/09/2004
 
 Ementa: MODIFICA e ADUZ os dispositivos especificados ao Regimento Interno da Assembléia Legislativa do Estado do Amazonas e dá outras providências.

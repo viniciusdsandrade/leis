@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 869, de 03 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 869, DE 3 DE OUTUBRO DE 2019.
 
 APROVA a prestação de Contas do Tribunal de Contas do Estado do Amazonas, referente ao exercício de 2015.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Fica aprovada a prestação de Contas do Tribunal de Contas do Estado do Amazonas, referente ao exercício de 2015.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

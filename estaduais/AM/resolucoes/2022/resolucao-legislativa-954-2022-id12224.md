@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 954, de 15 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 954, DE 13 DE DEZEMBRO DE 2022.
 
 CRIA a Medalha de Artes Marciais Osvaldo Alves, para atletas e personalidades destaques nas artes marciais e esportes de combate.
@@ -44,5 +42,3 @@ III – grampo especial para afixação da Medalha a ser usada na lapela;
 **Art. 7º** A entrega da Medalha será feita pelas mãos do Presidente da Assembleia Legislativa do Estado do Amazonas em solenidade interna.
 
 **Art. 8º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.846, de 05 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.846, DE 5 DE ABRIL DE 2022.
 
 INSTITUI a Campanha Permanente de Inclusão Digital destinada à Pessoa Idosa.

@@ -37,18 +37,16 @@ II - ressalvada a especialidade da Vara Infracional e de Execução de Medidas S
 
 Art. 107.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9518278&infr... 1/3
-
 **Art. 108..** n -
 
 Art. 108-A.
 
 Art. 108-B.
 
-**Art. 108-C** https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9518278&infr... 2/3
+**Art. 108-C**
 
 **Art. 108-D.** П -
 
 **Art. 109** 1 - 1 (uma) Vara Cível genérica, com competência para cumular a Vara Infracional e de Execução de Medidas Socioeducativas, a Vara de Proteção à Infância e Juventude, a Corregedoria Permanente dos Cartórios Extrajudiciais e assuntos de Registros Públicos." (NR)
 
-**Art. 3º.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 21 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 21/10/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código : verificador 8384981 e o código CRC 79153B74. Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.434502/2019-17 SEl n° 8384981 php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9518278&infr... 3/3 https://sei.sistemas.ro.
+**Art. 3º.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 21 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 21/10/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica código : Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.434502/2019-17 SEl n° 8384981 php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9518278&infr... 3/3 https://sei.sistemas.ro.

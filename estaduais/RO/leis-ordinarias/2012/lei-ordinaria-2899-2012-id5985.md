@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.899, de 27 de novembro de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.899 , DE 27 DE NOVEMBRO DE2012.
 
 Dispõe sobre a proibição do uso de celular em instituições financeiras.

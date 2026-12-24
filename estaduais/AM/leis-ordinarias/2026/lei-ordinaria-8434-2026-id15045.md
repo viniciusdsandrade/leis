@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.434, de 30 de junho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.434, DE 30 DE JUNHO DE 2026.
 
 ALTERA, na forma que especifica, a Lei nº 5.620, de 24 de setembro de 2021, que: “INSTITUI a Campanha Permanente de Combate ao Racismo nas Escolas, eventos esportivos e culturais do Estado e cria o Selo Amazonas pela Promoção da Igualdade Racial”.
@@ -38,5 +36,3 @@ VIII – educação contra a naturalização do uso de expressões racistas; e
 IX – prevenção a comportamentos racistas.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.135, de 23 de outubro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.135, DE 23 DE OUTUBRO DE 2024.
 
 CONCEDE o Título de Cidadã do Amazonas à Senhora TATYANA COSTA AMORIM RAMOS, Diretora-Presidente da Fundação de Vigilância em Saúde do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** O Título que se refere o caput deste artigo será outorgado em Reunião Especial a ser realizada no Plenário Ruy Araújo, em dia e hora a serem definidos pela Mesa Diretora da Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 67 Disponibilização: 09/04/2020 Publicação: 08/04/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.728, DE 6 DE ABRIL DE 2020.
 
 Altera dispositivo das Leis n° 4.702 e n° 4.703, ambas de 12 de dezembro de 2019.
@@ -47,14 +45,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Palácio do Governo do Estado de Rondônia, em 6 de abril de 2020, 132º da República.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12257972&in… 1/2
-
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/04/2020, às 20:15, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0010876389 e o código CRC 3E225C81.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.087288/2020-13 SEI nº 0010876389
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12257972&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/04/2020, às 20:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.849, de 18 de novembro de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2849 de 18/11/2003
 
 CONCEDE o Título de Cidadã do Amazonas à Senhora BERENICE MAGALHÃES MARTINS, e dá outras providências.
@@ -24,5 +22,3 @@ CONCEDE o Título de Cidadã do Amazonas à Senhora BERENICE MAGALHÃES MARTINS,
 **Art. 2º** - A comenda citada no art. 1º desta Lei será entregue à homenageada em sessão especial, a ser previamente convocada pela Presidência da Assembléia Legislativa do Estado do Amazonas.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

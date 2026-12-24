@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2026, DE 19 DE JANEIRO DE 2009. Dispõe sobre a obrigatoriedade das seguradoras comunicarem ao DETRAN/RO todos os sinistros de veículos registrados no âmbito do Estado de Rondônia considerados perda total.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

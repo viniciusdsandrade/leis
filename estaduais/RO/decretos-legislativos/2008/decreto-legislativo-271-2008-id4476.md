@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 271, de 12 de dezembro de 2008
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 271, DE 12 DE DEZEMBRO DE 2008.
 
 Concede a Medalha do Mérito Legislativo ao 1° Sargento da Polícia Militar Ivanir Oliveira Cordeiro.

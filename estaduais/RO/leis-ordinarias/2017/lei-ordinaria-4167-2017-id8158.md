@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.167, de 07 de novembro de 2017
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 4.167 ,DE 7 DE NOVEMBRO DE 2017.
 
 Autoriza o Poder Executivo a renegociar as operações de crédito firmadas com recursos do Banco Nacional do Desenvolvimento Econômico e Social - BNDES, ao amparo do artigo 2o da Lei Complementar n° 156, de 28 de dezembro de 2016.

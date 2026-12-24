@@ -28,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA
 **Parágrafo único** - A comenda epigrafada corresponde ao reconhecimento da notável contribuição do homenageado à vida política e social amazonense e será entregue, em Sessão Solene, no Plenário da Assembléia Legislativa do Estado do Amazonas, no dia 04 de novembro de 1998.
 
 **Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.580, de 29 de dezembro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3580 de 29/12/2010
 
 DISPÕE sobre a UNIDADE GESTORA DO PROJETO COPA – UGP COPA, definindo sua finalidade, competência e estrutura organizacional, fixando o seu quadro de cargos comissionados, e estabelece outras providências.

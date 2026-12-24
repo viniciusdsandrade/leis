@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 984, de 01 de julho de 2025
 
-PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 08 de julho de 2025.
-
 DECRETO LEGISLATIVO Nº 984 DE 1º DE JULHO DE 2025 Dispõe sobre a concessão de Título de Cidadão Piauiense à senhora Neuma Brito Figueiredo.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos do artigo 27, inciso V, alínea “g” do Regimento Interno, aprovou e eu, em obediência ao contido no art. 19, do mesmo Regimento, promulgo o seguinte:
@@ -30,12 +28,6 @@ DECRETO LEGISLATIVO
 0, Presidente da ALEPI, em 11/07/2025, às 07:20, conforme horário oficial de Brasília, com
 
 0019053276 e o código CRC D5979D11.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0019053276
-
-SEGOV\_Proposição 0019053276 SEI 00010.008817/2025-73 / pg. 1
-
-EXPEDIENTE 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 09 de julho de 2025.
 
 OFÍCIO PRES. SGM Nº 187/2025
 
@@ -54,7 +46,3 @@ Atenciosamente,
 0, Presidente da ALEPI, em 11/07/2025, às 07:21, conforme horário oficial de Brasília, com
 
 0019081242 e o código CRC 86031D6F.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0019081242
-
-SEGOV\_Expediente 0019081242 SEI 00010.008817/2025-73 / pg. 2

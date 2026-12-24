@@ -16,7 +16,7 @@ baixado_em: 2026-10-15
 
 PORTARIA CGAUT/SUSEP nº 83, de 30 de JUNHO de 2026
 
-O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no ar go I do ar go 36 do Decreto-Lei nº 73, de 21 de novembro de 1966, com base no inciso V do ar go 5º da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta do processo Susep nº 15414.624230/2026-11, resolve:
+O COORDENADOR-GERAL DA COORDENAÇÃO-GERAL DE AUTORIZAÇÕES DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - CGAUT, no uso da competência delegada pelo Superintendente da Susep, por meio da Portaria nº 8.186, de 21 de julho de 2023, tendo em vista o disposto no artigo I do artigo 36 do Decreto-Lei nº 73, de 21 de novembro de 1966, com base no inciso V do artigo 5º da Resolução CNSP nº 422, de 11 de novembro de 2021, e o que consta do processo Susep nº 15414.624230/2026-11, resolve:
 
 **Art. 1º** Fica homologada a destituição e a eleição de administradores de LUIZASEG SEGUROS S.A., CNPJ nº 07.746.953/0001-42, com sede na cidade de São Paulo - SP, conforme deliberado na reunião do conselho de administração realizada em 8 de abril de 2026.
 

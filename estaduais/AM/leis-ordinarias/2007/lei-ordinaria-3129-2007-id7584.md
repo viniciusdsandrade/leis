@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.129, de 23 de maio de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3129 de 23/05/2007
 
 INSTITUI o Dia do Auditor Fiscal de Tributos Estaduais.
@@ -24,5 +22,3 @@ INSTITUI o Dia do Auditor Fiscal de Tributos Estaduais.
 **Parágrafo único.** O Dia do Auditor Fiscal de Tributos Estaduais será comemorado no dia 21 de setembro.
 
 **Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrario.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

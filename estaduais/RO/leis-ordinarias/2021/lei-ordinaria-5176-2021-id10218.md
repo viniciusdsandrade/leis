@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 238 Disponibilização: 06/12/2021 Publicação: 03/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.176, DE 3 DE DEZEMBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 2.430.920,00.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -45,8 +43,6 @@ REMUNERAÇÃO DE 15.001.06.183.1015.2147 319011 0100 2.200.000,00 PESSOAL ATIVO 
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25031110&infra\_si… 1/2
-
 Código Especificação Despesa Fonte Valor de
 
 DE SEGURANÇA, DEFESA 230.920,00
@@ -56,9 +52,3 @@ MANUTENÇÃO 15.001.06.181.2075.2154 339030 0100 230.920,00 OPERACIONAL DA UNIDA
 MANUTENÇÃO 15.005.06.181.2020.2154 339030 0100 2.200.000,00 OPERACIONAL DA UNIDADE
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/12/2021, às 14:46, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022570698 e o código CRC CF76BA12.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.503380/2021-75 SEI nº 0022570698
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25031110&infra\_si… 2/2

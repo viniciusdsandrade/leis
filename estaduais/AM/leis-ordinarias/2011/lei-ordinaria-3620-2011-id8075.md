@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.620, de 01 de junho de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3620 de 01/06/2011
 
 ALTERA, na forma que especifica, a remuneração dos Servidores da Secretaria de Estado de Produção Rural - SEPROR e do Instituto de Desenvolvimento Agropecuário e Florestal Sustentável - IDAM, e dá outras providências.
@@ -28,5 +26,3 @@ ALTERA, na forma que especifica, a remuneração dos Servidores da Secretaria de
 **Art. 3.°** As despesas decorrentes da execução desta Lei correrão à conta da dotação orçamentária específica consignada no Orçamento do Poder Executivo para a Secretaria de Estado de Produção Rural - SEPROR e Instituto de Desenvolvimento Agropecuário e Florestal Sustentável - IDAM.
 
 **Art. 4.°** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1.° de maio de 2011.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

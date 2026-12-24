@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.826, de 22 de março de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.826, DE 22 DE MARÇO DE 2022.
 
 INSTITUI ações de enfrentamentos ao cyberbullying nas escolas públicas do Estado do Amazonas.

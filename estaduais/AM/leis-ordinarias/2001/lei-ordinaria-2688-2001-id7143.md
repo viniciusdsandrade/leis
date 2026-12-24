@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.688, de 17 de outubro de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2688 de 17/10/2001
 
 DISPÕE sobre a utilização da mão-de-obra carcerária.
@@ -34,5 +32,3 @@ DISPÕE sobre a utilização da mão-de-obra carcerária.
 **Art. 7.º** - O Poder Executivo regulamentará esta lei no prazo de 90 (noventa) dias.
 
 **Art. 8.º** - Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrario.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

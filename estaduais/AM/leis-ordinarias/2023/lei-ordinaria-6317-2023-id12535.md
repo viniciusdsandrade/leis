@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.317, de 26 de julho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.317, DE 26 DE JULHO DE 2023.
 
 AUTORIZA o Estado do Amazonas a doar o imóvel que especifica ao Município de Manaus – Secretaria Municipal de Saúde – SEMSA, e dá outras providências.
@@ -40,5 +38,3 @@ IV – alienação, por qualquer meio, do bem doado.
 **Art. 4º** O donatário obriga-se a realizar os atos necessários à regularização do imóvel citado nesta Lei e arcar com os ônus destas medidas, notadamente quanto aos correspondentes registros cartoriais.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 147 Disponibilização: 23/07/2021 Publicação: 22/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.069, DE 22 DE JULHO 2021. Altera a Lei n° 982, de 6 de junho de 2001.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -51,14 +49,8 @@ Palácio do Governo do Estado de Rondônia, em 22 de julho de 2021, 133° da Rep
 
 MARCOS JOSÉ ROCHA DOS SANTOS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21512740&infra\_sistem… 1/2
-
 Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/07/2021, às 17:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019337203 e o código CRC 053E8CAF.
-
 Referência: Ca s o res ponda es ta Lei , i ndi ca r expres s a mente o Proces s o nº 0005.292543/2021-36 SEI nº 0019337203
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21512740&infra\_sistem… 2/2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.098, de 06 de agosto de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1098 , DE 6 DE AGOSTO DE 2002.
 
 Dispõe sobre a obrigatoriedade da inclusão do tipo sangüíneo do portador na Carteira de Identidade.

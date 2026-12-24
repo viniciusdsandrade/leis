@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.224, de 13 de abril de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.224, DE 13 DE ABRIL DE 2023.
 
 CRIA a Gratificação de Atividade Técnica de Engenharia e Arquitetura - GATEA, no âmbito da Secretaria de Estado de Infraestrutura e Região Metropolitana de Manaus - SEINFRA, a ser atribuída aos servidores ocupantes de cargos de provimento efetivo que especifica.
@@ -34,5 +32,3 @@ D E C R E T A:
 **Art. 5º** As despesas decorrentes da execução desta Lei correrão à conta das dotações específicas consignadas no Orçamento do Poder Executivo para a Secretaria de Estado de Infraestrutura e Região Metropolitana de Manaus - SEINFRA.
 
 **Art. 6º** Revogadas as disposições em contrário, em especial o Decreto nº 38.852, de 9 de abril de 2018, esta Lei entra em vigor na data de sua publicação, e retroage seus efeitos a 1º de abril de 2023.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

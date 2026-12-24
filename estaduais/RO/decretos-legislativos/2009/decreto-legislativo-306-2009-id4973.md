@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 306, de 16 de dezembro de 2009
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 306, DE 16 DE DEZEMBRO DE 2009.
 
 Determina a realização de consulta plebiscitária para a incorporação de área pertencente ao Município de Nova Brasilândia D'Oeste ao Município de Castanheiras .

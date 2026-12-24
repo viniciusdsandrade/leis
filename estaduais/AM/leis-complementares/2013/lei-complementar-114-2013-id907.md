@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 114, de 23 de janeiro de 2013
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 114/2013 de 23/01/2013
 
 Ementa: ALTERA e REVOGA dispositivos da Lei Orgânica do Tribunal de Contas do Estado do Amazonas e dá outras providências.

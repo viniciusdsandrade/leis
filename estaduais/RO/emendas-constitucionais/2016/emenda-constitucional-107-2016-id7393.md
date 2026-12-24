@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 \
 
-Assembleia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 107/2016
 
 Dá nova redação ao § 7° do art. 136-A da Constituição Estadual.

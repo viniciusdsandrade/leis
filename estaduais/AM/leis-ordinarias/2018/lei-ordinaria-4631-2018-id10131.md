@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.631, de 18 de julho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.631, DE 18 DE JULHO DE 2018.
 
 INSTITUI, no âmbito do Estado do Amazonas, o Dia Estadual da Mulher Empreendedora.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** Para os fins desta Lei, considera-se Mulher Empreendedora aquela que utiliza determinadas habilidades, competências e propósitos para criar ou abrir um negócio.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

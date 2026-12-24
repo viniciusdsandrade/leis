@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.031, de 06 de maio de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4031 de 06/05/2014
 
 DISPÕE sobre a alteração da Lei n. 3.975, de 23 de dezembro de 2013 e da Lei n. 3.510, de 21 de maio de 2010, na forma que especifica, e dá outras providências.

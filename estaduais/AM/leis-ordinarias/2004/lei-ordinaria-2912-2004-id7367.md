@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.912, de 16 de agosto de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2912 de 16/08/2004
 
 ALTERA o Plano Plurianual para o período 2004/2007 e dá outras providências (Anexo 1 Volume)
@@ -36,5 +34,3 @@ Anexo I desta Lei.
 **Art. 6°** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 7º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.581, de 29 de dezembro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3581 de 29/12/2010
 
 DISPÕE sobre a criação da SECRETARIA DE ESTADO DOS DIREITOS DA PESSOA COM DEFICIÊNCIA, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.

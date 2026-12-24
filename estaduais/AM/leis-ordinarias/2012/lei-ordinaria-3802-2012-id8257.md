@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.802, de 29 de agosto de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3802 de 29/08/2012
 
 DISCIPLINA a atividade de aquicultura no Estado do Amazonas e dá outras providências.

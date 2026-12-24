@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.989, de 26 de novembro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1989, DE 26 DE NOVEMBRO DE 2008.
 
 Dispõe sobre a proibição do uso de telefone celular nas escolas do Estado.

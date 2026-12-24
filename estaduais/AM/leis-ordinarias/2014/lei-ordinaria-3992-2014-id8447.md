@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.992, de 15 de janeiro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3992 de 15/01/2014
 
 OBRIGA as instituições de ensino fundamental, médio, superior e de educação profissional no Estado do Amazonas, que possuam alunos com deficiência auditiva, a manter tradutores de libras.
@@ -26,5 +24,3 @@ OBRIGA as instituições de ensino fundamental, médio, superior e de educação
 **Art. 3º** - O descumprimento da presente lei será punido com advertência e, em caso de reincidência, com a perda do alvará de funcionamento.
 
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

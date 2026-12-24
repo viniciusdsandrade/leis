@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.591, de 18 de junho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.591, DE 18 DE JUNHO DE 2025. ACRESCENTA dispositivos à Lei Promulgada nº 241, de 27 de março de 2015, que CONSOLIDA a legislação relativa à pessoa com deficiência no Estado do Amazonas, e dá outras providências.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -36,5 +34,3 @@ III – vermelha e branca: para pessoas com surdocegueira.” (NR)
 **§ 2º** O Poder Público poderá divulgar à sociedade o significado da coloração da bengala longa e os direitos das pessoas com cegueira, com baixa visão (visão subnormal) e com surdocegueira.” (NR)
 
 **Art. 3º** Esta Lei entra em vigor após decorridos 180 (cento e oitenta) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

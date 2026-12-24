@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.839, de 31 de julho de 2024
 
-02/08/2024 11:11 SEI/RO - 0051330766 - Lei
-
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.839, DE 31 DE JULHO DE 2024. Acresce dispositivo à Lei n° 5.584, de 31 de julho de 2023.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -30,12 +26,6 @@ Palácio do Governo do Estado de Rondônia, em 31 de julho de 2024, 136° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 31/07/2024, às 13:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0051330766 e o código CRC D949DF54.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001427/2023-22 SEI nº 0051330766
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52902073&in… 1/1
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
@@ -58,7 +48,3 @@ Analistas Educacionais, Revisão das Gratificações das Unidades Escolares e Re
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 31/07/2024, às 15:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0051352000 e o código CRC 14FBB8D7.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.001427/2023-22 SEI nº 0051352000

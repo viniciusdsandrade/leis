@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 42, de 24 de março de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 42 de 24/03/2003
 
 REVOGA o § 2º do artigo 105 da Constituição do Estado. (Criação de autarquias e autorização para instituir empresa pública, de sociedade de economia mista e de fundação).
@@ -28,5 +26,3 @@ EMENDA CONSTITUCIONAL:
 Emenda Constitucional n.0 40, de 12 de dezembro de 2.002.
 
 **Art. 2º** - Esta Emenda Constitucional entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

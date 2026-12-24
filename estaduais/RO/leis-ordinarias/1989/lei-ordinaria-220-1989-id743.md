@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 220, de 13 de janeiro de 1989
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N^ 220 , DE 13 DE JANEIRO DE 1989.
 
 Proibe a comercialização e a utilização, no Território Esta, dual, de "sprays" que contenham clorofluorcarbono (CFC), e dá outras providencias.

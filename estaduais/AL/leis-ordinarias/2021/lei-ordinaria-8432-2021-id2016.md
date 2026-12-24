@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 8.432, de 15 de junho de 2021
 
-ESTADO DE ALAGOAS PODER LEGISLATIVO GABINETE DA PRESIDÊNCIA
-
 LEI Nº 8.432, DE 15 DE JUNHO DE 2021.
 
 Autor: Deputado Gilvan Barros Filho.

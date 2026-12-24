@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.567, de 14 de março de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.567, DE 14 DE MARÇO DE 2018.
 
 INSTITUI, no Calendário Oficial do Estado, o mês “Setembro Dourado”, dedicado a ações de prevenção e diagnóstico precoce do câncer infantojuvenil no Estado do Amazonas.
@@ -36,5 +34,3 @@ IV - o incentivo aos órgãos públicos estaduais, empresas, entidades de classe
 **Art. 2.º** O Poder Executivo regulamentará a presente Lei.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

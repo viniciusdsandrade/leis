@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.252, de 01 de dezembro de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2252 de 01/12/1993
 
 AUTORIZA o Poder Executivo a dispensar pagamento de débitos fiscais vencidos de responsabilidade de Cooperativas de Produtores Rurais localizados no interior do Estado e da Companhia de Desenvolvimento Agropecuário do Estado do Amazonas e acréscimos moratórios fiscais que especifica. (VETO PARCIAL – Vetado o Art. 2º e Parágrafo
@@ -34,5 +32,3 @@ Parágrafo Único - VETADO
 **Art. 5º** - Fica a Secretaria de Estado da Economia, Fazenda e Turismo autorizada a baixar normas complementares para fiel execução desta Lei.
 
 **Art. 6º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

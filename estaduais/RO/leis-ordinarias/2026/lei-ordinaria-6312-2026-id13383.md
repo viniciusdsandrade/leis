@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 6 Disponibilização: 12/01/2026 Publicação: 09/01/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.312, DE 9 DE JANEIRO DE 2026.
 
 Institui a Política Estadual da Primeira Infância e dá outras providências.
@@ -45,11 +43,7 @@ VI - respeito à individualidade e ao ritmo próprio de cada criança;
 
 VII - estímulo ao investimento público prioritário na promoção da justiça social, da equidade e da inclusão, sem discriminação da criança, para que se garanta a isonomia ao acesso de bens e serviços que atendam crianças na primeira infância;
 
-VIII - inclusão da criança com deficiência, transtornos globais do desenvolvimento e altas
-
-Lei N° 6.312, DE 9 DE JANEIRO DE 2026. (67944385) SEI 0005.008094/2025-81 / pg. 1
-
-habilidades ou superdotação e outras situações que requerem atenção especializada; e
+VIII - inclusão da criança com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação e outras situações que requerem atenção especializada; e
 
 IX - corresponsabilidade da família, da comunidade e da sociedade na atenção, proteção e promoção do desenvolvimento integral da criança.
 
@@ -82,8 +76,6 @@ XII - estímulo ao atendimento integral à saúde da segurança, segundo a Polí
 XIII - proteção da criança contra todo tipo de violência, abuso e exploração sexual, bullying, exposição às armas, substâncias psicoativas e outros produtos cujos componentes possam causar dependência física ou psíquica, por exposição indevida e consentida;
 
 XIV - estímulo ao acesso a serviços socioassistenciais e setoriais das famílias e das crianças da primeira infância;
-
-Lei N° 6.312, DE 9 DE JANEIRO DE 2026. (67944385) SEI 0005.008094/2025-81 / pg. 2
 
 XV - estímulo à participação em manifestações artísticas e culturais, como consumidoras e produtoras de cultura, nas suas diferentes expressões, e valorização da diversidade regional;
 
@@ -126,8 +118,6 @@ VIII - interação social no espaço público;
 IX - ocupação e uso do espaço urbano e rural, incentivo à convivência em áreas verdes e participação no planejamento e na gestão urbana, em consonância com os municípios;
 
 X - direito ao meio ambiente sustentável;
-
-Lei N° 6.312, DE 9 DE JANEIRO DE 2026. (67944385) SEI 0005.008094/2025-81 / pg. 3
 
 XI - garantia dos direitos humanos fundamentais;
 
@@ -177,14 +167,6 @@ XV - aplicação de outras medidas de proteção previstas no Estatuto da Crian�
 
 Rondônia, 9 de janeiro de 2026; 205° da Independência e 138° da República.
 
-Lei N° 6.312, DE 9 DE JANEIRO DE 2026. (67944385) SEI 0005.008094/2025-81 / pg. 4
-
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 09/01/2026, às 21:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 67944385 e o código CRC F8F61B4B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.008094/2025-81 SEI nº 67944385
-
-Lei N° 6.312, DE 9 DE JANEIRO DE 2026. (67944385) SEI 0005.008094/2025-81 / pg. 5

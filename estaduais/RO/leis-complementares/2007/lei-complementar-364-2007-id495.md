@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 364, de 31 de janeiro de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N°36ft DE 31 DE JANEIRO DE 2007.
 
 Altera a alínea "b". do inciso VIII. do artigo 16 da

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1396, DE 16 DE SETEMBRO DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Dispõe sobre a gratuidade do registro para transferência, alteração de contratos ou de estatuto das instituições sem fins lucrativos e dá outras providências". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** São gratuitos os atos decorrentes do registro civil para transferência, modificações do capital social, alteração no contrato de constituição ou no estatuto social das instituições de cunho filantrópico, e que no seu estatuto constitutivo, conste como sendo sem fins lucrativos.

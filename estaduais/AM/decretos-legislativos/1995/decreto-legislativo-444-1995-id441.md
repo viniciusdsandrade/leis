@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 444, de 02 de janeiro de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 444 de 02/01/1995
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 Parágrafo Único - A licença concedida no "caput" deste artigo será no período de 1º a 31.01.95.
 
 **Art. 2º** - Revogadas as disposições em contrário, este Decreto entrará em vigor na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

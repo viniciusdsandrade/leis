@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 580, de 10 de dezembro de 2014
 
-Assembléia Legislativa do Estado de Rondônia
-
 . DECRETO LEGISLATIVO N° 580, DE 10 DE DEZEMBRO DE 2014.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Wellington Pedro Pimentel Jennings.

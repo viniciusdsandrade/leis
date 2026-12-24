@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.876 , DE 09 DE NOVEMBRO DE 2012. Autoriza o Poder Executivo a proceder à cessão de uso gratuito das edificações pertencentes ao Estado de Rondônia, no imóvel ocupado pela Agência de Defesa Sanitária Agrossilvopastoril do Estado de Rondônia - IDARON no Município de Rolim de Moura.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

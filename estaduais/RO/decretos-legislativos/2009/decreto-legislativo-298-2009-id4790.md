@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 298, de 10 de novembro de 2009
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 298, DE 10 DE NOVEMBRO DE 2009. \
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Sebastião Calegari

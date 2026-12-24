@@ -31,7 +31,7 @@ Palácio do Governo do Estado de Rondônia, em 1º de novembro de 2018, 130º da
 
 DANIEL PEREIRA Governador
 
-ANEXO I https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4083818&infr… 1/3
+ANEXO I
 
 CRÉDITO SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
@@ -55,8 +55,6 @@ ASSEGURAR A REMUNERAÇÃO PESSOAL 01.001.01.122.1020.2063 3190 0133 2.800.4002,2
 
 ## ANEXO III
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4083818&infr… 2/3
-
 CRÉDITO SUPLEMENTAR POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Código Especificação Tipo Valor
@@ -66,9 +64,3 @@ REMUNERAÇÃO DE DEPÓSITOS 13210011 A 0133 776.005,05 BANCÁRIOS - PRINCIPAL
 RESTITUIÇÃO DE DESPESAS DE 19220611 EXERCÍCIOS ANTERIORES - A 0133 2.024.397,20 PRINCIPAL
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 01/11/2018, às 09:08, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3553344 e o código CRC 16A0F747.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.386645/2018-69 SEI nº 3553344
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4083818&infr… 3/3

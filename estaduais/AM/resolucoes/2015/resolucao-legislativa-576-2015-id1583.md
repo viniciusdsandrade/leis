@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 576, de 26 de fevereiro de 2015
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 576/2015 de 26/02/2015
 
 Ementa: ESTABELECE normas para concessão da Medalha do Mérito Legislativo “Coronel Jorge Teixeira”, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 319, de 02 de março de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 319 de 02/03/2016
 
 DISPÕE sobre a desobrigação de pagamento de tarifas de água e esgoto pelo consumidor nos casos de inexistência ou cessação da prestação de serviço, por prazo superior a 30 (trinta) dias e nos casos de obras de reparação em longo prazo.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 2.º** Quando for constatado que na prestação do serviço de abastecimento de água para o consumo, esta apresentar risco a saúde humana, comprovado em exame laboratorial, inclusive pelo próprio consumidor, este da mesma forma estará isento do pagamento da tarifa de água e esgoto até que cesse o risco à saúde, fato que deverá ser demonstrado em contraprova pela respectiva cessionária do serviço de abastecimento de água responsável.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.209, de 17 de dezembro de 2021
 
-28/12/2021 16:52 SEI/ABC - 0022789215 - Lei
-
 Diário Oficial do Estado de Rondônia nº 248 Disponibilização: 20/12/2021 Publicação: 17/12/2021
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.209, DE 17 DE DEZEMBRO DE 2021.
 
@@ -35,8 +31,4 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2021, às 15:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022789215 e o código CRC 1C1C3B0E.
-
 Referência: Ca s o res ponda es ta Lei , i ndi ca r expres s a mente o Proces s o nº 0005.562798/2021-71 SEI nº 0022789215
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25265724&infra\_sistem… 1/1

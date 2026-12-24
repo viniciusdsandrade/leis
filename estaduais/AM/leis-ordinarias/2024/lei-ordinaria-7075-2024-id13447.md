@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.075, de 30 de setembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.075, DE 30 DE SETEMBRO DE 2024.
 
 INSTITUI o dia Estadual do Cirurgião Oncológico.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** No dia Estadual do Cirurgião Oncológico, serão realizadas homenagens aos cirurgiões oncológicos e campanhas de conscientização acerca das medidas de prevenção dos diversos tipos de câncer.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 637, de 04 de maio de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 637, DE 4 DE MAIO DE 2016.
 
 Concede Medalha do Mérito Legislativo ao Excelentíssimo Juiz Federal Sérgio Fernando Moro.

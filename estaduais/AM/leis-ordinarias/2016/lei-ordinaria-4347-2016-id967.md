@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.347, de 24 de maio de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.347 DE 15/06/2016
 
 DISPÕE sobre a realização do “Teste do Quadril” nos recém-nascidos, ainda nos berçários das maternidades no âmbito do Estado do Amazonas.
@@ -28,5 +26,3 @@ DISPÕE sobre a realização do “Teste do Quadril” nos recém-nascidos, aind
 **Art. 4.º** Caso sejam detectados problemas nas articulações, suspeitas de instabilidade ou qualquer outra referente à Displasia do Desenvolvimento do Quadril (DDQ), o recém-nascido deverá ser encaminhado imediatamente ao médico especializado, ainda nos primeiros dias de vida.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

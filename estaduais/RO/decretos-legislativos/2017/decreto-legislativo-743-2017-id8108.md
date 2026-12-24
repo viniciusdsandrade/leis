@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 743, de 23 de outubro de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 743, DE 23 DE OUTUBRO DE 2017.
 
 Concede o Título de Cidadão Honorífico do Estado de Rondônia ao Senhor Jesualdo Pires Ferreira Júníor.

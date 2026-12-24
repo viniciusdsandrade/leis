@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 797, de 10 de setembro de 2014
 
-Assembléia Legislativa do Estado de Rondônia
-
 LEI COMPLEMENTAR N° 797, DE 10 DE SETEMBRO DE 2014.
 
 Altera tabela da Lei Complementar n" 730, de 30 de setembro de 20l3.

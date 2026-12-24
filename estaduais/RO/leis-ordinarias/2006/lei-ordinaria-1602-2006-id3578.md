@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.602, de 20 de abril de 2006
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 i
 
 LEI N° 1602, DE 20 DE ABRIL DE 2006.

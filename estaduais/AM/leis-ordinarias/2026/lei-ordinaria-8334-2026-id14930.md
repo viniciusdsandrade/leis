@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.334, de 26 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.334, DE 26 DE MAIO DE 2026.
 
 RECONHECE a produção de queijos artesanais no Município de Autazes como atividade de relevante interesse social e econômico para o Estado.
@@ -40,5 +38,3 @@ V – contribuir para a preservação dos saberes tradicionais e das práticas a
 **Art. 3º** O Poder Executivo poderá adotar medidas de apoio técnico, sanitário, organizacional e comercial aos produtores de queijos artesanais, inclusive por meio de convênios e parcerias com entidades públicas e privadas.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

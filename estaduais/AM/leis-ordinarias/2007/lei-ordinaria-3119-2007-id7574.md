@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.119, de 25 de janeiro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3119 de 25/01/2007
 
 DISPÕE sobre a publicação nos classificados dos jornais locais, de advertência quanto à exploração sexual de crianças e adolescentes.
@@ -24,5 +22,3 @@ DISPÕE sobre a publicação nos classificados dos jornais locais, de advertênc
 **Parágrafo único.** A advertência de que trata o caput deste artigo deve ser publicada diariamente, com destaque, em letras versais em negrito, e deve ocupar espaço mínimo de dez centímetros por dez centímetros.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

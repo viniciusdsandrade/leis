@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2102, DE 7 DE JULHO DE 2009. Autoriza o Poder Executivo a abrir crédito por superávit financeiro até o montante de R$ 1.146.629,69 em favor do Fundo de Desenvolvimento Institucional do Ministério Público do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.334, de 29 de abril de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1334. DE 29 DE ABRIL DE 2004.
 
 Dispõe sobre a revisão geral das remunerações e subsídios dos Servidores Públicos Estaduais do Poder Executivo, das Autarquias e Fundações Públicas Estaduais.

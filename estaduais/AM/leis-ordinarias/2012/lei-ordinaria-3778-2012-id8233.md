@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.778, de 18 de julho de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3778 de 18/07/2012
 
 DISPÕE sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2013, e dá outras providências.

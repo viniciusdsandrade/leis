@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N°
 
 JUNHO DE 1986. DE DE Institui feriado nas insti tuições de ensino do Estado, o dia 15 de outubro, Dia do Pro fessor •

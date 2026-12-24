@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 1"-ff-=--"--"-'===..k1 Autor ..... D. O. nO .J~g
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 753, DE 23 DE OUTUBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Jorge Bezerra Brandão.

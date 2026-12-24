@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.235, de 02 de agosto de 1993
 
-PODER LEGISLATIVO
-
 LEI Nº 2235 de 02/08/1993
 
 DISPÕE sobre o sistema de promoção do Policial Civil do Estado do Amazonas

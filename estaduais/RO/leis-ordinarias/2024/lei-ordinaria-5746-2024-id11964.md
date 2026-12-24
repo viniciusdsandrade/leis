@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 58 Disponibilização: 01/04/2024 Publicação: 01/04/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.746, DE 1° DE ABRL DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 1.392.095,00, em favor da unidade orçamentária Fundação Cultural do Estado de Rondônia - Funcer.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,16 +37,8 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 ## ANEXO II
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=48605750&in… 1/2
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 16.031.13.122.1015.2087 339037 1.500.0 1.392.095,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/04/2024, às 15:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0047288973 e o código CRC 47C02A18.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000731/2024-33 SEI nº 0047288973
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=48605750&in… 2/2

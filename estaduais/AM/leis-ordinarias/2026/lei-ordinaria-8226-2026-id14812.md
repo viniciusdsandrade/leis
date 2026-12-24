@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.226, de 04 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.226, DE 4 DE MAIO DE 2026.
 
 ALTERA, na forma que especifica, a
@@ -44,5 +42,3 @@ V – divulgação de materiais informativos em escolas, centros de saúde e mei
 **§ 3º** As despesas decorrentes da aplicação desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.” (NR)
 
 **Art. 2º** Esta Lei entra o em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

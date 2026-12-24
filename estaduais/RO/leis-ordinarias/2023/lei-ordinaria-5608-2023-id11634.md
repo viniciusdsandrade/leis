@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 167 Disponibilização: 04/09/2023 Publicação: 01/09/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.608, DE 1° DE SETEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional especial por superávit financeiro, até o valor de R$ 32.754,60, e cria programa e ação, em favor da unidade orçamentária Fundo Estadual de Segurança Pública - FUNESP.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -44,7 +42,3 @@ FUNDO ESTADUAL DE SEGURANÇA PÚBLICA 32.754,60 - FUNESP REALIZAR CONCURSOS 15.0
 Cria Programa e Ação na Lei n° 5.527, de 06 de janeiro de 2023, e no Plano Plurianual do estado de Rondônia, para o período de 2020-2023, Lei n° 4.647, de 18 de novembro de 2019. Unidade orçamentária 15017 - Fundo Estadual de Segurança Pública - FUNESP Função Segurança Pública (06) Subfunção Administração Geral (122) 0002 - REALIZAÇÃO DE CONCURSOS PÚBLICOS E PROCESSOS Programa SELETIVOS 0008 - REALIZAR CONCURSOS PÚBLICOS E PROCESSOS AÇÃO SELETIVOS Tipo da Ação Operação Especial Finalidade Realizar Concursos Públicos e Processos Seletivos A ação será executada com a realização de concursos públicos e de processos Modo de Execução seletivos Forma de Implementação Direta Esfera Fiscal
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 01/09/2023, às 16:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0040341637 e o código CRC 66992D6B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001898/2023-31 SEI nº 0040341637

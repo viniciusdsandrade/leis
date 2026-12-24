@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 798, de 08 de março de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 798, DE 9/3/2017
 
 APROVA os nomes indicados para compor o Conselho Fiscal da Fundação de Amparo à Pesquisa do Estado do Amazonas - FAPEAM.
@@ -26,5 +24,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Ficam aprovados os nomes constantes da relação abaixo, indicados para compor o Conselho Fiscal da Fundação de Amparo à Pesquisa do Estado do Amazonas - FAPEAM, no Biênio 2016-2018, a contar de 1.º de maio de 2016. CONSELHO FISCAL EDSON NOGUEIRA FERNANDES JÚNIOR PRESIDENTE MILTONIR FRANCISCO BARBOSA CORRÊA MEMBRO LIMA MARIOMAR DE SALES LIMA SUPLENTE JÂNIO LÚCIO PAES ALVES SUPLENTE
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

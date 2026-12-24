@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.188, de 10 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.188, DE 10 DE ABRIL DE 2026.
 
 ALTERA, na forma que especifica, a Lei nº 6.453, de 22 de setembro de 2023, que: “CONSOLIDA a legislação relativa à pessoa com o Transtorno do Espectro do Autismo – TEA e dá outras providências”.
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único.** As placas informativas deverão conter, no mínimo, a seguinte mensagem: “PESSOA COM TRANSTORNO DO ESPECTRO AUTISTA (TEA) TEM DIREITO A ACOMPANHANTE COM DESCONTO DE 80% NA PASSAGEM, CONFORME PREVISTO NA LEGISLAÇÃO.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

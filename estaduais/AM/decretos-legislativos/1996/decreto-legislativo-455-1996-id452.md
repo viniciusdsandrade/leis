@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 455, de 23 de maio de 1996
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 455 de 23/05/1996
 
 Ementa:

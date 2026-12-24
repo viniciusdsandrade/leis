@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.263, de 08 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.263, DE 8 DE MAIO DE 2026.
 
 INSTITUI o Dia Estadual de Combate a Pornografia e à Sexualização Infantojuvenil no âmbito do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A data ora instituída passa a integrar o Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

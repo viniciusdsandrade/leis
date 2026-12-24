@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2119, DE 13 DE JULHO DE 2009. Estabelece normas suplementares à Lei Federal n° 9.492, de 10 de setembro de 1997, concernente aos
 
 títulos protestáveis junto aos cartórios, no âmbito do Estado de Rondônia.

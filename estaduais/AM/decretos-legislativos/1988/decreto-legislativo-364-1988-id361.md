@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 364, de 04 de outubro de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 364 de 04/10/1988
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica aprovado o Decreto nº 11.484, de 27 de setembro de 1988, que prorrogou, até 31 de dezembro de 1988, nos termos do § 6º do artigo 136 da Constituição do Estado, o prazo de Intervenção Estadual no Município do Careiro, estabelecido no Decreto nº 11.141, de 06 de junho de 1988.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor, na data de sua promulgação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

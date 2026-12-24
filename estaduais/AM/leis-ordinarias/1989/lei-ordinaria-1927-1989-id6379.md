@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.927, de 20 de novembro de 1989
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1927 de 20/11/1989
 
 AUTORIZA o Poder Executivo a abrir crédito adicional no orçamento vigente e altera o artigo 1º da Lei nº 1918 de 24 de agosto de 19.89 e dá outra providências.
@@ -28,5 +26,3 @@ AUTORIZA o Poder Executivo a abrir crédito adicional no orçamento vigente e al
 **Art. 4°** - Fica alterado o artigo 1º da Lei nº 1.918, de 24 de agosto de 1989, que passa a vigorar com a seguinte redação: “Art. 1° - Ficam criadas no orçamento da Secretaria de Estado da Saúde as seguintes Unidades Orçamentárias: 17105 – Centro de Hematologia e Hemoterapia do Amazonas 17106 – Maternidade “Ana Nery” 17107 – Centro Psiquiátrico “Eduardo Ribeiro” 17108 – Centro de Controle de Oncologia”.
 
 **Art. 5°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

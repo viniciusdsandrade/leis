@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 0248/20/ http:
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/43085"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2021/43085/3880_cl_317495_1.pdf"
 sha256_fonte: "b7da8b898514a9c3ad111f25c7d63a185eac396cb002161d90738a97da7662c0"
-sha256_texto: "db0749ec57cc66d63e8ca064c70b6d5f7a06d5219b8690744685d04ce227be51"
+sha256_texto: "3fe989cbc44043858ddaeb62033e1fbc7a02360469a8083cfda28c38d9e5a4b5"
 baixado_em: "2026-12-22"
 ---
 
@@ -22,13 +22,13 @@ PROC. Nº 0248/20 PLL Nº 095/20
 
 LEI Nº 12.820, DE 11 DE MARÇO DE 2021.
 
-Estabelece como essenciais, durante os períodos em que forem decretados situação de emergência ou estado de calamidade pública, as a vidades realizadas por escolas privadas de educação infan l no Município de Porto Alegre.
+Estabelece como essenciais, durante os períodos em que forem decretados situação de emergência ou estado de calamidade pública, as atividades realizadas por escolas privadas de educação infantil no Município de Porto Alegre.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE, Faço saber, no uso das atribuições que me obrigam os §§ 3º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal manteve e eu promulgo a Lei nº 12.820, de 11 de março de 2021, como segue:
 
-**Art. 1º** Ficam estabelecidas como essenciais as a vidades realizadas por escolas privadas de educação infan l, sendo vedado o fechamento total desses locais e assegurado o seu livre exercício quanto à con nuidade de prestação dos serviços, com o devido respeito aos protocolos sanitários, durante os períodos em que forem decretados situação de emergência ou estado de calamidade pública no Município de Porto Alegre.
+**Art. 1º** Ficam estabelecidas como essenciais as atividades realizadas por escolas privadas de educação infantil, sendo vedado o fechamento total desses locais e assegurado o seu livre exercício quanto à continuidade de prestação dos serviços, com o devido respeito aos protocolos sanitários, durante os períodos em que forem decretados situação de emergência ou estado de calamidade pública no Município de Porto Alegre.
 
-**§ 1º** O número de crianças atendidas presencialmente nos locais de que trata esta Lei poderá sofrer modificações, desde que não causem prejuízo ao atendimento dos filhos de pais ou tutores que exerçam a vidades laborais classificadas como essenciais.
+**§ 1º** O número de crianças atendidas presencialmente nos locais de que trata esta Lei poderá sofrer modificações, desde que não causem prejuízo ao atendimento dos filhos de pais ou tutores que exerçam atividades laborais classificadas como essenciais.
 
 **§ 2º** Para fins do disposto nesta Lei, será facultada a presença dos alunos em sala de aula, bem como a exigência de seu registro de frequência.
 
@@ -48,7 +48,7 @@ Documento assinado eletronicamente por Hamilton Sossmeier, 1° Secretário(a), e
 
 Documento assinado eletronicamente por Márcio Ferreira Bins Ely, Presidente, em 17/03/2021, às 10:31, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
 
-A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0216306 e o código CRC BC3FEC82.
+A auten cidade deste documento pode ser conferida no site https://sei.camarapoa.rs.gov.br, informando o código verificador 0216306 e o código CRC BC3FEC82.
 
 Referência: Processo nº 161.00035/2020-21 SEI nº 0216306
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 462, de 09 de julho de 1997
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 462 de 09/07/1997
 
 Ementa:

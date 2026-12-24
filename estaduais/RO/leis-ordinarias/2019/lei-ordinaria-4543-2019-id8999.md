@@ -35,8 +35,6 @@ SECRETARIA DE ESTADO DA
 
 EDUCAÇÃO - SEDUC ASSEGURAR A MANUTENÇÃO 16.001.12.122.1015.2087 3391 30.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_webåacao\_origem=arvore\_visualizar&id\_documento=8495487&infr.. 1/3
-
 4490
 
 173.077,30 MANTER E AMPLIAR O ENSINO 16.001.12.363.1076.2208 3390
@@ -61,6 +59,6 @@ EDUCAÇÃO PROFISSIONAL - IDEP 16.020.12.122.1063.2087 ASSEGURAR A MANUTENÇÃO
 
 815.000,00 3.947.995,05 4490
 
-R$ 5.104.795,05 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 22/08/2019, às 14:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 7471743 e o código CRC FF96D14B. https://sei.sistemas.ro.gov.br/sei/controlador.php? Pacao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8495487&infr... 2/3
+R$ 5.104.795,05 TOTAL Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 22/08/2019, às 14:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica  https://sei.sistemas.ro.gov.br/sei/controlador.php? Pacao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8495487&infr... 2/3
 
-Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.246059/2019-63 SEl n° 7471743 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=8495487&infr... 3/3
+Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.246059/2019-63 SEl n° 7471743

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.386, de 09 de novembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.386, DE 9/11/2016
 
 AUTORIZA o Poder Executivo Estadual a prestar garantias à União, por meio da vinculação dos impostos a que se refere o artigo 155 e dos recursos de que tratam os artigos 157, 159, inciso I, alínea “a” e inciso II, da Constituição Federal de 1988, e dá outras providências.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** As garantias a que se refere o caput deste artigo devem ser suficientes para compensação imediata e em um só repasse, por parte do Tesouro Estadual do Amazonas, em caso de levantamento de depósito judicial em favor da Petrobrás.
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

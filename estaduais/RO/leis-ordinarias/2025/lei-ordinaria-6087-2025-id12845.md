@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 135 Disponibilização: 22/07/2025 Publicação: 21/07/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.087, DE 21 DE JULHO DE 2025.
 
 Institui o Programa Avança Rondônia - Proar, no âmbito da rede estadual de ensino de Rondônia.
@@ -40,8 +38,6 @@ IV - corrigir o fluxo, por meio da redução da evasão e regularização das tr
 #### CAPÍTULO II DAS DIRETRIZES GERAIS
 
 **Art. 3°** O Proar será o alicerce das políticas públicas educacionais da Seduc, visando elevar o percentual de estudantes à proficiência adequada no Saero.
-
-Lei N° 6.087, DE 21 DE JULHO DE 2025. (0061819267) SEI 0029.070144/2024-91 / pg. 1
 
 **Art. 4°** Os objetivos do Proar são:
 
@@ -71,8 +67,6 @@ I - Nivelamento das Expectativas de Aprendizagem - metodologia utilizada para pr
 
 II - Formação Continuada em Serviço - destinada a qualificar os profissionais da Educação da rede estadual de ensino, fortalecendo competências pedagógicas e gerenciais, além de promover práticas educativas e procedimentos pedagógicos estruturantes eficientes para aprimorar os processos de ensino-aprendizagem e gestão escolar, abrangendo equipes gestoras, equipes escolares e profissionais das
 
-Lei N° 6.087, DE 21 DE JULHO DE 2025. (0061819267) SEI 0029.070144/2024-91 / pg. 2
-
 Superintendências Regionais de Educação;
 
 III - Guia de Orientações Pedagógicas do Estado de Rondônia - proposta pedagógica da Seduc, promovendo práticas pedagógicas inovadoras alinhadas ao Referencial Curricular Estadual, às diretrizes nacionais e ao uso de tecnologias educacionais para apoiar o processo de ensino e aprendizagem;
@@ -100,8 +94,6 @@ II - a realização de Testes de Conclusão de Ano Escolar - TCAE, que permitem 
 III - a organização de Classes de Aceleração da Aprendizagem - CAA, destinadas a estudantes com maior defasagem idade-série, promovendo recuperação intensiva e a progressão no percurso escolar; e
 
 IV - a adoção da Progressão Parcial como estratégia de flexibilização da trajetória educacional, permitindo que os estudantes avancem na escolaridade enquanto concluem competências pendentes.
-
-Lei N° 6.087, DE 21 DE JULHO DE 2025. (0061819267) SEI 0029.070144/2024-91 / pg. 3
 
 **Parágrafo único.** As unidades escolares da rede pública estadual deverão incorporar os procedimentos pedagógicos estruturantes do Proar ao PPP.
 
@@ -135,8 +127,6 @@ IV - alinhamento das formações continuadas às necessidades identificadas nas 
 
 V - monitoramento contínuo do impacto das formações na prática docente e nos resultados de aprendizagem, promovendo ajustes, quando necessário;
 
-Lei N° 6.087, DE 21 DE JULHO DE 2025. (0061819267) SEI 0029.070144/2024-91 / pg. 4
-
 VI - fortalecimento do suporte técnico-pedagógico por meio da atuação efetiva de Articuladores Regionais, garantindo apoio contínuo às equipes escolares; e
 
 VII - desenvolvimento profissional constante por meio da formação continuada, coordenada pelos Articuladores Estaduais de Formação Continuada, abordando as necessidades de aprendizagem diversificadas dos estudantes, preparando os professores para enfrentar os desafios pedagógicos em todas as disciplinas, proporcionando uma educação mais equitativa e de alta qualidade.
@@ -168,8 +158,6 @@ II - assegurar a coerência das práticas pedagógicas com o Currículo Base Est
 III - promover a integração entre os diversos componentes curriculares, visando garantir uma educação integral e de qualidade.
 
 **Art. 15.** O Guia de Orientações Pedagógicas será revisado anualmente pela Seduc, em conformidade com a legislação vigente, assegurando que as diretrizes pedagógicas sejam atualizadas e
-
-Lei N° 6.087, DE 21 DE JULHO DE 2025. (0061819267) SEI 0029.070144/2024-91 / pg. 5
 
 alinhadas às necessidades educacionais do Estado.
 
@@ -207,8 +195,6 @@ III - monitorar e acompanhar o desempenho dos estudantes, fortalecendo a realiza
 
 IV - viabilizar estratégias que promovam a participação efetiva dos professores, estudantes e
 
-Lei N° 6.087, DE 21 DE JULHO DE 2025. (0061819267) SEI 0029.070144/2024-91 / pg. 6
-
 corresponsabilidade das famílias; e
 
 V - participar ativamente das formações, reuniões pedagógicas de aprimoramento, conforme o cronograma do Proar, para que as equipes gestoras e docentes estejam sempre atualizados e alinhados com as práticas pedagógicas.
@@ -242,8 +228,6 @@ III - contribuir para o acompanhamento contínuo da aprendizagem, promovendo pr�
 **§ 1°** A Seduc poderá cancelar ou suspender o pagamento da bolsa a qualquer momento, caso seja constatado o não cumprimento, por parte do bolsista, das obrigações constantes no Termo de Compromisso.
 
 **§ 2°** O programa de bolsas não será incorporado ao vencimento base, para efeitos de aposentadoria e pensão por morte.
-
-Lei N° 6.087, DE 21 DE JULHO DE 2025. (0061819267) SEI 0029.070144/2024-91 / pg. 7
 
 **Art. 22.** As bolsas serão destinadas para as funções abaixo descritas, de acordo com níveis estadual e regional:
 
@@ -293,8 +277,6 @@ a) Articulador regional em Gestão das Ações do Proar;
 
 b) Articuladores regionais de Ações Formativas de língua portuguesa anos finais do ensino fundamental;
 
-Lei N° 6.087, DE 21 DE JULHO DE 2025. (0061819267) SEI 0029.070144/2024-91 / pg. 8
-
 c) Articuladores regionais de Ações Formativas de língua portuguesa do ensino médio;
 
 d) Articuladores regionais de Ação Formativa de matemática anos finais do ensino fundamental;
@@ -335,8 +317,6 @@ II - prêmio Superação e Crescimento - destinado para as trinta unidades escol
 
 a) para escola estadual, o prêmio será pago no valor de R$ 50.000,00 (cinquenta mil reais), a
 
-Lei N° 6.087, DE 21 DE JULHO DE 2025. (0061819267) SEI 0029.070144/2024-91 / pg. 9
-
 ser dividido em partes iguais entre os servidores lotados na respectiva unidade escolar; e
 
 b) para escola municipal, o prêmio será pago à unidade escolar municipal, no valor de R$ 40.000,00 (quarenta mil reais), a ser utilizado em ações para melhoria dos resultados de aprendizagem de seus estudantes;
@@ -365,8 +345,6 @@ V - prêmio Evolução Acadêmica - voltado aos cento e cinquenta estudantes de 
 
 **§ 5°** As ferramentas do sistema de monitoramento deverão gerar relatórios que auxiliem as equipes escolares e as instâncias de gestão na identificação de avanços e desafios, subsidiando o planejamento de estratégias para a melhoria da qualidade educacional.
 
-Lei N° 6.087, DE 21 DE JULHO DE 2025. (0061819267) SEI 0029.070144/2024-91 / pg. 10
-
 **Art. 28.** A organização, o funcionamento e as especificações técnicas do sistema de monitoramento educacional serão regulamentadas pela Seduc.
 
 **Art. 29.** Será implementado o acompanhamento contínuo da ação estruturante de Nivelamento das Expectativas das Aprendizagens (anos finais do ensino fundamental e ensino médio) e do procedimento pedagógico estruturante do reforço escolar (anos finais do ensino fundamental) com base na recomposição das aprendizagens.
@@ -388,9 +366,3 @@ Lei N° 6.087, DE 21 DE JULHO DE 2025. (0061819267) SEI 0029.070144/2024-91 / pg
 Rondônia, 21 de julho de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 21/07/2025, às 16:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0061819267 e o código CRC 7D591A63.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0029.070144/2024-91 SEI nº 0061819267
-
-Lei N° 6.087, DE 21 DE JULHO DE 2025. (0061819267) SEI 0029.070144/2024-91 / pg. 11

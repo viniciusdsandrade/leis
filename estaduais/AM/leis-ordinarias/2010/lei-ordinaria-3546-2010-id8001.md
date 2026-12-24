@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.546, de 20 de agosto de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3546 de 20/08/2010
 
 AUTORIZA a Companhia de Desenvolvimento do Estado do Amazonas - CIAMA a aumentar sua participação no capital social da Empresa AGROPAM - Agricultura e Pecuária Amazonas S.A, com sede no Município de Boca do Acre, e dá outras providências. (De autoria do Poder Executivo)
@@ -24,5 +22,3 @@ AUTORIZA a Companhia de Desenvolvimento do Estado do Amazonas - CIAMA a aumentar
 **Art. 2º** A participação da Companhia de Desenvolvimento do Estado do Amazonas - CIAMA no capital social da referida empresa, passará ser no montante de R$ 14.860.994,00 (catorze milhões, oitocentos e sessenta mil, novecentos e noventa e quatro reais).
 
 **Art. 3º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

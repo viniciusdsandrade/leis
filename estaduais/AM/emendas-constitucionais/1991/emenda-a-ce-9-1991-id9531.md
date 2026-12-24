@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 9, de 20 de dezembro de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 9 de 20/12/1991
 
 ALTERA a redação do § 2.º do art. 146 da Constituição do Estado do Amazonas.
@@ -34,5 +32,3 @@ II - não incide sobre a transmissão de bens ou direitos incorporadas ao patrim
 III - poderá ser objeto de isenção, por parte do Município em que se localizar o bem, no caso de aquisição, por servidor público estadual ou municipal, de imóveis para sua residência nas condições que estabelecer.
 
 **Art. 2º.** Esta Emenda entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

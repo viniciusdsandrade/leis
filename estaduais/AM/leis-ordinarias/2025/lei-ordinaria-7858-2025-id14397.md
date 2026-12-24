@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.858, de 17 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.858 DE 17 DE NOVEMBRO DE 2025.
 
 INSTITUI no Calendário Oficial de Eventos do Estado do Amazonas o Dia do Engenheiro de Pesca.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3º** Nesta data, poderão ser realizadas atividades educativas, palestras, seminários e eventos que incentivem a divulgação da profissão e a conscientização sobre a importância da pesca e aquicultura para a economia e o meio ambiente.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

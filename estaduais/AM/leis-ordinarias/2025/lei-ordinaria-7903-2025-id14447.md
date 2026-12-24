@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.903, de 18 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.903 DE 18 DE NOVEMBRO DE 2025. INSTITUI diretrizes para a criação da Rede de Apoio à Saúde Mental de Pessoas com Hanseníase.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -40,5 +38,3 @@ V – garantir o cuidado e os exames, medicamentos e procedimentos necessários 
 **Art. 3º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 4º** Esta Lei entra em vigor após decorridos 90 (noventa) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

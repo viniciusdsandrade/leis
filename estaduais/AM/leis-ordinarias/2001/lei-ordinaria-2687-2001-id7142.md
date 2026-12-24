@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.687, de 18 de outubro de 2001
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2687 de 18/10/2001
 
 TORNA obrigatória a publicação nos jornais do Amazonas de advertência quanto a exploração sexual e maus tratos contra crianças e adolescentes. (Reproduzido no D.Of. nº 29.756 de 18.10.01)
@@ -38,5 +36,3 @@ II – com tamanho mínimo de 10X05cm.
 **Art. 3º** - O ônus da publicação de que trata esta Lei será de responsabilidade do jornal, sem custos para o Poder Público.
 
 **Art. 4.º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

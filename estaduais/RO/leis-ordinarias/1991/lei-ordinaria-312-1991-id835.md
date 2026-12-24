@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 <v .ü
 
-GOVERNADORIA
-
 LEI NQ 312 DE 20 DE MAIO DE 1991.
 
 Autoriza a contratação de docen tes, em caráter excepcional, e dá outras providências.

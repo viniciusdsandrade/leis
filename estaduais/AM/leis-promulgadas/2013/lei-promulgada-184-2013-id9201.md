@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 184, de 26 de dezembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 184 de 26/12/2013
 
 INSTITUI o direito às pessoas com deficiência visual de receber, sem custo adicional, as contas de água, energia elétrica e telefonia acompanhadas de demonstrativos de consumo confeccionados em Braille no Estado do Amazonas, e dá outras providências.
@@ -28,5 +26,3 @@ LEI PROMULGADA:
 **Parágrafo único.** Para o recebimento dos demonstrativos a que se refere o caput deste artigo, a pessoa com deficiência visual efetuará solicitação prévia à empresa prestadora do serviço, onde será feito o seu cadastramento.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

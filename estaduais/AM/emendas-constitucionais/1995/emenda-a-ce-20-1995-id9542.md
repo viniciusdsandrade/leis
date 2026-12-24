@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 20, de 28 de dezembro de 1995
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 20 de 28/12/1995
 
 Errata - Republicada no Diário Oficial nº 28.376 de 09/02/1996
@@ -42,5 +40,3 @@ EMENDA CONSTITUCIONAL
 **§ 6º.** Constituirão crime de responsabilidade, imputado ao autor da ocorrência, a destinação de qualquer valor do fundo sem a prévia e expressa autorização do Comitê mencionado no § 4º, e sem a observância das disposições do parágrafo anterior, no caso dos recursos para aplicação na área social.
 
 **Art. 2º.** Esta emenda entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

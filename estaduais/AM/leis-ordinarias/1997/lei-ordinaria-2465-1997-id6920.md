@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.465, de 14 de outubro de 1997
 
-PODER LEGISLATIVO
-
 LEI Nº 2465 de 14/10/1997
 
 ORGANIZA o Quadro de Pessoal do Instituto de Dermatologia Tropical e Venereologia “Alfredo da Matta” e dá outras providências.

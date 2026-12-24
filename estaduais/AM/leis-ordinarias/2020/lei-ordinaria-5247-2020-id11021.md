@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.247, de 11 de setembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.247, DE 11 DE SETEMBRO DE 2020.
 
 DISPÕE sobre a divulgação do crime de importunação sexual nos transportes públicos no âmbito do Estado do Amazonas.
@@ -40,5 +38,3 @@ II – conter os seguintes dizeres: “Conforme descreve a Lei Federal n. 13.718
 **Art. 4.º** O Poder Executivo regulamentará a presente Lei por ato próprio.
 
 **Art. 5.º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

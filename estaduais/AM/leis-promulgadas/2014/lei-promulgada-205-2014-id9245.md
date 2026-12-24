@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 205, de 10 de novembro de 2014
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 205 de 10/11/2014
 
 DISPÕE sobre o PROERD como Programa obrigatório nas escolas públicas e particulares de ensino fundamental e médio no Estado do Amazonas, e dá outras providências.

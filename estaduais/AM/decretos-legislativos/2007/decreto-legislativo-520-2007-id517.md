@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 520, de 16 de agosto de 2007
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 520 de 16/08/2007
 
 Ementa:

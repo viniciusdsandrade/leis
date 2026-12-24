@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.733, de 07 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1733 de 07/11/1985
 
 RESTRUTURA o Quadro Permanente de Pessoal do Tribunal de Contas do Estado do amazonas, estabelece normas para a reclassificação dos servidores.

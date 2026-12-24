@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.963, de 02 de julho de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1963 de 02/07/1990
 
 AUTORIZA o Poder Executivo a criar Elemento de Despesa, no Programa de Trabalho da SEPROR.
@@ -24,5 +22,3 @@ AUTORIZA o Poder Executivo a criar Elemento de Despesa, no Programa de Trabalho 
 **Art. 2º** - Fica o Poder Executivo autorizado a criar, através deMLMF:. Decreto, o Elemento de Despesa constante do Art. 1º, no Programa de Trabalho da Secretaria de Estado da Produção Rural e Abastecimento.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

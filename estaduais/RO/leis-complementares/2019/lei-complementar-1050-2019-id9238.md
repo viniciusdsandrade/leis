@@ -39,7 +39,7 @@ V - tributos.
 
 **Parágrafo único.** Os recursos referentes ao FUN-HEURO, não poderão ser utilizados para o pagamento de despesas ordinárias correlatas à rotina administrativa dos serviços públicos e pertinentes ao pessoal e seus respectivos encargos, bem como, pagamento de assessorias/consultorias prestadas por servidores públicos pertencentes ao Quadro do Estado ou Município.
 
-**Art. 2°** Fica renumerado o parágrafo único para §§ 1° e 2° do artigo 6° da Lei Complementar n° 1.033, de 22 de agosto de 2019, passa a vigorar com a seguinte redação: "Art. 6°. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10504306&in... 1/3
+**Art. 2°** Fica renumerado o parágrafo único para §§ 1° e 2° do artigo 6° da Lei Complementar n° 1.033, de 22 de agosto de 2019, passa a vigorar com a seguinte redação: "Art. 6°.
 
 SEIABC - 9283159 - Lei Complementar
 
@@ -75,6 +75,6 @@ Art. 7°- C. O Plano de Trabalho, Projeto Básico e Executivo serão submetidos 
 
 **Parágrafo único.** A apreciação dar-se-á com a presença de, no mínimo 4 (quatro) membros e o Presidente do Conselho Deliberativo, cabendo a este o voto de qualidade nos empates verificadosạ
 
-**Art. 4°** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 9 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/12/2019, às 17:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10504306&in... 2/3
+**Art. 4°** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 9 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/12/2019, às 17:44, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus
 
-§§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. sei! assinatura eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 9283159 e o código CRC D073CBD9. SEl n° 9283159 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.393194/2019-54 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10504306&in….. 3/3
+§§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. sei! assinatura eletrônica  SEl n° 9283159 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.393194/2019-54

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 116 Disponibilização: 24/06/2025 Publicação: 24/06/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.288, DE 24 DE JUNHO DE 2025.
 
 Altera, acresce e revoga dispositivos da Lei Complementar n° 529, de 10 de novembro de 2009.
@@ -37,11 +35,7 @@ VII - instaurar, coordenar, orientar e controlar o andamento dos processos, praz
 
 Art. 48- A. .........................................................................................................
 
-**§ 1°** Os membros da comissão referida no caput serão designados mediante Portaria do Diretor-Geral, dentre servidores estáveis integrantes do quadro efetivo permanente e com formação de nível
-
-Lei Complementar N° 1.288, DE 24 DE JUNHO DE 2025. (0061441369) SEI 0009.005119/2024-74 / pg. 1
-
-superior completo.
+**§ 1°** Os membros da comissão referida no caput serão designados mediante Portaria do Diretor-Geral, dentre servidores estáveis integrantes do quadro efetivo permanente e com formação de nível superior completo.
 
 ............................................................................................................................” (NR)
 
@@ -58,9 +52,3 @@ IV - apurar atos ou matéria que configure infração de qualquer natureza, valo
 Rondônia, 24 de junho de 2025; 204° da Independência e 137° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 24/06/2025, às 20:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0061441369 e o código CRC 3079348A.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0009.005119/2024-74 SEI nº 0061441369
-
-Lei Complementar N° 1.288, DE 24 DE JUNHO DE 2025. (0061441369) SEI 0009.005119/2024-74 / pg. 2

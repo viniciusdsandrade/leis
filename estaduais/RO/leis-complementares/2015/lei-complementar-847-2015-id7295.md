@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 847 , DE 8 DE DEZEMBRO DE 2015. Dispõe sobre a situação funcional e cedência à Superintendência de Polícia Técnico-Científica - POLITEC, criada pela Lei Complementar n. 828, de 15 de julho de 2015, dos Policiais Civis lotados no Departamento de Polícia Técnica - DPT, ocupantes dos cargos de Perito Criminal, Agente de Criminalística, Agente de Polícia, Técnico de Laboratório, Escrivão de Polícia, Datiloscopista Policial e Técnico de Necropsia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

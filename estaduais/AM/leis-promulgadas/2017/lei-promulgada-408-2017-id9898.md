@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 408, de 02 de agosto de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 408, DE 12 DE JULHO DE 2017.
 
 DISPÕE sobre a obrigatoriedade da adaptação de veículos automotores para aprendizado de pessoas com deficiência no Estado do Amazonas.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 3.º** Os centros de formação de condutores e autoescolas terão prazo de 180 (cento e oitenta) dias após a publicação desta Lei, para atender ao disposto.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.007, de 04 de setembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.007, DE 4 DE SETEMBRO DE 2024.
 
 DISPÕE sobre a isenção de pagamento de fatura de energia elétrica para os ribeirinhos em municípios afetados por efeitos de inundação ou estiagem.
@@ -33,5 +31,3 @@ LEI:
 **Art. 4º** O Estado poderá regulamentar a presente Lei.
 
 **Art. 5º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

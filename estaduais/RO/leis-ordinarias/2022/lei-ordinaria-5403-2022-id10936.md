@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.403, de 18 de julho de 2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.403, DE 18 DE JULHO 2022.
 
 Dispõe sobre as Diretrizes para a elaboração da Lei Orçamentária de 2023.
@@ -57,8 +55,6 @@ Anexo III - Metas e Prioridades - Ações Prioritárias.
 
 Anexo I.
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 1
-
 **§1°** Caso sejam verificadas alterações na projeção das receitas e despesas primárias decorrentes de alterações da legislação, mudanças na conjuntura econômica, parâmetros macroeconômicos utilizados para a estimativa das receitas e despesas que farão parte do Projeto de Lei Orçamentária, as metas fiscais estabelecidas nesta Lei poderão ser ajustadas, mediante justificativa, por intermédio de lei específica, alterando o Anexo I - Metas Fiscais.
 
 **§2°** A alteração decorrente de redução nas estimativas das receitas primárias deverá estar acompanhada de justificativa técnica, memória e metodologia de cálculo, no referido Projeto de Lei.
@@ -98,8 +94,6 @@ I - manter o equilíbrio entre receitas e despesas;
 II - visar ao alcance dos objetivos e metas previstos no Plano Plurianual - PPA 2020-2023;
 
 III - observar o princípio da publicidade, evidenciando a transparência na gestão fiscal por meio de sítio eletrônico na internet, com atualização periódica;
-
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 2
 
 IV - observar as metas relativas a receitas, despesas, resultados primário, resultado nominal e montante da dívida pública, estabelecidos no Anexo I - Metas Fiscais desta Lei; e
 
@@ -143,8 +137,6 @@ IX - programa de trabalho;
 
 X - quadro de detalhamento de dotações;
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 3
-
 XI - demonstrativo analítico da receita classificada por fonte de recursos;
 
 XII - demonstrativo da Receita Corrente Líquida para Receita Estimada;
@@ -185,8 +177,6 @@ VI - para a Defensoria Pública: 1,47% (um inteiro e quarenta e sete centésimos
 
 **§ 6°** Do percentual de 74,95% (setenta e quatro inteiros e noventa e cinco centésimos por
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 4
-
 cento) da fonte de recursos do tesouro, destinados ao Poder Executivo do estado de Rondônia, 0,09% (nove centésimos por cento) será destinado exclusivamente à promoção da modernização e ao aperfeiçoamento do serviço da Administração Fazendária.
 
 **Art. 8°** Na elaboração da Lei Orçamentária Anual ficarão destinados exclusivamente os seguintes percentuais:
@@ -222,8 +212,6 @@ III - Recursos Condicionados - código 9.
 ESPECIFICAÇÃO DAS FONTES/DESTINAÇÕES DE RECURSOS RECURSOS LIVRES (NÃO VINCULADOS)
 
 500 Recursos não vinculados de Impostos
-
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 5
 
 501 Outros Recursos não Vinculados
 
@@ -285,8 +273,6 @@ Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal
 
 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de 603 Estruturação da Rede de Serviços Públicos de Saúde – Recursos destinados ao enfrentamento da COVID-19 no bojo da ação 21C0.
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 6
-
 621 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual
 
 622 Transferências Fundo a Fundo de Recursos do SUS provenientes dos Governos Municipais
@@ -345,8 +331,6 @@ DEMAIS VINCULAÇÕES LEGAIS
 
 754 Recursos de Operações de Crédito
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 7
-
 755 Recursos de Alienação de Bens/Ativos - Administração Direta
 
 756 Recursos de Alienação de Bens/Ativos - Administração indireta
@@ -399,8 +383,6 @@ III- contrapartida de empréstimos - (IU 2).
 
 **§ 4°** Portaria Conjunta SEPOG/COGES disciplinará a padronização das fontes de recursos orçamentários, conforme Portaria ME/STN n° 710, de 25 de fevereiro de 2021, bem como revisão e criação dos complementos das fontes para fins de controle e transparência.
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 8
-
 **§ 5°** As categorias de programação serão identificadas no Projeto de Lei Orçamentária por programas, atividades, projetos ou operações especiais, com indicação do produto, da unidade de medida e da meta física, respeitando a especificação constante do Plano Plurianual 2020-2023.
 
 **§ 6°** Cada atividade, projeto e operação especial identificará a função e a subfunção às quais se vinculam, respeitadas as codificações da Portaria n° 42, de 14 de abril de 1999, do Ministério da Economia.
@@ -433,8 +415,6 @@ V - ao pagamento de precatórios judiciários do ente devedor estado de Rondôni
 
 VI - à reserva de contingência.
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 9
-
 #### CAPÍTULO V DAS DIRETRIZES GERAIS PARA A ELABORAÇÃO DOS ORÇAMENTOS DO ESTADO
 
 ##### Seção I Das Diretrizes Gerais
@@ -462,8 +442,6 @@ II - Demais Poderes, no período de 8 a 26 de agosto.
 Anexo I - Metas Fiscais desta Lei, o Poder Executivo poderá efetuar revisões no cronograma de desembolso e na programação financeira.
 
 **Art. 15.** Os recursos correspondentes às dotações orçamentárias destinados aos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público, da Defensoria Pública e do Tribunal de Contas, ser-lhes-ão entregues até o dia 20 de cada mês, em duodécimos.
-
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 10
 
 **§ 1°** É vedada a transferência a fundos de recursos financeiros oriundos de repasses duodecimais, conforme dispõe o § 1° do artigo 168 da Constituição Federal.
 
@@ -497,8 +475,6 @@ II - metodologia de cálculo e premissas utilizadas que justifiquem os resultado
 
 I - fixar despesas sem que estejam definidas as respectivas fontes de recursos e legalmente instituídas nas unidades executoras; e
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 11
-
 II - incluir projetos com a mesma finalidade em mais de uma unidade orçamentária, exceto para os casos em que exista competência concorrente estabelecida em lei, em relação ao objeto do projeto, no âmbito do Poder Executivo.
 
 **Art. 20.** Além da observância das prioridades e metas fixadas para 2023, a Lei Orçamentária Anual e seus Créditos Adicionais somente incluirão projetos novos se:
@@ -530,8 +506,6 @@ II - atendam ao disposto no artigo 204 da Constituição Federal ou no artigo 61
 **Art. 24.** É vedada a inclusão de dotações na Lei Orçamentária e em seus Créditos Adicionais a título de “contribuições” para Entidades Privadas, ressalvadas as sem fins lucrativos e desde que atendam, primordialmente, a uma das seguintes condições:
 
 I - atendimento direto e gratuito ao público e voltado ao ensino ou representantes de entidades das escolas públicas estaduais e municipais do ensino básico, incluindo as transferências destinadas ao pagamento das despesas com pessoal e outras despesas correntes abrangidas no termo pactuado, bem como dispêndios de capital;
-
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 12
 
 II - voltadas a ações de Saúde e de atendimento direto e gratuito ao público;
 
@@ -569,8 +543,6 @@ V - aportes ao Regime Próprio Previdência Social do Estado de Rondônia.
 
 ##### Seção VI Das Diretrizes Específicas dos Orçamentos Fiscal e da Seguridade Social
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 13
-
 **Art. 29.** O Orçamento Fiscal e o Orçamento da Seguridade Social discriminarão a despesa por unidade orçamentária, detalhada por categoria de programação, com suas respectivas dotações, especificando a esfera orçamentária, a fonte de recursos, a categoria econômica, os grupos de despesas e a modalidade de aplicação.
 
 **Art. 30.** A criação de Autarquias, Fundações e Fundos, no âmbito do Estado, fica condicionada à prévia manifestação e análise técnica quanto à situação orçamentária e financeira pela SEPOG, SEFIN e análise jurídica da PGE.
@@ -597,11 +569,7 @@ II - não liberação das cotas subsequentes do cronograma de desembolso.
 
 **§ 2°** As medidas poderão ser dispensadas nos casos em que a ausência das informações for justificada pelo gestor da unidade orçamentária.
 
-**Art. 36.** A avaliação dos programas do Plano Plurianual - PPA deverá ser realizada por todos os órgãos e entidades da Administração Direta e Indireta do Poder Executivo, dentro do Sistema SIPLAG ou outro que venha a substituí-lo, com validação dos dados pelo Comitê Gestor de Programa, informando sobre o cumprimento dos objetivos e metas previstos no PPA e das metas e prioridades estabelecidas na Lei
-
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 14
-
-de Diretrizes Orçamentárias - LDO.
+**Art. 36.** A avaliação dos programas do Plano Plurianual - PPA deverá ser realizada por todos os órgãos e entidades da Administração Direta e Indireta do Poder Executivo, dentro do Sistema SIPLAG ou outro que venha a substituí-lo, com validação dos dados pelo Comitê Gestor de Programa, informando sobre o cumprimento dos objetivos e metas previstos no PPA e das metas e prioridades estabelecidas na Lei de Diretrizes Orçamentárias - LDO.
 
 **§ 1°** A avaliação de que trata o caput deverá apresentar informações sobre:
 
@@ -637,8 +605,6 @@ V - outros requisitos que venham a ser estabelecidos por legislação específic
 
 I - institui, regulamenta e arrecada todos os impostos previstos no artigo 156 da Constituição Federal; e
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 15
-
 II - existe previsão de contrapartida, que será estabelecida de modo compatível com a capacidade financeira da respectiva unidade beneficiada, tendo como limite mínimo:
 
 a) sem contrapartida para municípios com até 25.000 (vinte e cinco mil) habitantes;
@@ -672,8 +638,6 @@ III - beneficiarem os municípios acima de 25.000 (vinte e cinco mil) habitantes
 **Art. 40.** A atualização monetária do principal da dívida mobiliária refinanciada do Estado não poderá superar, no exercício de 2023, a variação do Índice Nacional de Preços ao Consumidor Amplo - IPCA, disponibilizado pelo Instituto Brasileiro de Geografia e Estatística - IBGE.
 
 **Art. 41.** A administração da dívida interna e externa contratada e a captação de recursos por órgãos ou entidades da Administração Pública estadual, obedecida a legislação em vigor, limitar-se-ão à necessidade de recursos para atender:
-
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 16
 
 I - mediante operações ou doações, junto a instituições financeiras nacionais e internacionais, públicas ou privadas, organismos internacionais e órgãos ou entidades governamentais:
 
@@ -711,8 +675,6 @@ II - aplicam-se somente aos titulares ocupantes de cargo eletivo dos Poderes ref
 
 **§ 2°** Para fins do disposto neste artigo, serão considerados atos de nomeação ou de provimento de cargo público aqueles referidos no § 1º do art. 169 da Constituição Federal ou aqueles que, de qualquer modo, acarretem a criação ou o aumento de despesa obrigatória.
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 17
-
 **Art. 44.** Caso a despesa de pessoal ultrapasse o limite de 95% (noventa e cinco por cento) dos limites a que se refere o artigo 20 da Lei Complementar n° 101, de 2000, a contratação de horas-extras no respectivo Poder ou Órgão somente pode ocorrer para atender:
 
 I - aos serviços finalísticos da área de Saúde;
@@ -738,8 +700,6 @@ V - às Unidades Prisionais.
 **§ 2°** Fica autorizada a realização de concurso público para provimento de cargos na Administração Pública Direta e Indireta, observando-se o disposto nos artigos 37, 169 e 167-A da Constituição Federal, inciso V do artigo 18 da Constituição Estadual, artigos 16, 17, 21 e 22 da Lei Complementar n° 101, de 2000.
 
 **§ 3°** Na forma do disposto no inciso II, § 1° do artigo 169 da Constituição Federal, os Poderes Executivo, Legislativo e Judiciário, bem como o Ministério Público do Estado - MP, o Tribunal de Contas do Estado - TCE e a Defensoria Pública do Estado - DPE, poderão proceder à concessão de vantagem ou aumento de remuneração, criação de cargos, empregos e funções ou alteração de estrutura de carreiras, assim como a admissão ou contratação de pessoal, a qualquer título, desde que respeitadas as disposições constante desta Lei, da Constituição Federal, da Constituição Estadual, da Lei Complementar
-
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 18
 
 n° 101, de 2000.
 
@@ -775,11 +735,7 @@ III - atendimento às micro, pequenas e médias empresas; aos mini, pequenos e m
 
 IV - aceleração do processo de desenvolvimento econômico do Estado, diversificação da produção agropecuária e da modernização das tecnologias aplicadas à produção; e
 
-V - projetos de investimentos no setor energético, de infraestrutura, saúde, saneamento
-
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 19
-
-básico, educacionais e artísticos culturais.
+V - projetos de investimentos no setor energético, de infraestrutura, saúde, saneamento básico, educacionais e artísticos culturais.
 
 #### CAPÍTULO IX DAS DISPOSIÇÕES SOBRE ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA ESTADUAL
 
@@ -809,11 +765,7 @@ IV - acompanhamento e fiscalização, pelo estado de Rondônia, das compensaçõ
 
 ##### Seção I Da Transparência
 
-**Art. 55.** Para fins de transparência da gestão fiscal e em observância ao princípio da
-
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 20
-
-publicidade, o Poder Executivo tornará disponíveis na internet, por meio dos sites www.sepog.ro.gov.br e www.transparencia.ro.gov.br, para acesso de toda a sociedade, no mínimo, as seguintes informações:
+**Art. 55.** Para fins de transparência da gestão fiscal e em observância ao princípio da publicidade, o Poder Executivo tornará disponíveis na internet, por meio dos sites www.sepog.ro.gov.br e www.transparencia.ro.gov.br, para acesso de toda a sociedade, no mínimo, as seguintes informações:
 
 I - projeto e a Lei de Diretrizes Orçamentárias - LDO;
 
@@ -853,8 +805,6 @@ VI - obrigações tributárias e contributivas.
 
 **§ 2°** Considerar-se-á antecipação de crédito à conta da Lei Orçamentária de 2022 a
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 21
-
 utilização dos recursos autorizada neste artigo.
 
 ##### Seção II Da Limitação Orçamentária e Financeira
@@ -886,8 +836,6 @@ VIII - horas-extras.
 **§ 4°** O Chefe de cada Poder e Órgão, com base na comunicação de que trata o parágrafo anterior, publicará ato estabelecendo os montantes que cada Órgão do respectivo Poder terá como limite de movimentação e empenho.
 
 **§ 5°** A memória de cálculo de que trata § 3° deste artigo, compreenderá o montante já arrecadado e a reestimativa da receita realizada por fonte de recurso, bem como a metodologia para a reavaliação.
-
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 22
 
 **§ 6°** No caso de os Poderes Legislativo e Judiciário, do Ministério Público e da Defensoria Pública não adotarem as providências estabelecidas no caput deste artigo no prazo fixado, a limitação aplicar-se-á de pleno direito, segundo os critérios fixados nesta Lei, desobrigando o Poder Executivo de repassar quaisquer valores que excedam os limites necessários a assegurar o cumprimento das metas fiscais de que tratam os anexos desta Lei.
 
@@ -923,8 +871,6 @@ parágrafo único do artigo 76-A da Atos das Disposições Constitucionais Trans
 
 ##### Seção IV Das Alterações Orçamentárias
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 23
-
 **Art. 64.** Os Projetos de Lei relativos a Créditos Adicionais serão apresentados com o detalhamento estabelecido na Lei Orçamentária.
 
 **§ 1°** Será considerada incompatível, a proposição que crie ou autorize a criação de Fundos com recursos do Tesouro do Estado e não contenham normas específicas sobre a sua gestão, funcionamento, controle e indicação da fonte de receita própria.
@@ -952,8 +898,6 @@ anexo com o detalhamento dos atributos qualitativos e quantitativos, especificad
 **§ 1°** É obrigatória a execução orçamentária e financeira das programações a que se refere o caput, em montante correspondente a 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida.
 
 **§ 2°** Do total de recursos de que trata esse artigo, 50% (cinquenta por cento) serão destinados a ações e serviços públicos de saúde, em atendimento ao caput do artigo 136-A da Constituição Estadual.
-
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 24
 
 **§ 3°** O controle sobre a execução orçamentária e financeira das programações do § 1° será feito pela SEPOG e SEFIN.
 
@@ -1003,8 +947,6 @@ Emendas de bancada aprovadas, constantes no Anexo da Lei Orçamentária Anual.
 
 ##### Seção VIl
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 25
-
 Das Operações de Crédito
 
 **Art. 74.** Os projetos de Lei visando à autorização da contratação de Operação de Crédito Interna ou Externa pelo Governo do Estado devem ser acompanhados de:
@@ -1041,8 +983,6 @@ VI - cópia da carta-consulta referente ao empréstimo ou instrumento similar, n
 
 **Parágrafo único.** Para efeito de lançamento das Emendas Parlamentares durante o processo de apreciação da proposta orçamentária, o Poder Executivo também disponibilizará à Comissão que trata o
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 26
-
 caput, o acesso para consulta ao Sistema de Planejamento Governamental – SIPLAG, ou outro que venha a substituí-lo, para fins de consulta e edição, inclusive com o fornecimento de apoio técnico à sua operacionalização.
 
 **Art. 80.** O Projeto da Lei Orçamentária para o exercício financeiro de 2023 poderá conter dispositivos autorizando os Poderes Executivo, Legislativo e Judiciário, o Ministério Público - MP, o Tribunal de Contas - TC e a Defensoria Pública do Estado - DPE a abrir Crédito Adicional Suplementar por anulação parcial ou total de despesa até o limite de 20% (vinte por cento) da Dotação Orçamentária do Órgão, na forma do artigo 43 da Lei Federal n° 4.320, de 1964.
@@ -1073,8 +1013,6 @@ II - destinem recursos do Tesouro Estadual para Empresas Estatais não dependent
 
 III - alterem o orçamento financeiramente, assim como o valor dos projetos ou das atividades previstas no Plano Plurianual, em observação ao artigo 165 da Constituição Federal e compatíveis à Instrução Normativa n° 09/TCER/03.
 
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 27
-
 **Parágrafo único.** As proposições legislativas e respectivas emendas que, direta ou indiretamente, importem ou autorizem diminuição de receita ou aumento de despesa do Estado, deverão estar acompanhadas de estimativas desses impactos no exercício em que entrarem em vigor e nos dois subsequentes, conforme dispõe os artigos 14 e 16 da Lei Complementar n° 101, de 2000.
 
 **Art. 86.** São consideradas despesas irrelevantes, para fins do disposto no § 3° do artigo 16 da
@@ -1088,12 +1026,6 @@ Palácio do Governo do Estado de Rondônia, em 18 de julho de 2022, 134° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 20/07/2022, às 15:11, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0030478300 e o código CRC B9C613C2.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.068182/2022-32 SEI nº 0030478300
-
-Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 28
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL
 
@@ -1143,8 +1075,6 @@ Juros, Encargos e Variações Monetárias 355.740.553,00 342.387.442,73 0,55 3,0
 
 Juros, Encargos e Variações Monetárias 232.175.657,00 223.460.690,09 0,36 2,02 239.140.927,00 223.460.690,36 0,33 1,94 246.315.155,00 223.460.690,53 0,32 1,91 Passivos (V)
 
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 29
-
 2023 2024 2025 % % % % % % PIB RCL PIB RCL PIB RCL ESPECIFICAÇÃO Valor Valor (a / (a / Valor Valor (b / (b / Valor Valor (c / (c / Corrente (a) Constante PIB) RCL) Corrente (b) Constante PIB) RCL) Corrente (c) Constante PIB) RCL) x x x x x x 100 100 100 100 100 100 Resultado Nominal - VI = 252.084.220,00 242.621.963,43 0,39 2,19 262.919.166,00 245.679.813,49 0,36 2,13 261.215.332,00 236.978.347,78 0,34 2,02 (III + (IV - V))
 
 Dívida Pública 5.126.076.575,00 4.933.663.691,05 7,97 44,56 5.013.006.088,00 4.684.308.182,81 6,87 40,69 4.870.866.795,00 4.418.921.188,55 6,30 37,75 Consolidada
@@ -1161,11 +1091,7 @@ AMF - Demonstrativo 2 (LRF, art. 4º, § 2º, inciso I) R$ 1,00 Variação Metas
 
 a) 100 Receita Total 8.804.090.140,25 15,85 87,87 10.876.482.330,00 19,58 108,55 2.072.392.189,75 23,54 Receitas Primárias (I) 8.115.046.235,52 14,61 80,99 10.180.051.436,76 18,33 101,60 2.065.005.201,24 25,45 Despesa Total 8.804.090.140,25 15,85 87,87 9.966.529.137,00 17,94 99,47 1.162.438.996,75 13,20 Despesas Primárias (II) 8.079.516.118,85 14,54 80,64 9.413.669.865,78 16,95 93,95 1.334.153.746,93 16,51 Resultado Primário III = (I - 35.530.116,67 0,06 0,35 766.381.570,98 1,38 7,65 730.851.454,31 2.056,99 II) Resultado Nominal 147.185.111,18 0,26 1,47 2.291.435.345,66 4,12 22,87 2.144.250.234,48 1.456,84 Dívida Pública Consolidada 4.511.801.287,00 8,12 45,03 4.880.652.704,13 8,79 48,71 368.851.417,13 8,18 Dívida Consolidada Líquida 2.997.761.157,00 5,40 29,92 -510.393.984,68 -0,92 -5,09 -3.508.155.141,68 -117,03 Fonte: Metas Realizadas - Portal Transparência do Estado de Rondônia/ LRF/ Resumo da Exec. Orçamentária (2021) e CPG/SEPOG; Metas Previstas LDO 2021 CPG/SEPOG.
 
-Notas: 1. A receita total realizada demonstrou um crescimento de 4,99% referente à receita total estimada na LDO/2021, sendo em valores R$ 523.141.360,58 (quinhentos e vinte e três milhões, cento e quarenta e um mil, trezentos e sessenta reais e cinquenta e oito centavos); 2. A despesa total empenhada foi de R$ 9.966.529.136,78 (nove bilhões, novecentos e sessenta e seis milhões, quinhentos e vinte e nove mil, cento e trinta e seis reais, e setenta e oito centavos) com um superávit orçamentário de 1.039.968.687,16 (um bilhão, trinta e nove milhões, novecentos e sessenta e oito mil, seiscentos e oitenta e sete reais, e dezesseis centavos). Comparada à meta da LDO/2021, os empenhos aumentaram 19,24%, ou o equivalente a R$ 1.608.490.069,87 (um bilhão, seiscentos e oito milhões,
-
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 30
-
-quatrocentos e noventa mil, sessenta e nove, e oitenta e sete centavos); 3. A despesa primária aumentou 16,51% em relação à meta prevista. Esse valor equivale a R$ 1.334.153.746,93 (um bilhão, trezentos e trinta e quatro milhões, cento e cinquenta e três mil, setecentos e quarenta e seis reais, e noventa e três centavos). 4. No ano de 2021, o Estado de Rondônia apresentou um superávit primário de R$ 730.851.454 (setecentos e trinta milhões, oitocentos e cinquenta e um mil, quatrocentos e cinquenta e quatro reais) e, portanto, atingiu a meta mínima estabelecida na Lei de Diretrizes Orçamentárias, que fixou um superávit primário de R$ 35.530.117 (trinta e cinco milhões, quinhentos e trinta mil, cento e dezessete reais).
+Notas: 1. A receita total realizada demonstrou um crescimento de 4,99% referente à receita total estimada na LDO/2021, sendo em valores R$ 523.141.360,58 (quinhentos e vinte e três milhões, cento e quarenta e um mil, trezentos e sessenta reais e cinquenta e oito centavos); 2. A despesa total empenhada foi de R$ 9.966.529.136,78 (nove bilhões, novecentos e sessenta e seis milhões, quinhentos e vinte e nove mil, cento e trinta e seis reais, e setenta e oito centavos) com um superávit orçamentário de 1.039.968.687,16 (um bilhão, trinta e nove milhões, novecentos e sessenta e oito mil, seiscentos e oitenta e sete reais, e dezesseis centavos). Comparada à meta da LDO/2021, os empenhos aumentaram 19,24%, ou o equivalente a R$ 1.608.490.069,87 (um bilhão, seiscentos e oito milhões, quatrocentos e noventa mil, sessenta e nove, e oitenta e sete centavos); 3. A despesa primária aumentou 16,51% em relação à meta prevista. Esse valor equivale a R$ 1.334.153.746,93 (um bilhão, trezentos e trinta e quatro milhões, cento e cinquenta e três mil, setecentos e quarenta e seis reais, e noventa e três centavos). 4. No ano de 2021, o Estado de Rondônia apresentou um superávit primário de R$ 730.851.454 (setecentos e trinta milhões, oitocentos e cinquenta e um mil, quatrocentos e cinquenta e quatro reais) e, portanto, atingiu a meta mínima estabelecida na Lei de Diretrizes Orçamentárias, que fixou um superávit primário de R$ 35.530.117 (trinta e cinco milhões, quinhentos e trinta mil, cento e dezessete reais).
 
 Notas: 1. A projeção de Receita para o exercício financeiro 2023, 2024 e 2025 foi realizada pela Coordenadoria de Planejamento Governamental CPG/SEPOG por meio da consolidação das estimativas de receita enviadas pelas Unidades Orçamentárias e pela projeção das fontes de receita não informadas. E da receita informada pela SEFIN (0035.039625/2022-88); O cálculo das metas foi realizado considerando-se o seguinte cenário macroeconômico: Variáveis 2021 Projeção do PIB do Estado - R$ 55.552.119.545 RCL 10.006.098.971 Fontes: PIB: Projeções de Longo prazo do Banco Bradesco (26/02/2021); RCL/RREO- SEFIN.
 
@@ -1215,8 +1141,6 @@ Fonte: Portal Transparência do Estado de Rondônia/ LRF/ Resumo da Exec. Orçam
 
 Notas: 1. Os cálculos dos valores constantes são valores correntes abstraídos da variação do poder aquisitivo da moeda, ou seja, expurgando-se os índices de inflação ou deflação aplicados no cálculo do valor corrente, trazendo os valores das metas anuais para valores praticados no ano de edição da LDO; 2. A metodologia utilizada na projeção de receitas orçamentárias foi baseada no modelo incremental de projeção utilizando a séria histórica de arrecadação anual dos últimos 5 (cinco) anos. A estimativa considera a base de cálculo, corrigida por parâmetros de atualização, e utiliza o método Mínimos Quadrados (MMQ), a média móvel, e correções pelo IPCA; 3. Para as projeções da Dívida Pública Consolidada considerou-se: Previsões de Liberações de créditos dos contratos: PAC II; Suspensão do pagamento do contrato PASEP/PARCELAMENTO - PERT (CT 0027102) que está aguardando homologação de pedido de compensação com prejuízos fiscais do BERON;
 
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 31
-
 Precatórios: novas incorporações e desincorporações até 2023.
 
 Indicador Econômico do Período de 2020 a 2025 Indicador 2020 2021 2022 2023 2024 2025 IPCA 4,52 10,06 6,90 3,90 3,00 3,00 Base de cálculo dos valores constantes 1,17654 1,0690 1,0300 1,0390 1,0609 1,1023
@@ -1243,8 +1167,6 @@ LEI DE DIRETRIZES ORÇAMENTÁRIAS 2023
 
 ANEXO DE METAS FISCAIS AVALIAÇÃO DA SITUAÇÃO FINANCEIRA E ATUARIAL DO RPPS 2022
 
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 32
-
 AMF - Demonstrativo 6 (LRF, art.4º, § 2º, inciso IV, alínea "a") R$ 1,00 RECEITAS E DESPESAS PREVIDENCIÁRIAS DO REGIME PRÓPRIO DE PREVIDÊNCIA DOS SERVIDORES PLANO PREVIDENCIÁRIO RECEITAS PREVIDENCIÁRIAS - RPPS 2019 2020 2021 RECEITAS CORRENTES (I) 442.529.008,81 507.315.134,85 387.076.865,10 Receita de Contribuições dos Segurados 109.827.754,48 103.212.792,03 107.830.818,71 Civil 93.074.973,18 103.212.792,03 107.830.818,71 Ativo 93.020.618,61 103.136.049,27 107.750.513,51 Inativo 42.091,88 55.770,08 40.933,62 Pensionista 12.262,69 20.972,68 39.371,58 Militar 16.752.781,30 0,00 0,00 Ativo 16.746.946,53 0,00 0,00 Inativo 5.834,77 0,00 0,00 Pensionista 0,00 0,00 0,00 Receita de Contribuição Patronais 117.676.001,63 110.572.897,47 130.919.932,30 Civil 100.228.637,90 110.572.897,47 130.919.932,30 Ativo 100.228.637,90 110.572.897,47 130.919.932,30 Inativo 0,00 0,00 0,00 Pensionista 0,00 0,00 0,00 Militar 17.447.363,73 0,00 0,00 Ativo 17.447.363,73 0,00 0,00 Inativo 0,00 0,00 0,00 Pensionista 0,00 0,00 0,00 Receita Patrimonial 215.025.252,70 293.529.445,35 148.326.114,09 Receitas Imobiliárias 0,00 0,00 0,00 Receitas de Valores Mobiliários 215.025.252,70 293.529.445,35 148.326.114,09 Outras Receitas Patrimoniais 0,00 0,00 0,00 Receita de Serviços 0,00 0,00 0,00 Outras Receitas Correntes 0,00 0,00 0,00 Compensação Previdenciária do RGPS para o RPPS 0,00 0,00 0,00 Aportes Periódicos para Amortização de Déficit Atuarial do RPPS (II) 0,00 0,00 0,00 Demais Receitas Correntes 0,00 0,00 0,00 RECEITAS DE CAPITAL (III) 0,00 0,00 0,00 Alienação de Bens, Direitos e Ativos 0,00 0,00 0,00 Amortização de Empréstimos 0,00 0,00 0,00 Outras Receitas de Capital 0,00 0,00 0,00
 
 TOTAL DAS RECEITAS PREVIDENCIÁRIAS RPPS (IV) = (I + III - II) 442.529.008,81 507.315.134,85 386.996.559,90
@@ -1264,8 +1186,6 @@ RECURSOS RPPS ARRECADADOS EM EXERCÍCIOS ANTERIORES 2019 2020 2021 Valor 0,00 0,
 RESERVA ORÇAMENTÁRIA DO RPPS 2019 2020 2021 Valor 0,00 0,00 357.113.007,00
 
 APORTES DE RECURSOS PARA O PLANO PREVIDENCIÁRIO DO 2019 2020 2021 RPPS Plano de Amortização - Contribuição Patronal Suplementar 0,00 0,00 0,00 Plano de Amortização - Aporte Periódico de Valores Predefinidos 0,00 0,00 0,00 Outros Aportes para o RPPS 0,00 0,00 0,00 Recursos para Cobertura de Déficit Financeiro 0,00 0,00 0,00 BENS E DIREITOS DO RPPS 2019 2020 2021
-
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 33
 
 Caixa e Equivalentes de Caixa 102.212.649,98 248.980.222,77 267.962.218,75 Investimentos e Aplicações 620.039.119,72 360.918.229,88 2.002.321.390,46 Outros Bens e Direitos 51.343.483,97 9.225.905.981,32 9.242.751.258,93
 
@@ -1293,8 +1213,6 @@ DESPESAS DAS ADMINISTRAÇÃO - RPPS 2019 2020 2021 DESPESAS CORRENTES (XIII) 26.
 
 TOTAL DAS DESPESAS DA ADMINISTRAÇÃO (XV) = (XIII + XIV) 26.083.151,49 26.252.131,06 25.770.123,83
 
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 34
-
 RESULTADO DA ADMINISTRAÇÃO (XVI) = (XII - XV) -23.607.675,84 -24.406.810,09 -25.550.529,07
 
 Fonte: Portal Transparência do Estado de Rondônia/ LRF/ Relatório Resumido de Execução Orçamentária - 2019 a 2021
@@ -1305,21 +1223,15 @@ ANEXO DE METAS FISCAIS PROJEÇÃO ATUARIAL DO REGIME PRÓPRIO DE PREVIDÊNCIA DO
 
 AMF - Demonstrativo VI - A (LRF, art.4º, § 2º, inciso IV, alínea "a") - Fundo Previdenciário Capitalizado R$ 1,00 PLANO PREVIDENCIÁRIO Resultado Receitas Despesas Saldo Financeiro do Exercício (d) = (d Exercício Previdenciário (c) Previdenciárias (a) Previdenciárias (b) Exercicio Anterior) + (c) = (a - b) 2021 386.996.559,90 5.554.259,64 381.442.300,26 2.243.083.959,83 2022 1.465.457.960,61 777.550.617,87 687.907.342,73 2.930.991.302,56 2023 1.515.321.770,38 1.109.568.116,53 405.753.653,85 3.336.744.956,41 2024 1.544.154.907,62 1.127.087.263,45 417.067.644,17 3.753.812.600,58 2025 1.572.381.392,03 1.127.737.915,71 444.643.476,31 4.198.456.076,90 2026 1.602.199.378,95 1.143.986.354,54 458.213.024,40 4.656.669.101,30 2027 1.632.364.394,82 1.159.441.141,80 472.923.253,02 5.129.592.354,32 2028 1.663.167.557,36 1.182.996.898,38 480.170.658,98 5.609.763.013,30 2029 1.694.302.876,38 1.206.997.099,42 487.305.776,96 6.097.068.790,26 2030 1.725.579.020,09 1.233.113.442,30 492.465.577,79 6.589.534.368,06 2031 1.756.775.344,41 1.256.990.942,56 499.784.401,86 7.089.318.769,92 2032 1.788.085.423,88 1.276.243.354,69 511.842.069,19 7.601.160.839,11 2033 1.819.857.347,46 1.297.790.753,84 522.066.593,62 8.123.227.432,73 2034 1.851.705.060,74 1.312.176.615,88 539.528.444,85 8.662.755.877,58 2035 1.884.252.519,73 1.326.367.830,27 557.884.689,45 9.220.640.567,03 2036 1.917.533.561,75 1.340.619.333,70 576.914.228,04 9.797.554.795,08 2037 1.951.501.617,93 1.354.607.442,30 596.894.175,63 10.394.448.970,70 2038 1.988.707.639,19 1.364.925.537,35 623.782.101,84 11.018.231.072,54 2039 2.027.039.390,14 1.378.453.421,36 648.585.968,77 11.666.817.041,31 2040 2.066.363.564,58 1.386.456.680,20 679.906.884,38 12.346.723.925,69 2041 2.107.183.526,87 1.393.360.820,15 713.822.706,72 13.060.546.632,41 2042 2.149.334.900,52 1.407.020.387,44 742.314.513,07 13.802.861.145,48 2043 2.192.841.852,64 1.419.932.862,92 772.908.989,72 14.575.770.135,20 2044 2.237.486.030,68 1.430.723.315,06 806.762.715,61 15.382.532.850,82 2045 2.283.793.653,73 1.440.473.841,50 843.319.812,23 16.225.852.663,04 2046 2.331.032.318,96 1.448.829.193,58 882.203.125,38 17.108.055.788,42 2047 2.379.994.022,66 1.450.922.603,82 929.071.418,83 18.037.127.207,26 2048 2.431.326.278,43 1.456.801.342,94 974.524.935,49 19.011.652.142,75 2049 2.484.887.045,59 1.466.130.944,20 1.018.756.101,40 20.030.408.244,15 2050 2.540.305.175,74 1.474.789.557,12 1.065.515.618,62 21.095.923.862,76 2051 2.597.172.321,91 1.474.601.538,21 1.122.570.783,70 22.218.494.646,46 2052 2.657.220.580,02 1.472.631.837,97 1.184.588.742,05 23.403.083.388,51 2053 2.720.407.194,02 1.472.438.038,17 1.247.969.155,85 24.651.052.544,36 2054 2.786.722.632,19 1.472.242.191,85 1.314.480.440,34 25.965.532.984,70 2055 2.855.989.594,09 1.467.502.137,62 1.388.487.456,47 27.354.020.441,17 2056 2.929.149.857,07 1.462.498.806,50 1.466.651.050,57 28.820.671.491,74 2057 2.192.378.491,37 1.450.297.191,84 742.081.299,53 29.562.752.791,27 2058 2.226.334.932,31 1.436.232.754,30 790.102.178,02 30.352.854.969,29 2059 2.262.478.320,99 1.423.967.757,85 838.510.563,14 31.191.365.532,42 2060 2.300.871.154,47 1.409.180.503,64 891.690.650,83 32.083.056.183,26 2061 2.341.963.916,68 1.395.361.017,28 946.602.899,40 33.029.659.082,66 2062 2.386.114.874,48 1.385.301.770,10 1.000.813.104,38 34.030.472.187,04 2063 2.432.027.005,62 1.372.243.650,21 1.059.783.355,42 35.090.255.542,45 2064 2.481.547.132,04 1.361.734.489,27 1.119.812.642,77 36.210.068.185,22 2065 2.533.147.368,14 1.346.919.856,33 1.186.227.511,81 37.396.295.697,03 2066 2.588.391.042,98 1.331.728.977,67 1.256.662.065,31 38.652.957.762,34 2067 2.647.211.412,17 1.318.344.094,00 1.328.867.318,17 39.981.825.080,51 2068 2.709.978.137,21 1.309.919.369,96 1.400.058.767,26 41.381.883.847,77 2069 2.775.124.392,47 1.297.326.275,63 1.477.798.116,83 42.859.681.964,60 2070 2.845.025.869,77 1.288.382.096,05 1.556.643.773,72 44.416.325.738,32 2071 2.918.180.758,89 1.279.051.628,08 1.639.129.130,81 46.055.454.869,13 2072 2.995.913.521,35 1.272.393.186,35 1.723.520.335,01 47.778.975.204,13 2073 3.076.928.894,77 1.261.721.332,35 1.815.207.562,42 49.594.182.766,55 2074 3.163.372.598,14 1.255.508.188,64 1.907.864.409,51 51.502.047.176,06 2075 3.253.851.263,09 1.249.422.706,95 2.004.428.556,14 53.506.475.732,20 2076 3.349.280.183,97 1.244.424.123,23 2.104.856.060,75 55.611.331.792,94
 
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 35
-
 2077 3.448.695.262,96 1.237.428.469,31 2.211.266.793,65 57.822.598.586,59 2078 3.554.222.610,63 1.230.806.611,87 2.323.415.998,76 60.146.014.585,35 2079 3.664.489.650,46 1.223.711.118,95 2.440.778.531,51 62.586.793.116,87 2080 3.781.056.588,70 1.216.964.244,25 2.564.092.344,45 65.150.885.461,32 2081 3.902.242.690,80 1.197.240.866,50 2.705.001.824,30 67.855.887.285,62 2082 4.031.357.488,43 1.189.962.796,20 2.841.394.692,23 70.697.281.977,85 2083 4.166.997.464,12 1.185.380.755,69 2.981.616.708,44 73.678.898.686,29 2084 4.309.428.184,72 1.177.899.606,52 3.131.528.578,20 76.810.427.264,48 2085 4.459.168.841,35 1.171.912.558,87 3.287.256.282,48 80.097.683.546,96 2086 4.616.317.513,09 1.164.664.678,25 3.451.652.834,84 83.549.336.381,80 2087 4.781.329.153,42 1.158.262.552,47 3.623.066.600,95 87.172.402.982,76 2088 4.955.179.519,23 1.152.759.628,70 3.802.419.890,53 90.974.822.873,28 2089 5.136.745.045,59 1.146.887.965,27 3.989.857.080,32 94.964.679.953,60 2090 5.328.221.300,54 1.141.542.713,22 4.186.678.587,32 99.151.358.540,92 2091 5.528.122.574,44 1.133.867.834,37 4.394.254.740,07 103.545.613.280,99 2092 5.738.855.453,92 1.126.559.936,67 4.612.295.517,25 108.157.908.798,24 2093 5.959.876.544,80 1.119.739.470,96 4.840.137.073,84 112.998.045.872,08 2094 6.192.000.665,98 1.111.923.682,62 5.080.076.983,36 118.078.122.855,44 2095 6.435.099.483,82 1.103.618.797,26 5.331.480.686,55 123.409.603.541,99 Fonte: Relatório de Avaliação Atuarial 2022. Data focal: 31 de dezembro de 2021. Elaborado por: RTM Consultores Associados.
 
 Notas: As tabelas de Projeção Atuarial do Regime Próprio de Previdência dos Servidores foram obtidas do estudo realizado pela RTM Consultores Associados em 2022.
-
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 36
 
 LEI DE DIRETRIZES ORÇAMENTÁRIAS 2023
 
 ANEXO DE METAS FISCAIS PROJEÇÃO ATUARIAL DO SISTEMA DE PROTEÇÃO SOCIAL DOS MILITARES
 
 AMF - Demonstrativo VI - B (LRF, art.4º, § 2º, inciso IV, alínea "b") - Militares R$ 1,00 PROTEÇÃO SOCIAL DOS MILITARES Resultado Previdenciário Receitas Despesas Saldo Financeiro do Exercício (d) = (d Exercício (c) Previdenciárias (a) Previdenciárias (b) Exercicio Anterior) + (c) = (a - b) 2023 60.359.228,81 199.486.012,99 -139.126.784,19 139.126.784,19 2024 60.583.837,13 199.752.187,68 -139.168.350,55 139.168.350,55 2025 60.774.082,04 199.804.755,15 -139.030.673,10 139.030.673,10 2026 61.016.733,70 200.553.418,51 -139.536.684,81 139.536.684,81 2027 61.282.121,23 201.811.791,28 -140.529.670,05 140.529.670,05 2028 61.544.293,24 203.116.452,08 -141.572.158,84 141.572.158,84 2029 61.885.617,67 205.738.338,93 -143.852.721,26 143.852.721,26 2030 62.246.369,90 208.810.714,07 -146.564.344,17 146.564.344,17 2031 62.687.885,88 213.115.335,37 -150.427.449,49 150.427.449,49 2032 63.140.572,53 217.737.076,84 -154.596.504,31 154.596.504,31 2033 63.762.977,56 224.903.251,36 -161.140.273,80 161.140.273,80 2034 64.249.528,25 230.327.747,09 -166.078.218,84 166.078.218,84 2035 64.560.868,50 233.484.133,35 -168.923.264,84 168.923.264,84 2036 64.864.389,57 236.828.363,78 -171.963.974,21 171.963.974,21 2037 65.356.484,64 242.864.958,28 -177.508.473,64 177.508.473,64 2038 65.907.995,02 249.951.508,06 -184.043.513,04 184.043.513,04 2039 66.363.449,29 255.949.971,73 -189.586.522,44 189.586.522,44 2040 66.931.350,03 263.816.088,92 -196.884.738,89 196.884.738,89 2041 67.481.385,09 271.721.196,19 -204.239.811,10 204.239.811,10 2042 68.259.841,36 283.051.701,59 -214.791.860,22 214.791.860,22 2043 69.451.132,09 300.477.834,83 -231.026.702,74 231.026.702,74 2044 70.361.391,67 314.092.486,38 -243.731.094,71 243.731.094,71 2045 71.111.934,13 325.654.614,87 -254.542.680,74 254.542.680,74 2046 71.678.820,15 334.798.179,05 -263.119.358,90 263.119.358,90 2047 72.070.970,80 341.658.162,72 -269.587.191,92 269.587.191,92 2048 72.550.636,27 349.985.158,77 -277.434.522,49 277.434.522,49 2049 72.948.759,59 357.365.725,89 -284.416.966,30 284.416.966,30 2050 73.073.364,60 360.707.011,38 -287.633.646,78 287.633.646,78 2051 72.991.464,45 361.157.403,31 -288.165.938,87 288.165.938,87 2052 72.782.884,73 360.050.754,52 -287.267.869,79 287.267.869,79 2053 72.455.602,66 357.533.905,94 -285.078.303,28 285.078.303,28 2054 71.983.737,42 353.215.970,61 -281.232.233,19 281.232.233,19 2055 71.314.553,36 346.437.965,86 -275.123.412,50 275.123.412,50 2056 70.545.097,68 338.760.973,14 -268.215.875,47 268.215.875,47 2057 69.698.346,77 330.648.279,79 -260.949.933,02 260.949.933,02 2058 68.762.487,01 321.877.676,08 -253.115.189,07 253.115.189,07 2059 67.759.535,22 312.626.264,81 -244.866.729,59 244.866.729,59 2060 66.662.958,56 302.672.018,66 -236.009.060,10 236.009.060,10 2061 65.542.603,11 292.881.744,14 -227.339.141,02 227.339.141,02 2062 64.404.090,38 283.276.227,80 -218.872.137,42 218.872.137,42 2063 63.263.906,32 274.627.567,86 -211.363.661,54 211.363.661,54 2064 62.082.962,62 266.330.572,85 -204.247.610,23 204.247.610,23 2065 60.888.842,88 257.806.504,20 -196.917.661,32 196.917.661,32 2066 59.733.753,61 249.967.816,55 -190.234.062,94 190.234.062,94 2067 58.606.637,95 243.024.732,85 -184.418.094,90 184.418.094,90 2068 57.459.020,60 236.129.252,04 -178.670.231,44 178.670.231,44 2069 56.355.774,03 229.661.414,63 -173.305.640,59 173.305.640,59 2070 55.294.801,14 224.458.058,25 -169.163.257,11 169.163.257,11 2071 54.244.424,71 220.488.934,23 -166.244.509,52 166.244.509,52 2072 53.201.468,48 216.386.862,16 -163.185.393,68 163.185.393,68 2073 52.256.611,26 215.564.468,20 -163.307.856,94 163.307.856,94 2074 51.207.981,99 212.809.558,63 -161.601.576,64 161.601.576,64 2075 50.321.242,24 213.701.893,80 -163.380.651,55 163.380.651,55 2076 49.322.918,17 212.178.663,25 -162.855.745,08 162.855.745,08 2077 48.500.641,74 214.406.587,19 -165.905.945,45 165.905.945,45 2078 47.557.970,57 213.520.913,01 -165.962.942,44 165.962.942,44 2079 46.827.478,20 214.740.369,57 -167.912.891,37 167.912.891,37 2080 46.055.428,83 214.451.429,05 -168.396.000,22 168.396.000,22 2081 45.391.320,66 216.700.669,86 -171.309.349,20 171.309.349,20 2082 44.670.184,45 216.547.787,48 -171.877.603,03 171.877.603,03 2083 44.181.246,90 221.198.040,93 -177.016.794,03 177.016.794,03
-
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 37
 
 2084 43.486.362,96 220.801.854,59 -177.315.491,64 177.315.491,64 2085 43.061.768,21 222.553.644,84 -179.491.876,63 179.491.876,63 2086 42.594.505,23 222.764.016,22 -180.169.510,99 180.169.510,99 2087 42.245.008,31 223.881.801,39 -181.636.793,08 181.636.793,08 2088 41.895.474,42 223.757.364,68 -181.861.890,26 181.861.890,26 2089 41.656.117,31 224.955.030,67 -183.298.913,36 183.298.913,36 2090 41.380.692,59 224.514.258,14 -183.133.565,55 183.133.565,55 2091 41.218.843,43 224.989.132,35 -183.770.288,91 183.770.288,91 2092 41.039.992,00 223.779.485,17 -182.739.493,17 182.739.493,17 2093 40.948.556,19 222.738.572,44 -181.790.016,25 181.790.016,25 2094 40.872.353,73 220.419.983,76 -179.547.630,03 179.547.630,03 2095 40.865.287,95 218.107.158,18 -177.241.870,23 177.241.870,23 Fonte: Relatório de Avaliação Atuarial 2022. Data focal: 31 de dezembro de 2021. Elaborado por: RTM Consultores Associados.
 
@@ -1344,8 +1256,6 @@ Para o benefício de aposentadoria voluntária ou compulsória com reversão aos
 Adequação das hipóteses utilizadas às características da massa de segurados e de seus dependentes e análises de sensibilidade para os resultados
 
 As bases técnicas utilizadas foram eleitas devido às características da massa de participantes e particularidades do Plano: Taxa de Juros Reais: 4,81%; Tábua de Mortalidade de Válido (evento gerador sobrevivência): IBGE - 2020 (segregada por sexo); Tábua de Mortalidade de Válido (evento gerador morte): IBGE - 2020 (segregada por sexo); Tábua de Entrada em Invalidez: ALVARO VINDAS; Tábua de Mortalidade de Inválidos: IBGE - 2020 (segregada por sexo); Crescimento Salarial: 1,00% a.a.; Rotatividade: 1,00% a.a.; Despesa Administrativa correspondente a 2,40% calculado do total da remuneração de contribuição dos servidores ativos do Estado.
-
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 38
 
 Segundo o artigo 17 da Portaria MF n° 464/2018, deverá ser elaborado Relatório de Análise das Hipóteses para comprovação de sua adequação às características da massa de beneficiários do regime, devendo conter os resultados dos estudos técnicos de aderência e de acompanhamento, no mínimo, das seguintes hipóteses: taxa atuarial de juros, crescimento real das remunerações e probabilidades de ocorrência de morte e invalidez.
 
@@ -1374,8 +1284,6 @@ Plano de Custeio a ser implementado e medidas para a manutenção do Equilíbrio
 As contribuições normais atualmente no exercício de 2022 ao IPERON somam 32,00% (14,00% para o servidor e 18,00% para o Estado). A avaliação atuarial demonstrou que as contribuições normais de servidores e do Governo Estadual, para a formação equilibrada das Provisões para pagamento de benefícios, devem somar 21,52% sobre a remuneração de contribuição dos servidores ativos. O Governo de Rondônia, através da Lei n° 5.111 de 01/10/2021, instituiu um Plano de Amortização por aportes para o equacionamento do Déficit Técnico do Plano. O montante correspondente ao Valor Presente dos aportes futuros deste Plano de Amortização é de R$ 11.176.614.088,71.
 
 Observação: a aplicação de Aportes periódicos para cobertura do déficit atuarial não impacta a LRF do Ente como Despesa de Pessoal, haja vista que a despesa será empenhada na origem dentro do Grupo 3.3. (Vide Nota Técnica n° 633/2011/CCONF/SUBSECVI/STN).
-
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 39
 
 Cumpre observar, segundo o parágrafo 1° da Portaria MPS n° 746, de 27 de novembro de 2011, para que os Aportes para Cobertura do Déficit Atuarial não impactem a LRF do Ente Federativo como Despesa de Pessoal, deverão ser controlados separadamente dos demais recursos e permanecer devidamente aplicados em conformidade com as normas vigentes, no mínimo, por 5 anos.
 
@@ -1406,8 +1314,6 @@ Considerações Finais
 Ante todo o exposto, conclui-se que a situação econômico-atuarial do Plano de Benefício Previdenciário do Instituto de Previdência dos Servidores Públicos do Estado de Rondônia/RO - IPERON, em 31 de dezembro de 2021, apresenta-se de forma desequilibrada no seu aspecto atuarial, conforme comprova a existência do Déficit Técnico Atuarial, sendo que a manutenção do Plano de Custeio atual será suficiente para a amortização do Déficit Técnico e prospecção do Equilíbrio Financeiro e Atuarial. Ainda, recomendamos observação quanto às alterações técnicas estabelecidas pela Portaria MF n° 464/2018, especialmente no que diz respeito à atualização cadastral dos segurados do plano de benefícios e os estudos complementares necessários à boa prática atuarial. Este é o nosso parecer.
 
 Thiago Costa Fernandes Diretor Técnico MIBA 100.002
-
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 40
 
 Pedro Antônio Moreira Diretor Comercial e Previdenciário
 
@@ -1447,8 +1353,6 @@ ICMS Isenção Indústria 2.440.891,00 2.564.400,00 2.694.159,00
 
 Alteração de alíquota e TAXAS Setor Pecuário: Pequeno e Médio Produtor Rural 139.939,34 136.607,23 136.984,23 modificação de base de cálculo
 
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 41
-
 RENÚNCIA DA RECEITA PREVISTA TRIBUTO MODALIDADE SETORES/PROGRAMAS/BENEFICIÁRIOS COMPENSAÇÃO 2023 2024 2025 Redução de Base TAXAS Usuários dos Serviços de Habilitação e Veículos 19.777.708,26 20.766.593,67 21.804.923,36 de Cálculo
 
 TOTAL 279.649.961,60 280.446.854,90 294.622.033,59 FONTE DETRAN: Processo Eletrônico n. 0035.044443/2022-29 FONTE IDARON: Processo Eletrônico n. 0035.043856/2022-96. FONTE SEFIN: Sistemas: SPED, NF-e, NFC-e e SITAFE. Unidade Responsável: Assessoria de Estudos Econômicos/CRE/SEFIN, Processo Eletrônico n. 0035.039625/2022-88.
@@ -1477,8 +1381,6 @@ Nessa disposição, a estimativa do valor para a Margem de Expansão das Despesa
 
 No que tange ao aumento permanente de receita que deve ser informado na fonte de recursos 500 (Recursos não vinculados de impostos), a SEFIN por meio da planilha (0024449908), anexo ao processo SEI n. 0035.039625/2022-88, informa que não há o aumento de receita permanente para o exercício de referência.
 
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 42
-
 As despesas de caráter continuado elencadas a seguir são discricionárias, condicionadas ao aumento da receita permanente (Art. 17 § 3° da LRF) a ser informada pela Secretaria de Finanças do Estado de Rondônia - SEFIN. Desta maneira, o fato de estarem elencadas nesta peça orçamentária significa que apenas cumpriu parte dos requisitos expressos nos artigos 16,17 e 21 da LRF.
 
 DESPESAS DE CARÁTER CONTINUADO - DISCRICIONÁRIAS
@@ -1499,8 +1401,6 @@ PASSIVOS CONTINGENTES PROVIDÊNCIAS Descrição Valor Descrição Valor 02001 - 
 
 Solicitação de abertura de créditos adicionais a parti do cancelamento de Doenças graves (epidemia,pandemia) 5.400.000,00 dotação de despesas discricionária e/ou a partir de reserva de contigência 5.400.000,00 mediante disponibilidade orçamentária e financeira.
 
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 43
-
 Solicitação de abertura de créditos adicionais a partir do cancelamento de Ação da natureza (raios, enchentes, vendavais e 2.500.000,00 dotação de despesas discricionárias e/ou a partir da reserva contingente 2.500.000,00 terremotos) mediante disponibilidade Orçamentária e Financeira. 15020 - DEPARTAMENTO ESTADUAL DE TRÂNSITO - DETRAN Demandas judiciais do Departamento Estadual Abertura de créditos adicionais a partir do cancelamento de dotação de de Trânsito do Estado de Rondônia 5.970.000,00 5.970.000,00 despesas discricionárias e/ou excesso de arrecadação/superávit. (DETRAN/RO) 17012 - FUNDO ESTADUAL DE SAÚDE - FES Solicitação de abertura de créditos adicionais a partir do cancelamento de Dívidas em Processo de Reconhecimento 36.211.627,90 dotação de despesas e/ou a partir da reserva contingente mediante 36.211.627,90 disponibilidade Orçamentária e Financeira. 17034 - AGÊNCIA VIGILÂNCIA E SAÚDE - AGEVISA Abertura de créditos adicionais a partir do cancelamento de dotação de Demandas Judiciais 500.000,00 500.000,00 despesas discricionárias e/ou excesso de arrecadação/superávit. TOTAL PODER EXECUTIVO 1.123.763.090,00 TOTAL PODER EXECUTIVO 1.123.763.090,00 29001 - MINISTÉRIO PÚBLICO - MP Demandas Judiciais: Ações judiciais Propostas Cancelamento de dotações orçamentárias a partir da limitação de contra o MPRO ou Estado, de interesse do 2.354.747,89 empenhos e do contingenciamento de despesas discricionárias e/ou reserva 2.354.747,89 MPRO de contingência. TOTAL MINISTÉRIO PÚBLICO 2.354.747,89 TOTAL MINISTÉRIO PÚBLICO 2.354.747,89 30001 - DEFENSORIA PÚBLICA - DPE Outros Passivos Contingentes: Impacto orçamentário-financeiro na folha de pagamento Cancelamento de dotações orçamentárias a partir da limitação de de membros a partir do reajuste automático 13.095.675,00 empenhos e do contingenciamento de despesas discricionárias e/ou reserva 13.095.675,00 alinhado ao aumento do subsídio concedido aos de contingência. ministros do STF, estimado com base nos índices de inflação.
 
 Cancelamento de dotações orçamentárias a partir da limitação de Demandas Judiciais 463.900,00 empenhos e do contingenciamento de despesas discricionárias e/ou reserva 463.900,00 de contingência. TOTAL DEFENSORIA PÚBLICA 13.559.575,00 TOTAL DEFENSORIA PÚBLICA 13.559.575,00 SUBTOTAL 1.210.905.320,12 SUBTOTAL 1.210.905.320,12 TOTAL GERAL 1.210.905.320,12 TOTAL GERAL 1.210.905.320,12 ARF (LRF, art 4º, § 3º)
@@ -1512,8 +1412,6 @@ LEI DE DIRETRIZES ORÇAMENTÁRIAS 2023
 ANEXO III DEMONSTRATIVO DE METAS E PRIORIDADES 2023 - AÇÕES PRIORITÁRIAS
 
 Quantidade Programa Descrição Produto Unidade Região Valor (R$) 2023
-
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 44
 
 Unidade: 11.007 - Superintendência Estadual de Tecnologia da Informação e Comunicação
 
@@ -1553,8 +1451,6 @@ Região 0,00 Un V Região 3.000,00 Un VI
 
 Região 3.395,00 Un VII Região 763,00 Un VIII
 
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 45
-
 Região 0,00 Un IX Região 0,00 Un X
 
 Unidade: 13.009 - Superintendência Estadual de Patrimônio e Regularização Fundiária Programa: 2119 - MEU IMÓVEL LEGAL
@@ -1586,8 +1482,6 @@ Região 559,00 Un VI Região 490,00 Un VII
 Região 726,00 Un VIII Região 282,00 Un IX
 
 Região 0,00 Un X
-
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 46
 
 Unidade: 14.011 - Fundo para Infraestrutura de Transporte e Habitação
 
@@ -1623,8 +1517,6 @@ Unidade: 16.001 - Secretaria de Estado da Educação Programa: 2122 - APRIMORAME
 
 Ação: 2096 - FORMAR, QUALIFICAR E CAPACITAR RECURSOS HUMANOS 4.309.862,00
 
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 47
-
 Região Servidores, Conselheiros e Dirigentes formados, capacitados e qualificados 1.323,00 Un I Região 430,00 Un II
 
 Região 286,00 Un III Região 160,00 Un IV
@@ -1659,8 +1551,6 @@ Ação: 2375 - APOIAR AÇÕES PARA O DESENVOLVIMENTO DA EDUCAÇÃO DE JOVENS E A
 
 Região Unidades de Educação de Jovens e Adultos apoiadas 36,00 Un I
 
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 48
-
 Região 9,00 Un II
 
 Região 2,00 Un III Região 7,00 Un IV
@@ -1694,8 +1584,6 @@ Ação: 4004 - ASSEGURAR ATENDIMENTO EM SAÚDE POR MEIO DE CONVÊNIOS E CONTRATO
 Região Contratos firmados. 34,00 Un I
 
 Região 4,00 Un II
-
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 49
 
 Região 0,00 Un III
 
@@ -1743,8 +1631,6 @@ Revisões de legislação, vistorias de monitoramento, capacitações e Região 
 
 Região 2,00 Un II Região 0,00 Un III
 
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 50
-
 Região 1,00 Un IV
 
 Região 1,00 Un V
@@ -1787,8 +1673,6 @@ Região 16.198,00 Un III
 
 Região 12.554,00 Un IV Região 22.273,00 Un V
 
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 51
-
 Região 17.413,00 Un VI
 
 Região 12.959,00 Un VII
@@ -1800,9 +1684,3 @@ Região 8.909,00 Un IX
 Região 5.265,00 Un X
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 20/07/2022, às 16:30, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0030478497 e o código CRC 205E251A.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.068182/2022-32 SEI nº 0030478497
-
-Adendo 0030478497 SEI 0035.068182/2022-32 / pg. 52

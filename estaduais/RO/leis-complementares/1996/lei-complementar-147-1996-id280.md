@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI COMPLEMENTAR N° 147 , DE 15 DE JANEIRO DE 1996
 
 Altera e acrescenta dispositivos â Lei Complementar nQ 115, de 14 de junho de 1994, e dá outras providências.

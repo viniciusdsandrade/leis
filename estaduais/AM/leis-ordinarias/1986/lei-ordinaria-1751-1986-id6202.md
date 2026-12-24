@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.751, de 30 de maio de 1986
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1751 de 30/05/1986
 
 CRIA cargos de provimento em comissão função gratificada, no Quadro Permanente de Pessoal da Assembléia Legislativa do Estado.
@@ -28,5 +26,3 @@ CRIA cargos de provimento em comissão função gratificada, no Quadro Permanent
 **Art. 4º** - As despesas decorrentes da execução desta Lei correrão à conta das dotações próprias consignadas no Orçamento da Assembléia Legislativa.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.082, de 08 de julho de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1082 ,DE 8 DE JULHO DE 2002.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar no DEVOP.

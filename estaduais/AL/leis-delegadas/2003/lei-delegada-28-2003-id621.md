@@ -15,8 +15,6 @@ revogada: true
 ---
 # LEI DELEGADA nº 28, de 15 de abril de 2003
 
-ESTADO DE ALAGOAS GABINETE DO GOVERNADOR
-
 LEI DELEGADA Nº 28, DE 15 DE ABRIL DE 2003.
 
 Revogada pela Lei nº 6.427, de 17 de dezembro de 2003.

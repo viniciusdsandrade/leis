@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.743 , DE 23 DE DEZEMBRO DE 2015. Declara de utilidade pública a Associação Guarda Mirim do 7° Batalhão de Polícia Militar - GM 7° BPM no Município de Ariquemes.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.505, de 19 de maio de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.505, DE 19 DE MAIO DE 2025.
 
 DECLARA o tucumã como Patrimônio Cultural de Natureza Material do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** Cabe ao Poder Executivo a adoção das medidas cabíveis para o registro do bem material e imaterial, nos termos da legislação pertinente.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

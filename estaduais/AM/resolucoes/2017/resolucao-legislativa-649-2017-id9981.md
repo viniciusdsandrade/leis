@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 649, de 13 de dezembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 649, DE 6 DE DEZEMBRO DE 2017.
 
 ACRESCENTA a alínea e ao inciso III, do artigo 83 da Resolução Legislativa n. 469, de 19 de março de 2010, do Regimento Interno da Assembleia Legislativa.
@@ -30,5 +28,3 @@ III - [...]
 e) no Pequeno Expediente. ”
 
 **Art. 2.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

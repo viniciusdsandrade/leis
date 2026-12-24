@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.466, de 10 de outubro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.466, DE 10 DE OUTUBRO DE 2023.
 
 INSTITUI o Dia Estadual das Leguminosas no Amazonas.
@@ -40,5 +38,3 @@ IV – promover o reforço da pesquisa acadêmica e científica;
 V – incentivar o uso das leguminosas secas na rotação de culturas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

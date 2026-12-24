@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.489, de 13 de maio de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.489, DE 13 DE MAIO DE 2025.
 
 INSTITUI o Dia Estadual das Energias Limpa.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** Fica instituído o Dia Estadual das Energias Limpas, a ser comemorado, anualmente, no dia 19 de maio.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

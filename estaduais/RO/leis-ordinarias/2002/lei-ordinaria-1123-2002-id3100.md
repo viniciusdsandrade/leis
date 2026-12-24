@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.123, de 26 de novembro de 2002
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1123, DE 26 DE NOVEMBRO DE 2002.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro jeto de Lei que "Dispõe sobre a inclusão de quadras poliesportivas e aparelhos de ar-condicionado na construção de novas unidades escolares do Estado".

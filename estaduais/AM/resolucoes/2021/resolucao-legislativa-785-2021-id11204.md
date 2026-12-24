@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 785, de 28 de janeiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 785, DE 28 DE JANEIRO DE 2021.
 
 INSTITUI, no âmbito da Assembleia Legislativa do Amazonas, o Prêmio Luiz Ruas aos estudantes das escolas da Rede Pública de Ensino.
@@ -38,5 +36,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 6.º** A entrega do Prêmio será feita em Sessão Especial, a ser convocada para esse fim.
 
 **Art. 7.º** Esta Resolução entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

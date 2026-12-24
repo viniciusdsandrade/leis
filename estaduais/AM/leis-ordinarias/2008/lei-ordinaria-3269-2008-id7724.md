@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.269, de 08 de julho de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3269 de 08/07/2008
 
 ALTERA os artigos 2.°, 4.°, inciso III, alínea a e 7.° e REVOGA os incisos I e II do parágrafo único do artigo 3.° da Lei n.° 3.244, de 04 de abril de 2008.
@@ -28,5 +26,3 @@ a) Departamento de Infra-Estrutura e Operacionalização; ......................
 **Art. 2.°** Ficam revogados os incisos I e II do parágrafo único do artigo 3.° da Lei n.° 3.244, de 04 de abril de 2008.
 
 **Art. 3.°** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 07 de abril de 2008.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

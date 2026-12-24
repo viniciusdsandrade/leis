@@ -28,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2º** - A despesa decorrente desta Resolução Legislativa, correrá à conta de dotação própria do Orçamento da Assembléia Legislativa do corrente ano, sendo suplementada se necessário.
 
 **Art. 3º** - Esta Resolução Legislativa, entrará em vigor, na data de sua publicação, com efeitos financeiros, retroativos à contar de 1º de setembro de 1995.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

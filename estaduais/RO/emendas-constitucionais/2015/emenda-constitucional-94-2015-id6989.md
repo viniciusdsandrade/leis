@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 94, de 28 de janeiro de 2015
 
-Assembléia Legislativa do Estado de Rondônia
-
 EMENDA CONSTITUCIONAL N° 094/2015
 
 Acrescenta Parágrafo único ao artigo 99 da Constituição do Estado de Rondônia.

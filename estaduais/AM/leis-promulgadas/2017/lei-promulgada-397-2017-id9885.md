@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 397, de 05 de julho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 397, DE 5 DE JULHO DE 2017.
 
 ALTERA a redação do artigo 1.º da Lei Estadual n. 2.346, de 20 de setembro de 1995, para incluir a anotação do uso de marca-passo cardíaco nas Cédulas de Identidade Civil, expedidas no âmbito do Estado do Amazonas.
@@ -33,5 +31,3 @@ II - anotação do uso de marca-passo cardíaco pelo seu titular.
 **Parágrafo único.** As informações previstas neste artigo deverão ser inseridas no rosto do respectivo documento, em destaque, abaixo da fotografia do identificado.”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

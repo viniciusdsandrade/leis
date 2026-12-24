@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.172, de 20 de setembro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3172 de 20/09/2007
 
 DISPÕE sobre a obrigatoriedade dos hotéis criarem e manterem ficha de identificação de menores que se hospedem no estabelecimento.
@@ -46,5 +44,3 @@ art. 2º e parágrafo único.
 **Art. 4º** - Os estabelecimentos deverão manter em lugar visível, cartaz comunicando a obrigatoriedade do preenchimento da ficha de identificação de jovem até 18 anos.
 
 **Art. 5º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 78 Disponibilização: 16/04/2021 Publicação: 15/04/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.979, DE 15 DE ABRIL DE 2021.
 
 Dispõe sobre a celebração de parcerias com as Escolas Família Agrícola - EFAs, e congêneres, e revoga a Lei n° 4.076, de 31 de maio de 2017.
@@ -43,7 +41,7 @@ VI - certificação como Entidade Beneficente de Assistência Social - CEBAS, no
 
 Lei Federal n° 12.101, de 27 de novembro de 2009.
 
-**Parágrafo único.** Enquanto a instituição de ensino não obtiver a certificação referida no inciso V deste artigo, será considerado, para fins do disposto no inciso V do § 4° do art. 7° da Lei Federal https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19389390&in… 1/3
+**Parágrafo único.** Enquanto a instituição de ensino não obtiver a certificação referida no inciso V deste artigo, será considerado, para fins do disposto no inciso V do § 4° do art. 7° da Lei Federal
 
 n° 14.113, de de 25 de dezembro de 2020, o ato de credenciamento expedido pelo órgão normativo do sistema de ensino, com base na aprovação de projeto pedagógico, na forma do disposto no inciso IV do caput do art. 10 da Lei Federal n° 9.394, de 1996.
 
@@ -79,14 +77,6 @@ V - cumprir as normas e regulamentos expedidos pela legislação educacional vig
 
 Palácio do Governo do Estado de Rondônia, em 15 de abril de 2021, 133° da República.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19389390&in… 2/3
-
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017378376 e o código CRC 52766196.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0029.113723/2020-10 SEI nº 0017378376
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19389390&in… 3/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

@@ -29,7 +29,7 @@ Lei Complementar, que "Altera dispositivo e a Parte I do Anexo I da Lei Compleme
 
 seus §§ 19 e 2º, do Decreto n° 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código
+código
 
 Folpa
 
@@ -49,4 +49,4 @@ Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador
 
 nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0031604486 e o código CRC AEFOE14B. de Referência: Caso responda este Projeto de Lei Complementar, indicar expressamente o Processo n° 0022.542043/2021-42 SEl n° 0031604486
+de Referência: Caso responda este Projeto de Lei Complementar, indicar expressamente o Processo n° 0022.542043/2021-42 SEl n° 0031604486

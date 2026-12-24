@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 931, de 26 de agosto de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 931, DE 26 DE AGOSTO DE 2020.
 
 APROVA a indicação de membro do Conselho Estadual de Trânsito do Amazonas – CETRAN/AM.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 REPRESENTAÇÃO DESIGNAR Representação com notório saber na área de André Luiz Negreiros Chuvas trânsito – MEIO AMBIENTE
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

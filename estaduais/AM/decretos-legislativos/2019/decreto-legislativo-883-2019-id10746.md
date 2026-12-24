@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 883, de 18 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 883, DE 18 DE DEZEMBRO DE 2019.
 
 APROVA a indicação dos nomes para a composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos - CERCON.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Fica aprovada a indicação dos nomes dos Senhores ANTÔNIO CARLOS DA SILVA, como membro titular, e LAEMAUEL MUSTAFFA PAES LEMOS, como membro suplente, para a composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos - CERCON.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

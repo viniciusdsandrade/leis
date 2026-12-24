@@ -32,8 +32,6 @@ Palácio do Governo do Estado de Rondônia, em 24 de setembro de 2018, 130º da 
 
 DANIEL PEREIRA Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595325&infr… 1/8
-
 ## ANEXO I
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO REDUZ
@@ -62,7 +60,7 @@ GERENCIAR TRANSFERÊNCIAS DE 11.025.26.782.1249.2936 4490 0216 48.279,95 RECURSO
 
 FUNDAÇÃO RONDÔNIA DE AMPARO AO DESENV. DAS AÇÕES CIENT. E TECNOL. E A 221.496,46 PESQ. DO EST DE RONDÔNIA - FAPERO
 
-11.033.19.572.1119.2086 FOMENTO ÀS AÇÕES DE 3350 0100 71.496,46 Í https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595325&infr… 2/8
+11.033.19.572.1119.2086 FOMENTO ÀS AÇÕES DE 3350 0100 71.496,46 Í
 
 DESENVOLVIMENTO CIENTÍFICO, TECNOLÓGICO E DE INOVAÇÃO
 
@@ -94,7 +92,7 @@ POLÍCIA CIVIL - PC 234.503,54
 
 15.003.06.181.2020.2154 3390 0100 234.503,54 OPERACIONAL DA UNIDADE
 
-Ê https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595325&infr… 3/8
+Ê
 
 SUPERINTENDÊNCIA DA 489.036,85 JUVENTUDE, CULTURA, ESPORTE E LAZER - SEJUCEL
 
@@ -124,7 +122,7 @@ SECRETARIA DE ESTADO DO DESENVOLVIMENTO 293.779,08 AMBIENTAL - SEDAM
 
 PROMOVER A GESTÃO 18.001.18.541.1075.2164 4490 0232 18.747,62 SOCIOAMBIENTAL SUSTENTÁVEL
 
-SECRETARIA DE ESTADO DA 281.102,07 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595325&infr… 4/8
+SECRETARIA DE ESTADO DA 281.102,07
 
 AGRICULTURA - SEAGRI
 
@@ -152,7 +150,7 @@ SECRETARIA DE ESTADO DA 1.800.000,00 JUSTIÇA - SEJUS
 
 FORNECER ALIMENTAÇÃO PARA 21.001.03.421.1242.2893 3390 0100 1.800.000,00 POPULAÇÃO CARCERÁRIA
 
-SECRETARIA DE ESTADO DA 958.001,75 ASSISTÊNCIA E DO DESENVOLVIMENTO SOCIAL - SEAS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595325&infr… 5/8
+SECRETARIA DE ESTADO DA 958.001,75 ASSISTÊNCIA E DO DESENVOLVIMENTO SOCIAL - SEAS
 
 23.001.04.122.1015.2087 3390 0100 280.000,00
 
@@ -182,7 +180,7 @@ ASSEGURAR MANUTENÇÃO DO 11.009.04.122.1015.2174 4490 0100 1.000.000,00 PALÁCI
 
 PROMOVER A PUBLICIDADE DE 11.009.04.122.2071.2555 3390 0100 1.000.000,00 UTILIDADE PÚBLICA
 
-SUPERINTENDÊNCIA ESTADUAL 924.000,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595325&infr… 6/8
+SUPERINTENDÊNCIA ESTADUAL 924.000,00
 
 DE GESTÃO DE PESSOAS - SEGEP
 
@@ -212,8 +210,6 @@ FUNDO ESPECIAL DE MODERNIZAÇÃO E REAPARELHAMENTO DA 140.000,00 POLÍCIA MILITA
 
 SUPERINTENDÊNCIA DA JUVENTUDE, CULTURA, 1.000.000,00 ESPORTE E LAZER - SEJUCEL
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595325&infr… 7/8
-
 16.004.27.811.1216.1064 IMPLEMENTAR O 3390 0100 1.000.000,00 DESENVOLVIMENTO DO DESPORTO DE RENDIMENTO – PRODER
 
 FUNDO ESTADUAL DE SANIDADE 4.087.000,00 ANIMAL - FESA
@@ -229,9 +225,3 @@ FORNECER ALIMENTAÇÃO PARA 21.001.03.421.1242.2893 3390 0213 1.800.000,00 POPUL
 TOTAL R$ 17.752.668,17
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 24/09/2018, às 19:07, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3121385 e o código CRC DC3638CD.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.330365/2018-53 SEI nº 3121385
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3595325&infr… 8/8

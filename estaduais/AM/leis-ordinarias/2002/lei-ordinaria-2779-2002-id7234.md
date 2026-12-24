@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.779, de 30 de dezembro de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2779 de 30/12/2002
 
 MODIFICA o artigo 2º e revoga o artigo 4º da Lei nº 2.738, de 04 de julho de 2.002, e dá outras providências.

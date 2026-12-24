@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 93 Disponibilização: 20/05/2022 Publicação: 19/05/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.348, DE 19 DE MAIO DE 2022.
 
 Dispõe sobre a regulamentação da migração entre regimes previdenciários, com previsão de benefício especial; altera, acresce e revoga dispositivos da Lei n° 3.270, de 5 de dezembro de 2013; acresce dispositivo à
@@ -46,8 +44,6 @@ II - estejam enquadrados no art. 4° da Emenda Constitucional n° 146, de 9 de s
 **§ 1°** O Benefício Especial será ressarcido ao servidor público por meio de depósito em folha de pagamento, a ser realizado pelo Poder ou Órgão Autônomo a que seja vinculado, podendo, mediante opção expressa, autorizar o desconto desse valor para ser depositado em conta individual do participante no plano de benefícios de Previdência Complementar oferecido pelo estado de Rondônia, a título de contribuição facultativa.
 
 **§ 2°** Não incidirá qualquer taxa de administração sobre o montante aportado na Previdência Complementar do estado de Rondônia referente ao Benefício Especial.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=29093415&in… 1/6
 
 **§ 3°** Fica garantido o direito de saque integral, em parcela única, do montante aportado como Benefício Especial, assim como dos valores disponíveis na conta individual da previdência complementar do servidor público, quando cumpridos os requisitos para aposentadoria ou quando da desvinculação com o estado de Rondônia, de acordo com autorização do órgão federal competente.
 
@@ -82,8 +78,6 @@ II - em caso de aposentadoria ou óbito do servidor público ou outra forma de r
 **Art. 5°** O Poder ou Órgão Autônomo tem a possibilidade de utilizar, para pagamento do Benefício Especial, até 10% (dez por cento) do valor previsto a título de aporte anual do Plano de Amortização para equalizar o passivo atuarial do RPPS do estado de Rondônia, nos termos da Lei nº 5.111, de 1º de outubro de 2021, desde que seja comprovada a redução do déficit atuarial na mesma proporção.
 
 **§ 1°** Para utilizar os recursos previstos no caput deste artigo, o Poder ou Órgão Autônomo deverá comunicar previamente ao Conselho Superior Previdenciário do Estado para que desconte o correspondente montante do ato anual de atualização do Anexo Único da Lei n° 5.111, de 1º de outubro de 2021.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=29093415&in… 2/6
 
 **§ 2°** Caso os recursos descontados do Plano de Amortização não sejam utilizados até o mês de novembro do ano do abatimento, o Poder ou Órgão Autônomo deverá proceder com o seu depósito ao Fundo Previdenciário Capitalizado do Instituto de Previdência dos Servidores Públicos do Estado de Rondônia - IPERON, até o dia 20 de dezembro.
 
@@ -127,7 +121,7 @@ J = total de juros pagos até o período;
 
 PP = valor total de parcelas pagas até o período.
 
-**§ 4°** O valor do Benefício Especial Ajustado será pago em quantas parcelas restarem, seguindo a atualização prevista no inciso I do § 3° do art. 4° desta Lei. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=29093415&in… 3/6
+**§ 4°** O valor do Benefício Especial Ajustado será pago em quantas parcelas restarem, seguindo a atualização prevista no inciso I do § 3° do art. 4° desta Lei.
 
 **Art. 8°** A ementa, o caput e os §§ 1° e 2° do art. 2°, o art. 3°, os §§ 2° e 4° do art. 7°, o art. 8° e o art. 13 da Lei n° 3.270, de 5 de dezembro de 2013, que “Institui o Regime de Previdência Complementar para os servidores públicos titulares de cargo efetivo, inclusive os membros dos órgãos que menciona e os militares do Estado de Rondônia e dá outras providências.”, passam a vigorar com as seguintes alterações:
 
@@ -164,8 +158,6 @@ art. 40 da Constituição Federal poderão, a qualquer tempo, participar da prev
 ....................................................................................................................................................................
 
 **Art. 8°** A alíquota de contribuição do patrocinador será, no máximo, igual à contribuição individual do participante para o Plano de Benefícios, respeitada, como limite máximo, a alíquota de 8% (oito por cento).
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=29093415&in… 4/6
 
 **Parágrafo único.** Os aportes ao plano de Previdência Complementar, a título de contribuição do patrocinador, deverão ser pagos com recursos do orçamento de cada um dos Poderes e Órgãos Autônomos.
 
@@ -207,12 +199,4 @@ Palácio do Governo do Estado de Rondônia, em 19 de maio de 2022, 134° da Rep�
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=29093415&in… 5/6
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/05/2022, às 17:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0028972125 e o código CRC 5B26D4E0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.454300/2021-06 SEI nº 0028972125
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=29093415&in… 6/6

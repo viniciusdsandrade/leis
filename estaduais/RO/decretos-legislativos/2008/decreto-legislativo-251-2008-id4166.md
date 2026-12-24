@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 251, de 27 de março de 2008
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 251, DE 27 DE MARÇODE 2008.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Joares Jardim.

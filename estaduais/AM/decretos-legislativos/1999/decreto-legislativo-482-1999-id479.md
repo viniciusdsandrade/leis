@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 482, de 13 de dezembro de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 482 de 13/12/1999
 
 Ementa:
@@ -34,5 +32,3 @@ DECRETO LEGISLATIVO:
 NOME INDICADO PARA INTEGRAR O CONSELHO ESTADUAL DE TRÂNSITO – CETRAN/AM
 
 Ten. Cel. PM JOSÉ BERNADO DA ENCARNAÇÃO NETO Representante da Polícia Militar do Amazonas
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

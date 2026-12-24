@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI N9 379 DE 13 DE FEVEREIRO DE 1992.
 
 Cria o município de Campo Novo de Rondônia, desmembrado da área ter ritorial do município de Porto Ve lho.

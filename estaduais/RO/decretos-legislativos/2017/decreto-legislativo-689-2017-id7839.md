@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 -,
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 689, DE 15 DE MARÇO DE 2017.
 
 Homologa a Declaração de Irmandade que celebram o Governo do Estado de Rondônia e o Departamento Autônomo de Pando - Bolívia.

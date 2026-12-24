@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.059, de 19 de julho de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2059 de 19/07/1991
 
 DISPÕE sobre os cargos comissionados e gratificações de função da Procuradoria Geral da Justiça.
@@ -38,5 +36,3 @@ Quantidade Denominação Símbolo 02 01 08 Diretor de Gabinete Secretário Geral
 GRATIFICAÇÕES DE FUNÇÃO
 
 Quantidade Denominação Símbolo 03 04 06 01 08 06 Secretária Corregedor Adjunto Chefe de Divisão Chefe da Biblioteca Chefe de Seção Auxiliar de Gabinete GF–1 GF–1 GF–1 GF–2 GF–2 GF–4
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

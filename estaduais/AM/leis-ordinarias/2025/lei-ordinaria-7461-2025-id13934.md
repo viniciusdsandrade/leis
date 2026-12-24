@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.461, de 28 de abril de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.461, DE 28 DE ABRIL DE 2025.
 
 ESTABELECE as diretrizes para a implantação de assistência, informação e prevenção sobre a insuficiência istmo cervical.
@@ -44,5 +42,3 @@ V – realização de estudos e pesquisas para aprimorar o conhecimento científ
 **Art. 5º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -47,8 +47,4 @@ REALIZAR PAGAMENTO DE SENTENÇAS 03.001.02.846.0000.0221 3190 0347 15.297.230,54
 
 TOTAL R$ 24.002.449,18
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/04/2019, às 14:07, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5682012 e o código CRC BB3CB2E1.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.128089/2019-99 SEI nº 5682012
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/04/2019, às 14:07, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

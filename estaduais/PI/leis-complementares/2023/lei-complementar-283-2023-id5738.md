@@ -35,8 +35,6 @@ O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e 
 
 **Art. 8º** Ficam criados, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Coordenador de Contratos (CC/04), 1 (um) cargo em comissão de Coordenador de Convênios (CC/04) e 1 (uma) função de confiança de Gerente de Núcleo (FC/02) dentro do quadro de pessoal da Superintendência de Gestão de Contratos e Convênios - SGC, com as atribuições definidas nesta Lei.
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 1
-
 **Art. 9º** Ficam criados, na estrutura do Poder Judiciário Estadual, 1(um) cargo em comissão de Chefe de Seção de Orçamentos de Construção e Reformas (CC/06) e 2 (duas) funções de confiança de Gerente de Núcleo (FC/02) dentro do quadro de pessoal da Superintendência de Engenharia e Arquitetura- SENA, com as atribuições definidas nesta Lei.
 
 **Art. 10.** Ficam criadas, na estrutura do Poder Judiciário Estadual, 1(uma) função de confiança de Gerente de Núcleo (FC/02), 1 (uma) função de Assistente de Avaliação de Governança, Controles Internos e Gerenciamento de Risco (FC/03), dentro do quadro de pessoal da Superintendência de Controle Interno - SCI, com as atribuições definidas nesta Lei.
@@ -62,8 +60,6 @@ Seção de Administração do Selo (CC/06), dentro do quadro de pessoal do Fundo
 **Art. 19.** Fica criado, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Assistente Administrativo (CC/04), dentro do quadro de pessoal do Gabinete da Presidência - GABPRE, com as atribuições definidas nesta Lei.
 
 **Art. 20.** Fica criado, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Auxiliar Administrativo (CC/05), dentro do quadro de pessoal do Núcleo de Memória Judicial, com as atribuições definidas nesta Lei.
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 2
 
 **Art. 21.** Ficam criados, na estrutura do Poder Judiciário Estadual, 02 (duas) função de confiança de Gerente de Núcleo (FC-02) dentro do quadro de pessoal da Secretaria Judiciária - SEJU, com as atribuições definidas nesta Lei.
 
@@ -91,8 +87,6 @@ LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 2
 
 **Art. 32.** Fica alterado o inciso VIII do art. 57, da Lei Complementar n. 230/2017, que passa a vigorar com a seguinte redação:
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 3
-
 "Art. 57. ..................................................................... ...................................................................................
 
 VIII - Secretaria Jurídica da Presidência (SJP); ..................................................................................." (NR)
@@ -113,8 +107,6 @@ Símbolo CARGOS EM COMISSÃO CC/01 SECRETÁRIOS CONSULTOR JURÍDICO SUPERINTENDE
 
 Símbolo FUNÇÃO DE CONFIANÇA DISTRIBUIDOR JUDICIÁRIO DE 1º GRAU - TERESINA FC/01 DISTRIBUIDOR JUDICIÁRIO DE 2º GRAU GESTOR DE NÚCLEO
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 4
-
 FC/01-A ASSESSOR ESPECIAL AGENTE DE CONTRATAÇÃO GERENTE DE NÚCLEO PRESIDENTE DE COMISSÃO DE LICITAÇÃO PRESIDENTE DE COMISSÃO DE PROCESSO ADMINISTRATIVO FC/02 SECRETÁRIO DE VARA SECRETÁRIO DA CENTRAL DE INQUÉRITOS SECRETÁRIO DO NUPEMEC SECRETÁRIO DO CENTRO JUDICIÁRIO (CEJUSC) AGENTE DE FISCALIZAÇÃO ASSISTENTE DE AVALIAÇÃO DE GOVERNANÇA, CONTROLES INTERNOS E GERENCIAMENTO DE RISCO OFICIAL DE TECNOLOGIA DA INFORMAÇÕES FC/03 MEMBROS DA CPPAD OFICIAL DA CEJAI PREGOEIRO SECRETÁRIO ASSISTENTE DE DIRETORIA DE FÓRUM ASSISTENTE DE GESTÃO MILITAR I – CORONEL FC/PM- MILITAR I – TENENTE CORONEL 01 MILITAR I – MAJOR MILITAR I – CAPITÃO MILITAR I – TENENTE MILITAR II – SUBTENTENTE FC/PM- MILITAR II – SARGENTO 02 MILITAR II – CABO MILITAR II – SOLDADO
 
 " (NR)
@@ -128,8 +120,6 @@ FC/01-A ASSESSOR ESPECIAL AGENTE DE CONTRATAÇÃO GERENTE DE NÚCLEO PRESIDENTE 
 **Art. 37.** O quadro II do Anexo VIII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação:
 
 "Quadro II SUPERINTENDÊNCIA DE SEGURANÇA (SUSEG) Cargo/Função Símbolo Quantidade Superintendente de Segurança CC/02 1 Assistente de Segurança CC/04 28 Auxiliar Administrativo CC/05 1 Coordenador de Transportes CC/04 1 Militar I (Coronel, Ten. Coronel, Major, Capitão, Tenentes) FC-PM/01 9
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 5
 
 Militar II (Subtenente e Sargentos) FC-PM/02 35 Militar III (Cabo e Soldado) FC-PM/03 109 Ajudante de Ordem CC/05 2 TOTAL 186
 
@@ -153,8 +143,6 @@ Militar II (Subtenente e Sargentos) FC-PM/02 35 Militar III (Cabo e Soldado) FC-
 
 **Art. 42.** O quadro XVII do Anexo VIII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: "Quadro XVII SECRETARIA DE GESTÃO ESTRATÉGICA (SEGES)
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 6
-
 Cargo/Função Símbolo Quantidade Secretário de Gestão Estratégica CC/01 1 Assessor Administrativo CC/03 1 Assessor Judiciário CC/03 1 Coordenador do Escritório de Projetos CC/04 1 Auxiliar Administrativo CC/05 3 Chefe de Seção de Governança CC/06 1 Chefe de Seção de Análise Estatística CC/06 1 Chefe de Seção CC/06 1 Oficial de Gabinete CC/06 1 Gerente de Núcleo FC/02 2 TOTAL 13
 
 " (NR)
@@ -169,8 +157,6 @@ Cargo/Função Símbolo Quantidade Secretário de Gestão Estratégica CC/01 1 A
 
 **Art. 45.** O quadro XX do Anexo VIII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: "Quadro XX SUPERINTENDENCIA DE CONTROLE INTERNO (SCI) Cargo/Função Símbolo Quantidade Superintendente de Controle Interno CC/02 1 Assessor Administrativo CC/03 1 Coordenador de Acompanhamento da Gestão CC/04 1 Coordenador de Auditoria CC/04 2 Gerente de Núcleo FC/02 1 Assistente de Avaliação de Governança, Controles Internos e FC/03 1
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 7
-
 FC/03 1 Gerenciamento de Risco TOTAL 7
 
 " (NR)
@@ -183,11 +169,7 @@ FC/03 1 Gerenciamento de Risco TOTAL 7
 
 " (NR)
 
-**Art. 48.** O quadro XXIII do Anexo VIII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: "Quadro XXIII SUPERINTENDÊNCIA DE LICITAÇÕES E CONTRATOS (SLC) Cargo/Função Símbolo Quantidade Superintendente de Licitações e Contratos CC/02 1 Assessor Administrativo CC/03 1 Assessor Judiciário CC/03 1 Coordenador CC/04 1 Coordenador de Compras e Serviços CC/04 1 Auxiliar Administrativo CC/05 2 Chefe de Seção de Apoio CC/06 1 Gerente de Núcleo FC/02 1 Agente de Contratação FC/02 6 Presidente de Comissão de Licitação (será extinto nos termos do
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 8
-
-prazo que trata o art. 193, inc. II da Lei Nacional nº 14.333 de FC/02 2 01/04/2021) Pregoeiro (será extinto nos termos do prazo que trata o art. 193, FC/03 2 inc. II da Lei Nacional nº 14.333 de 01/04/2021) TOTAL 17
+**Art. 48.** O quadro XXIII do Anexo VIII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: "Quadro XXIII SUPERINTENDÊNCIA DE LICITAÇÕES E CONTRATOS (SLC) Cargo/Função Símbolo Quantidade Superintendente de Licitações e Contratos CC/02 1 Assessor Administrativo CC/03 1 Assessor Judiciário CC/03 1 Coordenador CC/04 1 Coordenador de Compras e Serviços CC/04 1 Auxiliar Administrativo CC/05 2 Chefe de Seção de Apoio CC/06 1 Gerente de Núcleo FC/02 1 Agente de Contratação FC/02 6 Presidente de Comissão de Licitação (será extinto nos termos do prazo que trata o art. 193, inc. II da Lei Nacional nº 14.333 de FC/02 2 01/04/2021) Pregoeiro (será extinto nos termos do prazo que trata o art. 193, FC/03 2 inc. II da Lei Nacional nº 14.333 de 01/04/2021) TOTAL 17
 
 " (NR)
 
@@ -201,8 +183,6 @@ prazo que trata o art. 193, inc. II da Lei Nacional nº 14.333 de FC/02 2 01/04/
 
 **Art. 51.** O quadro XXVII do Anexo VIII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: "Quadro XXVII SECRETARIA DE ADMINISTRAÇÃO E GESTÃO DE PESSOAS (SEAD) Cargo/Função Símbolo Quantidade Secretário de Administração CC/01 1 Assessor Administrativo CC/03 3 Assessor Judiciário CC/03 2 Auxiliar Administrativo CC/05 2 Coordenador de Serviços Gerais CC/04 1 Coordenador de Gestão de Pessoal CC/04 1 Coordenador de Pagamento de Pessoal CC/04 1 Chefe de Seção de Arquivo Administrativo CC/06 1 Chefe de Seção de Protocolo Geral CC/06 1 Chefe de Seção de Serviços Gráficos CC/06 1 Chefe de Seção de Registro e Cadastro Funcional CC/06 1 Chefe de Seção de Apoio aos Magistrados CC/06 1 Chefe de Seção de Acompanhamento e Avaliação de CC/06 1 Desempenho Chefe de Seção de Análise e Cálculos CC/06 1
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 9
-
 Oficial de Gabinete CC/06 1 Assistente de Gestão FC/03 2 TOTAL 21
 
 " (NR)
@@ -211,11 +191,7 @@ Oficial de Gabinete CC/06 1 Assistente de Gestão FC/03 2 TOTAL 21
 
 " (NR)
 
-**Art. 53.** O quadro XXXIII do Anexo VIII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: "Quadro XXXIII SECRETARIA DA CORREGEDORIA (SECCOR) Cargo/Função Símbolo Quantidade Secretário da Corregedoria CC/01 1 Superintendente CC/02 1 Assessor Administrativo CC/03 3 Assistente Administrativo CC/04 1 Assistente de Imprensa e Divulgação CC/04 2 Auxiliar Administrativo CC/05 5 Coordenador Administrativo CC/04 1 Coordenador de Cadastro e Tramitação Processual CC/04 1 Coordenador de Tecnologia e Informação da CGJ CC/04 1 Chefe de Seção de Contratos da CGJ CC/06 1 Coordenador da Gestão de Contratos e Convênios da CGJ CC/04 1 Coordenador de Licitações e Contratos da CGJ CC/04 1 Coordenador de Planejamento e Modernização CC/04 1 Coordenador de Orçamento e Finanças da CGJ CC/04 1 Chefe de Seção de Compras da CGJ CC/06 1 Chefe de Seção de Transportes CC/06 1 Chefe de Seção de Expedientes CC/06 1 Chefe de Seção de Contabilidade e Controle da CGJ CC/06 1 Chefe de Seção de Estatísticas e de Indicadores junto à CC/06 1 Coordenação de Planejamento e Modernização Chefe de Seção de Arquivo CC/06 1 Chefe de Depósito Judicial CC/06 1 Chefe de Seção de Cadastro de Serviços Judiciais CC/06 1 Chefe de Seção de Cadastro de Serviços Cartorários CC/06 1 Oficial de Gabinete CC/06 1 Gestor de Núcleo FC/01 2 Oficial da CEJAI FC/03 1 Agente de Contratação FC/02 2 Presidente de Comissão de Licitação (será extinto nos termos do
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 10
-
-prazo que trata o art. 193, inc. II da Lei Nacional nº 14.333 de FC/02 1 01/04/2021) Pregoeiro (será extinto nos termos do prazo que trata o art. 193, FC/03 1 inc. II da Lei Nacional nº 14.333 de 01/04/2021) Assistente de Gestão FC/03 5 TOTAL 43
+**Art. 53.** O quadro XXXIII do Anexo VIII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: "Quadro XXXIII SECRETARIA DA CORREGEDORIA (SECCOR) Cargo/Função Símbolo Quantidade Secretário da Corregedoria CC/01 1 Superintendente CC/02 1 Assessor Administrativo CC/03 3 Assistente Administrativo CC/04 1 Assistente de Imprensa e Divulgação CC/04 2 Auxiliar Administrativo CC/05 5 Coordenador Administrativo CC/04 1 Coordenador de Cadastro e Tramitação Processual CC/04 1 Coordenador de Tecnologia e Informação da CGJ CC/04 1 Chefe de Seção de Contratos da CGJ CC/06 1 Coordenador da Gestão de Contratos e Convênios da CGJ CC/04 1 Coordenador de Licitações e Contratos da CGJ CC/04 1 Coordenador de Planejamento e Modernização CC/04 1 Coordenador de Orçamento e Finanças da CGJ CC/04 1 Chefe de Seção de Compras da CGJ CC/06 1 Chefe de Seção de Transportes CC/06 1 Chefe de Seção de Expedientes CC/06 1 Chefe de Seção de Contabilidade e Controle da CGJ CC/06 1 Chefe de Seção de Estatísticas e de Indicadores junto à CC/06 1 Coordenação de Planejamento e Modernização Chefe de Seção de Arquivo CC/06 1 Chefe de Depósito Judicial CC/06 1 Chefe de Seção de Cadastro de Serviços Judiciais CC/06 1 Chefe de Seção de Cadastro de Serviços Cartorários CC/06 1 Oficial de Gabinete CC/06 1 Gestor de Núcleo FC/01 2 Oficial da CEJAI FC/03 1 Agente de Contratação FC/02 2 Presidente de Comissão de Licitação (será extinto nos termos do prazo que trata o art. 193, inc. II da Lei Nacional nº 14.333 de FC/02 1 01/04/2021) Pregoeiro (será extinto nos termos do prazo que trata o art. 193, FC/03 1 inc. II da Lei Nacional nº 14.333 de 01/04/2021) Assistente de Gestão FC/03 5 TOTAL 43
 
 " (NR)
 
@@ -226,8 +202,6 @@ prazo que trata o art. 193, inc. II da Lei Nacional nº 14.333 de FC/02 1 01/04/
 **Art. 55.** O quadro XXXVII do Anexo VIII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: Quadro XXXVII SECRETARIA JUDICIÁRIA (SEJU) Cargo/Função Símbolo Quantidade Secretário Judiciário CC/01 1 Consultor Jurídico CC/02 73 Gestor Judiciário do Pleno CC/02 1 Gestor Judiciário Cível CC/02 1 Gestor Judiciário Criminal CC/02 1 Assessor Judiciário CC/03 1 Auxiliar Administrativo CC/05 2 Coordenador CC/04 1 Secretário de Sessão do Pleno CC/04 1 Secretário de Sessão de Câmara Cível e de Direito Público CC/04 4 Secretário de Sessão de Câmara Criminal e de Direito Público CC/04 2 Secretário de Sessões CC/04 2 Chefe de Seção CC/06 1 Oficial de Gabinete CC/06 1 Distribuidor Judiciário de 2º Grau FC/01 1 Gerente de Núcleo FC/02 2 TOTAL 95
 
 " (NR)
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 11
 
 **Art. 56.** O quadro XLI do Anexo VIII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: "Quadro XLI TURMAS RECURSAIS (TURREC) Cargo/Função Símbolo Quantidade Assessor Administrativo CC/03 1 Assessor de Magistrado CC/03 16 Diretor de Secretaria das Turmas Recursais CC/04 1 Secretário de Sessão CC/04 1 Assistente Administrativo CC/04 1 Oficial de Secretaria CC/06 3 TOTAL 23
 
@@ -249,11 +223,7 @@ LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 11
 
 a) participar da formulação de políticas e estratégias que visam ao aperfeiçoamento do Poder Judiciário, colaborando com seus conhecimentos para a implantação destas;
 
-b) avaliar o desempenho das atividades da unidade, com vistas à diminuição dos custos operacionais e ao
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 12
-
-aumento da produtividade;
+b) avaliar o desempenho das atividades da unidade, com vistas à diminuição dos custos operacionais e ao aumento da produtividade;
 
 c) planejar e organizar as atividades da unidade como um todo, em conjunto com os seus colaboradores, estabelecendo metas com vistas à consecução dos objetivos;
 
@@ -288,8 +258,6 @@ b) avaliar o desempenho das atividades da unidade com vistas à diminuição dos
 c) planejar e organizar as atividades da unidade como um todo, em conjunto com os seus colaboradores, estabelecendo metas com vistas à consecução de objetivos;
 
 d) participar da formulação das normas a serem seguidas, colaborando com informes, sugestões e experiências para a definição de objetivos e metas, além da articulação de sua área gerencial com as demais;
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 13
 
 e) estabelecer ou aprovar métodos e procedimentos, horários e percursos, baseando-se nos objetivos a serem alcançados e na disponibilidade de recursos materiais, financeiros e humanos, para definir prioridades, sistemas e rotinas relacionadas a esses serviços;
 
@@ -327,11 +295,7 @@ e) desempenhar outras atribuições decorrentes do exercício do cargo ou que lh
 
 a) orientar sobre a padronização de procedimentos, cuidando da uniformidade e racionalização dos trabalhos judiciais, administrativos e auxiliares;
 
-b) controlar o cumprimento das funções dos diferentes serviços da instituição, acompanhando o desenvolvimento das atividades, para assegurar a GESTOR realização dos programas em execução; CC/02 JUDICIÁRIO c) responder pela definição de soluções nas atividades
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 14
-
-que envolvam sua área de atuação, analisando com seus colaboradores e demais unidades envolvidas, todos os aspectos da operação, para garantir segurança e confiabilidade na tomada de decisão;
+b) controlar o cumprimento das funções dos diferentes serviços da instituição, acompanhando o desenvolvimento das atividades, para assegurar a GESTOR realização dos programas em execução; CC/02 JUDICIÁRIO c) responder pela definição de soluções nas atividades que envolvam sua área de atuação, analisando com seus colaboradores e demais unidades envolvidas, todos os aspectos da operação, para garantir segurança e confiabilidade na tomada de decisão;
 
 d) realizar outras atividades pertinentes à sua área de atuação.
 
@@ -371,11 +335,7 @@ c) emitir relatórios dos processos para submetê-los a julgamento; ASSESSOR DE 
 
 e) supervisionar e conferir a digitação dos votos elaborados;
 
-f) elaborar minuta de despachos nos autos para dar andamento aos processos, com vistas ao controle
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 15
-
-eficiente e eficaz das informações registradas;
+f) elaborar minuta de despachos nos autos para dar andamento aos processos, com vistas ao controle eficiente e eficaz das informações registradas;
 
 g) realizar outras atividades pertinentes à sua área de atuação.
 
@@ -411,11 +371,7 @@ h) consultar o Presidente do Tribunal sobre a TITULAR DA necessidade de tratar o
 
 i) expedir recomendações ao titular da unidade auditada para regularizar eventuais pendências, fundamentadas na análise das manifestações preliminares, quando cabíveis.
 
-j) proceder à identificação, avaliação e deliberação com
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 16
-
-os gestores dos órgãos de controle interno, sobre oportunidades de aprimoramento dos processos de gestão de riscos, de controles internos administrativos e de governança, e verificar se as ações de aprimoramentos dos referidos processos são implementadas em prazo compatível com a relevância e urgência da matéria;
+j) proceder à identificação, avaliação e deliberação com os gestores dos órgãos de controle interno, sobre oportunidades de aprimoramento dos processos de gestão de riscos, de controles internos administrativos e de governança, e verificar se as ações de aprimoramentos dos referidos processos são implementadas em prazo compatível com a relevância e urgência da matéria;
 
 k) proceder à elaboração e envio à apreciação e aprovação do Presidente proposta de Plano Anual de Auditoria (PAA) e do Plano de Auditoria de Longo Prazo (PALP);
 
@@ -454,8 +410,6 @@ d) preparar e expedir convites para cerimoniais e festividades promovidas pelo T
 f) assessorar a Presidência na recepção a autoridades nacionais ou estrangeiras em visita de caráter oficial ao Tribunal de Justiça;
 
 g) colaborar com os demais assessores de sua unidade na elaboração e execução dos planos de trabalho e cronogramas de realização de atividades de forma a
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 17
 
 contribuir para o bom desempenho da unidade organizacional;
 
@@ -503,11 +457,7 @@ d) acompanhar os lançamentos nos sistemas eletrônicos em uso para permitir o c
 
 e) zelar pelo cumprimento dos regulamentos e ordens de serviço, aplicando as medidas e providências cabíveis para assegurar a consecução dos objetivos propostos;
 
-f) elaborar quadros, gráficos, planilhas e relatórios, das atividades executadas e controladas pela unidade,
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 18
-
-fazendo as exposições pertinentes, para avaliação periódica das atividades;
+f) elaborar quadros, gráficos, planilhas e relatórios, das atividades executadas e controladas pela unidade, fazendo as exposições pertinentes, para avaliação periódica das atividades;
 
 g) realizar outras atividades pertinentes à sua área de atuação.
 
@@ -557,8 +507,6 @@ b) elaborar os planos e roteiros de segurança dos magistrados e autoridades, no
 
 c) supervisionar o serviço de transporte do Presidente,
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 19
-
 Vice-Presidente e Corregedor-Geral da Justiça, do Tribunal de Justiça; AJUDANTE DE d) atender às ocorrências solicitadas pela autoridade CC/05 ORDEM competente;
 
 e) executar tarefas relacionadas à execução de medidas de prevenção contra atos de violência e outras infrações, à ordem e à segurança;
@@ -593,11 +541,7 @@ g) Desempenhar outras atividades relativas à sua área de atuação, típicas d
 
 a) organizar os serviços de pessoal sob sua responsabilidade, distribuindo tarefas, fixando horário e substituições para possibilitar o desenvolvimento harmônico dos trabalhos;
 
-b) fiscalizar o processamento dos serviços, inspecionando-os, periodicamente, para evitar
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 20
-
-transtornos;
+b) fiscalizar o processamento dos serviços, inspecionando-os, periodicamente, para evitar transtornos;
 
 c) gerenciar as atividades de manutenção e conservação das instalações da unidade, visando manter as condições de funcionamento e segurança;
 
@@ -635,8 +579,6 @@ a) lavrar os termos e atas, fazendo constar o que na audiência de custódia hou
 
 b) secretariar as audiências de custódia conforme o OFICIAL DA procedimento previsto; AUDIÊNCIA DE CC/06 c) consignar de modo sucinto, o que se passar nas CUSTÓDIA audiências de custódia;
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 21
-
 d) elaborar certidões e lançá-las no sistema;
 
 e) auxiliar na direção e coordenação da respectiva unidade;
@@ -673,11 +615,7 @@ e) realizar outras atividades pertinentes à sua área de atuação.
 
 a) executar as atividades de apoio administrativo e processual junto à secretaria da unidade judiciária, dando suporte no desenvolvimento de tarefas inerentes a este, tais como receber e devolver processos, exercendo controle de chegada e saída deles;
 
-b) responsabilizar-se pelo recebimento da correspondência dirigida à unidade judiciária e, sob ordem do gestor imediato, dar o encaminhamento OFICIAL DE necessário; CC/06 SECRETARIA c) organizar os processos na secretaria, de forma a facilitar a atuação dos servidores, podendo, inclusive,
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 22
-
-elaborar atos ordinatórios, mediante prévia orientação do secretário de vara ou diretor de secretaria;
+b) responsabilizar-se pelo recebimento da correspondência dirigida à unidade judiciária e, sob ordem do gestor imediato, dar o encaminhamento OFICIAL DE necessário; CC/06 SECRETARIA c) organizar os processos na secretaria, de forma a facilitar a atuação dos servidores, podendo, inclusive, elaborar atos ordinatórios, mediante prévia orientação do secretário de vara ou diretor de secretaria;
 
 d) responsabilizar-se, sob a orientação do chefe imediato, pela prestação de informações estatísticas da secretaria;
 
@@ -719,11 +657,7 @@ i) Delimitar o objeto de cada atuação, realizar triagem de processos, distribu
 
 j) Manter contato com as Unidades Judiciárias atendidas antes e durante a atuação das equipes, solicitar e avaliar triagem de processos e envio de modelos, encaminhar questionários e dúvidas a respeito do entendimento do Magistrado;
 
-k) Identificar problemas, sugerir melhorias e fomentar
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 23
-
-boas práticas nas Unidades Judiciárias atendidas;
+k) Identificar problemas, sugerir melhorias e fomentar boas práticas nas Unidades Judiciárias atendidas;
 
 l) Garantir o normal fluxo de trabalho, com disciplina, organização e estrito cumprimento dos horários de funcionamento;
 
@@ -756,8 +690,6 @@ m) coordenar no seu âmbito de atuação a implementação dos programas e proje
 n) controlar o cumprimento das funções dos diferentes serviços da instituição, acompanhando o desenvolvimento das atividades, para assegurar a realização dos programas em execução;
 
 o) responder pela definição de soluções nas atividades que envolvam sua área de atuação, analisando com seus colaboradores e demais unidades envolvidas, todos os aspectos da operação, para garantir segurança e confiabilidade na tomada de decisão;
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 24
 
 p) elaborar quadros, gráficos, planilhas e relatórios, das atividades executadas e controladas pela unidade, fazendo as exposições pertinentes, para avaliação periódica das atividades;
 
@@ -811,11 +743,7 @@ h) analisar a conformidade das obrigações relativas às AGENTE DE FC/02 custas
 
 i) desenvolver ações de fiscalização, repressão e combate a irregularidades detectadas em sua área de competência;
 
-j) analisar e manifestar acerca das prestações de contas, contratação de pessoal e aquisição de materiais,
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 25
-
-complementação de renda mínima e planos de gestão das serventias extrajudiciais;
+j) analisar e manifestar acerca das prestações de contas, contratação de pessoal e aquisição de materiais, complementação de renda mínima e planos de gestão das serventias extrajudiciais;
 
 k) consolidar informações relativas à sua área de competência;
 
@@ -851,11 +779,7 @@ e) realizar outras atividades pertinentes à sua área de atuação.
 
 a) analisar o funcionamento das diversas rotinas, observando o desenvolvimento e efetuando estudos e ponderações a respeito, para propor medidas de simplificação e melhoria dos trabalhos;
 
-b) distribuir o serviço, fornecendo informações e implantando as rotinas de trabalho para assegurar e orientar a sua execução; informar papéis e processos,
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 26
-
-instruindo sobre o andamento dos mesmos para dar encaminhamento aos assuntos tratados;
+b) distribuir o serviço, fornecendo informações e implantando as rotinas de trabalho para assegurar e orientar a sua execução; informar papéis e processos, instruindo sobre o andamento dos mesmos para dar encaminhamento aos assuntos tratados;
 
 c) fazer cumprir as normas e ordens de serviço, organizando, distribuindo e orientando os trabalhos a serem executados, para assegurar a produtividade da unidade a que está vinculado; SECRETÁRIO DE d) relatar o andamento dos trabalhos, apresentando VARA periodicamente relatórios e justificativas, para informar SECRETÁRIO DA sobre a execução das atividades que lhe competem; CENTRAL DE e) lavrar os termos de abertura e encerramento dos INQUÉRITOS FC/02 livros referentes as atividades cartorárias, empregando SECRETÁRIO DO redação específica para liberá-lo à escrituração das NUPEMEC atividades processadas; SECRETÁRIO DO f) atender advogados e partes interessadas no processo, CEJUSC prestando informações verbais do estado e andamento dos feitos, salvo em assunto tratado em segredo de justiça, para cientificá-los da situação do mesmo;
 
@@ -897,11 +821,7 @@ e) determinar expedição de ofícios e convocações;
 
 f) realizar diligências externas;
 
-g) reportar-se diretamente a todos os setores internos do Tribunal de Justiça e a terceiros de fora da instituição, em diligências e comunicações necessárias ao
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 27
-
-esclarecimento dos fatos;
+g) reportar-se diretamente a todos os setores internos do Tribunal de Justiça e a terceiros de fora da instituição, em diligências e comunicações necessárias ao esclarecimento dos fatos;
 
 h) elaborar despacho de indiciação e o relatório;
 
@@ -957,25 +877,15 @@ c) fiscalizar os contratos de fornecimento de material e FÓRUM serviços à Com
 
 d) realizar outras atividades pertinentes à sua área de atuação.
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 28
-
 " (NR)
 
 **Art. 61.** O Anexo X, da LCE n° 230/2017, de 29 de novembro de 2017, passa a viger com a seguinte redação: "ANEXO X Detalhamento dos cargos em comissão e das funções de confiança e requisitos de escolaridade CARGO QUANT. QUANT. CC/FC UNIDADE LOTAÇÃO REQUISITO /FUNÇÃO GERAL UNID. Bacharelado SECGER 1 Secretaria Geral em Direito ou Administração Bacharelado SEJU 1 Secretaria Judiciária em Direito Secretaria Jurídica da Bacharelado SJP 1 Presidência em Direito Qualquer curso Secretaria da SECPRE 1 de nível Presidência superior Qualquer curso Secretaria de Gestão SEGES 1 de nível Estratégica superior Secretaria de Bacharelado CC/01 Secretário 9 Tecnologia da nas áreas de STIC 1 Informação e Tecnologia da Comunicação Informação Secretaria de Bacharelado SEAD 1 Administração e Gestão em Direito ou de Pessoas Administração Bacharelado em Direito, Ciências Secretaria de SOF 1 Contábeis, Orçamento e Finanças Economia ou Administração Bacharelado Secretaria da SECCOR 1 em Direito ou Corregedoria Administração GABPRE 1 Gabinete da Presidência Secretaria da SECPRE 4 Presidência Bacharelado Gabinete da Vice- Consultor VICEPRE 5 em Direito e 02 93 Presidência Jurídico (dois) anos de GABCOR 5 Gabinete do Corregedor prática jurídica Gabinete do Vice GABVICOR 5 Corregedor SEJU 73 Secretaria Judiciária Bacharelado JI 1 Justiça Itinerante em Direito Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Auditoria e Controle SCI 1 Engenharia Interno Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação.
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 29
-
 Bacharelado em Direito, Ciências FERMOJUPI 1 FERMOJUPI Contábeis, Economia ou Administração Bacharelado Engenharia e SENA 1 em Engenharia Arquitetura Superintendente 10 ou Arquitetura Bacharelado em Direito, Ciências SLC 1 Licitações e Contratos Contábeis, Economia ou Administração Bacharelado em Direito, Gestão de Contratos e Ciências SGC 1 Convênios Contábeis, CC/02 Economia ou Administração Bacharelado em Medicina, Gestão de Saúde e SUGESQ 1 Psicologia, Qualidade de Vida Enfermagem e Odontologia Qualquer curso EJUD - PI 1 Escola Judiciária de nível superior Oficial Superior SUSEG 1 Segurança PM Qualquer curso Secretaria da SECCOR 1 de nível Corregedoria superior Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Atuariais, GABPRE 5 Gabinete da Presidência Engenharia Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Gestor Especial Informação. de Áreas 6 Estratégicas Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Atuariais, GABCOR 1 Gabinete do Corregedor Engenharia Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação. 1 Pleno 1 Cível Bacharelado Gestor Judiciário 3 SEJU em Direito 1 Criminal
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 30
 
 1 Criminal Gabinete de GABDES 72 Desembargador Secretaria da SECPRE 4 Presidência Vice-Presidência do VICEPRE 4 Tribunal de Justiça GABCOR 4 Gabinete do Corregedor Assessor de Bacharelado 263 Gabinete do Vice Magistrado GABVICOR 4 em Direito Corregedor NUPEMEC 1 NUPEMEC VARAS - 1ª 138 Varas de 1ª Instância INST. CI 1 Central de Inquérito TURREC 16 Turmas Recursais JECCs 19 Juizados Especiais VICEPRE 1 Vice-presidência Gabinetes dos Juízes GABJAPRE 2 Auxiliares da Presidência Gabinete do Juiz Auxiliar GABJAVICEPRE 1 da Vice-Presidência SEJU 1 Secretaria Judiciária Secretaria Jurídica da SJP 1 Presidência Secretaria de Gestão SEGES 1 Estratégica SECGER 3 Secretaria Geral Assessor FERMOJUPI 2 FERMOJUPI Bacharelado 21 Superintendência de Judiciário SLC 1 em Direito Licitações e Contratos Secretaria de SEAD 2 Administração e Gestão de Pessoas Gabinete da GABCOR 1 Corregedoria Gabinete da Vice GABVICOR 2 Corregedoria Gabinetes dos Juízes GABJACOR 2 Auxiliares da Corregedoria Superintendência da JI 1 Justiça Itinerante Superintendência de SLC 1 Licitações e Contratos FERMOJUPI 1 FERMOJUPI VICEPRE 1 Vice-presidência Secretaria de Gestão SEGES 1 Estratégica Secretaria da SECPRE 2 Presidência CC/03 Secretaria Jurídica da SJP 2 Presidência Superintendência de SCI 1 Controle Interno SECGER 4 Secretaria Geral Secretaria de SEAD 3 Administração Secretaria de Tecnologia da STIC 2 Informação e Comunicação Secretaria de Qualquer curso Assessor SOF 3 41 Orçamento e Finanças de nível Administrativo superior
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 31
-
 Administrativo Gabinete da Vice superior GABVICOR 1 Corregedoria Secretaria da SECCOR 3 Corregedoria Núcleo de Apoio às NAUJ 3 Unidades Judiciárias do 2º grau Núcleo de Apoio às NAUJ 3 Unidades Judiciárias do 1º grau Conselho de Segurança CSI 1 Institucional OUV 1 Ouvidoria Judiciária Superintendência de SGC 2 Gestão de Contratos Supervisão dos Juizados SUJECCs 2 Especiais EJUD - PI 2 Escola Judiciária TURREC 1 Turmas Recursais GABPRE 1 Gabinete da Presidência Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Titular da Atuariais, Unidade de Auditoria Unidade de 1 UAI 1 Engenharia Interna Auditoria Interna Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação EJUD - PI 1 EJUD Bacharelado Assessor de em Jornalismo Assessoria de Comunicação 3 ou ASCOM 2 Comunicação da Social Comunicação Presidência Social Secretaria de STIC 5 Tecnologia e Informação Gabinete dos Juízes GABJAPRE 2 Auxiliares da Presidência Gabinete dos Juízes GABJACOR 2 Auxiliares da Corregedoria Gabinete da Vice GABVICOR 1 Corregedoria Secretaria da SECPRE 3 Presidência Qualquer curso Assistente 25 GABPRE 1 Gabinete da Presidência de nível Administrativo Fundo Especial de superior Reaparelhamento e FERMOJUPI 6 Modernização do Poder Judiciário do Estado do Piauí Assessoria de ASCOM 1 Comunicação da Presidência EJUD - PI 2 Escola Judiciária TURREC 1 Turmas Recursais Secretaria da SECCOR 1 Corregedoria NAUJ 20 NAUJ
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 32
 
 Assistente de CI 1 Central de Inquéritos 159 Bacharelado Magistrado VARAS - 1ª 134 Varas de 1ª Instância em Direito INST. PROREG 4 Programa Regularizar Qualquer curso Coordenadoria EJUD - PI 1 de nível Pedagógica superior Coordenadoria do Núcleo de Bacharelado NUGEP 1 Gerenciamento de em Direito Precedentes Qualquer curso Coordenadoria de CPREC 1 de nível Precatórios superior Coordenadoria do Grupo de Bacharelado GMF 1 Monitoramento e em Direito Fiscalização do Sistema Carcerário Coordenadoria do NUSA 1 Núcleo Socioambiental Coordenadoria do Qualquer curso NMJ 1 Núcleo de Memória de nível Judicial superior Coordenadoria da OUV 1 Ouvidoria Coordenadoria de 1 Políticas Judiciárias de Cidadania Bacharelado NUPEMEC Coordenadoria de em Direito 1 Modalidades Autocompositivas Conselho de Segurança CSI 1 Qualquer curso Institucional de nível 1 Coordenadoria SLC superior Coordenadoria de
 
@@ -984,8 +894,6 @@ Compras e Serviços Qualquer curso Coordenadoria de UAI 1 de nível Auditorias s
 1 Coordenadoria de Controle de Receitas FERMOJUPI Coordenadoria de 1 Controle de Processos Fiscais CC/04 Coordenação de Gestão SUGESQ 1 de Saúde e Qualidade Coordenador 47 de Vida no Trabalho SEGES 1 Escritório de Projetos Coordenadoria de
 
 Governança de TIC
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 33
 
 Coordenadoria de STIC 1 Software Coordenadoria de
 
@@ -1011,17 +919,11 @@ Disciplinar Coordenadoria GABVICOR 2 Administrativa Coordenadoria
 
 Administrativa Coordenadoria de 1 Planejamento e Modernização Coordenadoria de
 
-Tramitação Processual Coordenadoria de 1 Orçamento e Finanças SECCOR da CGJ Coordenador de 1 Tecnologia e Informação da CGJ Coordenador da Gestão 1 de Contratos e Convênios da CGJ Coordenador de 1 Licitações e Contratos da CGJ Assistente de Superintendência de 28 SUSEG 28 Nível Médio Segurança Segurança Secretaria da SECCOR 2 Assistente de Corregedoria Imprensa e 4 Assessoria de Qualquer curso Divulgação ASCOM 2 Comunicação da de nível Presidência superior Assessoria de Assistente de 1 ASCOM 1 Comunicação da Cerimonial Presidência Qualquer curso Assistente de 20 NAUJ 20 NAUJ - Vice-Presidência de nível apoio judiciário
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 34
-
-apoio judiciário superior TURREC 1 Turmas Recursais Diretor de Bacharelado 71 JECCs 68 Juizados Especiais Secretaria em Direito JI 2 Justiça Itinerante Sessões das Câmaras Cíveis, Câmaras
+Tramitação Processual Coordenadoria de 1 Orçamento e Finanças SECCOR da CGJ Coordenador de 1 Tecnologia e Informação da CGJ Coordenador da Gestão 1 de Contratos e Convênios da CGJ Coordenador de 1 Licitações e Contratos da CGJ Assistente de Superintendência de 28 SUSEG 28 Nível Médio Segurança Segurança Secretaria da SECCOR 2 Assistente de Corregedoria Imprensa e 4 Assessoria de Qualquer curso Divulgação ASCOM 2 Comunicação da de nível Presidência superior Assessoria de Assistente de 1 ASCOM 1 Comunicação da Cerimonial Presidência Qualquer curso Assistente de 20 NAUJ 20 NAUJ - Vice-Presidência de nível apoio judiciário apoio judiciário superior TURREC 1 Turmas Recursais Diretor de Bacharelado 71 JECCs 68 Juizados Especiais Secretaria em Direito JI 2 Justiça Itinerante Sessões das Câmaras Cíveis, Câmaras
 
 Reunidas e de Direito Público Sessões das Câmaras Secretário de SEJU Bacharelado 10 Criminais, Câmaras Sessão 2 em Direito Reunidas e de Direito Público 2 Sessões 1 Sessões do Pleno TURREC 1 Turmas Recursais Ajudante de Superintendência de 2 SUSEG 2 Oficial PM Ordem Segurança Assistente de Conselho de Segurança Delegado de 1 CSI 1 Inteligência Institucional Polícia Civil Qualquer curso Coord. Est. da Infância e CEJIJ 1 de nível Juventude superior Qualquer curso Secretário CEM 1 Coord. Est. da Mulher de nível
 
 Executivo superior Grupo de Monitoramento e Bacharelado GMF 1 Fiscalização do Sistema em Direito Carcerário Secretaria da SECPRE 4 Presidência SECGER 2 Secretaria Geral Secretaria de Gestão SEGES 3 Estratégica Secretaria Jurídica da SJP 2 Presidência Secretaria de SEAD 2 Administração SEJU 2 Secretaria Judiciária Secretaria de SOF 2 CC/05 Orçamento e Finanças Secretaria da SECCOR 5 Corregedoria Superintendência de SLC 2 Licitações e Contratos Superintendência de SGC 2 Gestão de Contratos Qualquer curso Auxiliar 57 Gestão de Saúde e de nível Administrativo SUGESQ 9 Qualidade de Vida superior Fundo Especial de Reaparelhamento e FERMOJUPI 4 Modernização do Poder Judiciário do Estado do Piauí NUSA 1 Núcleo Socioambiental Núcleo de Memória NMJ 1 Judicial GABPRE 1 Gabinete da Presidência Superintendência de SUSEG 1 Segurança Coordenadoria de CPREC 5 Precatórios VICEPRE 2 Vice-presidência EJUD - PI 2 Escola Judiciária Gabinete da Vice GABVICOR 5
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 35
 
 GABVICOR 5 Corregedoria Qualquer curso
 
@@ -1068,8 +970,6 @@ Judiciais Tecnologia da Informação Bacharelado
 Seção de Sistemas nas áreas de
 
 Administrativos Tecnologia da Informação Bacharelado
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 36
 
 Seção de Sistema nas áreas de
 
@@ -1151,8 +1051,6 @@ Seção de Contabilidade
 
 e Controle da CGJ Chefe da Seção de
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 37
-
 Contratos da CGJ Chefe da Seção de
 
 Compras da CGJ Chefe da Seção de Estatísticas e de Indicadores junto à
@@ -1183,17 +1081,11 @@ Seção de Protocolo e 1 de nível Distribuição - Piripiri DIRFINT superior (P
 
 INST. - Varas
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 38
-
 NUPEMEC 1 NUPEMEC Secretaria da Oficial de SECPRE 1 Presidência Gabinete de 193 Magistrado Gabinete da Vice- VICEPRE 1 Presidência GABCOR 1 Gabinete do Corregedor Gabinete do Vice GABVICOR 1 Corregedor Gabinetes dos GABDES 18 Desembargadores Gabinete do Secretário SEGES 1 de Gestão Estratégica Gabinete do Secretário Qualquer curso SJP 1 de nível Jurídico da Presidência Gabinete do Secretário superior SECCOR 1 da Corregedoria Gabinete do Secretário SECGER 1 Geral Gabinete do Secretário SEAD 1 de Administração e Oficial de 9 Gestão de Pessoas Gabinete Gabinete do Secretário SOF 1 de Orçamento e Finanças Gabinete do Secretário de Tecnologia da STIC 1 Informação e Comunicação EJUD - PI 1 Escola Judiciária Gabinete do Secretário SEJU 1 Judiciário Qualquer curso Oficial de 3 TURREC 3 Turmas Recursais de nível Secretaria superior Oficial da VARAS - 1ª Varas de Execução Bacharelado Corregedoria de 10 10 INST. Penal em Direito Presídios Oficial da Bacharelado Audiência de 1 CI 1 Central de Inquéritos em Direito Custódia Distribuidor Distribuição do 1º Grau Bacharelado Judiciário de 1º 1 DIRFCET 1 - Teresina em Direito Grau - Teresina Distribuidor Bacharelado FC/01 Judiciário de 2º 1 SEJU 1 Distribuição do 2º Grau em Direito Grau Qualquer curso Gestor de Secretaria da 2 SECCOR 2 de nível Núcleo Corregedoria superior Gabinete dos Bacharelado GABDES 22 Desembargadores em Direito Bacharelado em Direito ou Curso de Nível Gabinetes da GABPRE 6 Superior na Presidência área de Tecnologia da Informação Bacharelado em Direito ou Curso de Nível SECGER 1 Secretaria Geral Superior na área de FC/01- Assessor Tecnologia da A Especial 30 Informação Bacharelado
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 39
 
 Bacharelado em Direito ou Curso de Nível Secretaria de Superior na SOF 1 Orçamento e Finanças área de Tecnologia da Informação ou Contabilidade Bacharelado em Direito ou Curso de Nível OPALA LAB 4 Laboratório de Inovação Superior na área de Tecnologia da Informação Superintendência de SGC 3 Gestão de Contratos e Convênios Secretaria de Gestão SEGES 2 Estratégica Secretaria Jurídica da SJP 3 Presidência Superintendência de SCI 1 Controle Interno Superintendência de SLC 1 Licitações e Contratos Superintendência de Qualquer curso Gerente de SENA 2 Engenharia e 17 de nível Núcleo Arquitetura superior Secretaria de Tecnologia da STIC 2 Informação e Comunicação SEJU 2 Secretaria Judiciária Unidade de Auditoria UAI 1 Interna Núcleo de Apoio as NAUJ 1 Unidades Judiciárias de 1º e 2º Graus Núcleo de NUGEP 1 Gerenciamento de Precedentes Superintendência de SLC 6 Licitações e Contratos Qualquer curso Agente de 8 Coordenação de de nível Contratação SECCOR 2 Licitações e Contratos superior da CGJ Qualquer curso FC/02 Agente de 3 FERMOJUPI 3 FERMOJUPI de nível Fiscalização superior Presidente de Superintendência de SLC 2 Comissão de Licitações e Contratos Licitação (será extinto nos Qualquer curso termos do prazo 3 Coordenação de de nível que trata o art. SECCOR 1 Licitações e Contratos superior 193, inc. II da da CGJ
 
 Lei Nacional nº 14.333 de 01/04/2021) Comissão de Processo CPPAD - 1º 1 Administrativo - GRAU Servidores/Extrajudiciais Bacharelado Presidente de Comissão de Processo em Direito Comissão de 3 1 Administrativo - Processo CPPAD - 2º Servidores Administrativo GRAU Comissão de Processo Qualquer curso
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 40
 
 1 Administrativo - de nível Contratual superior Secretario da Central de CI 1 Central de Inquéritos Inquéritos Secretario de VARAS - 1ª 120 Varas de 1ª Instância Vara INST. Centro Judiciário de Bacharelado Secretario do CEJUSC - 2º 135 1 Solução de Conflitos e em Direito ou CEJUSC GRAU Cidadania - 2º grau Administração Secretario do NUPEMEC 1 NUPEMEC NUPEMEC Centro Judiciário de Secretario do CEJUSC – 1º 12 Solução de Conflitos e CEJUSC GRAU Cidadania - 1º Pregoeiro (será Superintendência de SLC 2 extinto nos Licitações e Contratos termos do prazo que trata o art. 3 Coordenação de 193, inc. II da SECCOR 1 Licitações e Contratos
 
@@ -1207,8 +1099,6 @@ Assistente de 6 (FLORIANO) Floriano Fórum DIRFINT Diretoria de Fórum de
 
 (PIRIPIRI) Piripiri Comissão de Processo CPPAD - 1º 2 Administrativo - GRAU Servidores/Extrajudiciais Comissão de Processo Membros da 6 2 Administrativo - CCPAD CPPAD - 2º Servidores GRAU Comissão de Processo 2 Administrativo - Contratual Oficial de Secretaria de Tecnologia da 5 STIC 5 Tecnologia e Informação Informação FC/03 Secretaria da Oficial da CEJAI 1 SECCOR 1 Corregedoria Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Gabinete da GABCOR 4 Engenharia Corregedoria Civil, Administração ou Curso de Assistente de Nível Superior Avaliação de na área de Governança, Tecnologia da Controles 5 Informação internos e Bacharelado
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 41
-
 Bacharelado Gerenciamento em Direito, de risco Ciências Contábeis, Economia, Ciências Atuariais, Superintendência de SCI 1 Engenharia Controle Interno Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação SECGER 1 Secretaria Geral Secretaria de Assistente de Qualquer curso SEAD 2 Administração e Gestão Gestão 8 de nível de Pessoas superior Secretaria da SECCOR 5 Corregedoria Oficial (Coronel, Major, Ten. Coronel, Capitão, FC/PM- Superintendência de Tenentes) - 9 SUSEG 9 Militar I 01 Segurança Companhia da Guarda do Tribunal de Justiça Subtenente e Sargentos (1º, 2º e 3º)- FC/PM- Superintendência de Companhia da 35 SUSEG 35 Militar II 02 Segurança Guarda do Tribunal de Justiça Cabo e Soldado - Companhia da FC/PM- Superintendência de Guarda do 109 SUSEG 109 Militar III 03 Segurança Tribunal de Justiça
 
 " (NR)
@@ -1221,12 +1111,4 @@ Bacharelado Gerenciamento em Direito, de risco Ciências Contábeis, Economia, C
 
 Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 02/08/2023, às 15:40, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 02/08/2023, às 15:40, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto
 
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 42
-
 Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 8630974 e o código CRC 293C9542.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 8630974 00010.006666/2023-57
-
-LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 43

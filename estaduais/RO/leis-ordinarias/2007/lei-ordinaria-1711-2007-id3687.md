@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.711, de 31 de janeiro de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1711. DE 31 DE JANEIRO DE 2007.
 
 Autoriza o Poder Executivo a ajustar a Lei Orçamen tária de 2007 para o fiel cumprimento da Emenda Constitucional Federal n° 53, de L9 de dezembro de 2006, bem como da Medida Provisória n° 339. de 28 de dezembro de 2006, e dá outras providências.

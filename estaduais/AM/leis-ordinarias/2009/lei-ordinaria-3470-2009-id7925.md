@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.470, de 24 de dezembro de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3470 de 24/12/2009
 
 FIXA os subsídios dos membros do Ministério Público do Estado do Amazonas.

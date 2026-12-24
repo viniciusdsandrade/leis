@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 758, de 29 de agosto de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 31 de agosto de 2023.
-
 DECRETO LEGISLATIVO Nº 758 DE 29 DE AGOSTO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Dr. Roberto Wanderley Braga.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 29 de agosto de 2023.
 
 18/09/2023, às 09:16, conforme horário oficial de Brasília, com fundamento
-
-código verificador 9008096 e o código CRC D16036EB.
-
-SEI nº 9008096
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9008096 SEI 00010.008452/2023-15 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 15 de setembro de 2023.
 
 OFÍCIO PRES. SGM Nº 209/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Assinado eletronicamente)
 
 18/09/2023, às 09:17, conforme horário oficial de Brasília, com fundamento
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9212684 SEI 00010.008452/2023-15 / pg. 2
-
-código verificador 9212684 e o código CRC 35C90932.
-
-SEI nº 9212684
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9212684 SEI 00010.008452/2023-15 / pg. 3

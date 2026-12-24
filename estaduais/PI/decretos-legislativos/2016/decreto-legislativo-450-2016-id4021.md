@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO PIAUÍ ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 450 DE 07 DE DEZEMBRO DE 2016 Dispõe sobre a aprovação do nome de Janaina Mapurunga B. de Miranda, para compor o Colendo Conselho Estadual de Educação.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO novembro de 1999 e nos termos do art. 230, "a", da Constituição Estadual, combinado com o art. 27, V e art. 221, do Regimento Interno da Assembleia Legislativa do Estado do Piauí aprovou e eu, promulgo o seguinte

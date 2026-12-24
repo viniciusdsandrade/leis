@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.206, de 10 de maio de 1993
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2206 de 10/05/1993
 
 ALTERA a composição do Conselho Estadual do Meio Ambiente, Ciência e Tecnologia de que trata a
@@ -53,4 +51,4 @@ Decreto do Governador.
 
 **Art. 3º** - Fica alterado a Lei nº 1460 de 27 de Julho de 1981 e anexo I da Lei nº 1978 de 14 de setembro de 1991, no que se refere ao nome do CODEAMA, que passa a denominar-se Centro de Desenvolvimento, Pesquisas e Informação do Estado do Amazonas - CODEAMA e, a inclusão dos órgãos de que trata o art. 43 da Lei nº 2062 de 05.08.1991, e revogado o art. 16 em seu inciso I alínea C da Lei nº 2032, de 02 de maio de 1991.
 
-**Art. 4º** - Esta Lei entrará em vigor na data de sua publica-ção, revogadas as disposições em contrário. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publica-ção, revogadas as disposições em contrário.

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 389, de 28 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 389, DE 28 DE JUNHO DE 2017.
 
 DISPÕE sobre a definição como curso de graduação superior, para efeito de processo de admissão de pessoal, no âmbito do serviço público estadual, os cursos superiores de tecnologia.
@@ -29,5 +27,3 @@ LEI PROMULGADA:
 **Art. 2.º** Fica abolida qualquer forma discriminatória quanto à participação de tecnólogos nos concursos para portadores de diploma de nível superior, de acordo com as diretrizes estabelecidas pelo Conselho Nacional de Educação.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

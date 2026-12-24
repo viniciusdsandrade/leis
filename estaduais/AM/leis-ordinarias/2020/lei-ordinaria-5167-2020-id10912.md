@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.167, de 06 de abril de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.167, DE 6 DE ABRIL DE 2020.
 
 INSTITUI o Setembro Amarelo como mês de Prevenção ao Suicídio no Estado do Amazonas.
@@ -40,5 +38,3 @@ III – estabelecer diretrizes para ações integradas envolvendo a população,
 **Art. 4.º** O Poder Executivo regulamentará a presente Lei no que couber.
 
 **Art. 5.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

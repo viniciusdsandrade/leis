@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 104 Disponibilização: 21/05/2021 Publicação: 20/05/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.996, DE 20 DE MAIO DE 2021.
 
 Institui o Programa de Cooperação e o Código Sinal Vermelho no âmbito do Estado de Rondônia, visando combater e prevenir a violência contra a mulher.
@@ -39,8 +37,6 @@ Lei Federal n° 11.340, de 2006.
 
 **Art. 5°** O Poder Executivo deve promover campanhas necessárias para a promoção e efetivação do acesso das mulheres em situação de violência doméstica, bem como da sociedade civil, aos protocolos de medidas de proteção previstos nesta Lei.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20135181&in… 1/2
-
 **Art. 6°** Esta Lei deverá ser regulamentada pelo Poder Executivo.
 
 **Art. 7°** Esta Lei entra em vigor na data de sua publicação.
@@ -49,10 +45,4 @@ Palácio do Governo do Estado de Rondônia, em 20 de maio de 2021, 133° da Rep�
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 12:11, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018071565 e o código CRC FA6850D7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.193351/2021-48 SEI nº 0018071565
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20135181&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 12:11, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

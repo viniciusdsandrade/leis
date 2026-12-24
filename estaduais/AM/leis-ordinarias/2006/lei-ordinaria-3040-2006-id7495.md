@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.040, de 02 de março de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3040 de 02/03/2006
 
 INSTITUI o Programa RENDA CIDADÃ, e dá outras providências.

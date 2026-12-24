@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 783, de 21 de dezembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 783, DE 16 DE DEZEMBRO DE 2020.
 
 ALTERA os valores destinados as atividades parlamentares e dá outras providências.
@@ -34,5 +32,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 5.º** As despesas decorrentes desta Resolução Legislativa correrão a conta do orçamento da Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 6.º** Esta Resolução entra em vigor na data de sua publicação, sendo seus efeitos financeiros a contar de 1.º de janeiro de 2021, com relação ao art. 1.º, e a contar de 1.º de janeiro de 2022, com relação aos art. 2.º e 3.º.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

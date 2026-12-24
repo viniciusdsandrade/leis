@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 121 Disponibilização: 29/06/2022 Publicação: 29/06/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.361, DE 29 DE JUNHO DE 2022. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 217.563.879,61, crédito adicional suplementar por anulação, até o valor de R$ 216.391.040,71 e crédito adicional especial por anulação, até o valor de R$ 1.172.838,90, e cria Ação.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -128,7 +126,3 @@ Meta Física: Não acumulativo.
 Programa PDES - Diretriz: 04 - Modernização da Gestão Pública Programa: 001 - Apoio à Modernização da Gestão Pública
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/06/2022, às 13:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0030017356 e o código CRC BF62D444.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.068934/2022-65 SEI nº 0030017356

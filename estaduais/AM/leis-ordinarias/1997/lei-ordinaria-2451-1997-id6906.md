@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.451, de 17 de julho de 1997
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2451 de 17/07/1997
 
 CONCEDE anistia fiscal para débitos do ICMS de contribuintes do Estado e dá outras providências.
@@ -36,5 +34,3 @@ II - requerer parcelamento do débito apurado na forma do inciso anterior, nas c
 Art 2º - As disposições constantes desta Lei não se aplicam aos débitos originados de ICMS retido na fonte por substituição tributária e descumprimento de obrigação acessória, excetuando-se as madeireiras.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

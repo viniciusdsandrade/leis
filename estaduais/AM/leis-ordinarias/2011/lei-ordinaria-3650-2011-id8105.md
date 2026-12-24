@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.650, de 22 de agosto de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3650 de 22/08/2011
 
 DISPÕE sobre a transformação das Delegacias Regionais e Delegacias Distritais de Polícia vinculadas ao Departamento de Polícia do Interior da Polícia Civil do Estado do Amazonas em Delegacias Interativas de Polícia-DIP’s, e dá outras providências.

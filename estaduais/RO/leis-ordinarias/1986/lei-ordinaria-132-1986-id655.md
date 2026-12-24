@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Sta
 
-GOVERNADORIA
-
 LEI N-°- 132 DE 13 DE OUTUBRO DE 1986
 
 Dispõe sobre a criação do Instituto de Pesos e Medidas do

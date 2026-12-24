@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.670, de 23 de outubro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.670, DE 23 DE OUTUBRO DE 2018.
 
 PROÍBE o uso de gases inflamáveis para preenchimento de balões destinados ao uso recreativo ou decorativo no Estado do Amazonas.
@@ -39,5 +37,3 @@ II - em caso de reincidência, multa de R$2.000 (dois mil reais).
 **Art. 3.º** O Poder Executivo determinará os critérios e parâmetros a serem utilizados, bem como o órgão responsável pela fiscalização do disposto nesta Lei.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

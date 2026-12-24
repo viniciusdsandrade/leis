@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 7, de 29 de julho de 1991
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 7/1991 de 29/07/1991
 
 Ementa: Estabelece os requísitos mínimos para a criação de novos municípios e a forma de consulta prévia ás populações locais diretamente interessados.

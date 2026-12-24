@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 614, de 02 de dezembro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 614 de 02/12/2010
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 DISPENSAR 3ª Comissão Permanente de Disciplina (Servidores do Departamento Estadual de Trânsito e demais Servidores Administrativos do Sistema de Segurança Pública). MEMBRO FUNÇÃO VALIDADE Patrícia da Silva 1º Membro a contar de 05/07/2010 Carlos Roucelli Alves 2º Membro a contar de 02/09/2010 Conselho Permanente de Justificação (CBMAM) Cel. QOBM Reginaldo Lima de Souza Presidente a contar de 27/07/2010 DESIGNAR 3ª Comissão Permanente de Disciplina (Servidores do Departamento Estadual de Trânsito e demais Servidores Administrativos do Sistema de Segurança Pública). MEMBRO FUNÇÃO VALIDADE Eliane de Souza Amorim 1º Membro a contar de 05/08/2010 Núbia Fabíola Teófilo da Silva 2º Membro a contar de 02/09/2010
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

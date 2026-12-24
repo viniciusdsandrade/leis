@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.802, de 16 de fevereiro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.802, DE 16 DE FEVEREIRO DE 2022.
 
 ALTERA, na forma que especifica, a

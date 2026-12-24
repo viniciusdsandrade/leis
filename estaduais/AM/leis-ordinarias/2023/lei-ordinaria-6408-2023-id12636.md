@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.408, de 18 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.408, DE 18 DE SETEMBRO DE 2023.
 
 ALTERA, na forma que especifica, a Lei nº 5.931, de 21 de junho de 2022 que: “DISPÕE sobre a obrigatoriedade de as concessionárias dos serviços públicos de água e energia disponibilizarem o pagamento via cartão de crédito ou débito no momento do corte do serviço por fatura vencida”.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** O artigo 1º da Lei nº 5.931, de 21 de junho de 2022, passa a vigorar com a seguinte redação: “Art. 1º Esta Lei dispõe sobre a obrigatoriedade de as concessionárias dos serviços de água e energia elétrica disponibilizarem o pagamento via cartão de crédito, débito, ou PIX, por ocasião do corte no serviço por fatura vencida.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

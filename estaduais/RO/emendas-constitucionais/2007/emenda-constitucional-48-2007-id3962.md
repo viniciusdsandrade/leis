@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 48, de 22 de dezembro de 2006
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 048/2006
 
 Acrescenta o inciso I ao § 4° do artigo 20 da Constituição do Estado.

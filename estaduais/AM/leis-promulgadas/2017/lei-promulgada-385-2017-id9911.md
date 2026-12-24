@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 385, de 22 de junho de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 385, DE 22 DE JUNHO DE 2017.
 
 DISPÕE sobre autorização ao condutor de transporte coletivo intermunicipal parar fora do ponto, quando solicitado por pessoa com deficiência.
@@ -49,5 +47,3 @@ LEI PROMULGADA:
 **Art. 8.º** As empresas deverão, obrigatoriamente, afixar, em local de fácil visualização, o benefício disposto nesta Lei.
 
 **Art. 9.º** Esta Lei entra em vigor após a sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

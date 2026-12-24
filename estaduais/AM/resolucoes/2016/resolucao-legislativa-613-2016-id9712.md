@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 613, de 08 de julho de 2016
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 613 de 05/07/2016
 
 INSTITUI o Prêmio “Empresa Destaque/AM - Lei de Cotas.

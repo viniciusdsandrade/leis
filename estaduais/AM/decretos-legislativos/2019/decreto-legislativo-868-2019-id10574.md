@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 868, de 03 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 868, DE 3 DE OUTUBRO DE 2019.
 
 APROVA os nomes para compor o Conselho Penitenciário do Estado do Amazonas - COPEN.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 A CONTAR DISPENSAR DE Representação Membro Titular Membro Suplente Ministério Público do Estado do - Hilton Serra Viana Amazonas - MPE DESIGNAR 08/04/2019 Representação Membro Titular Membro Suplente Ministério Público do Estado Ítalo Klinger Rodrigues do do - Nascimento Amazonas - MPE
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

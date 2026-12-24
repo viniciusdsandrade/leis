@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 111 Disponibilização: 20/06/2024 Publicação: 19/06/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.238, DE 19 DE JUNHO DE 2024. Concede revisão anual aos servidores efetivos da Assembleia Legislativa do Estado de Rondônia e altera e revoga dispositivos da Lei Complementar nº 731, de 30 de setembro de 2013. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
 **Art. 1°** Fica concedida revisão anual dos vencimentos dos servidores efetivos da Assembleia Legislativa do Estado de Rondônia da seguinte forma:
@@ -47,8 +45,6 @@ ANEXO ÚNICO
 
 ....................................................................................................................................
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51416442&in… 1/2
-
 ## ANEXO III
 
 (Vigente a partir de 1º de julho de 2024)
@@ -58,9 +54,3 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 ” (NR)
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 19/06/2024, às 17:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0049927344 e o código CRC 9F964E48.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.003265/2024-03 SEI nº 0049927344
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=51416442&in… 2/2

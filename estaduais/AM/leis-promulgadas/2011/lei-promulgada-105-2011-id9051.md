@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 105, de 14 de dezembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 105 de 14/12/2011
 
 DISPÕE sobre a obrigatoriedade do uso de placas de aviso e ou sinalização adequada em todos os prédios públicos estaduais no momento da limpeza dos pisos considerados escorregadios.
@@ -38,5 +36,3 @@ LEI PROMULGADA:
 **Art. 5º** - A autoridade responsável pelo órgão ou entidade pública que descumprir esta lei será punida com as sanções administrativas aplicáveis.
 
 **Art. 6º** - Esta lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

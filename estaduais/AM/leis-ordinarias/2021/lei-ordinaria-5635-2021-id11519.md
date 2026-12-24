@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.635, de 01 de outubro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.635, DE 1º DE OUTUBRO DE 2021.
 
 AUTORIZA o Poder Executivo do Estado do Amazonas a contratar empréstimo externo com instituição financeira estrangeira, e dá outras providências.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 4.°** O Poder Executivo consignará nos orçamentos anual e plurianual do Estado, durante os prazos que vierem a ser estabelecidos, dotações suficientes à amortização do principal e acessórios resultantes do empréstimo contratado com autorização desta Lei.
 
 **Art. 5.°** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

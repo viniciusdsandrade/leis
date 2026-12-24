@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 187 Disponibilização: 02/10/2025 Publicação: 01/10/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.180, DE 1° DE OUTUBRO DE 2025.
 
 Altera o artigo 1° da Lei n° 5.970, de 8 de janeiro de 2025, que “Institui e autoriza a concessão de auxílios transporte e manutenção pessoal a Servidores de Direção Superior da Assembleia Legislativa do Estado de Rondônia e dá outras providências.”.
@@ -34,11 +32,3 @@ Rondônia, 1° de outubro de 2025; 204° da Independência e 137° da República
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 01/10/2025, às 19:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.180, DE 1° DE OUTUBRO DE 2025. (0064620329) SEI 0005.006110/2025-00 / pg. 1
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0064620329 e o código CRC 49D0B237.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.006110/2025-00 SEI nº 0064620329
-
-Lei N° 6.180, DE 1° DE OUTUBRO DE 2025. (0064620329) SEI 0005.006110/2025-00 / pg. 2

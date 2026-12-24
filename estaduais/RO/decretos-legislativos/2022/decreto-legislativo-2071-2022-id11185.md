@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 2.071, DE 15 DE DEZEMBRO DE 2022. Aprova a indicação do Senhor Jailson Viana de Almeida para o cargo de Conselheiro do Tribunal de Contas do Estado de Rondônia - TCE/RO.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:

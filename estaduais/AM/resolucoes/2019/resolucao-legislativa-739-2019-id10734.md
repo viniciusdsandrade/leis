@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 739, de 19 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 739, DE 18 DE DEZEMBRO DE 2019.
 
 INSTITUI a Medalha de Honra ao Mérito Militar.
@@ -32,5 +30,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 3.º** A concessão da referida Comenda será regulamentada no prazo de trinta (30) dias.
 
 **Art. 4.º** Esta Resolução Legislativa entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -30,5 +30,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 3°** - O artigo 4° da Resolução Legislativa n° 241/1995, passa a ter a seguinte redação: “Art. 4°- O Auxílio-Transporte será mensalmente antecipado ao servidor para ser utilizado nas despesas de transporte coletivo público mediante dinheiro depositado em conta bancária”.
 
 **Art. 4°** - Revogadas as disposições em contrário, esta Resolução entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 1º de junho de 2006.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

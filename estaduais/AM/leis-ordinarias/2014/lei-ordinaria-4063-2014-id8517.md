@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.063, de 21 de julho de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4063 de 21/07/2014
 
 ALTERA, na forma que especifica, a Lei Delegada n. 76, de 18 de maio de 2007, que “DISPÕE sobre a SECRETARIA DE ESTADO DE JUSTIÇA E DIREITOS HUMANOS - SEJUS, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.”
@@ -43,4 +41,4 @@ IV - 03 (três) cargos de Assessor II, AD-2.
 
 **Art. 6.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação. PAÇO DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, em Manaus,
 
-Deputado JOSUÉ NETO Presidente ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46
+Deputado JOSUÉ NETO Presidente

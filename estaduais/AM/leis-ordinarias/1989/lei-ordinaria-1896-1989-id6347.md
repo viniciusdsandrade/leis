@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.896, de 02 de janeiro de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1896 de 02/01/1989
 
 AUTORIZA o Poder Executivo a Criar o programa Estadual de Proteção e Orientação do Consumidor - PROCON/AM.

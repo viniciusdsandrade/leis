@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.702, de 03 de janeiro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3702 de 03/01/2012
 
 DISPÕE sobre a obrigatoriedade dos mercados, supermercados e similares fixarem os preços por medida dos produtos, mesmo que vendidos em embalagens próprias do fabricante.
@@ -40,5 +38,3 @@ d) cassação do alvará de funcionamento do estabelecimento, a partir da quarta
 **Art. 5º** - O prazo para adequações ao cumprimento desta lei é de até 90 (noventa) dias a contar da data de sua publicação.
 
 **Art. 6º** - Esta lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

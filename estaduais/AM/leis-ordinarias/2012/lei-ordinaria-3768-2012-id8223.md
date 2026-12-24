@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.768, de 12 de junho de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3768 de 12/06/2012
 
 DISPÕE sobre a adoção de medidas para evitar a existência de criadouros para Aedes aegypti e Aedes albopictus, nos locais determinados e adota outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.382, de 15 de março de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2382 de 15/03/1996
 
 ALTERA disposições das Leis nºs 1.503, de 30.12.81, 1.702, de 02.10.85 e 2.289 de 04.07.94, e dá outras providências.

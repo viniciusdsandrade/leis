@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.464, de 17 de maio de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2464, DE 17 DE MAIO DE 2011.
 
 Institui a gratificação de Unidade Escolar, no âmbito da Secretaria de Estado da Educação - SEDUC.

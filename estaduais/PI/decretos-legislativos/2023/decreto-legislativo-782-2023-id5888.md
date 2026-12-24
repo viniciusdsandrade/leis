@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 782, de 31 de outubro de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 08 de
-
 DECRETO LEGISLATIVO Nº 782 DE 31 DE OUTUBRO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Sr. Jorge Alexandre Ilgenfritz.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -26,14 +24,6 @@ DECRETO LEGISLATIVO
 **Art. 2º** A entrega do Título será realizada na Assembleia Legislativa do estado do Piauí.
 
 **Art. 3º** Este Decreto Legislativo entre em vigor na data da sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 31 de outubro de 2023.
-
-código verificador 9903832 e o código CRC BE979162.
-
-SEI nº 9903832
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9903832 SEI 00010.010415/2023-77 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 08 de
 
 OFÍCIO PRES. SGM Nº 262/2023
 
@@ -50,11 +40,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 (Assinado eletronicamente)
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9910992 SEI 00010.010415/2023-77 / pg. 2
-
-código verificador 9910992 e o código CRC BC910538.
-
-SEI nº 9910992
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 9910992 SEI 00010.010415/2023-77 / pg. 3

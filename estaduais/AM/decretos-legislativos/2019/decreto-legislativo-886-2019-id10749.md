@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 886, de 18 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 886, DE 18 DE DEZEMBRO DE 2019.
 
 APROVA a indicação dos nomes para a composição do Conselho Curador da Fundação Televisão e Rádio Cultura do Amazonas - FUNTEC.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 Órgão/Entidade Nome Membro Secretaria de Estado de Educação e Vicente de Paulo de Queiroz Nogueira Titular Desporto Lívia Anselmo Maciel Suplente Secretaria de Estado de Cultura e Marcos Apolo Muniz de Araújo Titular Economia Criativa Antônio Ausier Ramos Suplente Daniel Magalhães dos Santos Representantes da Sociedade Civil - Nelson Azevedo dos Santos
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

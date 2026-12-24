@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 55 , DE 08 DE DE 1992. MAIO Dá nova redação ao $ 2º e acrescenta $ 3º ao artigo 83, da Lei Complementar no 32, de 16 de janeiro de 1990.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei Complementar:

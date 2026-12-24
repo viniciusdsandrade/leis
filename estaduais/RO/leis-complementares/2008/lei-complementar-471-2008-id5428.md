@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 471, de 28 de agosto de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 471. DE 28 DE AGOSTO DE 2008.
 
 Autoriza o Poder Executivo Estadual a firmar Convênios de Cooperação e/ou Consórcios Públicos com outros entes federados para a gestão associada de serviços públicos de saneamento básico e dá outras providências.

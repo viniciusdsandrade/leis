@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.085, de 21 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.085, DE 21 DE DEZEMBRO DE 2022.
 
 ESTABELECE a disponibilização de salas exclusivas para amamentação, extração, armazenamento e conservação adequada do leite.
@@ -44,5 +42,3 @@ DECRETA:
 **Art. 5º** As despesas decorrentes da aplicação desta Lei, serão definidas pelo Poder Executivo quando da sua regulamentação.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

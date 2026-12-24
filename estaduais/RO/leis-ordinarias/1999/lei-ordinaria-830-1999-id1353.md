@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 830, DE 14 DE DE 1999. JULHO Dispõe sobre parcelamento do Imposto sobre Propriedade de Veículos Automotores - IPVA.
 
 O GOVERNADOR DE ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

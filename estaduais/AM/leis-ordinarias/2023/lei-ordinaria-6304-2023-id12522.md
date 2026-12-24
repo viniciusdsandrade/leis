@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.304, de 19 de julho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.304, DE 19 DE JULHO DE 2023.
 
 INSTITUI, no Calendário Oficial de Eventos do Estado do Amazonas, o Dia Estadual do Avicultor.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A data instituída no caput deste artigo passa a constar no Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

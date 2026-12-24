@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 8 Disponibilização: 14/01/2022 Publicação: 13/01/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.305, DE 13 DE JANEIRO DE 2022. Institui a Política Estadual de Prevenção e combate ao roubo, furto e receptação de cabos, fios metálicos, geradores, baterias, transformadores e placas metálicas em Rondônia e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -57,8 +55,6 @@ IV - empregar o cumprimento da política de prevenção e combate aos delitos re
 
 I - formular diretrizes que propiciem o aumento da efetiva fiscalização das empresas que comercializam as sucatas de que trata esta Lei;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25959123&inf… 1/2
-
 II - formalizar convênios com as empresas ou companhias de telefonia e de fornecimento de energia elétrica para que seus funcionários ajudem na fiscalização e na localização de indivíduos ou grupos de indivíduos que praticam ações ilícitas para a obtenção dos metais;
 
 III - estimular o adquirente de sucatas a exigir do vendedor todos os dados concernentes à sua identificação, bem como indicar na nota fiscal do produto comercializado informação sobre a origem do produto; e
@@ -86,9 +82,3 @@ Palácio do Governo do Estado de Rondônia, em 13 de janeiro de 2022, 134° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/01/2022, às 18:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023412469 e o código CRC 28181961.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.606962/2021-60 SEI nº 0023412469
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25959123&inf… 2/2

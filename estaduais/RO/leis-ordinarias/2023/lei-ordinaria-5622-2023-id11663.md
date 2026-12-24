@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 178 Disponibilização: 19/09/2023 Publicação: 19/09/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.622, DE 19 DE SETEMBRO DE 2023.
 
 Autoriza o Poder Executivo a transferir, mediante doação, imóvel pertencente ao Estado de Rondônia para o Tribunal Regional Eleitoral de Rondônia.
@@ -40,11 +38,3 @@ Palácio do Governo do Estado de Rondônia, em 19 de setembro de 2023, 135° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 19/09/2023, às 11:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 5.622, DE 19 DE SETEMBRO DE 2023. (0041875025) SEI 0064.000369/2023-72 / pg. 1
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0041875025 e o código CRC F0B7E68F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0064.000369/2023-72 SEI nº 0041875025
-
-Lei N° 5.622, DE 19 DE SETEMBRO DE 2023. (0041875025) SEI 0064.000369/2023-72 / pg. 2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.100, de 14 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.100, DE 14 DE JANEIRO DE 2020.
 
 DISPÕE sobre a criação do selo Empresa Amiga dos Autistas e Portadores de TDAH.
@@ -44,5 +42,3 @@ II – difundir a importância da adaptação nas empresas para a inserção dos
 **Art.7.º** O Poder Executivo regulamentará a presente Lei no que couber.
 
 **Art. 8.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

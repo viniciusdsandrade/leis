@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 729, de 16 de setembro de 2014
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 729 de 16/09/2014 Ementa:
 
 APROVA os nomes indicados para comporem o Conselho Estadual de Saúde - CES.

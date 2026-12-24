@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 66 Disponibilização: 08/04/2025 Publicação: 08/04/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.270, DE 7 DE ABRIL DE 2025. Altera, acrescenta, revoga e repristina dispositivos da Lei Complementar n° 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político- Administrativa da Assembleia Legislativa do Estado de Rondônia”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -47,7 +45,7 @@ Emendas Parlamentares, Chefe de Gabinete de Relações Institucionais, Chefes de
 
 **§ 6°** Os titulares dos órgãos de natureza política e administrativa, bem como seus respectivos adjuntos, quando houver, e os servidores ocupantes dos cargos de Chefe e Subchefe de Gabinete dos órgãos de natureza política ficam dispensados do registro formal de ponto, em razão do regime de dedicação exclusiva, sendo considerados permanentemente em serviço durante a investidura no cargo.” (NR)
 
-**Art. 4°** Fica alterado o caput do artigo 27, transformado o parágrafo único em § 1°, alterando sua redação e acrescentando os seus respectivos incisos I e II, bem como os §§ 2°, 3°, 4°, 5°, 6°, incisos I, II e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&i… 1/17
+**Art. 4°** Fica alterado o caput do artigo 27, transformado o parágrafo único em § 1°, alterando sua redação e acrescentando os seus respectivos incisos I e II, bem como os §§ 2°, 3°, 4°, 5°, 6°, incisos I, II e
 
 III, 7°, 8°, 9°, 10 e 11, incisos I, II e III, todos do artigo 27 da Lei Complementar n° 1.056, de 2020, com a seguinte redação:
 
@@ -82,8 +80,6 @@ III - avaliação de desempenho em cursos anteriores, quando aplicável.
 **§ 9°** O limite de horas-aula para cada instrutor será de 60 (sessenta) horas trimestrais e 40 (quarenta) horas mensais, salvo interesse relevante da Escola do Legislativo, mediante justificativa formal e aprovação da Secretaria Geral.
 
 **§ 10.** A elaboração de materiais didáticos será parte integrante das atribuições do instrutor, sem pagamento adicional, e os direitos autorais sobre os materiais elaborados para os cursos serão cedidos à Assembleia Legislativa.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&i… 2/17
 
 **§ 11.** O descumprimento de obrigações contratuais pelos instrutores poderá acarretar:
 
@@ -125,8 +121,6 @@ Lei Complementar n° 1.056, de 2020, com a seguinte redação:
 
 **§ 9°** A gratificação de gestor de contrato poderá ser percebida cumulativamente com a Função Gratificada, desde que não haja incompatibilidade de atribuições e o servidor esteja formalmente designado para ambas as funções, sendo suas naturezas distintas.” (NR)
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&i… 3/17
-
 **Art. 7°** Fica acrescido o item XXXII-C ao Anexo VII da Lei Complementar n° 1.056, de 2020, com a seguinte redação:
 
 “XXXII-C - GESTOR DE CONTRATO
@@ -161,7 +155,7 @@ IX - desempenhar outras atribuições regulamentadas por Resolução, complement
 
 Lei Complementar n° 1.056, de 2020, que passam a vigorar conforme o Anexo II desta Lei Complementar.
 
-**Art. 10.** Fica alterado o Anexo V da Lei Complementar n° 1.056, de 2020, que passa a vigorar conforme o Anexo III desta Lei Complementar. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&i… 4/17
+**Art. 10.** Fica alterado o Anexo V da Lei Complementar n° 1.056, de 2020, que passa a vigorar conforme o Anexo III desta Lei Complementar.
 
 **Art. 11.** Fica acrescido o Anexo VI-A à Lei Complementar n° 1.056, de 2020, que passa a vigorar conforme o Anexo IV desta Lei Complementar.
 
@@ -203,7 +197,7 @@ V - atuar como interlocutor administrativo do Gabinete da Presidência junto aos
 
 VI - propor diretrizes para padronização e aprimoramento dos procedimentos administrativos do Gabinete da Presidência, visando à eficiência na gestão de recursos humanos e materiais; e
 
-VII - assessorar a Presidência em decisões administrativas, fornecendo suporte técnico e gerencial sobre o funcionamento do Gabinete. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&i… 5/17
+VII - assessorar a Presidência em decisões administrativas, fornecendo suporte técnico e gerencial sobre o funcionamento do Gabinete.
 
 .................................................................................................................................................” (NR)
 
@@ -251,8 +245,6 @@ Anexo VII da Lei Complementar n° 1.056, de 2020, que passa a vigorar com a segu
 
 1. Advogado Geral tem as seguintes atribuições:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&i… 6/17
-
 .................................................................................................................................................
 
 V - vistar os pareceres emitidos pelos Advogados e servidores da Advocacia, encaminhando-os ao órgão interessado;”
@@ -297,7 +289,7 @@ VII - incentivar a qualificação contínua dos servidores da Corregedoria, prom
 
 VIII - acompanhar indicadores de desempenho da Corregedoria, sugerindo ajustes e melhorias na estrutura organizacional para aumentar a eficiência e eficácia dos processos.
 
-.................................................................................................................................................”(NR) https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&i… 7/17
+.................................................................................................................................................”(NR)
 
 **Art. 18.** Fica alterado o subitem 4 do item XIII - CONTROLADORIA GERAL do Anexo VII da Lei Complementar n° 1.056, de 2020, que passa a vigorar com a seguinte redação:
 
@@ -339,7 +331,7 @@ Compete a coordenação, orientação, fiscalização e controle dos trabalhos p
 
 .................................................................................................................................................
 
-X - prestar apoio técnico especializado à Comissão de Finanças, Economia, Tributação, Orçamento e Organização Administrativa no que se refere às atribuições previstas no § 2° do art. 29 do https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&i… 8/17
+X - prestar apoio técnico especializado à Comissão de Finanças, Economia, Tributação, Orçamento e Organização Administrativa no que se refere às atribuições previstas no § 2° do art. 29 do
 
 Regimento Interno do Poder Legislativo; e
 
@@ -373,8 +365,6 @@ TABELA 02 GABINETE DA PRESIDÊNCIA
 
 Unidade Política Cargo Código Quant. GABINETE DA Chefe de Gabinete da Presidência DAG-01 1 PRESIDÊNCIA Subchefe de Gabinete da DAH-01 2 Presidência Assessor Executivo DAG-02-A 16 Assessor de Gabinete I DAG-03 3
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&i… 9/17
-
 Assessor Especial da Presidência DAG-04 3 Assessor de Gabinete II DAG-05 5 Assessor Parlamentar AP 01-25 83 Assessor Técnico AT 01-30 149
 
 .............................................................................................................................................
@@ -393,7 +383,7 @@ Unidade Administrativa Cargo Código Quant. Secretário Geral Subsídio 1 GABINE
 
 TABELA 02 ADVOCACIA GERAL
 
-Unidade Administrativa Cargo Código Quant. GABINETE DO ADVOGADO Advogado Geral DAS-01 1 GERAL Consultor Jurídico DAS-04-A 1 Chefe Consultor Jurídico DAS-04-B 2 do Gabinete Chefe de Gabinete DAS-04-B 1 Assessor de Direção AS 01-07 2 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&… 10/17
+Unidade Administrativa Cargo Código Quant. GABINETE DO ADVOGADO Advogado Geral DAS-01 1 GERAL Consultor Jurídico DAS-04-A 1 Chefe Consultor Jurídico DAS-04-B 2 do Gabinete Chefe de Gabinete DAS-04-B 1 Assessor de Direção AS 01-07 2
 
 Assessor Especial AE 01-05 5 Advogado Geral DAS-02 2 Adjunto
 
@@ -407,8 +397,6 @@ TABELA 04 SECRETARIA LEGISLATIVA
 
 Unidade Administrativa Cargo Código Quant. Secretário Legislativo DAS-01 1 Secretário Legislativo GABINETE DO SECRETÁRIO DAS-02 1 Adjunto LEGISLATIVO Assessor de Direção AS 01-07 2 Assessor Especial AE 01-05 8 Superintendente de DAS-02 1 Processo Legislativo SUPERINTENDÊNCIA DE Superintendente de PROCESSO LEGISLATIVO Processo Legislativo DAS-03 1 Adjunto Assessor Especial AE 01-05 2 GERÊNCIA DE APOIO AO Gerente de Apoio ao DAS-04 1 PROCESSO LEGISLATIVO Processo Legislativo
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&… 11/17
-
 Assessor Especial AE 01-05 2 Diretor de Departamento DEPARTAMENTO DAS-05 1 Legislativo LEGISLATIVO Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE CONTROLE DAS-06 1 Controle Legislativo LEGISLATIVO Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO ELABORAÇÃO E Elaboração e Revisão de DAS-06 1 REVISÃO DE ATOS Atos Normativos NORMATIVOS Assessor de Direção AS 01-07 1 Chefe de Divisão das DAS-06 1 DIVISÃO DAS COMISSÕES Comissões Assessor de Direção AS 01-07 1 Chefe de Divisão de DAS-06 1 DIVISÃO DE TAQUIGRAFIA Taquigrafia Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE PUBLICAÇÃO E DAS-06 1 Publicações e Anais ANAIS Assessor de Direção AS 01-07 1 Diretor de Departamento DEPARTAMENTO DE APOIO de Apoio à Produção DAS-05 1 À PRODUÇÃO Parlamentar PARLAMENTAR Assessor de Direção AS 01-07 2
 
 DIVISÃO DE ESTUDOS, Chefe de Divisão de PESQUISAS E Estudos, Pesquisas e DAS-06 1 INFORMAÇÕES Informações Legislativas LEGISLATIVA Assessor de Direção AS 01-07 1 Chefe de Divisão de Apoio DIVISÃO DE APOIO ÀS às Atividades DAS-06 1 ATIVIDADES Parlamentares PARLAMENTARES Assessor de Direção AS 01-07 1 ASSESSORIA DE MESA Assessor da Mesa Diretora DAS-04-B 2 DIRETORA
@@ -419,15 +407,13 @@ TABELA 05 SECRETARIA ADMINISTRATIVA
 
 Unidade Administrativa Cargo Código Quant. GABINETE DO SECRETÁRIO Secretário Administrativo DAS-01 1 ADMINISTRATIVO Secretário Administrativo DAS-02 1 Adjunto
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&… 12/17
-
 Chefe de Gabinete DAS-04-B 1 Assessor de Direção AS 01-07 2 Assessor Especial AE 01-05 5 Diretor de Departamento DEPARTAMENTO DE de Elaboração de Termo DAS-05 1 ELABORAÇÃO DE TERMO DE de Referência REFERÊNCIA Assessor de Direção AS 01-07 1
 
 .............................................................................................................................................
 
 TABELA 09 SECRETARIA DE SEGURANÇA INSTITUCIONAL
 
-Unidade Administrativa Cargo Código Quant. Secretário de Segurança DAS-01 1 GABINETE DO SECRETÁRIO Institucional DE SEGURANÇA Assessor de Direção AS 01-07 2 INSTITUCIONAL Assessor Especial AE 01-05 5 Secretário Adjunto de DAS-02 1 GABINETE DO SECRETÁRIO Segurança Institucional ADJUNTO DE SEGURANÇA Assessor de Direção AS 01-07 2 INSTITUCIONAL Assessor Especial AE 01-05 3 Diretor de Departamento DEPARTAMENTO DE POLÍCIA DAS-05 1 de Polícia Legislativa LEGISLATIVA Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE Monitoramento e DAS-06 1 MONITORAMENTO E Segurança Patrimonial SEGURANÇA PATRIMONIAL Assessor de Direção AS 01-07 1 Chefe de Divisão de Policiamento, Informação DAS-06 1 DIVISÃO DE POLICIAMENTO, e Controle Operacional INFORMAÇÃO E CONTROLE OPERACIONAL Coordenador Fiscal AS-04 6 Assessor de Direção AS 01-07 1 Diretor de Departamento DEPARTAMENTO DE de Segurança Legislativa DAS-05 1 SEGURANÇA LEGISLATIVA do Interior DO INTERIOR Assessor de Direção AS 01-07 1 Superintendente de DAS-02 1 Assuntos Estratégicos SUPERINTENDÊNCIA DE Superintendente de ASSUNTOS ESTRATÉGICOS Assuntos Estratégicos DAS-03 1 Adjunto Assessor de Direção AS 01-07 1 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&… 13/17
+Unidade Administrativa Cargo Código Quant. Secretário de Segurança DAS-01 1 GABINETE DO SECRETÁRIO Institucional DE SEGURANÇA Assessor de Direção AS 01-07 2 INSTITUCIONAL Assessor Especial AE 01-05 5 Secretário Adjunto de DAS-02 1 GABINETE DO SECRETÁRIO Segurança Institucional ADJUNTO DE SEGURANÇA Assessor de Direção AS 01-07 2 INSTITUCIONAL Assessor Especial AE 01-05 3 Diretor de Departamento DEPARTAMENTO DE POLÍCIA DAS-05 1 de Polícia Legislativa LEGISLATIVA Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE Monitoramento e DAS-06 1 MONITORAMENTO E Segurança Patrimonial SEGURANÇA PATRIMONIAL Assessor de Direção AS 01-07 1 Chefe de Divisão de Policiamento, Informação DAS-06 1 DIVISÃO DE POLICIAMENTO, e Controle Operacional INFORMAÇÃO E CONTROLE OPERACIONAL Coordenador Fiscal AS-04 6 Assessor de Direção AS 01-07 1 Diretor de Departamento DEPARTAMENTO DE de Segurança Legislativa DAS-05 1 SEGURANÇA LEGISLATIVA do Interior DO INTERIOR Assessor de Direção AS 01-07 1 Superintendente de DAS-02 1 Assuntos Estratégicos SUPERINTENDÊNCIA DE Superintendente de ASSUNTOS ESTRATÉGICOS Assuntos Estratégicos DAS-03 1 Adjunto Assessor de Direção AS 01-07 1
 
 .............................................................................................................................................
 
@@ -441,8 +427,6 @@ TABELA 15 SECRETARIA DE FINANÇAS
 
 Unidade Administrativa Cargo Código Quant. Secretário de Finanças DAS-01 1 GABINETE DO SECRETÁRIO Secretário de Finanças DAS-02 1 DE FINANÇAS Adjunto Assessor Especial AE 01-05 4
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&… 14/17
-
 Diretor do Departamento DEPARTAMENTO DAS-05 1 Financeiro FINANCEIRO Assessor Especial AE 01-05 2 Chefe de Divisão de DIVISÃO DE EXECUÇÃO DAS-06 1 Execução Financeira FINANCEIRA Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE CONTROLE DE DAS-06 1 Controle de Diárias DIÁRIAS Assessor de Direção AS 01-07 1 Chefe de Divisão de DIVISÃO DE EXECUÇÃO Execução Financeira de DAS-06 1 FINANCEIRA DE DESPESA Despesa com Pessoal COM PESSOAL Assessor de Direção AS 01-07 2
 
 TABELA 16 SUPERINTENDÊNCIA DE TECNOLOGIA DA INFORMAÇÃO
@@ -454,8 +438,6 @@ DEPARTAMENTO DE Diretor de Infraestrutura DAS-05 1 INFRAESTRUTURA E e Suporte Op
 TABELA 17 SUPERINTENDÊNCIA DE LOGÍSTICA
 
 Unidade Administrativa Cargo Código Quant. GABINETE DO Superintendente de DAS-02 1 SUPERINTENDENTE DE Logística LOGÍSTICA
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&… 15/17
 
 Superintendente de DAS-03 1 Logística Adjunto Assessor de Direção AS 01-07 1 Assessor Especial AE 01-05 10 Chefe de Divisão de DIVISÃO DE DAS-06 1 Documentação e Arquivo DOCUMENTAÇÃO E ARQUIVO Assessor de Direção AS 01-07 1 Diretor de Departamento DEPARTAMENTO DE de Almoxarifado e DAS-05 1 ALMOXARIFADO E Patrimônio PATRIMÔNIO Assessor de Direção AS 01-07 1 Diretor de Departamento DEPARTAMENTO DE DAS-05 1 de Transporte TRANSPORTE Assessor de Direção AS 01-07 1
 
@@ -471,7 +453,7 @@ Unidade Administrativa Cargo Código Quant. Diretor de Departamento Comunicaçã
 
 “ANEXO V HORA-AULA
 
-Nível de Habilitação Valor (R$) Doutor 345,00 Mestre 287,50 Especialista 253,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&… 16/17
+Nível de Habilitação Valor (R$) Doutor 345,00 Mestre 287,50 Especialista 253,00
 
 Graduado 230,00 Médio Profissionalizante 100,00
 
@@ -486,9 +468,3 @@ Código Nível Critérios de Concessão Valor (R$) GC-I Nível I Contratos de al
 ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/04/2025, às 10:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0058695632 e o código CRC 3E7813CE.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.001218/2025-06 SEI nº 0058695632
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671428&… 17/17

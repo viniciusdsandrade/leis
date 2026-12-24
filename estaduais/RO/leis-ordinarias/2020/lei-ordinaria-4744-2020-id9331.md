@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 84 Disponibilização: 06/05/2020 Publicação: 05/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.744, DE 5 DE MAIO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 10.000,00, e cria Ação na Unidade Orçamentária Polícia Civil - PC.
@@ -42,8 +40,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 CRÉDITO POR ANULAÇÃO REDUZ
 
 ASSEGURAR A MANUTENÇÃO 15.003.06.183.2075.2269 3390 0100 10.000,00 OPERACIONAL DA UNIDADE
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12807132&in… 1/3
 
 ## ANEXO II
 
@@ -75,14 +71,6 @@ Unidade de Medida: Unidade.
 
 Meta Física: Acumulativa.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12807132&in… 2/3
-
-verificador 0011382112 e o código CRC 190A8800.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.117664/2020-61 SEI nº 0011382112
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12807132&in… 3/3
+código

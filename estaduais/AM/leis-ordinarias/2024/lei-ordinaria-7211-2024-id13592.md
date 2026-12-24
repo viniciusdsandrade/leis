@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.211, de 28 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.211, DE 28 DE NOVEMBRO DE 2024.
 
 DISPÕE sobre as diretrizes para implementação da Política Estadual contra o Etarismo.
@@ -44,5 +42,3 @@ IV – acesso e equidade em serviços: garantia de acesso e equidade nos serviç
 **Art. 6º** Esta Lei poderá ser regulamentada pelo Poder Executivo.
 
 **Art. 7º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

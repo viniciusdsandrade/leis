@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 0136/20 ADIN; 
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42707"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42707/3550_cl_298861_1.pdf"
 sha256_fonte: "45d4dedb8f141026669213664a4e4753e51f6fca3baa41c9d141c2dbde53aa1f"
-sha256_texto: "037bdfbdcac79aa1a002d126f87185287fbe85a1ce2c827be891f6129d2e12b0"
+sha256_texto: "d67b2cd82efad996faf5cc295455303eb0c68aeb140e82d17bb04886390d9545"
 baixado_em: "2026-12-22"
 ---
 
@@ -22,13 +22,13 @@ PROC. Nº 0136/20 PLL Nº 053/20
 
 LEI Nº 12.719, DE 19 DE AGOSTO DE 2020.
 
-Suspende a cobrança de taxas de competência do Município de Porto Alegre de permissionários do transporte público individual por táxi e de autorizatários de veículos do transporte escolar durante o período em que vigorarem os decretos de calamidade e as leis que dispõem sobre medidas emergenciais de prevenção e enfrentamento do novo Coronavírus (COVID-19) e suspende a obrigatoriedade de iden ficação biométrica de taxistas até julho de 2021.
+Suspende a cobrança de taxas de competência do Município de Porto Alegre de permissionários do transporte público individual por táxi e de autorizatários de veículos do transporte escolar durante o período em que vigorarem os decretos de calamidade e as leis que dispõem sobre medidas emergenciais de prevenção e enfrentamento do novo Coronavírus (COVID-19) e suspende a obrigatoriedade de identificação biométrica de taxistas até julho de 2021.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obrigam os §§ 5º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei nº 12.719, de 19 de agosto de 2020, como segue:
 
 **Art. 1º** Ficam suspensas as cobranças das taxas de competência do Município de Porto Alegre de permissionários do transporte público individual por táxi e de autorizatários de veículos do transporte escolar durante o período em que vigorarem os decretos de calamidade e as leis que dispõem sobre medidas emergenciais de prevenção e enfrentamento do novo Coronavírus (COVID-19), sem o acréscimo de juros e multa.
 
-**Art. 2º** Fica suspensa a obrigatoriedade de iden ficação biométrica de taxistas até julho de 2021.
+**Art. 2º** Fica suspensa a obrigatoriedade de identificação biométrica de taxistas até julho de 2021.
 
 Art 3º Esta Lei entra em vigor na data de sua publicação.
 
@@ -44,7 +44,7 @@ Documento assinado eletronicamente por Márcio Ferreira Bins Ely, Vereador, em 2
 
 Documento assinado eletronicamente por Reginaldo da Luz Pujol, Presidente, em 31/08/2020, às 11:11, conforme horário oficial de Brasília, com fundamento no Art. 10, § 2º da Medida Provisória nº 2200-2/2001 e nas Resoluções de Mesa nºs 491/15, 495/15 e 504/15 da Câmara Municipal de Porto Alegre.
 
-A auten cidade deste documento pode ser conferida no site h ps://sei.camarapoa.rs.gov.br, informando o código verificador 0160483 e o código CRC 08421571.
+A auten cidade deste documento pode ser conferida no site https://sei.camarapoa.rs.gov.br, informando o código verificador 0160483 e o código CRC 08421571.
 
 Referência: Processo nº 024.00027/2020-31 SEI nº 0160483
 

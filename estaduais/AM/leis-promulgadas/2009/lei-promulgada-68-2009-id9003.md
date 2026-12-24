@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 68, de 16 de julho de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 68 de 16/07/2009
 
 DISPÕE que as leis estaduais publicadas contenham o nome do autor ou dos autores dos respectivos projetos de lei.
@@ -30,5 +28,3 @@ LEI PROMULGADA:
 **Art. 2º** - As providências a que alude o artigo anterior serão, respectivamente, do Governador do Estado do Amazonas e do Presidente da Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 3º** - Esta lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

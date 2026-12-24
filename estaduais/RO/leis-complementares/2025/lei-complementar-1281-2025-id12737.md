@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 98 Disponibilização: 27/05/2025 Publicação: 27/05/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.281, DE 26 DE MAIO DE 2025.
 
 Altera, acresce e revoga dispositivos da Lei Complementar n° 748, de 16 de dezembro de 2013.
@@ -48,8 +46,6 @@ VIII - ter recebido 1 (uma) avaliação de desempenho satisfatória.
 ......................................................................................................................................
 
 **Art. 17.** ........................................................................................................................
-
-Lei Complementar N° 1.281, DE 26 DE MAIO DE 2025. (0059964035) SEI 0035.007613/2024-56 / pg. 1
 
 ......................................................................................................................................
 
@@ -86,8 +82,6 @@ art. 16, caput, inciso VI, desta Lei Complementar, será devido aos ocupantes do
 **Art. 16-B.** O Adicional de Incentivo à Gestão da Tecnologia da Informação e Comunicação, previsto no art. 16, caput, inciso VII, desta Lei Complementar, será devido aos ocupantes dos cargos de Analista em Tecnologia da Informação e Comunicação e Técnico em Tecnologia da Informação e Comunicação.
 
 **§ 1°** O referido adicional será calculado no percentual de 60% (sessenta por cento) sobre o vencimento correspondente à classe e padrão ocupados pelo servidor, sendo devido àqueles que estejam em efetivo exercício na Superintendência Estadual de Tecnologia da Informação e Comunicação - Setic.
-
-Lei Complementar N° 1.281, DE 26 DE MAIO DE 2025. (0059964035) SEI 0035.007613/2024-56 / pg. 2
 
 **§ 2°** Farão jus ao Adicional de Incentivo à Gestão da Tecnologia da Informação e Comunicação os servidores mencionados no caput, quando formalmente designados para atuação em outros órgãos do Poder Executivo, por deliberação do titular da Setic, desde que desempenhem atividades inerentes às atribuições do cargo de origem.
 
@@ -127,15 +121,11 @@ ANEXO ÚNICO
 
 TABELA DE VENCIMENTOS, CLASSES E REFERÊNCIAS DOS CARGOS NÍVEL CARGO CLASSE PADRÃO VENCIMENTO
 
-Lei Complementar N° 1.281, DE 26 DE MAIO DE 2025. (0059964035) SEI 0035.007613/2024-56 / pg. 3
-
 1 R$ 8.000,00 2 R$ 9.000,00 A 3 R$ 10.000,00 4 R$ 10.941,61 1 R$ 11.269,85 Especialista 2 R$ 11.956,19 em Políticas B SUPERIOR Públicas e 3 R$ 12.684,31 Gestão 4 R$ 13.456,79 Governamental 1 R$ 14.276,31 2 R$ 15.145,74 C 3 R$ 15.600,12 4 R$ 15.900,00 Especial R$ 17.046,66
 
 NÍVEL CARGO CLASSE PADRÃO VENCIMENTO 1 R$ 8.000,00 2 R$ 9.000,00 A 3 R$ 10.000,00 4 R$ 10.941,61 1 R$ 11.269,85 2 R$ 11.956,19 Analista em B SUPERIOR Planejamento 3 R$ 12.684,31 e Finanças 4 R$ 13.456,79 1 R$ 14.276,31 2 R$ 15.145,74 C 3 R$ 15.600,12 4 R$ 15.900,00 Especial R$ 17.046,66
 
 NÍVEL CARGO CLASSE PADRÃO VENCIMENTO 1 R$ 8.000,00 2 R$ 9.000,00 A 3 R$ 10.000,00 4 R$ 10.941,61 1 R$ 11.269,85 2 R$ 11.956,19 Analista em Tecnologia da B 3 R$ 12.684,31 SUPERIOR Informação e
-
-Lei Complementar N° 1.281, DE 26 DE MAIO DE 2025. (0059964035) SEI 0035.007613/2024-56 / pg. 4
 
 Comunicação 4 R$ 13.456,79 1 R$ 14.276,31 2 R$ 15.145,74 C 3 R$ 15.600,12 4 R$ 15.900,00 Especial R$ 17.046,66
 
@@ -143,12 +133,4 @@ NÍVEL CARGO CLASSE PADRÃO VENCIMENTO 1 R$ 4.320,67 2 R$ 4.536,71 A 3 R$ 4.763,
 
 NÍVEL CARGO CLASSE PADRÃO VENCIMENTO 1 R$ 4.320,67 2 R$ 4.536,71 A 3 R$ 4.763,54 4 R$ 5.251,79 1 R$ 5.514,39 Técnico em 2 R$ 6.383,59 Tecnologia da B MÉDIO 3 R$ 6.702,77 Informação e Comunicação 4 R$ 7.759,28 1 R$ 8.147,22 2 R$ 8.391,64 C 3 R$ 8.643,39 4 R$ 8.902,69 Especial R$ 9.169,77 ” (NR)
 
-Lei Complementar N° 1.281, DE 26 DE MAIO DE 2025. (0059964035) SEI 0035.007613/2024-56 / pg. 5
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 27/05/2025, às 11:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0059964035 e o código CRC 7194BD40.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0035.007613/2024-56 SEI nº 0059964035
-
-Lei Complementar N° 1.281, DE 26 DE MAIO DE 2025. (0059964035) SEI 0035.007613/2024-56 / pg. 6

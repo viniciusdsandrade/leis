@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1583 , DE 20 DE JANEIRO DE 2006. Obriga o fornecedor de produtos e serviços a afixar, nas dependências de seu estabelecimento, as informações relativas aos órgãos públicos de defesa do consumidor.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

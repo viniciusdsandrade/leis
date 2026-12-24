@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 »
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2146, DE 2 DE SETEMBRO DE 2009.
 
 Acrescenta Parágrafo único ao artigo 16 da Lei n° 1918, de 10 de julho de 2008, e dá outras providências.

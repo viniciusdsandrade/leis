@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.860, de 31 de agosto de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1860 de 31/08/1988
 
 ALTERA a Lei nº 1095, de 12 novembro de 1973 e dá outras providências.

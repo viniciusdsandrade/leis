@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 128 Disponibilização: 06/07/2026 Publicação: 06/07/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.460, DE 2 DE JULHO DE 2026.
 
 Institui a Política Estadual de Bloqueio de Sinais de Telecomunicações nas Unidades Prisionais do estado de Rondônia e estabelece diretrizes para a implantação e manutenção de sistemas de bloqueio de sinais de telefonia móvel e de transmissão de dados.
@@ -43,11 +41,7 @@ V - promover a integração entre os órgãos estaduais e federais responsáveis
 
 **§ 2°** O bloqueio poderá abranger tecnologias atualmente existentes ou que venham a ser desenvolvidas.
 
-**Art. 4°** O Poder Executivo poderá celebrar convênios, acordos de cooperação técnica ou
-
-Lei N° 6.460, DE 2 DE JULHO DE 2026. (73908094) SEI 0005.003689/2026-21 / pg. 1
-
-parcerias com a União, com a Agência Nacional de Telecomunicações - Anatel, com empresas concessionárias de telefonia e com instituições públicas ou privadas para a implementação das ações previstas nesta Lei.
+**Art. 4°** O Poder Executivo poderá celebrar convênios, acordos de cooperação técnica ou parcerias com a União, com a Agência Nacional de Telecomunicações - Anatel, com empresas concessionárias de telefonia e com instituições públicas ou privadas para a implementação das ações previstas nesta Lei.
 
 **Art. 5°** A Secretaria de Estado da Justiça - Sejus, em conjunto com a Secretaria de Estado da Segurança, Defesa e Cidadania - Sesdec, poderá estabelecer cronograma de implantação dos sistemas de bloqueio, priorizando as unidades prisionais classificadas como de maior risco ou com maior incidência de apreensão de aparelhos celulares.
 
@@ -62,9 +56,3 @@ Rondônia, 2 de julho de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 02/07/2026, às 15:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 73908094 e o código CRC 6E226030.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003689/2026-21 SEI nº 73908094
-
-Lei N° 6.460, DE 2 DE JULHO DE 2026. (73908094) SEI 0005.003689/2026-21 / pg. 2

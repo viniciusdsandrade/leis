@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 2.472, DE 25 DE MAIO DE 2011 Autoriza o Poder Executivo a transferir, mediante doação, imóvel pertencente ao Estado de Rondônia, para a Associação Comunitária de Habitação Popular Monte Cristo, na cidade de Ariquemes.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do artigo 42 da Constituição do Estadual, promulgo a seguinte Lei:

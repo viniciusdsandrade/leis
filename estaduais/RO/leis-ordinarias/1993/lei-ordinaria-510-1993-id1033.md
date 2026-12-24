@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \*\* ^
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI NQ 510 DE 27 DE SETEMBRO DE 1993
 
 Autoriza o Poder Executivo a

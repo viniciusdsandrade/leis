@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.854, de 02 de maio de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.854, DE 2 DE MAIO DE 2024.
 
 DISPÕE sobre o envio de mensagem de texto SMS pelas operadoras de telefonia celular.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3º** O envio de toda e qualquer mensagem SMS deverá respeitar o horário entre 7h00 e 21h00.
 
 **Art. 4º** Esta Lei entra em vigor após decorridos 90 (noventa) dias da data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 713, de 04 de abril de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 05 de
-
 DECRETO LEGISLATIVO Nº 713 DE 04 DE ABRIL DE 2023 Dispõe sobre a concessão do Título de Cidadã Honorário Piauiense a Dra. Betânia Maria Pereira dos Santos.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELA, em Teresina (PI), 04 de abril de 2023.
 
 11/04/2023, às 13:29, conforme horário oficial de Brasília, com fundamento
-
-código verificador 7168601 e o código CRC B03F2CD5.
-
-SEI nº 7168601
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 7168601 SEI 00010.002560/2023-84 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 11 de
 
 OFÍCIO PRES. SGM Nº 089/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Assinado eletronicamente)
 
 11/04/2023, às 13:30, conforme horário oficial de Brasília, com fundamento
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 7212902 SEI 00010.002560/2023-84 / pg. 2
-
-código verificador 7212902 e o código CRC 68322BDC.
-
-SEI nº 7212902
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 7212902 SEI 00010.002560/2023-84 / pg. 3

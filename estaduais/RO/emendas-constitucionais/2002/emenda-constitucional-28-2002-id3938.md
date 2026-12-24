@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 · . r~~'~--~'-'~--'~""~ !:;;~MESA DIRETORA ... \ I DLi. ;·.:5fJ1o /1{ to' <1;01... .
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 028/2002
 
 Acrescenta o inciso XXXVII ao artigo 29 da Constituição Estadual.

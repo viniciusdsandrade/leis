@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.562, de 18 de outubro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3562 de 18/10/2010
 
 DISPÕE sobre a criação de mais 01 (um) caixa prioridade com assentos para idosos, deficientes físicos, gestantes, mulheres com crianças de colo e outros em supermercados, bancos e dá outras providências. (De autoria da Deputada Vera Castelo Branco)
@@ -28,5 +26,3 @@ DISPÕE sobre a criação de mais 01 (um) caixa prioridade com assentos para ido
 **Art. 2º** - Em caso de descumprimento das disposições desta lei, as instituições financeiras ficam sujeitas às penalidades previstas na Lei n°. 4.595, de 31 de dezembro de 1964 (art. 44, incisos I, II e III).
 
 **Art. 3º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

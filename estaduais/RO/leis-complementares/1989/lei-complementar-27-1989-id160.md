@@ -19,8 +19,6 @@ s
 
 J
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N2 27 , DE 04 DE AGCSTO DE 1989
 
 Dispõe sobre a reestruturação e remuneração dos cargos da Categoria Funcional de Delegados de Polícia do Estado, e dá outras providências.

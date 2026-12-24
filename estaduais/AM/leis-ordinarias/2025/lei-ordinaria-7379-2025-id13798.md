@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.379, de 14 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.379, DE 14 DE JANEIRO DE 2025. ALTERA, na forma que especifica, a Lei Ordinária nº 7.127, de 17 de outubro de 2024, que “Dispõe sobre a Proibição da reprodução em mídias digitais, televisivas e apresentações culturais e artísticas de conteúdo que utilizem crianças vinculadas à homossexualidade, em todo o Estado do Amazonas”.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 3º** O artigo 2º da Lei Ordinária nº 7.127, de 17 de outubro de 2024, passa a vigorar com a seguinte redação: “Art. 2º Fica proibido o uso de crianças, para produção de material vinculado à conteúdo sexual”. (NR)
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

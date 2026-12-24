@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 137 Disponibilização: 26/07/2024 Publicação: 25/07/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.245, DE 25 DE JULHO DE 2024. Acrescenta a Tabela 22 ao Anexo II-A e acrescenta o item XXXII-B ao Anexo VII, ambos da Lei Complementar n° 1.056, de 26 de fevereiro de 2020, que “Estabelece a Estrutura Organizacional Político- Administrativa da Assembleia Legislativa do Estado de Rondônia”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -45,7 +43,7 @@ COMPETÊNCIA DOS ÓRGÃOS E ATRIBUIÇÕES DOS CARGOS
 
 XXXII-B - ESCRITÓRIO DE REPRESENTAÇÃO INSTITUCIONAL EM BRASÍLIA
 
-O Escritório de Representação Institucional em Brasília é a unidade instalada na capital federal responsável por oferecer infraestrutura material e de pessoal de apoio para a consecução das atividades precípuas da Assembleia Legislativa junto aos Poder Executivo Federal, Poder Legislativo Federal, Conselhos Nacionais e demais órgãos públicos sediados ou com representação na capital da República Federativa do Brasil, vinculado e subordinado à Presidência, competindo-lhe: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52700196&in… 1/3
+O Escritório de Representação Institucional em Brasília é a unidade instalada na capital federal responsável por oferecer infraestrutura material e de pessoal de apoio para a consecução das atividades precípuas da Assembleia Legislativa junto aos Poder Executivo Federal, Poder Legislativo Federal, Conselhos Nacionais e demais órgãos públicos sediados ou com representação na capital da República Federativa do Brasil, vinculado e subordinado à Presidência, competindo-lhe:
 
 I - representar e defender interesses da Assembleia Legislativa, mantendo relacionamento com as diversas instâncias do Poder Executivo Federal, do Poder Legislativo Federal, dos Conselhos Nacionais e demais órgãos públicos sediados ou com representação na capital da República Federativa do Brasil, observadas as diretrizes estabelecidas pela Presidência da Assembleia Legislativa;
 
@@ -83,10 +81,4 @@ VIII - desempenhar outras atribuições que, embora não explicitadas, sejam ine
 
 Palácio do Governo do Estado de Rondônia, em 25 de julho de 2024, 136° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/07/2024, às 15:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52700196&in… 2/3
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0051140028 e o código CRC A6746923.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.003941/2024-31 SEI nº 0051140028
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52700196&in… 3/3
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/07/2024, às 15:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

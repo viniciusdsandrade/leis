@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 D. O. nO .JS"J- deO~J.Já.J~11-
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 766, DE 8 DE NOVEMBRO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Salvador Santos Silva.

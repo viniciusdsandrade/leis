@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.666, de 16 de julho de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2666 de 16/07/2001
 
 DÁ nova redação ao art. 2.º da Lei n.º 2.337, de 11 de julho de 1995, e dá outras providencias.

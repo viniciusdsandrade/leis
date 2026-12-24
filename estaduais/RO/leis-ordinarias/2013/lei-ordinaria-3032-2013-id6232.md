@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.032 , DE 24 DE ABRIL DE 2013. Declara de utilidade pública a Organização Comunitária de Guias de Turismo Ecológico, Motoristas Fluviais e Conservadores do Rio Guaporé e seus Afluentes - ECOMEG, com sede no Município de Alta Floresta do Oeste.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

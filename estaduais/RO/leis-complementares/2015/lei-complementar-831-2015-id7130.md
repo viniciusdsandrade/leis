@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembléia Legislativa do Estado de Rondônia
-
 LEI COMPLEMENTAR N° 831, DE 21 DE JULHO DE 2015. Dispõe sobre a paridade do Ministério Público com a magistratura e a observância do caráter nacional do Ministério Público e outras disposições.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:

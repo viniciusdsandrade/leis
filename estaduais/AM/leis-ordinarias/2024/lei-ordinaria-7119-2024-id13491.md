@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.119, de 03 de outubro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.119, DE 3 DE OUTUBRO DE 2024.
 
 INSTITUI diretrizes para a conscientização e o combate à violência vicária.
@@ -44,5 +42,3 @@ VI - colaboração entre órgãos governamentais, organizações não governamen
 VII – incentivo à responsabilidade compartilhada na sociedade, sensibilizando sobre a importância de reduzir a exposição à violência vicária.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

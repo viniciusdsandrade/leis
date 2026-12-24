@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.000, de 05 de dezembro de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2000 de 05/12/1990
 
 AUTORIZA o Poder Executivo a contratar com financiadores Estrangeiros nos Termos e condições aprovadas pelo Banco do Brasil e mediante prévia autorização do Senado Federal empréstimo de até U$$ 10.000.000,00 (Dez Milhões de Dólares) ou seu equivalente em outras moedas.
@@ -40,5 +38,3 @@ III - Firmar os contratos, aditivos e outros instrumentos públicos e particular
 **Art.5º** - Para o cumprimento do disposto na presente Lei, é o Chefe do Poder Executivo autorizado a abrir, no corrente exercício, créditos especiais nos limites dos valores recebidos.
 
 **Art.6º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

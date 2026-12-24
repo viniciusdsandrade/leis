@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.967, de 21 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.967, DE 21 DE OUTUBRO DE 2019.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor ADRIANO MENDONÇA PONTE.

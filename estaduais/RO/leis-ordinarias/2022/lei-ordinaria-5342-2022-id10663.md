@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 87 Disponibilização: 12/05/2022 Publicação: 11/05/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.342, DE 11 DE MAIO DE 2022.
 
 Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 647.089,00, e cria Ação em favor da unidade orçamentária Agência Estadual de Vigilância em Saúde de Rondônia - AGEVISA.
@@ -39,8 +37,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=28850406&in… 1/3
-
 AGÊNCIA ESTADUAL DE 647.089,00 VIGILÂNCIA EM SAÚDE DE RONDÔNIA - AGEVISA EXECUTAR AÇÕES DE 17.034.10.305.2023.2263 339039 0209 205.000,00 VIGILÂNCIA EM SAÚDE 339033 0209 15.000,00 339032 0209 97.089,00 339030 0209 80.000,00 339014 0209 250.000,00 TOTAL R$ 647.089,00
 
 ## ANEXO II
@@ -56,8 +52,6 @@ Cria Ação na Lei n° 5.246, de 10 de janeiro de 2022, e no Plano Plurianual do
 Unidade orçamentária: 170034 - Agência Estadual de Vigilância em Saúde de Rondônia - AGEVISA
 
 Função: Saúde (10).
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=28850406&in… 2/3
 
 Sub-Função: Vigilância Epidemiológica (305).
 
@@ -80,9 +74,3 @@ Unidade de medida: Porcentagem.
 Meta Física: Não acumulativo.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/05/2022, às 17:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0028744085 e o código CRC 67B793B2.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.068239/2022-01 SEI nº 0028744085
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=28850406&in… 3/3

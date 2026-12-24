@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 -
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 1268, DE 9 DE DEZEMBRO DE 2003.
 
 Declara de utilidade pública o Instituto de Educação e Assistência Lúcia Filippini - IDEALFI, em Vilhena.

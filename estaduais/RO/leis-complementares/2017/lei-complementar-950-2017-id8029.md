@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 950 , DE 21 DE AGOSTO DE 2017. Acrescenta o inciso V ao artigo 5°, da Lei Complementar n° 283, de 14 de agosto de 2003, que "Cria o Fundo de Investimento e de Desenvolvimento Industrial do Estado de Rondônia - FIDER sucessor do Fundo de Planejamento e de Desenvolvimento Industrial do Estado de Rondônia - FIDER, e dá outras providências".
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

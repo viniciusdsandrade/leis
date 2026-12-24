@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.377, de 04 de junho de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3377 de 04/06/2009
 
 DISPÕE sobre a convocação dos policiais militares da reserva remunerada para o serviço ativo no Estado do Amazonas e dá outras providências.

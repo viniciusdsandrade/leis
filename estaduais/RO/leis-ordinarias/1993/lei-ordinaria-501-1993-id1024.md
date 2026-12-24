@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNADORIA - CASA CIVIL
-
 LEI NQ 501 DE 20 DE JULHO DE 1993.
 
 Fixa a lotação numérica dos cargos da Secretaria de Estado da Seguran ça Pública.
@@ -70,8 +68,6 @@ Odontólogo Legal PC 313 Especial 01 3ã Classe 02 2ã Classe 03 lã Classe 04
 TOTAL 10
 
 Escrivão de Polícia Civil PC 306 Especial 42 3â Classe 84 2ã Classe 126 lã Cias: 168
-
-GOVERNADORIA - CASA CIVIL
 
 QUANTIDADE DE CARGO CÓDIGO CLASSE CARGOS
 

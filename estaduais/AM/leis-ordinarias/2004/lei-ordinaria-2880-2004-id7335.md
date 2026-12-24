@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.880, de 07 de abril de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2880 de 07/04/2004
 
 REORGANIZA o Fundo Estadual de Saúde, criado pela Lei n.º 2.364, de 11 de dezembro de 1.995, e alterado pela Lei n.º 2.671, de 23 de julho de 2.001, e dá outras providências. (Decreto nº 24.262 – D.Of. nº 30.394 de 07.06.04 – Regulamenta esta Lei)

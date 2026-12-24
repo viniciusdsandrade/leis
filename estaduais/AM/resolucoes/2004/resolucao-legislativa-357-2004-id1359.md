@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA
 **Art. 1º** - É decretada a perda do mandato do Deputado Estadual ANTÔNIO DO NASCIMENTO CORDEIRO, nos termos do art. 55, II, c/c o art. 27, § 1º, da Constituição Federal, art. 24, II, da Constituição do Estado do Amazonas e art. 260, III e parágrafo único c/c o art. 267, da Resolução Legislativa nº 312, de 31 de outubro de 2001 – Regimento Interno da Assembléia Legislativa.
 
 **Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

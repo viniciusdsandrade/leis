@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 708, de 21 de março de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 22 de
-
 DECRETO LEGISLATIVO Nº 708 DE 21 DE MARÇO DE 2023 Dispõe sobre a atribuição do Título de Cidadão Honorário Piauiense a Leandro Antônio Grass Peixoto.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -28,14 +26,6 @@ DECRETO LEGISLATIVO
 **Art. 3°** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELA, em Teresina (PI), 21 de março de 2023.
 
 23/03/2023, às 11:23, conforme horário oficial de Brasília, com fundamento
-
-código verificador 7009186 e o código CRC 5F59A771.
-
-SEI nº 7009186
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 7009186 SEI 00010.002125/2023-50 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 22 de
 
 OFÍCIO PRES. SGM Nº 066/2023
 
@@ -54,11 +44,3 @@ Atenciosamente
 (Assinado eletronicamente)
 
 23/03/2023, às 11:24, conforme horário oficial de Brasília, com fundamento
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 7013330 SEI 00010.002125/2023-50 / pg. 2
-
-código verificador 7013330 e o código CRC 062009B7.
-
-SEI nº 7013330
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 7013330 SEI 00010.002125/2023-50 / pg. 3

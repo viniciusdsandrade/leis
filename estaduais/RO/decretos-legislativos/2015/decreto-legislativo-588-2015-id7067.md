@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 588, de 06 de maio de 2015
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 588, DE 6 DE MAIO DE 2015.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Dr. Héverton Alves de Aguiar, Procurador do Ministério Público do Estado. "

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.033, de 07 de maio de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2033 de 07/05/1991
 
 AUTORIZA o Poder Executivo a contratar financiamento no valor de Cr$ 11.224.865.916,54 com a Caixa Econômica Federal e dá outras providências (Destinado a Melhoria do sistema da COSAMA)
@@ -32,5 +30,3 @@ AUTORIZA o Poder Executivo a contratar financiamento no valor de Cr$ 11.224.865.
 **Art. 6°** - Revogam-se as disposições em contrário.
 
 **Art. 7º** - Esta Lei entrará em vigor na data de sua publicação
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

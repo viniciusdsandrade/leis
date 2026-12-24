@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 987, de 15 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 987, DE 15 DE DEZEMBRO DE 2021.
 
 APROVA a indicação do nome para compor o CONSELHO ESTADUAL DOS DIREITOS HUMANOS - CEDH.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Fica aprovado o nome indicado para compor o Conselho Estadual dos Direitos Humanos - CEDH, no biênio 2020/2022. DESIGNAR REPRESENTAÇÃO TITULAR SUPLENTE SECRETARIA DE ESTADO DE FRANCINILDA ANDRADE RAFAEL DE MORAIS JUSTIÇA, DIREITOS HUMANOS MENDES WANDERLEY E CIDADANIA - SEJUSC
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

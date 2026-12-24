@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 210 Disponibilização: 02/11/2022 Publicação: 01/11/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.168, DE 1° DE NOVEMBRO DE 2022.
 
 Dispõe sobre alterações nas Leis Complementares n° 93, de 3 de novembro de 1993, e n° 303, de 26 de julho de 2004, e dá outras providências.
@@ -47,11 +45,7 @@ u) Estagiários.
 
 XIII - Escritório de Modernização e Inovação;
 
-**§ 3°** A Subprocuradoria-Geral de Justiça Administrativa é composta pelas seguintes
-
-Lei Complementar N° 1.168, DE 1° DE OUTUBRO DE 2022. (0033240412) SEI 0005.071677/2022-04 / pg. 1
-
-unidades executivas:
+**§ 3°** A Subprocuradoria-Geral de Justiça Administrativa é composta pelas seguintes unidades executivas:
 
 I - .........................................................................................................................................
 
@@ -99,8 +93,6 @@ IV - Funções Temporárias de Membros, código MP-FTM.
 
 **§ 1°** Não há equivalência de vencimentos entre as referências das diversas categorias funcionais, para qualquer efeito.
 
-Lei Complementar N° 1.168, DE 1° DE OUTUBRO DE 2022. (0033240412) SEI 0005.071677/2022-04 / pg. 2
-
 **§ 2°** Para fins desta Lei, entende-se como:
 
 a) Código: a sigla MP acrescida do acrônimo referente ao nível de instrução do cargo efetivo ou o acrônimo referente à categoria do cargo/função de livre nomeação;
@@ -137,8 +129,6 @@ II - 50% (cinquenta por cento) dos cargos em comissão do Ministério Público d
 
 **Art. 20.** ..................................................................................................................................
 
-Lei Complementar N° 1.168, DE 1° DE OUTUBRO DE 2022. (0033240412) SEI 0005.071677/2022-04 / pg. 3
-
 **§ 3°** Os Membros do Ministério Público do Estado de Rondônia, nomeados para o exercício de função temporária, receberão as seguintes gratificações:
 
 V - gratificação pelo exercício de função temporária Coordenador do Núcleo de Políticas de Tecnologia da informação, Coordenador de Proteção de Dados Pessoais, Transparência e Desburocratização e Secretário-Geral do CIRA, de até 10% (dez por cento) do subsídio de Procurador de Justiça.” (NR)
@@ -168,8 +158,6 @@ Seção de Segurança da Informação e Redes e 1 (um) de Chefe da Seção de De
 **Art. 7°** Os títulos do Anexo VII da Lei Complementar n° 303, de 26 de julho de 2004, passam a vigorar com as seguintes alterações:
 
 “ANEXO VII
-
-Lei Complementar N° 1.168, DE 1° DE OUTUBRO DE 2022. (0033240412) SEI 0005.071677/2022-04 / pg. 4
 
 ATRIBUIÇÕES GERAIS DOS CARGOS EM COMISSÃO E DAS FUNÇÕES GRATIFICADAS
 
@@ -205,8 +193,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 SITUAÇÃO ATUAL SITUAÇÃO PROPOSTA CARGO REF. QUANT. CARGO REF. QUANT. NOVO CARGO Chefe do Escritório de 01 MP-DAS-08 Modernização e Inovação
 
-Lei Complementar N° 1.168, DE 1° DE OUTUBRO DE 2022. (0033240412) SEI 0005.071677/2022-04 / pg. 5
-
 Assessor de Proteção de Dados Pessoais, NOVO CARGO MP-DAS-07 01 Transparência e Desburocratização Chefe da Seção de MP- Chefe da Seção de Documentação e Proteção 01 MP-DAS-06 01 DAS-06 Documentação de Dados Chefe do Departamento de Chefe do Departamento de MP- 01 Administração de Serviços MP-DAS-07 01 Suporte Técnico DAS-07 de TI Chefe da Seção de NOVO CARGO MP-DAS-06 01 Atendimento ao Usuário Chefe do Departamento de MP- Chefe do Departamento de Desenvolvimento de 01 MP-DAS-07 01 DAS-07 Sistemas de Informação Sistemas Chefe da Seção de NOVO CARGO MP-DAS-06 01 Desenvolvimento Chefe da Seção de Chefe da Seção de Apoio MP- Administração de Banco 01 MP-DAS-06 01 ao Desenvolvimento DAS-06 de Dados
 
 Chefe do Departamento de MP- Chefe do Departamento de 01 MP-DAS-07 01 Administração de Redes DAS-07 Infraestrutura de TI Chefe da Seção de NOVO CARGO Segurança da Informação e MP-DAS-06 01 Redes MP- Assessor de Estratégia e Assessor Especial de TI MP-DAS-05 01 DAS-07 Projetos Assessor de Aquisições e NOVO CARGO MP-DAS-05 01 Contratos Assessor de Sistemas de NOVO CARGO MP-DAS-05 02 Informação Assessor de Infraestrutura NOVO CARGO MP-DAS-05 02 de TI NOVO CARGO Assessor de Serviços de TI MP-DAS-05 01 Chefe de Cartório Judicial NOVO CARGO MP-DAS-05 24 e Extrajudicial Assistente de Promotoria MP- Assistente de Promotoria 176 MP-DAS-03 206 de Justiça DAS-03 de Justiça
@@ -214,8 +200,6 @@ Chefe do Departamento de MP- Chefe do Departamento de 01 MP-DAS-07 01 Administra
 ## ANEXO II
 
 CARGO REFERÊNCIA QUANTIDADE ASSESSOR TÉCNICO MP-FG-01 18 ASSESSOR TÉCNICO MP-FG-02 12 ASSESSOR TÉCNICO MP-FG-03 02 CHEFE DO SETOR ALMOXARIFADO E CONTROLE PATRIMONIAL INTERIOR MP-FG-01 01
-
-Lei Complementar N° 1.168, DE 1° DE OUTUBRO DE 2022. (0033240412) SEI 0005.071677/2022-04 / pg. 6
 
 MOTORISTA DE GABINETE MP-FG-02 04 SECRETÁRIO DE GABINETE MP-FG-02 04
 
@@ -228,9 +212,3 @@ CARGO REFERÊNCIA QUANTIDADE Coordenador de Proteção de Dados Pessoais, Transp
 REFERÊNCIA VENCIMENTO MP-FG-03 R$ 3.146,21 MP-FG-02 R$ 1.582,85 MP-FG-01 R$ 1.192,43
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 01/11/2022, às 15:33, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0033240412 e o código CRC 26FAF035.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.071677/2022-04 SEI nº 0033240412
-
-Lei Complementar N° 1.168, DE 1° DE OUTUBRO DE 2022. (0033240412) SEI 0005.071677/2022-04 / pg. 7

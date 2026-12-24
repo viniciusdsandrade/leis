@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 Autor Dep. Luís do Hospital DO-e-ALE n° 101 de 13 126
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO Nº 2.244, DE 7 DE JUNHO DE 2023. Concede o Título Honorífico de Cidadão Honorário do Estado de Rondônia à Senhora Maria do Carmo da Silva Gonçalves.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 369, de 05 de maio de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 369, DE 5 DE MAIO DE 2017.
 
 ESTABELECE o direito a recadastramento anual na previdência do Estado em domicílio, para segurados com dificuldade de locomoção.
@@ -28,5 +26,3 @@ LEI PROMULGADA:
 **Parágrafo único.** O pedido de recadastramento poderá ser realizado por via postal ou por meio de serviço de atendimento telefônico específico.
 
 **Art. 2.º** Esta Lei entra em vigor, decorridos 30 (trinta) dias de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 272, de 02 de janeiro de 1997
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 272/1997 de 02/01/1997
 
 Ementa: INSTITUI o Programa de Educação e Formação Profissional de Menores, no âmbito da Assembléia Legislativa do Estado do Amazonas, e dá outras providências.

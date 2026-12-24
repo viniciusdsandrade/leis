@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 6 Disponibilização: 12/01/2026 Publicação: 09/01/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.316, DE 9 DE JANEIRO DE 2026.
 
 Institui a Licença Compensatória por Atuação Legislativo-Técnica Excepcional e por Acúmulo Técnico-Legislativo, altera a Tabela VI do
@@ -54,8 +52,6 @@ V - desempenhar outras atividades técnico-legislativas extraordinárias reconhe
 ##### Seção II Do Acúmulo Técnico-Legislativo
 
 **Art. 3°** Considera-se em situação de Acúmulo Técnico-Legislativo o Consultor Legislativo que:
-
-Lei Complementar N° 1.316, DE 9 DE JANEIRO DE 2026. (67680239) SEI 0005.008079/2025-33 / pg. 1
 
 I - assumir, total ou parcialmente, o acervo técnico-legislativo de outro Consultor, por motivo de vacância, afastamento ou situação funcional equivalente;
 
@@ -103,8 +99,6 @@ IV - desempenhar atribuições extraordinárias ou especiais designadas pela Che
 
 **§ 5°** Havendo disponibilidade orçamentária e financeira para a incorporação total, a Secretaria de Recursos Humanos implementará automaticamente a Tabela VI do Anexo III da Lei Complementar n° 731, de 30 de setembro de 2013, alterada pelo artigo
 
-Lei Complementar N° 1.316, DE 9 DE JANEIRO DE 2026. (67680239) SEI 0005.008079/2025-33 / pg. 2
-
 6° desta Lei Complementar, realizando os ajustes remuneratórios devidos, independentemente de nova autorização normativa.
 
 **Art. 8°** As despesas resultantes da execução desta Lei Complementar correrão à conta das dotações orçamentárias consignadas à Assembleia Legislativa do Estado de Rondônia, suplementadas, se necessário.
@@ -122,9 +116,3 @@ ANEXO ÚNICO
 TABELA VI (vigente a partir de 1° julho de 2026)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 09/01/2026, às 21:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 67680239 e o código CRC 004B6A00.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.008079/2025-33 SEI nº 67680239
-
-Lei Complementar N° 1.316, DE 9 DE JANEIRO DE 2026. (67680239) SEI 0005.008079/2025-33 / pg. 3

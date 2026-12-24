@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 199, de 06 de maio de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 199 de 06/05/2014
 
 CLASSIFICA o doente renal crônico como portador de deficiência, para fins de fruição dos direitos assegurados na Constituição do Estado do Amazonas e dá outras providências.
@@ -38,5 +36,3 @@ II - transplantados renais.
 **Art. 3.º** As despesas decorrentes da aplicação desta Lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

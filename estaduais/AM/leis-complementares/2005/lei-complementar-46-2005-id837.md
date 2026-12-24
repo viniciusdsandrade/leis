@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 46, de 28 de dezembro de 2005
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 46/2005 de 28/12/2005
 
 Ementa: MODIFICA dispositivos da Lei Complementar nº 19, de 29 de dezembro de 1997, que institui o Código Tributário do Estado do Amazonas, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 931, de 29 de novembro de 2000
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 931 ,DE 29 DE NOVEMBRO DE 2000.
 
 Declara de Utilidade Pública o Centro de Defesa da Criança e do Adolescente - CDCA.

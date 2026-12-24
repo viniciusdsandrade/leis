@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.982, de 20 de julho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5982, DE 20 DE JULHO DE 2022.
 
 DISPÕE sobre a reforma e a manutenção de cadeiras de rodas para pessoas com deficiência ou mobilidade reduzida.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 4º** O Poder Executivo poderá regulamentar a presente Lei estabelecendo as normas necessárias à sua fiel execução.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

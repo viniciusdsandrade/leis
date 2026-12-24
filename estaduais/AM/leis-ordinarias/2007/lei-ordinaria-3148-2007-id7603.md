@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.148, de 13 de julho de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3148 de 13/07/2007
 
 INSTITUI a Política Estadual de Prevenção e Atendimento à Gravidez na Adolescência. (Errata publicada no D.Of. nº 31.155, de 01.08.07)
@@ -44,5 +42,3 @@ III - deverá respeitar e seguir as diretrizes gerais definidas pelo Conselho Es
 **Art. 5º** - As despesas decorrentes da execução desta lei correrão à conta das dotações próprias consignadas no orçamento, suplementadas se necessário.
 
 **Art. 6º** - Revogadas as disposições em contrário, esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

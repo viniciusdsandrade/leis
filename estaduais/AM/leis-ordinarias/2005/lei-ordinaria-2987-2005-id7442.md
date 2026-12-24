@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.987, de 25 de outubro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2987 de 25/10/2005
 
 ALTERA, nos termos que especifica, a Lei nº 2.875, de 25 de março de 2004, que instituiu o PLANO DE CLASSIFICAÇÃO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores da Polícia Civil do Estado do Amazonas, e dá outras providências.

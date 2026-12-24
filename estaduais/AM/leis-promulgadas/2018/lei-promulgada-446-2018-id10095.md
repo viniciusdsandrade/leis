@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 446, de 23 de maio de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 446, DE 23 DE MAIO DE 2018.
 
 INSTITUI no Estado do Amazonas constar em todos os editais de licitação e contratos diretos sem licitação a exigência de reserva de 5% (cinco por cento) das vagas de emprego para mulheres na área de construção de obras públicas.
@@ -31,5 +29,3 @@ LEI PROMULGADA:
 **Art. 2.º** Os ditames desta Lei serão obrigatoriamente observados quando da renovação de contratos que envolvam obras públicas empreendidas pelo Estado do Amazonas.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

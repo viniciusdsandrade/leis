@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 172 Disponibilização: 11/09/2025 Publicação: 10/09/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.296, DE 10 DE SETEMBRO DE 2025.
 
 Cria, na estrutura da Polícia Civil do Estado de Rondônia, o Departamento de Homicídios e de Proteção à Pessoa - DHPP e o Departamento de Perícia Oficial - DPO, altera e revoga dispositivos da Lei Complementar n° 76, de 27 de abril de 1993.
@@ -42,8 +40,6 @@ V - 2ª Delegacia de Homicídios e de Proteção à Pessoa - DHPP2.
 I - a direção, coordenação, controle, supervisão, normatização, orientação, fiscalização e avaliação da execução das atividades das unidades da Polícia Civil, que lhe são diretamente subordinadas;
 
 II - planejamento, coordenação, normatização, supervisão e fiscalização da guarda dos vestígios coletados e analisados pelas unidades de polícia técnica e destinados à contraprova e a futuros exames ou confrontos, nos termos do Código de Processo Penal, zelando pela preservação, segurança, armazenamento e destino final do material armazenado em sua unidade;
-
-Lei Complementar N° 1.296, DE 10 DE SETEMBRO DE 2025. (0063967361) SEI 0019.021283/2025-91 / pg. 1
 
 III - planejamento, coordenação, normatização, orientação e fiscalização dos atendimentos periciais e as rotinas administrativas das unidades de polícia técnica subordinadas;
 
@@ -83,8 +79,6 @@ a) em pessoas vivas, cadáveres humanos e em peças do corpo humano, necessária
 
 b) de psiquiatria e de antropologia forenses, laboratoriais, radiológicas, entre outras necessárias à produção da prova material, conforme definido em regulamento;
 
-Lei Complementar N° 1.296, DE 10 DE SETEMBRO DE 2025. (0063967361) SEI 0019.021283/2025-91 / pg. 2
-
 II - planejamento, direção, coordenação, controle, fiscalização e execução, mediante respectivas guias, os procedimentos de recolhimento e remoção de cadáveres relacionados a casos confirmados ou suspeitos de morte por causas externas e violentas;
 
 III - realização de exumações para fins criminais, mediante requisição da autoridade competente;
@@ -123,8 +117,6 @@ IV - coordenação e proposição de normas para a execução da coleta das impr
 
 V - realização dos processos técnico-científicos, tecnológicos e de desenvolvimento, a
 
-Lei Complementar N° 1.296, DE 10 DE SETEMBRO DE 2025. (0063967361) SEI 0019.021283/2025-91 / pg. 3
-
 implantação e utilização de sistemas automatizados, no âmbito de suas competências;
 
 VI - planejamento, direção, coordenação e supervisão do serviço de conferência biométrica online e fornecimento de informações contidas em bancos de dados às unidades e entidades credenciadas pela Delegacia-Geral de Polícia Civil;
@@ -158,8 +150,6 @@ XVII - desempenho de outras atividades que lhe forem atribuídas na sua área de
 **Art.10.** As atribuições e disposições de caráter geral necessárias ao cumprimento das missões e funcionamento das Unidades serão reguladas por meio de Decreto, expedido pelo Chefe do Poder Executivo.
 
 **Art. 11.** Os casos omissos serão submetidos ao pleno do Conselho Superior de Polícia Civil.
-
-Lei Complementar N° 1.296, DE 10 DE SETEMBRO DE 2025. (0063967361) SEI 0019.021283/2025-91 / pg. 4
 
 **Art. 12.** O art. 97, caput, inciso V, da Lei Complementar n° 76, de 27 de abril de 1993, que “Dispõe sobre o Estatuto da Polícia Civil do Estado de Rondônia, e dá outras providências.”, passa a vigorar com as seguintes alterações:
 
@@ -196,11 +186,3 @@ Rondônia, 10 de setembro de 2025; 204° da Independência e 137° da República
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 10/09/2025, às 17:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei Complementar N° 1.296, DE 10 DE SETEMBRO DE 2025. (0063967361) SEI 0019.021283/2025-91 / pg. 5
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063967361 e o código CRC 571D8734.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0019.021283/2025-91 SEI nº 0063967361
-
-Lei Complementar N° 1.296, DE 10 DE SETEMBRO DE 2025. (0063967361) SEI 0019.021283/2025-91 / pg. 6

@@ -43,8 +43,6 @@ III - 01 (um) caminhão Pipa, placa BM-2054, tombamento n° 03417.
 
 Publica , L.-.ÍO Oficial
 
-GOVERNADORIA
-
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio do Governo do Estado de Rondônia, em 22 de janeiro de 2002, 114° da República.

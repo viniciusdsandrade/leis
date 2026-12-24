@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.323, de 29 de dezembro de 1994
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2323 de 29/12/1994
 
 REVOGA o § 5º do Artigo 22 da Lei nº 1.154 de 09 de dezembro de 1975. (\*) Reproduzida no D.Of. nº 28.115 de 18.01.95.
@@ -24,5 +22,3 @@ REVOGA o § 5º do Artigo 22 da Lei nº 1.154 de 09 de dezembro de 1975. (\*) Re
 **Art.2º** - Revogam-se as disposições em contrário.
 
 **Art.3º** - Esta Lei entrará em vigor na data de sua publicação. MLMF:.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

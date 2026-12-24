@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 224 Disponibilização: 12/11/2021 Publicação: 12/11/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.153, DE 12 DE NOVEMBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 3.500.000,00, em favor da Unidade Orçamentária Secretaria de Estado da Agricultura - SEAGRI.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -37,8 +35,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 DO PLANEJAMENTO, 3.500.000,00 ORÇAMENTO E GESTÃO - SEPOG IMPLANTAR O NÚCLEO DE 13.001.04.122.2137.2470 PLANEJAMENTO DO 339039 0100 2.500.000,00 ESTADO REALIZAR PAGAMENTO DE 13.001.28.846.0000.0112 SENTENÇA JUDICIAL E 339091 0100 1.000.000,00 ADMINISTRATIVA
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24435077&in… 1/2
-
 ## ANEXO II
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
@@ -46,9 +42,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 DA AGRICULTURA - 3.500.000,00 SEAGRI INCENTIVAR A CADEIA 19.001.20.608.2003.2023 PRODUTIVA 449051 0100 3.500.000,00 AGROPECUÁRIA
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 12/11/2021, às 12:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022019200 e o código CRC D8379532.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.434011/2021-25 SEI nº 0022019200
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24435077&in… 2/2

@@ -67,7 +67,7 @@ II - visar o alcance dos objetivos e metas previstos no Plano Plurianual - PPA 2
 
 III - observar o princípio da publicidade, evidenciando a transparência na gestão fiscal por meio de sítio eletrônico na internet com atualização periódica;
 
-IV - observar as metas relativas a receitas, despesas, resultados primário e nominal e montante da dívida pública estabelecidos no Anexo II - Metas Fiscais desta Lei; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7854257&in... 1/15
+IV - observar as metas relativas a receitas, despesas, resultados primário e nominal e montante da dívida pública estabelecidos no Anexo II - Metas Fiscais desta Lei; e
 
 V - assegurar os recursos necessários à execução das despesas obrigatórias de caráter continuado, discriminadas no Demonstrativo VIII desta Lei.
 
@@ -135,9 +135,7 @@ VII - Quadro VII - Demonstrativo da Origem e Aplicação dos Recursos Obtidos co
 
 **Art. 9º.** Os Poderes Executivo, Legislativo e Judiciário, o Ministério Público, o Tribunal de Contas e a Defensoria Pública do Estado, elaborarão suas respectivas propostas orçamentárias para o exercício financeiro de 2020, tendo como parâmetro para a fixação das despesas na Fonte/Destinação 00 - Recursos Ordinários, o valor referente ao seu percentual de participação sobre a receita da mesma fonte de recursos estimada para o exercicio de 2020.
 
-**§ 1º.** No exercício financeiro de 2020, a distribuição financeira aos Poderes e Órgãos, indicada no caput, incidirá sobre o Total da Receita realizada da Fonte/Destinação 00 - Recursos do Tesouro/ordinários pelo Poder Executivo, exceto a da Defensoria Pública do Estado de Rondônia, deduzidas https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7854257&in... 2/15
-
-somente as transferências constitucionais aos Municípios e as contribuições para formação do FUNDEB
+**§ 1º.** No exercício financeiro de 2020, a distribuição financeira aos Poderes e Órgãos, indicada no caput, incidirá sobre o Total da Receita realizada da Fonte/Destinação 00 - Recursos do Tesouro/ordinários pelo Poder Executivo, exceto a da Defensoria Pública do Estado de Rondônia, deduzidas somente as transferências constitucionais aos Municípios e as contribuições para formação do FUNDEB
 
 **§ 2º.** Os percentuais de participação indicados no caput são:
 
@@ -197,7 +195,7 @@ Recursos Destinados ao FEPRAM
 
 ¡Compensação Ambiental
 
-3/15 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7854257&in...
+3/15
 
 Cota-Parte FES
 
@@ -253,8 +251,6 @@ Cota-Parte do FUMORPGE
 
 Recursos do Fundo Especial do Petróleo
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7854257&in... 4/15
-
 Recursos Diretamente Arrecadados
 
 Recursos previdenciários
@@ -309,7 +305,7 @@ V - ao pagamento de precatórios judiciários, que constarão da Unidade Orçame
 
 VI - à reserva de contingência.
 
-CAPÍTULO V DAS DIRETRIZES GERAIS PARA A ELABORAÇÃO DOS ORÇAMENTOS DO ESTADO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7854257&in... 5/15
+CAPÍTULO V DAS DIRETRIZES GERAIS PARA A ELABORAÇÃO DOS ORÇAMENTOS DO ESTADO
 
 ##### Seção I Das Diretrizes Gerais
 
@@ -363,7 +359,7 @@ I - fixar despesas sem que estejam definidas as respectivas Fontes de Recursos e
 
 II - incluir Projetos com a mesma finalidade em mais de uma Unidade Orçamentária, exceto para os casos em que exista competência concorrente em relação ao objeto do projeto, no âmbito do Poder Executivo.
 
-**Art. 20.** Além da observância das Prioridades e Metas fixadas para 2020, a Lei Orçamentária Anual e seus Créditos Adicionais somente incluirão Projetos novos se: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7854257&in... 6/15
+**Art. 20.** Além da observância das Prioridades e Metas fixadas para 2020, a Lei Orçamentária Anual e seus Créditos Adicionais somente incluirão Projetos novos se:
 
 I - tiverem sido adequadamente contemplados todos os Projetos em andamento;
 
@@ -419,7 +415,7 @@ VI - de órgãos representativos dos Tribunais e órgãos autônomos.
 
 **Art. 27.** A dotação orçamentária e o pagamento de Precatórios constarão na Unidade Orçamentária Secretaria de Finanças do Estado de Rondônia - SEFIN.
 
-**Art. 28.** Para fins de acompanhamento e controle, os Orgãos da Administração Pública Estadual Direta e Indireta submeterão os processos referentes ao pagamento de precatórios à apreciação da Procuradoria Geral do Estado, antes do atendimento da requisição judicial, observadas as Normas e orientações baixadas por aquela Unidade. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7854257&in... 7/15
+**Art. 28.** Para fins de acompanhamento e controle, os Orgãos da Administração Pública Estadual Direta e Indireta submeterão os processos referentes ao pagamento de precatórios à apreciação da Procuradoria Geral do Estado, antes do atendimento da requisição judicial, observadas as Normas e orientações baixadas por aquela Unidade.
 
 **Parágrafo único.** Sem prejuízo do disposto no caput, deste artigo, o Procurador-Geral do Estado poderá incumbir os Órgãos Jurídicos das Autarquias e Fundações Públicas, que lhes são vinculados, do exame dos processos pertinentes aos Precatórios devidos por essas Entidades.
 
@@ -471,7 +467,7 @@ III - adimplência com os órgãos da Administração Pública Estadual e, prova
 
 IV - os requisitos estabelecidos pela Lei n° 9.637, de 15 de maio de 1998, e suas alterações posteriores, para a qualificação de entidades privadas sem fins lucrativos como organizações sociais; e
 
-V - outros requisitos que venham a ser estabelecidos por legislação específica. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7854257&in... 8/15
+V - outros requisitos que venham a ser estabelecidos por legislação específica.
 
 **Parágrafo único.** As entidades a que se refere o caput deste artigo estarão submetidas à fiscalização do Poder Público, com a finalidade de apurar o cumprimento de metas e objetivos para os quais receberam os recursos.
 
@@ -533,7 +529,7 @@ a) ao atendimento de programas prioritários e de investimentos;
 
 b) à amortização do endividamento; e
 
-c) ao custeio dos benefícios previdenciários do Regime Próprio de Previdência dos Servidores Públicos - RPPS. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7854257&in.…. 9/15
+c) ao custeio dos benefícios previdenciários do Regime Próprio de Previdência dos Servidores Públicos - RPPS.
 
 **Art. 43.** Na Lei Orçamentária Anual, as despesas com amortizações, juros e demais encargos da dívida serão fixadas com base nas operações contratadas ou com autorizações concedidas até a data do encaminhamento do Projeto de Lei Orçamentária à Assembleia Legislativa. CAPITULO VII DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO ESTADO COM PESSOAL E ENCARGOS SOCIAIS
 
@@ -583,7 +579,7 @@ III - atendimento às micro, pequenas e médias empresas; aos mini, pequenos e m
 
 IV - aceleração do processo de desenvolvimento econômico do Estado, diversificação da produção agropecuária e da modernização das tecnologias aplicadas à produção; e
 
-V - projetos de investimentos no Setor Energético, de Infraestrutura, Saúde, Saneamento Básico, Educacionais e Artísticos Culturais. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7854257&i... 10/15
+V - projetos de investimentos no Setor Energético, de Infraestrutura, Saúde, Saneamento Básico, Educacionais e Artísticos Culturais.
 
 CAPITULO IX DAS DISPOSIÇÕES SOBRE ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA ESTADUAL
 
@@ -627,7 +623,7 @@ IV - comparativo mensal e acumulado, por Unidade Orçamentária e Fonte de Recur
 
 #### CAPÍTULO XI DAS DIRETRIZES PARA EXECUÇÃO E ALTERAÇÕES DO ORÇAMENTO DO ESTADO
 
-##### Seção I Da Execução Provisória do Projeto de Lei https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=7854257&i... 11/15
+##### Seção I Da Execução Provisória do Projeto de Lei
 
 **Art. 57.** Na hipótese de a Lei Orçamentária Anual de 2020 não ser publicada até 31 de dezembro de 2019, a programação dela constante pode ser executada, em cada mês, até o limite de um doze avos do total de cada dotação, na forma do Projeto encaminhado à Assembleia Legislativa do Estado.
 
@@ -689,7 +685,7 @@ Lei serão ajustados, considerando-se a execução prevista neste artigo, por de
 
 **Parágrafo único.** VETADO
 
-##### Seção IV https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=7854257&i.…. 12/15
+##### Seção IV
 
 22/07/201ął Das Alterações Orçamentarias
 
@@ -749,7 +745,7 @@ VI - valor da Emenda.
 
 **Art. 70.** E obrigatória a execução orçamentária e financeira, da programação referente às Emendas Parlamentares aprovadas, e dispostas no
 
-Anexo da Lei Orçamentária. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7854257&i….. 13/15
+Anexo da Lei Orçamentária.
 
 **Parágrafo único.** A obrigatoriedade de execução orçamentária e financeira de que trata o caput deste artigo compreende, cumulativamente, o empenho, a liquidação e o pagamento.
 
@@ -813,7 +809,7 @@ VI - cópia da carta-consulta referente ao empréstimo, ou instrumento similar, 
 
 **Art. 78.** Todas as receitas realizadas pelos Órgãos, Fundos e Entidades integrantes do Orçamento Fiscal e da Seguridade Social, inclusive as diretamente arrecadadas, serão devidamente classificadas e contabilizadas no SIAFEM, no mês em que ocorrer o respectivo ingresso.
 
-**Art. 79.** São vedados quaisquer procedimentos pelos Ordenadores de Despesa que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de Dotação Orçamentária. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7854257&i….. 14/15
+**Art. 79.** São vedados quaisquer procedimentos pelos Ordenadores de Despesa que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de Dotação Orçamentária.
 
 **Parágrafo único.** A Superintendência de Contabilidade registrará os atos e fatos relativos à gestão orçamentário-financeira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
 
@@ -841,7 +837,7 @@ II - diretamente à unidade orçamentária, a qual pertence a ação orçamentá
 
 **Parágrafo único.** As dotações destinadas ao atendimento de despesas ou encargos da Administração Pública Estadual, que não sejam específicos de determinado órgão, fundo ou entidade ou cuja gestão e controle centralizados interessam à Administração com vistas à sua melhor gestão financeira e patrimonial, serão alocadas, sob gestão da Secretaria de Estado das Finanças - SEFIN ou da Secretaria de Planejamento, Orçamento e Gestão - SEPOG.
 
-**Art. 85.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 17 de julho de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador sei! 8 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/07/2019, às 18:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6890122 e o código CRC 9690001F. SEl n° 6890122 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.202627/2019-14 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7854257&i.….. 15/15
+**Art. 85.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 17 de julho de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador sei! 8 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/07/2019, às 18:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017.  SEl n° 6890122 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.202627/2019-14
 
 DIÁRIO Atos do executivo diof.ro.gov.br OFICIAL Página - 3 imprensaoficial@diof.ro.gov.br Estado de Rondônia
 
@@ -909,7 +905,7 @@ DIÁRIO Atos do executivo diof.ro.gov.br OFICIAL imprensaoficial@diof.ro.gov.br 
 
 **§ 3º.** Fica o Poder Executivo autorizado a criar mediante decreto, as fontes de recurso específicas de que trata este artigo, bem como adotar os procedimentos orçamentários e financeiros necessários à sua efetivação.
 
-**§ 4º.** A eficácia do disposto neste artigo dependerá da promulgação no Congresso Nacional da Emenda à Constituição Federal que acresce os §§ 19 e 20 ao artigo 166 da Constituição Federal. Embora seja de notável conhecimento a aprovação no Senado Federal da PEC n. 61/2015, a qual acrescenta os §§ 19 e 20 ao art. 166 da Constituição Federal, para permitir que emendas individuais ao projeto de lei do orçamento anual aloquem recursos diretamente ao Fundo de Participação dos Estados e do Distrito Federal e ao Fundo de Participação dos Municípios, o referido Projeto está em trâmite perante à Câmara dos Deputados, portanto, não se tornou emenda constitucional. Não obstante, é imperioso a observância do que impõe o vigente inciso VI do artigo 8° da Constituição Estadual, ao prever que compete ao Estado firmar acordos e convênios com a União, os Municípios e os demais Estados e entidades para fins de cooperação intergovernamental, execução de leis, serviços, decisões, assistência técnica ou aplicação de recursos, bem como a aplicação da Lei Estadual n. 3.307/2013 e o artigo 116 da Lei Federal 8.666/1993. Ademais, igualmente é o que concerne os parágrafos do artigo 72, uma vez que a Lei Complementar n. 95/1998 determina que as normas somente obterão ordem lógica quando; "expressar por meio dos parágrafos os aspectos complementares à norma enunciada no caput do artigo e as exceções à regra por este estabelecida". Por fim, motivos e razões apresentados, veto o caput do artigo 72 e seus parágrafos, do Autógrafo de Lei n. 115/2019. Certo de ser honrado com a elevada compreensão de Vossas Excelências e, consequentemente com a pronta aprovação do mencionado veto parcial, antecipo sinceros agradecimentos pelo imprescindível apoio, subscrevendo-me com especial estima e consideração. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/07/2019, às 18:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6889900 e o código CRC 65F3542F. Diário Oficial do Estado de Rondônia - Edição 130 - 17 de julho de 2019 - Porto Velho/RO Autenticidade pode ser verificada em: http://spe.sistemas.ro.gov.br/Diario/Autenticar/2216 Diário assinado eletronicamente por Gilson Barbosa, Diretor, em 17/07/2019, às 10:37
+**§ 4º.** A eficácia do disposto neste artigo dependerá da promulgação no Congresso Nacional da Emenda à Constituição Federal que acresce os §§ 19 e 20 ao artigo 166 da Constituição Federal. Embora seja de notável conhecimento a aprovação no Senado Federal da PEC n. 61/2015, a qual acrescenta os §§ 19 e 20 ao art. 166 da Constituição Federal, para permitir que emendas individuais ao projeto de lei do orçamento anual aloquem recursos diretamente ao Fundo de Participação dos Estados e do Distrito Federal e ao Fundo de Participação dos Municípios, o referido Projeto está em trâmite perante à Câmara dos Deputados, portanto, não se tornou emenda constitucional. Não obstante, é imperioso a observância do que impõe o vigente inciso VI do artigo 8° da Constituição Estadual, ao prever que compete ao Estado firmar acordos e convênios com a União, os Municípios e os demais Estados e entidades para fins de cooperação intergovernamental, execução de leis, serviços, decisões, assistência técnica ou aplicação de recursos, bem como a aplicação da Lei Estadual n. 3.307/2013 e o artigo 116 da Lei Federal 8.666/1993. Ademais, igualmente é o que concerne os parágrafos do artigo 72, uma vez que a Lei Complementar n. 95/1998 determina que as normas somente obterão ordem lógica quando; "expressar por meio dos parágrafos os aspectos complementares à norma enunciada no caput do artigo e as exceções à regra por este estabelecida". Por fim, motivos e razões apresentados, veto o caput do artigo 72 e seus parágrafos, do Autógrafo de Lei n. 115/2019. Certo de ser honrado com a elevada compreensão de Vossas Excelências e, consequentemente com a pronta aprovação do mencionado veto parcial, antecipo sinceros agradecimentos pelo imprescindível apoio, subscrevendo-me com especial estima e consideração. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/07/2019, às 18:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017.  Diário Oficial do Estado de Rondônia - Edição 130 - 17 de julho de 2019 - Porto Velho/RO Autenticidade pode ser verificada em: http://spe.sistemas.ro.gov.br/Diario/Autenticar/2216 Diário assinado eletronicamente por Gilson Barbosa, Diretor, em 17/07/2019, às 10:37
 
 AUtOr SODER EXESUTIVO D.O. n° 28) de26/29/19 Assembleia Legislativa do Estado de Rondônia.
 

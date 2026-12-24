@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.260, de 30 de maio de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3260 de 30/05/2008
 
 ALTERA os artigos 2.º, 4.º, 9.º, o Anexo Único e REVOGA o artigo 7.º da Lei n.º 3.223, de 02 de janeiro de 2008.

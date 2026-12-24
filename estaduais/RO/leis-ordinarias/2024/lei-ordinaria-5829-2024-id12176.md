@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 125 Disponibilização: 09/07/2024 Publicação: 09/07/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.829, DE 9 DE JULHO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 88.994.624,96, em favor da unidade orçamentária Secretaria de Estado de Segurança, Defesa e Cidadania - Sesdec.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -106,7 +104,3 @@ ENCARGOS SOCIAIS - PC 319113 1.500.0 2.375.021,22
 DO SISTEMA DE PROTEÇÃO 15.001.06.274.1025.2435 319001 1.500.0 22.433.463,75 SOCIAL E PENSIONISTAS - PM 319003 1.500.0 8.576.736,67 319001 1.803.0 3.930.591,05 TOTAL R$ 88.994.624,96
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 09/07/2024, às 14:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050607947 e o código CRC 51C45C6A.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002742/2024-58 SEI nº 0050607947

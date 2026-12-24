@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 303, DE 10 DE DEZEMBRO DE 2009.
 
 Concede Título Honorífico de Honra ao Mérito ao Senhor Morio Ikegawa.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1510, DE 11 DE AGOSTO DE 2005. Autoriza o Poder Executivo a abrir crédito suplementar até o montante de R$ 9.226.875,95 e cria elementos de despesa, em favor da Controladoria Geral do Estado - CGE, da Secretaria de Estado de Finanças - SEFIN e da Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social - SEAPES.
 
 O GOVERNADOR DO ESTADO DE RONDONIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -42,8 +40,6 @@ SEC. DE EST. DA AGRICULTURA PRODUÇÃO E DO DESENVOLV. ECON. E SOCIAL APOIO A IM
 170.000,00 4490.5100ŚęŚ INDUSTRIAIS 500,00
 
 4490.5200šŚ 618.500,00 1901.226611238.1363 | FORTALEC. DOS SETORES INDUSTRIAL COML.E DE SERV.DO ESTADO DE RO 4490.5200| 16| 126.720,00| 2.220.012,00 TOTAL
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 ANEXO I EXCESSO CREDITO SUPLEMENTAR NATUREZA F ESPECIFICAÇÃO VALOR DA CÓDIGO N DESPESA SEC. DE EST. DA AGRICULTURA, PRODUÇÃO E DO DESENVOLV. ECON. E SOCIAL 1901.226611236.1231 APOIO A IMPL.DE ÁREAS DE DIST. 1.058.563,95 4490.5100 INDUSTRIAIS
 

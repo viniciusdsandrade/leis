@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 240, de 24 de outubro de 1989
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N^ 240 , DE 24 DE OUTUBRO DE 1989
 
 Abre crédito adicional especial e altera o orçamento-programa referente ao exercício financei^ ro de 1989.

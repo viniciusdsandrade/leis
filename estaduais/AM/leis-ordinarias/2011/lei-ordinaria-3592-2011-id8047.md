@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.592, de 04 de março de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3592 de 04/03/2011
 
 AUTORIZA o Chefe do Poder Executivo Estadual a criar no Plano Plurianual - PPA 2008/2011 ação para a Secretaria de Governo, e a abrir crédito adicional especial no Orçamento Fiscal vigente, e dá outras providências.

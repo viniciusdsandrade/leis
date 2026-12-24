@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 52, de 08 de abril de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 52 de 08/04/2005
 
 ALTERA a redação do inciso XIV do art. 28, do art. 41 e do § 1° do art. 42 da Constituição do Estado do Amazonas.
@@ -34,5 +32,3 @@ XIV - apreciar e julgar, anualmente, as contas do Tribunal de Contas do Estado d
 **§ 1°** - Não prestados os esclarecimentos ou considerados estes insuficientes, a Assembléia Legislativa solicitará ao Tribunal de Contas do Estado pronunciamento conclusivo sobre a matéria, no prazo de trinta dias, salvo se os indícios de irregularidades forem atribuídos ao próprio Tribunal de Contas do Estado, hipótese em que o pronunciamento conclusivo caberá à própria Assembléia Legislativa”.
 
 **Art. 2°** - Esta Emenda Constitucional entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

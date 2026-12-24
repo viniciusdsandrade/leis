@@ -51,8 +51,6 @@ JY <$ j
 
 \*\*.\*Ô V
 
-GOVERNADORIA
-
 **Parágrafo único** - Para efeito desta Lei, considera-se pessoa deficiente a incapacitada de se desenvol ver, integral ou parcialmente, e atender às exigências de uma vida normal, por si mesma, em virtude de deficiência, congênita ou não, de suas faculdades físicas ou mentais.
 
 **Art. 22** - a política estadual de apoio e assistência à pessoa do deficiente compreende:
@@ -88,8 +86,6 @@ Deficiência do Estado de Rondônia terá a função de coordenação consultiva
 Deficiência do Estad Rondônia compete:
 
 - analisar e propor a dinâmica de cons cientização da socie re os direitos, necessidades e capaci dade da pessoa porta eficiência; v\*.
-
-GOVERNADORIA
 
 II - ODinar sobre as medidas preventivas de redução do índice de deficiência;
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.096, de 02 de julho de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2096, DE 2 DE JULHO DE 2009.
 
 Dispõe sobre o estágio de estudantes no âmbito da Secretaria de Estado da Segurança. Defesa e Cidadania.

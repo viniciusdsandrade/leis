@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 38, de 10 de dezembro de 2004
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 38/2004 de 10/12/2004
 
 Ementa: ALTERA dispositivos da Lei n° 1.639, de 30 de dezembro de 1983 (Lei Orgânica da Procuradoria Geral do Estado), e dá outras providências.
@@ -38,5 +36,3 @@ III - 26 cargos de Procurador do Estado de 3ª Classe”.
 **Art. 4°** - As despesas decorrentes desta Lei Complementar correrão à conta do orçamento do Estado.
 
 **Art. 5°** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a contar de l° de outubro de 2004.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

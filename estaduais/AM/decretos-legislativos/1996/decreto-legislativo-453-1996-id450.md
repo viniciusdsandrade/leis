@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 453, de 22 de março de 1996
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 453 de 22/03/1996
 
 Ementa:

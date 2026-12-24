@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.046, de 27 de março de 2006
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3046 de 27/03/2006
 
 INSTITUI a obrigatoriedade das concessionárias de serviços públicos enviarem a Comissão Técnica Permanente de Defesa do Consumidor da ALE/AM e ao PROCON cópias das reclamações dos consumidores e dá outras providências.
@@ -30,5 +28,3 @@ Art. l° - Fica instituída, no âmbito do Estado do Amazonas, a obrigatoriedade
 **Art. 4°** - Revogam-se as disposições em contrário.
 
 **Art. 5°** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

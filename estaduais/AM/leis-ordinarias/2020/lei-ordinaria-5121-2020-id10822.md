@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.121, de 15 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.121, DE 15 DE JANEIRO DE 2020.
 
 INSTITUI a Semana Estadual da Tireoide.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A Secretaria Estadual de Saúde poderá realizar campanhas de conscientização e prevenção sobre as doenças tireoidianas nos postos de saúde, hospitais públicos, escolas estaduais e meios de comunicação, em parceria ou convênio com a Secretaria de Educação, instituições de ensino superior, entidades ou organizações não governamentais.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

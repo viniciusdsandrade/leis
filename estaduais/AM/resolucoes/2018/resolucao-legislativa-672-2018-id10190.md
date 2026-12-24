@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 672, de 11 de outubro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 672, DE 10 DE OUTUBRO DE 2018.
 
 INSTITUI o Selo “Empresa Valoriza a Maturidade” para empresa estabelecida no Estado do Amazonas que comprovar possuir no mínimo 5% de funcionários com idade igual ou superior a cinquenta anos.
@@ -40,5 +38,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 6.º** Fica assegurado à empresa agraciada com o Selo o direito de utilizá-lo para fins de divulgação de sua marca, produtos e serviços.
 
 **Art. 7.º** Esta Resolução entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

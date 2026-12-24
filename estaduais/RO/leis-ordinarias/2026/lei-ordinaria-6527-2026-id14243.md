@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 184 Disponibilização: 23/09/2026 Publicação: 23/09/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.527, DE 23 DE SETEMBRO DE 2026.
 
 Altera e acresce dispositivos à Lei n° 5.348, de 19 de maio de 2022.
@@ -36,8 +34,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 **§ 3°** Os recursos previstos no caput ou no § 1° poderão ser utilizados até 31 de dezembro de cada ano, cabendo ao responsável pela efetivação do pagamento, no mesmo prazo, restituir ao Fundo Previdenciário Capitalizado do Iperon os valores não utilizados, acrescidos dos respectivos rendimentos.
 
 **Art. 7°** Quando ficar evidenciada perda comparativa do valor do Benefício Especial entre servidores públicos da mesma categoria em decorrência de reajustes horizontais do subsídio ou vencimento concedidos exclusivamente durante o período de recebimento parcelado, o Poder ou órgão autônomo promoverá equivalente reajuste das parcelas vincendas, desde que haja compatibilidade orçamentária e
-
-Lei N° 6.527, DE 23 DE SETEMBRO DE 2026. (76719639) SEI 0014.002663/2026-57 / pg. 1
 
 financeira.
 
@@ -68,11 +64,3 @@ Rondônia, 23 de setembro de 2026; 205° da Independência e 138° da República
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 23/09/2026, às 14:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.527, DE 23 DE SETEMBRO DE 2026. (76719639) SEI 0014.002663/2026-57 / pg. 2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 76719639 e o código CRC B1DAB797.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0014.002663/2026-57 SEI nº 76719639
-
-Lei N° 6.527, DE 23 DE SETEMBRO DE 2026. (76719639) SEI 0014.002663/2026-57 / pg. 3

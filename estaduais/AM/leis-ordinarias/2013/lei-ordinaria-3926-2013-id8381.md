@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.926, de 02 de setembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3926 de 02/09/2013
 
 ALTERA na forma que especifica, a Lei Delegada n. 84, de 18 de maio de 2007, que "DISPÕE sobre a SECRETARIA DE ESTADO DE PRODUÇÃO RURAL -SEPROR, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados e estabelecendo outras providências.", e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 95, de 28 de julho de 2003
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 095/03
 
 Cria o Projeto Assembléia Itinerante e dá outras providências.

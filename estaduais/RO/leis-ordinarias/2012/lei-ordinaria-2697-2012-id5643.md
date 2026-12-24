@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.697, de 21 de março de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN. 2.697 , DE 21 DE MARÇO DE 2012.
 
 Declara de utilidade pública a Associação Kigol. no Município de Ariquemes.

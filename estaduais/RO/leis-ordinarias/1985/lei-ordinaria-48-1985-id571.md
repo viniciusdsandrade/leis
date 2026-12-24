@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 48, de 23 de julho de 1985
 
-ESTADO DE RONDÔNIA
-
 Assembléia Legislativa
 
 LEI N9 48, DE 23 DE JULHO DE 1985

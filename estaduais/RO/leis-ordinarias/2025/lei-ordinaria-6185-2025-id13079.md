@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 191 Disponibilização: 08/10/2025 Publicação: 08/10/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.185, DE 8 DE OUTUBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 5.000.000,00, em favor da unidade orçamentária Polícia Militar de Rondônia - PMRO.
@@ -41,8 +39,6 @@ SECRETARIA DE ESTADO DO PLANEJAMENTO,
 
 ORÇAMENTO E GESTÃO - SEPOG RESERVA DE 13.001.99.999.0000.9999 999999 1.500.0 5.000.000,00 CONTINGÊNCIA
 
-Lei N° 6.185, DE 8 DE OUTUBRO DE 2025. (0065208031) SEI 0035.004621/2025-21 / pg. 1
-
 TOTAL R$ 5.000.000,00
 
 ## ANEXO II
@@ -54,9 +50,3 @@ POLÍCIA MILITAR DE
 RONDÔNIA - PMRO GARANTIR A MOBILIDADE DE TRANSPORTE 15.005.06.181.2182.4122 339039 1.500.0 5.000.000,00 ADMINISTRATIVO E OPERACIONAL TOTAL R$ 5.000.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 08/10/2025, às 14:11, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0065208031 e o código CRC 8467BF97.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004621/2025-21 SEI nº 0065208031
-
-Lei N° 6.185, DE 8 DE OUTUBRO DE 2025. (0065208031) SEI 0035.004621/2025-21 / pg. 2

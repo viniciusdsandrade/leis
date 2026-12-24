@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.189, de 30 de novembro de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3189 de 30/11/2007
 
 PRORROGA o prazo de implantação do Instituto Integrado de Ensino de Segurança Pública do Estado do Amazonas, e dá outras providências.
@@ -24,5 +22,3 @@ PRORROGA o prazo de implantação do Instituto Integrado de Ensino de Segurança
 **Parágrafo único.** O prazo para a transferência de todas as atividades administrativas das Academias de Polícia Civil e Militar, da Escola de Bombeiros e dos Centros de Pesquisa e Treinamento e de Formação e Aperfeiçoamento de Praças da Polícia Militar para o Instituto Integrado de Ensino de Segurança Pública do Estado do Amazonas fica prorrogado pelo período previsto no caput deste artigo.
 
 **Art. 2.°** Esta lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 02 de agosto de 2007.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

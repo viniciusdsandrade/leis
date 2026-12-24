@@ -30,5 +30,3 @@ Parágrafo Único - A concessão referida no caput deste artigo, constitui prova
 **Art. 2º** - O rito de entrega da Medalha e do Respectivo Diploma, será o estabelecido no art. 8º da Resolução Legislativa nº 110/81.
 
 **Art. 3º** - Esta Resolução entrará em vigor na data de sua promulgação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

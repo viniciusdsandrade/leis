@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.616, de 26 de setembro de 2000
 
-PODER LEGISLATIVO
-
 LEI Nº 2616 de 26/09/2000
 
 MODIFICA dispositivos, que especifica, da Lei n.º 2.607, de 28 de junho de 2.000, e dá outras providências.

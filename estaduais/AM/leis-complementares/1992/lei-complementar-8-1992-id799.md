@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 8, de 03 de novembro de 1992
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 8/1992 de 03/11/1992
 
 Ementa: Dispõe sobre as eleições destinadas á formação da Lista tríplice para a escolha a nomeação do Procurador-Geral de Justiça e adota outras providências.

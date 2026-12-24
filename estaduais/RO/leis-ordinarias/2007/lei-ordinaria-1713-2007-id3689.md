@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1713, DE 1° DE FEVEREIRO DE 2007. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Estabelece jornada de trabalho para os profissionais de enfermagem no Estado de Rondônia.i A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Neodi Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Fica estabelecido que a jornada de trabalho dos profissionais de enfermagem no Estado de Rondônia terá duração normal de 6 (seis) horas diárias e/ou 30 (trinta) horas semanais.

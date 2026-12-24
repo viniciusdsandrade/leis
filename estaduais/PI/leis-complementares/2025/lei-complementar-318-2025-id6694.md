@@ -53,8 +53,6 @@ Parágrafo Único. Os cargos da polícia judiciária são:
 
 I - delegado de polícia;
 
-LEI COMPLEMENTAR 318 (0018949787) SEI 00019.005069/2025-97 / pg. 1
-
 II - oficial investigador de polícia.” ( NR)
 
 **Art. 6º** O art. 11, parágrafo único, da Lei Complementar nº 37, de 09 de março de 2004, passa a vigorar com a seguinte redação:
@@ -104,8 +102,6 @@ X - realizar os trabalhos cartorários nas unidades policiais, mantendo o cartó
 XI- ter sob sua guarda e responsabilidade os livros cartorários, bens apreendidos, procedimentos policiais e demais documentos, que por força do ofício requer;
 
 XII - classificar em ordem os procedimentos policiais, mandados, cartas precatórias, bens apreendidos e demais atos policiais;
-
-LEI COMPLEMENTAR 318 (0018949787) SEI 00019.005069/2025-97 / pg. 2
 
 XIII- lavrar termos de abertura e encerramento dos livros cartorários e preparar expedientes;
 
@@ -163,11 +159,7 @@ título será apenas classificatório e as demais exames do concurso público te
 
 **§ 3º** Todos os exames constantes no caput do presente artigo serão aplicados para o provimento dos cargos de delegado de polícia, de oficial investigador de polícia e de perito oficial criminal. ......................................................................
 
-**§ 5º** A Pontuação prevista para a etapa do exame de títulos deve corresponder a, no
-
-LEI COMPLEMENTAR 318 (0018949787) SEI 00019.005069/2025-97 / pg. 3
-
-mínimo, 10% (dez por cento) do total do certame. ......................................................................
+**§ 5º** A Pontuação prevista para a etapa do exame de títulos deve corresponder a, no mínimo, 10% (dez por cento) do total do certame. ......................................................................
 
 **§ 7º** Excetuadas as razões de reprovação no exame psicopatológico e na investigação social, cuja publicidade será restrita ao candidato, os resultados de cada umas das etapas do concurso serão publicados no Diário Oficial do Estado. ......................................................................
 
@@ -204,8 +196,6 @@ mínimo, 10% (dez por cento) do total do certame. ..............................
 **§5º** O policial civil que pedir exoneração antes de completar 3 (três) anos de exercício deve ressarcir ao erário estadual os gastos com sua formação, proporcionalmente ao tempo de serviço." (NR)
 
 **Art. 15.** O artigo 25 da Lei Complementar n.º 37, de 09 de março de 2004, passa a ter a
-
-LEI COMPLEMENTAR 318 (0018949787) SEI 00019.005069/2025-97 / pg. 4
 
 seguinte redação:
 
@@ -249,8 +239,6 @@ IV - de três anos, da Primeira Classe para a Classe Especial. .................
 
 **Art. 20.** O disposto nesta lei não implicará ascensão funcional ou vinculação salarial de qualquer natureza.
 
-LEI COMPLEMENTAR 318 (0018949787) SEI 00019.005069/2025-97 / pg. 5
-
 **Art. 21.** As normas que façam referência aos cargos transformados e renomeados devem ser interpretadas e aplicadas em consonância com esta lei.
 
 **Art. 22.** O Anexo da Lei Complementar n.º 37, de 2004, passa a ter a seguinte redação: “...................................................................... NÚMERO DE DENOMINAÇÃO DO CARGO CLASSE CARGOS 150 DELEGADO DE POLÍCIA ESPECIAL 1ª 65 DELEGADO DE POLÍCIA CLASSE 2ª 65 DELEGADO DE POLÍCIA CLASSE 3ª 60 DELEGADO DE POLÍCIA CLASSE 4ª 60 DELEGADO DE POLÍCIA CLASSE OFICIAL INVESTIGADOR DE 1100 POLÍCIA ESPECIAL
@@ -265,8 +253,6 @@ POLÍCIA CLASSE OFICIAL INVESTIGADOR DE 4ª
 
 POLÍCIA CLASSE 100 PERITO CRIMINAL ESPECIAL 1ª 65 PERITO CRIMINAL CLASSE 2ª 55 PERITO CRIMINAL CLASSE 3ª 50 PERITO CRIMINAL CLASSE 4ª 20 PERITO CRIMINAL CLASSE 15 PERITO MÉDICO-LEGISTA ESPECIAL 1ª 20 PERITO MÉDICO-LEGISTA CLASSE 2ª 10 PERITO MÉDICO-LEGISTA CLASSE 3ª 22 PERITO MÉDICO-LEGISTA CLASSE 4ª 18 PERITO MÉDICO-LEGISTA CLASSE 7 PERITO ODONTO-LEGISTA ESPECIAL 1ª 5 PERITO ODONTO-LEGISTA CLASSE 2ª 4 PERITO ODONTO-LEGISTA CLASSE 3ª 4 PERITO ODONTO-LEGISTA CLASSE 4ª 2 PERITO ODONTO-LEGISTA CLASSE
 
-LEI COMPLEMENTAR 318 (0018949787) SEI 00019.005069/2025-97 / pg. 6
-
 " (NR)
 
 **Art. 23.** Esta Lei Complementar entra em vigor na data de sua publicação.
@@ -276,9 +262,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 01 de julho de 2025.
 (assinado eletronicamente) THEMÍSTOCLES DE SAMPAIO PEREIRA FILHO Governador do Estado, em exercício
 
 (assinado eletronicamente) IVANOVICK FEITOSA DIAS PINHEIRO Secretário de Governo Documento assinado eletronicamente por THEMISTOCLES DE SAMPAIO PEREIRA FILHO - Matr.0371373-3, Governador do Estado em Exercício, em 07/07/2025, às 11:21, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0018949787 e o código CRC 7ED28AB3.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº 00019.005069/2025-97 SEI nº 0018949787
-
-LEI COMPLEMENTAR 318 (0018949787) SEI 00019.005069/2025-97 / pg. 7

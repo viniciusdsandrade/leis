@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 864, de 29 de maio de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 864, DE 29 DE MAIO DE 2019.
 
 APROVA os nomes indicados para compor o Conselho Penitenciário do Estado do Amazonas - COPEN.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Ficam aprovados os nomes indicados para compor o Conselho Penitenciário do Estado do Amazonas - COPEN, na qualidade de membros titular e suplente para o quadriênio 2019/2022. DESIGNAR Representação Membro Titular Membro Suplente Ministério Público Federal - MPF Leonardo de Faria Galiano Igor da Silva Spindola
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

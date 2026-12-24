@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 535, de 02 de abril de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 535 de 02/04/2008
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 REPRESENTAÇÃO TITULARES Secretaria de Estado de Justiça e Direitos Humanos Fabíola Girão Montecorrado Ghidalevich Secretaria de Estado de Segurança Pública Sandro Luiz Sarkis Celestino Secretaria de Estado da Educação e Qualidade do Ensino Maria das Graças de Oliveira Passos Defensoria Pública do Estado do Amazonas Ilmair Faria Siqueira Universidade do Estado do Amazonas Rogelio Casado Marinho Filho Assembléia Legislativa do Estado do Amazonas Edilson Gurgel Noronha Poder Judiciário do Estado do Amazonas Elci Simões de Oliveira Ordem dos Advogados do Brasil, Secção do Amazonas Glen Wilde do Lago Freitas Ministério Público do Estado do Amazonas Luciana Toledo Martinho Câmara Municipal de Manaus José Ricardo Wendling Secretaria Municipal de Educação Klécia Maia Ferreira Sindicato dos Jornalistas Profissionais do Amazonas César Augusto Monteiro Wanderley
 
 **Art. 2o** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

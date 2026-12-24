@@ -14,11 +14,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.469, de 07 de dezembro de 2022
 
-09/12/2022 09:17 SEI/ABC - 0034083407 - Lei
-
 Diário Oficial do Estado de Rondônia nº 234 Disponibilização: 09/12/2022 Publicação: 08/12/2022
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.469, DE 7 DE DEZEMBRO DE 2022. Cria a Campanha Educativa de Combate ao Crime de Importunação Sexual nas escolas da rede pública estadual de ensino do Estado de Rondônia.
 
@@ -39,9 +35,3 @@ Palácio do Governo do Estado de Rondônia, em 7 de dezembro de 2022, 135° da R
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2022, às 17:55, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034083407 e o código CRC A26AAEEB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.071981/2022-43 SEI nº 0034083407
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=34549083&inf… 1/1

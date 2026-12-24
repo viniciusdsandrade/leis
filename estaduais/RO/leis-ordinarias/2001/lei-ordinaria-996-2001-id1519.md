@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 996, de 27 de julho de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 996 , DE 27 DE JULHO DE 2001.
 
 Autoriza o Poder Executivo a conceder subvenção econômica aos seringueiros, produtores de borracha natural bruta, de seringais nativos, e dá outras providências.

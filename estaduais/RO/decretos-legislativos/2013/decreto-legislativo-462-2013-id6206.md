@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 462, de 10 de abril de 2013
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 462, DE 10 DE ABRIL DE 2013
 
 Susta o andamento de ação penal contra o Deputado Flávio Lemos.

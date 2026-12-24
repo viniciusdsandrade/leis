@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.175, de 23 de dezembro de 1992
 
-PODER LEGISLATIVO
-
 LEI Nº 2175 de 23/12/1992
 
 DISPÕE sobre o Quadro Permanente da Polícia Civil do Estado do Amazonas.

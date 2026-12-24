@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.317, de 01 de abril de 2004
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1317, DE 01 DE ABRIL DE 2004.
 
 Matéria vetada pelo Governador do Estado emantido otexto pela Assembléia Legislativa, do Proje to de Lei que "Dispõe sobre doação de armas de fogo para as polícias civil e militar". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da ^ Assembléia Legislativa, nos termos do §t do art. 42 da Constituição Estadual, promulgo aseguinte Lei: Art. Io. Fica o Poder Executivo autorizado a utilizar as armas de fogo apreendidas no território es tadual.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 63, de 02 de abril de 2009
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 63 de 02/04/2009
 
 DISCIPLINA o comércio de artigos de conveniência em farmácias e drogarias, de modo a proporcionar segurança e higiene ao consumidor.

@@ -31,7 +31,7 @@ III - informações de conscientização sobre a importância da adoção respon
 
 **Art. 4°.** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, sei! Governador, em 24/06/2019, às 14:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6451630 e o código CRC 70AF4AFO. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.231939/2019-92 SEl n° 645163ął
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, sei! Governador, em 24/06/2019, às 14:32, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0005.231939/2019-92 SEl n° 645163ął
 
 IÁRIC diof.ro.gov.br OFICIAI Atos do executivo imprensaoficial@diof.ro.gov.br Estado de Rondônia Página - 2
 
@@ -47,7 +47,7 @@ III - informações de conscientização sobre a importância da adoção respon
 
 **Art. 4°.** Esta Lei entra em vigor na data de sua publicação.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/06/2019, às 14:32, conforme horário oficial de Brasilia, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6451630 e o código CRC 70AF4AFO
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/06/2019, às 14:32, conforme horário oficial de Brasilia, com fundamento no artigo 18 caput e seus §§ 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017.
 
 DECRETO N. 23.977, DE 21 DE JUNHO DE 2019. Abre no Orçamento-Programa Anual do Estado de Rondônia, Crédito Adicional Suplementar por Anulação, até o valor de R$ 4.388.779,37, para reforço de dotações consignadas no vigente orçamento.
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.216, de 30 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.216, DE 30 DE ABRIL DE 2026.
 
 ALTERA, na forma que especifica, a Lei Ordinária nº 6.662, de 22 de dezembro de 2023, que “DISPÕE sobre princípios e diretrizes para as ações de Proteção dos Direitos da População em situação de Rua do Estado do Amazonas, que atenderão ao disposto nesta Lei”.
@@ -28,5 +26,3 @@ DECRETA:
 XXI – promover medidas que assegurem à população em situação de rua o acesso facilitado à documentação civil básica e demais ações voltadas à reinserção social e ao exercício pleno da cidadania.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

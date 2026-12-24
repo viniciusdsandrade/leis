@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.667, de 22 de dezembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.667, DE 22 DE DEZEMBRO DE 2023.
 
 INSTITUI o Dia Estadual do Apadrinhamento Afetivo, a ser comemorado anualmente no dia 13 de setembro, e insere a referida data no Calendário Oficial de Eventos do Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Parágrafo único.** As atividades e eventos poderão incluir palestras, workshops, debates, seminários, cursos, entre outras ações que promovam os conceitos e meios para o apadrinhamento afetivo.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

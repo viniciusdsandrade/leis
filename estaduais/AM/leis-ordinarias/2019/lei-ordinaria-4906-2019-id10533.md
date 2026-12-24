@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.906, de 26 de agosto de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.906, DE 26 DE AGOSTO DE 2019.
 
 DISPÕE sobre a prioridade para atendimento e emissão de laudos pelo Instituto Médico Legal - IML.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4.º** Eventuais despesas decorrentes da aplicação desta Lei correrão por conta de dotações orçamentárias próprias, consignadas no orçamento vigente e suplementadas se necessário.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

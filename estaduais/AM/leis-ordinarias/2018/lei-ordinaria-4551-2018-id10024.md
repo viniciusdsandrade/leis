@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.551, de 23 de fevereiro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.551, DE 23 DE FEVEREIRO DE 2018.
 
 DISPÕE sobre a divulgação da Lei do Feminicídio nos estabelecimentos de segurança no Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A fim de facilitar o entendimento e possibilitar maior alcance da divulgação, é facultado ao Poder Público promover a divulgação da lei por meio de cartilhas educativas e mensagens gráficas lúdicas, em substituição ao conteúdo literal da Lei do Feminicídio.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

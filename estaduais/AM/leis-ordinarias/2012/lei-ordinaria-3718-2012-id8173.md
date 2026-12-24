@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.718, de 17 de fevereiro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3718 de 17/02/2012
 
 ALTERA a Lei n. 3.147, de 06 de julho de 2007, cria função de confiança e cargo em comissão e transforma cargos de provimento efetivo e função de confiança, no âmbito da Procuradoria Geral de Justiça.

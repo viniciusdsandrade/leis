@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 708, de 02 de agosto de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 708, DE 2 DE AGOSTO DE 2017.
 
 Concede a Medalha do Mérito Legislativo a Senhora Maria Elisia Alves de Miranda Bonfim.

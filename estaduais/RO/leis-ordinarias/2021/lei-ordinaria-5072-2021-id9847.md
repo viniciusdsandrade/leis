@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 147 Disponibilização: 23/07/2021 Publicação: 22/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.072, DE 22 DE JULHO DE 2021. Altera o Anexo III da Lei n° 4.916, de 15 de dezembro de 2020.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -52,7 +50,3 @@ Programa: 2132 - INVESTIMENTOS NA ÁREA DA SAÚDE Ação: 1445 - CONSTRUÇÃO DO
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/07/2021, às 17:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019192635 e o código CRC C9D2C6B3.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.156635/2020-15 SEI nº 0019192635

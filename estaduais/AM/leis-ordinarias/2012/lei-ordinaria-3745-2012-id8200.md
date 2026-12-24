@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.745, de 02 de maio de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3745 de 02/05/2012
 
 TORNA obrigatória a exibição de placa ou painel com alerta sobre os direitos do idoso.
@@ -28,5 +26,3 @@ TORNA obrigatória a exibição de placa ou painel com alerta sobre os direitos 
 **Art. 4º** - O Poder Executivo regulamentará esta lei no prazo de120 (cento e vinte) dias, contados a partir da data de sua publicação.
 
 **Art. 5º** - Esta lei entra em vigor na data da publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

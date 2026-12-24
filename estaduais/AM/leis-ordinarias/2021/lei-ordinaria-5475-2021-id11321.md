@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.475, de 27 de maio de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.475, DE 27 DE MAIO DE 2021.
 
 DISPÕE sobre o delivery de livros durante a Pandemia do COVID-19.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** O Poder Executivo regulamentará a presente Lei no que couber.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

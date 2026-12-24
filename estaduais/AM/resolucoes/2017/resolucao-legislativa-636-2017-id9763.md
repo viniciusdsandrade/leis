@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 636, de 17 de abril de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 RESOLUÇÃO LEGISLATIVA N. 636, DE 17/4/2017.
 
 ALTERA o §1.º do artigo 10 da Resolução Legislativa n. 469, de 19 de março de 2010.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **§1.º** É escolhido um vice-líder para cada grupamento parlamentar de, no mínimo, 2 (dois) deputados, sendo assegurado ao vice-líder os mesmos direitos, vantagens e prerrogativas dos líderes, salvo para o Chefe de Gabinete de Liderança.”
 
 **Art. 2.º** Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

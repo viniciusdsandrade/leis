@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 128 Disponibilização: 06/07/2026 Publicação: 06/07/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.458, DE 2 DE JULHO DE 2026.
 
 Institui a Política Estadual de Prevenção e Combate às Doenças de Veiculação Hídrica por meio da ampliação do saneamento básico no estado de Rondônia e dá outras providências.
@@ -48,8 +46,6 @@ I - diarreias infecciosas;
 II - hepatites de transmissão hídrica;
 
 III - leptospirose;
-
-Lei N° 6.458, DE 2 DE JULHO DE 2026. (73907517) SEI 0005.003690/2026-56 / pg. 1
 
 IV - esquistossomose;
 
@@ -97,8 +93,6 @@ III - maior vulnerabilidade social.
 
 **Art. 7°** O Poder Executivo poderá promover programas educativos em parceria com instituições de ensino, visando conscientizar a população acerca:
 
-Lei N° 6.458, DE 2 DE JULHO DE 2026. (73907517) SEI 0005.003690/2026-56 / pg. 2
-
 I - importância do saneamento básico;
 
 II - uso adequado da água;
@@ -118,9 +112,3 @@ Rondônia, 2 de julho de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 02/07/2026, às 15:59, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 73907517 e o código CRC F3A3A1DC.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003690/2026-56 SEI nº 73907517
-
-Lei N° 6.458, DE 2 DE JULHO DE 2026. (73907517) SEI 0005.003690/2026-56 / pg. 3

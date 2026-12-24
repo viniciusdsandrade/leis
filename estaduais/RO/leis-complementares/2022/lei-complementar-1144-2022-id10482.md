@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 60 Disponibilização: 04/04/2022 Publicação: 01/04/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.144, DE 1° DE ABRIL DE 2022.
 
 Altera, exclui cargo e revoga dispositivos da Lei Complementar n° 529, de 10 de novembro de 2009.
@@ -37,7 +35,7 @@ Palácio do Governo do Estado de Rondônia, em 1° de abril de 2022, 134° da Re
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-ANEXO ÚNICO “ANEXO III TABELA DE VENCIMENTOS, CLASSES E REFERÊNCIAS DOS GRUPOS OCUPACIONAIS GRUPO I GRUPO OCUPACIONAL NÍVEL SUPERIOR - ÁREA TÉCNICA CÓDIGOS NST-1 a NST-10 Arquiteto, Engenheiro Agrimensor, Engenheiro Civil, Engenheiro Eletricista, Engenheiro Florestal, Engenheiro Industrial, Engenheiro Mecânico, Engenheiro de Segurança do Trabalho, Geólogo e Geógrafo. Ê https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisar&id\_documento=27777866&inf… 1/3
+ANEXO ÚNICO “ANEXO III TABELA DE VENCIMENTOS, CLASSES E REFERÊNCIAS DOS GRUPOS OCUPACIONAIS GRUPO I GRUPO OCUPACIONAL NÍVEL SUPERIOR - ÁREA TÉCNICA CÓDIGOS NST-1 a NST-10 Arquiteto, Engenheiro Agrimensor, Engenheiro Civil, Engenheiro Eletricista, Engenheiro Florestal, Engenheiro Industrial, Engenheiro Mecânico, Engenheiro de Segurança do Trabalho, Geólogo e Geógrafo. Ê
 
 CLASSES REFERÊNCIAS
 
@@ -59,8 +57,6 @@ GRUPO V
 
 CÓDIGOS NFC-1 a NFC-16 Agente de Portaria, Almoxarife, Auxiliar Administrativo, Auxiliar de Serviços Técnicos, Carpinteiro,
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisar&id\_documento=27777866&inf… 2/3
-
 Eletricista de alta e Baixa Tensão, Eletricista Corrente Contínua (autos), Mecânico, Motorista, Soldador, Oficial de Manutenção, Operador Máquinas Pesadas, Pedreiro, Pintor Lanterneiro, Pintor de Obras (Letreiro), Torneiro Mecânico.
 
 1ª R$ 1.717,90 R$ 1.769,42 R$ 1.822,54 R$ 1.877,18 2ª R$ 1.933,51 R$ 1.991,54 R$ 2.051,28 R$ 2.112,80 3ª R$ 2.176,18 R$ 2.241,47 R$ 2.308,72 R$ 2.377,98 ESPECIAL R$ 2.449,31 R$ 2.522,79 R$ 2.598,46 R$ 2.676,42
@@ -75,10 +71,4 @@ CÓDIGOS NF-1 a NF-7 Auxiliar de Serviços Gerais, Auxiliar de Oficial de Manute
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/04/2022, às 21:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0027743630 e o código CRC 96CCD1D6.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0009.578727/2021-51 SEI nº 0027743630
-
 Criado por 87812681220, versão 8 por 49755811249 em 01/04/2022 12:40:42.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisar&id\_documento=27777866&inf… 3/3

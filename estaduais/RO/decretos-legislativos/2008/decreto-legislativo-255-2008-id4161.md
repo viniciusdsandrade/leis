@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 255, de 16 de abril de 2008
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 255, DE 16 DE ABRIL DE 2008.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Mário Valério Gazin.

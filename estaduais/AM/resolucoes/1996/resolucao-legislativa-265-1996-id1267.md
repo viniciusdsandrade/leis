@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 265, de 06 de maio de 1996
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 265/1996 de 06/05/1996
 
 Ementa: INSTITUI Auxílio-Moradia para os Deputados Estaduais com domicílio eleitoral em cidades do interior do Estado, e dá outras providências.

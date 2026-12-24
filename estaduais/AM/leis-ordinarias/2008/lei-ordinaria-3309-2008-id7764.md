@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.309, de 12 de novembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3309 de 12/11/2008
 
 INSTITUI, no âmbito do Estado do Amazonas, o Programa Estadual de Proteção a Vítimas e Testemunhas Ameaçadas e estabelece normas para a sua organização e manutenção e dá outras providências.

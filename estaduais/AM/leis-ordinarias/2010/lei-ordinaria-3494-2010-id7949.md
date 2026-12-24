@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.494, de 29 de março de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3494 de 29/03/2010
 
 MODIFICA dispositivos da Lei nº 2.826, de 29 de setembro de 2003, que “REGULAMENTA a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado, e dá outras providências”. (De autoria do Poder Executivo)

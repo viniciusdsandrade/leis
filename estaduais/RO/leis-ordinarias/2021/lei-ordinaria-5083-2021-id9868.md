@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 170 Disponibilização: 24/08/2021 Publicação: 24/08/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.083, DE 24 DE AGOSTO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 707.185,72, e cria Ação, em favor da Unidade Orçamentária Secretaria de Estado da Educação - SEDUC.
@@ -41,7 +39,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO POR ANULAÇÃO REDUZ
 
-16.001.12.122.1015.2091 ATENDER A SERVIDORES 339046 0112 707.185,72 Í https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22373910&in… 1/3
+16.001.12.122.1015.2091 ATENDER A SERVIDORES 339046 0112 707.185,72 Í
 
 COM AUXÍLIOS TOTAL R$ 707.185,72
 
@@ -79,12 +77,6 @@ Descrição do Produto: Servidores contratados por tempo determinado, remunerado
 
 Unidade de medida: Unidade.
 
-Meta Física: Não acumulativo. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22373910&in… 2/3
+Meta Física: Não acumulativo.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/08/2021, às 11:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0020124270 e o código CRC E548F5C7.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.276178/2021-65 SEI nº 0020124270
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22373910&in… 3/3

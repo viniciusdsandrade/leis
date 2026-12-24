@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 4 Disponibilização: 10/01/2022 Publicação: 07/01/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.244, DE 7 DE JANEIRO DE 2022. Proíbe reajuste da tabela de referência dos valores de veículos, para fins de cálculo do Imposto sobre a Propriedade de Veículos Automotores - IPVA, e dos valores constantes na Tabela dos Serviços do Departamento Estadual de Trânsito de Rondônia, relativo ao ano de 2022.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -55,7 +53,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 15 - Transferência de Propriedade de Veículo – Rondônia, com troca de placa (veículo 02 letras);
 
-16 - Transferência de Propriedade de Veículo – Rondônia, sem troca de placa (veículo 03 letras); https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25838072&in… 1/5
+16 - Transferência de Propriedade de Veículo – Rondônia, sem troca de placa (veículo 03 letras);
 
 17 - Relacre de Placa;
 
@@ -113,8 +111,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 44 - Renovação de Credenciamento de Fábrica de Placas;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25838072&in… 2/5
-
 45 - Renovação de Credenciamento de Empresa para Regravação/Gravação de chassi e motor;
 
 46 - Renovação de Credenciamento de Despachante;
@@ -171,8 +167,6 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 73 - Renovação de Credenciamento de CFC;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25838072&in… 3/5
-
 74 - Expedição de carteira/ registro de diretor de CFC;
 
 75 - Expedição de carteira/ registro de instrutor de CFC;
@@ -221,12 +215,4 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25838072&in… 4/5
-
 07/01/2022, às 15:36, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023301284 e o código CRC 581E29E3.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.596400/2021-09 SEI nº 0023301284
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25838072&in… 5/5

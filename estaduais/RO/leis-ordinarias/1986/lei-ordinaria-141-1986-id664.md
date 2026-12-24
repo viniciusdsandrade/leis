@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 141, de 16 de dezembro de 1986
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI N2 141 , DE 16 DE DEZEMBRO DE 1986.
 
 Declara de Utilidade Pública o Grêmio RecreatjL vo Escola de Samba "OS DI\_ PLOMATAS".

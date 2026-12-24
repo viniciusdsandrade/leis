@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 360, de 16 de março de 2011
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 360, DE 16 DE MARÇO DE 2011.
 
 Concede Título Honorífico de Honra ao Mérito ao Senhor 2° Sargento PM Lindomar José de Carvalho.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 760, de 29 de dezembro de 1997
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 760 , DE 29 DE DEZEMBRO DE 1997 .
 
 Altera a Lei n° 702, de 27 de dezembro de 1996, que "Institui a cobrança do Imposto sobre a Propriedade de Veículos Automotores - IPVA".

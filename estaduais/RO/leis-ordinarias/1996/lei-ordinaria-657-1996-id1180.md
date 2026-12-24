@@ -69,8 +69,6 @@ At. 10 - A Comissão, a que alude o aitigo anterior, reunir-se-á dentro de 48 (
 
 § 3o - Poderão falar, durante 30 (trinta) minutos, sobre o parecer, 2 (dois) representantes de cada paitido, ressalvado ao relator da Comissão Especial, o direito de responder a cada um, pelo prazo de 10 (dez) minutos. h
 
-GOVERNADORIA
-
 § 4o - O parecer terá uma só discussão e votação, e considerar-se-á aprovado se, em votação nominal, obtiver o voto de 2/3 (dois terços) dos membros da Assembléia Legislativa.
 
 **Art. 11** - Encerrada a discussão do parecer, e submetido o mesmo à votação nominal, será a denúncia, com os documentos que a instruam, arquivada, se não for considerada objeto de deliberação.
@@ -184,8 +182,6 @@ Ait. 31 - Recebida a denúncia pela Mesa Diretora da Assembléia Legislativa, se
 § 9o - Reproduzido e distribuído o parecer, na forma do § Io do art. 10, a todos os Deputados, será o mesmo incluído na Ordem do Dia da sessão imediata, para ser submetido a duas discussões e votações, com o intenegno de 24 (vinte e quatro) horas, entre uma e outra.
 
 **§ 10** - Na discussão do parecer sobre a procedência ou improcedência da denúncia, cada representante de paitido poderá falar uma só vez, durante 10 (dez) minutos.
-
-GOVERNADORIA
 
 **Art. 33** - Encenada a discussão do parecer, será o mesmo submetido à votação nominal, não sendo permitidas questões de ordem, nem encaminhamento de votação.
 

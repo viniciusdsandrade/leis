@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.621, de 11 de julho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.621, DE 11 DE JULHO DE 2018.
 
 DISPÕE sobre a criação do Programa de esclarecimento e enfrentamento da exploração sexual de crianças e adolescentes nas escolas públicas e privadas do Estado do Amazonas.
@@ -33,5 +31,3 @@ LEI:
 **Art. 4.º** O Poder Executivo regulamentará a presente Lei.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

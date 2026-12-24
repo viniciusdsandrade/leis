@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.805, de 26 de março de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.805, DE 26 DE MARÇO DE 2024.
 
 INCLUI, no Calendário Oficial de Eventos do Estado do Amazonas, o Bloco da Maizena realizado no município de Manacapuru.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** Fica incluído, no Calendário Oficial de Eventos do Estado do Amazonas, o Bloco da Maizena realizado toda terça-feira de carnaval no município de Manacapuru, no Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

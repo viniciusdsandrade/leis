@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.937 , DE 30 DE NOVEMBRO DE 2016. Modifica a natureza jurídica da Empresa Pública EMATER para Autarquia passando a denominar-se Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER/RO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.802, de 03 de abril de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.802, DE 3 DE ABRIL DE 2019.
 
 ALTERA a Lei n. 3.633, de 29 de junho de 2011, que “INSTITUI no âmbito do Estado do Amazonas, o Cadastro para o bloqueio do recebimento de ligações de telemarketing” e dá outras providências.
@@ -35,5 +33,3 @@ LEI:
 **§ 4.º** O usuário que receber ligações telefônicas, mensagens de texto ou outros tipos que façam uso da internet, após os 30 (trinta) dias da data do ingresso no cadastro, deverá registrar a ocorrência do fato junto ao PROCON/AM, informando o dia, horário, nome do atendente e do estabelecimento ou serviço divulgado, a fim de que sejam tomadas as medidas cabíveis. ”
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

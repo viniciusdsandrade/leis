@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 222, DE 28 DE DEZEMBRO DE 1999. Acrescenta o § 3° ao Art. 51, da Lei Complementar n° 67, de 09 de dezembro de 1992.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço Assembléia Legislativa decreta e eu sanciono a seguinte Lei saber que a Complementar:

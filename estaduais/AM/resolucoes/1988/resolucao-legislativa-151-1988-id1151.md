@@ -32,5 +32,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 4º** - Respeitado o disposto no art. 1º, esta Resolução Legislativa entrará em vigor na data de sua publicação.
 
 CREDENCIADO GRATIFICAÇÃO MENSAL CZ$ 1,00 JORNALISTA CINEGRATISTA 25.000,00 18.000,00
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.711, de 17 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.711, DE 17 DE JULHO DE 2025.
 
 DISPÕE sobre a conservação do peixe-boi-da Amazônia (Trichechus inunguis).
@@ -56,5 +54,3 @@ III – adotar medidas de proteção em áreas prioritárias, como reservas ambi
 IV – proteger os recursos hídricos essenciais para a sobrevivência da espécie, em conformidade com o Código Florestal (Lei Federal nº 12.651/2012).
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

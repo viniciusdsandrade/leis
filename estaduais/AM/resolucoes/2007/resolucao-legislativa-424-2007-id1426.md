@@ -28,5 +28,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Art. 2º** - Revogam-se todos os dispositivos regimentais que fazem menção às reuniões secretas, devendo o 1º Secretário da Mesa Diretora providenciar a efetivação desta medida, consoante a retirada do texto da Resolução Legislativa nº 312, de 31 de outubro de 2001, dos dispositivos prejudicados pelo vigor desta Resolução.
 
 **Art. 3º** - Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

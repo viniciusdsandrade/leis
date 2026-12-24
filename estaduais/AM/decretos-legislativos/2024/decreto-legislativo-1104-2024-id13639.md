@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.104, de 13 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1.104, DE 13 DE DEZEMBRO DE 2024.
 
 APROVA a indicação do nome que especifica para composição do Conselho Permanente de Justificação do Corpo de Bombeiros Militar do Amazonas.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Fica aprovada a indicação do nome do Major QOABM Hernando Clóvis Batista Fernandes, para exercer a função de 1º Membro do Conselho Permanente de Justificação do Corpo de Bombeiros Militar do Amazonas, integrante da Corregedoria-Geral do Sistema de Segurança Pública.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação, retroagindo seus efeitos a 9 de setembro de 2024.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

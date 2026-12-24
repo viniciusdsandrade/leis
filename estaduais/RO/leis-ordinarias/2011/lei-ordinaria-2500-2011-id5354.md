@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.500, de 10 de junho de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2500, DE 10 DE JUNHO DE 2011.
 
 Estabelece diretrizes para encaminhamento de proposições ao Poder Legislativo.

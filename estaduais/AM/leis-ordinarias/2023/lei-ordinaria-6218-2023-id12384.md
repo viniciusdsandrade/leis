@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.218, de 30 de março de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.218, DE 30 DE MARÇO DE 2023.
 
 ALTERA, na forma que especifica, o artigo 4º da
@@ -28,5 +26,3 @@ D E C R E T A:
 **Art. 1º** O artigo 4º da Lei nº 5.422, de 17 de março de 2021, passa a vigorar com a seguinte redação: “Art. 4º Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, com vigência até 31 de março de 2024."
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

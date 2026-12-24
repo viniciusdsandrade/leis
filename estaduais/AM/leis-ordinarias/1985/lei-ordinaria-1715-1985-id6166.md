@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.715, de 07 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1715 de 07/11/1985
 
 DISPÕE sobre o Quadro de Pessoal Estatutário da Secretaria de Estado do Planejamento e Coordenação Geral e dá outras providências. (VETO PARCIAL – Vetado o art. 4º desta Lei).

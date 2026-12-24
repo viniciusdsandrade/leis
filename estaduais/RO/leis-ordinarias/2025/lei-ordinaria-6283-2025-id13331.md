@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 223 Disponibilização: 26/11/2025 Publicação: 26/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.283, DE 26 DE NOVEMBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Fundo Previdenciário Capitalizado do Iperon - Funprecap, e crédito adicional suplementar por anulação, em favor da unidade orçamentária Tribunal de Contas do Estado de Rondônia - TCE-RO, até o valor de R$ 15.201.458,12.
@@ -37,8 +35,6 @@ Rondônia, 26 de novembro de 2025; 204° da Independência e 137° da República
 
 RADUAN MIGUEL FILHO Governador em exercício
 
-Lei N° 6.283, DE 26 DE NOVEMBRO DE 2025. (0066797820) SEI 0035.005000/2025-65 / pg. 1
-
 ## ANEXO I
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso FUNDO PREVIDENCIÁRIO CAPITALIZADO DO 15.201.458,12 IPERON - FUNPRECAP REALIZAR PAGAMENTOS 14.025.09.272.1019.2030 DE APOSENTADORIA E 319001 2.800.0 6.368.133,31 PENSÕES 319003 2.800.0 8.833.324,81 TOTAL R$ 15.201.458,12
@@ -51,12 +47,4 @@ CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Rec
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso TRIBUNAL DE CONTAS DO ESTADO DE RONDÔNIA - 15.201.458,12 TCE-RO REALIZAR PAGAMENTOS 02.001.09.272.1019.2854 DE APOSENTADORIA E 319001 2.800.0 6.368.133,31 PENSÕES 319003 2.800.0 8.833.324,81 TOTAL R$ 15.201.458,12
 
-Lei N° 6.283, DE 26 DE NOVEMBRO DE 2025. (0066797820) SEI 0035.005000/2025-65 / pg. 2
-
 Documento assinado eletronicamente por Raduan Miguel Filho, Governador em Exercício, em 26/11/2025, às 16:02, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066797820 e o código CRC 407324D9.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.005000/2025-65 SEI nº 0066797820
-
-Lei N° 6.283, DE 26 DE NOVEMBRO DE 2025. (0066797820) SEI 0035.005000/2025-65 / pg. 3

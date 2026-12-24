@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.735, de 30 de março de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3735 de 30/03/2012
 
 DISPÕE sobre incentivos fiscais nas operações com dispositivo de cristal líquido produzido na Zona Franca de Manaus e empregado no processo de fabricação de televisor, e dá outras providências.

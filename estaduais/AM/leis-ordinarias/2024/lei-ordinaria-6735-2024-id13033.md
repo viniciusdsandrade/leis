@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.735, de 05 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.735, DE 5 DE JANEIRO DE 2024.
 
 ALTERA, na forma que especifica, a Lei nº 5.519, de 30 de junho de 2021, que “Dispõe sobre a Proteção Integral aos Direito do Estudante Atleta”.
@@ -42,5 +40,3 @@ VII – participação em atividades acadêmicas e extracurriculares que possam 
 **Art. 4º-A.** A instituição de ensino deverá fornecer ao estudante uma declaração comprovando sua participação na delegação esportiva, a fim de que possa ser apresentada, quando necessário, como justificativa para a ausência nas atividades acadêmicas.” (NR).
 
 **Art. 2º** Esta Lei entra em vigor com a sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

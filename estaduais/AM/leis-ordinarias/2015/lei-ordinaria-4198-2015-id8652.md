@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.198, de 23 de julho de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4198 de 23/07/2015
 
 DISPÕE sobre a afixação de cartazes nas casas lotéricas do Estado do Amazonas proibindo a venda à criança ou ao adolescente de bilhetes lotéricos equivalentes, e dá outras providências.
@@ -26,5 +24,3 @@ DISPÕE sobre a afixação de cartazes nas casas lotéricas do Estado do Amazona
 **Art. 3º** - O texto do cartaz deverá ser escrito com letras maiúsculas e exposto em local visível ao público, possibilitando sua leitura e visualização a distância.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -40,7 +40,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **§ 3º.** Quando não for possível a publicação do Diário Eletrônico, por motivo de força maior, ela poderá ser realizada no Diário Oficial do Estado de Rondônia, até a efetiva regularização dos motivos de impedimento da publicação, sendo obrigatória a divulgação dessa medida no sítio eletrônico da Defensoria Pública do Estado de Rondônia (www.defensoria.ro.def.br).
 
-**Art. 4º.** Após a publicação do Diário Oficial Eletrônico da Defensoria Pública do Estado de Rondônia, os atos não poderão sofrer modificações ou supressões. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4435209&infr… 1/2
+**Art. 4º.** Após a publicação do Diário Oficial Eletrônico da Defensoria Pública do Estado de Rondônia, os atos não poderão sofrer modificações ou supressões.
 
 **Parágrafo único.** Eventuais retificações dos atos deverão constar de nova publicação.
 
@@ -53,9 +53,3 @@ Palácio do Governo do Estado de Rondônia, em 28 de novembro de 2018, 131º da 
 DANIEL PEREIRA Governador
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 28/11/2018, às 16:04, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3858556 e o código CRC 3F1FD070.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.443928/2018-72 SEI nº 3858556
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4435209&infr… 2/2

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.833, de 03 de abril de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.833, DE 3 DE ABRIL DE 2024.
 
 RECONHECE a pesca esportiva como modalidade esportiva e de relevante interesse econômico e cultural para o Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** Para fins do disposto nesta Lei, considera-se pesca esportiva como a pesca amadora para fins de turismo e/ou desporto, praticada na modalidade pesque e solte, na qual o recurso pesqueiro capturado é devolvido vivo ao ambiente de captura.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

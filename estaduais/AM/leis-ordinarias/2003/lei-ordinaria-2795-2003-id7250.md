@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.795, de 07 de maio de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2795 de 07/05/2003
 
 DISPÕE sobre a Revisão da Remuneração da Magistratura do Estado do Amazonas e dá outras providências.
@@ -30,5 +28,3 @@ DISPÕE sobre a Revisão da Remuneração da Magistratura do Estado do Amazonas 
 **Art. 4º** - Na implementação desta Lei deverá ser observado rigorosamente o disposto no art. 169 da Constituição Federal e nas normas pertinentes instituídas pela Lei Complementar nº 101, de 04 de maio de 2000 (Lei de Responsabilidade Fiscal).
 
 **Art. 5º** - Esta Lei entra em vigor na data de sua publicação, com efeitos retroagidos a 1º de abril de 2003, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -44,7 +44,7 @@ V - promover ações de qualificação e capacitação voltadas para o desenvolv
 
 **§ 1º.** O Diretor-Geral da Escola será membro vitalício do Ministério Público do Estado de Rondônia, sendo substituído, em suas ausências, férias, licenças e impedimentos, por outro membro vitalício designado pelo Procurador-Geral.
 
-**§ 2º.** O membro designado para a função de Diretor-Geral fará jus ao recebimento de gratificação, conforme regulamentação própria. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7825263&infr.…. 1/3
+**§ 2º.** O membro designado para a função de Diretor-Geral fará jus ao recebimento de gratificação, conforme regulamentação própria.
 
 **Art. 5º.** Constituem recursos da Escola Superior do Ministério Público do Estado de Rondônia:
 
@@ -68,6 +68,6 @@ IV - recursos decorrentes de convênios, contratos, acordos e ajustes firmados c
 
 **Art. 10.** A Escola Superior do Ministério Público do Estado de Rondônia, a partir de sua instalação por ato da Procuradoria-Geral de Justiça, será a sucessora dos direitos, obrigações, deveres, receitas, estrutura material e de pessoal, bem como do acervo técnico e documental do Centro de Estudos e Aperfeiçoamento Funcional - CEAF.
 
-**Art. 11.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 16 de julho de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador seil a Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/07/2019, às 18:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6863559 e o código CRC 3B90F2B6. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7825263&infr... 2/3
+**Art. 11.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 16 de julho de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador seil a Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/07/2019, às 18:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1º e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletrônica
 
-SEl n° 6863559 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.290468/2019-54 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=7825263&infr... 3/3
+SEl n° 6863559 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo n° 0005.290468/2019-54

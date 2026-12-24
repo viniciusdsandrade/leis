@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 216 Disponibilização: 14/11/2025 Publicação: 13/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.235, DE 13 DE NOVEMBRO DE 2025.
 
 Altera dispositivo da Lei n° 5.982, de 29 de janeiro de 2025.
@@ -38,9 +36,3 @@ Rondônia, 13 de novembro de 2025; 204° da Independência e 137° da República
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 13/11/2025, às 18:48, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066448303 e o código CRC 8D420479.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004761/2024-19 SEI nº 0066448303
-
-Lei N° 6.235, DE 13 DE NOVEMBRO DE 2025. (0066448303) SEI 0035.004761/2024-19 / pg. 1

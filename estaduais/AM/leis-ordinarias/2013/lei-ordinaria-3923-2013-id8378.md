@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.923, de 16 de agosto de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3923 de 16/08/2013
 
 ALTERA, na forma que especifica, a Lei n. 3.626, de 1.º de junho de 2011, que “RATIFICA o Protocolo de Intenções, celebrado entre o Estado do Amazonas e os Municípios de Amaturá, Atalaia do Norte, Benjamin Constant, Fonte Boa, Jutaí, Santo Antônio do Içá, São Paulo de Olivença, Tabatinga e Tonantins, e dá outras providências.”, e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.965 , DE 23 DE DEZEMBRO DE 2016. Dispõe sobre aporte de capital à Companhia de Mineração de Rondônia - CMR. O VICE-GOVERNADOR DO ESTADO DE RONDÔNIA, no exercício do cargo de Governador do Estado de Rondônia: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°.** Fica o Poder Executivo autorizado a efetuar aporte de capital, nos moldes do artigo 26, da

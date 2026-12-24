@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.527, de 28 de julho de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3527 de 28/07/2010
 
 DISPÕE sobre as concessões florestais nas unidades de conservação de uso sustentável denominadas Florestas Estaduais-Florestas, objetivando o uso múltiplo sustentável dos recursos florestais e serviços ambientais, a pesquisa científica e o desenvolvimento sustentável de comunidades tradicionais, e dá outras providências. (De autoria do Poder Executivo)

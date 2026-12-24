@@ -19,8 +19,6 @@ ESTADO DO PIAUÍ PODER LEGISLATIVO
 
 ANO XII - N° 240 - Teresina(PI), 22 de dezembro de 2020. Diário da Assembleia 5
 
-ESTADO DO PIAUÍ
-
 6 Diário da Assembleia PODER LEGISLATIVO
 
 ANO XII - N° 240 - Teresina(PI), 22 de dezembro de 2020.

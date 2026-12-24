@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 19/12/2023 Publicação: 18/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.689, DE 18 DE DEZEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 1.499.749,84, e crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 2.068.311,23, em favor da unidade orçamentária Fundo Estadual de Saúde - FES.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -58,7 +56,3 @@ Código Especificação Tipo de Valor
 REMUNERAÇÃO DE DEPÓSITOS 13210101 A 1.659.0 2.068.311,23 BANCÁRIOS - PRINCIPAL TOTAL R$ 2.068.311,23
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/12/2023, às 16:51, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044548604 e o código CRC 9FC24D57.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003526/2023-49 SEI nº 0044548604

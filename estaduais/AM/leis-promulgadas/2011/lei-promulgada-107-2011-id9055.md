@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 107, de 14 de dezembro de 2011
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 107 de 14/12/2011
 
 DISPÕE sobre a rotulagem de produtos que venham a ter peso ou tamanho reduzido e estabelece procedimentos a serem adotados nesses casos.

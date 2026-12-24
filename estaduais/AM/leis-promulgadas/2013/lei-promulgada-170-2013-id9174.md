@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 170, de 30 de agosto de 2013
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 170 de 30/08/2013
 
 DISPÕE sobre a regulamentação da reprodução e eliminação da vida de cães e gatos e dá outras providências.

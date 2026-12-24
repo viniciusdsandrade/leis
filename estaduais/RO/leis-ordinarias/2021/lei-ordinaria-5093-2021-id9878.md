@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 170 Disponibilização: 24/08/2021 Publicação: 24/08/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.093, DE 24 DE AGOSTO DE 2021. Dispõe sobre a Política Estadual de Turismo e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -41,7 +39,7 @@ IV - produto turístico: conjunto de atrativos, equipamentos, bens e serviços t
 
 V - trade turístico: organizações privadas e públicas atuantes nos diversos segmentos turísticos.
 
-**Parágrafo único.** O desenvolvimento das potencialidades turísticas da região deve gerar movimentação econômica, trabalho, emprego, renda e receitas públicas. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22377076&in… 1/6
+**Parágrafo único.** O desenvolvimento das potencialidades turísticas da região deve gerar movimentação econômica, trabalho, emprego, renda e receitas públicas.
 
 #### CAPÍTULO II DA POLÍTICA ESTADUAL DE TURISMO
 
@@ -79,8 +77,6 @@ VIII - incentivar a prática de turismo sustentável nas áreas naturais, atrav�
 
 IX - envolver as comunidades e populações tradicionais e indígenas no desenvolvimento sustentável da atividade turística, objetivando a promoção e melhoria da qualidade de vida e preservação da identidade natural desse corpo social;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22377076&in… 2/6
-
 X - estimular a integração das atividades turísticas por meio de parcerias com agentes públicos e privados;
 
 XI - orientar e transmitir informações ao guias de turismo e empresas do segmento, devidamente cadastrados no Cadastro de Prestadores de Serviços Turísticos do Ministério do Turismo - CADASTUR;
@@ -114,8 +110,6 @@ XXIV - colaborar na implantação de sinalização turística informativa, educa
 XXV - articular e acompanhar os órgãos competentes para a melhoria da infraestrutura turística .
 
 ##### Seção II Dos Instrumentos da Política Estadual de Turismo
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22377076&in… 3/6
 
 **Art. 6°** São instrumentos da Política Estadual de Turismo:
 
@@ -157,7 +151,7 @@ X - o cadastro, estatística e monitoramento.
 
 #### CAPÍTULO IV DA DESCENTRALIZAÇÃO E DA REGIONALIZAÇÃO DO TURISMO NO ESTADO
 
-**Art. 10.** O Estado promoverá o desenvolvimento sustentável, participativo e integrado do turismo através de instrumentos de descentralização, regionalização e fortalecimento da atuação dos Municípios. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22377076&in… 4/6
+**Art. 10.** O Estado promoverá o desenvolvimento sustentável, participativo e integrado do turismo através de instrumentos de descentralização, regionalização e fortalecimento da atuação dos Municípios.
 
 **Art. 11.** A descentralização do turismo objetiva:
 
@@ -193,12 +187,6 @@ Decreto governamental, desde que atendidos os critérios do Programa de Regional
 
 Palácio do Governo do Estado de Rondônia, em 24 de agosto de 2021, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22377076&in… 5/6
+MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 24/08/2021, às 11:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0020127215 e o código CRC 6468EB96.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0038.430387/2020-50 SEI nº 0020127215
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22377076&in… 6/6

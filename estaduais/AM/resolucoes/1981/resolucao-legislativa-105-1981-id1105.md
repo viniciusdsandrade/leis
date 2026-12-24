@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 105, de 28 de maio de 1981
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 105 de 28/05/1981
 
 INSTITUI a Medalha do Mérito Legislativo “RUY ARAÚJO” e dá outras providências.
@@ -26,5 +24,3 @@ A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do queestabele
 Parágrafo Único – A concessão da referida Comenda será regulamentada no prazo de trinta (30) dias.
 
 **Art. 2º** - Esta Resolução Legislativa entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, em Manaus, 19 de maio de 1981.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

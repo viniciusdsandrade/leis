@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.407, de 15 de julho de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3407 de 15/07/2009
 
 ALTERA, na forma que especifica, a Lei n.º 3.373, de 25 de maio de 2009, que “AUTORIZA o Poder Executivo a contratar financiamento de crédito junto ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES, e dá outras providências”.
@@ -28,5 +26,3 @@ ALTERA, na forma que especifica, a Lei n.º 3.373, de 25 de maio de 2009, que �
 **Art. 3.º** O Poder Executivo promoverá, por meio da Casa Civil, no prazo de trinta dias, a republicação da Lei n.º 3.373, de 25 de maio de 2009, com texto consolidado em face das disposições desta Lei.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação, retroagindo seus efeitos a 25 de maio de 2009.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

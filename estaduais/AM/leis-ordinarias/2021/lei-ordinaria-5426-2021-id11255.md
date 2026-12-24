@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.426, de 24 de março de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.426, DE 24 DE MARÇO DE 2021.
 
 ALTERA a redação do § 6.º do art. 110 da Lei n. 5.106, de janeiro de 2020.
@@ -27,5 +25,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **§ 6.º** Fica instituída a gratuidade para pessoas com deficiência e meia-entrada para seu acompanhante nos eventos, em salas de cinema, em espetáculos de teatro e circo, em museus, parques e eventos educativos, esportivos, de lazer, culturais e similares, conforme impresso no art. 16, da Lei n. 241 , de 27 de março de 2015.” (NR)
 
 **Art. 2.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 319, de 4 de maio de 2010
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 319, DE 4 DE MAIO DE 2010.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Desembargador Gabriel Marques de Carvalho.

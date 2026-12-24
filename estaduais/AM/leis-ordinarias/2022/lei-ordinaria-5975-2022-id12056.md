@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.975, de 13 de julho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5975, DE 13 DE JULHO DE 2022.
 
 DECLARA o Festejo de Santo Antônio de Borba como Patrimônio Cultural de Natureza Imaterial do Estado do Amazonas.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** Para fins do disposto nesta Lei, o Poder Executivo do Estado do Amazonas procederá aos registros necessários nos livros dos órgãos competentes, nos termos da legislação pertinente.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

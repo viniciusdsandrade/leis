@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.950, de 20 de abril de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2950 de 20/04/2005
 
 MODIFICA os artigos 7º e 8º da Lei nº 2.827, de 29 de setembro de 2003.

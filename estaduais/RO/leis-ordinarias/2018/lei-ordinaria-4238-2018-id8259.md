@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.238 , DE 27 DE MARÇO DE 2018. Dá nova redação ao parágrafo único do artigo 1° da Lei n° 2.721, de 20 de abril de 2012, que "Cria o Fundo Estadual de Defesa do Consumidor - FUNDEC.".
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei: Art. I°. O parágrafo único do artigo 1" da Lei n° 2.721, de 20 de abril de 2012, que "Cria o Fundo Estadual de Defesa do Consumidor - FUNDECi passa a vigorar com a seguinte redação: "Art. 1°.

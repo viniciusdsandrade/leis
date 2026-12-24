@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.536, de 24 de maio de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2536 de 24/05/1999
 
 REDUZ alíquota do ICMS incidente sobre operações com veículos automotores e dá outras providências.
@@ -24,5 +22,3 @@ REDUZ alíquota do ICMS incidente sobre operações com veículos automotores e 
 **Art. 2º** - A presente Lei será regulamentada por ato do Chefe do Poder Executivo.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º de maio de 1999.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

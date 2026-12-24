@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 840, de 28 de outubro de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 840 , DE 28 DE OUTUBRO DE 1999.
 
 Altera o Artigo Io da Lei n° 798, de 30 de março de 1999, que autoriza o Poder Executivo a isentar da cobrança de taxas para emissão de Carteira de Identidade.

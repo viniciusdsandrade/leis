@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 'rxr.'
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1399, DE 16 DE SETEMBRO DE 2004.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Proje to de Lei que "Proíbe a permanência e a movimentação de animais ferozes em locais públicos ou de uso comum".

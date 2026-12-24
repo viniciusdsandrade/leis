@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.510, de 21 de maio de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3510 de 21/05/2010
 
 INSTITUI o PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos Servidores da Administração Direta, Fundações e Autarquias do Governo do Estado do Amazonas. (Republicada no D.Of. nº 31.841 de 27.05.10) (De autoria do Poder Executivo)

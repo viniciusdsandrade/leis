@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.002, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.002, DE 11 DE NOVEMBRO DE 2019.
 
 DISPÕE sobre a obrigatoriedade de fixação de cartazes, em todos os estabelecimentos que comercializem passagens aéreas no Estado do Amazonas, com informações de inteiro teor dos artigos 27 e 28, da Resolução da ANAC n. 280, de 11 de julho de 2013.
@@ -36,5 +34,3 @@ Lei Federal n. 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor
 **Art. 4.º** Caberá aos órgãos de Proteção e Defesa do Consumidor do Estado do Amazonas a fiscalização para o cumprimento das disposições desta Lei e a aplicação das sanções previstas em lei.
 
 **Art. 5.º** Esta Lei entra e vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

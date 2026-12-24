@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.234, de 31 de dezembro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2234, DE 31 DE DEZEMBRO DE 2009.
 
 Regulamenta as promoções de gêneros alimentícios, no que diz respeito ao prazo de validade dos produtos.

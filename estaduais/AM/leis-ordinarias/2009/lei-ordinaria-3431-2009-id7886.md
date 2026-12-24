@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.431, de 15 de setembro de 2009
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3431 de 15/09/2009
 
 FIXA o efetivo do Corpo de Bombeiros Militar do Estado do Amazonas, e dá outras providências.
@@ -26,5 +24,3 @@ FIXA o efetivo do Corpo de Bombeiros Militar do Estado do Amazonas, e dá outras
 **Art. 3.º** As despesas decorrentes da execução desta Lei correrão à conta das dotações próprias consignadas no orçamento do Poder Executivo para o Corpo de Bombeiros Militar do Estado do Amazonas.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

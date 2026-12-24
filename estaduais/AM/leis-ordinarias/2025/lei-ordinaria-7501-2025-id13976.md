@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.501, de 16 de maio de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.501, DE 16 DE MAIO DE 2025.
 
 INSTITUI o Dia Estadual de Conscientização e Combate à Violência contra a Advocacia.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3º** Durante o dia 11 de março poderá ser desenvolvidas ações para a conscientização da população, com o apoio da Ordem dos Advogados do Brasil Seccional Amazonas, bem como outras instituições que apoiem a causa, por meio de procedimentos informativos, educativos, palestras, audiências públicas, seminários conferências e a produção de material explicativo, online e/ou impresso, que atinja os objetivos propostos no artigo 2º desta Lei.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

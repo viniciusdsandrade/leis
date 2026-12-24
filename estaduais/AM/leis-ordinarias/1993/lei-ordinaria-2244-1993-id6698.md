@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.244, de 30 de setembro de 1993
 
-PODER LEGISLATIVO
-
 LEI Nº 2244 de 30/09/1993
 
 DISPÕE sobre a administração do Banco do Estado do Amazonas S/A, autoriza a alienação de ações pertencentes ao Estado e dá outras providências

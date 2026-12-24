@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO Nº 1302, DE 6 DE OUTUBRO DE 2021. Concede a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao Professor Moisés José Rosa Souza.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14 do Regimento Interno e do Decreto Legislativo nº 733, de 24 de outubro de 2017, promulga o seguinte Decreto Legislativo:

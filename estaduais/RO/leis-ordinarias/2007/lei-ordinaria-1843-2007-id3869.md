@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1843, DE 28 DE DEZEMBRO DE 2007. Dispõe sobre o critério para concessão de incentivos fiscais, tributários, logísticos, estruturais e locacionais às empresas envolvidas direta ou indiretamente na construção das usinas do Rio Madeira.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

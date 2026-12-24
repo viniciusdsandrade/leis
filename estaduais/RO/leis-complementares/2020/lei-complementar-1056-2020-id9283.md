@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 38 Disponibilização: 28/02/2020 Publicação: 28/02/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR Nº 1.056 DE 26 DE FEVEREIRO DE 2020.
 
 Estabelece a Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia.
@@ -66,7 +64,7 @@ II – Órgãos de Natureza Administrativa:
 
 1. Secretaria Geral;
 
-2. Advocacia Geral; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&i… 1/69
+2. Advocacia Geral;
 
 3. Controladoria Geral;
 
@@ -122,9 +120,7 @@ II – Órgãos de Natureza Administrativa:
 
 #### CAPÍTULO III DOS ÓRGÃOS DA ESTRUTURA ORGANIZACIONAL
 
-**Art. 5º** Os Órgãos e suas unidades descritos no artigo 2º desta Lei Complementar estão diretamente subordinados ao Presidente e aos demais membros da Mesa Diretora, respeitada a ligação vertical que se estabelece entre uns e outros https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&i… 2/69
-
-decorrentes da posição hierárquica que cada qual ocupa na Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia.
+**Art. 5º** Os Órgãos e suas unidades descritos no artigo 2º desta Lei Complementar estão diretamente subordinados ao Presidente e aos demais membros da Mesa Diretora, respeitada a ligação vertical que se estabelece entre uns e outros decorrentes da posição hierárquica que cada qual ocupa na Estrutura Organizacional Político-Administrativa da Assembleia Legislativa do Estado de Rondônia.
 
 ##### SEÇÃO I DOS ÓRGÃOS DE NATUREZA POLÍTICA
 
@@ -155,8 +151,6 @@ Anexos I e II, acrescidos daqueles a que faz menção os §§ 2º e 3º do artig
 **§ 1º** Os cargos de Assessor Parlamentar, Assessor Técnico, Assistente Parlamentar e Assistente Técnico, constantes do Anexo I, serão exercidos em 30 (trinta) códigos diferentes de remuneração, conforme Tabela 02 do Anexo III, de acordo com a natureza, os graus de complexidade, responsabilidade, habilitação profissional e as atribuições cometidas, a critério e conveniência do responsável pela indicação.
 
 **§ 2º** Dentro da cota de Gabinete Parlamentar, o Deputado tem direito à nomeação de, até, 49 (quarenta e nove) servidores mencionados no § 1º deste artigo, desde que o vencimento não seja inferior ao salário mínimo nacional vigente no país.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&i… 3/69
 
 **§ 3º** Os titulares dos Gabinetes das Vice-Presidências, das Secretarias da Mesa Diretora, das Comissões Permanentes, da Ouvidoria Parlamentar, da Corregedoria Parlamentar e da Liderança do Governo têm direito à nomeação de até 15 (quinze) servidores, Assessores Técnicos e Assistentes Técnicos, dentro do valor mensal estipulado, desde que preencham os requisitos exigidos para o exercício do cargo.
 
@@ -210,8 +204,6 @@ XX – declaração de cumprimento da Lei Complementar Federal nº 135, 4 de jun
 
 **§ 3º** A exoneração de servidor ocupante de cargo de natureza comissionada efetivar-se-á no dia útil seguinte ao protocolo do respectivo pedido junto à Superintendência de Recursos Humanos.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&i… 4/69
-
 **§ 4º** Em caso de exoneração, seguida de nova investidura, em cargo de natureza comissionada, em período não superior a 30 (trinta) dias, não será devida a respectiva rescisão, visto não restar configurada a cessação do vínculo para fins de direito ao recebimento de verbas rescisórias.
 
 **Art. 14.** A movimentação de servidores ocupantes dos cargos de provimento em comissão, de que trata o artigo 12 desta Lei Complementar, poderá ocorrer por meio da relotação apenas entre os Órgãos de Natureza Política, inclusive para escritórios de representação parlamentar, com ou sem alteração no nível de remuneração, por ato firmado pelo Secretário-Geral, mediante solicitação formal das autoridades descritas no artigo 12 desta Lei Complementar.
@@ -250,8 +242,6 @@ IV – aviso e/ou extrato de férias.
 
 **§ 3º** Poderão ser estabelecidos, mediante ato editado pelo Secretário-Geral, horários corridos e diferenciados nas unidades administrativas, conforme a conveniência e oportunidade do serviço público.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&i… 5/69
-
 **§ 4º** A jornada dos servidores lotados nos Gabinetes dos Parlamentares e nos seus escritórios nos municípios será cumprida conforme estabelecido pelo Deputado titular, desde que observada a carga horária mínima especificada no caput deste artigo.
 
 **§ 5º** Em razão da natureza jurídica dos cargos de provimento em comissão, os seus ocupantes não farão jus ao recebimento de horas extraordinárias, considerando-se integral a jornada trabalho diária.
@@ -286,7 +276,7 @@ Lei Complementar será estabelecido por Resolução.
 
 **Art. 24.** Os servidores investidos nos cargos comissionados, de que trata a presente Lei Complementar, submetem-se ao Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, no que couber.
 
-**Art. 25.** As férias do servidor agregado, lotado na Secretaria de Segurança Institucional, serão elaboradas pelo órgão de origem, que comunicará à Assembleia Legislativa para fins de controle. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&i… 6/69
+**Art. 25.** As férias do servidor agregado, lotado na Secretaria de Segurança Institucional, serão elaboradas pelo órgão de origem, que comunicará à Assembleia Legislativa para fins de controle.
 
 **Art. 26.** Fica a Mesa Diretora autorizada a instalar extensões da Escola do Legislativo, nos Municípios Polos de Referência Regionais, discriminados nos incisos II a X do § 1º do artigo 1º da Lei Complementar nº 414, de 28 de dezembro de 2007, que estabelece as Regiões de Planejamento e Gestão para o Estado de Rondônia.
 
@@ -332,7 +322,7 @@ b) ter acesso e trânsito livre em qualquer recinto público ou privado dentro d
 
 c) o uso privativo do emblema de uniformes operacionais e de identidade própria da Polícia Legislativa.
 
-**§ 3º** O Agente de Segurança e o Agente de Polícia Legislativa, em efetivo exercício na Polícia Legislativa, portarão carteira de identificação funcional, com fé pública, válida como documento de identidade civil. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&i… 7/69
+**§ 3º** O Agente de Segurança e o Agente de Polícia Legislativa, em efetivo exercício na Polícia Legislativa, portarão carteira de identificação funcional, com fé pública, válida como documento de identidade civil.
 
 **§ 4º** Os servidores que não se enquadram na qualidade de Agente de Segurança e o Agente de Polícia Legislativa poderão, a critério do Secretário de Segurança Institucional, portar carteira de identificação funcional provisória, que deverá ser devolvida quando dos seus desligamentos com o setor, e sua renovação dependerá da circunstância do servidor não estar indiciado em inquérito policial ou termo circunstanciado, tampouco respondendo a processo criminal pela prática de infração penal ou a inquérito administrativo disciplinar.
 
@@ -377,8 +367,6 @@ Unidade Política Cargo Código Quant.
 GABINETE DA Chefe de Gabinete da DAG-01 1 PRESIDÊNCIA Presidência
 
 Assessor Executivo DAG-02 1
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&i… 8/69
 
 Secretária de Apoio DAG-03 3
 
@@ -426,7 +414,7 @@ TABELA 04 GABINETES DAS SECRETARIAS DA MESA DIRETORA
 
 Unidade Política Cargo Código Quant.
 
-GABINETE DA 1ª Chefe de Gabinete da 1ª DAG-02 1 SECRETARIA Secretaria https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&i… 9/69
+GABINETE DA 1ª Chefe de Gabinete da 1ª DAG-02 1 SECRETARIA Secretaria
 
 Secretária de Apoio DAG-03 1
 
@@ -482,8 +470,6 @@ Unidade Política Cargo Código Quant.
 
 GABINETE DA Assessor Técnico AT 01-30 § 3º do art. LIDERANÇA DO 12
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 10/69
-
 GOVERNO Assistente Técnico AST 01-30
 
 TABELA 06 GABINETES DOS PARLAMENTARES
@@ -524,7 +510,7 @@ Assessor Técnico AT 01-30 GABINETE DA
 
 PARLAMENTAR Assistente Técnico AST 01-30
 
-TABELA 09 ASSESSORIA MILITAR https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 11/69
+TABELA 09 ASSESSORIA MILITAR
 
 Cargo Código Quant.
 
@@ -564,8 +550,6 @@ Assessor AS 01-07 2
 
 Assessor Especial AE 01-05 2
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 12/69
-
 GABINETE DO ADVOGADO Advogado Geral Adjunto DAS-03 1 GERAL ADJUNTO
 
 Consultor Jurídico do DAS-04 2 Gabinete
@@ -600,8 +584,6 @@ Assessor Especial AE 01-05 4
 
 Diretor de Departamento DAS-05 1 Legislativo DEPARTAMENTO LEGISLATIVO Assessor AS 01-07 3
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 13/69
-
 DIVISÃO DE EXPEDIENTE E Chefe de Divisão de DAS-06 1 CONTROLE Expediente e Controle
 
 Assessor AS 01-07 1
@@ -631,8 +613,6 @@ TABELA 05 SECRETARIA DE FISCALIZAÇÃO E CONTROLE EXTERNO
 Unidade Administrativa Cargo Código Quant.
 
 SECRETARIA DE Secretário de Fiscalização e DAS-02 1 FISCALIZAÇÃO E Controle Externo CONTROLE EXTERNO
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 14/69
 
 Assessor AS 01-07 4
 
@@ -665,8 +645,6 @@ DEPARTAMENTO DE Diretor de Departamento DAS-05 1 PLANEJAMENTO E ACOMPANHAMENTO O
 Chefe de Divisão de Acompanhamento DIVISÃO DAS-06 1 Orçamentário e Informações ACOMPANHAMENTO Gerenciais ORÇAMENTÁRIO E INFORMAÇÕES GERENCIAIS Assessor AS 01-07 1
 
 DIVISÃO DE EXECUÇÃO Chefe de Divisão de Execução DAS-06 1 ORÇAMENTÁRIA Orçamentária
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 15/69
 
 Assessor AS 01-07 1
 
@@ -702,8 +680,6 @@ GERÊNCIA DE Gerente de Assessoramento e ASSESSORAMENTO E Acompanhamento de Emen
 
 EMENDAS PARLAMENTARES
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 16/69
-
 Assessor AS 01-07 3
 
 TABELA 10 SECRETARIA DE SEGURANÇA INSTITUCIONAL
@@ -727,8 +703,6 @@ Assessor AS 01-07 1
 Diretor de Departamento de Segurança Legislativa do DAS-05 1 DEPARTAMENTO DE SEGURANÇA LEGISLATIVA Interior DO INTERIOR Assessor AS 01-07 1
 
 Superintendente de Assuntos DAS-03 1 Estratégicos SUPERINTENDÊNCIA DE ASSUNTOS ESTRATÉGICOS Assessor AS 01-07 1
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 17/69
 
 TABELA 11 CORREGEDORIA GERAL
 
@@ -770,8 +744,6 @@ GABINETE DO DIRETOR Diretor Geral DAS-02 1 GERAL
 
 Assessor AS 01-07 5
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 18/69
-
 Assessor Especial AE 01-05 4
 
 Assessor de Planejamento e AS-04 1 Avaliação
@@ -802,8 +774,6 @@ DEPARTAMENTO DE Diretor de Departamento de DAS-05 1 COMPRAS Compras
 
 Assessor AS 01-07 1
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 19/69
-
 Presidente da Comissão DAS-05 1 Permanente de Licitação
 
 Presidente da Comissão DAS-05 1 Permanente de Pregão
@@ -832,8 +802,6 @@ TABELA 16 SUPERINTENDÊNCIA DE FINANÇAS
 
 Unidade Administrativa Cargo Código Quant.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 20/69
-
 GABINETE DO Superintendente de Finanças DAS-03 1 SUPERINTENDENTE DE FINANÇAS Assessor AS 01-07 2
 
 Assessor Especial AE 01-05 4
@@ -857,8 +825,6 @@ Superintendente de DAS-03 1 Tecnologia da Informação GABINETE DO SUPERINTENDEN
 Assessor Especial AE 01-05 4
 
 Diretor do Departamento de Infraestrutura e Suporte DAS-05 1 DEPARTAMENTO DE Operacional INFRAESTRUTURA E SUPORTE OPERACIONAL Assessor AS 01-07 1
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 21/69
 
 DIVISÃO DE Chefe de Divisão de DAS-06 1 INFRAESTRUTURA DE REDES Infraestrutura de Redes e E SEGURANÇA Segurança
 
@@ -892,7 +858,7 @@ TABELA 19 SUPERINTENDÊNCIA DE COMUNICAÇÃO SOCIAL
 
 Unidade Administrativa Cargo Código Quant.
 
-GABINETE DO Superintendente de DAS-03 1 SUPERINTENDENTE DE Comunicação Social https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 22/69
+GABINETE DO Superintendente de DAS-03 1 SUPERINTENDENTE DE Comunicação Social
 
 COMUNICAÇÃO SOCIAL Assessor AS 01-07 2
 
@@ -930,8 +896,6 @@ DEPARTAMENTO DE Diretor do Departamento de DAS-05 1 CERIMONIAL Cerimonial
 
 Assessor AS 01-07 2
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 23/69
-
 Assessor Especial AE 01-05 4
 
 Chefe de Divisão de Sessões DAS-06 1 DIVISÃO DE SESSÕES Solenes e Especiais SOLENES E ESPECIAIS Assessor AS 01-07 1
@@ -960,7 +924,7 @@ Chefe de Divisão de DAS-06 1 DIVISÃO DE AUTUAÇÃO Autuação Processual Inter
 
 DIVISÃO DE PROTOCOLO Chefe de Divisão de DAS-06 1 GERAL Protocolo Geral
 
-Assessor AS 01-07 1 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 24/69
+Assessor AS 01-07 1
 
 ANEXO III ESTRUTURA REMUNERATÓRIA DE CARGOS DE PROVIMENTO EM COMISSÃO DE LIVRE NOMEAÇÃO E EXONERAÇÃO DOS ÓRGÃOS DE NATUREZA POLÍTICA
 
@@ -1001,8 +965,6 @@ Código Valor (R$) AP/AT/AST/ASP
 07 792,00
 
 08 836,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 25/69
 
 Código Valor (R$) AP/AT/AST/ASP
 
@@ -1050,8 +1012,6 @@ Código Valor (R$) AP/AT/AST/ASP
 
 30 7.040,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 26/69
-
 TABELA 03 GRATIFICAÇÃO DA ASSESSORIA MILITAR
 
 Cargo Código Valor (R$)
@@ -1094,8 +1054,6 @@ AE-04 6.600,00
 
 AE-05 7.040,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 27/69
-
 TABELA 03 REMUNERAÇÃO DE CARGOS DE ASSESSORAMENTO
 
 Cargo Código Valor (R$)
@@ -1125,8 +1083,6 @@ ANEXO VI GRATIFICAÇÃO DAS COMISSÕES ADMINISTRATIVAS
 Nome da Comissão Função Valor (R$)
 
 Comissão de Acompanhamento, Presidente 1.000,00 Fiscalização e Recebimento de Engenharia Membros 800,00
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 28/69
 
 Comissão de Recebimento de Presidente 1.000,00 Materiais e Serviços
 
@@ -1174,7 +1130,7 @@ IV - elaborar relatório circunstanciado dos assuntos tratados nas visitas;
 
 V - manter o Presidente informado acerca das providências em relação aos compromissos assumidos; e
 
-VI - executar quaisquer outras atividades correlatas ao serviço e pelo Presidente determinado; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 29/69
+VI - executar quaisquer outras atividades correlatas ao serviço e pelo Presidente determinado;
 
 3. Assessor Especial da Presidência:
 
@@ -1219,8 +1175,6 @@ V - manter o Deputado informado acerca das providências em relação aos compro
 VI - executar quaisquer outras atividades correlatas ao serviço e que lhe forem designadas pelo Deputado.
 
 VI – COMISSÕES PERMANENTES As Comissões Permanentes Regimentais de caráter técnico-legislativo ou especializado, integrantes da estrutura institucional da Assembleia Legislativa, coparticipes e agentes do processo legiferante, tem por finalidade apreciar os assuntos ou proposições submetidas ao seu exame e sobre eles deliberar, assim como exercer o acompanhamento dos planos e programas governamentais e a fiscalização orçamentária do Estado no âmbito dos respectivos campos temáticos e áreas de atividades, conforme disposto no Título II, Capitulo II, Seção II, do Regimento Interno.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 30/69
 
 VII – OUVIDORIA PARLAMENTAR Ouvidoria no âmbito do Poder Legislativo, tem por objetivo assegurar, de modo permanente e eficaz, a preservação dos princípios de legalidade, moralidade e eficiência dos atos dos agentes da Administração, recebendo reclamações, denúncias, sugestões e elogios, de modo a estimular a participação do cidadão no controle e avaliação dos serviços prestados e na gestão dos recursos públicos, a qual compete:
 
@@ -1284,7 +1238,7 @@ V - fazer a segurança pessoal armada dos membros da Mesa Diretora, e com autori
 
 VI - fazer a segurança pessoal armada, dentro e fora do Estado, dos membros da família do Presidente da Assembleia Legislativa, inclusive utilizando veículos da frota orgânica da casa ou outros meios de transportes para acompanhamento;
 
-VII - controlar e informar as férias à Superintendência de Recursos Humanos da Assembleia Legislativa, e aos órgãos de origem de cada militar estadual agregado; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 31/69
+VII - controlar e informar as férias à Superintendência de Recursos Humanos da Assembleia Legislativa, e aos órgãos de origem de cada militar estadual agregado; e
 
 VIII - prestar apoio sempre que necessário ao Departamento da Polícia Legislativa. 2. Assessor Militar Especial da Secretaria de Segurança Institucional:
 
@@ -1356,8 +1310,6 @@ XIV - mandar registrar as nomeações dos servidores da Secretaria Geral;
 
 XV - prorrogar ou antecipar e encerrar o expediente, de acordo com as necessidades do serviço, desde que devidamente justificado;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 32/69
-
 XVI - convocar servidores para prestação de serviços extraordinários, quando solicitados pela Superintendência de Recursos Humanos;
 
 XVII - propor à Mesa Diretora, medidas para melhoria dos serviços administrativos;
@@ -1426,8 +1378,6 @@ XI - exercer outras atribuições pertinentes ao cargo ou que lhe forem designad
 
 I - substituir o Advogado Geral em suas ausências e impedimentos, sem a necessidade de emissão de ato formal;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 33/69
-
 II - efetuar estudos e pesquisas sobre assuntos jurídicos, elaborando parecer, orientando e propondo medidas sobre sua aplicabilidade no âmbito da Assembleia Legislativa;
 
 III - emitir pareceres técnico-jurídicos em processos administrativos da Assembleia Legislativa;
@@ -1492,8 +1442,6 @@ II - despachar com o Secretário Geral da Assembleia Legislativa e assessorá-lo
 
 III - criar condições para o exercício do controle da gestão dos recursos;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 34/69
-
 IV - sugerir ao Secretário Geral da Assembleia Legislativa a adoção de medidas que aprimorem os mecanismos de controle interno;
 
 V - requisitar, a órgão da administração interna, ou ainda a pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a Assembleia Legislativa responda, para que se manifestem ou apresentem documentos ou informações necessárias à elucidação de fato em exame no âmbito da Controladoria Geral;
@@ -1552,7 +1500,7 @@ IV - substituir o Controlador Geral nas suas ausências e impedimentos;
 
 V – outras atribuições que lhe forem delegadas dentro de sua competência. 4. Divisão de Aplicação de Normas Técnicas e Contábeis
 
-I - realizar auditoria contábil nos procedimentos de execução orçamentária e financeira expostos pela contabilidade analítica e na observância dos limites e das diretrizes estabelecidos na legislação específica; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 35/69
+I - realizar auditoria contábil nos procedimentos de execução orçamentária e financeira expostos pela contabilidade analítica e na observância dos limites e das diretrizes estabelecidos na legislação específica;
 
 II - opinar se os registros contábeis da execução orçamentária foram efetuados em obediência aos princípios fundamentais de contabilidade e se as demonstrações deles originárias refletem, adequadamente, a situação econômico-financeira do patrimônio;
 
@@ -1619,8 +1567,6 @@ V - supervisionar os lançamentos no Sistema Eletrônico de Apoio ao Processo Le
 VI - lançar no sistema eletrônico de apoio ao processo legislativo as matérias na Ordem do Dia, que estejam em condições regimentais de serem apreciadas pelo Plenário, bem como as proposições despachadas pelo Presidente às Comissões Permanentes;
 
 VII - fornecer, com presteza, à Mesa Diretora e aos Deputados, quaisquer informações sobre as atividades do Plenário;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 36/69
 
 VIII - despachar com o Secretário Geral os assuntos pertinentes aos Departamentos e Assessoria da Mesa Diretora subordinados à Secretaria Legislativa;
 
@@ -1694,8 +1640,6 @@ IX - outras atribuições inerentes ao cargo ou que lhe forem designados pelo su
 
 I - planejar, coordenar e orientar a execução de serviço de registro e revisão dos trabalhos legislativos da Assembleia Legislativa;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 37/69
-
 II - executar os serviços de taquigrafia;
 
 III - efetuar a interpretação dos apanhamentos taquigráficos, digitando o seu conteúdo e procedendo à sua revisão, bem como encaminhar à Divisão de Publicação e Anais, divisão subordinada ao Departamento de Logística - unidade pertencente à Secretaria Administrativa – as atas das sessões e/ou audiências públicas, ou qualquer outro documento taquigráfico do Plenário ou Comissões que deva ser publicado no Diário Oficial da Assembleia Legislativa;
@@ -1768,8 +1712,6 @@ IV - prestar outros serviços e informações solicitadas;
 
 V - executar quaisquer outras atividades correlatas ao serviço ou que lhe forem desindas pelo superior. 9. Divisão de Apoio às Atividades Parlamentares e sua chefia competem:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 38/69
-
 I - prestar assessoramento técnico-legislativo e consultoria temática requerida;
 
 II - elaborar proposições legislativas e emendas a projetos que forem solicitadas;
@@ -1826,8 +1768,6 @@ III – garantir o suporte para a execução dos trabalhos de seus membros e das
 
 IV – analisar quanto a sua legalidade, regularidade e adequação, os relatórios pareceres e recomendações, exarados pela Comissão, mediante despacho fundamentado, e encaminhá-lo para apreciação da Mesa Diretora;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 39/69
-
 V – planejar, dirigir, orientar, executar e coordenar a execução de atividades de fiscalização, inspeção, análise técnica e instrução, acompanhar e avaliar as atividades a serem desenvolvidas pela comissão;
 
 VI – presidir as audiências e reuniões das comissões quando convocadas;
@@ -1881,8 +1821,6 @@ II - esta divisão é diretamente ligada ao Gabinete da Secretaria Administrativ
 III - exercer outras competências inerentes ao cargo ou que lhe forem designadas pelo superior. 3. Chefe de Gabinete:
 
 I - Realizar os serviços de suporte, assessoria, planejamento, organização, coordenação;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 40/69
 
 II - controlar e fiscalizar as atividades de apoio administrativo e de pessoal lotado na Secretaria Administrativa;
 
@@ -1946,7 +1884,7 @@ X - elaborar estudos técnicos e análises sobre os assuntos que visem ao aperfe
 
 XI - executar outras tarefas correlatas. 3. Divisão de Acompanhamento Orçamentário e Informações Gerenciais e sua chefia compete:
 
-I - realizar projeções do comportamento das despesas da Assembleia Legislativa, com vistas a detectar necessidades de alterações orçamentárias e remanejamentos de recursos; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 41/69
+I - realizar projeções do comportamento das despesas da Assembleia Legislativa, com vistas a detectar necessidades de alterações orçamentárias e remanejamentos de recursos;
 
 II - acompanhar a arrecadação Estadual dos recursos do tesouro e os repasses financeiros duodecimais; acompanhar arrecadação das receitas próprias da Assembleia Legislativa, com objetivo de subsidiar abertura de créditos adicionais;
 
@@ -2005,8 +1943,6 @@ IV - acompanhar, a implementação das ações dos projetos de modernização de
 V - executar quaisquer outras atividades correlatas ao serviço.
 
 XIX – SECRETARIA DE ENGENHARIA E ARQUITETURA A Secretaria de Engenharia e Arquitetura compete o planejamento, a coordenação, a supervisão, a fiscalização e a execução dos trabalhos pertinentes; órgão vinculado e subordinado diretamente à Secretaria Geral.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 42/69
 
 1. Secretário de Engenharia e Arquitetura tem as seguintes atribuições:
 
@@ -2078,7 +2014,7 @@ IX - participar na elaboração de dados e instrumentos necessários às licita�
 
 X - acompanhar a equipe de fiscalização dos serviços de manutenção nos imóveis do Poder Legislativo quando forem contratados terceiros;
 
-XI - outras atribuições inerentes ao cargo ou que lhe forem designados pelo superior. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 43/69
+XI - outras atribuições inerentes ao cargo ou que lhe forem designados pelo superior.
 
 4. Departamento de Arquitetura e Urbanismo: Departamento de Arquitetura e Urbanismo têm como função criar e elaborar estudos preliminares, projetos básicos e executivos inerentes à arquitetura e urbanismo, que tem por competência:
 
@@ -2148,8 +2084,6 @@ V - assessorar os Municípios e entidades para a solicitação de alteração, r
 
 VI - outras atribuições inerentes ao cargo e que lhe forem designadas pelo seu superior.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 44/69
-
 XX – SECRETARIA DE SEGURANÇA INSTITUCIONAL A Secretaria de Segurança Institucional compete: orientar, coordenar e supervisionar a execução das atividades específicas do Gabinete, Departamento e Divisões a ela subordinados, sendo órgão vinculado e subordinado à Secretaria Geral. 1. Secretário de Segurança Institucional tem as seguintes atribuições:
 
 I - despachar com o titular da Secretaria Geral, nos assuntos pertinentes ao gabinete e departamento vinculados a Secretaria de Segurança Institucional;
@@ -2212,7 +2146,7 @@ VI - analisar estatísticas e dados de interesse policial, destinados a orientar
 
 VII - dar cumprimento às determinações do Secretário de Segurança institucional. 4. Divisão de Monitoramento e Segurança Patrimonial:
 
-I - orientar e supervisionar a execução dos trabalhos relacionados com os serviços de polícia, de vigilância e de manutenção da ordem na Assembleia; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 45/69
+I - orientar e supervisionar a execução dos trabalhos relacionados com os serviços de polícia, de vigilância e de manutenção da ordem na Assembleia;
 
 II - orientar e supervisionar a execução dos trabalhos de proteção e vigilância onde tiver servidores hierarquicamente subordinados;
 
@@ -2280,8 +2214,6 @@ VI - outras atribuições inerentes ao cargo e que lhe forem designados. 7. Supe
 
 I - coordenar, orientar e monitorar as atividades e atribuições dos órgãos que lhe são subordinados;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 46/69
-
 II - assessorar à Secretaria de Segurança Institucional, à Presidência, à Mesa Diretora e os Deputados nas questões de interesse da Assembleia Legislativa;
 
 III - atuar sob a coordenação da Secretaria Institucional de Segurança, ou independente quando determinado pelo Presidente;
@@ -2330,7 +2262,7 @@ IV – realizar inspeções de caráter preventivo no âmbito da Assembleia Legi
 
 V – assegurar ao servidor que em qualquer Sindicância Disciplinar e Processo Administrativo Disciplinar contra ele instaurado, lhe será garantido o direito ao contraditório, ampla defesa, o devido processo legal, bem como a todos os recursos inerentes; e
 
-VI – executar outras atividades que lhe forem incumbidas no interesse da administração; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 47/69
+VI – executar outras atividades que lhe forem incumbidas no interesse da administração;
 
 1. Corregedor Geral tem as seguintes atribuições:
 
@@ -2406,8 +2338,6 @@ II – realizar toda digitação pertinente e acompanhamento das oitivas junto a
 
 III – outras atribuições que lhe forem designadas dentro de sua competência. 4. Presidente da Comissão Permanente de Sindicância e Processo Administrativo Disciplinar:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 48/69
-
 I – presidir audiências, dirigir a Comissão, coordenar suas atividades, orientar e supervisionar a instauração de Processo Administrativo Disciplinar e Sindicância;
 
 II – promover todos os atos desde sua instalação até o relatório final, da qual deverá constar os motivos que originou o procedimento, as provas coligidas na instrução, concluir com o relatório a autoridade instauradora, observando o constante no Manual de Procedimentos da Corregedoria Geral da Assembleia Legislativa do Estado de Rondônia MPCG/ALE;
@@ -2464,8 +2394,6 @@ II - zelar pela sua própria independência e autonomia;
 
 III - contribuir para consolidar a participação da sociedade na avaliação e no direcionamento da administração; e 1. Ouvidor Chefe compete:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 49/69
-
 I - rejeitar e determinar o arquivamento de manifestações consideradas improcedentes, mediante despacho fundamentado, podendo o requerente recorrer da decisão ao Presidente da Assembleia Legislativa no prazo de dez dias após a sua ciência;
 
 II - promover as necessárias diligências, visando ao esclarecimento das questões em análise, sendo, no entanto, expressamente vedada a participação do titular da Ouvidoria, ou de qualquer de seus membros, em processos de investigação preliminar, de sindicância e administrativos disciplinares;
@@ -2516,8 +2444,6 @@ V - designar os titulares dos setores administrativos e pedagógicos da Escola;
 
 VI - admitir técnicos de nível superior para eventuais funções de assessoramento e consultoria;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 50/69
-
 VII - superintender as atividades de comunicação, de cerimonial, de marketing, de assessoramento jurídico e de natureza administrativa executadas em articulação com os setores correlatos da Assembleia Legislativa;
 
 VIII - firmar contratos, acordos e convênios, e, quando necessário, com a interveniência da Mesa Diretora da Assembleia;
@@ -2563,8 +2489,6 @@ V - planejar e buscar a racionalização e funcionalidade dos serviços e da uti
 VI - propor medidas para a conservação e a manutenção dos prédios sede da Escola;
 
 VII - executar serviços de manutenção preventiva e corretiva;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 51/69
 
 VIII - acompanhar e fiscalizar a reforma de móveis e equipamentos;
 
@@ -2622,8 +2546,6 @@ I - a Biblioteca da Escola do Legislativo é tecnicamente especializada na área
 
 II - classificada como biblioteca pública e integra a estrutura organizacional da Escola do Legislativo, vinculada à Diretoria Pedagógica.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 52/69
-
 III - as atividades da Biblioteca, devem atender também a professores, pesquisadores, alunos, servidores e outros usuários nas necessidades de informação e pesquisa na área da formação escolar, da informação bibliográfica e de informações por qualquer razão ligadas à investigação de outros assuntos específicos;
 
 IV - outras atribuições inerentes ao cargo ou que lhe forem designadas pelo superior. 8. Diretoria Pedagógica: A Diretoria Pedagógica é uma unidade da Diretoria responsável pela organização e apoio às atividades de planejamento dos serviços educacionais oferecidos pela Escola do Legislativo e pela supervisão de sua execução, oferecendo orientação técnica e administrativa aos processos de organização e da oferta dos serviços educacionais. O quadro de pessoal da Diretoria Pedagógica será composto por servidores designados pelo Diretor Geral, em funções especificamente criadas e regulamentadas por ato normativo complementar, com caráter permanente ou temporário.
@@ -2676,7 +2598,7 @@ V - realizar reuniões técnicas ou administrativas, periodicamente, com os serv
 
 VI - zelar pela manutenção de um ambiente de trabalho salutar e agradável e pelo alto nível de motivação dos servidores lotados na Superintendência;
 
-VII - esempenhar outras atribuições compatíveis com o cargo; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 53/69
+VII - esempenhar outras atribuições compatíveis com o cargo; e
 
 VIII - dirigir, supervisionar e avaliar os trabalhos das unidades da Superintendência, identificando a metodologia adequada e estratégias gerenciais proporcionando suporte para o exercício das competências da Assembleia Legislativa. 2. Departamento de Compras:
 
@@ -2740,7 +2662,7 @@ XIII - analisar e apreciar processos relativos à pessoal;
 
 XIV - empossar os servidores aptos em concurso público, respeitado o disposto na legislação afim;
 
-XV - coordenar e controlar a concessão de senhas de acesso aos sistemas de gestão de recursos humanos; e https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 54/69
+XV - coordenar e controlar a concessão de senhas de acesso aos sistemas de gestão de recursos humanos; e
 
 XVI - praticar os demais atos que lhe forem atribuídos pela Mesa Diretora, concernentes às atividades da gestão de recursos humanos. 1. Superintendente de Recursos Humanos tem as seguintes atribuições:
 
@@ -2797,8 +2719,6 @@ III - instruir processos que envolvam direitos, deveres, vantagens e regime disc
 IV - organizar e manter atualizados os assentamentos individuais dos servidores, contendo dados pessoais e profissionais;
 
 V - analisar, instruir e acompanhar o cumprimento de decisões proferidas pelo Tribunal de Contas, em matéria de recursos humanos;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 55/69
 
 VI - organizar e manter atualizada a legislação de recursos humanos e orientar, acompanhar e avaliar a sua aplicação, no âmbito da Assembleia Legislativa;
 
@@ -2870,8 +2790,6 @@ XI - instruir processo de averbação de tempo de serviço, reconhecimento de di
 
 XII - executar outras competências compatíveis com a natureza da Divisão;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 56/69
-
 XIII - organizar e manter atualizado o quadro de pessoal do quadro gerencial da Assembleia Legislativa;
 
 XIV - receber e examinar os documentos necessários à nomeação de servidores em cargo de provimento em comissão;
@@ -2934,8 +2852,6 @@ I - dirigir, coordenar, acompanhar e controlar as atividades inerentes à gestã
 
 II - submeter à apreciação e aprovação do Secretário Geral a programação anual de pagamentos, o relatório anual de atividades, trabalhos em andamentos, instrumentos normativos elaborados e outros com vista a assegurar o funcionamento articulado do sistema financeiro e contábil da Assembleia Legislativa;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 57/69
-
 III - delegar atribuições específicas aos servidores lotados na Superintendência de Finanças, cujas competências sejam compatíveis com a natureza da área de trabalho;
 
 IV - assinar os documentos emanados da Superintendência de Finanças e emitir correspondências afins;
@@ -2997,8 +2913,6 @@ V - acompanhar e promover a manutenção das contas de controle contábil concil
 VI - manter atualizado o plano de contas;
 
 VII - elaborar relatórios contábeis diversos quando solicitado.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 58/69
 
 VIII - promover o registro, acompanhamento, reclassificações e baixas dos processos de diárias.
 
@@ -3064,7 +2978,7 @@ X - controlar o cumprimento dos contratos relativos à sua área de atuação;
 
 XI - executar, periodicamente, de acordo com as normas específicas, os procedimentos de cópias do sistema, visando a manutenção da segurança das informações; e
 
-XII - executar quaisquer outras atividades correlatas ao serviço. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 59/69
+XII - executar quaisquer outras atividades correlatas ao serviço.
 
 1. Departamento de Infraestrutura e Suporte Operacional;
 
@@ -3146,7 +3060,7 @@ IV - criação visual de sites, blogs, banners para a internet; e
 
 V - planejamento e desenvolvimento de anúncios, panfletos, cartazes e vinhetas para a TV.
 
-Ê Í https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 60/69
+Ê Í
 
 XXVIII – SUPERINTENDÊNCIA DE LOGÍSTICA: A Superintendência de Logística é órgão vinculado e subordinado a Secretaria Administrativa, tendo as seguintes competências:
 
@@ -3220,7 +3134,7 @@ III - providenciar o estacionamento, nos lugares próprios, dos veículos dos De
 
 IV - providenciar o abastecimento dos veículos, encaminhamento para lavagem, lubrificação e revisão;
 
-V - definir escala de trabalho e estabelecer regime de rodízio entre motoristas; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 61/69
+V - definir escala de trabalho e estabelecer regime de rodízio entre motoristas;
 
 VI - providenciar e fiscalizar a execução dos serviços nos veículos, mantendo fichas próprias de controle;
 
@@ -3284,7 +3198,7 @@ VIII - outras atribuições inerentes ao cargo ou que lhe forem designados pelo 
 
 I - acompanhar e controlar o contrato com a Agência de Publicidade e Propaganda;
 
-II - opinar sobre as peças de publicidade e propaganda institucional da Assembleia Legislativa; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 62/69
+II - opinar sobre as peças de publicidade e propaganda institucional da Assembleia Legislativa;
 
 III - padronizar os textos a serem inseridos nas peças de publicidade e propaganda;
 
@@ -3348,8 +3262,6 @@ IX - exercer outras atribuições pertinentes ao exercício do cargo, ou que lhe
 
 I - encarregar-se da organização das solenidades oficiais e sociais do Poder Legislativo, estabelecendo, sob a orientação da Presidência, o número de oradores, quando for o caso, autoridades a serem convidados, números de convites a expedir para pessoas gradas, ordem dos trabalhos e outras providências;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 63/69
-
 II - planejar, coordenar e supervisionar, de acordo com a orientação da Mesa Diretora, recepções, solenidades, comemorações, internas e externas; e
 
 III - orientar os parlamentares e as autoridades quanto ao protocolo a ser seguido de acordo com o tipo de evento ou solenidade existente;
@@ -3408,7 +3320,7 @@ I - dirigir e supervisionar as atividades de comunicação e protocolo geral;
 
 II - enviar, receber e distribuir jornais, revistas e demais correspondências em geral;
 
-III - encaminhar as correspondências dos Deputados, Secretarias, Departamentos e Divisões aos Correios; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 64/69
+III - encaminhar as correspondências dos Deputados, Secretarias, Departamentos e Divisões aos Correios;
 
 IV - controlar gastos com selos dos Deputados, Secretarias, Departamentos e Divisões;
 
@@ -3472,7 +3384,7 @@ CARGO: ASSISTENTE TÉCNICO Escolaridade Mínima: Por todos que possam exercer a 
 
 I – prestar apoio ao Gabinete do Deputado;
 
-II - acompanhar o andamento de processos legislativos, bem como as matérias legislativas e as publicações oficiais, conforme for designado; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 65/69
+II - acompanhar o andamento de processos legislativos, bem como as matérias legislativas e as publicações oficiais, conforme for designado;
 
 III - redigir textos, ofícios, memorandos e demais documentos de pouca complexidade, conforme for designado pela Chefia de Gabinete do Deputado;
 
@@ -3536,8 +3448,6 @@ X - poderão, também, dirigir veículo oficial do Gabinete;
 
 XI - outras atribuições pertinentes ao cargo e designadas pelo superior.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 66/69
-
 CARGO: ASSESSOR PARLAMENTAR (ATUAÇÃO EXTERNA) Escolaridade Mínima: Nível Médio Atribuições:
 
 I - realizar suas tarefas fora da atuação administrativa do Gabinete Parlamentar e do Escritório Político situado no município de atuação do Parlamentar;
@@ -3594,7 +3504,7 @@ II - realizar o controle do material de expediente;
 
 III - recepcionar e encaminhar convidados e/ou servidores para reuniões relativas ao setor;
 
-IV - realizar assessoramento para oferecer água e café, e limpeza; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 67/69
+IV - realizar assessoramento para oferecer água e café, e limpeza;
 
 V - desempenhar as atividades correlatas ao serviço que lhe forem designadas pela direção; e
 
@@ -3648,12 +3558,4 @@ XIX - poderão, também, dirigir veículo oficial;
 
 X - outras atribuições pertinentes ao cargo e designadas pelo superior.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 26/02/2020, às 17:46, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 10350192 e o código CRC 0432DFEB.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 68/69
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.078683/2020-12 SEI nº 10350192
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&… 69/69
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 26/02/2020, às 17:46, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

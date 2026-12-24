@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 531, de 30 de outubro de 2012
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 531/2012 de 30/10/2012
 
 Ementa: CONCEDE a Medalha do Mérito Legislativo Educacional “PROFESSORA IGNÊS DE VASCONCELOS DIAS” aos Profissionais de Educação que indica.

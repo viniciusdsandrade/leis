@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 j 4 I--fi /f I rUJ 13 de-- -.:..l:..J.-~-
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO. LEGISLATIVÜ N° 498, DE 11 DE NüVEMBRÜ DE 2013.
 
 Concede Título Honorífico de Cidadã do Estado de Rondônia, in memorian, à Senhora Rosinete da Costa Oliveira Leite.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1788 , DE 31 DE OUTUBRO DE 2007 Define os créditos de pequeno valor para os fins previsto no artigo 100, § 3°, da Constituição Federal e art. 87 do Ato das Disposições Constitucionais Transitórias, e fixa outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

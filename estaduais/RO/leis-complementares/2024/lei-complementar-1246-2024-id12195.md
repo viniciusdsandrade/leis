@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 141 Disponibilização: 31/07/2024 Publicação: 31/07/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.246, DE 31 DE JULHO DE 2024. Altera, acresce e revoga dispositivos da Lei Complementar n° 680, de 7 de setembro de 2012 e acresce dispositivos ao Anexo II da Lei Complementar n° 965, de 20 de dezembro de 2017.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -51,7 +49,7 @@ g) Diretor Escolar e Chefe da Seção Pedagógica das unidades escolares;
 
 **Art. 17.** ...........................................................................................................................
 
-....................................................................................................................................... https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52898631&inf… 1/7
+.......................................................................................................................................
 
 II - Técnico Educacional - Inspetoria: monitorar o comportamento dos alunos durante os intervalos, horários de entrada e saída, e em outras atividades escolares, colaborar com outros membros da equipe escolar, realizar inspeções regulares dos espaços da escola, incluindo salas de aula, pátios, corredores, banheiros e áreas comuns, e monitorar o acesso de pessoas à escola, garantindo que apenas indivíduos autorizados entrem nas instalações;
 
@@ -91,7 +89,7 @@ VIII - Técnico Educacional - Atividades de Secretariado: executar atividades ad
 
 I - de 45 (quarenta e cinco) dias para os profissionais do magistério lotados nas unidades escolares, com exceção dos Diretores, a saber:
 
-......................................................................................................................................... https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52898631&inf… 2/7
+.........................................................................................................................................
 
 **Art. 77.** .............................................................................................................................
 
@@ -133,8 +131,6 @@ Lei Complementar, com exceção da alínea “q”;
 
 **§ 7°** Nas escolas de Educação Integral os professores das disciplinas regulares poderão receber a Gratificação de Incentivo à Docência independentemente da carga horária mínima de 27 horas em sala de aula, podendo esta carga horária ser complementada com a execução de projetos que atendam às ações do ensino integral nas escolas ou em outras turmas da mesma unidade escolar.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52898631&inf… 3/7
-
 **§ 8°** Para a equipe gestora das unidades escolares que atendam extensões ou salas de aulas em localização diversa da unidade escolar deverá ser concedida adicional à Gratificação pela Complexidade de Gestão Escolar, conforme o número de extensões e estrutura escolar fora do prédio da escola sede e valores constantes no Anexo XIII.
 
 **§ 9°** Aos professores que não atingirem a quantidade de aulas estabelecida no art. 66 desta
@@ -170,8 +166,6 @@ Lei Complementar, condicionado aos ajustes e à aprovação dos orçamentos fina
 **§ 1°** As despesas decorrentes da execução da presente Lei Complementar correrão por conta das dotações orçamentárias da Seduc.
 
 **§ 2°** Esta Lei Complementar somente produzirá efeito financeiros e orçamentários depois da devida autorização específica, mediante alteração na LDO.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52898631&inf… 4/7
 
 **Art. 6°** Os dispositivos legais desta Lei Complementar que preveem a regulamentação por meio de portaria da Seduc terão o prazo de até 180 (cento e oitenta) dias para a emissão do ato.
 
@@ -209,8 +203,6 @@ Valor Cargo Etapas de Atuação Unitário Anos Iniciais (3º ao 5º ano), Anos F
 
 GRATIFICAÇÃO DE UNIDADE ESCOLAR
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52898631&inf… 5/7
-
 Cargo Função Valor Agente de Alimentação, Limpeza e Técnico Conservação, Atividades Administrativas, R$ Educacional Secretariado, Inspetoria, Cuidador, Revisor 500,00 Cego, Intérprete de Libras. ” (NR)
 
 ## ANEXO II
@@ -225,7 +217,7 @@ Chefe da Chefe da Seção Diretor Secretário
 
 Seção Administrativa e Tipologia Escolar Escolar Pedagógica Financeira Valor Valor Valor Valor R$ 1 R$ 650,88 R$ 650,88 R$ 471,00 813,60 R$ 2 R$ 1.041,41 R$ 1.041,41 R$ 753,60 1.301,76 R$ R$ 3 R$ 1.431,94 R$ 1.431,94 1.789,92 1.036,20 R$ R$ 4 R$ 1.822,46 R$ 1.822,46 2.278,08 1.318,80 R$ R$ 5 R$ 2.212,99 R$ 2.212,99 2.766,24 1.601,40 R$ R$ 6 R$ 2.603,52 R$ 2.603,52 3.254,40 1.884,00
 
-ANEXO XIII ADICIONAL À GRATIFICAÇÃO PELA COMPLEXIDADE DE GESTÃO ESCOLAR https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52898631&inf… 6/7
+ANEXO XIII ADICIONAL À GRATIFICAÇÃO PELA COMPLEXIDADE DE GESTÃO ESCOLAR
 
 Números de Extensões/Estrutura Escolar fora do prédio da Valor escola sede R$ 1a3 200,00 R$ 4a6 300,00 R$ Acima de 6 400,00
 
@@ -246,9 +238,3 @@ Cargo Quant. Simbologia Diretor Escolar 305 CDS-04 Chefe da Seção Pedagógica 
 ” (NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 31/07/2024, às 13:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0051327544 e o código CRC A1DF8DBA.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0029.038945/2024-61 SEI nº 0051327544
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52898631&inf… 7/7

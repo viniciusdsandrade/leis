@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.989, de 15 de janeiro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 3989 de 15/01/2014
 
 DISPÕE sobre limpeza e inspeção de ar-condicionado central, na forma que menciona.

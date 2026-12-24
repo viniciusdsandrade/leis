@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 64, de 30 de novembro de 1992
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR NQ 64 , DE 30 DE NOVEMBRO DE 1992.
 
 Acrescenta cargo no Anexo II da Lei Complementar nQ 42, de 19 de março de 1991.

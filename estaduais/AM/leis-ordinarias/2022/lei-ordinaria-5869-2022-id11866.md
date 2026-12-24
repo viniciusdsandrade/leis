@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.869, de 29 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.869, DE 29 DE ABRIL DE 2022.
 
 INSTITUI o Dia Estadual do Pedagogo Hospitalar.

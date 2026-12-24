@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.752, de 23 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.752, DE 23 DE DEZEMBRO DE 2021.
 
 INCLUI o artigo 15-A na Lei n. 3.785, de 24 de julho de 2012, que “DISPÕE sobre o licenciamento ambiental no Estado do Amazonas, REVOGA a Lei n. 3.219, de 28 de dezembro de 2007, e dá outras providências”.
@@ -34,5 +32,3 @@ II – em que se conheçam, com detalhamento suficiente, as características de 
 **Art. 2º** O Poder Executivo regulamentará, no que couber, objetivando sua melhor aplicação.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

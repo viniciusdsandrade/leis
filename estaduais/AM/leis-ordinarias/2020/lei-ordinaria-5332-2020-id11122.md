@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.332, de 26 de novembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.332, DE 26 DE NOVEMBRO DE 2020.
 
 DISPÕE sobre o atendimento por policiais do sexo feminino nas delegacias de polícia do Estado do Amazonas às mulheres vítimas de violência.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** O atendimento às mulheres vítimas de violência e o respectivo serviço especializado, nos quais as circunstâncias do caso recomendem, deverá ser realizado, preferencialmente, por policial do sexo feminino em todas as Delegacias de Polícia do Estado do Amazonas.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

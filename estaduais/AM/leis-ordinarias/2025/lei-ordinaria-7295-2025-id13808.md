@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.295, de 06 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.295, DE 6 DE JANEIRO DE 2025.
 
 INSTITUI o Dia Estadual de Combate à Violência contra o Desportista.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** A data a que se refere o caput deste artigo passa a integrar o Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.814, de 10 de março de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.814, DE 10 DE MARÇO DE 2022.
 
 CONCEDE o Título de Cidadão do Amazonas ao Senhor ISSAO MIZOGUCHI.

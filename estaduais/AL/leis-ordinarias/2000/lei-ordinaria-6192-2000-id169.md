@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.192, de 29 de agosto de 2000
 
-**ESTADO DE ALAGOAS**
-
-**GABINETE DO GOVERNADOR**
-
 **LEI N.º 6.192, DE 29 DE AGOSTO DE 2000**
 
 **(Alterada pela Lei n.º 6.259, de 31 de julho de 2001)**

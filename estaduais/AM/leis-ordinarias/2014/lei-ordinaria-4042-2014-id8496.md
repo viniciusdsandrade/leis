@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.042, de 29 de maio de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4042 de 29/05/2014
 
 ALTERA, na forma que especifica, o §1.º do artigo 10 da Lei n. 3.951, de 04 de novembro de 2013, e dá outras providências.
@@ -30,5 +28,3 @@ III - O Tíquete Alimentação, na forma do regulamento específico vigente, sen
 **Art. 3.º** As despesas decorrentes da execução desta Lei correrão à conta da dotação orçamentária específica consignada no Orçamento do Poder Executivo para os órgãos e entidades integrantes do Sistema Estadual de Educação e Qualidade do Ensino.
 
 **Art. 4.º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, operando seus efeitos a partir de 1.º de janeiro de 2015.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

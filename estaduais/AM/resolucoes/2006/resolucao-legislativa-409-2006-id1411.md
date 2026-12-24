@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 409, de 28 de dezembro de 2006
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 409/2006 de 28/12/2006
 
 Ementa: CRIA a Comissão Permanente dos Direitos da Mulher, e dá outras providências.

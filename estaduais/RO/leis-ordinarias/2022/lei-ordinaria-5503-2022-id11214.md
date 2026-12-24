@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 243 Disponibilização: 22/12/2022 Publicação: 21/12/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.503, DE 21 DE DEZEMBRO DE 2022. Institui a Política Estadual de apoio ao Turismo Rural na Agricultura Familiar do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -44,8 +42,6 @@ IV - unidade territorial de planejamento TRAF: área geográfica constituída po
 I - serviços de hospedagem que ofereçam atendimento personalizado ao hóspede e que estejam afinados com o modo de vida rural;
 
 II - serviços de lazer que proporcionem entretenimento aos visitantes relacionados a passeios, danças típicas, pesca, cavalgadas, entre outras;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35061644&in… 1/3
 
 III - serviços de alimentação que valorizem a originalidade do atrativo gastronômico, oferecendo alimentos que resgatem a culinária local e/ou regional e seus aspectos culturais;
 
@@ -85,8 +81,6 @@ X - incentivo ao desenvolvimento da atividade a partir da Unidade Territorial de
 
 XI - fomento à criação e/ou implantação de planos municipais de desenvolvimento do turismo que contemplem o segmento TRAF.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35061644&in… 2/3
-
 **Art. 7°** VETADO.
 
 **Art. 8°** Esta Lei entra em vigor na data de sua publicação.
@@ -96,9 +90,3 @@ Palácio do Governo do Estado de Rondônia, em 21 de dezembro de 2022, 135° da 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/12/2022, às 19:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0034567376 e o código CRC 91E1F57F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.072209/2022-49 SEI nº 0034567376
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35061644&in… 3/3

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 450, de 27 de dezembro de 1995
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 450 de 27/12/1995
 
 Ementa:

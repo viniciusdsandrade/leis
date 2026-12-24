@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.517, de 31 de agosto de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 8.517, DE 31 DE AGOSTO DE 2026.
 
 INSTITUI o Dia Estadual do Compromisso com a Criança, o Adolescente e o Esporte no Estado do Amazonas.
@@ -40,5 +38,3 @@ IV – celebrar a data em reconhecimento à Lei Pelé (Lei nº 9.615, de 24 de m
 **Art. 3º** O Poder Executivo Estadual poderá, em parceria com os órgãos competentes e a sociedade civil organizada, efetivar ações e atividades educativas, culturais e sociais que visem à conscientização da população sobre a importância do esporte na vida das crianças e adolescentes, bem como sobre a necessidade de garantir seus direitos fundamentais.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

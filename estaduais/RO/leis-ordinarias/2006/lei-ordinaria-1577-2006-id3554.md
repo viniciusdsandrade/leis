@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.577, de 13 de janeiro de 2006
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1577, DE 13 DE JANEIRO DE 2006.
 
 Altera e acrescenta dispositivos à Lei n° 920, de 10 de outubro de 2000.

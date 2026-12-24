@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.125, de 19 de abril de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3125 de 19/04/2007
 
 AUTORIZA o Chefe do Poder Executivo a abrir crédito adicional especial que especifica, no Orçamento Fiscal vigente, e dá outras providências.

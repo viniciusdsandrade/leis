@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.554, de 04 de agosto de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.554, DE 4 DE AGOSTO DE 2021.
 
 REVOGA a Lei n. 4.136, de 13 de janeiro de 2015, que “DECLARA de utilidade pública o INSTITUTO AMAZÔNIA (IA), e dá outras providências.”.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1.º** Fica revogada a Lei n. 4.136, de 13 de janeiro de 2015, que “DECLARA de utilidade pública o INSTITUTO AMAZÔNIA (IA), e dá outras providências.”.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

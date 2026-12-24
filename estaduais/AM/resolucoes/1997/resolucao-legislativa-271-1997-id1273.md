@@ -26,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA
 **Art. 1º** - Fica revogado o inciso III, do artigo 2º, da Resolução Legislativa nº 240, de 26 de junho de 1995.
 
 **Art. 2º** - Esta Resolução entra em vigor na data de sua publicação, retroagindo seus efeitos a contar de 01 de outubro de 1996.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

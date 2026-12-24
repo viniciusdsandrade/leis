@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 402, de 06 de junho de 1991
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 402 de 06/06/1991
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO
 Parágrafo Único - O prazo será prorrogado em dobro, mediante autorização do Poder Legislativo.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor, na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.004, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.004, DE 11 DE NOVEMBRO DE 2019.
 
 CONCEDE às doadoras de leite materno isenção de pagamento de taxa de inscrição em concurso público e vestibular no âmbito do Estado do Amazonas.
@@ -36,5 +34,3 @@ II – exclusão da lista de aprovados, se a falsidade for constatada após a ho
 III – declaração de nulidade do ato de nomeação, se a falsidade for constatada após a publicação do mesmo.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação, não se aplicando aos concursos públicos cujos editais tenham sido anteriormente publicados.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

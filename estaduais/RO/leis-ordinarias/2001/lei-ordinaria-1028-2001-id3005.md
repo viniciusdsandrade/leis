@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.028, de 21 de dezembro de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1028 ,DE 21 DE DEZEMBRO DE 2001.
 
 Autoriza o Poder Executivo ceder, mediante doação, um veículo ao Sindicato Rural de Itapuã D'Oeste-RO.

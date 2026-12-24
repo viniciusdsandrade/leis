@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 •SUjS
 
-GOVERNADORIA
-
 LEI NQ 311 , DE 17 DE MAIO DE 1991.
 
 Cria o Juizado Especial de Pequenas Causas nas Cornar cas que menciona, e dá ou trás providências.

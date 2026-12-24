@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 340, de 25 de maio de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 340 de 25/05/2016
 
 DISPÕE sobre a criação do Programa Empresa Amiga da Educação no âmbito do Estado do Amazonas.
@@ -32,5 +30,3 @@ LEI PROMULGADA:
 **Art. 3.º** O Poder Público não terá ônus de nenhuma natureza e não concederá quaisquer prerrogativas aos cooperados além das previstas no artigo 2.º desta Lei.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

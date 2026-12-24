@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 436, de 06 de dezembro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 436, DE 6 DE DEZEMBRO DE 2017.
 
 DISPÕE sobre a inclusão de quadras poliesportivas nos projetos de construção de escolas públicas estaduais e dá outras providências.
@@ -47,5 +45,3 @@ LEI PROMULGADA:
 **§2.º** A acessibilidade deverá abranger instalações, equipamentos, vestiários e sanitários utilizados por atletas e paratletas.
 
 **Art. 6.º** O Poder Executivo Estadual regulamentará a presente Lei no prazo de 90 (noventa) dias a contar da data da sua publicação, após o que entra em vigor.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

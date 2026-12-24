@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.528, de 30 de dezembro de 1998
 
-PODER LEGISLATIVO
-
 LEI Nº 2528 de 30/12/1998
 
 REESTRUTURA a Administração do Poder Executivo Estadual, extingue Órgãos e Entidades.

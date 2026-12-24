@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 207 Disponibilização: 19/10/2021 Publicação: 18/10/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.100, DE 18 DE OUTUBRO DE 2021. Dispõe sobre a Consolidação da Legislação Previdenciária referente ao Regime Próprio de Previdência Social dos Servidores Públicos Civis do Estado de Rondônia e revoga as Leis Complementares n° 228, de 10 de janeiro de 2000, n° 338, de 10 de fevereiro de 2006, n° 432, de 3 de março de 2008 e n° 524, de 28 de setembro de 2009.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -39,7 +37,7 @@ III - vedação à criação, majoração ou extensão de qualquer benefício se
 
 IV - custeio da previdência social dos servidores públicos estaduais mediante recursos provenientes, dentre outros, do orçamento dos Poderes e Órgãos autônomos estaduais, de suas autarquias e fundações públicas e da contribuição compulsória dos segurados;
 
-V - valor mensal de aposentadorias e pensões não inferior ao salário mínimo e observando, quanto a seu limite máximo, o disposto no inciso XI do art. 37 da Constituição Federal, ressalvadas as exceções constitucionalmente estabelecidas; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183&i… 1/51
+V - valor mensal de aposentadorias e pensões não inferior ao salário mínimo e observando, quanto a seu limite máximo, o disposto no inciso XI do art. 37 da Constituição Federal, ressalvadas as exceções constitucionalmente estabelecidas;
 
 VI - preservação do equilíbrio financeiro e atuarial;
 
@@ -75,9 +73,7 @@ III - pelo cálculo, pela concessão, pelo pagamento e pela manutenção dos ben
 
 **Parágrafo único.** Os instrumentos de transparência fiscal e as informações e os dados contábeis, orçamentários e fiscais de que trata o art. 48 da Lei Complementar nº 101, de 2000, compreenderão os relativos ao RPPS de Rondônia.
 
-**Art. 10.** Sem prejuízo das contribuições estabelecidas nesta Lei Complementar e das transferências vinculadas ao pagamento de aposentadorias e pensões, os Poderes e Órgãos autônomos, bem https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183&i… 2/51
-
-como suas autarquias e fundações, poderão propor a abertura de créditos adicionais visando assegurar a Fundo Previdenciário estadual a alocação de recursos orçamentários e financeiros destinados à cobertura de eventuais insuficiências financeiras reveladas pelo plano de custeio, observado o equilíbrio financeiro e atuarial.
+**Art. 10.** Sem prejuízo das contribuições estabelecidas nesta Lei Complementar e das transferências vinculadas ao pagamento de aposentadorias e pensões, os Poderes e Órgãos autônomos, bem como suas autarquias e fundações, poderão propor a abertura de créditos adicionais visando assegurar a Fundo Previdenciário estadual a alocação de recursos orçamentários e financeiros destinados à cobertura de eventuais insuficiências financeiras reveladas pelo plano de custeio, observado o equilíbrio financeiro e atuarial.
 
 **Art. 11.** O IPERON deverá adotar práticas de gestão previdenciária que proporcionem maior controle de seus ativos e passivos e transparência no relacionamento com os beneficiários e com a sociedade.
 
@@ -104,8 +100,6 @@ II - como dependentes: pensionistas.
 **Parágrafo único.** Ocorrendo a suspensão do segurado não poderão seus dependentes usufruir de qualquer dos benefícios previdenciários concedidos pelo Regime Próprio de Previdência dos Servidores Civis do Estado de Rondônia.
 
 **Art. 15.** Será cancelada a inscrição do segurado que, não estando em gozo de benefício proporcionado pelo regime de previdência social de que trata esta Lei Complementar, perder a condição de servidor público efetivo do Estado de Rondônia.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183&i… 3/51
 
 **Parágrafo único.** A perda da condição de beneficiário do RPPS de Rondônia ocorrerá nas hipóteses de morte, de exoneração, de demissão, de cassação da aposentadoria, de transcurso do tempo de duração ou das demais condições da pensão por morte previstas nesta Lei Complementar ou em razão de decisão judicial.
 
@@ -141,8 +135,6 @@ d) gozo de qualquer espécie de licença com ou sem remuneração.
 
 **§ 3°** Para fins de compensação financeira, as aposentadorias concedidas com base na contagem de tempo de contribuição prevista neste artigo deverão evidenciar o tempo de contribuição para o
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183&i… 4/51
-
 RGPS ou o de contribuição na condição de servidor público titular de cargo efetivo, conforme o caso.
 
 **§ 4°** Será computado, integralmente, o tempo de contribuição no serviço público federal, estadual, distrital e municipal, prestado sob a égide de qualquer regime jurídico, bem como o tempo de contribuição junto ao RGPS, desde que cumpridas as exigências legais estabelecidas pelo regime em que o tempo de contribuição foi registrado.
@@ -171,7 +163,7 @@ Capítulo será concedido e pago pelo regime previdenciário responsável pela c
 
 **Art. 22.** Os benefícios serão pagos em prestações mensais e consecutivas, preferencialmente na mesma data em que se der o pagamento dos servidores ativos.
 
-**§ 1°** Os benefícios devidos serão pagos diretamente a aposentados e pensionistas, mesmo em caso de incapazes ou ausentes, na forma do Código Civil. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183&i… 5/51
+**§ 1°** Os benefícios devidos serão pagos diretamente a aposentados e pensionistas, mesmo em caso de incapazes ou ausentes, na forma do Código Civil.
 
 **§ 2°** Sem prejuízo do direito aos benefícios, prescreve em 5 (cinco) anos a pretensão às prestações vencidas, não pagas e nem reclamadas na época própria e às restituições ou diferenças devidas pelo RPPS, a contar da data em que deveriam ter sido implementadas, salvo o direito de menores, incapazes e ausentes, na forma do Código Civil.
 
@@ -213,8 +205,6 @@ c) pensão de dependente de Conselheiros, Conselheiros-Substitutos e Procuradore
 
 **§ 4°** Para cumprimento do disposto no § 3º deste artigo, entende-se por capacidade técnica e operacional o gerenciamento e a auditoria da folha de pagamento de aposentados e pensionistas de todos os Poderes e Órgãos Autônomos.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183&i… 6/51
-
 **§ 5°** Caberá ao Conselho de Administração enviar ao Conselho Superior Previdenciário proposta de conclusão da descentralização de créditos orçamentários prevista neste artigo, acompanhada de relatório circunstanciado.
 
 #### CAPÍTULO VII CÁLCULO DOS PROVENTOS DE APOSENTADORIA
@@ -243,8 +233,6 @@ Lei Complementar, será considerada a média aritmética simples das maiores rem
 
 I - inferiores ao valor do salário mínimo; ou
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183&i… 7/51
-
 II - superiores ao limite máximo do salário de contribuição, em relação aos meses em que o servidor esteve vinculado ao RGPS.
 
 **§ 10.** Os proventos, calculados de acordo com o caput deste artigo, por ocasião de sua concessão, não poderão exceder a remuneração do respectivo servidor no cargo efetivo em que se deu a aposentadoria ou que serviu de referência para a concessão da pensão.
@@ -271,7 +259,7 @@ II - se as vantagens pecuniárias permanentes forem variáveis por estarem vincu
 
 #### CAPÍTULO VIII REAJUSTES DE APOSENTADORIAS E PENSÕES
 
-É https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183&i… 8/51
+É
 
 **Art. 27.** É assegurado o reajustamento de aposentadorias e pensões previstas nesta Lei Complementar, nos seguintes termos:
 
@@ -311,8 +299,6 @@ g) aposentadoria voluntária de servidor exposto a agentes nocivos à saúde;
 
 II - quanto ao dependente:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183&i… 9/51
-
 a) pensão por morte.
 
 **§ 1°** Os benefícios serão concedidos nos termos e nas condições definidas nesta Lei Complementar, observadas as normas previstas na Constituição Federal, na Constituição Estadual e, no que couber, no Estatuto dos Servidores Públicos do Estado de Rondônia e na legislação infraconstitucional em vigor.
@@ -343,7 +329,7 @@ a) pensão por morte.
 
 **§ 4°** Expirado o período de afastamento do trabalho previsto no § 3° deste artigo, e não se encontrando em condições de reassumir o cargo ou de ser readaptado, o servidor será aposentado.
 
-**§ 5°** Acidente em serviço é aquele ocorrido em exercício, que se relacione, direta ou indiretamente, com as atribuições do cargo, provocando lesão corporal ou perturbação funcional que cause a perda, permanente ou temporária, da capacidade para o trabalho. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 10/51
+**§ 5°** Acidente em serviço é aquele ocorrido em exercício, que se relacione, direta ou indiretamente, com as atribuições do cargo, provocando lesão corporal ou perturbação funcional que cause a perda, permanente ou temporária, da capacidade para o trabalho.
 
 **§ 6°** Equipara-se a acidente em serviço, para os efeitos desta Lei Complementar:
 
@@ -393,8 +379,6 @@ VIII - doença de Parkinson;
 
 IX - espondiloartrose anquilosante;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183&… 11/51
-
 X - nefropatia grave;
 
 XI - estado avançado da doença de Paget (osteíte deformante);
@@ -431,8 +415,6 @@ XVI - no caso de magistério, surdez permanente e anomalia da fala.
 
 ##### Seção III Aposentadoria Voluntária por Idade e Tempo de Contribuição
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 12/51
-
 **Art. 32.** O servidor público fará jus à aposentadoria voluntária, desde que preencha os seguintes requisitos cumulativamente:
 
 I - 62 (sessenta e dois) anos de idade, se mulher, e 65 (sessenta e cinco) anos de idade, se homem;
@@ -467,8 +449,6 @@ IV - 5 (cinco) anos na carreira em que se dará a aposentadoria.
 
 **Art. 35.** O servidor público com deficiência, previamente submetido à avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar, fará jus à aposentadoria voluntária, desde que cumprido tempo mínimo de 10 (dez) anos de efetivo exercício no serviço público e 5 (cinco) anos no cargo efetivo em que se dará a aposentadoria, observadas as seguintes condições:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 13/51
-
 I - 20 (vinte) anos de tempo de contribuição, se mulher, e 25 (vinte e cinco) anos, se homem, em caso de deficiência grave;
 
 II - 24 (vinte e quatro) anos de tempo de contribuição, se mulher, e 29 (vinte e nove) anos, se homem, em caso de deficiência moderada;
@@ -501,7 +481,7 @@ art. 32 desta Lei Complementar.
 
 **Art. 40.** Aplica-se à pessoa com deficiência de que trata esta Lei Complementar a contagem recíproca do tempo de contribuição na condição de servidor com deficiência relativo à filiação a RPPS, RGPS ou Sistema de Proteção Social dos Militares, devendo os regimes compensar-se financeiramente.
 
-##### Seção VII https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=23742183… 14/51
+##### Seção VII
 
 Aposentadoria Voluntária de Servidor Exposto a Agentes Nocivos à Saúde
 
@@ -530,8 +510,6 @@ III - 86 (oitenta e seis) pontos e 25 (vinte e cinco) anos de efetiva exposiçã
 I - até 5 de março de 1997 (véspera da publicação do Decreto n° 2.172, de 5 de março de 1997), apresentação de formulário preenchido pela instituição empregadora (SB-40, DSS-8030 ou DIRBEN-8030), exceto para ruído, frio e calor, em que é sempre necessária a aferição do nível de decibéis ou da temperatura por meio de perícia técnica carreada aos autos ou noticiada no referido formulário;
 
 II - a partir de 6 de março de 1997 (data da entrada em vigor do Decreto n° 2.172, de 5 de março de 1997, que regulamentou as disposições introduzidas no art. 58 da Lei n° 8.213, de 1991, pela Medida Provisória nº 1.523, de 11 de outubro de 1996, convertida na Lei nº 9.528, de 10 de dezembro de 1997), apresentação de formulário preenchido pela instituição (SB-40, DSS-8030 ou DIRBEN-8030), desde que embasado em laudo técnico de condições ambientais de trabalho;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 15/51
 
 III - a partir de 1º de janeiro de 2004, apresentação do Perfil Profissiográfico Previdenciário - PPP, desde que devidamente preenchido, inclusive com a indicação dos profissionais responsáveis pelos registros ambientais e pela monitoração biológica; e
 
@@ -571,8 +549,6 @@ II - da data do requerimento ao IPERON, quando ultrapassar 30 (trinta) dias da d
 
 III - da data da decisão judicial, em caso de declaração de morte presumida ou ausência.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 16/51
-
 **§ 1°** A concessão da pensão por morte não será protelada pela falta de habilitação de outro possível dependente, e qualquer inscrição ou habilitação posterior que importe exclusão ou inclusão de dependente do segurado produzirá efeitos a contar da data de inscrição ou habilitação.
 
 **§ 2°** A pensão poderá ser requerida a qualquer tempo, observados os prazos de prescrição.
@@ -607,11 +583,7 @@ V - o irmão não emancipado, menor de 21 (vinte e um) anos, de qualquer condiç
 
 **§ 5°** O enteado, o tutelado e o menor sob guarda equiparam-se a filho, desde que comprovada a dependência econômica antes do óbito.
 
-**§ 6°** O ex-cônjuge separado, inclusive de fato, ou divorciado, e o ex-companheiro ou ex- companheira que na data do falecimento do segurado esteja recebendo pensão alimentícia fará jus apenas ao percentual fixado em decisão judicial ou em escritura pública de separação ou de divórcio consensual ou
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 17/51
-
-estabelecida em acordo extrajudicial celebrado no âmbito da Defensoria Pública, enquanto permanecer a condição.
+**§ 6°** O ex-cônjuge separado, inclusive de fato, ou divorciado, e o ex-companheiro ou ex- companheira que na data do falecimento do segurado esteja recebendo pensão alimentícia fará jus apenas ao percentual fixado em decisão judicial ou em escritura pública de separação ou de divórcio consensual ou estabelecida em acordo extrajudicial celebrado no âmbito da Defensoria Pública, enquanto permanecer a condição.
 
 **§ 7°** Considera-se companheira ou companheiro a pessoa que viva em união estável com o segurado ou com a segurada, configurada pela convivência pública, contínua e duradoura estabelecida com o objetivo de constituição de família, nos termos do art. 1.723 do Código Civil e do § 3° do art. 226 da Constituição Federal, podendo ser comprovada por meio de escritura pública firmada em cartório, em vida, por ambos os conviventes ou por sentença judicial transitada em julgado.
 
@@ -639,7 +611,7 @@ I - 100% (cem por cento) da aposentadoria recebida pelo servidor ou daquela a qu
 
 II - uma cota familiar de 50% (cinquenta por cento) acrescida de cotas de 10 (dez) pontos percentuais por dependente, até o máximo de 100% (cem por cento), para o valor que supere o limite máximo de benefícios do RGPS.
 
-**§ 3°** Quando não houver mais dependente inválido ou com deficiência intelectual, mental ou grave, o valor da pensão será recalculado na forma do disposto no caput e no § 1° deste artigo. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 18/51
+**§ 3°** Quando não houver mais dependente inválido ou com deficiência intelectual, mental ou grave, o valor da pensão será recalculado na forma do disposto no caput e no § 1° deste artigo.
 
 **§ 4°** Para o dependente com deficiência de natureza física, mental, intelectual, sensorial ou grave, a sua condição prévia ao óbito do servidor deverá ser reconhecida por meio de avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar da perícia médica oficial indicada pelo IPERON.
 
@@ -667,7 +639,7 @@ I - com a morte do pensionista;
 
 II - para filho ou pessoa a ele equiparada ou para o irmão dependente, de ambos os sexos, ao completar 21 (vinte e um) anos de idade, salvo se for inválido ou tiver deficiência intelectual ou mental ou deficiência grave atestada por perícia médica oficial indicada pelo IPERON ou por sentença judicial;
 
-III - com a emancipação; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 19/51
+III - com a emancipação;
 
 IV - para filho ou pessoa a ele equiparada ou para o irmão inválido, de ambos os sexos, com a cessação da invalidez ou com o afastamento da deficiência;
 
@@ -707,8 +679,6 @@ c) transcorridos os seguintes períodos, estabelecidos de acordo com a idade do 
 
 **§ 5°** O tempo de contribuição ao RPPS ou ao RGPS será considerado na contagem das 18 (dezoito) contribuições mensais referidas nas alíneas “b” e “c” do inciso VIII do caput deste artigo.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 20/51
-
 **§ 6°** Na hipótese de o servidor falecido estar, na data do óbito, obrigado por determinação judicial a pagar alimentos temporários a ex-cônjuge, ex-companheiro ou ex-companheira, a pensão por morte será devida pelo prazo remanescente constante em decisão judicial, escritura pública ou acordo extrajudicial, caso não incida outra hipótese de cancelamento anterior do benefício.
 
 **Art. 52.** Não fará jus à pensão ou a perderá o dependente:
@@ -740,8 +710,6 @@ III - 20% (vinte por cento) do valor que exceder 3 (três) salários-mínimos, a
 IV - 10% (dez por cento) do valor que exceder 4 (quatro) salários-mínimos.
 
 **§ 3°** A aplicação do disposto no § 2° deste artigo poderá ser revista a qualquer tempo, a pedido do interessado, em razão de alteração de algum dos benefícios.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 21/51
 
 **§ 4°** As restrições previstas neste artigo não serão aplicadas se o direito aos benefícios houver sido adquirido antes da data de entrada em vigor da Emenda Constitucional n° 103, de 2019.
 
@@ -779,9 +747,7 @@ b) 14% (quatorze por cento) sobre o montante de proventos que ultrapasse o teto 
 
 lei de plano de amortização do passivo atuarial.
 
-**§ 2°** A contribuição previdenciária calculada sobre o benefício de pensão por morte terá como base de cálculo o valor total desse benefício, independentemente do número de cotas, sendo o valor https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 22/51
-
-da contribuição rateado entre todos os pensionistas, na proporção de cada cota parte.
+**§ 2°** A contribuição previdenciária calculada sobre o benefício de pensão por morte terá como base de cálculo o valor total desse benefício, independentemente do número de cotas, sendo o valor da contribuição rateado entre todos os pensionistas, na proporção de cada cota parte.
 
 **Art. 58.** Entende-se como base de cálculo para a incidência de contribuição previdenciária o subsídio ou o vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em lei, as gratificações incorporadas, as demais vantagens de caráter pessoal ou quaisquer outras vantagens recebidas por servidores públicos estaduais ativos ocupantes de cargo efetivo, dos Poderes e Órgãos autônomos.
 
@@ -827,7 +793,7 @@ XIII - outras parcelas cujo caráter indenizatório esteja definido em Lei.
 
 **§ 6°** A parcela recebida pelo segurado em decorrência de local de trabalho poderá integrar a remuneração de contribuição, mediante expressa opção do servidor, desde que haja contribuição por um período mínimo de 10 (dez) anos antes da concessão do benefício.
 
-Ó https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 23/51
+Ó
 
 **Art. 59.** A alíquota de contribuição dos segurados será descontada e recolhida pelo Órgão ou Entidade a que se vincule o servidor ou, em caso de aposentados e pensionistas, pelo IPERON.
 
@@ -859,11 +825,7 @@ II - com o retorno do servidor em licença para suas atividades regulares e com 
 
 #### CAPÍTULO II FUNDO PREVIDENCIÁRIO CAPITALIZADO
 
-**Art. 63.** Fica estabelecida a extinção da segregação de massa do IPERON, com a junção do capital e dos segurados do Fundo Previdenciário Capitalizado e do Fundo Previdenciário Financeiro apenas
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 24/51
-
-no Fundo Previdenciário Capitalizado, a partir de 1° de janeiro de 2022.
+**Art. 63.** Fica estabelecida a extinção da segregação de massa do IPERON, com a junção do capital e dos segurados do Fundo Previdenciário Capitalizado e do Fundo Previdenciário Financeiro apenas no Fundo Previdenciário Capitalizado, a partir de 1° de janeiro de 2022.
 
 **Art. 64.** O patrimônio do Fundo Previdenciário Financeiro será completamente revertido para o Fundo Previdenciário Capitalizado, considerando os procedimentos orçamentários, financeiros e contábeis dos recursos e das obrigações correspondentes, na forma da legislação federal pertinente.
 
@@ -899,9 +861,7 @@ X - outras receitas.
 
 #### CAPÍTULO III TAXA DE ADMINISTRAÇÃO
 
-**Art. 67.** A taxa de administração para o custeio de despesas correntes e de capital necessárias à organização e ao funcionamento do IPERON, inclusive para conservação de seu patrimônio, fica fixada https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 25/51
-
-em 2% (dois inteiros por cento) aplicados sobre o somatório da remuneração de contribuição de todos os servidores ativos vinculados ao RPPS, apurado no exercício financeiro anterior, e será deduzida das contribuições previdenciárias patronais e dos segurados.
+**Art. 67.** A taxa de administração para o custeio de despesas correntes e de capital necessárias à organização e ao funcionamento do IPERON, inclusive para conservação de seu patrimônio, fica fixada em 2% (dois inteiros por cento) aplicados sobre o somatório da remuneração de contribuição de todos os servidores ativos vinculados ao RPPS, apurado no exercício financeiro anterior, e será deduzida das contribuições previdenciárias patronais e dos segurados.
 
 **§ 1°** A manutenção dos recursos relativos à Taxa de Administração será realizada, obrigatoriamente, por meio da Reserva Administrativa, que:
 
@@ -931,9 +891,7 @@ II - o valor contratual não poderá ser estabelecido, de forma direta ou indire
 
 III - em qualquer hipótese, os dispêndios efetivamente realizados não poderão ser superiores a 50% (cinquenta por cento) dos limites de gastos anuais de que trata o caput deste artigo, considerados sem os acréscimos de que trata o seu § 5°.
 
-**§ 5°** A Taxa de Administração estabelecida no caput deste artigo, embasada na avaliação atuarial do RPPS, poderá ser elevada em 20% (vinte por cento), ficando o limite alterado para 2,4% (dois https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 26/51
-
-inteiros e quatro décimos por cento), de acordo com a certificação obtida no âmbito do Pró-Gestão RPPS.
+**§ 5°** A Taxa de Administração estabelecida no caput deste artigo, embasada na avaliação atuarial do RPPS, poderá ser elevada em 20% (vinte por cento), ficando o limite alterado para 2,4% (dois inteiros e quatro décimos por cento), de acordo com a certificação obtida no âmbito do Pró-Gestão RPPS.
 
 **§ 6°** Os recursos adicionais decorrentes da elevação de que trata o § 5º deste artigo deverão ser destinados, exclusivamente, para o custeio de despesas administrativas relacionadas a:
 
@@ -969,8 +927,6 @@ III - voltará a ser aplicada, no exercício subsequente àquele em que o IPERON
 
 **§ 10.** Não serão considerados, para fins do disposto no § 9º deste artigo, como excesso ao limite anual de gastos de que trata o caput deste artigo, os realizados com os recursos da Reserva Administrativa, decorrentes das sobras de custeio administrativo e dos rendimentos mensais auferidos.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 27/51
-
 #### CAPÍTULO IV EQUILÍBRIO FINANCEIRO E ATUARIAL
 
 **Art. 68.** Os Poderes e Órgãos autônomos, na medida do custo atuarial de cada um, são responsáveis pelo financiamento patronal de fundo previdenciário, devendo buscar medidas de equalização de eventuais passivos atuariais ou déficits financeiros.
@@ -995,11 +951,7 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 **Art. 70.** As avaliações atuariais definirão o plano de custeio do RPPS, a ser implementado por meio de lei, que deverá assegurar o nível de contribuição necessário à constituição das reservas garantidoras dos benefícios, cobrir os custos de aposentadorias, pensões por morte e despesas administrativas e operacionais do IPERON e ser compatível com a capacidade orçamentária, financeira e fiscal do RPPS de Rondônia.
 
-**§ 1°** O IPERON deverá adotar medidas para identificação, controle e tratamento dos riscos atuariais, promovendo o contínuo acompanhamento de bases de dados, hipóteses e premissas utilizadas nas
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 28/51
-
-avaliações e para equilíbrio entre os compromissos do plano de benefícios e os respectivos recursos garantidores.
+**§ 1°** O IPERON deverá adotar medidas para identificação, controle e tratamento dos riscos atuariais, promovendo o contínuo acompanhamento de bases de dados, hipóteses e premissas utilizadas nas avaliações e para equilíbrio entre os compromissos do plano de benefícios e os respectivos recursos garantidores.
 
 **§ 2°** Poderá ser contratada cobertura dos riscos atuariais relacionados ao plano de benefícios do RPPS, inclusive de desvios de hipóteses e dos benefícios não programados, permanecendo a responsabilidade do IPERON.
 
@@ -1026,8 +978,6 @@ II - extraordinárias: aquelas destinadas à cobertura do custo suplementar, que
 **Art. 72.** Servidores ativos, aposentados e pensionistas de Poderes e Órgãos autônomos, vinculados ao RPPS de Rondônia, submeter-se-ão, anualmente, ao censo cadastral previdenciário, na forma que dispuser o regulamento expedido pela Presidência do IPERON.
 
 **§ 1°** A prova de vida dos beneficiários deverá ser realizada anualmente, cabendo à Presidência do IPERON disciplinar as regras sobre suspensão, cessação e reativação dos benefícios.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 29/51
 
 **§ 2°** O não atendimento à convocação do recenseamento, após o transcurso de 1 (um) mês do prazo estipulado, ensejará a suspensão do benefício, devendo o órgão respectivo promover o desbloqueio após a regularização.
 
@@ -1065,8 +1015,6 @@ I - bens móveis e imóveis;
 
 II - ações, apólices e títulos;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 30/51
-
 III - reserva técnica de contingência e fundo de previdência; e
 
 IV - transferências e doações.
@@ -1103,9 +1051,7 @@ V - Diretoria Executiva.
 
 I - ter formação de nível superior;
 
-II - ter comprovada experiência ou formação de nível superior ou pós graduação em área jurídica, econômica, contábil, financeira, orçamentária, administrativa, previdenciária, atuarial, de gestão https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 31/51
-
-pública ou de auditoria;
+II - ter comprovada experiência ou formação de nível superior ou pós graduação em área jurídica, econômica, contábil, financeira, orçamentária, administrativa, previdenciária, atuarial, de gestão pública ou de auditoria;
 
 III - não ter sofrido condenação criminal ou incidido em alguma das demais situações de inelegibilidade previstas no inciso I do caput do art. 1º da Lei Complementar nº 64, de 18 de maio de 1990, observados os critérios e os prazos previstos na referida Lei Complementar;
 
@@ -1138,8 +1084,6 @@ III - somente perderão o mandato em virtude de renúncia, exoneração, process
 **Art. 78.** Os responsáveis pelos Poderes e Órgãos autônomos, os dirigentes do IPERON e os membros de seus conselhos e comitês responderão civil e penalmente, de forma pessoal ou solidária, pelos danos ou prejuízos que causarem, por ação ou omissão, ao IPERON.
 
 **§ 1°** São também responsáveis quaisquer profissionais que prestem serviços técnicos de assessoria ao IPERON, diretamente ou por intermédio de pessoa jurídica contratada.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 32/51
 
 **§ 2°** Os dirigentes do IPERON e os demais responsáveis pelas ações de investimento e de aplicação dos recursos previdenciários, inclusive consultores, distribuidores, instituição financeira administradora da carteira, fundo de investimentos que tenha recebido os recursos e seus gestores e administradores, serão solidariamente responsáveis, na medida de sua participação, pelo ressarcimento dos prejuízos a que tiverem dado da causa e que sejam decorrentes de aplicação em desacordo com a legislação vigente.
 
@@ -1181,7 +1125,7 @@ III - estabelecer, observada a legislação vigente, as diretrizes gerais relati
 
 a) políticas e normas aplicáveis ao RPPS de Rondônia, quando solicitado por órgãos de controle interno e externo;
 
-b) atuação do IPERON, na qualidade de Unidade Gestora Única do RPPS de Rondônia, quando solicitado por órgãos de controle interno e externo; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 33/51
+b) atuação do IPERON, na qualidade de Unidade Gestora Única do RPPS de Rondônia, quando solicitado por órgãos de controle interno e externo;
 
 c) forma de financiamento do RPPS de Rondônia, quando a avaliação atuarial determinar aumento de seu passivo;
 
@@ -1221,7 +1165,7 @@ V - 1 (um) indicado pelo Tribunal de Contas do Estado, por ato do Conselheiro Pr
 
 VI - 1 (um) indicado pela Defensoria Pública, por ato do Defensor Público Geral;
 
-VII - 7 (sete) representantes dos beneficiários, sendo: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 34/51
+VII - 7 (sete) representantes dos beneficiários, sendo:
 
 a) 6 (seis) representantes de servidores públicos ativos; e
 
@@ -1263,8 +1207,6 @@ X - indicar ou destituir o Auditor Geral, na forma definida em seu Regimento Int
 
 XI - apreciar recursos das decisões da Diretoria Executiva, na forma preconizada em seu regimento interno;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 35/51
-
 XII - atuar como última instância recursal administrativa em decisões sobre processos, pleitos administrativos e reconhecimento de direitos relativos ao RPPS, com a relatoria de um de seus conselheiros;
 
 XIII - avaliar periodicamente a qualidade dos resultados da atuação da Ouvidoria;
@@ -1302,8 +1244,6 @@ III - 4 (quatro) representantes de servidores públicos ativos ou inativos, com,
 **Parágrafo único.** O Conselho Fiscal deverá atuar com independência e autonomia em relação à Diretoria Executiva, ao Conselho de Administração e ao Conselho Superior Previdenciário.
 
 **Art. 87.** Compete ao Conselho Fiscal:
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 36/51
 
 I - zelar pela gestão econômico-financeira do IPERON;
 
@@ -1345,7 +1285,7 @@ XIII - elaborar e aprovar o regimento interno do Conselho Fiscal.
 
 **§ 7°** As reuniões ordinárias ou extraordinárias devem ocorrer na sede do IPERON, seguindo cronograma anual com dia e horário previamente definidos, observando a devida publicidade, a cargo da Secretaria dos Órgãos Colegiados.
 
-**§ 8°** Por determinação do Presidente do Conselho Fiscal, as reuniões poderão ocorrer por videoconferência. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 37/51
+**§ 8°** Por determinação do Presidente do Conselho Fiscal, as reuniões poderão ocorrer por videoconferência.
 
 #### CAPÍTULO V COMITÊ DE INVESTIMENTOS
 
@@ -1385,8 +1325,6 @@ X - emitir parecer a respeito dos Relatórios de Investimentos a ser submetido a
 
 XI - exercer outras atribuições que lhe forem conferidas ou delegadas.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 38/51
-
 **§ 1°** As decisões do Comitê de Investimentos deverão fundamentar-se em estudos e análises técnicas elaboradas pela Coordenadoria de Investimentos, por profissionais externos convidados e por quaisquer informações relevantes trazidas pelos membros, baseadas nas informações disponíveis no mercado financeiro e de capitais, obedecendo às tipicidades e às especificidades de cada produto de investimento sob análise.
 
 **§ 2°** Os membros responderão solidariamente por todos os atos praticados pelo Colegiado, salvo se posição individual divergente estiver devidamente fundamentada e registrada em ata lavrada na reunião em que houver sido tomada a decisão.
@@ -1423,7 +1361,7 @@ IV - Diretoria de Tecnologia da Informação e Comunicação.
 
 I - admitir servidores para o quadro do IPERON, mediante concurso público, em consonância com a Constituição Federal e com a legislação estadual;
 
-II - dar conhecimento ao Conselho Fiscal e submeter à apreciação do Conselho de Administração o balanço anual, mensal e quadrimestral, acompanhados de documentos elucidativos; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 39/51
+II - dar conhecimento ao Conselho Fiscal e submeter à apreciação do Conselho de Administração o balanço anual, mensal e quadrimestral, acompanhados de documentos elucidativos;
 
 III - expedir portaria, ordem de serviço, resoluções e outras normas relacionadas às suas atribuições, e fazer publicar as deliberações do Conselho de Administração e do Conselho Superior Previdenciário;
 
@@ -1462,8 +1400,6 @@ II - cumprir e fazer cumprir a legislação da entidade e as deliberações do C
 III - autorizar, cessar e prorrogar o afastamento de servidores do IPERON;
 
 IV - manifestar-se, previamente, nos pedidos de cedência de servidores do IPERON, para os fins que dispõe o Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 40/51
 
 V - emitir atos de gestão de pessoas em consonância com a legislação estadual;
 
@@ -1505,8 +1441,6 @@ IV - coordenar a elaboração da proposta orçamentária do IPERON, compatibiliz
 
 V - coordenar a manutenção de fluxos permanentes de informações de planejamento, facilitando os processos decisórios do IPERON;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 41/51
-
 VI - acompanhar, controlar e avaliar a execução do orçamento junto à Diretoria Administrativa e Financeira, propondo alterações que julgar necessárias, em conformidade com as normas vigentes;
 
 VII - elaborar relatórios periódicos, propondo solução para problemas e deficiências verificados;
@@ -1545,8 +1479,6 @@ VI - avaliar, em conjunto com o Comitê de Investimento, as opções de investim
 
 VII - decidir sobre resgates e aplicações financeiras, com aprovação do Comitê de Investimentos;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 42/51
-
 VIII - participar de todas as reuniões do Comitê de Investimentos;
 
 IX - acompanhar e verificar o cumprimento da política de investimentos de acordo com o padrão estabelecido institucionalmente;
@@ -1580,8 +1512,6 @@ XXII - apresentar à Diretoria Executiva relatório quadrimestral de atividades,
 XXIII - executar outras atribuições que lhe forem designadas pela Presidência do IPERON.
 
 ###### Subseção III Ouvidoria
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 43/51
 
 **Art. 97.** São atribuições da Ouvidoria do IPERON:
 
@@ -1625,8 +1555,6 @@ X - administrar o processo de investidura nos cargos do quadro permanente e em c
 
 XI - administrar as ações tendentes ao desenvolvimento de gestão de pessoas do Instituto;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 44/51
-
 XII - promover ações de saúde e segurança dos servidores do Instituto;
 
 XIII - planejar e coordenar ações que visem o gerenciamento do quadro de lotação dos servidores, incluindo eventuais remanejamentos e atualizações visando alcançar os objetivos institucionais do Instituto;
@@ -1664,8 +1592,6 @@ VI - analisar previamente qualquer matéria previdenciária levada a exame e dec
 VII - colaborar com o desenvolvimento das diretrizes previdenciárias no âmbito do Estado de Rondônia;
 
 VIII - coordenar e executar planos de trabalho e cronogramas de realização das atividades, de forma a zelar pelo cumprimento dos prazos estipulados;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 45/51
 
 IX - apresentar à Diretoria Executiva relatório quadrimestral de atividades, com diagnóstico de sua área de atuação e execução do plano de trabalho, visando a elaboração e o acompanhamento do planejamento estratégico do IPERON;
 
@@ -1707,8 +1633,6 @@ XIV - apresentar à Diretoria Executiva relatório quadrimestral de atividades, 
 
 XV - monitorar a estrutura organizacional da Diretoria de Tecnologia da Informação e Comunicação, propondo, quando for o caso, adaptações e adequações necessárias ao seu aperfeiçoamento, para garantir o inter-relacionamento entre as áreas administrativas do IPERON; e
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 46/51
-
 XVI - executar atribuições que lhe forem designadas pela Presidência do IPERON.
 
 #### CAPÍTULO VII PROCURADORIA
@@ -1747,8 +1671,6 @@ XI - acompanhar a implementação das recomendações e das decisões emanadas d
 
 XII - apresentar sugestões e colaborar com a sistematização, a padronização e a simplificação de normas e procedimentos operacionais de interesse da Instituição;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 47/51
-
 XIII- elaborar relatórios de auditoria, assinalando as evidências, para fornecer aos gestores os subsídios necessários à tomada de decisões; e
 
 XIV - subsidiar de meios e informações, além de apoiar o controle externo, o Conselho Fiscal e o Conselho de Administração no exercício de suas atribuições.
@@ -1784,8 +1706,6 @@ IV - receber comunicações do Auditor Geral sobre o desempenho da unidade quant
 V - designar e destituir o Auditor Geral; e
 
 VI - formular questionamentos adequados à Administração e ao Auditor Geral, para determinar se existem escopos inadequados ou limitações de recursos.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 48/51
 
 **Art. 106.** A Auditoria Interna deve consignar em relatório anual:
 
@@ -1825,7 +1745,7 @@ b) em sede de processo criminal.
 
 **§ 4°** Entender-se-á o não cumprimento da exigência prevista no § 3° deste artigo como inaptidão para o exercício do cargo de Auditor Geral, devendo ser nomeado, pelo Conselho de Administração, outro servidor para o seu lugar.
 
-#### CAPÍTULO IX TRANSPARÊNCIA https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=23742183… 49/51
+#### CAPÍTULO IX TRANSPARÊNCIA
 
 **Art. 108.** O IPERON divulgará, de forma clara e objetiva, em sua página institucional na rede mundial de computadores, pelo menos, os seguintes documentos e informações:
 
@@ -1869,8 +1789,6 @@ TÍTULO COMPLEMENTAR DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 **Art. 110.** A proposição legislativa que promova alteração de estrutura de carreira, reajuste ou adequação de remuneração a membros de Poder ou de Órgãos autônomos e a servidores públicos da Administração Pública Direta e Indireta estadual, deverá, desde que implique aumento de despesa de pessoal, ser acompanhada da estimativa do seu impacto orçamentário, financeiro e atuarial.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 50/51
-
 **Art. 111.** Os regimentos internos e as políticas internas do IPERON devem ser revisados, no mínimo, a cada dois anos.
 
 **Art. 112.** A estrutura organizacional do IPERON prevista nesta Lei Complementar deverá ser implementada a partir de janeiro de 2022.
@@ -1884,9 +1802,3 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 Palácio do Governo do Estado de Rondônia, em 18 de outubro de 2021, 133º da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/10/2021, às 13:23, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0021379150 e o código CRC F1437B98.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.420151/2021-73 SEI nº 0021379150
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23742183… 51/51

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.277, de 16 de julho de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3277 de 16/07/2008
 
 MODIFICA o Anexo II da Lei n.° 2.871, de 05 de janeiro de 2004.

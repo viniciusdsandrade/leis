@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.430, de 30 de dezembro de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1430, DE 30 DE DEZEMBRO DE 2004.
 
 Autoriza o Poder Executivo a alienar, através de doação, bem imóvel do patrimônio do Estado de Rondônia, situado no Município de Porto Velho, e dá outras providências.

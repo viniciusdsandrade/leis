@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.858, de 02 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.858, DE 3 DE JULHO DE 2019.
 
 ESTABELECE a obrigatoriedade de indicação expressa sobre o uso de agrotóxicos nos produtos alimentares comercializados no Estado do Amazonas.
@@ -36,5 +34,3 @@ II – nas caixas de acondicionamento ou exposição, para produtos comercializa
 **Art. 2.º** O Poder Executivo regulamentará esta Lei, indicando os órgãos responsáveis pela fiscalização e autuação.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 T ,..• .:-.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 195, DE 07 DE ABRIL DE 2004.
 
 Concede o título honorífico de Cidadão do Estado de Rondônia ao Senhor Doutor José Arnaldo da Fonseca, Ministro do Superior Tribunal de Justiça.

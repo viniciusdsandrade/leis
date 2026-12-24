@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.442, de 25 de janeiro de 2005
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1442, DE 25 DE JANEIRO DE 2005.
 
 Autoriza o Estado a custear cursos de graduação de Licenciatura em Química, Física e Biologia, para os servidores públicos estaduais do Quadro do Magistério.

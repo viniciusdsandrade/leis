@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 LEI COMPLEMENTAR Nº204DE 19 DE MAIO DE 2015 Dispõe sobre a alteração da Lei n° 6.375, de 02 de julho de 2013, concedendo reajuste dos subsídios dos servidores ativos, inativos e pensionistas do Poder Judiciário do Estado do Piauí, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:

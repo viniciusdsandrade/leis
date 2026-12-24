@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 927, de 05 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA Nº 927, DE 30 DE NOVEMBRO DE 2022.
 
 CONCEDE a Medalha do Mérito Legislativo Ruy Araújo ao Senhor MARCOS VINÍCIUS CARDOSO DE CASTRO.
@@ -28,5 +26,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** A referida Medalha será entregue em Reunião Especial, a ser realizada no Plenário da Assembleia Legislativa do Estado do Amazonas, em dia e hora a serem definidos pela Mesa Diretora desse Poder.
 
 **Art. 2º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

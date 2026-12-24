@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.650, de 04 de junho de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2650 de 04/06/2001
 
 MODIFICA dispositivos da Lei n.0 2.600, de 04 de fevereiro de 2.000, que dispõe sobre a reestruturação organizacional do Poder Executivo, e dá outras providências. Revogada pelo art. 14. da Lei nº 2783/2003

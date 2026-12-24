@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 314, de 02 de março de 2016
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 314 de 02/03/2016
 
 APROVA os nomes indicados pela Excelentíssima Senhora Secretária de Estado de Justiça, Direitos Humanos e Cidadania, para comporem o Conselho Estadual de Políticas sobre Drogas - CONEN.

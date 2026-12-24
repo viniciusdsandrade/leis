@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.440, de 25 de janeiro de 2005
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1440, DE 25 DE JANEIRO DE 2005.
 
 Dispõe sobre ajustes no Plano Plurianual - PPA 2004- 2007, instituindo o Plano Plurianual - versão atualizada 2004/2007, nos termos do artigo 134 da Constituição Estadual e do artigo 6o da Lei n° 1306, de 5 de janeiro de 2004.

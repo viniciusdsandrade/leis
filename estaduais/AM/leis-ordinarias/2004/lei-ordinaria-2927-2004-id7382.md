@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.927, de 17 de novembro de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2927 de 17/11/2004
 
 MODIFICA dispositivos da Lei n° 2.826, de 29 de setembro de 2003, que regulamentou a Política Estadual de Incentivos Fiscais e Extrafiscais, e da

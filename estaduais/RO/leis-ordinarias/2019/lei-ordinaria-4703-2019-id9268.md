@@ -41,7 +41,7 @@ II - pagamento à vista ou parcelado do crédito tributário, em moeda corrente.
 
 **§ 3º** Caso o decurso do prazo previsto no caput ocorra em dia não útil ou sem expediente bancário, o pagamento da parcela única ou da primeira parcela deverá ser antecipada para o dia útil e com expediente bancário anterior àquele.
 
-**§ 4º.** A adesão ao Programa de Recuperação de Créditos de ICMS da Fazenda Pública Estadual, REFAZ ICMS ficará limitada a débitos consolidados de forma individualizada por CNPJ ou Inscrição Estadual, em valores de até R$ 3.600.000,00 (três milhões e seiscentos mil reais). https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10582488&in... 1/5
+**§ 4º.** A adesão ao Programa de Recuperação de Créditos de ICMS da Fazenda Pública Estadual, REFAZ ICMS ficará limitada a débitos consolidados de forma individualizada por CNPJ ou Inscrição Estadual, em valores de até R$ 3.600.000,00 (três milhões e seiscentos mil reais).
 
 **Art. 4°** Independente do pagamento de taxas, a adesão ao programa dar-se-á mediante o recolhimento aos cofres públicos, dentro do prazo previsto no artigo 3º, dos valores contemplados com o benefício, cujo cálculo e emissão do Documento de Arrecadação de Receitas Estaduais - DARE será disponibilizado por meio do Portal do Contribuinte, acessível no sítio da SEFIN, na internet, no endereço eletrônico www.sefin.ro.gov.br.
 
@@ -77,7 +77,7 @@ d) em até 36 (trinta e seis) parcelas mensais e sucessivas, com redução de at
 
 e) em até 60 (sessenta) parcelas mensais e sucessivas, com redução de até 65% (sessenta e cinco por cento) das multas punitivas e moratórias e dos juros de mora;
 
-f) em até 120 (cento e vinte) parcelas mensais e sucessivas, com redução de até 60% (sessenta por cento) das multas punitivas e moratórias e dos juros de mora; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10582488&in... 2/5
+f) em até 120 (cento e vinte) parcelas mensais e sucessivas, com redução de até 60% (sessenta por cento) das multas punitivas e moratórias e dos juros de mora;
 
 g) em até 180 (cento e oitenta) parcelas mensais e sucessivas, com redução de até 55% (cinquenta e cinco por cento) das multas punitivas e moratórias e dos juros de mora, para as empresas em processo de recuperação judicial, inclusive para contribuinte que tenha sido declarada judicialmente a sua falência, nos termos do Convênio ICMS 59, de 22 de junho de 2012.
 
@@ -113,7 +113,7 @@ III - R$ 200,00 (duzentos reais), em relação às alíneas "b' a "g" do inciso 
 
 **Parágrafo único.** O valor da parcela mensal referente a honorários advocatícios, a ser recolhido separadamente, não poderá ser inferior a R$ 100,00 (cem reais).
 
-**Art. 7°** Para fins de pagamento dos débitos fiscais apurados na forma desta Lei, sem prejuízo das reduções previstas no artigo 5º, o crédito tributário a ser parcelado terá seu valor atualizado monetariamente até a data do parcelamento, sendo então convertido em UPF/RO e atualizado monetariamente até a data do efetivo pagamento de cada parcela. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10582488&in... 3/5
+**Art. 7°** Para fins de pagamento dos débitos fiscais apurados na forma desta Lei, sem prejuízo das reduções previstas no artigo 5º, o crédito tributário a ser parcelado terá seu valor atualizado monetariamente até a data do parcelamento, sendo então convertido em UPF/RO e atualizado monetariamente até a data do efetivo pagamento de cada parcela.
 
 **§ 1º** O crédito tributário a ser parcelado, depois de atualizado monetariamente na forma do caput, será acrescido de juros de mora, não capitalizáveis, de 1% (um por cento) ao mês ou fração.
 
@@ -149,8 +149,8 @@ II - não autoriza o levantamento, pelo contribuinte ou pelo interessado, de imp
 
 **Art. 12.** Aplicam-se à quitação integral dos créditos tributários incluídos no REFAZ ICMS as disposições do artigo 9°, da Lei Federal n° 10.684, de 30 de maio de 2003.
 
-**Art. 13.** Fica revogado o artigo 15 da Lei n° 4.214, de 18 de dezembro de 2017. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10582488&in... 4/5
+**Art. 13.** Fica revogado o artigo 15 da Lei n° 4.214, de 18 de dezembro de 2017.
 
 SEIABC - 9354849 - Lei
 
-**Art. 14.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 12 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus 99 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código \* verificador 9354849 e o código CRC E37946C5. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0030.482740/2019-13 SEl n° 9354849 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=10582488&in... 5/5
+**Art. 14.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 12 de dezembro de 2019, 132° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 12/12/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus 99 1° e 2°, do Decreto n° 21.794, de 5 Abril de 2017. código \* Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0030.482740/2019-13 SEl n° 9354849

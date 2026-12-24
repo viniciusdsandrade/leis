@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.880, de 20 de maio de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3880 de 20/05/2013
 
 AUTORIZA o Poder Executivo a contratar operação de crédito junto ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES e dá outras providências.
@@ -34,5 +32,3 @@ AUTORIZA o Poder Executivo a contratar operação de crédito junto ao Banco Nac
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 6.º** Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

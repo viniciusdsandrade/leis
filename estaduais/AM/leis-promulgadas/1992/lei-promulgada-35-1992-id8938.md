@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 35, de 13 de abril de 1992
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 35 de 13/04/1992
 
 REAJUSTA os vencimentos, gratificações e proventos dos servidores da Assembléia Legislativa, e dá outras providências.

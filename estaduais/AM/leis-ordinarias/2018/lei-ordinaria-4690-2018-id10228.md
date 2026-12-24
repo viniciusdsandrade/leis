@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.690, de 09 de novembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.690, DE 9 DE NOVEMBRO DE 2018.
 
 INSTITUI, no Calendário Oficial do Estado do Amazonas, o Dia da Amazônia, e dá outras providências.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2.º** O Poder Executivo do Estado do Amazonas adotará as providências relativas à data referida no artigo anterior, a fim de que as Secretarias de Educação, Meio Ambiente, Serviço Social e órgãos da administração direta e indireta do Estado, em conjunto, ressaltem com festividades públicas o Dia da Amazônia.
 
 **Art. 3.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

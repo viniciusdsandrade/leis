@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 44, de 18 de agosto de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 44/2005 de 18/08/2005
 
 Ementa: MODIFICA o artigo 70 e o Anexo IV da Lei Complementar n° 01, de 30 de março de 1990 (Lei Orgânica da Defensoria Pública do Estado) e dá outras providências.
@@ -32,5 +30,3 @@ Classe Vencimento (R$) Representação (R$) Gratificação Defensório (R$) 1ª 
 **Art. 3º** - As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias consignadas no orçamento do Poder Executivo para a Defensoria Pública do Estado do Amazonas.
 
 **Art. 4º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º de julho de 2005.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

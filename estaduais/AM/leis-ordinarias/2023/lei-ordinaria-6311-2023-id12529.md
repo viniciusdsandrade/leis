@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.311, de 20 de julho de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.311, DE 20 DE JULHO DE 2023.
 
 INSTITUI o Dia Estadual dos Grêmios Estudantis no Estado do Amazonas.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4º** O Poder Executivo poderá regulamentar a presente Lei, a fim de assegurar a sua devida execução.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

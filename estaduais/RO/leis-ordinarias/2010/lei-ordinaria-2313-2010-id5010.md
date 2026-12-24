@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2313, DE 10 DE JUNHO DE 2010. Autoriza o Poder Executivo Estadual a proceder à cessão de uso gratuito da edificação de imóvel pertencente ao Estado de Rondônia para o Departamento Estadual de Trânsito do Estado de Rondônia - DETRAN-RO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

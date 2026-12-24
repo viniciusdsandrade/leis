@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 498, de 10 de março de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 498 . DE 10 DE MARÇO DE 2009.
 
 Transforma Cargo de Direção Superior na estrutura da Secretaria de Estado do Esporte, da Cultura e do Lazer-SECEL.

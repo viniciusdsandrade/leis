@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 81, de 23 de dezembro de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 EMENDA A CE Nº 81 de 23/12/2013
 
 MODIFICA o artigo 32 da Constituição do Estado do Amazonas, na forma que especifica, e dá outras providências.
@@ -36,5 +34,3 @@ IV - de iniciativa popular, subscrita, inclusive por meio eletrônico, por, no m
 **§5.º** Poderão ser apresentadas emendas de iniciativa popular à proposta de emenda à Constituição perante a Assembléia Legislativa do Amazonas, atendidas as exigências de subscrição contidas no inciso IV.”
 
 **Art. 3.º** Esta Emenda Constitucional entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

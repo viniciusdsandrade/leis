@@ -49,4 +49,4 @@ Tipo
 
 OUTRAS TRANSFERÊNCIAS DE 24181091/
 
-CONVÊNIOS DA UNIÃO - PRINCIPAL A TOTAL R$ 600.000,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 29/05/2019, às 18:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6127125 e o código CRC 7B539404. Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.118302/2019-54 SEl n° 6127125
+CONVÊNIOS DA UNIÃO - PRINCIPAL A TOTAL R$ 600.000,00 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 29/05/2019, às 18:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura eletrônica seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017.  Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0035.118302/2019-54 SEl n° 6127125

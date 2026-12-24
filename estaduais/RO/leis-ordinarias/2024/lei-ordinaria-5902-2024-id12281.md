@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 199 Disponibilização: 23/10/2024 Publicação: 22/10/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.902, DE 22 DE OUTUBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 8.439.000,00, em favor da unidade orçamentária Fundo de Aperfeiçoamento dos Serviços Judiciários - Fuju.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -38,7 +36,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Códig
 339033 2.759.0 340.000,00 339037 2.759.0 270.000,00 339039 2.759.0 3.939.000,00 339093 2.759.0 8.000,00 449052 2.759.0 2.514.000,00 TOTAL R$ 8.439.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/10/2024, às 15:34, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054048571 e o código CRC 017A57D8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.005402/2024-89 SEI nº 0054048571

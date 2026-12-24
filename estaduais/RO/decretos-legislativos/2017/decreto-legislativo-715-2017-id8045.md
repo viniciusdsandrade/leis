@@ -16,8 +16,6 @@ baixado_em: 2026-10-15
 
 Autor4~~~;/u~&!:Q1 D.O.noJ~.5
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 715,31 DE AGOSTO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao r Sargento PM José Valter de Oliveira.

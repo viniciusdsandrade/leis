@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.471, de 14 de maio de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.471, DE 14 DE MAIO DE 2021.
 
 DISPÕE sobre a Criação da Virada Cultural Estadual no Estado do Amazonas.
@@ -46,5 +44,3 @@ DECRETA:
 **Art. 9.º** As despesas decorrentes da aplicação desta Lei correrão à conta de dotações orçamentárias próprias, consignadas no orçamento vigente.
 
 **Art. 10.** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

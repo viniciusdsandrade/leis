@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.921, de 22 de outubro de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2921 de 22/10/2004
 
 DISPÕE sobre a criação dos cargos de provimento efetivo que específica, nos Quadros de Pessoal da Secretaria de Estado de Saúde e das entidades integrantes do Sistema Estadual de Saúde.

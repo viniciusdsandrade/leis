@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.241, de 02 de abril de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3241 de 02/04/2008
 
 ACRESCENTA o parágrafo único ao artigo 4.º, da
@@ -26,5 +24,3 @@ Lei n.º 2.903, de 25 de junho de 2004, e dá outras providências.
 **Parágrafo único.** As operações de crédito de que trata este artigo poderão ser renegociadas, por motivações de ordem técnica consubstanciadas em relatório do Instituto de Desenvolvimento Agropecuário e Florestal, assegurada a manutenção dos níveis de subvenção estabelecidos pelo parágrafo único do art. 2.º desta lei”
 
 **Art. 2.º** Revogadas as disposições em contrário, esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

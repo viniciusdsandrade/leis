@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 221 Disponibilização: 25/11/2025 Publicação: 24/11/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.266, DE 24 DE NOVEMBRO DE 2025.
 
 Estabelece o Auxílio Extraordinário, para o exercício de 2025, aos servidores ativos do Quadro Administrativo do Ministério Público do Estado de Rondônia e aos de outros órgãos colocados à sua disposição.
@@ -40,11 +38,3 @@ Rondônia, 24 de novembro de 2025; 204° da Independência e 137° da República
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 24/11/2025, às 18:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.266, DE 24 DE NOVEMBRO DE 2025. (0066234344) SEI 0005.007387/2025-41 / pg. 1
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0066234344 e o código CRC 5F965683.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.007387/2025-41 SEI nº 0066234344
-
-Lei N° 6.266, DE 24 DE NOVEMBRO DE 2025. (0066234344) SEI 0005.007387/2025-41 / pg. 2

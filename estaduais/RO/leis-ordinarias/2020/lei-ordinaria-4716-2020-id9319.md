@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 Regulamenta o Programa Jovem Aprendiz no Estado de Rondônia. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei,
 
 **Art. 1°** As empresas que participam do Programa Jovem Aprendiz no Estado de Rondônia deverão seguir as normativas previstas na presente Lei, sob pena de sanção.

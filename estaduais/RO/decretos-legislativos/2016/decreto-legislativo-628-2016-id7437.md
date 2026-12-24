@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 628, de 06 de abril de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 628, DE 6 DE ABRIL DE 2016.
 
 Concede Medalha do Mérito Legislativo ao Servidor Lenilson de Souza Guedes.

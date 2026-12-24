@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.750, de 27 de maio de 1986
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1750 de 27/05/1986
 
 DISPÕE sobre a aplicação de dispositivo da Lei nº 1.666, de 9 de novembro de 1984, a servidores do IPASEA, e dá outras providências. (2ª Edição).
@@ -24,5 +22,3 @@ DISPÕE sobre a aplicação de dispositivo da Lei nº 1.666, de 9 de novembro de
 **Art. 2º** - O prazo para opção pela manutenção da qualidade de servidor celetista, por parte dos servidores do IPASEA, será contado a partir da data da publicação da presente Lei.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

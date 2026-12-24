@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1876, DE 3 DE ABRIL DE 2008. Autoriza o Poder Executivo a contratar operação de crédito até o montante de R$ 111.376.615,85 (cento e onze milhões, trezentos e setenta e seis mil, seiscentos e quinze reais e oitenta e cinco centavos), e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

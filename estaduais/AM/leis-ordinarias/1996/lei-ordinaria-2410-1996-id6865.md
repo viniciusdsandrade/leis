@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.410, de 11 de julho de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2410 de 11/07/1996
 
 CRIA o Conselho Estadual de Desenvolvimento Agropecuário - CEDAGRO, e dá outras providências.

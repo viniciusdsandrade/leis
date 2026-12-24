@@ -17,8 +17,6 @@ lolor ~ \_\_:\_ç~~"I\_:§~~~1:t~\_- \_ D.O. n~~\_Ld~ 0.:11 9.~./ 19\_9~ ..
 
 ESTADO DE RONDÓNIA
 
-ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 132, DE 01 DE JULHO DE 1996.
 
 Aprova a intervenção no Município de Costa Marques, e dá outras providências.

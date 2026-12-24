@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.987, de 09 de outubro de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 1987 de 09/10/1990
 
 AUTORIZA o Poder Executivo a instituir a Fundação de Hematologia e Hemoterapia do Amazonas – HEMOAM.

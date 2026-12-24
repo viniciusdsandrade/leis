@@ -36,5 +36,3 @@ III - Fica à Casa Andréa do Amazonas responsável perante o órgão respectivo
 IV - O Departamento de Material e Patrimônio procederá à baixa do veículo, dando ciência ao Tribunal de Contas do Estado do Amazonas, no momento oportuno.
 
 **Art. 3º** - Essa Resolução Legislativa entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -42,8 +42,6 @@ Cargo Símbolo
 
 Presidente de CPPAD do Sistema Penitenciário CDS-03
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4750525&infr… 1/4
-
 Chefe de Cartório COGER do Sistema Penitenciário CDS-03
 
 Gerente Regional do Sistema Penitenciário CDS-08
@@ -79,8 +77,6 @@ Chefe de Escolta Penitenciária FG-3
 Chefe de Núcleo do Sistema Penitenciário FG-5
 
 Chefe de Núcleo de Inteligência e Planejamento Operacional do FG-5 Sistema Penitenciário
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4750525&infr… 2/4
 
 Chefe de Núcleo II do Sistema Penitenciário FG-3
 
@@ -122,8 +118,6 @@ Diretor-Geral da Casa de Detenção I FG-5
 
 Diretor-Geral de Colônia Agrícola FG-5
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4750525&infr… 3/4
-
 Diretor-Geral de Penitenciária FG-7
 
 Diretor-Geral de Penitenciária II FG-5
@@ -131,9 +125,3 @@ Diretor-Geral de Penitenciária II FG-5
 Chefe-Geral de Estudos e Pesquisa da Escola Penitenciária FG-7
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/12/2018, às 16:08, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4144283 e o código CRC 0CDEDE89.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.461389/2018-53 SEI nº 4144283
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4750525&infr… 4/4

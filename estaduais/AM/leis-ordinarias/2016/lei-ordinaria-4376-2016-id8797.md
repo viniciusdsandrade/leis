@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.376, de 17 de julho de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.376 DE 19/8/2016
 
 ALTERA, na forma que especifica, o artigo 16 da
@@ -40,5 +38,3 @@ IV - as disposições de caráter automático, quando o servidor for nomeado par
 **Art. 2.º** Em virtude das modificações promovidas pela presente Lei, a Casa Civil promoverá, no prazo de 30 (trinta) dias a republicação da Lei n. 3.951, de 4 de novembro de 2013, com texto consolidado em face das alterações promovidas pela presente Lei.
 
 **Art. 3.º** Revogadas as disposições em contrário, entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

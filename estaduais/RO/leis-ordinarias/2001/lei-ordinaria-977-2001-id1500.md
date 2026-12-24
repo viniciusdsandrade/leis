@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 977, de 04 de junho de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 977 ,DE /| DE JUNHO DE 2001.
 
 Dispõe sobre matrícula escolar para aluno portador de deficiência locomotora e assegura adequação de espaços físicos.

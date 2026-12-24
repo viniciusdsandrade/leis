@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.383, de 17 de junho de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3383 de 17/06/2009
 
 ALTERA a remuneração dos servidores da Polícia Civil do Estado do Amazonas, constante do Anexo II da Lei nº 2.875, de 25 de março de 2004, que “INSTITUI o PLANO DE CLASSIFICAÇÃO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores da Polícia Civil do Estado do Amazonas”.

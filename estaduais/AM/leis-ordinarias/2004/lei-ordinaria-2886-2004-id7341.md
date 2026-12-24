@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.886, de 28 de abril de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 2886 de 28/04/2004
 
 MODIFICA os artigos 3.º, 5.º, 6.º e 9.º da Lei n.º 2.358, de 29 de novembro de 1.995, que “DISPÕE sobre a criação do CONSELHO ESTADUAL DE ASSISTÊNCIA SOCIAL e do FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL, e dá outras providências”.

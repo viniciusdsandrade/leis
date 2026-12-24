@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.313, de 10 de março de 2016
 
-PODER LEGISLATIVO
-
 LEI Nº 4313 de 11/03/2016
 
 REDELIMITA a área da Reserva Extrativista do Rio Gregório e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.806, de 25 de fevereiro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.806, DE 25 DE FEVEREIRO DE 2022.
 
 INTITUI a Política de Promoção do Respeito às Mulheres nas instituições de ensino do Estado do Amazonas.

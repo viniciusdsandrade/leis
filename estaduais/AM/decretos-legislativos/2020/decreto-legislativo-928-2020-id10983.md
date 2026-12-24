@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 928, de 26 de agosto de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 928, DE 26 DE AGOSTO DE 2020.
 
 APROVA os nomes para composição do 2.º e 5.º Conselhos Permanentes de Disciplina da Polícia Militar do Estado do Amazonas.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Ficam aprovados os nomes para composição do 2.º e 5.º Conselhos Permanentes de Disciplina da Polícia Militar do Estado do Amazonas, na forma que especifica: DESIGNAR 5.º Conselho Permanente 2.º Tenente QOAPM Mileide Cunha A contar de 5 de Presidente de Disciplina (PMAM) dos Santos fevereiro de 2020 RECONDUZIR 2.º Conselho Permanente Coronel QOPM Alcio Vargas Costa A contar de 25 de Presidente de Disciplina (PMAM) Sampaio março de 2020
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

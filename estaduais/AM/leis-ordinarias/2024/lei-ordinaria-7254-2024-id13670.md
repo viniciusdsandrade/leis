@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.254, de 19 de dezembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.254, DE 19 DE DEZEMBRO DE 2024.
 
 ESTABELECE a reserva de vagas para mulheres em situação de vulnerabilidade econômica decorrente de violência doméstica e familiar, nos editais de licitação que visem à contratação de empresas para a prestação de serviços continuados e terceirizados, no âmbito da Administração Pública Estadual Direta, Autárquica e Fundacional.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 2º** O Poder Executivo regulamentará a presente Lei para seu fiel cumprimento.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

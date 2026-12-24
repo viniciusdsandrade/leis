@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 612, de 10 de junho de 2016
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 612/2016 de 10/06/2016
 
 Ementa: AUTORIZA a doação de bens móveis inservíveis do patrimônio da Assembleia Legislativa nos termos que especifica e dá outras providências.

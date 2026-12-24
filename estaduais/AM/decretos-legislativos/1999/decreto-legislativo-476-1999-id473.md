@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 476, de 01 de julho de 1999
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 476 de 01/07/1999
 
 Ementa:

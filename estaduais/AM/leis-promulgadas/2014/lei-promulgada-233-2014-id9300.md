@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 233, de 22 de dezembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 233 de 22/12/2014
 
 TORNA obrigatório o encaminhamento, por escrito, de contratos firmados por meio de call center e formas similares aos contratantes, e adota outras providências.
@@ -46,5 +44,3 @@ V - cassação da Licença de Funcionamento.
 **Parágrafo único.** No âmbito do Poder Legislativo, a defesa do consumidor será exercida pela Comissão Técnica Permanente especifica, respeitando o disposto no artigo 9.º da Constituição Estadual.
 
 **Art. 4.º** Esta Lei entra em vigor 90 (noventa) dias a contar da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

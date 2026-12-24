@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ---
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 473, DE 26 DE JUNHO DE 2013
 
 Concede o Título Honorífico de Honra ao Mérito ao Senhor Domingos Anastácio Pinheiro de Oliveira.

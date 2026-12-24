@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 171 Disponibilização: 11/09/2024 Publicação: 11/09/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.862, DE 11 DE SETEMBRO DE 2024. Autoriza o poder executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 3.000.000,00, em favor da unidade orçamentária Fundo Estadual de Saúde - FES.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,12 +37,4 @@ CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Rec
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso FUNDO ESTADUAL DE 3.000.000,00 SAÚDE - FES REALIZAR PAGAMENTOS DE 17.012.10.122.1015.1490 PROFISSIONAIS 339004 1.500.0 3.000.000,00 TEMPORÁRIOS TOTAL R$ 3.000.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54394091&inf… 1/2
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/09/2024, às 14:21, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0052743013 e o código CRC E365915E.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004219/2024-66 SEI nº 0052743013
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=54394091&inf… 2/2

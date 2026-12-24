@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.738, de 11 de junho de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1738, DE 11 DE JUNHO DE 2007.
 
 Fixa o subsídio mensal dos deputados estaduais, nos termos do artigo 27, § 2o, da Constituição Federal.

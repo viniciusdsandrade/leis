@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.574, de 02 de abril de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.574, DE 2 DE ABRIL DE 2018.
 
 DISPÕE sobre a apresentação da carteira de vacinação no ato da matrícula nas escolas que oferecem ensino infantil e fundamental no Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único.** Caso a carteira de vacinação não seja apresentada ou haja a constatação da falta de alguma das vacinas do esquema básico, a situação deverá ser regularizada em um prazo máximo de 30 (trinta) dias, sob pena de comunicação ao Conselho Tutelar para as devidas providências.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

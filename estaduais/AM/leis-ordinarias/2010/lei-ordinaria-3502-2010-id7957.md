@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.502, de 03 de maio de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3502 de 03/05/2010
 
 DISPÕE sobre a criação da Secretaria de Estado de Representação do Governo em Brasília, definindo suas finalidades, competências e estrutura organizacional, fixando o seu quadro de cargos comissionados, e dá outras providências. (De autoria do Poder Executivo)

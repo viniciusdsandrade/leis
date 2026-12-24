@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 281, de 26 de junho de 2003
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTARN° 281 , DE 26 DE JUNHO DE 2003.
 
 Altera dispositivos da Lei Complementar n° 24, de 26dejulhodel989.

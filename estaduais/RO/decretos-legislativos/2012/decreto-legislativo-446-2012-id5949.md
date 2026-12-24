@@ -21,8 +21,6 @@ baixado_em: 2026-10-15
 
 .. íiiiil 1981 \_.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 DECRETO LEGISLATIVO N° 446, DE 7 DE NOVEMBRO DE 2012.
 
 Suspende a execução da Lei n° 2.439, de 31 de março de 2011.

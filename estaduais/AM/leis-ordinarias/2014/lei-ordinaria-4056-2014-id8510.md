@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.056, de 23 de junho de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4056 de 23/06/2014
 
 ALTERA, na forma que especifica, a remuneração dos servidores do Quadro de Pessoal do Centro de Educação Tecnológica do Amazonas - CETAM, e dá outras providências.

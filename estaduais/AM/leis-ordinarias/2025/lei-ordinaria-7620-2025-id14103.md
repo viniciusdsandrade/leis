@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.620, de 02 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.620, DE 2 DE JULHO DE 2025.
 
 INSTITUI o Dia Estadual da Conscientização sobre a Adrenoleucodistrofia.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3º** O Poder Executivo regulamentará esta Lei especificando os critérios técnicos e operacionais para sua aplicação.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

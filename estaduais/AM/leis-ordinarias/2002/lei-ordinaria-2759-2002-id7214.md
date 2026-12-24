@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.759, de 20 de novembro de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2759 de 20/11/2002
 
 INSTITUI, no Poder Judiciário do Estado do Amazonas, o “Sistema Financeiro de Conta Única de Depósitos Judiciais sob Aviso à Disposição da Justiça”, convalida o Fundo de Reaparelhamento do Poder Judiciário” - FUNJEAM, criado pela Resolução nº 023/2002, de 17 de setembro de 2002, do Tribunal de Justiça do Estado, e, dá outras providências.

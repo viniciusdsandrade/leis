@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.740, de 08 de julho de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2740 de 08/07/2002
 
 ESTABELECE, nos termos da legislação federal específica, critérios para a redistribuição da Quota Estadual do Salário-Educação.

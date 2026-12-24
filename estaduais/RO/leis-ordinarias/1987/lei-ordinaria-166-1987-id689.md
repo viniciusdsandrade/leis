@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 166, de 09 de outubro de 1987
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 •-\ GOVERNADORIA
 
 LEI N^ 166 DE ç>9 DE OUTUBRO DE 1987.

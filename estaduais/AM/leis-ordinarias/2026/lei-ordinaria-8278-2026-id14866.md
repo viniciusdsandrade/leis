@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.278, de 14 de maio de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.278, DE 14 DE MAIO DE 2026.
 
 INSTITUI as Tendas Violetas contra o abuso sexual e violência contra a mulher, em eventos realizados em espaços públicos.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 5º** O Poder Executivo poderá expedir os regulamentos necessários para a fiel execução desta Lei.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

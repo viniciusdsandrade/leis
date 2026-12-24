@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 159, de 12 de julho de 2013
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 159 de 12/07/2013
 
 DISPÕE sobre a divulgação de mensagem ao consumidor quando da contratação de produtos e serviços pela internet ou telefone.
@@ -30,5 +28,3 @@ LEI PROMULGADA:
 **Art. 2.º** A infração às disposições da presente lei acarretará ao responsável infrator as sanções previstas no artigo 56 da Lei Federal n. 8.078, de 11 de setembro de 1990 - Código de Defesa do Consumidor, aplicáveis na forma de seus artigos 57 a 60.
 
 **Art. 3.º** Esta Lei entra em vigor no prazo de 90 (noventa) dias a contar da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

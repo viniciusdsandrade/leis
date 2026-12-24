@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 i~~'~ãi'dtft;~ 1 ;~" G. 1" \_\_ ~ Jc.l&.J jc.L/~~; 1.·.It"'·t""~- ... \_~ .••.-,.. •...... ...\_\_..:
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 670, DE 30 DE NOVEMBRO DE 2016.
 
 Suspende a execução do Decreto Legislativo n° 508, de 19 de fevereiro de 2014.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 81, de 30 de abril de 2010
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 81 de 30/04/2010
 
 INSTITUI e regulamenta o Fórum Estadual das Microempresas e Empresas de Pequeno Porte do Estado do Amazonas - FEMPEAM.

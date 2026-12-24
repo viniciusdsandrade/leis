@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 /
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 672, DE 30 DE NOVEMBRO DE 2016.
 
 Concede a Medalha do Mérito Legislativo ao 2° Sargento PM Amiston Geremias de Oliveira.

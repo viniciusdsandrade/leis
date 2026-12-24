@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.519, de 22 de dezembro de 1998
 
-PODER LEGISLATIVO
-
 LEI Nº 2519 de 22/12/1998
 
 ESTIMA a Receita e FIXA a Despesa do Estado para o exercício financeiro de 1999.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 110 Disponibilização: 31/05/2021 Publicação: 31/05/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.009, DE 28 DE MAIO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro e Crédito Adicional Especial por Superavit Financeiro, até o valor de R$ 62.437.535,96, e cria Ação.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -45,7 +43,7 @@ MINISTÉRIO PÚBLICO DO 48.761.180,97 ESTADO DE RONDÔNIA - MP
 
 ASSEGURAR A 29.001.03.122.1280.2001 REMUNERAÇÃO DE 319011 0300 4.900.000,00 SERVIDORES ADMINISTRATIVOS ATIVOS 319094 0300 1.000.000,00
 
-GERENCIAR E MANTER AS 29.001.03.122.1280.2002 339030 0300 300.000,00 AÇÕES ADMINISTRATIVAS DO MPRO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20283096&inf… 1/4
+GERENCIAR E MANTER AS 29.001.03.122.1280.2002 339030 0300 300.000,00 AÇÕES ADMINISTRATIVAS DO MPRO
 
 339037 0300 300.000,00 339039 0300 2.276.180,97
 
@@ -67,7 +65,7 @@ CAPACITAR E 29.012.03.128.1280.2951 339014 0627 300.000,00 APERFEIÇOAR AGENTES 
 
 CAPACITAR E 29.012.03.128.1280.2952 339014 0627 200.000,00 APERFEIÇOAR SERVIDORES E ESTAGIÁRIOS 339033 0627 50.000,00 339039 0627 50.000,00 339093 0627 50.000,00 339193 0627 90.000,00 FUNDO DE RECONSTITUIÇÃO DE BENS 2.705.000,00 LESADOS - FRBL
 
-29.013.03.091.1280.2268 CUSTEIO DE HONORÁRIO 339092 0649 5.000,00 PERICIAIS 29.013.03.091.1280.4544 333030 0649 150.000,00 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20283096&inf… 2/4
+29.013.03.091.1280.2268 CUSTEIO DE HONORÁRIO 339092 0649 5.000,00 PERICIAIS 29.013.03.091.1280.4544 333030 0649 150.000,00
 
 RECONSTITUIR BENS DE INTERESSES DIFUSOS E COLETIVOS LESADOS 443052 0649 400.000,00 334030 0649 150.000,00 334039 0649 200.000,00 444052 0649 400.000,00 335030 0649 200.000,00 335039 0649 300.000,00 445052 0649 700.000,00 333039 0649 200.000,00 TOTAL R$ 61.737.535,96
 
@@ -107,14 +105,6 @@ Unidade de Medida: Unidade.
 
 Meta Física: Acumulativo.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20283096&inf… 3/4
-
 Programa PDES: Diretriz 04 e Programa 001 - Apoio à Modernização da Gestão Pública.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 31/05/2021, às 11:58, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018208268 e o código CRC 2F734005.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.136241/2021-21 SEI nº 0018208268
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20283096&inf… 4/4
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 31/05/2021, às 11:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

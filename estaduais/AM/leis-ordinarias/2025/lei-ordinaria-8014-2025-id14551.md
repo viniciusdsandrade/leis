@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.014, de 24 de dezembro de 2025
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.014, DE 24 DE DEZEMBRO DE 2025.
 
 ALTERA, na forma que especifica, a Lei nº 3.656, de 1º de setembro de 2011, que “INSTITUI o Plano de Cargos, Carreiras e Remuneração do Magistério Público Superior e dos servidores técnicos e administrativos da Universidade do Estado do Amazonas, e dá outras providências”, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 88, de 01 de agosto de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 88/2011 de 01/08/2011
 
 Ementa: ALTERA na forma que especifica a remuneração dos Defensores Públicos de 1.ª, 2.ª, 3.ª e 4.ª Classes, e dá outras providências.
@@ -36,5 +34,3 @@ ANEXO ÚNICO
 (ALTERAÇÃO DO ANEXO IV DA LEI COMPLEMENTAR Nº 01/1990)
 
 Classe Vencimento (R$) Gratificação Defensório (R$) Total (R$) 1ª 750,30 14.937,65 15.687,95 2ª 727,55 13.823,48 14.551,03 3ª 704,82 12.709,52 13.414,34 4ª 682,08 11.595,44 12.277,52
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

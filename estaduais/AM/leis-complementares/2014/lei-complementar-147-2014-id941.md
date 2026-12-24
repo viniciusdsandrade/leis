@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 147, de 13 de novembro de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 147/2014 de 13/11/2014
 
 Ementa: PROMOVE as alterações que especifica na Lei Complementar n. 011, de 17 de dezembro de 1993.
@@ -36,5 +34,3 @@ VI - gratificação pelo exercício temporário das funções de Corregedores-Au
 **§3.º** O Ouvidor-Geral do Ministério Público fará jus a uma gratificação no percentual de 16% (dezesseis por cento), calculados sobre o subsídio de Procurador de Justiça”.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

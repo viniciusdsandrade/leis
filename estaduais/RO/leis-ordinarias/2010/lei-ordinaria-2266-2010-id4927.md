@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.266, de 18 de março de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2266, DE 18 DE MARÇO DE 2010.
 
 Dispõe sobre a revisão geral das remunerações e subsídios dos servidores públicos estaduais do Poder Executivo, das Autarquias e Fundações Públicas Estaduais.

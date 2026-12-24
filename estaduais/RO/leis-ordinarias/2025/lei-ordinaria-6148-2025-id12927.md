@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 167 Disponibilização: 03/09/2025 Publicação: 03/09/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.148, DE 3 DE SETEMBRO DE 2025.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor do Departamento Estadual de Trânsito - Detran, desvincular receita e abrir crédito adicional suplementar por anulação, em favor do Fundo Estadual de Saúde - FES, até o valor de R$ 71.010.385,32.
@@ -39,8 +37,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Rondônia, 3 de setembro de 2025; 204° da Independência e 137° da República.
 
-Lei N° 6.148, DE 3 DE SETEMBRO DE 2025. (0063985469) SEI 0035.003781/2025-53 / pg. 1
-
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
@@ -55,16 +51,8 @@ CRÉDITO POR DESVINCULAÇÃO/ANULAÇÃO DESVINCULA/REDUZ Fonte Código Especific
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO VINCULA/SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso FUNDO ESTADUAL DE 71.010.385,32 SAÚDE - FES
 
-Lei N° 6.148, DE 3 DE SETEMBRO DE 2025. (0063985469) SEI 0035.003781/2025-53 / pg. 2
-
 ASSEGURAR ATENDIMENTO EM SAÚDE 17.012.10.302.2034.4004 POR MEIO DE CONVÊNIOS 335041 2.501.0 24.000.000,00 E CONTRATO COM A REDE PRIVADA
 
 339039 2.501.0 32.670.560,38 MANTER SERVIÇOS DE 17.012.10.302.2034.4011 339030 2.501.0 1.359.275,36 SAÚDE ESPECIALIZADOS 339034 2.501.0 432.589,42 MANTER ASSISTÊNCIA FARMACÊUTICA NAS 17.012.10.302.2069.4008 339030 2.501.0 5.000.000,00 UNIDADES HOSPITALARES APOIAR PREFEITURAS E ENTIDADES COM 17.012.10.302.2084.4007 334141 2.501.0 7.515.796,08 ATUAÇÃO NA ÁREA DE SAÚDE 335041 2.501.0 32.164,08
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 03/09/2025, às 17:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0063985469 e o código CRC 0D0BB438.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003781/2025-53 SEI nº 0063985469
-
-Lei N° 6.148, DE 3 DE SETEMBRO DE 2025. (0063985469) SEI 0035.003781/2025-53 / pg. 3

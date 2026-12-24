@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.390, de 17 de junho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.390, DE 17 DE JUNHO DE 2026.
 
 INSTITUI o Dia Estadual de Conscientização sobre a Importância dos Protocolos de Segurança na Assistência à Saúde.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2º** Poderá o Poder Público Estadual, em parceria com a Secretaria de Estado da Saúde (SES-AM), Conselhos Profissionais, Fundação de Vigilância em Saúde do Amazonas (FVS/AM), Agência Nacional de Vigilância Sanitária (ANVISA) e entidades da sociedade civil, realizar eventos como palestras, seminários, campanhas educativas e materiais informativos sobre protocolos de segurança na assistência à saúde, com ênfase na prevenção de falhas que possam comprometer a integridade física e a vida dos pacientes.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

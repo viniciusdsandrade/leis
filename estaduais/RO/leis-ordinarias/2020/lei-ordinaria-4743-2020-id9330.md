@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 84 Disponibilização: 06/05/2020 Publicação: 05/05/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.743, DE 5 DE MAIO DE 2020.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar e Especial por Superavit Financeiro, até o valor de R$ 5.504.981,86, e cria Ação em favor da Unidade Orçamentária Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER.
@@ -41,7 +39,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
-ENTIDADE 5.304.981,86 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12807104&in… 1/3
+ENTIDADE 5.304.981,86
 
 AUTÁRQUICA DE ASSISTÊNCIA TÉCNICA E EXTENSÃO RURAL DO ESTADO DE RONDÔNIA – EMATER
 
@@ -71,8 +69,6 @@ ENTIDADE AUTÁRQUICA DE ASSISTÊNCIA TÉCNICA E 200.000,00 EXTENSÃO RURAL DO ES
 
 REFORMA E AMPLIAÇÃO DE 19.025.20.122.2024.1447 UNIDADES DE 4490 0640 200.000,00 ASSISTÊNCIA TÉCNICA
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12807104&in… 2/3
-
 TOTAL R$ 200.000,00
 
 ## ANEXO III
@@ -99,10 +95,4 @@ Unidade de Medida: Unidade.
 
 Meta Física: Não acumulativa.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011382086 e o código CRC 008F5843.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.147138/2020-26 SEI nº 0011382086
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12807104&in… 3/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

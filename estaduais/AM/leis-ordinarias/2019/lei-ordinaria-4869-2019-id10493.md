@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.869, de 16 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.869, DE 16 DE JULHO DE 2019.
 
 INSTITUI a Campanha Agosto Lilás no Estado do Amazonas, e dá outras providências.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4.º** O Poder Público poderá atuar em parceria com as entidades, associações e grupos socialmente envolvidos com a causa e promover a Campanha Agosto Lilás.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

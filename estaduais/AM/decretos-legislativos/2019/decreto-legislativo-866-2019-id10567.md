@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 866, de 25 de junho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 866, DE 25 DE JUNHO DE 2019.
 
 APROVA o nome do Senhor Luiz Altiere Santana dos Santos para compor o Conselho Estadual de Regulação e Controle dos Serviços Públicos.
@@ -26,5 +24,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Fica aprovado o nome do Senhor Luiz Altiere Santana dos Santos para compor o Conselho Estadual de Regulação e Controle dos Serviços Públicos, como representante dos usuários domiciliares da prestação de serviços.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

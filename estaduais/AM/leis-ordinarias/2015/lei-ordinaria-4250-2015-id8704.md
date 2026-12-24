@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.250, de 16 de novembro de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4250 de 16/11/2015
 
 AUTORIZA o Chefe do Poder Executivo a incluir Programa e Ações do Plano Plurianual - PPA 2012/2015 para a Secretaria de Estado do Meio Ambiente, bem como a alterar a vinculação do Fundo Estadual de Recursos Hídricos e a abrir crédito adicional especial no Orçamento Fiscal vigente da Administração Direta e Indireta, que especifica.
@@ -30,5 +28,3 @@ AUTORIZA o Chefe do Poder Executivo a incluir Programa e Ações do Plano Pluria
 **Art. 3.º** O crédito de que trata o artigo 1.º poderá ser suplementado, nos termos do art. 43, §1.º, inciso III, da Lei n. 4.320, de 1964.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

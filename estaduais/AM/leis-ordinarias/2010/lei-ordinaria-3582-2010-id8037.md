@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.582, de 29 de dezembro de 2010
 
-PODER LEGISLATIVO
-
 LEI Nº 3582 de 29/12/2010
 
 AUTORIZA o Poder Executivo a instituir Serviço Social Autônomo denominado Agência Amazonense de Desenvolvimento Cultural - AADC, e dá outras providências.

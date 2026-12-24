@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 90 Disponibilização: 12/05/2026 Publicação: 12/05/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.339, DE 11 DE MAIO DE 2026.
 
 Altera dispositivos e o Anexo Único - Quadro de Cargos Efetivos da Carreira da Defensoria Pública do Estado, da Lei Complementar n° 117, de 4 de novembro de 1994, com a redação dada pela Lei n° 1.048, de 28 de novembro de 2019, da carreira da Defensoria Pública do Estado de Rondônia e dá outras providências.
@@ -51,8 +49,6 @@ II - Defensor Público de Primeira Classe;
 
 III - Defensor Público de Segunda Classe;
 
-Lei Complementar N° 1.339, DE 11 DE MAIO DE 2026. (72024765) SEI 0005.002541/2026-70 / pg. 1
-
 IV - Defensor Público de Terceira Classe; e
 
 V - Defensores Públicos de Classe Especial.
@@ -81,11 +77,7 @@ V - Defensores Públicos de Classe Especial.
 
 **Parágrafo único.** Fica assegurada a contagem do tempo de efetivo exercício na carreira anterior à publicação desta Lei Complementar para fins de enquadramento na parcela, observada a regulamentação do Defensor Público-Geral.
 
-**Art. 7°** O direito à compensação decorrente do exercício cumulativo de cargos, ofícios,
-
-Lei Complementar N° 1.339, DE 11 DE MAIO DE 2026. (72024765) SEI 0005.002541/2026-70 / pg. 2
-
-funções ou atribuições em mais de um órgão de atuação, cargo, função, ofício ou atribuição da Defensoria Pública do Estado, distinta daquela da qual é titular ou designado, bem como a designação para atividades excepcionais, já previsto no art. 20-A, da Lei Complementar n° 117, de 1994, poderá, alternativamente à licença compensatória, ser implementado mediante gratificação por exercício cumulativo de cargos, ofícios, funções ou atribuições, de natureza indenizatória, devida aos membros designados para o exercício cumulativo.
+**Art. 7°** O direito à compensação decorrente do exercício cumulativo de cargos, ofícios, funções ou atribuições em mais de um órgão de atuação, cargo, função, ofício ou atribuição da Defensoria Pública do Estado, distinta daquela da qual é titular ou designado, bem como a designação para atividades excepcionais, já previsto no art. 20-A, da Lei Complementar n° 117, de 1994, poderá, alternativamente à licença compensatória, ser implementado mediante gratificação por exercício cumulativo de cargos, ofícios, funções ou atribuições, de natureza indenizatória, devida aos membros designados para o exercício cumulativo.
 
 **§ 1°** A gratificação de cumulação corresponderá a até 35% (trinta e cinco por cento) do subsídio do membro designado para cada 30 (trinta) dias de exercício cumulativo, pago pro rata tempore.
 
@@ -109,8 +101,6 @@ funções ou atribuições em mais de um órgão de atuação, cargo, função, 
 
 **Art. 12.** As despesas decorrentes da execução desta Lei Complementar correrão por conta das dotações orçamentárias próprias.
 
-Lei Complementar N° 1.339, DE 11 DE MAIO DE 2026. (72024765) SEI 0005.002541/2026-70 / pg. 3
-
 **Art. 13.** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 Rondônia, 11 de maio de 2026; 205° da Independência e 138° da República.
@@ -129,12 +119,4 @@ Cargos Efetivos Símbolo Quantidade Defensor Público do Estado Classe Especial 
 
 CARGO QUANT. SÍMBOLO PERCENTUAL Defensor Público-Geral 1 DPE-VR-01 45% Subdefensor Público-Geral 1 DPE-VR-02 40% Subdefensor Público do Interior e 1 DPE-VR-02 40% Atuação Estratégica Corregedor-Geral 1 DPE-VR-02 40% Corregedor-Auxiliar 1 DPE-VR-03 35% Coordenador de Núcleo de Comarca ou 55 DPE-VR-04 10% Especializado
 
-Lei Complementar N° 1.339, DE 11 DE MAIO DE 2026. (72024765) SEI 0005.002541/2026-70 / pg. 4
-
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 12/05/2026, às 10:25, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 72024765 e o código CRC 21814B30.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.002541/2026-70 SEI nº 72024765
-
-Lei Complementar N° 1.339, DE 11 DE MAIO DE 2026. (72024765) SEI 0005.002541/2026-70 / pg. 5

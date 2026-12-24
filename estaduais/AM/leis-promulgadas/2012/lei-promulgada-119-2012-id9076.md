@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 119, de 28 de setembro de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 119 de 28/09/2012
 
 DISPÕE sobre o monitoramento de asilos e estabelecimentos congêneres e dá outras providências.
@@ -56,5 +54,3 @@ V - cassação da Licença de Funcionamento.
 **Art. 4º** - O Poder Executivo regulamentará esta lei.
 
 **Art. 5º** - Esta lei entra em vigor 90 (noventa) dias após sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

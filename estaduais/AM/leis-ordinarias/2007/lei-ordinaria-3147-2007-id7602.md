@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.147, de 09 de julho de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3147 de 09/07/2007
 
 ESTABELECE o novo Quadro de Cargos e Vencimentos dos Servidores Administrativos do Ministério Público do Estado do Amazonas e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 •\*
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 221, DE 28 DE DEZEMBRO DE 1999
 
 Altera, acrescenta e revoga dispositivos da

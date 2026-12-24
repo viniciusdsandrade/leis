@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 241, de 31 de março de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 241 de 31/03/2015
 
 CONSOLIDA a legislação relativa à pessoa com deficiência no Estado do Amazonas, e dá outras providências.

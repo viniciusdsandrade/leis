@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.486, de 9 de junho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.486, DE 9 DE JUNHO DE 2021.
 
 DECLARA de Utilidade Pública a ASSOCIAÇÃO DOS DEPUTADOS E EX-DEPUTADOS DO AMAZONAS (ADEAM), e dá outras providências.
@@ -27,5 +25,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Art. 2.º** Revoga o artigo 2.º e § 1.º, bem como o artigo 5.º e parágrafo único, da Lei n. 86, de 4 de dezembro de 1963.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

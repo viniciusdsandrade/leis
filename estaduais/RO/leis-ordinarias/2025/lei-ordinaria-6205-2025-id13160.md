@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 200 Disponibilização: 21/10/2025 Publicação: 21/10/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.205, DE 16 DE OUTUBRO DE 2025.
 
 Autoriza o Poder Executivo a alienar imóvel pertencente ao estado de Rondônia localizado no município de Santa Luzia d’Oeste.
@@ -38,11 +36,3 @@ Rondônia, 16 de outubro de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 21/10/2025, às 10:28, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.205, DE 16 DE OUTUBRO DE 2025. (0065252179) SEI 0033.001502/2023-75 / pg. 1
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0065252179 e o código CRC EE11BCE2.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0033.001502/2023-75 SEI nº 0065252179
-
-Lei N° 6.205, DE 16 DE OUTUBRO DE 2025. (0065252179) SEI 0033.001502/2023-75 / pg. 2

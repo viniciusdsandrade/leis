@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 211 Disponibilização: 28/10/2020 Publicação: 28/10/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.882, DE 27 DE OUTUBRO DE 2020.
 
 Dispõe sobre a criação do Programa Educacional Bombeiro Mirim no âmbito do Corpo de Bombeiros Militar do Estado de Rondônia.
@@ -43,7 +41,7 @@ VII - extinguir os níveis de desnutrição encontrados nos participantes e/ou e
 
 VIII - ocupar crianças e adolescentes com atividades cívicas, socioculturais, esportivas e recreativas.
 
-**§ 1°.** As aulas e instruções das disciplinas que compõem o Programa Educacional Bombeiro Mirim serão ministradas por Instrutores da própria Corporação, com formações específicas nas áreas estabelecidas e com os devidos Cursos de Especialização e Aperfeiçoamento, exceto quando for necessário palestras educacionais com Instrutores de outros Órgãos, Entidades e Empresas parceiras, afim de agregar conhecimentos aos alunos do referido Programa. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15916562&in… 1/2
+**§ 1°.** As aulas e instruções das disciplinas que compõem o Programa Educacional Bombeiro Mirim serão ministradas por Instrutores da própria Corporação, com formações específicas nas áreas estabelecidas e com os devidos Cursos de Especialização e Aperfeiçoamento, exceto quando for necessário palestras educacionais com Instrutores de outros Órgãos, Entidades e Empresas parceiras, afim de agregar conhecimentos aos alunos do referido Programa.
 
 **§ 2°.** As crianças e adolescentes devem participar de atividades exclusivamente relacionadas à aprendizagem, sendo vedada a sua participação em ações operacionais do Corpo de Bombeiros Militar, extenuando-se a participação em atividades cívico-militares.
 
@@ -59,10 +57,4 @@ Palácio do Governo do Estado de Rondônia, em 27 de outubro de 2020, 132° da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/10/2020, às 14:02, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014219597 e o código CRC 826A6C8F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0004.187947/2020-38 SEI nº 0014219597
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15916562&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/10/2020, às 14:02, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

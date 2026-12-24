@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.415, de 15 de março de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.415, DE 15 DE MARÇO DE 2021.
 
 INCLUI parágrafo único ao art. 1.º da Lei Ordinária n. 4.107, de 19 de dezembro de 2014.
@@ -28,5 +26,3 @@ DECRETA:
 **Parágrafo único.** Excepcionalmente, nas comarcas do interior do Estado onde não houver Oficial de Justiça com a graduação exigida no art. 1.º, III, da presente lei, o Presidente do Tribunal poderá designar Oficiais de Justiça ad hoc, com nível médio de escolaridade, observados os critérios objetivos de escolha, as limitações de atuação e a espécie de contraprestação remuneratória fixados em ato normativo do Tribunal.”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

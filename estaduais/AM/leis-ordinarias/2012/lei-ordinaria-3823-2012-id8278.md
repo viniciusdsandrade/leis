@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.823, de 22 de outubro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3823 de 22/10/2012
 
 CONCEDE remissão de créditos tributários do ICMS de pequeno valor, autoriza o Poder Executivo a conceder remissão, anistia e parcelamento do ICMS e do ITCMD, na forma e condições que especifica.

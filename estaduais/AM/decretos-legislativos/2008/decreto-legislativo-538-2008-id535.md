@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 538, de 23 de abril de 2008
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 538 de 23/04/2008
 
 Ementa:
@@ -32,5 +30,3 @@ DECRETO LEGISLATIVO:
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
 
 Representação Titulares Suplentes Poder Executivo Estadual Sirlei Alves Ferreira Henrique Paulo Dantas da Silva Lucilene dos Santos Nunes Solange de Lima Furtado Ana Maria Silva e Silva Emília Veloso Martins Poder Executivo Municipal Marcelo Magaldi Alves Silvino Vieira Neto Maria Auxiliadora de Queiroz Brasil Ângela Maria Afonso Conselho Estadual de Educação Eliana Maria Teixeira de Assis Ana Maria Leal Ribeiro Representante da Seccional da União Nacional dos Dirigentes Municipais de Educação - UNDIME Rui Moura Bananeira Vaubel Mafra Carneiro Monteiro Representante da Seccional da Confederação Nacional dos Trabalhadores em Educação - CNTE Raimundo Torres Albuquerque Raimunda de Souza Gomes Representantes dos Pais de Alunos da Educação Básica Pública Maria Cássia Januário de Souza Arinelly Garcia da Silva Laudenice Januário de Souza Gláucia Rebelo Barcelos Representantes dos Alunos da Educação Básica Pública e Estudantes Secundaristas Jamile Michella Siqueira de Souza Mário Lúcio da Silva Willian Monteiro de Freitas Júnior Francinete Tavares da Silva Nascimento
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

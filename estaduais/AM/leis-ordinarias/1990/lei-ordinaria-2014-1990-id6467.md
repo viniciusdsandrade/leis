@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.014, de 27 de dezembro de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2014 de 27/12/1990
 
 CONCEDE pensão especial ao Professor Moacir Couto de Andrade.
@@ -26,5 +24,3 @@ CONCEDE pensão especial ao Professor Moacir Couto de Andrade.
 **Art. 2°** - As despesas decorrentes desta Lei correrá à conta MLMF:. dos recursos orçamentários da Secretaria de Estado da Administração, a qual caberá pagamento da pensão.
 
 **Art. 3°** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

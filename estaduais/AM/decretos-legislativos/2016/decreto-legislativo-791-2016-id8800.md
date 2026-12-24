@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 791, de 05 de julho de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 DECRETO LEGISLATIVO N. 791, DE 5 DE JULHO DE 2016.
 
 APROVA a prestação de Contas do Governo do Estado do Amazonas, referente ao exercício de 2015.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1.º** Fica aprovada a prestação de Contas do Governo do Estado do Amazonas, referente ao exercício de 2015, mantendo as recomendações do Parecer Técnico opinativo do Tribunal de Contas do Estado do Amazonas.
 
 **Art. 2.º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 78 Disponibilização: 16/04/2021 Publicação: 15/04/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.971, DE 15 DE ABRIL DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 290.870.046,64 e Crédito Adicional Suplementar por Anulação, até o valor de R$ 300.000.000,00.
@@ -41,7 +39,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Palácio do Governo do Estado de Rondônia, em 15 de abril de 2021, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19386882&in… 1/3
+MARCOS JOSÉ ROCHA DOS SANTOS
 
 Governador
 
@@ -59,8 +57,6 @@ MANUTENÇÃO 13.001.04.122.1015.2087 339039 0213 9.129.953,36 ADMINISTRATIVA DA 
 
 MANUTENÇÃO 14.001.04.122.1015.2087 339039 0300 271.196.917,58 ADMINISTRATIVA DA UNIDADE 339039 0613 19.673.129,06
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19386882&in… 2/3
-
 ANEXO III CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 DEPARTAMENTO ESTADUAL DE ESTRADAS 300.000.000,00 DE RODAGEM E TRANSPORTES - DER
@@ -77,10 +73,4 @@ REMUNERAÇÃO DE 11.025.26.122.1015.2234 319004 0300 2.344.133,28 PESSOAL ATIVO 
 
 449051 0300 606.165,83
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017376031 e o código CRC 08916C6B.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.154447/2021-33 SEI nº 0017376031
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19386882&in… 3/3
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

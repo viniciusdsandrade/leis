@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 996, de 06 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 996, DE 6 DE ABRIL DE 2022.
 
 APROVA a indicação do nome para compor o Conselho Estadual de Defesa do Consumidor - CONDECON.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Fica aprovado o nome para a composição do Conselho Estadual de Defesa do Consumidor - CONDECON, na forma a seguir: DESIGNAR ÓRGÃO MEMBRO SUPLENTE DELEGACIA ESPECIALIZADA EM CRIMES LUCIANE VASCONCELOS QUINTILIANO CONTRA O CONSUMIDOR – DECON
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

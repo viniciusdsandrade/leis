@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.683, de 05 de novembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.683, DE 5 DE NOVEMBRO DE 2018.
 
 DISPÕE sobre criação do Programa Estadual de Orientação Contra Acidentes Domésticos com Idosos e institui a Semana Estadual de Prevenção de Acidentes Domésticos com Idosos.
@@ -50,5 +48,3 @@ V - cuidados para prevenir possíveis acidentes com elevadores, piscinas e outro
 **Art. 6.º** O Poder Executivo regulamentará a presente Lei.
 
 **Art. 7.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

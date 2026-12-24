@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.875, de 02 de maio de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.875, DE 2 DE MAIO DE 2022.
 
 INSTITUI Campanha de Estímulo a Mediação e Conciliação Extrajudicial como formas de resolução de conflitos, no âmbito do Estado do Amazonas.

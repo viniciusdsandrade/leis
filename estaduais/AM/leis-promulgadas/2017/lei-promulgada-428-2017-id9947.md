@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 428, de 28 de agosto de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 428, DE 27 DE SETEMBRO DE 2017.
 
 DISPÕE sobre a Política de Diagnóstico e Tratamento da Depressão Pós-Parto, na rede pública de saúde do Estado do Amazonas e dá outras providências.
@@ -54,5 +52,3 @@ VII - abordar o tema, quando da realização de reuniões, como forma de dissemi
 **Art. 6.º** Farão parte da Semana de que trata o artigo 5.º, seminários, aulas, palestras, concursos, cartazes e outras mídias que contribuam para divulgação dos propósitos estabelecidos por esta Lei.
 
 **Art. 7.º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

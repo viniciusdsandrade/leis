@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 245 Disponibilização: 01/01/2024 Publicação: 29/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.215, DE 29 DE DEZEMBRO DE 2023. Altera, acresce e revoga dispositivos das Leis Complementares n° 965, de 20 de dezembro de 2017 e n° 1.180, de 14 de março de 2023, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -110,7 +108,3 @@ Casa Civil Cargo Quant. Simbologia Secretário Chefe 1 SUBSÍDIO II Secretário 
 Diretor Político e de Relacionamento Parlamentar 1 CDS-16 Diretor Técnico e de Gestão de Recursos Humanos 1 CDS-16 Diretor Técnico-Legislativo 1 CDS-16 Chefe de Gabinete 1 CDS-16 Assessor XV 32 CDS-15 Assessor XIV 16 CDS-14 Coordenador XIV 4 CDS-14 Assessor XIII 13 CDS-13 Coordenador XII 11 CDS-12 Chefe de Gabinete do Secretário Adjunto 1 CDS-12 Assessor XII 14 CDS-12 Assessor XI 13 CDS-11 Coordenador X 2 CDS-10 Assessor X 26 CDS-10 Assessor IX 56 CDS-09 Coordenador IX 1 CDS-09 Assessor VIII 37 CDS-08 Gerente VII 2 CDS-07 Assessor VII 10 CDS-07 Assessor VI 21 CDS-06 Assessor V 47 CDS-05 Gerente V 1 CDS-05 Assessor IV 53 CDS-04 Assessor III 52 CDS-03 Chefe de Núcleo da Diretoria 1 CDS-02 Assessor II 101 CDS-02 Chefe de Equipe da Diretoria de Imprensa Oficial 1 CDS-01 Assessor I 24 CDS-01 TOTAL 553 ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/12/2023, às 17:03, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044788994 e o código CRC C3C689CA.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.000816/2023-98 SEI nº 0044788994

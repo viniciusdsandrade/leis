@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.111, de 23 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.111, DE 23 DE DEZEMBRO DE 2022.
 
 REGULAMENTA, no âmbito do Estado do Amazonas, o artigo 76-A do Ato das Disposições Constitucionais Transitórias da Constituição Federal de 1988 e dá outras providências.
@@ -44,5 +42,3 @@ V – fundos instituídos pelo Poder Judiciário, pelos Tribunais de Contas, pel
 **Art. 3º** O Poder Executivo Estadual poderá editar normas complementares, naquilo que for necessário, para o fiel cumprimento desta Lei.
 
 **Art. 4º** Revogadas as disposições em contrário, esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

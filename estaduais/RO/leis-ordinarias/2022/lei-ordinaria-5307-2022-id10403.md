@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 8 Disponibilização: 14/01/2022 Publicação: 13/01/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.307, DE 13 DE JANEIRO DE 2022. Suplementa a Lei Federal nº 13.819, de 26 de abril de 2019, estabelecendo medidas sobre a Notificação Compulsória dos casos de tentativa de suicídio e/ou automutilação, atendidos nos estabelecimentos públicos privados da rede de saúde do estado de Rondônia, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -67,7 +65,7 @@ V - descrição objetiva dos sintomas e das lesões apresentadas pelo paciente;
 
 VI - relato da situação social, familiar, econômica e cultural do paciente;
 
-VII - contato telefônico, endereço residencial, comercial e escolar; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25960490&inf… 1/3
+VII - contato telefônico, endereço residencial, comercial e escolar;
 
 VIII - motivo de tentativa;
 
@@ -123,12 +121,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 13/01/2022, às 18:35, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0023413759 e o código
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25960490&inf… 2/3
+código verificador 0023413759 e o código
 
 CRC F686A258.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.607021/2021-43 SEI nº 0023413759
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25960490&inf… 3/3

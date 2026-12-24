@@ -18,8 +18,6 @@ baixado_em: 2026-10-13
 
 AutQr.....,~,.."-F-~--fUJ~&LLULI D. O. nO ~C1
 
-Assembleia Legislativa do Estado de Rondônia
-
 LEI N° 4.228, DE 18 DE DEZEMBRO DE 2017.
 
 Dispõe sobre a criação de reserva florestal pelo Poder Executivo do Estado de Rondônia.

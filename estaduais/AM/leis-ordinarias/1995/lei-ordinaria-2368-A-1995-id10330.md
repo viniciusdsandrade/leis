@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2368-A, de 22 de dezembro de 1995
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 2.368-A, DE 22 DE DEZEMBRO DE 1995.
 
 ADOTA a Unidade Fiscal de Referência - UFIR como unidade monetária para fins de cobrança dos tributos estaduais e multas e dá outras providências.
@@ -30,5 +28,3 @@ Parágrafo Único - Para efeito de conversão, 1 (uma) UBA corresponderá a 55,7
 **Art. 2º** - Revogam-se as disposições em contrário.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

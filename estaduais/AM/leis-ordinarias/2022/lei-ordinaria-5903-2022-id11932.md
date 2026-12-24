@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.903, de 26 de maio de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.903, DE 26 DE MAIO DE 2022.
 
 CONCEDE o Título de Cidadã do Amazonas à Senhora GINARAJADAÇA FERREIRA DOS SANTOS OLIVEIRA, pesquisadora do Centro de Biotecnologia da Amazônia - CBA.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 141 Disponibilização: 31/07/2024 Publicação: 31/07/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.840, DE 31 DE JULHO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 14.311.589,21, em favor da unidade orçamentária Secretaria de Estado da Educação - Seduc.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -35,8 +33,6 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO 14.311.589,21 DA EDUCAÇÃO - SEDUC MODERNIZAR A 16.001.12.122.1015.1005 INFRAESTRUTURA FÍSICA 339092 2.500.0 2.670,00 EDUCACIONAL ASSEGURAR A MANUTENÇÃO 16.001.12.122.1015.2087 339092 2.500.0 12.727,00 ADMINISTRATIVA DA UNIDADE
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52899757&in… 1/3
-
 FORMAR, QUALIFICAR, 16.001.12.128.1015.2096 TREINAR E CAPACITAR 339092 2.500.0 6.675,00 RECURSOS HUMANOS.
 
 16.001.12.361.2156.4036 E FUNCIONAMENTO DO 449052 2.569.0 208.012,07 ENSINO FUNDAMENTAL
@@ -51,8 +47,6 @@ FORMAR, QUALIFICAR, 16.001.12.128.1015.2096 TREINAR E CAPACITAR 339092 2.500.0 6
 
 16.001.12.362.2157.4042 ESCOLAR NO ENSINO 339014 2.500.0 362.507,00 MÉDIO 339030 2.500.0 851.275,00 339031 2.500.0 87.000,00 339032 2.500.0 116.834,00 339033 2.500.0 2.200.100,00 339039 2.500.0 419.990,00 339092 2.500.0 26.870,90
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52899757&in… 2/3
-
 E FUNCIONAMENTO DA 16.001.12.366.2158.4049 339030 2.569.0 418.949,67 EDUCAÇÃO DE JOVENS E ADULTOS (EJA) 339032 2.569.0 1.000.000,00
 
 16.001.12.366.2158.4050 339039 2.569.0 400.000,00 DA EDUCAÇÃO DE JOVENS E ADULTOS (EJA)
@@ -60,9 +54,3 @@ E FUNCIONAMENTO DA 16.001.12.366.2158.4049 339030 2.569.0 418.949,67 EDUCAÇÃO 
 16.001.12.367.2158.4047 ESCOLAR NA EDUCAÇÃO 339014 2.500.0 71.435,00 ESPECIAL 339033 2.500.0 203.000,00 339039 2.500.0 15.194,00 339092 2.500.0 1.335,00 TOTAL R$ 14.311.589,21
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 31/07/2024, às 13:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0051328590 e o código CRC C9019A68.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.004388/2024-04 SEI nº 0051328590
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52899757&in… 3/3

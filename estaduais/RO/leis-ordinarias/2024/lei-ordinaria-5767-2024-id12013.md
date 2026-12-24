@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 82 Disponibilização: 06/05/2024 Publicação: 06/05/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.767, DE 6 DE MAIO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, em favor da unidade orçamentária Secretaria de Estado de Finanças - Sefin e crédito adicional suplementar por anulação, em favor da unidade orçamentária Departamento Estadual de Estradas de Rodagem e Transportes - DER, até o valor de R$ 30.500.000,00.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,8 +37,6 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=49225359&in… 1/3
-
 SECRETARIA DE ESTADO DE FINANÇAS - 30.500.000,00 SEFIN ASSEGURAR A MANUTENÇÃO 14.001.04.122.1015.2087 339039 2.501.0 12.421.317,51 ADMINISTRATIVA DA UNIDADE 339039 2.500.0 18.078.682,49 TOTAL R$ 30.500.000,00
 
 ## ANEXO II
@@ -56,11 +52,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 DEPARTAMENTO ESTADUAL DE ESTRADAS 30.500.000,00 DE RODAGEM E TRANSPORTES - DER EFETUAR 11.025.26.122.2179.2428 TRANSFERÊNCIAS 444042 2.501.0 12.421.317,51 VOLUNTÁRIAS 444042 2.500.0 18.078.682,49 TOTAL R$ 30.500.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/05/2024, às 13:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=49225359&in… 2/3
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0047871696 e o código CRC 02379329.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.000795/2024-34 SEI nº 0047871696
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=49225359&in… 3/3

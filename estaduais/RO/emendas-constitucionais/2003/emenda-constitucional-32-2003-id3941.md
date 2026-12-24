@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 32, de 30 de junho de 200
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 032/2003
 
 Acrescenta o artigo 43 nas Disposições Constitucionais Transitórias, recepcionando o disposto na Emenda à Constituição Federal n" 38, de 12 de junho de 2002, que incorpora Policiais Militares do extinto Território Federal de Rondônia aos Quadros da União e dá outras providências.

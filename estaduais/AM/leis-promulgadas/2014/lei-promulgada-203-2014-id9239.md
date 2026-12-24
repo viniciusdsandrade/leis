@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 203, de 16 de setembro de 2014
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 203 de 16/09/2014
 
 DISPÕE sobre a concessão de descontos no Imposto sobre Propriedade de Veículos Automotores - IPVA, para os condutores responsáveis no trânsito, no âmbito do Estado do Amazonas, e dá outras providências.

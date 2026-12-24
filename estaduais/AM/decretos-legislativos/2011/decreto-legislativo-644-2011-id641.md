@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 644, de 14 de dezembro de 2011
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 644 de 14/12/2011
 
 Ementa:

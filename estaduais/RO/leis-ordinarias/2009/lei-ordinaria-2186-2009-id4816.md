@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.186, de 25 de novembro de 2009
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 LEI N° 2186, DE 25 DE NOVEMBRO DE 2009.
 
 Dispões sobre a Tabela de Serviços e Taxas do Departamento Estadual de Trânsito do Estado de Rondônia - DETRAN/RO.

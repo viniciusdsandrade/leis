@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.706, de 12 de janeiro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3706 de 12/01/2012
 
 DISPÕE sobre a limitação de prazo para entrega e montagem de mercadorias adquiridas nos estabelecimentos comerciais que prestam qualquer destes serviços dentro do Estado do Amazonas e dá outras providências.

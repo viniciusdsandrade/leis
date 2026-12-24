@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 218, de 18 de janeiro de 1994
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 218/1994 de 18/01/1994
 
 Ementa: DISPÕE sobre a realização de Plebiscito para criação dos Municípios que especifica. (Errata de Complementação publicada no D.Of. nº 27.913 de 24.03.94)

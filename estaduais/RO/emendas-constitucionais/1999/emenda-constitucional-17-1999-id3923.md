@@ -19,8 +19,6 @@ I -~el±-i---I t u. a~~ iil u. ..../19.'....1
 
 -~T' 1943
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 17
 
 Acrescenta dispositivos ao Art. 189, da Constituição Estadual.

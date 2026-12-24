@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.805, de 12 de novembro de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN°1805 ,DE12 DE NOVEMBRO DE 2007.
 
 Denomina de Rodovia Vereador Jucelino Cardoso de Jesus a RO 133, que dá acesso ao Distrito de Nova Colina, em Ji-Paraná.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2258, DE 3 DE MARÇO DE 2010. Autoriza o Poder Executivo a transferir, mediante doação, a edificação pertencente ao Estado de Rondônia, onde se encontra estabelecido o Ginásio Poliesportivo do Município de Colorado D'Oeste.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

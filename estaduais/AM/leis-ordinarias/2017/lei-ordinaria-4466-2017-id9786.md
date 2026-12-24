@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.466, de 08 de maio de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.466, DE 8/5/2017
 
 DISPÕE sobre a denominação do Centro de Educação de Tempo Integral (CETI), localizado no Município de Fonte Boa/AM.
@@ -30,5 +28,3 @@ DECRETA:
 **Parágrafo único.** A placa, referida no caput deste artigo, deve estar em local visível e, preferencialmente, instalada na fachada principal do prédio.
 
 **Art. 3.º** Esta Lei entra em vigor na data da sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

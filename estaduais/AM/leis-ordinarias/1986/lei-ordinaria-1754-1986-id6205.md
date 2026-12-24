@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.754, de 02 de julho de 1986
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1754 de 02/07/1986
 
 FIXA o efetivo da Polícia Militar do Amazonas.
@@ -24,5 +22,3 @@ FIXA o efetivo da Polícia Militar do Amazonas.
 **Art. 2º** - O efetivo fixado no artigo anterior será distribuído por Decreto do Chefe do Poder Executivo.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

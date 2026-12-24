@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA GOVERNADORIA
-
 LEI N° 201 DE 7 DE JUNHO DE 198 8. Cria o Município de Cabixi, desmembrado do Município de Colorado D'Oeste.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço Assembléia Legislatova decreta e eu sanciono a saber que a seguinte ￾ Lei,

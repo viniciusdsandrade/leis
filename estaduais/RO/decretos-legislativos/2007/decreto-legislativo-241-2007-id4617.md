@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ---
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 241, DE 21 DE DEZEMBRO DE 2007.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senador Arthur Virgilio.

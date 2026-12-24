@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 136 Disponibilização: 19/07/2022 Publicação: 19/07/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.167, DE 18 DE JULHO DE 2022. Altera dispositivo da Lei Complementar n° 283, de 14 de agosto de 2003, altera e acresce dispositivos à Lei n° 1.473, de 13 de maio de 2005, altera e revoga dispositivos da Lei Complementar n° 965, de 20 de dezembro de 2017.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -57,8 +55,6 @@ II - de caução em crédito de ICMS acumulado, recebido em transferência a tí
 
 ...................................................................................................................... ” (NR)
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30731619&inf… 1/2
-
 **Art. 4°** O caput do art. 114-A da Lei Complementar n° 965, de 20 de dezembro de 2017 que “Dispõe sobre a organização e estrutura do Poder Executivo do Estado de Rondônia e dá outras providências”, passa a vigorar com a seguinte redação:
 
 “Art. 114-A. À Superintendência Estadual de Tecnologia da Informação e Comunicação - SETIC, Órgão de nível estratégico e tático, responsável por gerir, apoiar e monitorar tecnicamente as atividades de Tecnologia da Informação e Comunicação - TIC e transformação digital dos órgãos da Administração Pública Estadual Direta e Indireta, compete:
@@ -74,9 +70,3 @@ Palácio do Governo do Estado de Rondônia, em 18 de julho de 2022, 134° da Rep
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/07/2022, às 14:40, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0030506132 e o código CRC 8C2E7B8C.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0030.000453/2021-11 SEI nº 0030506132
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30731619&inf… 2/2

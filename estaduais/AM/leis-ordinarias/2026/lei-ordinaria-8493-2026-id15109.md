@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.493, de 20 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei nº 8.493, DE 20 DE JULHO DE 2026.
 
 DISPÕE sobre a livre retirada de insulina e insumos utilizados no tratamento de Diabetes Mellitus Tipo 1 (DM1) nas unidades da Rede Estadual de Saúde do Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 4º** O Poder Executivo regulamentará esta Lei, no que couber.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

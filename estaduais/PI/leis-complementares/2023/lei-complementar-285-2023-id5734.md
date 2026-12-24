@@ -35,8 +35,6 @@ SECPRE 1 de nível
 
 Secretaria de Gestão SEGES 1 de nível
 
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 1
-
 SEGES 1 de nível Estratégica
 
 Secretaria de Bacharelado CC/01 Secretário 9 Tecnologia da nas áreas de STIC 1 Informação e Tecnologia da Comunicação Informação Secretaria de Bacharelado SEAD 1 Administração e Gestão em Direito ou de Pessoas Administração
@@ -63,8 +61,6 @@ em Direito, Gestão de Contratos e Ciências SGC 1 Convênios Contábeis, CC/02 
 
 em Medicina, Gestão de Saúde e SUGESQ 1 Psicologia, Qualidade de Vida
 
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 2
-
 Qualidade de Vida Enfermagem e Odontologia
 
 EJUD - PI 1 Escola Judiciária de nível
@@ -83,8 +79,6 @@ Vice-Presidência do VICEPRE 4 Tribunal de Justiça GABCOR 4 Gabinete do Correge
 
 Gabinete do Juiz Auxiliar GABJAVICEPRE 1 da Vice-Presidência SEJU 1 Secretaria Judiciária Secretaria Jurídica da SJP 1
 
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 3
-
 Secretaria de Gestão SEGES 1 Estratégica SECGER 3 Secretaria Geral Assessor FERMOJUPI 2 FERMOJUPI Bacharelado 21 Superintendência de Judiciário SLC 1 em Direito Licitações e Contratos Secretaria de SEAD 2 Administração e Gestão de Pessoas Gabinete da GABCOR 1 Corregedoria Gabinete da Vice GABVICOR 2 Corregedoria Gabinetes dos Juízes GABJACOR 2 Auxiliares da Corregedoria Superintendência da JI 1 Justiça Itinerante Superintendência de SLC 1 Licitações e Contratos FERMOJUPI 1 FERMOJUPI VICEPRE 1 Vice-presidência Secretaria de Gestão SEGES 1 Estratégica
 
 SECPRE 2
@@ -96,8 +90,6 @@ Superintendência de SCI 1 Controle Interno SECGER 4 Secretaria Geral Secretaria
 SECCOR 3 Corregedoria Núcleo de Apoio às NAUJ 3 Unidades Judiciárias do 2º grau Núcleo de Apoio às NAUJ 3 Unidades Judiciárias do 1º grau Conselho de Segurança CSI 1 Institucional OUV 1 Ouvidoria Judiciária Superintendência de SGC 2 Gestão de Contratos Supervisão dos Juizados SUJECCs 2 Especiais EJUD - PI 2 Escola Judiciária TURREC 1 Turmas Recursais GABPRE 1 Gabinete da Presidência
 
 em Direito, Ciências Contábeis, Economia, Ciências Titular da Atuariais, Unidade de Auditoria Unidade de 1 UAI 1 Engenharia Interna
-
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 4
 
 Interna Auditoria Interna Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação EJUD - PI 1 EJUD Bacharelado Assessor de em Jornalismo Assessoria de Comunicação 3 ou ASCOM 2 Comunicação da Social Comunicação
 
@@ -122,8 +114,6 @@ Coordenadoria do Grupo de
 GMF 1 Monitoramento e
 
 Fiscalização do Sistema Carcerário Coordenadoria do NUSA 1 Núcleo Socioambiental Coordenadoria do Qualquer curso NMJ 1 Núcleo de Memória de nível Judicial superior Coordenadoria da OUV 1 Ouvidoria Coordenadoria de 1 Políticas Judiciárias de Cidadania Bacharelado NUPEMEC
-
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 5
 
 NUPEMEC Coordenadoria de em Direito 1 Modalidades Autocompositivas Conselho de Segurança CSI 1 Qualquer curso Institucional de nível 1 Coordenadoria SLC superior Coordenadoria de
 
@@ -163,8 +153,6 @@ Tesouraria Coordenadoria Judicial e
 
 Extrajudicial GABJACOR
 
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 6
-
 GABJACOR Coordenadoria
 
 Disciplinar Coordenadoria GABVICOR 2 Administrativa Coordenadoria
@@ -194,8 +182,6 @@ Executivo superior Grupo de Monitoramento e Bacharelado GMF 1 Fiscalização do 
 SECPRE 4
 
 SECGER 2 Secretaria Geral
-
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 7
 
 Secretaria de Gestão SEGES 3 Estratégica Secretaria Jurídica da SJP 2
 
@@ -234,8 +220,6 @@ Acompanhamento e 1 de nível Controle de Contratos e
 SGC Convênios
 
 Seção de Fiscalização Qualquer curso
-
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 8
 
 1 de Contratos e de nível Convênios superior
 
@@ -311,8 +295,6 @@ Seção de Registro e
 
 Cadastro Funcional SEAD
 
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 9
-
 SEAD
 
 Seção de Acompanhamento e
@@ -377,8 +359,6 @@ Seção de Atendimento 1 de nível e Certidões - Teresina
 
 Seção de Protocolo e Qualquer curso 1 Distribuição – Campo de nível DIRFINT Maior superior (CAMPO MAIOR) Qualquer curso Central de Mandados- 1 de nível Campo Maior
 
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 10
-
 Seção de Protocolo e 1 de nível Distribuição - Floriano DIRFINT superior (FLORIANO) Qualquer curso Central de Mandados - 1 de nível Floriano
 
 Seção de Protocolo e 1 de nível Distribuição - Parnaíba DIRFINT superior (PARNAÍBA Qualquer curso Central de Mandados - 1 de nível Parnaíba
@@ -404,8 +384,6 @@ Oficial da VARAS - 1ª Varas de Execução Bacharelado Corregedoria de 10 10 INS
 Audiência de 1 CI 1 Central de Inquéritos
 
 Custódia
-
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 11
 
 Distribuidor Distribuição do 1º Grau Bacharelado Judiciário de 1º 1 DIRFCET 1 - Teresina em Direito Grau - Teresina Distribuidor
 
@@ -433,8 +411,6 @@ Gerente de SENA 2 Engenharia e 17 de nível Núcleo Arquitetura
 
 Secretaria de Tecnologia da STIC 2 Informação e Comunicação SEJU 2 Secretaria Judiciária Unidade de Auditoria UAI 1 Interna Núcleo de Apoio as NAUJ 1 Unidades Judiciárias de 1º e 2º Graus Núcleo de NUGEP 1 Gerenciamento de Precedentes
 
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 12
-
 Precedentes Superintendência de SLC 6 Licitações e Contratos Qualquer curso Agente de 8 Coordenação de de nível Contratação SECCOR 2 Licitações e Contratos superior da CGJ
 
 FC/02 Agente de 3 FERMOJUPI 3 FERMOJUPI de nível Fiscalização
@@ -455,8 +431,6 @@ Assistente de 6 (FLORIANO) Floriano Fórum DIRFINT Diretoria de Fórum de
 
 (PIRIPIRI) Piripiri Comissão de Processo CPPAD - 1º 2 Administrativo - GRAU Servidores/Extrajudiciais Comissão de Processo Membros da 6 2 Administrativo - CCPAD CPPAD - 2º Servidores GRAU Comissão de Processo
 
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 13
-
 2 Administrativo - Contratual Oficial de Secretaria de Tecnologia da 5 STIC 5 Tecnologia e Informação FC/03 Informação
 
 Oficial da CEJAI 1 SECCOR 1 Corregedoria
@@ -467,14 +441,6 @@ em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Gabinete da GAB
 
 PALÁCIO DE KARNAK, em Teresina (PI), 02 de agosto de 2023.
 
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 14
-
 (assinado digitalmente) RAFAEL TAJRA FONTELES Governador do Estado do Piauí
 
 (assinado digitalmente) MARCELO NUNES NOLLETO Secretário de Governo Documento assinado eletronicamente por MARCELO NUNES NOLLETO - Matr.0371313-0, Secretário de Governo do Estado do Piauí, em 02/08/2023, às 15:40, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019. Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 02/08/2023, às 15:40, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 8636603 e o código CRC 825062DF.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 8636603 00010.006672/2023-12
-
-LEI COMPLEMENTAR 285 (8636603) SEI 00010.006672/2023-12 / pg. 15

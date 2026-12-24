@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.586, de 18 de fevereiro de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3586 de 18/02/2011
 
 ALTERA, na forma que especifica, a Lei n.º 3.510, de 21 de maio de 2010, que “INSTITUI o PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos Servidores da Administração Direta, Fundações e Autarquias do Governo do Estado do Amazonas.”

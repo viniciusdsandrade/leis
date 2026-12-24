@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 613, de 26 de novembro de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 613 de 26/11/2010
 
 Ementa:
@@ -31,4 +29,4 @@ DECRETO LEGISLATIVO:
 
 DESIGNAÇÃO Representação Titulares Suplentes Poder Executivo Estadual - Otonis Diógenes Martins Lopes; - Norinete Garcia Rego. - Regina Maria Cabral Freire; - Helena Lenize França Garcia. Poder Executivo Municipal - Rosângela Santos de Oliveira; - Jussara Marques Ribeiro. - Fátima de Almeida Chicre; - Sônia Celeste de Souza Lima. Conselho Estadual de Educação - Firmino Alves Campelo. - Paulo Sérgio Machado Ribeiro. Representantes dos Pais de Alunos da Educação Básica Pública - Carlos Augusto Gomes de Aquino; - Elissandra Correa Farias. - Olivaneth Mary Gomes da Rocha; - Alzenira Santos de Souza. Representantes dos Alunos da Educação Básica Pública e Estudantes Secundaristas Rodolpho Stepano Costa e Souza; Natanael Gomes dos Santos; Vítor Oliveira Santana. - Ryanne Nicácio da Silva Furtado; - Priscila Duarte de Lira. - Maick José Soares Tavares RECONDUÇÃO Representação Titulares Suplentes Poder Executivo Estadual - Paulo Dantas da Silva. - Ana Maria Silva e Silva. Representante da Seccional da União Nacional dos Dirigentes Municipais de Educação – UMDIME - Rui Moura Bananeira. - Vaubel Mafra Carneiro Monteiro. Representante Seccional da Confederação Nacional dos Trabalhadores em Educação – CNTE - Raimundo Torres de Albuquerque. - Raimunda Souza Gomes.
 
-**Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46
+**Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.

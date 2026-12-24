@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 702, de 27 de dezembro de 1996
 
-GOVERNADORIA
-
 LEI N° 702 , DE 27 DE DEZEMBRO DE 1996.
 
 Institui a cobrança do Imposto sobre a Propriedade de Veículos Automoto res - IPVA.
@@ -46,8 +44,6 @@ M. >'í
 P«Vlndo no OilMi OflctSl
 
 \* I
-
-GOVERNADORIA
 
 a) não distribuírem qualquer parcela do seu patrimônio ou de suas ren das atítulo de lucro ou participação no resultado, nem restringirem aprestação de serviços a associados e contribuintes;
 

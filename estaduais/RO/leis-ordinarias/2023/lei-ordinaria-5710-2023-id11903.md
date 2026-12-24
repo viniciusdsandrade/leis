@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 241 Disponibilização: 22/12/2023 Publicação: 22/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.710, DE 21 DE DEZEMBRO DE 2023. Dispõe sobre a instituição de um regime diferenciado de tributação para contribuinte que praticar atividade comercial, exclusivamente, via Internet, com base no § 8° do art. 3° da Lei Complementar Federal n° 160, de 7 de agosto de 2017, e na cláusula décima terceira do Convênio ICMS n° 190, de 15 de dezembro de 2017.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -40,8 +38,6 @@ II - reduzir a base de cálculo nas aquisições de mercadorias importadas do ex
 **Parágrafo único.** Na hipótese de descumprimento do disposto no caput, o contribuinte recolherá integralmente o imposto incentivado conforme o art. 2°, acrescido de juros e multa de mora, calculados na forma dos arts. 46-A e 46-B da Lei Estadual n° 688, de 27 de dezembro de 1996.
 
 **Art. 4°** Para efeito, exclusivamente, de cálculo do imposto incidente sobre a parcela relativa ao preço do serviço de transporte, o valor do ICMS, ainda que a operação seja realizada com Cláusula CIF (Cost, Insurance and Freight), não é considerado como imposto devido.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45693628&in… 1/3
 
 **Parágrafo único.** Para fim de comprovação da base de cálculo do imposto, nas hipóteses em que as saídas das mercadorias forem efetuadas com Cláusula CIF, o remetente deve, na Nota Fiscal que acobertar a operação, demonstrar a formação do preço e informar o valor do serviço de transporte em campo próprio, deduzindo-o do valor da mercadoria.
 
@@ -85,8 +81,6 @@ IV - estiver em mora no cumprimento de qualquer obrigação acessória definida 
 
 **Art. 8°** O recolhimento do imposto devido é efetuado conforme período de apuração e prazos estabelecidos na legislação estadual.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45693628&in… 2/3
-
 **Art. 9°** Decreto do Poder Executivo disciplinará o disposto nesta Lei, consoante inciso V do
 
 art. 65 da Constituição do Estado de Rondônia.
@@ -96,9 +90,3 @@ art. 65 da Constituição do Estado de Rondônia.
 Palácio do Governo do Estado de Rondônia, em 21 de dezembro de 2023, 136° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/12/2023, às 13:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044557104 e o código CRC 7824B06F.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0041.495746/2020-65 SEI nº 0044557104
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=45693628&in… 3/3

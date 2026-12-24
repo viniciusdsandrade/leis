@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.723, de 04 de abril de 2002
 
-PODER LEGISLATIVO
-
 LEI Nº 2723 de 04/04/2002
 
 DISPÕE sobre a concessão de regime especial de tributação aos empreendimentos implantados ou que venham a ser implantados no interior do Estado do Amazonas para a exploração das atividades econômicas que especifica. (Reproduzida no D. Of. nº 29.867 de 10.04.02).

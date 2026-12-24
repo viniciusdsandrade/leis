@@ -29,12 +29,6 @@ DECRETO LEGISLATIVO
 
 - Matr.0000000-0, Presidente da ALEPI, em 17/02/2025, às 12:23,
 
-código verificador 016648664 e o código CRC 9B82844C.
-
-SEI nº 016648664
-
-SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 016648664 SEI 00010.001855/2025-03 / pg. 1
-
 EXPEDIENTE 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 14 de fevereiro
 
 OFÍCIO PRES. SGM Nº 017/2025
@@ -52,11 +46,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 - Matr.0000000-0, Presidente da ALEPI, em 17/02/2025, às 12:24,
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 016658602 SEI 00010.001855/2025-03 / pg. 2
-
-código verificador 016658602 e o código CRC 3208E845.
-
-SEI nº 016658602
-
-SEGOV\_Expediente SEGOV-PI/GAB/PROTO-ALEPI 016658602 SEI 00010.001855/2025-03 / pg. 3

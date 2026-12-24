@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.210, de 23 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.210, DE 23 DE ABRIL DE 2026.
 
 ALTERA o inciso IV do artigo 9º da Lei nº 3.013/05.
@@ -28,5 +26,3 @@ DECRETA:
 IV – Procurador: diploma de conclusão do curso de Direito, inscrição na Ordem dos Advogados do Brasil e comprovação de, no mínimo, 3 (três) anos de atividade jurídica.
 
 **Art. 2º** Esta Lei entra em vigor na data da sua publicação, produzindo efeitos a partir de 1º de agosto de 2025, respeitadas as situações consolidadas sob a égide da redação anterior.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

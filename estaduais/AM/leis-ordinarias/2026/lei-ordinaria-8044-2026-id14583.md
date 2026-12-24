@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.044, de 06 de janeiro de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.044, DE 6 DE JANEIRO DE 2026.
 
 ESTABELECE que todos os pacientes atendidos na rede estadual de saúde, em consultas regulares, sejam avaliados quanto a sinais de transtornos de ansiedade e recebam a orientação necessária.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 5º** A colaboração entre médicos, psicólogos, psiquiatras, assistentes sociais e outros profissionais de saúde poderá ser estimulada para garantir que os pacientes recebam o melhor acompanhamento possível em todas as fases do tratamento.
 
 **Art. 6º** Esta Lei entrará em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

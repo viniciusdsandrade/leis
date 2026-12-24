@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA r
 
-GOVERNADORIA
-
 LEI N9 70 VE 14 VE NOVEMBRO VE 1985
 
 Autoriza a adoção da Grati^i cação por Condições Especiais de Trabalho pelo Poder Judiciário.

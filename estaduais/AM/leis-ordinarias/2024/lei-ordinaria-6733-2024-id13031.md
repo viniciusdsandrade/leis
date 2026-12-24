@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.733, de 05 de janeiro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.733, DE 5 DE JANEIRO DE 2024.
 
 DISPÕE sobre a substituição do pictograma atual de sinalização indicativa de vagas, assentos, filas e outros serviços prioritários para a pessoa idosa.
@@ -34,5 +32,3 @@ DECRETA:
 **§ 2º** A substituição se dará sempre que houver necessidade de reposição ou criação de novas sinalizações.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

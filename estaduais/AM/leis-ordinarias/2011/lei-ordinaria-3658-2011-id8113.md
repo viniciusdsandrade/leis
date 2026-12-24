@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.658, de 20 de setembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3658 de 20/09/2011
 
 CONCEDE o Título de Cidadão do Amazonas ao empresário MÁRCIO ROCHA MELLO, Presidente da HRT Oil & Gás.
@@ -24,5 +22,3 @@ CONCEDE o Título de Cidadão do Amazonas ao empresário MÁRCIO ROCHA MELLO, Pr
 **Parágrafo único.** A entrega do Título será realizada em reunião especial da Assembleia Legislativa, que ocorrerá em dia e hora definidos pela Mesa Diretora deste Poder.
 
 **Art. 2** º - Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.674, de 12 de novembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.674, DE 12 DE NOVEMBRO DE 2021.
 
 CRIA a Semana Maria da Penha nas escolas públicas e particulares de ensino médio.
@@ -40,5 +38,3 @@ DECRETA:
 **Art. 5º** As disposições contidas nesta Lei serão efetivadas nas escolas da capital a partir do ano letivo de 2021 e nas escolas do interior do Estado até o ano letivo de 2022.
 
 **Art. 6º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

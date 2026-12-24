@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.519, de 30 de junho de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.519, DE 30 DE JUNHO DE 2021.
 
 DISPÕE sobre a Proteção Integral aos Direitos do Estudante Atleta.
@@ -44,5 +42,3 @@ II – declaração da entidade esportiva atestando o vínculo do estudante atle
 **Art. 5.º** Esta Lei define o mínimo de especificações e funcionalidades, de forma que o Poder Executivo regulamentará a presente Lei e estabelecerá os critérios para sua implementação e cumprimento.
 
 **Art. 6.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

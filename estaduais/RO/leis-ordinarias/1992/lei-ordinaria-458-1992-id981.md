@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 I
 
-GOVERNADORIA
-
 LEI NQ 458 , DE 29 DE DEZEMBRO DE 1992
 
 Dispõe sobre a Política Social do Idoso, cria o Conselho Estadual do Idoso, e dá outras providên cias.
@@ -262,8 +260,6 @@ quentes ã sua instalação, o Conselho instituirá seu Regimento Interno.
 y »
 
 •""•M..
-
-GOVERNADORIA
 
 **Art. 14** - Esta Lei entra em vigor na data de sua publicação.
 

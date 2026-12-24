@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 231 Disponibilização: 30/11/2020 Publicação: 27/11/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.071, DE 27 DE NOVEMBRO DE 2020.
 
 Altera dispositivos da Lei Complementar n° 1.060, de 26 de maio de 2020.
@@ -37,14 +35,6 @@ II - praticar os atos regulamentares e regimentais decorrentes da presente Lei C
 
 Palácio do Governo do Estado de Rondônia, em 27 de novembro de 2020, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/11/2020, às 16:43, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/11/2020, às 16:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014920064 e o código CRC 4EA8185C.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16712977&infra\_s… 1/2
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0009.233204/2020-05 SEI nº 0014920064
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16712977&infra\_s… 2/2

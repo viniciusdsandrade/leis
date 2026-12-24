@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.074, de 01 de dezembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.074, DE 1º DE DEZEMBRO DE 2022.
 
 ALTERA a Tabela Anexa I do Plano de Cargos, Carreiras e Salários dos Servidores e Serventuários dos Órgãos do Poder Judiciário do Estado do Amazonas, estabelecido por meio da Lei Ordinária Estadual nº 3.226/2008, referente ao Cargo de Auxiliar Judiciário no âmbito deste Poder.
@@ -40,5 +38,3 @@ F 7.398,86 7.620,92 7.849,57
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3º** Os efeitos da presente alteração iniciar-se-ão a partir da publicação da respectiva Lei.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

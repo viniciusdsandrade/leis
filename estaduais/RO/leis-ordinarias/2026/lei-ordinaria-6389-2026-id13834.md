@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 82 Disponibilização: 04/05/2026 Publicação: 30/04/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.389, DE 30 DE ABRIL DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro, até o valor de R$ 4.000.758,22, em favor da unidade orçamentária Sociedade de Portos e Hidrovias do Estado de Rondônia - Soph.
@@ -37,14 +35,6 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERÁVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso SOCIEDADE DE PORTOS E HIDROVIAS DO ESTADO 4.000.758,22 DE RONDÔNIA - SOPH
 
-Lei N° 6.389, DE 30 DE ABRIL DE 2026. (71718573) SEI 0035.001067/2026-10 / pg. 1
-
 ASSEGURAR A MANUTENÇÃO 11.051.04.122.1015.2087 449052 2.753.0 348.772,81 ADMINISTRATIVA DA UNIDADE MODERNIZAR O PORTO 11.051.26.784.8000.1657 ORGANIZADO DE PORTO 339039 2.753.0 3.651.985,41 VELHO TOTAL R$ 4.000.758,22
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 30/04/2026, às 22:08, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 71718573 e o código CRC 5EC98B8D.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.001067/2026-10 SEI nº 71718573
-
-Lei N° 6.389, DE 30 DE ABRIL DE 2026. (71718573) SEI 0035.001067/2026-10 / pg. 2

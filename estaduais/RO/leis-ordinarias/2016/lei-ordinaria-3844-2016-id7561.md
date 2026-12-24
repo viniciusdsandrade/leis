@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.844 , DE 27 DE JUNHO DE 2016. Acrescenta a alínea "q" ao inciso II, do artigo 3", da
 
 Lei n° 3.122, de 1° de julho de 2013, que "Dispõe sobre a qualificação, concessão, manutenção e cancelamento das titulações de Utilidade Pública - UP, de Organização Social - OS e de Organização da Sociedade Civil de Interesse Público - OSCIP no âmbito do Estado de Rondônia. Cria o Sistema Integrado de Parcerias e Descentralização da Execução das Políticas Públicas e Serviços Públicos não Exclusivos através do Terceiro Setor - SISPAR, e Sistematiza as relações da administração pública estadual com as entidades do terceiro setor, e o fomento às atividades de desenvolvimento econômico e social no Estado de Rondônia e dá outras providênciasạẠại

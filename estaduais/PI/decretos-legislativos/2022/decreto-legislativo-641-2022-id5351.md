@@ -19,8 +19,6 @@ VIA DA ALEPI Assembleia Legislativa AL-P-(SGM) N° 184/2022 Teresina (PI), 08 de
 
 recebido eu 05-o Assembleia Legislativa do Estado do Piauí Av. Marechal Castelo Branco, 201 una do Socorro da 5.6 CEP.: 64.000-810 - Fone: (86) 3221-7214
 
-ASSEMBLEIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 641 DE 31 DE MAIO DE 2022 Atribuí o Título de Cidadã Honorária Piauiense a Irmã Roseni Teresinha Gonçalves.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que, o Poder Legislativo, nos termos dos artigos 27, V "g" do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, "j" do mesmo Regimento, promulgo o seguinte:

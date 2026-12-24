@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 158 , DE 23 DE DEZEMBRO DE 1996. Estende a gratificação de produtividade, compensação orgânica e o adicional por quilômetro voado, aos pilotos e mecânicos de aeronaves contratados sob o regime da Consolidação das Leis do Trabalho - CLT.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

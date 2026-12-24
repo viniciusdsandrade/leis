@@ -19,8 +19,6 @@ y . . . Al1fOr~; ..~~ fl .........l"T· f7Un~6 (';1 Z3. ' . 9.? 18o~ .••,,;;
 
 .•• li' .\_-~ .
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 196, DE 07 DE ABRIL DE 2004.
 
 Concede o título honorífico de Cidadão do Estado de Rondônia ao Senhor Doutor Fernando Gonçalves, Ministro do Superior Tribunal de Justiça.

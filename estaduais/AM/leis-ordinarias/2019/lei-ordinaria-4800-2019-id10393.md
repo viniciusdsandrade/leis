@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.800, de 03 de abril de 2019
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.800, DE 3 DE ABRIL DE 2019.
 
 DECLARA de utilidade pública a organização não governamental Associação dos Assessores, Articuladores e Líderes Políticos no Estado do Amazonas.
@@ -27,5 +25,3 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 **Parágrafo único.** Incumbe à Secretaria de Estado de Justiça, Direitos Humanos e Cidadania o exame da regularidade da documentação a que se refere a Lei n. 86, de 4 de dezembro de 1963, alterada pela Lei Promulgada n. 15, de 1.º de agosto de 1966, por ocasião do respectivo registro.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

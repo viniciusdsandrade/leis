@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.844, de 31 de maio de 1988
 
-PODER LEGISLATIVO
-
 LEI Nº 1844 de 31/05/1988
 
 INTRODUZ alterações na Lei nº 1639 de 30 de dezembro de 1983, (Lei Orgânica da Procuradoria Geral do Estado), e estabelece outras providências. (\*) REPRODUZIDO D.Of. nº 26.490, de 31.05.88.

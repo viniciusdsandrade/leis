@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 132 Disponibilização: 01/07/2021 Publicação: 01/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.043, DE 1° DE JULHO DE 2021.
 
 Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 4.000.000,00, e cria Ação, em favor da Unidade Orçamentária Secretaria de Estado da Justiça - SEJUS.
@@ -43,8 +41,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 SECRETARIA DE ESTADO 4.000.000,00
 
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21111117&infra\_… 1/3
-
 DA JUSTIÇA - SEJUS ASSEGURAR O 21.001.14.421.2102.2953 FUNCIONAMENTO DAS 339039 0100 4.000.000,00 UNIDADES PRISIONAIS TOTAL R$ 4.000.000,00
 
 ## ANEXO II
@@ -67,7 +63,7 @@ Finalidade: Com a pandemia causada pela covid-19, o estado de Rondônia vem real
 
 Modo de Execução: Realizar pagamento das indenizações de servidores e profissionais do sistema prisional.
 
-Função: Direitos da Cidadania. https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21111117&infra\_… 2/3
+Função: Direitos da Cidadania.
 
 Subfunção: Custódia e Reintegração Social.
 
@@ -82,9 +78,3 @@ Unidade de Medida: Unidade.
 Meta Física: Não Acumulativa.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2021, às 11:19, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018968787 e o código CRC CCE5ABDA.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.244190/2021-19 SEI nº 0018968787
-
-https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21111117&infra\_… 3/3

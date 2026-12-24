@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.929, de 21 de junho de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.929, DE 21 DE JUNHO DE 2022.
 
 INSTITUI a Semana de Orientação sobre a Toxoplasmose.
@@ -36,5 +34,3 @@ III – abrir espaço para os profissionais ligados à área da saúde, apresent
 **Art. 3º** O Poder Executivo poderá estabelecer normas necessárias para o fiel cumprimento desta Lei.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 738, de 19 de dezembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 RESOLUÇÃO LEGISLATIVA N. 738, DE 18 DE DEZEMBRO DE 2019.
 
 CRIA a Frente Parlamentar de Combate à Violência e à Exploração Sexual de Crianças, Adolescentes e Jovens, e dá outras providências.
@@ -48,5 +46,3 @@ VI – a propositura de estudos voltados para a adequação, fiscalização e ap
 **Art. 5.º** Poderão aderir aos trabalhos implementados por esta Frente Parlamentar, órgãos governamentais e não governamentais, na condição de apoiadores, desde que subscrevam o Termo de Adesão e se comprometam com os princípios e compromissos defendidos e observados pelos membros deste grupo de trabalho.
 
 **Art. 6.º** Esta Resolução Legislativa entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

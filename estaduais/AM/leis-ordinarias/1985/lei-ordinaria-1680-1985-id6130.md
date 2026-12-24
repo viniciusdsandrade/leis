@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.680, de 30 de abril de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1680 de 30/04/1985
 
 REAJUSTA os vencimentos, salários, soldos, proventos, representações e gratificações dos servidores públicos civis e militares e dá outras providências. (Lei nº 1.877, D.Of. nº 26.268 de 21.12.88 –Altera esta Lei).

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 122 Disponibilização: 18/06/2021 Publicação: 17/06/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI Nº 5.020, DE 17 DE JUNHO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 1.760.409,16, em favor da Unidade Orçamentária Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -41,16 +39,10 @@ ENTIDADE AUTÁRQUICA DE ASSISTÊNCIA TÉCNICA E EXTENSÃO 1.760.409,16 RURAL DO 
 
 ## ANEXO II
 
-CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20744326&infra\_si… 1/2
+CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Código Especificação Tipo de Valor
 
 22130011 ALIENAÇÃO DE BENS MÓVEIS A 0214 1.760.409,16
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/06/2021, às 13:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018632999 e o código CRC 761E09D1.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.202994/2021-32 SEI nº 0018632999
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=20744326&infra\_si… 2/2

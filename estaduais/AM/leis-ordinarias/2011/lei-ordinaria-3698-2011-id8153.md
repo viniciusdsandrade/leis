@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.698, de 26 de dezembro de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3698 de 26/12/2011
 
 CRIA o Fundo Especial da Procuradoria Geral do Estado - FUNDPGE, e dá outras providências.

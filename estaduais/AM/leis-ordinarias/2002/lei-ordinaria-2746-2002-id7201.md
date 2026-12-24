@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.746, de 29 de agosto de 2002
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2746 de 29/08/2002
 
 ALTERA a Lei nº 2.325, de 8 de maio de 1.995, que dispõe sobre a criação da Companhia de Gás do Amazonas - CIGÁS, e dá outras providências.
@@ -32,5 +30,3 @@ DECRETA:
 PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, em Manaus, 29 de agosto de 2002.
 
 Deputado LUPÉRCIO RAMOS Presidente
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

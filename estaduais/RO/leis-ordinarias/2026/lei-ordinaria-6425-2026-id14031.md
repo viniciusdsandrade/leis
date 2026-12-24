@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 106 Disponibilização: 08/06/2026 Publicação: 03/06/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.425, DE 2 DE JUNHO DE 2026.
 
 Institui a Política Estadual de Linguagem Simples no âmbito da Administração Pública do estado de Rondônia e dá outras providências.
@@ -47,11 +45,7 @@ II - comunicação em linguagem simples: aquela em que as ideias, palavras, fras
 
 **Art. 3°** São princípios da Política Estadual de Linguagem Simples:
 
-I - prioridade ao cidadão: colocar o cidadão no centro das ações públicas, buscando atender
-
-Lei N° 6.425, DE 2 DE JUNHO DE 2026. (72614457) SEI 0005.002926/2026-37 / pg. 1
-
-suas necessidades e expectativas de forma prioritária;
+I - prioridade ao cidadão: colocar o cidadão no centro das ações públicas, buscando atender suas necessidades e expectativas de forma prioritária;
 
 II - transparência: agir de forma aberta e acessível, permitindo que a sociedade acompanhe e controle os atos do Estado;
 
@@ -95,8 +89,6 @@ III - VETADO.
 
 **§ 2°** VETADO.
 
-Lei N° 6.425, DE 2 DE JUNHO DE 2026. (72614457) SEI 0005.002926/2026-37 / pg. 2
-
 **Art. 6°** VETADO.
 
 **§ 1°** VETADO.
@@ -120,9 +112,3 @@ Rondônia, 2 de junho de 2026; 205° da Independência e 138° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 03/06/2026, às 20:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 72614457 e o código CRC 81B8AA63.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.002926/2026-37 SEI nº 72614457
-
-Lei N° 6.425, DE 2 DE JUNHO DE 2026. (72614457) SEI 0005.002926/2026-37 / pg. 3

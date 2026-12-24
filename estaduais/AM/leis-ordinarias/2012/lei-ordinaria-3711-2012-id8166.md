@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.711, de 03 de fevereiro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3711 de 03/02/2012
 
 ALTERA o Regulamento contido no Anexo da Lei n. 2.705, de 26 de dezembro de 2001, e dá outras providências. (Republicada no D.O.E. n. 32.366 de 27.06.12)

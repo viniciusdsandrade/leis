@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.069, de 06 de março de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1069, DE 6 DE MARÇO DE 2024.
 
 APROVA a indicação dos nomes que especifica para composição do Conselho Permanente de Disciplina do Corpo de Bombeiros Militar do Estado do Amazonas.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Fica aprovada a indicação do Capitão QOABM Edino dos Santos Corrêa e da 1ª Tenente QCOBM Milka Telles dos Santos para composição do Conselho Permanente de Disciplina do Corpo de Bombeiros Militar da Corregedoria Geral do Sistema de Segurança Pública do Estado do Amazonas.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

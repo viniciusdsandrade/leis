@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 602, de 29 de dezembro de 2015
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 602/2015 de 29/12/2015
 
 Ementa: INSTITUI a Frente Parlamentar em defesa da BR-319.

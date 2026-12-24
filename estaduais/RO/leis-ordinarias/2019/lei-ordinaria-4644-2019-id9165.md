@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legislativa do Estado de Rondônia.
-
 LEI N° 4.644, DE 11 DE NOVEMBRO DE 2019 Cria e estabelece as diretrizes para o Concurso Anual de Redação nas escolas do Estado de Rondônia. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei.
 
 **Art. 1°.** Cria o Concurso Anual de Redação nas escolas do Estado de Rondônia.

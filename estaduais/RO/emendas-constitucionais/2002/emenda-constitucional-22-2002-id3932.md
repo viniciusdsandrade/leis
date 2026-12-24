@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda Constitucional nº 22, de 26 de dezembro de 2001
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 EMENDA CONSTITUCIONAL N° 022/2001
 
 Dá nova redação ao artigo 259 da Constituição Estadual.

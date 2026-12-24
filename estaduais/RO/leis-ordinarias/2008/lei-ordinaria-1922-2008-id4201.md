@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.922, de 11 de julho de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 1922, DE 11 DE JULHO DE 2008.
 
 Autoriza o Poder Executivo a proceder a prorrogação dos contratos advindos da Lei n° 1.634, de 25 de maio de 2006, para atender necessidade temporária de excepcional interesse público.

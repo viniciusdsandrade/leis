@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 239 Disponibilização: 09/12/2020 Publicação: 08/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.911, DE 8 DE DEZEMBRO DE 2020. Altera dispositivos da Lei nº 918 de 20 de setembro de 2000, que “Institui, no âmbito estadual, o Selo de Fiscalização e a gratuidade do registro de nascimento, assentos de óbitos e das primeiras certidões, bem como das subsequentes relativas a estes atos àqueles reconhecidos pobres e dá outras providências”.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -41,8 +39,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 3º** As alterações previstas no artigo 1° desta Lei, serão implementadas de forma gradativa e escalonada, observadas as seguintes etapas e prazos:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16841599&infra\_s… 1/2
-
 I - 1ª Etapa - Selos digitais do tipo "Protesto" (de imediato) ;
 
 II - 2ª Etapa - Demais selos digitais, exceto "Notas" (6 meses); e
@@ -59,12 +55,6 @@ Palácio do Governo do Estado de Rondônia, em 8 de dezembro de 2020, 133° da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015037920 e o código CRC 5706A6B4.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.486934/2020-39 SEI nº 0015037920
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16841599&infra\_s… 2/2

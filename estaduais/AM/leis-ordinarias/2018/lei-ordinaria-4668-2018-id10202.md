@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.668, de 23 de outubro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.668, DE 23 DE OUTUBRO DE 2018.
 
 DECLARA o Movimento Comunitário Vida e Esperança - MCVE como utilidade pública.
@@ -29,5 +27,3 @@ LEI:
 **Parágrafo único.** Incumbe à Secretaria de Estado de Justiça, Direitos Humanos e Cidadania o exame da regularidade da documentação a que se refere a Lei n. 86, de 4 de dezembro de 1963, alterada pela Lei Promulgada n. 15, de 1.º de agosto de 1966, por ocasião do respectivo registro.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

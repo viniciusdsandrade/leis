@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 317, de 02 de março de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 317 de 02/03/2016
 
 DISPÕE sobre a inclusão da Semana de Palestras “Conhecendo as Profissões” nas escolas de ensino de nível médio do Estado do Amazonas.
@@ -42,5 +40,3 @@ III - informar sobre as áreas de atuação dos profissionais formados nos princ
 **§3.º** As unidades escolares poderão, a seu critério, convidar especialistas das diversas áreas de formação para proferirem palestras não remuneradas, bem como realizar outras atividades pedagógicas relacionadas ao tema.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 \*.- -\*'
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 751 , DE 19 DE NOVEMBRO DE 1997.
 
 Fixa o efetivo do Corpo de Bombeiros Militar do Estado de Rondônia - CBMRO, e dá outras providências.
@@ -39,8 +37,6 @@ Art. Io - O efetivo do Corpo de Bombeiros Militar do Estado de Rondônia - CBMRO
 
 \*\*\*\*\*\* mj)uj m
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 **Art. 8o** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 9°** - Revogam-se as disposições em contrário.
@@ -48,8 +44,6 @@ GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 Palácio do Governo do Estado de Rondônia, em 19 de novembro de 1997, 109° da República.
 
 VALDIR RAÜPP DE MATOS Governador
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 ## ANEXO I
 

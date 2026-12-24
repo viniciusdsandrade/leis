@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.724, de 07 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1724 de 07/11/1985
 
 DISPÕE sobre o quadro de Pessoal Estatutário da Secretaria de Estado da Produção Rural e Abastecimento e dá outras providências.

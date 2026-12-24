@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 ii.J"".. , IDecreto Leqíslutívo n·"'J"5f"\_de\_"\_" .. DI'If. n.\_\_~g\_d'\_.f21f\_! t2.!/."-a~:a'$."1 ti: \_.a5~ \_\_'ao -J
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 254, DE 10 DE ABRIL DE 2008.
 
 Concede a Medalha do Mérito Legislativo ao Tenente Coronel PM Evilásio Silva Sena Júnior.

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.307, de 18 de novembro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.307, DE 18 DE NOVEMBRO DE 2020.
 
 DISPÕE sobre a implantação de estudos sobre a história, os costumes e tradições de cada município em suas escolas de Ensino Médio.
@@ -27,5 +25,3 @@ LEI:
 **Art. 1.º** As Escolas de Ensino Médio do Estado do Amazonas poderão instituir, em caráter extracurricular, disciplina(s) que trate(m) da história, costumes e tradições do local onde elas sejam sediadas.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

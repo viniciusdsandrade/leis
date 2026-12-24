@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 132 Disponibilização: 18/07/2024 Publicação: 18/07/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.834, DE 18 DE JULHO DE 2024. Altera, acrescenta e revoga dispositivos da Lei n° 5.621, de 18 de setembro de 2023.
 
 O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -52,7 +50,3 @@ Palácio do Governo do Estado de Rondônia, em 18 de julho de 2024, 136° da Rep
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 18/07/2024, às 13:38, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0050714418 e o código CRC FAE0E557.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.013682/2023-68 SEI nº 0050714418

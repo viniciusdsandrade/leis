@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.644, de 24 de julho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.644, DE 24 DE JULHO DE 2018.
 
 DISPÕE sobre a proibição da cobrança e venda de produtos via telefone fora do horário comercial, feriados e finais de semanas, por empresas e ou estabelecimentos comerciais no âmbito do Estado do Amazonas.
@@ -32,5 +30,3 @@ D E C R E T A:
 **Art. 4.º** O Poder Executivo regulamentará esta Lei, estabelecendo as normas necessárias à sua implementação e cumprimento.
 
 **Art. 5.º** Esta Lei entra em vigor 90 (noventa) dias após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

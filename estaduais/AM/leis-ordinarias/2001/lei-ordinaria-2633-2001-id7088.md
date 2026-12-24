@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.633, de 08 de janeiro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2633 de 08/01/2001
 
 DISPÕE sobre cálculo de proventos de aposentadoria de janeiro de 1996.

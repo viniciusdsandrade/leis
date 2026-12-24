@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.564, de 23 de setembro de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.564, DE 23 DE SETEMBRO DE 2011.
 
 Declara de utilidade pública o Projeto Social, Esportivo e Educacional de Apoio à Educação, Cultura, Esporte, Lazer, Saúde, Meio Ambiente e à Cidadania - SUPERAR.

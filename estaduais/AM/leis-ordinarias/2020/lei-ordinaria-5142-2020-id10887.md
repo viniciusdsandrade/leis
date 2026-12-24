@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.142, de 17 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.142, DE 17 DE MARÇO DE 2020.
 
 DISPÕE sobre a proibição da manutenção de animais domésticos ou domesticados, exóticos, nativos, selvagens e silvestres, para uso ou exibição nos espetáculos em circos.
@@ -42,5 +40,3 @@ DECRETA:
 **§ 3.º** As multas administrativas constantes desta Lei serão destinadas ao Fundo Estadual de Meio Ambiente - FEMA, criado pela Lei Complementar n. 187, de 25 de abril de 2018, e revertidas em favor de ONG, fundação, instituição, OSCIP ou afins voltadas para a proteção de animais.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

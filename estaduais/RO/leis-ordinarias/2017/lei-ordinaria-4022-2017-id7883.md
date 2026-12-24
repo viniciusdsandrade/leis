@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 4.022, DE 31 DE MARÇO DE 2017. Autoriza o Poder Executivo a transferir para o Município de Nova Brasilândia D'Oeste, mediante doação, edificação pertencente ao Estado de Rondônia. O VICE-GOVERNADOR DO ESTADO DE RONDÔNIA, no exercício do cargo de Governador do Estado de Rondônia: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°.** Fica o Poder Executivo autorizado a transferir, mediante doação, a edificação pertencente ao Estado de Rondônia, situada à Rua Canaã com a Rua Riachuelo, Lote 150, Setor 03, Quadra 043, com as seguintes confrontações: à frente com a Rua Canaã; ao fundo com o Lote n° 360; ao lado direito com o Lote n° 240, n° 220 e n° 200; ao lado esquerdo com a Rua Riachuelo, conforme matrícula n° 874, do Livro n° 2 do Registro Geral de Imóveis, para o Município de Nova Brasilândia D'Oeste, localizada na cidade pleiteante.

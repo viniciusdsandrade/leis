@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.694, de 21 de novembro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2694 de 21/11/2001
 
 ALTERA dispositivos da Lei n.º 2.599, de 02 de fevereiro de 2.000 - que autoriza a concessão de remissão total e anistia parcial de débitos fiscais que especifica - e dá outras providências.

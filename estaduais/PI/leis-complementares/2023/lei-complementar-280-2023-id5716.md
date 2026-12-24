@@ -40,7 +40,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 12 de julho de 2023.
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 14/07/2023, às 16:33, conforme horário oficial de Brasília, com fundamento no Cap. III,
 
 **Art. 14** do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 8376639 e o código CRC B6163265.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº 00010.000763/2023-36 SEI nº 8376639

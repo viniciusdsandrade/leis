@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.642, de 04 de outubro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.642, DE 4 DE OUTUBRO DE 2021.
 
 INCLUI, no Calendário Oficial de Eventos do Estado do Amazonas, as festividades alusivas do Município de Presidente Figueiredo, na forma que especifica.
@@ -42,5 +40,3 @@ VII – FESTIVAL FOLCLÓRICO: evento que se realiza no mês de agosto, nos dias 
 VIII – FESTA DO EVANGÉLICO: evento que se realiza no mês de setembro, nos dias 3, 4 e 5.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.787, de 08 de abril de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2787 de 08/04/2003
 
 DISPÕE sobre normas e procedimentos para a definição dos índices de participação dos Municípios no produto da arrecadação do ICMS de que trata o artigo 158, IV, da Constituição Federal, e dá outras providências.

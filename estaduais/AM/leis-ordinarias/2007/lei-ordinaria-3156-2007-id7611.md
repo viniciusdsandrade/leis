@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.156, de 27 de julho de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3156 de 27/07/2007
 
 AUTORIZA o Chefe do Poder Executivo a criar no Plano Plurianual - PPA 2004/2007 os programas e ações da Secretaria de Estado de Articulação de Políticas Públicas aos Movimentos Sociais e Populares - SEARP e abrir crédito especial no Orçamento Fiscal do Poder Executivo, que especifica.

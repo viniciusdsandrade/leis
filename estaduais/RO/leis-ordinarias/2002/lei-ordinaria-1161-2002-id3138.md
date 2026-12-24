@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.161, de 30 de dezembro de 2002
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1161 ,DE 30 DE DEZEMBRO DE 2002.
 
 Declara de Utilidade Pública o Centro de Promoção Social do Guaporé, em Costa Marques.

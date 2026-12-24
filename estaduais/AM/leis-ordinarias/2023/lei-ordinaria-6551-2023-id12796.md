@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.551, de 06 de novembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.551, DE 6 DE NOVEMBRO DE 2023.
 
 INSTITUI o Dia Estadual da Síndrome de Williams.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3º** A presente Lei será regulamentada mediante decreto do Governador do Estado, definindo o órgão do Poder Executivo responsável pela realização das referidas ações.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

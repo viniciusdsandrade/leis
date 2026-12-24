@@ -35,8 +35,6 @@ IV - 10% (dez por cento) aos Coordenadores dos Centros de Apoio Operacional, aos
 
 V - 5% (cinco por cento) Coordenador do Núcleo de Atendimento às Vítimas de Crime – NAVI, ao Subcoordenador do Gabinete de Segurança
 
-LEI COMPLEMENTAR 323 (0020761146) SEI 00010.012504/2025-10 / pg. 1
-
 Institucional, aos Subcoordenadores de Centros de Apoio Operacional, ao Subcoordenador do Programa de Proteção e Defesa do Consumidor do Ministério Público do Estado do Piauí – PROCON/MP-PI, aos Diretores de Sede de órgão de execução, ao Coordenador Pedagógico do Centro de Estudos e Aperfeiçoamento Funcional e aos membros auxiliares do Grupo de Atuação Especial de Combate ao Crime Organizado."(NR)
 
 **Art. 5º** As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias consignadas ao Ministério Público do Estado do Piauí.
@@ -50,9 +48,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 20 de outubro de 2025.
 (assinado eletronicamente) IVANOVICK FEITOSA DIAS PINHEIRO Secretário de Governo
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 20/10/2025, às 17:48, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0020761146 e o código CRC C04949A8.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0020761146 00010.012504/2025-10
-
-LEI COMPLEMENTAR 323 (0020761146) SEI 00010.012504/2025-10 / pg. 2

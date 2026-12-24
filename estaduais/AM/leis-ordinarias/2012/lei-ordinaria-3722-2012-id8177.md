@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.722, de 19 de março de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3722 de 19/03/2012
 
 ALTERA, na forma que especifica, a Lei n. 2.875, de 25 de março de 2004, que “INSTITUIU o PLANO DE CLASSIFICAÇÃO DE CARGOS, CARREIRAS E REMUNERAÇÃO dos servidores da Polícia Civil do Estado do Amazonas, e dá outras providências."

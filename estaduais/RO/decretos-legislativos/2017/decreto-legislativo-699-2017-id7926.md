@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 699, de 10 de maio de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 699, DE 10 DE MAIO DE 2017.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Josenir Lopes Dettoni.

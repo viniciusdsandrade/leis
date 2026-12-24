@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 167 Disponibilização: 28/08/2026 Publicação: 28/08/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.508, DE 27 DE AGOSTO DE 2026.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 43.250.000,00, em favor da unidade orçamentária Ministério Público do Estado de Rondônia - MPRO.
@@ -41,8 +39,6 @@ MINISTÉRIO PÚBLICO DO ESTADO DE RONDÔNIA - 43.250.000,00
 
 29.001.03.122.1280.2025 REMUNERAÇÃO DE 319011 1.500.0 43.250.000,00
 
-Lei N° 6.508, DE 27 DE AGOSTO DE 2026. (75961601) SEI 0035.002383/2026-09 / pg. 1
-
 TOTAL R$ 43.250.000,00
 
 ## ANEXO II
@@ -58,11 +54,3 @@ REMUNERAÇÃO DE 29.001.03.122.1280.2001 SERVIDORES 339008 1.500.0 5.900.000,00 
 EXPANDIR, ATUALIZAR E 29.001.03.126.1280.2976 MANTER OS RECURSOS 339040 1.500.0 1.900.000,00 TECNOLÓGICOS 449040 1.500.0 1.400.000,00 449052 1.500.0 2.450.000,00 TOTAL R$ 43.250.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 28/08/2026, às 09:13, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-Lei N° 6.508, DE 27 DE AGOSTO DE 2026. (75961601) SEI 0035.002383/2026-09 / pg. 2
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 75961601 e o código CRC A26CCB75.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002383/2026-09 SEI nº 75961601
-
-Lei N° 6.508, DE 27 DE AGOSTO DE 2026. (75961601) SEI 0035.002383/2026-09 / pg. 3

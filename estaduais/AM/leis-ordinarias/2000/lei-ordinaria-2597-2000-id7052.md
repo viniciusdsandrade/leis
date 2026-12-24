@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.597, de 31 de janeiro de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2597 de 31/01/2000
 
 ALTERA a Lei nº 2.568, de 25 de novembro de 1999 e dá outras providências.
@@ -48,5 +46,3 @@ VI - Assessoria Jurídica.”
 **Art. 5º** - As despesas com a implantação e funcionamento da ARSAM correrão à conta de recursos próprios do Orçamento do Estado.
 
 **Art. 6º** Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicaçào.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

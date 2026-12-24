@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 163, de 22 de setembro de 1987
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 r GOVERNADORI A
 
 LEI N2 163 , DE 22 DE SETEMBRO DE 1987

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 147 Disponibilização: 04/08/2023 Publicação: 04/08/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.588, DE 4 DE AGOSTO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 4.467.086,58.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -66,7 +64,3 @@ DA ASSISTÊNCIA E DO 20.000,00 DESENVOLVIMENTO SOCIAL - SEAS FORTALECER A REDE 2
 DE OBRAS E SERVIÇOS 252.336,58 PÚBLICOS - SEOSP CONSTRUÇÃO DE OBRAS E 27.001.15.451.2057.1390 445042 1.500.0 102.336,58 SERVIÇOS PÚBLICOS 444042 1.500.0 150.000,00 TOTAL R$ 4.467.086,58
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/08/2023, às 14:21, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0040304202 e o código CRC 3221937C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002286/2023-65 SEI nº 0040304202

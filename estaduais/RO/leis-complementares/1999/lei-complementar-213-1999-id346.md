@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 213 , DE 25 DE junho DE 1999. Altera o § 2° do Art. 9°, da Lei Complementar n° 168, de 27 de dezembro de 1996, alterada pela Lei Complementar n° 199, de 29 de dezembro de 1997, que instituiu e regulamentou o Fundo Especial de Reequipamento Policial - FUNRESPOL.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 96, de 15 de abril de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 96 de 15/04/2011
 
 ALTERA a Lei n. 3.013, de 14 de dezembro de 2005, no que específica e dá outras providências.
@@ -40,5 +38,3 @@ VI - Analista de Controle: diploma de conclusão do curso de Contabilidade, Admi
 VII - Consultor Parlamentar: diploma de graduação nas áreas de Contabilidade, Administração, Economia, Engenharia Florestal, Engenharia Ambiental, Engenharia de Pesca, Engenharia Civil, Agronomia, Pedagogia, Geologia, Turismo e Direito e inscrição no órgão representante da respectiva categoria profissional, quando houver.”
 
 **Art. 3º.** Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

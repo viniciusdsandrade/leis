@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 713, de 31 de agosto de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 713, 31 DE AGOSTO DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Dr. Elifaz de Freitas Cabral.

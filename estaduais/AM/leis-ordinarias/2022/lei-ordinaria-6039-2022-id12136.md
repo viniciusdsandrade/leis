@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.039, de 09 de novembro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.039, DE 9 DE NOVEMBRO DE 2022.
 
 DISPÕE sobre a alienação, de forma onerosa, por parte dos Órgãos de Segurança Pública, de armamento de porte aos seus integrantes.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3º** O Poder Executivo regulamentará esta Lei, mediante proposta da Secretaria de Estado de Segurança Pública, no que couber, objetivando sua melhor aplicação.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

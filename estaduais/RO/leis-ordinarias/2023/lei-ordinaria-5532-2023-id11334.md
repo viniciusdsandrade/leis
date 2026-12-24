@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.532, de 14 de março de 2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.532, DE 14 DE MARÇO DE 2023. Altera e revoga dispositivos da Lei n° 5.403, de 18 de julho de 2022. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** O caput e § 1° do art. 80 da Lei n° 5.403, de 18 de julho de 2022, que “Dispõe sobre as Diretrizes para a elaboração da Lei Orçamentária de 2023.”, passam a vigorar com as seguintes alterações:
@@ -48,10 +46,6 @@ Palácio do Governo do Estado de Rondônia, em 14 de março de 2023, 135° da Re
 SÉRGIO GONÇALVES DA SILVA Governador em exercício
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 15/03/2023, às 00:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0036564866 e o código CRC 76805226.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.068182/2022-32 SEI nº 0036564866
 
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
@@ -126,7 +120,3 @@ Títulos Registrados 2.156,00 Un Região I 499,00 Un Região II 2.000,00 Un Regi
 Nº de procedimentos ambulatorias realizados 12.000.000,00 Un Região I 180.000,00 Un Região II 850.000,00 Un Região VI 75.000,00 Un Região IX Unidade: 18.011 - Fundo Especial de Proteção Ambiental Programa: 2098 - PROTEÇÃO AMBIENTAL Ação: 2068 - DESCENTRALIZAR E DESBUROCRATIZAR O LICENCIAMENTO 78.375,00 Revisões de legislação, vistorias de monitoramento, 0,00 Un Região I capacitações e seminários promovidos. 2,00 Un Região II 0,00 Un Região III 1,00 Un Região IV 1,00 Un Região V 2,00 Un Região VI 3,00 Un Região VII 2,00 Un Região VIII 2,00 Un Região IX 0,00 Un Região X Unidade: 18.011 - Fundo Especial de Proteção Ambiental Programa: 2098 - PROTEÇÃO AMBIENTAL Ação: 2280 - PROMOVER O LICENCIAMENTO E MONITORAMENTO DE EMPREENDIMENTOS 660.000,00 Licenças Prévia, Instalação, Operação, Certidões Ambientais, Termos de Compromisso Ambiental e 936,00 Un Região I Monitoramentos Realizados. 330,00 Un Região II 184,00 Un Região III 103,00 Un Região IV 210,00 Un Região V 261,00 Un Região VI 262,00 Un Região VII 208,00 Un Região VIII 130,00 Un Região IX 44,00 Un Região X Unidade: 19.025 - Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia Programa: 2024 - FORTALECIMENTO DA AGRICULTURA FAMILIAR Ação: 2019 - PROMOVER ASSISTÊNCIA TÉCNICA E EXTENSÃO RURAL 10.055.733,00 Atendimento a Agricultores familiares e Assentados 16.198,00 Un Região I 15.793,00 Un Região II 16.198,00 Un Região III 12.554,00 Un Região IV 22.273,00 Un Região V 17.413,00 Un Região VI 12.959,00 Un Região VII 19.438,00 Un Região VIII 8.909,00 Un Região IX 5.265,00 Un Região X
 
 Documento assinado eletronicamente por Sérgio Gonçalves da Silva, Vice Governador, em 15/03/2023, às 00:58, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0036564908 e o código CRC 5FBCD5EE.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0035.068182/2022-32 SEI nº 0036564908

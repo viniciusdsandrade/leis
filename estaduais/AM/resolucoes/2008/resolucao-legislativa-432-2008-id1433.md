@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 432, de 14 de maio de 2008
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 432/2008 de 14/05/2008
 
 Ementa: DISPÕE sobre as condições e os procedimentos relativos à contratação pela Assembléia Legislativa dos serviços que especifica.

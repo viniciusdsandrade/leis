@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.982, de 07 de outubro de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2982 de 07/10/2005
 
 ALTERA a Lei n° 2.289, de 04.07.1994 e seus

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.581, de 27 de novembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.581, DE 27 DE NOVEMBRO DE 2023.
 
 DISPÕE sobre a realização de campanha permanente de orientação, conscientização e prevenção à esporotricose, nas unidades de saúde situadas no Estado.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4º** O Poder Executivo poderá regulamentar esta Lei estabelecendo as normas necessárias ao seu fiel cumprimento.
 
 **Art. 5º** Esta Lei entra em vigor no data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

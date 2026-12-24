@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.866, de 21 de setembro de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1866 de 21/09/1988
 
 AUTORIZA o Poder Executivo a contrair financiamento junto a Fundo de Apoio ao Desenvolvimento Social-FAS, organismo da Caixa Econômica Federal.
@@ -24,5 +22,3 @@ AUTORIZA o Poder Executivo a contrair financiamento junto a Fundo de Apoio ao De
 **Art. 2º** - Fica o Governo do Estado autorizado a vincular até 15% (quinze por cento) da receita do Fundo de Participação dos Estados - FPE, para garantia da referida operação.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entrará era vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

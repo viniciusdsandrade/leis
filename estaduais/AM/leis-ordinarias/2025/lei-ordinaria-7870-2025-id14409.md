@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.870, de 17 de novembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.870 DE 17 DE NOVEMBRO DE 2025.
 
 INSTITUI o Dia de Mobilização em favor da Saúde Mental Materna a ser realizado anualmente na segunda-feira após o segundo domingo do mês de maio.
@@ -38,5 +36,3 @@ III – realização de palestras, seminários e eventos relacionadas ao tema.
 **Art. 3º** O Dia de Mobilização a favor da Saúde Mental Materna passa a integrar o Calendário Oficial de Eventos do Estado do Amazonas.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

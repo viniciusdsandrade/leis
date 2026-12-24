@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 \_.~~,~:'"
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 579, DE 10 DE DEZEMBRO DE 2014.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Arilson Gonçalves.

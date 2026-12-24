@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 325, de 16 de março de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 325 de 16/03/2016
 
 PROÍBE a inauguração de obras públicas incompletas ou que não atendam ao fim da que se destinam, no âmbito do Estado do Amazonas, e dá outras providências.
@@ -42,5 +40,3 @@ c) obra que, embora completa, exista algum fator que impeça a conclusão de tod
 **Art. 5.º** Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários à sua fiel execução.
 
 **Art. 6.º** Esta Lei em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

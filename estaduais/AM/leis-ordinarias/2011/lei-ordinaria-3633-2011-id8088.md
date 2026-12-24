@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.633, de 29 de junho de 2011
 
-PODER LEGISLATIVO
-
 LEI Nº 3633 de 29/06/2011
 
 INSTITUI no âmbito do Estado do Amazonas, o Cadastro para o bloqueio do recebimento de ligações de telemarketing.

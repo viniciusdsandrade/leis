@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.843, de 21 de dezembro de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3843 de 21/12/2012
 
 MODIFICA a Lei n. 2.826, de 2003, que regulamenta a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado, e dá outras providências.

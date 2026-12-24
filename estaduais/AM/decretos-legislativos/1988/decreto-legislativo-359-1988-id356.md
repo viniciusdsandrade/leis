@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 359, de 17 de agosto de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 359 de 17/08/1988
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica concedida licença ao Dr. AMAZONINO ARMANDO MENDES, Governador do Estado do Amazonas, para ausentar-se do País, no período de 13 a 24 do mês de agosto do ano corrente, com o objetivo de discutir projetos de interesse do Estado do Amazonas, referentes ao setor de energia elétrica em Praga, Tchecoslováquia.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua promulgação. P
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.934, de 18 de julho de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN°1934 ,DE 18 DE JULHO DE 2008.
 
 Declara de utilidade pública a Associação dos Moradores e Amigos do Bairro Conceição, em Porto Velho.;

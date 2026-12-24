@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.467, de 14 de maio de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.467, DE 14 DE MAIO DE 2021.
 
 INSTITUI a Semana Estadual do Ciclismo, para estimular a prática da modalidade como atividade esportiva e meio de transporte sustentável.
@@ -36,5 +34,3 @@ II – estimular a participação e adesão de adeptos e simpatizantes, seja ind
 III – informar os ciclistas e a população em geral sobre a importância do ciclismo e seus benefícios para a saúde.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

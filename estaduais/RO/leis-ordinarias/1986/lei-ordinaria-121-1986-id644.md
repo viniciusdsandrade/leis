@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 121 DE 21 DE DE 1.986. JULHO Autoriza o Poder Executivo a criar a Loteria Estadual de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a ASSEMBLEIA LEGISLATIVA decreta e eu sanciono a seguinte Lei:

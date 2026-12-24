@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N' 1413, DE 19 DE OUTUBRO DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Autoriza o Poder Executivo a doar veículos à Associação Beneficente Marcos Donadon- AMD". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1º.** Fica autorizada a doação de dois veículos, conforme marca e modelo a seguir discriminados, para a Associação Beneficente Marcos Donadon - AMD, inscrita no C.G.C. sob n° 02.364.226/0001-05, com sede na cidade de Vilhena na Av. Brigadeiro Eduardo Gomes, 1288 - bairro Alto Alegre: 1 - Veículo Marca Mitsubichi Tipo Camioneta 4 portas - Modelo L-200 4x4 GLS, ano modelo 2002/2002, cor Prata, Motor 2.5 LTS/Diesel, Chassi 93XHNK3402C2222000, Placa NCC-0607 de Vi- lhena/RO;

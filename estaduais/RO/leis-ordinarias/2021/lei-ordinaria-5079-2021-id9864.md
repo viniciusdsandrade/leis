@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 168 Disponibilização: 23/08/2021 Publicação: 20/08/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.079, DE 20 DE AGOSTO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 2.821.070,00, em favor da Unidade Orçamentária Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -43,14 +41,8 @@ CRÉDITO POR EXCESSO DE ARRECADAÇÃO EXCESSO
 
 Fonte Código Especificação Tipo de Valor Recurso
 
-Ê Ê https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22373155&infra\_si… 1/2
+Ê Ê
 
 24181091 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS A 0216 2.821.070,00 DA UNIÃO - PRINCIPAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/08/2021, às 14:16, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0020123577 e o código CRC 028558B8.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.364573/2021-02 SEI nº 0020123577
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22373155&infra\_si… 2/2

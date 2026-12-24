@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 633, de 16 de junho de 2011
 
-PODER LEGISLATIVO
-
 DECRETO LEGISLATIVO Nº 633 de 16/06/2011
 
 Ementa:

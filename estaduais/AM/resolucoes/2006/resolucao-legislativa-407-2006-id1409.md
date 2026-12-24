@@ -46,5 +46,3 @@ d) articulação de atividades pertinentes a minas e energia na sociedade civil 
 e) repercussão ambiental dos projetos de desenvolvimento econômico”.
 
 **Art. 3º** - Esta Resolução Legislativa entrará em vigor na data de sua publicação revogadas as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

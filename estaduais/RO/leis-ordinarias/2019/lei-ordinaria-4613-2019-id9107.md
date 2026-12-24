@@ -35,7 +35,7 @@ III - Serviço de Inspeção Municipal - SIM como sendo aquele criado por legisl
 
 **Art. 4°.** O SUSAF/RO terá como finalidades:
 
-I - realizar a integração sistêmica, horizontal e descentralizada dos serviços de inspeção municipais; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9605675&infr... 1/3
+I - realizar a integração sistêmica, horizontal e descentralizada dos serviços de inspeção municipais;
 
 II - traçar as diretrizes básicas da Sanidade Agroindustrial Familiar e Artesanal;
 
@@ -67,7 +67,7 @@ XII - fomentar ações educativas, pesquisas para melhorar a qualidade dos produ
 
 **§ 3º.** O requerimento de solicitação de adesão ao SUSAF/RO, encaminhado aos órgãos emissores das autorizações em serviços de inspeção de produtos de origem animal deverá ser concluído no prazo máximo de 60 (sessenta) dias.
 
-**Art. 6º.** O SUSAF/RO atuará articulado com o Sistema Unico de Saúde - SUS e desenvolverá parcerias com Órgãos do Estado e da sociedade, no que for necessário, para preservar e promover a saúde pública. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9605675&infr... 2/3
+**Art. 6º.** O SUSAF/RO atuará articulado com o Sistema Unico de Saúde - SUS e desenvolverá parcerias com Órgãos do Estado e da sociedade, no que for necessário, para preservar e promover a saúde pública.
 
 **Art. 7º.** O SUSAF/RO será coordenado pela Secretária de Estado de Agricultura - SEAGRI, por intermédio de sua gerência de agroindústria e fiscalizado pela Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON.
 
@@ -77,4 +77,4 @@ XII - fomentar ações educativas, pesquisas para melhorar a qualidade dos produ
 
 **Art. 8º.** O SUSAF/RO emitirá um selo que identificará o produto, para o qual a sua obtenção, regras de uso, gestão da qualidade, entre outras providências, serão objeto de regulamento específico, regularizado pela IDARON.
 
-**Art. 9°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 21 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 21/10/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletronica A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 8464900 e o código CRC 1011A8F6. SEl n° 8464900 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0025.170562/2019-50 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=9605675&infr... 3/3
+**Art. 9°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 21 de outubro de 2019, 131° da República. MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 21/10/2019, às 15:57, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto n° 21.794, de 5 Abril de 2017. eletronica  SEl n° 8464900 Referência: Caso responda esta Lei, indicar expressamente o Processo n° 0025.170562/2019-50

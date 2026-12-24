@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Emenda a CE nº 79, de 12 de julho de 2013
 
-PODER LEGISLATIVO
-
 EMENDA A CE Nº 79 de 12/07/2013
 
 DÁ nova redação ao §1.º do artigo n. 149, caput e incisos I do §2.º e III do §3.º do artigo 150, caput e

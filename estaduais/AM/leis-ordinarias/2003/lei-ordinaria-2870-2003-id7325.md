@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.870, de 29 de dezembro de 2003
 
-PODER LEGISLATIVO
-
 LEI Nº 2870 de 29/12/2003
 
 ESTIMA a Receita e Fixa a despesa do Estado para exercício Financeiro de 2004.

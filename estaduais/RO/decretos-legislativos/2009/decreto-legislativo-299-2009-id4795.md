@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 299, de 10 de novembro de 2009
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLA TIVO N° 299, 10 DE NOVEMBRO DE 2009.
 
 Concede a Medalha do Mérito Legislativo ao Senhor Major PM Paulo de Tarso Nery.

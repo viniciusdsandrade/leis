@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 694, de 26 de abril de 2017
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 694, DE 26 DE ABRIL DE 2017.
 
 Concede a Medalha do Mérito Legislativo ao Sargento PM Carlos Norberto da Silva.

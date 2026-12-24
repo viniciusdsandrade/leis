@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 662, de 05 de julho de 2012
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 662 de 05/07/2012 Ementa:
 
 APROVA os nomes indicados pelo Diretor-Presidente da Agência Reguladora dos Serviços Públicos Concedidos do Estado do Amazonas - ARSAM, para nomeação, a fim de comporem o Conselho Estadual de Regulação e Controle dos Serviços Concedidos do Estado do Amazonas - CERCON.
@@ -32,5 +30,3 @@ NOMEAR ÓRGÃO NOME MEMBRO PROCON CARLOS MARCOLINO DA SILVA Titular CAROLINA DE 
 NOMEAR ÓRGÃO NOME MEMBRO IPEM SELMA CARVALHO ZANIRATO MAIA Titular MÁRCIO ANDRÉ OLIVEIRA BRITO Suplente
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

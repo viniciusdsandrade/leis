@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.465, de 10 de julho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.465, DE 10 DE JULHO DE 2026. INSTITUI o Dia Estadual de Luto e Memória às Mulheres Vítimas de Feminicídio no âmbito do Estado do Amazonas e estabelece diretrizes para a política estadual de memória.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -52,5 +50,3 @@ IV – firmar parcerias com instituições públicas e privadas para o desenvolv
 **Art. 5º** Esta Lei será executada em consonância com a Lei nº 5.683, de 12 de novembro de 2021, e demais normas de enfrentamento à violência contra a mulher no Estado do Amazonas.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

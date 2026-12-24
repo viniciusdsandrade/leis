@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.629, de 29 de dezembro de 2000
 
-PODER LEGISLATIVO
-
 LEI Nº 2629 de 29/12/2000
 
 ALTERA a Lei n 1.939, de 27 de dezembro de 1989 que regulamenta a política de incentivos fiscais e extrafiscais e institui o Fundo de Fomento às Micros e Pequenas Empresas, e dá outras providências.

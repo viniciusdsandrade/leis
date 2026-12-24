@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.148, de 18 de março de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.148, DE 18 DE MARÇO DE 2026.
 
 ALTERA a Lei nº 4.702, de 29 de setembro de 2018, na forma que especifica.
@@ -30,5 +28,3 @@ DECRETA:
 **§ 2º** O acesso a apoio psicológico ou psiquiátrico deve ser incorporado à Semana mencionada no caput do art. 1º, garantindo ampla divulgação.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

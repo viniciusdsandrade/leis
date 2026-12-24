@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 66 Disponibilização: 08/04/2025 Publicação: 08/04/2025
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.998, DE 7 DE ABRIL DE 2025. Estabelece a retribuição financeira a membros do Poder Judiciário do Estado de Rondônia pela participação em banca examinadora ou comissão de concurso que não o de ingresso na magistratura.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -51,7 +49,7 @@ e) trabalhos;
 
 V - elaboração de questões de provas.
 
-**Art. 3°** A retribuição financeira será feita mediante a existência de previsão e disponibilidade orçamentária. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671254&inf… 1/2
+**Art. 3°** A retribuição financeira será feita mediante a existência de previsão e disponibilidade orçamentária.
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação.
 
@@ -60,9 +58,3 @@ Rondônia, 7 de abril de 2025; 204° da Independência e 137° da República.
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/04/2025, às 10:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0058695475 e o código CRC 0C41C5F0.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.001221/2025-11 SEI nº 0058695475
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=60671254&inf… 2/2

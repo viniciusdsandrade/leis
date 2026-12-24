@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 425, de 13 de fevereiro de 2008
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N°425, DE 13 DE FEVEREIRO DE 2008.
 
 Altera a denominação da Secretaria de Estado de Ação Social - SEAS, criada pela Lei Complementar n° 411, de 28 de dezembro de 2007.

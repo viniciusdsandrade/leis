@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 626, de 30 de março de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 626, DE 30 de MARÇO DE 2016.
 
 Concede o Título Honorífico de Honra ao Mérito ao Senhor Huziel Trajano Diniz.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.137, de 14 de junho de 2007
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3137 de 14/06/2007
 
 ALTERA a Lei n° 3.013, de 13 de dezembro de 2005, que dispõe sobre a estrutura orgânico-funcional da Assembléia Legislativa do Estado do Amazonas e dá outras providências.
@@ -26,5 +24,3 @@ ALTERA a Lei n° 3.013, de 13 de dezembro de 2005, que dispõe sobre a estrutura
 **Art. 3º** - Ficam criados vinte (20) cargos de Assessor de Diretoria 6 (símbolo CC-9), com remuneração de R$ 1.000,00 (um mil reais).
 
 **Art. 4º** - Revogadas as disposições em contrário, esta lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

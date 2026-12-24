@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.537, de 26 de maio de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2537 de 26/05/1999
 
 DISPÕE sobre a suspensão do desconto de contribuição para custeio e prestação da Previdência Social do Estado do Amazonas, dos inativos e pensionistas estaduais, civis e militares e dá outras providências.
@@ -28,5 +26,3 @@ Lei nº 2.522, de 30 de dezembro de 1998.
 **Parágrafo único** – A decisão do órgão judicial referido neste artigo, declaratória de constitucionalidade dos preceitos da Lei nº 2.522, de 30 de dezembro de 1998, importa o retorno automático da cobrança da contribuição previdenciária dos inativos e pensionistas do Estado.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º de abril de 1999.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

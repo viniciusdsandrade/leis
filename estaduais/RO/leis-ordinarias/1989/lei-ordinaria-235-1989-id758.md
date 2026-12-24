@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 r~
 
-GOVERNADORIA
-
 LEI N2 235 , DE 01 DE AGOSTO DE 1989
 
 Altera o artigo 125 e a Tabela de Escalonamento Vertical da

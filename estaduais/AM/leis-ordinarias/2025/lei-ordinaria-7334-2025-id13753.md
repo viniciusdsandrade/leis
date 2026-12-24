@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.334, de 13 de janeiro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.334, DE 13 DE JANEIRO DE 2025.
 
 DISPÕE sobre diretrizes de apoio e incentivo à Propriedade Intelectual.
@@ -42,5 +40,3 @@ DECRETA:
 **Art. 9º** O Poder Executivo poderá instituir prêmios e reconhecimentos para projetos, empresas e profissionais que se destacarem na área de Propriedade Intelectual.
 
 **Art. 10.** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

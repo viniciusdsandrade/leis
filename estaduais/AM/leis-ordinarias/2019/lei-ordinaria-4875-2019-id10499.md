@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.875, de 16 de julho de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.875, DE 16 DE JULHO DE 2019.
 
 INSTITUI o Dia Estadual da Parteira no Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **§ 2.º** Para efeitos desta Lei e conformidade com a qualificação da CBO (Classificação Brasileira de Ocupações), consideram-se sinônimas de “parteira leiga” (código 5151-15) as nomenclaturas de “assistente de parto”, “parteira” e “parteira prática”.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

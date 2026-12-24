@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.873, de 29 de abril de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.873, DE 29 DE ABRIL DE 2022.
 
 PROÍBE a permanência de adultos desacompanhados de crianças em espaço exclusivamente destinados ao público infantil, no âmbito do Estado do Amazonas.

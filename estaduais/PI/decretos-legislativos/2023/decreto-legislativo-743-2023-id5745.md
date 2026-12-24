@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 743, de 08 de agosto de 2023
 
-PROPOSIÇÃO 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 10 de
-
 DECRETO LEGISLATIVO Nº 743 DE 08 DE AGOSTO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense a Sra. Patrícia Vasconcelos Lima.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos artigos 27, V “g” do Regimento Interno, aprovou e eu, em obediência ao disposto no art. 19, VI, “j” do mesmo Regimento, promulgo o seguinte:
@@ -26,14 +24,6 @@ DECRETO LEGISLATIVO
 **Art. 2º** A entrega da honraria será realizada em Sessão Solene no Plenário da Assembleia Legislativa do estado do Piauí.
 
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 08 de agosto de 2023.
-
-código verificador 8741842 e o código CRC 93B9C05F.
-
-SEI nº 8741842
-
-SEGOV\_Proposição SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8741842 SEI 00010.007707/2023-22 / pg. 1
-
-EXPEDIENTE 2023/SEGOV-PI/SGI/PROTO-ALEPI-SEGOV Teresina/PI, 10 de
 
 OFÍCIO PRES. SGM Nº 170/2023
 
@@ -50,11 +40,3 @@ Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenida
 Atenciosamente
 
 (Documento assinado eletronicamente)
-
-código verificador 8749308 e o código CRC 10FC70FB.
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8749308 SEI 00010.007707/2023-22 / pg. 2
-
-SEI nº 8749308
-
-SEGOV\_Expediente SEGOV-PI/SGI/PROTO-ALEPI-SEGOV 8749308 SEI 00010.007707/2023-22 / pg. 3

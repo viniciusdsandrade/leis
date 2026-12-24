@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 19/12/2023 Publicação: 18/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.206, DE 18 DE DEZEMBRO DE 2023. Concede reajuste de vencimentos aos Agentes de Segurança Socioeducativos da Fundação Estadual de Atendimento Socioeducativo de Rondônia - FEASE, altera, acresce e revoga dispositivos da Lei Complementar n° 1.124, de 23 de dezembro de 2021.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -122,7 +120,3 @@ ADICIONAL DE TITULAÇÃO CARGO GRAU DE INSTRUÇÃO VALOR Graduação Superior R$
 Servidores Efetivos do Pós-Graduação R$ 389,56 Sistema Socioeducativo Mestrado R$ 584,34 Doutorado R$ 779,12 ”(NR)
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/12/2023, às 19:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044557234 e o código CRC 3A6FF16B.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0065.005308/2023-91 SEI nº 0044557234

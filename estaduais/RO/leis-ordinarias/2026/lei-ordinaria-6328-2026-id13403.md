@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 24 Disponibilização: 04/02/2026 Publicação: 04/02/2026
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.328, DE 4 DE FEVEREIRO DE 2026.
 
 Dispõe sobre a transação nas hipóteses em que especifica e dá outras providências.
@@ -44,8 +42,6 @@ c) prazo de pagamento deferido;
 d) objeto do crédito em cobrança;
 
 e) descrição sumária das garantias concedidas; e
-
-Lei N° 6.328, DE 4 DE FEVEREIRO DE 2026. (68591445) SEI 0020.018647/2024-35 / pg. 1
 
 f) processos judiciais e administrativos que sejam alcançados pelo ato;
 
@@ -81,8 +77,6 @@ III - compensação - pressupõe que o crédito tributário seja quitado com cr�
 
 I - por adesão, nas hipóteses em que o devedor ou a parte adversa aderir aos termos e condições estabelecidos em edital publicado pela PGE; e
 
-Lei N° 6.328, DE 4 DE FEVEREIRO DE 2026. (68591445) SEI 0020.018647/2024-35 / pg. 2
-
 II - por proposta individual ou conjunta de iniciativa do devedor ou do credor.
 
 **Parágrafo único.** A transação por adesão implica aceitação, pelo devedor, de todas as condições fixadas, mediante edital que especifique, de maneira objetiva, as hipóteses fáticas e jurídicas nas quais ela seja admissível, aberta a todos os devedores que nelas se enquadrem e que satisfaçam às condições previstas nesta Lei e no edital.
@@ -111,11 +105,7 @@ VI - peticionar nos processos judiciais que tenham por objeto as dívidas envolv
 
 **Art. 5°** Os créditos abrangidos pela transação somente serão extintos e as renúncias somente serão válidas e eficazes quando integralmente cumpridas as condições previstas no respectivo termo.
 
-**Art. 6°** Os valores depositados administrativamente ou em juízo ou penhorados para garantia
-
-Lei N° 6.328, DE 4 DE FEVEREIRO DE 2026. (68591445) SEI 0020.018647/2024-35 / pg. 3
-
-de crédito objeto de processos administrativos ou de ações judiciais, referentes aos débitos incluídos na transação, podem ser ofertados no termo de acordo para que sejam abatidos do valor líquido do débito.
+**Art. 6°** Os valores depositados administrativamente ou em juízo ou penhorados para garantia de crédito objeto de processos administrativos ou de ações judiciais, referentes aos débitos incluídos na transação, podem ser ofertados no termo de acordo para que sejam abatidos do valor líquido do débito.
 
 **§ 1°** O devedor deverá aquiescer com a conversão em renda dos depósitos administrativos ou judiciais ou bloqueios administrativos ou judiciais até o limite do valor líquido do crédito, devendo o saldo devedor ser liquidado na forma definida no termo de transação.
 
@@ -150,8 +140,6 @@ VII - sobre créditos referentes a contribuições a fundos diversos, em que se 
 **Art. 10.** Implica a rescisão da transação:
 
 I - descumprimento das condições, das cláusulas ou dos compromissos assumidos;
-
-Lei N° 6.328, DE 4 DE FEVEREIRO DE 2026. (68591445) SEI 0020.018647/2024-35 / pg. 4
 
 II - constatação, pelo credor, de ato tendente ao esvaziamento patrimonial do devedor como forma de fraudar o cumprimento da transação, ainda que realizado anteriormente à sua celebração;
 
@@ -191,8 +179,6 @@ II - a possibilidade de condicionar a transação ao pagamento de entrada e à a
 
 III - o formato e os requisitos da manifestação de adesão e os documentos que deverão ser apresentados, autorizado o não conhecimento de eventuais propostas de transação individual; e
 
-Lei N° 6.328, DE 4 DE FEVEREIRO DE 2026. (68591445) SEI 0020.018647/2024-35 / pg. 5
-
 IV - demais medidas necessárias para a conclusão da transação, incluindo os parâmetros para concessão de descontos, entre eles o insucesso dos meios ordinários e convencionais de cobrança e a vinculação dos benefícios a critérios preferencialmente objetivos, que incluam ainda a idade da dívida inscrita, a capacidade contributiva do devedor, os custos da cobrança judicial, os atributos dos créditos inscritos e o histórico de recuperação.
 
 **§ 1°** Ato conjunto do Procurador-Geral do Estado e do Secretário de Estado de Finanças disciplinará:
@@ -223,11 +209,7 @@ III - o oferecimento, a substituição ou a alienação de garantias e de constr
 
 IV - a utilização de créditos acumulados e de ressarcimento do ICMS, inclusive nas hipóteses de Substituição Tributária - ICMS/ST e de créditos do produtor rural, próprios ou adquiridos de terceiros, devidamente homologados pela autoridade competente, para compensação da dívida tributária principal de ICMS, multa e juros, limitada a 75% (setenta e cinco por cento) do valor do débito; e
 
-V - a utilização de créditos líquidos, certos e exigíveis, consubstanciados em precatórios decorrentes de decisões judiciais transitadas em julgado e não mais passíveis de medida de defesa ou desconstituição, bem como de outros créditos do contribuinte já reconhecidos judicial ou administrativamente conforme reconhecidos pelo Estado, suas autarquias, fundações públicas, sociedades de economia mista e empresas estatais, para pagamento da dívida principal, da multa e dos juros do
-
-Lei N° 6.328, DE 4 DE FEVEREIRO DE 2026. (68591445) SEI 0020.018647/2024-35 / pg. 6
-
-contribuinte perante o Estado, limitada a 75% (setenta e cinco por cento) do valor do débito.
+V - a utilização de créditos líquidos, certos e exigíveis, consubstanciados em precatórios decorrentes de decisões judiciais transitadas em julgado e não mais passíveis de medida de defesa ou desconstituição, bem como de outros créditos do contribuinte já reconhecidos judicial ou administrativamente conforme reconhecidos pelo Estado, suas autarquias, fundações públicas, sociedades de economia mista e empresas estatais, para pagamento da dívida principal, da multa e dos juros do contribuinte perante o Estado, limitada a 75% (setenta e cinco por cento) do valor do débito.
 
 **§ 1°** Fica vedada a acumulação das reduções eventualmente oferecidas na transação com quaisquer outras anteriormente aplicadas aos débitos em cobrança.
 
@@ -256,8 +238,6 @@ III - será facultado ao contribuinte solicitar o imediato encaminhamento de dé
 **§ 7°** Para efeito do disposto no inciso IV do caput, a transação poderá compreender a utilização dos créditos nele descritos, de titularidade do responsável tributário ou corresponsável pelo débito, de pessoa jurídica controladora ou controlada, de forma direta ou indireta, ou de sociedades que sejam controladas direta ou indiretamente pela mesma pessoa jurídica, ou de terceiros, independentemente do ramo de atividade, no período previsto pela legislação tributária, inclusive créditos reconhecidos pelo Estado, suas autarquias, fundações, sociedades de economia mista e empresas estatais.
 
 **§ 8°** As disposições deste artigo não se aplicam à Transação por Adesão no Contencioso Tributário de Relevante e Disseminada Controvérsia Jurídica e à Transação por Adesão no Contencioso de Pequeno Valor, previstas, respectivamente, nos Capítulos III e IV desta Lei.
-
-Lei N° 6.328, DE 4 DE FEVEREIRO DE 2026. (68591445) SEI 0020.018647/2024-35 / pg. 7
 
 #### CAPÍTULO III DA TRANSAÇÃO POR ADESÃO NO CONTENCIOSO TRIBUTÁRIO DE RELEVANTE E DISSEMINADA CONTROVÉRSIA JURÍDICA
 
@@ -289,11 +269,7 @@ II - poderá estabelecer a necessidade de conformação do contribuinte ou do re
 
 I - a utilização de créditos acumulados e de ressarcimento do ICMS, inclusive nas hipóteses de Substituição Tributária - ICMS/ST, de créditos do produtor rural e de créditos do ativo permanente, próprios ou adquiridos de terceiros, devidamente homologados pela autoridade competente, inclusive créditos reconhecidos pelo Estado, suas autarquias, fundações, sociedades de economia mista e empresas estatais, para compensação da dívida tributária principal de ICMS, multa e juros; e
 
-II - a utilização de créditos líquidos, certos e exigíveis, consubstanciados em precatórios decorrentes de decisões judiciais transitadas em julgado e não mais passíveis de medida de defesa ou desconstituição, bem como de outros créditos do contribuinte já reconhecidos judicial ou
-
-Lei N° 6.328, DE 4 DE FEVEREIRO DE 2026. (68591445) SEI 0020.018647/2024-35 / pg. 8
-
-administrativamente conforme reconhecidos pelo Estado, suas autarquias, fundações públicas, sociedades de economia mista e empresas estatais, para pagamento da dívida principal, da multa e dos juros do contribuinte perante o Estado.
+II - a utilização de créditos líquidos, certos e exigíveis, consubstanciados em precatórios decorrentes de decisões judiciais transitadas em julgado e não mais passíveis de medida de defesa ou desconstituição, bem como de outros créditos do contribuinte já reconhecidos judicial ou administrativamente conforme reconhecidos pelo Estado, suas autarquias, fundações públicas, sociedades de economia mista e empresas estatais, para pagamento da dívida principal, da multa e dos juros do contribuinte perante o Estado.
 
 **§ 5°** Precatórios adquiridos de terceiros não poderão ser usados para fins de transação.
 
@@ -329,8 +305,6 @@ III - o oferecimento, a substituição ou a alienação de garantias e de constr
 
 **Art. 24.** A proposta de transação deverá ser condicionada à homologação judicial do acordo, para fins do disposto no art. 515, caput, incisos II e III, da Lei Federal n° 13.105, de 16 de março de 2015 - Código de Processo Civil.
 
-Lei N° 6.328, DE 4 DE FEVEREIRO DE 2026. (68591445) SEI 0020.018647/2024-35 / pg. 9
-
 #### CAPÍTULO V DO CADASTRO FISCAL POSITIVO
 
 **Art. 25.** Compete ao Procurador-Geral do Estado e ao Secretário de Estado de Finanças, em ato conjunto, instituir o Cadastro Fiscal Positivo, com o objetivo de:
@@ -361,8 +335,6 @@ III - execução de garantias em execução fiscal somente após o trânsito em 
 
 **Art. 28.** Os agentes públicos que participarem do processo de composição do conflito, judicial ou extrajudicialmente, com o objetivo de celebração de transação nos termos desta Lei, somente poderão ser responsabilizados, inclusive perante os órgãos públicos de controle interno e externo, quando agirem com dolo ou fraude, assim entendida como empregar um meio ou subterfúgio insidioso com o objetivo de um proveito ilícito.
 
-Lei N° 6.328, DE 4 DE FEVEREIRO DE 2026. (68591445) SEI 0020.018647/2024-35 / pg. 10
-
 **Art. 29.** Os Procuradores do Estado somente poderão ser responsabilizados, civil ou administrativamente, inclusive perante os órgãos públicos de controle interno e externo, quando agirem com dolo ou fraude, assim entendida como empregar um meio ou subterfúgio insidioso com o objetivo de um proveito ilícito.
 
 **Parágrafo único.** Os Procuradores do Estado não respondem por erro grosseiro.
@@ -384,9 +356,3 @@ Rondônia, 4 de fevereiro de 2026; 205° da Independência e 138° da República
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos , Governador, em 04/02/2026, às 14:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 68591445 e o código CRC 802D67AF.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0020.018647/2024-35 SEI nº 68591445
-
-Lei N° 6.328, DE 4 DE FEVEREIRO DE 2026. (68591445) SEI 0020.018647/2024-35 / pg. 11

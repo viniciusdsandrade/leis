@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.955, de 04 de novembro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3955 de 04/11/2013
 
 AUTORIZA o Poder Executivo a realizar negociações com os devedores remanescentes do Banco do Estado do Amazonas S.A., referentes a créditos e dívidas que especifica, e estabelece outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA
-
 LEI N° 1137, DE 10 DE DEZEMBRO DE 2002. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Autoriza o Poder Executivo a Instituir o Sistema Seguro Agrícola do Estado de Rondônia e dá outras providênciasiằ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, ros termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** Fica o Poder Executivo autorizado a Instituir o Sistema de Seguro Agrícola do Estado de Rondônia como instrumento de política agrícola fundamental no processo de desenvolvimento rural, com vista à promoção de tecnologias, culturas e época de plantio adequadas, cuidados com a recuperação, conservação e manejo dos solos e o planejamento da produção, de maneira a possibilitar segurança aos agricultores em sua atividade, e contribuir para a estabilidade econômica e social do Estado.

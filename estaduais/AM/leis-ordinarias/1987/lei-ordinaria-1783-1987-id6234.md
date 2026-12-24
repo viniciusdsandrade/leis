@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.783, de 15 de maio de 1987
 
-PODER LEGISLATIVO
-
 LEI Nº 1783 de 15/05/1987
 
 ALTERA a Lei nº 1336, de 13 de julho de 1979, que “Dispõe sobre a Organização Administrativa do Estado”, e dá outras providências.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
-
 Lei n° 328 de 24 de setembro de 1991. Matéria vetada pelo Governador do Estado e manti da pela Assembléia Legislativa, do Projeto de Lei que "Institui o financiamento do Material Básico para construção da Casa Própria, para o pequeno agricultor". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Silvernani Santos, Presidente da Assembléia Legisla tiva, nos termos do S 7º do Art. 42 da Constituição Estadual, pro mulgo a seguinte Lei:
 
 **Art. 1º** - Fica criado o Sistema de Financiamento do Material Básico, para construção da Casa Própria, através do Beron Crédito Imobiliário-BCI., destinado ao pequeno produtor ru ral:

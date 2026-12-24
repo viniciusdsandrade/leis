@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 381, de 09 de maio de 2011
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 381, DE 9 DE MAIO DE 2011.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia a Senhora Ana Neri Custódio Marques Paula Assis.

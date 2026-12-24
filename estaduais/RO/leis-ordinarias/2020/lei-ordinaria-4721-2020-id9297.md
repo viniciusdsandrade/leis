@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 54 Disponibilização: 24/03/2020 Publicação: 23/03/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.721, DE 23 DE MARÇO DE 2020.
 
 Autoriza o parcelamento de custas dos serviços forenses no âmbito do Poder Judiciário do Estado de Rondônia.
@@ -47,7 +45,7 @@ VI - valores entre R$ 1.737,00 (um mil, setecentos e trinta e sete reais) a R$ 2
 
 VII - valores entre R$ 2.280,00 (dois mil, duzentos e oitenta reais) a R$ 4.341,99 (quatro mil, trezentos e quarenta e um reais e noventa e nove centavos) em até 7 parcelas; e
 
-VIII - valores a partir de R$ 4.342,00 (quatro mil, trezentos e quarenta e dois reais), em até 8 parcelas. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12185216&in… 1/2
+VIII - valores a partir de R$ 4.342,00 (quatro mil, trezentos e quarenta e dois reais), em até 8 parcelas.
 
 **§ 1°.** No pagamento à vista ou parcelado, os custos operacionais e encargos incidentes sobre a operação serão repassados ao contribuinte.
 
@@ -73,10 +71,4 @@ Palácio do Governo do Estado de Rondônia, em 23 de março de 2020, 132° da Re
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/03/2020, às 18:53, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0010808713 e o código CRC 43CF6C66.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0014.537711/2019-02 SEI nº 0010808713
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12185216&in… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/03/2020, às 18:53, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

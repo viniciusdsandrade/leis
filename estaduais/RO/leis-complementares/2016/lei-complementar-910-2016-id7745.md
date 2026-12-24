@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 910 , DE 12 DE DEZEMBRO DE 2016. Altera a Tabela 10 do Anexo 1 que estabelece a "Estrutura Organizacional e Quadro Gerencial da Assembleia Legislativa do Estado de Rondônia" e o
 
 Anexo VI da Lei Complementar n° 730, de 30 de setembro de 2013.

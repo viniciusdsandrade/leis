@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 357, de 13 de julho de 1988
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 357 de 13/07/1988
 
 Ementa:
@@ -30,5 +28,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** - Fica aprovada a prestação de contas do Excelentíssimo Senhor Governador Professor Gilberto Mestrinho de Medeiros Raposo, no período de 01/01, a 14/03/87; e do Excelentíssimo Senhor Governador Doutor Amazonino Armando Mendes, no período de 15/03 a 31/12/87.
 
 **Art. 2º** - Revogadas as disposições em contrário, este Decreto Legislativo, entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.495, de 09 de junho de 1998
 
-PODER LEGISLATIVO
-
 LEI Nº 2495 de 09/06/1998
 
 AUTORIZA o chefe do Poder Executivo a ABRIR Crédito Adicional Especial nos Orçamentos vigentes, Fiscal no valor de R$ 13,00 e da Seguridade Social no montante de R$ 1,00.

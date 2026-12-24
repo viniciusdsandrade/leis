@@ -45,4 +45,4 @@ ESPECIAL DE MEDIA E ALTA COMPLEXIDADE
 
 ASSISTÊNCIA SOCIAL - SUAS R$ TOTAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 14/06/2019, às 13:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica A autenticidade deste documento pode ser conferida no site portal do SEL, informando o código verificador 6334402 e o código CRC 91FCE070. Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.212566/2019-01 SEl n° 6334402
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em sei! 14/06/2019, às 13:41, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e assinatura seus §§ 1° e 2º, do Decreto nº 21.794, de 5 Abril de 2017. eletrônica  Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.212566/2019-01 SEl n° 6334402

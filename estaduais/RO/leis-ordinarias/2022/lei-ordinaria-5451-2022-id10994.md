@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 218 Disponibilização: 17/11/2022 Publicação: 16/11/2022
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.451, DE 16 DE NOVEMBRO DE 2022. Proíbe a comercialização de brinquedos e acessórios infantis, sem a certificação do órgão ou entidade federal competente, que possuam na sua composição o ácido bórico, borato de sódio, tetraborato de sódio ou bórax, no âmbito do estado de Rondônia. O VICE-GOVERNADOR DO ESTADO DE RONDÔNIA, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica proibida a comercialização de brinquedos e acessórios infantis, sem a certificação do órgão ou entidade federal competente, que possuam na sua composição o ácido bórico, borato de sódio, tetraborato de sódio ou bórax.
@@ -43,12 +41,4 @@ Palácio do Governo do Estado de Rondônia, em 16 de novembro de 2022, 135º da 
 
 JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=33764324&in… 1/2
-
 Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 16/11/2022, às 17:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0033347530 e o código CRC E00F6985.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.071683/2022-53 SEI nº 0033347530
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=33764324&in… 2/2

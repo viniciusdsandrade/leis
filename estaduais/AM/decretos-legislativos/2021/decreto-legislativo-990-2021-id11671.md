@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 990, de 15 de dezembro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO N. 990, DE 15 DE DEZEMBRO DE 2021.
 
 APROVA o nome indicado para composição do Conselho de Administração da Fundação Fundo Previdenciário do Estado do Amazonas - AMAZONPREV.
@@ -27,5 +25,3 @@ DECRETO LEGISLATIVO:
 **Art. 1º** Fica aprovado o nome de RAIMUNDO ALBERTO DA SILVA MENTA, na qualidade de membro titular, representando o Poder Executivo Estadual, para compor o Conselho de Administração da Fundação Fundo Previdenciário do Estado do Amazonas - AMAZONPREV.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

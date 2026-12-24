@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.280, de 22 de julho de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3280 de 22/07/2008
 
 ALTERA, no âmbito do Poder Executivo Estadual, a remuneração dos ocupantes de cargos de provimento em comissão e os valores referentes às funções gratificadas que especifica, MODIFICA a legislação correspondente e dá outras providências.

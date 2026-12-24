@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.004, de 24 de dezembro de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.004 DE 24 DE DEZEMBRO DE 2025.
 
 INSTITUI o dia do Antigomobilismo.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3º** A data tem por objetivo valorizar a preservação da história automotiva, incentivar a conservação de veículos antigos, fomentar a cultura antigomobilista e promover o turismo e a economia criativa no Estado.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

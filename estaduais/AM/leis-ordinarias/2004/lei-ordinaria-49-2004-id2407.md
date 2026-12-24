@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 49, de 22 de março de 2004
 
-PODER LEGISLATIVO
-
 LEI Nº 49 de 22/03/2004
 
 DISPÕE sobre a rotulagem de produtos que venham a ter peso ou tamanho reduzido e estabelece procedimentos a serem adotados nesses casos.

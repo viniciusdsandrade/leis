@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.371, de 26 de dezembro de 1995
 
-PODER LEGISLATIVO
-
 LEI Nº 2371 de 26/12/1995
 
 DISPÕE sobre a reorganização e atribuições do CONSELHO ESTADUAL DE SAÚDE -CES e dá outras providências.

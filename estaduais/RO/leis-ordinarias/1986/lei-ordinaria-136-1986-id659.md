@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 •
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LET N\* 136 DE 01 DE DEZEMBRO DE 1986
 
 Estima a Receita e fixa a
@@ -52,8 +50,6 @@ Cz$ 1 .500. 000,00 RECEITA AGROPECUÁRIA Cz$ 100.000,00 RECEITA INDUSTRIAL Cz$ 3
 \*\*<\*\*\*\<od- O 4& W rf
 
 ',-r-
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 Art. 3B - A Despesa será realizada segundo a discriminação dos anexos, conforme o seguinte desdobramento por Categoria Econômica e Órgãos:
 
@@ -118,8 +114,6 @@ PORTES E TURISMO Cz$ 39.027. 731,00
 SECRETARIA DE ESTADO DA INDÚSTRIA, COMÉRCIO, CIÊNCIA E TECNOLOGIA Cz$ 28.257.591,00
 
 - -N
-
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 SECRETARIA DE ESTADO DA SEGURANÇA PÚ BLICA Cz$ 488.355.666,00
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 191, de 13 de setembro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI COMPLEMENTAR N. 191, DE 13 DE SETEMBRO DE 2018.
 
 ALTERA a Lei Complementar n. 01, de 30 de março de 1990.
@@ -42,5 +40,3 @@ DECRETA:
 **Art. 4.º** As despesas resultantes desta Lei correm à conta das dotações orçamentárias próprias da Defensoria Pública do Estado do Amazonas.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros na forma dos artigos. 2.º e 3.º.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

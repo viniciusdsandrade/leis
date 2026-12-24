@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.388, de 11 de janeiro de 2021
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.388, DE 11 DE JANEIRO DE 2021.
 
 INSTITUI o dia 6 de dezembro como o Dia da Mobilização Estadual dos Homens pelo Fim da Violência Contra as Mulheres.
@@ -32,5 +30,3 @@ DECRETA:
 **Parágrafo único.** As atividades de que tratam o caput serão realizadas durante toda a semana que incluir o dia 6 de dezembro.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

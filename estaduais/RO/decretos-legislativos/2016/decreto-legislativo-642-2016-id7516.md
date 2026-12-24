@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 642, de 08 de junho de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 642, DE 8 DE JUNHO DE 2016.
 
 Concede Título Honorífico de Honra ao Mérito ao Pastor Nelson Luchtenberg.

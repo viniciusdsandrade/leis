@@ -236,7 +236,7 @@ I - Coordenar os estudos de viabilidade técnica, orçamentária, demográfica e
 
 II - Articular-se com a Pró-Reitoria de Administração para acompanhar o planejamento arquitetônico, as obras, as reformas e a adequação física das novas instalações;
 
-III - Planejar, em conjunto com a Pró-Reitoria de Gestão de Pessoas, a alocação inicial de pessoal (docentes e técnico-administra vos), a oferta de cursos e a infraestrutura acadêmica básica (laboratórios e bibliotecas);
+III - Planejar, em conjunto com a Pró-Reitoria de Gestão de Pessoas, a alocação inicial de pessoal (docentes e técnico-administrativos), a oferta de cursos e a infraestrutura acadêmica básica (laboratórios e bibliotecas);
 
 IV - Intermediar as relações com os governos locais (municipais e estaduais) e a sociedade civil para a obtenção de terrenos, doações, termos de cooperação e licenças necessárias à instalação e regularização do campus;
 
@@ -250,7 +250,7 @@ VIII - Coordenar o processo de transição oficial da fase de implantação
 
 para a fase de funcionamento regular; e
 
-IX - exercer outras competências correlatas que lhe forem atribuídas pelo Reitor ou previstas na legislação e nos atos norma vos do IFMT (NR)"
+IX - exercer outras competências correlatas que lhe forem atribuídas pelo Reitor ou previstas na legislação e nos atos normativos do IFMT (NR)"
 
 "Seção V
 
@@ -334,7 +334,7 @@ I - Diretoria de Pesquisa e Pós-Graduação; e
 
 II - Agência de Inovação.
 
-**§1º.** O Núcleo de Inovação Tecnológica (NIT) a que tratam as Leis n. 10.973, de 2004 e 13.243, de 2016 e demais norma vos legais que referem-se à proteção da propriedade intelectual, direitos autorais e demais proteção sui generis, serão representados pela Agência de Inovação.
+**§1º.** O Núcleo de Inovação Tecnológica (NIT) a que tratam as Leis n. 10.973, de 2004 e 13.243, de 2016 e demais normativos legais que referem-se à proteção da propriedade intelectual, direitos autorais e demais proteção sui generis, serão representados pela Agência de Inovação.
 
 **§2º.** A Pró-Reitoria de Extensão conta com o Comitê de Pesquisa, Pós-Graduação e Inovação (CPPI) como instância de caráter consultivo, propositivo e de assessoramento estratégico destinado a apoiar a articulação e o desenvolvimento das políticas de pesquisa, pós-graduação e inovação da instituição. (NR)."
 
@@ -364,7 +364,7 @@ XI - atuar em estreita cooperação com o Polo de Inovação do IFMT na prospec�
 
 XII - elaborar e transmitir as informações relativas à política de propriedade intelectual e inovação do IFMT aos órgãos governamentais competentes, em conformidade com as exigências legais vigentes e ao Ministério da Ciência, Tecnologia, Inovações e Comunicações (MCTI) em conformidade com o § 4º do art. 6º, § 8º do art. 8º e art. 17 do Decreto n. 9.283, de 2018;
 
-XIII - manter, em conjunto com o Polo de Inovação, o inventário atualizado das criações, patentes, marcas, softwares e demais a vos de propriedade intelectual da instituição, bem como promover a sua divulgação e vitrine tecnológica;
+XIII - manter, em conjunto com o Polo de Inovação, o inventário atualizado das criações, patentes, marcas, softwares e demais ativos de propriedade intelectual da instituição, bem como promover a sua divulgação e vitrine tecnológica;
 
 XVII - prestar apoio técnico aos pesquisadores na elaboração e submissão de projetos voltados à captação de recursos em editais de fomento à pesquisa aplicada, desenvolvimento tecnológico e inovação;
 
@@ -420,7 +420,7 @@ III. Diretoria de Infraestrutura; e
 
 IV. Diretores de Administração ou de setores equivalentes dos Campi e Campi Avançados;
 
-**Parágrafo único.** Em caso de ausência ou impedimento legal, as pessoas titulares de que trata este ar go serão representadas por suas substituições oficiais (NR)".
+**Parágrafo único.** Em caso de ausência ou impedimento legal, as pessoas titulares de que trata este artigo serão representadas por suas substituições oficiais (NR)".
 
 "Art. 95. O Escritório de Relações Internacionais constitui a unidade executiva, de atuação sistêmica, responsável pelo planejamento, coordenação, execução e avaliação institucional de ações, projetos e atividades relacionadas às relações internacionais da instituição.
 
@@ -498,7 +498,7 @@ XXVII - coordenar e apoiar as atividades do Centro de Orientação Educa onUSA s
 
 I - fomentar, no âmbito dos campi e dos campi avançados do IFMT, a cooperação internacional de natureza científica, tecnológica, acadêmica e cultural, apoiando, especialmente, discentes, docentes e técnicos administrativos;
 
-II - promover a sensibilização da comunidade acadêmica acerca da relevância da internacionalização e de seus bene cios para o ensino, a pesquisa, a extensão e a inovação;
+II - promover a sensibilização da comunidade acadêmica acerca da relevância da internacionalização e de seus benefícios para o ensino, a pesquisa, a extensão e a inovação;
 
 III - propor e apoiar a realização de iniciativas e atividades de internacionalização no âmbito do campus, em consonância com as diretrizes institucionais e em articulação com o ESRI;
 

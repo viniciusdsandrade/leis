@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.321, de 22 de dezembro de 2008
 
-PODER LEGISLATIVO
-
 LEI Nº 3321 de 22/12/2008
 
 ALTERA dispositivos da Lei n.º 2.826, de 29 de setembro de 2003, que “REGULAMENTA a Política Estadual de Incentivos Fiscais e Extrafiscais nos termos da Constituição do Estado, e dá outras providências.”

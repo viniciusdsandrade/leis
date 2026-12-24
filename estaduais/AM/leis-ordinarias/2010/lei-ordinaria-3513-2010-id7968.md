@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.513, de 01 de junho de 2010
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3513 de 01/06/2010
 
 AUTORIZA o Poder Executivo a contratar operação de crédito junto ao Banco do Brasil S.A., e dá outras providências. (De autoria do Poder Executivo)
@@ -34,5 +32,3 @@ AUTORIZA o Poder Executivo a contratar operação de crédito junto ao Banco do 
 **Art. 4º** - O orçamento do Estado consignará, anualmente, os recursos necessários ao atendimento das despesas relativas à amortização do principal, juros e demais encargos decorrentes da operação de crédito autorizada por esta Lei.
 
 **Art. 5º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

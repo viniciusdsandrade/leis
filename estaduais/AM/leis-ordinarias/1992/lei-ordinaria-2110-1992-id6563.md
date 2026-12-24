@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.110, de 01 de abril de 1992
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2110 de 01/04/1992
 
 DISPÕE sobre a fixação de vencimentos do Ministério Público e dá outras providências. (VETO PARCIAL nº 07 - Vetado c/Of. nº 331/92-GP de13.05.92).
@@ -38,5 +36,3 @@ REMUNERAÇÃO DO PROCURADOR-GERAL
 Vencimento - Cr$ 1.200.000,00 Representação - Cr$ 1.600.000,00
 
 2) VANTAGENS DO CARGO (VETADO)
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

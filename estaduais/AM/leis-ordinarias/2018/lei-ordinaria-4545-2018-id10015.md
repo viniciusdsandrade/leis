@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.545, de 04 de janeiro de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.545, DE 4 DE JANEIRO DE 2018.
 
 ESTABELECE a inclusão da Geriatria como especialidade clínica no atendimento público de saúde no âmbito do Estado do Amazonas.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2.º** A contratação de pessoa jurídica para prestação terceirizada de serviços da área da saúde deverá contemplar a exigência de atendimento da especialidade clínica de Geriatria para as áreas de enfermagem e atendimento médico especializado, constante desde o chamamento público para licitação, celebração de convênio ou contratação direta.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

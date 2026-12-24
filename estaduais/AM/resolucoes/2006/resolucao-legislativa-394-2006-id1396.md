@@ -30,5 +30,3 @@ RESOLUÇÃO LEGISLATIVA:
 **Parágrafo único.** A Mesa Diretora da Assembléia Legislativa fica autorizada a editar ato para reajustar os valores expressos neste artigo, e o pagamento do Vale-Medicamento será efetuado no dia em que se der a percepção dos proventos, mediante crédito na conta bancária mantida pelo inativo para tal finalidade.
 
 **Art. 3°.** Esta Resolução entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

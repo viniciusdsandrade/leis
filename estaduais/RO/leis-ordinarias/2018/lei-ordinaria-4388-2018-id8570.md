@@ -45,8 +45,6 @@ CONTROLADORIA - GERAL DO 50.000,00 ESTADO - CGE
 
 11.005.04.122.2036.2087 ASSEGURAR A MANUTENÇÃO 4442 0100 50.000,00
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3647452&infr… 1/3
-
 FUNDAÇÃO DE AMPARO AO DESENVOLVIMENTO DAS AÇÕES CIENTÍFICAS E TECNOLÓGICAS E À 50.000,00 PESQUISA DO ESTADO DE RONDÔNIA - FAPERO
 
 FOMENTO ÀS AÇÕES DE 11.033.19.572.1119.2086 DESENVOLVIMENTO CIENTÍFICO, 3390 0100 50.000,00 TECNOLÓGICO E DE INOVAÇÃO
@@ -77,8 +75,6 @@ SECRETARIA DE ESTADO DA JUSTIÇA - 137.000,00 SEJUS
 
 ASSEGURAR O FUNCIONAMENTO DAS 3390 0100 137.000,00 21.001.03.421.1242.2953 UNIDADES PRISIONAIS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3647452&infr… 2/3
-
 ## ANEXO II
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
@@ -92,9 +88,3 @@ SUPERINTENDÊNCIA DA JUVENTUDE, CULTURA, ESPORTE E LAZER - 500.000,00 SEJUCEL
 16.004.04.122.1015.2087 3390 0100 500.000,00
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 27/09/2018, às 14:06, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3167540 e o código CRC FFA651CB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.350743/2018-68 SEI nº 3167540
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3647452&infr… 3/3

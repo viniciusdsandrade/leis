@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 207 Disponibilização: 19/10/2021 Publicação: 18/10/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.114, DE 15 DE OUTUBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 3.981.549,86, em favor da Unidade Orçamentária Fundo Estadual de Desenvolvimento da Cultura - FEDEC/RO.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -35,14 +33,8 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA
 
-Fonte Código Especificação Despesa de Valor Recurso FUNDO ESTADUAL DE DESENVOLVIMENTO DA 3.981.549,86 CULTURA - FEDEC/RO GERENCIAR O FUNDO ESTADUAL DE 16.013.13.392.2093.4023 339031 0623 3.713.850,02 DESENVOLVIMENTO DA CULTURA - FEDEC 339041 0623 267.699,84 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23740600&in… 1/2
+Fonte Código Especificação Despesa de Valor Recurso FUNDO ESTADUAL DE DESENVOLVIMENTO DA 3.981.549,86 CULTURA - FEDEC/RO GERENCIAR O FUNDO ESTADUAL DE 16.013.13.392.2093.4023 339031 0623 3.713.850,02 DESENVOLVIMENTO DA CULTURA - FEDEC 339041 0623 267.699,84
 
 TOTAL R$ 3.981.549,86
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/10/2021, às 13:24, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0021377683 e o código CRC BB145577.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.416719/2021-02 SEI nº 0021377683
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23740600&in… 2/2

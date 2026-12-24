@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.551, DE 31 DE AGOSTO DE 2011. Autoriza o Poder Executivo a abrir crédito suplementar, no corrente exercício financeiro, no valor de R$ 5.000.000,00 (cinco milhões de reais), em favor do Fundo Estadual de Saúde, para serem aplicados em ações de saúde no Município de Guajará-Mirim.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

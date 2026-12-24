@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 622, de 02 de março de 2016
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 622, DE 2 DE MARÇO DE 2016
 
 Susta os efeitos de dispositivos do Decreto n" 19.603, de 24 de março de 2015.

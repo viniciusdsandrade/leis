@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 238 Disponibilização: 19/12/2023 Publicação: 19/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.209, DE 18 DE DEZEMBRO DE 2023. Dispõe sobre a organização e estrutura do Departamento Estadual de Trânsito do Estado de Rondônia - DETRAN-RO, altera e acresce dispositivos à Lei n° 1.638, de 8 de junho de 2006 e revoga a Lei Complementar n° 369, de 22 de fevereiro de 2007.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -5385,20 +5383,10 @@ V - Órgãos de Atividades Finalísticas: 15. Diretoria Técnica de Engenharia d
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/12/2023, às 11:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044340952 e o código CRC 6935C10E.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0010.031358/2023-60 SEI nº 0044340952
-
-Diário Oficial do Estado de Rondônia nº 238 Disponibilização: 19/12/2023 Publicação: 19/12/2023
-
 GOVERNO DO ESTADO DE RONDÔNIA Casa Civil - CASA CIVIL ADENDO
 
 ANEXO III ORGANOGRAMA DO DETRAN
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 19/12/2023, às 11:31, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044016227 e o código CRC 73B0B4C2.
-
-Referência: Caso responda este(a) Adendo, indicar expressamente o Processo nº 0010.031358/2023-60 SEI nº 0044016227
 
 Criado por 04617322205, versão 6 por 49755811249 em 04/12/2023 12:34:54.

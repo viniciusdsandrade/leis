@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.657, de 11 de julho de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2657 de 11/07/2001
 
 DECLARA de interesse público relevante a implantação de empreendimento hoteleiro e dá outras providências.

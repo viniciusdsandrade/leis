@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 71 Disponibilização: 06/04/2021 Publicação: 06/04/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.963, DE 6 DE ABRIL DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Especial por Anulação, até o valor de R$ 2.734.925,00, e cria Ação, em favor da Unidade Orçamentária Superintendência Estadual de Tecnologia da Informação e Comunicação - SETIC.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -40,8 +38,6 @@ CRÉDITO POR ANULAÇÃO REDUZ
 ASSEGURAR A REMUNERAÇÃO DE 11.007.04.122.1015.2234 319011 0100 2.734.925,00 PESSOAL ATIVO E ENCARGOS SOCIAIS
 
 ## ANEXO II
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19107019&inf… 1/2
 
 CRÉDITO ADICIONAL ESPECIAL POR ANULAÇÃO SUPLEMENTA
 
@@ -77,10 +73,4 @@ Meta Física: não cumulativo.
 
 Programa PDES: Diretriz 04 e Programa 001 - Apoio à Modernização da Gestão Pública.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/04/2021, às 12:39, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017116267 e o código CRC 45E8F520.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.102032/2021-84 SEI nº 0017116267
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19107019&inf… 2/2
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/04/2021, às 12:39, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 352, de 29 de junho de 2006
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI COMPLEMENTAR N° 352, DE 29 DE JUNHO DE 2006.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei Complementar que "Dispõe sobre os subsídios dos membros do Poder Judiciário do Estado de Rondônia, de que tratam os artigos 37, XI, § 4o; 93, V; e 96, II, b, da Constituição Federal e dá outras providências".

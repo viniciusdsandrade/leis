@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.393, de 17 de junho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.393, DE 17 DE JUNHO DE 2026.
 
 INSTITUI diretrizes para a promoção da saúde digestiva e a prevenção de distúrbios gástricos no âmbito do Estado do Amazonas.
@@ -46,5 +44,3 @@ VII – incentivo à busca por avaliação médica diante de sintomas persistent
 **Art. 4º** A implementação das diretrizes previstas nesta Lei observará a conveniência e oportunidade do Poder Executivo.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

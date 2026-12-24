@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.703, de 09 de abril de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.703 DE 09 DE ABRIL DE 2012.
 
 Autoriza o Poder Executivo a doar bens que tenham sido adquiridos, produzidos e/ou construídos através de recursos provenientes da celebração de convênios.

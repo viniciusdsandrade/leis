@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 585, de 25 de março de 2015
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 585, DE 25 DE MARÇO DE 2015.
 
 Suspende a execução da Lei n° 3.300, de 18 de dezembro de 2013.

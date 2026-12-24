@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.029, de 24 de dezembro de 2001
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN0 1029. DE 24 DE DEZEMBRO DE 2001
 
 Altera o inciso I do arti«o 9o da Lei n° 966, de 15 de janeiro de 2001.

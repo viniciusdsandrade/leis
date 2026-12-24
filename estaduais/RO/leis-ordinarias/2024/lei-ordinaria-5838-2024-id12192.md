@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 5.838, de 29 de julho de 2024
 
-30/07/2024 11:54 SEI/RO - 0051223809 - Lei
-
 Diário Oficial do Estado de Rondônia nº 139 Disponibilização: 30/07/2024 Publicação: 29/07/2024
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.838, DE 29 DE JULHO DE 2024. Acrescenta dispositivos à Lei n° 3.686, de 8 de dezembro de 2015, que “Dispõe sobre o Sistema de Licenciamento Ambiental do Estado de Rondônia e dá outras providências”.
 
@@ -36,9 +32,3 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 Palácio do Governo do Estado de Rondônia, em 29 de julho de 2024, 136° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2024, às 17:13, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0051223809 e o código CRC 2044C8EB.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.003842/2024-59 SEI nº 0051223809
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=52788347&in… 1/1

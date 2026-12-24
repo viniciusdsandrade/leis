@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.065, de 29 de julho de 2014
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 4065 de 29/07/2014
 
 ALTERA, na forma que especifica, o Anexo IV da
@@ -30,5 +28,3 @@ Lei n. 4.014, de 24 de março de 2014, que “DISPÕE sobre a consolidação do 
 ANEXO ÚNICO - QUADRO DE EQUIVALÊNCIA DE CARGOS
 
 Situação atual Equivalência Técnico de Nível Superior Técnico em Gestão Procuratorial Assistente Técnico Assistente Procuratorial Assistente Operacional Assistente Procuratorial Auxiliar Administrativo Auxiliar Procuratorial Auxiliar Operacional Auxiliar Procuratorial Motorista Motorista Vigia Agente de Segurança Auxiliar de Serviços Gerais Agente de Manutenção
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

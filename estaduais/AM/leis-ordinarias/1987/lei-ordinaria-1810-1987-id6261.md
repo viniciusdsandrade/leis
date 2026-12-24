@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.810, de 25 de novembro de 1987
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 1810 de 25/11/1987
 
 AUTORIZA o Poder Executivo a contratar empréstimo com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento Social – FAS, no valor em cruzeiros equivalente a C$ 397.998,00.
@@ -28,5 +26,3 @@ AUTORIZA o Poder Executivo a contratar empréstimo com a Caixa Econômica Federa
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 5º** - Revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

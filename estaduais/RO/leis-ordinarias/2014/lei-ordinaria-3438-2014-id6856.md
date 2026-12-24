@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 3.438, de 10 de setembro de 2014
 
-Assembléia Legislativa do Estado de Rondônia
-
 LEI N° 3.438, DE 10 DE SETEMBRO DE 2014.
 
 Dispõe sobre a extensão do benefício contido na Lei n" 2.650, de 19 de dezembro de 2011, aos servidores ativos do Quadro de Pessoal do Ministério Público do Estado de Rondônia para o exercício de 2014.

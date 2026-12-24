@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 262, de 20 de dezembro de 1978
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 262 de 20/12/1978
 
 Ementa:
@@ -22,5 +20,3 @@ Ementa:
 DISPÕE sobre a fixação dos subsídios, representações e ajuda de custo e diárias do Governador do Estado e Vice-Governador para o período administrativo a iniciar-se a 15 de março de 1979.
 
 Texto:
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

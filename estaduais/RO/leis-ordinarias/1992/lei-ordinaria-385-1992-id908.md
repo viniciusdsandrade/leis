@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 385, de 09 de abril de 1992
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI NQ 385 DE 09 DE ABRIL DE 1992.
 
 Concede Gratificação de Risco de Vida aos Agentes de Segurança do Poder Judiciário.

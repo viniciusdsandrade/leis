@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 239, de 31 de março de 2015
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 239 de 31/03/2015
 
 INSTITUI parâmetros norteadores para a criação do Serviço Social Escolar nas Escolas Públicas do Estado e dá outras providências.
@@ -50,5 +48,3 @@ VII - executar as demais atividades pertinentes ao Serviço Social, previstas pe
 **Art. 6.º** As despesas decorrentes da aplicação da presente Lei correrão a conta das dotações próprias consignadas no Orçamento, suplementadas, se necessário.
 
 **Art. 7.º** Esta Lei entra em vigor na data de sua publicação, revogam-se as disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

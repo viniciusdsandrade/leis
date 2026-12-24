@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.454, de 22 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.454, DE 22 DE SETEMBRO DE 2023.
 
 DISPÕE sobre a implantação do aplicativo Infância Protegida.
@@ -34,5 +32,3 @@ Anexo I desta Lei.
 **Art. 3º** O Poder Executivo regulamentará esta Lei no que couber.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 -•
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
 de 51 de oorvi^o DE 198
 
 LEI N ' 3Z

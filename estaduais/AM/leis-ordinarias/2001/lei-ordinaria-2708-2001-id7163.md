@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.708, de 26 de dezembro de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2708 de 26/12/2001
 
 INSTITUI o Plano de Carreira e Vencimentos dos servidores administrativos do Ministério Público do Amazonas.

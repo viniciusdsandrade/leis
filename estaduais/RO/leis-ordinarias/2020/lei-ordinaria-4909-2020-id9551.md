@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 239 Disponibilização: 09/12/2020 Publicação: 08/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.909, DE 8 DE DEZEMBRO DE 2020. Dispõe sobre a realização de sessões de cinema adaptadas para pessoas com Transtorno do Espectro Autista e suas famílias, no âmbito do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -45,7 +43,7 @@ III - dar acesso aos termos desta Lei, cujo conteúdo deve estar disponível par
 
 **Art. 3°** O descumprimento do estabelecido na presente Lei sujeitará o infrator, conforme o caso, sem prejuízo das demais sanções de natureza civil ou penal, às seguintes sanções administrativas:
 
-I - advertência; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16612507&infra\_s… 1/2
+I - advertência;
 
 II - após advertência, na hipótese de reiteração do descumprimento, multa no valor de R$ 3.000,00 (três mil reais);
 
@@ -61,12 +59,6 @@ Palácio do Governo do Estado de Rondônia, em 8 de dezembro de 2020, 133° da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014826995 e o código CRC 2F4DD65C.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.465942/2020-41 SEI nº 0014826995
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16612507&infra\_s… 2/2

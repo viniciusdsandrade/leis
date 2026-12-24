@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.674, de 12 de dezembro de 2011
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 3674 de 12/12/2011
 
 CRIA a Semana destinada a instrução e prevenção aos alunos do ensino fundamental e ensino médio, sobre os cuidados e precauções contra a pedofilia na internet e dá outras providências.
@@ -36,5 +34,3 @@ II - a critério do estabelecimento de ensino, poderão ser oferecidas alternati
 **Art. 6º** - O Poder Executivo regulamentará esta lei no prazo de 120 (cento e vinte) dias contados a partir da publicação desta lei.
 
 **Art. 7º** - Esta lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

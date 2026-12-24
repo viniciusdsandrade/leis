@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.401, de 23 de junho de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.401, DE 23 DE JUNHO DE 2026.
 
 INSTITUI a Semana Estadual da Escola Bíblica Dominical (EBD) e inclui a celebração no Calendário Oficial de Eventos do Estado do Amazonas.
@@ -39,5 +37,3 @@ III – incentivo à leitura, ao estudo da Bíblia e à participação comunitá
 **Art. 4º** O Poder Executivo poderá firmar parcerias com igrejas, instituições educacionais e organizações sociais para apoiar as atividades comemorativas.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

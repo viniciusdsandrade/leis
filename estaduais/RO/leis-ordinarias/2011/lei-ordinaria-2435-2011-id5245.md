@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.435, de 23 de março de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2435, DE 23 DE MARÇO DE 2011.
 
 Declara de utilidade pública a Associação dos Pequenos Produtores Rurais da Nossa Senhora de Fátima - APRUCONFA, localizada no Município de Pareci s.

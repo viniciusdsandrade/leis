@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 235 Disponibilização: 15/12/2023 Publicação: 14/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.675, DE 14 DE DEZEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por superávit financeiro e crédito adicional suplementar por anulação, até o valor de R$ 300.000,00.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -66,7 +64,3 @@ DO ESTADO - CGE ASSEGURAR A MANUTENÇÃO 11.005.04.122.1015.2087 449052 2.500.0 
 UNIDADE 339039 2.500.0 30.000,00 339033 2.500.0 40.000,00 339030 2.500.0 10.000,00 339014 2.500.0 40.000,00 DESENVOLVER INOVAÇÕES 11.005.04.126.2001.2359 449052 2.500.0 150.000,00 TECNOLÓGICAS TOTAL R$ 300.000,00
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/12/2023, às 16:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044468856 e o código CRC 6ABEA582.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.002830/2023-79 SEI nº 0044468856

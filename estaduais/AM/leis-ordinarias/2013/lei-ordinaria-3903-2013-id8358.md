@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.903, de 18 de julho de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3903 de 18/07/2013
 
 INSTITUI o Fundo de Aval, de natureza financeira, de que trata o artigo 5.°, inciso II, alínea i e o artigo 6.° da Lei n. 3.800, de 29 de agosto de 2012, vinculado à Secretaria de Estado de Produção Rural - SEPROR, e dá outras providências.

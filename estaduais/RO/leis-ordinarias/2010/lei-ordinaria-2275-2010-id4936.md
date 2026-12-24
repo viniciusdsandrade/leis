@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.275, de 31 de março de 2010
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2275, DE 31 DE MARÇO DE 2010.
 
 Transforma a nomenclatura de cargo, altera e acrescenta dispositivos na Lei n° 1.638, de 8 de junho de 2006.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.417, de 11 de março de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.417, DE 11 DE MARÇO DE 2025. ALTERA, na forma que especifica, a Lei nº 5.237, de 9 de setembro de 2020 que: “CRIA o Selo Amigo do Animal Abandonado”.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 5º** Altera o art. 4º, da Lei nº 5.237, de 9 de setembro de 2020, que passa a vigorar com a seguinte redação: “Art. 4º As pessoas físicas ou jurídicas que possuírem o Selo Amigo do Animal Comunitário poderão reproduzi-lo e inseri-lo em seu material de divulgação e publicidade, bem como em seus formulários e documentos oficiais, desde que mencionem seu período de validade.”
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

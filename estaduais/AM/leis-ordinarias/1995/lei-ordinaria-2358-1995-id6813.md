@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.358, de 29 de dezembro de 1995
 
-PODER LEGISLATIVO
-
 LEI Nº 2358 de 29/12/1995
 
 DISPÕE sobre a criação do Conselho Estadual de Assistência Social e do Fundo Estadual de Assistência Social e dá outras providências.

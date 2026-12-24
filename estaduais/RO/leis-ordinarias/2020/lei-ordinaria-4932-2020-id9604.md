@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 250 Disponibilização: 23/12/2020 Publicação: 23/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.932, DE 22 DE DEZEMBRO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 1.995.545,71, em favor da Unidade Orçamentária Departamento Estadual de Estradas de Rodagem e Transportes - DER.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -35,16 +33,8 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa de Valor Recurso DEPARTAMENTO ESTADUAL DE ESTRADAS DE RODAGEM E 1.995.545,71 TRANSPORTES - DER 11.025.28.846.0000.0112 REALIZAR PAGAMENTO DE 3390 0300 1.995.545,71
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225519&infra\_s… 1/2
-
 SENTENÇA JUDICIAL E ADMINISTRATIVA TOTAL R$ 1.995.545,71
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/12/2020, às 19:01, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/12/2020, às 19:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015394623 e o código CRC F2B15333.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.467102/2020-66 SEI nº 0015394623
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225519&infra\_s… 2/2

@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 I~"
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 DECRETO LEGISLATIVO N° 268, DE 30 DE OUTUBRO DE 2008.
 
 Concede Título Honorífico de Cidadã do Estado de Rondônia à Senhora Ivone Mezzomo Casso I.

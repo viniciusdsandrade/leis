@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.382, de 17 de junho de 2009
 
-PODER LEGISLATIVO
-
 LEI Nº 3382 de 17/06/2009
 
 ALTERA, na forma que especifica, a remuneração dos policiais e bombeiros militares do Estado do Amazonas, constante do Anexo Único da Lei nº 2.986, de 25 de outubro de 2005.

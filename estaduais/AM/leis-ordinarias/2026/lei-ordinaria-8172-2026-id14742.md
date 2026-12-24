@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.172, de 10 de abril de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.172, DE 10 DE ABRIL DE 2026.
 
 ALTERA a Lei nº 7.421, de 11 de março de 2025, na forma que especifica.
@@ -30,5 +28,3 @@ parágrafo único com a seguinte redação: “Art. 2º ........................
 **Parágrafo único.** Para cumprimento do estabelecido no caput, poderão ser firmados convênios com Instituições públicas e privadas atuantes nesta área, visando fomentar o desenvolvimento das diretrizes elencadas nesta Lei.”
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

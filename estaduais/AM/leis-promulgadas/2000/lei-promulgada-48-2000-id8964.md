@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 48, de 03 de maio de 2000
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 48 de 03/05/2000
 
 PROÍBE a Permanência de Animal Feroz em locais Públicos e de uso comum, e dá outras providências.
@@ -38,5 +36,3 @@ LEI PROMULGADA :
 **Art. 5º.** – A partir da data da publicação da presente Lei, o Poder Executivo terá um prazo de 30 (trinta) dias para regulamentá-la .
 
 **Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as suas disposições em contrário.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

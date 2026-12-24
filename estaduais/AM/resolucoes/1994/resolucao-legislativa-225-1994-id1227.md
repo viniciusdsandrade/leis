@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 225, de 19 de dezembro de 1994
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 225/1994 de 19/12/1994
 
 Ementa: INSTITUI o Benefício-Alimentação e dá outras providências.

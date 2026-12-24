@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 235 Disponibilização: 15/12/2023 Publicação: 14/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.682, DE 14 DE DEZEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o valor de R$ 974.647,41, em favor da unidade orçamentária Fundo de Desenvolvimento e Aperfeiçoamento da Administração Tributária - FUNDAT.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -46,7 +44,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 FUNDO DE DESENVOLVIMENTO E APERFEIÇOAMENTO DA 974.647,41 ADMINISTRAÇÃO TRIBUTÁRIA - FUNDAT OBRAS E REFORMAS NAS 14.012.04.129.2139.1489 449051 1.759.0 974.647,41 INSTALAÇÕES DA SEFIN
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 14/12/2023, às 16:01, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044472688 e o código CRC 97E08FDE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.003026/2023-15 SEI nº 0044472688

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 216 Disponibilização: 29/10/2021 Publicação: 29/10/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.135, DE 28 DE OUTUBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 12.100.000,00, em favor da Unidade Orçamentária Secretaria de Estado da Justiça - SEJUS.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,16 +37,8 @@ DE OBRAS E SERVIÇOS 12.100.000,00 PÚBLICOS - SEOSP REALIZAR PAGAMENTOS 27.001.
 
 ## ANEXO II
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24085372&in… 1/2
-
 CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 12.100.000,00 DA JUSTIÇA - SEJUS FORNECER ALIMENTAÇÃO PARA 21.001.14.421.2102.2893 339030 0100 12.100.000,00 POPULAÇÃO CARCERÁRIA
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 28/10/2021, às 15:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0021696117 e o código CRC 3201DC45.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.448670/2021-49 SEI nº 0021696117
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24085372&in… 2/2

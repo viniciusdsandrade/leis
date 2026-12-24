@@ -37,8 +37,6 @@ Quadro XXIX (NR)
 
 GABINETE DO CORREGEDOR (GABCOR) Cargo/Função Símbolo Quantidade Assessor Judiciário CC/03 3 Consultor Jurídico CC/02 8 Gestor Especial de Áreas Estratégicas CC/02 4 Assessor de Magistrado CC/03 4 Oficial de Gabinete de Magistrado CC/06 1 Assistente de Avaliação de Governança, Controles internos e FC/03 4 Gerenciamento de risco
 
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 1
-
 TOTAL 24
 
 Quadro XXXI (NR)
@@ -59,8 +57,6 @@ nas áreas Tecnologia
 
 STIC 1 da Tecnologia Informação da e Informação Comunicação
 
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 2
-
 CC/01 Secretário 12 Secretaria Bacharelado de Gestão em Direito SGP 1 de ou Pessoas Administração
 
 em Direito, Secretaria Ciências
@@ -71,11 +67,7 @@ Secretaria em Direito SECCOR 1 da ou Corregedoria Administração Qualquer Vice-
 
 Corregedoria em Direito GABCOREXTRA1 do Foro ou Extrajudicial Administração Qualquer Escola curso de EJUD 1 Judiciária nível superior Gabinete GABPRE 1 da Presidência Secretaria SECPRE 4 da Presidência Gabinete VICEPRE 4 da Vice- Presidência Gabinete GABCOR 8 do
 
-Corregedor em Direito Consultor Gabinete e 02 (dois) 95 GABVICOR 5 do Vice Jurídico anos de Corregedor prática Secretaria jurídica SEJU 73 Judiciária
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 3
-
-em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Auditoria e Engenharia SCI 1 Controle Civil, Interno Administração ou Curso de Nível Superior na área de Tecnologia da Informação.
+Corregedor em Direito Consultor Gabinete e 02 (dois) 95 GABVICOR 5 do Vice Jurídico anos de Corregedor prática Secretaria jurídica SEJU 73 Judiciária em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Auditoria e Engenharia SCI 1 Controle Civil, Interno Administração ou Curso de Nível Superior na área de Tecnologia da Informação.
 
 em Direito, Ciências FERMOJUPI 1 FERMOJUPI Contábeis, Economia ou Administração
 
@@ -87,15 +79,11 @@ em Direito, Gestão de Ciências SGC 1 Contratos e Contábeis, Convênios Econom
 
 em Gestão de Medicina, Saúde e Psicologia, SUGESQ 1 Qualidade Enfermagem de Vida e Odontologia
 
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 4
-
 Oficial SUSEG 1 Segurança Superior PM Qualquer Secretaria curso de SECCOR 1 da nível Corregedoria superior
 
 em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Gabinete Engenharia GABPRE 5 da Civil, Presidência Administração ou Curso de Nível Superior na área de Tecnologia Gestor da Especial de Informação.
 
 Áreas Bacharelado Estratégicas em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Gabinete Engenharia GABCOR 4 do Civil, Corregedor Administração ou Curso de Nível Superior na área de Tecnologia da Informação. 1 Pleno Gestor Bacharelado 3 SEJU 1 Cível Judiciário em Direito 1 Criminal Gabinete GABDES 72 de Desembargador Secretaria SECPRE 4 da Presidência Vice- Presidência VICEPRE 4 do Tribunal de Justiça
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 5
 
 Gabinete GABCOR 4 do Assessor de Bacharelado 276 Corregedor Magistrado em Direito Gabinete GABVICOR 4 do Vice Corregedor NUPEMEC 1 NUPEMEC VARAS - 1ª Varas de 1ª
 
@@ -111,8 +99,6 @@ Administração SGP 2 e Gestão
 
 Pessoas Gabinete GABCOR 3 da Corregedoria
 
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 6
-
 Gabinete GABVICOR 2 da Vice Corregedoria Gabinetes dos Juízes GABJACOR 4 Auxiliares da Corregedoria Superintendência JI 1 da Justiça Itinerante Superintendência
 
 SLC 1 Licitações e Contratos FERMOJUPI 1 FERMOJUPI Vice- VICEPRE 1 presidência Secretaria SEGES 1 de Gestão Estratégica Secretaria da SECPRE 2 Presidência
@@ -124,8 +110,6 @@ Tecnologia STIC 2 da Informação e Comunicação Secretaria
 SOF 3 Orçamento e Finanças Gabinete Qualquer Assessor GABVICOR 1 da Vice curso de
 
 Administrativo nível Corregedoria superior Secretaria SECCOR 3 da Corregedoria
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 7
 
 Núcleo de Apoio às Unidades NAUJ 3 Judiciárias do 2º grau Núcleo de Apoio às Unidades NAUJ 3 Judiciárias do 1º grau Conselho
 
@@ -139,8 +123,6 @@ em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Titular da Unid
 
 em
 
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 8
-
 Assessor de 2 Jornalismo Coordenadoria Comunicação Especial ou Social CECOM 1 de Comunicação Comunicação Social Social Assessor Assessoria Qualquer de de curso de Cerimonial 1 CER 1 Cerimonial nível e Eventos e Eventos superior
 
 Secretaria
@@ -148,8 +130,6 @@ Secretaria
 STIC 5 Tecnologia e Informação Gabinete dos Juízes GABJAPRE 2 Auxiliares da Presidência Gabinete dos Juízes GABJACOR 2 Auxiliares da Corregedoria Gabinete GABVICOR 1 da Vice Corregedoria Secretaria SECPRE 3 da Qualquer Assistente Presidência curso de
 
 Administrativo Gabinete nível GABPRE 1 da superior Presidência Fundo Especial de Reaparelhamento e FERMOJUPI 6 Modernização do Poder Judiciário do Estado do Piauí Escola EJUD - PI 2 Judiciária Turmas TURREC 1 Recursais Secretaria SECCOR 1 da Corregedoria Diretoria DIRGER 2 Geral NAUJ 20 NAUJ
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 9
 
 Central de CI 2 Inquéritos
 
@@ -164,8 +144,6 @@ MonitoramentoBacharelado GMF 1 e em Direito Fiscalização do Sistema Carcerári
 NUPEMEC em Direito Coordenadoria
 
 Modalidades Autocompositivas
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 10
 
 Conselho
 
@@ -184,8 +162,6 @@ Acompanhamento nível da Gestão superior Coordenadoria 1 de Controle de Receita
 Coordenadoria do SEGES 1 Escritório de Projetos Coordenadoria
 
 Governança de TIC
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 11
 
 Coordenador 50 Coordenadoria 1 de CC/04 Software STIC Coordenadoria
 
@@ -206,8 +182,6 @@ Execução Orçamentária Coordenadoria
 Execução Financeira SOF Coordenadoria
 
 Contabilidade e Controle Coordenadoria 1 de Tesouraria
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 12
 
 Coordenadoria
 
@@ -233,11 +207,7 @@ Contratos e Convênios da CGJ Coordenador
 
 SECUNIJECC 1 Juizados em Direito Especiais
 
-Teresina Assistente Superintendência Nível de 28 SUSEG 28 de Médio Segurança Segurança Secretaria SECCOR 2 da Corregedoria Assistente de Imprensa
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 13
-
-e 4 Coordenadoria Qualquer Divulgação Especial curso de CECOM 2 de nível Comunicação superior Social Assessoria Assistente
+Teresina Assistente Superintendência Nível de 28 SUSEG 28 de Médio Segurança Segurança Secretaria SECCOR 2 da Corregedoria Assistente de Imprensa e 4 Coordenadoria Qualquer Divulgação Especial curso de CECOM 2 de nível Comunicação superior Social Assessoria Assistente
 
 de 2 CER 2 Cerimonial Cerimonial e Eventos NAUJ - NAUJ 22 Vice- Presidência Núcleo de Assistente Atendimento Qualquer de às curso de
 
@@ -249,8 +219,6 @@ Câmaras Reunidas e de Direito Público 2 Sessões Sessões do
 
 Pleno Turmas TURREC 1 Recursais Superintendência Ajudante de 2 SUSEG 2 de Oficial PM Ordem Segurança
 
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 14
-
 Conselho Assistente Delegado
 
 de 1 CSI 1 de Polícia Segurança Inteligência Civil Institucional Coord. Est. Qualquer da Infância curso de CEJIJ 1 e nível Juventude superior Qualquer Coord. Est. curso de CEM 1 da Mulher nível superior Grupo de Monitoramento e Bacharelado GMF 1 Fiscalização em Direito Secretário 5 do Sistema Executivo Carcerário
@@ -258,8 +226,6 @@ de 1 CSI 1 de Polícia Segurança Inteligência Civil Institucional Coord. Est. 
 Coordenadoria Especial Qualquer de curso de CSA 1 Sustentabilidadenível e superior Acessibilidade Qualquer Núcleo de curso de NUJUR 1 Justiça nível Restaurativa superior Secretaria SECPRE 4 da Presidência Secretaria SECGER 2 Geral Secretaria SEGES 3 de Gestão Estratégica Secretaria SJP 2 Jurídica da Presidência Secretaria SGP 2 de Administração Secretaria SEJU 2 Judiciária Secretaria
 
 CC/05 SOF 2 Orçamento e Finanças Secretaria SECCOR 5 da Corregedoria
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 15
 
 Superintendência
 
@@ -272,8 +238,6 @@ Seção de Qualquer Registro e curso de
 Controle nível Acadêmico superior
 
 Seção da 1 em Biblioteca Biblioteconomia
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 16
 
 EJUD - PI Seção de Qualquer Formação curso de
 
@@ -310,8 +274,6 @@ Qualidade nível de Vida no superior Trabalho SUGESQ Qualquer
 Seção curso de
 
 Administrativa nível superior
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 17
 
 Seção de Fiscalização
 
@@ -355,11 +317,7 @@ nas áreas
 
 Seção de
 
-1 Banco de Tecnologia Dados da Informação
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 18
-
-nas áreas
+1 Banco de Tecnologia Dados da Informação nas áreas
 
 Seção de
 
@@ -405,8 +363,6 @@ Seção de
 
 Magistrados Núcleo da 1 Folha de Pagamento
 
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 19
-
 Seção de Execução 1 Orçamentária - TJ e FERMOJUPI SOF
 
 Seção de Execução 1 Orçamentária - CGJ e EJUD
@@ -449,8 +405,6 @@ Seção de
 
 Compras da CGJ
 
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 20
-
 Chefe da
 
 Seção de Estatísticas e de Indicadores 1 junto à Coordenação
@@ -475,8 +429,6 @@ Seção de Qualquer Protocolo e curso de 1 Distribuição nível – Campo super
 
 Campo nível Maior superior
 
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 21
-
 Seção de Qualquer Protocolo e curso de
 
 Distribuição nível DIRFINT - Floriano superior (FLORIANO) Qualquer Central de curso de 1 Mandados - nível Floriano superior
@@ -495,8 +447,6 @@ JECCs 41 Magistrado - Juizados Especiais Gabinete VARAS - 1ª de
 
 INST. Magistrado - Varas NUPEMEC 1 NUPEMEC Secretaria SECPRE 1 da Oficial de Presidência Gabinete de 216 Gabinete Magistrado VICEPRE 1 da Vice- Presidência Gabinete GABCOR 1 do Corregedor
 
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 22
-
 Gabinete GABVICOR 1 do Vice Corregedor Gabinetes GABDES 18 dos Desembargadores Gabinete do SEGES 1 Secretário de Gestão Estratégica Gabinete do SJP 1 Secretário Jurídico da Presidência Gabinete Qualquer do curso de Secretário nível SECCOR 1 da superior Corregedoria
 
 Gabinete do SECGER 1 Secretário Geral Gabinete do Secretário
@@ -507,15 +457,11 @@ Orçamento e Finanças Gabinete do Secretário
 
 STIC 1 Tecnologia da Informação e Comunicação Escola EJUD - PI 1 Judiciária
 
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 23
-
 Gabinete do SEJU 1 Secretário Judiciário Turmas TURREC 3 Recursais Juizados JECCs 9 Especiais Secretaria Unificada dos Juizados Qualquer Oficial de Especiais curso de 17 JECCs 3 Secretaria Cíveis, nível Criminais superior e da Fazenda Pública Central de Cumprimento CENTRASE 2
 
 Sentenças Oficial da Varas de VARAS - 1ª Bacharelado Corregedoria 10 10 Execução INST. em Direito de Presídios Penal Oficial da Central de Bacharelado Audiência 1 CI 1 Inquéritos em Direito de Custódia Distribuidor Distribuição Judiciário de Bacharelado 1 DIRFCET 1 do 1º Grau 1º Grau - em Direito - Teresina Teresina Distribuidor Distribuição Bacharelado Judiciário de 1 SEJU 1 do 2º Grau em Direito 2º Grau Qualquer Secretaria Gestor de curso de 2 SECCOR 2 da Núcleo nível Corregedoria superior
 
 VARAS - 1ª Secretaria em Direito FC/01 6 INST. Unificada ou Administração Secretaria Unificada dos Secretário 7 Juizados Bacharelado Coordenador Especiais em Direito JECCs 1 Cíveis, ou Criminais Administração e da Fazenda Pública
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 24
 
 Gabinete
 
@@ -531,8 +477,6 @@ SOF 1 na área de Orçamento Tecnologia e Finanças da Informação ou Contabili
 
 em Direito ou Curso Laboratório de Nível OPALA LAB 4 de Superior Inovação na área de Tecnologia da Informação Gabinete FC/01- Consultor Bacharelado 22 GABDES 22 dos C Especial em Direito Desembargadores Superintendência de Gestão SGC 3 de Contratos e Convênios Secretaria SEGES 2 de Gestão Estratégica
 
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 25
-
 Secretaria SJP 3 Jurídica da Presidência Superintendência SCI 1 de Controle Interno Superintendência
 
 SLC 1 Licitações e Contratos Superintendência
@@ -544,8 +488,6 @@ Tecnologia STIC 2 da Informação e Comunicação Secretaria SEJU 2 Judiciária 
 Precedentes Secretaria Unificada JECCs 3 dos JECCs de Teresina Secretaria 5 Unificada Cível I Secretaria 5 Unificada Cível II Secretaria Unificada
 
 das Varas de Família
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 26
 
 VARAS - 1ª Secretaria INST. Unificada 4 da Fazenda Pública Secretaria 7 Unificada Criminal Secretaria FC/02 Unificada das Varas 2 de Sucessões e Ausentes Superintendência
 
@@ -563,8 +505,6 @@ Comissão Presidente em Direito
 
 Processo Comissão 3 1 Administrativo de Processo - Administrativo CPPAD - 2º Servidores GRAU
 
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 27
-
 Comissão Qualquer
 
 curso de 1 Processo nível Administrativo superior - Contratual Secretario da Central Central de CI 1 de Inquéritos Inquéritos Varas de Secretario VARAS - 1ª 103 1ª de Vara INST. Instância Centro Judiciário de Solução Secretario CEJUSC - 1 de Conflitos Bacharelado do CEJUSC 2º GRAU e em Direito
@@ -575,11 +515,7 @@ art. 193, inc.
 
 II da Lei SECCOR 1 Licitações Nacional nº e Contratos 14.333 de da CGJ 01/04/2021) Fórum DIRFCET 1 Central de Teresina Diretoria do Fórum dos Fórum dos JECC de 1 JECC de Teresina Teresina
 
-Diretoria de DIRFINT Fórum de (CAMPO 1 Campo MAIOR) Maior Diretoria de Secretário DIRFINT 1 Fórum de Assistente 8 (FLORIANO) Floriano
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 28
-
-de Fórum Diretoria de DIRFINT 1 Fórum de (PARNAÍBA) Parnaíba Diretoria de DIRFINT 1 Fórum de (PICOS) Picos Diretoria de DIRFINT 1 Fórum de (PIRIPIRI) Piripiri Diretoria DIRFINT do Fórum (BOM 1 de Bom JESUS) Jesus Qualquer Comissão curso de de nível CPPAD - 1º Processo superior
+Diretoria de DIRFINT Fórum de (CAMPO 1 Campo MAIOR) Maior Diretoria de Secretário DIRFINT 1 Fórum de Assistente 8 (FLORIANO) Floriano de Fórum Diretoria de DIRFINT 1 Fórum de (PARNAÍBA) Parnaíba Diretoria de DIRFINT 1 Fórum de (PICOS) Picos Diretoria de DIRFINT 1 Fórum de (PIRIPIRI) Piripiri Diretoria DIRFINT do Fórum (BOM 1 de Bom JESUS) Jesus Qualquer Comissão curso de de nível CPPAD - 1º Processo superior
 
 GRAU Administrativo - Servidores/Extrajudiciais Comissão
 
@@ -592,8 +528,6 @@ Secretaria Oficial de
 Tecnologia 5 STIC 5 Tecnologia da e Informação Informação Secretaria Oficial da 1 SECCOR 1 da CEJAI Corregedoria
 
 FC/03
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 29
 
 em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Gabinete Engenharia GABCOR 4 da Civil, Corregedoria Administração ou Curso de Nível Superior Assistente na área de
 
@@ -608,8 +542,6 @@ Administração SGP 2 e Gestão
 Pessoas Secretaria Qualquer Assistente SECCOR 5 da curso de
 
 de Gestão Corregedoria nível superior
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 30
 
 Oficial (Coronel, Major, Ten. Coronel, Superintendência FC/PM- Capitão, 9 SUSEG 9 de Militar I 01 Tenentes) - Segurança Companhia da Guarda do Tribunal de Justiça Subtenente e Sargentos (1º, 2º e 3º)- Superintendência FC/PM- Companhia 35 SUSEG 35 de Militar II
 
@@ -626,11 +558,3 @@ PALÁCIO DE KARNAK, em Teresina (PI), 02 de julho de 2026.
 (assinado eletronicamente) IVANOVICK FEITOSA DIAS PINHEIRO Secretário de Governo
 
 Documento assinado eletronicamente por RAFAEL TAJRA FONTELES, Governador do Estado do Piauí, em 03/07/2026, às 20:20, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 31
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 0025082135 e o código CRC 52139F8E.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 0025082135 00010.007880/2026-73
-
-LEI COMPLEMENTAR 336 (0025082135) SEI 00010.007880/2026-73 / pg. 32

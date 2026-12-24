@@ -38,9 +38,3 @@ e) Vara de Crimes contra a Dignidade Sexual e Vulneráveis, privativa dos crimes
 PALÁCIO PETRÔNIO PORTELLA, em Teresina (PI), 04 de setembro de 2024.
 
 Dep. FRANZÉ SILVA Presidente Documento assinado eletronicamente por Francisco José Alves da Silva - RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em 04/09/2024, às 17:28, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
-
-A autenticidade deste documento pode ser conferida no site https://sei.pi.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 014333808 e o código CRC DAD67C53.
-
-Referência: Caso responda este Documento, indicar expressamente o Processo nº SEI nº 014333808 00010.007290/2024-89
-
-LEI COMPLEMENTAR 306 (014333808) SEI 00010.007290/2024-89 / pg. 1

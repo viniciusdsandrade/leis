@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.488, de 20 de maio de 1998
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2488 de 20/05/1998
 
 AUTORIZA o Poder Executivo a doar imóvel que especifica à União - Tribunal de Contas da União - TCU e dá outras providências.
@@ -30,5 +28,3 @@ II - deverá destinar o imóvel doado, única e exclusivamente, à instalação 
 **Art. 2º** - O imóvel doado reverterá automaticamente ao patrimônio do Estado do Amazonas na hipótese de descumprimento dos encargos estabelecidos no artigo anterior ou de cessarem as razões de interesse público que justificam a liberalidade, operando-se a imediata devolução do prédio mediante notificação prévia com prazo de 30 dias.
 
 **Art. 3º** - Revogadas as disposições em contrário, especialmente a Lei nº 2.338, de 11 de julho de 1.995, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

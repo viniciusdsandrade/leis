@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.792, de 12 de janeiro de 2022
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 Lei n. 5.792, DE 12 DE JANEIRO DE 2022.
 
 DISPÕE sobre a obrigatoriedade de os Municípios do Estado do Amazonas darem publicidade, nos sítios oficiais próprios e boletins diários, dos dados de vacinação na forma que especifica.

@@ -13,10 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 120, de 09 de julho de 1986
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI N9120 DE 2.1 DE JULHO DE 1.986
 
 Da ao Hospital de Doenças Tropicais a denominação de Doutor Hamilton Raulino Gon

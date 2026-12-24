@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.150, de 02 de abril de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.150, DE 2 DE ABRIL DE 2020.
 
 DISPÕE sobre a obrigatoriedade da realização de curso de prevenção de acidentes e primeiros socorros em todas as escolas e creches públicas do Estado do Amazonas.
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 4.º** O Poder Executivo regulamentará esta Lei.
 
 **Art. 5.º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

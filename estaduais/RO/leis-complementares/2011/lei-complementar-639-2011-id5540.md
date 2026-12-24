@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N. 639 , DE 07 DE NOVEMBRO DE 2011. Dispõe sobre a alteração de dispositivos da Lei Complementar n° 303, de 26 de julho de 2004, a fim de instituir regras para a substituição de cargos e funções, modificar o pagamento da gratificação de capacitação e instituir a gratificação de risco no âmbito do quadro administrativo do Ministério Público do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:

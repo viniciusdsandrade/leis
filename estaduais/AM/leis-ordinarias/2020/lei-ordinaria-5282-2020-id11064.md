@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.282, de 23 de outubro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.282, DE 23 DE OUTUBRO DE 2020.
 
 DISPÕE sobre a obrigatoriedade de as academia de ginástica, musculação e afins, no Estado do Amazonas, manterem, em local de fácil acesso, kits de primeiros socorros.
@@ -34,5 +32,3 @@ DECRETA:
 **Art. 4.º** O descumprimento do previsto nesta Lei sujeitará o infrator à multa no valor de 1.000 (mil) a 5.000 (cinco mil) UFIRs, cujo valor será revertido em favor do Fundo Estadual de Defesa do Consumidor (FUNDECON), criado pela Lei Ordinária n. 2.288, de 30 de junho de 1994, sem prejuízo das sanções de natureza civil, penal e das definidas em normas específicas.
 
 **Art. 5.º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

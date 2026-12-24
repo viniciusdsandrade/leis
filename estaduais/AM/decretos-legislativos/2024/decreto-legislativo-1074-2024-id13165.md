@@ -14,8 +14,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 1.074, de 29 de abril de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 DECRETO LEGISLATIVO Nº 1074, DE 29 DE ABRIL DE 2024.
 
 APROVA a indicação dos nomes que especifica para composição do Conselho Estadual de Regulação e Controle dos Serviços Públicos.
@@ -29,5 +27,3 @@ DECRETO LEGISLATIVO:
 **Parágrafo único.** As indicações de que trata o caput visam ao cumprimento de mandato de dois anos correspondentes ao período de 22 de janeiro de 2024 a 21 de janeiro de 2026.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

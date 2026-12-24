@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 3.770 , DE 21 DE MARÇO DE 2016. Altera dispositivo da Lei n° 3.595, de 22 de julho de 2015, que "Institui o Plano de Aposentadoria Incentivada - PAI e dá outras providênciasằ\_
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

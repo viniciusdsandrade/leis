@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.419, de 23 de outubro de 1996
 
-PODER LEGISLATIVO
-
 LEI Nº 2419 de 23/10/1996
 
 CRIA o Programa de Incentivo à Ação Fiscal e dá outras providências.

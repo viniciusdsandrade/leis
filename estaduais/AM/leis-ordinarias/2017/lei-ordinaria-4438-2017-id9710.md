@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.438, de 16 de janeiro de 2017
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.438, DE 16/1/2017
 
 ALTERA a redação do §4.º do artigo 5.º e acrescenta o código LAU 3709 ao Anexo I da Lei n. 3.785, de 24 de julho de 2012, que “Dispõe sobre o licenciamento ambiental no Estado do Amazonas e revoga a Lei n. 3.219, de 28 de dezembro de 2007, e dá outras providências.”
@@ -32,5 +30,3 @@ DECRETA:
 **Art. 3.º** O Anexo I da Lei n. 3.785, de 24 de julho de 2012, que “Dispõe sobre o licenciamento ambiental no Estado do Amazonas e revoga a Lei n. 3.219, de 28 de dezembro de 2007, e dá outras providências”, passa a vigorar acrescido do código LAU 3709 com a seguinte redação: “LAU 3709 - Criadouro de abelhas silvestres nativas sociais para fins de comercialização de colmeias, partes, produtos e para consumo próprio e familiar.”
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

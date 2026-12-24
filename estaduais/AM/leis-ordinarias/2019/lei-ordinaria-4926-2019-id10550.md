@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.926, de 17 de setembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4926, DE 17 DE SETEMBRO DE 2019.
 
 DISPÕE sobre a obrigatoriedade de bares, restaurantes e casas noturnas a dotarem medidas de auxílio à mulher que se sinta em situação de risco.
@@ -36,5 +34,3 @@ III – utilização de outros mecanismos que viabilizem a efetiva comunicação
 **Art. 3.º** Os estabelecimentos previstos nesta Lei treinarão e capacitarão todos os funcionários para a aplicação das medidas previstas nesta Lei.
 
 **Art. 4.º** Esta Lei entra em vigor após decorridos 90 (noventa) dias de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

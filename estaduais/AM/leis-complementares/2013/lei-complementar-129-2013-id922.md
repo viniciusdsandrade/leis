@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 129, de 02 de dezembro de 2013
 
-PODER LEGISLATIVO
-
 LEI COMPLEMENTAR Nº 129/2013 de 02/12/2013
 
 Ementa: ALTERA, na forma que especifica, a Lei Complementar n. 30, de 27 de dezembro de 2001, que “DISPÕE sobre o Regime Próprio de Previdência do Estado do Amazonas, estabelece seus Planos de Benefícios e Custeio, cria Órgão Gestor e dá outras providências.”

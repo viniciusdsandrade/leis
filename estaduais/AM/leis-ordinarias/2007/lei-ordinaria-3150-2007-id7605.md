@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.150, de 16 de julho de 2007
 
-PODER LEGISLATIVO
-
 LEI Nº 3150 de 16/07/2007
 
 ALTERA, na forma que especifica, a Lei Delegada n° 68, de 18 de maio de 2007, e estabelece outras providências. (Republicada no D.Of. 31.147, de 20.07.07). (Reproduzida no D.Of. 31.148, de 23.07.07).

@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.017, de 11 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.017, DE 11 DE NOVEMBRO DE 2019.
 
 INSTITUI a Campanha Abril Verde no Estado do Amazonas.
@@ -35,5 +33,3 @@ DECRETA:
 **Art. 4.º** O Poder Público poderá atuar, em parceria com as entidades, associações e grupos socialmente envolvidos com a causa, para promover a Campanha Abril Verde.
 
 **Art. 5.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

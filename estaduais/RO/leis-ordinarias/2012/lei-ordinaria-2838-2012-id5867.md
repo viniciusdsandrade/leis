@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.838, DE 28 DE AGOSTO DE 2012. Dá nova redação ao caput do artigo 8° da Lei n° 2.676, de 28 de dezembro de 2011, que dispõe sobre o orçamento do Estado para o exercício de 2012.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:

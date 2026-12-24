@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.941, de 04 de outubro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.941, DE 4 DE OUTUBRO DE 2019.
 
 DISPÕE sobre a gratuidade do reconhecimento voluntário da paternidade perante os oficiais de registro civil das pessoas naturais.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** O Poder Executivo regulamentará esta Lei no prazo de 120 (cento e vinte) dias.
 
 **Art. 4.º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

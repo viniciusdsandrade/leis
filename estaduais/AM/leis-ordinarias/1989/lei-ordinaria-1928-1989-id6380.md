@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.928, de 22 de novembro de 1989
 
-PODER LEGISLATIVO
-
 LEI Nº 1928 de 22/11/1989
 
 AUTORIZA o Poder Executivo a instituir a Fundação Rádio Cabocla do Estado do Amazonas.

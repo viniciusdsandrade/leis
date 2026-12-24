@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.944, de 09 de outubro de 2013
 
-PODER LEGISLATIVO
-
 LEI Nº 3944 de 09/10/2013
 
 ALTERA a Lei n. 2.579, de 23 de dezembro de 1999, que “DISPÕE sobre as relações entre as instituições estaduais de ensino superior, de pesquisa científica e tecnológica e as fundações de apoio e dá outras providências”.

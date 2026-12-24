@@ -15,10 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDONIA
-
-ASSEMBLÉIA LEGISLATIVA
-
 RESOLUçAo NQ 61
 
 Dá nova redação a Resolução 56, de 12/05/94, que alterou o artigo 109, do Regimento Interno.

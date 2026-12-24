@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.145, de 18 de março de 2026
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 8.145, DE 18 DE MARÇO DE 2026.
 
 ALTERA, na forma que especifica, a Lei nº 241, de 31 de março de 2015, que CONSOLIDA a legislação relativa à pessoa com deficiência no Estado do Amazonas, e dá outras providências.
@@ -32,5 +30,3 @@ DECRETA:
 **§ 3º** O Estado poderá firmar parcerias com organizações e associações de pessoas com deficiência visual para garantir a acessibilidade na distribuição e orientação sobre o uso da carteira de vacinação em Braille.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor após 90 (noventa) dias da data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

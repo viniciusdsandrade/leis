@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 21, de 10 de junho de 1999
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI COMPLEMENTAR Nº 21/1999 de 10/06/1999
 
 Ementa: AUTORIZA o Poder Executivo a dispensar multa de mora nas hipóteses e nas condições que específica, e dá outras providências.
@@ -28,5 +26,3 @@ II - o imposto de que trata o inciso anterior seja recolhido, acrescido da corre
 **Art. 2º** - A presente Lei Complementar será regulamentada por ato do Chefe do Poder Executivo.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei Complementar entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

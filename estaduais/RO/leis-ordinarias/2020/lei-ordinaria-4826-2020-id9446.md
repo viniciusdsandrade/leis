@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 156 Disponibilização: 13/08/2020 Publicação: 12/08/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.826, DE 12 DE AGOSTO DE 2020. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Excesso de Arrecadação, até o valor de R$ 167.601.393,28 e Crédito Adicional Suplementar por anulação, até o valor de 167.601.393,28.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
@@ -37,7 +35,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Palácio do Governo do Estado de Rondônia, em 12 de agosto de 2020, 132° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14518819&inf… 1/4
+MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ## ANEXO I
 
@@ -57,7 +55,7 @@ TOTAL R$ 167.601.393,28
 
 CRÉDITO POR ANULAÇÃO REDUZ Fonte Código Especificação Despesa de Valor Recurso SECRETARIA DE ESTADO 167.601.393,28 DE FINANÇAS - SEFIN
 
-14.001.04.122.1015.2087 ASSEGURAR A 3390 0100 167.601.393,28 MANUTENÇÃO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14518819&inf… 2/4
+14.001.04.122.1015.2087 ASSEGURAR A 3390 0100 167.601.393,28 MANUTENÇÃO
 
 ADMINISTRATIVA DA UNIDADE
 
@@ -77,10 +75,4 @@ EFETUAR 11.025.26.122.2106.2428 TRANSFERÊNCIAS 4490 0100 17.035.696,69 VOLUNTÁ
 
 TOTAL R$ 167.601.393,28
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Chefe de Unidade, em 12/08/2020, às 13:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012954712 e o código CRC 34C55E7D. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14518819&inf… 3/4
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.300606/2020-05 SEI nº 0012954712
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14518819&inf… 4/4
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Chefe de Unidade, em 12/08/2020, às 13:26, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

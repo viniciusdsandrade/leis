@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 389, de 10 de agosto de 2007
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI COMPLEMENTAR N° 389 , DE 10 DE AGOSTO DE 2007.
 
 Cria a Procuradoria de Execuções Judiciais e altera o artigo 10, da Lei Complementar n° 20, de 2 de julho de 1987.

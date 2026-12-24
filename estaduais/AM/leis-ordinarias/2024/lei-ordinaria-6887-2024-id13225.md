@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.887, de 16 de maio de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.887, DE 16 DE MAIO DE 2024.
 
 ALTERA, na forma que especifica, a Lei nº 6.458, de 22 de setembro de 2023, que CONSOLIDA a legislação relativa à pessoa com o Transtorno do Espectro do Autismo - TEA e dá outras providências.
@@ -32,5 +30,3 @@ DECRETA:
 **§ 2º** A validação de autenticidade da CIPTEA digital se dará por meio de QR- code e código validador em site disponibilizado para esta função.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor após decorridos 45 (quarenta e cinco) dias da data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

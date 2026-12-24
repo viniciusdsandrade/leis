@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.658, de 11 de julho de 2001
 
-PODER LEGISLATIVO
-
 LEI Nº 2658 de 11/07/2001
 
 AUTORIZA o Chefe do Poder Executivo a doar à Obra Social Nossa Senhora da Glória-Fazenda Esperança o imóvel que especifica.

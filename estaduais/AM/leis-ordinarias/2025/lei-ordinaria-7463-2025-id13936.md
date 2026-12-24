@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.463, de 28 de abril de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.463, DE 28 DE ABRIL DE 2025.
 
 DISPÕE sobre reserva de espaço para divulgação de mensagens, avisos e campanhas de interesse público em veículos de transporte coletivo intermunicipal.
@@ -38,5 +36,3 @@ IV – previnam e combatam casos de abandono e violência contra pessoas e anima
 V – orientem sobre direitos e deveres.
 
 **Art. 2º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

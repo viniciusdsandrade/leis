@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.072, de 04 de agosto de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4072 de 04/08/2014
 
 DISPÕE que maternidades, casas de parto e estabelecimentos hospitalares congêneres, da rede pública e privada do Estado do Amazonas devem permitir a presença de “doulas” durante todo o período de trabalho de parto, parto e pós-parto imediato, sempre que solicitadas pela parturiente.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL
-
 DECRETO LEGISLATIVO Nº 302 de 31 de janeiro de 19 91 FIXA O SUBSIDIO, E A REPRESENTAÇÃO DO GOVERNADOR E DO VICE-GOVERNADOR DO ESTADO DE ALAGOAS PARA O EXERCÍCIO FINANCEIRO DE 1991.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo: Art. lº - O subsídio do Governador do Estado de Alagoas é fixado em igual valor da remuneração mensal do Deputado Estadual, ex- cepcionando os valores de ajuda de custo e da remuneração por sessão extraordinária.

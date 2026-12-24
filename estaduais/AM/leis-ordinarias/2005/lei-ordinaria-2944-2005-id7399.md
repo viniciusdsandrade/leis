@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.944, de 08 de março de 2005
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2944 de 08/03/2005
 
 MODIFICA os incisos II, III, IV, V e VIII do artigo 26 da Lei n° 2.923, de 27 de outubro de 2004, que reestrutura o Sistema Estadual de Defesa Sanitária Animal e dá outras providências.
@@ -32,5 +30,3 @@ V - multa de R$ 300,00 (trezentos reais), por estabelecimento, proprietário, tr
 VIII - multa de R$ 3.000,00 (três mil reais) para os estabelecimentos que abatem animais, para lacticínios e congêneres, e de R$ 1,00 (um real) para cada quilograma do produto, seguido da apreensão do produto, pela infração aos artigos 22 e 23”.
 
 **Art. 2°** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

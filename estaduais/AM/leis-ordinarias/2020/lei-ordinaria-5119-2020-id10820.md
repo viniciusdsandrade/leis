@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.119, de 15 de janeiro de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.119, DE 15 DE JANEIRO DE 2020.
 
 OBRIGA os empreendedores imobiliários localizados no Estado do Amazonas a disponibilizarem informações completas aos consumidores a respeito de seus empreendimentos colocados no mercado.
@@ -50,5 +48,3 @@ II – em caso de reincidência ou da não regularização dentro do prazo estip
 **Art. 5.º.** O Poder Executivo poderá regulamentar esta Lei no que couber.
 
 **Art. 6.º** Esta Lei entra em vigor 60 (sessenta) dias após a data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

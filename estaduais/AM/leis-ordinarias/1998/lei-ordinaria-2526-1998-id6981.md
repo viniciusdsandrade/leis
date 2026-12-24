@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.526, de 30 de dezembro de 1998
 
-PODER LEGISLATIVO
-
 LEI Nº 2526 de 30/12/1998
 
 CONCEDE anistia fiscal e remissão de débitos do ICMS que especifica, de responsabilidade de contribuintes do Estado, e dá outras providências.

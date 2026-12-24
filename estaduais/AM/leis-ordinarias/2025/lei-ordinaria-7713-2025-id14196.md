@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.713, de 17 de julho de 2025
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.713, DE 17 DE JULHO DE 2025.
 
 ALTERA a Lei Promulgada nº 321, de 2 de março de 2016.
@@ -40,5 +38,3 @@ VIII – divulgação de estáticas relacionados ao número de mortes, lesões, 
 **Art. 2º-A.** As políticas poderão ser realizadas através de conjugação de esforços entre o Estado, os Municípios e a União.” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

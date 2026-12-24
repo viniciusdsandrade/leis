@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 708, de 08 de janeiro de 1997
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN° 708 DE 08 DE JANEIRO DE 1997.
 
 Autoriza o Poder Executivo a realizar censo das pessoas portadoras de deficiência.

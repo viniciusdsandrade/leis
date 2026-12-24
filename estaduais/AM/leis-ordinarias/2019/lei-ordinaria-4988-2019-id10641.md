@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.988, de 01 de novembro de 2019
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 4.988, DE 1 DE NOVEMBRO DE 2019.
 
 DISPÕE sobre a isenção de taxas de inscrição em concursos públicos aos eleitores convocados e nomeados para servirem à Justiça Eleitoral por ocasião dos pleitos eleitorais.
@@ -36,5 +34,3 @@ DECRETA:
 **Art. 2.º** Após a comprovação de participação em duas eleições, o eleitor nomeado terá o benefício concedido a contar da data em que faz jus ao prêmio, por um período de validade de 2 (dois) anos.
 
 **Art. 3.º** Esta Lei entra em vigor após decorridos 60 (sessenta) dias de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

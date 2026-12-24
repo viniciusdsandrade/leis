@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 103 Disponibilização: 04/06/2025 Publicação: 03/06/2025
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
-
 LEI N° 6.048, DE 3 DE JUNHO DE 2025. Dispõe sobre a criação da Gratificação de Atividade para os empregados públicos em atividade na Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - Emater-RO e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -39,8 +37,6 @@ ANEXO ÚNICO
 
 TABELA SALARIAL - EMATER-RO
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=62929791&inf… 1/3
-
 O salário base dos cargos no âmbito da Emater-RO possuem como base o percentual indicado na tabela salarial acima sobre salário referência.1
 
 O tempo de serviço considerado para a concessão da progressão horizontal de 7% (sete por cento) a cada cinco anos de efetiva atividade, de 0 a 45 anos, conforme a tabela, refere-se ao tempo de permanência no cargo.
@@ -59,8 +55,6 @@ Descrição dos Cargos:
 
 5. Mecânico: com atribuições a nível de escritório regional;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=62929791&inf… 2/3
-
 6. Auxiliar de Extensão: executor de tarefas rotineiras voltadas para a Assistência Técnica e Extensão Rural, com nível médio completo;
 
 7. Técnico Administrativo de Nível Médio: técnico administrativo nível médio; técnico em informática; técnico em contabilidade; repórter fotográfico e cinematográfico;
@@ -74,9 +68,3 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 10. Extensionista Rural e Social Nível Superior, Advogado Autárquico, Extensionista de Gestão: engenharia agronômica; engenharia agrícola; engenharia florestal; engenharia de pesca; medicina veterinária; zootecnia; biologia; nutrição; serviço social; ciências sociais; psicologia; economia doméstica; e pedagogia.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2025, às 18:09, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0060836944 e o código CRC ED880964.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0011.004521/2025-73 SEI nº 0060836944
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=62929791&inf… 3/3

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 249 Disponibilização: 21/12/2021 Publicação: 20/12/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.214, DE 20 DE DEZEMBRO DE 2021. Autoriza o Poder Executivo a abrir abrir Crédito Adicional Suplementar por Superavit Financeiro e Crédito Adicional Suplementar por Anulação, até o valor de R$ 269.378,21.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -43,8 +41,6 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO
 
 SUPERINTENDÊNCIA 269.378,21 ESTADUAL DE GESTÃO DE
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25458552&in… 1/3
-
 ASSEGURAR A MANUTENÇÃO 13.006.04.122.1015.2087 339039 0300 269.378,21 ADMINISTRATIVA DA UNIDADE TOTAL R$ 269.378,21
 
 ## ANEXO II
@@ -62,11 +58,3 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO
 CONTROLADORIA-GERAL 269.378,21 DO ESTADO - CGE DESENVOLVER INOVAÇÕES 11.005.04.126.2001.2359 449052 0300 224.378,21 TECNOLÓGICAS FORMAR, QUALIFICAR E 11.005.04.128.2001.2096 CAPACITAR RECURSOS 339039 0300 45.000,00 HUMANOS TOTAL R$ 269.378,21
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/12/2021, às 16:20, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0022957849 e o código CRC 9A9B4187.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25458552&in… 2/3
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.358153/2021-89 SEI nº 0022957849
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25458552&in… 3/3

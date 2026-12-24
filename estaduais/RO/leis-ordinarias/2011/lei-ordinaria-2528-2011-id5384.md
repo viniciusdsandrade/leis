@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.528, de 25 de julho de 2011
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2.528, DE 25 DE JULHO DE 2011.
 
 Cria a Fundação Rondônia de Amparo ao Desenvolvimento das Ações Científicas e Tecnológicas e a Pesquisa do Estado de Rondônia, nos termos do artigo 201 da Constituição Estadual.

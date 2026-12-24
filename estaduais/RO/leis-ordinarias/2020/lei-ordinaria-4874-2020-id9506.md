@@ -13,11 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 4.874, de 08 de outubro de 2020
 
-13/10/2020 SEI/ABC - 0013963548 - Lei
-
 Diário Oficial do Estado de Rondônia nº 199 Disponibilização: 09/10/2020 Publicação: 09/10/2020
-
-GOVERNADORIA - CASA CIVIL
 
 LEI N° 4.874, DE 8 DE OUTUBRO DE 2020.
 
@@ -35,10 +31,4 @@ Lei Orçamentária Anual, nos moldes da Lei n° 4.709, de 30 de dezembro de 2019
 
 Palácio do Governo do Estado de Rondônia, em 8 de outubro de 2020, 132° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013963548 e o código CRC 62914104.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0041.102107/2020-67 SEI nº 0013963548
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15639872&in… 1/1
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.

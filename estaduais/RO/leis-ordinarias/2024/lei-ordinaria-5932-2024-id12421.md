@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 17/12/2024 Publicação: 17/12/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.932, DE 17 DE DEZEMBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional especial por superávit financeiro, até o valor de R$ 3.600.000,00, crédito adicional suplementar por anulação, até o valor de R$ 3.078.000,00, e crédito adicional especial por anulação, até o valor de R$ 15.954.000,00, e cria ações em favor da unidade orçamentária Fundo de Aperfeiçoamento dos Serviços Judiciários - Fuju.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -68,7 +66,3 @@ Cria ações na Lei n° 5.733, de 9 de janeiro de 2024, bem como no Plano Pluria
 se os objetivos foram alcançados e se há necessidade de ajustes ou melhorias. Além disso, o departamento também pode ser responsável pela manutenção das infraestruturas e sistemas sob sua responsabilidade. Função: Judiciária (02). Subfunção: Administração Geral (122). Esfera: Fiscal. Descrição do produto: Edifício Construído. Unidade de medida: Porcentagem. Forma de Implementação: Direta. PROGRAMA: 1031 - POLÍTICAS E SERVIÇOS EXTRAJUDICIAIS 4168 - REALIZAR O PAGAMENTO DE ATOS DELEGADOS AS AÇÃO: SERVENTIAS EXTRAJUDICIAIS Tipo de Ação: Atividade. Assegurar o cumprimento dos atos delegados às serventias extrajudiciais, com objetivo de aplicar eficiência, agilidade e economicidade nos Finalidade: processos judiciais em benefício da sociedade, conforme as normas estabelecidas pelo Poder Judiciário do Estado de Rondônia. Execução por meio de repasses diretos às serventias extrajudiciais, de Modo de Execução: acordo com os atos realizados sob a delegação do Poder Judiciário e conforme as normas estabelecidas em provimento específico. Função: Judiciária (02). Subfunção: Administração Geral (122). Esfera: Fiscal. Descrição do produto: Atos extrajudiciais delegados pagos. Unidade de medida: Unidade. Forma de Implementação: Direta.
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2024, às 15:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0055823341 e o código CRC 554EB9FF.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.007227/2024-64 SEI nº 0055823341

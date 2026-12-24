@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 320, de 02 de março de 2016
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 320 de 02/03/2016
 
 INSTITUI o “DIA ESTADUAL DA FALADORIA” no Estado do Amazonas.
@@ -28,5 +26,3 @@ LEI PROMULGADA:
 **Parágrafo único.** Quando recair em sábados, domingos ou feriados, as comemorações relacionadas ao “DIA ESTADUAL DA FALADORIA” serão realizadas no primeiro dia útil subsequente.
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

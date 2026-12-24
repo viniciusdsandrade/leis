@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.832, de 03 de abril de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 ALTERA a Lei nº 3.072, de 19 de julho de 2006, que “Estabelece períodos para a realização de concursos ou processos seletivos destinados a provimento de cargos e de exames vestibulares no âmbito do Estado do Amazonas”.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3º** Esta Lei entra em vigor na data da sua publicação. PAÇO DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, em Manaus, 13 de março de 2024.
 
 Deputado ROBERTO CIDADE Presidente
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

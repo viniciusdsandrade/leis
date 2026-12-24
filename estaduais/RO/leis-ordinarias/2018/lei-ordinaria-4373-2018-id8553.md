@@ -40,8 +40,6 @@ Fonte Código Especificação Despesa de Valor
 
 FUNDO PENITENCIÁRIO - FUPEN 909.629,19
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3452768&infr… 1/2
-
 21.011.11.421.1242.1143 PROMOVER A 3390 0243 909.629,19 PROFISSIONALIZAÇÃO E DESENVOLVIMENTO DO APENADO NO SISTEMA PENITENCIÁRIO DO ESTADO
 
 TOTAL R$ 909.629,19
@@ -57,9 +55,3 @@ Fonte de Código Especificação Tipo Valor
 TOTAL R$ 909.629,19
 
 Documento assinado eletronicamente por Daniel Pereira, Governador, em 14/09/2018, às 19:42, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2994648 e o código CRC 43EC7584.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.334849/2018-71 SEI nº 2994648
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3452768&infr… 2/2

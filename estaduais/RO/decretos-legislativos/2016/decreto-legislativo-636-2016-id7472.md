@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 . ~ a.\_.. -"se., i e ;\* .
 
-Assembleia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 636, DE 27 DE ABRIL DE 2016.
 
 Acrescenta dispositivo ao Decreto Legislativo n° 591, de 20 de maio de 205, que "Cria a Medalha de Mérito Legislativo, e dá outras providências."

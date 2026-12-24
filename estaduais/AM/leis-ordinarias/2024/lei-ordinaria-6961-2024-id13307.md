@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.961, de 01 de julho de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.961, DE 1º DE JULHO DE 2024.
 
 INCLUI, no Calendário Oficial de Eventos do Estado do Amazonas, o Festival Folclórico realizado no Município de Manacapuru.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** Fica incluído, no Calendário Oficial de Eventos do Estado do Amazonas, o Festival Folclórico que acontece, anualmente, no primeiro fim de semana do mês de julho, no Município de Manacapuru, no Estado do Amazonas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

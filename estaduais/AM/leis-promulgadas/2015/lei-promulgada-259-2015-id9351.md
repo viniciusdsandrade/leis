@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 259, de 06 de maio de 2015
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 259 de 06/05/2015
 
 INSTITUI o Programa de Desenvolvimento da Agroecologia e Agricultura Orgânica.

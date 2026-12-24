@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 7.208, de 28 de novembro de 2024
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 7.208, DE 28 DE NOVEMBRO DE 2024.
 
 ALTERA, na forma que especifica, a Lei nº 6.647, 15 dezembro de 2023, que dispõe sobre normas, procedimentos e incentivos para a realização das atividades de pesca do tucunaré.
@@ -28,5 +26,3 @@ DECRETA:
 **Art. 2º** Fica revogado o inciso XVIII do artigo 6º da Lei nº 6.647, de 15 de dezembro de 2023.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

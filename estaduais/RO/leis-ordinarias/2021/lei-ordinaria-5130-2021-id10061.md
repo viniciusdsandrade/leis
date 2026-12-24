@@ -16,8 +16,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 216 Disponibilização: 29/10/2021 Publicação: 29/10/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.130, DE 28 DE OUTUBRO DE 2021. Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar por Anulação, até o valor de R$ 8.843.256,18, em favor da Unidade Orçamentária Secretaria de Estado da Justiça - SEJUS.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -40,7 +38,7 @@ CRÉDITO POR ANULAÇÃO REDUZ
 
 DO PLANEJAMENTO,
 
-ORÇAMENTO E GESTÃO - SEPOG DESENVOLVER POLÍTICAS 13.001.04.122.2041.2079 339041 1100 6.000.000,00 PÚBLICAS IMPLANTAR O NÚCLEO DE 13.001.04.122.2137.2470 PLANEJAMENTO DO 339039 0100 1.000.000,00 ESTADO 339091 0100 1.843.256,18 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24086264&in… 1/2
+ORÇAMENTO E GESTÃO - SEPOG DESENVOLVER POLÍTICAS 13.001.04.122.2041.2079 339041 1100 6.000.000,00 PÚBLICAS IMPLANTAR O NÚCLEO DE 13.001.04.122.2137.2470 PLANEJAMENTO DO 339039 0100 1.000.000,00 ESTADO 339091 0100 1.843.256,18
 
 13.001.28.846.0000.0112 REALIZAR PAGAMENTO DE SENTENÇA JUDICIAL E ADMINISTRATIVA
 
@@ -55,9 +53,3 @@ DA JUSTIÇA - SEJUS ASSEGURAR O 21.001.14.421.2102.2953 FUNCIONAMENTO DAS 339039
 TOTAL R$ 8.843.256,18
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 28/10/2021, às 15:18, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0021696942 e o código CRC 3560BCDE.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.398035/2021-11 SEI nº 0021696942
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24086264&in… 2/2

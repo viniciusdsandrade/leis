@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 5.143, de 26 de março de 2020
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI N. 5.143, DE 26 DE MARÇO DE 2020.
 
 PROÍBE que as concessionárias de serviços públicos de água e energia elétrica realizem o corte do fornecimento residencial de seus serviços por falta de pagamento, em situações de extrema gravidade social, incluindo pandemias.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 3.º** Fica estabelecido que, cessado o estado de emergência, o consumidor deverá procurar as respectivas concessionárias de serviços públicos de água e energia elétrica a fim de quitar o débito que, por ventura, venha a existir.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro n.º 3.950 - Ed. Dep. José de Jesus Lins de Albuquerque - Parque Dez CEP: 69.050-030 - Manaus - AM assembleiaam www.ale.am.gov.br

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.187, de 26 de junho de 2015
 
-PODER LEGISLATIVO
-
 LEI Nº 4187 de 26/06/2015
 
 ALTERA, na forma que especifica, a Lei n. 4.163, de 9 de março de 2015.

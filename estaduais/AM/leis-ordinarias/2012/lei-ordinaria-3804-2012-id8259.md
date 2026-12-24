@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.804, de 29 de agosto de 2012
 
-PODER LEGISLATIVO
-
 LEI Nº 3804 de 29/08/2012
 
 DISPÕE sobre a destinação das terras situadas em áreas de domínio do Estado; altera a Lei n. 2.754, de 29 de outubro de 2002; e dá outras providências.

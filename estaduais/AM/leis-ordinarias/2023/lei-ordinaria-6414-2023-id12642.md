@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.414, de 18 de setembro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.414, DE 18 DE SETEMBRO DE 2023.
 
 ALTERA a Lei nº 5.100, de 14 de janeiro de 2020, que “dispõe sobre a criação do selo empresa amiga dos autistas e portadores do Transtorno de Espectro Autista e Transtorno de Déficit de Atenção (TDAH) e dá outras providências.”.
@@ -26,5 +24,3 @@ DECRETA:
 **Art. 1º** O art. 5ª da Lei nº 5.100, de 14 de janeiro de 2020, passa a vigorar com a seguinte redação: “Art. 5º O Selo será concedido pelo Governador do Estado, ouvindo a Secretaria responsável pela formulação, execução e implementação de políticas públicas voltadas às pessoas com deficiência, conforme indicação do Executivo”.
 
 **Art. 2º** Esta Lei entra em vigor na data da sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

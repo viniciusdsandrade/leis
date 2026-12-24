@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.607, de 05 de junho de 2018
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI N. 4.607, DE 5 DE JUNHO DE 2018.
 
 ALTERA o artigo 1.º da Lei n. 4.012, de 20 de março de 2014, que autorizou a Procuradoria-Geral de Justiça a doar ao Município de Itacoatiara o imóvel que especifica.
@@ -34,5 +32,3 @@ III - A LESTE: com Avenida Sete de Setembro por uma linha de vinte e cinco metro
 IV - A OESTE: com o lote número quarenta e nove (49) por uma linha de vinte e quatro e setenta metros (24,70m). ”
 
 **Art. 2.º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444 www.ale.am.gov.br

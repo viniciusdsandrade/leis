@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.011, de 20 de dezembro de 1990
 
-PODER LEGISLATIVO
-
 LEI Nº 2011 de 20/12/1990
 
 DISPÕE sobre a organização básica da Polícia Militar do Amazonas --------------------------------------------------------------- ------------------X------------------------------------------- -----------------------------------

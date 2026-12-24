@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 244 Disponibilização: 16/12/2020 Publicação: 15/12/2020
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 4.916, DE 15 DE DEZEMBRO DE 2020. Dispõe sobre as Diretrizes para a elaboração da
 
 Lei Orçamentária de 2021.
@@ -52,8 +50,6 @@ XI - as considerações finais.
 **Parágrafo único.** Integram esta Lei o Anexo I de Metas Fiscais e o Anexo II de Riscos Fiscais.
 
 #### CAPÍTULO II DAS METAS E RESULTADOS FISCAIS
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra\_… 1/27
 
 **Art. 2°** Caso sejam verificadas alterações na projeção das receitas e despesas primárias decorrentes de alterações da legislação e mudanças na conjuntura econômica, nos parâmetros macroeconômicos utilizados para a estimativa das receitas e despesas que farão parte do Projeto de Lei Orçamentária, as Metas Fiscais estabelecidas nesta Lei podem ser ajustadas, mediante justificativa por meio de Projeto de Lei específico, alterando o Anexo I de Metas Fiscais.
 
@@ -93,7 +89,7 @@ XIV - preparar os estudantes às avaliações de desempenho;
 
 XV - desenvolver atividades de apoio ao ensino fundamental e médio;
 
-XVI - modernizar a estrutura física e tecnológica das unidades educacionais; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra\_… 2/27
+XVI - modernizar a estrutura física e tecnológica das unidades educacionais;
 
 XVII - diminuir a evasão escolar;
 
@@ -137,8 +133,6 @@ XXXIV - promover a destinação adequada de resíduos sólidos.
 
 Seção Única Diretrizes Gerais
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra\_… 3/27
-
 **Art. 5°** A elaboração, aprovação e execução da Lei Orçamentária Anual devem:
 
 I - manter o equilíbrio entre receitas e despesas;
@@ -178,8 +172,6 @@ III - demonstrativo da despesa por Fonte de Recursos;
 IV - demonstrativo da despesa por Função;
 
 V - demonstrativo da despesa por Grupo de Natureza da Despesa;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra\_… 4/27
 
 VI - demonstrativo da despesa por Modalidade de Aplicação;
 
@@ -221,8 +213,6 @@ VI - para a Defensoria Pública: 1,47% (um inteiro e quarenta e sete centésimos
 
 **§ 3°** Para efeito de apuração dos repasses previstos no § 1° deste artigo, o Poder Executivo informará até o dia 8 (oito) do mês subsequente, o montante da Receita Realizada especificado pela Fonte/Destinação 00 - Recursos ordinários realizadas, acompanhado dos documentos comprobatórios, ao Tribunal de Contas do Estado, o qual se pronunciará para a Secretaria de Finanças - SEFIN e à Secretaria de Planejamento, Orçamento e Gestão - SEPOG, nos termos da Instrução Normativa n° 48/2016/TCE-RO.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra\_… 5/27
-
 **§ 4°** Não havendo o cumprimento do § 3° por parte do Poder Executivo, fica o Tribunal de Contas do Estado autorizado a informar os valores dos respectivos repasses, podendo optar por estes, tendo como referência o cronograma de desembolso. Neste caso, eventual diferença no repasse deve se processar no mês subsequente.
 
 **§ 5°** Para efeito do disposto de que trata o caput e os §§ 1°, 2°, 3°, 8º e 9º deste artigo, considera-se como Fonte/Destinação 00 - Recursos do Tesouro/Ordinários, a somatória das Fontes de Recursos 00 - Recursos do Tesouro/Ordinários, 10 - Recursos para Apoio das Ações e Serviços de Saúde, 12 - Recursos Destinados à Manutenção e Desenvolvimento do Ensino e 33 - Remuneração de Depósitos Bancários.
@@ -261,7 +251,7 @@ V - os Recursos Condicionados - código 9.
 
 **§ 3°** A especificação das Fontes/Destinações de Recursos será definida pelos seguintes códigos:
 
-ESPECIFICAÇÃO DAS FONTES/DESTINAÇÕES DE RECURSOS https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra\_… 6/27
+ESPECIFICAÇÃO DAS FONTES/DESTINAÇÕES DE RECURSOS
 
 00 Recursos Ordinários Recursos do Fundo de Informatização, Edificação e Aperfeiçoamento dos Serviços Judiciários -
 
@@ -281,7 +271,7 @@ Rondônia - FDI/TCE 32 Compensação Financeira dos Recursos Minerais 33 Remuner
 
 FUMORPGE 39 Recursos do Fundo Especial do Petróleo 40 Recursos Diretamente Arrecadados 41 Recursos previdenciários Recursos de Convênios com outras Esferas de Governo e ONGs, firmados pela Administração
 
-Indireta 44 Recursos destinados ao Fundo Estadual dos Direitos da Criança e do Adolescente - FUNEDCA 45 Recursos Destinados ao Fundo Estadual de Defesa do Consumidor - FUNDEC https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra\_… 7/27
+Indireta 44 Recursos destinados ao Fundo Estadual dos Direitos da Criança e do Adolescente - FUNEDCA 45 Recursos Destinados ao Fundo Estadual de Defesa do Consumidor - FUNDEC
 
 46 Recursos Provenientes de Cessão de Direitos 47 Recursos de Contingenciamento Especial 48 Recursos de desvinculação de Receita - EC n° 93/2016 49 Recursos destinados ao Fundo de Reconstituição de Bens Lesados - FRBL 50 Recursos destinados ao Fundo Estadual dos Direitos da Mulher - FUNEDM 51 Recursos destinados ao Fundo Estadual dos Direitos da Pessoa Idosa - FEDIPI 52 Recursos para atender a implantação do piso nacional dos professores da rede pública 53 Cota-Parte do Fundo Estadual de Sanidade Animal - FESA 54 Recursos Provenientes do Fundo Nacional de Segurança Pública - FNSP Recursos Provenientes do Fundo Estadual para Financiar a Implantação do Hospital de Urgência e
 
@@ -304,8 +294,6 @@ FETERO 64 Recursos Destinados ao Fundo de Governança Climática e Serviços Amb
 **§ 8°** O superavit financeiro proveniente de reprogramação do saldo financeiro aberto por Crédito Suplementar e incorporado na execução orçamentária, consoante os mandamentos legais dispostos no § 1°, inciso I do artigo 43 da Lei Federal n° 4.320, será devidamente identificado no seu Grupo de Destinação de Recursos que antecederá o código da especificação das Destinações de Recursos, conforme as normas estabelecidas pela Secretaria do Tesouro Nacional - STN, especificados pelo código 3 - Recursos do Tesouro de Exercícios Anteriores, e pelo código 6 - Recursos de outras Fontes de Exercícios Anteriores.
 
 **Art. 10.** A Lei Orçamentária conterá reserva de contingência, em programação específica, constituída, exclusivamente, com recursos do Orçamento Fiscal, em montante de no mínimo 0,5% (meio por
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra\_… 8/27
 
 cento) e, no máximo, 2% (dois por cento) da receita corrente líquida prevista para o exercício de 2021, e será destinada a atender passivos contingentes, outros riscos e eventos fiscais imprevistos.
 
@@ -337,11 +325,7 @@ VI - à reserva de contingência.
 
 **Art. 13.** O Poder Executivo deve encaminhar à Assembleia Legislativa, ao Tribunal de Contas, ao Tribunal de Justiça, ao Ministério Público e à Defensoria Pública do Estado, até o dia 24 de julho de 2020, a estimativa da receita, conforme disposto no artigo 16.
 
-**§ 1°** Para efeito de cumprimento do disposto no artigo 8°, o Poder Executivo encaminhará até o dia 6 de julho de 2020 ao Tribunal de Contas do Estado - TCE, a projeção das receitas por Fonte de Recursos e a Projeção da Receita Corrente Líquida para o exercício de 2021, o qual emitirá parecer sobre sua viabilidade até 20 de julho de 2020. Em caso negativo, o Tribunal de Contas do Estado - TCE, na sua decisão, proporá
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra\_… 9/27
-
-alternativas compatíveis com o cenário para subsidiar a estimativa da Receita nos prazos constitucionais à elaboração do Projeto de Lei Orçamentária, para o exercício de 2021.
+**§ 1°** Para efeito de cumprimento do disposto no artigo 8°, o Poder Executivo encaminhará até o dia 6 de julho de 2020 ao Tribunal de Contas do Estado - TCE, a projeção das receitas por Fonte de Recursos e a Projeção da Receita Corrente Líquida para o exercício de 2021, o qual emitirá parecer sobre sua viabilidade até 20 de julho de 2020. Em caso negativo, o Tribunal de Contas do Estado - TCE, na sua decisão, proporá alternativas compatíveis com o cenário para subsidiar a estimativa da Receita nos prazos constitucionais à elaboração do Projeto de Lei Orçamentária, para o exercício de 2021.
 
 **§ 2°** O Tribunal de Contas do Estado - TCE, dará conhecimento de sua decisão sobre o parecer citado no parágrafo anterior ao Poder Executivo, à Assembleia Legislativa - ALE, ao Tribunal de Justiça - TJ, ao Ministério Público do Estado - MP e à Defensoria Pública do Estado - DPE.
 
@@ -369,7 +353,7 @@ I - serão identificadas as proposições de alterações na legislação e espe
 
 II - será apresentada programação especial de despesas condicionadas à aprovação das respectivas alterações na legislação.
 
-**§ 2°** Caso as alterações propostas não sejam aprovadas na sua totalidade ou parcialmente, até o envio do Projeto de Lei Orçamentária para sanção do Governador, de forma a não permitir a integralização dos recursos esperados, as dotações à conta dos referidos recursos serão canceladas mediante Decreto, até 30 (trinta) dias após a sanção governamental à Lei Orçamentária, observados os critérios para aplicação sequencial obrigatória e cancelamento linear, até ser completado o valor necessário para cada Fonte de Receita, a seguir relacionados: https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 10/27
+**§ 2°** Caso as alterações propostas não sejam aprovadas na sua totalidade ou parcialmente, até o envio do Projeto de Lei Orçamentária para sanção do Governador, de forma a não permitir a integralização dos recursos esperados, as dotações à conta dos referidos recursos serão canceladas mediante Decreto, até 30 (trinta) dias após a sanção governamental à Lei Orçamentária, observados os critérios para aplicação sequencial obrigatória e cancelamento linear, até ser completado o valor necessário para cada Fonte de Receita, a seguir relacionados:
 
 I - de até 100% (cem por cento) das dotações relativas aos novos Projetos;
 
@@ -409,8 +393,6 @@ II - aquisição de passagens aéreas para servidor ou membro dos Poderes e dos 
 
 **Art. 22.** Não poderão ser destinados recursos para atender a despesas com:
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 11/27
-
 I - ações que não sejam de competência exclusiva do Estado, comum ao Estado e aos Municípios ou com ações em que a Constituição não estabeleça a obrigação do Estado em cooperar tecnicamente e financeiramente;
 
 II - entidades de servidores, excetuadas àquelas que promovam ações de Educação, Saúde, Assistência Social e Habitação, bem como as creches e escolas voltadas ao atendimento pré-escolar; e
@@ -443,8 +425,6 @@ VI - de Órgãos representativos dos Tribunais e Órgãos autônomos.
 
 **Art. 25.** As despesas com o pagamento de Precatório Judicial e Requisição de Pequeno Valor - RPV, devem ser identificadas como operações especiais, ter dotação orçamentária específica e não podem ser canceladas por meio de Decreto para atender outras finalidades.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 12/27
-
 **Art. 26.** A dotação orçamentária e o pagamento de Precatórios constarão na Unidade Orçamentária Recursos sob a Supervisão da SEFIN - RS-SEFIN.
 
 **§ 1°** A RS-SEFIN deverá abrir domicílio bancário específico para depósitos e pagamentos de precatórios.
@@ -475,9 +455,7 @@ III - pagamento da dívida fundada interna, externa e dívida confessada.
 
 ##### Seção VII Do Monitoramento e Avaliação
 
-**Art. 32.** Em observância ao disposto no inciso I do artigo 51 da Constituição do Estado e no artigo 4° da Lei Complementar n° 101, de 2000, o Poder Executivo instituirá monitoramento e avaliação do Plano Plurianual 2020 - 2023, por meio do Sistema de Planejamento Governamental - SIPLAG/RO, disponibilizados pela Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG, competindo-lhe https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 13/27
-
-estabelecer normas complementares necessárias à implantação, execução e operacionalização do processo de acompanhamento físico e financeiro e de avaliação do PPA.
+**Art. 32.** Em observância ao disposto no inciso I do artigo 51 da Constituição do Estado e no artigo 4° da Lei Complementar n° 101, de 2000, o Poder Executivo instituirá monitoramento e avaliação do Plano Plurianual 2020 - 2023, por meio do Sistema de Planejamento Governamental - SIPLAG/RO, disponibilizados pela Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG, competindo-lhe estabelecer normas complementares necessárias à implantação, execução e operacionalização do processo de acompanhamento físico e financeiro e de avaliação do PPA.
 
 **Art. 33.** Os Órgãos do Poder Executivo, abrangendo seus Fundos, Autarquias, Fundações, Empresas Públicas e Sociedades de Economia Mista, pertencentes aos orçamentos fiscais e da Seguridade Social, responsáveis por Programas e Ações, devem manter atualizadas, no Sistema de Planejamento Governamental - SIPLAG/RO, as informações referentes à execução física e financeira das ações sob sua responsabilidade, na forma estabelecida pela Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG.
 
@@ -508,8 +486,6 @@ II - os dispositivos, no que couber, da Lei n° 13.019, de 31 de julho de 2014, 
 III - adimplência com os órgãos da Administração Pública Estadual e, prova de funcionamento regular da Entidade com relatórios auditados de sua contabilidade e comprovante do mandato de sua diretoria;
 
 IV- os requisitos estabelecidos pela Lei n° 9.637, de 15 de maio de 1998, e suas alterações posteriores, para a qualificação de Entidades Privadas sem fins lucrativos, como Organizações Sociais; e
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 14/27
 
 V - outros requisitos que venham a ser estabelecidos por legislação específica.
 
@@ -544,8 +520,6 @@ I - forem oriundos das doações de Organismos Internacionais, de Governos Estra
 II - destinarem-se a municípios que se encontrem em situação de calamidade pública formalmente reconhecida, durante o período que esta subsistir; e
 
 III - beneficiarem os municípios acima de 25.000 (vinte e cinco mil) habitantes, com menor Índice de Desenvolvimento Humano - IDH.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 15/27
 
 **§ 2°** A contrapartida poderá ser atendida por meio de recursos financeiros e de bens ou serviços economicamente mensuráveis e, quando aceita, deverá ser fundamentada e constar do instrumento, cláusula que indique a forma de aferição do valor correspondente e estar devidamente assegurado.
 
@@ -583,8 +557,6 @@ c) ao custeio dos benefícios previdenciários do Regime Próprio de Previdênci
 
 **Art. 43.** Na LOA, as despesas com amortizações, juros e demais encargos da dívida serão fixadas com base nas operações contratadas ou com autorizações concedidas até a data do encaminhamento do Projeto de Lei Orçamentária à Assembleia Legislativa.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 16/27
-
 #### CAPÍTULO VII DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO ESTADO COM PESSOAL E ENCARGOS SOCIAIS
 
 **Art. 44.** É nulo de pleno direito, o ato que provoque aumento da despesa com pessoal e não atenda:
@@ -614,8 +586,6 @@ V - às Unidades Prisionais.
 **Parágrafo único.** Os Poderes Legislativo e Judiciário, assim como o Ministério Público, o Tribunal de Contas e a Defensoria Pública do Estado observarão o cumprimento do disposto neste artigo, mediante atos dos dirigentes máximos de cada Órgão, destacando-se, inclusive, as Unidades Orçamentárias vinculadas.
 
 **Art. 48.** Os Projetos de Lei relacionados ao aumento de gastos com pessoal e encargos sociais, no âmbito do Poder Executivo, deverão ser acompanhados de manifestações da Superintendência Estadual de Gestão de Pessoas - SEGEP, da Secretaria de Estado do Planejamento, Orçamento e Gestão - SEPOG, e da Secretaria de Estado de Finanças - SEFIN, e da Mesa de Negociação Permanente - MENP, em suas respectivas áreas de competência, em atendimento à Lei Complementar n° 965, de 20 de dezembro de 2017.
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 17/27
 
 **§ 1°** Os Poderes, Legislativo e Judiciário, o Ministério Público, o Tribunal de Contas e a Defensoria Pública do Estado assumirão, em seus âmbitos, as atribuições necessárias ao cumprimento do disposto neste artigo.
 
@@ -647,8 +617,6 @@ Seção Única Das Disposições Gerais sobre Adequação Orçamentária das Alt
 
 I - revisão das taxas, objetivando sua adequação ao custo dos serviços prestados;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 18/27
-
 II - modificação nas legislações do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, Imposto sobre a Transmissão “Causa Mortis” e Doação de Bens e Direitos - ITCD e Imposto sobre Veículos Automotores - IPVA, com o fulcro de tornar a tributação mais eficiente e equânime, preservar a economia e estimular a geração de empregos e a livre concorrência;
 
 III - aperfeiçoamento do sistema de fiscalização, cobrança e arrecadação dos tributos estaduais, objetivando a simplificação do cumprimento das obrigações tributárias, além da racionalização de custos e recursos em favor do Estado e dos contribuintes; e
@@ -679,7 +647,7 @@ II - projeto e a Lei Orçamentária Anual - LOA;
 
 III - relatório quadrimestral das Metas Físicas do PPA e da Execução Orçamentária com o detalhamento por Função, Subfunção, Programa e Ações, de forma acumulada, assim como as demais informações determinadas pela Lei Complementar n° 131, de 27 de maio de 2009; e
 
-IV - comparativo mensal e acumulado, por Unidade Orçamentária e Fonte de Recurso, da receita realizada com a prevista na Lei Orçamentária Anual - LOA de 2021. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 19/27
+IV - comparativo mensal e acumulado, por Unidade Orçamentária e Fonte de Recurso, da receita realizada com a prevista na Lei Orçamentária Anual - LOA de 2021.
 
 ##### Seção II Da Participação Popular
 
@@ -717,7 +685,7 @@ VIII - calamidade pública.
 
 **§ 4°** Os saldos negativos eventualmente apurados entre o Projeto de Lei Orçamentária de 2021, enviado para a Assembleia Legislativa e à respectiva Lei serão ajustados, considerando-se a execução prevista neste artigo, por Decreto do Poder Executivo, após a sanção da Lei Orçamentária de 2021, por intermédio da abertura de créditos suplementares ou especiais.
 
-##### Seção II Da Limitação Orçamentária e Financeira https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=16912801&infra… 20/27
+##### Seção II Da Limitação Orçamentária e Financeira
 
 **Art. 58.** Caso seja necessário a limitação de empenho e da movimentação financeira, em virtude de ser verificado que o comportamento da receita ordinária poderá afetar o cumprimento das metas de resultado primário, nominal e atingir as metas fiscais previstas nos Anexos referidos no artigo 2° desta Lei. A mesma será feita de forma proporcional ao montante dos recursos alocados para o atendimento de “outras despesas correntes”, “investimentos” e 'inversões financeiras" de cada Poder, do Ministério Público do Estado - MP, do Tribunal de Contas - TC e da Defensoria Pública do Estado - DPE.
 
@@ -753,8 +721,6 @@ III - as despesas fixas e obrigatórias com pessoal e encargos sociais.
 
 **§ 5°** O Chefe de cada Poder e Órgão, com base na comunicação de que trata o parágrafo anterior, publicará ato estabelecendo os montantes que cada Órgão do respectivo Poder terá como limite de movimentação e empenho.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 21/27
-
 **§ 6°** A distribuição a ser calculada pelo Poder Executivo deverá levar em consideração o percentual de participação no Orçamento do Estado de cada Poder, do Tribunal de Contas, do Ministério Público e da Defensoria Pública do Estado, excluindo-se, para fins de cálculo, os valores das dotações orçamentárias para despesa com precatórios judiciais.
 
 **Art. 59.** No caso de restabelecimento da receita prevista, ainda que parcial, a recomposição das dotações, cujos empenhos foram limitados dar-se-á de forma proporcional às reduções efetivadas, obedecendo ao estabelecido no artigo 9°, § 1° da Lei Complementar n° 101, de 2000.
@@ -789,8 +755,6 @@ título de transferências para Unidades Orçamentárias do orçamento fiscal e 
 
 **Art. 65.** Os Projetos de Lei relativos a Créditos Adicionais serão apresentados com o detalhamento estabelecido na Lei Orçamentária.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 22/27
-
 **Art. 66.** Ao Projeto de Lei Orçamentária não poderão ser evidenciadas emendas que:
 
 I - destinem recursos do Tesouro Estadual para Empresas Estatais não dependentes; e
@@ -818,8 +782,6 @@ II - destinem recursos do Tesouro Estadual para fundos, cujas leis de criação 
 anexo com o detalhamento dos atributos qualitativos e quantitativos, especificados no Plano Plurianual 2020/2023.
 
 ##### Seção V Das Emendas Parlamentares
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 23/27
 
 **Art. 70.** As Emendas individuais ao Projeto de Lei Orçamentária serão aprovadas no limite de 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida, prevista no projeto encaminhado pelo Poder Executivo.
 
@@ -861,8 +823,6 @@ IV - falta de razoabilidade do valor proposto, incompatibilidade do valor propos
 
 V - não aprovação do plano de trabalho;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 24/27
-
 VI - incompatibilidade do objeto da emenda com a finalidade do Programa ou da Ação Orçamentária emendada; e
 
 VII - outras razões de ordem técnica, devidamente justificadas.
@@ -897,8 +857,6 @@ VI - cópia da carta-consulta referente ao empréstimo ou instrumento similar, n
 
 #### CAPÍTULO XII DAS DISPOSIÇÕES FINAIS
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 25/27
-
 **Art. 77.** As metas previstas nos Anexos de Metas Fiscais desta Lei poderão ser ajustadas no Projeto da Lei Orçamentária Anual se verificadas, quando da sua elaboração, alterações dos parâmetros macroeconômicos utilizados na estimativa das receitas e despesas e do comportamento da execução orçamentária do exercício em curso.
 
 **Art. 78.** A SEPOG publicará em até 30 (trinta) dias após a publicação da Lei de Orçamento e com base nos limites nela fixados, o Quadro de Detalhamento de Despesas - QDD, especificando por Projetos e Atividades e Elementos de Despesas.
@@ -925,7 +883,7 @@ II - tendo como fonte o superavit financeiro, deverá ser comprovada a existênc
 
 emendas parlamentares.
 
-**§ 3°** Quando a abertura de crédito adicional suplementar indicar duas fontes, quais sejam, o superavit financeiro e a anulação total ou parcial de despesa com base no § 1° deste artigo, a mesma poderá ser realizada por meio de um único Decreto. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 26/27
+**§ 3°** Quando a abertura de crédito adicional suplementar indicar duas fontes, quais sejam, o superavit financeiro e a anulação total ou parcial de despesa com base no § 1° deste artigo, a mesma poderá ser realizada por meio de um único Decreto.
 
 **§ 4°** não incidirão no limite estabelecido no § 2° deste artigo, os créditos orçamentários com fundamento no § 1°, os consignados para despesa com pessoal e encargos patronais e os destinados às dotações para execução das despesas decorrentes de emendas parlamentares.
 
@@ -947,12 +905,6 @@ II - diretamente à Unidade Orçamentária, a qual pertence a ação orçamentá
 
 Palácio do Governo do Estado de Rondônia, em 15 de dezembro de 2020, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/12/2020, às 15:43, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/12/2020, às 15:43, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
-
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015103905 e o código CRC F1A2A852.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.156635/2020-15 SEI nº 0015103905
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 27/27

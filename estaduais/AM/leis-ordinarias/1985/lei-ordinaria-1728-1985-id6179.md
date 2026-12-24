@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.728, de 07 de novembro de 1985
 
-PODER LEGISLATIVO
-
 LEI Nº 1728 de 07/11/1985
 
 REAJUSTA os vencimentos, salário, soldos, proventos, representações e gratificações dos servidores públicos civis e militares e dá outras providências.

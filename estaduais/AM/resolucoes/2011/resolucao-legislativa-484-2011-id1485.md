@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução Legislativa nº 484, de 07 de abril de 2011
 
-PODER LEGISLATIVO
-
 RESOLUÇÃO LEGISLATIVA Nº 484/2011 de 07/04/2011
 
 Ementa: INSTITUI o Diário Oficial Eletrônico da Assembleia Legislativa do Estado do Amazonas (e-DOALEAM).

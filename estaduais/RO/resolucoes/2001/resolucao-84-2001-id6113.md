@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Resolução nº 84, de 31 de outubro de 2001
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 RESOLUÇÃO N° 084/01
 
 Altera o § 2° e suprime o § 3° do artigo 14 da Resolução n? 032, de 21 de agosto de 1990.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 807, de 01 de junho de 1999
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 807 , DE 01 DE JUNHO DE 1999.
 
 Denomina Delegado Américo Ferreira Abiorana, o prédio da Delegacia Regional de Polícia, em Guajará-Mirim.

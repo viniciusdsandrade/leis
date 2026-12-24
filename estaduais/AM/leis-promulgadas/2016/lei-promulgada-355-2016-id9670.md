@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 355, de 21 de dezembro de 2016
 
-Poder Legislativo Assembleia Legislativa do Estado do Amazonas
-
 LEI PROMULGADA N. 355, DE 21 DE DEZEMBRO DE 2016.
 
 FICAM obrigadas as empresas prestadoras de serviços em geral, no âmbito do Estado do Amazonas, a estender suas promoções de planos de serviços, à todos os clientes, sejam novos ou antigos já cadastrados.
@@ -33,5 +31,3 @@ LEI PROMULGADA:
 **Art. 4.º** Ficam autorizadas a editar normas para disciplinar as fiscalizações e as arrecadações das multas, as Secretarias de Estado da Fazenda - SEFAZ e órgãos de fiscalização do Governo do Estado do Amazonas, regularmente autorizados.
 
 **Art. 5.º** Esta Lei entra em vigor 120 (cento e vinte) dias da data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife), 3950, Parque Dez, CEP: 69.050-030, Manaus - Amazonas Fone: (+55) (092) 3183-4444, CNPJ: 04.530.820/0001-46 www.aleam.gov.br

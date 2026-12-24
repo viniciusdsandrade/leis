@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.964, de 01 de agosto de 2005
 
-PODER LEGISLATIVO
-
 LEI Nº 2964 de 01/08/2005
 
 CRIA o Festival Estadual da Cultura Amazonense e dá outras providências.

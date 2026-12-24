@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N° 2134, DE 23 DE JULHO DE 2009. Dispõe sobre a reserva de vagas para apenados no regime semi-aberto e egressos do sistema penitenciário nas contratações para prestação de serviços com fornecimento de mão-de-obra à Administração Pública do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 257, de 15 de dezembro de 1989
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N2 257 , DE 15 DE DEZEMBRO DE 1989.
 
 Autoriza o Poder Executivo a a\_l terar o Anexo IV da Lei n^ 241, de 27 de outubro de 1989.

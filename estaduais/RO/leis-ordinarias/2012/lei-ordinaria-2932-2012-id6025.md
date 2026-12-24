@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 2.932, de 20 de dezembro de 2012
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEI N. 2.932 ,DE20 DE DEZEMBRO DE 2012.
 
 Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de RS 8.302.000,00 em favor da unidade orçamentária Ministério Público do Estado de Rondônia - MP.

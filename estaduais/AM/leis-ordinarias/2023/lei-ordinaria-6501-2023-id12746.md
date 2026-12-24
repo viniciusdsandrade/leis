@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.501, de 11 de outubro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.501, DE 11 DE OUTUBRO DE 2023.
 
 DISPÕE sobre o atendimento psicológico prioritário às grávidas com diagnóstico pré-natal de fissura labiopalatina.
@@ -30,5 +28,3 @@ DECRETA:
 **Art. 2º** A prioridade prevista nesta Lei aplica-se também às puérperas de bebês com fissuras.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.785, de 12 de fevereiro de 2003
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 2785 de 12/02/2003
 
 AUTORIZA o Poder Executivo a contratar empréstimo externo com instituição financeira estrangeira e dá outras providências.
@@ -28,5 +26,3 @@ AUTORIZA o Poder Executivo a contratar empréstimo externo com instituição fin
 **Art. 4º** - O Poder Executivo consignará nos orçamentos anual e plurianual do Estado, durante os prazos que vierem a ser estabelecidos, dotações suficientes à amortização do principal e acessórios resultantes do empréstimo contratado com autorização desta Lei.
 
 **Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

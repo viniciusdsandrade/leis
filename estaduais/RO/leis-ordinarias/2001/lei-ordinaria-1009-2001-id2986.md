@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.009, de 28 de agosto de 2001
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
-
 LEI N° 1009, DE 28 DE AGOSTO DE 2001.
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro jeto de Lei que "Modifica dispositivo da Lei n° 749, de 04 de novembro de 1997, que estabelece normas para realização de concurso público no Estado de Rondônia".

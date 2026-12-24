@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDONIA
-
 DE JUNHO DE 1989.
 
 LEI N° , DE Altera, suprime e acrescenta dispositivos da Lei 223, de 27 de janeiro de 1989.

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA
-
-GOVERNADORIA
-
 LEI NQ 402 DE 02 DE JUNHO DE 1992.
 
 Revoga o inciso IX e o § 5Q, do art. 94, do Decreto-Lei nQ 09-A, de 09 de março de 1982, alterado pela Lei nQ 149, de 06 de março de 1987.

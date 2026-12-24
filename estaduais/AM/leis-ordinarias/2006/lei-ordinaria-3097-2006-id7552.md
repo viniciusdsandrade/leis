@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 3.097, de 27 de novembro de 2006
 
-PODER LEGISLATIVO
-
 LEI Nº 3097 de 27/11/2006
 
 REESTRUTURA o Sistema de Defesa Sanitária Vegetal no Estado do Amazonas e dá outras providências.

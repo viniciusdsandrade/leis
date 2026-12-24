@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 199 Disponibilização: 22/10/2024 Publicação: 22/10/2024
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.900, DE 22 DE OUTUBRO DE 2024. Autoriza o Poder Executivo a abrir crédito adicional suplementar por excesso de arrecadação, até o valor de R$ 1.513.251,43, em favor da unidade orçamentária Corpo de Bombeiros Militar - CBM.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -50,7 +48,3 @@ Código Especificação Tipo de Valor
 DEMAIS TRANSFERÊNCIAS DE 17599901 OUTRAS INSTITUIÇÕES A 1.703.0 1.244.336,00 PÚBLICAS - PRINCIPAL TRANSFERÊNCIAS DE OUTRAS 24510101 INSTITUIÇÕES PÚBLICAS - A 1.703.0 268.915,43 PRINCIPAL
 
 Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 22/10/2024, às 14:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0054047559 e o código CRC EADCAE21.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.006241/2024-41 SEI nº 0054047559

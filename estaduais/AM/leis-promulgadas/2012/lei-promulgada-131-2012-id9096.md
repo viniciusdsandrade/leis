@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 131, de 28 de setembro de 2012
 
-PODER LEGISLATIVO
-
 LEI PROMULGADA Nº 131 de 28/09/2012
 
 DISPÕE sobre a Identificação do Pessoal da Polícia Militar do Amazonas, e dá outras providências.

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 4.002, de 18 de fevereiro de 2014
 
-PODER LEGISLATIVO
-
 LEI Nº 4002 de 18/02/2014
 
 ALTERA, na forma que especifica, a Lei n. 3.510, de 21 de maio de 2010, que “INSTITUI o Plano de cargos, Carreiras e Remuneração dos servidores da Administração Direta, Fundações e Autarquias do Governo do Estado do Amazonas.” e estabelece outras providências.

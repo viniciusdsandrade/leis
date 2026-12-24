@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 587, de 06 de maio de 2015
 
-Assembléia Legislativa do Estado de Rondônia
-
 DECRETO LEGISLATIVO N° 587, DE 6 DE MAIO DE 2015.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Juiz Federal Dr. Dimis da Costa Braga.

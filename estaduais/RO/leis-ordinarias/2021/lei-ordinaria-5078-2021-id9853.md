@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 152 Disponibilização: 30/07/2021 Publicação: 29/07/2021
 
-GOVERNADORIA - CASA CIVIL
-
 LEI N° 5.078, DE 29 DE JULHO DE 2021. Institui o Estatuto da Pessoa com Câncer no Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -48,8 +46,6 @@ VI - transparência das informações dos órgãos e das entidades em seus proce
 VII - oferecimento de tratamento sistêmico referenciado em acordo com diretrizes preestabelecidas por órgãos públicos competentes;
 
 VIII - estímulo à conscientização, à educação e ao apoio familiar;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21686362&in… 1/6
 
 IX - ampliação da rede de atendimento de forma regionalizada e de sua infraestrutura;
 
@@ -97,8 +93,6 @@ III - obtenção de informações claras, completas, compreensíveis e precisas 
 
 IV - assistência social e jurídica;
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21686362&in… 2/6
-
 V - preservação do sigilo de toda e qualquer informação relativa à sua saúde;
 
 VI - prioridade;
@@ -139,7 +133,7 @@ IV - prioridade na tramitação dos processos judiciais e administrativos e no r
 
 **Art. 6°** O direito à saúde da pessoa com câncer será assegurado mediante a efetivação de políticas sociais públicas de modo a garantir seu bem-estar físico, psíquico, emocional e social no sentido da preservação ou recuperação de sua saúde.
 
-**Parágrafo único.** A atenção à saúde da pessoa com câncer será prestada com base nos princípios e nas diretrizes previstos na Constituição Federal e nas demais legislações vigentes. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21686362&in… 3/6
+**Parágrafo único.** A atenção à saúde da pessoa com câncer será prestada com base nos princípios e nas diretrizes previstos na Constituição Federal e nas demais legislações vigentes.
 
 **Art. 7°** O SUS, por meio dos seus serviços, próprios, conveniados ou contratados, deve assegurar a realização de exame mamográfico gratuito a todas as mulheres a partir dos 40 (quarenta) anos de idade.
 
@@ -174,8 +168,6 @@ II - garantia do acesso universal, igualitário e gratuito aos serviços de saú
 III - estabelecimento de normas técnicas e padrões de conduta a serem observados pelos serviços públicos e privados de saúde no atendimento da pessoa com câncer;
 
 IV - criação de uma rede de serviços de saúde regionalizada e hierarquizada em níveis de complexidade crescente, voltada ao atendimento da pessoa com câncer, incluindo serviços especializados no tratamento, na habilitação e na reabilitação;
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21686362&in… 4/6
 
 V - disseminação de práticas e estratégias de atendimento e de reabilitação baseadas na comunidade, a partir da atuação privilegiada dos agentes comunitários de saúde e das equipes de saúde da família;
 
@@ -213,8 +205,6 @@ XII - promoção de campanhas de conscientização a respeito de direitos e bene
 
 **§ 1°** Para efeitos desta Lei, entende-se por atendimento integral aquele realizado nos diversos níveis de complexidade e hierarquia, bem como nas diversas especialidades médicas, de acordo com as necessidades de saúde das pessoas com câncer, incluindo assistência médica e de fármacos, psicológica, odontológica e atendimentos especializados, inclusive atendimento e internação domiciliares.
 
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21686362&in… 5/6
-
 **§ 2°** O atendimento integral deverá garantir, ainda, tratamento adequado da dor, atendimento multidisciplinar e cuidados paliativos.
 
 **Art. 19.** A conscientização e o apoio às famílias das pessoas com câncer constituem compromissos fundamentais do Estado e fazem parte indispensáveis deste Estatuto.
@@ -228,9 +218,3 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 Palácio do Governo do Estado de Rondônia, em 29 de julho de 2021, 133° da República.
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2021, às 12:49, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019498343 e o código CRC FB76F7E3.
-
-Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.306389/2021-97 SEI nº 0019498343
-
-https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21686362&in… 6/6

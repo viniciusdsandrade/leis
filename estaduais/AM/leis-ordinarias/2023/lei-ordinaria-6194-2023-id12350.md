@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 6.194, de 03 de janeiro de 2023
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI Nº 6.194, DE 3 DE JANEIRO DE 2023.
 
 DISPÕE sobre a obrigatoriedade da publicação, em sítio eletrônico oficial, de informações detalhadas a respeito das renúncias fiscais no âmbito do Estado do Amazonas.
@@ -46,5 +44,3 @@ VII – a previsão do período de vigência das renúncias fiscais, incluindo o
 VIII – a demonstração do cumprimento das disposições do art. 14 da Lei Complementar Federal nº 101, de 4 de maio de 2000.
 
 **Art. 2º** Esta Lei entra em vigor após decorridos 180 (cento e oitenta) dias da data de sua publicação oficial.
-
-Av. Mário Ypiranga Monteiro, 3950 Parque 10 de Novembro, Manaus, Amazonas CEP 69.050-030

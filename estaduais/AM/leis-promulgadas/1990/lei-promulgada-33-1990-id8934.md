@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Promulgada nº 33, de 12 de julho de 1990
 
-PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
-
 LEI PROMULGADA Nº 33 de 12/07/1990
 
 VINCULA a manutenção dos Incentivos Fiscais concedidos pelo Governo às Empresas a permanência de empregados, e dá outras providências
@@ -28,5 +26,3 @@ LEI:
 Parágrafo Único - O incentivo será reduzido na mesma proporção percentual em que houver diminuição do número de empregados.
 
 **Art. 2º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

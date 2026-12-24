@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei ordinária nº 1.381, de 31 de agosto de 2004
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
-
 LEIN°1381,DE31 DE AGOSTO DE 2004.
 
 Declara de utilidade pública a Associação do Povo Indígena Zoró - Pangyjej.

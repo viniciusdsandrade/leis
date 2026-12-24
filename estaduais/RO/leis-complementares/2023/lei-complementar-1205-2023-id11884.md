@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 19/12/2023 Publicação: 18/12/2023
 
-GOVERNADORIA - CASA CIVIL
-
 LEI COMPLEMENTAR N° 1.205, DE 18 DE DEZEMBRO DE 2023. Concede reajuste de vencimentos a servidores da Secretaria de Estado da Justiça de Rondônia - SEJUS, altera e acresce Anexos à Lei Complementar n° 728, de 27 de agosto de 2013.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
@@ -54,7 +52,3 @@ ATAUX1 ESP 1.698,57 ATAUX1 1 1.276,17 ATAUX1 2 1.403,79 AUXILIAR DE DENTISTA ATA
 TABELA DE CARGO, GRUPO, CLASSE E VENCIMENTO CARGO GRUPO CLASSE 2024 2025 2026 OFICIAL 5.194,42 6.600,62 8.006,00 INSPETOR 3.967,59 4.284,14 4.600,50 POLICIAL PENAL ATIPEN COMISSÁRIO 3.573,56 3.744,33 3.915,00 AGENTE 3.093,93 3.099,47 3.105,00
 
 ”(NR) Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 18/12/2023, às 19:52, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
-
-A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0044555956 e o código CRC 19637941.
-
-Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0033.036367/2023-89 SEI nº 0044555956
