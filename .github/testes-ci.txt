@@ -112,6 +112,7 @@ test_rfb_acesso.py
 test_rfb_integralidade.py
 test_robots_txt.py
 test_rotulo_literal_ta.py
+test_salvador_ocr.py
 test_sapl_integralidade.py
 test_tabelas_nativas_ta.py
 test_texto_integral_federal.py

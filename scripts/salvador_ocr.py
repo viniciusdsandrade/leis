@@ -10,12 +10,14 @@ texto diz isso. Todos vão para o registro de pendências, no estado `texto_por_
 
     python3 -I scripts/salvador_ocr.py --pasta PASTA --ler      # faz as leituras que faltam (só no macOS)
     python3 -I scripts/salvador_ocr.py --pasta PASTA            # confere e conta
+    python3 -I scripts/salvador_ocr.py --pasta PASTA --gravar   # e grava os que ainda não estão no acervo
 
 `--pasta` tem os PDFs, o `manifesto.jsonl` (título, número, data, endereço e SHA-256 de cada edição) e as leituras, em `ocr/`."""
 import argparse
 import collections
 import concurrent.futures
 import datetime as dt
+import difflib
 import functools
 import gzip
 import hashlib
@@ -47,11 +49,13 @@ EPIGRAFE_NA_CAMADA = re.compile(r"(?m)^\W{0,3}(?:LEI(?: COMPLEMENTAR)?|DECRETO)\
 EPIGRAFE = re.compile(r"(?m)^\W{0,3}(LEI COMPLEMENTAR|LEI|DECRETO) +[NM][^\d\n]{0,5}(\d\d?\. \d{3}|\d[\d.,]{1,6})(?=\D|$)([^\n]*)")
 PREFEITO = re.compile(r"(?mi)^\W{0,3}(?:Vice-)?Prefeit[oa](?:,? em exerc[íi]cio)?\W{0,3}$")
 FECHO = re.compile(r"(?i)\bGABINETE D[OE] PREFEITO\b.{0,60}?\bem\b(.{8,60}?\d{4})")
-DATA = re.compile(r"(?i)(\d{1,2})\s?[ºo°ª]?\s*de\s*([a-zç]{4,9})\s*de\s*(20\d\d)")
+DATA = re.compile(r"(?i)(\d(?: ?\d)?)\s?[ºo°ª]?[\s.,_-]*de[\s.,_-]*(?:[Il|] )?([a-zç]{4,9})[\s.,_-]*de[\s.,_-]*(20\d\d)")
 MESES = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
 # em maiúsculas depois da assinatura, mas não é nome de gente
 NAO_E_NOME = re.compile(r"\b(?:CASA CIVIL|DECRETOS?|LEIS?|ANEXOS?|TABELAS?|QUADROS?|SECRETARIA|GABINETE|PORTARIAS?|RESOLU|ATOS?|PODER|EXTRATOS?|AVISOS?|CONSELHO|"
-                        r"REGULAMENTO|REGIMENTO|ESTATUTO|RETIFICA|ERRATA|MUNICIPAL|MUNIC[IÍ]PIO|EXERC[IÍ]CIO|OR[CÇ]AMENTO|PLANO)")
+                        r"REGULAMENTO|REGIMENTO|ESTATUTO|RETIFICA|ERRATA|MUNICIPAL|MUNIC[IÍ]PIO|EXERC[IÍ]CIO|OR[CÇ]AMENTO|PLANO|PREFEITURA|DI[ÁA]RIO OFICIAL|LOCALIZA|"
+                        r"INFRAESTRUTURA|DEFESA CIVIL|DESENVOLVIMENTO|URBANISMO|SECRET[ÁA]RI[AO])")
+CARGO_MAIUSCULO = re.compile(r"(?:SECRETÁRI[OA]|SECRETARIO|CHEFE D|PROCURADORA? |CONTROLADORA? |SUPERINTENDENTE )")
 TEM_ANEXO = re.compile(r"(?i)\banexos?\b[^.;]{0,40}\b(?:deste|desta|a este|a esta|do presente|da presente|ao presente|[àa] presente|que (?:a|o|com))|"
                        r"\b(?:constantes? d[oe]s?|na forma d[oe]s?|conforme|nos termos d[oe]s?) anexos?\b|\banexos? (?:[úu]nico|[IVX1l]{1,4})\b")
 SEM_ANEXO = "> O anexo deste ato não foi transcrito. Está na edição do Diário Oficial indicada na fonte.\n"
@@ -61,8 +65,9 @@ def data_por_extenso(texto):
     """A primeira data do trecho, em AAAA-MM-DD; o OCR pode ter errado uma letra do mês."""
     for m in DATA.finditer(texto):
         mes = mes_do_nome(m[2], aproximado=True)
-        if mes and 1 <= int(m[1]) <= 31:
-            return f"{m[3]}-{mes:02d}-{int(m[1]):02d}"
+        dia = int(m[1].replace(" ", ""))
+        if mes and 1 <= dia <= 31:
+            return f"{m[3]}-{mes:02d}-{dia:02d}"
     return None
 
 
@@ -99,33 +104,36 @@ def ler_pagina(pdf, n, tmp):
     return {"medidas": medidas, "leituras": leituras}
 
 
-def fica_aberto(pagina):
-    """Se o último ato que começa na página não chega nela à assinatura do prefeito; None quando nenhum começa."""
-    texto = "\n".join(c[-1] for _, peca in pagina["leituras"][0] for c in map(tuple, leitura_dupla._caixas(peca["t"])))
-    achados = list(EPIGRAFE.finditer(texto))
-    return not PREFEITO.search(texto, achados[-1].end() if achados else 0), bool(achados)
+DE_ATO = re.compile(r"(?i)D ?E ?C ?R ?E ?T ?A ?[:;.]|fa[çcg]o saber|anexo\s+ao\s+dec|prefeito\s+municipal\s+d[oe]\s+salvador|decretos (?:numerados|financeiros)")
+
+
+def paginas_de_atos(textos):
+    """As páginas em que a camada do PDF deixa ver um ato do prefeito, e as que ficam entre a primeira e a última delas, até 14 adiante: a
+    camada erra tanto que a epígrafe sozinha não basta."""
+    achadas = [n for n, texto in enumerate(textos, 1) if DE_ATO.search(texto) or EPIGRAFE_NA_CAMADA.search(texto)]
+    return sorted(set(achadas) | set(range(achadas[0], min(achadas[-1], achadas[0] + 14) + 1))) if achadas else []
 
 
 def ler_edicao(edicao, pasta):
-    """Lê as páginas em que começa uma lei ou decreto, e as seguintes até a assinatura do prefeito."""
+    """Lê as páginas de atos da edição que ainda não foram lidas; devolve quantas."""
     pdf, destino = os.path.join(pasta, edicao["titulo"] + ".pdf"), os.path.join(pasta, "ocr", edicao["titulo"] + ".json.gz")
-    if os.path.exists(destino) or not escaneada(pdf):
+    if not escaneada(pdf):
         return 0
-    textos, paginas = camada(pdf), {}
+    paginas = {}
+    if os.path.exists(destino):
+        with gzip.open(destino, "rt", encoding="utf-8") as f:
+            paginas = {int(n): p for n, p in json.load(f)["paginas"].items()}
+    faltam = [n for n in paginas_de_atos(camada(pdf)) if n not in paginas]
+    if not faltam and os.path.exists(destino):
+        return 0
     with tempfile.TemporaryDirectory() as tmp:
-        for n in (n for n, texto in enumerate(textos, 1) if EPIGRAFE_NA_CAMADA.search(texto)):
-            while n <= len(textos) and n not in paginas:
-                paginas[n] = ler_pagina(pdf, n, tmp)
-                aberto, comeca = fica_aberto(paginas[n])
-                # a página seguinte continua o ato se traz artigo ou assinatura: o anexo longo não se lê
-                if not aberto or not (comeca or re.search(r"(?m)^\W{0,3}Art", textos[n - 1])):
-                    break
-                n += 1
+        for n in faltam:
+            paginas[n] = ler_pagina(pdf, n, tmp)
     os.makedirs(os.path.dirname(destino), exist_ok=True)
     with gzip.open(destino + ".parte", "wt", encoding="utf-8") as f:
-        json.dump({"sha256": edicao["sha256"], "paginas": paginas}, f, ensure_ascii=False)
+        json.dump({"sha256": edicao["sha256"], "paginas": dict(sorted(paginas.items()))}, f, ensure_ascii=False)
     os.replace(destino + ".parte", destino)
-    return len(paginas)
+    return len(faltam)
 
 
 # --- o texto da edição ---
@@ -159,17 +167,26 @@ def e_cargo(texto):
 
 
 def assinaturas_em_texto(linhas):
-    """Os nomes, cada um com o seu cargo embaixo, mesmo quando há dois lado a lado."""
-    blocos = []  # [[(x, [nome, cargo])]] de cada fileira
+    """Os nomes, cada um com o seu cargo embaixo, mesmo quando há dois lado a lado, com as colunas fora da mesma altura."""
+    grupos = []  # [[(x, x1, [nome, cargo])]]: os nomes lado a lado
     for linha in linhas:
-        partes = pedacos(linha)
-        if e_nome(partes[0][1]):
-            blocos.append([(x, [t, ""]) for x, t in partes])
-        elif blocos:
-            for x, t in partes:
-                dono = max((b for b in blocos[-1] if b[0] <= x + 0.12), key=lambda b: b[0], default=blocos[-1][0])
-                dono[1][1] = f"{dono[1][1]} {t}".strip()
-    return "\n\n".join(p for bloco in blocos for _, par in bloco for p in par if p)
+        partes, lado_a_lado = [], bool(grupos) and len(grupos[-1]) > 1
+        for c in linha.caixas:
+            if partes and c.x - partes[-1][1] < (0.004 if lado_a_lado else 0.02) and not (e_nome(partes[-1][2]) and e_nome(c.texto)):
+                partes[-1][1:] = [c.x1, partes[-1][2] + " " + c.texto]
+            else:
+                partes.append([c.x, c.x1, c.texto])
+        for x, x1, bruto in partes:
+            texto = bruto.strip(" *_|")
+            if e_nome(texto):
+                if grupos and all((x > b or x1 < a) and not par[1] for a, b, par in grupos[-1]):
+                    grupos[-1].append((x, x1, [texto, ""]))
+                else:
+                    grupos.append([(x, x1, [texto, ""])])
+            elif grupos:
+                dono = min(grupos[-1], key=lambda g: abs(g[0] + g[1] - x - x1))
+                dono[2][1] = f"{dono[2][1]} {texto}".strip()
+    return "\n\n".join(p for grupo in grupos for _, _, par in sorted(grupo, key=lambda g: g[0]) for p in par if p)
 
 
 def texto_da_edicao(lida, textos, lexico):
@@ -202,8 +219,10 @@ def montar_texto(paginas):
                     primeiro = pedacos(linha)[0][1]
                     if len(votacao_ocr.chave(texto)) < 3:
                         continue
-                    if not re.match(r"PMS\b", texto) and (e_nome(primeiro) or blocos[-1][1] and e_cargo(primeiro)):
+                    if not re.match(r"PMS\b", texto) and (e_nome(primeiro) or blocos[-1][1] and (e_cargo(primeiro) or CARGO_MAIUSCULO.match(primeiro)
+                                                                                                 or antes and CARGO_MAIUSCULO.match(antes.texto) and len(texto) < 60)):
                         blocos[-1][1].append(linha)
+                        antes = linha
                         continue
                     assinam = False
                     blocos.append(("texto", []))
@@ -239,6 +258,14 @@ def montar_texto(paginas):
     return "\n\n".join(saida), tabelas
 
 
+def numero_de(especie, lido):
+    """O número da epígrafe, só com algarismos: "8.3171" (do "8.317/2012" mal lido) é 8317, "10.001" é 10001 e "059" é 59."""
+    algarismos, tamanho = re.sub(r"\D", "", lido), ESPECIES[especie][3]
+    if especie == "LEI" and re.match(r"\W*1\d[., ]+\d{3}(?!\d)", lido):
+        return algarismos
+    return algarismos.lstrip("0") if len(algarismos.lstrip("0")) == tamanho else algarismos[:tamanho]
+
+
 def atos(texto):
     """[(espécie, número, data da epígrafe, texto)] do texto da edição."""
     achadas = [m for m in EPIGRAFE.finditer(texto) if re.search(r"(?i)\bPREFEIT[OA]\b|\bC[ÂA]MARA\b", texto[m.end():m.end() + 1500])]
@@ -246,7 +273,7 @@ def atos(texto):
     for m, seguinte in zip(achadas, achadas[1:] + [None]):
         bloco = texto[m.start():seguinte.start() if seguinte else len(texto)]
         ato = re.sub(r"\A\W+", "", bloco)
-        lista.append((m[1], re.sub(r"\D", "", m[2])[:ESPECIES[m[1]][3]], data_por_extenso(m[3]), ato))
+        lista.append((m[1], numero_de(m[1], m[2]), data_por_extenso(m[3]), ato))
     return lista
 
 
@@ -293,11 +320,68 @@ def acertos(texto):
     texto = re.sub(r"\b([Nn])[°ª*](?=\s?\d)", r"\1º", texto)
     texto = re.sub(r"(?m)^(DECRETO|LEI|LEI COMPLEMENTAR) M[º°]", r"\1 Nº", texto)
     texto = re.sub(r"\b8os\b", "aos", texto)
+    texto = re.sub(r"(?i)\b(lei(?: complementar)?|decreto|processo|portaria) [an] ?[°º'’•\"*]+ ?(?=\d)", lambda m: f"{m[1]} {'Nº' if m[1].isupper() else 'nº'} ", texto)  # "Lei a' 7.980"
+    texto = re.sub(r"\b([Aa]rt(?:\.|igo) ?\d{1,2}) ?[°ª]", r"\1º", texto)
+    texto = re.sub(r"\bR[S5] ?(?=\d{1,3}(?:\.\d{3})*,\d\d)", "R$ ", texto)
+    texto = re.sub(r"(?<=\bde )[13-9]0(?=1[012]\b)", "20", texto)  # "1º de novembro de 3011"
+    texto = re.sub(r" (?=GABINETE D[OE] PREFEITO MUNICIPAL\b)", "\n\n", texto)
     texto = re.sub(r"(?<=[a-zà-ú,;] )0(?= [a-zà-ú]{3,})", "o", texto)
-    return romanos(texto)
+    texto = re.sub(r"(?m)(?<![\w|])[!|_\\]+(?=\s|$)|(?<=[\w,;:.])[!|]+(?=\s|$)|^[•·]\W*$", "", romanos(texto))  # sujeira da página
+    return re.sub(r"(?<=\S)[ \t]{2,}", " ", texto)
 
 
-ROTULO = re.compile(r"\W{0,6}(?:Art\.? ?[\dúÚ]|§ ?\d{1,2}[º°.]?(?! ?[,d]\w?)|Par[áa]grafo|[IVXLC]{1,6} ?[-–—.)]|[a-z] ?\)|\d{1,3} ?[-–—.)]|[•·|>#])")
+NUMERAIS = ("zero um hum dois tres quatro cinco seis sete oito nove dez onze doze treze quatorze quinze dezesseis dezessete dezoito dezenove").split()
+VALE = {**{n: i for i, n in enumerate(n for n in NUMERAIS if n != "hum")}, "hum": 1, "uma": 1, "catorze": 14, "cem": 100, "cento": 100,
+        **{n: 10 * i for i, n in enumerate("vinte trinta quarenta cinquenta sessenta setenta oitenta noventa".split(), 2)},
+        **{n: 100 * i for i, n in enumerate("duzentos trezentos quatrocentos quinhentos seiscentos setecentos oitocentos novecentos".split(), 2)}}
+GRANDES = {"mil": 1000, "milhao": 10 ** 6, "milhoes": 10 ** 6, "bilhao": 10 ** 9, "bilhoes": 10 ** 9}
+COM_ACENTO = {"tres": "três", "milhao": "milhão", "milhoes": "milhões", "bilhao": "bilhão", "bilhoes": "bilhões"}
+VALOR = re.compile(r"(R\$ ?)(\d[\d.]*,\d\d)( ?\()([^()]{6,220})(\))")
+
+
+def valor_do_extenso(palavras):
+    """O valor, em centavos, de ["oito", "milhões", "e", "vinte", "mil", "reais"]; None se alguma palavra não é de número."""
+    total = grupo = centavos = 0
+    for w in map(votacao_ocr.chave, palavras):
+        if w in VALE:
+            grupo += VALE[w]
+        elif w in GRANDES:
+            total, grupo = total + (grupo or 1) * GRANDES[w], 0
+        elif w in ("reais", "real"):
+            centavos, total, grupo = (total + grupo) * 100, 0, 0
+        elif w in ("centavos", "centavo"):
+            centavos, grupo = centavos + grupo, 0
+        elif w not in ("e", "de", ""):
+            return None
+    return centavos + (total + grupo) * 100
+
+
+def extensos_certos(texto):
+    """Os valores por extenso com as palavras de número que o OCR errou ("Oaze milhões") trocadas pela única parecida."""
+    def certo(m):
+        saida = []
+        for w in m[4].split():
+            k = votacao_ocr.chave(w)
+            if k and k not in VALE and k not in GRANDES and k not in ("e", "de", "reais", "real", "centavos", "centavo"):
+                perto = difflib.get_close_matches(k, [*VALE, *GRANDES, "reais", "centavos"], 1, 0.7) or (["e"] if len(k) == 1 else [])
+                if perto:
+                    novo = COM_ACENTO.get(perto[0], perto[0])
+                    w = (novo.capitalize() if w[:1].isupper() else novo) + (w[-1] if w[-1] in ",." else "")
+            saida.append(w)
+        return m[1] + m[2] + m[3] + " ".join(saida) + m[5]
+    return VALOR.sub(certo, texto)
+
+
+def valor_que_nao_bate(corpo):
+    """O primeiro valor em que os algarismos e o extenso dizem coisas diferentes, ou None."""
+    for m in VALOR.finditer(corpo):
+        dito = valor_do_extenso(m[4].split())
+        if dito is not None and dito != int(re.sub(r"\D", "", m[2])):
+            return m[0]
+    return None
+
+
+ROTULO = re.compile(r"\W{0,6}(?:Art\.? ?[\dúÚ]|§ ?\d{1,2}[º°.]?(?! ?[,d]\w?)|Par[áa]grafo|(?!CIVI[LS]\b)[IVXLC]{1,6} ?[-–—.)]|[a-z] ?\)|\d{1,3} ?[-–—.)]|[•·|>#])")
 
 
 def juntar_partidas(corpo):
@@ -316,17 +400,187 @@ def juntar_partidas(corpo):
     return "\n\n".join(saida)
 
 
-def para_md(ato, tabelas, digital=False):
+def alineas(corpo):
+    """As alíneas "f)" e "g)", que o OCR lê "1)" e "9)", quando vêm logo depois da "e)" e da "f)"."""
+    ps, antes = corpo.split("\n\n"), ""
+    for i, p in enumerate(ps):
+        m = re.match(r"([a-z1-9]) ?\) ", p)
+        if not m:
+            continue
+        letra = {("e", "1"): "f", ("f", "9"): "g"}.get((antes, m[1]), m[1])
+        ps[i], antes = letra + p[1:], letra
+    return "\n\n".join(ps)
+
+
+def para_md(ato, tabelas, digital=False, lexico=frozenset()):
     texto = separar_preambulo(ato) if digital else leiaute_ocr.rotulos_em_sequencia(leiaute_ocr.separar_artigos(separar_preambulo(acertos(ato))))
     corpo = juntar_partidas(comum.texto_pdf_para_md(texto, manter_numeros=True).strip())
+    corpo = re.sub(r"(?m)^([A-ZÀ-Ü]{3,}(?: [A-ZÀ-Ü]{2,})+)\n\n([A-ZÀ-Ü]{4,}) (?=Secret[áa]ri|Chefe )", r"\1 \2\n\n", corpo)  # o nome em duas linhas
     corpo = re.sub(r"(?<=\S) (?=Artigo \d{1,2} ?º ?[-–])", "\n\n", corpo)
     corpo = re.sub(r"(?m)^(Artigo (?:\d{1,3} ?[º°]?|[úÚ]nico)) ?[-–—.]* *(?=\S)", r"**\1** - ", corpo)
+    if not digital:
+        corpo = extensos_certos(re.sub(r"(?m)^\*\*(Art(?:igo|\.)) ?([1-9]) ?[°º.]*\*\*((?: ?[-–'’`ª.]+)*) ?",
+                                       lambda m: f"**{m[1]} {m[2]}º** " + ("- " if "-" in m[3] or "–" in m[3] else ""), corpo))  # "**Artigo 1** - '- Fica"
+        corpo = alineas(re.sub(r"(?m)^• (?=§|\*\*Art)", "", corpo))
+        corpo = "\n\n".join(p if "TABELA\u27e6" in p else pelo_modelo(p, frases_feitas(), lexico) for p in corpo.split("\n\n"))
     return leiaute_ocr.com_tabelas(corpo, tabelas).strip()
+
+
+# --- as frases de modelo ---
+
+ROTULO_MD = re.compile(r"\*\*[^*]{2,30}\*\*(?: ?[-–.]+)? *")
+
+
+@functools.lru_cache(None)
+def frases_feitas(raiz=RAIZ, vezes=4):
+    """[(chaves, palavras)] das frases que se repetem nos atos de 2012 lidos do texto digital, com os algarismos trocados por #. Os decretos
+    de crédito e de plano de aplicação são quase só isso."""
+    conta = collections.Counter()
+    for pasta in ("decretos", "leis-ordinarias"):
+        onde = os.path.join(raiz, ACERVO, pasta, "2012")
+        for nome in sorted(os.listdir(onde)) if os.path.isdir(onde) else ():
+            with open(os.path.join(onde, nome), encoding="utf-8") as f:
+                cabecalho, _, corpo = f.read().partition("\n---\n")
+            if 'extrator: "dom-salvador-v1"' in cabecalho:
+                conta.update(re.sub(r"\d", "#", ROTULO_MD.sub("", p, 1)) for p in corpo.split("\n\n")[2:] if "|" not in p and len(p) < 900)
+    prontas = [p.split() for p, n in conta.items() if n >= vezes]
+    return [([chave_do_modelo(w) for w in p], p) for p in prontas if len(p) >= 3]
+
+
+def chave_do_modelo(palavra):
+    """A palavra sem acento, caixa nem sinal, e o número com os algarismos trocados por #."""
+    return re.sub(r"\d", "#", palavra).strip(",.;:()") if re.search(r"[\d#]", palavra) else votacao_ocr.chave(palavra) or palavra
+
+
+def pelo_modelo(paragrafo, frases, lexico):
+    """O parágrafo do OCR com as palavras que não existem ("pablicação", "atribaições") trocadas pelas da frase de modelo mais parecida. A palavra
+    que existe fica, ainda que a frase traga outra ali: "28 de janeiro" não pode virar "28 de maio"."""
+    rotulo = ROTULO_MD.match(paragrafo)
+    rotulo = rotulo[0] if rotulo else ""
+    lidas = paragrafo[len(rotulo):].split()
+    chaves = [chave_do_modelo(w) for w in lidas]
+    if len(lidas) < 3:
+        return paragrafo
+    juntas, melhor, modelo = set(chaves), 0.0, None
+    for c, p in frases:
+        if len(juntas & set(c)) >= 0.35 * max(len(juntas), len(set(c))):
+            nota = votacao_ocr.parecidas(chaves, c)
+            if nota > melhor:
+                melhor, modelo = nota, (c, p)
+    if melhor < 0.6:
+        return paragrafo
+
+    def cercada(i, j):
+        """As duas palavras de cada lado são as do modelo."""
+        lados = [chaves[i + d] == modelo[0][j + d] for d in (-2, -1, 1, 2) if 0 <= i + d < len(chaves) and 0 <= j + d < len(modelo[0])]
+        return len(lados) >= 3 and all(lados)
+
+    def certa(i, j):
+        """A palavra `i` da leitura à vista da `j` do modelo."""
+        x, y = lidas[i], modelo[1][j]
+        a, b = votacao_ocr.chave(x), votacao_ocr.chave(y)
+        if FIXA.search(x) or FIXA.search(y) or a in MESES_SEM_ACENTO or b in MESES_SEM_ACENTO:
+            return x
+        if a == b:
+            return y if x.isupper() == y.isupper() else x
+        if a in lexico:  # "ao uso de suas atribuições", "na data de ana publicação"
+            return y if (a, b) in CONFUNDIDAS or len(a) <= 4 and len(b) <= 4 and not SIGLA.search(x) and cercada(i, j) else x
+        if SIGLA.search(x):  # "SEPLAG" não vira "SETAD"
+            return y if votacao_ocr.parecidas(a, b) >= 0.7 else x
+        return y if votacao_ocr.parecidas(a, b) >= 0.5 or len(a) <= 5 and b in PARTICULAS else x
+
+    saida = []
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, chaves, modelo[0], False).get_opcodes():
+        a, b = lidas[i1:i2], modelo[1][j1:j2]
+        if len(a) == len(b):
+            saida += map(certa, range(i1, i2), range(j1, j2))
+        elif (op == "replace" and len(b) < len(a) and not any(FIXA.search(w) or SIGLA.search(w) for w in a + b) and any(votacao_ocr.chave(w) not in lexico for w in a)
+              and votacao_ocr.parecidas("".join(chaves[i1:i2]), "".join(modelo[0][j1:j2])) >= 0.75):  # "Exe cução"
+            saida += b
+        else:
+            saida += [x for x in a if votacao_ocr.chave(x) or op != "delete"]  # sem as sujeiras: "|", ")", "'"
+    return rotulo + " ".join(saida)
+
+
+FIXA = re.compile(r"[\d#]|^\W*[IVXLC]{2,}\W*$")  # número, inclusive romano
+SIGLA = re.compile(r"[A-ZÀ-Ü]{2}")
+MESES_SEM_ACENTO = {votacao_ocr.chave(m) for m in MESES}
+CONFUNDIDAS = {("so", "no"), ("ana", "sua")}  # "so uso de suas atribuições", "na data de ana publicação"
+PARTICULAS = frozenset("a o as os e de da do das dos em no na nos nas ao aos à às que se sua seu suas seus por".split())
+E_CARGO = re.compile(r"(?i)(?:sub-?)?secret[áa]ri[oa]\b|chefe d|(?:vice-)?prefeit[oa]\b|procurador|controlador|superintendente|president|diretor|coordenador|assessor|"
+                     r"ouvidor|gestor|comandante")
+
+
+def pares_de_assinatura(ps):
+    """[(posição do nome, posição do cargo)] nos parágrafos do ato, do prefeito em diante."""
+    i = next((i for i, p in enumerate(ps) if PREFEITO.search(p)), len(ps))
+    return [(k, k + 1) for k in range(max(0, i - 1), len(ps) - 1) if e_nome(ps[k]) and not e_nome(ps[k + 1]) and len(ps[k + 1]) <= 110 and "|" not in ps[k + 1]]
+
+
+def assinaturas_certas(corpos, lexico):
+    """[(corpo, cargo que não se lê ou None)]: nomes e cargos na forma mais comum entre todos ("ABBEHUSEM", "Cbefe da Casa Civil"). Só muda
+    palavra que não existe; o cargo todo ilegível ("Cheio de Cana Chril") vira o que a mesma pessoa tem nos outros atos."""
+    textos, nomes, cargos = [corpo.split("\n\n") for corpo in corpos], collections.Counter(), collections.defaultdict(collections.Counter)
+    for ps in textos:
+        for n, c in pares_de_assinatura(ps):
+            nomes[ps[n]] += 1
+            cargos[ps[n]][ps[c]] += 1
+    comuns = [n for n, vezes in nomes.items() if vezes >= 8]
+    partes_de_nome = {w for n in comuns for w in n.split()}
+    todos = collections.Counter(c for por_nome in cargos.values() for c in por_nome.elements())
+    cargos_comuns = [c for c, vezes in todos.items() if vezes >= 8 and E_CARGO.match(c)]
+
+    def mais_parecido(lido, certos, minimo, trocavel):
+        """O de `certos` mais parecido com `lido` em que só mudam palavras de `trocavel`."""
+        def so_muda_a_ilegivel(c):
+            a, b = lido.split(), c.split()
+            return len(a) == len(b) and all(x == y or votacao_ocr.chave(x) == votacao_ocr.chave(y) or trocavel(x, y) for x, y in zip(a, b))
+        nota, certo = max(((votacao_ocr.parecidas(lido, c), c) for c in certos if so_muda_a_ilegivel(c)), default=(0, lido))
+        return certo if nota >= minimo else lido
+
+    def troca_no_cargo(x, y):
+        """"Case" por "Casa" e "resistência" por "Assistência", mas não "Saúde" por "Fazenda" nem "Secretária" por "Secretário"."""
+        a, b = votacao_ocr.chave(x), votacao_ocr.chave(y)
+        return a not in lexico or a in PARTICULAS and b in PARTICULAS or a[:-1] != b[:-1] and votacao_ocr.parecidas(a, b) >= 0.7
+
+    saida = []
+    for ps in textos:
+        ilegivel = None
+        for n, c in pares_de_assinatura(ps):
+            if ps[n] not in comuns:
+                ps[n] = mais_parecido(ps[n], comuns, 0.8, lambda x, y: x not in partes_de_nome)
+            if ps[c] not in cargos_comuns:
+                ps[c] = mais_parecido(ps[c], cargos_comuns, 0.7, troca_no_cargo)
+            if not E_CARGO.match(ps[c]):
+                do_nome = [k for k, vezes in cargos.get(ps[n], {}).items() if vezes >= 8 and votacao_ocr.parecidas(k, ps[c]) >= 0.55]
+                if len(do_nome) == 1:
+                    ps[c] = do_nome[0]
+                else:
+                    ilegivel = ps[c]
+        saida.append(("\n\n".join(ps), ilegivel))
+    return saida
+
+
+def fora_da_sequencia(aceitos):
+    """Os (espécie, número) longe dos números das edições vizinhas: a leitura errou um algarismo. `aceitos` é {(espécie, número): [(edição, data, corpo)]}."""
+    erradas = set()
+    for especie in ESPECIES:
+        pontos = sorted((v[0]["numero"], int(n), n) for (e, n), versoes in aceitos.items() if e == especie for v in versoes)
+        for edicao, valor, numero in pontos:
+            perto = sorted(b for a, b, _ in pontos if abs(a - edicao) <= 8)
+            versao = next(v for v in aceitos[especie, numero] if v[0]["numero"] == edicao)
+            if len(perto) >= 5 and abs(valor - perto[len(perto) // 2]) > 90 and not REPUBLICADO.search(versao[2][:1200]):
+                erradas.add((especie, numero))
+    return erradas
 
 
 def legivel(corpo, lexico):
     palavras = [p for p in map(votacao_ocr.chave, re.split(r"[\s/-]+", corpo)) if len(p) > 3 and not re.search(r"\d", p)]
     return sum(p in lexico for p in palavras) / max(1, len(palavras))
+
+
+# o decreto de um dispositivo só, sem "Art. 1º": "DECRETA: Fica aprovado o Regimento", "RESOLVE: Tornar sem efeito"
+SEM_ARTIGOS = r"(?:\bDECRETA:|\bR ?E ?S ?O ?L ?V ?E ?:?)\s+(?:1º )?(?:Fica|[A-Z][a-z]+[aei]r )"
 
 
 def falta_cargo(corpo):
@@ -337,7 +591,7 @@ def falta_cargo(corpo):
             break
         if e_nome(p):
             nomes += 1
-        elif e_cargo(p) or re.match(r"Secret[áa]ri[oa]\b|Chefe da|Procurador|Controlador|Superintendente|Presidente|Diretor", p):
+        elif e_cargo(p) or CARGO_MAIUSCULO.match(p) or re.match(r"Secret[áa]ri[oa]\b|Chefe da|Procurador|Controlador|Superintendente|Presidente|Diretor", p):
             cargos += 1
         else:
             break
@@ -346,7 +600,7 @@ def falta_cargo(corpo):
 
 def conferir(especie, numero, na_epigrafe, corpo, edicao, lexico):
     """(data do ato, motivo de reter)."""
-    if len(numero) != ESPECIES[especie][3]:
+    if len(numero) != ESPECIES[especie][3] and not (especie == "LEI" and re.fullmatch(r"10\d{3}", numero)):
         return None, "o número da epígrafe não se lê"
     fecho = FECHO.search(re.sub(r"\s+", " ", corpo))
     no_fecho = data_por_extenso(fecho[1]) if fecho else None
@@ -357,16 +611,26 @@ def conferir(especie, numero, na_epigrafe, corpo, edicao, lexico):
         return None, f"a epígrafe diz {na_epigrafe}, e o fecho, {no_fecho}"
     if not lexico and no_fecho and data > edicao["data"] >= no_fecho:
         data = no_fecho
+    if not lexico and no_fecho and data[:4] != no_fecho[:4] == edicao["data"][:4]:  # "24 de maio de 2012" na epígrafe e 2013 no fecho
+        data = no_fecho
     dias = (dt.date.fromisoformat(edicao["data"]) - dt.date.fromisoformat(data)).days
+    if lexico and not (na_epigrafe and no_fecho) and dias > 10:
+        return None, f"só se lê uma data, {data}, e ela está longe da edição, {edicao['data']}"
     if not (0 if lexico else -7) <= dias <= (45 if lexico or not REPUBLICADO.search(corpo[:1200]) else 1500):
         return None, f"a data {data} não combina com a da edição, {edicao['data']}"
-    if not re.search(r"(?m)^\*\*Art(?:\.|igo) ?(?:1(?!\d)|[úÚ]nico)", corpo):
+    if not re.search(r"(?m)^\*\*Art(?:\.|igo) ?(?:1(?!\d)|[úÚ]nico)", corpo) and (lexico or re.search(r"(?m)^\*\*Art", corpo) or not re.search(SEM_ARTIGOS, corpo)):
         return None, "sem o art. 1º"
     ausente = leiaute_ocr.artigo_ausente(corpo)
     if ausente:
         return None, f"o art. {ausente} não aparece"
     if not PREFEITO.search(corpo):
         return None, "sem a assinatura do prefeito"
+    if lexico and len(re.findall(r"(?m)^[OA] PREFEIT[OA] MUNICIPAL D", corpo)) > 1:
+        return None, "dois atos no mesmo texto"
+    if lexico and valor_que_nao_bate(corpo):
+        return None, "o valor em algarismos não é o por extenso"
+    if lexico and falta_cargo(corpo):
+        return None, "falta o cargo de uma assinatura"
     parte = legivel(corpo, lexico) if lexico else 1
     if parte < 0.92:
         return None, f"pouco legível: {parte:.0%} das palavras estão no léxico"
@@ -453,9 +717,33 @@ def da_edicao(edicao, pasta, lexico):
     texto, tabelas = texto_da_edicao(lida, camada(os.path.join(pasta, edicao["titulo"] + ".pdf")), lexico)
     saida = []
     for especie, numero, na_epigrafe, ato in atos(texto):
-        corpo = para_md(ato.split(FIM)[0], tabelas)
+        corpo = para_md(ato.split(FIM)[0], tabelas, lexico=lexico)
         saida.append((especie, numero, *conferir(especie, numero, na_epigrafe, corpo, edicao, lexico), corpo))
     return saida
+
+
+def epigrafe_limpa(corpo, chave, data):
+    """A epígrafe por extenso quando o OCR a deixou ilegível ("DECRETO N° \\_21.293 de\\_.2.de.002 de 2011 '"): o número e a data já foram conferidos."""
+    primeira, _, resto = corpo.partition("\n\n")
+    especie, numero = chave
+    colada = re.match(r"((?:DECRETO|LEI(?: COMPLEMENTAR)?) N.{3,60}?20\d\d)\b[\s.,'’\"\\_-]*(?=[A-ZÀ-Ü])(.+)", primeira, re.S)
+    if colada:
+        primeira, resto = colada[1], f"{colada[2]}\n\n{resto}"
+        corpo = f"{primeira}\n\n{resto}"
+    primeira = re.sub(r" de[ .,_\\'’-]+(?=\d)| de[.,_\\'’-]+ *(?=[a-zç])", " de ", re.sub(r"(?<=\d)[ .,_\\'’-]{2,}(?=de )", " ", primeira)).strip(" '\"’|")
+    corpo = f"{primeira}\n\n{resto}"
+    if re.match(r"DECRETO Nº \d\d\.\d{3},? de \d{1,2}º? de [a-zç]+ de \d{4}\.?$|LEI(?: COMPLEMENTAR)? Nº [\d.]+ ?/ ?\d{4}\.?$", primeira):
+        return corpo
+    com_ponto = f"{int(numero):,}".replace(",", ".") if len(numero) > 3 else numero
+    limpa = (f"DECRETO Nº {com_ponto} de {data[8:]} de {MESES[int(data[5:7]) - 1]} de {data[:4]}" if especie == "DECRETO" else f"{especie} Nº {com_ponto}/{data[:4]}")
+    return f"{limpa}\n\n{resto}" if len(primeira) < 75 else corpo
+
+
+def numeros_publicados(pasta):
+    achados = set()
+    for _, _, nomes in os.walk(os.path.join(RAIZ, ACERVO, pasta)):
+        achados |= {int(m[1]) for nome in nomes for m in [re.match(rf"{pasta}-(\d+)-", nome)] if m}
+    return achados
 
 
 def main(argv=None):
@@ -463,9 +751,11 @@ def main(argv=None):
     p.add_argument("--pasta", required=True)
     p.add_argument("--edicoes", help="só estas, pelo número, separadas por vírgula")
     p.add_argument("--ler", action="store_true")
+    p.add_argument("--ate", default="2012-05-17", help="a última edição escaneada")
     p.add_argument("--mostrar", action="store_true")
+    p.add_argument("--gravar", action="store_true")
     a = p.parse_args(argv)
-    edicoes = [e for e in manifesto(a.pasta) if not a.edicoes or str(e["numero"]) in a.edicoes.split(",")]
+    edicoes = [e for e in manifesto(a.pasta) if e["data"] <= a.ate and (not a.edicoes or str(e["numero"]) in a.edicoes.split(","))]
     if a.ler:
         paginas = 0
         with concurrent.futures.ProcessPoolExecutor(8) as ex:
@@ -474,9 +764,9 @@ def main(argv=None):
                 if i % 20 == 0 or i == len(edicoes):
                     print(dt.datetime.now().strftime("%H:%M:%S"), i, "de", len(edicoes), "edições;", paginas, "páginas lidas", flush=True)
         return
-    conta, motivos, falhas, aceitos = collections.Counter(), collections.Counter(), [], collections.defaultdict(list)
+    conta, motivos, falhas, aceitos, lexico = collections.Counter(), collections.Counter(), [], collections.defaultdict(list), lexico_da_cidade()
     with concurrent.futures.ProcessPoolExecutor(8) as ex:
-        for e, achados in zip(edicoes, ex.map(functools.partial(da_edicao, pasta=a.pasta, lexico=lexico_da_cidade()), edicoes)):
+        for e, achados in zip(edicoes, ex.map(functools.partial(da_edicao, pasta=a.pasta, lexico=lexico), edicoes)):
             if achados is None:
                 conta["edição sem leitura"] += 1
                 continue
@@ -492,6 +782,25 @@ def main(argv=None):
     print(dict(conta), len(aceitos), "atos distintos")
     for motivo, n in motivos.most_common():
         print(f"  {n:5d}  {motivo}")
+    publicados = {pasta: numeros_publicados(pasta) for pasta, *_ in ESPECIES.values()}
+    erradas = fora_da_sequencia(aceitos)
+    print(len(erradas), "com número fora da sequência:", *(n for _, n in sorted(erradas)))
+    for k in erradas:
+        falhas += [{"edicao": e["titulo"], "especie": k[0], "numero": k[1], "motivo": "o número não combina com os das edições vizinhas"} for e, _, _ in aceitos.pop(k)]
+    novos = {k: escolher_versao(v) for k, v in sorted(aceitos.items()) if int(k[1]) not in publicados[ESPECIES[k[0]][0]]}
+    for (k, (e, data, _)), (corpo, ilegivel) in zip(list(novos.items()), assinaturas_certas([v[2] for v in novos.values()], lexico)):
+        novos[k] = (e, data, epigrafe_limpa(corpo, k, data))
+        if ilegivel:
+            print("cargo ilegível", e["titulo"], *k, ilegivel)
+            falhas.append({"edicao": e["titulo"], "especie": k[0], "numero": k[1], "motivo": "o cargo de uma assinatura não se lê"})
+            del novos[k], aceitos[k]
+    print(len(novos), "ainda não estão no acervo")
+    if a.gravar:
+        gravar([(e, *documento(e, *k, data, corpo)) for k, (e, data, corpo) in novos.items()], f"scripts/salvador_ocr.py, {dt.date.today().isoformat()}",
+               "texto_por_ocr_sem_revisao", "O Diário desta data é uma imagem: o texto saiu do OCR, conferido por regras, sem revisão humana.")
+        falhas = [f for f in falhas if (f["especie"], f["numero"]) not in aceitos and int(f["numero"] or 0) not in publicados[ESPECIES[f["especie"]][0]]]
+        with open(os.path.join(RAIZ, ACERVO, "_falhas-ocr.jsonl"), "w", encoding="utf-8") as f:
+            f.write("".join(json.dumps(x, ensure_ascii=False, sort_keys=True) + "\n" for x in falhas))
 
 
 if __name__ == "__main__":

@@ -674,7 +674,7 @@ def frase_cortada(corpo):
         if este.startswith("|"):
             depois_da_tabela = True
             continue
-        if (prosa and re.match(r"(?!considerando|cdf|crf)[a-zà-ú]{2,}[ ,]", este) and not re.search(r"[;:–-]$", prosa)
+        if (prosa and re.match(r"(?!considerando|cdf|crf|secret[áa]ri[oa] )[a-zà-ú]{2,}[ ,]", este) and not re.search(r"[;:–-]$", prosa)
                 and (not depois_da_tabela or len(prosa) > 80 and not re.search(r"[.)]$", prosa))):  # senão, é o resto de uma célula
             return este[:60]
         prosa, depois_da_tabela = este, False
@@ -709,11 +709,15 @@ CARGO = r"(?:Secret[áa]ri[oa]|Chefe da|Procurador|Controlador|Superintendente|P
 
 
 def em_markdown(ato, tabelas, quadros):
-    ato = re.sub(r"(?m)(?:\n\s*)+^\W{0,3}(?:DECRETOS|LEIS)(?: (?:NUMERADOS|SIMPLES|FINANCEIROS))?\s*\Z", "", ato)  # o título da seção seguinte
+    linhas = ato.rstrip().split("\n")
+    while linhas and (not linhas[-1].strip() or re.fullmatch(r"\W{0,3}(?:DECRETOS|LEIS)(?: (?:NUMERADOS|SIMPLES|FINANCEIROS))?\s*", linhas[-1])):
+        linhas.pop()  # o título da seção seguinte
+    ato = "\n".join(linhas)
     ato = re.sub(r"(?m)^(Art\.? ?\d{1,3})(?=[AO] [a-zà-ú])", r"\1 ", ato.replace(MARCA_DO_TITULO, ""))  # "Art.16A apresentação"
     ato = re.sub(r"(?m)^Art (?=\d)", "Art. ", re.sub(r"\s*\bD ?E ?C ?R ?E ?T ?A ?:\s*", "\n\nDECRETA:\n\n", ato, count=1))
     ato = re.sub(r"(?m)^(ANEXO AO DECRETO N\S+ [\d.]+ ?/ ?\d{4}) (?=PLANO DE APLICAÇÃO)", r"\1\n\n", ato)
     corpo = salvador_ocr.para_md(ato, tabelas, digital=True)
+    corpo = re.sub(r"(?m)^(Art?i?[.,;]? ?\.?\d{1,3} ?[ºª°]?) ?(?=[-–A-ZÀ-Ú])", r"**\1** ", corpo)  # "Ar. 1º Fica", "Art, 1º Fica" e "Art. 1ºFica"
     corpo = re.sub(r"\n\no\n\n\*\*Art\. ?(\d)\*\*|(?<=\n)\*\*Art\. ?(\d)\*\* o(?= [A-Z])", lambda m: ("\n\n" if m[1] else "") + f"**Art. {m[1] or m[2]}º**", corpo)  # o "º" escrito como letra
     corpo = re.sub(rf"(?m)^({CARGO}[^\n]*[a-zà-ú]) (Decreto n[º°] ?[\d.]+ ?/ ?\d{{4}}|A ?N ?E ?X ?O|PMS - Prefeitura[^\n]*)$", r"\1\n\n\2", corpo)
     while True:  # "Chefe da Casa Civil OSCIMAR ALVES TORRES Secretário Municipal"
