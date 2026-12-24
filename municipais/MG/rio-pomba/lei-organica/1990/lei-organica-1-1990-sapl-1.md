@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ; trechos tachados iden
 fonte: "https://sapl.riopomba.mg.leg.br/norma/1"
 fonte_texto: "https://sapl.riopomba.mg.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_ate_emenda_no_13.pdf"
 sha256_fonte: "426916b4bb8132ce16f7cd96aab989412074a73bd54bb033a58ce8235b747341"
-sha256_texto: "10b5a5df186630ad63ae7a3576c3d59d5aaeb00420a6da7a070ea00095a5a85f"
+sha256_texto: "6f73e2571fddd2c09fc461577fc84d35f7fec50e7f423f71b3aa88d493c1ba7e"
 baixado_em: "2026-10-16"
 ---
 
@@ -1965,15 +1965,11 @@ parágrafo único do seu art. 23: “Art. 23 omissis
 
 **Parágrafo único** - Os Vereadores não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as testemunhas que lhes confiarem ou delas receberem informações.”
 
-**Art. 3º** A Lei Orgânica Municipal passa a vigorar com a seguinte redação no
-
-**§ 1º** do seu art. 38: “Art. 38 omissis [...]
+**Art. 3º** A Lei Orgânica Municipal passa a vigorar com a seguinte redação no § 1º do seu art. 38: “Art. 38 omissis [...]
 
 **§ 1º** A proposta será discutida e votada em dois turnos, considerando-se aprovada se obtiver, em ambos, o voto de 2/3 (dois terços) dos membros da Câmara.”
 
-**Art. 4º** A Lei Orgânica Municipal passa a vigorar com a seguinte redação no
-
-**§ 4º** do seu art. 44: “Art. 44 omissis [...]
+**Art. 4º** A Lei Orgânica Municipal passa a vigorar com a seguinte redação no § 4º do seu art. 44: “Art. 44 omissis [...]
 
 **§ 4º** O veto será apreciado em única discussão, em votação pública, no prazo de trinta dias a contar do seu recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos Vereadores.”
 

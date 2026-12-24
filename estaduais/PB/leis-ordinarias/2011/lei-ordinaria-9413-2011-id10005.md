@@ -151,9 +151,7 @@ V - a possibilidade. de entrevistar pessoas privadas de 1iberdade ou qualquer ou
 
 VI - a escolha dos locais a visitar e das pessoas a serem entrevistadas, podendo, inclusive, fazer registros utilizando-se de recursos audiovisuais, respeitada a intimidade das pessoas envolvidre
 
-VII - a possibilidade de solicitar a realização de perícias, em consonância com diretrizes do Protocolo de Istambul e com o
-
-**Art. 159** do Código de Processo Penal.
+VII - a possibilidade de solicitar a realização de perícias, em consonância com diretrizes do Protocolo de Istambul e com o Art. 159 do Código de Processo Penal.
 
 **§ 1º** As informações obtidas pelo Mecanismo Estadual de Prevenção e Combate à Tortura da Paraíba-MEPCT/PB serão tratadas com reserva, devendo a publicação de qualquer dado pessoal ser precedida do consentimento expresso do individuo em questão.
 

@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cambuquira.mg.leg.br/norma/11"
 fonte_texto: "https://sapl.cambuquira.mg.leg.br/media/sapl/public/normajuridica/1990/11/lei_organica_municipal_2026_final_publicada.pdf"
 sha256_fonte: "b113028a44c71b79055f308961b044f14236deae1f6eac39b2b603318d7550e7"
-sha256_texto: "2de5662d19ba624c7db80f50b2da53d87e7aecbdd0cd321cf1a987ed30d549d3"
+sha256_texto: "3141e30da15356749be042258526b3b752aa42693359b726bc491f19175c8de8"
 baixado_em: "2026-10-15"
 ---
 
@@ -1800,9 +1800,7 @@ Federal. (Adicionado conforme emenda n° 23, de 26/10/22).
 
 **§ 3º** - É obrigatória a execução orçamentária e financeira das programações oriundas de emendas individuais, em montante correspondente ao limite a que se refere o § 1º deste artigo, conforme os critérios para a execução equitativa da programação definidos na lei complementar prevista no § 9º do art. 165 da Constituição Federal, observado o disposto no § 9º-A do art. 166. (Alterado conforme emenda n° 25, de 21/02/24).
 
-**§ 4º** - As programações orçamentárias previstas no
-
-**§ 1º** deste artigo não serão de execução obrigatória nos casos dos impedimentos de ordem técnica. (Adicionado conforme emenda n° 23, de 26/10/22).
+**§ 4º** - As programações orçamentárias previstas no § 1º deste artigo não serão de execução obrigatória nos casos dos impedimentos de ordem técnica. (Adicionado conforme emenda n° 23, de 26/10/22).
 
 **§ 5º** - Quando o Município for o destinatário de transferências obrigatórias da União, para a execução de programação de emendas parlamentares, estas não integrarão a base de cálculos da receita corrente liquida para fins de aplicação dos limites de despesas de pessoal
 

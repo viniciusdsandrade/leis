@@ -28,9 +28,7 @@ O PREFEITO MUNICIPAL, no uso das atribuições que lhe são conferidas pela Lei 
 
 Art. 1º Fica instituído o benefício do vale-alimentação no âmbito da administração do Poder Executivo Municipal de Fagundes Varela, destinado aos servidores efetivos ativos, contratados, ocupantes de cargo emcomissão, conselheiros tutelares e aos Secretários Municipais, de participação facultativa, na razão de 01 (um) vale por dia útil do mês.
 
-§1º O benefício previsto por esta Lei será concedido uma única vez por mês na seguinte proporção: para cargos com carga horária de até 22 horas semanais em 50% do valor e para cargos com carga horária acima de 22 horas semanais em 100% do valor total estabelecido no
-
-Artigo 5º desta Lei.
+§1º O benefício previsto por esta Lei será concedido uma única vez por mês na seguinte proporção: para cargos com carga horária de até 22 horas semanais em 50% do valor e para cargos com carga horária acima de 22 horas semanais em 100% do valor total estabelecido no Artigo 5º desta Lei.
 
 §2º Para fins desta Lei, consideram-se 22 (vinte e dois) o número de dias úteis de cada mês.
 

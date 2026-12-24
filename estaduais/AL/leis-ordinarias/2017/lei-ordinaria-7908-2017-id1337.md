@@ -147,9 +147,7 @@ c) amortização da dívida.
 
 **§ 2º** As ações, agrupadas por unidade orçamentária, compreendem atividades, projetos e operações especiais.
 
-**§ 3º** As ações orçamentárias dos Orçamentos Fiscal e da Seguridade Social, citadas no
-
-**§ 1º** deste artigo, de acordo com a finalidade do gasto, serão classificadas como:
+**§ 3º** As ações orçamentárias dos Orçamentos Fiscal e da Seguridade Social, citadas no § 1º deste artigo, de acordo com a finalidade do gasto, serão classificadas como:
 
 I – atividades de pessoal e encargos sociais;
 

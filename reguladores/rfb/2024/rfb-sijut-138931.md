@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138931
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138931/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138931"
-sha256_texto: "2142cfe888abaf7423b875ed337a750ae91cd42ed33ed2b21064b54f3de6a249"
+sha256_texto: "78b0e2e199d66993040f7d9f0bc3052cee7c31fbb538784b48983c50246abb3a"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 176, de 24 de junho de 2024
@@ -224,9 +224,7 @@ alíquotas[4] idênticas àquelas sugeridas no voto do Ministro Fux, esbarrando,
 
 23. Em resposta, a CAT emitiu a seguinte manifestação (Parecer SEI nº 116/2023/MF): 43. Por fim, relativamente à alíquota tributária que deve ser adotada pela Receita Federal do Brasil em relação aos substitutos tributários a que se refere o §1º, incisos III e V, do art. 65 da Lei nº 11.196, de 2005, diante do julgamento da ADI nº 4254, há necessidade de previsão das novas alíquotas aplicáveis e que tenham percentuais inferiores aos da Lei n. 10.485/2002, para que seja obedecida a decisão do STF. Isso porque, conforme foi afirmado no item 27 da Nota Cosit/Sutri/RFB nº 248, como as alíquotas padrões dispostas no
 
-art. 2º da Lei n. 10.637/2002 e no art. 2º da Lei n. 10.833/2003 não são aplicáveis aos produtos a que fazem referência esses incisos do
-
-§1º, do art. 65 da Lei n. 11.196/2005, por força do disposto nos artigos 2º, §1º, III, das Leis nºs 10.637/2002 e 10.833/2003, há necessidade de previsão das novas alíquotas aplicáveis e que tenham percentuais inferiores aos da Lei n. 10.485/2002, cumprindo-se a decisão do STF.
+art. 2º da Lei n. 10.637/2002 e no art. 2º da Lei n. 10.833/2003 não são aplicáveis aos produtos a que fazem referência esses incisos do §1º, do art. 65 da Lei n. 11.196/2005, por força do disposto nos artigos 2º, §1º, III, das Leis nºs 10.637/2002 e 10.833/2003, há necessidade de previsão das novas alíquotas aplicáveis e que tenham percentuais inferiores aos da Lei n. 10.485/2002, cumprindo-se a decisão do STF.
 
 24. Diante do cenário de ausência de alíquota aplicável e até que sobrevenha
 

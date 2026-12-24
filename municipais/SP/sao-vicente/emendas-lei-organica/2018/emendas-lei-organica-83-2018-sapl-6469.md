@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saovicente.sp.leg.br/norma/6469"
 fonte_texto: "https://sapl.saovicente.sp.leg.br/media/sapl/public/normajuridica/2018/6469/emenda_83.pdf"
 sha256_fonte: "e30b2858a296d3ab6429a59eb5fe22da2087ad83459b70d0f40789ad27ed0672"
-sha256_texto: "0413d6df2a65dde32f80daef962bc60a412b0a174e7c0e40fb377e145f0dd2d6"
+sha256_texto: "87029b9837943fec7f53b5397c43ac523f94c9787704f40a4b18f7ff927c739c"
 baixado_em: "2026-10-15"
 ---
 
@@ -51,9 +51,7 @@ III - até 30 (trinta) dias após o prazo previsto no inciso II, o Poder Executi
 
 V - se, até 30 (trinta) dias após o término do prazo previsto no inciso III, a Câmara de Vereadores não deliberar sobre o projeto, o remanejamento será por ato do Poder Executivo, nos termos previstos na lei orçamentária, deixando de ser obrigatória a execução.
 
-**§ 10** - Para fins de cumprimento da execução financeira prevista no
-
-**§ 8.º** deste artigo, poderão ser consideradas as despesas inscritas em restos a pagar, até o limite de 0,6% (seis décimos por cento) da receita corrente líquida realizada no exercício anterior.
+**§ 10** - Para fins de cumprimento da execução financeira prevista no § 8.º deste artigo, poderão ser consideradas as despesas inscritas em restos a pagar, até o limite de 0,6% (seis décimos por cento) da receita corrente líquida realizada no exercício anterior.
 
 **§ 11** - Se for verificado que a reestimativa da receita e da despesa poderá resultar no não cumprimento da meta de resultado fiscal estabelecida na
 

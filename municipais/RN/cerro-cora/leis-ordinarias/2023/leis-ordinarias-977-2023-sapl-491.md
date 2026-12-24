@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cerrocora.rn.leg.br/norma/491"
 fonte_texto: "https://sapl.cerrocora.rn.leg.br/media/sapl/public/normajuridica/2023/491/lei_municipal_977.2023.pdf"
 sha256_fonte: "872f560913ee76ff17b88daf1b8658a1a68f34363798445894dcb134bf9cebd3"
-sha256_texto: "3854f52723281998df8699739c188839109f117e0488d9a7ad8e21cc8e236ee8"
+sha256_texto: "610a4d028c2bc6483bd90c4ba398bf78a81f0a36537f974e6fd72a6d749bd2d0"
 baixado_em: "2026-10-16"
 ---
 
@@ -129,9 +129,7 @@ V - avocar, quando necessário, controle das ações de execução da política 
 
 VI - propor aos poderes constituídos modificações nas estruturas dos órgãos governamentais diretamente ligados à promoção, proteção e defesa de crianças e adolescentes;
 
-VII - deliberar sobre a conveniência e oportunidade de implementação dos programas e serviços a que se referem o
-
-Art. 2º, desta Lei, bem como sobre a criação de entidades governamentais ou a realização de consórcio intermunicipal regionalizado de atendimento;
+VII - deliberar sobre a conveniência e oportunidade de implementação dos programas e serviços a que se referem o Art. 2º, desta Lei, bem como sobre a criação de entidades governamentais ou a realização de consórcio intermunicipal regionalizado de atendimento;
 
 VIII - proceder a inscrição dos programas de entidades governamentais e não governamentais, especificando os regimes de atendimento, na forma da Lei Federal n. 8.069/1990 mantendo o registro e suas alterações, do que será comunicado o Conselho Tutelar e à Autoridade Judiciária.
 

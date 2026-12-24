@@ -187,9 +187,7 @@ IV - sistema de esgotamento sanitário;
 
 V - sistema de drenagem pluvial.
 
-**§ 2º** Poderão ser estabelecidas como urbanas as áreas que, apesar de não atenderem à exigência do
-
-**§ 1º** deste artigo, estejam ocupadas, até a publicação desta lei, com aglomerado subnormal de habitações dispostas de forma desordenada e densa.
+**§ 2º** Poderão ser estabelecidas como urbanas as áreas que, apesar de não atenderem à exigência do § 1º deste artigo, estejam ocupadas, até a publicação desta lei, com aglomerado subnormal de habitações dispostas de forma desordenada e densa.
 
 **Art. 17.** A expansão urbana corresponderá aos acréscimos de superfície necessários para abrigar o aumento de população e de suas atividades, no período e segundo as diretrizes de ocupação definidos no plano diretor ou nas diretrizes gerais de ocupação do território.
 

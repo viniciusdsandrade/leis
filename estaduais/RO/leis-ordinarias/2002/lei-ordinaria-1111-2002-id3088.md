@@ -61,9 +61,7 @@ p , § 4o - Às contratações previstas no parágrafo anterior não se aplica o
 
 § 2o O empregador, respeitada a legislação trabalhista e na forma do regulamento, poderá, manten do o posto do trabalho, substituir o jovem contratado no âmbito do Programa.
 
-§ 3o A empresa que reduzir o niúmero de postos de trabalho e/ou descumprir os direitos previstos no
-
-§ 5o do artigo 4o desta Lei durante ^sua participação futura, deverá devolver ao Estado, na forma do regu lamento, os valores recebraosT
+§ 3o A empresa que reduzir o niúmero de postos de trabalho e/ou descumprir os direitos previstos no § 5o do artigo 4o desta Lei durante ^sua participação futura, deverá devolver ao Estado, na forma do regu lamento, os valores recebraosT
 
 § 4o As empresas e os proprietários de áreas rurais referidas no caput deste artigo deverão declarar regularidade das suas obrigações fiscais, trabalhistas e previdenciárias nos âmbitos estadual e federal.
 

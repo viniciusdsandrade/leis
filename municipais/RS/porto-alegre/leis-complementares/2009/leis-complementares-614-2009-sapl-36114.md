@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1065569083/200
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/36114"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2009/36114/lei_complementar_no_614.docx"
 sha256_fonte: "331235585b70dcee4cf2d4e5e1e0107182260cf54824d33ec1b33423f88b47c1"
-sha256_texto: "a97128b050a7babeab1482c8835eed3cd2c9580098c307ac1a8075108abc82f1"
+sha256_texto: "7c378ef3ce1f0cc3d85914de763fb58a6287df0d68656f2de43281138c0590ca"
 baixado_em: "2026-12-07"
 ---
 
@@ -139,9 +139,7 @@ condicionada ao cumprimento do disposto no “caput” do art. 4º desta Lei Com
 
 **§ 2º** Decorrido o prazo estabelecido no § 1º do art. 4º desta Lei Complementar, sem o cumprimento dos procedimentos de responsabilidade do Executivo
 
-Municipal, esta Lei Complementar passa a viger com a derrogação do art. 4º e do
-
-**§ 1º** deste artigo.
+Municipal, esta Lei Complementar passa a viger com a derrogação do art. 4º e do § 1º deste artigo.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 30 de abril de 2009.
 

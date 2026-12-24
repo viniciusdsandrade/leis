@@ -407,9 +407,7 @@ t) complementação do Estado ao FUNDEF.
 
 • ESTADO DA. PA.BAÍBA.
 
-**Art. 40** - O relatório da execução orçamentária a que se refere o
-
-§ 3º, do art. 166, da Constituição do Estado, terá a forma e a apresentação discriminadas no § 1°, do art. 8°, desta Lei, com relação à despesa e, no que couber, com a forma e detalhamento da lei orçamentária, no que se refere à receita.
+**Art. 40** - O relatório da execução orçamentária a que se refere o § 3º, do art. 166, da Constituição do Estado, terá a forma e a apresentação discriminadas no § 1°, do art. 8°, desta Lei, com relação à despesa e, no que couber, com a forma e detalhamento da lei orçamentária, no que se refere à receita.
 
 **Parágrafo único.** O Poder Executivo deverá prever, na Lei Orçamentária Anual para o ano 2001, os recursos necessários para viabilizar a publicação do relatório, referido no "caput" deste artigo, via internet ainda no próximo exercício, de forma que possibilite o acesso da sociedade civil paraibana às informações sobre os gastos e receitas de todos os poderes que compõem a Administração Pública Estadual.
 

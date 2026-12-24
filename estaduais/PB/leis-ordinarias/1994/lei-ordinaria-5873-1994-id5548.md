@@ -71,9 +71,7 @@ Fl.03
 
 título, após a publicação da Lei no 5.391, de 22 de fevereiro de 1991, não comporão o quadro de servidores da orquestra.
 
-§ lO - Os servidores egressos da Orquestra Sinfônica Jovem comporão o Grupo Atividades Artísticas, no cargo de Musico Substituto, sem perceberem a representação de que trata o
-
-**§ 40** do art. 20, podendo serem promovidos na forma do Plano de Car gos e Carreiras do Estado.
+§ lO - Os servidores egressos da Orquestra Sinfônica Jovem comporão o Grupo Atividades Artísticas, no cargo de Musico Substituto, sem perceberem a representação de que trata o § 40 do art. 20, podendo serem promovidos na forma do Plano de Car gos e Carreiras do Estado.
 
 **§ 20** Os servidores cuja situação não se acomode as disposições desta lei serão lotados na Secretaria da Administração.
 

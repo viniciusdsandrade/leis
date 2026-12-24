@@ -185,9 +185,7 @@ Art. 9º O Município, através de recursos próprios ou de repasses de outros e
 
 § 2º No caso da transferência de recursos de que trata o caput, os recursos financeiros serão liberados mediante depósito em contas correntes específicas abertas e mantidas exclusivamente para este fim.
 
-§ 3º Sem prejuízo da fiscalização de competência dos órgãos de controle interno e externo, a A Secretaria Municipal de Esporte, Juventude, Turismo, Cultura e Lazer de Mirandiba ou outro órgão gestor de cultura equivalente, regulamentará as regras de cumprimento do Termo de Compromisso Cultural de que trata este artigo e de prestação de contas simplificada conforme estabelecido no
-
-§1º do art. 8º desta Lei.
+§ 3º Sem prejuízo da fiscalização de competência dos órgãos de controle interno e externo, a A Secretaria Municipal de Esporte, Juventude, Turismo, Cultura e Lazer de Mirandiba ou outro órgão gestor de cultura equivalente, regulamentará as regras de cumprimento do Termo de Compromisso Cultural de que trata este artigo e de prestação de contas simplificada conforme estabelecido no §1º do art. 8º desta Lei.
 
 Art. 10. Esta Lei entra em vigor na data de sua publicação.
 

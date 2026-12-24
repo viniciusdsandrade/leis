@@ -19,9 +19,7 @@ LEI N° 612 DE 1995. Dispõe sobre a Lei de Diretrizes Orçamentárias para o ex
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: CAPITULO Das Disposições Preliminares
 
-**Art. 1º** - Em cumprimento ao disposto no
-
-Art. 134, da Constituição Estadual, esta Lei fixa as diretri zes orçamentárias do Estado para o exercício econômico-finan ceiro de 1996, compreendendo:
+**Art. 1º** - Em cumprimento ao disposto no Art. 134, da Constituição Estadual, esta Lei fixa as diretri zes orçamentárias do Estado para o exercício econômico-finan ceiro de 1996, compreendendo:
 
 I - as diretrizes gerais para o orçamen to do Estado de Rondônia e suas alterações;
 

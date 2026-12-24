@@ -15,9 +15,7 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO ACRE ASSEMBLÉIA LEGISLATIVA RESOLUÇÃO NºS1 12003 MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atribuições e tendo em vista a letra "c", do item II, do
-
-Art. 12, do Regimento Interno desta Casa. RESOLVE:
+ESTADO DO ACRE ASSEMBLÉIA LEGISLATIVA RESOLUÇÃO NºS1 12003 MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atribuições e tendo em vista a letra "c", do item II, do Art. 12, do Regimento Interno desta Casa. RESOLVE:
 
 **Art. 1°** DEMITIR, na forma do que preceitua a Resolução n° 84/2000, de 9 de novembro de 2000, o senhor Josenir de Araújo Calixto, do cargo em comissão de Secretário Parlamentar SP-EG-4, da Liderança da Bancada do Partido Comunista do Brasil - PC do B, na Assembléia Legislativa do Estado do Acre.
 

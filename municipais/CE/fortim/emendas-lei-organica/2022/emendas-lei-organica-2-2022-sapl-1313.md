@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.fortim.ce.leg.br/norma/1313"
 fonte_texto: "https://sapl.fortim.ce.leg.br/media/sapl/public/normajuridica/2022/1313/002.2022.pdf"
 sha256_fonte: "6e3f98fbadbabd11dffff0adc56fe202f10fc799f2e8e028eaa2f633bf6ea96b"
-sha256_texto: "ba67e026ac6d70d9461ae8a1e2a2850a2ac71faeb08f34a56df13bd4cc0bf3c8"
+sha256_texto: "d6e260d58ac4ee410d2342ea30239795eb29f5e17fc412d28643ce28d1414f2c"
 baixado_em: "2026-10-15"
 ---
 
@@ -61,9 +61,7 @@ EMENDA À LEI ORGÂNICA Nº 002/2022
 
 A MESA DlRETORA DESTA AUGUSTA CASA, no uso de suas atribuições legais, faz saber que a Câmara Municipal de Fortim, promulga a seguinte Emenda:
 
-Art. l O• Acrescenta os artigos 51-A, 51-B e 51-C à Lei Orgânica Municipal de Fortim, nos seguintes Termos: "Art 51-A Os servidores vinculados ao regime próprio de Previdência Social - RPPS do Município de Fortim serão aposentados com as idades mínimas previstas para os servidores vinculados ao Regime Próprio de Previdência Social da União no inciso 111 do § 1 º do art. 40 da Constituição Federal, com a redação da Emenda Constitucional nº 103, de 12 de novembro de 2019, observada a redução de idade mínima para os ocupantes de cargo de professor de que trata o
-
-**§ 5°** do art. 40 da Constituição Federal.
+Art. l O• Acrescenta os artigos 51-A, 51-B e 51-C à Lei Orgânica Municipal de Fortim, nos seguintes Termos: "Art 51-A Os servidores vinculados ao regime próprio de Previdência Social - RPPS do Município de Fortim serão aposentados com as idades mínimas previstas para os servidores vinculados ao Regime Próprio de Previdência Social da União no inciso 111 do § 1 º do art. 40 da Constituição Federal, com a redação da Emenda Constitucional nº 103, de 12 de novembro de 2019, observada a redução de idade mínima para os ocupantes de cargo de professor de que trata o § 5° do art. 40 da Constituição Federal.
 
 **Art. 51-B** Assegurado o direito de opção pelas regras previstas no art. l ~ o servidor que tiver ingressado em cargo efetivo no Município antes da data de vigência desta Emenda à Lei Orgânica, poderá aposentar-se nos termos dos seguintes dispositivos da Emenda Constitucional nº 103, de 2019: caput e§§ 1 º a 8º do art. 4º; caput e§§ 1 o a 3º do art. 20; ou capute§§ l°a2ºdoart. 21.
 

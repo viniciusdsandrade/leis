@@ -141,9 +141,7 @@ XVI – ao Fundo de Manutenção e Desenvolvimento da Educação Básica e de Va
 
 XVII – à repartição de receita aos municípios, de que trata o inciso I deste artigo, será observado o disposto nos §§ 7º e 8º do artigo 147 da Constituição Estadual.
 
-**Art. 7º** As despesas de capital serão programadas, de modo a atender aos preceitos estabelecidos no artigo 166 da Constituição do Estado, às prioridades constitucionais, objeto do
-
-**§10** do artigo 157 da Constituição Estadual, e às metas e prioridades de que trata o artigo 2º desta Lei.
+**Art. 7º** As despesas de capital serão programadas, de modo a atender aos preceitos estabelecidos no artigo 166 da Constituição do Estado, às prioridades constitucionais, objeto do §10 do artigo 157 da Constituição Estadual, e às metas e prioridades de que trata o artigo 2º desta Lei.
 
 #### CAPÍTULO V DAS DIRETRIZES RELATIVAS À POLÍTICA DE PESSOAL
 
@@ -777,9 +775,7 @@ Emendas Parlamentares
 
 **§ 2º** É vedada a inclusão, na Lei Orçamentária Anual, de dotações decorrentes de
 
-emendas parlamentares impositivas em ações orçamentárias distintas daquelas discriminadas no
-
-**§ 1º** deste artigo, salvo autorização expressa em lei específica.
+emendas parlamentares impositivas em ações orçamentárias distintas daquelas discriminadas no § 1º deste artigo, salvo autorização expressa em lei específica.
 
 **§ 3º** As emendas parlamentares impositivas de bancada vinculadas aos Programas 3305 e 3310 deverão guardar compatibilidade com o PPA 2024-2027, devendo o parlamentar, no ato de indicação no Sistema Integrado de Gestão Orçamentária (SIGO), declarar a compatibilidade da
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Projeto de ELO: nº 002
 fonte: "https://sapl.bertioga.sp.leg.br/norma/285"
 fonte_texto: "https://sapl.bertioga.sp.leg.br/media/sapl/public/normajuridica/2003/285/285_texto_integral.pdf"
 sha256_fonte: "e43476b78eb99acb65794ba151cd60e38dfbe53d134e813264c0a618df72f368"
-sha256_texto: "83b5e43fb3b231e77e44fa4e9524984c9f27a06dd3c3910f8fc7fb49289a7042"
+sha256_texto: "732b295c5c24c572a0c1646f8ba1fa9238a33709a2859d3b59b56ff387e7d57d"
 baixado_em: "2026-10-16"
 ---
 
@@ -23,9 +23,7 @@ Emenda à Lei Orgânica nº 022/2003
 
 Autores: Adão Milton Alves, Antonio Rodrigues Filho, Celso da Silva Martinez, Luís Henrique Capellini e Ney Vaz Pinto Lyra
 
-A Mesa Diretora da Câmara Municipal de Bertioga, em cumprimento ao disposto no
-
-**§2°** do artigo 35 da Lei Orgânica de Bertioga, faz saber que a Câmara aprovou na 11ª Sessão Extraordinária em 24/12/2003 e que PROMULGA a presente:
+A Mesa Diretora da Câmara Municipal de Bertioga, em cumprimento ao disposto no §2° do artigo 35 da Lei Orgânica de Bertioga, faz saber que a Câmara aprovou na 11ª Sessão Extraordinária em 24/12/2003 e que PROMULGA a presente:
 
 **Art. 1º.** O § 6º do artigo 96 da Lei Orgânica do Município de Bertioga passa a vigorar com a seguinte redação:
 

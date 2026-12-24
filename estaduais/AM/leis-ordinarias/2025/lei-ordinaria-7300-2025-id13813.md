@@ -29,9 +29,7 @@ DECRETA:
 
 **Art. 2º** O art. 2º da Lei nº 4.038, de 26 de maio de 2014, passa a vigorar com a seguinte
 
-“Art. 2º Fica o Poder Executivo autorizado a vincular como contragarantia à garantia da União, à operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo ‘pro solvendo’, as receitas discriminadas no
-
-**§ 4º** do art. 167 da Constituição Federal, no que couber, bem como outras garantias em direito admitidas.”
+“Art. 2º Fica o Poder Executivo autorizado a vincular como contragarantia à garantia da União, à operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo ‘pro solvendo’, as receitas discriminadas no § 4º do art. 167 da Constituição Federal, no que couber, bem como outras garantias em direito admitidas.”
 
 **Art. 3º** O art. 3º da Lei nº 4.038 de 26 de maio de 2014, passa a vigorar com a seguinte
 

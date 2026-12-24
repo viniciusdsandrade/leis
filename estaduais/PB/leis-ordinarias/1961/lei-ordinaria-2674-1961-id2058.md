@@ -73,9 +73,7 @@ sect
 
 VETO PARCIAL
 
-Valendo..me de prerrogotiva constitucional, veto, no
-
-**Art. 7°.** do Decreto Legislativo 369/6l, a parte assim redigida: ... e a instalação do município verificar-se á 15 dias depois da mesma, revogadas as disposi - ções em contrário". Em vetos anteriores, referentes à criação de novos
+Valendo..me de prerrogotiva constitucional, veto, no Art. 7°. do Decreto Legislativo 369/6l, a parte assim redigida: ... e a instalação do município verificar-se á 15 dias depois da mesma, revogadas as disposi - ções em contrário". Em vetos anteriores, referentes à criação de novos
 
 municípios, tenho salientado, fuce aos ditames do interêsse coletivo, a impres cindibilidade da insialação dessas comunas, sem protelação. E bem de ver que se em razão de emenda constitu
 

@@ -1021,9 +1021,7 @@ Promover a redistribuição da renda; e
 
 Incentivar o desenvolvimento de segmentos econômicos do município.
 
-§ 1° - Para os efeitos deste artigo, o Poder Executivo encaminhará, à Câmara Municipal, projeto de lei específico dispondo sobre incentivo ou benefício fiscal, desde que observadas as limitações impostas pelo
-
-§1º do Art. 156-A da Constituição Federal, com redação dada pela Emenda Constitucional nº 132, de 20 de dezembro de 2023.
+§ 1° - Para os efeitos deste artigo, o Poder Executivo encaminhará, à Câmara Municipal, projeto de lei específico dispondo sobre incentivo ou benefício fiscal, desde que observadas as limitações impostas pelo §1º do Art. 156-A da Constituição Federal, com redação dada pela Emenda Constitucional nº 132, de 20 de dezembro de 2023.
 
 § 2° - O demonstrativo da estimativa e compensação de renúncia de receita, de que trata o inciso V, do §2º, do artigo 4o, da Lei Complementar Federal n° 101, de 04 de maio de 2000, está contido no
 

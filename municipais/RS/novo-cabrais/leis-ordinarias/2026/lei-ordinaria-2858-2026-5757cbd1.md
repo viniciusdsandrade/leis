@@ -25,9 +25,7 @@ Estende aos Agentes Políticos Ocupantes de Cargo de Secretários Municipais, o 
 
 MAIQUEL ANDRIEL SECKLER BUTZKE, Prefeito Municipal de Novo Cabrais, em exercício, no uso das atribuições que lhe confere o art. 57 da Lei Orgânica, faz saber que a Câmara de Vereadores de Novo Cabrais aprovou e ele sanciona e promulga a seguinte Lei:
 
-Art. 1º - A revisão geral, anual, de que trata o Inciso X, parte final, do
-
-Art. 37, da Constituição Federal, pela aplicação do Índice de 4,26% (quatro inteiros, virgula vinte e seis por cento), atribuída aos Servidores do Poder Executivo, aplica-se ao Subsídio dos Secretários Municipais, nos mesmos índices, de conformidade com o Art. 2°, da Lei Municipal N°2684/2024, de 24 de Julho de 2024.
+Art. 1º - A revisão geral, anual, de que trata o Inciso X, parte final, do Art. 37, da Constituição Federal, pela aplicação do Índice de 4,26% (quatro inteiros, virgula vinte e seis por cento), atribuída aos Servidores do Poder Executivo, aplica-se ao Subsídio dos Secretários Municipais, nos mesmos índices, de conformidade com o Art. 2°, da Lei Municipal N°2684/2024, de 24 de Julho de 2024.
 
 Art. 2º - As despesas decorrentes da presente Lei, ocorrerão por conta de verbas orçamentárias próprias.
 

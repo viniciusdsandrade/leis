@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.parelhas.rn.leg.br/norma/1"
 fonte_texto: "https://sapl.parelhas.rn.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_parelhas.pdf"
 sha256_fonte: "e8f428d12fc2ab99aa5e15d3399415e6ed9536585a0bcf078310b8d78b1c7209"
-sha256_texto: "e31ae88ef890a6efedf5243437fc9e6067f613f312e9610b6f26c0824a2a887b"
+sha256_texto: "fa3b1a09988c1445398bc63d8941dfa6b6909d82deeb198100c6a19e3da0c37e"
 baixado_em: "2026-10-15"
 ---
 
@@ -419,9 +419,7 @@ Página 13
 
 III - pelo Presidente da Câmara ou requerimento da maioria dos membros da casa;
 
-IV - pela comissão representativa da Câmara, conforme previsto no
-
-Art. 36, desta Lei Orgânica;
+IV - pela comissão representativa da Câmara, conforme previsto no Art. 36, desta Lei Orgânica;
 
 **§ 4°** - Fica vedado o pagamento de qualquer tipo de remuneração aos membros da Câmara Municipal em caso de convocação extraordinária. (Redação dada pela Emenda Supressiva nº 001/2008)
 

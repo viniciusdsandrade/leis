@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.moreirasales.pr.leg.br/norma/855"
 fonte_texto: "https://sapl.moreirasales.pr.leg.br/media/sapl/public/normajuridica/2011/855/lom_-_atualizada_ate_a_emenda_007-2024.pdf"
 sha256_fonte: "a318730e7cde1ab3eb6f4be62b56a2597565ac0f711e0794906592f8625880be"
-sha256_texto: "4f90e157cc3d92fdaab0c29f5404cb5a9c8ee660e8735346612dd554d4c344ee"
+sha256_texto: "41f6f5c896ee39bf7326d7d2ae0247d4cc95f8cc7832f8fd8284225295e4eb97"
 baixado_em: "2026-10-16"
 ---
 
@@ -3353,9 +3353,7 @@ IX – a definição das prioridades municipais.
 
 **§ 2º** - O Município acatará a constituição pela comunidade de colegiado coordenador do processo de participação popular.
 
-**§ 3º** - Entendem-se como entidades representativas, definidas no
-
-**§ 1º** deste artigo, qualquer grupo social organizado, de fins lícitos, que tenha legitimidade para representar seus filiados, independentemente de seus objetivos ou natureza jurídica.
+**§ 3º** - Entendem-se como entidades representativas, definidas no § 1º deste artigo, qualquer grupo social organizado, de fins lícitos, que tenha legitimidade para representar seus filiados, independentemente de seus objetivos ou natureza jurídica.
 
 **§ 4º** - O Município criará todos os Conselhos, exigidos por lei, e garantirá o seu pleno funcionamento.
 

@@ -5871,9 +5871,7 @@ MESA DA ASSEMBLEIA LEGISLATIVA: Deputado Adriano Galdino, Presidente, Deputado J
 
 EMENDA CONSTITUCIONAL N° 43, DE 08 DE OUTUBRODE 2019.
 
-Dá nova redação ao inciso IV do art. 62 e ao
-
-**§ 2°** do art. 63 da Constituição Estadual.
+Dá nova redação ao inciso IV do art. 62 e ao § 2° do art. 63 da Constituição Estadual.
 
 A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA, nos termos do § 3° do art. 62, da Constituição Estadual, promulga a seguinte Emenda Constitucional:
 

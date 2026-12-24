@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.pequeri.mg.leg.br/norma/265"
 fonte_texto: "https://sapl.pequeri.mg.leg.br/media/sapl/public/normajuridica/2026/265/emenda_a_lei_organica_municipal_n_1_2026.pdf"
 sha256_fonte: "619b1c0be80ece2a4879d65a58dde4de62bd1e8bba1e71c7d79a0aac2876e989"
-sha256_texto: "14d9387a377b508042e0b4a27c9fb92b2310079a8dc296fbd7502a47248878ec"
+sha256_texto: "324089a85dd967c404a4eb95970ff2b1aa577a3778e779cb63227806912046a1"
 baixado_em: "2026-10-15"
 ---
 
@@ -34,9 +34,7 @@ II – Aos pareceres de que trata o inciso I deste parágrafo deverão ser emiti
 
 **§9º** É obrigatória a execução orçamentária e financeira das programações a que se refere o §7º deste artigo, em montante correspondente a 2% (dois por cento) da receita corrente líquida realizada no exercício anterior ao do encaminhamento do projeto, conforme os critérios para execução equitativa da programação
 
-definidos na legislação aplicável e na lei complementar prevista no
-
-§3º, inciso X, do art. 56 desta Lei Orgânica.
+definidos na legislação aplicável e na lei complementar prevista no §3º, inciso X, do art. 56 desta Lei Orgânica.
 
 **§13.** Os restos a pagar poderão ser considerados para fins de cumprimento da execução financeira prevista no §9º deste artigo, até o limite de 1% (um por cento) da receita corrente líquida realizada no
 

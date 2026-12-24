@@ -883,9 +883,7 @@ Lei nº 2.531, de 16 de abril de 1999, o art. 2º da Lei nº 2.543, de 25 de jun
 
 **§ 2.º** O Estado do Amazonas sucederá o IPEAM em todos os processos judiciais em que a autarquia figure como parte, litisconsorte, assistente ou oponente, não cabendo nenhuma responsabilidade à AMAZONPREV pelo pagamento decorrente de condenação em processo judicial ou resultante de processo administrativo iniciados antes de sua implantação ou nos quais não figure como parte.
 
-**§ 3.º** Serão adotados pelo órgão competente do Poder Executivo, em relação aos titulares de funções, empregos e cargos de provimento efetivo lotados no IPEAM à data da publicação desta Lei, os procedimentos estabelecidos no
-
-§ 3.º, II, do artigo 112 da Lei Complementar nº 30, de 27 de dezembro de 2001.
+**§ 3.º** Serão adotados pelo órgão competente do Poder Executivo, em relação aos titulares de funções, empregos e cargos de provimento efetivo lotados no IPEAM à data da publicação desta Lei, os procedimentos estabelecidos no § 3.º, II, do artigo 112 da Lei Complementar nº 30, de 27 de dezembro de 2001.
 
 **Art. 3.º** Ficam restabelecidos os artigos 68 a 70 da Lei nº 1.762, de 14 de novembro de 1986 e os artigos 88, 89, 90, 93 a 99, 101 e 102 da Lei nº 1.154, de 09 de dezembro de 1975.
 

@@ -496,9 +496,7 @@ Seção VI
 
 Das Emendas Parlamentares
 
-Art. 51. O Projeto de Lei Orçamentária de 2027 conterá reservas específicas para atender as emendas parlamentares, no montante equivalente ao disposto no art. 77-A e os seus parágrafos de §1º ao
-
-§11, da Lei Orgânica Municipal, consoante disposições da Constituição da República.
+Art. 51. O Projeto de Lei Orçamentária de 2027 conterá reservas específicas para atender as emendas parlamentares, no montante equivalente ao disposto no art. 77-A e os seus parágrafos de §1º ao §11, da Lei Orgânica Municipal, consoante disposições da Constituição da República.
 
 Art. 52. As emendas parlamentares serão formuladas tendo como recursos orçamentários a reserva para emendas parlamentares que será incluída na proposta da LOA/2027, apresentada à Câmara de Vereadores.
 
@@ -516,9 +514,7 @@ Art. 56. As alterações na lei orçamentária poderão ser realizadas de acordo
 
 I - As alterações que visem a inclusão de dotações inicialmente não computadas na lei orçamentária, em conformidade com os artigos 41 a 43 da Lei Federal nº 4.320, de 17 de março de 1964, serão autorizadas pelo Poder Legislativo por intermédio de crédito adicional especial aprovado por Lei, que será aberto por decreto;
 
-II - as alterações que visem reforço de dotações para despesas inicialmente computadas de forma insuficiente na lei orçamentária, gerando acréscimo no valor da ação orçamentária, serão realizadas mediante autorização do Poder Legislativo, através de Lei, para abertura de crédito adicional suplementar, em conformidade com os
-
-artigos 7º, 41, 42 e 43 da Lei nº 4.320, de 17 de março de 1964, que será aberto por decreto;
+II - as alterações que visem reforço de dotações para despesas inicialmente computadas de forma insuficiente na lei orçamentária, gerando acréscimo no valor da ação orçamentária, serão realizadas mediante autorização do Poder Legislativo, através de Lei, para abertura de crédito adicional suplementar, em conformidade com os artigos 7º, 41, 42 e 43 da Lei nº 4.320, de 17 de março de 1964, que será aberto por decreto;
 
 III - as alterações de fontes de recursos, modalidades de aplicação, categoria econômica e grupo de natureza que não gerem acréscimo no valor das ações orçamentárias, inicialmente contempladas na lei orçamentária ou em créditos adicionais, serão feitas mediante decreto, por não constituir mudança de categoria de programação nos termos do inciso VI, do art. 167 da Constituição Federal.
 

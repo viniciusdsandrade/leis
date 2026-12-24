@@ -27,9 +27,7 @@ II - o valor da restituição do que houver sido pago indevidamente, salvo no ca
 
 Art. 52...............................................................................................
 
-**§3.º** O atraso no recolhimento criará para o servidor a obrigação de pagamento dos acréscimos estabelecidos no
-
-**§1.º** do art. 83.
+**§3.º** O atraso no recolhimento criará para o servidor a obrigação de pagamento dos acréscimos estabelecidos no §1.º do art. 83.
 
 Art. 60...............................................................................................
 

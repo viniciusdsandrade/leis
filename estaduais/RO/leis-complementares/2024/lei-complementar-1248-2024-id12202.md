@@ -213,9 +213,7 @@ II - nos termos do Regimento Interno, para os integrantes referidos nos incisos 
 
 **§ 4°** O Conselho de Governança reunir-se-á ordinariamente com periodicidade mínima mensal, e periodicidade máxima trimestral, além de extraordinariamente, a qualquer tempo, quando convocado por seu Presidente ou por 1/3 (um terço) de seus membros.
 
-**§ 5°** As sessões do Conselho de Governança serão realizadas em dia e horário que não acarretem prejuízos à atuação dos membros em seus vínculos funcionais ou representativos originários, observado o disposto no
-
-**§ 9°** deste artigo.
+**§ 5°** As sessões do Conselho de Governança serão realizadas em dia e horário que não acarretem prejuízos à atuação dos membros em seus vínculos funcionais ou representativos originários, observado o disposto no § 9° deste artigo.
 
 **§ 6°** Todos os membros gozam de equivalente direito à manifestação, a funcionarem como relatores e revisores, a terem vista dos autos e ao voto, nos termos do Regimento Interno.
 

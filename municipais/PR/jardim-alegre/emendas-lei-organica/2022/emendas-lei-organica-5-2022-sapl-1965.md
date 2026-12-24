@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jardimalegre.pr.leg.br/norma/1965"
 fonte_texto: "https://sapl.jardimalegre.pr.leg.br/media/sapl/public/normajuridica/2022/1965/emenda_a_lei_organica_no_05-2022_-_criando_e_disciplinando_o_direito_ao_gozo_de_30_dias_de_ferias_ao_prefeito_municipal.pdf"
 sha256_fonte: "eb424130835defd751f37c9bf3a6068ef0dfa11cb38b35cc9357f05e421a258e"
-sha256_texto: "0b3ffc44c72e3f80865243cf235d79ba53f853d0ac2ceaaa79bcb338f1df2358"
+sha256_texto: "faf24d8c1213126678d34901216569e4c6994803f30af9cde3776986f03de1b5"
 baixado_em: "2026-10-15"
 ---
 
@@ -37,9 +37,7 @@ II - em gozo de férias.
 
 **§ 3°** O Prefeito poderá escolher o período para usufruir suas férias, desde que o faça até o término do ano subsequente ao do período aquisitivo, vedada a acumulação e o recebimento em pecúnia.
 
-**§ 4°.** O trintidio das férias poderá ser fracionado em, no máximo, 02 (dois) períodos, a critério do Prefeito, observado a limitação temporal prevista no
-
-**§3°** deste artigo.
+**§ 4°.** O trintidio das férias poderá ser fracionado em, no máximo, 02 (dois) períodos, a critério do Prefeito, observado a limitação temporal prevista no §3° deste artigo.
 
 **Art. 2°.** Esta Emenda à Lei Orgânica entra em vigor na data de sua publicação.
 

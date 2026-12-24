@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saosebastiaodabelavista.mg.leg.br/norma/1529"
 fonte_texto: "https://sapl.saosebastiaodabelavista.mg.leg.br/media/sapl/public/normajuridica/2022/1529/emenda-a-lei-organica-01-2022.pdf"
 sha256_fonte: "5b108c6a771986f6facd5308409d81b90d61af9c502a2d700c0958f2ef52ebc6"
-sha256_texto: "bbfa50b59061055941ce1ee4963b5c4128e5241b020bbcb85a364a821f0e05f1"
+sha256_texto: "8d8c0abc0753624b1cde5731e829e96811a1c4d150106503313b0a88259bd6f2"
 baixado_em: "2026-10-15"
 ---
 
@@ -35,9 +35,7 @@ A Mesa da Câmara Municipal de São Sebastião da Bela Vista, nos termos do art.
 
 **§ 2º** -
 
-**§ 3º** - Imediatamente após a posse, os Vereadores reunir-se-ão sob a Presidência estabelecida conforme o
-
-**§ 1º** deste Artigo, e, havendo maioria absoluta dos membros da Câmara, elegerão os componentes da Mesa Diretora para este primeiro ano da Legislatura, que serão automaticamente empossados.
+**§ 3º** - Imediatamente após a posse, os Vereadores reunir-se-ão sob a Presidência estabelecida conforme o § 1º deste Artigo, e, havendo maioria absoluta dos membros da Câmara, elegerão os componentes da Mesa Diretora para este primeiro ano da Legislatura, que serão automaticamente empossados.
 
 **§ 4º** Inexistindo número legal para a eleição da Mesa, o Vereador designado como Presidente conforme parágrafo § 1º deste artigo, permanecerá na presidência e convocará sessões diárias até que seja eleita a Mesa Diretora.
 

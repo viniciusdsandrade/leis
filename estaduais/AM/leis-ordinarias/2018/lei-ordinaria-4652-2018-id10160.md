@@ -149,9 +149,7 @@ XIV - às ações para implementação de políticas públicas para atendimento 
 
 **§5.º** O Projeto de Lei Orçamentária para o exercício de 2019 alocará recurso a ser destinado para a garantia de políticas de recuperação de dependentes químicos.
 
-**Art. 7.º** As despesas de capital serão programadas de modo a atender aos preceitos estabelecidos no artigo 166 da Constituição do Estado, às prioridades constitucionais, objeto do
-
-**§10** do art. 157 da Constituição Estadual, e às metas e prioridades de que trata o art. 2.º desta Lei.
+**Art. 7.º** As despesas de capital serão programadas de modo a atender aos preceitos estabelecidos no artigo 166 da Constituição do Estado, às prioridades constitucionais, objeto do §10 do art. 157 da Constituição Estadual, e às metas e prioridades de que trata o art. 2.º desta Lei.
 
 #### CAPÍTULO V DAS DIRETRIZES RELATIVAS À POLÍTICA DE PESSOAL
 

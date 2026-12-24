@@ -315,9 +315,7 @@ II – Será identificada a despesa condicionada à aprovação das respectivas 
 
 Art. 16. O projeto de lei orçamentária poderá computar na receita operacional:
 
-I – Operações de crédito autorizadas por lei específica, nos termos do
-
-§ 2º do art. 7º da Lei Federal nº 4.320, de 1964, observando a LRF e os limites fixados pelo Senado Federal;
+I – Operações de crédito autorizadas por lei específica, nos termos do § 2º do art. 7º da Lei Federal nº 4.320, de 1964, observando a LRF e os limites fixados pelo Senado Federal;
 
 II – Operações de crédito a serem autorizadas na própria lei orçamentária anual, respeitando as condicionantes constitucionais aplicáveis;
 

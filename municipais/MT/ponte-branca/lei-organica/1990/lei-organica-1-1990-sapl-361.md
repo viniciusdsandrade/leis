@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.pontebranca.mt.leg.br/norma/361"
 fonte_texto: "https://sapl.pontebranca.mt.leg.br/media/sapl/public/normajuridica/1990/361/lei-organica_-_ponte_branca_1990_1.pdf"
 sha256_fonte: "ae399e4590ebf74771b411ad90abb49a9c45e1be6cab27854279b65caeb3c1eb"
-sha256_texto: "57c47a82f7f19feac3542cfe1baeed9e54c1a931a31849b4449e08d930596ae6"
+sha256_texto: "edec0df1af03b56a79a3820c05bb69b67f9723f69ee514fc5ef2ac20c63b8b86"
 baixado_em: "2026-10-15"
 ---
 
@@ -835,9 +835,7 @@ b) – com os dispositivos do texto da proposta ou do projeto de lei.
 
 **§ 5º** - O Prefeito Municipal poderá enviar mensagens à Câmara Municipal para propor modificação nos projetos e propostas a que se referem este artigo enquanto não iniciado a votação, na Comissão, da parte cuja alteração è proposta.
 
-**§ 6º** - não enviados no prazo previsto na lei complementar referida no
-
-§ 8º, do art. 61, a Comissão elaborará, nos trinta dias seguintes os projetos e propostas de que trata este artigo.
+**§ 6º** - não enviados no prazo previsto na lei complementar referida no § 8º, do art. 61, a Comissão elaborará, nos trinta dias seguintes os projetos e propostas de que trata este artigo.
 
 **§ 7º** - Aplicam-se aos projetos e propostas mencionados neste artigo, no que não contrariar o disposto nesta subseção, às demais normas relativas ao processo legislativo.
 

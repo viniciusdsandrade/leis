@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROC. CMB Nº 0507-2015
 fonte: "https://sapl.bertioga.sp.leg.br/norma/3818"
 fonte_texto: "https://sapl.bertioga.sp.leg.br/media/sapl/public/normajuridica/2015/3818/3818_texto_integral.pdf"
 sha256_fonte: "966323c81df5d20e393ed7ae68eb0155ef328a9373ca59d7a7267ea813051589"
-sha256_texto: "90a0bb047b8903339cc3700b277826ffdbd683363be7a24073d471851a03f7d2"
+sha256_texto: "427f96f54a46776d4bc191291d1f7a1626557e046226206eeb3f10d41a517a1b"
 baixado_em: "2026-10-16"
 ---
 
@@ -23,9 +23,7 @@ Autoria: Vereadores Valéria Bento, José Feliciano Irmão e Luís Henrique Cape
 
 Publicação: 24/10/2015 - Boletim Oficial do Município nº 688
 
-A Mesa Diretora da Câmara Municipal de Bertioga, dando cumprimento ao
-
-**§2º** do art. 35 da Lei Orgânica de Bertioga, faz saber que o Plenário aprovou na 12ª Sessão Extraordinária, de 23 de outubro de 2.015, e que promulga a presente:
+A Mesa Diretora da Câmara Municipal de Bertioga, dando cumprimento ao §2º do art. 35 da Lei Orgânica de Bertioga, faz saber que o Plenário aprovou na 12ª Sessão Extraordinária, de 23 de outubro de 2.015, e que promulga a presente:
 
 **Art. 1º.** O artigo 2º, da Emenda n° 34/2015 da Lei Orgânica do Município de Bertioga, passa a vigorar com a seguinte redação:
 

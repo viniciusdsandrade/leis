@@ -89,9 +89,7 @@ Parágrafo único. A adesão ao Programa deve ser requerida dentro do seu prazo 
 
 Art. 7º No curso do parcelamento de que trata o Programa instituído por esta Lei, a exigibilidade do valor relativo à redução dos juros e das multas de mora ficará suspenso até a liquidação total das parcelas acordadas ou da compensação e baixa da parcela única.
 
-Parágrafo único. Na hipótese de abandono ou exclusão do referido Programa, o contribuinte perderá os benefícios a que se refere o caput desta artigo, ocasião em que a redução concedida será totalmente integrada ao saldo devedor para posterior execução fiscal, na forma do
-
-§1º do artigo 10 desta Lei.
+Parágrafo único. Na hipótese de abandono ou exclusão do referido Programa, o contribuinte perderá os benefícios a que se refere o caput desta artigo, ocasião em que a redução concedida será totalmente integrada ao saldo devedor para posterior execução fiscal, na forma do §1º do artigo 10 desta Lei.
 
 CAPÍTULO V
 

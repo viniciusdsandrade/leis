@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138763
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138763/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138763"
-sha256_texto: "a88df4a77ac3dbcf1d19e8884221096f872aa770a66e8e9f1ba6872f716d4c3b"
+sha256_texto: "4b022e93c433485c9a9edbcb9c6d9163b352d13118834107a8249fb1f1df5c0c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 156, de 10 de junho de 2024
@@ -182,9 +182,7 @@ II - em relação aos créditos de que tratam o art. 3º da Lei nº 10.637, de 3
 
 **§ 5º** Os créditos presumidos instituídos no § 3º deste artigo: (Incluído pela Lei Complementar nº 194, de 2022)
 
-I - sujeitar-se-ão às hipóteses de vinculação mediante apropriação ou rateio e de estorno previstas na legislação da Contribuição para o PIS/Pasep e da Cofins para os créditos de que tratam o art. 3º da Lei nº 10.637, de 30 de dezembro de 2002, e o art. 3º da Lei nº 10.833, de 29 de dezembro de 2003, especialmente aquelas estabelecidas no § 8º do art. 3º da Lei nº 10.637, de 30 de dezembro de 2002, e no
-
-**§ 8º** do art. 3º da Lei nº 10.833, de 29 de dezembro de 2003, e no § 3º do art. 6º, combinado com o inciso III do caput do art. 15 dessa mesma Lei; (Incluído pela Lei Complementar nº 194, de 2022)
+I - sujeitar-se-ão às hipóteses de vinculação mediante apropriação ou rateio e de estorno previstas na legislação da Contribuição para o PIS/Pasep e da Cofins para os créditos de que tratam o art. 3º da Lei nº 10.637, de 30 de dezembro de 2002, e o art. 3º da Lei nº 10.833, de 29 de dezembro de 2003, especialmente aquelas estabelecidas no § 8º do art. 3º da Lei nº 10.637, de 30 de dezembro de 2002, e no § 8º do art. 3º da Lei nº 10.833, de 29 de dezembro de 2003, e no § 3º do art. 6º, combinado com o inciso III do caput do art. 15 dessa mesma Lei; (Incluído pela Lei Complementar nº 194, de 2022)
 
 II - somente poderão ser utilizados para desconto de débitos da Contribuição para o PIS/Pasep e da Cofins, exceto se vinculados a receitas de exportação ou na hipótese prevista no art. 16 da Lei nº 11.116, de 18 de maio de 2005. (Incluído pela
 

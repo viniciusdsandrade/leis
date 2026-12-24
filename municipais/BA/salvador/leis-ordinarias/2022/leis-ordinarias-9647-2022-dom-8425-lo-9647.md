@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "372f0fb08e1374a1c05d27f671d6e87b7df3dd308b883146ba26798146269868"
-sha256_texto: "17a5b4424b8039ae092062c6149a5451ac660cd0fc8cd246af95a3d589d64f7c"
+sha256_texto: "73f237cc6acb71063ef627589a82b56e67c01b03c71dfbb9f3eb65360468821e"
 publicacao: "DOM nº 8425 de 07/12/2022"
 data_publicacao: 2022-12-07
 codigo_identificador: "DOM-8425-LO-9647"
@@ -38,9 +38,7 @@ III - C desta Lei.
 
 **Art. 5º** A Lei Municipal nº 9.626, de 4 de março de 2022, passa a vigorar com as seguintes alterações: “Art. 98..................................................................................................... ..................................................................................................................
 
-**§ 3º** Aos servidores efetivos ativos do quadro de pessoal permanente da Câmara Municipal de Salvador não abarcados pela hipótese normativa do
-
-**§ 1º** deste caput e aos servidores efetivos em atividade providos pela Lei nº 9.227/2017 e Lei nº 9.587/2021 será assegurado o Acréscimo Salarial (AS) incidente sobre o seu vencimento básico, nos índices e percentuais fixados nesta Lei, observados os critérios em razão do cargo efetivo.
+**§ 3º** Aos servidores efetivos ativos do quadro de pessoal permanente da Câmara Municipal de Salvador não abarcados pela hipótese normativa do § 1º deste caput e aos servidores efetivos em atividade providos pela Lei nº 9.227/2017 e Lei nº 9.587/2021 será assegurado o Acréscimo Salarial (AS) incidente sobre o seu vencimento básico, nos índices e percentuais fixados nesta Lei, observados os critérios em razão do cargo efetivo.
 
 **§ 4º** Para efeitos de aplicação do §3º, a Câmara Municipal de Salvador editará Ato com a relação de todos os servidores efetivos em atividade do Quadro de Pessoal permanente não abarcados pela hipótese prevista no § 1º deste caput, bem como os servidores efetivos em atividade providos pela Lei nº 9.227/2017 e Lei nº 9.587/2021, que passarão a obter a percepção do Acréscimo Salarial, não podendo, em nenhuma hipótese, ser distinto dos critérios previstos no
 

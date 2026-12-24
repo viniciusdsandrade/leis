@@ -75,9 +75,7 @@ os itens dispostos nos incisos I e V do art. 1º da Resolução Legislativa nº 
 
 **§ 1º** A Gratificação Legislativa (GL), instituída nos termos da Resolução Legislativa nº 278/1997, fica extinta e com seus valores incorporados à verba de representação, exclusivamente, para os cargos de provimento em comissão de Assessor de Bancada, Auxiliar de Bancada e Auxiliar de Bancada I.
 
-**§ 2º** Fica a Diretoria-geral e a Diretoria de Recursos Humanos, nos casos do caput e do
-
-**§ 1º** deste artigo, autorizadas a ajustar os percentuais de produtividade dos referidos cargos.
+**§ 2º** Fica a Diretoria-geral e a Diretoria de Recursos Humanos, nos casos do caput e do § 1º deste artigo, autorizadas a ajustar os percentuais de produtividade dos referidos cargos.
 
 **Art. 9º** Estende-se aos membros do Poder Legislativo, o valor regular da parcela instituída pela Resolução Legislativa nº 225/1994, nos termos atribuídos aos servidores ocupantes de cargos de provimento efetivo e em comissão da Assembleia Legislativa do Estado do Amazonas.
 

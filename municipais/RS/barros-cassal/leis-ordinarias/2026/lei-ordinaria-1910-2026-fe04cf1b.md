@@ -39,9 +39,7 @@ TOTAL   CRÉDITO   ESPECIAL
 
 ............................................................R97.440,00
 
-Art. 2º - Servirá de recurso para a abertura do crédito previsto no
-
-Artigo 1º desta Lei, conforme o Programa Avançar na Agropecuária e no Desenvolvimento Rural- Eixo Estratégico Irriga + RS(açudes), através da Secretaria da Agricultura, Pecuária e Desenvolvimento Rural.
+Art. 2º - Servirá de recurso para a abertura do crédito previsto no Artigo 1º desta Lei, conforme o Programa Avançar na Agropecuária e no Desenvolvimento Rural- Eixo Estratégico Irriga + RS(açudes), através da Secretaria da Agricultura, Pecuária e Desenvolvimento Rural.
 
 Art. 3º - Ficam alteradas as leis relacionadas no Art. 1º desta Lei, respectivamente, no seguinte:
 

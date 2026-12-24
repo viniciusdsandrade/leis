@@ -39,9 +39,7 @@ VII - devolução de cheque por falta de fundos; e
 
 VIII - fornecimento e anuidade de cartão múltiplo internacional.
 
-**§ 2º.** A tabela a ser afixada na área interna medirá 50cm (cinqüenta centímetros) de largura por 60cm (sessenta centímetros) de comprimento e conterá os preços dos serviços relacionados nos incisos do
-
-**§ 1º** deste artigo, de forma destacada, em negrito, e os preços de serviços que as instituições financeiras queiram divulgar.
+**§ 2º.** A tabela a ser afixada na área interna medirá 50cm (cinqüenta centímetros) de largura por 60cm (sessenta centímetros) de comprimento e conterá os preços dos serviços relacionados nos incisos do § 1º deste artigo, de forma destacada, em negrito, e os preços de serviços que as instituições financeiras queiram divulgar.
 
 **Art. 2º.** A não-afixação das tabelas de que trata esta Lei implicará a aplicação das seguintes penalidades: 1 - notificação para sanar a irregularidade no prazo de 5 (cinco) dias úteis, sob pena de aplicação de multa no valor equivalente a 200 (duzentas) Unidades Padrão Fiscal do Estado de Rondônia (UPF/RO), na primeira autuação; e
 

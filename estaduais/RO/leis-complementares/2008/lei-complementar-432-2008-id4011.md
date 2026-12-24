@@ -627,9 +627,7 @@ II - 5% (cinco por cento), para aquele que completar as exigências para aposent
 
 **§ 2º.** O número de anos antecipados na forma do § 1º deste artigo será verificado no momento da concessão da aposentadoria ao servidor que preencher todos os requisitos necessários para a concessão do beneficio na forma estabelecida por este artigo.
 
-**§ 3º.** Os percentuais de redução de que tratam os incisos I e II do § 1º deste artigo, serão aplicados sobre o valor calculado segundo o art. 45, verificando-se previamente a observância ao limite previsto no
-
-**§ 9º** do mesmo artigo.
+**§ 3º.** Os percentuais de redução de que tratam os incisos I e II do § 1º deste artigo, serão aplicados sobre o valor calculado segundo o art. 45, verificando-se previamente a observância ao limite previsto no § 9º do mesmo artigo.
 
 **§ 4º.** Na aplicação do disposto neste artigo, o magistrado, membro do Tribunal de Contas ou do Ministério Público, se homem, terá o tempo de serviço exercido até 15 de dezembro de 1998, contado com acréscimo de 17% (dezessete por cento), observado o disposto no § 1°.
 

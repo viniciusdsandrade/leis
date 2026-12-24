@@ -19,9 +19,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR N° 239 DE 16 DE JULHO DE 2015. Altera e acresce dispositivos normativos à Lei Complementar n° 185, de 15 de setembro de 2011, que dispõe sobre a instituição da Fundação Rio de Educação, Rádio e Televisão - Branco FUNDALEGIS, vinculada à Assembleia Legislativa do Estado de Roraima, e dá outras providências.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Jalser Renier Padilha, nos termos do
-
-**§8°** do art. 43 da Constituição Estadual, promulga a seguinte Lei Complementar:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Jalser Renier Padilha, nos termos do §8° do art. 43 da Constituição Estadual, promulga a seguinte Lei Complementar:
 
 **Art. 1°** Os dispositivos normativos, a seguir elencados, da Lei Complementar n° 185, de 15 de setembro de 2011, que dispõem sobre a instituição da Fundação Rio Branco de Educação, Rádio e Televisão - FUNDALEGIS, vinculada à Assembleia Legislativa do Estado de Roraima, passam a vigorar com a seguinte redação:
 

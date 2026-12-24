@@ -21,9 +21,7 @@ LEI N° 9.435, DE 02 DE AGOSTO DE 2011 AUTORIA: DEPUTADO RANIERY PAULINO
 
 Obriga a Agência Executiva de Gestão das Águas do Estado da Paraíba a realizar Campanha de Esclarecimentos sobre a Qualidade da Água e dá outras proVidências.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faço saber que Assembléia Legislativa decreta, e eu, nos termos do
-
-**§ 7°** c/c o § 3°, do art. 65, da Constituição Estadual, PROMULGO a seguinte Lei, resultante da sanção tácita e, em razão da intempestividade do VETO TOTAL do Governador do Estado, publicado no Diário Oficial do Estado do dia \3 de julho do corrente ano.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faço saber que Assembléia Legislativa decreta, e eu, nos termos do § 7° c/c o § 3°, do art. 65, da Constituição Estadual, PROMULGO a seguinte Lei, resultante da sanção tácita e, em razão da intempestividade do VETO TOTAL do Governador do Estado, publicado no Diário Oficial do Estado do dia \3 de julho do corrente ano.
 
 **Art. 1º** Fica a Agência Executiva de Gestão das Águas do Estado da Paraíba, obrigada a realizar Campanha de Esclarecimentos sobre a Qualidade da Água dos municípios paraibanos.
 

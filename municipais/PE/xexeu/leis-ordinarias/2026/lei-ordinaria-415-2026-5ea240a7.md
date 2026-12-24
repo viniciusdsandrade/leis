@@ -38,9 +38,7 @@ Art. 4º. Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionai
 
 Art. 5º. Para pagamento do principal, juros, tarifas bancárias e demais encargos financeiros e despesas da operação de crédito, fica o Banco do Brasil autorizado a debitar a conta-corrente de titularidade do município, a ser indicada no contrato, em que são efetuados os créditos dos recursos do município, ou qualquer outra conta, salvo as de destinação específica, mantidas em sua agência, os montantes necessários às amortizações e pagamento final da dívida, nos prazos contratualmente estipulados.
 
-Parágrafo único. Fica dispensada a emissão da nota de empenho para a realização das despesas a que se refere este artigo, nos termos do
-
-§1º, do art. 60, da Lei 4.320, de 17 de março de 1964.
+Parágrafo único. Fica dispensada a emissão da nota de empenho para a realização das despesas a que se refere este artigo, nos termos do §1º, do art. 60, da Lei 4.320, de 17 de março de 1964.
 
 Art. 6º. Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

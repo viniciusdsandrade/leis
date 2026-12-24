@@ -33,9 +33,7 @@ f Porto Velho (3) Juizados Especiais cíveis e três (3) Juiza J..'- dos Especia
 
 **§ 1º** - o Juizado de Pequenas Causas de Porto Velho fica transformado em um dos Juizados Especiais Cíveis previstos no "caput" deste artigo.
 
-**§ 2º** - Respeitadas as titularidades em exercício, pelos juizados criados no "caput" deste artigo ou que vierem a ser instalados por transformação, nos termos do
-
-Art. 22, desta Lei, responderão juizes de terceira entrância, designados de forma cumulativa, ou, preferencialmente, juí i zes substitutos. -1
+**§ 2º** - Respeitadas as titularidades em exercício, pelos juizados criados no "caput" deste artigo ou que vierem a ser instalados por transformação, nos termos do Art. 22, desta Lei, responderão juizes de terceira entrância, designados de forma cumulativa, ou, preferencialmente, juí i zes substitutos. -1
 
 **§ 3º** - Ficam criados cinco (5) cargos de Juizes Substitutos na circunscrição da Capital.
 

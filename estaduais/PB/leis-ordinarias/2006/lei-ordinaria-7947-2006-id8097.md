@@ -53,9 +53,7 @@ Decreto do Chefe do Poder Executivo.
 
 **§ 5°** A Secretaria de Estado da Re~ita deverá disponibilizar, em 60 (sessenta dias), a contar da publicação desta Lei, código de receita e instrução de preenchimento do Documento de Arrecadação Estadual para o pagamentt> e o recolhimento da TPDP.
 
-**§ 6°** O credor do Estado, enquadrado nas situações previstas no
-
-**§ 1º** deste artigo, deverá fazer prova do recolhimento da TPDP antes do recebimento do pagamento que lhe for devido.
+**§ 6°** O credor do Estado, enquadrado nas situações previstas no § 1º deste artigo, deverá fazer prova do recolhimento da TPDP antes do recebimento do pagamento que lhe for devido.
 
 **Art. 4°** A Taxa de Assistência à Microempresa, estabelecida nos termos da Lei nº 4.499, de 12 de maio de 1983, deixará de ser cobrada a partir de lº de abril de 2006.
 

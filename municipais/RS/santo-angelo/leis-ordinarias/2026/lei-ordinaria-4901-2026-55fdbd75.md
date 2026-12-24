@@ -29,9 +29,7 @@ FAÇO SABER, que a Câmara Municipal de Vereadores aprovou e eu sanciono a segui
 
 Art. 1º Fica, excepcionalmente, prorrogado o prazo para o pagamento do Imposto Sobre Serviços de Qualquer Natureza (ISSQN), na modalidade de Tributação Variável, relativo aos fatos geradores ocorridos na competência de janeiro do ano de 2026.
 
-Art. 2º O vencimento do tributo de que trata o artigo 1º desta Lei, originalmente previsto para o dia 10 de fevereiro de 2026, conforme o
-
-§ 1º do art. 60 da Lei Municipal nº 4.162, de 27 de setembro de 2017, fica alterado, em caráter excepcional, para o dia 28 de fevereiro de 2026.
+Art. 2º O vencimento do tributo de que trata o artigo 1º desta Lei, originalmente previsto para o dia 10 de fevereiro de 2026, conforme o § 1º do art. 60 da Lei Municipal nº 4.162, de 27 de setembro de 2017, fica alterado, em caráter excepcional, para o dia 28 de fevereiro de 2026.
 
 Art. 3º O pagamento realizado até a data de vencimento estipulada no
 

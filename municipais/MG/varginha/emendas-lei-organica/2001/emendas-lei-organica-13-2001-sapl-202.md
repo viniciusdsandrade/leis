@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.varginha.mg.leg.br/norma/202"
 fonte_texto: "https://sapl.varginha.mg.leg.br/media/sapl/public/normajuridica/2001/202/emenda_lei_organica_13-2001.pdf"
 sha256_fonte: "5d249a8d72f6bdcfa97d0c37b2941b8f0799ce4d7f8aa2830813e7126852d8e5"
-sha256_texto: "890716db84b6ca56f7d0b8b5c59eccdf93592983152df37422e6158f1550c21b"
+sha256_texto: "594c933b1d254747c2cfbaf41348fe9a021c90dfc8deb3c622df5c4962ca4022"
 baixado_em: "2026-10-15"
 ---
 
@@ -25,9 +25,7 @@ A Mesa da Câmara Municipal de Varginha, no uso de suas atribuições legais, fa
 
 Emenda à Lei Orgânica G.:tmg-
 
-**Art. 1°** Revoga o inciso IV do artigo 33 e altera o § 1° do artigo 14, os incisos XX e XXI do artigo 15, o § 5° do artigo 25, o § 2° do artigo 40, o
-
-**§ 5°** do artigo 54 e o § 2' do artigo 65, que passarão a ter a seguinte redação
+**Art. 1°** Revoga o inciso IV do artigo 33 e altera o § 1° do artigo 14, os incisos XX e XXI do artigo 15, o § 5° do artigo 25, o § 2° do artigo 40, o § 5° do artigo 54 e o § 2' do artigo 65, que passarão a ter a seguinte redação
 
 "Art. 14. . .•
 

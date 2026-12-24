@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153936
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153936/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153936"
-sha256_texto: "56d112ae0a099a1f70c2a2bbb22c1dedc9b37c2d91523f06797f0150c9fe9474"
+sha256_texto: "4930d071ad7e97b72d47688949885b383e9376a47ee85bd060904ad0700fc832"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -484,9 +484,7 @@ CONCLUSÃO
 
 3ª) Para efeitos do regime tributário e aduaneiro especial de utilização econômica de bens destinados às atividades de exploração, desenvolvimento e produção de petróleo e de gás natural (Repetro-Sped), pode-se interpretar que a entrada de embarcações e plataformas destinadas às atividades a que se refere o regime, na zona econômica exclusiva e na plataforma continental, equipara-se à entrada no território aduaneiro, em local não alfandegado, em observância ao art. 21 da Lei nº 9.478, de 6 de agosto de 1997, que dispõe que essas áreas marítimas estão compreendidas no território nacional, c/c o art. 2º do Regulamento Aduaneiro, que segundo o qual o território aduaneiro compreende todo o território nacional, bem como o inciso II do
 
-parágrafo único do art. 8º do Regulamento Aduaneiro c/c o art. 9º da Instrução Normativa RFB nº 800, de 2007, que dispensa a entrada dessas estruturas marítimas no porto alfandegado e, ainda, o
-
-**§ 2º** do art. 3º da Instrução Normativa RFB nº 1.600, de 2015.
+parágrafo único do art. 8º do Regulamento Aduaneiro c/c o art. 9º da Instrução Normativa RFB nº 800, de 2007, que dispensa a entrada dessas estruturas marítimas no porto alfandegado e, ainda, o § 2º do art. 3º da Instrução Normativa RFB nº 1.600, de 2015.
 
 4ª) Com base nas disposições contidas nos arts. 14, 16, 19 e 33 da Instrução Normativa RFB nº 1781, de 2017, todos os pleitos apresentados por pessoa jurídica habilitada ao Repetro-Sped, que conste como importadora da embarcação ou plataforma no contrato de importação, relacionados ao despacho aduaneiro, ao registro antecipado, à autorização para entrada em local não alfandegado, à verificação física em local adequado, bem como à concessão da aplicação do Repetro-Sped, deverão ser submetidos à unidade de despacho da RFB indicada no registro da declaração de importação, a qual será responsável pelo desembaraço.
 

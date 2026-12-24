@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153397
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153397/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153397"
-sha256_texto: "857956d2acd60753382cf865030e93b523f58d14f3b53521d6e8767cf1ed8f61"
+sha256_texto: "99086ba370d6b608d718074aab2c493cfa8046e3c177780c9c9e60a488875a86"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -200,9 +200,7 @@ Social - COFINS, nas aquisições e importações de bens e serviços, vinculada
 
 8. Da análise dos documentos anexados ao processo verifica-se a correta instrução do pedido, relativamente à documentação de que tratam o artigo 583, da IN n' 1.911/2019, o art. 7', incisos I a IV do Decreto n' 6.144, de 03/07/2007, assim, proponho o deferimento da solicitação de habilitação ao Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI).
 
-19. Por fim, importante evidenciar que se a pessoa jurídica habilitada deixar de cumprir os requisitos para a habilitação ou não utilizar/incorporar em obras de infraestrutura destinadas ao seu ativo imobilizado, os produtos e os serviços referidos no art. 646 da Instrução Normativa RFB nº 2.121, de 15 de dezembro de 2022, e não recolher espontaneamente, nos termos do caput e do
-
-**§ 1º** do art. 662, as contribuições de que trata o caput do art. 646 não pagas em função da suspensão, o cancelamento da habilitação ou coabilitação ao Reidi ocorrerá de ofício, conforme disposto no art. 656 da Instrução Normativa RFB nº 2.121, de 15 de dezembro de 2022:
+19. Por fim, importante evidenciar que se a pessoa jurídica habilitada deixar de cumprir os requisitos para a habilitação ou não utilizar/incorporar em obras de infraestrutura destinadas ao seu ativo imobilizado, os produtos e os serviços referidos no art. 646 da Instrução Normativa RFB nº 2.121, de 15 de dezembro de 2022, e não recolher espontaneamente, nos termos do caput e do § 1º do art. 662, as contribuições de que trata o caput do art. 646 não pagas em função da suspensão, o cancelamento da habilitação ou coabilitação ao Reidi ocorrerá de ofício, conforme disposto no art. 656 da Instrução Normativa RFB nº 2.121, de 15 de dezembro de 2022:
 
 **Art. 656.** O cancelamento da habilitação ou coabilitação ao Reidi ocorrerá (Lei nº 11.488, de 2007, art. 1º, parágrafo único; e Decreto nº 6.144, de 2007, art. 10, caput):
 

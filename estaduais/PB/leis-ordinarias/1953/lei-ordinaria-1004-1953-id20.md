@@ -27,6 +27,4 @@ O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - Regovam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba. em João Pessoa, 28 de dezembro de 1953; 650 da Proclamação da Re pública. pode trande do ling Opia Macre jonas VE -
 
-VETO PARCIAL À vista das medidas de compressão adotadas pelo Executivo, dado o desequilíbrio financeiro que impõe rigorosa economia nas despesas públicas, várias vêzes acentuado em vetos an teriores, nego sanção ao art. 22 do decreto legislativo, oriundo do projeto de lei n° 253/52, usando da faculdade que me outorga o
-
-**§ 18** do art. 33 da Constituição Estadual, motivo por que devolvo o mesmo à Assembléia Legislativa para os fins previstos no § 3º daquele artigo. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1953; 650 da Proclamação da República. Joaă Grunnes de ling
+VETO PARCIAL À vista das medidas de compressão adotadas pelo Executivo, dado o desequilíbrio financeiro que impõe rigorosa economia nas despesas públicas, várias vêzes acentuado em vetos an teriores, nego sanção ao art. 22 do decreto legislativo, oriundo do projeto de lei n° 253/52, usando da faculdade que me outorga o § 18 do art. 33 da Constituição Estadual, motivo por que devolvo o mesmo à Assembléia Legislativa para os fins previstos no § 3º daquele artigo. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1953; 650 da Proclamação da República. Joaă Grunnes de ling

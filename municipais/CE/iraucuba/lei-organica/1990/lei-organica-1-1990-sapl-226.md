@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.iraucuba.ce.leg.br/norma/226"
 fonte_texto: "https://sapl.iraucuba.ce.leg.br/media/sapl/public/normajuridica/1990/226/lei_organica.pdf"
 sha256_fonte: "dae6e8e28f32fd8519904915d44610b70f6fbeab7f16dd007734fd86fe7792d6"
-sha256_texto: "b98f6d7837caede16403e9a07d2616f9aa608e3d1ff34508432c957a5e819000"
+sha256_texto: "5422a6df108d6092f2a5a604dc4a0d98a92a35b80c9e6959b29c8d87e41dd893"
 baixado_em: "2026-10-15"
 ---
 
@@ -637,9 +637,7 @@ I - de um terço dos membros da Câmara;
 
 II - do Prefeito Municipal,
 
-III - por iniciativa popular, obedecendo o disposto no inciso XI, do
-
-**Art. 29** da constituição Federal;
+III - por iniciativa popular, obedecendo o disposto no inciso XI, do Art. 29 da constituição Federal;
 
 § 1' - A Lei Orgânica não poderá ser emendada na vigência de intervenção estadual ou municipal, Estado de Defesa ou Estado de Sitio. 5 - A emenda a Lei Orgânica será discutida e votada pela Câmara Municipal, em dois turnos, com observância da maioria de dois terços, nos termos do inciso XIV do art. 34 da Constituição Estadual
 

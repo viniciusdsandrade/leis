@@ -783,9 +783,7 @@ Art. 112 Observado o disposto no artigo 260, §1º- A, da Lei Federal nº 8.069,
 
 I - Programas de proteção e socioeducativos destinados à criança e ao adolescente, conforme previsto no artigo 90 da Lei Federal nº 8.069, e
 
-1990 – Estatuto da Criança e do Adolescente; II - Acolhimento, sob a forma de guarda, de crianças e adolescentes, em conformidade com o
-
-§ 2º do artigo 260 da Lei Federal nº 8.069, de 1990 – Estatuto da Criança e do Adolescente;
+1990 – Estatuto da Criança e do Adolescente; II - Acolhimento, sob a forma de guarda, de crianças e adolescentes, em conformidade com o § 2º do artigo 260 da Lei Federal nº 8.069, de 1990 – Estatuto da Criança e do Adolescente;
 
 III - Programas de atenção integral à primeira infância em áreas de maior carência socioeconômica e em situações de calamidade, em conformidade com o disposto contido no §2º do artigo 260 da Lei Federal nº 8.069, de 1990 – Estatuto da Criança e do Adolescente;
 
@@ -821,9 +819,7 @@ IV - Manutenção e funcionamento do Conselho Tutelar e pagamento da remuneraç�
 
 V – manutenção e funcionamento do Conselho Municipal dos Direitos da Criança e do Adolescente.
 
-Art. 116 Os órgãos governamentais e as organizações da sociedade civil somente poderão obter recursos do Fundo Municipal dos Direitos da Criança e do Adolescente mediante comprovação da regularidade do registro e da inscrição do programa no Conselho Municipal dos Direitos da Criança e do Adolescente, conforme estabelecido nos
-
-artigos 90 e 91 da Lei Federal nº 8.069, de 1990 – Estatuto da Criança e do Adolescente.
+Art. 116 Os órgãos governamentais e as organizações da sociedade civil somente poderão obter recursos do Fundo Municipal dos Direitos da Criança e do Adolescente mediante comprovação da regularidade do registro e da inscrição do programa no Conselho Municipal dos Direitos da Criança e do Adolescente, conforme estabelecido nos artigos 90 e 91 da Lei Federal nº 8.069, de 1990 – Estatuto da Criança e do Adolescente.
 
 CAPÍTULO VI
 

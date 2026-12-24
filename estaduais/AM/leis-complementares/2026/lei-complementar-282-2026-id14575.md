@@ -143,9 +143,7 @@ art. 158-A da Constituição Estadual está sujeita à apresentação, pelo bene
 
 **Art. 14.** Fica estabelecido limite de crescimento das emendas parlamentares aos projetos de lei orçamentária anual, em observância aos princípios da separação de poderes e da responsabilidade fiscal.
 
-**§ 1º** O limite de que trata o caput deste artigo compreende todas as emendas parlamentares nos projetos de lei orçamentária anual em despesas primárias, ressalvadas aquelas previstas nos incisos II e III do § 3º do art. 158 da Constituição Estadual e o disposto no
-
-**§ 5º** deste artigo.
+**§ 1º** O limite de que trata o caput deste artigo compreende todas as emendas parlamentares nos projetos de lei orçamentária anual em despesas primárias, ressalvadas aquelas previstas nos incisos II e III do § 3º do art. 158 da Constituição Estadual e o disposto no § 5º deste artigo.
 
 **§ 2º** VETADO.
 

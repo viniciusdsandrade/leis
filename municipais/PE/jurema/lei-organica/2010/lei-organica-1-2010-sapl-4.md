@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jurema.pe.leg.br/norma/4"
 fonte_texto: "https://sapl.jurema.pe.leg.br/media/sapl/public/normajuridica/2010/4/lei_organica_2010.pdf"
 sha256_fonte: "89a024ae8c5ad392ac494d81f00cace443c0a9a7d57e9287e12438ab2b293d09"
-sha256_texto: "908010690928aad9b806e5a3ca715de2cebac049f4df477b732a55699df097fe"
+sha256_texto: "a662ed2e8591448b24a6dc15f9203c2616165b90f4de77a5784634cca2fe454f"
 baixado_em: "2026-10-15"
 ---
 
@@ -1116,9 +1116,7 @@ Do Poder Executivo
 
 **Art. 56.** O Poder Executivo Municipal é exercido pelo Prefeito, com funções políticas, executivas e administrativas, auxiliado pelos Secretários Municipais ou ocupantes de cargos da mesma natureza.
 
-**Parágrafo único** - Aplicam-se as condições de elegibilidade para Prefeito e Vice-Prefeito o disposto no
-
-**§ 1º** do art. 15 desta Lei Orgânica, e idade mínima de vinte e um anos.
+**Parágrafo único** - Aplicam-se as condições de elegibilidade para Prefeito e Vice-Prefeito o disposto no § 1º do art. 15 desta Lei Orgânica, e idade mínima de vinte e um anos.
 
 **Art. 57.** A eleição do Prefeito e do Vice-Prefeito realizar-se-á simultaneamente, nos termos estabelecidos no art. 29, incisos I e II da Constituição Federal.
 

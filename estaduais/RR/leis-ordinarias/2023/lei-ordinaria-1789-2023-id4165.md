@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1.789, DE 17 DE JANEIRO DE 2023. Dispõe sobre os subsídios mensais dos membros da Assembleia Legislativa, do Governador, do Vice-Governador e dos Secretários de Estado e equivalentes, nos termos do
-
-**§ 8º** do artigo 30 e inciso XIX do art. 33 da Constituição Estadual, e dá outras providências.
+LEI N° 1.789, DE 17 DE JANEIRO DE 2023. Dispõe sobre os subsídios mensais dos membros da Assembleia Legislativa, do Governador, do Vice-Governador e dos Secretários de Estado e equivalentes, nos termos do § 8º do artigo 30 e inciso XIX do art. 33 da Constituição Estadual, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 

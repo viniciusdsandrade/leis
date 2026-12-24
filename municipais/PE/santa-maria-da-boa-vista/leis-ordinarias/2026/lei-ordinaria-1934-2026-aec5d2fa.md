@@ -57,9 +57,7 @@ Art. 4º O valor da Bolsa Permanência EJA será de R$ 100,00 (cem reais) mensai
 
 Art. 5º O direito ao recebimento da bolsa será imediatamente suspenso caso o estudante:
 
-I – Deixe de cumprir qualquer um dos requisitos estabelecidos no
-
-Artigo 3º desta Lei;
+I – Deixe de cumprir qualquer um dos requisitos estabelecidos no Artigo 3º desta Lei;
 
 II – Solicite transferência para outra rede de ensino ou formalize o abandono do curso;
 

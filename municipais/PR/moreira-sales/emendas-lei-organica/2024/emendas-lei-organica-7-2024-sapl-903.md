@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.moreirasales.pr.leg.br/norma/903"
 fonte_texto: "https://sapl.moreirasales.pr.leg.br/media/sapl/public/normajuridica/2024/903/emenda_a_lei_organica_007-2024.pdf"
 sha256_fonte: "908e0c038d43dbc241959a16a1b59d9456a88fa8ecc89c0014b531116990d69b"
-sha256_texto: "05dd16f38f0fd4678047ce07e7bb70cc2f2eebe4a9c9f9ff92a95bbad216f1a0"
+sha256_texto: "455331bdb56f654877603ce6d81eea7d428adacfa9b4fd7a8240151a4b810438"
 baixado_em: "2026-10-16"
 ---
 
@@ -21,9 +21,7 @@ baixado_em: "2026-10-16"
 
 CNPJ N° 00.100.864/0001-85 - Fone/Fax: (44) 3532-1398 E-mail: camarams@gmail.com site www.camaramoreirasales.pr.gov.br
 
-A MESA DIRETORA DA CÂMARA MUNICIPAL DE MOREIRA SALES, no uso de suas atribuições legais, especificamente a prevista no $3°, do
-
-**Art. 42** da Lei Orgânica Municipal e $ 4° do artigo 228 do ' Regimento Interno, e com a aprovação do Plenário, Promulga a seguinte:
+A MESA DIRETORA DA CÂMARA MUNICIPAL DE MOREIRA SALES, no uso de suas atribuições legais, especificamente a prevista no $3°, do Art. 42 da Lei Orgânica Municipal e $ 4° do artigo 228 do ' Regimento Interno, e com a aprovação do Plenário, Promulga a seguinte:
 
 EMENDA À LEI ORGÂNICA N° 007/2024 Súmula: Acrescenta o parágrafo segundo ao artigo 189 da Lei Orgânica Municipal, e dá outras providências.
 

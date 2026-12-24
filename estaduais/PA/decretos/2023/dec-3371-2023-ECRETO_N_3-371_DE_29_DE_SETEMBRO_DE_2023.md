@@ -410,9 +410,7 @@ III - na hipótese de previsão no edital de cláusula de reajustamento ou repac
 
 **§ 2º** Na hipótese de não comprovação da existência de fato superveniente que inviabilize o preço registrado, o pedido será indeferido pelo órgão ou entidade gerenciador(a) e o fornecedor deverá cumprir as obrigações estabelecidas na ata, sob pena de cancelamento do seu registro, nos termos do disposto no art. 24 deste Decreto, sem prejuízo da aplicação das sanções previstas na Lei Federal nº 14.133, de 2021, e na legislação aplicável.
 
-**§ 3º** Na hipótese de cancelamento do registro do fornecedor, nos termos do disposto no
-
-**§ 2º** deste artigo, o órgão ou entidade gerenciador(a) convocará os fornecedores do cadastro de reserva, na ordem de classificação, para verificar se aceitam manter seus preços registrados.
+**§ 3º** Na hipótese de cancelamento do registro do fornecedor, nos termos do disposto no § 2º deste artigo, o órgão ou entidade gerenciador(a) convocará os fornecedores do cadastro de reserva, na ordem de classificação, para verificar se aceitam manter seus preços registrados.
 
 **§ 4º** Se não obtiver êxito nas negociações, o órgão ou a entidade gerenciador(a) procederá ao cancelamento dos preços registrados na Ata de Registro de Preços (ARP), e adotará as medidas cabíveis para a obtenção da contratação mais vantajosa à Administração Pública estadual.
 

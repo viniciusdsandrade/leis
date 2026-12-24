@@ -1718,9 +1718,7 @@ Legislação e Finalidade por Unidade Administrativa
 
 Lei nº 5.248 de 14/09/2020 - LDO - 2021, Art. 24 ÓRGÃO LEGISLAÇÃO
 
-Assembleia Legislativa do Estado do
-
-**Art. 27** da Constituição Estadual. Amazonas PRINCIPAIS FINALIDADES: Dispor sobre todas as matérias de competência do Estado, com a sanção do Governador do Estado. Fundo de Fomento à Atividade Legislativa L ei n° 4.437, de 13/01/2017. PRINCIPAIS FINALIDADES: Modernizar, apoiar e aperfeiçoar as ações legislativas e suas atividades de suporte, exercidas pela Assembleia Legislativa do Estado do Amazonas.
+Assembleia Legislativa do Estado do Art. 27 da Constituição Estadual. Amazonas PRINCIPAIS FINALIDADES: Dispor sobre todas as matérias de competência do Estado, com a sanção do Governador do Estado. Fundo de Fomento à Atividade Legislativa L ei n° 4.437, de 13/01/2017. PRINCIPAIS FINALIDADES: Modernizar, apoiar e aperfeiçoar as ações legislativas e suas atividades de suporte, exercidas pela Assembleia Legislativa do Estado do Amazonas.
 
 **Art. 40** da Constituição Estadual; Tribunal de Contas do Estado do Amazonas
 

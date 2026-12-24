@@ -37,9 +37,7 @@ Art. 1º - Fica autorizada a abertura de crédito adicional especial no orçamen
 
 TOTAL CRÉDITO ESPECIAL ................R$833.893,40
 
-Art. 2º - Servirá de recurso para a abertura do crédito previsto no
-
-Artigo 1º desta Lei, conforme processo 59053.023391/2025-24 através do Ministério da Integração e do Desenvolvimento Regional por intermédio da Secretaria Municipal de Obras e Viação.
+Art. 2º - Servirá de recurso para a abertura do crédito previsto no Artigo 1º desta Lei, conforme processo 59053.023391/2025-24 através do Ministério da Integração e do Desenvolvimento Regional por intermédio da Secretaria Municipal de Obras e Viação.
 
 Art. 3º - Ficam alteradas as leis relacionadas no Art. 1º desta Lei, respectivamente, no seguinte:
 

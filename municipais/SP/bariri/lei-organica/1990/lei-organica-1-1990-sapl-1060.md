@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.bariri.sp.leg.br/norma/1060"
 fonte_texto: "https://sapl.bariri.sp.leg.br/media/sapl/public/normajuridica/1990/1060/lei_organica_atualizada__ate_emenda_32-2025.pdf"
 sha256_fonte: "713a2d84ad2bf6da13d992ca58b96cd85a8ab733dd9d0a87b361986fa27ef7d5"
-sha256_texto: "2c47cdf47b1a65b9c34c46f23b977550a4d3d03d09e7fd6e3302f755cb20431a"
+sha256_texto: "ae7caf25c41312e926fb627e19e61324333d3af7876d41f5c2df40e0117b7aa7"
 baixado_em: "2026-10-15"
 ---
 
@@ -1374,9 +1374,7 @@ capítulo, as demais normas relativas ao processo legislativo.
 
 **§ 6°** As emendas individuais ao projeto de lei orçamentário serão aprovadas no limite de 0,6% (seis décimos por cento) da receita corrente líquida realizada no exercício anterior, sendo que a metade deste percentual será destinada a ações e serviços públicos de saúde, vide o § 9° do artigo 166 da Constituição Federal. (Emenda nº 25/2021)
 
-**§ 6°** As emendas individuais ao projeto de lei orçamentário serão aprovadas no limite de 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida realizada no exercício anterior, sendo que a metade deste percentual será destinada a ações e serviços públicos de saúde, vide o
-
-**§ 9°** do artigo 166 da Constituição Federal. (Emenda nº 26/2022)
+**§ 6°** As emendas individuais ao projeto de lei orçamentário serão aprovadas no limite de 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida realizada no exercício anterior, sendo que a metade deste percentual será destinada a ações e serviços públicos de saúde, vide o § 9° do artigo 166 da Constituição Federal. (Emenda nº 26/2022)
 
 **§ 6°** As emendas individuais ao projeto de lei orçamentário serão aprovadas no limite de 2% (dois por cento) da receita corrente líquida realizada no exercício anterior ao encaminhamento do projeto, sendo que a metade deste percentual será destinada a ações e serviços públicos de saúde, vide o § 9° do artigo 166 da Constituição Federal. (Emenda nº 29/2023)
 

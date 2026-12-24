@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "3284922c380ddd41b325d2b4ffd3302aa440c555f2ac0775701b9560aa31e9d8"
-sha256_texto: "b674737cb32f357b3fcf44d39483c8fa7b94a91af23036222b27fb88a13103b4"
+sha256_texto: "1e4812c7bb29bc038478de13b4dca46c9571f9cb103119eef3a439ffe92e42a3"
 publicacao: "DOM nº 8689 de 27/12/2023"
 data_publicacao: 2023-12-27
 codigo_identificador: "DOM-8689-LO-9774"
@@ -190,9 +190,7 @@ c) guarda e manutenção de embarcações de esporte e recreio;
 
 d) construção de centros de comércio e quiosques. ...................................................................................................” (NR)
 
-**Art. 9º** Na aprovação de projetos de parcelamento do solo, observado o disposto no
-
-**§2º** do art. 99 da Lei nº 8.915, de 26 de setembro de 2015, sejam eles, loteamentos, reloteamentos, remembramento, desmembramento, desdobro, urbanização integrada, reurbanização integrada e condomínio de lotes em áreas situadas em ZPAM das Ilhas Municipais, com parâmetros de ocupação já definidos em lei municipal, torna-se dispensável a obtenção de Certificado de Dispensa e Licença Ambiental sem prejuízo da ASV - Autorização de Supressão de Vegetação, quando for o caso.
+**Art. 9º** Na aprovação de projetos de parcelamento do solo, observado o disposto no §2º do art. 99 da Lei nº 8.915, de 26 de setembro de 2015, sejam eles, loteamentos, reloteamentos, remembramento, desmembramento, desdobro, urbanização integrada, reurbanização integrada e condomínio de lotes em áreas situadas em ZPAM das Ilhas Municipais, com parâmetros de ocupação já definidos em lei municipal, torna-se dispensável a obtenção de Certificado de Dispensa e Licença Ambiental sem prejuízo da ASV - Autorização de Supressão de Vegetação, quando for o caso.
 
 **Art. 10.** Fica alterado o inciso I do art. 157 da Lei nº 9.148, de 8 de setembro de 2016, que passa a vigorar com a seguinte redação: “Art. 157. ………..........………………………………….........……..........….
 

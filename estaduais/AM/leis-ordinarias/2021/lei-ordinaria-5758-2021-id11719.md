@@ -2982,9 +2982,7 @@ Lei nº 5.558 de 04/08/2021 - LDO - 2022, Art. 23
 
 ÓRGÃO LEGISLAÇÃO
 
-PODER LEGISLATIVO Assembleia Legislativa do Estado do
-
-**Art. 27** da Constituição Estadual. Amazonas PRINCIPAIS FINALIDADES: Dispor sobre todas as matérias de competência do Estado, com a sanção do Governador do Estado.
+PODER LEGISLATIVO Assembleia Legislativa do Estado do Art. 27 da Constituição Estadual. Amazonas PRINCIPAIS FINALIDADES: Dispor sobre todas as matérias de competência do Estado, com a sanção do Governador do Estado.
 
 Lei nº 4.437, de 13/01/2017. Fundo de Fomento à Atividade Legislativa
 

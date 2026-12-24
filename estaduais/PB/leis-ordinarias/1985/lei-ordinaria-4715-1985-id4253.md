@@ -59,9 +59,7 @@ Parágrafo Único - Os proventos dos funcionários inativos são reajustados de 
 
 Parágrafo Único - A vantagem prevista neste Artigo é incorporável ao provento de aposentadoria.
 
-**Art. 59** - Os empregos e funções criadas pelo
-
-**Art. 12** da Lei n° 4.582, de 21 de dezembro de 1983, ficam transformados em cargos regidos pelo Estatuto dos Funcionários Públicos e passam a integrar o Quadro Permanente da Secretaria do Poder Legislativo, obedecendo aos símbolos e valores do ANEXO X.
+**Art. 59** - Os empregos e funções criadas pelo Art. 12 da Lei n° 4.582, de 21 de dezembro de 1983, ficam transformados em cargos regidos pelo Estatuto dos Funcionários Públicos e passam a integrar o Quadro Permanente da Secretaria do Poder Legislativo, obedecendo aos símbolos e valores do ANEXO X.
 
 3 . ESTADO DA PARAÍBA
 

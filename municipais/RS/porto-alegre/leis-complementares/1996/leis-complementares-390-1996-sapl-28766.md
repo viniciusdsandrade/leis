@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 73094/1990 Nor
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28766"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/1996/28766/lei_complementar_n_390.docx"
 sha256_fonte: "139e5299c6a796ec6b7c72068480c2c72efba43a4326297e16371d162c5b34ef"
-sha256_texto: "f6356ea859807c18bfb31182b80519f35816089619adf7fd2bea1c5781c5dbdf"
+sha256_texto: "8161ef5c6f237488bc6ff7efc63c9f7799118ed657d4d6791b29c885f70d47e3"
 baixado_em: "2026-12-07"
 ---
 
@@ -65,9 +65,7 @@ Intensiva 29, conforme Planta Anexa.
 
 Art. 4® - Fica estabelecido Regime Urbanístico e dos
 
-Equipamentos Urbanos das Unidades Territoriais Mistas referidas nos
-
-artigos 2® e 3°, de acordo com o seguinte código numérico da Lei
+Equipamentos Urbanos das Unidades Territoriais Mistas referidas nos artigos 2® e 3°, de acordo com o seguinte código numérico da Lei
 
 Complementar n° 43/79.
 

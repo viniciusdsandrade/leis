@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santalucia.pr.leg.br/norma/1014"
 fonte_texto: "https://sapl.santalucia.pr.leg.br/media/sapl/public/normajuridica/2021/1014/lei_1004-2021_vacinas_covid-19.pdf"
 sha256_fonte: "81009d1d537c33f85a1559d69270c2e16aaa1c0f5ce62d0fde3aad88b6efb142"
-sha256_texto: "9aa83e6f2942377f6e570c0d98df8309713d46e9528088b16d3127d001cde704"
+sha256_texto: "6f679d3a3696836cf886bde81694ae28eb35468c757dd7b1e7d52304812f8ea3"
 baixado_em: "2026-10-16"
 ---
 
@@ -31,9 +31,7 @@ LEI
 
 **Art. 3º** O consórcio que ora se ratifica terá a personalidade jurídica de direito público, com natureza autárquica.
 
-**Art. 4º** Fica autorizada a abertura de dotação orçamentária própria para fins de cumprimento do
-
-**Art.8º** da Lei Federal 11.107/2005, podendo ser suplementadas em caso de necessidade.
+**Art. 4º** Fica autorizada a abertura de dotação orçamentária própria para fins de cumprimento do Art.8º da Lei Federal 11.107/2005, podendo ser suplementadas em caso de necessidade.
 
 **Art. 5º** Autoriza o Poder Executivo Municipal a realizar a aquisição de vacinas contra a Covid-19, nos termos da Medida Provisória nº 1.026, de 6 de janeiro de 2021, por meio da Compra Direta e/ou Consórcios Públicos Intermunicipais de âmbito regional, estadual ou federal;
 

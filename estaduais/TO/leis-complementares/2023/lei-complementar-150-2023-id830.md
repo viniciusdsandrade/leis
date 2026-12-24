@@ -551,9 +551,7 @@ c) ao cônjuge ou companheiro dependente do policial civil, policial penal, poli
 
 **§2º** A ausência de avaliação na forma descrita no §1o deste artigo implica na imediata suspensão do pagamento do benefício.
 
-**§3º** Na hipótese de o óbito do servidor decorrer de acidente em serviço, nos termos do
-
-§1o do art. 58 desta Lei Complementar, ou de doença profissional ou do trabalho:
+**§3º** Na hipótese de o óbito do servidor decorrer de acidente em serviço, nos termos do §1o do art. 58 desta Lei Complementar, ou de doença profissional ou do trabalho:
 
 I – não será observada a exigência do recolhimento de 18 (dezoito) contribuições mensais ou da comprovação de 02 (dois) anos de casamento ou de união estável;
 
@@ -855,9 +853,7 @@ II – superiores aos valores do limite máximo de remuneração no serviço pú
 
 III – superiores ao limite máximo do salário-contribuição, quanto aos meses em que o servidor esteve vinculado ao RGPS.
 
-**§9º** As maiores remunerações de que trata o §1º deste artigo serão definidas depois da aplicação dos fatores de atualização e da observância, mês a mês, dos limites estabelecidos no
-
-**§8º** deste artigo.
+**§9º** As maiores remunerações de que trata o §1º deste artigo serão definidas depois da aplicação dos fatores de atualização e da observância, mês a mês, dos limites estabelecidos no §8º deste artigo.
 
 **§10.** Na determinação do número de competências correspondentes a 80% (oitenta por cento) de todo o período contributivo de que trata o §1º deste artigo, desprezar-se-á a parte decimal.
 
@@ -865,9 +861,7 @@ III – superiores ao limite máximo do salário-contribuição, quanto aos mese
 
 **§12.** O valor inicial do provento, calculado de acordo com o caput e do §1º deste artigo, por ocasião de sua concessão, não pode exceder a remuneração do respectivo servidor no cargo efetivo em que se deu a aposentadoria, sendo vedada a inclusão de parcelas temporárias.
 
-**§13.** Para os servidores que ingressaram no serviço público do Estado do Tocantins até a data de entrada em vigor desta Lei Complementar, o ocupante de cargo efetivo pode, para fim exclusivo de melhoria da média de que trata o §1º deste artigo, fazer opção expressa pela inclusão na base de contribuição, da parcela percebida em decorrência do exercício de cargo de provimento em comissão, função gratificada, e do local de trabalho, para os efeitos de cálculo do benefício de aposentadoria, respeitada, em qualquer hipótese, a limitação estabelecida no
-
-**§12** deste artigo.
+**§13.** Para os servidores que ingressaram no serviço público do Estado do Tocantins até a data de entrada em vigor desta Lei Complementar, o ocupante de cargo efetivo pode, para fim exclusivo de melhoria da média de que trata o §1º deste artigo, fazer opção expressa pela inclusão na base de contribuição, da parcela percebida em decorrência do exercício de cargo de provimento em comissão, função gratificada, e do local de trabalho, para os efeitos de cálculo do benefício de aposentadoria, respeitada, em qualquer hipótese, a limitação estabelecida no §12 deste artigo.
 
 **§14.** No cálculo de que trata este artigo devem ser consideradas as remunerações pagas retroativamente em razão de determinação legal, administrativa ou judicial, sobre as quais incidiram as alíquotas de contribuição.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.paripiranga.ba.leg.br/norma/47"
 fonte_texto: "https://sapl.paripiranga.ba.leg.br/media/sapl/public/normajuridica/2022/47/emenda_no_01.2022.pdf"
 sha256_fonte: "0bff986c127a7e5346954afd39815c1f81d017099b28659cee3b15b98b2cd610"
-sha256_texto: "166d65f01218bdbdb4436de476004844700332951bd5028009f2ef3886c67492"
+sha256_texto: "7148b1f7e73e55ced178b33b72fca5194359d514478e70a9e0ef4988903e9ba7"
 baixado_em: "2026-10-15"
 ---
 
@@ -39,9 +39,7 @@ A MESA DIRETORA DA CÂMARA MUNICIPAL DE PARIPIRANGA, PROMULGA A SEGUINTE EMENDA 
 
 **§3°** A verba de representação do Presidente da câmara, será fixada por instrumento próprio.
 
-**Art. 21** A definição da remuneração dos Vereadores ainda deverá observar o que dispõe o
-
-**Art. 29-A** da Constituição Federal.
+**Art. 21** A definição da remuneração dos Vereadores ainda deverá observar o que dispõe o Art. 29-A da Constituição Federal.
 
 SEÇÃO DA ELEIÇÃO DA MESA
 

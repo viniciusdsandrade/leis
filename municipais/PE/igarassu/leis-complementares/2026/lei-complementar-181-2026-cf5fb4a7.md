@@ -64,9 +64,7 @@ f) Patrulha de Proteção de Autoridades: compete prestar segurança pessoal às
 
 Art. 3º. A Lei Complementar nº 065/2017, passa a vigorar acrescido dos seguintes artigos:
 
-Art. 5º-A. Ficam criadas, no âmbito da Secretaria Municipal de Defesa Cidadã, 06 (seis) funções gratificadas, símbolo FGDA, atribuíveis, exclusivamente, aos guardas civis municipais que atuam no âmbito do Grupamento de Defesa Ambiental (GDA), com os seguintes valores e designações, observados os requisitos previstos no
-
-§1º deste artigo para a sua concessão:
+Art. 5º-A. Ficam criadas, no âmbito da Secretaria Municipal de Defesa Cidadã, 06 (seis) funções gratificadas, símbolo FGDA, atribuíveis, exclusivamente, aos guardas civis municipais que atuam no âmbito do Grupamento de Defesa Ambiental (GDA), com os seguintes valores e designações, observados os requisitos previstos no §1º deste artigo para a sua concessão:
 
 I – 01 (uma) FGDA: R$ 700,00 (setecentos reais), atribuída ao Coordenador do Grupamento de Defesa Ambiental;
 

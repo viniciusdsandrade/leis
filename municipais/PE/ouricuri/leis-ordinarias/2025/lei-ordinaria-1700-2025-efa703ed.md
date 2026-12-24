@@ -1091,9 +1091,7 @@ Art. 47. Fica o Poder Executivo Municipal autorizado a conceder gratificação p
 
 Parágrafo único. O valor da gratificação pela execução de trabalho relevante, não excederá 80% (oitenta por cento) do conforme lei nº 1.564, de 15 de março de 2023.
 
-Art. 48 - Os valores dos Vencimentos dispostos nesta Lei são fixados com base nos simbolos e níveis ocupacionais dos Anexos II e III desta Lei, fica assegurada a revisão geral anual, nos termos do disposto no
-
-Art. 37, inciso X, da Constituição Federal, sempre na mesma data e sem distinção de índices dos que vierem a ser concedidos aos servidores públicos municipais, respeitados os limites referidos na Constituição.
+Art. 48 - Os valores dos Vencimentos dispostos nesta Lei são fixados com base nos simbolos e níveis ocupacionais dos Anexos II e III desta Lei, fica assegurada a revisão geral anual, nos termos do disposto no Art. 37, inciso X, da Constituição Federal, sempre na mesma data e sem distinção de índices dos que vierem a ser concedidos aos servidores públicos municipais, respeitados os limites referidos na Constituição.
 
 Art. 49. Ficam transferidos para os respectivos órgãos e entidades sucedâneos, fusionados, transformados, modificados ou redenominados, os programas e ações em curso, o patrimônio afetado e o gerenciamento de contratos, convênios e demais pactos em execução dos órgãos e entidades a que sucederem.
 

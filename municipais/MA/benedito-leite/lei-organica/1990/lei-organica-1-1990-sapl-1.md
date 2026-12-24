@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.beneditoleite.ma.leg.br/norma/1"
 fonte_texto: "https://sapl.beneditoleite.ma.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_benedito_leite.pdf"
 sha256_fonte: "7d5715d1a2b306d4759a3ea2cc7ee121162f5d9c91e1ad8df982b752ef40fc7f"
-sha256_texto: "26025f9450dba7a54041d587d243ee3c99613c7ff48537846ababccd1d401265"
+sha256_texto: "d492b902d0169aff48ef7672953f79da347d9ec81daa86c6b1933de01debade3"
 baixado_em: "2026-10-15"
 ---
 
@@ -321,9 +321,7 @@ VI – a idade mínima de 18 anos;
 
 VII – ser alfabetizado.
 
-**§ 2º** O número de Vereadores será fixado pela Justiça Eleitoral tendo em vista a população do município e observados os limites estabelecidos no
-
-Art. 29, IV da Constituição Federal.
+**§ 2º** O número de Vereadores será fixado pela Justiça Eleitoral tendo em vista a população do município e observados os limites estabelecidos no Art. 29, IV da Constituição Federal.
 
 **Art.15** – A Câmara Municipal reunir-se-á anualmente, na sede do Município, de 15 de fevereiro a 30 de junho e de 10 de agosto a 15 de dezembro.
 
@@ -339,9 +337,7 @@ II – Pelo Presidente da Câmara para o compromisso e a posse do Prefeito e do 
 
 III – Pelo Presidente da Câmara ou a requerimento da maioria dos membros da casa, em caso de urgência ou interesse público relevante;
 
-IV – Pela Comissão Representativa da Câmara conforme previsto no
-
-Art.36, V, desta Lei Orgânica.
+IV – Pela Comissão Representativa da Câmara conforme previsto no Art.36, V, desta Lei Orgânica.
 
 **§ 4º** - Na sessão legislativa ordinária a Câmara Municipal somente deliberará sobre a matéria para a qual foi convocada.
 
@@ -743,9 +739,7 @@ Parágrafo Único – Nos projetos de competência exclusiva da Mesa da Câmara 
 
 **§ 5º** - Rejeitado o veto, será projeto enviado ao Prefeito para a promulgação.
 
-**§ 6º** - Esgotado, sem deliberação, o prazo estabelecido no § 3º, o veto será colocado na Ordem do Dia da sessão imediata, sobrestadas as demais proposições, até sua votação final, ressalvadas as matérias de que trata o
-
-**Art. 47** desta Lei Orgânica.
+**§ 6º** - Esgotado, sem deliberação, o prazo estabelecido no § 3º, o veto será colocado na Ordem do Dia da sessão imediata, sobrestadas as demais proposições, até sua votação final, ressalvadas as matérias de que trata o Art. 47 desta Lei Orgânica.
 
 **§ 7º** - A não promulgação da lei no prazo de quarenta e oito horas pelo Prefeito, nos casos dos § 3º e 5º , criará para o Presidente da Câmara a obrigação de fazê-lo em igual prazo.
 

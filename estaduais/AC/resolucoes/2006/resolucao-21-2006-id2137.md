@@ -15,9 +15,7 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO ACRE ASSEMBLÉIA LEGISLATIVA RESOLUÇÃO N. 21/2006 MESA DIRETORA DA A ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atribuições legais e tendo em vista a letra "c", do item II, do
-
-Art. 12, do Regimento Interno desta Casa. RESOLVE:
+ESTADO DO ACRE ASSEMBLÉIA LEGISLATIVA RESOLUÇÃO N. 21/2006 MESA DIRETORA DA A ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atribuições legais e tendo em vista a letra "c", do item II, do Art. 12, do Regimento Interno desta Casa. RESOLVE:
 
 **Art. 1°** NOMEAR, na forma que preceitua a Lei n° 1.566, de 4 de junho de 2004, a servidora Iracy de Albuquerque Figueiredo, pertencente a categoria funcional de Auxiliar Legislativo, CL. "C" CÓD. PL-NB-401, Ref. 14, do Quadro de Pessoal da Assembléia Legislativa do Estado do Acre, para exercer o cargo de Serviço de Distribuição de Correspondência, FG- 01, na Coordenadoria de Serviços Gerais, a partir de 3 de março do corrente ano.
 

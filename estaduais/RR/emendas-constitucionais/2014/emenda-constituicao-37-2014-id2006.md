@@ -23,9 +23,7 @@ Acresce §7° ao art.27 da Constituição Estadual, e dá outras providências.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e ela, nos termos do art. 39, §3° da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
-**Art. 1°** O art. 27, da Constituição do Estado de Roraima, passa a vigorar com acréscimo do
-
-§7°, com a seguinte redação:
+**Art. 1°** O art. 27, da Constituição do Estado de Roraima, passa a vigorar com acréscimo do §7°, com a seguinte redação:
 
 **Art.27.** [...]
 

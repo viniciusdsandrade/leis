@@ -365,9 +365,7 @@ Montante Definições e classificações (R$ 1,00) Órgão: 20020 – Secretaria
 
 **§ 4º** A classificação e definição das emendas parlamentares previstas neste programa de trabalho serão individualizadas para cada parlamentar dividindo-se os montantes destinados às transferências a municípios, subvenções e aplicações diretas pelo número de parlamentares da Assembleia Legislativa, na razão de 27 (vinte e sete), que se incumbirão junto à Secretaria de Estado do Planejamento, Gestão e Patrimônio – SEPLAG de promoverem as destinações, observadas as normas de regência.
 
-**§ 5º** Sofrerão classificação e definição por ato do Chefe do Poder Executivo os saldos remanescentes resultantes dos recursos orçamentários não classificados e definidos na forma do
-
-**§ 3º** deste artigo, onde serão observados os saldos remanescentes a que cada parlamentar de forma individualizada ainda tenha para alocação, conforme previsto no parágrafo anterior.
+**§ 5º** Sofrerão classificação e definição por ato do Chefe do Poder Executivo os saldos remanescentes resultantes dos recursos orçamentários não classificados e definidos na forma do § 3º deste artigo, onde serão observados os saldos remanescentes a que cada parlamentar de forma individualizada ainda tenha para alocação, conforme previsto no parágrafo anterior.
 
 **Art. 20.** Criar na Unidade Orçamentária – POLÍCIA CIVIL DO ESTADO DE ALAGOAS, código do órgão 19035, o elemento de despesa 3.3.90 fonte Tesouro Estadual (0100), no código Orçamentário/PT 06.122.0004.2500 – GESTÃO DE PESSOAS, conforme a seguir discriminados:
 

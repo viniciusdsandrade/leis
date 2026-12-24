@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 LEI Nº 6.261, DE 20 DE JUNHO DE 2023.
 
-ALTERA, na forma que especifica, a remuneração dos servidores da Secretaria de Estado de Educação e Desporto Escolar – SEDUC, modifica o
-
-**§ 1º** do artigo 4º e os Anexos II, III e IV da Lei nº 3.951, de 4 de novembro de 2013, e dá outras providências.
+ALTERA, na forma que especifica, a remuneração dos servidores da Secretaria de Estado de Educação e Desporto Escolar – SEDUC, modifica o § 1º do artigo 4º e os Anexos II, III e IV da Lei nº 3.951, de 4 de novembro de 2013, e dá outras providências.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

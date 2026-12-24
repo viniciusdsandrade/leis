@@ -35,9 +35,7 @@ DO-e-ALE/RO ANO XI - N° 149 24/08/2022 bleia Legisi COMISSÃO PERMANENTE DE AVA
 
 EMENDA CONSTITUCIONAL N° 155 Repristina a redação do artigo 20-A da Constituição do Estado, dada pela Emenda Constitucional n° 72/2010.
 
-A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do
-
-**§ 3°** do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:
+A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:
 
 **Art. 1°** Fica repristinada a redação do Art. 20-A da Constituição do Estado de Rondônia, dada pela
 

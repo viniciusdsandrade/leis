@@ -253,9 +253,7 @@ d) Nível IV: O servidor de Nível I, II ou III, que adquiriu ou vier a adquirir
 
 **Parágrafo único.** Somente serão contabilizados, para fins de progressão horizontal, cursos de capacitação profissional com carga horária mínima de 20 (vinte) horas.
 
-**Art. 24.** Os servidores investidos em mandato de representação sindical em Associação de âmbito Nacional ou Estadual, Confederação, Federação ou Sindicato representativo da categoria ou entidade fiscalizadora da profissão que pertença, em função do cargo, à disposição da respectiva entidade, terão a Progressão Horizontal e a Progressão Vertical efetivadas nas mesmas condições dos demais servidores, nos limites estabelecidos no
-
-**§ 1º** do art. 95 da Lei Estadual nº 5.247, de 1991.
+**Art. 24.** Os servidores investidos em mandato de representação sindical em Associação de âmbito Nacional ou Estadual, Confederação, Federação ou Sindicato representativo da categoria ou entidade fiscalizadora da profissão que pertença, em função do cargo, à disposição da respectiva entidade, terão a Progressão Horizontal e a Progressão Vertical efetivadas nas mesmas condições dos demais servidores, nos limites estabelecidos no § 1º do art. 95 da Lei Estadual nº 5.247, de 1991.
 
 **Art. 25.** Não poderá progredir o servidor cedido para outros Poderes ou Entes, em disponibilidade, ou no gozo de licença para tratar de interesse particular.
 

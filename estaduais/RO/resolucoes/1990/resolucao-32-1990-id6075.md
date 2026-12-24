@@ -787,9 +787,7 @@ I - pela extinção do mandato legislativo; 11 - pela sua renúncia; 111 - pela 
 
 IV - pela morte;
 
-V - pelo exercício de função prevista no
-
-Art. 35, I, da Constituição do Estado;
+V - pelo exercício de função prevista no Art. 35, I, da Constituição do Estado;
 
 VI - pela desvinculação de sua bancada pa~ tidária. § lQ - A renúncia de qualquer membro da Comis são será ato acabado e definitivo, desde que, comunicada em Plenário ou encaminhada por escrito, ao Presidente da Assem bléia.
 
@@ -2629,9 +2627,7 @@ ESTADO DE RONDÕNIA ASSEMBLÉIA LEGISLATIV A
 
 emendas será conclusivo e final, salvo áe um terço (1/3) dos membros da Assembléia requerer a votação em Plenário da emen da rejeitada na Comissão.
 
-§ 9Q - Para fins de vedações, obser~ar-se-â o
-
-**Art. 136** da Constituição Estadual.
+§ 9Q - Para fins de vedações, obser~ar-se-â o Art. 136 da Constituição Estadual.
 
 **§ 10** - Na Ordem do Dia em que figurar projetos de diretrizes orçamentárias, orçamento anual e plurianual de investimentos, não serão apreciadas outras matérias.
 

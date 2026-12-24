@@ -173,9 +173,7 @@ IV - a interferência do Estado no que se relaciona a sua participação na econ
 
 V - a desmobilização ou aquisição de ativos públicos.
 
-**§2.º** O Poder Executivo colocará à disposição dos demais Poderes e do Ministério Público, no mínimo, trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das receitas para o exercício de 2014, inclusive da receita corrente líquida, e as respectivas memórias de cálculo, nos termos do
-
-**§3.º** do artigo 12 da Lei Complementar n. 101, de 4 de maio de 2000.
+**§2.º** O Poder Executivo colocará à disposição dos demais Poderes e do Ministério Público, no mínimo, trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das receitas para o exercício de 2014, inclusive da receita corrente líquida, e as respectivas memórias de cálculo, nos termos do §3.º do artigo 12 da Lei Complementar n. 101, de 4 de maio de 2000.
 
 #### CAPÍTULO IV
 
@@ -563,9 +561,7 @@ II - do Secretário de Estado da Fazenda, quando as alterações orçamentárias
 
 **§3.º** Para fins do disposto no §8.º do artigo 157 da Constituição Estadual e no §2.º deste artigo, considera-se crédito suplementar aquele destinado ao reforço de dotação orçamentária, bem como à criação de grupo de natureza de despesa em categoria de programação ou subtítulos existentes.
 
-**§4.º** Nos casos de crédito à conta de recursos de excesso de arrecadação, as exposições de motivos de que trata o
-
-**§1.º** deste artigo, conterão a atualização das estimativas de receitas para o exercício, apresentadas de acordo com a classificação de que trata o inciso I do §1.º do artigo 21 desta Lei.
+**§4.º** Nos casos de crédito à conta de recursos de excesso de arrecadação, as exposições de motivos de que trata o §1.º deste artigo, conterão a atualização das estimativas de receitas para o exercício, apresentadas de acordo com a classificação de que trata o inciso I do §1.º do artigo 21 desta Lei.
 
 **§5.º** Os créditos adicionais aprovados pela Assembleia Legislativa, serão considerados automaticamente abertos
 

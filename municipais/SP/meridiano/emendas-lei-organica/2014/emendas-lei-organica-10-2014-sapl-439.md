@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.meridiano.sp.leg.br/norma/439"
 fonte_texto: "https://sapl.meridiano.sp.leg.br/media/sapl/public/normajuridica/2014/439/emenda010.pdf"
 sha256_fonte: "47ddc49b61875f8d9f8ebe32a0900af68705c81591e9424f844fc080e8f18334"
-sha256_texto: "d493f0c4fc7d6e35583bd78d4365244b163f86ca4d0b17970d81f0f11371c439"
+sha256_texto: "77b9d7c360bad85607a7be8834f433818a0cc90cd381d650a39bfd3d3f5acf8e"
 baixado_em: "2026-10-15"
 ---
 
@@ -31,7 +31,5 @@ A MESA DA CÂMARA MUNICIPAL DE MERIDIANO, ESTADO DE SÃO PAULO, USANDO DAS ATRIB
 
 **§ 4°** - A apreciação do veto pelo plenário da Câmara será, dentro de 30 (trinta) dias a contar do seu recebimento, em uma só discussão e votação, com parecer ou sem eles, considerando-se rejeitado pelo voto da maioria absoluta dos Vereadores, em escrutínio aberto.
 
-**Artigo 2°** - Esta Emenda Complementar entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Sala das Sessões Laércio Ribeiro de Novaes, Em 08 de abril de 2.014. 1° Secretário 2° Secretário Registrada na Secretaria desta Câmara Municipal, em livro próprio, afixada no lugar de costume e arquivada no Cartório de Registro Civil das Pessoas Naturais e Tabelião de Notas da sede deste Município, nos termos do
-
-**§4°** do artigo 87 da Lei Orgânica do Município de Meridiano, na data supra. mOateo MARIA DE LOURDES CARRINHO CALEGARI Secretária do Legislativo OFICIAL DE REGISTRO CIVIL DAS PESSOAS NATURAIS E TABELIÃO DE NOTAS RUA LUIZA FELTRIN GUILHEN, 1581 - CENTRO TEL. (17) 3475-1109 - CEP 15625-000 MERIDIANO - SP
+**Artigo 2°** - Esta Emenda Complementar entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Sala das Sessões Laércio Ribeiro de Novaes, Em 08 de abril de 2.014. 1° Secretário 2° Secretário Registrada na Secretaria desta Câmara Municipal, em livro próprio, afixada no lugar de costume e arquivada no Cartório de Registro Civil das Pessoas Naturais e Tabelião de Notas da sede deste Município, nos termos do §4° do artigo 87 da Lei Orgânica do Município de Meridiano, na data supra. mOateo MARIA DE LOURDES CARRINHO CALEGARI Secretária do Legislativo OFICIAL DE REGISTRO CIVIL DAS PESSOAS NATURAIS E TABELIÃO DE NOTAS RUA LUIZA FELTRIN GUILHEN, 1581 - CENTRO TEL. (17) 3475-1109 - CEP 15625-000 MERIDIANO - SP
 

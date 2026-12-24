@@ -140,9 +140,7 @@ II - Anexos;
 
 III - Mensagem.
 
-§1º O texto da lei orçamentária conterá as disposições permitidas pelo
-
-§ 8º, do art. 165 da Constituição Federal e disposições estabelecidas pela Lei Federal nº 4.320/64.
+§1º O texto da lei orçamentária conterá as disposições permitidas pelo § 8º, do art. 165 da Constituição Federal e disposições estabelecidas pela Lei Federal nº 4.320/64.
 
 § 2º A composição dos Anexos de que trata o inciso II do caput deste artigo será por meio de quadros orçamentários consolidados, incluindo os Anexos definidos pela Lei 4.320/64 e outros estabelecidos para atender disposições legais, conforme discriminação abaixo:
 

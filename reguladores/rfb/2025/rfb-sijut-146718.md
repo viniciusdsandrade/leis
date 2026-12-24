@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146718
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146718/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146718"
-sha256_texto: "cc5a1415d3b89561850013900132ccf7798ba1582c7af05830c9f38e31e67757"
+sha256_texto: "0ed449283d8916153f2b5fd7c2019da2afbf17524e48d198b5893dcaddb7cd5d"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 206, de 25 de setembro de 2025
@@ -40,9 +40,7 @@ INTERESSADO
 
 CNPJ/CPF
 
-Assunto: Contribuição para o PIS/Pasep VENDA DE AUTOPEÇAS. TRIBUTAÇÃO CONCENTRADA. RETENÇÃO NA FONTE. ANTECIPAÇÃO. BASE DE CÁLCULO. EXCLUSÃO DO ICMS. A base de cálculo da retenção da Contribuição para o PIS/Pasep referida no
-
-**§ 3º** do art. 432 da Instrução Normativa RFB nº 2.121, de 2022, devida pela
+Assunto: Contribuição para o PIS/Pasep VENDA DE AUTOPEÇAS. TRIBUTAÇÃO CONCENTRADA. RETENÇÃO NA FONTE. ANTECIPAÇÃO. BASE DE CÁLCULO. EXCLUSÃO DO ICMS. A base de cálculo da retenção da Contribuição para o PIS/Pasep referida no § 3º do art. 432 da Instrução Normativa RFB nº 2.121, de 2022, devida pela
 
 pessoa jurídica fabricante de máquinas, veículos e implementos relacionados nos incisos I e II do mesmo artigo, é o valor das autopeças, excluído o ICMS destacado na nota fiscal de venda. O valor retido, já com a exclusão do ICMS da base de cálculo, configura antecipação das contribuições devidas pelas pessoas jurídicas fornecedoras de peças automotivas. Dispositivos legais: Lei nº 10.637, de 2002, art. 1º, § 3º, inciso XIV; Lei nº 10.485, de 2002, art. 3º, § 4º; e Instrução Normativa RFB nº 2.121, de 2022, arts. 9º, 25, 26, 109, 416, 427 e 432. Assunto: Contribuição para o Financiamento da Seguridade Social - Cofins VENDA DE AUTOPEÇAS. TRIBUTAÇÃO CONCENTRADA. RETENÇÃO NA FONTE. ANTECIPAÇÃO. BASE DE CÁLCULO. EXCLUSÃO DO ICMS. A base de cálculo da retenção da Cofins referida no § 3º do art. 432 da Instrução Normativa RFB nº 2.121, de 2022, devida pela pessoa jurídica fabricante de máquinas, veículos e implementos relacionados nos incisos I e II do mesmo artigo, é o valor das autopeças, excluído o ICMS destacado na nota fiscal de venda. O valor retido, já com a exclusão do ICMS da base de cálculo, configura antecipação das contribuições devidas pelas pessoas jurídicas fornecedoras de peças automotivas.
 

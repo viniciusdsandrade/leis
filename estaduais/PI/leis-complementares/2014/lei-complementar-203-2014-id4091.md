@@ -59,9 +59,7 @@ b) subsídiar os magistrados de primeiro graa composto por, no minimo, 05 (cinco
 
 d) executas outras atribuições pertinentes a cargo, confore determinação do magistrado.
 
-§ 5ª Será concedida so professor - magistrado, servidor ou convidado, a gratificação de megistécio, por horalaula proferida nas atividades de trinamento, de espacitação, nomeação dos cargos criudos por este Lei Complementar será feita no
-
-**Art. 4°** de formação, de aperfeiçoamento e de especialização de servidores ou magistrados, residencia do Tribonal de fastiça do Bstado do Piani, seguindo a ordem de preferência di de caritor eventual ou temporário, cujo valor será estabelecido por Resolução do unidades judiciárias de primeiro grau, constantes de tizta elaborada pola Corregedoria Geral da laboração, a média de processe (cacos novos) diega os ao dino tremia podretro, em su Tribunal Pleno. lasiça do Poder Jediciário do Estado do Pisui, 6 6° A despesa decorrente da apfícação deste artigo sumerá por conta de dotação orçamentária própria do Poder Judiciário.
+§ 5ª Será concedida so professor - magistrado, servidor ou convidado, a gratificação de megistécio, por horalaula proferida nas atividades de trinamento, de espacitação, nomeação dos cargos criudos por este Lei Complementar será feita no Art. 4° de formação, de aperfeiçoamento e de especialização de servidores ou magistrados, residencia do Tribonal de fastiça do Bstado do Piani, seguindo a ordem de preferência di de caritor eventual ou temporário, cujo valor será estabelecido por Resolução do unidades judiciárias de primeiro grau, constantes de tizta elaborada pola Corregedoria Geral da laboração, a média de processe (cacos novos) diega os ao dino tremia podretro, em su Tribunal Pleno. lasiça do Poder Jediciário do Estado do Pisui, 6 6° A despesa decorrente da apfícação deste artigo sumerá por conta de dotação orçamentária própria do Poder Judiciário.
 
 **Art. 1°** As despeses decorrennes da exucação desta Lei Completamtar correrão à conta da dotações seçamentárias próprias do Poder Judiciário e sus implementação Era condicionada e
 

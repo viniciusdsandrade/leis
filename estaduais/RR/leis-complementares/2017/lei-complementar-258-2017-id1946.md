@@ -17,9 +17,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR N° 258 DE 24DE JULHO DE 2017. "Dispõe sobre o Regime Próprio de Previdência dos Militares do Estado de Roraima - RPPM, de que trata o art. 42, § 1°, c/c art. 142, § 3°, X, da Constituição Federal, e dá outras providências."
 
-A GOVERNADORA DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu, nos termos do
-
-Art. 43, da Constituição do Estado de Roraima, sanciono a seguinte Lei Complementar:
+A GOVERNADORA DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu, nos termos do Art. 43, da Constituição do Estado de Roraima, sanciono a seguinte Lei Complementar:
 
 ### TÍTULO I DAS FINALIDADES, DEFINIÇÕES E PRINCÍPIOS DO REGIME PRÓPRIO DE PREVIDÊNCIA DOS MILITARES DO ESTADO DE RORAIMA CAPITULO I 24-JUL-2017 DA FINALIDADE
 

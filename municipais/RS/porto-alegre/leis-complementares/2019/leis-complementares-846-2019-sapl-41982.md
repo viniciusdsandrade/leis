@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 18.0.000119871
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/41982"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2019/41982/lei_complementar_no_846.pdf"
 sha256_fonte: "50d1151934b23e80f0f21c1e7c3862ef032f16fe3a0bcd3ed208478578031e2c"
-sha256_texto: "3881ab30c9ff23df8ff47398b6251ab856d6d189da36cd18c0acca4d93697562"
+sha256_texto: "1e9a39d392da8230d2df29a2e1bac6ebecd870fc7d79a8c5135e4e3b4d814883"
 baixado_em: "2026-10-28"
 ---
 
@@ -75,9 +75,7 @@ Lei Complementar e transcorrido o prazo de 60 (sessenta) dias sem que haja decis
 
 **§ 6º** A ART referida no § 5º deste artigo deverá conter a indicação de dados do responsável técnico, inclusive o nome, o telefone para contato, o endereço e o número de registro no conselho de classe, além da ART solicitada.
 
-**§ 7º** Na ausência de manifestação da Smams e transcorrido prazo de 60 (sessenta) dias, a contar da protocolização do pedido, o manejo poderá ser executado pelo particular, desde que cumprido o requisito de apresentação de laudo técnico, acompanhado de ART nos termos do
-
-**§ 6º** deste artigo.” (NR)
+**§ 7º** Na ausência de manifestação da Smams e transcorrido prazo de 60 (sessenta) dias, a contar da protocolização do pedido, o manejo poderá ser executado pelo particular, desde que cumprido o requisito de apresentação de laudo técnico, acompanhado de ART nos termos do § 6º deste artigo.” (NR)
 
 **Art. 5º** Esta Lei Complementar entra em vigor na data de sua publicação.
 

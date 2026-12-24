@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.formosodoaraguaia.to.leg.br/norma/493"
 fonte_texto: "https://sapl.formosodoaraguaia.to.leg.br/media/sapl/public/normajuridica/2023/493/lei_organica_municipio_de_formoso_do_araguaia_ano_de_1990.pdf"
 sha256_fonte: "823935fe51877a8042fcb6c4ec5acf0e73e39bd918dd7d6c51b9fbfbb41882e5"
-sha256_texto: "817023fb9742d5e1653afc111dbd0eda1eea29545a787579a24276cdf89caf73"
+sha256_texto: "e7f8f1374ee5f4d88a6113b54560e0a18b86561cadaa1aeeb90b5309fa789c9c"
 baixado_em: "2026-10-16"
 ---
 
@@ -787,9 +787,7 @@ Lei Orgânica do Município de Formoso do Araguaia, Estado do Tocantins fl. 21
 
 **Art. 63** - O Poder Executivo municipal é exercido pelo Prefeito, auxiliado pelos Secretários Municipais.
 
-**Parágrafo único** - Aplicam-se a elegibilidade para Prefeito e Vice-Prefeito o disposto no
-
-**§1º** do Art. 19 desta Lei Orgânica e a exigência de idade mínima de 21 (vinte e um) anos.
+**Parágrafo único** - Aplicam-se a elegibilidade para Prefeito e Vice-Prefeito o disposto no §1º do Art. 19 desta Lei Orgânica e a exigência de idade mínima de 21 (vinte e um) anos.
 
 **Art. 64** - A eleição do Prefeito e do Vice-Prefeito realizar-se-á simultaneamente, nos termos estabelecidos no Art. 29, incisos I e II da Constituição Federal.
 

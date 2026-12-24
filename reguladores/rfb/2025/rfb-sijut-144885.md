@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144885
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144885/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144885"
-sha256_texto: "0b92880159a3243ea296cc36a3dbe6759354425045a097eeafe809be572e46e4"
+sha256_texto: "40ffb27bec5b9a2277c8b4d5fb504f8f182110c82916d0389483a57d48358634"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Disit/SRRF06 nº 6013, de 23 de junho de 2025
@@ -78,9 +78,7 @@ II - pessoa jurídica que exerça cumulativamente as atividades de transporte, r
 
 III - pessoa jurídica que exerça atividade agropecuária e cooperativa de produção agropecuária. (Redação dada pela Lei nº 11.051, de 2004)
 
-**§ 2º** O direito ao crédito presumido de que tratam o caput e o § 1º deste artigo só se aplica aos bens adquiridos ou recebidos, no mesmo período de apuração, de pessoa física ou jurídica residente ou domiciliada no País, observado o disposto no
-
-**§ 4º** do art. 3º das Leis nºs 10.637, de 30 de dezembro de 2002, e 10.833, de 29 de dezembro de 2003.
+**§ 2º** O direito ao crédito presumido de que tratam o caput e o § 1º deste artigo só se aplica aos bens adquiridos ou recebidos, no mesmo período de apuração, de pessoa física ou jurídica residente ou domiciliada no País, observado o disposto no § 4º do art. 3º das Leis nºs 10.637, de 30 de dezembro de 2002, e 10.833, de 29 de dezembro de 2003.
 
 **§ 3º** O montante do crédito a que se referem o caput e o § 1º deste artigo será determinado mediante aplicação, sobre o valor das mencionadas aquisições, de alíquota correspondente a:
 

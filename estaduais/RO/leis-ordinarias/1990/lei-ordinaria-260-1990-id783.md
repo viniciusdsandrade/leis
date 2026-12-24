@@ -939,9 +939,7 @@ III - 5 - (cinco) UPFs ao empregado infrator nos casos de:
 
 a) - inobservância do disposto no Art. 67, inciso IX desta Lei.
 
-b) omissão das providências previstas no
-
-Art. 55, incisos I, II, III, V, VI, VII desta Lei.
+b) omissão das providências previstas no Art. 55, incisos I, II, III, V, VI, VII desta Lei.
 
 c) ingestão de bebidas alcoólicas em servi ço ou quando estiver próximo ao momento de assumi-lo.
 
@@ -995,9 +993,7 @@ b) recusa ao fornecimento de elementos
 
 estatísticos e contábeis exrgidps;
 
-no cumprimento do dispostos nos
-
-Arts. 57 e 92 desta Lei;
+no cumprimento do dispostos nos Arts. 57 e 92 desta Lei;
 
 Diobrançà, a qualquer titulo, de im-
 

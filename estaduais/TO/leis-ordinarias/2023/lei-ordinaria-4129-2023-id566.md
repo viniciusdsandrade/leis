@@ -196,9 +196,7 @@ I - a contribuição dos militares ativos e inativos e dos pensionistas;
 
 II - a contribuição do Estado, por meio das corporações militares;
 
-III - os valores recebidos a título de compensação financeira, em razão do disposto no
-
-**§9º** do art. 201 da Constituição Federal;
+III - os valores recebidos a título de compensação financeira, em razão do disposto no §9º do art. 201 da Constituição Federal;
 
 IV - valores aportados pelo Tesouro Estadual;
 

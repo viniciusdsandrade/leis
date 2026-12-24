@@ -493,9 +493,7 @@ insaLubridade nos graus mínimo, médio e máximo, respectivamente; II — 10% (
 
 **§ 4°** O servidor fará jus ao adicional percebido no período de afastamento para tratamento de saúde em virtude de doença decorrente da atividade insalubre, perigosa ou penosa.
 
-**Art. 59.** O direito aos adicionais de insalubridade. periculosidade ou penosidade cessa com a eliminação das condições ou dos riscos que deram causa a sua concessão, vedada a incorporação ao vencimento do servidor, inclusive nos casos de gestação e lactação, previstos no
-
-**§2°** do art. 58.
+**Art. 59.** O direito aos adicionais de insalubridade. periculosidade ou penosidade cessa com a eliminação das condições ou dos riscos que deram causa a sua concessão, vedada a incorporação ao vencimento do servidor, inclusive nos casos de gestação e lactação, previstos no §2° do art. 58.
 
 **Parágrafo único.** Caso sejam reduzidas as condições ou riscos que deram origem à concessão do adicional de insalubridade, pela ação de medidas saneadoras, será reduzido proporcionalmente o percentual concedido.
 

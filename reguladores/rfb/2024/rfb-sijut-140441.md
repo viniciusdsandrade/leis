@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140441
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140441/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140441"
-sha256_texto: "18a7a7040973a2ac304741871a11164cb9d7cb024f672b1539f94e2b657ee6f3"
+sha256_texto: "57ba157c74a758019c7109829390f4b3f0088632c16232eb02d36b2f95e25045"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4035, de 9 de setembro de 2024
@@ -91,9 +91,7 @@ III - administração de salas de exibição cinematográfica; e
 
 IV - prestação de serviços turísticos, conforme o art. 21 da Lei nº 11.771, de 17 de setembro de 2008.
 
-**§ 2º** Ato do Ministério da Economia publicará os códigos da Classificação Nacional de Atividades Econômicas (CNAE) que se enquadram na definição de setor de eventos referida no
-
-**§ 1º** deste artigo.
+**§ 2º** Ato do Ministério da Economia publicará os códigos da Classificação Nacional de Atividades Econômicas (CNAE) que se enquadram na definição de setor de eventos referida no § 1º deste artigo.
 
 (...)
 

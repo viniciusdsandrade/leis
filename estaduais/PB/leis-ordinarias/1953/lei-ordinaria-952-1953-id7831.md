@@ -505,9 +505,7 @@ Art. 79% - Só haverá substituição remunerada no impedimento legal ou tempor�
 
 Art. 82g - Quando o ocupante de cargo isolado ou de função gratificada estiver afastado por medida disciplinar ou in - quérito administrativo, será subatituido por funcionário nomeado ou designado para prover o cargo ou a função.
 
-**Parágrafo único** - O substituto receberá o vencimento ou remuneração do cargo ou a gratificação da função, na forma do
-
-**§ 38** do artigo 80. SECÇÃO II Da função gratificada
+**Parágrafo único** - O substituto receberá o vencimento ou remuneração do cargo ou a gratificação da função, na forma do § 38 do artigo 80. SECÇÃO II Da função gratificada
 
 **Art. 836** - Função gratificada é a instituida em lei para atender a encargos de chefia e outros que não justifiquem a criação de cargo.
 

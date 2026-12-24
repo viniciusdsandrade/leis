@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149440
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149440/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149440"
-sha256_texto: "059c79e32ac312c485b315fab55c24a54743b5e60842ddc7e7c0c11da18220e1"
+sha256_texto: "b05e4de96a41a8f7e7a301e0dd8f2ca065f1d58c0e19ffafe33920a3328aeee7"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 19, de 19 de fevereiro de 2026
@@ -78,9 +78,7 @@ excepcionalmente, mediante cadastramento do débito apenas nas situações a que
 
 **Art. 43.** Poderá ser formalizada exigência de crédito tributário correspondente exclusivamente a multa ou a juros de mora, isolada ou conjuntamente
 
-**Parágrafo único.** Sobre o crédito constituído na forma deste artigo, não pago no respectivo vencimento, incidirão juros de mora, calculados à taxa a que se refere o
-
-**§ 3º** do art. 5º, a partir do primeiro dia do mês subseqüente ao vencimento do prazo até o mês anterior ao do pagamento e de um por cento no mês de pagamento.
+**Parágrafo único.** Sobre o crédito constituído na forma deste artigo, não pago no respectivo vencimento, incidirão juros de mora, calculados à taxa a que se refere o § 3º do art. 5º, a partir do primeiro dia do mês subseqüente ao vencimento do prazo até o mês anterior ao do pagamento e de um por cento no mês de pagamento.
 
 17. O art. 113 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional – CTN), estabelece que a obrigação principal pode ter origem no pagamento de tributo ou penalidade pecuniária:
 

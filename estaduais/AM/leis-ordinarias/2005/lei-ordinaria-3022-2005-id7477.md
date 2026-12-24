@@ -125,9 +125,7 @@ II - que a empresa destinatária efetue o pagamento da contribuição, em favor 
 
 **§ 3°** - Fica mantido o tratamento tributário previsto no inciso V do § 1° e inciso III do caput do art. 14 da Lei n° 2.826, de 29 de setembro de 2003.
 
-**Art. 5°** - Fica convalidada a aplicação do tratamento tributário em conformidade com as condições estabelecidas no
-
-**§ 2°** do art. 17, da Lei n° 2.826, de 29 de setembro de 2003, com a redação dada por esta Lei.
+**Art. 5°** - Fica convalidada a aplicação do tratamento tributário em conformidade com as condições estabelecidas no § 2° do art. 17, da Lei n° 2.826, de 29 de setembro de 2003, com a redação dada por esta Lei.
 
 **Art. 6°** - No caso de superavit orçamentário durante o exercício financeiro, relacionado aos recursos decorrentes do cumprimento da obrigação prevista na alínea “b” do inciso XIII do art. 19 da Lei n° 2.826, de 29 de setembro de 2003, aplicar-se-á o tratamento estabelecido no inciso III do art. 4° da Lei n° 2.879, de 31 de março de 2004.
 

@@ -123,9 +123,7 @@ a) a efetiva movimentação de gás natural na malha de distribuição depende t
 
 b) a falta de interesse das partes em fornecer ou receber serviço de movimentação não gera quaisquer responsabilidades para as partes.
 
-XXXVII – Distribuição de Gás: compreende o projeto, a construção, a manutenção e a operação de infraestrutura de gás canalizado para a execução das atividades previstas no
-
-**§ 2º** do art. 25 da Constituição Federal, incluindo as instalações necessárias ao serviço de distribuição de gás;
+XXXVII – Distribuição de Gás: compreende o projeto, a construção, a manutenção e a operação de infraestrutura de gás canalizado para a execução das atividades previstas no § 2º do art. 25 da Constituição Federal, incluindo as instalações necessárias ao serviço de distribuição de gás;
 
 XXXVIII – Estação de Transferência de Custódia – ETC: conjunto de equipamentos e instalações onde é feita a transferência de propriedade do gás ao Concessionário, e que tem por finalidade regular a pressão, assim como medir e registrar o volume de gás fornecido, de modo contínuo, nas condições de entrega estabelecidas em contrato;
 

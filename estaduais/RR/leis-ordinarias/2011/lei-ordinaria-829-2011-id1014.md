@@ -23,9 +23,7 @@ Dispõe sobre consignações facultativas em folha de pagamento de servidores p�
 
 outras providências.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele. Deputado Francisco de Sales Guerra Neto, nos termos do
-
-**§4°** do art. 43 da Constituição Estadual, promulga a seguinte Lei:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele. Deputado Francisco de Sales Guerra Neto, nos termos do §4° do art. 43 da Constituição Estadual, promulga a seguinte Lei:
 
 Art. 1" A Administração Pública Estadual, direta e indireta, observará, na elaboração da folha de pagamento dos servidores e empregados públicos, civis e militares, ativos, inativos e pensionistas de quaisquer dos Poderes. as regras estabelecidas nesta Lei relativamente às consignações facultativas em folha de pagamento das parcelas referentes ao financiamento ou consórcio de imóvel residencial.
 

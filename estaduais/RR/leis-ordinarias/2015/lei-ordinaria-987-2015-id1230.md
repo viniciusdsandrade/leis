@@ -21,9 +21,7 @@ LEI N° 987, DE 22 DE JANEIRO DE 2015.
 
 Altera a Lei nü 837, de 17 de janeiro de 2012, que dispõe sobre o Plano Plurianual - PPA para o quadriênio 2012-2015.
 
-OPRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que oPlenário aprovou eele, Deputado Jalser Renier Padilha, nos termos do
-
-**§8°** do art. 43 da Constituição Estadual, promulga aseguinte Lei:
+OPRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que oPlenário aprovou eele, Deputado Jalser Renier Padilha, nos termos do §8° do art. 43 da Constituição Estadual, promulga aseguinte Lei:
 
 Art. r OAnexo I da Lei n° 837, de 17 de janeiro de 2012, que dispõe sobre o Plano Plurianual, passa a vigorar com aseguinte redação:
 

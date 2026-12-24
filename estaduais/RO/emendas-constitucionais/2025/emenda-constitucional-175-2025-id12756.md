@@ -29,8 +29,6 @@ Deputado ALEX REDANO ATO Nº 3713/2025/SEC-RH/ALERO Presidente – ALE/RO O SECR
 
 ERRATA ATO Nº 1271/2025-SUP-RH/ALERO
 
-À Emenda Constitucional nº 174, de 17 de junho de 2025, O SECRETÁRIO GERAL DA ASSEMBLEIA LEGIS- publicada no DO-e-ALE nº 111 - EXTRA, de 17 de junho de LATIVA DO ESTADO DE RONDÔNIA , no uso 2025 (página 2935), por erro material. de suas atribuições legais e, nos termos do
-
-**Art.14** da LC nº 1.056/2020, publicado em 28 ONDE SE LÊ: de fevereiro, resolve: Deputado ALE REDANO N O ME A R LEIA-SE: FABIANE LEME CARVALHO DE FREITAS , para Deputado ALEX REDANO
+À Emenda Constitucional nº 174, de 17 de junho de 2025, O SECRETÁRIO GERAL DA ASSEMBLEIA LEGIS- publicada no DO-e-ALE nº 111 - EXTRA, de 17 de junho de LATIVA DO ESTADO DE RONDÔNIA , no uso 2025 (página 2935), por erro material. de suas atribuições legais e, nos termos do Art.14 da LC nº 1.056/2020, publicado em 28 ONDE SE LÊ: de fevereiro, resolve: Deputado ALE REDANO N O ME A R LEIA-SE: FABIANE LEME CARVALHO DE FREITAS , para Deputado ALEX REDANO
 
 2938 Autenticidade, integridade e interoperalidade - ICP BRASIL VIDE ORIGINAL https://transparencia.al.ro.leg.br/Diario/

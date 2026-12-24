@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; http://dopaonlineupload
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/43542"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2021/43542/lei_complementar_no_924.pdf"
 sha256_fonte: "8013c177bdda118b4e753c5460227bae4832cfc46fe125df2553e7ee168b8811"
-sha256_texto: "913db54f97342847007c1db5779d3fe936de5f43cd20a48c75f6fbe126b5a545"
+sha256_texto: "2cb0c42e37a7bad185f9f1768be39fceb67e69f710c14b501fb624d74971711d"
 baixado_em: "2026-10-28"
 ---
 
@@ -21,9 +21,7 @@ LEI COMPLEMENTAR Nº 924, DE 17 DE DEZEMBRO DE 2021.
 
 Altera o caput do art. 15, o art. 16, o título do
 
-#### Capítulo VII, o caput do art. 36, o caput e os §§ 1º, 2º e 3º do art. 37, o inc. I do art. 49, o caput e o
-
-**§ 1º** do art. 50 e o art. 53; inclui § 2º, renomeando o parágrafo único para § 1º e alterando sua redação, no art. 28 e incs. I a VI no art. 36; e revoga os incs. I, II e III do art. 37, os arts. 38 a 42, o inc. VIII do art. 44, os incs. II e III do art. 49 e o § 2º do art. 50, todos da Lei Complementar nº 881 de 20 de abril de 2020, que dispõe sobre as normas de finanças públicas no âmbito do Município de Porto Alegre.
+#### Capítulo VII, o caput do art. 36, o caput e os §§ 1º, 2º e 3º do art. 37, o inc. I do art. 49, o caput e o § 1º do art. 50 e o art. 53; inclui § 2º, renomeando o parágrafo único para § 1º e alterando sua redação, no art. 28 e incs. I a VI no art. 36; e revoga os incs. I, II e III do art. 37, os arts. 38 a 42, o inc. VIII do art. 44, os incs. II e III do art. 49 e o § 2º do art. 50, todos da Lei Complementar nº 881 de 20 de abril de 2020, que dispõe sobre as normas de finanças públicas no âmbito do Município de Porto Alegre.
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 

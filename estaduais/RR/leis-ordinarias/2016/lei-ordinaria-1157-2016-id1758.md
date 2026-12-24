@@ -103,9 +103,7 @@ ho8d cr “Õh sWG 3 ‘f. ) iJ )j eis:
 
 **§ 4°** Para as ações em geral, medidas urgentes, antecipatórias, incidentes, com caráter satisfativo, que não revelem reflexo econômico próprio ou imediato, e nas ações de valor inestimável, as custas serão cobradas segundo o anexo 1, tabela A, item 1. alínea A desta Lei.
 
-**§ 5°** Nos inventários. arrolamentos. ações de divórcio e outras, em que haja partilha de bens ou direitos, as custas serão fixadas segundo o “alor envolvido e não poderá exceder o limite máximo previsto no
-
-**§ 2°** deste artigo.
+**§ 5°** Nos inventários. arrolamentos. ações de divórcio e outras, em que haja partilha de bens ou direitos, as custas serão fixadas segundo o “alor envolvido e não poderá exceder o limite máximo previsto no § 2° deste artigo.
 
 **§ 6°** No caso de litisconsórcio ativo voluntário com mais de dez autores, poderá ser cobrada parcela adicional, além dos valores previstos nos incisos 1 e III deste artigo, para cada grupo de dez autores ou fração que exceder a primeira dezena.
 

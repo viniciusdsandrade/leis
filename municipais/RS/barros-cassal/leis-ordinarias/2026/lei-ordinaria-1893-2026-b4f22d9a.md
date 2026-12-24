@@ -39,9 +39,7 @@ TOTAL   CRÉDITO   ESPECIAL
 
 ..................................................R$238.750,00
 
-Art. 2º - Servirá de recurso para a abertura do crédito previsto no
-
-Artigo 1º desta Lei, conforme o número da proposta 000674/2024 através do Ministério da Agricultura e Pecuária.
+Art. 2º - Servirá de recurso para a abertura do crédito previsto no Artigo 1º desta Lei, conforme o número da proposta 000674/2024 através do Ministério da Agricultura e Pecuária.
 
 Art. 3º - Ficam alteradas as leis relacionadas no Art. 1º desta Lei, respectivamente, no seguinte:
 

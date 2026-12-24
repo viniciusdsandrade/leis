@@ -11,15 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.riodasostras.rj.leg.br/norma/2444"
 fonte_texto: "https://sapl.riodasostras.rj.leg.br/media/sapl/public/normajuridica/2019/2444/ementa_lei_organica_no_046.pdf"
 sha256_fonte: "b87cf4bd5ab41ceda55285fbf0166407c94c771ae78570e96159d59372a40591"
-sha256_texto: "0168316cba9bcda5678215acbbffd63522f4be9b559a5fd0da00fa78deabfcd1"
+sha256_texto: "b09ca0dcb589537b3a0e1f9254f5539db7407f03b7c6d6d4c5e0bbcb34453ba9"
 baixado_em: "2026-10-16"
 ---
 
 # Emenda a Lei Orgânica Municipal nº 46, de 11 de setembro de 2019
 
-Câmara Municipal de Rio das Ostras Estado do Rio de Janeiro PROJETO DE EMENDA À LEI ORGÂNICA Nº 002/2019 Ementa: Altera o Inciso IX do art. 84 e o
-
-**§ 4º** do art. 85 da Lei Orgânica Municipal de Rio das Ostras - RJ.
+Câmara Municipal de Rio das Ostras Estado do Rio de Janeiro PROJETO DE EMENDA À LEI ORGÂNICA Nº 002/2019 Ementa: Altera o Inciso IX do art. 84 e o § 4º do art. 85 da Lei Orgânica Municipal de Rio das Ostras - RJ.
 
 A Câmara Municipal de Rio das Ostras, Estado do Rio de Janeiro, no uso de suas atribuições legais, APROVOU e SANCIONA a seguinte:
 

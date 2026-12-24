@@ -1612,9 +1612,7 @@ III - (A EC nº 73, D.O. 15/01/2015, que acrescentou este inciso, foi declarada 
 
 **§ 2º** As entidades da Administração Pública indireta, não contempladas neste artigo, são constituídas de empregos públicos sob regime jurídico de natureza trabalhista, observado o disposto no art. 129 desta Constituição e o art. 173, § 2º, da Constituição Federal.
 
-**§ 3º** Aplicam-se aos servidores públicos estaduais as seguintes disposições, além das previstas no
-
-**§ 2º** do art. 39 da Constituição Federal:
+**§ 3º** Aplicam-se aos servidores públicos estaduais as seguintes disposições, além das previstas no § 2º do art. 39 da Constituição Federal:
 
 I - (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
 
@@ -2070,9 +2068,7 @@ V - (Revogado pela EC nº 82, D.O. 10/01/2019)
 
 **§ 16-B** A garantia de execução de que trata o § 15 deste artigo aplica-se também às programações incluídas por todas as emendas de iniciativa de Bancada e de Bloco Parlamentar, no montante de até 0,2% (dois décimos por cento) da receita corrente líquida realizada no exercício anterior, devendo a Mesa Diretora da Assembleia Legislativa fazer a gestão plena das mesmas de forma centralizada. (Acrescentado pela EC nº 102, D.O. 16/12/2021) (Parágrafo suspenso pela Medida Cautelar deferida pelo Supremo Tribunal Federal, na ADI nº 7.807, julgada em 03.11.2025, publicada no DJE em 05.11.2025)
 
-**§ 17** Quando a transferência obrigatória do Estado, para a execução da programação prevista no
-
-**§ 15** deste artigo, for destinada aos Municípios, independerá da adimplência do destinatário e não integrará a base de cálculo da receita corrente líquida para fins de aplicação dos limites de despesa de pessoal de que trata o caput do art. 169 da Constituição Federal. (Redação dada pela EC nº 102, D.O. 16/12/2021)
+**§ 17** Quando a transferência obrigatória do Estado, para a execução da programação prevista no § 15 deste artigo, for destinada aos Municípios, independerá da adimplência do destinatário e não integrará a base de cálculo da receita corrente líquida para fins de aplicação dos limites de despesa de pessoal de que trata o caput do art. 169 da Constituição Federal. (Redação dada pela EC nº 102, D.O. 16/12/2021)
 
 **§ 18** É obrigatória a execução da programação incluída na Lei Orçamentária Anual, resultante das emendas parlamentares previstas no § 15 deste artigo, salvo nas situações abaixo especificadas: (Redação dada pela EC nº 102, D.O. 16/12/2021)
 
@@ -5080,9 +5076,7 @@ Revoga o Art. 45 e o Parágrafo único e o § 1º e os incisos I, II, III e IV d
 
 A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE MATO GROSSO, nos termos do que dispõe o Art. 38 da Constituição Estadual, promulga a seguinte emenda ao texto constitucional:
 
-**Art. 1º** Ficam revogados o Art. 45, caput e Parágrafo único, e o § 1º e incisos I, II, III e IV, do
-
-**Art. 46** do Ato das Disposições Constitucionais Transitórias.
+**Art. 1º** Ficam revogados o Art. 45, caput e Parágrafo único, e o § 1º e incisos I, II, III e IV, do Art. 46 do Ato das Disposições Constitucionais Transitórias.
 
 **Art. 2º** O Art. 46, caput, do Ato das Disposições Constitucionais Transitórias, passa a vigorar com a seguinte redação: “Art. 46 Os cargos de Auditor e de Membros do Ministério Público junto ao Tribunal de Contas constantes do Art. 49, I, estão sujeitos ao cumprimento dos requisitos estabelecidos nos Arts. 95 e 128 da Constituição Federal.”
 
@@ -5420,9 +5414,7 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO, nos termos d
 
 **§ 3º** Compete, privativamente ao Tribunal de Justiça do Estado de Mato Groso, eleger seu órgão diretivo, por maioria absoluta e voto direto, secreto e paritário, dentre os membros do Tribunal Pleno, exceto os cargos de corregedoria, por todos os magistrados em atividade, de primeiro e segundo graus, da respectiva jurisdição, para um mandato de 02 (dois) anos, permitida uma recondução.
 
-**§ 4º** O disposto no parágrafo anterior não se aplica ao Tribunal Regional Eleitoral, competindo-lhe eleger seu órgão diretor na forma de seu Regimento Interno, observado o previsto no § 2º do
-
-**Art. 120** da Constituição Federal.”
+**§ 4º** O disposto no parágrafo anterior não se aplica ao Tribunal Regional Eleitoral, competindo-lhe eleger seu órgão diretor na forma de seu Regimento Interno, observado o previsto no § 2º do Art. 120 da Constituição Federal.”
 
 **Art. 2º** Esta emenda constitucional entra em vigor na data de sua promulgação.
 
@@ -5486,9 +5478,7 @@ c) 6,5% em esporte, e;
 
 d) 6,5% em cultura.
 
-II - demonstrada no relatório resumido da execução orçamentária de que trata o
-
-Art. 162, § 3º;
+II - demonstrada no relatório resumido da execução orçamentária de que trata o Art. 162, § 3º;
 
 III - objeto de manifestação específica no parecer do Tribunal de Contas do Estado, previsto no Art. 47, I;
 

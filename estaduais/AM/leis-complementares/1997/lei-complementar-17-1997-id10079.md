@@ -745,9 +745,7 @@ L - Conhecer do pedido de liminar, em mandado de segurança, nos feitos de compe
 
 LI - Suspender, em despacho fundamentado, a execução de liminar ou de sentença, em mandado de segurança, nos casos previstos na legislação federal, salvo nos feitos de competência originária do Tribunal;
 
-LII - Autorizar, a requerimento do credor preterido no seu direito de preferência, e depois de ouvido o Procurador Geral da Justiça, o sequestro a que se refere o
-
-Art. 100, §2o, da Constituição Federal;
+LII - Autorizar, a requerimento do credor preterido no seu direito de preferência, e depois de ouvido o Procurador Geral da Justiça, o sequestro a que se refere o Art. 100, §2o, da Constituição Federal;
 
 LIII - Designar Juízes Criminais e Cíveis, em escala semanal, juntamente com o Escrivão e demais servidores de Ofício, como plantonistas, para atendimento de máxima urgência, durante as férias coletivas;
 
@@ -3405,9 +3403,7 @@ Lei poderão ser adotados pela Diretoria do Forum mediante ato. o
 
 §3o. Quando do encerramento do expediente, os Livros de "vista" de autos serão diariamente encerrados pelo Diretor de Secretaria através da aposição de carimbo com o Termo de Encerramento, para fins de servir de prova de contagem de prazo.
 
-§4o.Os Livros poderão ser de folhas soltas, sem prejuízo das formalidades previstas no o
-
-**§2** deste artigo.
+§4o.Os Livros poderão ser de folhas soltas, sem prejuízo das formalidades previstas no o §2 deste artigo.
 
 **Art. 407** - A Secretaria manterá um fichário onde será anotado o andamento dos processos, até que venha a ser instituído sistema computadorizado para digitação e consulta dos dados armazenados.
 

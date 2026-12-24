@@ -231,9 +231,7 @@ e Judiciário, pelo Presidente do Tribunal de Contas ou pelo Procurador Geral do
 
 I – para obras e serviços de engenharia o limite de 10% (dez por cento) estabelecido no
 
-art. 23, inciso I, a, da Lei Federal nº 8.666, de 21 de junho de 1993, obedecido, em todo o caso, o
-
-§ 5º, do art. 23 da Lei citada;
+art. 23, inciso I, a, da Lei Federal nº 8.666, de 21 de junho de 1993, obedecido, em todo o caso, o § 5º, do art. 23 da Lei citada;
 
 II – para bens e serviços em geral, o limite de 5% (cinco por cento) estabelecido no art. 23, inciso II, a, da Lei Federal nº 8.666, de 1993, obedecido também o disposto no § 5º, do art. 23 da Lei citada; e
 

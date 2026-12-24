@@ -41,9 +41,7 @@ TOTAL   CRÉDITO   ESPECIAL
 
 …................................................................... R$ 82.929,75
 
-Art. 2º - Servirão de cobertura para a abertura do crédito previsto no
-
-Artigo 1º desta Lei, o recurso existente em conta corrente referente saldo do Convênio, no valor de R$82.929,75 Lei Aldir Blanc ciclo 2.
+Art. 2º - Servirão de cobertura para a abertura do crédito previsto no Artigo 1º desta Lei, o recurso existente em conta corrente referente saldo do Convênio, no valor de R$82.929,75 Lei Aldir Blanc ciclo 2.
 
 Art. 3º - Ficam alteradas as leis relacionadas no Art. 1º desta Lei, respectivamente, no seguinte:
 

@@ -27,9 +27,7 @@ O POVO DO MUNICÍPIO DE IMBÉ, ESTADO DO RIO GRANDE DO SUL, POR SEUS REPRESENTAN
 
 LEI:
 
-Art. 1º Fica alterado o número de vagas da Função de Técnico em Informática, passando de 4 (quatro) para 6 (seis) vagas na Tabela do
-
-Art. 1º da Lei Municipal nº 2.371, de 18 de maio de 2023, conforme segue:
+Art. 1º Fica alterado o número de vagas da Função de Técnico em Informática, passando de 4 (quatro) para 6 (seis) vagas na Tabela do Art. 1º da Lei Municipal nº 2.371, de 18 de maio de 2023, conforme segue:
 
 “Art. 1º …
 

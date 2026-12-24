@@ -15,9 +15,7 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DO ACRE ASSEMBLÉIA LEGISLATIVA RESOLUÇÃO NºSO 12003 ASSEMBLEIA LEGISLATIVA MESA DIRETORA DA DO ESTADO DO ACRE, no uso de suas atribuições e tendo em vista a letra "c", do item II, do
-
-Art. 12, do Regimento Interno desta Casa. RESOLVE:
+ESTADO DO ACRE ASSEMBLÉIA LEGISLATIVA RESOLUÇÃO NºSO 12003 ASSEMBLEIA LEGISLATIVA MESA DIRETORA DA DO ESTADO DO ACRE, no uso de suas atribuições e tendo em vista a letra "c", do item II, do Art. 12, do Regimento Interno desta Casa. RESOLVE:
 
 **Art. 1°** DEMITIR, na forma do que preceitua a Resolução n° 84/2000, de 9 de novembro de 2000, a senhora Daiana Martins de Matos, do cargo em comissão de Secretário Parlamentar SP-EG-4, da Liderança da Bancada do Partido da Mobilização Nacional - PMN, na Assembléia Legislativa do Estado do Acre.
 

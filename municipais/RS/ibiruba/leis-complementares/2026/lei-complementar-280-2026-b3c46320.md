@@ -25,9 +25,7 @@ Acresce uma vaga de Técnico(a) de Enfermagem, ao Quadro de Cargos Efetivos, Lei
 
 JAQUELINE BRIGNONI WINSCH, Prefeita de Ibirubá-RS, no uso das atribuições legais, faz saber que a Câmara de Vereadores aprovou e a mesma sanciona e promulga a seguinte Lei que, naquela Casa tramitou como Projeto de Lei Complementar nº 004/2026, de 04 de março de 2026:
 
-Art. 1º Fica acrescida 1 (uma) vaga ao cargo de Técnico(a) de Enfermagem no Quadro de Cargos Efetivos do Município, alterando o
-
-Art. 12 da Lei Complementar nº 003, de 28 de janeiro de 2002.
+Art. 1º Fica acrescida 1 (uma) vaga ao cargo de Técnico(a) de Enfermagem no Quadro de Cargos Efetivos do Município, alterando o Art. 12 da Lei Complementar nº 003, de 28 de janeiro de 2002.
 
 Art. 2º As despesas decorrentes desta Lei correrão por conta de dotação orçamentária própria.
 

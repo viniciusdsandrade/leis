@@ -141,9 +141,7 @@ DA AUTOllZAÇÀO PAlA AatlTUlA Dt ClÍDITO
 
 Art. 7" - Fica o Pode r Executivo autorizado a:
 
-I - Durante o exerc1c10, abrir créditos suplement ares até o limite de 40"/o (Quarenta por cento), do total da Despesa fixada no
-
-Art. 4°, desta Lei, observando o disposto no Art. 7°, Inciso I e Art. 43, parágrafo I, incisos I, II e III, da Lei Federal nº4.320, de 17 de março de 1964.
+I - Durante o exerc1c10, abrir créditos suplement ares até o limite de 40"/o (Quarenta por cento), do total da Despesa fixada no Art. 4°, desta Lei, observando o disposto no Art. 7°, Inciso I e Art. 43, parágrafo I, incisos I, II e III, da Lei Federal nº4.320, de 17 de março de 1964.
 
 **Parágrafo único** - A autorização de que trata o artig o anterior não onerará o limite nele previsto quando destinada:
 

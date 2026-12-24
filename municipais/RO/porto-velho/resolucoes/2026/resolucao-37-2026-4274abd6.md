@@ -116,9 +116,7 @@ Ressalta-se que, nos termos do Art. 64 da Lei de Diretrizes e Bases da Educaçã
 
 Quadros de Pessoal Docente
 
-Conforme o quadro (0740624), a equipe docente e de apoio é formada por 4 (quatro) profissionais licenciadas em pedagogia e 4 (quatro) profissionais de apoio. Dessas últimas, 2 (duas) possuem o ensino médio completo e 2 (duas) possuem o ensino médio incompleto. Destaca-se, porém, que para exercer a função de apoio, nos termos do
-
-Art. 15 do Decreto n.º 12773/2025, exige-se, no mínimo, o ensino médio completo e formação continuada com carga horária mínima de 180 (cento e oitenta) horas.
+Conforme o quadro (0740624), a equipe docente e de apoio é formada por 4 (quatro) profissionais licenciadas em pedagogia e 4 (quatro) profissionais de apoio. Dessas últimas, 2 (duas) possuem o ensino médio completo e 2 (duas) possuem o ensino médio incompleto. Destaca-se, porém, que para exercer a função de apoio, nos termos do Art. 15 do Decreto n.º 12773/2025, exige-se, no mínimo, o ensino médio completo e formação continuada com carga horária mínima de 180 (cento e oitenta) horas.
 
 ASPECTOS FÍSICOS
 

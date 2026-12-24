@@ -948,9 +948,7 @@ II - Possuir escolaridade, no mínimo, correspondente ao Ensino Médio;
 
 III - ter, no máximo, 48 anos de idade, no ato da matrícula;
 
-VII Classificado no comportamento "EXCEPCIONAL" e não possuir punição por prática de transgressão que afete o sentimento do dever, a honra pessoal, o pundonor policial-militar ou o decoro da classe, não canceladas pelo entendimento estabelecido no
-
-**Art. 64** do Decreto nº 8.962, de 11 de março de 1981; ,, ................................................................................. ... .
+VII Classificado no comportamento "EXCEPCIONAL" e não possuir punição por prática de transgressão que afete o sentimento do dever, a honra pessoal, o pundonor policial-militar ou o decoro da classe, não canceladas pelo entendimento estabelecido no Art. 64 do Decreto nº 8.962, de 11 de março de 1981; ,, ................................................................................. ... .
 
 **Art. 59.** Esta Lei Complementar entra em vigor na data de sua publicação.
 

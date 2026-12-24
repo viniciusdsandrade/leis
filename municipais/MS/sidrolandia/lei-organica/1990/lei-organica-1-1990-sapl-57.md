@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.sidrolandia.ms.leg.br/norma/57"
 fonte_texto: "https://sapl.sidrolandia.ms.leg.br/media/sapl/public/normajuridica/1990/57/lei_organica_atualizada_ate_a_emenda_008-2026.pdf"
 sha256_fonte: "5bc09c01610b523653acf93016cedd6175dd3b7d5f39fee67c156a7a922ae74d"
-sha256_texto: "972fb0bf1b302d9665521375d58927c1dbde56ddb0819fb20dcf517c448cbd19"
+sha256_texto: "248500027a09a0a7a33f95baffc7d534e49e450b71e64c3cbab2e8f5bdc99e8f"
 baixado_em: "2026-10-15"
 ---
 
@@ -1771,9 +1771,7 @@ motivado de cada um dos Poderes especifique a atividade funcional, o Órgão ou 
 
 **§ 6°** - O cargo objeto da redução prevista nos §§ anteriores será considerado extinto, vedada a criação de cargo, emprego ou função com atribuições iguais ou assemelhadas pelo prazo de quatro anos.
 
-**§ 7°** - E assegurado o prazo de dois anos de efetivo exercício para aquisição da estabilidade aos atuais servidores em estágio probatório, que tenham ingressado regularmente no serviço público municipal até a data da promulgação da Emenda Constitucional n° 19 de 04 de junho de 1998, sem prejuízo da avaliação a que se refere o
-
-**§ 4°** do artigo 41 da Constituição Federal.
+**§ 7°** - E assegurado o prazo de dois anos de efetivo exercício para aquisição da estabilidade aos atuais servidores em estágio probatório, que tenham ingressado regularmente no serviço público municipal até a data da promulgação da Emenda Constitucional n° 19 de 04 de junho de 1998, sem prejuízo da avaliação a que se refere o § 4° do artigo 41 da Constituição Federal.
 
 **§ 8°** - Os subsídios, vencimentos, remuneração, proventos da aposentadoria e pensões e quaisquer outras espécies remuneratórias adequar-se-ão, a partir da promulgação desta Emenda, aos limites da Constituição Federal, não se admitindo a percepção de excesso a qualquer titulo. (Parágrafos acrescentados pela Emenda Lei Orgânica n° 007/2001).
 

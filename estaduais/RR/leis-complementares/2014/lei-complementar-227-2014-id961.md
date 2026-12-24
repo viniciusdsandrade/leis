@@ -299,9 +299,7 @@ Fone/Fax: 0\*\*(95) 21217926 / 21217930 Ediangela.Siqueira DATLACasa Civil - dat
 
 **Art. 46.** Os servidores do Poder Judiciário do Estado de Roraima são regidos pela Lei Complementar Estadual n° 053, de 31.12.2001, instituidora do Regime Jurídico dos Servidores Públicos Civis do Estado de Roraima e pelo Código de Organização Judiciária do Estado de Roraima e suas alterações.
 
-**Art. 47.** Não se aplica ao servidor do Poder Judiciário do Estado de Roraima o disposto no
-
-**§2°** do art. 92 da Lei Complementar n° 053, de 31 de dezembro de 2001.
+**Art. 47.** Não se aplica ao servidor do Poder Judiciário do Estado de Roraima o disposto no §2° do art. 92 da Lei Complementar n° 053, de 31 de dezembro de 2001.
 
 **Art. 48.** O Tribunal Pleno baixará as resoluções necessárias à execução desta Lei.
 

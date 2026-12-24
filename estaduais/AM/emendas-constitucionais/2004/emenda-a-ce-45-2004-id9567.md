@@ -17,9 +17,7 @@ EMENDA A CE Nº 45 de 02/04/2004
 
 DÁ nova redação aos incisos XVII e XVIII da Constituição do Estado do Amazonas.
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, com fundamento no
-
-**§ 3º** do art. 32 da Constituição do Estado do Amazonas, PROMULGA a seguinte
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, com fundamento no § 3º do art. 32 da Constituição do Estado do Amazonas, PROMULGA a seguinte
 
 EMENDA CONSTITUCIONAL:
 

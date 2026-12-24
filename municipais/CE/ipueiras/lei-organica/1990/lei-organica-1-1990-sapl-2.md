@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.ipueiras.ce.leg.br/norma/2"
 fonte_texto: "https://sapl.ipueiras.ce.leg.br/media/sapl/public/normajuridica/1990/2/lei_organica_01_1990_0000001.pdf"
 sha256_fonte: "30d22e601d8f0589ce58d87a1da6446a27f267a3cabed3963fc9b1ba0523aa72"
-sha256_texto: "2fb2eefabc24fc6770e777c3bcb91ad2091e593af97b61f3cfd30523582a008f"
+sha256_texto: "3b55e972fb85098f0841485a7f7b669af8bf4017c7d121984a5a41bbb233c3af"
 baixado_em: "2026-10-16"
 ---
 
@@ -181,9 +181,7 @@ e) fomentar a produção agropecuária e organizar o abastecimento alimentar;
 
 f) promover programas de habitação com a construção de moradias e melhoria das condições habitacionais e de saneamento básico;
 
-g) registrar, acompanhar e fiscalizar as concessões de direito de pesquisa e exploração de recursos hídricos e minerais em seu território, de cuja exploração participará ou terá compensação financeira, nos termos do
-
-**Art. 20** da Constituição Federal;
+g) registrar, acompanhar e fiscalizar as concessões de direito de pesquisa e exploração de recursos hídricos e minerais em seu território, de cuja exploração participará ou terá compensação financeira, nos termos do Art. 20 da Constituição Federal;
 
 h) estabelecer e implantar política de educação para a segurança no trânsito;
 
@@ -675,9 +673,7 @@ c) ser titular de mais de um cargo ou mandato público eletivo. (Art. 54, II da 
 
 I – proceder de modo incompatível com a dignidade da Câmara ou faltar com decoro na sua conduta pública ou na sua ação política;
 
-II – fixar domicílio eleitoral noutra circunscrição, de acordo com o
-
-Art.14, § 3º, inciso IV da Constituição Federal;
+II – fixar domicílio eleitoral noutra circunscrição, de acordo com o Art.14, § 3º, inciso IV da Constituição Federal;
 
 III – abusar das prerrogativas que lhes são asseguradas ou na sua ação políticas;
 
@@ -1241,9 +1237,7 @@ III – parcela da arrecadação de Imposto sobre Produtos Industrializados, pre
 
 V – parcela do produto de arrecadação do imposto da União, sobre renda e provento de qualquer natureza, estabelecido no Art. 158, inciso I da Constituição Federal.
 
-**Parágrafo único.** As parcelas que lhe forem devidas serão creditadas em conta do Município, nos dias dez e vinte e cinco de cada mês, sob pena de incorrer em crime de responsabilidade a autoridade faltosa, nos termos do
-
-Art. 198, inciso IV da constituição Estadual.
+**Parágrafo único.** As parcelas que lhe forem devidas serão creditadas em conta do Município, nos dias dez e vinte e cinco de cada mês, sob pena de incorrer em crime de responsabilidade a autoridade faltosa, nos termos do Art. 198, inciso IV da constituição Estadual.
 
 **Art. 106.** Poderá o Município instituir contribuição de melhoria decorrente de obras públicas ou estabelecer taxas em razão do exercício do poder de política ou pela utilização efetiva ou eventual de serviços públicos específicos prestados ao contribuinte ou postos á sua disposição.
 
@@ -1755,9 +1749,7 @@ II – a promoção e a integração ao mercado de trabalho;
 
 III – instalação de centros de integração social em setores menos favorecidos visando promover a integração da família á sociedade através de programas básicos.
 
-**Art. 172.** O Poder Público Municipal dispensará aos idosos e ás pessoas portadoras de deficiências, os benefícios aos mesmos assegurados pelo
-
-**Art. 285** da Constituição Estadual no que couber.
+**Art. 172.** O Poder Público Municipal dispensará aos idosos e ás pessoas portadoras de deficiências, os benefícios aos mesmos assegurados pelo Art. 285 da Constituição Estadual no que couber.
 
 **§ 1º** - Ao maior de sessenta e cinco anos de idade tanto quanto possível, o Município assegurará:
 
@@ -1945,9 +1937,7 @@ DA ADMINISTRAÇÃO PARTICIPATIVA
 
 DAS DISPOSIÇÕES TRANSITÓRIAS
 
-**Art. 1º** O Município editará leis que estabeleçam critérios para compatibilização de seus Quadros de pessoal atendendo ao disposto no
-
-**Art. 39** da Constituição Federal e à Reforma Administrativa dela decorrente, no prazo de dezoito meses, contados da promulgação da Constituição Federal. (Art.24 – D.T. – C.F.).
+**Art. 1º** O Município editará leis que estabeleçam critérios para compatibilização de seus Quadros de pessoal atendendo ao disposto no Art. 39 da Constituição Federal e à Reforma Administrativa dela decorrente, no prazo de dezoito meses, contados da promulgação da Constituição Federal. (Art.24 – D.T. – C.F.).
 
 **Art. 2º** Os vencimentos, a remuneração, as vantagens dos servidores municipais e os adicionais, bem como os proventos de aposentadoria que estejam sendo percebidos, em desacordo com a Constituição Federal, serão, imediatamente, reduzidos aos limites dela decorrentes, de excesso, a qualquer título. (Art. 17 – D.T. – C.F.).
 

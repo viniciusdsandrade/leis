@@ -17,9 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N° 1072, DE 13 DE MAIO DE 2002. Institui e regulamenta o Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia e dá outras providências.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu Natanael Silva, Presidente da Assembléia, nos termos dos $$ 3° e 7°, do
-
-**Art. 42** da Constituição Estadual, promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu Natanael Silva, Presidente da Assembléia, nos termos dos $$ 3° e 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** Fica criado o Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM-RO, com a finalidade de prover recursos para reequipamento e manutenção do Corpo de Bombeiros Militar do Estado de Rondônia.
 

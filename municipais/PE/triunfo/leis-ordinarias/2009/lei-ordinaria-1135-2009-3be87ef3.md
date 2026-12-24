@@ -262,9 +262,7 @@ a) elaborar e executar sua proposta pedagógica;
 
 b) administrar seu pessoal e seus recursos materiais e financeiros;
 
-c) assegurar o cumprimento dos dias letivos e horas estabelecidos no
-
-Art. 24, I da Lei 9394/96, Diretrizes e Bases da Educação Nacional;
+c) assegurar o cumprimento dos dias letivos e horas estabelecidos no Art. 24, I da Lei 9394/96, Diretrizes e Bases da Educação Nacional;
 
 d) velar pelo cumprimento do plano de trabalho de cada docente;
 
@@ -766,9 +764,7 @@ V - Obras de infraestrutura, ainda que realizadas para beneficiar diretamente ou
 
 VI - Pessoal docente e demais trabalhadores da Educação, quando em desvio de função ou em atividade alheia à manutenção e desenvolvimento do ensino.
 
-Art. 67 - As receitas e despesas com manutenção e desenvolvimento do ensino serão apuradas e publicadas em balanços bimestrais pelo Poder Público Municipal, assim como nos relatórios a que se refere o
-
-§ 3º, do artigo 165, da Constituição Federal.
+Art. 67 - As receitas e despesas com manutenção e desenvolvimento do ensino serão apuradas e publicadas em balanços bimestrais pelo Poder Público Municipal, assim como nos relatórios a que se refere o § 3º, do artigo 165, da Constituição Federal.
 
 Art. 68 - Os órgãos fiscalizadores e controladores examinarão, prioritariamente, na prestação de contas de recursos públicos, o cumprimento do disposto no artigo 212 da Constituição Federal, no
 

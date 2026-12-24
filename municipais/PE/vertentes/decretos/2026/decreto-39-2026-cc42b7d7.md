@@ -323,9 +323,7 @@ entidade, bem como do órgão de controle interno, a fim de subsidiar suas decis
 
 Parágrafo único. Previamente à tomada de decisão, o agente de contratação e o pregoeiro
 
-devem avaliar as manifestações de que tratam o caput, nos limites do
-
-§4º do art. 9º, para corrigir,
+devem avaliar as manifestações de que tratam o caput, nos limites do §4º do art. 9º, para corrigir,
 
 se for o caso, eventuais disfunções que possam comprometer a eficiência da medida que será
 

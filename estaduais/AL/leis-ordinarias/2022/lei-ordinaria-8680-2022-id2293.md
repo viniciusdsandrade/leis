@@ -25,9 +25,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 art. 167, todos da Constituição Federal, bem como outras garantias admitidas em direito.
 
-**Art. 3º** Os recursos provenientes das operações de crédito a que se referem esta Lei deverão ser consignados como receita no Orçamento ou em créditos adicionais, nos termos do
-
-§ 1º, do inciso II, do art. 32, da Lei Complementar 101, de 2000.
+**Art. 3º** Os recursos provenientes das operações de crédito a que se referem esta Lei deverão ser consignados como receita no Orçamento ou em créditos adicionais, nos termos do § 1º, do inciso II, do art. 32, da Lei Complementar 101, de 2000.
 
 **Art. 4º** Os orçamentos ou os créditos adicionais deverão consignar as dotações necessárias às amortizações e aos pagamentos dos encargos anuais, relativos aos contratos de financiamento a que se refere o artigo primeiro.
 

@@ -17,9 +17,7 @@ baixado_em: 2026-10-15
 
 ESTADO DO ACRE ASSEMBLEIA LEGISLATIVA RESOLUÇÃO N. 38/2006
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atribuições legais e tendo em vista a letra "c", do item II, do
-
-Art. 12, do Regimento Interno desta Casa. RESOLVE:
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atribuições legais e tendo em vista a letra "c", do item II, do Art. 12, do Regimento Interno desta Casa. RESOLVE:
 
 **Art. 1°** NOMEAR, na forma que preceitua a Lei n° 1.566, de 4 de junho de 2004, o servidor Hélio de Oliveira Guedes, Auxiliar Legislativo, CL. "B CÓD. PL-NB-401, Ref. 11, do Quadro de Pessoal da Assembléia Legislativa do Estado do Acre, para exercer o cargo de FG. 02, do Serviço de Análise e Controle de Verba Indenizatória, na Subsecretaria de Planejamento, Orçamento e Finanças.
 

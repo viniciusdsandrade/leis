@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.canoinhas.sc.leg.br/norma/9029"
 fonte_texto: "https://sapl.canoinhas.sc.leg.br/media/sapl/public/normajuridica/2007/9029/9029_texto_integral.pdf"
 sha256_fonte: "fd04f8db50f551c45772c078f7497c1b431671308233751dc136dfd2cfa4ce0c"
-sha256_texto: "33e47caa140e49d8915cb5a74a32648d354b96cc08e8cc96e06445f29eaeebe0"
+sha256_texto: "5362d9115f9644fc25fc12a1b0d2803017dbb81ab82e4a76697076d56ca44230"
 baixado_em: "2026-10-15"
 ---
 
@@ -23,9 +23,7 @@ CÂMARA DE VEREADORES DE CANOINHAS
 
 MERO Capital do Doador Voluntário de Sangue http://www.canoinhas.sc.gov.br (47) 3622-3804 NUBR
 
-EMENDA A LEI ORGÂNICA nº 007, de 15/08/2007 ALTERA A REDAÇÃO DO ART. 180 DA LEI ORGÂNICA O Povo de Canoinhas, por seus Representantes na Câmara de Vereadores aprovou e a Mesa Diretora da Câmara de Vereadores de Canoinhas, no uso das atribuições que lhes são conferidas pelo Inciso II, do
-
-**Art. 8°** do Regimento Interno, promulga a seguinte:
+EMENDA A LEI ORGÂNICA nº 007, de 15/08/2007 ALTERA A REDAÇÃO DO ART. 180 DA LEI ORGÂNICA O Povo de Canoinhas, por seus Representantes na Câmara de Vereadores aprovou e a Mesa Diretora da Câmara de Vereadores de Canoinhas, no uso das atribuições que lhes são conferidas pelo Inciso II, do Art. 8° do Regimento Interno, promulga a seguinte:
 
 EMENDA A LEI ORGÂNICA MUNICIPAL
 

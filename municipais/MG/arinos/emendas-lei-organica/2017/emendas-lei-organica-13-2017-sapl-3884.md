@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.arinos.mg.leg.br/norma/3884"
 fonte_texto: "https://sapl.arinos.mg.leg.br/media/sapl/public/normajuridica/2017/3884/3884_texto_integral.pdf"
 sha256_fonte: "7fa31ed80f3bdffffbfb4017f018a53c3694d87abd3ab034a27a7df3fab59110"
-sha256_texto: "a0cc0c54f42feab0f0e4319de970cc9a264cad9f0e6e7aace000d6de9d7974cf"
+sha256_texto: "bb0812a114d6753ca0be3ee6f2637cb4eb894f86060f6214c0512a5cdab3f3b8"
 baixado_em: "2026-10-16"
 ---
 
@@ -597,9 +597,7 @@ III - os subsídios serão revistos, anualmente.
 
 **Art. 44.** O subsídio dos Vereadores será fixado pela Câmara Municipal em cada legislatura para a subsequente, mediante lei específica, observado o que dispõe a Constituição Federal e os critérios estabelecidos nesta Lei Orgânica.
 
-**Art. 45.** O total da despesa da Câmara Municipal, incluídos os subsídios dos Vereadores e excluídos os gastos com inativos, não poderá ultrapassar os seguintes percentuais, relativos ao somatório da receita tributária e das transferências previstas no
-
-**§ 5º** do art. 153 e nos arts. 158 e 159 da Constituição Federal, efetivamente realizado no exercício anterior:
+**Art. 45.** O total da despesa da Câmara Municipal, incluídos os subsídios dos Vereadores e excluídos os gastos com inativos, não poderá ultrapassar os seguintes percentuais, relativos ao somatório da receita tributária e das transferências previstas no § 5º do art. 153 e nos arts. 158 e 159 da Constituição Federal, efetivamente realizado no exercício anterior:
 
 I – 7% (sete por cento) se a população do Município não ultrapassar cem mil habitantes;
 

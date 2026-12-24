@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.curraisnovos.rn.leg.br/norma/1990"
 fonte_texto: "https://sapl.curraisnovos.rn.leg.br/media/sapl/public/normajuridica/2017/1990/elo_022.2017.pdf"
 sha256_fonte: "3c365060d75083599b686e24653f37b0613935dbb7f114c2eae16158df58ee91"
-sha256_texto: "7a319751ef6fdf9fabb1adcf6d6c4e2f19162d4b13f9eac0834c7eb4f4aa0a54"
+sha256_texto: "7dcdcd09ceb6b262ce0c9307126f19f8ee3d212bdf4e187309007cb229ca3597"
 baixado_em: "2026-10-15"
 ---
 
@@ -37,9 +37,7 @@ III - o projeto de lei orçamentária será encaminhado até 31 de agosto e devo
 
 **§ 9º** - A execução do montante destinado a ações e serviços públicos de saúde previsto no § 8º, será computada para fins de cumprimento do inciso III do § 2°, do art. 198, da Constituição Federal, vedada a destinação para pagamento de pessoas ou encargos sociais.
 
-**§ 10** - É obrigatória a execução orçamentária e financeira das programações a que se refere o
-
-**§ 8º** deste artigo, atendendo-se de forma igualitária e impessoal às emendas apresentadas, independente da autoria.
+**§ 10** - É obrigatória a execução orçamentária e financeira das programações a que se refere o § 8º deste artigo, atendendo-se de forma igualitária e impessoal às emendas apresentadas, independente da autoria.
 
 **§ 11** - As programações orçamentárias previstas no § 8º deste artigo não serão de execução obrigatória nos casos de impedimentos de ordem técnica.
 

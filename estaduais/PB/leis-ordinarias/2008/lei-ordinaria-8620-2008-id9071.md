@@ -957,9 +957,7 @@ VETO PARCIAL
 
 Senhor Presidente da Assembléia Legislativa da Paraíba,
 
-Comunico a Vossa Excelência que, nos termos do
-
-**§ 1°** do art. 65 da Constituição Estadual, decidi vetar parcialmente, por inconstitucionalidade, os dispositivos abaixo enunciados do Projeto de
+Comunico a Vossa Excelência que, nos termos do § 1° do art. 65 da Constituição Estadual, decidi vetar parcialmente, por inconstitucionalidade, os dispositivos abaixo enunciados do Projeto de
 
 Lei nº 796/2008, que dispõe sobre as diretrizes para a elaboração da
 

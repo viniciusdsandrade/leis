@@ -25,9 +25,7 @@ Faço saber que a Assembléia Legislativa, decre tou, o Governador do Estado san
 
 **Art. 19** - São dependentes de magistrado a viúva e as pessoas assim consideradas na legislação previdenciaria federal, a qual também regerá a ordem de preferência e a dura ção do benefício.
 
-**Art. 29** - A pensão a que se refere o § 29 do
-
-**Art. 226** da Constituição Estadual incluirá o vencimento bãsi\_ co, a verba de gratificação de representação da função e os adicionais por tempo de serviço a que o magistrado teria di\_ reito, em exercício ou aposentado.
+**Art. 29** - A pensão a que se refere o § 29 do Art. 226 da Constituição Estadual incluirá o vencimento bãsi\_ co, a verba de gratificação de representação da função e os adicionais por tempo de serviço a que o magistrado teria di\_ reito, em exercício ou aposentado.
 
 **Art. 39** - A responsabilidade pelo pagamento da pensão dos dependentes de magistrado, até que seja instalado o órgão previdenciãrio oficial do Estado de Rondônia, será do Tribunal de Justiça do Estado de Rondônia.
 

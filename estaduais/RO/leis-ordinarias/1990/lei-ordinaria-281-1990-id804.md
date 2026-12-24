@@ -17,9 +17,7 @@ baixado_em: 2026-10-13
 
 Lei n° 281 de 03 de maio de 1990. Reajusta os vencimentos dos membros da Magistratura do Estado de Rondônia.
 
-O Presidente da Assembléia Legislativa do Esta do de Rondônia; Faço saber que a Assembléia Legislativa do ES tado de Rondônia decretou, o Governador do Estado sancionou, e eu, Oswaldo Piana, Presidente da Assembleia, nos termos do
-
-**§ 7º** do Art. 42 da Constituição Estadual, promulgo a seguin te Lei:
+O Presidente da Assembléia Legislativa do Esta do de Rondônia; Faço saber que a Assembléia Legislativa do ES tado de Rondônia decretou, o Governador do Estado sancionou, e eu, Oswaldo Piana, Presidente da Assembleia, nos termos do § 7º do Art. 42 da Constituição Estadual, promulgo a seguin te Lei:
 
 **Art. 19** - Ficam reajustados em 35% (trinta e cinco por cento), a partir de 10 de março do corrente ano , os atuais vencimentos dos membros da Magistratura do Estado de Rondônia.
 

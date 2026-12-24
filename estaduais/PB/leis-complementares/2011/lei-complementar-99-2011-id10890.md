@@ -21,9 +21,7 @@ ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR N° 99 ,DE 25 DE MAIO DE 2011 AUTORIA: PODER EXECUTIVO
 
-Acrescenta o Parágrafo Único no
-
-**Art. 93** da Lei Complementar nO 58, de 30 de dezembro de 2003, e dá outras providências.
+Acrescenta o Parágrafo Único no Art. 93 da Lei Complementar nO 58, de 30 de dezembro de 2003, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 

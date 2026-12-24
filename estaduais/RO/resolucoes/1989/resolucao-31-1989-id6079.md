@@ -107,9 +107,7 @@ Seção 111 Das Vagas
 
 **Art. 9º** As vagas na Comissão verificar-se-ão:
 
-I - pela extinção do mandato legislativo do componente; 11 pela sua renúncia; 111 pela perda de lugar; IV pela morte; V pelo exercício de função prevista no
-
-Art. 35, I, da Constituição do Estado.
+I - pela extinção do mandato legislativo do componente; 11 pela sua renúncia; 111 pela perda de lugar; IV pela morte; V pelo exercício de função prevista no Art. 35, I, da Constituição do Estado.
 
 **§ 1º** - A renúncia de qualquer membro da Comis sao sera ato acabado e definitivo, desde que, comunicada em Plenário ou encaminhada por escrito, ao Presidente da Assem bléia.
 

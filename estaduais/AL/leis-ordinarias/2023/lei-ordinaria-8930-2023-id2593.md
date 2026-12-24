@@ -427,9 +427,7 @@ III – transferências tributárias constitucionais para Municípios.
 
 Da Subseção II Do Regime de Elaboração e Execução das Emendas Individuais Impositivas
 
-**Art. 40.** As Emendas Individuais Impositivas ao PLOA/2024 serão aprovadas no limite de 1% (um por cento) da receita corrente líquida prevista no projeto encaminhado pelo Poder Executivo, sendo metade destinado a ações e serviços públicos de saúde, nos termos do
-
-§ 12, do art. 177 da Constituição Estadual.
+**Art. 40.** As Emendas Individuais Impositivas ao PLOA/2024 serão aprovadas no limite de 1% (um por cento) da receita corrente líquida prevista no projeto encaminhado pelo Poder Executivo, sendo metade destinado a ações e serviços públicos de saúde, nos termos do § 12, do art. 177 da Constituição Estadual.
 
 **§ 1º** O valor mínimo de destinação às ações e serviços públicos de saúde deverá ser observado individualmente por Parlamentar.
 
@@ -1661,9 +1659,7 @@ As operações de crédito podem ser consideradas uma fonte de risco à receita 
 
 Em 2024, estima-se o ingresso de receitas de operação de crédito de aproximadamente R$ 1.502,4 milhões entre os desembolsos de operações já contratadas ou em contratação e os decorrentes da utilização do espaço fiscal disponibilizado pela boa avaliação do Estado de Alagoas na Capacidade de Pagamento, o que possibilita a contratação de novas operações de crédito com garantia da União, implicando em custos menores para essa fonte de financiamento. Assim, a não concretização de tais desembolsos reflete um risco ao estado, pois será necessário rever os gastos anteriormente previstos. Estima-se, com base no histórico dessa fonte de receita, uma frustração de aproximadamente 10% dos desembolsos previstos, o que pode somar cerca de R$ 150,2 milhões em 2024.
 
-2.1.2. Riscos Provenientes da Previsão da Despesa Buscando a eficiência da gestão pública, é necessário considerar eventos que venham a alterar a despesa inicialmente prevista para que haja um planejamento de alocação de recursos. O Ente está constantemente sujeito a alterações legais que possam criar ou ampliar as obrigações financeiras, decorrentes, muitas vezes, de eventos extraordinários, tais como as relacionadas a serviços públicos de saúde, como ocorreu em 2020 com o acontecimento da pandemia do Coronavírus. Existe ainda o risco da ocorrência de frustração das receitas, uma vez que as despesas acompanham o seu comportamento. Nesses casos, o Estado tem por obrigação realizar reestimativas de receita, visando o cumprimento do previsto pelo
-
-**Art. 9º** da LRF. A realização de reestimativas de receita é uma prática adotada por Alagoas por apresentar-se como um importante requisito de responsabilidade na gestão fiscal a partir da identificação dos possíveis desequilíbrios de recursos, tanto no nível global quanto por fonte e inclusive, para propor contingenciamento de despesa, se for o caso.
+2.1.2. Riscos Provenientes da Previsão da Despesa Buscando a eficiência da gestão pública, é necessário considerar eventos que venham a alterar a despesa inicialmente prevista para que haja um planejamento de alocação de recursos. O Ente está constantemente sujeito a alterações legais que possam criar ou ampliar as obrigações financeiras, decorrentes, muitas vezes, de eventos extraordinários, tais como as relacionadas a serviços públicos de saúde, como ocorreu em 2020 com o acontecimento da pandemia do Coronavírus. Existe ainda o risco da ocorrência de frustração das receitas, uma vez que as despesas acompanham o seu comportamento. Nesses casos, o Estado tem por obrigação realizar reestimativas de receita, visando o cumprimento do previsto pelo Art. 9º da LRF. A realização de reestimativas de receita é uma prática adotada por Alagoas por apresentar-se como um importante requisito de responsabilidade na gestão fiscal a partir da identificação dos possíveis desequilíbrios de recursos, tanto no nível global quanto por fonte e inclusive, para propor contingenciamento de despesa, se for o caso.
 
 2.1.2.1. Riscos Naturais
 

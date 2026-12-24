@@ -3485,9 +3485,7 @@ III - aporte de bens, direitos e ativos, observados os critérios previstos no a
 
 **§ 2º** O Relatório da Avaliação Atuarial, com base no estudo específico da situação econômico-financeira e atuarial do RPPS, deverá identificar as principais causas do déficit atuarial por meio do balanço de ganhos e perdas atuariais, apresentar cenários com as possibilidades para seu equacionamento e os seus impactos e propor plano de equacionamento a ser implementado em lei pelo ente federativo.
 
-**§ 3º** Em caso de assunção pelo ente federativo das obrigações previdenciárias de que trata o
-
-**§ 4º** do art. 48 ou de massa de beneficiários do RPPS sob sua responsabilidade financeira direta, os respectivos compromissos não compõem o plano de equacionamento do déficit de que trata o caput.
+**§ 3º** Em caso de assunção pelo ente federativo das obrigações previdenciárias de que trata o § 4º do art. 48 ou de massa de beneficiários do RPPS sob sua responsabilidade financeira direta, os respectivos compromissos não compõem o plano de equacionamento do déficit de que trata o caput.
 
 **§ 4º** Em caso de déficit atuarial, poderão ser mantidas as alíquotas normais, relativas à cobertura do custo normal, mesmo sendo superiores ao custo identificado pelo método de financiamento utilizado, para fins de amortização do déficit.
 

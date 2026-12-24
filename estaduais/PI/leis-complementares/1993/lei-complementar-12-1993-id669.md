@@ -2787,9 +2787,7 @@ IV - o cônjuge, também entendido, o companheiro ou companheira, desde que não
 
 **Art. 97** - Aos membros do Ministério Público se rão deferidas as seguintes gratificações:
 
-I - gratificação adicional de 1 (um por cen - to) por ano de serviço, incidente sobre o vencimento básico e a verba de representação, observado o disposto no
-
-**§ 2** deste artigo e no inciso XIV, do art. 37, da Constituição Federal;
+I - gratificação adicional de 1 (um por cen - to) por ano de serviço, incidente sobre o vencimento básico e a verba de representação, observado o disposto no § 2 deste artigo e no inciso XIV, do art. 37, da Constituição Federal;
 
 II - gratificação péla prestação de serviço à Justiça Eleitoral, equivalente àquela devida ao Magistra do, ante o qual oficiar;
 
@@ -2811,9 +2809,7 @@ IV - outras vantagens previstas em lei, inclusi ve as concedidas aos servidores 
 
 **Art. 97** - Aos membros do Ministério Público se rão deferidas as seguintes gratificações:
 
-I - gratificação adicional de 1% (um por cen - to) por ano de serviço, incidente sobre o vencimento básico e a verba de representação, observado o disposto no
-
-**§ 2** deste artigo e no inciso XIV, do art. 37, da Constituição Federal;
+I - gratificação adicional de 1% (um por cen - to) por ano de serviço, incidente sobre o vencimento básico e a verba de representação, observado o disposto no § 2 deste artigo e no inciso XIV, do art. 37, da Constituição Federal;
 
 II - gratificação péla prestação de serviço à Justiça Eleitoral, equivalente àquela devida ao Magistra do, ante o qual oficiar;
 

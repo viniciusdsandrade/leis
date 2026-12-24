@@ -19,9 +19,7 @@ LEI COMPLEMENTAR N° 245 DE 2° DE DE 2ÉM®10 DE 2019 PUBLICADO Altera o art. 5
 
 O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** Acrescenta-se ao art. 54 da Lei Complementar estadual n° 12, de 18 de dezembro de 1993, os incisos VI e VII, renumera o parágrafo único em § 1º e acrescenta-lhe o
-
-**§ 2º** com a seguinte redação: "Art. 54. ..
+**Art. 1°** Acrescenta-se ao art. 54 da Lei Complementar estadual n° 12, de 18 de dezembro de 1993, os incisos VI e VII, renumera o parágrafo único em § 1º e acrescenta-lhe o § 2º com a seguinte redação: "Art. 54. ..
 
 VI - propor e celebrar convênios e termos de ajustamento de conduta, na forma da lei;
 

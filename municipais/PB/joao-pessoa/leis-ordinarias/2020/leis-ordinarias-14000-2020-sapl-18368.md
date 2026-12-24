@@ -12,7 +12,7 @@ versao_texto: "texto integral anexado no SAPL municipal; LEI Nº 14.000 DE 18 DE
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/18368"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2020/18368/lei_no_14.000-2020.pdf"
 sha256_fonte: "94b7e2c14527a9dfec3e1a5437e1ce5d1aa054cce6f6fa1a2f0d64c8278f7284"
-sha256_texto: "6a597e3cd9dacf52b8827fc2fed24021cb854f85efb3cff626182af11e584aae"
+sha256_texto: "f707dd6684979735b21f88f142c299eb1c1588c96d92be69cb03bb3533bb9716"
 baixado_em: "2026-12-22"
 ---
 
@@ -532,9 +532,7 @@ $ 2º A aplicação dos recursos reservados ao financiamento de ações e servi�
 
 **Art. 35** É obrigatória a execução orçamentária e financeira, de forma equitativa, das programações decorrentes de emendas de que trata esta Seção, de acordo com o § 7º do art. 127-A, da Lei Orgânica do Município de João Pessoa
 
-**§ 1º** Considera-se execução equitativa a execução das programações que atenda de forma igualitária e impessoal as emendas apresentadas, independentemente da autoria, de acordo com o
-
-**§ 7º** do art. 127-A, da Lei Orgânica do Município de João Pessoa.
+**§ 1º** Considera-se execução equitativa a execução das programações que atenda de forma igualitária e impessoal as emendas apresentadas, independentemente da autoria, de acordo com o § 7º do art. 127-A, da Lei Orgânica do Município de João Pessoa.
 
 RUA DIÓGENES CHIANCA, 1777 - ÁGUA FRIA - JOÃO PESSOA
 

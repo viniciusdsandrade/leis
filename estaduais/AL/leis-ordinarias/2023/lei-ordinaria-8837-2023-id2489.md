@@ -23,9 +23,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 2º** Fica o Poder Executivo autorizado a vincular, como contra garantia à garantia da União, às operações de crédito de que tratam esta Lei, em caráter irrevogável e irretratável, a modo pro solvendo, as receitas a que se referem os arts. 157 e alínea a, do inciso I, do 159, e inciso II, complementadas pelas receitas tributárias estabelecidas no art.155, nos termos do § 4º do art. 167, todos da Constituição Federal, bem como outras garantias admitidas em direito.
 
-**Art. 3º** Os recursos provenientes das operações de crédito a que se referem esta Lei deverão ser consignados como receita no orçamento ou em créditos adicionais, nos termos do
-
-§1º, do inciso II, do art. 32, da Lei Complementar Federal nº 101, de 2000.
+**Art. 3º** Os recursos provenientes das operações de crédito a que se referem esta Lei deverão ser consignados como receita no orçamento ou em créditos adicionais, nos termos do §1º, do inciso II, do art. 32, da Lei Complementar Federal nº 101, de 2000.
 
 **Art. 4º** Os orçamentos ou os créditos adicionais deverão consignar as dotações necessárias às amortizações e aos pagamentos dos encargos anuais, relativos aos contratos de financiamento a que se refere o artigo primeiro.
 

@@ -6300,9 +6300,7 @@ Resolução art. 47, ca- o valor total estimado, a é admitida a destinação Al
 
 Quadro 2023 > 2025 Quadro 2023 > 2025 Resolução art. 47, ca- deverão, em sua justifi- Dispositivo nº 1 de put, VI cação, conter, no míni- acrescido pela 2006-CN mo, elementos que permi- Resolução nº 1 tam identificar a relevân- de 2025-CN. cia social e econômica da proposta, e os benefícios gerados para a população afetada. Resolução art. 47, § 1º, Poderão ser apresentadas Poderão ser apresentadas Alteração pro- nº 1 de caput no mínimo 15 (quinze) e até 11 (onze) emendas movida pela Re- 2006-CN no máximo 20 (vinte) por bancada, sendo 3 solução nº 1 de
 
-emendas de apropriação, (três) destinadas, exclusi- 2025-CN. além de 3 (três) emendas vamente, à continuidade de remanejamento, sendo de obras já iniciadas, até que: sua conclusão, desde que tenham objeto certo e determinado e constem do registro de que trata o
-
-**§ 15** do art. 165 da Constituição Federal.
+emendas de apropriação, (três) destinadas, exclusi- 2025-CN. além de 3 (três) emendas vamente, à continuidade de remanejamento, sendo de obras já iniciadas, até que: sua conclusão, desde que tenham objeto certo e determinado e constem do registro de que trata o § 15 do art. 165 da Constituição Federal.
 
 Regimento Comum 239
 

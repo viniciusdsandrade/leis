@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Norma fundamental do mu
 fonte: "https://sapl.boahora.pi.leg.br/norma/1"
 fonte_texto: "https://sapl.boahora.pi.leg.br/media/sapl/public/normajuridica/1997/1/44_boa_hora_lei.pdf"
 sha256_fonte: "fdc03b3a910aa1c0e643e388d55e7fb02cb56845bb3c34a5a25c2d6b3441d7fe"
-sha256_texto: "873d4e6f14f7854f9a4dec5a7cba5fb0033a7fb76edadeb607fd72ceeaa4d362"
+sha256_texto: "427e1dd4aba3886032102783ebc23f7ef9d331003d234488d577101e4f57723f"
 baixado_em: "2026-10-15"
 ---
 
@@ -409,9 +409,7 @@ III - pelo Presidente da Câmara ou a requerimento da maioria dos membros da Cas
 
 **Art. 18.** - A sessão legislativa ordinária não será interrompida sem a deliberação sobre o projeto de lei orçamentaria.
 
-**Art. 19.** - As sessões da Câmara deverão ser realizadas em recinto destinado ao seu funcionamento, observado o disposto no
-
-Art. 35, XII, desta Lei Orgânica.
+**Art. 19.** - As sessões da Câmara deverão ser realizadas em recinto destinado ao seu funcionamento, observado o disposto no Art. 35, XII, desta Lei Orgânica.
 
 **Parágrafo único.** - Comprovada a impossibilidade de acesso ao recinto poderão ser realizadas sessões em outro local, se assim decidir 2/3 (dois terços), da Câmara, no ato da verificação da
 

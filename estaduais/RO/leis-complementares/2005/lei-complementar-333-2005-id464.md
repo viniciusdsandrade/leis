@@ -471,9 +471,7 @@ XVI - Sem prejuízo do disposto nos itens 1 a XV deste parágrafo, submetem-se a
 
 XVII - A AGEVISA-RO poderá regulamentar outros produtos, ambientes e serviços de interesse para controle dos riscos à saúde da população, alcançados pelo Sistema Estadual de Vigilância Sanitária.
 
-**§ 3°** A cobrança da Taxa de Fiscalização de Vigilância Sanitária nos estabelecimentos de que trata o
-
-**§ 2°** deste artigo, levará em conta a área construída da empresa e terá como referência a UPF (Unidade Padrão Fiscal) ou outro indicador que venha a substituí-la.
+**§ 3°** A cobrança da Taxa de Fiscalização de Vigilância Sanitária nos estabelecimentos de que trata o § 2° deste artigo, levará em conta a área construída da empresa e terá como referência a UPF (Unidade Padrão Fiscal) ou outro indicador que venha a substituí-la.
 
 **§ 4º** Os valores fixados para o pagamento do alvará sanitário serão escalonados em níveis de variação definidos pela área da empresa de acordo com o estabelecido no Anexo II desta Lei Complementar.
 

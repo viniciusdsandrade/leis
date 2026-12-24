@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Projeto de ELO: nº 001
 fonte: "https://sapl.bertioga.sp.leg.br/norma/284"
 fonte_texto: "https://sapl.bertioga.sp.leg.br/media/sapl/public/normajuridica/2003/284/284_texto_integral.pdf"
 sha256_fonte: "df7cca46b26da6394c8412c3cedc90f241ef3e833bad80c6cba31e5043390cf7"
-sha256_texto: "1668cc9c74fa33e5bafb4b4970069c3e9a06099a09d3ab52f4c5ee1181cc9ea5"
+sha256_texto: "6f302a438e10d0280673a89326cb8b223f20a7ab3cbf2b6bf906958377c56353"
 baixado_em: "2026-10-16"
 ---
 
@@ -23,9 +23,7 @@ Emenda à Lei Orgânica nº 021/2003
 
 Autor: Celso da Silva Martinez, Luís Henrique Capellini, Antonio de Jesus Henriques e Joselito Alves de Oliveira
 
-A Mesa Diretora da Câmara Municipal de Bertioga , em cumprimento ao disposto no
-
-**§2°** do artigo 35 da Lei Orgânica de Bertioga, faz saber que a Câmara aprovou na 25ª Sessão Ordinária em 09/09/2003 e que PROMULGA a presente:
+A Mesa Diretora da Câmara Municipal de Bertioga , em cumprimento ao disposto no §2° do artigo 35 da Lei Orgânica de Bertioga, faz saber que a Câmara aprovou na 25ª Sessão Ordinária em 09/09/2003 e que PROMULGA a presente:
 
 **Art. 1°.** Fica criado um parágrafo, que será o único, junto ao texto do artigo 141 da LOM, que passa a vigorar com a seguinte redação:
 

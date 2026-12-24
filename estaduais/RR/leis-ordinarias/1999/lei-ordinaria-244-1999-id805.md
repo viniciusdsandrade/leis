@@ -303,9 +303,7 @@ isentos ou não tributados, haverá estorno dos créditos escriturados conforme 
 
 **§ 7º.** O montante que resultar da aplicação dos §§ 4º, 5° e 6º deste artigo será lançado no livro próprio como estorno de crédito.
 
-**§ 8º.** Ao fim do quinto ano contado da data do lançamento a que se refere o
-
-**§ 4°** do artigo 29, o saldo remanescente do crédito será cancelado de modo a não mais ocasionar estornos.
+**§ 8º.** Ao fim do quinto ano contado da data do lançamento a que se refere o § 4° do artigo 29, o saldo remanescente do crédito será cancelado de modo a não mais ocasionar estornos.
 
 **§ 9º.** Havendo mais de uma operação ou prestação no período e sendo impossível determinar a qual delas corresponde a mercadoria ou serviço, o imposto a estornar será calculado mediante a aplicação da alíquota vigente na época da data do estorno, sobre o preço de aquisição ou prestação mais recente.
 

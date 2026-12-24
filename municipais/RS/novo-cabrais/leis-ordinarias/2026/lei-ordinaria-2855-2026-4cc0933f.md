@@ -25,9 +25,7 @@ Estabelece o Índice para a Revisão e Aumento Geral aos Servidores do Quadro de
 
 O PREFEITO MUNICIPAL DE NOVO CABRAIS, em exercício, no uso das atribuições que lhe confere o art. 57 da Lei Orgânica, faz saber que a Câmara de Vereadores de Novo Cabrais aprovou e ele sanciona e promulga a seguinte Lei:
 
-Art. 1º - A revisão geral, anual, de que trata o Inciso X, parte final, do
-
-Art. 37, da Constituição Federal, será feita, pela aplicação do Índice de 4,26% (quatro inteiros virgula vinte e seis por cento) e a título de aumento geral de vencimentos, pela aplicação do índice de 0,74% (zero virgula setenta e quatro por cento) que totalizará o índice de Revisão Geral e de Aumento Geral de 5,0%(cinco por cento) aos Servidores do Poder Executivo do Quadro de Cargos de que trata a Lei nº 336/2001, Estatutários, Cargos em Comissão, Funções Gratificadas, Contratos Temporários, Gratificações, Produtividade, Gratificação GTM e Bolsa Auxílio.
+Art. 1º - A revisão geral, anual, de que trata o Inciso X, parte final, do Art. 37, da Constituição Federal, será feita, pela aplicação do Índice de 4,26% (quatro inteiros virgula vinte e seis por cento) e a título de aumento geral de vencimentos, pela aplicação do índice de 0,74% (zero virgula setenta e quatro por cento) que totalizará o índice de Revisão Geral e de Aumento Geral de 5,0%(cinco por cento) aos Servidores do Poder Executivo do Quadro de Cargos de que trata a Lei nº 336/2001, Estatutários, Cargos em Comissão, Funções Gratificadas, Contratos Temporários, Gratificações, Produtividade, Gratificação GTM e Bolsa Auxílio.
 
 I - A contar de 1° de Fevereiro de 2026, o Valor do Padrão de Referência fixado no Art. 29, da Lei Municipal Nº.336/2001, de 28 de dezembro de 2001, passa de R$ 1.154,34 (um mil, cento e cinquenta e quatro reais e trinta e quatro centavos), para R$ 1.212,06 (um mil, duzentos e doze reais e seis centavos) pela aplicação do índice de 5,0% (cinco por cento).
 

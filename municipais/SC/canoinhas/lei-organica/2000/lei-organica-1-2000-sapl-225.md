@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.canoinhas.sc.leg.br/norma/225"
 fonte_texto: "https://sapl.canoinhas.sc.leg.br/media/sapl/public/normajuridica/2000/225/225_texto_integral.pdf"
 sha256_fonte: "867a5204ebd98a8eaae8798658507797519f3890d2f81329908e0ad09a95b7bd"
-sha256_texto: "5c571cea226bc1c24bb5d0ddb79f464ab71a01438f1a96b4d47fcf16363e2d04"
+sha256_texto: "0b007391d2c5317af909373bb10eae4081784ffe225c73e2baf4903621f09ad8"
 baixado_em: "2026-10-15"
 ---
 
@@ -199,9 +199,7 @@ XXXVI- fixar os locais de estacionamento público de táxi e demais veículos.
 
 **§ 1º** As competências previstas neste artigo não esgotam o exercício privativo de outras, na forma da lei, desde que atenda ao peculiar interesse do Município e ao bem estar de sua população e não conflite com as competências federal e estadual.
 
-**§ 2º** A política de desenvolvimento urbano, com o objetivo de ordenar as funções sociais da cidade e garantir o bem estar de seus habitantes, deve ser consubstanciada em Plano Diretor de Desenvolvimento Integrado, nos termos do
-
-Art. 182, § 1º, da Constituição Federal.
+**§ 2º** A política de desenvolvimento urbano, com o objetivo de ordenar as funções sociais da cidade e garantir o bem estar de seus habitantes, deve ser consubstanciada em Plano Diretor de Desenvolvimento Integrado, nos termos do Art. 182, § 1º, da Constituição Federal.
 
 ##### SEÇÃO II DA COMPETÊNCIA COMUM
 
@@ -1055,9 +1053,7 @@ XXIX- desenvolver o sistema viário do Município;
 
 XXX - conceder auxílios, prêmios e subvenções, nos limites das respectivas verbas orçamentárias e do plano de distribuição prévia e anualmente aprovado pela Câmara;
 
-XXXI - providenciar sobre o incremento do ensino, inclusive o que dispõe o
-
-**Art. 212** da Constituição Federal;
+XXXI - providenciar sobre o incremento do ensino, inclusive o que dispõe o Art. 212 da Constituição Federal;
 
 XXXII - estabelecer a dìvisão administrativa do Município, de acordo com a lei;
 

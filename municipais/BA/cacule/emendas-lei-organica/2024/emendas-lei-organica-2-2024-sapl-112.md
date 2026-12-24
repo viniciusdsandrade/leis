@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cacule.ba.leg.br/norma/112"
 fonte_texto: "https://sapl.cacule.ba.leg.br/media/sapl/public/normajuridica/2024/112/diario_oficial_edicao_53.pdf"
 sha256_fonte: "9d2128944e867cd312ae00c349fdaa35d466179d7e0ca91efb1081caa620edbc"
-sha256_texto: "49b162cd4ba2aded5a1fb5ccc54714fdc2317aba57acadaf7ced02b3eced6713"
+sha256_texto: "06d336693ce5b4c32cce1694c39cf793f78c83e1fd116c29bffa5bbd8e4bbf5d"
 baixado_em: "2026-10-15"
 ---
 
@@ -2879,15 +2879,11 @@ Página 130 de 191 Edição Nº 53, Quarta-Feira, 13 - Novembro - 2024
 
 **§ 1°.** As emendas individuais impositivas ao projeto de lei orçamentária serão aprovadas no limite de 2% (dois por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do projeto, observado que a metade desse percentual será destinada a ações e serviços públicos de saúde.
 
-**§ 2°.** A execução do montante destinado a ações e serviços públicos de saúde previsto no
-
-**§1°** deste artigo, inclusive custeio, será computada para fins de cumprimento do inciso III do § 2º do art. 198 da Constituição Federal, vedada a destinação para pagamento de pessoal ou encargos sociais.
+**§ 2°.** A execução do montante destinado a ações e serviços públicos de saúde previsto no §1° deste artigo, inclusive custeio, será computada para fins de cumprimento do inciso III do § 2º do art. 198 da Constituição Federal, vedada a destinação para pagamento de pessoal ou encargos sociais.
 
 **§ 3°.** É obrigatória a execução orçamentária e financeira das programações oriundas de
 
-emendas individuais impositivas, em montante correspondente ao limite a que se refere o
-
-**§ 1º** deste artigo, conforme os critérios para a execução equitativa da programação definidos na lei complementar prevista no § 9º do art. 165 da Constituição Federal.
+emendas individuais impositivas, em montante correspondente ao limite a que se refere o § 1º deste artigo, conforme os critérios para a execução equitativa da programação definidos na lei complementar prevista no § 9º do art. 165 da Constituição Federal.
 
 **§ 4º.** Considera-se equitativa a execução das programações de caráter obrigatório que observe critérios objetivos e imparciais e que atenda de forma igualitária e impessoal às
 

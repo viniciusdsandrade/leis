@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.montadas.pb.leg.br/norma/35"
 fonte_texto: "https://sapl.montadas.pb.leg.br/media/sapl/public/normajuridica/1990/35/lei_organica.pdf"
 sha256_fonte: "11191bd829f7e072df5b1a38f343757b81dc1ba987c2422fbc6cd9c6acfd481f"
-sha256_texto: "e52aafa38070001d000d3e61572ce95bef0b928ac2e2e168990f42dff1cd042c"
+sha256_texto: "996808619aff82efecce5462a87a46be66cd33ed4b13f90a0ae0337081d61bff"
 baixado_em: "2026-10-15"
 ---
 
@@ -1891,9 +1891,7 @@ Ili - executar programas de educação sanitária e melhorar o nível de partici
 
 IV - levar à prática, pelas autoridades competentes, tarifas sociais para os serviços de água.
 
-**Art. 175.** Os servidores vinculados ao Regime Próprio de Previdência Social - RPPS do Município serão aposentados com as idades mínimas previstas para os servidores vinculados ao Regime Próprio de Previdência Social da União no inciso Ili do
-
-**§ 1°** do art. 40 da Constituição Federal, com a redação da Emenda Constitucional nº 103, de 2019, observada a redução de idade mínima para os ocupantes de cargo de professor de que trata o § 5° do art. 40 da Constituição Federal. (Redação dada pela Emenda nº 001, de 23 de março de 2020)
+**Art. 175.** Os servidores vinculados ao Regime Próprio de Previdência Social - RPPS do Município serão aposentados com as idades mínimas previstas para os servidores vinculados ao Regime Próprio de Previdência Social da União no inciso Ili do § 1° do art. 40 da Constituição Federal, com a redação da Emenda Constitucional nº 103, de 2019, observada a redução de idade mínima para os ocupantes de cargo de professor de que trata o § 5° do art. 40 da Constituição Federal. (Redação dada pela Emenda nº 001, de 23 de março de 2020)
 
 **Art. 176.** Assegurado o direito de opção pelas regras previstas no art. 175, o servidor que tiver ingressado em cargo efetivo no Município antes da data de vigência desta Emenda à Lei Orgânica, poderá aposentar-se nos termos dos seguintes dispositivos da Emenda Constitucional nº 103, de 2019: 1 - caput e§§ 1° a 8 ° do art. 4°;
 

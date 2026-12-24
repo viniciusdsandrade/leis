@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139486
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139486/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139486"
-sha256_texto: "ea1df589e3ece0c04bd2a36eb49280dde11ede875f4f718ab1fda618dc26adf2"
+sha256_texto: "18bdc31dc376b6ba4c11c116c727506a9a3718600c30171cbf5e1783082f3960"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 228, de 25 de julho de 2024
@@ -166,9 +166,7 @@ a) rendimentos: quaisquer valores que constituam remuneração de capital aplica
 
 resultados positivos auferidos em aplicações nos fundos e clubes de investimento de que trata o art. 73;
 
-b) ganhos de capital, os resultados positivos auferidos: b.1) nas operações realizadas em bolsas de valores, de mercadorias, de futuros e assemelhadas, com exceção das operações conjugadas de que trata a alínea a do
-
-**§ 4º** do art. 65; (grifou-se) b.2) nas operações com ouro, ativo financeiro, fora de bolsa;
+b) ganhos de capital, os resultados positivos auferidos: b.1) nas operações realizadas em bolsas de valores, de mercadorias, de futuros e assemelhadas, com exceção das operações conjugadas de que trata a alínea a do § 4º do art. 65; (grifou-se) b.2) nas operações com ouro, ativo financeiro, fora de bolsa;
 
 **§ 3º** A base de cálculo do Imposto de Renda sobre os rendimentos auferidos pelas entidades de que trata este artigo será apurada:
 

@@ -29,9 +29,7 @@ CONSIDERANDO os § 2º,3º, 4º e 5º do art. 1.º, da Lei Federal n.º 8.142, d
 
 CONSIDERANDO o Art.10º e 11º da lei 3865/2025 e do art. 5º do Regimento Do Conselho Municipal de Saúde de Igarassu que dispõe sobre a nomeação de uma Comissão Eleitoral, responsável pela Eleição do Conselho Municipal de Saúde;
 
-CONSIDERANDO as prerrogativas da Comissão Eleitoral responsável pela Coordenação do Processo Eleitoral do Conselho Municipal de Saúde para o biênio 2026/2027, em consoante com o
-
-Art. 5º do Regimento Do Conselho Municipal de Saúde de Igarassu;
+CONSIDERANDO as prerrogativas da Comissão Eleitoral responsável pela Coordenação do Processo Eleitoral do Conselho Municipal de Saúde para o biênio 2026/2027, em consoante com o Art. 5º do Regimento Do Conselho Municipal de Saúde de Igarassu;
 
 CONSIDERANDO o Art. 8º e seu parágrafo único do edital da Eleição para o Biênio 2026-2027;
 

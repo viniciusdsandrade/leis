@@ -22,9 +22,7 @@ baixado_em: 2026-12-23
 
 EMENDA À LEI ORGÂNICA MUNICIPAL DE GARANHUNS Nº 036/2026
 
-EMENTA: Dá nova redação ao Inciso I e ao §1º, do
-
-Artigo 17, da Lei Orgânica Municipal de Garanhuns e dá outras providências.
+EMENTA: Dá nova redação ao Inciso I e ao §1º, do Artigo 17, da Lei Orgânica Municipal de Garanhuns e dá outras providências.
 
 A MESA DIRETORA DA CÂMARA MUNICIPAL DE GARANHUNS, no uso de suas atribuições, tendo em vista o que dispõe o § 2º, do Artigo 41, da Lei Orgânica do Município, promulga a seguinte Emenda:
 

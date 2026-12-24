@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146719
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146719/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146719"
-sha256_texto: "7e06e95d3abee8fca4ac5ce2a1ff0b7771d3b3f74441f9d815b9e626dc33f3c2"
+sha256_texto: "af58d01f0a9ba40310379ed7015f24f687a5f01b348566f60c67bbd73e470841"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 207, de 25 de setembro de 2025
@@ -85,9 +85,7 @@ títulos CFT-E junto às mantenedoras das IES, e entregará o valor financeiro e
 
 **Art. 17** A título de garantia do risco sobre os financiamentos concedidos a partir da edição desta Portaria, a mantenedora, ao aderir ao FIES, autoriza o agente operador a bloquear Certificados Financeiros do Tesouro - Série E (CFT-E) de sua propriedade, em quantidade equivalente a percentual assim definido:
 
-I – 1% (um por cento) sobre a quantidade de CFT-E emitidos para a mantenedora que apresentar resultado maior do que 1 (um) em todos os índices de que trata o
-
-**§1º** do art. 16 desta Portaria;
+I – 1% (um por cento) sobre a quantidade de CFT-E emitidos para a mantenedora que apresentar resultado maior do que 1 (um) em todos os índices de que trata o §1º do art. 16 desta Portaria;
 
 II - 2% (dois por cento) sobre a quantidade de CFT-E emitidos para a mantenedora que apresentar resultado igual ou menor do que 1 (um) em qualquer dos índices de que trata o §1º do art. 16 desta Portaria;
 

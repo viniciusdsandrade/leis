@@ -21,9 +21,7 @@ Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos at
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativado Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1°** Em cumprimento ao art. 37, inciso X, da Constituição Federal e ao disposto no
-
-**Art. 11** da Lei n° 991, de 6 de maio de 2015, que alterou a Lei n° 153, de 1º de outubro de 1996, fica
+**Art. 1°** Em cumprimento ao art. 37, inciso X, da Constituição Federal e ao disposto no Art. 11 da Lei n° 991, de 6 de maio de 2015, que alterou a Lei n° 153, de 1º de outubro de 1996, fica
 
 concedida a revisão anual de 3,89% (três, oitenta e nove por cento) dos vencimentos e proventos
 

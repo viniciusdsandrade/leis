@@ -38,8 +38,6 @@ EUDES DE ALBUQUERQUE PEREIRA JÚNIOR
 
 Presidente
 
-Publicado no quadro de avisos desta Câmara nesta data, nos termos do
-
-Art. 101 da Lei Orgânica do Município de Jatobá-PE.
+Publicado no quadro de avisos desta Câmara nesta data, nos termos do Art. 101 da Lei Orgânica do Município de Jatobá-PE.
 
 Publicado por: Jeine Gomes de Souza

@@ -73,9 +73,7 @@ V – a desmobilização ou aquisição de ativos públicos.
 
 **§ 2.º** O montante previsto para as receitas de operações de crédito não poderá ser superior ao das despesas de capital constantes no Projeto de Lei Orçamentária, nos termos do § 2.º do art. 12 da Lei Complementar n.º 101, de 4 de maio de 2000.
 
-**§ 3.º** O Poder Executivo colocará à disposição dos demais Poderes e do Ministério Público, no mínimo, trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das receitas para o exercício de 2010, inclusive da receita corrente líquida, e as respectivas memórias de cálculo, nos termos do
-
-**§ 3.º** do art. 12 da Lei Complementar n.º 101, de 4 de maio de 2000.
+**§ 3.º** O Poder Executivo colocará à disposição dos demais Poderes e do Ministério Público, no mínimo, trinta dias antes do prazo final para encaminhamento de suas propostas orçamentárias, os estudos e as estimativas das receitas para o exercício de 2010, inclusive da receita corrente líquida, e as respectivas memórias de cálculo, nos termos do § 3.º do art. 12 da Lei Complementar n.º 101, de 4 de maio de 2000.
 
 #### CAPÍTULO IV DOS CRITÉRIOS PARA A DISTRIBUIÇÃO DOS RECURSOS PARA OS ÓRGÃOS E PODERES DO ESTADO E PARA OS MUNICÍPIOS
 

@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1635, DE 29 DE MAIO DE 2006. Acrescenta § 4° ao artigo 4° da Lei n° 1063, de 10 de abril de 2002, que dispõe sobre a remuneração dos integrantes da carreira de Militares do Estado. O PRESIDENE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu, Carlão de Oliveira, Presidente da Assembléia, nos termos dos §§ 3° e 7º, do
-
-**Art. 42** da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1635, DE 29 DE MAIO DE 2006. Acrescenta § 4° ao artigo 4° da Lei n° 1063, de 10 de abril de 2002, que dispõe sobre a remuneração dos integrantes da carreira de Militares do Estado. O PRESIDENE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu, Carlão de Oliveira, Presidente da Assembléia, nos termos dos §§ 3° e 7º, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** O artigo 4° da Lei n° 1063, de 10 de abril de 2002, passa a vigorar acrescido do § 4° a seguir. "Art. 4°.
 

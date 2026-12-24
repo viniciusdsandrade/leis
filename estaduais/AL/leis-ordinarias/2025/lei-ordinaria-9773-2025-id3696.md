@@ -177,9 +177,7 @@ IV – Nível IV: o servidor de nível I, II ou III que adquiriu, ou vier a adqu
 
 **Art. 17.** Uma mesma qualificação, habilitação ou titulação não poderá ser utilizada em mais de uma forma de Progressão.
 
-**Art. 18.** Os servidores investidos em mandato de representação sindical, em associação de âmbito nacional ou estadual, confederação, federação ou sindicato representativo da categoria ou entidade fiscalizadora da profissão que pertença, em função do cargo, à disposição da respectiva entidade, terão a Progressão Horizontal e a Progressão Vertical efetivadas nas mesmas condições dos demais servidores, nos limites estabelecidos no
-
-**§ 1º** do art. 95 da Lei Estadual nº 5.247, de 1991.
+**Art. 18.** Os servidores investidos em mandato de representação sindical, em associação de âmbito nacional ou estadual, confederação, federação ou sindicato representativo da categoria ou entidade fiscalizadora da profissão que pertença, em função do cargo, à disposição da respectiva entidade, terão a Progressão Horizontal e a Progressão Vertical efetivadas nas mesmas condições dos demais servidores, nos limites estabelecidos no § 1º do art. 95 da Lei Estadual nº 5.247, de 1991.
 
 **Art. 19.** Não poderá progredir o servidor cedido para outros Poderes ou Entes, em disponibilidade, ou no gozo de licença para tratar de interesse particular.
 

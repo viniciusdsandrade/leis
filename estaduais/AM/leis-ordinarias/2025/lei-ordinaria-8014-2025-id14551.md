@@ -67,9 +67,7 @@ V – alteração do inciso I do artigo 49, que passa a vigorar com a seguinte r
 
 I – existência de vaga na classe imediatamente superior, com exceção dos cargos de Procurador Jurídico e Auditor; (...)”
 
-VI – a inclusão do cargo de Auditor no caput e da Gratificação de Desempenho de Auditoria – GDA no inciso IV, com a consequente renumeração dos incisos subsequentes, e no
-
-**§ 1º** do artigo 50, passando os referidos dispositivos a vigorar com a seguinte redação: “Art. 50. Aos Procuradores Jurídicos, Auditores e Servidores Técnicos e Administrativos da Universidade do Estado do Amazonas, em efetivo exercício, são devidas as seguintes gratificações, sem prejuízo de outras previstas em Lei: (...)
+VI – a inclusão do cargo de Auditor no caput e da Gratificação de Desempenho de Auditoria – GDA no inciso IV, com a consequente renumeração dos incisos subsequentes, e no § 1º do artigo 50, passando os referidos dispositivos a vigorar com a seguinte redação: “Art. 50. Aos Procuradores Jurídicos, Auditores e Servidores Técnicos e Administrativos da Universidade do Estado do Amazonas, em efetivo exercício, são devidas as seguintes gratificações, sem prejuízo de outras previstas em Lei: (...)
 
 IV – Gratificação de Desempenho de Auditoria – GDA: atribuída exclusivamente aos ocupantes do cargo efetivo de Auditor, nos valores constantes do Anexo VII;
 

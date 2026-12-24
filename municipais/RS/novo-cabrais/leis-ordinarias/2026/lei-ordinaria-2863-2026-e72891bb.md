@@ -25,9 +25,7 @@ Estende aos ocupantes de cargos eletivos, vereadores, o mesmo índice de revisã
 
 O PREFEITO MUNICIPAL DE NOVO CABRAIS, em exercício, no uso das atribuições que lhe confere o art. 57 da Lei Orgânica, faz saber que a Câmara de Vereadores de Novo Cabrais aprovou e ele sanciona e promulga a seguinte Lei:
 
-Art. 1º - A revisão geral, anual, de que trata o Inciso X, parte final, do
-
-Art. 37, da Constituição Federal, será feita, pela aplicação do Índice de 4,26% (quatro inteiros virgula vinte e seis por cento) aplica-se ao Subsídio dos Vereadores, nos mesmos índices e nas mesmas condições.
+Art. 1º - A revisão geral, anual, de que trata o Inciso X, parte final, do Art. 37, da Constituição Federal, será feita, pela aplicação do Índice de 4,26% (quatro inteiros virgula vinte e seis por cento) aplica-se ao Subsídio dos Vereadores, nos mesmos índices e nas mesmas condições.
 
 Art. 2º - As despesas decorrentes da presente Lei ocorrerão por conta de verbas orçamentárias próprias.
 

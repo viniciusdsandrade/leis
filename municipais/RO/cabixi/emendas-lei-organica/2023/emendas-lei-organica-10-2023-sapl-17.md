@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cabixi.ro.leg.br/norma/17"
 fonte_texto: "https://sapl.cabixi.ro.leg.br/media/sapl/public/normajuridica/2023/17/emenda_a_lei_organica_municipal_no_010-2023.pdf"
 sha256_fonte: "314f1560e58252294fef76dd28039f750f48198f334b78ca094e2c430bfb5d9d"
-sha256_texto: "ff854561132148d227bc32b2d94500003924afbb1cda1dfe70041fe65f9bda95"
+sha256_texto: "b67f7703f9c8942e4d1f02adf14cc37e035aec501149ab9f860ec698c35b9bde"
 baixado_em: "2026-10-15"
 ---
 
@@ -33,9 +33,7 @@ A MESA DA CÂMARA MUNICIPAL DE CABIXI, nos termos do Art. 29, da Constituição 
 
 **§ 2º** [...]
 
-**§ 3º** É obrigatória a execução orçamentária e financeira das programações oriundas de emendas individuais, em montante correspondente ao limite a que se refere o § 1º deste artigo, conforme os critérios para a execução equitativa da programação definidos na lei complementar prevista no
-
-**§ 1º** do art. 73-A desta Lei Orgânica Municipal.
+**§ 3º** É obrigatória a execução orçamentária e financeira das programações oriundas de emendas individuais, em montante correspondente ao limite a que se refere o § 1º deste artigo, conforme os critérios para a execução equitativa da programação definidos na lei complementar prevista no § 1º do art. 73-A desta Lei Orgânica Municipal.
 
 **§ 4º** [...]
 

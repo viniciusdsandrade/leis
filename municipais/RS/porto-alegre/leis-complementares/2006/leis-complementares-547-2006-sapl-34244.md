@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2073992054/200
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/34244"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2006/34244/lei_complementar_no_547.docx"
 sha256_fonte: "37af1887cb9cd94cc115619ab4faea9fd7eb52a4f1036ff5adb23d1f96bb53d1"
-sha256_texto: "fa96c5fb0dcf28f08075211e6cd0fb8feac463cdc06659683270a86153ed2e5f"
+sha256_texto: "10b66be1196634d269698c67cc29e0603d329d0881831572abc377c4d4f85255"
 baixado_em: "2026-12-07"
 ---
 
@@ -159,9 +159,7 @@ de infra-estrutura, conforme a disponibilidade de recursos e a disponibilidade t
 
 prédios destinados à escola, a posto de saúde e à segurança pública, o Executivo
 
-fica autorizado a utilizar os recursos advindos da aplicação do § 6º do art. 138 e do
-
-**§ 2º** do art. 149 da Lei Complementar nº 434, de 1999.
+fica autorizado a utilizar os recursos advindos da aplicação do § 6º do art. 138 e do § 2º do art. 149 da Lei Complementar nº 434, de 1999.
 
 **Art. 13.** O § 3º do art. 22 da Lei Complementar nº 434, de 1999, passa a
 

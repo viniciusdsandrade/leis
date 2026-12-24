@@ -45,9 +45,7 @@ III – Delegados de Polícia de 1ª Categoria – Simbologia DC-3 serão realoc
 
 **§ 4º** A readequação indicada no parágrafo anterior conservará os atuais critérios e a ordem de antiguidade para fins de promoção entre Classes.
 
-**Art. 3º** Os Delegados de Polícia Civil serão remunerados por subsídio, nos termos do
-
-**§ 9º** do art. 144 e observado o inciso X, do art. 37, ambos da Constituição Federal, conforme
+**Art. 3º** Os Delegados de Polícia Civil serão remunerados por subsídio, nos termos do § 9º do art. 144 e observado o inciso X, do art. 37, ambos da Constituição Federal, conforme
 
 Anexo II desta Lei.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.peabiru.pr.leg.br/norma/1"
 fonte_texto: "https://sapl.peabiru.pr.leg.br/media/sapl/public/normajuridica/2016/1/lei-organica-1-2016-peabiru-pr-consolidada-22-11-2016.pdf"
 sha256_fonte: "da3130c35df02f4566d74b55e5c0844c56c058a009f652f7a8c389bc09c99429"
-sha256_texto: "1eb96841243f620857fede17616c03f5b871cc2190ec1b1ad0dade86a8c49049"
+sha256_texto: "2ce82703f0d38882a48416dcd7100917e74a63b803655ed460b61418620563bb"
 baixado_em: "2026-10-15"
 ---
 
@@ -1031,9 +1031,7 @@ III - por um terço, no mínimo, dos Vereadores.
 
 **Art. 55.** O referendo é a manifestação do eleitorado do Município, da sede, de bairro ou de distrito, sobre fato específico, decisão política, programa, obra ou matéria relevante votada pela Câmara Municipal.
 
-**Parágrafo único.** A realização de referendo será autorizada pela Câmara, por decreto legislativo, atendendo requerimento encaminhado nos termos dos incisos do
-
-**§ 1º** do art. 54.
+**Parágrafo único.** A realização de referendo será autorizada pela Câmara, por decreto legislativo, atendendo requerimento encaminhado nos termos dos incisos do § 1º do art. 54.
 
 **Art. 56.** Aplicam-se à realização de plebiscito ou de referendo as normas constantes neste artigo e em lei complementar.
 
@@ -1509,9 +1507,7 @@ no prazo de trinta dias, bem como no fornecimento de informações falsas.
 
 **§ 5º** Aplica-se, no que couber, aos assessores o disposto nos incisos do § 2º e nos § § 3º e 4º deste artigo.
 
-**§ 6º** Os secretários municipais ou diretores equivalentes serão remunerados exclusivamente por subsídios, observado o disposto no § 1º do art. 19 desta Lei Orgânica, e o
-
-**§ 4º** do art. 39 da Constituição Federal.
+**§ 6º** Os secretários municipais ou diretores equivalentes serão remunerados exclusivamente por subsídios, observado o disposto no § 1º do art. 19 desta Lei Orgânica, e o § 4º do art. 39 da Constituição Federal.
 
 **§ 7º** Os secretários municipais ou diretores equivalentes que serão sempre nomeados em Comissão, bem como os assessores municipais farão declaração pública de bens, no ato da posse e no término do exercício do cargo, e terão os mesmos impedimentos estabelecidos para os Vereadores e para o Prefeito, enquanto permanecerem em suas funções.
 
@@ -4345,9 +4341,7 @@ IV - para tratar de interesse particular, sem subsídio, desde que, neste caso, 
 
 **§ 4º** Exceto na hipótese do inciso II, o período de licença não poderá ser inferior a trinta dias, devendo, o Vereador, retornar ao cargo quando cessado o motivo do afastamento.
 
-**Art. 25.** O suplente será convocado sempre que ocorrer uma das hipóteses estabelecidas nos incisos do caput do art. 24 e nos incisos dos arts. 21, 22 e 23, observado o disposto no
-
-**§5º** deste artigo.
+**Art. 25.** O suplente será convocado sempre que ocorrer uma das hipóteses estabelecidas nos incisos do caput do art. 24 e nos incisos dos arts. 21, 22 e 23, observado o disposto no §5º deste artigo.
 
 **§ 1º** A convocação de suplentes para os casos a que se refere o caput deste artigo será feita de ofício pelo Presidente da Câmara Municipal.
 
@@ -4711,9 +4705,7 @@ III - por um terço, no mínimo, dos Vereadores.
 
 **Art. 55.** O referendo é a manifestação do eleitorado do Município, da sede, de bairro ou de distrito, sobre fato específico, decisão política, programa, obra ou matéria relevante votada pela Câmara Municipal.
 
-**Parágrafo único.** A realização de referendo será autorizada pela Câmara, por decreto legislativo, atendendo requerimento encaminhado nos termos dos incisos do
-
-**§ 1º** do art. 54.
+**Parágrafo único.** A realização de referendo será autorizada pela Câmara, por decreto legislativo, atendendo requerimento encaminhado nos termos dos incisos do § 1º do art. 54.
 
 **Art. 56.** Aplicam-se à realização de plebiscito ou de referendo as normas constantes neste artigo e em lei complementar.
 
@@ -5179,9 +5171,7 @@ V - encaminhar à Câmara Municipal informações por escrito, quando solicitada
 
 **§ 5º** Aplica-se, no que couber, aos assessores o disposto nos incisos do § 2º e nos § § 3º e 4º deste artigo.
 
-**§ 6º** Os secretários municipais ou diretores equivalentes serão remunerados exclusivamente por subsídios, observado o disposto no § 1º do art. 19 desta Lei Orgânica, e o
-
-**§ 4º** do art. 39 da Constituição Federal.
+**§ 6º** Os secretários municipais ou diretores equivalentes serão remunerados exclusivamente por subsídios, observado o disposto no § 1º do art. 19 desta Lei Orgânica, e o § 4º do art. 39 da Constituição Federal.
 
 **§ 7º** Os secretários municipais ou diretores equivalentes que serão sempre nomeados em Comissão, bem como os assessores municipais farão declaração pública de bens, no ato da posse e no término do exercício do cargo, e terão os mesmos impedimentos estabelecidos para os Vereadores e para o Prefeito, enquanto permanecerem em suas funções.
 

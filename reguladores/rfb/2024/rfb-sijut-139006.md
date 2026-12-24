@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139006
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139006/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139006"
-sha256_texto: "706c3959be26fecf50ed83fa5b75dc35c7c33e7fef9212698515b55bfbf24447"
+sha256_texto: "bd1f4f98e388fce7c2429bea90365f0e28375b042f9b6aadbfcea9ddac6f0140"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 172, de 20 de junho de 2024
@@ -98,9 +98,7 @@ Para uma abordagem compreensiva do tema em questão, cfr. SIEBRA, Raimundo Valn�
 
 VII - o imposto sobre a renda retido na fonte ou o pago, inclusive a título de recolhimento complementar, correspondente aos rendimentos incluídos na base de cálculo; (...)
 
-**§ 3º** O imposto sobre a renda retido na fonte somente poderá ser deduzido na declaração de ajuste anual se o contribuinte possuir comprovante de retenção emitido em seu nome pela fonte pagadora dos rendimentos, ressalvado o disposto nos § 1º e § 2º do art. 6º e no
-
-**§ 1º** do art. 7º (Lei nº 7.450, de 23 de dezembro de 1985, art. 55). (...)
+**§ 3º** O imposto sobre a renda retido na fonte somente poderá ser deduzido na declaração de ajuste anual se o contribuinte possuir comprovante de retenção emitido em seu nome pela fonte pagadora dos rendimentos, ressalvado o disposto nos § 1º e § 2º do art. 6º e no § 1º do art. 7º (Lei nº 7.450, de 23 de dezembro de 1985, art. 55). (...)
 
 **Art. 81.** O montante determinado na forma estabelecida no art. 80 constituirá, se positivo, saldo do imposto sobre a renda a pagar, observado o disposto no art. 116, e, se negativo, valor a ser restituído (Lei nº 9.250, de 1995, art. 13, caput). (...)
 

@@ -229,9 +229,7 @@ Redação anterior dada ao caput do art. 14, pela Lei nº 2.714, de 28.12.2001.
 
 mesmo código NCM/SH, de acordo com sua caracterização definida no artigo 13 desta Lei nos seguintes níveis:
 
-**Art. 14.** O incentivo fiscal do ICMS será concedido por produto de acordo com a sua caracterização definida no
-
-**Art. 13** desta Lei nos seguintes níveis:
+**Art. 14.** O incentivo fiscal do ICMS será concedido por produto de acordo com a sua caracterização definida no Art. 13 desta Lei nos seguintes níveis:
 
 a) 100% (cem por cento) para os bens considerados pelos incisos I, VII e VIII;
 

@@ -25,9 +25,7 @@ DECRETO Nº 05, DE 16 DE JANEIRO DE 2026. ATUALIZA O VALOR DAS DIÁRIAS E INDENI
 
 INDEPENDÊNCIA – RS E DÁ OUTRAS PROVIDÊNCIAS.
 
-JOAILSON ROBERTO REDEL, Vice-Prefeito Municipal em exercício do cargo de Prefeito Municipal de Independência, Estado do Rio Grande do Sul, no uso de suas atribuições legais, e nos termos do
-
-§1º do art. 5º da Lei Municipal nº 2.917, de 04 de dezembro de 2019:
+JOAILSON ROBERTO REDEL, Vice-Prefeito Municipal em exercício do cargo de Prefeito Municipal de Independência, Estado do Rio Grande do Sul, no uso de suas atribuições legais, e nos termos do §1º do art. 5º da Lei Municipal nº 2.917, de 04 de dezembro de 2019:
 
 DECRETA:
 

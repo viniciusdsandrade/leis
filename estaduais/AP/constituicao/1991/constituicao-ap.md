@@ -2477,9 +2477,7 @@ VII - outros Tribunais e Juízos instituídos por lei.
 
 **§ 3º** Se o Tribunal não encaminhar sua proposta orçamentária dentro do prazo estabelecido na lei de diretrizes orçamentárias, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os valores aprovados na
 
-lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do
-
-**§ 1º** deste artigo. (redação dada pela Emenda Constitucional nº 35, de 21.03.2006)
+lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do § 1º deste artigo. (redação dada pela Emenda Constitucional nº 35, de 21.03.2006)
 
 <del>**§ 4º** As dotações orçamentárias e os créditos abertos a que aludem os §§ 2º e 3º deste artigo serão consignados ao Poder Judiciário, recolhendo-se as importâncias respectivas à repartição competente, cabendo ao Presidente do Tribunal de Justiça determinar o pagamento, segundo as possibilidades do depósito, e autorizar, a requerimento do credor e exclusivamente para o caso de preterição de seu direito de precedência o sequestro da quantia necessária à satisfação do débito.</del>
 
@@ -5769,9 +5767,7 @@ CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 154
 
 EMENDA À CONSTITUIÇÃO Nº 0007, DE 31 DE OUTUBRO DE 1996 Publicada no Diário Oficial do Estado nº 1437, de 06.11.96
 
-Dá nova redação ao Inciso I do art. 95 e ao
-
-**§ 3º** do art. 100 da Constituição do Estado do Amapá.
+Dá nova redação ao Inciso I do art. 95 e ao § 3º do art. 100 da Constituição do Estado do Amapá.
 
 A Mesa Diretora da Assembleia Legislativa do Estado do Amapá faz saber que a Assembleia Legislativa do Estado do Amapá aprovou e ela promulga a seguinte Emenda à Constituição:
 
@@ -6375,9 +6371,7 @@ CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 179
 
 **§ 1º** O Procurador-Geral de Contas será nomeado pelo Presidente da Assembleia Legislativa por livre escolha, dentre os integrantes do quadro, para mandato de dois anos.”
 
-**Art. 5º** Ficam invalidados todos os atos praticados que contrariem o estabelecido nesta Emenda Constitucional, especialmente os realizados com base no
-
-**§ 10** do Art. 7º, da Lei Complementar n0 0010, de 20 de setembro de 1995, aplicados a presente transição.
+**Art. 5º** Ficam invalidados todos os atos praticados que contrariem o estabelecido nesta Emenda Constitucional, especialmente os realizados com base no § 10 do Art. 7º, da Lei Complementar n0 0010, de 20 de setembro de 1995, aplicados a presente transição.
 
 **Art. 6º** Fica revogada a Emenda a Constituição nº 0020 de 12/12/2000.
 
@@ -6497,9 +6491,7 @@ CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 185
 
 EMENDA À CONSTITUIÇÃO Nº 0028, DE 30 DE DEZEMBRO DE 2003 Publicado no Diário Oficial do Estado nº 2941, de 23.05.05
 
-Dá nova redação ao Inciso I do art. 95 e ao
-
-**§ 3º** do art. 100 da Constituição do Estado do Amapá.
+Dá nova redação ao Inciso I do art. 95 e ao § 3º do art. 100 da Constituição do Estado do Amapá.
 
 A Mesa Diretora da Assembleia Legislativa do Estado do Amapá faz saber que a Assembleia Legislativa do Estado do Amapá aprovou e ela promulga a seguinte Emenda à Constituição:
 
@@ -7271,9 +7263,7 @@ A Mesa Diretora da Assembleia Legislativa do Estado do Amapá faz saber que a As
 
 **§ 5º** Aplica-se a todos os profissionais enumerados no § 4º o disposto no art. 49.”
 
-**Art. 2º** Após a promulgação da presente Emenda Constitucional, os enfermeiros, técnicos de enfermagem, auxiliares de enfermagem, agentes comunitários de saúde, agentes de combate às endemias e atendentes de consultório dentário somente poderão ser contratados diretamente pelos Municípios na forma do
-
-**§ 3º** do art. 259 da Constituição Estadual, observado o limite de gastos estabelecido na Lei Complementar de que trata o art. 169 da Constituição Federal.
+**Art. 2º** Após a promulgação da presente Emenda Constitucional, os enfermeiros, técnicos de enfermagem, auxiliares de enfermagem, agentes comunitários de saúde, agentes de combate às endemias e atendentes de consultório dentário somente poderão ser contratados diretamente pelos Municípios na forma do § 3º do art. 259 da Constituição Estadual, observado o limite de gastos estabelecido na Lei Complementar de que trata o art. 169 da Constituição Federal.
 
 **§ 1º** Aplica-se aos profissionais da saúde, no que couber, o disposto no inciso XVI, alínea c, do art. 37 da Constituição Federal.
 

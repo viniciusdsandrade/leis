@@ -241,9 +241,7 @@ quadros dos Créditos Orçamentários constantes na Lei Orçamentária anual.
 
 **§ 3.º** Para fins do disposto no § 8.º do artigo 157 da Constituição Estadual e no § 2.º deste artigo, considera-se crédito suplementar a criação de grupo de natureza de despesa em categoria de programação ou subtítulos existentes.
 
-**§ 4.º** Nos casos de crédito à conta de recursos de excesso de arrecadação, as exposições de motivos, de que trata o
-
-**§ 1.º** deste artigo, conterão a atualização das estimativas de receitas para o exercício, apresentadas de acordo com a classificação de que trata a alínea “a” do inciso IV do artigo 17 desta Lei.
+**§ 4.º** Nos casos de crédito à conta de recursos de excesso de arrecadação, as exposições de motivos, de que trata o § 1.º deste artigo, conterão a atualização das estimativas de receitas para o exercício, apresentadas de acordo com a classificação de que trata a alínea “a” do inciso IV do artigo 17 desta Lei.
 
 **§ 5.º** Os créditos adicionais aprovados pela Assembléia Legislativa serão considerados automaticamente abertos com a sanção da respectiva Lei.
 

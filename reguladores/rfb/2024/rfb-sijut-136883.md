@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136883
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136883/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136883"
-sha256_texto: "fa7fb152fa85bb82b56b73db090b773841f3ef0668f21a77edfc46b2efea1fb9"
+sha256_texto: "473a32a23170c847eb83bc380ff507d35073d3646a239466b1d5400c16ca067e"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 47, de 21 de março de 2024
@@ -36,9 +36,7 @@ INTERESSADO CLICAR PARA INSERIR O NOME
 
 CNPJ/CPF 00.000-00000/0000-00
 
-Assunto: Normas Gerais de Direito Tributário SOCIEDADE ANÔNIMA DO FUTEBOL (SAF). REGIME DE TRIBUTAÇÃO ESPECÍFICA DO FUTEBOL (TEF). RECOLHIMENTO MENSAL. DOCUMENTO ÚNICO DE ARRECADAÇÃO. DISTINÇÃO DA ASSOCIAÇÃO DESPORTIVA QUE MANTÉM EQUIPE DE FUTEBOL PROFISSIONAL. As retenções a que se referem os §§7º e 9º do art. 22 da Lei nº 8.212, de 1991, não se aplicam às sociedades anônimas do futebol (SAF) de que trata a Lei nº 14.193, de 2021, que estão sujeitas ao recolhimento mensal, mediante documento único de arrecadação, dos impostos e contribuições referidos no
-
-**§1º** do art. 31 da indigitada lei. Na hipótese de retenção indevida de tributos na fonte, cabe ao beneficiário do pagamento ou do crédito o direito de pleitear a restituição do indébito. Pode a fonte pagadora pedir a restituição, desde que comprove a devolução da quantia retida ao beneficiário, observada a disciplina própria. SOLUÇÃO DE CONSULTA PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA COSIT Nº 22, DE 6 DE NOVEMBRO DE 2013. Dispositivos Legais: Lei nº 8.212, de 1991, art. 22; Lei nº 14.193, de 2021, art. 31; Instrução Normativa RFB nº 2.110, de 2022, art. 202. Instrução Normativa RFB nº 2.055, de 2021, art. 17. Solução de Consulta Cosit nº 22, de 2013.
+Assunto: Normas Gerais de Direito Tributário SOCIEDADE ANÔNIMA DO FUTEBOL (SAF). REGIME DE TRIBUTAÇÃO ESPECÍFICA DO FUTEBOL (TEF). RECOLHIMENTO MENSAL. DOCUMENTO ÚNICO DE ARRECADAÇÃO. DISTINÇÃO DA ASSOCIAÇÃO DESPORTIVA QUE MANTÉM EQUIPE DE FUTEBOL PROFISSIONAL. As retenções a que se referem os §§7º e 9º do art. 22 da Lei nº 8.212, de 1991, não se aplicam às sociedades anônimas do futebol (SAF) de que trata a Lei nº 14.193, de 2021, que estão sujeitas ao recolhimento mensal, mediante documento único de arrecadação, dos impostos e contribuições referidos no §1º do art. 31 da indigitada lei. Na hipótese de retenção indevida de tributos na fonte, cabe ao beneficiário do pagamento ou do crédito o direito de pleitear a restituição do indébito. Pode a fonte pagadora pedir a restituição, desde que comprove a devolução da quantia retida ao beneficiário, observada a disciplina própria. SOLUÇÃO DE CONSULTA PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA COSIT Nº 22, DE 6 DE NOVEMBRO DE 2013. Dispositivos Legais: Lei nº 8.212, de 1991, art. 22; Lei nº 14.193, de 2021, art. 31; Instrução Normativa RFB nº 2.110, de 2022, art. 202. Instrução Normativa RFB nº 2.055, de 2021, art. 17. Solução de Consulta Cosit nº 22, de 2013.
 
 RELATÓRIO
 
@@ -228,9 +226,7 @@ III - da empresa ou entidade patrocinadora que enviar recursos para a associaç�
 
 ###### Subseção II Da Sociedade Anônima do Futebol
 
-**Art. 202.** A Sociedade Anônima do Futebol regularmente constituída nos termos da Lei nº 14.193, de 2021, fica sujeita ao Regime de Tributação Específica do Futebol (TEF), que implica o recolhimento mensal, mediante documento único de arrecadação, dos impostos mencionados no
-
-**§ 1º** do art. 31 da Lei nº 14.193, de 2021, e das contribuições previstas nos incisos I, II e III do caput do art. 43 e no art. 196, calculados sobre a receitas mensais recebidas à alíquota de:
+**Art. 202.** A Sociedade Anônima do Futebol regularmente constituída nos termos da Lei nº 14.193, de 2021, fica sujeita ao Regime de Tributação Específica do Futebol (TEF), que implica o recolhimento mensal, mediante documento único de arrecadação, dos impostos mencionados no § 1º do art. 31 da Lei nº 14.193, de 2021, e das contribuições previstas nos incisos I, II e III do caput do art. 43 e no art. 196, calculados sobre a receitas mensais recebidas à alíquota de:
 
 I - 5% (cinco por cento) nos 5 (cinco) primeiros anos-calendário de sua constituição; e
 
