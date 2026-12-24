@@ -18,7 +18,8 @@ sha256_texto: "49b4c95da156709d9bbd38431224fbe19104ebb10586e14bff05428ccbc9f0a0"
 publicacao: "DOM nº 7612 de 31/03/2020"
 data_publicacao: 2020-03-31
 codigo_identificador: "DOM-7612-LO-9518"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/cf4c1c18-f968-4af0-99d7-93982f07ad12_dom-7612-31-03-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTAMRAKVGZQ2KVFFY5KZ0/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/cf4c1c18-f968-4af0-99d7-93982f07ad12_dom-7612-31-03-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

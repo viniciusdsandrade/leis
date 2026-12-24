@@ -18,7 +18,8 @@ sha256_texto: "d3191c7efc4594979b0e99020eeee02794af806b4e2a3fff28cc5e80a357b4e3"
 publicacao: "DOM nº 7467 de 01/10/2019"
 data_publicacao: 2019-10-01
 codigo_identificador: "DOM-7467-LO-9485"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4c990750-7c0b-40d9-ac26-e9ac644f602c_dom-7467-01-10-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTHMZ8PF9240Y6DBFQ84M/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4c990750-7c0b-40d9-ac26-e9ac644f602c_dom-7467-01-10-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

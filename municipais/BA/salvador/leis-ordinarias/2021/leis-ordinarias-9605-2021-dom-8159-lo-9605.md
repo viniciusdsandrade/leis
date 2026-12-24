@@ -18,7 +18,8 @@ sha256_texto: "dee6b3f414e74f2eb43f74442d2b48c113de70a49a6a7529bf3fa336732f3b31"
 publicacao: "DOM nº 8159 de 24/11/2021"
 data_publicacao: 2021-11-24
 codigo_identificador: "DOM-8159-LO-9605"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/fefdbfe7-6d14-4fb5-9a10-536fcc2ffec4_dom-8159-24-11-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRVFSEMMPB99493YPC8JA/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/fefdbfe7-6d14-4fb5-9a10-536fcc2ffec4_dom-8159-24-11-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

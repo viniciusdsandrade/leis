@@ -18,7 +18,8 @@ sha256_texto: "5dab14a7cc27cf478ea220535fc89442c1c1bdd7851ad202523f14fe88e6e927"
 publicacao: "DOM nº 5476 de 19/10/2011"
 data_publicacao: 2011-10-19
 codigo_identificador: "DOM-5476-LO-8107"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/22cb4cdb-1d51-4431-9fe0-d3e33c969130_DOM-5476-19-10-2011.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSZ1SV1Y2XSYWMJR3S07CP/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/22cb4cdb-1d51-4431-9fe0-d3e33c969130_DOM-5476-19-10-2011.pdf"
 baixado_em: 2026-10-28
 ---
 

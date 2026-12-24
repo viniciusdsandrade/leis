@@ -18,7 +18,8 @@ sha256_texto: "1d106f50c16af1b5e766015306f4450ef33bfbf63dd5d731fde9674ffea46510"
 publicacao: "DOM nº 6175 de 13/09/2014"
 data_publicacao: 2014-09-13
 codigo_identificador: "DOM-6175-LO-8664"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/f3386b4e-2c5f-43da-a3bc-e0d2ab0a4b24_dom-6175-13-09-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWEKMGV5FATD8CT1XTW05/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/f3386b4e-2c5f-43da-a3bc-e0d2ab0a4b24_dom-6175-13-09-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

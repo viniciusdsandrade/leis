@@ -18,7 +18,8 @@ sha256_texto: "9de9d55c5bd2e7272988875fa95b79f6ee8a45c58e1855713977d7a956ebe545"
 publicacao: "DOM nº 8576 de 13/07/2023"
 data_publicacao: 2023-07-13
 codigo_identificador: "DOM-8576-LO-9734"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0515dbfc-ff3d-4246-94be-e945a4b4941d_dom-8576-13-07-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRHSAS9R99A773RXSHDDJ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0515dbfc-ff3d-4246-94be-e945a4b4941d_dom-8576-13-07-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

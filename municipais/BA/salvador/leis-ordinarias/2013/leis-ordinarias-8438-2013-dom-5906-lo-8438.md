@@ -18,7 +18,8 @@ sha256_texto: "2c90addfda83fdc23669ee7fbe42d57a028aab201adfd70f4a0b68c7628c5788"
 publicacao: "DOM nº 5906 de 03/08/2013"
 data_publicacao: 2013-08-03
 codigo_identificador: "DOM-5906-LO-8438"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a3d25c58-ef5d-4d0f-9aee-51d833d60dbd_dom-5906-03-08-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJBNRCE8B7JT65B2KX7K/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a3d25c58-ef5d-4d0f-9aee-51d833d60dbd_dom-5906-03-08-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

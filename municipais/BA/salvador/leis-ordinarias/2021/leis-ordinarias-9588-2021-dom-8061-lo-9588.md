@@ -18,7 +18,8 @@ sha256_texto: "077aec193c5cf6e8e64a06f38a056075449815374c95e4bf04225d06bd96e884"
 publicacao: "DOM nº 8061 de 09/07/2021"
 data_publicacao: 2021-07-09
 codigo_identificador: "DOM-8061-LO-9588"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a1ae2b97-4cb9-4663-bfb2-1b1dc94ea7ad_dom-8061-09-07-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRT03VAR93D7NTVSTKAMY/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a1ae2b97-4cb9-4663-bfb2-1b1dc94ea7ad_dom-8061-09-07-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

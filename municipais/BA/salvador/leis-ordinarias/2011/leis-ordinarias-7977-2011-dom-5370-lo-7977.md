@@ -18,7 +18,8 @@ sha256_texto: "66104c9a4db6cd80878571660e799a5a74cfc1e8cce90db7bedf05ae6f31e5d3"
 publicacao: "DOM nº 5370 de 18/05/2011"
 data_publicacao: 2011-05-18
 codigo_identificador: "DOM-5370-LO-7977"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/7127918d-a6ee-4d8b-9baf-e5348a26f89e_DOM-5370-18-05-2011.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYZZXHBB63Q7N3T8CJSJ0/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/7127918d-a6ee-4d8b-9baf-e5348a26f89e_DOM-5370-18-05-2011.pdf"
 baixado_em: 2026-10-28
 ---
 

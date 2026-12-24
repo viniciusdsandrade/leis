@@ -18,7 +18,8 @@ sha256_texto: "d937faff7470ec0bd96b7e4e235a576daec9ead4ffabb8d80177e56b0826120c"
 publicacao: "DOM nº 7618 de 04/04/2020"
 data_publicacao: 2020-04-04
 codigo_identificador: "DOM-7618-LO-9522"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/239c2ae5-c181-4fa5-8e53-d3054a1d0496_dom-7618-04-04-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTAQQ8MTMRWEVQ4DE9VDF/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/239c2ae5-c181-4fa5-8e53-d3054a1d0496_dom-7618-04-04-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

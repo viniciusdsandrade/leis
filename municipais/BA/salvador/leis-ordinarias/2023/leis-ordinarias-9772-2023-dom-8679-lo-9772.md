@@ -18,7 +18,8 @@ sha256_texto: "04e478693d0c4f00fdb711f3bb944acff0db8493aa86efe9e52eced0b92221d7"
 publicacao: "DOM nº 8679 de 13/12/2023"
 data_publicacao: 2023-12-13
 codigo_identificador: "DOM-8679-LO-9772"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/5b7fe068-ec83-46ed-a505-fce36c330231_dom-8679-13-12-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRKC52M48R5TGT2WYFA1X/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/5b7fe068-ec83-46ed-a505-fce36c330231_dom-8679-13-12-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

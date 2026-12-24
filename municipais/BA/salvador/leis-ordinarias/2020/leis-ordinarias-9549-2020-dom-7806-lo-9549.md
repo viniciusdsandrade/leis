@@ -18,7 +18,8 @@ sha256_texto: "595e9c5b241bb67bde8b00785a9ad1c68472fcaf5bfe16297a34c53a0c9259c9"
 publicacao: "DOM nº 7806 de 03/10/2020"
 data_publicacao: 2020-10-03
 codigo_identificador: "DOM-7806-LO-9549"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/55c41286-2077-4a39-9d67-b9cb7dca9b64_dom-7806-03-10-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTDRM1DJEK32ETBS17F9S/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/55c41286-2077-4a39-9d67-b9cb7dca9b64_dom-7806-03-10-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

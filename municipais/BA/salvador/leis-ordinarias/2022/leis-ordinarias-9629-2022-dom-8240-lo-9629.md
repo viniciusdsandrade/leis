@@ -18,7 +18,8 @@ sha256_texto: "dee1079e7f9515345e514d67885cf116aa6c85c219d312889fa301dfef84f3ff"
 publicacao: "DOM nº 8240 de 10/03/2022"
 data_publicacao: 2022-03-10
 codigo_identificador: "DOM-8240-LO-9629"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/807ff2f0-6423-4d8e-a443-6fd49548bdd5_dom-8240-10-03-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRMAVN5JRVP3GJTXTF36V/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/807ff2f0-6423-4d8e-a443-6fd49548bdd5_dom-8240-10-03-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

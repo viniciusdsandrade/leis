@@ -18,7 +18,8 @@ sha256_texto: "44ee578b087d2ae630ae049f98d25c1dcfc8ccdb0011a121494e2c09c752510f"
 publicacao: "DOM nº 7446 de 05/09/2019"
 data_publicacao: 2019-09-05
 codigo_identificador: "DOM-7446-LO-9482"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9bc40ef2-822b-469e-8194-a25902d672c8_dom-7446-05-09-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTHASYAHRQHNDQTBD713D/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9bc40ef2-822b-469e-8194-a25902d672c8_dom-7446-05-09-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

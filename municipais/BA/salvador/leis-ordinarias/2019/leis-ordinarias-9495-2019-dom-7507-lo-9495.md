@@ -18,7 +18,8 @@ sha256_texto: "752665a0e78b86de0326945eb6332b6e6f62b8b7c672ed08865a9a8884430948"
 publicacao: "DOM nº 7507 de 20/11/2019"
 data_publicacao: 2019-11-20
 codigo_identificador: "DOM-7507-LO-9495"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/59129b6d-b6ae-41f8-82ad-81e6ade927fd_dom-7507-20-11-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTJ8BKP6057RR39R930EB/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/59129b6d-b6ae-41f8-82ad-81e6ade927fd_dom-7507-20-11-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

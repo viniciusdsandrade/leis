@@ -18,7 +18,8 @@ sha256_texto: "717a3f1b03ab9e2ecd80f3387160b8f0a0eb7c5b442dcc15c8f4bdd16dd99d56"
 publicacao: "DOM nº 8676 de 07/12/2023"
 data_publicacao: 2023-12-07
 codigo_identificador: "DOM-8676-LO-9769"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ad8bb340-834a-4bcb-b953-6ca403a451bd_dom-8676-07-12-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRKANJ1WKEFJFX3BP9645/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ad8bb340-834a-4bcb-b953-6ca403a451bd_dom-8676-07-12-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

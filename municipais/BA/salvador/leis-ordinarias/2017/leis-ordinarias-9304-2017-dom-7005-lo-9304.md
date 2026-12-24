@@ -18,7 +18,8 @@ sha256_texto: "e94a169747983db1b79ce01da135f0e669b4d08406fd76882c1d7e83d457c17d"
 publicacao: "DOM nº 7005 de 27/12/2017"
 data_publicacao: 2017-12-27
 codigo_identificador: "DOM-7005-LO-9304"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/1301f9f3-5f38-4a32-9d6e-d049a6ce5a9a_dom-7005-27-12-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTTHR2BW05XRG8T9V4VKK/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/1301f9f3-5f38-4a32-9d6e-d049a6ce5a9a_dom-7005-27-12-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

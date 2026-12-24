@@ -18,7 +18,8 @@ sha256_texto: "21566be64f526260be8c34e066f24ce6f5f353ab88a2870279645e3d57e7b918"
 publicacao: "DOM nº 6883 de 15/07/2017"
 data_publicacao: 2017-07-15
 codigo_identificador: "DOM-6883-LO-9238"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8df2cc18-e5e3-42df-b411-493119991065_dom-6883-15-07-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTRN86WVJDFN8RR5QK6XD/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8df2cc18-e5e3-42df-b411-493119991065_dom-6883-15-07-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

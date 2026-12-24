@@ -18,7 +18,8 @@ sha256_texto: "5061324d8beaee6e92bd80e1e31af63578cba0a82504190532d3e4709caca048"
 publicacao: "DOM nº 7362 de 07/05/2019"
 data_publicacao: 2019-05-07
 codigo_identificador: "DOM-7362-LO-9448"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/c151c3ed-8fbf-4a59-af2e-7f2910ae1a74_dom-7362-07-05-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTG0Z7PEEXCTKYDT3S20Y/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/c151c3ed-8fbf-4a59-af2e-7f2910ae1a74_dom-7362-07-05-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

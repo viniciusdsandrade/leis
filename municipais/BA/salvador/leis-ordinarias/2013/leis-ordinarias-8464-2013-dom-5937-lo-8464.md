@@ -18,7 +18,8 @@ sha256_texto: "9305712aedfd51f0bb4729773dd41e2a0f3a3264bcf06cae10f924e5f867f141"
 publicacao: "DOM nº 5937 de 17/09/2013"
 data_publicacao: 2013-09-17
 codigo_identificador: "DOM-5937-LO-8464"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9009aacf-140a-43bb-9e58-6ce24c741e62_dom-5937-17-09-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJT4ZP5G8RM2SN4BZJC8/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9009aacf-140a-43bb-9e58-6ce24c741e62_dom-5937-17-09-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

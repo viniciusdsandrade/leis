@@ -18,7 +18,8 @@ sha256_texto: "276aca188ba9058339d821fdec40ffb518760be960d1c561764a5ec54db821c1"
 publicacao: "DOM nº 6975 de 24/11/2017"
 data_publicacao: 2017-11-24
 codigo_identificador: "DOM-6975-LO-9293"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/bf1c35c2-2548-4225-9303-9a8c224b87e5_dom-6975-24-11-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGXQ9J07QMG4SN2CN4KQAQ3/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/bf1c35c2-2548-4225-9303-9a8c224b87e5_dom-6975-24-11-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

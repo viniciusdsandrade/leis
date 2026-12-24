@@ -18,7 +18,8 @@ sha256_texto: "75caff686d93778dab68654e32a485d1c3eb4a3cf86385ff405acdaa7f8299bd"
 publicacao: "DOM nº 7283 de 15/01/2019"
 data_publicacao: 2019-01-15
 codigo_identificador: "DOM-7283-LO-9436"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a8bad295-d9b5-4ce2-942d-853c30b83fb5_dom-7283-15-01-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTEXEGJEQ6829VWCE6EEE/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a8bad295-d9b5-4ce2-942d-853c30b83fb5_dom-7283-15-01-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

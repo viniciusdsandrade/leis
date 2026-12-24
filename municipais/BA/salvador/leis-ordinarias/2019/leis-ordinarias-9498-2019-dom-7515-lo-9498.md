@@ -18,7 +18,8 @@ sha256_texto: "527582d057c3760955ce6bc3e44c76be27f3e634f991861758e961dd56eecd6d"
 publicacao: "DOM nº 7515 de 29/11/2019"
 data_publicacao: 2019-11-29
 codigo_identificador: "DOM-7515-LO-9498"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/136aa3ee-6807-4d3b-a411-4ed72f016f98_dom-7515-29-11-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTJBY7RT7ZP30JHXT04SR/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/136aa3ee-6807-4d3b-a411-4ed72f016f98_dom-7515-29-11-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

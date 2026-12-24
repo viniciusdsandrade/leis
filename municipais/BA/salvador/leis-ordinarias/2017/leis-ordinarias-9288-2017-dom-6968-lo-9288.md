@@ -18,7 +18,8 @@ sha256_texto: "d635bb715938678bcd78d7fbb0601b54d5afa2dfc232484f3cd5c19491f4431d"
 publicacao: "DOM nº 6968 de 15/11/2017"
 data_publicacao: 2017-11-15
 codigo_identificador: "DOM-6968-LO-9288"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/daa00e68-6577-432b-949b-321393ab9f70_dom-6968-15-11-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTT07SWZWGR3DTY8JRPR5/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/daa00e68-6577-432b-949b-321393ab9f70_dom-6968-15-11-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

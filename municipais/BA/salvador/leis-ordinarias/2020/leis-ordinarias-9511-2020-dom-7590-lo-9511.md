@@ -18,7 +18,8 @@ sha256_texto: "83de856a0025040fdd1bb886f6aebc5c7378196b28b7d45840d7c718049e677b"
 publicacao: "DOM nº 7590 de 12/03/2020"
 data_publicacao: 2020-03-12
 codigo_identificador: "DOM-7590-LO-9511"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/5ed51570-dfc6-405e-a56c-b452d722ca85_dom-7590-12-03-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTA9TWTY2SXMPA9R4EENV/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/5ed51570-dfc6-405e-a56c-b452d722ca85_dom-7590-12-03-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

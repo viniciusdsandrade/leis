@@ -18,7 +18,8 @@ sha256_texto: "7fc0b56474e765db3c8367a5e69377a496d2cd71b8bc3753d3eb7414eab0e0b3"
 publicacao: "DOM nº 7265 de 18/12/2018"
 data_publicacao: 2018-12-18
 codigo_identificador: "DOM-7265-LO-9418"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/6ed7f422-6af0-446c-a56f-72fbf738e7c2_dom-7265-18-12-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTKJW4HPKBH5JVFR3WFW2/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/6ed7f422-6af0-446c-a56f-72fbf738e7c2_dom-7265-18-12-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

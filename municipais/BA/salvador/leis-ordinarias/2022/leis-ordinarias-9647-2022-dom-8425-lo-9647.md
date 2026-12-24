@@ -18,7 +18,8 @@ sha256_texto: "73f237cc6acb71063ef627589a82b56e67c01b03c71dfbb9f3eb65360468821e"
 publicacao: "DOM nº 8425 de 07/12/2022"
 data_publicacao: 2022-12-07
 codigo_identificador: "DOM-8425-LO-9647"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/12f1ff3f-2780-4ba6-a6d1-c8c34ed019a4_dom-8425-07-12-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRQ3SF7MHMYWYCCN6G8BR/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/12f1ff3f-2780-4ba6-a6d1-c8c34ed019a4_dom-8425-07-12-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "dd9a0b6f0b62fa404de17a5b52616fb3840e95032cf87ab72ea107c9afc5bc52"
 publicacao: "DOM nº 5949 de 03/10/2013"
 data_publicacao: 2013-10-03
 codigo_identificador: "DOM-5949-LO-8465"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3bb2952e-5338-4611-8d4c-2e9b64a1ac12_dom-5949-03-10-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJZMGJS6MF9WZFSZM552/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3bb2952e-5338-4611-8d4c-2e9b64a1ac12_dom-5949-03-10-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

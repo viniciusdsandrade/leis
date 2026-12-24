@@ -18,7 +18,8 @@ sha256_texto: "4dc32288b5b67e910d7c6bb714877119a93770593be5657b31768b10ae25bf3e"
 publicacao: "DOM nº 6367 de 30/06/2015"
 data_publicacao: 2015-06-30
 codigo_identificador: "DOM-6367-LO-8798"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4c1d87c2-1d59-4687-a41b-b22dc3a42a65_dom-6367-30-06-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW9N43ZGSHC8GKD1KSBM8/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4c1d87c2-1d59-4687-a41b-b22dc3a42a65_dom-6367-30-06-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

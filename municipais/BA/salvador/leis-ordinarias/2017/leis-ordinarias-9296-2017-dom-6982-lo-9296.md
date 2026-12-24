@@ -18,7 +18,8 @@ sha256_texto: "5c9ce7236d379255ac02d968f1c91b63d6bab20d3bbaf0f6a1809e90de8164b7"
 publicacao: "DOM nº 6982 de 02/12/2017"
 data_publicacao: 2017-12-02
 codigo_identificador: "DOM-6982-LO-9296"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/bebe7c74-bbc0-428a-81fd-0bfe50df1c3e_dom-6982-02-12-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTT6NJ63QPYDAP4FTRSYY/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/bebe7c74-bbc0-428a-81fd-0bfe50df1c3e_dom-6982-02-12-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

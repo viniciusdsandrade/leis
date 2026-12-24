@@ -18,7 +18,8 @@ sha256_texto: "b35bab0974a9e9ebd19a5c3ed99831be8a6c35c01ef3e5a116a19ecc46eeb43e"
 publicacao: "DOM nº 8031 de 27/05/2021"
 data_publicacao: 2021-05-27
 codigo_identificador: "DOM-8031-LO-9573"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e6c3da4e-6654-4e3b-b122-563690c3d4a4_dom-8031-27-05-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRSJCXVSKK7QH1ZSM6C1V/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e6c3da4e-6654-4e3b-b122-563690c3d4a4_dom-8031-27-05-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

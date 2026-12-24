@@ -18,7 +18,8 @@ sha256_texto: "6c6363b22ebfa9861b14446af06c235ac0477dab3d128b8f896ecc0ce5dbdf06"
 publicacao: "DOM nº 5928 de 04/09/2013"
 data_publicacao: 2013-09-04
 codigo_identificador: "DOM-5928-LO-8463"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/1f6d8ec1-f906-412e-bc75-a7460d56714a_dom-5928-04-09-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJNSCQVTPRG10QG37CXG/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/1f6d8ec1-f906-412e-bc75-a7460d56714a_dom-5928-04-09-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

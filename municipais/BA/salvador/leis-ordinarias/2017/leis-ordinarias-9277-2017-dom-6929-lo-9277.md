@@ -18,7 +18,8 @@ sha256_texto: "835ee5565dc0a3b3e5cc7fe0ad9b57bb1873ead5b8ceb153c531990e4c94cd26"
 publicacao: "DOM nº 6929 de 19/09/2017"
 data_publicacao: 2017-09-19
 codigo_identificador: "DOM-6929-LO-9277"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/83ebc99f-aae7-418a-bfb1-1811dfe038ab_dom-6929-19-09-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTSCQXCAE1QM1DP0TW0VC/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/83ebc99f-aae7-418a-bfb1-1811dfe038ab_dom-6929-19-09-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

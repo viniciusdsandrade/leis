@@ -18,7 +18,8 @@ sha256_texto: "fc8e0abce1bb82e3b95fa63371d65c9a935f23bb91c28b38a5aed7178fd405b5"
 publicacao: "DOM nº 8495 de 16/03/2023"
 data_publicacao: 2023-03-16
 codigo_identificador: "DOM-8495-LO-9675"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/102bbd65-2364-43b7-838d-6836500b6c50_dom-8495-16-03-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRGFC223G47J0SZF5ZTD5/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/102bbd65-2364-43b7-838d-6836500b6c50_dom-8495-16-03-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

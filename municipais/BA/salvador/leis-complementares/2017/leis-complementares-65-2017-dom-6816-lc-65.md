@@ -18,7 +18,8 @@ sha256_texto: "d1879694c87b8e27b652e20da6dfceccbb16144e30910218cc950f1100b20fc4"
 publicacao: "DOM nº 6816 de 05/04/2017"
 data_publicacao: 2017-04-05
 codigo_identificador: "DOM-6816-LC-65"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/df78ec45-b5af-490e-9a20-821a33ea46b5_dom-6816-05-04-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTQNNPPMNZ7DASMCP5KSR/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/df78ec45-b5af-490e-9a20-821a33ea46b5_dom-6816-05-04-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

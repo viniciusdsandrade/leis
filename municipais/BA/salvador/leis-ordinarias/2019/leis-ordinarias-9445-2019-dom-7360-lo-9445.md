@@ -18,7 +18,8 @@ sha256_texto: "af3468b4527c1d22568dfa88e1857c62283a74766b8d420e8fb06d9435896441"
 publicacao: "DOM nº 7360 de 03/05/2019"
 data_publicacao: 2019-05-03
 codigo_identificador: "DOM-7360-LO-9445"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/20a7f6cb-0a29-4696-b1ac-21e1c3c35f0f_dom-7360-03-05-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTFZTHR6YJ69AGE02PC8D/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/20a7f6cb-0a29-4696-b1ac-21e1c3c35f0f_dom-7360-03-05-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

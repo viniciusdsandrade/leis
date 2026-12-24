@@ -18,7 +18,8 @@ sha256_texto: "924984c4afa68a6cfed0a31a959ac0f2adb38b877f9e4133197913b16c5e81d9"
 publicacao: "DOM nº 7442 de 30/08/2019"
 data_publicacao: 2019-08-30
 codigo_identificador: "DOM-7442-LO-9477"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3f6c411d-0acb-40f6-8b69-c6f4ebacc184_dom-7442-30-08-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTH8JKBWRXS8D4M26C6WY/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3f6c411d-0acb-40f6-8b69-c6f4ebacc184_dom-7442-30-08-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

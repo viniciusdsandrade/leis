@@ -18,7 +18,8 @@ sha256_texto: "f0ead06b1af5338695bb839b1e802d9aef70d3cafb935c36cd018afb41a6acf5"
 publicacao: "DOM nº 8493 de 14/03/2023"
 data_publicacao: 2023-03-14
 codigo_identificador: "DOM-8493-LO-9665"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/399e1082-0153-4180-955c-711e684d5d2b_dom-8493-14-03-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRGEBJRG237KTAF2TXP3Q/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/399e1082-0153-4180-955c-711e684d5d2b_dom-8493-14-03-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "fb0a6e403fef653e73dd61ad608b3137a38df268880a4b662977092a0cd924b6"
 publicacao: "DOM nº 6325 de 24/04/2015"
 data_publicacao: 2015-04-24
 codigo_identificador: "DOM-6325-LO-8771"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b829d5e0-4017-426e-886f-c701facb7e99_dom-6325-24-04-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW8ZXAR846GM4XR28Q3XV/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b829d5e0-4017-426e-886f-c701facb7e99_dom-6325-24-04-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

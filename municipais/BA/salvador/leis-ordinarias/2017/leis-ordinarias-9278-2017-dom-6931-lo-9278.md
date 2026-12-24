@@ -18,7 +18,8 @@ sha256_texto: "657f9e2d3342f7c3841abe2ff00dbbf5703700820e4378aa2c038527dd793364"
 publicacao: "DOM nº 6931 de 21/09/2017"
 data_publicacao: 2017-09-21
 codigo_identificador: "DOM-6931-LO-9278"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/1b95ebf7-69f5-44c3-b3da-d2ee202ebe70_dom-6931-21-09-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTSDQD22FSG05Z1VV790Z/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/1b95ebf7-69f5-44c3-b3da-d2ee202ebe70_dom-6931-21-09-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

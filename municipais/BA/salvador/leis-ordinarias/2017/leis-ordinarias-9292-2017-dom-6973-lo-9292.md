@@ -18,7 +18,8 @@ sha256_texto: "6370165fef93bb3f53f3557e7610733d6081522cda2f1f11164af1079c1a9c86"
 publicacao: "DOM nº 6973 de 23/11/2017"
 data_publicacao: 2017-11-23
 codigo_identificador: "DOM-6973-LO-9292"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/78617e7d-a134-4230-8ab4-32008cbdc692_dom-6973-23-11-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTT2DE7Y51EWM53FDBK96/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/78617e7d-a134-4230-8ab4-32008cbdc692_dom-6973-23-11-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

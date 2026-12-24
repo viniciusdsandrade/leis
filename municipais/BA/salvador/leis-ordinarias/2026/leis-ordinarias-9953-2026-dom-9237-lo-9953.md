@@ -18,7 +18,8 @@ sha256_texto: "c685e42eb3088426015487de07bdfd861ce58b09b2c0b5500d80a952bfa54932"
 publicacao: "DOM nº 9237 de 26/03/2026"
 data_publicacao: 2026-03-26
 codigo_identificador: "DOM-9237-LO-9953"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/544c3340-8406-41ab-83ac-ea29f8e14748_dom-9237-26-03-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGNXNW443MKXNT1K4V5Q5B3/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/544c3340-8406-41ab-83ac-ea29f8e14748_dom-9237-26-03-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

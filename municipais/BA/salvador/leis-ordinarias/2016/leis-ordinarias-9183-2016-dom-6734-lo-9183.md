@@ -18,7 +18,8 @@ sha256_texto: "e3577b352e09a390a096b959702a2be61a22f2d3eabcc32844707ad5c9855aa4"
 publicacao: "DOM nº 6734 de 13/12/2016"
 data_publicacao: 2016-12-13
 codigo_identificador: "DOM-6734-LO-9183"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/7bed294f-806c-4fb1-9a55-70b917a502b4_dom-6734-13-12-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW7GXT5D4SEVE9XJGW15Q/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/7bed294f-806c-4fb1-9a55-70b917a502b4_dom-6734-13-12-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

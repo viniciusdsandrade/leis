@@ -18,7 +18,8 @@ sha256_texto: "b9f1721175ac662d11272075da0634cc8110e7db745a70c33c1d712748ca24be"
 publicacao: "DOM nº 7782 de 10/09/2020"
 data_publicacao: 2020-09-10
 codigo_identificador: "DOM-7782-LO-9535"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a3b3172e-a16d-4b22-8f5d-f2999cc51307_dom-7782-10-09-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTDDWHA7M184CS6TEX4XK/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a3b3172e-a16d-4b22-8f5d-f2999cc51307_dom-7782-10-09-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

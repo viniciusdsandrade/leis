@@ -18,7 +18,8 @@ sha256_texto: "69186b8685355e14a2c720e53e4381a3a1001ec1688011a4d9bd1e8acc305443"
 publicacao: "DOM nº 8187 de 28/12/2021"
 data_publicacao: 2021-12-28
 codigo_identificador: "DOM-8187-LC-78"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/fb840cef-922e-47a4-a958-6273f6129aef_dom-8187-28-12-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRVXPGP2ANCHTFQBPGF9B/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/fb840cef-922e-47a4-a958-6273f6129aef_dom-8187-28-12-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

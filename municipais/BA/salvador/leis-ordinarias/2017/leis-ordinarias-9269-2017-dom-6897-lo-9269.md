@@ -18,7 +18,8 @@ sha256_texto: "3aca3ca74d0bebc92c4e45aa8f69302f2ec72cd69c3cdf13703cd33deab5310b"
 publicacao: "DOM nº 6897 de 04/08/2017"
 data_publicacao: 2017-08-04
 codigo_identificador: "DOM-6897-LO-9269"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/81aa412d-999b-45af-a505-abcdd875eee0_dom-6897-04-08-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTRX51X2DVX0GXJG7GK9G/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/81aa412d-999b-45af-a505-abcdd875eee0_dom-6897-04-08-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "a6b6575a376f0b5ab5f61aab739c33c3b9fa5ae6b574fdca228c3a68c28d9401"
 publicacao: "DOM nº 6489 de 23/12/2015"
 data_publicacao: 2015-12-23
 codigo_identificador: "DOM-6489-LO-8960"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/2f89b154-c9c8-4d84-94d4-bb652bfd747e_dom-6489-23-12-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWBTHHTCPVJ8E9A2DV0EZ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/2f89b154-c9c8-4d84-94d4-bb652bfd747e_dom-6489-23-12-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

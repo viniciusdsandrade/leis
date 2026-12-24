@@ -18,7 +18,8 @@ sha256_texto: "cfc206ffd2ccf102b9b358f27cdfcc00f53289c36abbebbc5b1f872ccb279cd6"
 publicacao: "DOM nº 5585 de 03/04/2012"
 data_publicacao: 2012-04-03
 codigo_identificador: "DOM-5585-LC-58"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b677a326-a933-41bb-866f-d499f35b0a13_DOM-5585-03-04-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYV7XM45NAWPB03EX5S6G/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b677a326-a933-41bb-866f-d499f35b0a13_DOM-5585-03-04-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

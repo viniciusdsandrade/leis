@@ -18,7 +18,8 @@ sha256_texto: "d1a9a76f2a77c1e557c1252f6d980c22d2aba23a8977f5abd749cbf53dd18bac"
 publicacao: "DOM nº 5781 de 23/01/2013"
 data_publicacao: 2013-01-23
 codigo_identificador: "DOM-5781-LO-8403"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ed2016d7-e571-48ee-886a-b86bc0f93c23_dom-5781-23-01-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWG8CGBCP6R2PV0Y3X804/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ed2016d7-e571-48ee-886a-b86bc0f93c23_dom-5781-23-01-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

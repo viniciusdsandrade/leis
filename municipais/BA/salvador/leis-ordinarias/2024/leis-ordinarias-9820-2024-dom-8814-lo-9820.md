@@ -18,7 +18,8 @@ sha256_texto: "333a5e60ce3343bf928e5da378f14e5726bf6fa78deff2f6dda4c1a7e6927821"
 publicacao: "DOM nº 8814 de 28/06/2024"
 data_publicacao: 2024-06-28
 codigo_identificador: "DOM-8814-LO-9820"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/5ef7f9c6-fd32-4622-b302-194a3b07e7b7_dom-8814-28-06-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRDQ7JWCCCGHR3RYNJX0P/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/5ef7f9c6-fd32-4622-b302-194a3b07e7b7_dom-8814-28-06-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

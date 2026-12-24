@@ -18,7 +18,8 @@ sha256_texto: "52a66883aaefbc1ff636fc929fa6441803ea2c87381eb1790019aa7fecb06c0e"
 publicacao: "DOM nº 6858 de 08/06/2017"
 data_publicacao: 2017-06-08
 codigo_identificador: "DOM-6858-LO-9222"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b31468ef-4b93-4a53-bd0c-4ff5fb64c8e8_dom-6858-08-06-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTR9YBD7KD8VJC2FWFVRS/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b31468ef-4b93-4a53-bd0c-4ff5fb64c8e8_dom-6858-08-06-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

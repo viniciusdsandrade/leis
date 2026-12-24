@@ -18,7 +18,8 @@ sha256_texto: "63b6afcd0e628cea7d734b8b18ffa81eb45c1316098e94a1a2aac1b119cdf11e"
 publicacao: "DOM nº 7150 de 06/07/2018"
 data_publicacao: 2018-07-06
 codigo_identificador: "DOM-7150-LO-9374"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/da049221-17cd-4fd6-b70f-981e1e0de4ac_dom-7150-06-07-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTMEEPJW4PZW0FP754RJB/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/da049221-17cd-4fd6-b70f-981e1e0de4ac_dom-7150-06-07-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "b56f32fdc17eeecc54efb78ea69e425148d7f3fe273c63c89149c261084586c7"
 publicacao: "DOM nº 7734 de 24/07/2020"
 data_publicacao: 2020-07-24
 codigo_identificador: "DOM-7734-LO-9533"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b213a50a-750f-45fa-b610-acbd2cc8469b_dom-7734-24-07-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTCRSZ8CPE0VRTMMJ7E21/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b213a50a-750f-45fa-b610-acbd2cc8469b_dom-7734-24-07-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

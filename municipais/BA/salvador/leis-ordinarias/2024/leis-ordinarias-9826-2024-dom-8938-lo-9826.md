@@ -18,7 +18,8 @@ sha256_texto: "a518c61364e1eda76d777b7b40f4e373eaae7aea6680b1b086dd82351a223088"
 publicacao: "DOM nº 8938 de 21/12/2024"
 data_publicacao: 2024-12-21
 codigo_identificador: "DOM-8938-LO-9826"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/2191417b-8207-488b-ace8-c8e60781b13f_dom-8938-21-12-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRFKJXZRSQZGYX4KAB1XX/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/2191417b-8207-488b-ace8-c8e60781b13f_dom-8938-21-12-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

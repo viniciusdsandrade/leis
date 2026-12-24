@@ -18,7 +18,8 @@ sha256_texto: "b72ceff7723bb3f3e3aac8b1499598cc33198aa53993cd29598c19808b705af5"
 publicacao: "DOM nº 7516 de 30/11/2019"
 data_publicacao: 2019-11-30
 codigo_identificador: "DOM-7516-LO-9503"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/cc96e2e5-61ab-4f35-8c7b-e7ee1c36f9a2_dom-7516-30-11-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTJCDC7YTK4S32J796WCZ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/cc96e2e5-61ab-4f35-8c7b-e7ee1c36f9a2_dom-7516-30-11-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

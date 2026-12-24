@@ -18,7 +18,8 @@ sha256_texto: "336ad5549d576bcabaaa29d12577c18eea8d386b378af047955838eaaf473a16"
 publicacao: "DOM nº 5624 de 01/06/2012"
 data_publicacao: 2012-06-01
 codigo_identificador: "DOM-5624-LO-8296"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0ff3417f-8191-45dc-b513-a94d8491d39b_DOM-5624-01-06-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYVX4HYJ3AGVB9B09VG33/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0ff3417f-8191-45dc-b513-a94d8491d39b_DOM-5624-01-06-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

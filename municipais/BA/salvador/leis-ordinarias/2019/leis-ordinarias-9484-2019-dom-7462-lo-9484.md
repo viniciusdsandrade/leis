@@ -18,7 +18,8 @@ sha256_texto: "aae610c1916363bdb89fd675b8f5248f568d6195fc14311e06c0fb156a8b26ba"
 publicacao: "DOM nº 7462 de 24/09/2019"
 data_publicacao: 2019-09-24
 codigo_identificador: "DOM-7462-LO-9484"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/964a8353-f1dd-4f70-a828-8fed3df3d7ee_dom-7462-24-09-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTHJVGB5EHZYPPKYVF0JR/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/964a8353-f1dd-4f70-a828-8fed3df3d7ee_dom-7462-24-09-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

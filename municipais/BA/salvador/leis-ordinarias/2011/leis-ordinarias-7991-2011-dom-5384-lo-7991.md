@@ -18,7 +18,8 @@ sha256_texto: "dac3ea155e372c72ca8f9ccb1a8cbe5e0f1e425a0af9139115138beb61a6cb00"
 publicacao: "DOM nº 5384 de 07/06/2011"
 data_publicacao: 2011-06-07
 codigo_identificador: "DOM-5384-LO-7991"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ca03747d-105d-4fa9-aee1-bdc274e35755_DOM-5384-07-06-2011.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSZ0730HQ8ED4GBSPMN0G6/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ca03747d-105d-4fa9-aee1-bdc274e35755_DOM-5384-07-06-2011.pdf"
 baixado_em: 2026-10-28
 ---
 

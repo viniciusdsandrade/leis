@@ -18,7 +18,8 @@ sha256_texto: "b0dbcceaddeec20efc0c07f0ed26d5d7c729b656327860a2f0ee1f7a5200efad"
 publicacao: "DOM nº 8516 de 14/04/2023"
 data_publicacao: 2023-04-14
 codigo_identificador: "DOM-8516-LO-9693"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ef5b5f77-3adc-4dfd-ae3a-1769e7cbd3b4_dom-8516-14-04-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRGVAFRNPND0W8MAE5WKP/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ef5b5f77-3adc-4dfd-ae3a-1769e7cbd3b4_dom-8516-14-04-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

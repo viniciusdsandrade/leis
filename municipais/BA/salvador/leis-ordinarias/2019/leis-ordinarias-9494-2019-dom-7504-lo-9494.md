@@ -18,7 +18,8 @@ sha256_texto: "f4e0eadebf753af77e9d98c43a2e36e1344b029d9872a1ffda74f92067f34a19"
 publicacao: "DOM nº 7504 de 14/11/2019"
 data_publicacao: 2019-11-14
 codigo_identificador: "DOM-7504-LO-9494"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/1a4fa059-d1a5-48cc-9ede-50c7084c9917_dom-7504-14-11-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTJ6RBY9NYJJRPADBX869/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/1a4fa059-d1a5-48cc-9ede-50c7084c9917_dom-7504-14-11-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

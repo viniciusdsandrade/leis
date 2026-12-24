@@ -18,7 +18,8 @@ sha256_texto: "28b052d6582330e2ebd5a77b51856a132d7a799ef2257f68c039b7e8ec4add2b"
 publicacao: "DOM nº 5852 de 11/05/2013"
 data_publicacao: 2013-05-11
 codigo_identificador: "DOM-5852-LO-8410"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/11fa4dc5-3898-4263-be83-72ca35c96be9_dom-5852-11-05-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWHDTG6DF1K6GSVKX37EH/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/11fa4dc5-3898-4263-be83-72ca35c96be9_dom-5852-11-05-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

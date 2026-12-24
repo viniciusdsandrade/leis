@@ -18,7 +18,8 @@ sha256_texto: "ef3141665be99e952545dbed33d433c708c8e24cfc9970f731da820a039dfa3f"
 publicacao: "DOM nº 7056 de 27/02/2018"
 data_publicacao: 2018-02-27
 codigo_identificador: "DOM-7056-LO-9337"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a232523e-24d7-4820-9a92-f2a7503b8cf9_dom-7056-27-02-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTM0B2WCHEVWNXM1Y68CG/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a232523e-24d7-4820-9a92-f2a7503b8cf9_dom-7056-27-02-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

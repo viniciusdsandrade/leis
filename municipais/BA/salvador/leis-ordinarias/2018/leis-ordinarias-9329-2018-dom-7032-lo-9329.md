@@ -18,7 +18,8 @@ sha256_texto: "11ea0b3e27bcc8da2cccfc5cee6dbfdf010c6e9a634ab50765291ea5805c0246"
 publicacao: "DOM nº 7032 de 30/01/2018"
 data_publicacao: 2018-01-30
 codigo_identificador: "DOM-7032-LO-9329"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ff940b18-7678-4aef-bfa3-6abef1574a11_dom-7032-30-01-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTMBRFGZVR99DT3XB71AW/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ff940b18-7678-4aef-bfa3-6abef1574a11_dom-7032-30-01-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

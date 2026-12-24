@@ -18,7 +18,8 @@ sha256_texto: "62f181d3123bde40e11628129f0c112196b0620f544c2c23d4752e6667ce3697"
 publicacao: "DOM nº 8903 de 31/10/2024"
 data_publicacao: 2024-10-31
 codigo_identificador: "DOM-8903-LO-9823"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e789cab0-cb85-4e62-b465-1a7ef325e8b9_dom-8903-31-10-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRF23M8MKXTGP3B49JW7R/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e789cab0-cb85-4e62-b465-1a7ef325e8b9_dom-8903-31-10-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

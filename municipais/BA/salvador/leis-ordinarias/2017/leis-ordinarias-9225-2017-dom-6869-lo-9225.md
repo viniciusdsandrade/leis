@@ -18,7 +18,8 @@ sha256_texto: "fefaae5579626be25cfaa44dd0ffbdbd58b26ca253ff53cfa31b53ba6eae9816"
 publicacao: "DOM nº 6869 de 27/06/2017"
 data_publicacao: 2017-06-27
 codigo_identificador: "DOM-6869-LO-9225"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8c967491-9302-4b51-b5ec-592dc7dfb4d2_dom-6869-27-06-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTREWYA0KMVA7M863QBE8/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8c967491-9302-4b51-b5ec-592dc7dfb4d2_dom-6869-27-06-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "fc1af38fef65c4afd45feb79df4584126bd2518c50580f06925db81a0127343a"
 publicacao: "DOM nº 5471 de 11/10/2011"
 data_publicacao: 2011-10-11
 codigo_identificador: "DOM-5471-LO-8092"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e4ac3c6a-bf55-47b6-9b37-982d026040ef_DOM-5471-11-10-2011.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSZ1PD4215T8RHSW66VFW8/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e4ac3c6a-bf55-47b6-9b37-982d026040ef_DOM-5471-11-10-2011.pdf"
 baixado_em: 2026-10-28
 ---
 

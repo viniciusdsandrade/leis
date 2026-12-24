@@ -18,7 +18,8 @@ sha256_texto: "064615d1be16f895649804335c985064c7ae094284b68ccaeb326b285ce3615c"
 publicacao: "DOM nº 9277 de 28/05/2026"
 data_publicacao: 2026-05-28
 codigo_identificador: "DOM-9277-LO-9987"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ebf804ee-fdcb-4ef1-ab77-9e87f4059676_dom-9277-28-05-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01M6S98D2F82AWJ43BVG8P20HY/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ebf804ee-fdcb-4ef1-ab77-9e87f4059676_dom-9277-28-05-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

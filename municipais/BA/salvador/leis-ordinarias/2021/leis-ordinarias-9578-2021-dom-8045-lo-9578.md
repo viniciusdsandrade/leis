@@ -18,7 +18,8 @@ sha256_texto: "ac539a1b10094a20e866630096e93bf07e7bb8edf0ebd7111359e51daeb86daf"
 publicacao: "DOM nº 8045 de 16/06/2021"
 data_publicacao: 2021-06-16
 codigo_identificador: "DOM-8045-LO-9578"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/435f4725-d894-47ce-912c-74e0b5a80940_dom-8045-16-06-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRSRTFZDV6MNPEC230V85/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/435f4725-d894-47ce-912c-74e0b5a80940_dom-8045-16-06-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

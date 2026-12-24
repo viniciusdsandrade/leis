@@ -18,7 +18,8 @@ sha256_texto: "7cb55483750e87fa7c8c78a8a7f87e9b542faecac61b8830c62b670f670fcc71"
 publicacao: "DOM nº 8579 de 18/07/2023"
 data_publicacao: 2023-07-18
 codigo_identificador: "DOM-8579-LO-9735"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a75b7cd4-0b72-49a1-8deb-02cbd83eb8a7_dom-8579-18-07-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRHTMTNFW2M0SG787QJXJ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a75b7cd4-0b72-49a1-8deb-02cbd83eb8a7_dom-8579-18-07-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

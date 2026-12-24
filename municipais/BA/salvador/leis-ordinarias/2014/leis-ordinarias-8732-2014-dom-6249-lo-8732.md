@@ -18,7 +18,8 @@ sha256_texto: "af8543489b70858d7e8022cd955bd8103056f96882538e3aed94fab35515a994"
 publicacao: "DOM nº 6249 de 30/12/2014"
 data_publicacao: 2014-12-30
 codigo_identificador: "DOM-6249-LO-8732"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/952b265c-514e-4f83-adb1-3c3016830a6e_dom-6249-30-12-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWFX48KXAAR7A3NFA673Z/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/952b265c-514e-4f83-adb1-3c3016830a6e_dom-6249-30-12-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

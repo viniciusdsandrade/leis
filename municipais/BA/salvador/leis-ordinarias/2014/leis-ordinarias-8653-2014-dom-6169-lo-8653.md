@@ -18,7 +18,8 @@ sha256_texto: "3d7b7f257232077cd91b302976f0a0973daacc1dab26483a8cd8efdf1de49935"
 publicacao: "DOM nº 6169 de 05/09/2014"
 data_publicacao: 2014-09-05
 codigo_identificador: "DOM-6169-LO-8653"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e3718114-92c3-4b71-9f7d-7b353b2fa223_dom-6169-05-09-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWEGVMH6E299PQZVMC6D9/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e3718114-92c3-4b71-9f7d-7b353b2fa223_dom-6169-05-09-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

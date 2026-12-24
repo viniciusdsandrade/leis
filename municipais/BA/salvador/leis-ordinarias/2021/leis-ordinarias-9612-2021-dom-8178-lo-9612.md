@@ -18,7 +18,8 @@ sha256_texto: "30baa8dae1ecfd59667d88ff9b80bdbf5d832352c2a0c3b639be1a761f50295b"
 publicacao: "DOM nº 8178 de 17/12/2021"
 data_publicacao: 2021-12-17
 codigo_identificador: "DOM-8178-LO-9612"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/68f8b4e9-a24c-4c03-821c-0f6ab99bf087_dom-8178-17-12-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRVRWTK9SED8HTMBPQEXZ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/68f8b4e9-a24c-4c03-821c-0f6ab99bf087_dom-8178-17-12-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

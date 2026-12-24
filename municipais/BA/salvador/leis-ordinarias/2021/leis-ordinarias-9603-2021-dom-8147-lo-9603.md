@@ -18,7 +18,8 @@ sha256_texto: "3c737bf84468b74bbb10ddcc23eeb140dd9617bd73b676f28329d8624e2f7f3d"
 publicacao: "DOM nº 8147 de 06/11/2021"
 data_publicacao: 2021-11-06
 codigo_identificador: "DOM-8147-LO-9603"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/786e8c60-da63-4c17-af7b-00fbd3d1b76e_dom-8147-06-11-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRV9RT8WJZYZWSHRS1G9R/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/786e8c60-da63-4c17-af7b-00fbd3d1b76e_dom-8147-06-11-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

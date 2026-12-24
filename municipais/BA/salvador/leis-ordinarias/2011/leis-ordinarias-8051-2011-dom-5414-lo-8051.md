@@ -18,7 +18,8 @@ sha256_texto: "abfb36e8953a41101885eb40bbaec60b50a56098d71d55bd63c1929f895ceac7"
 publicacao: "DOM nº 5414 de 21/07/2011"
 data_publicacao: 2011-07-21
 codigo_identificador: "DOM-5414-LO-8051"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/834ab158-7cfe-4cff-b42c-c90fb61f9c42_DOM-5414-21-07-2011.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSZ0QW3HHWWHDGX3GE7Q0B/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/834ab158-7cfe-4cff-b42c-c90fb61f9c42_DOM-5414-21-07-2011.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "8311d721692997cd9b4fc6ce8be6e436b258a2388ed42add9bd93292831aebd5"
 publicacao: "DOM nº 9292 de 19/06/2026"
 data_publicacao: 2026-06-19
 codigo_identificador: "DOM-9292-LO-9991"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/60a90aec-0b15-4faf-a4d4-9292863f481f_dom-9292-19-06-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01M6S98DM01JAS7SE3HY016RNX/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/60a90aec-0b15-4faf-a4d4-9292863f481f_dom-9292-19-06-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

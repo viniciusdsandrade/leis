@@ -18,7 +18,8 @@ sha256_texto: "99a4aebccdbfb9cc240b6004c79e2820ecf976e028953f8b83f123ee421f0fd4"
 publicacao: "DOM nº 6673 de 09/09/2016"
 data_publicacao: 2016-09-09
 codigo_identificador: "DOM-6673-LO-9149"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/6af55607-97f2-44c6-a196-d69aa840e26e_dom-6673-09-09-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW6GMVSWY0F0A9W8BMBM6/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/6af55607-97f2-44c6-a196-d69aa840e26e_dom-6673-09-09-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

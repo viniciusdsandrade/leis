@@ -18,7 +18,8 @@ sha256_texto: "88e12ceae920518414e542aa510d500f940538ea2589482aaf2b48241dd66492"
 publicacao: "DOM nº 6574 de 28/04/2016"
 data_publicacao: 2016-04-28
 codigo_identificador: "DOM-6574-LO-9046"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/97832f08-f26d-45ea-9515-5cfacfcefee9_dom-6574-28-04-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW50WENRPSR6FJM82QPBV/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/97832f08-f26d-45ea-9515-5cfacfcefee9_dom-6574-28-04-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

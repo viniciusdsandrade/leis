@@ -18,7 +18,8 @@ sha256_texto: "f3b35af17d471939e76518145933eeb21e2d1ce95d6f5dedb80308e480657a2a"
 publicacao: "DOM nº 6643 de 30/07/2016"
 data_publicacao: 2016-07-30
 codigo_identificador: "DOM-6643-LO-9105"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/1611e1cb-e791-446a-bc5f-2434d28cc95b_dom-6643-30-07-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW614WR3EADN86CQS50YY/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/1611e1cb-e791-446a-bc5f-2434d28cc95b_dom-6643-30-07-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "4b69caf852692a7aefbc22fef10c700a588bd31c2e2f975687796ebab2875492"
 publicacao: "DOM nº 7302 de 08/02/2019"
 data_publicacao: 2019-02-08
 codigo_identificador: "DOM-7302-LO-9439"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3a93b793-dda1-49ee-85fc-6301b328ca82_dom-7302-08-02-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTF6M1P9932R87Y532SC0/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3a93b793-dda1-49ee-85fc-6301b328ca82_dom-7302-08-02-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "e41a8c88b0b99b9e8ef6dc14e9052a0917c0a87be20037e46c4a6e4f4d747753"
 publicacao: "DOM nº 7018 de 11/01/2018"
 data_publicacao: 2018-01-11
 codigo_identificador: "DOM-7018-LO-9307"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/f4ea4dc9-e452-4b68-87e4-97dcfda801b0_dom-7018-11-01-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTM54Z2A5H845D2XXJYWE/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/f4ea4dc9-e452-4b68-87e4-97dcfda801b0_dom-7018-11-01-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

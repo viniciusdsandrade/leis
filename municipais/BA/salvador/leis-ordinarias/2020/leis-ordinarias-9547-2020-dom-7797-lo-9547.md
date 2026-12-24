@@ -18,7 +18,8 @@ sha256_texto: "efac1335e3a3604cc3755c7099ee572ac455591c8630e993ff8ea8bfb8502334"
 publicacao: "DOM nº 7797 de 25/09/2020"
 data_publicacao: 2020-09-25
 codigo_identificador: "DOM-7797-LO-9547"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/5d31e840-fed4-4f2f-8ea5-9a8f83a2ed8f_dom-7797-25-09-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTDMJXCNEZ117K58ED2VK/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/5d31e840-fed4-4f2f-8ea5-9a8f83a2ed8f_dom-7797-25-09-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

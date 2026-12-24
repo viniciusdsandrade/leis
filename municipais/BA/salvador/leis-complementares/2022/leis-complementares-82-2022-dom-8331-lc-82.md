@@ -18,7 +18,8 @@ sha256_texto: "d3ca4aef05d5f43cb83a52eeceeee67aee354d2e8799d15ccf171e41074439f8"
 publicacao: "DOM nº 8331 de 21/07/2022"
 data_publicacao: 2022-07-21
 codigo_identificador: "DOM-8331-LC-82"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/77442b52-c6bc-4fcf-95bc-5e190c3aaf78_dom-8331-21-07-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRNPRW9KH4ACKFY5KT8MH/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/77442b52-c6bc-4fcf-95bc-5e190c3aaf78_dom-8331-21-07-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

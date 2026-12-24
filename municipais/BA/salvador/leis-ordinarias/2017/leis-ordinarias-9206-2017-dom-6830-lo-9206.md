@@ -18,7 +18,8 @@ sha256_texto: "76a944fd410fdc35629e286ffd7a9073cb08cf6565919666b6f42aa2a8133dc7"
 publicacao: "DOM nº 6830 de 28/04/2017"
 data_publicacao: 2017-04-28
 codigo_identificador: "DOM-6830-LO-9206"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b4bf980f-9d15-44f5-8662-ef7640e20cc6_dom-6830-28-04-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTQWRJE5ZCJ48HDGW8Y5J/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b4bf980f-9d15-44f5-8662-ef7640e20cc6_dom-6830-28-04-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

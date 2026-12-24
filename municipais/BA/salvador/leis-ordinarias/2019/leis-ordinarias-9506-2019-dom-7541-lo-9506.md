@@ -18,7 +18,8 @@ sha256_texto: "4218833ba4c17604a7854e576ff23e7cef64a1fc47bd003c4a19f71d79d911f0"
 publicacao: "DOM nº 7541 de 03/01/2020"
 data_publicacao: 2020-01-03
 codigo_identificador: "DOM-7541-LO-9506"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ab261e1e-18d8-41cb-817a-fcf643061139_dom-7541-03-01-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGST9FRX42JCX6VRSZZV0ES/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ab261e1e-18d8-41cb-817a-fcf643061139_dom-7541-03-01-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

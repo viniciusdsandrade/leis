@@ -18,7 +18,8 @@ sha256_texto: "caf4177f945ee1628da3183bc6c6094d7266b33132b5da6aeda67ee111ac09bf"
 publicacao: "DOM nº 6178 de 18/09/2014"
 data_publicacao: 2014-09-18
 codigo_identificador: "DOM-6178-LO-8669"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/bdffdcfb-38de-4e64-9cd4-6756081ccaaf_dom-6178-18-09-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWEMX509YE1FKRYZTRQNN/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/bdffdcfb-38de-4e64-9cd4-6756081ccaaf_dom-6178-18-09-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

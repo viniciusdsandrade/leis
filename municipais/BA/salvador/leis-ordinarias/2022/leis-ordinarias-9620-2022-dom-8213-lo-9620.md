@@ -18,7 +18,8 @@ sha256_texto: "71852fbc42ca2e1267e09ada0190dbaf3e5dc68b689268032a71e4fe0c2e6118"
 publicacao: "DOM nº 8213 de 02/02/2022"
 data_publicacao: 2022-02-02
 codigo_identificador: "DOM-8213-LO-9620"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/372be16e-f619-4805-90ff-0150ee876336_dom-8213-02-02-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRKXQ24ZZWABP1T9D8AX9/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/372be16e-f619-4805-90ff-0150ee876336_dom-8213-02-02-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

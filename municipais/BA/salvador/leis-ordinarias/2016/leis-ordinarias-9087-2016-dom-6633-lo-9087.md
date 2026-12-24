@@ -18,7 +18,8 @@ sha256_texto: "e00b8e81b2cd49adcc5222e9fe4b9c3c166d89c0fa930acd8df3a830af0e0c2a"
 publicacao: "DOM nº 6633 de 16/07/2016"
 data_publicacao: 2016-07-16
 codigo_identificador: "DOM-6633-LO-9087"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/feb490be-fd5c-449b-b188-3e2ff76a6039_dom-6633-16-07-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW5WZA824Q5RSDJ01EHMV/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/feb490be-fd5c-449b-b188-3e2ff76a6039_dom-6633-16-07-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

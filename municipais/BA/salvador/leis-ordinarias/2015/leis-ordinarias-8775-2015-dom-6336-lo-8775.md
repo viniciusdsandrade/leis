@@ -18,7 +18,8 @@ sha256_texto: "985a40ccf0fc250410f5e0a84b2781045716e55dfc89163c5f666889edb2e2a0"
 publicacao: "DOM nº 6336 de 11/05/2015"
 data_publicacao: 2015-05-11
 codigo_identificador: "DOM-6336-LO-8775"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a1ae01e8-9687-486e-95bf-6c5519aa0fa3_dom-6336-09-05-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW95H5XE133VKR9GCABM8/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a1ae01e8-9687-486e-95bf-6c5519aa0fa3_dom-6336-09-05-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "27ac9d3472a716d5757709ffa4e5492c47abceef19e884df2115280eb06d9518"
 publicacao: "DOM nº 8704 de 17/01/2024"
 data_publicacao: 2024-01-17
 codigo_identificador: "DOM-8704-LO-9777"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/81dccaf2-f0e0-445e-a4d9-97f941612cb3_dom-8704-17-01-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRC16MRB1BGWFPSTMQ13W/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/81dccaf2-f0e0-445e-a4d9-97f941612cb3_dom-8704-17-01-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

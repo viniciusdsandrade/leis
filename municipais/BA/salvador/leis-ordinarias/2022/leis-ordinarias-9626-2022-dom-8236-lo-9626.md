@@ -18,7 +18,8 @@ sha256_texto: "0993494c80b3d1dd8af5032ab6b178d12d43fd177731405242dae964445619dc"
 publicacao: "DOM nº 8236 de 04/03/2022"
 data_publicacao: 2022-03-04
 codigo_identificador: "DOM-8236-LO-9626"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/fbdaafa4-40fc-415f-be81-8ad2d1154b90_dom-8236-04-03-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRM8Y7C1MQQ70EQH32V0Y/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/fbdaafa4-40fc-415f-be81-8ad2d1154b90_dom-8236-04-03-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

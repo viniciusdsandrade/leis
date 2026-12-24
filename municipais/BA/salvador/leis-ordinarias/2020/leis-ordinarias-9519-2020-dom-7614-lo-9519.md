@@ -18,7 +18,8 @@ sha256_texto: "d7d1930b64ee2a65244f72ddea2651a841f9d125b0d573078fcd366727f9005a"
 publicacao: "DOM nº 7614 de 02/04/2020"
 data_publicacao: 2020-04-02
 codigo_identificador: "DOM-7614-LO-9519"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/44771e04-549e-435e-b7e3-17cd2d1de840_dom-7614-02-04-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTANNBBJGY9PVH92QYV0W/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/44771e04-549e-435e-b7e3-17cd2d1de840_dom-7614-02-04-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

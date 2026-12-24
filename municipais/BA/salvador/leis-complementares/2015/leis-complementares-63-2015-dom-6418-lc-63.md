@@ -18,7 +18,8 @@ sha256_texto: "9e7d73d24dacf52234eaf4de3750ed77c2d8a94729fb8660a3bf5c945f46a82a"
 publicacao: "DOM nº 6418 de 10/09/2015"
 data_publicacao: 2015-09-10
 codigo_identificador: "DOM-6418-LC-63"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ddcea6f8-8a8e-4ef9-8546-3ca581daf211_dom-6418-10-09-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWAFW05QZ7TQE4CJYWEVW/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ddcea6f8-8a8e-4ef9-8546-3ca581daf211_dom-6418-10-09-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

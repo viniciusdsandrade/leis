@@ -18,7 +18,8 @@ sha256_texto: "943654568e259726530e176660f8ca7325db0de4222574f7a66163dd18f855b4"
 publicacao: "DOM nº 9262 de 07/05/2026"
 data_publicacao: 2026-05-07
 codigo_identificador: "DOM-9262-LO-9985"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4044854d-4466-431f-bc87-8beae871106d_dom-9262-07-05-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGNXP9V3D4JT7E5A4MR9NRE/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4044854d-4466-431f-bc87-8beae871106d_dom-9262-07-05-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

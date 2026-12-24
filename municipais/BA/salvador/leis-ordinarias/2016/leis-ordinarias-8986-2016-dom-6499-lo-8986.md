@@ -18,7 +18,8 @@ sha256_texto: "138ffae726a47781b5c58b557fc55e8e9159541d27f3ad53815ce0d7e128a695"
 publicacao: "DOM nº 6499 de 12/01/2016"
 data_publicacao: 2016-01-12
 codigo_identificador: "DOM-6499-LO-8986"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0c3186d5-0d18-477e-a319-afc5dc2874b3_dom-6499-12-01-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW3S232MVQ81DY0BGGR87/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0c3186d5-0d18-477e-a319-afc5dc2874b3_dom-6499-12-01-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

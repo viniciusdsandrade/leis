@@ -18,7 +18,8 @@ sha256_texto: "dfaa7f71a9e13c465c08f62b130232195fff96bf9aabff7a0e5b80b6b144872f"
 publicacao: "DOM nº 8780 de 08/05/2024"
 data_publicacao: 2024-05-08
 codigo_identificador: "DOM-8780-LO-9815"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3ce635bf-3c70-4d34-b3b9-de27c877510e_dom-8780-08-05-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRD6BQ1FT3K5YJZJW0Q01/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3ce635bf-3c70-4d34-b3b9-de27c877510e_dom-8780-08-05-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

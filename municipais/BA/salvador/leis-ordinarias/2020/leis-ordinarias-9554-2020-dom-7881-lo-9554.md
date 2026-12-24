@@ -18,7 +18,8 @@ sha256_texto: "4a2b4ef4ab8786cf77aa74558303666280dad8ab70eeca15a6ca2c96eea9c533"
 publicacao: "DOM nº 7881 de 23/12/2020"
 data_publicacao: 2020-12-23
 codigo_identificador: "DOM-7881-LO-9554"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/c0cf7bed-b0c6-438d-aa8f-48490335b947_dom-7881-23-12-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTEQ5SPNXJ36VMM4W0W0Y/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/c0cf7bed-b0c6-438d-aa8f-48490335b947_dom-7881-23-12-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

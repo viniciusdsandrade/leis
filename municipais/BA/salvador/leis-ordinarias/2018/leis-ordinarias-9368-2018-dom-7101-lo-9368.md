@@ -18,7 +18,8 @@ sha256_texto: "56d17bf9c54d88f8fc14e372790db33c90475913e406205a025f63fc9b35414e"
 publicacao: "DOM nº 7101 de 27/04/2018"
 data_publicacao: 2018-04-27
 codigo_identificador: "DOM-7101-LO-9368"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e8710185-76a9-4925-a80e-d53516fb767e_dom-7101-27-04-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTK0RBP5GGVBARH7PXBYT/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e8710185-76a9-4925-a80e-d53516fb767e_dom-7101-27-04-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

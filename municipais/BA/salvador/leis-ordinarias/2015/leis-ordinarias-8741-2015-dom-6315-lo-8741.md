@@ -18,7 +18,8 @@ sha256_texto: "0136d8917512bc7f9e04b7adc1ee0055d2c2509e592147753ab38bddc2cc2970"
 publicacao: "DOM nº 6315 de 09/04/2015"
 data_publicacao: 2015-04-09
 codigo_identificador: "DOM-6315-LO-8741"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b0745d57-7185-4e84-9b72-44e7f81b42e0_dom-6315-09-04-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW8TYXR51VGYQB3F7M5C7/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b0745d57-7185-4e84-9b72-44e7f81b42e0_dom-6315-09-04-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

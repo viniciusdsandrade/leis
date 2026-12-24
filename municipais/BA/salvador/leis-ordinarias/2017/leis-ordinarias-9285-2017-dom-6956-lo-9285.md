@@ -18,7 +18,8 @@ sha256_texto: "710e3785ebd4c0ef6f01b2cea5ab2b0eebf776e7f74e2a7d8b383bf847fb6da5"
 publicacao: "DOM nº 6956 de 28/10/2017"
 data_publicacao: 2017-10-28
 codigo_identificador: "DOM-6956-LO-9285"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8d2a1591-6696-40c4-9b3c-e555c559f5e1_dom-6956-28-10-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTSTAPW2X35Z1DB5HN5ZZ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8d2a1591-6696-40c4-9b3c-e555c559f5e1_dom-6956-28-10-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

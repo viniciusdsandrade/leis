@@ -18,7 +18,8 @@ sha256_texto: "fa4118fe6c4c5716a14c67322cfdf80712fc6d1f364209a05f5a00df48aac8ef"
 publicacao: "DOM nº 8021 de 15/05/2021"
 data_publicacao: 2021-05-15
 codigo_identificador: "DOM-8021-LO-9571"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a789fc5d-5788-400f-ba10-0ee48e57c5ad_dom-8021-15-05-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRSDT4535YXN6R8QA97NV/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a789fc5d-5788-400f-ba10-0ee48e57c5ad_dom-8021-15-05-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

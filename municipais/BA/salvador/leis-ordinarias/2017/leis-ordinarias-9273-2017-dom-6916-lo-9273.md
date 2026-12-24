@@ -18,7 +18,8 @@ sha256_texto: "481a6ec9ba24cb39d39187544dd792396f48d5eb005e6d880e84103014cba56a"
 publicacao: "DOM nº 6916 de 31/08/2017"
 data_publicacao: 2017-08-31
 codigo_identificador: "DOM-6916-LO-9273"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/5379f534-0557-4443-b0db-d164530e8da4_dom-6916-31-08-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTS65EQ4ZN20AKMCA2AFZ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/5379f534-0557-4443-b0db-d164530e8da4_dom-6916-31-08-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

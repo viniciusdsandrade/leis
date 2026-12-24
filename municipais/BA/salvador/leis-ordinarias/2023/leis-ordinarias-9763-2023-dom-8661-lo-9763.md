@@ -18,7 +18,8 @@ sha256_texto: "f5c42f94239315e110b0fbed26c1a85b2d94a2ad954907e1fe493a785f9840b7"
 publicacao: "DOM nº 8661 de 15/11/2023"
 data_publicacao: 2023-11-15
 codigo_identificador: "DOM-8661-LO-9763"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b5791968-cc01-4091-b67e-956a8cf3f3c9_dom-8661-15-11-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRK2ZCZP8TCTB1MQARYC6/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b5791968-cc01-4091-b67e-956a8cf3f3c9_dom-8661-15-11-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

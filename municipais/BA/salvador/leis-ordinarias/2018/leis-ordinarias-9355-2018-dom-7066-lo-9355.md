@@ -18,7 +18,8 @@ sha256_texto: "afa9d9df815f9aaac5b5ceff0c5586c1671be915ad33088ff90e1a2aea701785"
 publicacao: "DOM nº 7066 de 13/03/2018"
 data_publicacao: 2018-03-13
 codigo_identificador: "DOM-7066-LO-9355"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/cabacecc-9f70-4406-afe2-74954f112f00_dom-7066-13-03-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTNGCMW328Q2WP4KE5DM1/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/cabacecc-9f70-4406-afe2-74954f112f00_dom-7066-13-03-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

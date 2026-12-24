@@ -18,7 +18,8 @@ sha256_texto: "ff8c8fa10845520316f2ef5a46a24db9c7dad3f4bc0a00fb3cec02bb5d6c1387"
 publicacao: "DOM nº 6026 de 28/01/2014"
 data_publicacao: 2014-01-28
 codigo_identificador: "DOM-6026-LO-8546"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b0ed4162-5ece-4dd0-84b5-3ea88f3963e4_dom-6026-28-01-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWC7WVYYKC3DS4CATSXF7/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b0ed4162-5ece-4dd0-84b5-3ea88f3963e4_dom-6026-28-01-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

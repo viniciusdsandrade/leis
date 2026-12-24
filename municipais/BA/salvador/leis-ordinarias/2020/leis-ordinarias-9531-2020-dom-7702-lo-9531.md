@@ -18,7 +18,8 @@ sha256_texto: "9851b2e9fab420a9a332a8d79cdaf5106d96d67ac669f9a04eaf6c5038760a53"
 publicacao: "DOM nº 7702 de 26/06/2020"
 data_publicacao: 2020-06-26
 codigo_identificador: "DOM-7702-LO-9531"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e3c13340-f5d4-4bf0-8fff-7897834879dc_dom-7702-26-06-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTC8V0TJ5EN8A3R4JZ19J/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e3c13340-f5d4-4bf0-8fff-7897834879dc_dom-7702-26-06-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

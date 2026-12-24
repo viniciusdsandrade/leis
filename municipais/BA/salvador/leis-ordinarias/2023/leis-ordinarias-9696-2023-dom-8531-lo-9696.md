@@ -18,7 +18,8 @@ sha256_texto: "8c2281012e232ce033731b21e73e0ad347cac0ef49c4742ae0f076ba99fb9d38"
 publicacao: "DOM nº 8531 de 09/05/2023"
 data_publicacao: 2023-05-09
 codigo_identificador: "DOM-8531-LO-9696"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/d9e581eb-8aba-4e6f-9a24-25ebcdf25517_dom-8531-09-05-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRH3ZPRJA4JKZSFWFS3VS/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/d9e581eb-8aba-4e6f-9a24-25ebcdf25517_dom-8531-09-05-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "f33fef4598713e6d477c6dfe9774d10fc51b255d2ea16d47262127959b44729e"
 publicacao: "DOM nº 5487 de 05/11/2011"
 data_publicacao: 2011-11-05
 codigo_identificador: "DOM-5487-LO-8137"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e41261f1-d9b2-4767-bb4d-1687b17c424b_DOM-5487-05-11-2011.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSZ20JRWE183H6325ZDA11/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e41261f1-d9b2-4767-bb4d-1687b17c424b_DOM-5487-05-11-2011.pdf"
 baixado_em: 2026-10-28
 ---
 

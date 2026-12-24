@@ -18,7 +18,8 @@ sha256_texto: "e9ba00ef92f30cc99cc922844a68afad1ba0a6c1ecf0b3086e9e3d39d4d33b9e"
 publicacao: "DOM nº 8664 de 21/11/2023"
 data_publicacao: 2023-11-21
 codigo_identificador: "DOM-8664-LO-9764"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/2444d770-8628-4405-8540-0d29b56ccb45_dom-8664-21-11-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRK4MP2JKBYENDT03QTFW/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/2444d770-8628-4405-8540-0d29b56ccb45_dom-8664-21-11-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

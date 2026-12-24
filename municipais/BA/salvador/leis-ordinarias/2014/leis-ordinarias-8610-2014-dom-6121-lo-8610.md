@@ -18,7 +18,8 @@ sha256_texto: "34fc638e9f23c16caa3e47b6056040cc67609b40e50f843ea2f5602a57772971"
 publicacao: "DOM nº 6121 de 28/06/2014"
 data_publicacao: 2014-06-28
 codigo_identificador: "DOM-6121-LO-8610"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8a9f6e8f-bd29-4516-aa33-8d9fad23349e_dom-6121-28-06-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWDQSJAGSXHXN5E0ET519/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8a9f6e8f-bd29-4516-aa33-8d9fad23349e_dom-6121-28-06-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

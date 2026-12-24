@@ -18,7 +18,8 @@ sha256_texto: "c307abc94fd89406e3c33b490ffbbec22c680029c84edc9e7884ec6c81da2df6"
 publicacao: "DOM nº 5628 de 07/06/2012"
 data_publicacao: 2012-06-07
 codigo_identificador: "DOM-5628-LO-8297"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/1eb09548-e5ee-4c74-a448-42002733b3e2_DOM-5628-07-06-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYVZANP027MJEV6BMD7AS/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/1eb09548-e5ee-4c74-a448-42002733b3e2_DOM-5628-07-06-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

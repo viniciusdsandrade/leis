@@ -18,7 +18,8 @@ sha256_texto: "34a8d3a0a379d944479fa1e4615ece970ca993f5861a155cc3e63823af22c88d"
 publicacao: "DOM nº 6823 de 18/04/2017"
 data_publicacao: 2017-04-18
 codigo_identificador: "DOM-6823-LO-9205"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/854ad8fe-6da9-4502-9910-7786034a2691_dom-6823-18-04-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTQSA7AGX5D53GZD5NFSG/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/854ad8fe-6da9-4502-9910-7786034a2691_dom-6823-18-04-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

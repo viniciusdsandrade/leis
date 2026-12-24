@@ -18,7 +18,8 @@ sha256_texto: "9228cc6aee701fce9c6d697aa50047d0aa9ff4fa00fc6b32758f49795f3f7d1d"
 publicacao: "DOM nº 6504 de 19/01/2016"
 data_publicacao: 2016-01-19
 codigo_identificador: "DOM-6504-LO-8992"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/11808d69-8614-41d4-bb67-456911b925a5_dom-6504-19-01-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW3WM8PDN8EKQFWYNZE3Y/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/11808d69-8614-41d4-bb67-456911b925a5_dom-6504-19-01-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

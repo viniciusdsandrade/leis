@@ -18,7 +18,8 @@ sha256_texto: "8ac84dcd6d5695d0c05582ac2e83a53a62dd8a2d4f2d47ca92cb5d036e5bf4a6"
 publicacao: "DOM nº 6959 de 02/11/2017"
 data_publicacao: 2017-11-02
 codigo_identificador: "DOM-6959-LO-9286"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/d90a71e6-f741-46d7-9813-82f1da4c7682_dom-6959-02-11-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTSVVAHP00T2S3VXGMCG6/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/d90a71e6-f741-46d7-9813-82f1da4c7682_dom-6959-02-11-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

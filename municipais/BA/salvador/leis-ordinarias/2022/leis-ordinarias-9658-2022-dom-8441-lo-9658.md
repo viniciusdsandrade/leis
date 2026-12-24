@@ -18,7 +18,8 @@ sha256_texto: "120f8db65cffa36a896dbdda94ad19242b2e2eed17d389cfeea4ce82e6ca68d4"
 publicacao: "DOM nº 8441 de 28/12/2022"
 data_publicacao: 2022-12-28
 codigo_identificador: "DOM-8441-LO-9658"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9f32b4f3-ddb8-4db0-b919-34508334e47e_dom-8441-28-12-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRQBTJP5GASM9QSEAWCPK/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9f32b4f3-ddb8-4db0-b919-34508334e47e_dom-8441-28-12-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

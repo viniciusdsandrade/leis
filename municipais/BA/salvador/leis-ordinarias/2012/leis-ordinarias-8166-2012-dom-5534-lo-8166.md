@@ -18,7 +18,8 @@ sha256_texto: "934a15849fad490f0b3627df76ccf7a9fe677f7dcb5aeb924b288b3127925a70"
 publicacao: "DOM nº 5534 de 17/01/2012"
 data_publicacao: 2012-01-17
 codigo_identificador: "DOM-5534-LO-8166"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/c893911a-e55d-475e-b6e6-4b1e9a113d03_DOM-5534-17-01-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYTCXEFS7G0HXMNWCFCSS/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/c893911a-e55d-475e-b6e6-4b1e9a113d03_DOM-5534-17-01-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

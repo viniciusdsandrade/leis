@@ -18,7 +18,8 @@ sha256_texto: "64428a09cb98e84f8c10174a3cdb6913199151d8e517dcee5f35d2c2f5149c17"
 publicacao: "DOM nº 7535 de 20/12/2019"
 data_publicacao: 2019-12-20
 codigo_identificador: "DOM-7535-LO-9504"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ae741700-ec43-432a-8d47-cf9b4a844e61_dom-7535-20-12-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTJNKPF4J5Q413AMJQE26/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ae741700-ec43-432a-8d47-cf9b4a844e61_dom-7535-20-12-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "e6ca1f9d14fbb46ca440fb5ddb3cf89118804eb8e664101ca01be80471a079b7"
 publicacao: "DOM nº 6242 de 17/12/2014"
 data_publicacao: 2014-12-17
 codigo_identificador: "DOM-6242-LO-8680"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/09fb23db-b40b-41ce-833b-e755942fbe1d_dom-6242-17-12-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWFRDQPZHJC76X440FE2Z/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/09fb23db-b40b-41ce-833b-e755942fbe1d_dom-6242-17-12-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

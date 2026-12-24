@@ -18,7 +18,8 @@ sha256_texto: "70b41fb1cdb6d0be8d26c08dfdf7226cf16b850e71ac24d24eeb81c7683bcbe5"
 publicacao: "DOM nº 6525 de 18/02/2016"
 data_publicacao: 2016-02-18
 codigo_identificador: "DOM-6525-LO-9018"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/29927484-0add-4f8e-84a6-eaaecc400f91_dom-6525-18-02-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW49MQ8QSFRV3N7689PZK/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/29927484-0add-4f8e-84a6-eaaecc400f91_dom-6525-18-02-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

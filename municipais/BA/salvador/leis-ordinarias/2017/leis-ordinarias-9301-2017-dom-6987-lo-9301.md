@@ -18,7 +18,8 @@ sha256_texto: "f0ec821f4d06d8cfc08fb8c00f20250cfcfd959082a5e97c070ca8c33e8be57f"
 publicacao: "DOM nº 6987 de 12/12/2017"
 data_publicacao: 2017-12-12
 codigo_identificador: "DOM-6987-LO-9301"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/2c11809d-9cab-485a-806f-317c2fa63545_dom-6987-12-12-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTT8TQF4GEZ4DSB003KP7/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/2c11809d-9cab-485a-806f-317c2fa63545_dom-6987-12-12-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

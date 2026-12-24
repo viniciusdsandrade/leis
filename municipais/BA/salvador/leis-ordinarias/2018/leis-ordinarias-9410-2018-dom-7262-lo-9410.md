@@ -18,7 +18,8 @@ sha256_texto: "b01e7b300ba08fb6c3dbfdb4db9d5307a42f3ea741c9674f43fe8b2844fb0912"
 publicacao: "DOM nº 7262 de 14/12/2018"
 data_publicacao: 2018-12-14
 codigo_identificador: "DOM-7262-LO-9410"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9daaf27c-b4cf-45dc-9ed2-1ab664f5571d_dom-7262-14-12-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTKHJ161Z17R2N740YY09/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9daaf27c-b4cf-45dc-9ed2-1ab664f5571d_dom-7262-14-12-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

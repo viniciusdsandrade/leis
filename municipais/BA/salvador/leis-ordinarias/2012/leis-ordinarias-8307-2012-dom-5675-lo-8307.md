@@ -18,7 +18,8 @@ sha256_texto: "e57760a261c5a33731be73828a79b8f3579a9c652775070a60f1a194a46a3c5e"
 publicacao: "DOM nº 5675 de 17/08/2012"
 data_publicacao: 2012-08-17
 codigo_identificador: "DOM-5675-LO-8307"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/72204a0e-a7a8-4851-b367-dc54abe9f265_DOM-5675-17-08-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYWPWY4G81JQX9Z924ETC/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/72204a0e-a7a8-4851-b367-dc54abe9f265_DOM-5675-17-08-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

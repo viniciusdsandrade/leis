@@ -18,7 +18,8 @@ sha256_texto: "00da0784cb63188e38c78c3f0fb5c5c51163c9d3473f75e44fac52c2fa970dac"
 publicacao: "DOM nº 5776 de 16/01/2013"
 data_publicacao: 2013-01-16
 codigo_identificador: "DOM-5776-LO-8387"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/558ac505-92c4-4418-8c63-2e2121744574_dom-5776-16-01-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWG50WXYZH888QMSV4PVA/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/558ac505-92c4-4418-8c63-2e2121744574_dom-5776-16-01-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

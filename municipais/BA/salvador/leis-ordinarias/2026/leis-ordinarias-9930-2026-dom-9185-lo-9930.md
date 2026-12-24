@@ -18,7 +18,8 @@ sha256_texto: "9280bc3c73cc0fdf8e1ea21fe06f5535d8e456012caa4950355a0d2efffba02a"
 publicacao: "DOM nº 9185 de 08/01/2026"
 data_publicacao: 2026-01-08
 codigo_identificador: "DOM-9185-LO-9930"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/c72c4bd2-eb18-4758-9675-9fcd3cb98e02_dom-9185-08-01-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGNXN0S447Z11ZHJCEE14V4/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/c72c4bd2-eb18-4758-9675-9fcd3cb98e02_dom-9185-08-01-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

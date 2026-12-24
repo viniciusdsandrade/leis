@@ -18,7 +18,8 @@ sha256_texto: "8a52f4b347d4413d8137654a22e7e627272a55c01df4b1641799183a3d9903bc"
 publicacao: "DOM nº 7155 de 13/07/2018"
 data_publicacao: 2018-07-13
 codigo_identificador: "DOM-7155-LO-9377"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0045b89e-a31b-4cab-9e69-881a07e2a93d_dom-7155-13-07-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTMGR429T4VWFFPW2FM03/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0045b89e-a31b-4cab-9e69-881a07e2a93d_dom-7155-13-07-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

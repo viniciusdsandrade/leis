@@ -18,7 +18,8 @@ sha256_texto: "fa5500b74b03490b30d14bea8250087f52dc307c117f5db8cf398c8243508e7d"
 publicacao: "DOM nº 6598 de 02/06/2016"
 data_publicacao: 2016-06-02
 codigo_identificador: "DOM-6598-LO-9067"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/bf7c8922-2cb4-4a83-b22e-128fd5c83d24_dom-6598-02-06-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW5C9REJ47BTKN7VK59B1/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/bf7c8922-2cb4-4a83-b22e-128fd5c83d24_dom-6598-02-06-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

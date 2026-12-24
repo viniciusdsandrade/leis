@@ -18,7 +18,8 @@ sha256_texto: "5d5293c5490ae06115b5da0d227517383bd8cfdc77f7e540ae05d67df0ab6469"
 publicacao: "DOM nº 8805 de 14/06/2024"
 data_publicacao: 2024-06-14
 codigo_identificador: "DOM-8805-LO-9817"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/647fd395-4636-4cd5-a87d-5665f08e0734_dom-8805-14-06-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRDK3FNMZDZ9BFJEJNGVC/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/647fd395-4636-4cd5-a87d-5665f08e0734_dom-8805-14-06-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

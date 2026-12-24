@@ -18,7 +18,8 @@ sha256_texto: "12371e71bd877d01976fe1b41a389a88b6aae6dd5163947d11b1830c3ab547c2"
 publicacao: "DOM nº 5876 de 18/06/2013"
 data_publicacao: 2013-06-18
 codigo_identificador: "DOM-5876-LO-8414"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/77baaeea-d446-4a12-b2a5-0b3debebc5f7_dom-5876-18-06-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWHV1Z63D51V2RHHJ3YT6/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/77baaeea-d446-4a12-b2a5-0b3debebc5f7_dom-5876-18-06-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

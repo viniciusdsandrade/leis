@@ -18,7 +18,8 @@ sha256_texto: "fabbd64bdc7fa9774381b5b8781ca9b1f06e91b9e68ddb5a4ddfa55fa7b8cec7"
 publicacao: "DOM nº 5960 de 18/10/2013"
 data_publicacao: 2013-10-18
 codigo_identificador: "DOM-5960-LO-8478"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/c8b99c6c-c2a7-4fc3-a480-240e57b2e1d5_dom-5960-18-10-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWK4MMV8EPRH2C9RC81M5/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/c8b99c6c-c2a7-4fc3-a480-240e57b2e1d5_dom-5960-18-10-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

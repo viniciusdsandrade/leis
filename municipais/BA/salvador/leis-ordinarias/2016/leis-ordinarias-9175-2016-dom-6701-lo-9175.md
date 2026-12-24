@@ -18,7 +18,8 @@ sha256_texto: "790b9c2735b2038c8c3700e64291311bb54c3b438ee4705f0b1f8971e08a028c"
 publicacao: "DOM nº 6701 de 19/10/2016"
 data_publicacao: 2016-10-19
 codigo_identificador: "DOM-6701-LO-9175"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/d735c380-5e1b-453d-b292-c8623c81e2e1_dom-6701-19-10-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW70N0A8M41QR7YN02Y0F/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/d735c380-5e1b-453d-b292-c8623c81e2e1_dom-6701-19-10-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

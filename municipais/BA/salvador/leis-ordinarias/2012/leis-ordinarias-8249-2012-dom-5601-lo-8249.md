@@ -18,7 +18,8 @@ sha256_texto: "40ee880e07d06d56ff9fd69e1ca9e2c41fe1c8ca1b66a272ee035af6f2e1ada1"
 publicacao: "DOM nº 5601 de 27/04/2012"
 data_publicacao: 2012-04-27
 codigo_identificador: "DOM-5601-LO-8249"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a0a6109a-4635-4231-b565-75e312875b1c_DOM-5601-27-04-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYVGDW7PQ44XT4J6J2QD8/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a0a6109a-4635-4231-b565-75e312875b1c_DOM-5601-27-04-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

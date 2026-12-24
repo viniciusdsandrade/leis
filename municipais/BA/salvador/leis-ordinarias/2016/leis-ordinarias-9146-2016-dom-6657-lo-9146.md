@@ -18,7 +18,8 @@ sha256_texto: "900f84fa71909dd87468d92df4cb5466caa77c4f99f70399e1c8b752a1c31862"
 publicacao: "DOM nº 6657 de 19/08/2016"
 data_publicacao: 2016-08-19
 codigo_identificador: "DOM-6657-LO-9146"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a16bd1a0-2b44-4eaa-b98a-015236182e92_dom-6657-19-08-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW68CSB7Q0NACC5NKS2PV/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a16bd1a0-2b44-4eaa-b98a-015236182e92_dom-6657-19-08-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "1778dad56c5975ad0176c2e3e359c86fd52adaccd9b04b1920d136d14fb8a244"
 publicacao: "DOM nº 5743 de 29/11/2012"
 data_publicacao: 2012-11-29
 codigo_identificador: "DOM-5743-LO-8375"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3a4cd047-bc75-40ae-8fdb-364db1d7f176_DOM-5743-29-11-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYY1MK5VJZDBXBVZRJVC5/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3a4cd047-bc75-40ae-8fdb-364db1d7f176_DOM-5743-29-11-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

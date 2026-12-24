@@ -18,7 +18,8 @@ sha256_texto: "b20d375810d4e8d03c582269b34cac2e7fb05b4cabcd6797f7f2d269ceab64da"
 publicacao: "DOM nº 7029 de 25/01/2018"
 data_publicacao: 2018-01-25
 codigo_identificador: "DOM-7029-LO-9325"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/c2230e2b-5c56-4c72-9e35-8e9feebd9075_dom-7029-25-01-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTMAGDZQ80W11HEM7QTFF/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/c2230e2b-5c56-4c72-9e35-8e9feebd9075_dom-7029-25-01-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

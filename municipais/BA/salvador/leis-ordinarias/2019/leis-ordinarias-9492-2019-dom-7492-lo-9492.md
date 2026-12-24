@@ -18,7 +18,8 @@ sha256_texto: "75ac7b7086ae0c7b816211ec7be2db09b8bb6d3620cef37dfc26e41744d37938"
 publicacao: "DOM nº 7492 de 31/10/2019"
 data_publicacao: 2019-10-31
 codigo_identificador: "DOM-7492-LO-9492"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/02ea7605-b0c9-4b0b-9cc0-69ec142f0931_dom-7492-31-10-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTJ1675N7NQ7PZCSNFGPT/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/02ea7605-b0c9-4b0b-9cc0-69ec142f0931_dom-7492-31-10-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

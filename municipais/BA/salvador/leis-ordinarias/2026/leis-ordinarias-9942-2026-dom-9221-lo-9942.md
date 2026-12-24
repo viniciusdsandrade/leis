@@ -18,7 +18,8 @@ sha256_texto: "cdb9d2cc3c5a6f08b2d2e8bd53830f80eace36dab478111faa9e15dda270610e"
 publicacao: "DOM nº 9221 de 04/03/2026"
 data_publicacao: 2026-03-04
 codigo_identificador: "DOM-9221-LO-9942"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/2310d84a-adfe-4f59-a053-6e5f049cb437_dom-9221-04-03-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGNXNMHVF58FR2X3D6GJPDR/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/2310d84a-adfe-4f59-a053-6e5f049cb437_dom-9221-04-03-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

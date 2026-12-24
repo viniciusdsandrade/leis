@@ -18,7 +18,8 @@ sha256_texto: "91aaeeca31a769989493d6f54fe3c714648a9f87b08e762eb2f9d5dc5c342681"
 publicacao: "DOM nº 8260 de 06/04/2022"
 data_publicacao: 2022-04-06
 codigo_identificador: "DOM-8260-LO-9638"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/d9bceab1-f813-4892-8504-d177bf103b7a_dom-8260-06-04-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRMMB70RC29JCX211JCW5/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/d9bceab1-f813-4892-8504-d177bf103b7a_dom-8260-06-04-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

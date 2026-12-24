@@ -18,7 +18,8 @@ sha256_texto: "d4751f3d8ca51a07fb878bc4a0c368d5b2cd9ef515d16c579abd8affe4b624cf"
 publicacao: "DOM nº 7211 de 28/09/2018"
 data_publicacao: 2018-09-28
 codigo_identificador: "DOM-7211-LO-9380"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4f8e046d-9e7e-42e3-bb94-105d86d00135_dom-7211-28-09-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTPMTA2H1KFD2W019Q9NB/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4f8e046d-9e7e-42e3-bb94-105d86d00135_dom-7211-28-09-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

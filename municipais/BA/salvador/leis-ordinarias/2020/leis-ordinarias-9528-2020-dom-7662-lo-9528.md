@@ -18,7 +18,8 @@ sha256_texto: "62989c940fadbc9bf063036c79a5a9c6d897b13bdeb7a5c77f8d537b84d6d3a2"
 publicacao: "DOM nº 7662 de 23/05/2020"
 data_publicacao: 2020-05-23
 codigo_identificador: "DOM-7662-LO-9528"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a3abbe2b-ef44-4d4e-b02d-cf3098bb47df_dom-7662-23-05-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTBKGGDVZ76FP6B8Y91ZX/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a3abbe2b-ef44-4d4e-b02d-cf3098bb47df_dom-7662-23-05-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

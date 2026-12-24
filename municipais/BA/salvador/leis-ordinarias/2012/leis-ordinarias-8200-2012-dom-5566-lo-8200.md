@@ -18,7 +18,8 @@ sha256_texto: "2c4c5de001521ad84ace637ed5af4493da1fa3b2b8cf7f5c7b93629a3f6b959e"
 publicacao: "DOM nº 5566 de 07/03/2012"
 data_publicacao: 2012-03-07
 codigo_identificador: "DOM-5566-LO-8200"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/67496df0-3d97-4417-9d1a-02ad335eaf65_DOM-5566-07-03-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYTYYV15SNKXHSTVQB9E7/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/67496df0-3d97-4417-9d1a-02ad335eaf65_DOM-5566-07-03-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "9d591bd23498ba8bf12d1f31935fc0bf72abe82287f67052c8a3871b796fbc1c"
 publicacao: "DOM nº 6094 de 15/05/2014"
 data_publicacao: 2014-05-15
 codigo_identificador: "DOM-6094-LO-8555"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/58dad6c4-f1a1-4a1d-9628-3c6d518c9180_dom-6094-15-05-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWDA3YJ5F169SD7KCNC3R/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/58dad6c4-f1a1-4a1d-9628-3c6d518c9180_dom-6094-15-05-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

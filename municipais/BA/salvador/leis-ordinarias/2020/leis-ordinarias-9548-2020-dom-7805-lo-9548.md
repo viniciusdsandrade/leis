@@ -18,7 +18,8 @@ sha256_texto: "9a48a18b6cb428f7074d1c25a24763f22d718bd4ad6fedb2a23ed76bd629c79c"
 publicacao: "DOM nº 7805 de 02/10/2020"
 data_publicacao: 2020-10-02
 codigo_identificador: "DOM-7805-LO-9548"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/c8b10191-0514-4960-be52-27f99d5b0d93_dom-7805-02-10-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTDR4KF9DKB9JMHNEJ7KF/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/c8b10191-0514-4960-be52-27f99d5b0d93_dom-7805-02-10-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

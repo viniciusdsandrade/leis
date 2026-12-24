@@ -18,7 +18,8 @@ sha256_texto: "627cd9cc1733d72f2d4b321f5b07761c510c094fc0f2e12c4c906919f605e395"
 publicacao: "DOM nº 6571 de 23/04/2016"
 data_publicacao: 2016-04-23
 codigo_identificador: "DOM-6571-LO-9045"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/099b06c0-5fda-4021-9889-ee9a582f467a_dom-6571-23-04-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW4ZG3DEGXBSNAPJKX3XX/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/099b06c0-5fda-4021-9889-ee9a582f467a_dom-6571-23-04-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

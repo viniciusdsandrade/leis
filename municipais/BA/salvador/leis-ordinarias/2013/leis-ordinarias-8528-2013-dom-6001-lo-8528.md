@@ -18,7 +18,8 @@ sha256_texto: "51d61805f659dc22464a07c78cd929deeb2f59d40841fc2a5804a8f85cc18b09"
 publicacao: "DOM nº 6001 de 18/12/2013"
 data_publicacao: 2013-12-18
 codigo_identificador: "DOM-6001-LO-8528"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/5863de21-a58d-4aab-85c6-670381a61d28_dom-6001-18-12-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWKS717HGGT0756J8T89P/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/5863de21-a58d-4aab-85c6-670381a61d28_dom-6001-18-12-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "b56b41da4cb408343c63c5966c9002e79b994083a6a2cddbfe464db9d4a7ca92"
 publicacao: "DOM nº 6947 de 17/10/2017"
 data_publicacao: 2017-10-17
 codigo_identificador: "DOM-6947-LO-9282"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/66ccae88-bb60-426c-9921-3357baf1d20b_dom-6947-17-10-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTSP45C4TA0C35JRFV5Y5/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/66ccae88-bb60-426c-9921-3357baf1d20b_dom-6947-17-10-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

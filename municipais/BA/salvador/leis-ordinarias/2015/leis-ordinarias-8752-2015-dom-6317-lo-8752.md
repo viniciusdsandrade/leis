@@ -18,7 +18,8 @@ sha256_texto: "c8759b67f7a9c39590d07c89525bff07b83d3bb6c550d2c65cebbe738eef714a"
 publicacao: "DOM nº 6317 de 13/04/2015"
 data_publicacao: 2015-04-13
 codigo_identificador: "DOM-6317-LO-8752"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/37ecdd1d-a9e4-45d0-add0-2fbf7d2002b0_dom-6317-11-04-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW8VY025X72ZPB62YNRGW/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/37ecdd1d-a9e4-45d0-add0-2fbf7d2002b0_dom-6317-11-04-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

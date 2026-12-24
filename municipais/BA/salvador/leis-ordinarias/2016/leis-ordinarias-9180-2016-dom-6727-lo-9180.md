@@ -18,7 +18,8 @@ sha256_texto: "5bf4e62daf93249b488f62eff46a4adb948cd3e1150dd5e60be682c95399415b"
 publicacao: "DOM nº 6727 de 30/11/2016"
 data_publicacao: 2016-11-30
 codigo_identificador: "DOM-6727-LO-9180"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e381369c-b036-4471-b9ad-59ff595d0046_dom-6727-30-11-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW7CHRB36W3NE027A5580/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e381369c-b036-4471-b9ad-59ff595d0046_dom-6727-30-11-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

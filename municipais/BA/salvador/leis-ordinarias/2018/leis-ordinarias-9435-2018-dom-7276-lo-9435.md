@@ -18,7 +18,8 @@ sha256_texto: "99bf6e7ad162dc490c66f725ed50e2f65c066aa0c3e890d5f0be204fe9c15128"
 publicacao: "DOM nº 7276 de 04/01/2019"
 data_publicacao: 2019-01-04
 codigo_identificador: "DOM-7276-LO-9435"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/fb3bacbe-f20e-4bbd-9a2a-7887d31062c1_dom-7276-04-01-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTET7X49VKAXAAZXM3VE7/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/fb3bacbe-f20e-4bbd-9a2a-7887d31062c1_dom-7276-04-01-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

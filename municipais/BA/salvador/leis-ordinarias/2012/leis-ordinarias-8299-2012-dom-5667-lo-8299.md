@@ -18,7 +18,8 @@ sha256_texto: "155f005d05d63d029cddd53b4b702b76bf9892380de3147422206a3c8f3714dc"
 publicacao: "DOM nº 5667 de 07/08/2012"
 data_publicacao: 2012-08-07
 codigo_identificador: "DOM-5667-LO-8299"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/bc017f64-ec73-4d24-927e-6307cc811981_DOM-5667-07-08-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYWK1TN01YPXX1W33SDEQ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/bc017f64-ec73-4d24-927e-6307cc811981_DOM-5667-07-08-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

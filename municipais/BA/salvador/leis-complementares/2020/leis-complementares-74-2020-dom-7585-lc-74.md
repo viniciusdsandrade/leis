@@ -18,7 +18,8 @@ sha256_texto: "d52e5b672ce2c8f5967c74a0226dcf1fb9ed030277f204c2ad1e9078025c78b0"
 publicacao: "DOM nº 7585 de 05/03/2020"
 data_publicacao: 2020-03-05
 codigo_identificador: "DOM-7585-LC-74"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9906e92a-39c1-471d-8a55-6d5d748710e1_dom-7585-05-03-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTA7GQ6SHBH5GDD29PJK2/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9906e92a-39c1-471d-8a55-6d5d748710e1_dom-7585-05-03-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

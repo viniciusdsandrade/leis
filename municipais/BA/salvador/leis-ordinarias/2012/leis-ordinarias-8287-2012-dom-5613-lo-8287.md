@@ -18,7 +18,8 @@ sha256_texto: "f4a1b1048a777b5369952180f384084a6b6884124220d0b23a16470a9684633b"
 publicacao: "DOM nº 5613 de 17/05/2012"
 data_publicacao: 2012-05-17
 codigo_identificador: "DOM-5613-LO-8287"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/c12d45d4-36d1-4d92-93e5-bbb6417c004e_DOM-5613-17-05-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYVQ23Y74HJF9F0M7SZPT/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/c12d45d4-36d1-4d92-93e5-bbb6417c004e_DOM-5613-17-05-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -64,7 +64,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2021/decretos-34756-2021-dom-8152-dec-34756.md",
-      "sha256_md": "1004357007a78941c7ccf1cc7398c02012971450056738922f9f728a172d888f",
+      "sha256_md": "1cc52c9cac4464be36811a5cfadb6fb7df72684069321ee7238eca2a25f3b6fa",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 46 pontos.",
       "evidencia": {
@@ -82,7 +82,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37033-2023-dom-8555-dec-37033.md",
-      "sha256_md": "589136a232c5f948c8b295984edeab942e4bd05282ecab1ebbf78af9b0fcee46",
+      "sha256_md": "83f1c37ddb87847206e9c838bbbb33e98c9b88f01490b36102cd807496b9ad04",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 24 pontos.",
       "evidencia": {
@@ -100,7 +100,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37050-2023-dom-8560-dec-37050.md",
-      "sha256_md": "de4504f11e0ef721e3d7efb35ee84b7fe709d6e4d648d4c25d3538d602ede3a5",
+      "sha256_md": "39a0c2b19fca0f1ea93cb3037f56f044c33bf0e0c6f487e76b7521b14de47bd8",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 65 pontos.",
       "evidencia": {
@@ -118,7 +118,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37052-2023-dom-8560-dec-37052.md",
-      "sha256_md": "e6239d25255b30711b8950d119cd5af04233a4faa5d3e661abd572d2b9d9183f",
+      "sha256_md": "62502dfbc40a3879daebf911ef30cd728577938048c86cb95327b4f300de4055",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 19 pontos.",
       "evidencia": {
@@ -136,7 +136,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37053-2023-dom-8560-dec-37053.md",
-      "sha256_md": "76f21bd295a502ea13efc97697a75bd37d3bee75748e761606e114462cfabb46",
+      "sha256_md": "8f1fc03a71161142b9d49064d8433cbd9eb1719ded4dff7301c3b757188a2a7b",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 18 pontos.",
       "evidencia": {
@@ -154,7 +154,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37072-2023-dom-8561-dec-37072.md",
-      "sha256_md": "5eabf5bb5fe9ba94edc5da9dfe162eac8284461179c72c76ce787f678aeeb044",
+      "sha256_md": "048c5ec2f9d00ecfcda98416a437ff7324689a7f98c25b244dc94d82c5379c44",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 29 pontos.",
       "evidencia": {
@@ -172,7 +172,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37078-2023-dom-8562-dec-37078.md",
-      "sha256_md": "7343dec6387f18d1de12e5b6a564b725c818b572387d877c9eda23d7ef312766",
+      "sha256_md": "9162b95282a0447f73ad083b91a5170e2cb2181b1321fb84072068964e546247",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 247 pontos.",
       "evidencia": {
@@ -190,7 +190,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37139-2023-dom-8573-dec-37139.md",
-      "sha256_md": "4cf1195921b7088b0eb7e7997ba503fb6f5beba1cd3c8099826fbee200220d0c",
+      "sha256_md": "8c3aebf736d0813adb793b68697755f07d791ac0567e8921089a38eb9ed8983a",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 45 pontos.",
       "evidencia": {
@@ -208,7 +208,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37143-2023-dom-8572-dec-37143.md",
-      "sha256_md": "ee47c84c0ac71d82d4f164c694b8d536351a1db99e2d162a923fe2e85aeae07c",
+      "sha256_md": "11ffddc432ed84dc4c52fec2833eac043a73d2c58db0ef4a6b8f1e99b2cb8253",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 162 pontos.",
       "evidencia": {
@@ -226,7 +226,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37161-2023-dom-8575-dec-37161.md",
-      "sha256_md": "e4bb9f3cf6b0fbf1742c3e67bdb1be4d769bea4bafc3f8cf9c3f4d65962b49ad",
+      "sha256_md": "2c362a9eaa0e6382c1f2f4c36dd7dce60e28995676ee0fa87b73128e73414d73",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 13 pontos.",
       "evidencia": {
@@ -244,7 +244,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37202-2023-dom-8581-dec-37202.md",
-      "sha256_md": "8b6a54c1abb744535a04183cbcc9d032bfaa7a16f928a116159ab4c6e23b34db",
+      "sha256_md": "1663e8f956cd7568152bf7067fd9c7efda830e161fce6597302fa42cab059bdd",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 47 pontos.",
       "evidencia": {
@@ -262,7 +262,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37209-2023-dom-8583-dec-37209.md",
-      "sha256_md": "138a621b54c4c1bf9e9d2f69d6306ed38515d77d89509b474f36e125758733e8",
+      "sha256_md": "532a2c13099b1f97fbacff699802c8c696c66ec93bd6a7354fe3e26954512880",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 53 pontos.",
       "evidencia": {
@@ -280,7 +280,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37250-2023-dom-8590-dec-37250.md",
-      "sha256_md": "0071f0acf3e6cdd2f06b85d6ff5b2e221a8d15d7ca6eca97b44b81e409ae5042",
+      "sha256_md": "24734a091a2aec5558de6aecf3911663f945dbcf0de262984415b45f65f522b7",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 20 pontos.",
       "evidencia": {
@@ -298,7 +298,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37252-2023-dom-8590-dec-37252.md",
-      "sha256_md": "9be73363f488a69c0b9deabcee23ca19dab01e89a789e2187723a62fb1c766ef",
+      "sha256_md": "3e4b816928dc1a252a6614080eebddd52a079e35dbf2e186cb86c751272f47f1",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 61 pontos.",
       "evidencia": {
@@ -316,7 +316,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37253-2023-dom-8590-dec-37253.md",
-      "sha256_md": "7dfcc6e7c4fd5f8a766abb895c3c9e80ebc54c9ba282586a9f458c6224fff7de",
+      "sha256_md": "af6a14ebfff71b5293de47b76a7995ee71f7fe01912f58f9bbded7d9b640810a",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 74 pontos.",
       "evidencia": {
@@ -334,7 +334,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37268-2023-dom-8593-dec-37268.md",
-      "sha256_md": "b138f1bae73591546f2f225012363e0e465b88a96ffddfd0797885b02d387b56",
+      "sha256_md": "2dd2a1b1bc7e8fe0366721997ffdaf42189dd484399f5079c76cea762a8523ef",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 48 pontos.",
       "evidencia": {
@@ -352,7 +352,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37309-2023-dom-8603-dec-37309.md",
-      "sha256_md": "f87b124579777249df919b0bd63a6e73fe93db653ac9d29556bbda497befd391",
+      "sha256_md": "4263ff7c7a3f8127085fef792e77b6aa8aa56602d30f79161e7c190ffbfb5621",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 114 pontos.",
       "evidencia": {
@@ -370,7 +370,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37313-2023-dom-8603-dec-37313.md",
-      "sha256_md": "9e8462ed30dbf1ccb0101022f501d5e1b693aac18fe3fc4477539e8a8a9eee0f",
+      "sha256_md": "e0d535f71a7f489f0dc1f47bbef9942bd8ca871a6dcdb4c1ed15bcbc47e08bd8",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 49 pontos.",
       "evidencia": {
@@ -388,7 +388,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37355-2023-dom-8608-dec-37355.md",
-      "sha256_md": "d4cce7a520c1d200be64df93eb1837db5e2072bb27d17d1314255244b9c84d02",
+      "sha256_md": "acfd9f994927b23a81d4adcd16ba192d1b97bd51f612409d56a1c0fa72ff5246",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 53 pontos.",
       "evidencia": {
@@ -406,7 +406,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2023/decretos-37423-2023-dom-8618-dec-37423.md",
-      "sha256_md": "57695137dfb5646ca59c4163b44cd7f9c9cb30d04d19706dd22fb39a82f3c81d",
+      "sha256_md": "2bcfeaabe9532d023162b20aa92ad51e4c46f3abd1a5565310747591b3be8866",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 58 pontos.",
       "evidencia": {
@@ -424,7 +424,7 @@
     },
     {
       "path": "municipais/BA/salvador/decretos/2026/decretos-41966-2026-dom-9306-dec-41966.md",
-      "sha256_md": "afeecb66b74de9a1ee279818df5134f86ce4f2d3ea0d4f4f41acf4092f5cbfbb",
+      "sha256_md": "de7baa219175bf1cf4fecfe933e72be5e1d6e4983c06b0a63652545e31de6c21",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 85 pontos.",
       "evidencia": {
@@ -457,7 +457,7 @@
     },
     {
       "path": "municipais/BA/salvador/leis-ordinarias/2016/leis-ordinarias-9069-2016-dom-6620-lo-9069.md",
-      "sha256_md": "f598d67b79e42829f069cc9e7bf1e277431f0d7393a5e231f04b327b7937e65b",
+      "sha256_md": "92887a440b9ae686be95e22ab0af9b928bc12008f98783fbc14400aebf2b4ec0",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 3 pontos.",
       "evidencia": {
@@ -475,7 +475,7 @@
     },
     {
       "path": "municipais/BA/salvador/leis-ordinarias/2017/leis-ordinarias-9227-2017-dom-6876-lo-9227.md",
-      "sha256_md": "363b615f2f5480d76411c3236f8eb80fbba1eb735643547d1478d4c764bf77ef",
+      "sha256_md": "595c941ba6f17dd4cc37f6715f5a27ea0c76417d0a3645a64137cfd267162ae2",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 1 ponto.",
       "evidencia": {
@@ -508,7 +508,7 @@
     },
     {
       "path": "municipais/BA/salvador/leis-ordinarias/2020/leis-ordinarias-9509-2020-dom-7585-lo-9509.md",
-      "sha256_md": "a360b2b7247bada58a439964c3a06daa2e4fd60332d6dbe1ea59c7f288e8dc12",
+      "sha256_md": "6a7dd3b64fdb8582ac5fb933f5f603666011f090099fe08837aead26fa7e95ff",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 6 pontos.",
       "evidencia": {
@@ -541,7 +541,7 @@
     },
     {
       "path": "municipais/BA/salvador/leis-ordinarias/2022/leis-ordinarias-9624-2022-dom-8231-lo-9624.md",
-      "sha256_md": "795e1afcd898e12ece8e1adc7f56b34562383cf38a4d7b77ee98bef1ca142de4",
+      "sha256_md": "2f9d5eec163db96f9e61bcec6848ee8a74c27e1f801832392f452e73db2d4389",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 3 pontos.",
       "evidencia": {
@@ -559,7 +559,7 @@
     },
     {
       "path": "municipais/BA/salvador/leis-ordinarias/2022/leis-ordinarias-9648-2022-dom-8429-lo-9648.md",
-      "sha256_md": "bfcce91bc4e4e8bd310052dc4fcecabb2f18205de6401f3e31c96d287a0e970a",
+      "sha256_md": "fcab0a1d26444c88954f0523844e7a50044ea414ffb833e391ae60c9dbb38559",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 1 ponto.",
       "evidencia": {
@@ -577,7 +577,7 @@
     },
     {
       "path": "municipais/BA/salvador/leis-ordinarias/2022/leis-ordinarias-9652-2022-dom-8429-lo-9652.md",
-      "sha256_md": "0cc8b838b34db28fc0860c2db8ec7d35834f3d0c08a916f018092d63ce6e39c8",
+      "sha256_md": "d1eb3ae6699adb58b0890dc3a4ce11addc2be1b503d75958a222f5f8d9778966",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 2 pontos.",
       "evidencia": {
@@ -595,7 +595,7 @@
     },
     {
       "path": "municipais/BA/salvador/leis-ordinarias/2023/leis-ordinarias-9662-2023-dom-8488-lo-9662.md",
-      "sha256_md": "81a83022060b2197da3e4eab65544c16ef934e251678ddcb6958256e7421efea",
+      "sha256_md": "3febb1b1f72cd0c9c048c3b2b3a40517ba4347bf5f2023a15c5702c22a42330e",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 2 pontos.",
       "evidencia": {
@@ -613,7 +613,7 @@
     },
     {
       "path": "municipais/BA/salvador/leis-ordinarias/2024/leis-ordinarias-9827-2024-dom-8941-lo-9827.md",
-      "sha256_md": "84c718b84798bd0641fce13cba1c2962b2e21ed93be4bf70c7b3624814105e2a",
+      "sha256_md": "0337d8c8d23bfd5d8d668fa52ffdfc5c749a0557899a4c40361773467c206b99",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 2 pontos.",
       "evidencia": {

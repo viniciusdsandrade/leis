@@ -18,7 +18,8 @@ sha256_texto: "50edec8c6ba81dcd240add6437d4c4cdb38c4236b04fd235642e870621b4bcec"
 publicacao: "DOM nº 6779 de 10/02/2017"
 data_publicacao: 2017-02-10
 codigo_identificador: "DOM-6779-LO-9195"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/dd483ae6-e458-4ab7-a658-f70e635a7233_dom-6779-10-02-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTQ43QJZDHGZTFTBXKB48/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/dd483ae6-e458-4ab7-a658-f70e635a7233_dom-6779-10-02-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "0a239717ff762e087a7db6f225b7aefaeff0387ac7d1b5ef5ade11cfb001a97a"
 publicacao: "DOM nº 8762 de 11/04/2024"
 data_publicacao: 2024-04-11
 codigo_identificador: "DOM-8762-LO-9813"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4055ebeb-1863-4ec8-b343-51a610d44889_dom-8762-11-04-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRCXP26WH7DNZ9PHPS1XC/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4055ebeb-1863-4ec8-b343-51a610d44889_dom-8762-11-04-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

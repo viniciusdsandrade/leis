@@ -18,7 +18,8 @@ sha256_texto: "b9945cf93d56c70b8dc8ac7bcb272eaeef9d443d4e926e8f81bd2a5425c55f8c"
 publicacao: "DOM nº 7792 de 19/09/2020"
 data_publicacao: 2020-09-19
 codigo_identificador: "DOM-7792-LO-9537"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/61fd6112-76a1-423b-9afb-6b895ac8fe95_dom-7792-19-09-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTDJDNAF8W0B7DMDZSNK0/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/61fd6112-76a1-423b-9afb-6b895ac8fe95_dom-7792-19-09-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

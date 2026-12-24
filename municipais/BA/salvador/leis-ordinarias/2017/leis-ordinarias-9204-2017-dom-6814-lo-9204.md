@@ -18,7 +18,8 @@ sha256_texto: "e451347e01922f4e5dcb10b960e5e658c956400cb06e4a89161ed97751fcfac7"
 publicacao: "DOM nº 6814 de 01/04/2017"
 data_publicacao: 2017-04-01
 codigo_identificador: "DOM-6814-LO-9204"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/72cb2f19-a871-4550-8f5a-008945d4782d_dom-6814-01-04-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTQMMFB8YETX69PCBCF8K/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/72cb2f19-a871-4550-8f5a-008945d4782d_dom-6814-01-04-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

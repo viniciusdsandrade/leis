@@ -18,7 +18,8 @@ sha256_texto: "8f2edbc90f31522cdf96c17161b4890d3b0beebb7bb923eeff008e44f0b33874"
 publicacao: "DOM nº 7122 de 25/05/2018"
 data_publicacao: 2018-05-25
 codigo_identificador: "DOM-7122-LO-9370"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/866367af-bd7d-4478-a6c0-419494cd60ba_dom-7122-25-05-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTN9NFQ1VT16HEWKA9WVW/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/866367af-bd7d-4478-a6c0-419494cd60ba_dom-7122-25-05-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

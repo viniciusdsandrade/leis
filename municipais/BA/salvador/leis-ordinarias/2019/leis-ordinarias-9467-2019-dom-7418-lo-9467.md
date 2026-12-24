@@ -18,7 +18,8 @@ sha256_texto: "8516e8fbd3174a97969dda1b152e1bfa024cc856c6b52df35b5ebae48dc7d694"
 publicacao: "DOM nº 7418 de 30/07/2019"
 data_publicacao: 2019-07-30
 codigo_identificador: "DOM-7418-LO-9467"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/bf62bae9-a9ce-474e-8ccd-69a979c83626_dom-7418-30-07-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTGWTFZFQ6S2DYFVVEE0G/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/bf62bae9-a9ce-474e-8ccd-69a979c83626_dom-7418-30-07-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

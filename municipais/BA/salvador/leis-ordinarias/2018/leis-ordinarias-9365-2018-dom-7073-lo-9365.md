@@ -18,7 +18,8 @@ sha256_texto: "e92065e6bf3d7186600dccc8bfdb20761fe0d32a5bff06478f058626a013f264"
 publicacao: "DOM nº 7073 de 21/03/2018"
 data_publicacao: 2018-03-21
 codigo_identificador: "DOM-7073-LO-9365"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9386e77c-5906-45b4-b93b-e523d08c79fd_dom-7073-21-03-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTNKS8QZDDA3TME54Z975/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9386e77c-5906-45b4-b93b-e523d08c79fd_dom-7073-21-03-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "c8431575a55379bd9414648c6c86fd333896f339c851a7ab4bb7a31a798db03f"
 publicacao: "DOM nº 7615 de 03/04/2020"
 data_publicacao: 2020-04-03
 codigo_identificador: "DOM-7615-LO-9520"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/63e40cf7-6c20-48c8-86cd-0f8fa4f1fc89_dom-7615-03-04-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTAP6A8EK745F4D8SPKRW/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/63e40cf7-6c20-48c8-86cd-0f8fa4f1fc89_dom-7615-03-04-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

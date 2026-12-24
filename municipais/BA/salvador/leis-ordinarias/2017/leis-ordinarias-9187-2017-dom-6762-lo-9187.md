@@ -18,7 +18,8 @@ sha256_texto: "380377199646659caa7ae86053df1377b3b473462fc62a9c2ee07090e4d228dc"
 publicacao: "DOM nº 6762 de 18/01/2017"
 data_publicacao: 2017-01-18
 codigo_identificador: "DOM-6762-LO-9187"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/72153881-e950-4f5d-8b78-753774d3fce7_dom-6762-18-01-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTPVX4T5RRD5SR530X3RD/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/72153881-e950-4f5d-8b78-753774d3fce7_dom-6762-18-01-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

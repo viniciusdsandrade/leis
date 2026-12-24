@@ -18,7 +18,8 @@ sha256_texto: "49dd2ec712801a194f49f41d7d5bd48dabeaff66aaa5e390991c337926f8a7c8"
 publicacao: "DOM nº 7563 de 01/02/2020"
 data_publicacao: 2020-02-01
 codigo_identificador: "DOM-7563-LO-9507"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4b645add-8dca-4c12-b362-6dc18d6f5bac_dom-7563-01-02-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGST9WPMSKVZV1ZNA3FZHZD/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4b645add-8dca-4c12-b362-6dc18d6f5bac_dom-7563-01-02-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

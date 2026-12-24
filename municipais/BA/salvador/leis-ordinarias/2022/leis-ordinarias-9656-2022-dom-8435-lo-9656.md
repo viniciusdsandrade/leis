@@ -18,7 +18,8 @@ sha256_texto: "b7188396f1a25f5a13e88b585d721cc3aa3c5b6f85ae599b3cae91b804817bf2"
 publicacao: "DOM nº 8435 de 22/12/2022"
 data_publicacao: 2022-12-22
 codigo_identificador: "DOM-8435-LO-9656"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/309f7547-bf00-4e43-9407-1adadd97c73c_dom-8435-22-12-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRQ8P7TRX8HQZ2PWHPXBB/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/309f7547-bf00-4e43-9407-1adadd97c73c_dom-8435-22-12-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

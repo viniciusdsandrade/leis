@@ -18,7 +18,8 @@ sha256_texto: "2713e395819d93e1fc65ab77f2ce55b0f64d5fdbeac378e127fc18723b896961"
 publicacao: "DOM nº 8672 de 01/12/2023"
 data_publicacao: 2023-12-01
 codigo_identificador: "DOM-8672-LC-86"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/49446e7a-6dda-45a3-b0c3-e56cd0cb59f8_dom-8672-01-12-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRK8PVANVFD27PR7NZ6H6/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/49446e7a-6dda-45a3-b0c3-e56cd0cb59f8_dom-8672-01-12-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

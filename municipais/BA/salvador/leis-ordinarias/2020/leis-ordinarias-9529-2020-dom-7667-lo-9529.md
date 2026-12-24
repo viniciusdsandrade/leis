@@ -18,7 +18,8 @@ sha256_texto: "d22f9b5c44d5ced36d7dc9950571bba2f5fad5ae546e794cb04603f1ecb174b2"
 publicacao: "DOM nº 7667 de 27/05/2020"
 data_publicacao: 2020-05-27
 codigo_identificador: "DOM-7667-LO-9529"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4fc82f53-a888-4788-909e-aa57f7921e0a_dom-7667-27-05-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTBP5TGY0QQ7JWG80JJMT/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4fc82f53-a888-4788-909e-aa57f7921e0a_dom-7667-27-05-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

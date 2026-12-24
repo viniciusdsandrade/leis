@@ -18,7 +18,8 @@ sha256_texto: "6c248ddb522b03b446bfe130cf69f5ec4105dccd2ce8bcec3c241896b417bf93"
 publicacao: "DOM nº 6576 de 30/04/2016"
 data_publicacao: 2016-04-30
 codigo_identificador: "DOM-6576-LO-9047"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4031d167-d349-46f9-8a95-64cc550b14c2_dom-6576-30-04-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW51X7ZGHVX9R3GFV5QGM/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4031d167-d349-46f9-8a95-64cc550b14c2_dom-6576-30-04-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

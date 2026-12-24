@@ -18,7 +18,8 @@ sha256_texto: "1cc45712c4ff09b7c016f93725c30311bc22fda75403eec695ae22698561dece"
 publicacao: "DOM nº 6500 de 13/01/2016"
 data_publicacao: 2016-01-13
 codigo_identificador: "DOM-6500-LO-8970"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e1863e7b-ac69-4f44-90dc-30a8106d82ee_dom-6500-13-01-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW3SMA83BS2NYNW72C1WN/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e1863e7b-ac69-4f44-90dc-30a8106d82ee_dom-6500-13-01-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

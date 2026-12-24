@@ -18,7 +18,8 @@ sha256_texto: "3c52f6337aacb7da9d22b8d7071590dc83f2b12c4190ba21d558597e2712cc80"
 publicacao: "DOM nº 8404 de 04/11/2022"
 data_publicacao: 2022-11-04
 codigo_identificador: "DOM-8404-LC-83"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3a6a2c53-fe06-4d3c-8c11-715f9221ec1c_dom-8404-04-11-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRPST76PRJT5X4RK5VCS5/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3a6a2c53-fe06-4d3c-8c11-715f9221ec1c_dom-8404-04-11-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

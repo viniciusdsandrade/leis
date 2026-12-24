@@ -18,7 +18,8 @@ sha256_texto: "c98d300a0218d28409bfa4ea64849b5b41f9c0809fe3b235b30c9bc14e225e26"
 publicacao: "DOM nº 7692 de 19/06/2020"
 data_publicacao: 2020-06-19
 codigo_identificador: "DOM-7692-LO-9530"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/88176adc-04c2-4588-aa43-df3b548106ee_dom-7692-19-06-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTC3BFQC9R2RHV4BE3DED/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/88176adc-04c2-4588-aa43-df3b548106ee_dom-7692-19-06-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

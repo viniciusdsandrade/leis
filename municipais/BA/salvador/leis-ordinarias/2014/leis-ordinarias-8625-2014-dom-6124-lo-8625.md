@@ -18,7 +18,8 @@ sha256_texto: "d50783de949f9a01ce56293cdb5afa0683c139e23375e3285c266632c2dbe42a"
 publicacao: "DOM nº 6124 de 04/07/2014"
 data_publicacao: 2014-07-04
 codigo_identificador: "DOM-6124-LO-8625"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8579f64a-30d0-4984-ba07-cd55c516af96_dom-6124-04-07-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWDS7VYWYEJ6W0JC9D4PE/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8579f64a-30d0-4984-ba07-cd55c516af96_dom-6124-04-07-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

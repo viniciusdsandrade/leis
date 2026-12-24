@@ -18,7 +18,8 @@ sha256_texto: "ebd0c62b168812cf45a03b19f6b5ba995a36444d0c2d17d5fedfdcc8e47014cd"
 publicacao: "DOM nº 9307 de 15/07/2026"
 data_publicacao: 2026-07-15
 codigo_identificador: "DOM-9307-LO-10024"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/12474ce2-8865-47ad-9a17-ede13a73cda0_dom-9307-15-07-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01M6S98E7RX89AN440FCYTSVD0/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/12474ce2-8865-47ad-9a17-ede13a73cda0_dom-9307-15-07-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

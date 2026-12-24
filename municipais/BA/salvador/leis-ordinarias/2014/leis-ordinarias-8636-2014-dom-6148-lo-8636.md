@@ -18,7 +18,8 @@ sha256_texto: "39e034429247f09816e0c830ebb2dbefb392272ee8aa076b55551ba155642d52"
 publicacao: "DOM nº 6148 de 07/08/2014"
 data_publicacao: 2014-08-07
 codigo_identificador: "DOM-6148-LO-8636"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0823c203-4f54-42be-ba24-a881a29a690f_dom-6148-07-08-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWE5SX68FQ0HSQ3XDN017/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0823c203-4f54-42be-ba24-a881a29a690f_dom-6148-07-08-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

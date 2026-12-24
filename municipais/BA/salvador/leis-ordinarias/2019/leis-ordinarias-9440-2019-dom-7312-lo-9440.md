@@ -18,7 +18,8 @@ sha256_texto: "1a4db500e85a16da32c65f3b816cf057728f076171119e0545ab9e1e596f26e0"
 publicacao: "DOM nº 7312 de 21/02/2019"
 data_publicacao: 2019-02-21
 codigo_identificador: "DOM-7312-LO-9440"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b88d71fe-ad95-45a0-8024-a8ecf3a0bcba_dom-7312-21-02-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTFAWJRPD6QW69AZNDYDJ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b88d71fe-ad95-45a0-8024-a8ecf3a0bcba_dom-7312-21-02-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

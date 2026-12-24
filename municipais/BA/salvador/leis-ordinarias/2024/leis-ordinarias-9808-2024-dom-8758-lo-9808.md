@@ -18,7 +18,8 @@ sha256_texto: "56287780191420e474c712512b2052762d37ace43d157def901b494f6693def0"
 publicacao: "DOM nº 8758 de 05/04/2024"
 data_publicacao: 2024-04-05
 codigo_identificador: "DOM-8758-LO-9808"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/38c055a6-ca19-458f-a4c6-d4d585e474f9_dom-8758-05-04-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRCVKVFQRTDQF0HJCG63M/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/38c055a6-ca19-458f-a4c6-d4d585e474f9_dom-8758-05-04-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

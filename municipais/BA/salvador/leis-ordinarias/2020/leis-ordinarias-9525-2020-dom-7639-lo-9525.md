@@ -18,7 +18,8 @@ sha256_texto: "f81839a56300eea55f595224139f6b98176bcca66fdd2b9a7a4bf7e01a8c4964"
 publicacao: "DOM nº 7639 de 29/04/2020"
 data_publicacao: 2020-04-29
 codigo_identificador: "DOM-7639-LO-9525"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/c1dfb0fc-fea6-4dd7-b446-a68fefbb8d92_dom-7639-29-04-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTB3YAXBG06ZCCATT0BXZ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/c1dfb0fc-fea6-4dd7-b446-a68fefbb8d92_dom-7639-29-04-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

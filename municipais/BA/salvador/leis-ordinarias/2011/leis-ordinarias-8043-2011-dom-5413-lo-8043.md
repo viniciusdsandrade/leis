@@ -18,7 +18,8 @@ sha256_texto: "38c6cb31961ebdd51d2db5146c65357af1f325b66073a46a98ef5b547a7341a6"
 publicacao: "DOM nº 5413 de 20/07/2011"
 data_publicacao: 2011-07-20
 codigo_identificador: "DOM-5413-LO-8043"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b02c3a2a-3f13-47ff-a40a-9917511ca42a_DOM-5413-20-07-2011.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSZ0QEX59SEZMA52SJJG03/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b02c3a2a-3f13-47ff-a40a-9917511ca42a_DOM-5413-20-07-2011.pdf"
 baixado_em: 2026-10-28
 ---
 

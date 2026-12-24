@@ -18,7 +18,8 @@ sha256_texto: "00b11b12b8917a2317a972b886d01c624e021af19f4c8d03bc62df8bbc212afe"
 publicacao: "DOM nº 7271 de 27/12/2018"
 data_publicacao: 2018-12-27
 codigo_identificador: "DOM-7271-LO-9422"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/988f3788-5b50-4dc1-ad60-1d9b8dbe244b_dom-7271-27-12-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTKNJ613B5PTFBKEBCG7V/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/988f3788-5b50-4dc1-ad60-1d9b8dbe244b_dom-7271-27-12-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

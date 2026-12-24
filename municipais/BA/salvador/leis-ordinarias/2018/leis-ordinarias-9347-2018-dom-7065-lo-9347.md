@@ -18,7 +18,8 @@ sha256_texto: "f16760e765821843bd2e289c82711c292f5ac245bccd965c296c974f12f04a90"
 publicacao: "DOM nº 7065 de 10/03/2018"
 data_publicacao: 2018-03-10
 codigo_identificador: "DOM-7065-LO-9347"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/99fc9e94-82bd-46d6-b3d7-406a592f75c6_dom-7065-10-03-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTNG0CJFTCFEDJJWDCTPC/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/99fc9e94-82bd-46d6-b3d7-406a592f75c6_dom-7065-10-03-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

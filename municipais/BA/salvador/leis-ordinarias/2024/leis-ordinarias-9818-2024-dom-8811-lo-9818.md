@@ -18,7 +18,8 @@ sha256_texto: "eb9ea5173e95063ae98ab929e2210ae8cb031ffb97f606356a28146016df2152"
 publicacao: "DOM nº 8811 de 22/06/2024"
 data_publicacao: 2024-06-22
 codigo_identificador: "DOM-8811-LO-9818"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/1d9c2e84-8c63-42be-8b62-8db36f75870a_dom-8811-22-06-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRDNVKGYD5X7TX6WN3WT1/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/1d9c2e84-8c63-42be-8b62-8db36f75870a_dom-8811-22-06-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

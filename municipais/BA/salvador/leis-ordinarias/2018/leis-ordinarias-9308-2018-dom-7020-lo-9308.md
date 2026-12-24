@@ -18,7 +18,8 @@ sha256_texto: "b9e8273ffaae5b6feb1456f3da91d344c7674d582f0116fea5607bfe9b276426"
 publicacao: "DOM nº 7020 de 13/01/2018"
 data_publicacao: 2018-01-13
 codigo_identificador: "DOM-7020-LO-9308"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b1f538a2-2a57-4d1c-b4dc-a6e0dc4cf3ba_dom-7020-13-01-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTM60E4P185XJCZ3NEZT0/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b1f538a2-2a57-4d1c-b4dc-a6e0dc4cf3ba_dom-7020-13-01-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

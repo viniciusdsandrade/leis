@@ -18,7 +18,8 @@ sha256_texto: "abf4f8d6314c34843a1730bafc7849cae737b61ad5b40d8472efd86cec001cc3"
 publicacao: "DOM nº 8372 de 16/09/2022"
 data_publicacao: 2022-09-16
 codigo_identificador: "DOM-8372-LO-9644"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e444f487-c0df-4bfa-a926-fa4900833b25_dom-8372-16-09-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRPAE7FMEYW90F6XTKCB3/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e444f487-c0df-4bfa-a926-fa4900833b25_dom-8372-16-09-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

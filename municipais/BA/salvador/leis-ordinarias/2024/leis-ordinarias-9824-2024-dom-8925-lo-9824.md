@@ -18,7 +18,8 @@ sha256_texto: "e78d0457ccaea7010807c2495dcfac41d9b6423aced1b9073ce7562d4b7623c1"
 publicacao: "DOM nº 8925 de 04/12/2024"
 data_publicacao: 2024-12-04
 codigo_identificador: "DOM-8925-LO-9824"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e2256ce0-7107-4b34-8464-652e28a73cc2_dom-8925-04-12-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01MA2RJVCYQZA1Z05JT5NW3TEX/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e2256ce0-7107-4b34-8464-652e28a73cc2_dom-8925-04-12-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

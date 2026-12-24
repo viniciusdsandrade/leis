@@ -18,7 +18,8 @@ sha256_texto: "5b5ef4f9e064d1cbafa96060e90c7c6414fa83f7e77b7984efb4c88a21986f1c"
 publicacao: "DOM nº 6136 de 22/07/2014"
 data_publicacao: 2014-07-22
 codigo_identificador: "DOM-6136-LO-8630"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/c420fb45-5165-42a5-88a3-adedc277e44e_dom-6136-22-07-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWDZCW0ME5DHMFZYKBQMP/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/c420fb45-5165-42a5-88a3-adedc277e44e_dom-6136-22-07-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

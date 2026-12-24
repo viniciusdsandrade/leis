@@ -18,7 +18,8 @@ sha256_texto: "835e8ae11de8a54823b2f05053114707f829a70ece7d9fa786fe5799731bba72"
 publicacao: "DOM nº 6483 de 17/12/2015"
 data_publicacao: 2015-12-17
 codigo_identificador: "DOM-6483-LO-8954"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4d0ec01b-7e77-483a-8e68-7e6cc9fba754_dom-6483-17-12-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWBQA81V5HWQARR3HNN1K/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4d0ec01b-7e77-483a-8e68-7e6cc9fba754_dom-6483-17-12-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

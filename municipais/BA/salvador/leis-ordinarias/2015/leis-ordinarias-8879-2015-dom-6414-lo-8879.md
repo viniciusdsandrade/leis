@@ -18,7 +18,8 @@ sha256_texto: "a0a9fd15ece7025013ff1a4c1ff462faa129745323a8573704add0f8eeb0df14"
 publicacao: "DOM nº 6414 de 03/09/2015"
 data_publicacao: 2015-09-03
 codigo_identificador: "DOM-6414-LO-8879"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/63a67110-2a52-4eee-8523-ed1fde6762f6_dom-6414-03-09-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWADDTWQJHC0NBK2K81HE/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/63a67110-2a52-4eee-8523-ed1fde6762f6_dom-6414-03-09-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

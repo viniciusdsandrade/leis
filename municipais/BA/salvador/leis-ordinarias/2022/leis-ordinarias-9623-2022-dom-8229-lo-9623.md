@@ -18,7 +18,8 @@ sha256_texto: "027d746b21f8ceb8805e7e3997846f81ab44d3604920fbdc7ac340a405aad8dc"
 publicacao: "DOM nº 8229 de 23/02/2022"
 data_publicacao: 2022-02-23
 codigo_identificador: "DOM-8229-LO-9623"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/271a05bb-8e74-4d87-b53c-31a51524f69b_dom-8229-23-02-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRM5KTXKTJD5SNGRGNTBV/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/271a05bb-8e74-4d87-b53c-31a51524f69b_dom-8229-23-02-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "469b04885471ce8869bb66bbf09c38b42d9c7d7631f527c633c316556d99c929"
 publicacao: "DOM nº 5892 de 16/07/2013"
 data_publicacao: 2013-07-16
 codigo_identificador: "DOM-5892-LO-8421"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/bb18edbe-f2e7-49a9-ba61-51e67cd386f1_dom-5892-16-07-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJ4DTSJHEF1XM1HN7ZZK/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/bb18edbe-f2e7-49a9-ba61-51e67cd386f1_dom-5892-16-07-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

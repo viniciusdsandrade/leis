@@ -18,7 +18,8 @@ sha256_texto: "b09f22e162dbbea72a72c2ac316d7c7f2bbad7934c50e3e6da260e449095b611"
 publicacao: "DOM nº 8220 de 10/02/2022"
 data_publicacao: 2022-02-10
 codigo_identificador: "DOM-8220-LO-9621"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/feb5e4c3-8ca7-4945-89f6-c61afa8a16d3_dom-8220-10-02-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRM0XBFXSYQ69402SZS54/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/feb5e4c3-8ca7-4945-89f6-c61afa8a16d3_dom-8220-10-02-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

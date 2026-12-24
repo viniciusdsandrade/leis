@@ -18,7 +18,8 @@ sha256_texto: "251fd82a55005430a331e119e0d1bec7f78eb567155d19a751bd274151a4e83d"
 publicacao: "DOM nº 5999 de 14/12/2013"
 data_publicacao: 2013-12-14
 codigo_identificador: "DOM-5999-LO-8511"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/f75f0f26-f055-441b-9d7b-cd7df632261d_dom-5999-14-12-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWKRAVHRTE1P4KZTX3BKP/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/f75f0f26-f055-441b-9d7b-cd7df632261d_dom-5999-14-12-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

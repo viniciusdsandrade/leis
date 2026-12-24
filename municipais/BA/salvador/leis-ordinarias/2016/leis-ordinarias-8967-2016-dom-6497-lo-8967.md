@@ -18,7 +18,8 @@ sha256_texto: "a574c62c2bca1d372c9a0706b60072e5a2f3999216b75c4d4337785672688857"
 publicacao: "DOM nº 6497 de 08/01/2016"
 data_publicacao: 2016-01-08
 codigo_identificador: "DOM-6497-LO-8967"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/68753e75-8703-4f1b-b180-de857c65b130_dom-6497-08-01-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW3QYNNBZWE9K9P4XSDRE/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/68753e75-8703-4f1b-b180-de857c65b130_dom-6497-08-01-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

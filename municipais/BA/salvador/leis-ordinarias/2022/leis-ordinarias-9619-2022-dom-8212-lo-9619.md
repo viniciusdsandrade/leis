@@ -18,7 +18,8 @@ sha256_texto: "ea5f6bd3014a3e17deca127f05d44a2971c553bf2f5f62ec9083f7c86a06285d"
 publicacao: "DOM nº 8212 de 01/02/2022"
 data_publicacao: 2022-02-01
 codigo_identificador: "DOM-8212-LO-9619"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/6ca7984e-5371-4f84-88a0-d368a9d074dd_dom-8212-01-02-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRKX6CTVFCHCX447A1CQE/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/6ca7984e-5371-4f84-88a0-d368a9d074dd_dom-8212-01-02-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

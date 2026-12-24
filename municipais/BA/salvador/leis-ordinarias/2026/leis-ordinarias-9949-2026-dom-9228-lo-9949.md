@@ -18,7 +18,8 @@ sha256_texto: "71292ad3fb7b5b949b408415c388b02007b5dac4ff09d1e54d661dc3bb3966e7"
 publicacao: "DOM nº 9228 de 13/03/2026"
 data_publicacao: 2026-03-13
 codigo_identificador: "DOM-9228-LO-9949"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/2f97d05d-5ed6-4fe0-8a41-2425615f6141_dom-9228-13-03-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGNXNR2FMVRVRV3JVXM29NK/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/2f97d05d-5ed6-4fe0-8a41-2425615f6141_dom-9228-13-03-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

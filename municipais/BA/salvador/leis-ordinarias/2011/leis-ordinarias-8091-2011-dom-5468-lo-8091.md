@@ -18,7 +18,8 @@ sha256_texto: "d2d4bb1c0aa77131442d97dadb680e33be3cdd016e24994ca5d58c3b67076b67"
 publicacao: "DOM nº 5468 de 06/10/2011"
 data_publicacao: 2011-10-06
 codigo_identificador: "DOM-5468-LO-8091"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/532db94a-1423-4109-b56c-cbd39590128a_DOM-5468-06-10-2011.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSZ1MYJ9KDV9BMBRTX3783/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/532db94a-1423-4109-b56c-cbd39590128a_DOM-5468-06-10-2011.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "a184c21cb4d69d252413a351e62c994dae704f1dd35686bae6357ceddd4d563c"
 publicacao: "DOM nº 7445 de 04/09/2019"
 data_publicacao: 2019-09-04
 codigo_identificador: "DOM-7445-LO-9479"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b0c46e7e-9912-4778-91fe-b37e0349ee24_dom-7445-04-09-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTHA9GRTY9CQEMWJZWJB7/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b0c46e7e-9912-4778-91fe-b37e0349ee24_dom-7445-04-09-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

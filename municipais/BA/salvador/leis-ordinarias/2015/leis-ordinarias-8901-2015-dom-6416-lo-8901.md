@@ -18,7 +18,8 @@ sha256_texto: "ac8a3006cbc77041181e1bfec358c5e2ec852418f9250482a90bcaeafb645729"
 publicacao: "DOM nº 6416 de 08/09/2015"
 data_publicacao: 2015-09-08
 codigo_identificador: "DOM-6416-LO-8901"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/01250dce-6ee9-4935-b38c-88ab54baeffe_dom-6416-05-09-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWAEHSBQ34PYYMG2DFZ4K/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/01250dce-6ee9-4935-b38c-88ab54baeffe_dom-6416-05-09-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

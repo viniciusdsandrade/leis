@@ -18,7 +18,8 @@ sha256_texto: "c5ce3c0ae1a7dd81dc5c48a3bcefa2280e886fd5af404b1d59f150888f7346f0"
 publicacao: "DOM nº 8802 de 11/06/2024"
 data_publicacao: 2024-06-11
 codigo_identificador: "DOM-8802-LO-9816"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/12bac109-f681-47dc-8e3f-de934d4948f8_dom-8802-11-06-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRDHK6DC684XCFW6KKE20/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/12bac109-f681-47dc-8e3f-de934d4948f8_dom-8802-11-06-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

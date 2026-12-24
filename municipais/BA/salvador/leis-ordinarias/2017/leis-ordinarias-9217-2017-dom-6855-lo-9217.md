@@ -18,7 +18,8 @@ sha256_texto: "f8fe643848e6794851db480d938f69eef31a6e0076662164bae8ad5b32e50990"
 publicacao: "DOM nº 6855 de 03/06/2017"
 data_publicacao: 2017-06-03
 codigo_identificador: "DOM-6855-LO-9217"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/d3fedacf-7871-4dc5-94ba-e9f787b2b3c2_dom-6855-03-06-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTR89YS3AP5RJ2YBPWRGK/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/d3fedacf-7871-4dc5-94ba-e9f787b2b3c2_dom-6855-03-06-2017.pdf"
 baixado_em: 2026-10-28
 ---
 
