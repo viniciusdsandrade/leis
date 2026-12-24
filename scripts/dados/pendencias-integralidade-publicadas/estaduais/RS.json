@@ -1158,7 +1158,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2007/dec-45068-2007-id50687.md",
-      "sha256_md": "b5469616a832dc31d476f797e441ec421de2e8547fb188a14c1900c79b58b660",
+      "sha256_md": "5c0ea12bab554ed295e6a4760b7e959373f6e2ea6e3cb301914d17b13831c09c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1179,7 +1179,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2007/dec-45122-2007-id50778.md",
-      "sha256_md": "4aa747487a3e004330d29535e8b24812bcd4775e75738c67a1d853d4b1b3aa7d",
+      "sha256_md": "72922f0329886135c07333f533dfc2a90d6e58fbd068fcb8799b968d6b40b749",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1199,7 +1199,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2007/dec-45133-2007-id50802.md",
-      "sha256_md": "73c0562c8710849e98c8a5c356e0e90c6ad762df4bdbf5881bd5946e5329dffd",
+      "sha256_md": "756ffbaad28774666b7f9a823cd1dda151f0e30407f056006522c29a46f4353d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1219,7 +1219,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2008/dec-45478-2008-id51398.md",
-      "sha256_md": "e3b8ccc83a29d7564a15ac019c184106a1243a27f5d4b189f4e79cfd342d864e",
+      "sha256_md": "0d0e902e27c9ed7c1af9317e21a86f82f67714140388d5cb6209cfdee3ac642b",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -1240,7 +1240,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2008/dec-45479-2008-id51399.md",
-      "sha256_md": "a923e10910475d384e8119e8b8ae5889732dc93f53ab42460abf89dac74c0cf1",
+      "sha256_md": "a8f862befc73c5a7c51cbda8339db0be6c6a9877d39a9eecaddcff5a5976468f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1261,7 +1261,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2008/dec-45624-2008-id51635.md",
-      "sha256_md": "28e0d3e5da04aff343edfbe02eda9105c4543fde4ddb5600518fb99e964ae268",
+      "sha256_md": "767d2ef781f002b1bc510cdd79862821529f2617b5767f84a0539f84382411a0",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -1283,7 +1283,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2008/dec-45784-2008-id51912.md",
-      "sha256_md": "186c88f5a5c25bb1dd9ad7b578fe38e578f4f90e64e6c64e3b85c669fa1ada55",
+      "sha256_md": "23a5da2fd394ca12ce907745d248f2b7e1aafac8b98d2b9df56c242e433031e9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1303,7 +1303,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2008/dec-45977-2008-id52188.md",
-      "sha256_md": "2af29eff2660ac35bd7188716c9fe06aeb1ef8d8a952e2ee423ccdd8e0fe0cf0",
+      "sha256_md": "be9b1b6a7800fdca308b3deafe03aafc77c47678162d0a048c52ea26f427dcc4",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -1322,7 +1322,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2008/dec-46106-2008-id52394.md",
-      "sha256_md": "d75ca1f43b0fd3db55a4cc55da18c2e424c1e84d8ed74e21b46f79915a1a802a",
+      "sha256_md": "cf5c081d9afd82a766ec3615f05dad633577f25b73da7e977cf016b313b90ec6",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -1342,7 +1342,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2009/dec-46190-2009-id52512.md",
-      "sha256_md": "e2e05e6bc1e05a1c4eae336591cb8b9e22e6588edafc832c3f27693c93b8f6da",
+      "sha256_md": "a0cc448a9b037a5ec89a5310d67f4451a80aa8da92a1a5db63e0c2c00fa74ad7",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1361,7 +1361,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2009/dec-46191-2009-id52513.md",
-      "sha256_md": "8e4fd615b18e08c07c86d63174f6d255dc4b361fd2e091bb8b9344e200de40cb",
+      "sha256_md": "84fa56e5ab5290b55630ad972d9d92c2a0ca25143aa3242a035effede1040917",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1380,7 +1380,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2009/dec-46276-2009-id52623.md",
-      "sha256_md": "928d352144393717ba4bbdef55830cb210d30e3bd841aeea2403055df1811866",
+      "sha256_md": "6feac5554a84045a31d20fe0162aa9662d2c97082c41b08eaaa6c9fb09136246",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1400,7 +1400,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2009/dec-46277-2009-id52642.md",
-      "sha256_md": "da48fb2a713990681a7050db327411a6aa85b17a3e3899f5404894a407d33cca",
+      "sha256_md": "29e96c9afb1848a11193029990f73ea2df751590ac83471e018fc58864ab482d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1419,7 +1419,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2009/dec-46278-2009-id52630.md",
-      "sha256_md": "c29622ec26d5d8f7d2c4bfc6ef6b6798d69fb002acb2a8cec4d0247cb97ff037",
+      "sha256_md": "c23e0cbac5d62f1d2a45851f808544f4851c8b553542a776d8d88dc2fe732c1d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1438,7 +1438,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2009/dec-46279-2009-id52631.md",
-      "sha256_md": "166a78abdacd6c4d20176131605436a8c0f38373e7e707a2d9a116c57f11cbaf",
+      "sha256_md": "63b513cf515634ff897b09f6f9417a1e76abc14c4c5a3a1aae9cd1abb61e7ab5",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1457,7 +1457,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2009/dec-46462-2009-id52886.md",
-      "sha256_md": "c3036ed11774ecfd2ab29f36f39735a21859a8a56671f21794b8217b04db8c03",
+      "sha256_md": "57961dad77a324866b094879a37583085b3345251463320cb9d6b82920a3c2a8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1477,7 +1477,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2009/dec-46608-2009-id53132.md",
-      "sha256_md": "4ac57119aff8fbfd688c96cf86c8b7edf8c6678465fd3e0474e60659becf1448",
+      "sha256_md": "043abfad44b7b802d72ea6a779bbcaac389ca37a097acbe4ba51d89b016f3b06",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1501,7 +1501,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2009/dec-46609-2009-id53133.md",
-      "sha256_md": "aecd8618d1956a748515320bebad85aeb314f2e48b7c48b9c1c57184fd0e7b89",
+      "sha256_md": "487623d1da2d2897764b259c3fc4c2e566304278143e260fce1d5c5099d465ea",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1520,7 +1520,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2009/dec-46610-2009-id53134.md",
-      "sha256_md": "015c6cfe6b5c165c6c43edc69bdb674f86a8b3e4934bfc7611907ded6f7c4038",
+      "sha256_md": "cb43488cfa1facc3b3f5ee4155a9773d3198a3425b6164f6586fba0a25e16e66",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1539,7 +1539,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2009/dec-46690-2009-id53241.md",
-      "sha256_md": "9f9c3dd936418f56c75ebb63e7deeb31f95bf1bade6872210bd5f776f252215e",
+      "sha256_md": "2e1eceb1ffbca73a99d067dd948fb2e29006ebda32b6ceeb1a9abd8d2da2f91b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1558,7 +1558,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2009/dec-46803-2009-id53505.md",
-      "sha256_md": "c5ebf7b388a6af506cc1deff1a161f10bffb067a9d1bff4edadd81fa1405f234",
+      "sha256_md": "b37c55c2021bdb3f57edb7e03817749680d1318f0b9fa2b32b2d9e0482d9bd99",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1579,7 +1579,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2010/dec-47126-2010-id53987.md",
-      "sha256_md": "f74e483f98b7fc480bcb5edcad9f2d98a0740e6b214444d54047ee8326ea990c",
+      "sha256_md": "c5766429347644d3224ac4be29184ec222e8ba47c19489993ed5073596074f8d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1599,7 +1599,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2010/dec-47164-2010-id54100.md",
-      "sha256_md": "7f21e549feca8c8eed9c92388ee0212a640ee3090099d21c9718413eeddf6058",
+      "sha256_md": "69499b141ec7d6e61e537116ecf5871ca9fc0bac2fffff89e7b3a4c5bd550268",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1618,7 +1618,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2010/dec-47199-2010-id54128.md",
-      "sha256_md": "9a0afe89bb859ea801149659943a1037c1401640e18b471cb4a25921fdfd09a0",
+      "sha256_md": "a6fa10b0b17dae27fef54eec49e51bc799892cfd28e68e497780486519d9e8a9",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -1637,7 +1637,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2010/dec-47299-2010-id54395.md",
-      "sha256_md": "f2bc8e3630b29653af08ea249a5c968e59332990c25a40e08581c3e75b880299",
+      "sha256_md": "f4af3cb3ebe0a4e7237aa6214f00a1c288ee79e7d4668e99ad400ad1b8d90c12",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1660,7 +1660,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2010/dec-47381-2010-id54646.md",
-      "sha256_md": "5f6ee6e1f1ab45dc8eb035a96208dc316969f273f81c5f62cea930b0d86eafff",
+      "sha256_md": "4b7ba1bb25258a263d56760d9ece12148a0988a989ca8e978498397c8c67f73e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1681,7 +1681,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2010/dec-47403-2010-id54688.md",
-      "sha256_md": "6b167a6652c2adc6239eccc499aba372c6ee0b359fcd4fdcf3edc4f4a38b0892",
+      "sha256_md": "9cf7163095b8fa0ef12566616c24697c8b31e5c64186359d364ca7c538e70ca6",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -1703,7 +1703,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2010/dec-47411-2010-id54711.md",
-      "sha256_md": "00baa1570fc76d47b4736f3b8b86c9fa2140bb0a24799c6ea49407fcbf2ade1a",
+      "sha256_md": "846981efd913acc52532ea36175bac84e08e1deb5ca59f3a9eea508b98d4dc67",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1725,7 +1725,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2010/dec-47571-2010-id55358.md",
-      "sha256_md": "4d200ed77379db5a3ad139479eae90cb4c2364d0b38b936b56aeb86b24edfb18",
+      "sha256_md": "b73a7026978de6da9516e75eb79dab7c60602567b092f948366cab95b31d3b55",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1745,7 +1745,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2010/dec-47688-2010-id55529.md",
-      "sha256_md": "c52cda41bcbd87940fbeda3d124d00f13ce021420961cfa29ec5724ebc1a9eac",
+      "sha256_md": "982f9c4c64e16178068840a0432d283d480038d05a319f03d1e4257ac16a4b82",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1764,7 +1764,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48083-2011-id56217.md",
-      "sha256_md": "79bab8e170f012f01a9f8071ec17bf988e4de39fa8020bf36d965c4c4d8805bb",
+      "sha256_md": "65f4fd7177f710675f86ff305550ba0ac7a35e5ca9c703013afdab76eba5fffb",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1784,7 +1784,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48096-2011-id56234.md",
-      "sha256_md": "967a11471d86aa13b61d13d62d14a50a41b783af9a489f1d0cd5afa7f7b49353",
+      "sha256_md": "58f7b299337785da30768182864e37653325d78c5d4aa106bbf907ce700605bc",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1803,7 +1803,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48164-2011-id56371.md",
-      "sha256_md": "763b8a55458c15a14b687cb7adb8f824f66f15c1bf075b1b8d02a809d90cf245",
+      "sha256_md": "611c62a5d92053ab8c4e4d53d5caad3d256fc31f72638735ef3726896eb989dd",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1822,7 +1822,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48195-2011-id56417.md",
-      "sha256_md": "f14f39dfc721168f18ac6a40cc2b653c3be0575b91614fc47dc5118e5cca10af",
+      "sha256_md": "afb45fd6a4d8126bba514a617a33c2cab09b45fd34911aef7f4cd958b38b870a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1848,7 +1848,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48196-2011-id56418.md",
-      "sha256_md": "000ed7fd0c60f7f8570bb30ded40bd8aaf34f7db6624bac0bde9c51ca2a53592",
+      "sha256_md": "374e09aa9ca73818c08923f524f1c488568f93d684128092e9688662c5cd388f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1867,7 +1867,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48202-2011-id56438.md",
-      "sha256_md": "7cc17fa561f4aeee7b7df53cf183e0d83945b67cf78a9730f00e7e60acf9c148",
+      "sha256_md": "ba1ef0505fad01768318dc65750e549d2f97d66056f5bc13c9c1384a94940b70",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1886,7 +1886,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48203-2011-id56440.md",
-      "sha256_md": "26673fc476cddb32be7dc1e65a9d5fd63b34248c3c83e4d9b20f65d09e90e454",
+      "sha256_md": "e929e751a154a3f922d296f2063a41c6da8af0f8cfd651a0d8882a465511e88d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1907,7 +1907,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48246-2011-id56495.md",
-      "sha256_md": "9c4cac31eef6cda45bd2ad2890c45c66c530790c90cb91e7eab8d0f165148c41",
+      "sha256_md": "e30a58a8dfdc9b317641c29d3aa7523f4b69a524ea6d4cad1f22453948c93a05",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -1929,7 +1929,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48301-2011-id56566.md",
-      "sha256_md": "c39fd0addf8090d71bf537bbd44f37eef9bad6380e5da9c9b47b47aa300b2ee1",
+      "sha256_md": "cc97c61f6b3da677aa6bee32d5815176265fdd72b4e94af7e4e4823f36ca4388",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1948,7 +1948,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48302-2011-id56567.md",
-      "sha256_md": "1499948a751691ac03116f6a076eef5ba2d332cadc3bc7b1a44f35c3305e536b",
+      "sha256_md": "74fe1e117bb7220a20abc2932028eb971e4574be6321581932ebdf5ae88421e3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1967,7 +1967,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48427-2011-id56745.md",
-      "sha256_md": "4e5ecb3e656c3cca758debe06eb9fd3e3fb8be10d8f80a390c03f2e0b7101140",
+      "sha256_md": "3c61dd93f5a557dac3ca7b8f62f265dd2b4dd81412393ac982c96c9e7338be9d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -1987,7 +1987,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48452-2011-id56774.md",
-      "sha256_md": "ca990db7cc68f923f13bdd2fa7a007f7ea82777f81523815fff0da7330f763ec",
+      "sha256_md": "87e159d0ce6b6b82d53339c2ab84a6fc19389de9bfa4be379f1685d74c937844",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2006,7 +2006,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48471-2011-id56809.md",
-      "sha256_md": "20b9483932f3414eee3314f8eaa8cf77a24f7a2a2a775add26f931ed01a93add",
+      "sha256_md": "61ed7f271b78b2ea52ac70dc6e5549f6eeb8d8ea54e98976e22b2f932449999b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2025,7 +2025,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48472-2011-id56810.md",
-      "sha256_md": "865e203188d118dc7474ff28af8ecabb70d35cd5143ff691cac63f9d30537cfa",
+      "sha256_md": "ad31293ff09260c94f18ddcc348788b79876a9150d228ca4c4fa4e29a9faddce",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2044,7 +2044,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48473-2011-id56811.md",
-      "sha256_md": "6489993be2fdcf297ad9de76a8fe62ec235e251b5587e571bacbbb5b6506c7c7",
+      "sha256_md": "7d688ff4e15643f1881e09eb0f1ae01d6f07655695b69999572b5d591e6d9199",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2063,7 +2063,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48503-2011-id56850.md",
-      "sha256_md": "171b8fd2848301e5fe4418ba1c65cfccf1393bf10612e8a3de123ddbe73d5f3d",
+      "sha256_md": "030591aa58e16f7f71bb41bd99e7bfae656a355b1e062002f7a32bfc0c6e60ab",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2082,7 +2082,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48504-2011-id56851.md",
-      "sha256_md": "3ff1ece3f918a206373da434bfebe8ddc11852a1a208844b37b8575660b38047",
+      "sha256_md": "3517a2350a8f54c7fc980d5265b2134c468de3b9d52b6973bcaedc52cba73dcb",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2101,7 +2101,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48578-2011-id56937.md",
-      "sha256_md": "3c1bbb514045458b2815ff548218fd615d5dd801ea24ee79d136c35e8be41464",
+      "sha256_md": "38d66f59db7ddb9ce6f13890b6b13c7cb5bbc6c11744b39932684f067a41d143",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2120,7 +2120,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48579-2011-id56938.md",
-      "sha256_md": "03a8d91ff612a83e6b43a26642699a2191938faf19fb679cbcb5e31690c2a8b7",
+      "sha256_md": "c621998994662c09331217672fb25224a93fce5800a2be8a7bc8ca7cbf8084da",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2139,7 +2139,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48617-2011-id56988.md",
-      "sha256_md": "af2aa15ff9a012edc8d7f8817ac1458819096fccddb3fa45dd2f0c495bde80df",
+      "sha256_md": "fd53339c33b1dcc8257d7fe800c5c6725d4d50bd36af20ce58cf9420800a48e8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2158,7 +2158,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48697-2011-id57091.md",
-      "sha256_md": "dc312c8386f03ad1efba1e67ba5dedf41f42a74a974d862ab2d7fc2976054d31",
+      "sha256_md": "574c97cbca425db683bb40411fd81bef14aeb4a10831520b80fb944b7c0a684b",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -2186,7 +2186,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48727-2011-id57133.md",
-      "sha256_md": "d79dc0294dccf84a54e493b02c3987bc6ff51dcd4525223142e43052181e0991",
+      "sha256_md": "f5c13aca06ee7f3a2c29703b900e50d4773c23ef391fc2fd691f439f19956ee2",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2205,7 +2205,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2011/dec-48731-2011-id57142.md",
-      "sha256_md": "48d9a527a2740d2d3f0ade8c23cc8d2af00ed895a6b86909cab3323c62121eb5",
+      "sha256_md": "27e28c8fe298062ab749decb43dd9ea8392b4b90be95ad3ee9990a02e2caf1c1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2224,7 +2224,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2012/dec-48833-2012-id57336.md",
-      "sha256_md": "7d50744fce55a94d6e317d747ec6964db31d61f25ab0de595d6ec7d1f27a352e",
+      "sha256_md": "6f9db8c9d390a627d6fa917f63fe63f107a64b68d94e08a7e9d821f7d4d0a84a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2243,7 +2243,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2012/dec-48835-2012-id57338.md",
-      "sha256_md": "d25698f127e474042503dcff9262c7a64a35eec493eff2455a1859f48f208c1d",
+      "sha256_md": "b838684e891295e98717a5dfa27dcb88c92055ccb3a06ed1a99eaf8650821ca9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2262,7 +2262,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2012/dec-48836-2012-id57339.md",
-      "sha256_md": "563f5f94759c6245e833912c11f4770f431e0c11fb5ac9996b33f7c1fb5315b7",
+      "sha256_md": "bd6788fe9d26ea4ccd3ea0fe981dcf1074fc0efd7c41f0d4b0bac949e82f744b",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -2281,7 +2281,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2012/dec-48861-2012-id57370.md",
-      "sha256_md": "39a57ff304bbf8b4b8794b42493175e51d4ecb02d1c599415ad75565d4d21ae5",
+      "sha256_md": "ac24eb57ee4bc6619d3f06aa198da89669278ff5cbd0e36fc070f2d1f3e4c093",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2300,7 +2300,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2012/dec-49122-2012-id57735.md",
-      "sha256_md": "95579102fd563631db9d840e8ca037c44ea734f073f767939f3f9a03810a16e0",
+      "sha256_md": "dc5495230da63f3299c516b4d253121dbd4e7c4f92f77441d6cfe25a54744dcf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2320,7 +2320,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2012/dec-49248-2012-id57888.md",
-      "sha256_md": "62f2f2d669a9950cb6f32f231fbe45004cccdbb2845c9933c3f643c5b505656b",
+      "sha256_md": "bb37e2b9f4244945eb3d1a428b5903d635d50a4c55d8400311f3a1e698f9b992",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -2340,7 +2340,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2012/dec-49476-2012-id58200.md",
-      "sha256_md": "020780ece7f106d6eac0a404563e4abec94f2b01448740ccc04fa8397277c4c4",
+      "sha256_md": "93961977fdc874caf708baca851c9b2a843ae2b0b2b3989e4a8cd0b793a28e02",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2359,7 +2359,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2012/dec-49514-2012-id58252.md",
-      "sha256_md": "291b6cfc435cd11b1e5eccc7526e926e1a67f118f413c10f0ae33e272f9636de",
+      "sha256_md": "1598867b2992e269203d68a7014db056e9464063f7a8b5e0ecae72379635293e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2378,7 +2378,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2012/dec-49712-2012-id58479.md",
-      "sha256_md": "15641223da2da3e1a72f6b3628e3da587a5af79d7a410210c2028577c484c93d",
+      "sha256_md": "647871cece67ec0d07543a59d847b15400d4617043bc15460a028f8b5d775016",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -2399,7 +2399,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2012/dec-49773-2012-id58567.md",
-      "sha256_md": "06a9118f714f064506a4c0d0b5a3e8ff96455bfbf821dca14e63e26c3f21ad68",
+      "sha256_md": "c05affbb2f8ced75bf04d35093a29843a033bb8f2cd523caf0e5741ebfd430b8",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -2423,7 +2423,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2013/dec-50157-2013-id59098.md",
-      "sha256_md": "a60b707ac51422dc9e15586218457de09384f8e63017d5b3f0a84c57887190aa",
+      "sha256_md": "0000f7406b824ab54f9abeed0aae98bbbddf72ef510ab43a8827b324c7968e23",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2442,7 +2442,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2013/dec-50199-2013-id59149.md",
-      "sha256_md": "a3d92f66d938876ae8b443aa3984ca7f51c2e1cd8ec6cc3c50f7b0194fc9b364",
+      "sha256_md": "53198c75b8328222423d43fb21237c471603fdaa1e1d9721b11949e9d8afce30",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2462,7 +2462,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2013/dec-50280-2013-id59261.md",
-      "sha256_md": "674ee47237794294f3663abd3f2eb9353edcea2ac4cd88b1cf9c86760ceaae92",
+      "sha256_md": "dcacb4e0d8f160851b4ce8a2663affd3e043961c90bdc1b8abd310708a048e56",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2481,7 +2481,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2013/dec-50337-2013-id59337.md",
-      "sha256_md": "0cdd6c5579dd1328130df64151c0e99df0786b56f156aa15b0497c82ea663192",
+      "sha256_md": "1bd15192ad25ec0643d0fd5e0116ec267a91b923ce09ea83559e4fdf80564f70",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2500,7 +2500,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2013/dec-50359-2013-id59360.md",
-      "sha256_md": "a771d31a99d136f700c096898ea375a219930e459da5c70d7c2e9e5a61b34974",
+      "sha256_md": "4f52005fb7b55e1250c8e3da9a998713ea10c9a182cb04fca1729c241d4cce8a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2519,7 +2519,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2013/dec-50382-2013-id59388.md",
-      "sha256_md": "334c080130d7b18486945789e2f06cff75cbdbb7de792937f3741ec1b9c321ed",
+      "sha256_md": "3ecf697e9dbe736bc1cc5ce30f96c7a0667a43e6312adad7add24ef4bac2426c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2538,7 +2538,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2013/dec-50477-2013-id59509.md",
-      "sha256_md": "c7e33eb3a1de1a3ffeac58a42b319250827bc7b68cc13b48db6634a6ceb6626c",
+      "sha256_md": "b5eb4094ff2be70830b3b2a8a6c282b2b8a0f22c6b57e4344c2d67f2a2a3fb6a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2562,7 +2562,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2013/dec-50515-2013-id59576.md",
-      "sha256_md": "7b6bd7fbec603bfdaae6c1543f641970f72c4a8c6b7e0fe52b9cfb70256a5d7d",
+      "sha256_md": "62e7bd9f0d3795bf07abeeb841c027c892d2cc3b8558bf37d6c649cbc1437973",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2581,7 +2581,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2013/dec-50662-2013-id59767.md",
-      "sha256_md": "93605ad636258f1c1afe8dcd7755231abca5e7d73dc63b1a1877f7a721e6bae4",
+      "sha256_md": "3539bc7430aef361fbacc875b5b908565790e28cbe111682a1503c6022373135",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2600,7 +2600,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2013/dec-50891-2013-id60082.md",
-      "sha256_md": "a027edae9976f5f6683325c7a117e2df07e6bdb09550409709ebacaaa7bb5ab6",
+      "sha256_md": "56c587b433e3b12cb500884eca400cc7c2e96454bc5ec114162c3c778a4b2a61",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -2627,7 +2627,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-51124-2014-id60423.md",
-      "sha256_md": "f1f14e081a57cb642c8941e3c5d571d6bf9bf66016f9252902d3f7fa8f82a69b",
+      "sha256_md": "7df71e305453a6e4cc69feef7a049771716758dba04316822458c2fa512e4f60",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2659,7 +2659,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-51142-2014-id60468.md",
-      "sha256_md": "074bbd9f202f7e106718e7a49275ef117b22f040135a4698873ee4e6cb1d6eb0",
+      "sha256_md": "5f9250a2a400119e7ce68896d5b8174004986ccce0b7d348205750d19349c0ca",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -2678,7 +2678,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-51263-2014-id60616.md",
-      "sha256_md": "a01de063ffd9b7fbc4c2dab155ba43e1422cbbd096ea57038b050125bc710758",
+      "sha256_md": "cf3dd96a90fdba3d48239cd36f1a6a0a07b7b771d8c84cee61900fae7fcaaad1",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -2715,7 +2715,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-51328-2014-id60689.md",
-      "sha256_md": "7fbf4154ba64de1ef9ea58d54ae572b56f1b932d130eaba6ef5ba83a2af3c51f",
+      "sha256_md": "0f033a910780eadeb44387a15cbf0d999e9d18feea93e4a3aec250e0b85967ed",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2734,7 +2734,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-51352-2014-id60727.md",
-      "sha256_md": "236204b107d144c64b29389930c2e3f94bb672bcc498c6dbf979eb8c7670bdb6",
+      "sha256_md": "2c791e35a9019cf8a1974a2f600730d3c0bd284614aad4a7f02cbd466188b370",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2753,7 +2753,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-51367-2014-id60775.md",
-      "sha256_md": "43c043634b871baf938cd368a62b4cd6f84756091451e0d23825b3be7cebbe28",
+      "sha256_md": "a0a86ed7c290821fb3ccd0d09e11ed3e4508f2f6e62d1aab458a06b63c279eee",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2772,7 +2772,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-51368-2014-id60776.md",
-      "sha256_md": "5cde5cc7f8f504f945839726b8537c6257cf9d04ebd20f295e6db1350342f9f3",
+      "sha256_md": "b0f85823bb331a018bb20e46976dc8fc7a3c4ab5c0a61e365cd76f7dafcc2683",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2791,7 +2791,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-51369-2014-id60777.md",
-      "sha256_md": "f440295d84edbb418e6794fc90fb1df941c9f8578cd65b05dd603d46ee425707",
+      "sha256_md": "5d0a40d6e6105da6cee789a04238f6a38c79d4471a73421bce28345d48ac2ff4",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2810,7 +2810,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-51511-2014-id60944.md",
-      "sha256_md": "86d1caace44aa960d022b451ca0c4a550c23ea24d68af74a8676c0c60a8d305a",
+      "sha256_md": "cf4aae90ef2b42aed34b015cc077ec7cf893c9ab43b8c02f24ebaa0759e0c75a",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -2829,7 +2829,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-51829-2014-id61356.md",
-      "sha256_md": "5da3079aa195d78fa3f4f461902a9ae23821836c541a65b028c5e6012e7b173a",
+      "sha256_md": "9f402024ff0e238148ea3fac1d39c93fd81f7e98356c12a05d6c8064be091e48",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2848,7 +2848,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-51975-2014-id61524.md",
-      "sha256_md": "360b66bdbfa1be5e80a4b19a49e6cfe10ec0825cc3653ab8e0eb2a6901919a00",
+      "sha256_md": "094a1d17534f3d97517335b6d360980fdc4794a735fbc2cbb4de482ec083184e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2867,7 +2867,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-51999-2014-id61546.md",
-      "sha256_md": "b8779d3415b64e8fe94927557d1ca1cc210d3f11f9b6079737bb4a0589f1483a",
+      "sha256_md": "6c8c186a93fb9f7261bbb23e1373ae414724fb48f45fd43306e30d659989d1b5",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2886,7 +2886,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-52070-2014-id61622.md",
-      "sha256_md": "6eed1b36c61b0cbeb3ff44f76a7c6f2bba33261412f348037836ab073a6619f8",
+      "sha256_md": "01d9127a73a8832b78c88b656eadda2b63c22976e9011fc19325ed8cd429caa3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2905,7 +2905,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2014/dec-52182-2014-id61799.md",
-      "sha256_md": "f2da7726677bd8633aeb6d493cd814396a5469e7f99641e2aac29bc3535b1120",
+      "sha256_md": "49018a1245cf0b0d0f82ac343f9bac8b2efd1fbf2aea2b836223d9fccaea7731",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2933,7 +2933,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2015/dec-52285-2015-id61950.md",
-      "sha256_md": "8fc0f3447e32e82a41df9c03ddb183fb0c105c2357b266dff6213d47a634bbc3",
+      "sha256_md": "157512ca00506091e534f9a488b984577eeb95302a8140db7fa262820c0f615d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2952,7 +2952,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2015/dec-52560-2015-id62346.md",
-      "sha256_md": "83ef232e1fb5d669c4aedff2a138722265d3753a3213c00b3ec2c3479056599c",
+      "sha256_md": "47a680f44b11266858436c4248e1018abded96f3fd570b36e10840cb19f6602d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2971,7 +2971,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2015/dec-52567-2015-id62354.md",
-      "sha256_md": "6c576f81152dced4d45b45c7106a8703de119105fee4fece8ca87cc02421ca90",
+      "sha256_md": "a11e8c87f52d232148e1ef637ed768049fb115438bbb77d4459f5352d6a4ff05",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -2990,7 +2990,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2015/dec-52596-2015-id62397.md",
-      "sha256_md": "f6821a9a585574e83983a4ddb1fbbe79206c80112b1196bf8b3032a35f78d227",
+      "sha256_md": "0c74c3e66e4f6b81cf4ff74e059abcd6e5eb9ae87928bf71c55df6e8a5f9729d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3009,7 +3009,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2015/dec-52731-2015-id62573.md",
-      "sha256_md": "87cdc81d9bad723a309114893baa1d4456de63018b29842f84d7e60201ed7d69",
+      "sha256_md": "2ec1bead45b9b6e291949a76f7320df7bdf240881272fb32e8386870a99b5609",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3028,7 +3028,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2015/dec-52733-2015-id62575.md",
-      "sha256_md": "72157bce596a5d3fb098f942e5639336f760484f6e25252f3b0433d192b0d47f",
+      "sha256_md": "bf39272f8465dd45228604bc637e6dfcad31328234a346902caae034d6d164ee",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3055,7 +3055,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2015/dec-52823-2015-id62709.md",
-      "sha256_md": "712b90ec322b78153ea27885bf526679dfe31a756a420c594da5c040e9979201",
+      "sha256_md": "3179f5c6bb50274aa456fdda1791187d9b6fafa4575ff5cebbdd973f604ea46a",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -3075,7 +3075,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2016/dec-52991-2016-id63015.md",
-      "sha256_md": "9572727271ab793d421e6d55760eab88a709c740218e5acd39d1f88d67045e31",
+      "sha256_md": "3c8ce2e209e5af2bc32cc2e12738b433ae97dcf6d7fb01dfbeb635bbfe04420b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3094,7 +3094,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2016/dec-53167-2016-id63286.md",
-      "sha256_md": "d203544d6d824e9163ee9a19f664a4c68a9af359b80975eb5564327ba3d4d44e",
+      "sha256_md": "d3907f6a9bc98098df4cc501edea6cb9d20ccc5f4d5610ca674a310bfb6c6369",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -3114,7 +3114,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2016/dec-53204-2016-id63338.md",
-      "sha256_md": "98cb507d52545518a12feb1087573e11dc3340991a0d0ff85ca65de9e8df3622",
+      "sha256_md": "01d66db35193dbb474b1cef45e3d5f6d2c76a34e849e738bef2e73381b537c65",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3133,7 +3133,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2016/dec-53305-2016-id63490.md",
-      "sha256_md": "8561dba03ded9efc669afdefc3e82aa0a7444a337b8c2faa101c4313f70b73ab",
+      "sha256_md": "8251fc68818b4f412ec4c3017bee18b4e8cb036a4e10798829451fce086ba15b",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -3152,7 +3152,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2016/dec-53333-2016-id63542.md",
-      "sha256_md": "55db73987d6e6a14d86d6f1c49b13228b3d698b9211385a3dd4225c641c59292",
+      "sha256_md": "5555f18122cae8cf02e7c7b737df5451404347f96f9136fafaa7c1a14800bdb4",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3171,7 +3171,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2017/dec-53394-2017-id63653.md",
-      "sha256_md": "a62f895a74371de5cf472d8b0434498ad356dbdd5aadb83567f598497c9a877e",
+      "sha256_md": "b7498171faf594b38643d562ba5c340647780ff43fe5feeb13676a7ae6f5bf9e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3191,7 +3191,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2017/dec-53428-2017-id63701.md",
-      "sha256_md": "cf2cbb6776a414faf0e9ce8a46bb21ad24c90a8ec53533e6305a268fe427bf12",
+      "sha256_md": "837213c65838b384bc603ae3d2bd57ccef4e84be8076c36ba0b027f6e2286cd8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3210,7 +3210,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2017/dec-53808-2017-id64220.md",
-      "sha256_md": "db11c11ce52e3b3ab3c6d61bcd074e93f39fec7ac4defeb96c0549235678b061",
+      "sha256_md": "b3c8be16b45ec6d1f037be3fc1560509eaae82ae3ae878702aa16d6aa551a375",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3229,7 +3229,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2017/dec-53828-2017-id64256.md",
-      "sha256_md": "e031df9e8a33efb136d9893f0ec89c3d920e3268437ed55da09302f8154039ec",
+      "sha256_md": "2d06d8d1af182ab446555069a8d36bb176ab4efa15345b515838271aa762aed5",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3248,7 +3248,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2018/dec-53890-2018-id64425.md",
-      "sha256_md": "eb3fdaadcfd646189586ad0e5a04dbd269fc8f66b99605a6132fb6f2f92eb6b2",
+      "sha256_md": "7309a4bbff60e61e4b2ed39dac764ce5bcbc1a37fb340416180d9f8732b4ccd3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3271,7 +3271,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2018/dec-53943-2018-id64481.md",
-      "sha256_md": "18d92f685ca701a4c763077f5ba04c117897eab09d10ed4aafecd905e4702e32",
+      "sha256_md": "84f6d474ac77de10d4b03b2ad099127158a2a154c3d48df15bab126882fb7666",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3290,7 +3290,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2018/dec-53970-2018-id64509.md",
-      "sha256_md": "fd5a0efce02c97933352c4e80c8cb72471a3272734bbbf8808fa51eaa756ead7",
+      "sha256_md": "55d3d17486887ddaeb4c8d64b3a399cc8cdd45686d677976ba3f0e1ccf7031dc",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -3328,7 +3328,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2018/dec-54122-2018-id64737.md",
-      "sha256_md": "4e103518decc9833fc82d2e9a1f1ce3d2c1dd23818da9d249a764e3ba2f0fa22",
+      "sha256_md": "0f7cbabe7de3de7f6bb85e236d2ba6b2425ee48e7f9ff397e66222b41171129c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3347,7 +3347,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2018/dec-54247-2018-id64922.md",
-      "sha256_md": "3bc6db2674fd363838a7f3bfe711bab9b4d78dbc42af10aa4b6fd51e4f1aafcb",
+      "sha256_md": "d17b497f6ff008999e5c299b485c947e327adb8d6221a08db01b6d04a04241ac",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3366,7 +3366,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2018/dec-54256-2018-id64932.md",
-      "sha256_md": "70e4cd930b862791b9b9087924188f68d02d731d1f4f46a0e47e2ba17ba1c1ca",
+      "sha256_md": "bc54b5ee38095b15779e8feb1c154d6e40a2553c55622e2924785db3ecf449bb",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -3391,7 +3391,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2018/dec-54306-2018-id64990.md",
-      "sha256_md": "acc6e0a859c27e0d15c8b8ac21b3a9377e835cd3b5faa68c4bd49df5c21e275a",
+      "sha256_md": "fe6a81c27516b13d08fb2ca14e359b7b36bf1d40c650b620fa0769764437591f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3410,7 +3410,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2018/dec-54425-2018-id65136.md",
-      "sha256_md": "84e97b0e6e8f3542679b43fb5b0178baef629caf686d27a7d647277818431085",
+      "sha256_md": "f8a90ede7f88961263b816bf43e27c6178a9a6ff3996d03ee4e680fd8ea5c423",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3431,7 +3431,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2019/dec-54508-2019-id65278.md",
-      "sha256_md": "5ffc662a683121b6ad9729565b181a2a40367823ae2d09478897ced10f950745",
+      "sha256_md": "46ab281cfd37a0e8f951cab7114466972b1307f3c16534ebf2c9ad04abd3f3fa",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -3469,7 +3469,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2019/dec-54509-2019-id65279.md",
-      "sha256_md": "b9ce2a484e9237e3f9ee9a38e36278d54d7fb021b1f50ae1098e37a1fd3d4c12",
+      "sha256_md": "5c9872386f3eafbecdcd48de51a5f8c671ce191db04af664774665630b8e2e9c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3488,7 +3488,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2019/dec-54560-2019-id65343.md",
-      "sha256_md": "776675d60e48f5484e07b3b08708f58e1f6015ae8bf1b0b55623fa7e148a2fc7",
+      "sha256_md": "bddf19c87602f663836e3d75c5a6670d1a2dbfd9dab027065d1efdd20ab9b51d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3512,7 +3512,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2019/dec-54561-2019-id65344.md",
-      "sha256_md": "f74cd35736bf0325aa9e018e799832d7c3eeedfc997004387ac57959838dd235",
+      "sha256_md": "293e955156ab92f08da8c25d1f4da6b835a120de7e964e8e89b4245b65dde20c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3531,7 +3531,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2019/dec-54562-2019-id65345.md",
-      "sha256_md": "08a192c499335dbb9725df02684708cf03ee2028dbb25b352b2d72b8c0bf8e12",
+      "sha256_md": "bf009de80c0a0ff402e138e6691935c949d3ffcfff11f645e2a968b431ce0727",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3550,7 +3550,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2019/dec-54595-2019-id65387.md",
-      "sha256_md": "a1d9d8fb049ed593c2f4d4bc9169a6ccd7c9b3ae84a19140ff19c5f53d14a0f1",
+      "sha256_md": "9defe2c8f9044f430009ddbe51c59a6e756f0461ef3fbfa018502fd29410e217",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3569,7 +3569,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2019/dec-54632-2019-id65435.md",
-      "sha256_md": "87db39c553b05617308e5627fe37d0f8b9748bffe18c9f7161dad392f2875098",
+      "sha256_md": "2f871c9257bc5df3a3f7650ed2f0823841253dc18df26485b2df456a16fafda7",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3589,7 +3589,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2019/dec-54768-2019-id65607.md",
-      "sha256_md": "9209ee94f4892f5c671b903797793638aa493eeadd571e7e41ffb7a9ba5fe8a7",
+      "sha256_md": "50ff57900f074464263ea982aaa83b809957be14a485d9031a881fbc96176007",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -3613,7 +3613,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2019/dec-54774-2019-id65614.md",
-      "sha256_md": "7c9174220e4a71b7c0fc0813ce2714c67b8c6042cfd391758d1de01031398c3a",
+      "sha256_md": "b01949f986b752891a4c896a2f21c3bd39c33b421539103f33e4158ba10d1245",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3633,7 +3633,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2019/dec-54961-2019-id65963.md",
-      "sha256_md": "e9b7e66c41ee8521dee3ce933255d231676a7322a2aef01a196685f7d8713563",
+      "sha256_md": "232ff4ac2f3cfe67eda673f3b8d27eca8553961c7cafb5653a51483e85ab7304",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3652,7 +3652,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2020/dec-55087-2020-id66122.md",
-      "sha256_md": "85315ac373d6c2f14b3f1b4896ec25cf890108e09889c4e4f04bf8610949d1d0",
+      "sha256_md": "971ad55188340a274071fda2aab5d049602ce63cf084030078530301dfeb4024",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3672,7 +3672,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2020/dec-55092-2020-id66127.md",
-      "sha256_md": "d721bf5ebfe9478517ec891feaf0cd493228722732ea1309ad38793f270c6d50",
+      "sha256_md": "28d5b4dcb65ee3f0fcc6b9c9d659823b1c7492448a8859b88531271be193a6a1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3691,7 +3691,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2020/dec-55241-2020-id66394.md",
-      "sha256_md": "2082c34a9dc2ddcee2928ae0992602d81637728574a9ea7a794ce4577a6c1c26",
+      "sha256_md": "ccd6328658eacf92a371c50f2d5fc14267733d77be7c7ab7d428e121c350d807",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3746,7 +3746,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2020/dec-55337-2020-id66666.md",
-      "sha256_md": "5db356a1f1b7c6bcd24218d1ee262b01bd0ede1b8f561c3cb3958b690a62c50a",
+      "sha256_md": "718150d2e78e28f759e38ffb0c2ae220c21e1c3d3ea30f17cd03e679ceac03e6",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3765,7 +3765,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2020/dec-55338-2020-id66667.md",
-      "sha256_md": "e70ad727fb5eaa4ca939ffdb5c4191355d7cdea40d59aacfb3e1510eed3f2ff0",
+      "sha256_md": "a06356c280944b7fb283282f9a3de908d61459d37a06f6f0846e68b54df68811",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3784,7 +3784,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2020/dec-55339-2020-id66668.md",
-      "sha256_md": "48bd52e9476bc388527a8998ce4f8c4751aeba21c0eaf17fba36401c7cce7ed0",
+      "sha256_md": "e43c19436823b11359f68268be48e9d06ecf164a18f555dc3ef2c1d8f1c078bf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3803,7 +3803,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2020/dec-55353-2020-id66841.md",
-      "sha256_md": "837e603bf06205ef6c13cbbe200ae463a4c2233ab1bd2e1a0e4c0ab27833b93f",
+      "sha256_md": "6b5c712b1c6215c1234004282a4122e1deae6a7615fc027e72c08f439392e6bd",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3822,7 +3822,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2020/dec-55367-2020-id66923.md",
-      "sha256_md": "248013a6b7d5fe7baa00c66f70e8a8402f0d5ae203238e28098d3ab547c99c59",
+      "sha256_md": "82ae767b4d9558c0201d9c35ade6d509450e8882321d27d9106f2ef4a29023df",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3841,7 +3841,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2020/dec-55500-2020-id69403.md",
-      "sha256_md": "4c6e54831b251207c7c79996a019f6704ffe66756997b195944b008eab608f05",
+      "sha256_md": "94890ff347c4f0f20a7e6d058fa019037f34902f2b84b3b2ac40b309d4177087",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3860,7 +3860,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2026/dec-59022-2026-id77479.md",
-      "sha256_md": "fe064736f600231236a9b343834a6a7d3f5fc05b23c632857cca854c602c4295",
+      "sha256_md": "ff1874d1bba895a41efa06d1425ec586c1a75520eedc7c89d200b58fcfefe69c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3879,7 +3879,7 @@
     },
     {
       "path": "estaduais/RS/decretos/2026/dec-59090-2026-id77566.md",
-      "sha256_md": "0c2c16e17b7112b201e9bdc7440297d29ec3108977485506484657d89e1c8040",
+      "sha256_md": "b33f08b546b027c925f5d1b912aef714eebc02016b819ab55251742a78ce770e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -3898,7 +3898,7 @@
     },
     {
       "path": "estaduais/RS/leis-ordinarias/2026/lei-16569-2026-id77584.md",
-      "sha256_md": "b7c669362fb358b3374b5d981b961b45a8f39e6ae12c664bcfa80861e2bf05c4",
+      "sha256_md": "c4efed9a8d776e5b4114aca1194c3ae28e073c60a2b0bee94b7d40947ca57988",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -3917,7 +3917,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2002/res-mesa-460-2002-id1043.md",
-      "sha256_md": "9af1d1bbf4a13e55f21165fd4a8ac135f9f6c27e873be064264f0a264e5a79ad",
+      "sha256_md": "16ae2b8dacc2032408c341a80c4a4855664f1161c089eec5199d393e2dc444c5",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -3938,7 +3938,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2002/res-mesa-463-2002-id1097.md",
-      "sha256_md": "b32a6e1d1bcd3bf792bc3ba3ae78f973dcea7c01029134fae9fb84c0999a237a",
+      "sha256_md": "023fdf326f4243c687cdd2d80772af2df0c8927d752c88dd302f6b258379d539",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -3958,7 +3958,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2006/res-2971-2006-id50102.md",
-      "sha256_md": "bfaeafff6d1c9f6da114efc0ab8ec0655967317f495bcc867e970a74a26de02c",
+      "sha256_md": "1abff7273e154a3741dedf441cb20059fb4126d26850da479583b85049642d31",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -3996,7 +3996,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2007/res-mesa-799-2007-id51228.md",
-      "sha256_md": "d72b81ae8d2b3a2909d7af0ef18c50810a69b807bb61f5b8757ade7ec6f2c040",
+      "sha256_md": "aafe97d10a8f06b75bdbc21ccbd7dfc3f103f7d5c56a5946ae7280a11ed26ce4",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -4020,7 +4020,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2008/res-mesa-864-2008-id52021.md",
-      "sha256_md": "510bc4ad3b547c5970b202559804593ccf37113c379c648216f322dca456f426",
+      "sha256_md": "d9812835f38b0b0518cee052173a482e81935a5cc7ff6cb33339516d0bca8934",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -4050,7 +4050,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2009/res-mesa-937-2009-id53099.md",
-      "sha256_md": "9afb39ede2fba62aa098d494a672d8b956a137c7f8609ce57f34ece5b3a92aad",
+      "sha256_md": "aee3f6eaafce986d57a160f1cb9d12686c79cecdc25710026f5c404a3eff0622",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -4069,7 +4069,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2011/res-mesa-1036-2011-id56131.md",
-      "sha256_md": "682f479615ab5cb3e8cfbf43c9e0cd8e335f66d14297875bda6f18912e7aa60d",
+      "sha256_md": "348f529f4714d8b2031c9aa564c24eabde05e881704c50bbbd392656117b3549",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -4090,7 +4090,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2011/res-mesa-1037-2011-id56132.md",
-      "sha256_md": "854d762006b8c0f7ac0256dd88c22aba3585bad8c4c75460aa8fd489f43279ee",
+      "sha256_md": "0b1bdfbb4894af358ee8c400a0247925f8747414358ecba106a52ecdb9dcf4d8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -4110,7 +4110,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2011/res-mesa-1069-2011-id56706.md",
-      "sha256_md": "1ce58f11a53dd0032d6316e9189a15152b399e707ccfbd7ff7822ef99cbc265f",
+      "sha256_md": "1353869720c7ec98b0647a5f18ec3c40ec353d52821c029ca0e5c6927236f81f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -4129,7 +4129,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2011/res-mesa-1075-2011-id56927.md",
-      "sha256_md": "85f75e5bf124a87e172019072fa5c06ad62a0339bb9a7b57b07d4402650eaefd",
+      "sha256_md": "b6ff841d006e25ec4acb48cc3d3d9ced854a3d65027759275870323412786bf7",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -4149,7 +4149,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2012/res-mesa-1100-2012-id57462.md",
-      "sha256_md": "eb68ec0bd977701348eff81db60af101010208229dd5024e2a0891d59017d0d4",
+      "sha256_md": "5484b7baff46e9d08d0cf43fee92b8426e741511045d982f6262bf81b6f7e0cf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -4169,7 +4169,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2012/res-mesa-1101-2012-id57463.md",
-      "sha256_md": "10eb54eb292d26b7e131a424f87fab16f2b97eb87354dd0fb7edd451fcb7b903",
+      "sha256_md": "1f1750eb664659972e4d380ec756e9761f0cf9e935e8c6f0996775838ee4ff7f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -4189,7 +4189,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2012/res-mesa-1127-2012-id58494.md",
-      "sha256_md": "e59154ea1da7912648c00d8959c4fa0d1575bfb1a5c692f0f2a0783454bb6b64",
+      "sha256_md": "5255046fe67739b1246879fe83536352ac66783d14c70cafe60c1576d9d3bb4c",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -4208,7 +4208,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2013/res-mesa-1167-2013-id59194.md",
-      "sha256_md": "9b05e5f4fccfd8b4611d7df1e974bc28256099752449648b4d979e78c53be635",
+      "sha256_md": "a9926a5346ba0e50050459e2bdb18faab8d71863be6712244caa61754e2a4be0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -4228,7 +4228,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2016/res-mesa-1428-2016-id63393.md",
-      "sha256_md": "11ab1092188c6fa155fe8937ac27114517ffb4287943833c686f8f91f8bfadcd",
+      "sha256_md": "dbbb837cb7d58848885da9557de2a763e61a6858e5f657c527f6dddb85094dfe",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -4248,7 +4248,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2018/res-mesa-1545-2018-id64598.md",
-      "sha256_md": "17a8fb8bc0eaae80d4a6f7d2f134d91619cd0e750555598c01a300ddf1cc79e9",
+      "sha256_md": "055db1fac65f16df30d8a753d345abbf68e199a221f99ad79931e84bc8c8c042",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -4267,7 +4267,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2018/res-mesa-1546-2018-id64599.md",
-      "sha256_md": "8a11f40616047f9fb81f0e10c482aee31720477f30032c75afc63192b1f1e303",
+      "sha256_md": "0563d7ba7f4aa78a6d74be5844e7e4a60ac752481984990679476cfe34f2044d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -4287,7 +4287,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2019/res-mesa-1604-2019-id65350.md",
-      "sha256_md": "15a673ad2ace41b5505159c9b25fc35b00340de48997c658abcb9f587eb7b8fd",
+      "sha256_md": "aeb1c50ae0cdbdf4f1b303a3a6474c9c84c34d3da8f0e8c831529d7f36cd15a3",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF da fonte traz página só em imagem, sem texto: o arquivo tem as demais páginas e falta a transcrição dessa.",
       "evidencia": {
@@ -4309,7 +4309,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2021/res-3222-2021-id71938.md",
-      "sha256_md": "07fec8586463d40c87df994dca4660a33b704a25dcea1c7947c7841549c73487",
+      "sha256_md": "81bdb0f53cad98e9be40251cb6626bb8ae53cc44a66874e2c9b7e1a4ed56b5ad",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {
@@ -4329,7 +4329,7 @@
     },
     {
       "path": "estaduais/RS/resolucoes/2025/res-mesa-2033-2025-id76557.md",
-      "sha256_md": "1b19d0891f43a9441d41eed1eae83304f6875f1efc7c8d426404b4bf0cd0eb6b",
+      "sha256_md": "1627ecdc3e1f62a247497033069499518e2d175e2d28a722c0dd41586243cb9b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A fonte traz, no corpo do ato, imagem (figura, fórmula, mapa ou marca) que não é transcrita: exige conferência no original.",
       "evidencia": {

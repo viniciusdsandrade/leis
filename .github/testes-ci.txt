@@ -24,6 +24,7 @@ test_baixar_uberlandia.py
 test_abrir_no_navegador.py
 test_baseline_municipal_head_20261027.py
 test_bibjuri_campinas.py
+test_bloco_do_pdf.py
 test_capitais_https.py
 test_carimbo_campinas.py
 test_catalogo_site.py
