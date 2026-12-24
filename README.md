@@ -34,16 +34,16 @@ estado, município e órgão, e os anos sem nenhuma norma.
 
 ## O acervo
 
-Em 24/12/2026 eram **1.676.655 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 24/12/2026 eram **1.677.940 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 546.106 | 91,9% |
+| 1 | Legislação federal e leis estaduais | 547.391 | 92,1% |
 | 2 | Infralegal e jurisprudência | 934.191 | 39,9% |
 | 3 | Direito municipal | 196.358 | 1,8% |
-| | **Total** | **1.676.655** | |
+| | **Total** | **1.677.940** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -262,7 +262,7 @@ dia, não mostrava mudança nenhuma.
 | AC, AL, AM, PB, PI, RO, RR, TO | SAPL das Assembleias (API REST); no AC, também o LEGIS (`legis.ac.gov.br`), única fonte de 2010 em diante e dos decretos; ele traz a redação revogada tachada e a situação de cada norma, e o anexo que só existe em PDF vem transcrito no fim do ato quando a transcrição é fiel; no TO, até 2019, o portal da Assembleia (`www.al.to.leg.br`) | PDF anexado, com OCR quando escaneado. Na PB, 11.259 normas têm só o texto que o escâner reconheceu, e agora dizem isso no começo; as 1.646 mais estragadas foram lidas de novo da imagem; em RR são 2.814, com 997 relidas |
 | AP | e-Legis da Assembleia | HTML do texto integral (em 1.118 atos, o do projeto ou da redação final, único que a fonte traz, como diz `versao_texto`); Constituição consolidada em PDF |
 | BA | Portal de Legislação (Casa Civil) | HTML |
-| CE | BELT (Banco Eletrônico de Leis Temáticas); as leis que ele não lista, anteriores a 1968 ou avulsas, no sítio antigo da Assembleia (`www2.al.ce.gov.br/legislativo`) | HTML; PDF em duas leis cuja página não traz o texto |
+| CE | BELT (Banco Eletrônico de Leis Temáticas); as leis que ele não lista, de 1959 a 1968 ou avulsas, no sítio antigo da Assembleia (`www2.al.ce.gov.br/legislativo`) | HTML; PDF em duas leis cuja página não traz o texto |
 | DF | SINJ-DF | texto compilado |
 | ES, SE | sistema de legislação das Assembleias | HTML, compilado quando disponível; no ES, com a redação revogada tachada, e PDF ou Word quando o ato só existe assim (quase todos de 2018 em diante) |
 | GO | Legisla Goiás (Casa Civil) | HTML |

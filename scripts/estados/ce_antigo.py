@@ -13,7 +13,8 @@ de leis de 1967 e 1968, ficam em `sitio-antigo/imagens`, e `_imagens.json` lista
     python3 -I scripts/estados/ce_antigo.py            # e confere
     python3 -I scripts/estados/ce_antigo.py --gravar   # e grava as leis
 
-Com `--desde N`, a leitura das leis ordinárias para no número N, e o que está abaixo dele fica para outra vez.
+As leis ordinárias do sítio começam na 4.479, de 1959: de 82 números de 1947 a 1957, pedidos nas pastas dos anos certos, ele não tem nenhum.
+Com `--desde N`, a leitura para no número N, e o que está abaixo dele fica para outra vez.
 """
 import bisect
 import collections
@@ -33,6 +34,7 @@ from robots_txt import RedeConformeRobots  # noqa: E402
 
 B = "https://www2.al.ce.gov.br/legislativo/"
 PAGINAS = os.path.join(RAIZ_ESTADUAIS, ce.UF, "_fonte", "sitio-antigo")
+PRIMEIRA = 4479  # a lei ordinária mais antiga que o sítio tem
 ESPECIES = {"lc": ("leis-complementares", "Lei Complementar"), "lei": ("leis-ordinarias", "Lei Ordinária")}
 # o que a página põe antes da epígrafe: a ligação "VOLTAR" e o aviso da Casa, às vezes dentro do tachado
 ALTO = re.compile(r"\A(?:~~)?\**(?:VOLTAR|O texto desta Lei não substitui o publicado no Diário Oficial\.?)\**(?:~~)?\s*")
@@ -40,7 +42,9 @@ EPIGRAFE = re.compile(r"(?m)^(?:~~)?\**(LEI\b[^\n]*?|Lei N\.?[°º][^\n]*?)\**(?
 NAO_EXISTE = re.compile(r"N[ÃÄA]O EXISTE LEI COM ESTE N[ÚU]MERO", re.I)
 # a epígrafe da página erra o número; o endereço, a data e as leis vizinhas dão o certo
 NUMERO_CONFERIDO = {"lei-11422": "12422", "lei-16826": "18826", "lei-8693": "8093", "lei-8470": "8476", "lei-8233": "8133", "lei-7807": "7805",
-                    "lei-7742": "7737", "lei-7712": "7663"}
+                    "lei-7742": "7737", "lei-7712": "7663",
+                    "lei-6731": "6404", "lei-6730": "6719", "lei-6718": "6721", "lei-6635": "6636", "lei-5735": "5738", "lei-5591": "5691",
+                    "lei-5590": "5690", "lei-5502": "5002", "lei-5501": "5001"}
 # "Art. 2 °": o espaço que o Word deixou antes do sinal, dentro ou fora da marcação
 ORDINAL_SOLTO = re.compile(r"(?<=\d)((?:<[^>]*>)*)(?:\s|&nbsp;|&#160;)+((?:<[^>]*>)*)(?=[°º](?!\s?[CF]\b))")
 rede = RedeConformeRobots(rps=1, headers={"User-Agent": ce.AGENTE})
@@ -210,7 +214,7 @@ def publicadas_de(pasta):
 
 def main():
     conta, lidas = collections.Counter(), []
-    desde = int(sys.argv[sys.argv.index("--desde") + 1]) if "--desde" in sys.argv else 1
+    desde = int(sys.argv[sys.argv.index("--desde") + 1]) if "--desde" in sys.argv else PRIMEIRA
     for especie, (pasta, _) in ESPECIES.items():
         publicadas = {n: int(data[:4]) for n, data in datas(pasta).items()}
         conhecidas = dict(publicadas)

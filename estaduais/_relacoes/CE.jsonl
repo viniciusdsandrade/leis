@@ -387,6 +387,23 @@
 {"norma":"CE/leis-complementares/2026/lc-390-2026-id11660","altera":{"CE/leis-complementares/1999/lc-13-1999-id6339":["Art. 5, § 6","Art. 6","Art. 7-A, Parágrafo Único","Art. 16-C"],"CE/leis-complementares/2021/lc-249-2021-id8128":["Art. 8"]},"revoga":{"CE/leis-complementares/1999/lc-13-1999-id6339":["Art. 16, § 6"]}}
 {"norma":"CE/leis-complementares/2026/lc-392-2026-id11704","altera":{"CE/leis-complementares/1997/lc-06-1997-id5189":["Art. 6-B","Art. 13","Art. 14","Art. 24","Art. 32","Art. 39","Art. 43","Art. 50","Art. 73-A","Art. 98","Art. 119","Art. 120","Art. 121","Art. 124","Art. 125","Art. 127","Art. 128","Art. 129","Art. 144","Art. 145","Art. 6-B, Inciso VIII","Art. 14, Inciso II","Art. 18","Art. 19","Art. 124, Inciso III","Art. 153, § 2"]},"acrescenta":{"CE/leis-complementares/1997/lc-06-1997-id5189":["Art. 6-D","Art. 6-E"]}}
 {"norma":"CE/leis-complementares/2026/lc-393-2026-id11705","altera":{"CE/leis-complementares/2012/lc-119-2012":[]},"acrescenta":{"CE/leis-complementares/2012/lc-119-2012":["Art. 71, § 1"]}}
+{"norma":"CE/leis-ordinarias/1960/lei-4844-1960","altera":{"CE/constituicao/1989/constituicao-ce-ec136-2026":["Art. 129"]}}
+{"norma":"CE/leis-ordinarias/1960/lei-5146-1960","altera":{"CE/leis-ordinarias/1960/lei-5089-1960":[]}}
+{"norma":"CE/leis-ordinarias/1960/lei-5157-1960","revoga":{"CE/leis-ordinarias/1960/lei-5109-1960":[""]}}
+{"norma":"CE/leis-ordinarias/1960/lei-5222-1960","altera":{"CE/leis-ordinarias/1960/lei-4828-1960":["Art. 15"]}}
+{"norma":"CE/leis-ordinarias/1961/lei-5353-1961","altera":{"CE/leis-ordinarias/1960/lei-5101-1960":["Art. 2"]}}
+{"norma":"CE/leis-ordinarias/1961/lei-5399-1961","altera":{"CE/leis-ordinarias/1960/lei-5203-1960":[]},"revoga":{"CE/leis-ordinarias/1960/lei-5203-1960":["Art. 5, § 3"]}}
+{"norma":"CE/leis-ordinarias/1961/lei-5408-1961","altera":{"CE/leis-ordinarias/1960/lei-4837-1960":[],"CE/leis-ordinarias/1960/lei-5203-1960":["Art. 5"]}}
+{"norma":"CE/leis-ordinarias/1961/lei-5454-1961","altera":{"CE/constituicao/1989/constituicao-ce-ec136-2026":["Art. 129"]}}
+{"norma":"CE/leis-ordinarias/1961/lei-5810-1961","altera":{"CE/leis-ordinarias/1961/lei-5570-1961":["Art. 1"]},"acrescenta":{"CE/leis-ordinarias/1961/lei-5570-1961":["Art. 1, Parágrafo Único"]}}
+{"norma":"CE/leis-ordinarias/1961/lei-5840-1961","altera":{"CE/leis-ordinarias/1960/lei-5132-1960":["Art. 4, § 1","Art. 7"]},"revoga":{"CE/leis-ordinarias/1960/lei-5132-1960":["Art. 11, § 1"]}}
+{"norma":"CE/leis-ordinarias/1963/lei-6641-1963","revoga":{"CE/leis-ordinarias/1961/lei-5718-1961":[""]}}
+{"norma":"CE/leis-ordinarias/1964/lei-7336-1964","revoga":{"CE/leis-ordinarias/1961/lei-5796-1961":[""]}}
+{"norma":"CE/leis-ordinarias/1964/lei-7366-1964","altera":{"CE/leis-ordinarias/1963/lei-6713-1963":["Art. 2"]}}
+{"norma":"CE/leis-ordinarias/1964/lei-7391-1964","altera":{"CE/leis-ordinarias/1963/lei-6892-1963":[]}}
+{"norma":"CE/leis-ordinarias/1964/lei-7485-1964","altera":{"CE/leis-ordinarias/1963/lei-6496-1963":[]}}
+{"norma":"CE/leis-ordinarias/1964/lei-7507-1964","altera":{"CE/leis-ordinarias/1963/lei-6767-1963":["Art. 2"]}}
+{"norma":"CE/leis-ordinarias/1964/lei-7539-1964","revoga":{"CE/leis-ordinarias/1961/lei-5852-1961":["Art. 12"]}}
 {"norma":"CE/leis-ordinarias/1964/lei-7598-1964","altera":{"CE/leis-ordinarias/1964/lei-7198-1964":["Art. 1"]}}
 {"norma":"CE/leis-ordinarias/1964/lei-7607-1964","altera":{"CE/leis-ordinarias/1964/lei-7483-1964":[]}}
 {"norma":"CE/leis-ordinarias/1964/lei-7793-1964","altera":{"CE/leis-ordinarias/1964/lei-7468-1964":["Anexo VIII"]}}
@@ -395,14 +412,17 @@
 {"norma":"CE/leis-ordinarias/1964/lei-7830-1964","revoga":{"CE/leis-ordinarias/1964/lei-7521-1964":["Art. 18, § 3"]}}
 {"norma":"CE/leis-ordinarias/1965/lei-7906-1965","altera":{"CE/leis-ordinarias/1964/lei-7521-1964":["Art. 39"]}}
 {"norma":"CE/leis-ordinarias/1965/lei-8241-1965","altera":{"CE/leis-ordinarias/1964/lei-7436-1964":["Art. 1"]}}
+{"norma":"CE/leis-ordinarias/1965/lei-8286-1965","altera":{"CE/leis-ordinarias/1963/lei-6574-1963":["Art. 1"]}}
 {"norma":"CE/leis-ordinarias/1965/lei-8336-1965","altera":{"CE/leis-ordinarias/1964/lei-7468-1964":["Anexo VIII"]}}
 {"norma":"CE/leis-ordinarias/1965/lei-8357-1965","altera":{"CE/leis-ordinarias/1964/lei-7519-1964":[]}}
 {"norma":"CE/leis-ordinarias/1966/lei-8342-1966","altera":{"CE/leis-ordinarias/1964/lei-7830-1964":["Art. 3"],"CE/leis-ordinarias/1964/lei-7330-1964":["Art. 3"]}}
+{"norma":"CE/leis-ordinarias/1966/lei-8420-1966","altera":{"CE/leis-ordinarias/1963/lei-6628-1963":[]}}
 {"norma":"CE/leis-ordinarias/1966/lei-8491-1966","altera":{"CE/leis-ordinarias/1966/lei-8445-1966":["Art. 1"]}}
 {"norma":"CE/leis-ordinarias/1966/lei-8502-1966","altera":{"CE/leis-ordinarias/1965/lei-8371-1965":["Art. 4, Parágrafo Único"]}}
 {"norma":"CE/leis-ordinarias/1966/lei-8519-1966","revoga":{"CE/leis-ordinarias/1965/lei-8007-1965":[""]}}
 {"norma":"CE/leis-ordinarias/1966/lei-8543-1966","altera":{"CE/leis-ordinarias/1965/lei-8355-1965":["Art. 4"]}}
 {"norma":"CE/leis-ordinarias/1966/lei-8554-1966","altera":{"CE/leis-ordinarias/1965/lei-8000-1965":["Art. 1","Art. 2"]}}
+{"norma":"CE/leis-ordinarias/1966/lei-8572-1966","altera":{"CE/leis-ordinarias/1963/lei-6629-1963":["Art. 12"]}}
 {"norma":"CE/leis-ordinarias/1966/lei-8592-1966","altera":{"CE/leis-ordinarias/1964/lei-7824-1964":[]}}
 {"norma":"CE/leis-ordinarias/1966/lei-8628-1966","altera":{"CE/leis-ordinarias/1966/lei-8451-1966":["Art. 3"]}}
 {"norma":"CE/leis-ordinarias/1966/lei-8631-1966","altera":{"CE/leis-ordinarias/1966/lei-8547-1966":[]}}
@@ -411,8 +431,10 @@
 {"norma":"CE/leis-ordinarias/1966/lei-8691-1966","altera":{"CE/leis-ordinarias/1964/lei-7704-1964":["Art. 4, Parágrafo Único"]}}
 {"norma":"CE/leis-ordinarias/1967/lei-8713-1967","altera":{"CE/leis-ordinarias/1966/lei-8675-1966":["Art. 1, § 1"]}}
 {"norma":"CE/leis-ordinarias/1967/lei-8728-1967","altera":{"CE/leis-ordinarias/1966/lei-8414-1966":["Art. 5"]}}
+{"norma":"CE/leis-ordinarias/1967/lei-8792-1967","revoga":{"CE/leis-ordinarias/1963/lei-7052-1963":["Art. 167, § 2"]}}
 {"norma":"CE/leis-ordinarias/1967/lei-8808-1967","altera":{"CE/leis-ordinarias/1964/lei-7521-1964":["Art. 18"]}}
 {"norma":"CE/leis-ordinarias/1967/lei-8823-1967","altera":{"CE/leis-ordinarias/1966/lei-8538-1966":["Art. 1"]}}
+{"norma":"CE/leis-ordinarias/1967/lei-8955-1967","altera":{"CE/leis-ordinarias/1963/lei-6496-1963":[]}}
 {"norma":"CE/leis-ordinarias/1967/lei-9020-1967","altera":{"CE/leis-ordinarias/1966/lei-8576-1966":[]}}
 {"norma":"CE/leis-ordinarias/1968/lei-9029-1968","altera":{"CE/leis-ordinarias/1967/lei-9020-1967":["Art. 4"]}}
 {"norma":"CE/leis-ordinarias/1968/lei-9043-1968","altera":{"CE/leis-ordinarias/1967/lei-9020-1967":["Art. 17"]}}
@@ -491,6 +513,7 @@
 {"norma":"CE/leis-ordinarias/1979/lei-10291-1979-id9967","altera":{"CE/leis-ordinarias/1974/lei-9826-1974":["Art. 155"]}}
 {"norma":"CE/leis-ordinarias/1979/lei-10297-1979-id9956","revoga":{"CE/leis-ordinarias/1971/lei-9497-1971-id9659":["Art. 9"],"CE/leis-ordinarias/1975/lei-9950-1975-id10179":["Art. 7, Parágrafo Único"]}}
 {"norma":"CE/leis-ordinarias/1979/lei-10303-1979-id9944","revoga":{"CE/leis-ordinarias/1973/lei-9761-1973-id9537":["Art. 9"]}}
+{"norma":"CE/leis-ordinarias/1979/lei-10306-1979-id9940","altera":{"CE/leis-ordinarias/1963/lei-7052-1963":["Art. 140"]}}
 {"norma":"CE/leis-ordinarias/1979/lei-10307-1979-id9938","acrescenta":{"CE/leis-ordinarias/1971/lei-9561-1971-id10040":["Art. 1, Parágrafo Único"]}}
 {"norma":"CE/leis-ordinarias/1979/lei-10312-1979-id9930","altera":{"CE/leis-ordinarias/1974/lei-9826-1974":["Art. 45","Art. 78, § 5"]}}
 {"norma":"CE/leis-ordinarias/1979/lei-10313-1979-id9929","altera":{"CE/leis-ordinarias/1979/lei-10247-1979-id10343":["Art. 3"]}}
