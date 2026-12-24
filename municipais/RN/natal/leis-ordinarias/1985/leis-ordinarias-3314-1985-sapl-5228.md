@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1985/
 sha256_fonte: "5d88ec90a63e61627d408cc98cce0c16a60ddb1b76e877bd84876376a6387d02"
 sha256_texto: "55d2cecd1b9cc49f4bce9a5d3112734bdbdae3874092618fac09aa9fe49aaef5"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 3.314, de 11 de junho de 1985

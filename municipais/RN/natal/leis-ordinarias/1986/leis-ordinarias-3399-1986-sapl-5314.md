@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1986/
 sha256_fonte: "8186a979aedea8738c003c557f29f26c15d39e994187148e1f74efbee463ecb5"
 sha256_texto: "a62dec4cf0093dbd1204906c6d91512eedd0b57b616e6894ad125dd3247eba79"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.888, de 19 de dezembro de 1989"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 3.399, de 31 de março de 1986

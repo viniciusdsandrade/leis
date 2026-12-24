@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/2006/
 sha256_fonte: "47b802a8f5e8fddc88fd6cb920a279ddf10ea9c8e994dc17b523db4f9c4509d8"
 sha256_texto: "498335ae1d5529c120cba970b3a56ed9c8c35a551fa335c400fbd5a2118da8ef"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei Promulgada nº 390/2014"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 5.713, de 18 de janeiro de 2006

@@ -12,8 +12,10 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4807"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1982/4807/lei02900-82.pdf"
 sha256_fonte: "57fabf02198c34c6d5b15ddfe23acee8701c5358a2e0dfd23c057a596ed9828f"
-sha256_texto: "7e6ce1e11d4872cbb3271c3531a0747e8583d93af0c2fc27adda4fe6582958dd"
+sha256_texto: "f2cd0957235608f67bcbfc37e3e901bdd2ebe2aafedaf8339dc6d4b5159441dd"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 2.900, de 29 de abril de 1982
@@ -94,9 +96,7 @@ IV-...
 
 V-...
 
-VI- O Prédio pertencente a viuva do ex-combatente brasileiro, que não tenha contraído
-
-núpcias e que o mesmo lhe sirva de residência".
+VI- O Prédio pertencente a viuva do ex-combatente brasileiro, que não tenha contraído núpcias e que o mesmo lhe sirva de residência".
 
 Art. 12- Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrario.
 

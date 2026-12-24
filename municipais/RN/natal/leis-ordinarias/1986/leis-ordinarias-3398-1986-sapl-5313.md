@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1986/
 sha256_fonte: "70df99831240378c026b073f95a995d2699304eb38ce560a8e163e649a62dfa9"
 sha256_texto: "e3ce267b4172d24eadf5c5a6052b21037e5743db2917500b75b597385fb1135a"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 4.007, de 22 de julho de 1991"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 3.398, de 04 de fevereiro de 1986

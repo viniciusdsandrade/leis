@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1991/
 sha256_fonte: "d7b2c7723e4051d34425e0112dd569d5a2040d5ddc8d2130e3c882195b373877"
 sha256_texto: "a97f1164d7eca2bfe5f37a0c15474bc242bdd9446dceb97d3016610eea343d99"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 4.603, de 12 de janeiro de 1995"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 4.008, de 22 de julho de 1991

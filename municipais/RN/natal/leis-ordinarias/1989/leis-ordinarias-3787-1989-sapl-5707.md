@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1989/
 sha256_fonte: "cea6e63396061ccc92315db07f42dbf1a498a96c63eec0a94200378d47353b75"
 sha256_texto: "587d2b1bea1f60d5168adc5258da2cb257d1f6abc926aba736625be793305731"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 3.787, de 02 de fevereiro de 1989

@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1995/
 sha256_fonte: "037837a3d698b9a8a4f1b93eacb4f5efa2f31d7d43b64c9bcfcdb8d77f887172"
 sha256_texto: "a5dc88f67ccb6aa01b6eb5063c8b98b047b015d9d7c9c4401c22402c335ab56b"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 4.693, de 13 de novembro de 1995"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 4.652, de 24 de julho de 1995

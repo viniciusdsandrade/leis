@@ -12,8 +12,10 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/5654"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1988/5654/lei03743-88.pdf"
 sha256_fonte: "d57da15f4426bbdfaafdb06b53855c81fdfd7a95fbd74fe810754b8da7a7ecc6"
-sha256_texto: "f2e5e736457ea5823f3a3207fd8f2543acc34d40569f57116d9b4e5194300ab6"
+sha256_texto: "258ae851c27daa0356a27510580c505823c2a18854a0bf3d096775ae7489598d"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.882, de 11 de dezembro de 1989"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 3.743, de 11 de novembro de 1988
@@ -52,9 +54,7 @@ I - O transportador, em relação a produtos transportados e comercializados no 
 
 II - A pessoa jurídica de direito privado resultante da fusão, transformação ou incorporação, pelos tributos devidos pelas pessoas jurídicas de direito privado fusionadas, transformadas ou incorporadas;
 
-III - a pessoa física ou jurídica de direito privado que adquirir de outra, por qualquer título fundo de comércio ou estabelecimento comercial, produtor e industrial e continuar a respectiva exploração sob
-
-a mesma ou outra razão social ou sob firma individual;
+III - a pessoa física ou jurídica de direito privado que adquirir de outra, por qualquer título fundo de comércio ou estabelecimento comercial, produtor e industrial e continuar a respectiva exploração sob a mesma ou outra razão social ou sob firma individual;
 
 IV - todos aqueles que colaborarem direta ou indiretamente para a sonegação do imposto;
 
@@ -100,9 +100,7 @@ V - Deixar de cobrar o imposto devido, na condição de contribuinte substituto 
 
 I - 80% quando o crédito tributário exigido for recolhido no prazo de defesa da primeira instância;
 
-II - 50% quando se o sujeito passivo, confortando-se com a decisão da 1ª. instância, recolher de
-
-uma só vez o crédito exigido no prazo para interposição.
+II - 50% quando se o sujeito passivo, confortando-se com a decisão da 1ª. instância, recolher de uma só vez o crédito exigido no prazo para interposição.
 
 **Art. 14** - O crédito tributário poderá ser recolhido parceladamente sem redução de multa de acordo com o disposto no Código Tributário do Município.
 

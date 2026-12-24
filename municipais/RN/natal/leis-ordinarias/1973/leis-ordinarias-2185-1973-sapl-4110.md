@@ -12,8 +12,10 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/4110"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1973/4110/lei02185-73.pdf"
 sha256_fonte: "e2fc44897bfca3aa33d309271ac18497850edaa83abec26aa8667efa11f7f35b"
-sha256_texto: "9cf163ed3b44efd22923270314592eb3e754b33b7ffe1e00d990135a08cbce67"
+sha256_texto: "e39211bffc0349c71724545a91e6cc05fe23083bee4f40e1365bcd7e761b805f"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.586, de 08 de outubro de 1987"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 2.185, de 26 de dezembro de 1973
@@ -46,9 +48,7 @@ Parágrafo Único- O aproveitamento com a dispensa de concurso estara sujeito, e
 
 **§ 5º** - Constituiráo quadro a parte, com vencimentos correspondentes aos professores categria V, os professores estabilizados nos termos da Lei Municipal n. 1.517, de 23 de dezembro de 1965 e que não possuam habilitação correspondente a qualquer das categorias previstas no art. 12, da Lei n. 2.056.
 
-§ 6º- Para fazer face a substituicao eventuais decorrentes de licenca e ferias, a Prefeitura podera contratar, por tempo
-
-determinado, os aprovados em concurso e não aproveitados, observada a ordem de classificação.
+§ 6º- Para fazer face a substituicao eventuais decorrentes de licenca e ferias, a Prefeitura podera contratar, por tempo determinado, os aprovados em concurso e não aproveitados, observada a ordem de classificação.
 
 **§ 7º** - Na hipotese de não haver aprovado em concurso ou não ser a contratação aceita, a Prefeitura contratará professor que preencha as condicoes de habilitação legal para o exercício da substituicao.
 

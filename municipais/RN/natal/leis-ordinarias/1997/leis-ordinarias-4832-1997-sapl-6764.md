@@ -12,8 +12,10 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.natal.rn.leg.br/norma/6764"
 fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1997/6764/lei04832-97.pdf"
 sha256_fonte: "533b0770ee476c1804becd70cf4f98c38dba9d3e9aaef0ff417032b6e0377200"
-sha256_texto: "94d01d92bf1f1c92ef8205638676c87d30472be1a5bc880601b7aaeaeb78a206"
+sha256_texto: "9624ebd0980523d3b7f273b381a068dc9a1cc92921f92ddf2297dd46d57e2ffe"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 4.854, de 17 de julho de 1997"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 4.832, de 06 de junho de 1997
@@ -48,9 +50,7 @@ ART. 6º - Fica vedado ao pessoal contratado nos termos desta Lei: I. receber at
 
 PARÁGRAFO ÚNICO - A inobservância do disposto neste artigo importará na rescisão do contrato, sem prejuízo da responsabilidade administrativa das autoridades que lhe deram causa.
 
-ART. 7º - As infrações disciplinares atribuídas ao pessoal contratado nos termos desta Lei serão
-
-apuradas mediante processo administrativo disciplinar concluído no prazo de 30 (trinta) dias, assegurada contestatória ampla defesa.
+ART. 7º - As infrações disciplinares atribuídas ao pessoal contratado nos termos desta Lei serão apuradas mediante processo administrativo disciplinar concluído no prazo de 30 (trinta) dias, assegurada contestatória ampla defesa.
 
 ART. 8º - O contrato firmado nos termos desta Lei extinguir-se-á, sem direito a indenizações, nos seguintes casos: I. pelo término do prazo contratual; II. por iniciativa do contratado; III. pela execução total antecipada das ações de controle da epidemia do dengue no município.
 

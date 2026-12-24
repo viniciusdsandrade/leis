@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1986/
 sha256_fonte: "240f8e3e73f00998598a535b483618e73eccaacc75aac26f0b75fa5e6d94a7c7"
 sha256_texto: "b4909f29f467128797e077f11cc140adf073178738f067923dc07005be890708"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 3.587, de 08 de outubro de 1987"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 3.488, de 27 de novembro de 1986

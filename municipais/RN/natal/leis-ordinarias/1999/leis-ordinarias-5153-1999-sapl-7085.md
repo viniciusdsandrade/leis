@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1999/
 sha256_fonte: "0e6bf832ea4aa8d58409fbc87dd01a883784bc694da2d47c5212f347e56d9ded"
 sha256_texto: "4e0b9a1555c6e2dfd7203e303560f255317e35b4e7b91b1b91e979fa86c56ac8"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 5.185, de 11 de maio de 2000"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 5.153, de 31 de dezembro de 1999

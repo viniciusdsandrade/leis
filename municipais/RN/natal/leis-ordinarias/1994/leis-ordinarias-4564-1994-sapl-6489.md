@@ -14,6 +14,8 @@ fonte_texto: "https://sapl.natal.rn.leg.br/media/sapl/public/normajuridica/1994/
 sha256_fonte: "541794ba7c786f3485f380997ca3230f929be722931c4c38716849e807583a0c"
 sha256_texto: "b959cdc28d95b0c2be40d9842ee087f5a2edd451bfddedf6cd39fde429654ae9"
 baixado_em: "2026-12-22"
+situacao: "Revogada pela Lei nº 4.707, de 19 de dezembro de 1995"
+revogada: true
 ---
 
 # LEI ORDINÁRIA nº 4.564, de 20 de setembro de 1994
